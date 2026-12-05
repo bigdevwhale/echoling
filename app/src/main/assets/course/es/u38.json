@@ -1,0 +1,994 @@
+{
+  "id": "u38",
+  "level": "B2",
+  "place": "hotel",
+  "title": {
+    "en": "Meetings and negotiations",
+    "ru": "Совещания и переговоры"
+  },
+  "words": [
+    {"id": "el_orden_del_dia", "w": "el orden del día", "r": "", "k": "", "g": "m", "t": {"en": ["agenda"], "ru": ["повестка дня"]}, "pic": ""},
+    {"id": "el_punto", "w": "el punto", "r": "", "k": "", "g": "m", "t": {"en": ["point", "item"], "ru": ["пункт", "момент"]}, "pic": ""},
+    {"id": "el_acuerdo", "w": "el acuerdo", "r": "", "k": "", "g": "m", "t": {"en": ["agreement", "deal"], "ru": ["соглашение", "договорённость"]}, "pic": ""},
+    {"id": "llegar_a_un_acuerdo", "w": "llegar a un acuerdo", "r": "", "k": "", "g": "", "t": {"en": ["to reach an agreement"], "ru": ["прийти к соглашению", "договориться"]}, "pic": ""},
+    {"id": "negociar", "w": "negociar", "r": "", "k": "", "g": "", "t": {"en": ["to negotiate"], "ru": ["вести переговоры", "договариваться"]}, "pic": ""},
+    {"id": "el_plazo", "w": "el plazo", "r": "", "k": "", "g": "m", "t": {"en": ["deadline", "time limit", "period"], "ru": ["срок"]}, "pic": ""},
+    {"id": "el_informe", "w": "el informe", "r": "", "k": "", "g": "m", "t": {"en": ["report"], "ru": ["отчёт", "доклад"]}, "pic": ""},
+    {"id": "confirmar", "w": "confirmar", "r": "", "k": "", "g": "", "t": {"en": ["to confirm"], "ru": ["подтверждать"]}, "pic": "", "f": ["confírmenos"]},
+    {"id": "la_videollamada", "w": "la videollamada", "r": "", "k": "", "g": "f", "t": {"en": ["video call"], "ru": ["видеозвонок"]}, "pic": ""},
+    {"id": "el_descuento", "w": "el descuento", "r": "", "k": "", "g": "m", "t": {"en": ["discount"], "ru": ["скидка"]}, "pic": ""},
+    {"id": "la_condicion", "w": "la condición", "r": "", "k": "", "g": "f", "t": {"en": ["condition", "term"], "ru": ["условие"]}, "pic": ""},
+    {"id": "el_socio", "w": "el socio, la socia", "r": "", "k": "", "g": "", "t": {"en": ["partner", "business partner"], "ru": ["партнёр", "компаньон"]}, "pic": ""},
+    {"id": "estimado", "w": "estimado", "r": "", "k": "", "g": "", "t": {"en": ["dear (in letters)", "esteemed"], "ru": ["уважаемый (в письмах)"]}, "pic": ""},
+    {"id": "un_cordial_saludo", "w": "un cordial saludo", "r": "", "k": "", "g": "", "t": {"en": ["kind regards", "best regards"], "ru": ["с уважением", "с наилучшими пожеланиями"]}, "pic": ""},
+    {"id": "quedo_a_la_espera", "w": "quedo a la espera (de su respuesta)", "r": "", "k": "", "g": "", "t": {"en": ["I look forward to (your reply)"], "ru": ["жду (вашего ответа)"]}, "pic": ""},
+    {"id": "ponerse_en_contacto", "w": "ponerse en contacto (con)", "r": "", "k": "", "g": "", "t": {"en": ["to get in touch (with)", "to contact"], "ru": ["связаться (с)", "обратиться (к)"]}, "pic": ""},
+    {"id": "en_cuanto_a", "w": "en cuanto a", "r": "", "k": "", "g": "", "t": {"en": ["as for", "regarding"], "ru": ["что касается"]}, "pic": ""},
+    {"id": "a_la_mayor_brevedad", "w": "a la mayor brevedad", "r": "", "k": "", "g": "", "t": {"en": ["as soon as possible"], "ru": ["в кратчайшие сроки", "как можно скорее"]}, "pic": ""},
+    {"id": "el_acta", "w": "el acta", "r": "", "k": "", "g": "f", "t": {"en": ["minutes (of a meeting)"], "ru": ["протокол"]}, "pic": ""},
+    {"id": "la_junta", "w": "la junta", "r": "", "k": "", "g": "f", "t": {"en": ["board", "meeting"], "ru": ["совет", "собрание"]}, "pic": "meeting_table"},
+    {"id": "el_comite", "w": "el comité", "r": "", "k": "", "g": "m", "t": {"en": ["committee"], "ru": ["комитет"]}, "pic": ""},
+    {"id": "el_consejo_de_administracion", "w": "el consejo de administración", "r": "", "k": "", "g": "m", "t": {"en": ["board of directors"], "ru": ["совет директоров"]}, "pic": ""},
+    {"id": "el_director_general_la_directora_general", "w": "el director general, la directora general", "r": "", "k": "", "g": "", "t": {"en": ["managing director", "CEO"], "ru": ["генеральный директор"]}, "pic": ""},
+    {"id": "la_filial", "w": "la filial", "r": "", "k": "", "g": "f", "t": {"en": ["subsidiary", "branch"], "ru": ["филиал", "дочерняя компания"]}, "pic": "branch"},
+    {"id": "rescindir", "w": "rescindir", "r": "", "k": "", "g": "", "t": {"en": ["to terminate", "to cancel (a contract)"], "ru": ["расторгать"]}, "pic": "", "f": ["rescindiéramos"]},
+    {"id": "el_margen", "w": "el margen", "r": "", "k": "", "g": "m", "t": {"en": ["margin"], "ru": ["маржа", "запас"]}, "pic": ""},
+    {"id": "la_rentabilidad", "w": "la rentabilidad", "r": "", "k": "", "g": "f", "t": {"en": ["profitability"], "ru": ["рентабельность", "доходность"]}, "pic": ""},
+    {"id": "la_inversion", "w": "la inversión", "r": "", "k": "", "g": "f", "t": {"en": ["investment"], "ru": ["вложение", "инвестиция"]}, "pic": ""},
+    {"id": "el_asunto", "w": "el asunto", "r": "", "k": "", "g": "m", "t": {"en": ["subject (of an email)", "matter"], "ru": ["тема (письма)", "дело"]}, "pic": ""},
+    {"id": "el_destinatario_la_destinataria", "w": "el destinatario, la destinataria", "r": "", "k": "", "g": "", "t": {"en": ["recipient"], "ru": ["получатель", "адресат"]}, "pic": ""},
+    {"id": "el_remitente_la_remitente", "w": "el remitente, la remitente", "r": "", "k": "", "g": "", "t": {"en": ["sender"], "ru": ["отправитель"]}, "pic": ""},
+    {"id": "con_copia_a", "w": "con copia (a)", "r": "", "k": "", "g": "", "t": {"en": ["cc", "with a copy (to)"], "ru": ["в копии", "с копией (для)"]}, "pic": ""},
+    {"id": "reenviar", "w": "reenviar", "r": "", "k": "", "g": "", "t": {"en": ["to forward"], "ru": ["пересылать"]}, "pic": "", "f": ["reenvío"]},
+    {"id": "el_archivo_adjunto", "w": "el archivo adjunto", "r": "", "k": "", "g": "m", "t": {"en": ["attachment"], "ru": ["вложение", "прикреплённый файл"]}, "pic": ""},
+    {"id": "el_borrador", "w": "el borrador", "r": "", "k": "", "g": "m", "t": {"en": ["draft"], "ru": ["черновик", "проект"]}, "pic": ""},
+    {"id": "el_recordatorio", "w": "el recordatorio", "r": "", "k": "", "g": "m", "t": {"en": ["reminder"], "ru": ["напоминание"]}, "pic": ""},
+    {"id": "la_convocatoria", "w": "la convocatoria", "r": "", "k": "", "g": "f", "t": {"en": ["notice of meeting", "call"], "ru": ["приглашение на собрание", "созыв"]}, "pic": ""},
+    {"id": "moderar", "w": "moderar", "r": "", "k": "", "g": "", "t": {"en": ["to chair", "to moderate"], "ru": ["вести", "модерировать"]}, "pic": ""},
+    {"id": "la_diapositiva", "w": "la diapositiva", "r": "", "k": "", "g": "f", "t": {"en": ["slide"], "ru": ["слайд"]}, "pic": "slide"},
+    {"id": "tomar_la_palabra", "w": "tomar la palabra", "r": "", "k": "", "g": "", "t": {"en": ["to take the floor"], "ru": ["брать слово"]}, "pic": ""},
+    {"id": "ruegos_y_preguntas", "w": "ruegos y preguntas", "r": "", "k": "", "g": "", "t": {"en": ["any other business (AOB)"], "ru": ["вопросы и предложения", "разное"]}, "pic": ""},
+    {"id": "la_votacion", "w": "la votación", "r": "", "k": "", "g": "f", "t": {"en": ["vote"], "ru": ["голосование"]}, "pic": "vote"},
+    {"id": "someter_a_votacion", "w": "someter a votación", "r": "", "k": "", "g": "", "t": {"en": ["to put to a vote"], "ru": ["ставить на голосование"]}, "pic": ""},
+    {"id": "concretar", "w": "concretar", "r": "", "k": "", "g": "", "t": {"en": ["to specify", "to finalise"], "ru": ["конкретизировать", "уточнять"]}, "pic": ""},
+    {"id": "las_conclusiones", "w": "las conclusiones", "r": "", "k": "", "g": "pl", "t": {"en": ["conclusions"], "ru": ["выводы"]}, "pic": ""},
+    {"id": "el_seguimiento", "w": "el seguimiento", "r": "", "k": "", "g": "m", "t": {"en": ["follow-up"], "ru": ["контроль", "отслеживание"]}, "pic": ""},
+    {"id": "hacer_un_seguimiento_de", "w": "hacer un seguimiento (de)", "r": "", "k": "", "g": "", "t": {"en": ["to follow up (on)"], "ru": ["следить (за)", "контролировать"]}, "pic": ""},
+    {"id": "la_prioridad", "w": "la prioridad", "r": "", "k": "", "g": "f", "t": {"en": ["priority"], "ru": ["приоритет"]}, "pic": ""},
+    {"id": "priorizar", "w": "priorizar", "r": "", "k": "", "g": "", "t": {"en": ["to prioritise"], "ru": ["расставлять приоритеты"]}, "pic": ""},
+    {"id": "delegar", "w": "delegar", "r": "", "k": "", "g": "", "t": {"en": ["to delegate"], "ru": ["делегировать", "поручать"]}, "pic": ""},
+    {"id": "coordinar", "w": "coordinar", "r": "", "k": "", "g": "", "t": {"en": ["to coordinate"], "ru": ["координировать"]}, "pic": ""},
+    {"id": "la_discrepancia", "w": "la discrepancia", "r": "", "k": "", "g": "f", "t": {"en": ["disagreement", "discrepancy"], "ru": ["разногласие", "расхождение"]}, "pic": ""},
+    {"id": "la_concesion", "w": "la concesión", "r": "", "k": "", "g": "f", "t": {"en": ["concession"], "ru": ["уступка"]}, "pic": ""},
+    {"id": "hacer_concesiones", "w": "hacer concesiones", "r": "", "k": "", "g": "", "t": {"en": ["to make concessions"], "ru": ["идти на уступки"]}, "pic": ""},
+    {"id": "el_margen_de_maniobra", "w": "el margen de maniobra", "r": "", "k": "", "g": "m", "t": {"en": ["room for manoeuvre"], "ru": ["свобода манёвра"]}, "pic": ""},
+    {"id": "la_contrapartida", "w": "la contrapartida", "r": "", "k": "", "g": "f", "t": {"en": ["something in return"], "ru": ["встречное условие", "компенсация"]}, "pic": ""},
+    {"id": "a_cambio_de", "w": "a cambio de", "r": "", "k": "", "g": "", "t": {"en": ["in exchange for"], "ru": ["в обмен на"]}, "pic": ""},
+    {"id": "el_trato", "w": "el trato", "r": "", "k": "", "g": "m", "t": {"en": ["deal"], "ru": ["сделка", "договорённость"]}, "pic": ""},
+    {"id": "el_negociador_la_negociadora", "w": "el negociador, la negociadora", "r": "", "k": "", "g": "", "t": {"en": ["negotiator"], "ru": ["переговорщик"]}, "pic": ""},
+    {"id": "ambas_partes", "w": "ambas partes", "r": "", "k": "", "g": "", "t": {"en": ["both parties"], "ru": ["обе стороны"]}, "pic": ""},
+    {"id": "el_pedido", "w": "el pedido", "r": "", "k": "", "g": "m", "t": {"en": ["order"], "ru": ["заказ"]}, "pic": ""},
+    {"id": "la_entrega", "w": "la entrega", "r": "", "k": "", "g": "f", "t": {"en": ["delivery"], "ru": ["поставка", "доставка"]}, "pic": "delivery"},
+    {"id": "el_plazo_de_entrega", "w": "el plazo de entrega", "r": "", "k": "", "g": "m", "t": {"en": ["delivery time"], "ru": ["срок поставки"]}, "pic": ""},
+    {"id": "cumplir_los_plazos", "w": "cumplir los plazos", "r": "", "k": "", "g": "", "t": {"en": ["to meet deadlines"], "ru": ["укладываться в сроки"]}, "pic": ""},
+    {"id": "el_imprevisto", "w": "el imprevisto", "r": "", "k": "", "g": "m", "t": {"en": ["unforeseen problem"], "ru": ["непредвиденное обстоятельство"]}, "pic": ""},
+    {"id": "solventar", "w": "solventar", "r": "", "k": "", "g": "", "t": {"en": ["to resolve", "to settle"], "ru": ["решать", "улаживать"]}, "pic": ""},
+    {"id": "la_incidencia", "w": "la incidencia", "r": "", "k": "", "g": "f", "t": {"en": ["issue", "incident"], "ru": ["неполадка", "инцидент"]}, "pic": ""},
+    {"id": "la_gestion", "w": "la gestión", "r": "", "k": "", "g": "f", "t": {"en": ["management", "procedure"], "ru": ["управление", "оформление"]}, "pic": ""},
+    {"id": "el_cronograma", "w": "el cronograma", "r": "", "k": "", "g": "m", "t": {"en": ["timeline", "schedule"], "ru": ["график работ"]}, "pic": ""},
+    {"id": "la_hoja_de_calculo", "w": "la hoja de cálculo", "r": "", "k": "", "g": "f", "t": {"en": ["spreadsheet"], "ru": ["электронная таблица"]}, "pic": ""},
+    {"id": "el_superior_la_superior", "w": "el superior, la superior", "r": "", "k": "", "g": "", "t": {"en": ["superior", "boss"], "ru": ["начальник", "руководитель"]}, "pic": ""},
+    {"id": "la_sala_de_reuniones", "w": "la sala de reuniones", "r": "", "k": "", "g": "f", "t": {"en": ["meeting room"], "ru": ["переговорная"]}, "pic": ""},
+    {"id": "estar_reunido", "w": "estar reunido", "r": "", "k": "", "g": "", "t": {"en": ["to be in a meeting"], "ru": ["быть на совещании"]}, "pic": ""},
+    {"id": "la_lluvia_de_ideas", "w": "la lluvia de ideas", "r": "", "k": "", "g": "f", "t": {"en": ["brainstorming"], "ru": ["мозговой штурм"]}, "pic": ""},
+    {"id": "por_escrito", "w": "por escrito", "r": "", "k": "", "g": "", "t": {"en": ["in writing"], "ru": ["письменно"]}, "pic": ""},
+    {"id": "a_la_atencion_de", "w": "a la atención de", "r": "", "k": "", "g": "", "t": {"en": ["for the attention of"], "ru": ["вниманию"]}, "pic": ""},
+    {"id": "adjunto_le_envio", "w": "adjunto le envío", "r": "", "k": "", "g": "", "t": {"en": ["please find attached"], "ru": ["направляю вам во вложении"]}, "pic": ""},
+    {"id": "en_relacion_con", "w": "en relación con", "r": "", "k": "", "g": "", "t": {"en": ["regarding", "in relation to"], "ru": ["в связи с", "относительно"]}, "pic": ""},
+    {"id": "le_agradeceria_que", "w": "le agradecería que", "r": "", "k": "", "g": "", "t": {"en": ["I would be grateful if you"], "ru": ["буду признателен, если вы"]}, "pic": ""},
+    {"id": "disculpe_las_molestias", "w": "disculpe las molestias", "r": "", "k": "", "g": "", "t": {"en": ["sorry for the inconvenience"], "ru": ["извините за беспокойство"]}, "pic": ""},
+    {"id": "quedar_en", "w": "quedar en", "r": "", "k": "", "g": "", "t": {"en": ["to agree to", "to arrange"], "ru": ["договориться (о)"]}, "pic": ""},
+    {"id": "sobre_la_marcha", "w": "sobre la marcha", "r": "", "k": "", "g": "", "t": {"en": ["as we go along"], "ru": ["по ходу дела"]}, "pic": ""},
+    {"id": "de_cara_a", "w": "de cara a", "r": "", "k": "", "g": "", "t": {"en": ["with a view to", "ahead of"], "ru": ["с прицелом на", "в преддверии"]}, "pic": ""},
+    {"id": "siempre_y_cuando", "w": "siempre y cuando", "r": "", "k": "", "g": "", "t": {"en": ["as long as", "provided that"], "ru": ["при условии, что"]}, "pic": ""},
+    {"id": "salvo_que", "w": "salvo que", "r": "", "k": "", "g": "", "t": {"en": ["unless"], "ru": ["если только не"]}, "pic": ""},
+    {"id": "el_cliente_potencial_la_clienta_potencial", "w": "el cliente potencial, la clienta potencial", "r": "", "k": "", "g": "", "t": {"en": ["prospective client"], "ru": ["потенциальный клиент"]}, "pic": ""},
+    {"id": "la_propuesta_de_valor", "w": "la propuesta de valor", "r": "", "k": "", "g": "f", "t": {"en": ["value proposition"], "ru": ["ценностное предложение"]}, "pic": ""},
+    {"id": "el_visto_bueno", "w": "el visto bueno", "r": "", "k": "", "g": "m", "t": {"en": ["approval", "go-ahead"], "ru": ["одобрение", "согласие"]}, "pic": ""},
+    {"id": "dar_el_visto_bueno", "w": "dar el visto bueno", "r": "", "k": "", "g": "", "t": {"en": ["to give the go-ahead"], "ru": ["давать добро"]}, "pic": ""},
+    {"id": "el_balance", "w": "el balance", "r": "", "k": "", "g": "m", "t": {"en": ["balance sheet", "assessment"], "ru": ["баланс", "итог"]}, "pic": ""},
+    {"id": "el_volumen_de_ventas", "w": "el volumen de ventas", "r": "", "k": "", "g": "m", "t": {"en": ["sales volume"], "ru": ["объём продаж"]}, "pic": ""},
+    {"id": "pactar", "w": "pactar", "r": "", "k": "", "g": "", "t": {"en": ["to agree on", "to negotiate"], "ru": ["договариваться", "согласовывать"]}, "pic": ""},
+    {"id": "el_pacto", "w": "el pacto", "r": "", "k": "", "g": "m", "t": {"en": ["pact", "agreement"], "ru": ["договорённость", "пакт"]}, "pic": ""},
+    {"id": "la_prorroga", "w": "la prórroga", "r": "", "k": "", "g": "f", "t": {"en": ["extension"], "ru": ["отсрочка", "продление"]}, "pic": ""},
+    {"id": "el_punto_muerto", "w": "el punto muerto", "r": "", "k": "", "g": "m", "t": {"en": ["deadlock", "stalemate"], "ru": ["тупик"]}, "pic": ""},
+    {"id": "desbloquear", "w": "desbloquear", "r": "", "k": "", "g": "", "t": {"en": ["to unblock", "to break the deadlock"], "ru": ["выйти из тупика", "разблокировать"]}, "pic": ""},
+    {"id": "la_reunion_de_seguimiento", "w": "la reunión de seguimiento", "r": "", "k": "", "g": "f", "t": {"en": ["follow-up meeting"], "ru": ["рабочее совещание по итогам"]}, "pic": ""},
+    {"id": "la_tormenta_de_ideas", "w": "la tormenta de ideas", "r": "", "k": "", "g": "f", "t": {"en": ["brainstorming session"], "ru": ["мозговой штурм"]}, "pic": ""},
+    {"id": "el_anexo", "w": "el anexo", "r": "", "k": "", "g": "m", "t": {"en": ["annex", "appendix"], "ru": ["приложение"]}, "pic": ""},
+    {"id": "el_expediente", "w": "el expediente", "r": "", "k": "", "g": "m", "t": {"en": ["file", "case file"], "ru": ["дело", "досье"]}, "pic": ""},
+    {"id": "el_membrete", "w": "el membrete", "r": "", "k": "", "g": "m", "t": {"en": ["letterhead"], "ru": ["фирменный бланк"]}, "pic": ""},
+    {"id": "a_quien_corresponda", "w": "a quien corresponda", "r": "", "k": "", "g": "", "t": {"en": ["to whom it may concern"], "ru": ["для предъявления по месту требования", "всем заинтересованным лицам"]}, "pic": ""},
+    {"id": "sin_otro_particular", "w": "sin otro particular", "r": "", "k": "", "g": "", "t": {"en": ["(formal closing) without further ado"], "ru": ["на этом позвольте закончить"]}, "pic": ""},
+    {"id": "en_respuesta_a", "w": "en respuesta a", "r": "", "k": "", "g": "", "t": {"en": ["in reply to"], "ru": ["в ответ на"]}, "pic": ""},
+    {"id": "tal_y_como_acordamos", "w": "tal y como acordamos", "r": "", "k": "", "g": "", "t": {"en": ["as agreed"], "ru": ["как мы и договорились"]}, "pic": ""},
+    {"id": "le_ruego_que", "w": "le ruego que", "r": "", "k": "", "g": "", "t": {"en": ["I kindly ask you to"], "ru": ["прошу вас"]}, "pic": ""},
+    {"id": "lamentamos_informarle", "w": "lamentamos informarle", "r": "", "k": "", "g": "", "t": {"en": ["we regret to inform you"], "ru": ["с сожалением сообщаем вам"]}, "pic": ""},
+    {"id": "no_dude_en", "w": "no dude en", "r": "", "k": "", "g": "", "t": {"en": ["do not hesitate to"], "ru": ["не стесняйтесь", "обращайтесь без колебаний"]}, "pic": ""},
+    {"id": "quedo_a_su_disposicion", "w": "quedo a su disposición", "r": "", "k": "", "g": "", "t": {"en": ["I remain at your disposal"], "ru": ["всегда к вашим услугам"]}, "pic": ""},
+    {"id": "la_respuesta_automatica", "w": "la respuesta automática", "r": "", "k": "", "g": "f", "t": {"en": ["automatic reply", "out-of-office"], "ru": ["автоответ"]}, "pic": ""},
+    {"id": "la_videoconferencia", "w": "la videoconferencia", "r": "", "k": "", "g": "f", "t": {"en": ["video conference"], "ru": ["видеоконференция"]}, "pic": ""},
+    {"id": "compartir_pantalla", "w": "compartir pantalla", "r": "", "k": "", "g": "", "t": {"en": ["to share the screen"], "ru": ["показать экран", "включить демонстрацию экрана"]}, "pic": ""},
+    {"id": "silenciar_el_microfono", "w": "silenciar el micrófono", "r": "", "k": "", "g": "", "t": {"en": ["to mute the microphone"], "ru": ["выключить микрофон"]}, "pic": ""},
+    {"id": "la_ronda_de_negociaciones", "w": "la ronda de negociaciones", "r": "", "k": "", "g": "f", "t": {"en": ["round of negotiations"], "ru": ["раунд переговоров"]}, "pic": ""},
+    {"id": "los_terminos", "w": "los términos", "r": "", "k": "", "g": "pl", "t": {"en": ["terms"], "ru": ["условия"]}, "pic": ""},
+    {"id": "el_incumplimiento", "w": "el incumplimiento", "r": "", "k": "", "g": "m", "t": {"en": ["breach", "non-compliance"], "ru": ["нарушение", "невыполнение"]}, "pic": ""},
+    {"id": "incumplir", "w": "incumplir", "r": "", "k": "", "g": "", "t": {"en": ["to breach", "to fail to meet"], "ru": ["нарушать", "не выполнять"]}, "pic": ""},
+    {"id": "la_penalizacion", "w": "la penalización", "r": "", "k": "", "g": "f", "t": {"en": ["penalty"], "ru": ["штраф", "неустойка"]}, "pic": "penalty_kick"},
+    {"id": "la_exclusividad", "w": "la exclusividad", "r": "", "k": "", "g": "f", "t": {"en": ["exclusivity"], "ru": ["эксклюзивность", "исключительное право"]}, "pic": ""},
+    {"id": "la_adquisicion", "w": "la adquisición", "r": "", "k": "", "g": "f", "t": {"en": ["acquisition"], "ru": ["приобретение", "поглощение"]}, "pic": ""},
+    {"id": "el_accionista_la_accionista", "w": "el accionista, la accionista", "r": "", "k": "", "g": "", "t": {"en": ["shareholder"], "ru": ["акционер"]}, "pic": ""},
+    {"id": "la_junta_de_accionistas", "w": "la junta de accionistas", "r": "", "k": "", "g": "f", "t": {"en": ["shareholders' meeting"], "ru": ["собрание акционеров"]}, "pic": ""},
+    {"id": "el_portavoz_la_portavoz", "w": "el portavoz, la portavoz", "r": "", "k": "", "g": "", "t": {"en": ["spokesperson"], "ru": ["представитель", "пресс-секретарь"]}, "pic": ""},
+    {"id": "el_ponente_la_ponente", "w": "el ponente, la ponente", "r": "", "k": "", "g": "", "t": {"en": ["speaker (at a conference)"], "ru": ["докладчик"]}, "pic": ""},
+    {"id": "la_ponencia", "w": "la ponencia", "r": "", "k": "", "g": "f", "t": {"en": ["talk", "paper (at a conference)"], "ru": ["доклад"]}, "pic": "paper"},
+    {"id": "el_almuerzo_de_trabajo", "w": "el almuerzo de trabajo", "r": "", "k": "", "g": "m", "t": {"en": ["working lunch"], "ru": ["деловой обед"]}, "pic": ""},
+    {"id": "la_tarjeta_de_visita", "w": "la tarjeta de visita", "r": "", "k": "", "g": "f", "t": {"en": ["business card"], "ru": ["визитная карточка", "визитка"]}, "pic": "business_card"},
+    {"id": "la_feria_comercial", "w": "la feria comercial", "r": "", "k": "", "g": "f", "t": {"en": ["trade fair"], "ru": ["торговая ярмарка", "выставка"]}, "pic": ""},
+    {"id": "consensuar", "w": "consensuar", "r": "", "k": "", "g": "", "t": {"en": ["to reach an agreement on"], "ru": ["согласовывать"]}, "pic": ""},
+    {"id": "presionar", "w": "presionar", "r": "", "k": "", "g": "", "t": {"en": ["to put pressure on"], "ru": ["давить", "оказывать давление"]}, "pic": ""},
+    {"id": "el_ultimatum", "w": "el ultimátum", "r": "", "k": "", "g": "m", "t": {"en": ["ultimatum"], "ru": ["ультиматум"]}, "pic": ""},
+    {"id": "ir_de_farol", "w": "ir de farol", "r": "", "k": "", "g": "", "t": {"en": ["to bluff"], "ru": ["блефовать"]}, "pic": ""},
+    {"id": "llegar_a_buen_puerto", "w": "llegar a buen puerto", "r": "", "k": "", "g": "", "t": {"en": ["to come to a successful conclusion"], "ru": ["успешно завершиться"]}, "pic": ""},
+    {"id": "en_firme", "w": "en firme", "r": "", "k": "", "g": "", "t": {"en": ["firm (offer, order)"], "ru": ["твёрдый (о предложении, заказе)"]}, "pic": ""},
+    {"id": "tener_la_ultima_palabra", "w": "tener la última palabra", "r": "", "k": "", "g": "", "t": {"en": ["to have the final say"], "ru": ["иметь решающее слово"]}, "pic": ""},
+    {"id": "a_puerta_cerrada", "w": "a puerta cerrada", "r": "", "k": "", "g": "", "t": {"en": ["behind closed doors"], "ru": ["за закрытыми дверями"]}, "pic": ""},
+    {"id": "dejar_constancia_de", "w": "dejar constancia (de)", "r": "", "k": "", "g": "", "t": {"en": ["to put on record"], "ru": ["зафиксировать", "отметить"]}, "pic": ""},
+    {"id": "retomar", "w": "retomar", "r": "", "k": "", "g": "", "t": {"en": ["to resume", "to take up again"], "ru": ["возобновлять", "возвращаться (к)"]}, "pic": ""},
+    {"id": "posponer", "w": "posponer", "r": "", "k": "", "g": "", "t": {"en": ["to postpone"], "ru": ["откладывать", "переносить"]}, "pic": ""},
+    {"id": "trasladar", "w": "trasladar", "r": "", "k": "", "g": "", "t": {"en": ["to pass on", "to relay"], "ru": ["передавать", "доводить (до сведения)"]}, "pic": ""},
+    {"id": "el_orden_de_intervencion", "w": "el orden de intervención", "r": "", "k": "", "g": "m", "t": {"en": ["speaking order"], "ru": ["порядок выступлений"]}, "pic": ""},
+    {"id": "el_punto_de_partida", "w": "el punto de partida", "r": "", "k": "", "g": "m", "t": {"en": ["starting point"], "ru": ["отправная точка"]}, "pic": ""},
+    {"id": "el_escollo", "w": "el escollo", "r": "", "k": "", "g": "m", "t": {"en": ["stumbling block"], "ru": ["камень преткновения"]}, "pic": ""},
+    {"id": "sino", "w": "sino", "r": "", "k": "", "g": "", "t": {"en": ["but (rather)", "no… sino – not… but"], "ru": ["а (после отрицания: no… sino – не…, а)"]}, "pic": ""},
+    {"id": "incluir", "w": "incluir", "r": "", "k": "", "g": "", "t": {"en": ["to include"], "ru": ["включать"]}, "pic": "", "f": ["incluye", "incluyera"]},
+    {"id": "el_proveedor", "w": "el proveedor, la proveedora", "r": "", "k": "", "g": "", "t": {"en": ["supplier"], "ru": ["поставщик"]}, "pic": "", "f": ["proveedores"]},
+    {"id": "el_spam", "w": "el spam", "r": "", "k": "", "g": "m", "t": {"en": ["spam"], "ru": ["спам"]}, "pic": "", "f": ["spam"]},
+    {"id": "acordar", "w": "acordar", "r": "", "k": "", "g": "", "t": {"en": ["to agree (on)"], "ru": ["договариваться (о)"]}, "pic": "", "f": ["acordado"]},
+    {"id": "la_unidad", "w": "la unidad", "r": "", "k": "", "g": "f", "t": {"en": ["unit", "item"], "ru": ["единица", "штука"]}, "pic": "", "f": ["unidades"]},
+    {"id": "el_recado", "w": "el recado", "r": "", "k": "", "g": "m", "t": {"en": ["message", "errand"], "ru": ["сообщение (что передать)", "поручение"]}, "pic": "", "f": ["recado"]},
+    {"id": "atentamente", "w": "atentamente", "r": "", "k": "", "g": "", "t": {"en": ["yours sincerely", "yours faithfully"], "ru": ["с уважением"]}, "pic": ""},
+    {"id": "el_evento", "w": "el evento", "r": "", "k": "", "g": "m", "t": {"en": ["event"], "ru": ["мероприятие, событие"]}, "pic": "", "f": ["eventos"]},
+    {"id": "el_congreso", "w": "el congreso", "r": "", "k": "", "g": "m", "t": {"en": ["conference"], "ru": ["конференция", "съезд"]}, "pic": ""},
+    {"id": "posible", "w": "posible", "r": "", "k": "", "g": "", "t": {"en": ["possible"], "ru": ["возможный"]}, "pic": ""},
+    {"id": "la_pausa", "w": "la pausa", "r": "", "k": "", "g": "f", "t": {"en": ["break, pause"], "ru": ["перерыв, пауза"]}, "pic": "", "f": ["pausas"]}
+  ],
+  "grammar": [
+    {
+      "id": "estilo_indirecto_peticiones",
+      "title": {
+        "en": "She asked me to…: reporting requests and orders",
+        "ru": "Он попросил, чтобы…: передача просьб и приказов"
+      },
+      "note": {
+        "en": "When you report an order, a request or advice, the imperative becomes que + subjunctive. With a present reporting verb, use the present subjunctive: Dice que le envíes el informe. With a past one, the imperfect subjunctive: Me pidió que le enviara el informe. Typical verbs are pedir, decir, recomendar, aconsejar and insistir en. Note the difference: decir que + indicative reports information (Dijo que estaba ocupado), decir que + subjunctive reports an order (Dijo que lo llamáramos).",
+        "ru": "Когда ты передаёшь чужой приказ, просьбу или совет, повелительное наклонение превращается в que + субхунтив. Если вводящий глагол в настоящем, нужен presente de subjuntivo: Dice que le envíes el informe – «Он просит прислать ему отчёт». Если в прошедшем – imperfecto de subjuntivo: Me pidió que le enviara el informe. Обычные глаголы здесь – pedir, decir, recomendar, aconsejar, insistir en. Обрати внимание: decir que + индикатив передаёт сведения (Dijo que estaba ocupado – «Сказал, что занят»), а decir que + субхунтив – приказ (Dijo que lo llamáramos – «Сказал, чтобы мы ему позвонили»)."
+      },
+      "table": [
+        [
+          "«Envíame el informe.»",
+          "Me pide que le envíe el informe."
+        ],
+        [
+          "«Envíame el informe.»",
+          "Me pidió que le enviara el informe."
+        ],
+        [
+          "«No llegues tarde.»",
+          "Me dijo que no llegara tarde."
+        ]
+      ],
+      "examples": [
+        {
+          "s": "La directora nos ha pedido que preparemos una propuesta para el lunes.",
+          "t": {
+            "en": "The director has asked us to prepare a proposal for Monday.",
+            "ru": "Директор попросила нас подготовить предложение к понедельнику."
+          }
+        },
+        {
+          "s": "El cliente insistió en que le hiciéramos un descuento.",
+          "t": {
+            "en": "The client insisted that we give him a discount.",
+            "ru": "Клиент настаивал, чтобы мы сделали ему скидку."
+          }
+        },
+        {
+          "s": "Me dijo que no me preocupara por el plazo.",
+          "t": {
+            "en": "She told me not to worry about the deadline.",
+            "ru": "Она сказала, чтобы я не беспокоился о сроках."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "«Confirma la reunión.» → Mi jefe me pidió que ___ la reunión.",
+          "a": "confirmara",
+          "opts": [
+            "confirmara",
+            "confirmo",
+            "confirme"
+          ],
+          "t": {
+            "en": "My boss asked me to confirm the meeting.",
+            "ru": "Начальник попросил меня подтвердить встречу."
+          },
+          "why": {
+            "en": "pidió → imperfect subjunctive",
+            "ru": "pidió → imperfecto de subjuntivo"
+          }
+        },
+        {
+          "s": "«Llámame mañana.» → Dice que la ___ mañana.",
+          "a": "llames",
+          "opts": [
+            "llames",
+            "llamaras",
+            "llamas"
+          ],
+          "t": {
+            "en": "She says to call her tomorrow.",
+            "ru": "Она просит позвонить ей завтра."
+          },
+          "why": {
+            "en": "dice (present) → present subjunctive",
+            "ru": "dice (настоящее) → presente de subjuntivo"
+          }
+        },
+        {
+          "s": "Me dijo que ___ muy ocupado esa semana.",
+          "a": "estaba",
+          "opts": [
+            "estaba",
+            "estuviera",
+            "esté"
+          ],
+          "t": {
+            "en": "He told me he was very busy that week.",
+            "ru": "Он сказал, что на той неделе очень занят."
+          },
+          "why": {
+            "en": "information, not an order → indicative",
+            "ru": "сведения, а не приказ → индикатив"
+          }
+        },
+        {
+          "s": "Les dijimos que no ___ el informe hasta el viernes.",
+          "a": "enviaran",
+          "opts": [
+            "enviaran",
+            "enviaban",
+            "envíen"
+          ],
+          "t": {
+            "en": "We told them not to send the report until Friday.",
+            "ru": "Мы сказали им не отправлять отчёт до пятницы."
+          },
+          "why": {
+            "en": "order in the past → imperfect subjunctive",
+            "ru": "приказ в прошлом → imperfecto de subjuntivo"
+          }
+        },
+        {
+          "s": "Nuestra socia nos recomendó que ___ la firma del acuerdo.",
+          "a": "aplazáramos",
+          "opts": [
+            "aplazáramos",
+            "aplazamos",
+            "aplacemos"
+          ],
+          "t": {
+            "en": "Our partner recommended that we postpone signing the agreement.",
+            "ru": "Партнёр посоветовала нам отложить подписание соглашения."
+          },
+          "why": {
+            "en": "recomendó → imperfect subjunctive",
+            "ru": "recomendó → imperfecto de subjuntivo"
+          }
+        },
+        {
+          "s": "La clienta insiste en que le ___ una respuesta hoy.",
+          "a": "demos",
+          "opts": [
+            "demos",
+            "diéramos",
+            "damos"
+          ],
+          "t": {
+            "en": "The client insists that we give her an answer today.",
+            "ru": "Клиентка настаивает, чтобы мы ответили ей сегодня."
+          },
+          "why": {
+            "en": "insiste (present) → present subjunctive",
+            "ru": "insiste (настоящее) → presente de subjuntivo"
+          }
+        },
+        {
+          "s": "«No adjuntéis archivos grandes.» → Nos pidió que no ___ archivos grandes.",
+          "a": "adjuntáramos",
+          "opts": [
+            "adjuntáramos",
+            "adjuntamos",
+            "adjuntemos"
+          ],
+          "t": {
+            "en": "He asked us not to attach large files.",
+            "ru": "Он попросил нас не прикреплять большие файлы."
+          },
+          "why": {
+            "en": "pidió → imperfect subjunctive",
+            "ru": "pidió → imperfecto de subjuntivo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cortesia_condicional",
+      "title": {
+        "en": "Could you…? Would you mind…?: polite requests",
+        "ru": "Не могли бы вы…?: вежливые просьбы"
+      },
+      "note": {
+        "en": "In professional Spanish, the conditional and the imperfect soften requests and opinions: ¿Podría enviarme el contrato?, Quería pedirle un favor, Me gustaría proponer otra fecha. ¿Le importaría + infinitive? means 'would you mind doing…?'. ¿Le importaría que…? and ¿Sería posible que…? take the imperfect subjunctive: ¿Le importaría que aplazáramos la reunión? With clients and people you don't know, use usted.",
+        "ru": "В деловом испанском кондиционал и имперфект смягчают просьбы и мнения: ¿Podría enviarme el contrato? – «Не могли бы вы прислать договор?», Quería pedirle un favor – «Я хотел бы попросить вас об одолжении», Me gustaría proponer otra fecha. ¿Le importaría + инфинитив? – «Вас не затруднит…?». После ¿Le importaría que…? и ¿Sería posible que…? ставится imperfecto de subjuntivo: ¿Le importaría que aplazáramos la reunión? – «Вы не против, если мы перенесём совещание?». С клиентами и незнакомыми людьми говори на usted."
+      },
+      "table": [
+        [
+          "¿Puede…? → ¿Podría…?",
+          "Could you…? / Не могли бы вы…?"
+        ],
+        [
+          "Quiero… → Quería… / Querría…",
+          "I'd like… / Я хотел бы…"
+        ],
+        [
+          "¿Le importaría + infinitivo?",
+          "Would you mind…? / Вас не затруднит…?"
+        ],
+        [
+          "¿Sería posible que + imperfecto de subjuntivo?",
+          "Would it be possible…? / Нельзя ли…?"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "¿Podría enviarme el informe antes de la reunión?",
+          "t": {
+            "en": "Could you send me the report before the meeting?",
+            "ru": "Не могли бы вы прислать мне отчёт до совещания?"
+          }
+        },
+        {
+          "s": "Quería pedirle un pequeño cambio en el contrato.",
+          "t": {
+            "en": "I wanted to ask you for a small change to the contract.",
+            "ru": "Я хотел бы попросить вас о небольшом изменении в договоре."
+          }
+        },
+        {
+          "s": "¿Le importaría que habláramos de esto por videollamada?",
+          "t": {
+            "en": "Would you mind if we discussed this on a video call?",
+            "ru": "Вы не против обсудить это по видеосвязи?"
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "¿___ repetir la última cifra, por favor?",
+          "a": "Podría",
+          "opts": [
+            "Podría",
+            "Podrá",
+            "Pudo"
+          ],
+          "t": {
+            "en": "Could you repeat the last figure, please?",
+            "ru": "Не могли бы вы повторить последнюю цифру?"
+          },
+          "why": {
+            "en": "polite request → conditional",
+            "ru": "вежливая просьба → кондиционал"
+          }
+        },
+        {
+          "s": "¿Le importaría ___ la puerta?",
+          "a": "cerrar",
+          "opts": [
+            "cerrar",
+            "cierre",
+            "cerrara"
+          ],
+          "t": {
+            "en": "Would you mind closing the door?",
+            "ru": "Вас не затруднит закрыть дверь?"
+          },
+          "why": {
+            "en": "le importaría + infinitive (same person does it)",
+            "ru": "le importaría + инфинитив (делает тот же человек)"
+          }
+        },
+        {
+          "s": "¿Le importaría que ___ la reunión al jueves?",
+          "a": "pasáramos",
+          "opts": [
+            "pasáramos",
+            "pasamos",
+            "pasemos"
+          ],
+          "t": {
+            "en": "Would you mind if we moved the meeting to Thursday?",
+            "ru": "Вы не против, если мы перенесём совещание на четверг?"
+          },
+          "why": {
+            "en": "le importaría que → imperfect subjunctive",
+            "ru": "le importaría que → imperfecto de subjuntivo"
+          }
+        },
+        {
+          "s": "Me ___ proponer otra fecha para la firma.",
+          "a": "gustaría",
+          "opts": [
+            "gustaría",
+            "gusta",
+            "gustará"
+          ],
+          "t": {
+            "en": "I'd like to suggest another date for the signing.",
+            "ru": "Я хотел бы предложить другую дату подписания."
+          },
+          "why": {
+            "en": "softer: me gustaría",
+            "ru": "мягче: me gustaría"
+          }
+        },
+        {
+          "s": "¿Sería posible que nos ___ un descuento del diez por ciento?",
+          "a": "hicieran",
+          "opts": [
+            "hicieran",
+            "hacen",
+            "hagan"
+          ],
+          "t": {
+            "en": "Would it be possible for you to give us a ten per cent discount?",
+            "ru": "Нельзя ли сделать нам скидку в десять процентов?"
+          },
+          "why": {
+            "en": "sería posible que → imperfect subjunctive",
+            "ru": "sería posible que → imperfecto de subjuntivo"
+          }
+        },
+        {
+          "s": "Yo que usted, ___ el contrato con calma.",
+          "a": "leería",
+          "opts": [
+            "leería",
+            "leo",
+            "leyera"
+          ],
+          "t": {
+            "en": "If I were you, I'd read the contract carefully.",
+            "ru": "На вашем месте я бы спокойно перечитал договор."
+          },
+          "why": {
+            "en": "advice → conditional",
+            "ru": "совет → кондиционал"
+          }
+        },
+        {
+          "s": "Buenos días, ___ hablar con la señora Ruiz, por favor.",
+          "a": "quería",
+          "opts": [
+            "quería",
+            "quise",
+            "querré"
+          ],
+          "t": {
+            "en": "Good morning, I'd like to speak to Ms Ruiz, please.",
+            "ru": "Здравствуйте, я хотел бы поговорить с сеньорой Руис."
+          },
+          "why": {
+            "en": "polite imperfect: quería",
+            "ru": "вежливый имперфект: quería"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "El primer punto del orden del día es el presupuesto del año que viene.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The first item on the agenda is next year's budget."
+        ],
+        "ru": [
+          "Первый пункт повестки дня – бюджет на следующий год."
+        ]
+      }
+    },
+    {
+      "s": "Estimada señora López: le escribo en relación con su pedido del día 3.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Dear Ms López, I am writing regarding your order of the 3rd."
+        ],
+        "ru": [
+          "Уважаемая сеньора Лопес! Пишу вам по поводу вашего заказа от третьего числа."
+        ]
+      }
+    },
+    {
+      "s": "Le adjunto el informe que me pidió y quedo a la espera de su respuesta.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Please find attached the report you requested; I look forward to your reply."
+        ],
+        "ru": [
+          "Направляю вам запрошенный отчёт и жду вашего ответа."
+        ]
+      }
+    },
+    {
+      "s": "Después de tres horas de reunión, por fin llegamos a un acuerdo.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "After a three-hour meeting, we finally reached an agreement."
+        ],
+        "ru": [
+          "После трёх часов переговоров мы наконец договорились."
+        ]
+      }
+    },
+    {
+      "s": "En cuanto a los precios, estamos dispuestos a negociar.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "As for prices, we're willing to negotiate."
+        ],
+        "ru": [
+          "Что касается цен, тут мы готовы договариваться."
+        ]
+      }
+    },
+    {
+      "s": "Nos han pedido que entreguemos el proyecto antes del día treinta.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "They've asked us to hand in the project before the thirtieth."
+        ],
+        "ru": [
+          "Нас попросили сдать проект до тридцатого числа."
+        ]
+      }
+    },
+    {
+      "s": "Si no cumplimos el plazo, tendremos que pagar una penalización.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "If we miss the deadline, we'll have to pay a penalty."
+        ],
+        "ru": [
+          "Если не уложимся в срок, придётся платить неустойку."
+        ]
+      }
+    },
+    {
+      "s": "La directora propuso que aplazáramos la reunión hasta después de las vacaciones.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The director suggested we postpone the meeting until after the holidays."
+        ],
+        "ru": [
+          "Директор предложила перенести совещание на после отпусков."
+        ]
+      }
+    },
+    {
+      "s": "¿Podría confirmarme la hora de la videollamada a la mayor brevedad?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Could you confirm the time of the video call as soon as possible?"
+        ],
+        "ru": [
+          "Не могли бы вы как можно скорее подтвердить время видеозвонка?"
+        ]
+      }
+    },
+    {
+      "s": "Nuestra propuesta incluye un descuento del cinco por ciento si pagan por adelantado.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Our offer includes a five per cent discount if you pay in advance."
+        ],
+        "ru": [
+          "Наше предложение включает скидку пять процентов при предоплате."
+        ]
+      }
+    },
+    {
+      "s": "Hemos cedido en el precio, pero no podemos cambiar las condiciones de entrega.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "We've given way on price, but we can't change the delivery terms."
+        ],
+        "ru": [
+          "В цене мы уступили, но условия поставки изменить не можем."
+        ]
+      }
+    },
+    {
+      "s": "Mi socio me aconsejó que no firmara nada sin leer la letra pequeña.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "My partner advised me not to sign anything without reading the small print."
+        ],
+        "ru": [
+          "Компаньон посоветовал мне ничего не подписывать, не прочитав мелкий шрифт."
+        ]
+      }
+    },
+    {
+      "s": "Para cualquier duda, no dude en ponerse en contacto conmigo.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "If you have any questions, don't hesitate to contact me."
+        ],
+        "ru": [
+          "Если возникнут вопросы, смело обращайтесь ко мне."
+        ]
+      }
+    },
+    {
+      "s": "Quería comentarle un par de puntos antes de la reunión con el cliente.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I wanted to go over a couple of points with you before the meeting with the client."
+        ],
+        "ru": [
+          "Я хотел бы обсудить с вами пару моментов перед встречей с клиентом."
+        ]
+      }
+    },
+    {
+      "s": "Muchas gracias por su atención. Un cordial saludo, Elena Martín.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Thank you for your attention. Kind regards, Elena Martín."
+        ],
+        "ru": [
+          "Благодарю за внимание. С уважением, Елена Мартин."
+        ]
+      }
+    },
+    {
+      "s": "Nos dijeron que confirmáramos la reserva de la sala antes del mediodía.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "They told us to confirm the room booking before midday."
+        ],
+        "ru": [
+          "Нам сказали подтвердить бронь зала до полудня."
+        ]
+      }
+    },
+    {
+      "s": "Los dos equipos negociaron toda la noche, pero nadie quiso ceder.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The two teams negotiated all night, but nobody was willing to give in."
+        ],
+        "ru": [
+          "Стороны вели переговоры всю ночь, но никто не хотел уступать."
+        ]
+      }
+    },
+    {"s": "Le agradecería que me enviara el acta de la reunión antes del viernes.", "tok": [], "r": "", "alt": [], "t": {"en": ["I would be grateful if you sent me the minutes of the meeting before Friday."], "ru": ["Буду признателен, если вы пришлёте протокол совещания до пятницы."]}},
+    {"s": "Adjunto le envío el presupuesto actualizado; quedo a la espera de sus comentarios.", "tok": [], "r": "", "alt": [], "t": {"en": ["Please find attached the updated quote", "I look forward to your comments."], "ru": ["Направляю вам во вложении обновлённую смету и жду ваших замечаний."]}},
+    {"s": "Te reenvío el correo del proveedor; ponme con copia cuando le contestes.", "tok": [], "r": "", "alt": [], "t": {"en": ["I'm forwarding you the supplier's email", "cc me when you reply to him."], "ru": ["Пересылаю тебе письмо поставщика – поставь меня в копию, когда будешь отвечать."]}},
+    {"s": "Se me olvidó poner el asunto y el correo acabó en la carpeta de spam.", "tok": [], "r": "", "alt": [], "t": {"en": ["I forgot to put a subject and the email ended up in the spam folder."], "ru": ["Я забыл указать тему, и письмо попало в спам."]}},
+    {"s": "El director me pidió que preparara un borrador del contrato para el lunes.", "tok": [], "r": "", "alt": [], "t": {"en": ["The director asked me to prepare a draft of the contract for Monday."], "ru": ["Директор попросил меня подготовить проект договора к понедельнику."]}},
+    {"s": "¿Te importaría moderar la reunión? Yo tengo que presentar las diapositivas.", "tok": [], "r": "", "alt": [], "t": {"en": ["Would you mind chairing the meeting? I have to present the slides."], "ru": ["Ты не мог бы вести совещание? Мне нужно показывать слайды."]}},
+    {"s": "Antes de pasar a ruegos y preguntas, me gustaría resumir lo que hemos acordado.", "tok": [], "r": "", "alt": [], "t": {"en": ["Before moving on to any other business, I'd like to sum up what we've agreed."], "ru": ["Прежде чем перейти к разному, я хотел бы подвести итоги того, о чём мы договорились."]}},
+    {"s": "Si me permiten tomar la palabra, quisiera matizar lo que se ha dicho antes.", "tok": [], "r": "", "alt": [], "t": {"en": ["If you'll allow me to take the floor, I'd like to qualify what was said earlier."], "ru": ["Если позволите, я хотел бы кое-что уточнить в сказанном ранее."]}},
+    {"s": "Como no había consenso, la propuesta se sometió a votación.", "tok": [], "r": "", "alt": [], "t": {"en": ["As there was no consensus, the proposal was put to a vote."], "ru": ["Поскольку единого мнения не было, предложение поставили на голосование."]}},
+    {"s": "No es que discrepe de la idea, sino que me preocupa el presupuesto.", "tok": [], "r": "", "alt": [], "t": {"en": ["It's not that I disagree with the idea", "I'm worried about the budget."], "ru": ["Дело не в том, что я против идеи, – меня беспокоит бюджет."]}},
+    {"s": "Vamos a ir al grano: ¿qué margen de maniobra tenemos con el precio?", "tok": [], "r": "", "alt": [], "t": {"en": ["Let's get to the point: how much room for manoeuvre do we have on price?"], "ru": ["Давайте к делу: насколько мы можем двигаться по цене?"]}},
+    {"s": "Podemos hacer un descuento siempre y cuando el pedido supere las mil unidades.", "tok": [], "r": "", "alt": [], "t": {"en": ["We can offer a discount as long as the order exceeds a thousand units."], "ru": ["Мы можем сделать скидку при условии, что заказ превысит тысячу единиц."]}},
+    {"s": "Estamos dispuestos a hacer concesiones, pero necesitamos algo a cambio.", "tok": [], "r": "", "alt": [], "t": {"en": ["We're prepared to make concessions, but we need something in return."], "ru": ["Мы готовы пойти на уступки, но нам нужно что-то взамен."]}},
+    {"s": "Después de tres horas de negociación, por fin cerramos el trato.", "tok": [], "r": "", "alt": [], "t": {"en": ["After three hours of negotiation, we finally closed the deal."], "ru": ["После трёх часов переговоров мы наконец заключили сделку."]}},
+    {"s": "Las negociaciones llegaron a un punto muerto y hubo que aplazarlas una semana.", "tok": [], "r": "", "alt": [], "t": {"en": ["The negotiations reached a deadlock and had to be postponed for a week."], "ru": ["Переговоры зашли в тупик, и их пришлось отложить на неделю."]}},
+    {"s": "Ambas partes se comprometen a cumplir los plazos de entrega fijados en el contrato.", "tok": [], "r": "", "alt": [], "t": {"en": ["Both parties undertake to meet the delivery times set in the contract."], "ru": ["Обе стороны обязуются соблюдать сроки поставки, указанные в договоре."]}},
+    {"s": "Hubo un imprevisto con el envío, pero lo solventamos sobre la marcha.", "tok": [], "r": "", "alt": [], "t": {"en": ["There was an unforeseen problem with the shipment, but we sorted it out as we went."], "ru": ["С отправкой возникла непредвиденная проблема, но мы решили её по ходу дела."]}},
+    {"s": "Quedamos en que tú harías el seguimiento con el cliente y yo con el banco.", "tok": [], "r": "", "alt": [], "t": {"en": ["We agreed that you would follow up with the client and I would with the bank."], "ru": ["Мы договорились, что ты держишь связь с клиентом, а я – с банком."]}},
+    {"s": "Lo siento, la directora está reunida; ¿quiere dejarle algún recado?", "tok": [], "r": "", "alt": [], "t": {"en": ["I'm sorry, the director is in a meeting", "would you like to leave her a message?"], "ru": ["Извините, директор на совещании. Хотите что-нибудь ей передать?"]}},
+    {"s": "Hay que priorizar: no podemos hacerlo todo antes de la fecha límite.", "tok": [], "r": "", "alt": [], "t": {"en": ["We have to prioritise: we can't do everything before the deadline."], "ru": ["Нужно расставить приоритеты: до дедлайна всё не успеть."]}},
+    {"s": "Si supieras delegar un poco más, no saldrías de la oficina a las diez.", "tok": [], "r": "", "alt": [], "t": {"en": ["If you knew how to delegate a bit more, you wouldn't leave the office at ten."], "ru": ["Если бы ты умел хоть немного делегировать, не уходил бы с работы в десять вечера."]}},
+    {"s": "Creo que ha habido un malentendido; yo nunca dije que el precio incluyera el transporte.", "tok": [], "r": "", "alt": [], "t": {"en": ["I think there's been a misunderstanding", "I never said the price included transport."], "ru": ["Кажется, произошло недоразумение: я никогда не говорил, что доставка входит в цену."]}},
+    {"s": "Por favor, confírmenos su postura por escrito antes de que firmemos nada.", "tok": [], "r": "", "alt": [], "t": {"en": ["Please confirm your position in writing before we sign anything."], "ru": ["Пожалуйста, подтвердите свою позицию письменно, прежде чем мы что-либо подпишем."]}},
+    {"s": "El consejo de administración todavía no ha dado el visto bueno a la inversión.", "tok": [], "r": "", "alt": [], "t": {"en": ["The board of directors has not yet given the go-ahead for the investment."], "ru": ["Совет директоров пока не дал добро на инвестиции."]}},
+    {"s": "Este año la filial ha tenido pérdidas, aunque el volumen de ventas ha crecido.", "tok": [], "r": "", "alt": [], "t": {"en": ["This year the subsidiary made losses, although sales volume grew."], "ru": ["В этом году филиал понёс убытки, хотя объём продаж вырос."]}},
+    {"s": "Me pidió que no rescindiéramos el contrato hasta hablar con el abogado.", "tok": [], "r": "", "alt": [], "t": {"en": ["He asked us not to terminate the contract until we'd spoken to the lawyer."], "ru": ["Он попросил не расторгать договор, пока мы не поговорим с юристом."]}},
+    {"s": "De cara a la reunión del jueves, convendría que todos leyeran el informe.", "tok": [], "r": "", "alt": [], "t": {"en": ["Ahead of Thursday's meeting, it would be good if everyone read the report."], "ru": ["К совещанию в четверг всем стоит прочитать отчёт."]}},
+    {"s": "En la lluvia de ideas salieron propuestas muy buenas, aunque algunas poco realistas.", "tok": [], "r": "", "alt": [], "t": {"en": ["Some very good proposals came up in the brainstorming, though some were unrealistic."], "ru": ["На мозговом штурме прозвучали очень хорошие предложения, хотя некоторые и не слишком реалистичные."]}},
+    {"s": "Con el teletrabajo las reuniones son más cortas, pero se pierde el contacto con la plantilla.", "tok": [], "r": "", "alt": [], "t": {"en": ["With remote work meetings are shorter, but you lose contact with the staff."], "ru": ["С удалённой работой совещания стали короче, но теряется связь с коллективом."]}},
+    {"s": "Le escribo en relación con la factura que recibimos ayer, que contiene un error.", "tok": [], "r": "", "alt": [], "t": {"en": ["I am writing regarding the invoice we received yesterday, which contains an error."], "ru": ["Пишу вам по поводу счёта, полученного вчера: в нём ошибка."]}},
+    {"s": "Disculpe las molestias y gracias de antemano por su paciencia. Atentamente, Lucía Romero.", "tok": [], "r": "", "alt": [], "t": {"en": ["Sorry for the inconvenience and thank you in advance for your patience. Yours sincerely, Lucía Romero."], "ru": ["Извините за беспокойство и заранее спасибо за терпение. С уважением, Лусия Ромеро."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "A conference at the hotel",
+      "ru": "Конференция в отеле"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Buenos días, bienvenido. Soy Carmen, la responsable de eventos del hotel.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Good morning, welcome. I'm Carmen, the hotel's events manager.",
+          "ru": "Доброе утро, добро пожаловать. Я Кармен, отвечаю в отеле за мероприятия."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Encantado. Como le comenté por correo, queríamos organizar aquí el congreso de nuestra empresa.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Nice to meet you. As I mentioned in my email, we'd like to hold our company conference here.",
+          "ru": "Очень приятно. Как я писал вам, мы хотели бы провести здесь конференцию нашей компании."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Sí, he leído su propuesta. Son ciento veinte personas durante dos días, ¿verdad?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Yes, I've read your proposal. It's a hundred and twenty people for two days, isn't it?",
+          "ru": "Да, я прочитала ваше предложение. Сто двадцать человек на два дня, верно?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Exacto. Mi directora me pidió que negociara también el precio de las habitaciones.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "That's right. My director asked me to negotiate the room rates as well.",
+          "ru": "Да. Директор попросила меня заодно обсудить цену номеров."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Por supuesto. Con ese número de personas, podemos ofrecerles un descuento del diez por ciento.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Of course. With that many people, we can offer you a ten per cent discount.",
+          "ru": "Конечно. При таком количестве гостей можем предложить скидку десять процентов."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "¿Sería posible que llegáramos al quince si incluimos también las cenas?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Would it be possible to go up to fifteen if we include the dinners as well?",
+          "ru": "А нельзя ли дойти до пятнадцати, если мы возьмём ещё и ужины?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Es difícil… Podríamos hacer un doce, con el café de las pausas incluido.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "That's difficult… We could do twelve, with coffee breaks included.",
+          "ru": "Сложно… Могли бы сделать двенадцать, с кофе в перерывах."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Me parece razonable. ¿Le importaría enviarme las condiciones por escrito?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "That seems reasonable. Would you mind sending me the terms in writing?",
+          "ru": "Звучит разумно. Не могли бы вы прислать условия в письменном виде?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Claro, se las envío esta tarde. ¿Y para cuándo podrían confirmarlo?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Of course, I'll send them this afternoon. And when could you confirm?",
+          "ru": "Конечно, пришлю сегодня после обеда. А когда вы сможете подтвердить?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Tenemos que consultarlo con el equipo. ¿Le parece bien el viernes?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "We need to check with the team. Would Friday be all right?",
+          "ru": "Нам нужно посоветоваться с командой. Пятница вас устроит?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Sin problema, pero le aconsejo que no tarde mucho: en mayo tenemos muchas reservas.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "No problem, but I'd advise you not to leave it too long: we have a lot of bookings in May.",
+          "ru": "Без проблем, но советую не затягивать: на май у нас много броней."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Entendido. Entonces quedamos así. Muchas gracias por todo, Carmen.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Understood. Let's leave it at that, then. Thank you for everything, Carmen.",
+          "ru": "Понял. Тогда договорились. Большое спасибо за всё, Кармен."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What discount do they agree on?",
+          "ru": "На какую скидку договорились?"
+        },
+        "opts": {
+          "en": [
+            "10%",
+            "12%",
+            "15%"
+          ],
+          "ru": [
+            "10 %",
+            "12 %",
+            "15 %"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "What does the visitor ask to receive in writing?",
+          "ru": "Что гость просит прислать в письменном виде?"
+        },
+        "opts": {
+          "en": [
+            "the terms",
+            "the dinner menu",
+            "the room numbers"
+          ],
+          "ru": [
+            "условия",
+            "меню ужинов",
+            "номера комнат"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "Why shouldn't he wait too long to confirm?",
+          "ru": "Почему не стоит тянуть с подтверждением?"
+        },
+        "opts": {
+          "en": [
+            "prices will rise",
+            "Carmen is going on holiday",
+            "the hotel has many bookings in May"
+          ],
+          "ru": [
+            "цены вырастут",
+            "Кармен уходит в отпуск",
+            "на май у отеля много броней"
+          ]
+        },
+        "a": 2
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "The missing attachment", "ru": "Забытое вложение"},
+    "lines": [
+      {"who": "text", "s": "El lunes, Marta tenía una videollamada muy importante con un nuevo proveedor.", "tok": [], "r": "", "t": {"en": "On Monday Marta had a very important video call with a new supplier.", "ru": "В понедельник у Марты был очень важный видеозвонок с новым поставщиком."}},
+      {"who": "text", "s": "Había preparado el orden del día, las diapositivas y una hoja de cálculo con todos los precios.", "tok": [], "r": "", "t": {"en": "She had prepared the agenda, the slides and a spreadsheet with all the prices.", "ru": "Она подготовила повестку, слайды и таблицу со всеми ценами."}},
+      {"who": "text", "s": "La negociación empezó bien, pero pronto llegaron a un punto muerto: el proveedor no quería hacer descuento.", "tok": [], "r": "", "t": {"en": "The negotiation started well, but they soon reached a deadlock: the supplier didn't want to give a discount.", "ru": "Переговоры начались хорошо, но вскоре зашли в тупик: поставщик не хотел давать скидку."}},
+      {"who": "text", "s": "Después de una hora, Marta propuso un trato: un pedido más grande a cambio de un plazo de entrega más corto.", "tok": [], "r": "", "t": {"en": "After an hour Marta proposed a deal: a bigger order in exchange for a shorter delivery time.", "ru": "Через час Марта предложила сделку: заказ побольше в обмен на более короткий срок поставки."}},
+      {"who": "text", "s": "Ambas partes quedaron en confirmarlo todo por escrito.", "tok": [], "r": "", "t": {"en": "Both sides agreed to confirm everything in writing.", "ru": "Стороны договорились подтвердить всё письменно."}},
+      {"who": "text", "s": "Esa misma tarde, Marta envió un correo muy formal: «Estimado señor Gil: adjunto le envío el borrador del acuerdo».", "tok": [], "r": "", "t": {"en": "That same afternoon Marta sent a very formal email: “Dear Mr Gil, please find attached the draft agreement.”", "ru": "В тот же день Марта отправила очень официальное письмо: «Уважаемый господин Хиль! Направляю вам проект соглашения»."}},
+      {"who": "text", "s": "Diez minutos después llegó la respuesta: «Estimada Marta: muchas gracias, pero no hay ningún archivo adjunto».", "tok": [], "r": "", "t": {"en": "Ten minutes later the reply came: “Dear Marta, thank you very much, but there's no attachment.”", "ru": "Через десять минут пришёл ответ: «Уважаемая Марта! Большое спасибо, но во вложении ничего нет»."}},
+      {"who": "text", "s": "Marta se puso roja, reenvió el correo con el anexo y añadió: «Disculpe las molestias».", "tok": [], "r": "", "t": {"en": "Marta went red, resent the email with the attachment and added: “Sorry for the inconvenience.”", "ru": "Марта покраснела, переслала письмо с приложением и добавила: «Приношу извинения за неудобства»."}},
+      {"who": "text", "s": "Al día siguiente, el proveedor dio el visto bueno.", "tok": [], "r": "", "t": {"en": "The next day the supplier gave the go-ahead.", "ru": "На следующий день поставщик дал согласие."}},
+      {"who": "text", "s": "En la reunión de seguimiento, él le confesó con una sonrisa que ese olvido le había dado confianza: «Por fin una persona normal».", "tok": [], "r": "", "t": {"en": "At the follow-up meeting he admitted with a smile that her slip had won his trust: “At last, a normal person.”", "ru": "На следующей встрече он с улыбкой признался, что эта оплошность вызвала у него доверие: «Наконец-то нормальный человек»."}}
+    ],
+    "questions": [
+      {"q": {"en": "What did Marta forget?", "ru": "Что забыла Марта?"}, "opts": {"en": ["The meeting", "The attachment", "The prices"], "ru": ["Про встречу", "Приложить файл", "Цены"]}, "a": 1},
+      {"q": {"en": "How did the supplier feel about her mistake?", "ru": "Как поставщик отнёсся к её ошибке?"}, "opts": {"en": ["It made him trust her", "He was angry", "He cancelled the deal"], "ru": ["Она вызвала у него доверие", "Он рассердился", "Он отказался от сделки"]}, "a": 0}
+    ]
+  },
+  "sections": [
+    {"key": "u38s1", "words": ["la_junta", "el_comite", "el_consejo_de_administracion", "la_junta_de_accionistas", "el_accionista_la_accionista", "el_director_general_la_directora_general", "el_superior_la_superior", "la_convocatoria", "el_orden_del_dia", "el_punto", "la_sala_de_reuniones", "estar_reunido", "moderar", "tomar_la_palabra", "el_orden_de_intervencion", "ruegos_y_preguntas", "la_votacion", "someter_a_votacion", "las_conclusiones", "el_acta", "dejar_constancia_de", "la_diapositiva", "el_ponente_la_ponente", "la_ponencia", "el_portavoz_la_portavoz", "la_videollamada", "la_videoconferencia", "compartir_pantalla", "silenciar_el_microfono", "la_lluvia_de_ideas", "la_tormenta_de_ideas", "a_puerta_cerrada", "retomar"], "grammar": []},
+    {"key": "u38s2", "words": ["el_asunto", "el_destinatario_la_destinataria", "el_remitente_la_remitente", "con_copia_a", "reenviar", "el_archivo_adjunto", "adjunto_le_envio", "el_anexo", "el_borrador", "el_membrete", "estimado", "a_quien_corresponda", "a_la_atencion_de", "en_relacion_con", "en_respuesta_a", "en_cuanto_a", "le_agradeceria_que", "le_ruego_que", "no_dude_en", "disculpe_las_molestias", "lamentamos_informarle", "quedo_a_la_espera", "quedo_a_su_disposicion", "sin_otro_particular", "un_cordial_saludo", "la_respuesta_automatica", "el_recordatorio", "confirmar", "a_la_mayor_brevedad", "ponerse_en_contacto", "por_escrito", "trasladar"], "grammar": ["cortesia_condicional"]},
+    {"key": "u38s3", "words": ["negociar", "el_negociador_la_negociadora", "la_ronda_de_negociaciones", "ambas_partes", "la_condicion", "los_terminos", "el_margen", "el_margen_de_maniobra", "la_concesion", "hacer_concesiones", "la_contrapartida", "a_cambio_de", "siempre_y_cuando", "salvo_que", "la_discrepancia", "el_punto_muerto", "el_escollo", "desbloquear", "presionar", "el_ultimatum", "ir_de_farol", "el_acuerdo", "llegar_a_un_acuerdo", "pactar", "el_pacto", "consensuar", "el_trato", "en_firme", "tener_la_ultima_palabra", "llegar_a_buen_puerto", "posible"], "grammar": []},
+    {"key": "u38s4", "words": ["el_plazo", "cumplir_los_plazos", "la_prorroga", "posponer", "el_cronograma", "el_punto_de_partida", "la_prioridad", "priorizar", "delegar", "coordinar", "la_gestion", "el_seguimiento", "hacer_un_seguimiento_de", "la_reunion_de_seguimiento", "el_informe", "la_hoja_de_calculo", "el_balance", "el_imprevisto", "la_incidencia", "solventar", "concretar", "quedar_en", "tal_y_como_acordamos", "sobre_la_marcha", "de_cara_a", "el_visto_bueno", "dar_el_visto_bueno", "el_expediente"], "grammar": ["estilo_indirecto_peticiones"]},
+    {"key": "u38s5", "words": ["el_socio", "el_cliente_potencial_la_clienta_potencial", "la_propuesta_de_valor", "el_pedido", "la_entrega", "el_plazo_de_entrega", "el_descuento", "rescindir", "el_incumplimiento", "incumplir", "la_penalizacion", "la_exclusividad", "la_filial", "la_adquisicion", "la_inversion", "la_rentabilidad", "el_volumen_de_ventas", "el_almuerzo_de_trabajo", "la_tarjeta_de_visita", "la_feria_comercial", "sino", "incluir", "el_proveedor", "el_spam", "acordar", "la_unidad", "el_recado", "atentamente", "el_evento", "el_congreso", "la_pausa"], "grammar": []}
+  ]
+}

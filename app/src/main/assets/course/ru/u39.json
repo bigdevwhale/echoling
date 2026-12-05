@@ -1,0 +1,890 @@
+{
+  "id": "u39",
+  "level": "B2",
+  "place": "station",
+  "title": {
+    "en": "Global issues, climate, migration"
+  },
+  "words": [
+    {"id": "klimat", "w": "климат", "r": "klimat", "k": "", "g": "m", "t": {"en": ["climate"]}, "pic": ""},
+    {"id": "poteplenie", "w": "потепление", "r": "poteplenie", "k": "", "g": "n", "t": {"en": ["warming"]}, "pic": ""},
+    {"id": "zasukha", "w": "засуха", "r": "zasukha", "k": "", "g": "f", "t": {"en": ["drought"]}, "pic": ""},
+    {"id": "navodnenie", "w": "наводнение", "r": "navodnenie", "k": "", "g": "n", "t": {"en": ["flood"]}, "pic": "rain"},
+    {"id": "katastrofa", "w": "катастрофа", "r": "katastrofa", "k": "", "g": "f", "t": {"en": ["disaster", "catastrophe"]}, "pic": ""},
+    {"id": "vybrosy", "w": "выбросы", "r": "vybrosy", "k": "", "g": "pl", "t": {"en": ["emissions"]}, "pic": ""},
+    {"id": "resursy", "w": "ресурсы", "r": "resursy", "k": "", "g": "pl", "t": {"en": ["resources"]}, "pic": ""},
+    {"id": "golod", "w": "голод", "r": "golod", "k": "", "g": "m", "t": {"en": ["hunger", "famine"]}, "pic": ""},
+    {"id": "ugroza", "w": "угроза", "r": "ugroza", "k": "", "g": "f", "t": {"en": ["threat"]}, "pic": ""},
+    {"id": "bezhenets", "w": "беженец", "r": "bezhenets", "k": "", "g": "m", "t": {"en": ["refugee"]}, "pic": ""},
+    {"id": "migrant", "w": "мигрант", "r": "migrant", "k": "", "g": "m", "t": {"en": ["migrant"]}, "pic": ""},
+    {"id": "granitsa", "w": "граница", "r": "granitsa", "k": "", "g": "f", "t": {"en": ["border"]}, "pic": ""},
+    {"id": "globalnyy", "w": "глобальный", "r": "globalnyy", "k": "", "g": "", "t": {"en": ["global"]}, "pic": ""},
+    {"id": "reshenie", "w": "решение", "r": "reshenie", "k": "", "g": "n", "t": {"en": ["solution", "decision"]}, "pic": ""},
+    {"id": "iz_za", "w": "из-за", "r": "iz-za", "k": "", "g": "", "t": {"en": ["because of", "due to"]}, "pic": ""},
+    {"id": "tak_kak", "w": "так как", "r": "tak kak", "k": "", "g": "", "t": {"en": ["since", "as", "because"]}, "pic": ""},
+    {"id": "poskolku", "w": "поскольку", "r": "poskolku", "k": "", "g": "", "t": {"en": ["since", "as", "because"]}, "pic": ""},
+    {"id": "v_rezultate", "w": "в результате", "r": "v rezultate", "k": "", "g": "", "t": {"en": ["as a result"]}, "pic": ""},
+    {"id": "izmenenie_klimata", "w": "изменение климата", "r": "izmenenie klimata", "k": "", "g": "n", "t": {"en": ["climate change"]}, "pic": ""},
+    {"id": "parnikovyy_effekt", "w": "парниковый эффект", "r": "parnikovyy effekt", "k": "", "g": "m", "t": {"en": ["greenhouse effect"]}, "pic": ""},
+    {"id": "parnikovye_gazy", "w": "парниковые газы", "r": "parnikovye gazy", "k": "", "g": "pl", "t": {"en": ["greenhouse gases"]}, "pic": ""},
+    {"id": "iskopaemoe_toplivo", "w": "ископаемое топливо", "r": "iskopaemoe toplivo", "k": "", "g": "n", "t": {"en": ["fossil fuels"]}, "pic": ""},
+    {"id": "vozobnovlyaemye_istochniki_energii", "w": "возобновляемые источники энергии", "r": "vozobnovlyaemye istochniki energii", "k": "", "g": "pl", "t": {"en": ["renewable energy sources"]}, "pic": ""},
+    {"id": "solnechnaya_energiya", "w": "солнечная энергия", "r": "solnechnaya energiya", "k": "", "g": "f", "t": {"en": ["solar energy"]}, "pic": "sun"},
+    {"id": "vetryak", "w": "ветряк", "r": "vetryak", "k": "", "g": "m", "t": {"en": ["wind turbine"]}, "pic": "wind_turbine"},
+    {"id": "atomnaya_elektrostantsiya", "w": "атомная электростанция", "r": "atomnaya elektrostantsiya", "k": "", "g": "f", "t": {"en": ["nuclear power plant"]}, "pic": "nuclear_plant"},
+    {"id": "uglerodnyy_sled", "w": "углеродный след", "r": "uglerodnyy sled", "k": "", "g": "m", "t": {"en": ["carbon footprint"]}, "pic": ""},
+    {"id": "sokrashchat", "w": "сокращать", "r": "sokrashchat", "k": "", "g": "", "t": {"en": ["to reduce", "to cut"]}, "pic": "cut"},
+    {"id": "sokrashchenie", "w": "сокращение", "r": "sokrashchenie", "k": "", "g": "n", "t": {"en": ["reduction", "cut"]}, "pic": "cut"},
+    {"id": "lednik", "w": "ледник", "r": "lednik", "k": "", "g": "m", "t": {"en": ["glacier"]}, "pic": "glacier"},
+    {"id": "tayanie", "w": "таяние", "r": "tayanie", "k": "", "g": "n", "t": {"en": ["melting"]}, "pic": ""},
+    {"id": "uroven_morya", "w": "уровень моря", "r": "uroven morya", "k": "", "g": "m", "t": {"en": ["sea level"]}, "pic": ""},
+    {"id": "ekstremalnyy", "w": "экстремальный", "r": "ekstremalnyy", "k": "", "g": "", "t": {"en": ["extreme"]}, "pic": ""},
+    {"id": "uragan", "w": "ураган", "r": "uragan", "k": "", "g": "m", "t": {"en": ["hurricane"]}, "pic": "hurricane"},
+    {"id": "stikhiynoe_bedstvie", "w": "стихийное бедствие", "r": "stikhiynoe bedstvie", "k": "", "g": "n", "t": {"en": ["natural disaster"]}, "pic": ""},
+    {"id": "zemletryasenie", "w": "землетрясение", "r": "zemletryasenie", "k": "", "g": "n", "t": {"en": ["earthquake"]}, "pic": "earthquake"},
+    {"id": "tsunami", "w": "цунами", "r": "tsunami", "k": "", "g": "n", "t": {"en": ["tsunami"]}, "pic": "tsunami"},
+    {"id": "opustynivanie", "w": "опустынивание", "r": "opustynivanie", "k": "", "g": "n", "t": {"en": ["desertification"]}, "pic": ""},
+    {"id": "ischezayushchiy_vid", "w": "исчезающий вид", "r": "ischezayushchiy vid", "k": "", "g": "m", "t": {"en": ["endangered species"]}, "pic": ""},
+    {"id": "vymiranie", "w": "вымирание", "r": "vymiranie", "k": "", "g": "n", "t": {"en": ["extinction"]}, "pic": ""},
+    {"id": "vymeret", "w": "вымереть", "r": "vymeret", "k": "", "g": "", "t": {"en": ["to die out", "to become extinct"]}, "pic": ""},
+    {"id": "bioraznoobrazie", "w": "биоразнообразие", "r": "bioraznoobrazie", "k": "", "g": "n", "t": {"en": ["biodiversity"]}, "pic": ""},
+    {"id": "ekosistema", "w": "экосистема", "r": "ekosistema", "k": "", "g": "f", "t": {"en": ["ecosystem"]}, "pic": ""},
+    {"id": "ustoychivoe_razvitie", "w": "устойчивое развитие", "r": "ustoychivoe razvitie", "k": "", "g": "n", "t": {"en": ["sustainable development"]}, "pic": ""},
+    {"id": "ustoychivyy", "w": "устойчивый", "r": "ustoychivyy", "k": "", "g": "", "t": {"en": ["sustainable", "stable"]}, "pic": ""},
+    {"id": "aktsiya_protesta", "w": "акция протеста", "r": "aktsiya protesta", "k": "", "g": "f", "t": {"en": ["protest", "demonstration"]}, "pic": "protest"},
+    {"id": "klimaticheskiy", "w": "климатический", "r": "klimaticheskiy", "k": "", "g": "", "t": {"en": ["climate", "climatic"]}, "pic": ""},
+    {"id": "sammit", "w": "саммит", "r": "sammit", "k": "", "g": "m", "t": {"en": ["summit"]}, "pic": ""},
+    {"id": "gumanitarnyy", "w": "гуманитарный", "r": "gumanitarnyy", "k": "", "g": "", "t": {"en": ["humanitarian"]}, "pic": ""},
+    {"id": "gumanitarnaya_pomoshch", "w": "гуманитарная помощь", "r": "gumanitarnaya pomoshch", "k": "", "g": "f", "t": {"en": ["humanitarian aid"]}, "pic": ""},
+    {"id": "blagotvoritelnyy", "w": "благотворительный", "r": "blagotvoritelnyy", "k": "", "g": "", "t": {"en": ["charitable", "charity"]}, "pic": ""},
+    {"id": "pozhertvovanie", "w": "пожертвование", "r": "pozhertvovanie", "k": "", "g": "n", "t": {"en": ["donation"]}, "pic": ""},
+    {"id": "nedoedanie", "w": "недоедание", "r": "nedoedanie", "k": "", "g": "n", "t": {"en": ["malnutrition"]}, "pic": ""},
+    {"id": "pitevaya_voda", "w": "питьевая вода", "r": "pitevaya voda", "k": "", "g": "f", "t": {"en": ["drinking water"]}, "pic": "water"},
+    {"id": "nekhvatka", "w": "нехватка", "r": "nekhvatka", "k": "", "g": "f", "t": {"en": ["shortage", "lack"]}, "pic": ""},
+    {"id": "defitsit", "w": "дефицит", "r": "defitsit", "k": "", "g": "m", "t": {"en": ["shortage", "deficit"]}, "pic": ""},
+    {"id": "epidemiya", "w": "эпидемия", "r": "epidemiya", "k": "", "g": "f", "t": {"en": ["epidemic"]}, "pic": ""},
+    {"id": "trushchoby", "w": "трущобы", "r": "trushchoby", "k": "", "g": "pl", "t": {"en": ["slums"]}, "pic": ""},
+    {"id": "migratsiya", "w": "миграция", "r": "migratsiya", "k": "", "g": "f", "t": {"en": ["migration"]}, "pic": ""},
+    {"id": "immigratsiya", "w": "иммиграция", "r": "immigratsiya", "k": "", "g": "f", "t": {"en": ["immigration"]}, "pic": ""},
+    {"id": "immigrant", "w": "иммигрант", "r": "immigrant", "k": "", "g": "m", "t": {"en": ["immigrant"]}, "pic": ""},
+    {"id": "pereselenets", "w": "переселенец", "r": "pereselenets", "k": "", "g": "m", "t": {"en": ["settler", "displaced person"]}, "pic": ""},
+    {"id": "vynuzhdennyy", "w": "вынужденный", "r": "vynuzhdennyy", "k": "", "g": "", "t": {"en": ["forced"]}, "pic": ""},
+    {"id": "trudovoy_migrant", "w": "трудовой мигрант", "r": "trudovoy migrant", "k": "", "g": "m", "t": {"en": ["migrant worker"]}, "pic": ""},
+    {"id": "nelegalnyy", "w": "нелегальный", "r": "nelegalnyy", "k": "", "g": "", "t": {"en": ["illegal"]}, "pic": ""},
+    {"id": "vid_na_zhitelstvo", "w": "вид на жительство", "r": "vid na zhitelstvo", "k": "", "g": "m", "t": {"en": ["residence permit"]}, "pic": ""},
+    {"id": "grazhdanstvo", "w": "гражданство", "r": "grazhdanstvo", "k": "", "g": "n", "t": {"en": ["citizenship"]}, "pic": ""},
+    {"id": "ubezhishche", "w": "убежище", "r": "ubezhishche", "k": "", "g": "n", "t": {"en": ["asylum", "shelter"]}, "pic": ""},
+    {"id": "prosit_ubezhishcha", "w": "просить убежища", "r": "prosit ubezhishcha", "k": "", "g": "", "t": {"en": ["to seek asylum"]}, "pic": ""},
+    {"id": "lager_bezhentsev", "w": "лагерь беженцев", "r": "lager bezhentsev", "k": "", "g": "m", "t": {"en": ["refugee camp"]}, "pic": ""},
+    {"id": "deportirovat", "w": "депортировать", "r": "deportirovat", "k": "", "g": "", "t": {"en": ["to deport"]}, "pic": ""},
+    {"id": "deportatsiya", "w": "депортация", "r": "deportatsiya", "k": "", "g": "f", "t": {"en": ["deportation"]}, "pic": ""},
+    {"id": "integratsiya", "w": "интеграция", "r": "integratsiya", "k": "", "g": "f", "t": {"en": ["integration"]}, "pic": ""},
+    {"id": "integrirovatsya", "w": "интегрироваться", "r": "integrirovatsya", "k": "", "g": "", "t": {"en": ["to integrate"]}, "pic": ""},
+    {"id": "adaptirovatsya", "w": "адаптироваться", "r": "adaptirovatsya", "k": "", "g": "", "t": {"en": ["to adapt"]}, "pic": ""},
+    {"id": "diaspora", "w": "диаспора", "r": "diaspora", "k": "", "g": "f", "t": {"en": ["diaspora"]}, "pic": ""},
+    {"id": "ksenofobiya", "w": "ксенофобия", "r": "ksenofobiya", "k": "", "g": "f", "t": {"en": ["xenophobia"]}, "pic": ""},
+    {"id": "rasizm", "w": "расизм", "r": "rasizm", "k": "", "g": "m", "t": {"en": ["racism"]}, "pic": ""},
+    {"id": "tolerantnost", "w": "толерантность", "r": "tolerantnost", "k": "", "g": "f", "t": {"en": ["tolerance"]}, "pic": ""},
+    {"id": "konflikt", "w": "конфликт", "r": "konflikt", "k": "", "g": "m", "t": {"en": ["conflict"]}, "pic": ""},
+    {"id": "vooruzhyonnyy_konflikt", "w": "вооружённый конфликт", "r": "vooruzhyonnyy konflikt", "k": "", "g": "m", "t": {"en": ["armed conflict"]}, "pic": ""},
+    {"id": "terrorizm", "w": "терроризм", "r": "terrorizm", "k": "", "g": "m", "t": {"en": ["terrorism"]}, "pic": ""},
+    {"id": "terakt", "w": "теракт", "r": "terakt", "k": "", "g": "m", "t": {"en": ["terrorist attack"]}, "pic": ""},
+    {"id": "sanktsii", "w": "санкции", "r": "sanktsii", "k": "", "g": "pl", "t": {"en": ["sanctions"]}, "pic": ""},
+    {"id": "razvivayushchiesya_strany", "w": "развивающиеся страны", "r": "razvivayushchiesya strany", "k": "", "g": "pl", "t": {"en": ["developing countries"]}, "pic": ""},
+    {"id": "razvitye_strany", "w": "развитые страны", "r": "razvitye strany", "k": "", "g": "pl", "t": {"en": ["developed countries"]}, "pic": ""},
+    {"id": "prinimat_mery", "w": "принимать меры", "r": "prinimat mery", "k": "", "g": "", "t": {"en": ["to take measures", "to take action"]}, "pic": ""},
+    {"id": "mery", "w": "меры", "r": "mery", "k": "", "g": "pl", "t": {"en": ["measures"]}, "pic": ""},
+    {"id": "neotlozhnyy", "w": "неотложный", "r": "neotlozhnyy", "k": "", "g": "", "t": {"en": ["urgent", "pressing"]}, "pic": ""},
+    {"id": "masshtabnyy", "w": "масштабный", "r": "masshtabnyy", "k": "", "g": "", "t": {"en": ["large-scale"]}, "pic": ""},
+    {"id": "neobratimyy", "w": "необратимый", "r": "neobratimyy", "k": "", "g": "", "t": {"en": ["irreversible"]}, "pic": ""},
+    {"id": "katastroficheskiy", "w": "катастрофический", "r": "katastroficheskiy", "k": "", "g": "", "t": {"en": ["catastrophic", "disastrous"]}, "pic": ""},
+    {"id": "ugrozhat", "w": "угрожать", "r": "ugrozhat", "k": "", "g": "", "t": {"en": ["to threaten"]}, "pic": ""},
+    {"id": "postradat", "w": "пострадать", "r": "postradat", "k": "", "g": "", "t": {"en": ["to suffer", "to be affected"]}, "pic": ""},
+    {"id": "postradavshiy", "w": "пострадавший", "r": "postradavshiy", "k": "", "g": "m", "t": {"en": ["victim", "casualty"]}, "pic": ""},
+    {"id": "borotsya", "w": "бороться", "r": "borotsya", "k": "", "g": "", "t": {"en": ["to fight", "to struggle"]}, "pic": "fight", "f": ["борется"]},
+    {"id": "borba", "w": "борьба", "r": "borba", "k": "", "g": "f", "t": {"en": ["fight", "struggle"]}, "pic": "fight"},
+    {"id": "predotvratit", "w": "предотвратить", "r": "predotvratit", "k": "", "g": "", "t": {"en": ["to prevent"]}, "pic": ""},
+    {"id": "smyagchit_posledstviya", "w": "смягчить последствия", "r": "smyagchit posledstviya", "k": "", "g": "", "t": {"en": ["to mitigate the consequences"]}, "pic": ""},
+    {"id": "adaptatsiya", "w": "адаптация", "r": "adaptatsiya", "k": "", "g": "f", "t": {"en": ["adaptation"]}, "pic": ""},
+    {"id": "na_grani", "w": "на грани", "r": "na grani", "k": "", "g": "", "t": {"en": ["on the verge of", "on the brink of"]}, "pic": ""},
+    {"id": "pod_ugrozoy", "w": "под угрозой", "r": "pod ugrozoy", "k": "", "g": "", "t": {"en": ["under threat", "at risk"]}, "pic": ""},
+    {"id": "chelovechestvo", "w": "человечество", "r": "chelovechestvo", "k": "", "g": "n", "t": {"en": ["humanity", "mankind"]}, "pic": ""},
+    {"id": "planeta", "w": "планета", "r": "planeta", "k": "", "g": "f", "t": {"en": ["planet"]}, "pic": "planet"},
+    {"id": "obshchimi_usiliyami", "w": "общими усилиями", "r": "obshchimi usiliyami", "k": "", "g": "", "t": {"en": ["through joint efforts", "together"]}, "pic": ""},
+    {"id": "emissiya", "w": "эмиссия", "r": "emissiya", "k": "", "g": "f", "t": {"en": ["emissions"]}, "pic": ""},
+    {"id": "energosberezhenie", "w": "энергосбережение", "r": "energosberezhenie", "k": "", "g": "n", "t": {"en": ["energy saving"]}, "pic": ""},
+    {"id": "selskoe_khozyaystvo", "w": "сельское хозяйство", "r": "selskoe khozyaystvo", "k": "", "g": "n", "t": {"en": ["agriculture", "farming"]}, "pic": ""},
+    {"id": "urozhay", "w": "урожай", "r": "urozhay", "k": "", "g": "m", "t": {"en": ["harvest", "crop"]}, "pic": "harvest"},
+    {"id": "neurozhay", "w": "неурожай", "r": "neurozhay", "k": "", "g": "m", "t": {"en": ["crop failure", "poor harvest"]}, "pic": ""},
+    {"id": "pritok", "w": "приток", "r": "pritok", "k": "", "g": "m", "t": {"en": ["influx", "inflow"]}, "pic": ""},
+    {"id": "ottok", "w": "отток", "r": "ottok", "k": "", "g": "m", "t": {"en": ["outflow", "exodus"]}, "pic": ""},
+    {"id": "utechka_mozgov", "w": "утечка мозгов", "r": "utechka mozgov", "k": "", "g": "f", "t": {"en": ["brain drain"]}, "pic": ""},
+    {"id": "prinimayushchaya_strana", "w": "принимающая страна", "r": "prinimayushchaya strana", "k": "", "g": "f", "t": {"en": ["host country"]}, "pic": ""},
+    {"id": "zagryaznenie_vozdukha", "w": "загрязнение воздуха", "r": "zagryaznenie vozdukha", "k": "", "g": "n", "t": {"en": ["air pollution"]}, "pic": ""},
+    {"id": "ozonovyy_sloy", "w": "озоновый слой", "r": "ozonovyy sloy", "k": "", "g": "m", "t": {"en": ["ozone layer"]}, "pic": ""},
+    {"id": "vechnaya_merzlota", "w": "вечная мерзлота", "r": "vechnaya merzlota", "k": "", "g": "f", "t": {"en": ["permafrost"]}, "pic": ""},
+    {"id": "kvota", "w": "квота", "r": "kvota", "k": "", "g": "f", "t": {"en": ["quota"]}, "pic": ""},
+    {"id": "vezd", "w": "въезд", "r": "vezd", "k": "", "g": "m", "t": {"en": ["entry"]}, "pic": ""},
+    {"id": "kontrabanda", "w": "контрабанда", "r": "kontrabanda", "k": "", "g": "f", "t": {"en": ["smuggling", "contraband"]}, "pic": ""},
+    {"id": "torgovlya_lyudmi", "w": "торговля людьми", "r": "torgovlya lyudmi", "k": "", "g": "f", "t": {"en": ["human trafficking"]}, "pic": ""},
+    {"id": "pogranichnik", "w": "пограничник", "r": "pogranichnik", "k": "", "g": "m", "t": {"en": ["border guard"]}, "pic": ""},
+    {"id": "pogranichnyy_kontrol", "w": "пограничный контроль", "r": "pogranichnyy kontrol", "k": "", "g": "m", "t": {"en": ["border control"]}, "pic": ""},
+    {"id": "assimilyatsiya", "w": "ассимиляция", "r": "assimilyatsiya", "k": "", "g": "f", "t": {"en": ["assimilation"]}, "pic": ""},
+    {"id": "multikulturnyy", "w": "мультикультурный", "r": "multikulturnyy", "k": "", "g": "", "t": {"en": ["multicultural"]}, "pic": ""},
+    {"id": "ekstremizm", "w": "экстремизм", "r": "ekstremizm", "k": "", "g": "m", "t": {"en": ["extremism"]}, "pic": ""},
+    {"id": "gumanitarnyy_krizis", "w": "гуманитарный кризис", "r": "gumanitarnyy krizis", "k": "", "g": "m", "t": {"en": ["humanitarian crisis"]}, "pic": ""},
+    {"id": "prodovolstvennaya_bezopasnost", "w": "продовольственная безопасность", "r": "prodovolstvennaya bezopasnost", "k": "", "g": "f", "t": {"en": ["food security"]}, "pic": ""},
+    {"id": "klimaticheskie_bezhentsy", "w": "климатические беженцы", "r": "klimaticheskie bezhentsy", "k": "", "g": "pl", "t": {"en": ["climate refugees"]}, "pic": ""},
+    {"id": "energeticheskiy_krizis", "w": "энергетический кризис", "r": "energeticheskiy krizis", "k": "", "g": "m", "t": {"en": ["energy crisis"]}, "pic": ""},
+    {"id": "mezhdunarodnoe_soobshchestvo", "w": "международное сообщество", "r": "mezhdunarodnoe soobshchestvo", "k": "", "g": "n", "t": {"en": ["the international community"]}, "pic": ""},
+    {"id": "mirotvorets", "w": "миротворец", "r": "mirotvorets", "k": "", "g": "m", "t": {"en": ["peacekeeper"]}, "pic": ""},
+    {"id": "migratsionnaya_politika", "w": "миграционная политика", "r": "migratsionnaya politika", "k": "", "g": "f", "t": {"en": ["migration policy"]}, "pic": ""},
+    {"id": "vyzhivanie", "w": "выживание", "r": "vyzhivanie", "k": "", "g": "n", "t": {"en": ["survival"]}, "pic": ""},
+    {"id": "vyzhivat", "w": "выживать", "r": "vyzhivat", "k": "", "g": "", "t": {"en": ["to survive"]}, "pic": ""},
+    {"id": "ustroit", "w": "устроить", "r": "ustroit", "k": "", "g": "", "t": {"en": ["to arrange", "to hold"]}, "pic": "", "f": ["устроили"]},
+    {"id": "udarit", "w": "ударить", "r": "udarit", "k": "", "g": "", "t": {"en": ["to hit", "to strike"]}, "pic": "", "f": ["ударил", "ударили"]},
+    {"id": "fond", "w": "фонд", "r": "fond", "k": "", "g": "", "t": {"en": ["fund", "foundation"]}, "pic": ""},
+    {"id": "chashche", "w": "чаще", "r": "chashche", "k": "", "g": "", "t": {"en": ["more often"]}, "pic": ""},
+    {"id": "dalyokiy", "w": "далёкий", "r": "dalyokiy", "k": "", "g": "", "t": {"en": ["distant", "far-off"]}, "pic": "", "f": ["далёкое"]},
+    {"id": "yuzhnyy", "w": "южный", "r": "yuzhnyy", "k": "", "g": "", "t": {"en": ["southern"]}, "pic": "", "f": ["южный", "южных"]},
+    {"id": "vyekhat", "w": "въехать", "r": "vyekhat", "k": "", "g": "", "t": {"en": ["to enter (by transport)"]}, "pic": ""},
+    {"id": "nizhe", "w": "ниже", "r": "nizhe", "k": "", "g": "", "t": {"en": ["lower", "below"]}, "pic": ""},
+    {"id": "elektrichestvo", "w": "электричество", "r": "elektrichestvo", "k": "", "g": "", "t": {"en": ["electricity"]}, "pic": "", "f": ["электричества"]},
+    {"id": "krysha", "w": "крыша", "r": "krysha", "k": "", "g": "", "t": {"en": ["roof"]}, "pic": "", "f": ["крыша", "крыши"]},
+    {"id": "dolshe", "w": "дольше", "r": "dolshe", "k": "", "g": "", "t": {"en": ["longer (in time)"]}, "pic": ""},
+    {"id": "tkan", "w": "ткань", "r": "tkan", "k": "", "g": "", "t": {"en": ["fabric", "cloth"]}, "pic": "", "f": ["ткани"]},
+    {"id": "unichtozhit", "w": "уничтожить", "r": "unichtozhit", "k": "", "g": "", "t": {"en": ["to destroy"]}, "pic": "", "f": ["уничтожили"]},
+    {"id": "gektar", "w": "гектар", "r": "gektar", "k": "", "g": "", "t": {"en": ["hectare"]}, "pic": "", "f": ["гектаров"]},
+    {"id": "ugol_2", "w": "уголь", "r": "ugol", "k": "", "g": "", "t": {"en": ["coal"]}, "pic": "", "f": ["угля"]},
+    {"id": "rassmatrivat", "w": "рассматривать", "r": "rassmatrivat", "k": "", "g": "", "t": {"en": ["to consider", "to examine"]}, "pic": "", "f": ["рассматривали"]},
+    {"id": "prozhit", "w": "прожить", "r": "prozhit", "k": "", "g": "", "t": {"en": ["to live (for a time)"]}, "pic": "", "f": ["прожили"]},
+    {"id": "vypolnyat", "w": "выполнять", "r": "vypolnyat", "k": "", "g": "", "t": {"en": ["to carry out", "to do"]}, "pic": "", "f": ["выполняют"]},
+    {"id": "poobeshchat", "w": "пообещать", "r": "poobeshchat", "k": "", "g": "", "t": {"en": ["to promise"]}, "pic": "", "f": ["пообещали", "пообещало"]},
+    {"id": "sokratitsya", "w": "сократиться", "r": "sokratitsya", "k": "", "g": "", "t": {"en": ["to decrease", "to shrink"]}, "pic": "", "f": ["сократилась"]},
+    {"id": "vperedi", "w": "впереди", "r": "vperedi", "k": "", "g": "", "t": {"en": ["ahead"]}, "pic": ""},
+    {"id": "uzhas", "w": "ужас", "r": "uzhas", "k": "", "g": "", "t": {"en": ["horror (ужас! – how awful)"]}, "pic": ""},
+    {"id": "damba", "w": "дамба", "r": "damba", "k": "", "g": "", "t": {"en": ["dam"]}, "pic": "", "f": ["дамбу"]},
+    {"id": "tronutsya", "w": "тронуться", "r": "tronutsya", "k": "", "g": "", "t": {"en": ["to start moving"]}, "pic": "", "f": ["тронулся"]},
+    {"id": "pochinit", "w": "починить", "r": "pochinit", "k": "", "g": "", "t": {"en": ["to repair", "to fix"]}, "pic": "", "f": ["починили", "починить"]}
+  ],
+  "grammar": [
+    {
+      "id": "cause_conjunctions",
+      "title": {
+        "en": "Thanks to, because of: cause and result"
+      },
+      "note": {
+        "en": "Russian splits «because of» in two: «благодаря» + dative for a good cause (thanks to), «из-за» + genitive for a bad one: «благодаря новым технологиям», but «из-за засухи». Before a whole clause use «потому что» (in the middle of a sentence), or the more formal «так как» and «поскольку», which can also open the sentence: «Поскольку воды мало, урожай погиб». The result is «поэтому» (that's why) or, more formally, «в результате» + genitive: «в результате наводнения». Saying «благодаря засухе» would sound ironic."
+      },
+      "table": [
+        [
+          "благодаря",
+          "+ dative (good)"
+        ],
+        [
+          "из-за",
+          "+ genitive (bad)"
+        ],
+        [
+          "так как / поскольку",
+          "+ clause"
+        ],
+        [
+          "в результате",
+          "+ genitive"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Благодаря международной помощи город быстро восстановили.",
+          "t": {
+            "en": "Thanks to international aid, the city was quickly rebuilt."
+          }
+        },
+        {
+          "s": "Из-за засухи цены на хлеб выросли почти вдвое.",
+          "t": {
+            "en": "Because of the drought, bread prices almost doubled."
+          }
+        },
+        {
+          "s": "Поскольку ресурсов становится меньше, их нужно использовать разумнее.",
+          "t": {
+            "en": "Since resources are getting scarcer, they need to be used more wisely."
+          }
+        },
+        {
+          "s": "В результате наводнения тысячи людей остались без крыши над головой.",
+          "t": {
+            "en": "As a result of the flood, thousands of people were left homeless."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Из-за ___ урожай погиб.",
+          "a": "засухи",
+          "opts": [
+            "засухи",
+            "засуху",
+            "засухе"
+          ],
+          "t": {
+            "en": "Because of the drought, the harvest was lost."
+          },
+          "why": {
+            "en": "из-за + genitive"
+          }
+        },
+        {
+          "s": "Благодаря ___ помощи город восстановили.",
+          "a": "международной",
+          "opts": [
+            "международной",
+            "международную",
+            "международная"
+          ],
+          "t": {
+            "en": "Thanks to international aid, the city was rebuilt."
+          },
+          "why": {
+            "en": "благодаря + dative"
+          }
+        },
+        {
+          "s": "___ поезд опоздал, мы не успели на пересадку.",
+          "a": "Так как",
+          "opts": [
+            "Так как",
+            "Благодаря",
+            "Из-за"
+          ],
+          "t": {
+            "en": "Since the train was late, we missed our connection."
+          },
+          "why": {
+            "en": "a clause follows → так как"
+          }
+        },
+        {
+          "s": "___ сильного ветра рейсы отменили.",
+          "a": "Из-за",
+          "opts": [
+            "Из-за",
+            "Благодаря",
+            "Поскольку"
+          ],
+          "t": {
+            "en": "Flights were cancelled because of the strong wind."
+          },
+          "why": {
+            "en": "a bad cause + genitive → из-за"
+          }
+        },
+        {
+          "s": "___ новым технологиям выбросы снизились.",
+          "a": "Благодаря",
+          "opts": [
+            "Благодаря",
+            "Из-за",
+            "Поэтому"
+          ],
+          "t": {
+            "en": "Thanks to new technologies, emissions have fallen."
+          },
+          "why": {
+            "en": "a good cause + dative → благодаря"
+          }
+        },
+        {
+          "s": "В результате ___ тысячи людей остались без дома.",
+          "a": "наводнения",
+          "opts": [
+            "наводнения",
+            "наводнение",
+            "наводнением"
+          ],
+          "t": {
+            "en": "As a result of the flood, thousands of people lost their homes."
+          },
+          "why": {
+            "en": "в результате + genitive"
+          }
+        },
+        {
+          "s": "Воды стало мало, ___ урожай был плохим.",
+          "a": "поэтому",
+          "opts": [
+            "поэтому",
+            "потому что",
+            "благодаря"
+          ],
+          "t": {
+            "en": "Water became scarce, so the harvest was poor."
+          },
+          "why": {
+            "en": "the result → поэтому"
+          }
+        }
+      ]
+    },
+    {
+      "id": "chem_tem",
+      "title": {
+        "en": "The more…, the more: чем…, тем…"
+      },
+      "note": {
+        "en": "To link two things that grow or shrink together, Russian uses «чем» + comparative in the first part and «тем» + comparative in the second, with a comma between: «Чем жарче лето, тем меньше воды в реках» – the hotter the summer, the less water there is in the rivers. Both halves can have a verb or not: «Чем раньше, тем лучше» – the sooner the better. With adjectives use the short comparative: богаче, беднее, дольше, больше, меньше."
+      },
+      "table": [
+        [
+          "Чем раньше,",
+          "тем лучше."
+        ],
+        [
+          "Чем жарче лето,",
+          "тем меньше воды."
+        ],
+        [
+          "Чем больше мы знаем,",
+          "тем сложнее выбор."
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Чем теплее становится климат, тем чаще случаются засухи.",
+          "t": {
+            "en": "The warmer the climate gets, the more often droughts happen."
+          }
+        },
+        {
+          "s": "Чем дольше мы ждём, тем дороже будет решение.",
+          "t": {
+            "en": "The longer we wait, the more expensive the solution will be."
+          }
+        },
+        {
+          "s": "Чем беднее страна, тем больше людей из неё уезжает.",
+          "t": {
+            "en": "The poorer a country is, the more people leave it."
+          }
+        },
+        {
+          "s": "Чем раньше мы начнём, тем лучше.",
+          "t": {
+            "en": "The sooner we start, the better."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "___ раньше, тем лучше.",
+          "a": "Чем",
+          "opts": [
+            "Чем",
+            "Тем",
+            "Как"
+          ],
+          "t": {
+            "en": "The sooner the better."
+          },
+          "why": {
+            "en": "чем…, тем…"
+          }
+        },
+        {
+          "s": "Чем жарче лето, ___ меньше воды в реках.",
+          "a": "тем",
+          "opts": [
+            "тем",
+            "чем",
+            "так"
+          ],
+          "t": {
+            "en": "The hotter the summer, the less water in the rivers."
+          },
+          "why": {
+            "en": "second half → тем"
+          }
+        },
+        {
+          "s": "Чем дольше мы ждём, тем ___ будет решение.",
+          "a": "дороже",
+          "opts": [
+            "дороже",
+            "дорогое",
+            "дорого"
+          ],
+          "t": {
+            "en": "The longer we wait, the more expensive the solution will be."
+          },
+          "why": {
+            "en": "тем + comparative: дороже"
+          }
+        },
+        {
+          "s": "Чем ___ страна, тем больше людей уезжает.",
+          "a": "беднее",
+          "opts": [
+            "беднее",
+            "бедная",
+            "бедно"
+          ],
+          "t": {
+            "en": "The poorer the country, the more people leave."
+          },
+          "why": {
+            "en": "чем + comparative: беднее"
+          }
+        },
+        {
+          "s": "Чем больше машин, тем ___ воздух.",
+          "a": "грязнее",
+          "opts": [
+            "грязнее",
+            "грязный",
+            "грязно"
+          ],
+          "t": {
+            "en": "The more cars, the dirtier the air."
+          },
+          "why": {
+            "en": "тем + comparative: грязнее"
+          }
+        },
+        {
+          "s": "Чем ___ я читаю о климате, тем больше волнуюсь.",
+          "a": "больше",
+          "opts": [
+            "больше",
+            "много",
+            "большой"
+          ],
+          "t": {
+            "en": "The more I read about the climate, the more I worry."
+          },
+          "why": {
+            "en": "чем + comparative: больше"
+          }
+        },
+        {
+          "s": "Чем теплее климат, тем ___ случаются засухи.",
+          "a": "чаще",
+          "opts": [
+            "чаще",
+            "часто",
+            "частый"
+          ],
+          "t": {
+            "en": "The warmer the climate, the more often droughts occur."
+          },
+          "why": {
+            "en": "тем + comparative: чаще"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Глобальное потепление – это не далёкое будущее, а то, что происходит уже сейчас.",
+      "tok": [],
+      "r": "Globalnoe poteplenie – eto ne dalyokoe budushchee, a to, chto proiskhodit uzhe seychas.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Global warming isn't the distant future – it's happening right now."
+        ]
+      }
+    },
+    {
+      "s": "Из-за засухи в южных регионах урожай в этом году вдвое меньше обычного.",
+      "tok": [],
+      "r": "Iz-za zasukhi v yuzhnykh regionakh urozhay v etom godu vdvoe menshe obychnogo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Because of the drought in the southern regions, this year's harvest is half the usual size."
+        ]
+      }
+    },
+    {
+      "s": "Учёные спорят о причинах, но согласны в одном: последствия будут серьёзными.",
+      "tok": [],
+      "r": "Uchyonye sporyat o prichinakh, no soglasny v odnom: posledstviya budut seryoznymi.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Scientists argue about the causes but agree on one thing: the consequences will be serious."
+        ]
+      }
+    },
+    {
+      "s": "Миллионы людей покидают свои дома из-за войн, голода и бедности.",
+      "tok": [],
+      "r": "Milliony lyudey pokidayut svoi doma iz-za voyn, goloda i bednosti.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Millions of people leave their homes because of wars, hunger and poverty."
+        ]
+      }
+    },
+    {
+      "s": "Беженцы ждали на границе несколько дней, пока им не разрешили въехать.",
+      "tok": [],
+      "r": "Bezhentsy zhdali na granitse neskolko dney, poka im ne razreshili vekhat.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The refugees waited at the border for several days until they were allowed in."
+        ]
+      }
+    },
+    {
+      "s": "Многие мигранты работают там, где местные жители работать не хотят.",
+      "tok": [],
+      "r": "Mnogie migranty rabotayut tam, gde mestnye zhiteli rabotat ne khotyat.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Many migrants work where local people don't want to."
+        ]
+      }
+    },
+    {
+      "s": "Ни одна страна не решит эту проблему в одиночку – нужно международное сотрудничество.",
+      "tok": [],
+      "r": "Ni odna strana ne reshit etu problemu v odinochku – nuzhno mezhdunarodnoe sotrudnichestvo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "No country can solve this problem alone – international cooperation is needed."
+        ]
+      }
+    },
+    {
+      "s": "Благодаря новым законам выбросы в городе снизились на двадцать процентов.",
+      "tok": [],
+      "r": "Blagodarya novym zakonam vybrosy v gorode snizilis na dvadtsat protsentov.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Thanks to the new laws, emissions in the city have fallen by twenty percent."
+        ]
+      }
+    },
+    {
+      "s": "Так как у поездов выбросы гораздо ниже, чем у самолётов, я стараюсь ездить поездом.",
+      "tok": [],
+      "r": "Tak kak u poezdov vybrosy gorazdo nizhe, chem u samolyotov, ya starayus ezdit poezdom.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Since trains have much lower emissions than planes, I try to travel by train."
+        ]
+      }
+    },
+    {
+      "s": "После наводнения весь район несколько месяцев оставался без электричества.",
+      "tok": [],
+      "r": "Posle navodneniya ves rayon neskolko mesyatsev ostavalsya bez elektrichestva.",
+      "alt": [],
+      "t": {
+        "en": [
+          "After the flood, the whole district was without electricity for several months."
+        ]
+      }
+    },
+    {
+      "s": "Нехватка воды может стать главной угрозой нашего века.",
+      "tok": [],
+      "r": "Nekhvatka vody mozhet stat glavnoy ugrozoy nashego veka.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Water shortages may become the main threat of our century."
+        ]
+      }
+    },
+    {
+      "s": "Экономический кризис ударил прежде всего по самым бедным.",
+      "tok": [],
+      "r": "Ekonomicheskiy krizis udaril prezhde vsego po samym bednym.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The economic crisis hit the poorest hardest of all."
+        ]
+      }
+    },
+    {
+      "s": "Поскольку ресурсы планеты не бесконечны, нам придётся менять образ жизни.",
+      "tok": [],
+      "r": "Poskolku resursy planety ne beskonechny, nam pridyotsya menyat obraz zhizni.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Since the planet's resources aren't endless, we'll have to change our way of life."
+        ]
+      }
+    },
+    {
+      "s": "В результате катастрофы тысячи семей остались без крыши над головой.",
+      "tok": [],
+      "r": "V rezultate katastrofy tysyachi semey ostalis bez kryshi nad golovoy.",
+      "alt": [],
+      "t": {
+        "en": [
+          "As a result of the disaster, thousands of families were left homeless."
+        ]
+      }
+    },
+    {
+      "s": "Чем дольше мы откладываем решение, тем дороже оно нам обойдётся.",
+      "tok": [],
+      "r": "Chem dolshe my otkladyvaem reshenie, tem dorozhe ono nam oboydyotsya.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The longer we put off a decision, the more it'll cost us."
+        ]
+      }
+    },
+    {
+      "s": "Климат меняется, и вместе с ним меняются маршруты птиц и границы лесов.",
+      "tok": [],
+      "r": "Klimat menyaetsya, i vmeste s nim menyayutsya marshruty ptits i granitsy lesov.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The climate is changing, and with it the routes of birds and the edges of forests."
+        ]
+      }
+    },
+    {
+      "s": "Я не верю, что одна сумка из ткани спасёт планету, но это хотя бы начало.",
+      "tok": [],
+      "r": "Ya ne veryu, chto odna sumka iz tkani spasyot planetu, no eto khotya by nachalo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I don't believe one cloth bag will save the planet, but at least it's a start."
+        ]
+      }
+    },
+    {"s": "Изменение климата уже сейчас влияет на сельское хозяйство во многих регионах.", "tok": [], "r": "Izmenenie klimata uzhe seychas vliyaet na selskoe khozyaystvo vo mnogikh regionakh.", "alt": [], "t": {"en": ["Climate change is already affecting agriculture in many regions."]}},
+    {"s": "Если мы не сократим выбросы парниковых газов, последствия могут стать необратимыми.", "tok": [], "r": "Esli my ne sokratim vybrosy parnikovykh gazov, posledstviya mogut stat neobratimymi.", "alt": [], "t": {"en": ["If we don't cut greenhouse gas emissions, the consequences could become irreversible."]}},
+    {"s": "Ледники в горах тают быстрее, чем предсказывали учёные.", "tok": [], "r": "Ledniki v gorakh tayut bystree, chem predskazyvali uchyonye.", "alt": [], "t": {"en": ["Mountain glaciers are melting faster than scientists predicted."]}},
+    {"s": "Из-за повышения уровня моря некоторые острова могут исчезнуть.", "tok": [], "r": "Iz-za povysheniya urovnya morya nekotorye ostrova mogut ischeznut.", "alt": [], "t": {"en": ["Because of rising sea levels some islands may disappear."]}},
+    {"s": "Лесные пожары этим летом уничтожили тысячи гектаров леса.", "tok": [], "r": "Lesnye pozhary etim letom unichtozhili tysyachi gektarov lesa.", "alt": [], "t": {"en": ["This summer wildfires destroyed thousands of hectares of forest."]}},
+    {"s": "Многие виды животных находятся на грани вымирания.", "tok": [], "r": "Mnogie vidy zhivotnykh nakhodyatsya na grani vymiraniya.", "alt": [], "t": {"en": ["Many animal species are on the brink of extinction."]}},
+    {"s": "Страна постепенно отказывается от угля и переходит на возобновляемые источники энергии.", "tok": [], "r": "Strana postepenno otkazyvaetsya ot uglya i perekhodit na vozobnovlyaemye istochniki energii.", "alt": [], "t": {"en": ["The country is gradually giving up coal and switching to renewable energy sources."]}},
+    {"s": "Каждый из нас может уменьшить свой углеродный след, например, реже летая на самолёте.", "tok": [], "r": "Kazhdyy iz nas mozhet umenshit svoy uglerodnyy sled, naprimer, rezhe letaya na samolyote.", "alt": [], "t": {"en": ["Each of us can reduce our carbon footprint, for example by flying less often."]}},
+    {"s": "После землетрясения в пострадавшие районы отправили гуманитарную помощь.", "tok": [], "r": "Posle zemletryaseniya v postradavshie rayony otpravili gumanitarnuyu pomoshch.", "alt": [], "t": {"en": ["After the earthquake humanitarian aid was sent to the affected areas."]}},
+    {"s": "Миллионы людей были вынуждены покинуть свои дома из-за вооружённого конфликта.", "tok": [], "r": "Milliony lyudey byli vynuzhdeny pokinut svoi doma iz-za vooruzhyonnogo konflikta.", "alt": [], "t": {"en": ["Millions of people were forced to leave their homes because of the armed conflict."]}},
+    {"s": "В лагере беженцев не хватает питьевой воды и лекарств.", "tok": [], "r": "V lagere bezhentsev ne khvataet pitevoy vody i lekarstv.", "alt": [], "t": {"en": ["The refugee camp is short of drinking water and medicine."]}},
+    {"s": "Он попросил убежища, но его заявку рассматривали больше года.", "tok": [], "r": "On poprosil ubezhishcha, no ego zayavku rassmatrivali bolshe goda.", "alt": [], "t": {"en": ["He applied for asylum, but his application was under review for over a year."]}},
+    {"s": "Чтобы получить гражданство, нужно сначала прожить в стране несколько лет с видом на жительство.", "tok": [], "r": "Chtoby poluchit grazhdanstvo, nuzhno snachala prozhit v strane neskolko let s vidom na zhitelstvo.", "alt": [], "t": {"en": ["To get citizenship you first have to live in the country for several years with a residence permit."]}},
+    {"s": "Детям мигрантов обычно легче интегрироваться, чем их родителям.", "tok": [], "r": "Detyam migrantov obychno legche integrirovatsya, chem ikh roditelyam.", "alt": [], "t": {"en": ["Migrants' children usually find it easier to integrate than their parents do."]}},
+    {"s": "Утечка мозгов – серьёзная проблема для многих развивающихся стран.", "tok": [], "r": "Utechka mozgov – seryoznaya problema dlya mnogikh razvivayushchikhsya stran.", "alt": [], "t": {"en": ["The brain drain is a serious problem for many developing countries."]}},
+    {"s": "Трудовые мигранты часто выполняют работу, на которую местные жители не соглашаются.", "tok": [], "r": "Trudovye migranty chasto vypolnyayut rabotu, na kotoruyu mestnye zhiteli ne soglashayutsya.", "alt": [], "t": {"en": ["Migrant workers often do jobs that local people won't take."]}},
+    {"s": "Предрассудки и стереотипы мешают людям увидеть друг в друге просто соседей.", "tok": [], "r": "Predrassudki i stereotipy meshayut lyudyam uvidet drug v druge prosto sosedey.", "alt": [], "t": {"en": ["Prejudices and stereotypes stop people from seeing each other simply as neighbours."]}},
+    {"s": "Неравенство между богатыми и бедными странами за последние годы только выросло.", "tok": [], "r": "Neravenstvo mezhdu bogatymi i bednymi stranami za poslednie gody tolko vyroslo.", "alt": [], "t": {"en": ["Inequality between rich and poor countries has only grown in recent years."]}},
+    {"s": "Пандемия показала, насколько уязвима глобальная экономика.", "tok": [], "r": "Pandemiya pokazala, naskolko uyazvima globalnaya ekonomika.", "alt": [], "t": {"en": ["The pandemic showed how vulnerable the global economy is."]}},
+    {"s": "На климатическом саммите страны пообещали принять неотложные меры.", "tok": [], "r": "Na klimaticheskom sammite strany poobeshchali prinyat neotlozhnye mery.", "alt": [], "t": {"en": ["At the climate summit countries promised to take urgent action."]}},
+    {"s": "Активисты устроили акцию протеста у здания парламента.", "tok": [], "r": "Aktivisty ustroili aktsiyu protesta u zdaniya parlamenta.", "alt": [], "t": {"en": ["Activists held a protest outside the parliament building."]}},
+    {"s": "Справиться с такой угрозой можно только общими усилиями всего человечества.", "tok": [], "r": "Spravitsya s takoy ugrozoy mozhno tolko obshchimi usiliyami vsego chelovechestva.", "alt": [], "t": {"en": ["Such a threat can only be dealt with through the joint efforts of all humanity."]}},
+    {"s": "Засуха привела к неурожаю, а неурожай – к росту цен на продукты.", "tok": [], "r": "Zasukha privela k neurozhayu, a neurozhay – k rostu tsen na produkty.", "alt": [], "t": {"en": ["The drought led to a crop failure, and the crop failure to higher food prices."]}},
+    {"s": "Благодаря вакцинам смертность от многих болезней резко сократилась.", "tok": [], "r": "Blagodarya vaktsinam smertnost ot mnogikh bolezney rezko sokratilas.", "alt": [], "t": {"en": ["Thanks to vaccines, deaths from many diseases have fallen sharply."]}},
+    {"s": "В некоторых странах рождаемость падает, а продолжительность жизни растёт.", "tok": [], "r": "V nekotorykh stranakh rozhdaemost padaet, a prodolzhitelnost zhizni rastyot.", "alt": [], "t": {"en": ["In some countries the birth rate is falling while life expectancy is rising."]}},
+    {"s": "Урбанизация идёт так быстро, что вокруг больших городов растут трущобы.", "tok": [], "r": "Urbanizatsiya idyot tak bystro, chto vokrug bolshikh gorodov rastut trushchoby.", "alt": [], "t": {"en": ["Urbanization is moving so fast that slums are growing around big cities."]}},
+    {"s": "Мы стараемся покупать экологичные товары и меньше выбрасывать отходов.", "tok": [], "r": "My staraemsya pokupat ekologichnye tovary i menshe vybrasyvat otkhodov.", "alt": [], "t": {"en": ["We try to buy eco-friendly products and throw away less waste."]}},
+    {"s": "Под угрозой оказались не только леса, но и целые экосистемы.", "tok": [], "r": "Pod ugrozoy okazalis ne tolko lesa, no i tselye ekosistemy.", "alt": [], "t": {"en": ["Not only forests but entire ecosystems are under threat."]}},
+    {"s": "Приток беженцев вызвал в обществе споры о границах терпимости.", "tok": [], "r": "Pritok bezhentsev vyzval v obshchestve spory o granitsakh terpimosti.", "alt": [], "t": {"en": ["The influx of refugees sparked a public debate about the limits of tolerance."]}},
+    {"s": "Санкции ударили прежде всего по простым людям.", "tok": [], "r": "Sanktsii udarili prezhde vsego po prostym lyudyam.", "alt": [], "t": {"en": ["The sanctions hit ordinary people first of all."]}},
+    {"s": "Я регулярно делаю пожертвования в благотворительный фонд, который борется с голодом.", "tok": [], "r": "Ya regulyarno delayu pozhertvovaniya v blagotvoritelnyy fond, kotoryy boretsya s golodom.", "alt": [], "t": {"en": ["I regularly donate to a charity that fights hunger."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "On a delayed train"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Простите, вы не знаете, почему мы стоим уже сорок минут?",
+        "tok": [],
+        "r": "Prostite, vy ne znaete, pochemu my stoim uzhe sorok minut?",
+        "t": {
+          "en": "Excuse me, do you know why we've been standing here for forty minutes?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Объявили, что впереди размыло пути из-за сильных дождей.",
+        "tok": [],
+        "r": "Obyavili, chto vperedi razmylo puti iz-za silnykh dozhdey.",
+        "t": {
+          "en": "They announced that the track ahead has been washed away by heavy rain."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Опять? Прошлой весной было то же самое.",
+        "tok": [],
+        "r": "Opyat? Proshloy vesnoy bylo to zhe samoe.",
+        "t": {
+          "en": "Again? The same thing happened last spring."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Да, говорят, такие дожди здесь теперь каждый год. Раньше такого не было.",
+        "tok": [],
+        "r": "Da, govoryat, takie dozhdi zdes teper kazhdyy god. Ranshe takogo ne bylo.",
+        "t": {
+          "en": "Yes, they say rains like this happen here every year now. It never used to be like that."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Климат меняется. Мой отец всю жизнь работал на этой дороге и говорит то же самое.",
+        "tok": [],
+        "r": "Klimat menyaetsya. Moy otets vsyu zhizn rabotal na etoy doroge i govorit to zhe samoe.",
+        "t": {
+          "en": "The climate's changing. My father worked on this railway all his life and says the same."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "А вы далеко едете?",
+        "tok": [],
+        "r": "A vy daleko edete?",
+        "t": {
+          "en": "Are you going far?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "К сестре. Она живёт у реки, и в прошлом году их дом затопило.",
+        "tok": [],
+        "r": "K sestre. Ona zhivyot u reki, i v proshlom godu ikh dom zatopilo.",
+        "t": {
+          "en": "To my sister's. She lives by the river, and last year their house was flooded."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Ужас. Они остались там жить?",
+        "tok": [],
+        "r": "Uzhas. Oni ostalis tam zhit?",
+        "t": {
+          "en": "How awful. Did they stay there?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Пока да. Но думают переехать: чем чаще наводнения, тем страшнее там оставаться.",
+        "tok": [],
+        "r": "Poka da. No dumayut pereekhat: chem chashche navodneniya, tem strashnee tam ostavatsya.",
+        "t": {
+          "en": "For now, yes. But they're thinking of moving: the more often it floods, the scarier it is to stay."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Понимаю. А городские власти что-нибудь делают?",
+        "tok": [],
+        "r": "Ponimayu. A gorodskie vlasti chto-nibud delayut?",
+        "t": {
+          "en": "I understand. Is the town council doing anything?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Строят дамбу. Благодаря ей, может быть, в следующем году будет спокойнее.",
+        "tok": [],
+        "r": "Stroyat dambu. Blagodarya ey, mozhet byt, v sleduyushchem godu budet spokoynee.",
+        "t": {
+          "en": "They're building a dam. Thanks to it, next year may be calmer."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Смотрите, поезд тронулся! Значит, пути уже починили.",
+        "tok": [],
+        "r": "Smotrite, poezd tronulsya! Znachit, puti uzhe pochinili.",
+        "t": {
+          "en": "Look, the train's moving! So they've already fixed the track."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Why is the train delayed?"
+        },
+        "opts": {
+          "en": [
+            "heavy rain washed away the track",
+            "a strike",
+            "a broken engine"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What happened to the sister's house?"
+        },
+        "opts": {
+          "en": [
+            "it was sold",
+            "it was flooded",
+            "it burned down"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "What is the town doing about the floods?"
+        },
+        "opts": {
+          "en": [
+            "moving the river",
+            "building a dam",
+            "nothing at all"
+          ]
+        },
+        "a": 1
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "The village that moved"},
+    "lines": [
+      {"who": "text", "s": "Маленькая деревня стояла на берегу моря больше двухсот лет.", "tok": [], "r": "Malenkaya derevnya stoyala na beregu morya bolshe dvukhsot let.", "t": {"en": "A small village had stood on the seashore for more than two hundred years."}},
+      {"who": "text", "s": "Жители занимались рыбалкой и сельским хозяйством.", "tok": [], "r": "Zhiteli zanimalis rybalkoy i selskim khozyaystvom.", "t": {"en": "The villagers lived by fishing and farming."}},
+      {"who": "text", "s": "Но из-за изменения климата уровень моря стал расти.", "tok": [], "r": "No iz-za izmeneniya klimata uroven morya stal rasti.", "t": {"en": "But because of climate change the sea level began to rise."}},
+      {"who": "text", "s": "Каждую зиму ураганы приносили наводнения, и вода подходила всё ближе к домам.", "tok": [], "r": "Kazhduyu zimu uragany prinosili navodneniya, i voda podkhodila vsyo blizhe k domam.", "t": {"en": "Every winter hurricanes brought floods, and the water came ever closer to the houses."}},
+      {"who": "text", "s": "Учёные предупредили, что через двадцать лет деревни не будет.", "tok": [], "r": "Uchyonye predupredili, chto cherez dvadtsat let derevni ne budet.", "t": {"en": "Scientists warned that in twenty years the village would be gone."}},
+      {"who": "text", "s": "Сначала люди не хотели верить: здесь жили их предки.", "tok": [], "r": "Snachala lyudi ne khoteli verit: zdes zhili ikh predki.", "t": {"en": "At first people didn't want to believe it: their ancestors had lived here."}},
+      {"who": "text", "s": "В результате долгих споров жители решили переехать на холм в трёх километрах от берега.", "tok": [], "r": "V rezultate dolgikh sporov zhiteli reshili pereekhat na kholm v tryokh kilometrakh ot berega.", "t": {"en": "After long arguments the villagers decided to move to a hill three kilometres from the shore."}},
+      {"who": "text", "s": "Новые дома построили с солнечными батареями, а рядом поставили ветряки.", "tok": [], "r": "Novye doma postroili s solnechnymi batareyami, a ryadom postavili vetryaki.", "t": {"en": "The new houses were built with solar panels, and wind turbines were put up nearby."}},
+      {"who": "text", "s": "Теперь сюда приезжают журналисты из других стран.", "tok": [], "r": "Teper syuda priezzhayut zhurnalisty iz drugikh stran.", "t": {"en": "Now journalists come here from other countries."}},
+      {"who": "text", "s": "Местные любят повторять, что они, наверное, первые климатические беженцы, которые переехали всего на три километра.", "tok": [], "r": "Mestnye lyubyat povtoryat, chto oni, navernoe, pervye klimaticheskie bezhentsy, kotorye pereekhali vsego na tri kilometra.", "t": {"en": "The locals like to say that they're probably the first climate refugees who moved just three kilometres."}}
+    ],
+    "questions": [
+      {"q": {"en": "Why did the villagers have to move?"}, "opts": {"en": ["The sea level was rising", "There was a drought", "An earthquake destroyed the village"]}, "a": 0},
+      {"q": {"en": "Where did they move?"}, "opts": {"en": ["To another country", "To a big city", "To a hill three kilometres away"]}, "a": 2}
+    ]
+  },
+  "sections": [
+    {"key": "u39s1", "words": ["klimat", "klimaticheskiy", "izmenenie_klimata", "poteplenie", "iz_za", "tak_kak", "poskolku", "v_rezultate", "parnikovyy_effekt", "parnikovye_gazy", "vybrosy", "emissiya", "uglerodnyy_sled", "zagryaznenie_vozdukha", "ozonovyy_sloy", "lednik", "tayanie", "vechnaya_merzlota", "uroven_morya", "ekstremalnyy", "zasukha", "navodnenie", "uragan", "stikhiynoe_bedstvie", "zemletryasenie", "tsunami", "katastrofa", "katastroficheskiy", "opustynivanie", "neobratimyy", "ischezayushchiy_vid", "vymiranie", "vymeret", "bioraznoobrazie", "ekosistema", "planeta", "chashche", "dalyokiy", "nizhe", "elektrichestvo", "krysha", "tkan", "unichtozhit", "gektar", "sokratitsya", "vperedi", "uzhas", "damba", "tronutsya", "pochinit"], "grammar": ["cause_conjunctions"]},
+    {"key": "u39s2", "words": ["resursy", "pitevaya_voda", "nekhvatka", "defitsit", "golod", "nedoedanie", "iskopaemoe_toplivo", "vozobnovlyaemye_istochniki_energii", "solnechnaya_energiya", "vetryak", "atomnaya_elektrostantsiya", "energosberezhenie", "energeticheskiy_krizis", "selskoe_khozyaystvo", "urozhay", "neurozhay", "prodovolstvennaya_bezopasnost", "vyzhivanie", "vyzhivat", "yuzhnyy"], "grammar": ["chem_tem"]},
+    {"key": "u39s3", "words": ["migratsiya", "migrant", "immigratsiya", "immigrant", "trudovoy_migrant", "bezhenets", "klimaticheskie_bezhentsy", "pereselenets", "vynuzhdennyy", "lager_bezhentsev", "ubezhishche", "prosit_ubezhishcha", "granitsa", "vezd", "pogranichnik", "pogranichnyy_kontrol", "kvota", "vid_na_zhitelstvo", "grazhdanstvo", "nelegalnyy", "deportirovat", "deportatsiya", "kontrabanda", "torgovlya_lyudmi", "integratsiya", "integrirovatsya", "adaptirovatsya", "assimilyatsiya", "diaspora", "multikulturnyy", "prinimayushchaya_strana", "pritok", "ottok", "utechka_mozgov", "migratsionnaya_politika", "rassmatrivat"], "grammar": []},
+    {"key": "u39s4", "words": ["ugroza", "ugrozhat", "pod_ugrozoy", "na_grani", "trushchoby", "razvivayushchiesya_strany", "razvitye_strany", "gumanitarnyy", "gumanitarnaya_pomoshch", "gumanitarnyy_krizis", "blagotvoritelnyy", "pozhertvovanie", "epidemiya", "postradat", "postradavshiy", "ksenofobiya", "rasizm", "tolerantnost", "konflikt", "vooruzhyonnyy_konflikt", "terrorizm", "terakt", "ekstremizm", "fond", "vyekhat", "ugol_2", "prozhit", "vypolnyat"], "grammar": []},
+    {"key": "u39s5", "words": ["reshenie", "prinimat_mery", "mery", "neotlozhnyy", "masshtabnyy", "predotvratit", "smyagchit_posledstviya", "adaptatsiya", "borotsya", "borba", "sokrashchat", "sokrashchenie", "ustoychivoe_razvitie", "ustoychivyy", "aktsiya_protesta", "sammit", "mezhdunarodnoe_soobshchestvo", "globalnyy", "mirotvorets", "sanktsii", "obshchimi_usiliyami", "chelovechestvo", "ustroit", "udarit", "dolshe", "poobeshchat"], "grammar": []}
+  ]
+}

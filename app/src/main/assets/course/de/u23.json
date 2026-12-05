@@ -1,0 +1,948 @@
+{
+  "id": "u23",
+  "level": "B1",
+  "place": "school",
+  "title": {
+    "en": "Studies and learning",
+    "ru": "Учёба"
+  },
+  "words": [
+    {"id": "die_universitaet", "w": "die Universität", "r": "", "k": "", "g": "f", "t": {"en": ["university"], "ru": ["университет"]}, "pic": "university"},
+    {"id": "der_kurs", "w": "der Kurs", "r": "", "k": "", "g": "m", "t": {"en": ["course", "class"], "ru": ["курс", "курсы"]}, "pic": ""},
+    {"id": "die_note", "w": "die Note", "r": "", "k": "", "g": "f", "t": {"en": ["mark", "grade"], "ru": ["оценка"]}, "pic": ""},
+    {"id": "das_fach", "w": "das Fach", "r": "", "k": "", "g": "n", "t": {"en": ["subject"], "ru": ["предмет"]}, "pic": ""},
+    {"id": "die_hausaufgabe", "w": "die Hausaufgabe", "r": "", "k": "", "g": "f", "t": {"en": ["homework"], "ru": ["домашнее задание"]}, "pic": "homework"},
+    {"id": "das_woerterbuch", "w": "das Wörterbuch", "r": "", "k": "", "g": "n", "t": {"en": ["dictionary"], "ru": ["словарь"]}, "pic": "dictionary"},
+    {"id": "der_fehler", "w": "der Fehler", "r": "", "k": "", "g": "m", "t": {"en": ["mistake", "error"], "ru": ["ошибка"]}, "pic": ""},
+    {"id": "die_sprache", "w": "die Sprache", "r": "", "k": "", "g": "f", "t": {"en": ["language"], "ru": ["язык"]}, "pic": ""},
+    {"id": "das_zeugnis", "w": "das Zeugnis", "r": "", "k": "", "g": "n", "t": {"en": ["school report", "certificate"], "ru": ["табель", "аттестат"]}, "pic": ""},
+    {"id": "bestehen", "w": "bestehen", "r": "", "k": "", "g": "", "t": {"en": ["to pass (an exam)"], "ru": ["сдать (экзамен)"]}, "pic": "", "f": ["bestanden"]},
+    {"id": "wiederholen", "w": "wiederholen", "r": "", "k": "", "g": "", "t": {"en": ["to repeat", "to revise"], "ru": ["повторять"]}, "pic": ""},
+    {"id": "verstehen", "w": "verstehen", "r": "", "k": "", "g": "", "t": {"en": ["to understand"], "ru": ["понимать"]}, "pic": ""},
+    {"id": "erklaeren", "w": "erklären", "r": "", "k": "", "g": "", "t": {"en": ["to explain"], "ru": ["объяснять"]}, "pic": ""},
+    {"id": "sich_vorbereiten", "w": "sich vorbereiten (auf)", "r": "", "k": "", "g": "", "t": {"en": ["to prepare (for)"], "ru": ["готовиться (к)"]}, "pic": "", "f": ["bereite"]},
+    {"id": "ueben", "w": "üben", "r": "", "k": "", "g": "", "t": {"en": ["to practise"], "ru": ["упражняться", "тренироваться"]}, "pic": ""},
+    {"id": "versuchen", "w": "versuchen", "r": "", "k": "", "g": "", "t": {"en": ["to try"], "ru": ["пытаться", "стараться"]}, "pic": ""},
+    {"id": "aufhoeren", "w": "aufhören", "r": "", "k": "", "g": "", "t": {"en": ["to stop", "to quit"], "ru": ["прекращать", "бросать"]}, "pic": "stop", "f": ["aufgehört"]},
+    {"id": "schwierig", "w": "schwierig", "r": "", "k": "", "g": "", "t": {"en": ["difficult"], "ru": ["трудный", "сложный"]}, "pic": ""},
+    {"id": "leicht", "w": "leicht", "r": "", "k": "", "g": "", "t": {"en": ["easy", "light"], "ru": ["лёгкий", "простой"]}, "pic": ""},
+    {"id": "der_studiengang", "w": "der Studiengang", "r": "", "k": "", "g": "m", "t": {"en": ["degree programme", "course of study"], "ru": ["специальность", "учебная программа"]}, "pic": ""},
+    {"id": "das_semester", "w": "das Semester", "r": "", "k": "", "g": "n", "t": {"en": ["semester", "term"], "ru": ["семестр"]}, "pic": ""},
+    {"id": "die_vorlesung", "w": "die Vorlesung", "r": "", "k": "", "g": "f", "t": {"en": ["lecture"], "ru": ["лекция"]}, "pic": "lecture_hall"},
+    {"id": "das_seminar", "w": "das Seminar", "r": "", "k": "", "g": "n", "t": {"en": ["seminar"], "ru": ["семинар"]}, "pic": ""},
+    {"id": "der_hoersaal", "w": "der Hörsaal", "r": "", "k": "", "g": "m", "t": {"en": ["lecture hall"], "ru": ["аудитория", "лекционный зал"]}, "pic": "lecture_hall"},
+    {"id": "der_studienplatz", "w": "der Studienplatz", "r": "", "k": "", "g": "m", "t": {"en": ["university place"], "ru": ["место в университете"]}, "pic": ""},
+    {"id": "die_studiengebuehren", "w": "die Studiengebühren", "r": "", "k": "", "g": "pl", "t": {"en": ["tuition fees"], "ru": ["плата за обучение"]}, "pic": ""},
+    {"id": "das_stipendium", "w": "das Stipendium", "r": "", "k": "", "g": "n", "t": {"en": ["scholarship", "grant"], "ru": ["стипендия"]}, "pic": ""},
+    {"id": "der_abschluss", "w": "der Abschluss", "r": "", "k": "", "g": "m", "t": {"en": ["degree", "qualification"], "ru": ["диплом", "окончание учёбы"]}, "pic": "thermometer"},
+    {"id": "das_abitur", "w": "das Abitur", "r": "", "k": "", "g": "n", "t": {"en": ["school-leaving exam", "A levels"], "ru": ["выпускные экзамены в школе", "аттестат зрелости"]}, "pic": ""},
+    {"id": "der_bachelor", "w": "der Bachelor", "r": "", "k": "", "g": "m", "t": {"en": ["bachelor's degree"], "ru": ["бакалавриат", "степень бакалавра"]}, "pic": ""},
+    {"id": "der_master", "w": "der Master", "r": "", "k": "", "g": "m", "t": {"en": ["master's degree"], "ru": ["магистратура", "степень магистра"]}, "pic": ""},
+    {"id": "die_hausarbeit", "w": "die Hausarbeit", "r": "", "k": "", "g": "f", "t": {"en": ["term paper", "essay"], "ru": ["курсовая работа", "реферат"]}, "pic": ""},
+    {"id": "das_referat", "w": "das Referat", "r": "", "k": "", "g": "n", "t": {"en": ["presentation", "talk"], "ru": ["доклад"]}, "pic": ""},
+    {"id": "die_klausur", "w": "die Klausur", "r": "", "k": "", "g": "f", "t": {"en": ["written exam"], "ru": ["письменный экзамен", "контрольная"]}, "pic": "", "f": ["mathe-klausur"]},
+    {"id": "das_wissen", "w": "das Wissen", "r": "", "k": "", "g": "n", "t": {"en": ["knowledge"], "ru": ["знания"]}, "pic": ""},
+    {"id": "die_kenntnis", "w": "die Kenntnis", "r": "", "k": "", "g": "f", "t": {"en": ["knowledge (of something)"], "ru": ["знание"]}, "pic": ""},
+    {"id": "die_faehigkeit", "w": "die Fähigkeit", "r": "", "k": "", "g": "f", "t": {"en": ["ability", "skill"], "ru": ["способность", "умение"]}, "pic": ""},
+    {"id": "die_fremdsprache", "w": "die Fremdsprache", "r": "", "k": "", "g": "f", "t": {"en": ["foreign language"], "ru": ["иностранный язык"]}, "pic": ""},
+    {"id": "die_grammatik", "w": "die Grammatik", "r": "", "k": "", "g": "f", "t": {"en": ["grammar"], "ru": ["грамматика"]}, "pic": ""},
+    {"id": "der_sprachkurs", "w": "der Sprachkurs", "r": "", "k": "", "g": "m", "t": {"en": ["language course"], "ru": ["языковые курсы"]}, "pic": ""},
+    {"id": "die_weiterbildung", "w": "die Weiterbildung", "r": "", "k": "", "g": "f", "t": {"en": ["further training"], "ru": ["повышение квалификации"]}, "pic": ""},
+    {"id": "die_fortbildung", "w": "die Fortbildung", "r": "", "k": "", "g": "f", "t": {"en": ["professional development course"], "ru": ["курсы повышения квалификации"]}, "pic": ""},
+    {"id": "die_teilnahme", "w": "die Teilnahme", "r": "", "k": "", "g": "f", "t": {"en": ["participation"], "ru": ["участие"]}, "pic": ""},
+    {"id": "der_teilnehmer", "w": "der Teilnehmer", "r": "", "k": "", "g": "m", "t": {"en": ["participant"], "ru": ["участник"]}, "pic": ""},
+    {"id": "der_dozent", "w": "der Dozent", "r": "", "k": "", "g": "m", "t": {"en": ["lecturer"], "ru": ["преподаватель (вуза)"]}, "pic": ""},
+    {"id": "der_professor", "w": "der Professor", "r": "", "k": "", "g": "m", "t": {"en": ["professor"], "ru": ["профессор"]}, "pic": "professor_lecture"},
+    {"id": "der_kommilitone", "w": "der Kommilitone", "r": "", "k": "", "g": "m", "t": {"en": ["fellow student"], "ru": ["однокурсник"]}, "pic": ""},
+    {"id": "das_wohnheim", "w": "das Wohnheim", "r": "", "k": "", "g": "n", "t": {"en": ["hall of residence", "dorm"], "ru": ["общежитие"]}, "pic": ""},
+    {"id": "die_mensa", "w": "die Mensa", "r": "", "k": "", "g": "f", "t": {"en": ["university canteen"], "ru": ["студенческая столовая"]}, "pic": ""},
+    {"id": "die_anmeldung", "w": "die Anmeldung", "r": "", "k": "", "g": "f", "t": {"en": ["registration", "enrolment"], "ru": ["регистрация", "запись"]}, "pic": ""},
+    {"id": "die_lernmethode", "w": "die Lernmethode", "r": "", "k": "", "g": "f", "t": {"en": ["learning method"], "ru": ["метод обучения"]}, "pic": ""},
+    {"id": "die_konzentration", "w": "die Konzentration", "r": "", "k": "", "g": "f", "t": {"en": ["concentration"], "ru": ["концентрация", "сосредоточенность"]}, "pic": ""},
+    {"id": "die_zusammenfassung", "w": "die Zusammenfassung", "r": "", "k": "", "g": "f", "t": {"en": ["summary"], "ru": ["краткое содержание", "конспект"]}, "pic": ""},
+    {"id": "die_notiz", "w": "die Notiz", "r": "", "k": "", "g": "f", "t": {"en": ["note"], "ru": ["заметка", "запись"]}, "pic": ""},
+    {"id": "sich_anmelden", "w": "sich anmelden (für)", "r": "", "k": "", "g": "", "t": {"en": ["to sign up (for)", "to register"], "ru": ["записаться (на)", "зарегистрироваться"]}, "pic": ""},
+    {"id": "durchfallen", "w": "durchfallen", "r": "", "k": "", "g": "", "t": {"en": ["to fail (an exam)"], "ru": ["провалиться", "не сдать"]}, "pic": "", "f": ["fällt"]},
+    {"id": "abschliessen", "w": "abschließen", "r": "", "k": "", "g": "", "t": {"en": ["to complete", "to finish"], "ru": ["окончить", "завершить"]}, "pic": "", "f": ["abgeschlossen"]},
+    {"id": "nachschlagen", "w": "nachschlagen", "r": "", "k": "", "g": "", "t": {"en": ["to look up"], "ru": ["посмотреть (в словаре)", "справиться"]}, "pic": "", "f": ["schlag"]},
+    {"id": "auswendig_lernen", "w": "auswendig lernen", "r": "", "k": "", "g": "", "t": {"en": ["to learn by heart"], "ru": ["выучить наизусть"]}, "pic": ""},
+    {"id": "sich_merken", "w": "sich merken", "r": "", "k": "", "g": "", "t": {"en": ["to memorise", "to remember"], "ru": ["запомнить"]}, "pic": ""},
+    {"id": "beherrschen", "w": "beherrschen", "r": "", "k": "", "g": "", "t": {"en": ["to master", "to have a command of"], "ru": ["владеть", "освоить"]}, "pic": ""},
+    {"id": "verbessern", "w": "verbessern", "r": "", "k": "", "g": "", "t": {"en": ["to improve"], "ru": ["улучшить"]}, "pic": ""},
+    {"id": "korrigieren", "w": "korrigieren", "r": "", "k": "", "g": "", "t": {"en": ["to correct"], "ru": ["исправлять"]}, "pic": ""},
+    {"id": "zusammenfassen", "w": "zusammenfassen", "r": "", "k": "", "g": "", "t": {"en": ["to summarise"], "ru": ["кратко изложить", "обобщить"]}, "pic": ""},
+    {"id": "mitschreiben", "w": "mitschreiben", "r": "", "k": "", "g": "", "t": {"en": ["to take notes"], "ru": ["конспектировать", "записывать"]}, "pic": ""},
+    {"id": "abschreiben", "w": "abschreiben", "r": "", "k": "", "g": "", "t": {"en": ["to copy", "to cheat"], "ru": ["списывать"]}, "pic": "cheat", "f": ["abgeschrieben"]},
+    {"id": "schwaenzen", "w": "schwänzen", "r": "", "k": "", "g": "", "t": {"en": ["to skip (class)", "to play truant"], "ru": ["прогуливать"]}, "pic": ""},
+    {"id": "pauken", "w": "pauken", "r": "", "k": "", "g": "", "t": {"en": ["to cram", "to swot"], "ru": ["зубрить"]}, "pic": "", "f": ["gepaukt"]},
+    {"id": "foerdern", "w": "fördern", "r": "", "k": "", "g": "", "t": {"en": ["to support", "to encourage"], "ru": ["поддерживать", "развивать"]}, "pic": ""},
+    {"id": "sich_einschreiben", "w": "sich einschreiben", "r": "", "k": "", "g": "", "t": {"en": ["to enrol"], "ru": ["записаться", "зачислиться"]}, "pic": ""},
+    {"id": "eine_pruefung_ablegen", "w": "eine Prüfung ablegen", "r": "", "k": "", "g": "", "t": {"en": ["to take an exam"], "ru": ["сдавать экзамен"]}, "pic": ""},
+    {"id": "eine_gute_note_bekommen", "w": "eine gute Note bekommen", "r": "", "k": "", "g": "", "t": {"en": ["to get a good mark"], "ru": ["получить хорошую оценку"]}, "pic": ""},
+    {"id": "begabt", "w": "begabt", "r": "", "k": "", "g": "", "t": {"en": ["gifted", "talented"], "ru": ["одарённый", "способный"]}, "pic": ""},
+    {"id": "kompliziert", "w": "kompliziert", "r": "", "k": "", "g": "", "t": {"en": ["complicated"], "ru": ["сложный", "запутанный"]}, "pic": ""},
+    {"id": "verstaendlich", "w": "verständlich", "r": "", "k": "", "g": "", "t": {"en": ["understandable", "clear"], "ru": ["понятный"]}, "pic": ""},
+    {"id": "muendlich", "w": "mündlich", "r": "", "k": "", "g": "", "t": {"en": ["oral"], "ru": ["устный"]}, "pic": ""},
+    {"id": "schriftlich", "w": "schriftlich", "r": "", "k": "", "g": "", "t": {"en": ["written"], "ru": ["письменный"]}, "pic": ""},
+    {"id": "fliessend", "w": "fließend", "r": "", "k": "", "g": "", "t": {"en": ["fluent", "fluently"], "ru": ["свободно", "бегло"]}, "pic": ""},
+    {"id": "theoretisch", "w": "theoretisch", "r": "", "k": "", "g": "", "t": {"en": ["theoretical"], "ru": ["теоретический"]}, "pic": ""},
+    {"id": "zweisprachig", "w": "zweisprachig", "r": "", "k": "", "g": "", "t": {"en": ["bilingual"], "ru": ["двуязычный"]}, "pic": ""},
+    {"id": "die_muttersprachlerin", "w": "die Muttersprachlerin", "r": "", "k": "", "g": "f", "t": {"en": ["native speaker (female)"], "ru": ["носительница языка"]}, "pic": ""},
+    {"id": "der_muttersprachler", "w": "der Muttersprachler", "r": "", "k": "", "g": "m", "t": {"en": ["native speaker"], "ru": ["носитель языка"]}, "pic": ""},
+    {"id": "die_lernplattform", "w": "die Lernplattform", "r": "", "k": "", "g": "f", "t": {"en": ["learning platform"], "ru": ["учебная платформа"]}, "pic": ""},
+    {"id": "die_lerngruppe", "w": "die Lerngruppe", "r": "", "k": "", "g": "f", "t": {"en": ["study group"], "ru": ["учебная группа"]}, "pic": ""},
+    {"id": "die_bewertung", "w": "die Bewertung", "r": "", "k": "", "g": "f", "t": {"en": ["assessment", "grading"], "ru": ["оценка", "оценивание"]}, "pic": ""},
+    {"id": "die_hochschule", "w": "die Hochschule", "r": "", "k": "", "g": "f", "t": {"en": ["university", "college"], "ru": ["вуз", "высшая школа"]}, "pic": "university"},
+    {"id": "die_berufsschule", "w": "die Berufsschule", "r": "", "k": "", "g": "f", "t": {"en": ["vocational school"], "ru": ["профессиональное училище"]}, "pic": ""},
+    {"id": "die_pruefungsangst", "w": "die Prüfungsangst", "r": "", "k": "", "g": "f", "t": {"en": ["exam nerves", "test anxiety"], "ru": ["страх перед экзаменом"]}, "pic": ""},
+    {"id": "der_lernstoff", "w": "der Lernstoff", "r": "", "k": "", "g": "m", "t": {"en": ["material to learn", "syllabus"], "ru": ["учебный материал"]}, "pic": ""},
+    {"id": "der_abgabetermin", "w": "der Abgabetermin", "r": "", "k": "", "g": "m", "t": {"en": ["deadline (for handing in)"], "ru": ["срок сдачи"]}, "pic": ""},
+    {"id": "die_abschlussarbeit", "w": "die Abschlussarbeit", "r": "", "k": "", "g": "f", "t": {"en": ["final thesis", "dissertation"], "ru": ["выпускная работа", "диплом"]}, "pic": ""},
+    {"id": "die_wissensluecke", "w": "die Wissenslücke", "r": "", "k": "", "g": "f", "t": {"en": ["gap in one's knowledge"], "ru": ["пробел в знаниях"]}, "pic": ""},
+    {"id": "die_leistung", "w": "die Leistung", "r": "", "k": "", "g": "f", "t": {"en": ["performance", "achievement"], "ru": ["успеваемость", "достижение"]}, "pic": ""},
+    {"id": "der_notendurchschnitt", "w": "der Notendurchschnitt", "r": "", "k": "", "g": "m", "t": {"en": ["grade point average"], "ru": ["средний балл"]}, "pic": ""},
+    {"id": "das_auslandssemester", "w": "das Auslandssemester", "r": "", "k": "", "g": "n", "t": {"en": ["semester abroad"], "ru": ["семестр за границей"]}, "pic": ""},
+    {"id": "der_schueleraustausch", "w": "der Schüleraustausch", "r": "", "k": "", "g": "m", "t": {"en": ["school exchange"], "ru": ["школьный обмен"]}, "pic": ""},
+    {"id": "die_eselsbruecke", "w": "die Eselsbrücke", "r": "", "k": "", "g": "f", "t": {"en": ["mnemonic", "memory aid"], "ru": ["подсказка для запоминания", "мнемоника"]}, "pic": ""},
+    {"id": "beibringen", "w": "beibringen", "r": "", "k": "", "g": "", "t": {"en": ["to teach (someone something)"], "ru": ["научить (кого-то чему-то)"]}, "pic": ""},
+    {"id": "die_nachhilfe", "w": "die Nachhilfe", "r": "", "k": "", "g": "f", "t": {"en": ["private tutoring", "extra lessons"], "ru": ["репетиторство", "дополнительные занятия"]}, "pic": ""},
+    {"id": "das_zertifikat", "w": "das Zertifikat", "r": "", "k": "", "g": "n", "t": {"en": ["certificate"], "ru": ["сертификат"]}, "pic": ""},
+    {"id": "die_bescheinigung", "w": "die Bescheinigung", "r": "", "k": "", "g": "f", "t": {"en": ["certificate", "written confirmation"], "ru": ["справка", "свидетельство"]}, "pic": ""},
+    {"id": "die_ausnahme", "w": "die Ausnahme", "r": "", "k": "", "g": "f", "t": {"en": ["exception"], "ru": ["исключение"]}, "pic": ""},
+    {"id": "lebenslanges_lernen", "w": "lebenslanges Lernen", "r": "", "k": "", "g": "", "t": {"en": ["lifelong learning"], "ru": ["обучение длиною в жизнь", "учёба всю жизнь"]}, "pic": ""},
+    {"id": "sich_steigern", "w": "sich steigern", "r": "", "k": "", "g": "", "t": {"en": ["to improve", "to get better"], "ru": ["улучшаться", "расти"]}, "pic": ""},
+    {"id": "der_austausch", "w": "der Austausch", "r": "", "k": "", "g": "m", "t": {"en": ["exchange"], "ru": ["обмен"]}, "pic": ""},
+    {"id": "die_fachhochschule", "w": "die Fachhochschule", "r": "", "k": "", "g": "f", "t": {"en": ["university of applied sciences"], "ru": ["высшая профессиональная школа"]}, "pic": ""},
+    {"id": "die_lernkarte", "w": "die Lernkarte", "r": "", "k": "", "g": "f", "t": {"en": ["flashcard"], "ru": ["карточка для заучивания"]}, "pic": ""},
+    {"id": "der_lernerfolg", "w": "der Lernerfolg", "r": "", "k": "", "g": "m", "t": {"en": ["learning success", "progress"], "ru": ["успехи в учёбе"]}, "pic": ""},
+    {"id": "die_lehrkraft", "w": "die Lehrkraft", "r": "", "k": "", "g": "f", "t": {"en": ["teacher"], "ru": ["преподаватель", "учитель"]}, "pic": "teacher"},
+    {"id": "besser", "w": "besser", "r": "", "k": "", "g": "", "t": {"en": ["better"], "ru": ["лучше"]}, "pic": "", "f": ["bessere", "besseren"]},
+    {"id": "deshalb", "w": "deshalb", "r": "", "k": "", "g": "", "t": {"en": ["that's why, therefore"], "ru": ["поэтому"]}, "pic": ""},
+    {"id": "das_wort", "w": "das Wort", "r": "", "k": "", "g": "", "t": {"en": ["word"], "ru": ["слово"]}, "pic": "", "f": ["wort", "wörter"]},
+    {"id": "durch", "w": "durch", "r": "", "k": "", "g": "", "t": {"en": ["through"], "ru": ["через, сквозь"]}, "pic": ""},
+    {"id": "damit", "w": "damit", "r": "", "k": "", "g": "", "t": {"en": ["so that", "with it"], "ru": ["чтобы", "этим, с этим"]}, "pic": ""},
+    {"id": "besonders", "w": "besonders", "r": "", "k": "", "g": "", "t": {"en": ["especially, particularly"], "ru": ["особенно"]}, "pic": ""},
+    {"id": "genau", "w": "genau", "r": "", "k": "", "g": "", "t": {"en": ["exactly"], "ru": ["точно, именно"]}, "pic": ""},
+    {"id": "der_text", "w": "der Text", "r": "", "k": "", "g": "", "t": {"en": ["text"], "ru": ["текст"]}, "pic": "", "f": ["text", "texte"]},
+    {"id": "die_politik", "w": "die Politik", "r": "", "k": "", "g": "", "t": {"en": ["politics"], "ru": ["политика"]}, "pic": "", "f": ["politik"]},
+    {"id": "perfekt", "w": "perfekt", "r": "", "k": "", "g": "", "t": {"en": ["perfect"], "ru": ["идеальный, безупречный"]}, "pic": "", "f": ["perfekte"]},
+    {"id": "normal", "w": "normal", "r": "", "k": "", "g": "", "t": {"en": ["normal"], "ru": ["нормальный, обычный"]}, "pic": "", "f": ["normale", "normalen", "normales"]},
+    {"id": "spanisch", "w": "Spanisch", "r": "", "k": "", "g": "", "t": {"en": ["Spanish (language)"], "ru": ["испанский язык"]}, "pic": ""},
+    {"id": "das_subjekt", "w": "das Subjekt", "r": "", "k": "", "g": "", "t": {"en": ["subject (grammar)"], "ru": ["подлежащее"]}, "pic": "", "f": ["subjekt"]},
+    {"id": "der_laerm", "w": "der Lärm", "r": "", "k": "", "g": "m", "t": {"en": ["noise"], "ru": ["шум"]}, "pic": ""},
+    {"id": "der_klimawandel", "w": "der Klimawandel", "r": "", "k": "", "g": "m", "t": {"en": ["climate change"], "ru": ["изменение климата"]}, "pic": ""},
+    {"id": "das_gedicht", "w": "das Gedicht", "r": "", "k": "", "g": "n", "t": {"en": ["poem"], "ru": ["стихотворение"]}, "pic": ""},
+    {"id": "sich_leisten", "w": "sich leisten", "r": "", "k": "", "g": "", "t": {"en": ["to afford"], "ru": ["позволить себе"]}, "pic": ""},
+    {"id": "sich_konzentrieren", "w": "sich konzentrieren (auf)", "r": "", "k": "", "g": "", "t": {"en": ["to concentrate (on)"], "ru": ["сосредоточиться (на)"]}, "pic": ""},
+    {"id": "die_aussprache", "w": "die Aussprache", "r": "", "k": "", "g": "f", "t": {"en": ["pronunciation"], "ru": ["произношение"]}, "pic": ""},
+    {"id": "der_fortschritt", "w": "der Fortschritt", "r": "", "k": "", "g": "m", "t": {"en": ["progress"], "ru": ["прогресс", "успех"]}, "pic": "", "f": ["fortschritte"]}
+  ],
+  "grammar": [
+    {
+      "id": "zu_infinitiv",
+      "title": {
+        "en": "zu + infinitive: Ich habe keine Lust, zu lernen",
+        "ru": "zu + инфинитив: Ich habe keine Lust, zu lernen"
+      },
+      "note": {
+        "en": "After many verbs (versuchen, vergessen, anfangen, aufhören) and phrases (Lust haben, Zeit haben, es ist schwierig) the second verb goes to the end with zu in front: Ich versuche, jeden Tag zu üben. With separable verbs zu goes in the middle: anzufangen, aufzustehen. After modal verbs (können, müssen, wollen …) there is no zu.",
+        "ru": "После многих глаголов (versuchen, vergessen, anfangen, aufhören) и выражений (Lust haben, Zeit haben, es ist schwierig) второй глагол уходит в конец и получает перед собой zu: Ich versuche, jeden Tag zu üben. У отделяемых глаголов zu встаёт в середину: anzufangen, aufzustehen. После модальных глаголов (können, müssen, wollen …) zu не нужно."
+      },
+      "table": [
+        [
+          "lernen",
+          "zu lernen"
+        ],
+        [
+          "verstehen",
+          "zu verstehen"
+        ],
+        [
+          "wiederholen",
+          "zu wiederholen"
+        ],
+        [
+          "aufstehen",
+          "aufzustehen"
+        ],
+        [
+          "anfangen",
+          "anzufangen"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Ich versuche, jeden Tag zehn Wörter zu lernen.",
+          "t": {
+            "en": "I try to learn ten words every day.",
+            "ru": "Я стараюсь учить по десять слов в день."
+          }
+        },
+        {
+          "s": "Vergiss nicht, die Hausaufgaben zu machen!",
+          "t": {
+            "en": "Don't forget to do your homework!",
+            "ru": "Не забудь сделать уроки!"
+          }
+        },
+        {
+          "s": "Es ist schwierig, früh aufzustehen.",
+          "t": {
+            "en": "It's hard to get up early.",
+            "ru": "Рано вставать тяжело."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Ich habe keine Lust, heute ___.",
+          "a": "zu lernen",
+          "opts": [
+            "zu lernen",
+            "lernen",
+            "zu lerne"
+          ],
+          "t": {
+            "en": "I don't feel like studying today.",
+            "ru": "Мне сегодня неохота учиться."
+          },
+          "why": {
+            "en": "Lust haben → zu + infinitive",
+            "ru": "Lust haben → zu + инфинитив"
+          }
+        },
+        {
+          "s": "Hör endlich auf, so laut Musik ___!",
+          "a": "zu hören",
+          "opts": [
+            "zu hören",
+            "hören",
+            "gehört"
+          ],
+          "t": {
+            "en": "Stop playing your music so loud!",
+            "ru": "Хватит уже так громко слушать музыку!"
+          },
+          "why": {
+            "en": "aufhören → zu + infinitive",
+            "ru": "aufhören → zu + инфинитив"
+          }
+        },
+        {
+          "s": "Es ist nicht leicht, um sechs ___.",
+          "a": "aufzustehen",
+          "opts": [
+            "aufzustehen",
+            "zu aufstehen",
+            "aufstehen"
+          ],
+          "t": {
+            "en": "It's not easy to get up at six.",
+            "ru": "Вставать в шесть непросто."
+          },
+          "why": {
+            "en": "separable verb: zu goes in the middle",
+            "ru": "отделяемый глагол: zu в середине"
+          }
+        },
+        {
+          "s": "Ich muss heute ___.",
+          "a": "lernen",
+          "opts": [
+            "lernen",
+            "zu lernen",
+            "gelernt"
+          ],
+          "t": {
+            "en": "I have to study today.",
+            "ru": "Мне сегодня надо заниматься."
+          },
+          "why": {
+            "en": "modal verb → no zu",
+            "ru": "модальный глагол → без zu"
+          }
+        },
+        {
+          "s": "Er hat vergessen, mich ___.",
+          "a": "anzurufen",
+          "opts": [
+            "anzurufen",
+            "zu anrufen",
+            "anrufen"
+          ],
+          "t": {
+            "en": "He forgot to call me.",
+            "ru": "Он забыл мне позвонить."
+          },
+          "why": {
+            "en": "anrufen is separable → anzurufen",
+            "ru": "anrufen – отделяемый → anzurufen"
+          }
+        },
+        {
+          "s": "Hast du Zeit, mir die Aufgabe ___?",
+          "a": "zu erklären",
+          "opts": [
+            "zu erklären",
+            "erklären",
+            "zu erklärt"
+          ],
+          "t": {
+            "en": "Do you have time to explain the task to me?",
+            "ru": "У тебя есть время объяснить мне задание?"
+          },
+          "why": {
+            "en": "Zeit haben → zu + infinitive",
+            "ru": "Zeit haben → zu + инфинитив"
+          }
+        },
+        {
+          "s": "Wir versuchen, jeden Tag Deutsch zu ___.",
+          "a": "sprechen",
+          "opts": [
+            "sprechen",
+            "spreche",
+            "gesprochen"
+          ],
+          "t": {
+            "en": "We try to speak German every day.",
+            "ru": "Мы стараемся каждый день говорить по-немецки."
+          },
+          "why": {
+            "en": "after zu: the infinitive",
+            "ru": "после zu – инфинитив"
+          }
+        }
+      ]
+    },
+    {
+      "id": "um_zu_damit",
+      "title": {
+        "en": "Saying why: um … zu and damit",
+        "ru": "Цель: um … zu и damit"
+      },
+      "note": {
+        "en": "To say what something is for, use um … zu + infinitive when both parts have the same subject: Ich lerne Deutsch, um in Wien zu studieren (I learn, I study). If the subjects are different, use damit with a full clause and the verb at the end: Ich erkläre es dir, damit du es verstehst. The question is Wozu? or Warum?",
+        "ru": "Чтобы сказать «чтобы, для того чтобы», берут um … zu + инфинитив, если у обеих частей одно и то же подлежащее: Ich lerne Deutsch, um in Wien zu studieren (учусь я – и поступать буду я). Если подлежащие разные, нужно damit с полным придаточным и глаголом в конце: Ich erkläre es dir, damit du es verstehst. Вопрос – Wozu? («зачем?») или Warum?"
+      },
+      "table": [
+        [
+          "gleiches Subjekt",
+          "um … zu + Infinitiv"
+        ],
+        [
+          "anderes Subjekt",
+          "damit … Verb am Ende"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Ich lerne Deutsch, um in Deutschland zu studieren.",
+          "t": {
+            "en": "I'm learning German so I can study in Germany.",
+            "ru": "Я учу немецкий, чтобы учиться в Германии."
+          }
+        },
+        {
+          "s": "Der Lehrer spricht langsam, damit alle ihn verstehen.",
+          "t": {
+            "en": "The teacher speaks slowly so that everyone understands him.",
+            "ru": "Учитель говорит медленно, чтобы все его понимали."
+          }
+        },
+        {
+          "s": "Ich stehe früh auf, um vor der Prüfung noch zu üben.",
+          "t": {
+            "en": "I get up early to practise a bit more before the exam.",
+            "ru": "Я встаю пораньше, чтобы ещё позаниматься перед экзаменом."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Ich gehe in die Bibliothek, ___ in Ruhe zu lernen.",
+          "a": "um",
+          "opts": [
+            "um",
+            "damit",
+            "dass"
+          ],
+          "t": {
+            "en": "I go to the library to study in peace.",
+            "ru": "Я хожу в библиотеку, чтобы спокойно заниматься."
+          },
+          "why": {
+            "en": "same subject + zu → um",
+            "ru": "одно подлежащее + zu → um"
+          }
+        },
+        {
+          "s": "Ich erkläre es noch einmal, ___ du es verstehst.",
+          "a": "damit",
+          "opts": [
+            "damit",
+            "um",
+            "dass"
+          ],
+          "t": {
+            "en": "I'll explain it once more so that you understand.",
+            "ru": "Объясню ещё раз, чтобы ты понял."
+          },
+          "why": {
+            "en": "different subjects (ich / du) → damit",
+            "ru": "разные подлежащие (ich / du) → damit"
+          }
+        },
+        {
+          "s": "Sie macht einen Kurs, um besser Deutsch zu ___.",
+          "a": "sprechen",
+          "opts": [
+            "sprechen",
+            "spricht",
+            "gesprochen"
+          ],
+          "t": {
+            "en": "She's taking a course to speak better German.",
+            "ru": "Она ходит на курсы, чтобы лучше говорить по-немецки."
+          },
+          "why": {
+            "en": "um … zu + infinitive",
+            "ru": "um … zu + инфинитив"
+          }
+        },
+        {
+          "s": "Wir sprechen langsam, damit die Kinder uns ___.",
+          "a": "verstehen",
+          "opts": [
+            "verstehen",
+            "zu verstehen",
+            "verstanden"
+          ],
+          "t": {
+            "en": "We speak slowly so that the children understand us.",
+            "ru": "Мы говорим медленно, чтобы дети нас понимали."
+          },
+          "why": {
+            "en": "damit: normal verb at the end, no zu",
+            "ru": "damit: обычный глагол в конце, без zu"
+          }
+        },
+        {
+          "s": "Er übt jeden Tag, ___ die Prüfung zu bestehen.",
+          "a": "um",
+          "opts": [
+            "um",
+            "damit",
+            "weil"
+          ],
+          "t": {
+            "en": "He practises every day to pass the exam.",
+            "ru": "Он занимается каждый день, чтобы сдать экзамен."
+          },
+          "why": {
+            "en": "same subject + zu → um",
+            "ru": "одно подлежащее + zu → um"
+          }
+        },
+        {
+          "s": "Ich schreibe die Wörter auf, damit ich sie nicht ___.",
+          "a": "vergesse",
+          "opts": [
+            "vergesse",
+            "zu vergessen",
+            "vergessen"
+          ],
+          "t": {
+            "en": "I write the words down so I don't forget them.",
+            "ru": "Я записываю слова, чтобы их не забыть."
+          },
+          "why": {
+            "en": "damit + ich … vergesse",
+            "ru": "damit + ich … vergesse"
+          }
+        },
+        {
+          "s": "Mein Vater hilft mir, ___ ich die Prüfung bestehe.",
+          "a": "damit",
+          "opts": [
+            "damit",
+            "um",
+            "zu"
+          ],
+          "t": {
+            "en": "My father helps me so that I pass the exam.",
+            "ru": "Папа помогает мне, чтобы я сдал экзамен."
+          },
+          "why": {
+            "en": "different subjects (er / ich) → damit",
+            "ru": "разные подлежащие (er / ich) → damit"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Meine Schwester studiert Medizin an der Universität Heidelberg.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "My sister is studying medicine at Heidelberg University."
+        ],
+        "ru": [
+          "Моя сестра учится на медицинском в Гейдельбергском университете."
+        ]
+      }
+    },
+    {
+      "s": "Morgen habe ich eine Prüfung in Mathe.",
+      "tok": [],
+      "r": "",
+      "alt": [
+        "Ich habe morgen eine Prüfung in Mathe."
+      ],
+      "t": {
+        "en": [
+          "Tomorrow I have a maths exam."
+        ],
+        "ru": [
+          "Завтра у меня экзамен по математике."
+        ]
+      }
+    },
+    {
+      "s": "Hast du die Prüfung bestanden? – Ja, mit einer Zwei!",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Did you pass the exam? – Yes, with a B!",
+          "Did you pass the exam? – Yes, with a two!"
+        ],
+        "ru": [
+          "Ты сдал экзамен? – Да, на четвёрку!"
+        ]
+      }
+    },
+    {
+      "s": "Ich habe keine Lust, die Hausaufgaben zu machen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I don't feel like doing my homework."
+        ],
+        "ru": [
+          "Мне неохота делать уроки."
+        ]
+      }
+    },
+    {
+      "s": "Welches Fach hattest du in der Schule am liebsten?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Which subject did you like best at school?"
+        ],
+        "ru": [
+          "Какой предмет ты больше всего любил в школе?"
+        ]
+      }
+    },
+    {
+      "s": "Kannst du mir das bitte noch einmal erklären?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Could you explain that to me again, please?"
+        ],
+        "ru": [
+          "Можешь, пожалуйста, объяснить ещё раз?"
+        ]
+      }
+    },
+    {
+      "s": "Ich lerne Deutsch, um in Österreich zu arbeiten.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm learning German so I can work in Austria."
+        ],
+        "ru": [
+          "Я учу немецкий, чтобы работать в Австрии."
+        ]
+      }
+    },
+    {
+      "s": "Fehler sind normal, so lernt man eine Sprache.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Mistakes are normal, that's how you learn a language."
+        ],
+        "ru": [
+          "Ошибки – это нормально, так и учат язык."
+        ]
+      }
+    },
+    {
+      "s": "Ohne Wörterbuch verstehe ich diesen Text nicht.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I can't understand this text without a dictionary."
+        ],
+        "ru": [
+          "Без словаря я этот текст не понимаю."
+        ]
+      }
+    },
+    {
+      "s": "Ich bereite mich schon seit Wochen auf die Prüfung vor.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I've been preparing for the exam for weeks."
+        ],
+        "ru": [
+          "Я уже несколько недель готовлюсь к экзамену."
+        ]
+      }
+    },
+    {
+      "s": "Wir wiederholen die neuen Wörter jeden Abend.",
+      "tok": [],
+      "r": "",
+      "alt": [
+        "Jeden Abend wiederholen wir die neuen Wörter."
+      ],
+      "t": {
+        "en": [
+          "We go over the new words every evening."
+        ],
+        "ru": [
+          "Мы повторяем новые слова каждый вечер."
+        ]
+      }
+    },
+    {
+      "s": "Es ist schwierig, jeden Tag zu üben, aber es hilft.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "It's hard to practise every day, but it helps."
+        ],
+        "ru": [
+          "Заниматься каждый день трудно, но это помогает."
+        ]
+      }
+    },
+    {
+      "s": "Sie hat letztes Jahr aufgehört, Gitarre zu spielen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "She stopped playing the guitar last year."
+        ],
+        "ru": [
+          "В прошлом году она бросила гитару."
+        ]
+      }
+    },
+    {
+      "s": "Der Kurs fängt im September an und kostet nicht viel.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The course starts in September and doesn't cost much."
+        ],
+        "ru": [
+          "Курсы начинаются в сентябре и стоят недорого."
+        ]
+      }
+    },
+    {
+      "s": "Die Lehrerin spricht langsam, damit wir sie verstehen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The teacher speaks slowly so that we understand her."
+        ],
+        "ru": [
+          "Учительница говорит медленно, чтобы мы её понимали."
+        ]
+      }
+    },
+    {
+      "s": "Mein Zeugnis war dieses Jahr viel besser.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "My school report was much better this year."
+        ],
+        "ru": [
+          "В этом году у меня в табеле оценки гораздо лучше."
+        ]
+      }
+    },
+    {
+      "s": "Englisch finde ich leicht, aber Deutsch ist schwierig.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I find English easy, but German is difficult."
+        ],
+        "ru": [
+          "Английский мне даётся легко, а немецкий – трудно."
+        ]
+      }
+    },
+    {"s": "Ich studiere im dritten Semester Informatik.", "tok": [], "r": "", "alt": [], "t": {"en": ["I'm in my third semester of computer science."], "ru": ["Я учусь на третьем семестре информатики."]}},
+    {"s": "Die Vorlesung fängt um acht Uhr an, deshalb muss ich früh aufstehen.", "tok": [], "r": "", "alt": [], "t": {"en": ["The lecture starts at eight, so I have to get up early."], "ru": ["Лекция начинается в восемь, поэтому мне надо рано вставать."]}},
+    {"s": "Ich habe mich für einen Sprachkurs in Wien angemeldet.", "tok": [], "r": "", "alt": [], "t": {"en": ["I've signed up for a language course in Vienna."], "ru": ["Я записался на языковые курсы в Вене."]}},
+    {"s": "Leider bin ich durch die Mathe-Klausur gefallen.", "tok": [], "r": "", "alt": [], "t": {"en": ["Unfortunately I failed the maths exam."], "ru": ["К сожалению, я завалил контрольную по математике."]}},
+    {"s": "Wenn du ein Wort nicht kennst, schlag es im Wörterbuch nach.", "tok": [], "r": "", "alt": [], "t": {"en": ["If you don't know a word, look it up in the dictionary."], "ru": ["Если не знаешь слово, посмотри его в словаре."]}},
+    {"s": "Das Gedicht mussten wir auswendig lernen.", "tok": [], "r": "", "alt": [], "t": {"en": ["We had to learn the poem by heart."], "ru": ["Стихотворение нам пришлось выучить наизусть."]}},
+    {"s": "Sie spricht fließend Deutsch und Spanisch.", "tok": [], "r": "", "alt": [], "t": {"en": ["She speaks fluent German and Spanish."], "ru": ["Она свободно говорит по-немецки и по-испански."]}},
+    {"s": "Ohne Stipendium könnte ich mir das Studium nicht leisten.", "tok": [], "r": "", "alt": [], "t": {"en": ["Without a scholarship I couldn't afford to study."], "ru": ["Без стипендии я не смог бы позволить себе учёбу."]}},
+    {"s": "Ich kann mich bei diesem Lärm nicht konzentrieren.", "tok": [], "r": "", "alt": [], "t": {"en": ["I can't concentrate with this noise."], "ru": ["Я не могу сосредоточиться при таком шуме."]}},
+    {"s": "Nächste Woche muss ich ein Referat über den Klimawandel halten.", "tok": [], "r": "", "alt": [], "t": {"en": ["Next week I have to give a presentation on climate change."], "ru": ["На следующей неделе мне нужно делать доклад об изменении климата."]}},
+    {"s": "Meine Aussprache ist noch nicht perfekt, aber ich mache Fortschritte.", "tok": [], "r": "", "alt": [], "t": {"en": ["My pronunciation isn't perfect yet, but I'm making progress."], "ru": ["Произношение у меня пока не идеальное, но я делаю успехи."]}},
+    {"s": "Er hat die ganze Nacht für die Prüfung gepaukt.", "tok": [], "r": "", "alt": [], "t": {"en": ["He crammed for the exam all night."], "ru": ["Он всю ночь зубрил к экзамену."]}},
+    {"s": "Wer in der Prüfung abschreibt, fällt durch.", "tok": [], "r": "", "alt": [], "t": {"en": ["Anyone who cheats in the exam fails."], "ru": ["Кто списывает на экзамене, тот его не сдаёт."]}},
+    {"s": "Nach dem Abitur möchte ich ein Jahr im Ausland verbringen.", "tok": [], "r": "", "alt": [], "t": {"en": ["After my school-leaving exams I'd like to spend a year abroad."], "ru": ["После школы я хочу провести год за границей."]}},
+    {"s": "In der Mensa ist das Essen billig, aber nicht besonders gut.", "tok": [], "r": "", "alt": [], "t": {"en": ["The food in the canteen is cheap but not particularly good."], "ru": ["В студенческой столовой еда дешёвая, но не особенно вкусная."]}},
+    {"s": "Ich kann mir neue Wörter nur schwer merken.", "tok": [], "r": "", "alt": [], "t": {"en": ["I find it hard to remember new words."], "ru": ["Мне трудно запоминать новые слова."]}},
+    {"s": "Ich interessiere mich vor allem für Geschichte und Politik.", "tok": [], "r": "", "alt": [], "t": {"en": ["I'm mainly interested in history and politics."], "ru": ["Меня больше всего интересуют история и политика."]}},
+    {"s": "Der Dozent erklärt sehr verständlich.", "tok": [], "r": "", "alt": [], "t": {"en": ["The lecturer explains things very clearly."], "ru": ["Преподаватель объясняет очень понятно."]}},
+    {"s": "Kannst du mir deine Notizen von gestern geben? Ich war krank.", "tok": [], "r": "", "alt": [], "t": {"en": ["Can you give me your notes from yesterday? I was ill."], "ru": ["Можешь дать мне свои записи со вчерашнего занятия? Я болел."]}},
+    {"s": "Die mündliche Prüfung war viel anstrengender als die schriftliche.", "tok": [], "r": "", "alt": [], "t": {"en": ["The oral exam was much more demanding than the written one."], "ru": ["Устный экзамен был гораздо тяжелее письменного."]}},
+    {"s": "Meine Kinder wachsen zweisprachig auf.", "tok": [], "r": "", "alt": [], "t": {"en": ["My children are growing up bilingual."], "ru": ["Мои дети растут двуязычными."]}},
+    {"s": "Wenn ich mein Deutsch verbessern will, muss ich jeden Tag üben.", "tok": [], "r": "", "alt": [], "t": {"en": ["If I want to improve my German, I have to practise every day."], "ru": ["Если я хочу улучшить свой немецкий, мне нужно заниматься каждый день."]}},
+    {"s": "Im Sommer mache ich ein Praktikum bei einer Zeitung.", "tok": [], "r": "", "alt": [], "t": {"en": ["In the summer I'm doing an internship at a newspaper."], "ru": ["Летом я прохожу практику в газете."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Before the exam",
+      "ru": "Перед экзаменом"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Hallo! Bist du auch so nervös vor der Prüfung?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Hi! Are you nervous about the exam too?",
+          "ru": "Привет! Ты тоже так волнуешься перед экзаменом?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Ein bisschen. Ich habe die ganze Woche gelernt.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "A bit. I've been studying all week.",
+          "ru": "Немного. Я всю неделю готовлюсь."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Ich auch, aber die Grammatik verstehe ich immer noch nicht.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Me too, but I still don't understand the grammar.",
+          "ru": "Я тоже, но грамматику так и не поняла."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Was genau ist schwierig für dich?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "What exactly is hard for you?",
+          "ru": "А что именно у тебя не получается?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Wann sagt man „um … zu“ und wann „damit“?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "When do you say 'um … zu' and when 'damit'?",
+          "ru": "Когда говорят «um … zu», а когда «damit»?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Ganz einfach: Wenn das Subjekt gleich ist, nimmt man „um … zu“.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "It's simple: if the subject is the same, you use 'um … zu'.",
+          "ru": "Всё просто: если подлежащее одно и то же, берёшь «um … zu»."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Zum Beispiel?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "For example?",
+          "ru": "Например?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "„Ich lerne, um die Prüfung zu bestehen.“ Ich lerne, ich bestehe.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "'I study to pass the exam.' I study, I pass.",
+          "ru": "«Я учу, чтобы сдать экзамен». Учу я, сдаю тоже я."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Und „damit“?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "And 'damit'?",
+          "ru": "А «damit»?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "„Ich erkläre es dir, damit du es verstehst.“ Zwei Personen.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "'I'm explaining it so that you understand.' Two people.",
+          "ru": "«Я тебе объясняю, чтобы ты поняла». Два разных человека."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Ah, jetzt verstehe ich es! Danke!",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Ah, now I get it! Thanks!",
+          "ru": "А, теперь поняла! Спасибо!"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Gern. Komm, wir wiederholen noch schnell die Wörter.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "You're welcome. Come on, let's quickly go over the words.",
+          "ru": "Не за что. Давай ещё быстро повторим слова."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What does the classmate find hard?",
+          "ru": "Что непонятно однокурснице?"
+        },
+        "opts": {
+          "en": [
+            "um … zu or damit",
+            "the new words",
+            "listening"
+          ],
+          "ru": [
+            "um … zu или damit",
+            "новые слова",
+            "аудирование"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "How long has the pet been studying?",
+          "ru": "Сколько занимался питомец?"
+        },
+        "opts": {
+          "en": [
+            "all week",
+            "one evening",
+            "a month"
+          ],
+          "ru": [
+            "всю неделю",
+            "один вечер",
+            "месяц"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "The poem", "ru": "Стихотворение"},
+    "names": ["Felix", "Mila"],
+    "lines": [
+      {"who": "text", "s": "Felix studiert Spanisch an der Universität.", "tok": [], "r": "", "t": {"en": "Felix studies Spanish at university.", "ru": "Феликс изучает испанский в университете."}},
+      {"who": "text", "s": "Nächste Woche hat er eine mündliche Prüfung: Er muss ein langes Gedicht auswendig lernen.", "tok": [], "r": "", "t": {"en": "Next week he has an oral exam: he has to learn a long poem by heart.", "ru": "На следующей неделе у него устный экзамен: надо выучить наизусть длинное стихотворение."}},
+      {"who": "text", "s": "Jeden Abend wiederholt er das Gedicht laut in seinem Zimmer, aber er kann sich die Wörter einfach nicht merken.", "tok": [], "r": "", "t": {"en": "Every evening he repeats the poem aloud in his room, but he just can't remember the words.", "ru": "Каждый вечер он повторяет стихотворение вслух у себя в комнате, но слова никак не запоминаются."}},
+      {"who": "text", "s": "Er versucht alles: Lernkarten, Eselsbrücken, das Wörterbuch.", "tok": [], "r": "", "t": {"en": "He tries everything: flashcards, mnemonics, the dictionary.", "ru": "Он пробует всё: карточки, запоминалки, словарь."}},
+      {"who": "text", "s": "Seine kleine Schwester Mila sitzt oft neben ihm und spielt mit ihren Puppen.", "tok": [], "r": "", "t": {"en": "His little sister Mila often sits next to him and plays with her dolls.", "ru": "Его младшая сестрёнка Мила часто сидит рядом и играет в куклы."}},
+      {"who": "text", "s": "Am Tag der Prüfung ist Felix so nervös, dass er sich nicht konzentrieren kann.", "tok": [], "r": "", "t": {"en": "On the day of the exam Felix is so nervous that he can't concentrate.", "ru": "В день экзамена Феликс так волнуется, что не может сосредоточиться."}},
+      {"who": "text", "s": "Nach drei Wörtern hört er auf. Der Professor ist nett: Felix darf die Prüfung wiederholen.", "tok": [], "r": "", "t": {"en": "After three words he stops. The professor is kind: Felix may retake the exam.", "ru": "После трёх слов он замолкает. Профессор добрый: Феликсу разрешают пересдать."}},
+      {"who": "text", "s": "Zu Hause hört er plötzlich das Gedicht – fließend und mit perfekter Aussprache.", "tok": [], "r": "", "t": {"en": "At home he suddenly hears the poem – fluently and with perfect pronunciation.", "ru": "Дома он вдруг слышит своё стихотворение – без запинки и с прекрасным произношением."}},
+      {"who": "text", "s": "Das ist Mila! Sie war ja jeden Abend dabei.", "tok": [], "r": "", "t": {"en": "It's Mila! After all, she was there every evening.", "ru": "Это Мила! Она ведь каждый вечер сидела рядом."}},
+      {"who": "text", "s": "„Das ist doch leicht“, sagt sie. „Soll ich es dir erklären?“", "tok": [], "r": "", "t": {"en": "“But it's easy,” she says. “Shall I explain it to you?”", "ru": "«Это же легко, – говорит она. – Объяснить тебе?»"}},
+      {"who": "text", "s": "Seitdem gibt Mila ihrem Bruder Nachhilfe. Dafür bekommt sie Schokolade.", "tok": [], "r": "", "t": {"en": "Since then Mila has been tutoring her brother. She gets chocolate for it.", "ru": "С тех пор Мила занимается с братом. А он платит ей шоколадом."}}
+    ],
+    "questions": [
+      {"q": {"en": "What does Felix have to do for the exam?", "ru": "Что Феликсу нужно сделать к экзамену?"}, "opts": {"en": ["Write an essay", "Learn a poem by heart", "Translate a text"], "ru": ["Написать сочинение", "Выучить стихотворение наизусть", "Перевести текст"]}, "a": 1},
+      {"q": {"en": "Who knows the poem perfectly?", "ru": "Кто знает стихотворение идеально?"}, "opts": {"en": ["The professor", "Felix", "His little sister"], "ru": ["Профессор", "Феликс", "Его младшая сестра"]}, "a": 2}
+    ]
+  },
+  "sections": [
+    {"key": "u23s1", "words": ["die_universitaet", "die_hochschule", "die_fachhochschule", "die_berufsschule", "das_fach", "der_studiengang", "das_semester", "die_vorlesung", "das_seminar", "der_hoersaal", "der_dozent", "der_professor", "der_kommilitone", "das_wohnheim", "die_mensa", "der_studienplatz", "die_studiengebuehren", "das_stipendium", "die_anmeldung", "sich_anmelden", "sich_einschreiben", "der_abschluss", "das_abitur", "der_bachelor", "der_master", "die_abschlussarbeit", "abschliessen", "die_politik", "perfekt", "der_laerm", "sich_konzentrieren", "die_aussprache", "der_fortschritt"], "grammar": []},
+    {"key": "u23s2", "words": ["der_kurs", "die_lehrkraft", "die_hausaufgabe", "die_hausarbeit", "das_referat", "der_abgabetermin", "die_klausur", "eine_pruefung_ablegen", "die_pruefungsangst", "bestehen", "durchfallen", "die_note", "eine_gute_note_bekommen", "der_notendurchschnitt", "die_bewertung", "das_zeugnis", "das_zertifikat", "die_bescheinigung", "muendlich", "schriftlich", "mitschreiben", "abschreiben", "schwaenzen", "besser", "der_klimawandel"], "grammar": []},
+    {"key": "u23s3", "words": ["die_lernmethode", "der_lernstoff", "ueben", "wiederholen", "auswendig_lernen", "pauken", "sich_merken", "die_eselsbruecke", "die_lernkarte", "die_notiz", "die_zusammenfassung", "zusammenfassen", "die_konzentration", "sich_vorbereiten", "der_fehler", "korrigieren", "verbessern", "sich_steigern", "der_lernerfolg", "die_wissensluecke", "das_wissen", "die_leistung", "die_lernplattform", "die_lerngruppe"], "grammar": ["zu_infinitiv"]},
+    {"key": "u23s4", "words": ["die_sprache", "die_fremdsprache", "die_grammatik", "das_woerterbuch", "nachschlagen", "der_sprachkurs", "verstehen", "verstaendlich", "erklaeren", "fliessend", "zweisprachig", "der_muttersprachler", "die_muttersprachlerin", "beherrschen", "die_kenntnis", "die_faehigkeit", "der_austausch", "der_schueleraustausch", "das_auslandssemester", "der_text", "normal", "spanisch", "das_subjekt"], "grammar": []},
+    {"key": "u23s5", "words": ["versuchen", "aufhoeren", "schwierig", "leicht", "kompliziert", "theoretisch", "begabt", "foerdern", "beibringen", "die_nachhilfe", "die_weiterbildung", "die_fortbildung", "die_teilnahme", "der_teilnehmer", "lebenslanges_lernen", "die_ausnahme", "deshalb", "das_wort", "durch", "damit", "besonders", "genau", "das_gedicht", "sich_leisten"], "grammar": ["um_zu_damit"]}
+  ]
+}

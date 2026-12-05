@@ -1,0 +1,754 @@
+{
+  "id": "u9",
+  "level": "A1",
+  "place": "shop",
+  "title": {
+    "en": "Clothes and weather"
+  },
+  "words": [
+    {"id": "rubashka", "w": "рубашка", "r": "rubashka", "k": "", "g": "f", "t": {"en": ["shirt"]}, "pic": "shirt"},
+    {"id": "platye", "w": "платье", "r": "plate", "k": "", "g": "n", "t": {"en": ["dress"]}, "pic": "dress"},
+    {"id": "palto", "w": "пальто", "r": "palto", "k": "", "g": "n", "t": {"en": ["coat"]}, "pic": "coat"},
+    {"id": "shapka", "w": "шапка", "r": "shapka", "k": "", "g": "f", "t": {"en": ["hat", "winter hat"]}, "pic": "hat"},
+    {"id": "sharf", "w": "шарф", "r": "sharf", "k": "", "g": "m", "t": {"en": ["scarf"]}, "pic": "scarf"},
+    {"id": "bryuki", "w": "брюки", "r": "bryuki", "k": "", "g": "pl", "t": {"en": ["trousers", "pants"]}, "pic": "trousers"},
+    {"id": "krasnyy", "w": "красный", "r": "krasnyy", "k": "", "g": "", "t": {"en": ["red"]}, "pic": "red"},
+    {"id": "siniy", "w": "синий", "r": "siniy", "k": "", "g": "", "t": {"en": ["blue", "dark blue"]}, "pic": "blue"},
+    {"id": "belyy", "w": "белый", "r": "belyy", "k": "", "g": "", "t": {"en": ["white"]}, "pic": "white"},
+    {"id": "chyornyy", "w": "чёрный", "r": "chyornyy", "k": "", "g": "", "t": {"en": ["black"]}, "pic": "black"},
+    {"id": "zelyonyy", "w": "зелёный", "r": "zelyonyy", "k": "", "g": "", "t": {"en": ["green"]}, "pic": ""},
+    {"id": "pogoda", "w": "погода", "r": "pogoda", "k": "", "g": "f", "t": {"en": ["weather"]}, "pic": ""},
+    {"id": "kholodno", "w": "холодно", "r": "kholodno", "k": "", "g": "", "t": {"en": ["cold", "it's cold"]}, "pic": "cold_person"},
+    {"id": "teplo", "w": "тепло", "r": "teplo", "k": "", "g": "", "t": {"en": ["warm", "it's warm"]}, "pic": "warm_mug"},
+    {"id": "sneg", "w": "снег", "r": "sneg", "k": "", "g": "m", "t": {"en": ["snow"]}, "pic": "snow"},
+    {"id": "goluboy", "w": "голубой", "r": "goluboy", "k": "", "g": "", "t": {"en": ["light blue", "sky blue", "blue"]}, "pic": "blue"},
+    {"id": "oranzhevyy", "w": "оранжевый", "r": "oranzhevyy", "k": "", "g": "", "t": {"en": ["orange (colour)", "orange"]}, "pic": "orange"},
+    {"id": "fioletovyy", "w": "фиолетовый", "r": "fioletovyy", "k": "", "g": "", "t": {"en": ["purple", "violet"]}, "pic": "purple"},
+    {"id": "kofta", "w": "кофта", "r": "kofta", "k": "", "g": "f", "t": {"en": ["cardigan", "jumper", "top"]}, "pic": "jumper"},
+    {"id": "kepka", "w": "кепка", "r": "kepka", "k": "", "g": "f", "t": {"en": ["cap", "baseball cap"]}, "pic": "hat"},
+    {"id": "nadevat", "w": "надевать", "r": "nadevat", "k": "", "g": "", "t": {"en": ["to put on"]}, "pic": ""},
+    {"id": "svetlyy", "w": "светлый", "r": "svetlyy", "k": "", "g": "", "t": {"en": ["light", "bright"]}, "pic": ""},
+    {"id": "tyomnyy", "w": "тёмный", "r": "tyomnyy", "k": "", "g": "", "t": {"en": ["dark"]}, "pic": "dark"},
+    {"id": "zimniy", "w": "зимний", "r": "zimniy", "k": "", "g": "", "t": {"en": ["winter", "winter's"]}, "pic": "winter_scene"},
+    {"id": "na_ulitse", "w": "на улице", "r": "na ulitse", "k": "", "g": "", "t": {"en": ["outside", "outdoors", "in the street"]}, "pic": ""},
+    {"id": "mne_idyot", "w": "мне идёт", "r": "mne idyot", "k": "", "g": "", "t": {"en": ["it suits me", "it looks good on me"]}, "pic": ""},
+    {"id": "tyomno_siniy", "w": "тёмно-синий", "r": "tyomno-siniy", "k": "", "g": "", "t": {"en": ["navy", "dark blue"]}, "pic": ""},
+    {"id": "bezhevyy", "w": "бежевый", "r": "bezhevyy", "k": "", "g": "", "t": {"en": ["beige"]}, "pic": "beige"},
+    {"id": "zolotoy", "w": "золотой", "r": "zolotoy", "k": "", "g": "", "t": {"en": ["gold", "golden"]}, "pic": "gold"},
+    {"id": "serebryanyy", "w": "серебряный", "r": "serebryanyy", "k": "", "g": "", "t": {"en": ["silver"]}, "pic": "silver"},
+    {"id": "raznotsvetnyy", "w": "разноцветный", "r": "raznotsvetnyy", "k": "", "g": "", "t": {"en": ["multicoloured", "colourful", "colorful"]}, "pic": "colourful_parrot"},
+    {"id": "yarkiy", "w": "яркий", "r": "yarkiy", "k": "", "g": "", "t": {"en": ["bright"]}, "pic": ""},
+    {"id": "mayka", "w": "майка", "r": "mayka", "k": "", "g": "f", "t": {"en": ["vest", "tank top", "T-shirt"]}, "pic": "waistcoat"},
+    {"id": "tolstovka", "w": "толстовка", "r": "tolstovka", "k": "", "g": "f", "t": {"en": ["hoodie", "sweatshirt"]}, "pic": "hoodie"},
+    {"id": "pidzhak", "w": "пиджак", "r": "pidzhak", "k": "", "g": "m", "t": {"en": ["jacket", "blazer"]}, "pic": "coat"},
+    {"id": "zhilet", "w": "жилет", "r": "zhilet", "k": "", "g": "m", "t": {"en": ["waistcoat", "vest"]}, "pic": "waistcoat"},
+    {"id": "plashch", "w": "плащ", "r": "plashch", "k": "", "g": "m", "t": {"en": ["raincoat", "trench coat"]}, "pic": "coat"},
+    {"id": "shuba", "w": "шуба", "r": "shuba", "k": "", "g": "f", "t": {"en": ["fur coat"]}, "pic": "fur_coat"},
+    {"id": "pukhovik", "w": "пуховик", "r": "pukhovik", "k": "", "g": "m", "t": {"en": ["down jacket", "puffer jacket"]}, "pic": "coat"},
+    {"id": "kolgotki", "w": "колготки", "r": "kolgotki", "k": "", "g": "pl", "t": {"en": ["tights", "pantyhose"]}, "pic": "tights"},
+    {"id": "pizhama", "w": "пижама", "r": "pizhama", "k": "", "g": "f", "t": {"en": ["pyjamas", "pajamas"]}, "pic": "pyjamas"},
+    {"id": "khalat", "w": "халат", "r": "khalat", "k": "", "g": "m", "t": {"en": ["dressing gown", "bathrobe"]}, "pic": "bathrobe"},
+    {"id": "sandalii", "w": "сандалии", "r": "sandalii", "k": "", "g": "pl", "t": {"en": ["sandals"]}, "pic": "sandals"},
+    {"id": "tapochki", "w": "тапочки", "r": "tapochki", "k": "", "g": "pl", "t": {"en": ["slippers"]}, "pic": "slippers"},
+    {"id": "varezhki", "w": "варежки", "r": "varezhki", "k": "", "g": "pl", "t": {"en": ["mittens"]}, "pic": "mittens"},
+    {"id": "platok", "w": "платок", "r": "platok", "k": "", "g": "m", "t": {"en": ["headscarf", "shawl", "handkerchief"]}, "pic": "headscarf"},
+    {"id": "pugovitsa", "w": "пуговица", "r": "pugovitsa", "k": "", "g": "f", "t": {"en": ["button"]}, "pic": "button"},
+    {"id": "luzha", "w": "лужа", "r": "luzha", "k": "", "g": "f", "t": {"en": ["puddle"]}, "pic": "puddle"},
+    {"id": "grom", "w": "гром", "r": "grom", "k": "", "g": "m", "t": {"en": ["thunder"]}, "pic": "lightning"},
+    {"id": "molniya", "w": "молния", "r": "molniya", "k": "", "g": "f", "t": {"en": ["lightning", "zip", "zipper"]}, "pic": "lightning"},
+    {"id": "zhara", "w": "жара", "r": "zhara", "k": "", "g": "f", "t": {"en": ["heat", "hot weather"]}, "pic": "heat_wave"},
+    {"id": "kholod", "w": "холод", "r": "kholod", "k": "", "g": "m", "t": {"en": ["cold", "the cold"]}, "pic": "cold_person"},
+    {"id": "lyogkiy", "w": "лёгкий", "r": "lyogkiy", "k": "", "g": "", "t": {"en": ["light", "easy"]}, "pic": "", "f": ["легче"]},
+    {"id": "snegovik", "w": "снеговик", "r": "snegovik", "k": "", "g": "m", "t": {"en": ["snowman"]}, "pic": "snowman"},
+    {"id": "sosulka", "w": "сосулька", "r": "sosulka", "k": "", "g": "f", "t": {"en": ["icicle"]}, "pic": "icicle"},
+    {"id": "sherstyanoy", "w": "шерстяной", "r": "sherstyanoy", "k": "", "g": "", "t": {"en": ["woollen", "wool"]}, "pic": "wool"},
+    {"id": "kozhanyy", "w": "кожаный", "r": "kozhanyy", "k": "", "g": "", "t": {"en": ["leather"]}, "pic": "leather"},
+    {"id": "novyy", "w": "новый", "r": "novyy", "k": "", "g": "", "t": {"en": ["new"]}, "pic": ""},
+    {"id": "shorty", "w": "шорты", "r": "shorty", "k": "", "g": "pl", "t": {"en": ["shorts"]}, "pic": "shorts"},
+    {"id": "sapogi", "w": "сапоги", "r": "sapogi", "k": "", "g": "pl", "t": {"en": ["boots", "high boots"]}, "pic": "boots"},
+    {"id": "perchatki", "w": "перчатки", "r": "perchatki", "k": "", "g": "pl", "t": {"en": ["gloves"]}, "pic": "gloves"},
+    {"id": "zont", "w": "зонт", "r": "zont", "k": "", "g": "m", "t": {"en": ["umbrella"]}, "pic": "umbrella"},
+    {"id": "ochki", "w": "очки", "r": "ochki", "k": "", "g": "pl", "t": {"en": ["glasses", "spectacles"]}, "pic": "glasses"},
+    {"id": "letom", "w": "летом", "r": "letom", "k": "", "g": "", "t": {"en": ["in summer"]}, "pic": ""},
+    {"id": "moroz", "w": "мороз", "r": "moroz", "k": "", "g": "m", "t": {"en": ["frost", "freezing cold"]}, "pic": "frost"},
+    {"id": "pasmurno", "w": "пасмурно", "r": "pasmurno", "k": "", "g": "", "t": {"en": ["overcast", "dull"]}, "pic": "overcast"},
+    {"id": "prokhladno", "w": "прохладно", "r": "prokhladno", "k": "", "g": "", "t": {"en": ["cool", "chilly"]}, "pic": ""},
+    {"id": "slishkom", "w": "слишком", "r": "slishkom", "k": "", "g": "", "t": {"en": ["too (much)"]}, "pic": ""},
+    {"id": "nosit", "w": "носить", "r": "nosit", "k": "", "g": "", "t": {"en": ["to wear", "to carry"]}, "pic": "to_wear", "f": ["ношу"]},
+    {"id": "vzyat", "w": "взять", "r": "vzyat", "k": "", "g": "", "t": {"en": ["to take"]}, "pic": "", "f": ["возьми", "возьмите", "возьму"]},
+    {"id": "tyoplyy", "w": "тёплый", "r": "tyoplyy", "k": "", "g": "", "t": {"en": ["warm"]}, "pic": "warm_mug", "f": ["тёплое", "тёплые"]},
+    {"id": "tsvet", "w": "цвет", "r": "tsvet", "k": "", "g": "m", "t": {"en": ["colour", "color"]}, "pic": "", "f": ["цвета"]},
+    {"id": "zhyoltyy", "w": "жёлтый", "r": "zhyoltyy", "k": "", "g": "", "t": {"en": ["yellow"]}, "pic": "yellow", "f": ["жёлтая"]},
+    {"id": "nadet", "w": "надеть", "r": "nadet", "k": "", "g": "", "t": {"en": ["to put on"]}, "pic": "", "f": ["надень"]},
+    {"id": "krasivyy", "w": "красивый", "r": "krasivyy", "k": "", "g": "", "t": {"en": ["beautiful", "pretty", "nice"]}, "pic": "", "f": ["красивые"]},
+    {"id": "dlinnyy", "w": "длинный", "r": "dlinnyy", "k": "", "g": "", "t": {"en": ["long"]}, "pic": "", "f": ["длинное"]}
+  ],
+  "grammar": [
+    {
+      "id": "adjectives",
+      "title": {
+        "en": "Colours match: красный, красная, красное"
+      },
+      "note": {
+        "en": "Adjectives change their ending to match the noun. Masculine: «-ый» (красный шарф). Feminine: «-ая» (красная шапка). Neuter: «-ое» (красное платье). Plural: «-ые» (красные брюки). «Синий» is a soft one: синий, синяя, синее, синие. The question word works the same way: какой, какая, какое, какие."
+      },
+      "table": [
+        [
+          "m",
+          "красный шарф",
+          "синий шарф"
+        ],
+        [
+          "f",
+          "красная шапка",
+          "синяя шапка"
+        ],
+        [
+          "n",
+          "красное платье",
+          "синее платье"
+        ],
+        [
+          "pl",
+          "красные брюки",
+          "синие брюки"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Это красная рубашка.",
+          "t": {
+            "en": "This is a red shirt."
+          }
+        },
+        {
+          "s": "Я хочу белое платье.",
+          "t": {
+            "en": "I'd like a white dress."
+          }
+        },
+        {
+          "s": "Мой шарф синий.",
+          "t": {
+            "en": "My scarf is blue."
+          }
+        },
+        {
+          "s": "Брюки чёрные.",
+          "t": {
+            "en": "The trousers are black."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Это ___ рубашка.",
+          "a": "красная",
+          "opts": [
+            "красный",
+            "красная",
+            "красное"
+          ],
+          "t": {
+            "en": "This is a red shirt."
+          },
+          "why": {
+            "en": "рубашка is feminine → -ая"
+          }
+        },
+        {
+          "s": "Я хочу ___ платье.",
+          "a": "белое",
+          "opts": [
+            "белый",
+            "белая",
+            "белое"
+          ],
+          "t": {
+            "en": "I'd like a white dress."
+          },
+          "why": {
+            "en": "платье is neuter → -ое"
+          }
+        },
+        {
+          "s": "Мой шарф ___.",
+          "a": "синий",
+          "opts": [
+            "синий",
+            "синяя",
+            "синее"
+          ],
+          "t": {
+            "en": "My scarf is blue."
+          },
+          "why": {
+            "en": "шарф is masculine → синий"
+          }
+        },
+        {
+          "s": "Брюки ___.",
+          "a": "чёрные",
+          "opts": [
+            "чёрный",
+            "чёрная",
+            "чёрные"
+          ],
+          "t": {
+            "en": "The trousers are black."
+          },
+          "why": {
+            "en": "брюки is plural → -ые"
+          }
+        },
+        {
+          "s": "Пальто ___.",
+          "a": "чёрное",
+          "opts": [
+            "чёрный",
+            "чёрная",
+            "чёрное"
+          ],
+          "t": {
+            "en": "The coat is black."
+          },
+          "why": {
+            "en": "пальто is neuter → -ое"
+          }
+        },
+        {
+          "s": "Шапка ___.",
+          "a": "зелёная",
+          "opts": [
+            "зелёный",
+            "зелёная",
+            "зелёное"
+          ],
+          "t": {
+            "en": "The hat is green."
+          },
+          "why": {
+            "en": "шапка is feminine → -ая"
+          }
+        },
+        {
+          "s": "___ шарф ты хочешь?",
+          "a": "Какой",
+          "opts": [
+            "Какой",
+            "Какая",
+            "Какое"
+          ],
+          "t": {
+            "en": "Which scarf do you want?"
+          },
+          "why": {
+            "en": "шарф is masculine → какой"
+          }
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "title": {
+        "en": "Weather: холодно, идёт дождь"
+      },
+      "note": {
+        "en": "Russian talks about the weather without \"it is\": just «Холодно» (it's cold) or «Сегодня тепло» (it's warm today). For rain and snow Russians say the rain \"goes\": «Идёт дождь» – it's raining, «Идёт снег» – it's snowing. To ask about the weather: «Какая сегодня погода?»"
+      },
+      "table": [
+        [
+          "холодно",
+          "it's cold"
+        ],
+        [
+          "тепло",
+          "it's warm"
+        ],
+        [
+          "идёт дождь",
+          "it's raining"
+        ],
+        [
+          "идёт снег",
+          "it's snowing"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Сегодня холодно.",
+          "t": {
+            "en": "It's cold today."
+          }
+        },
+        {
+          "s": "Идёт дождь.",
+          "t": {
+            "en": "It's raining."
+          }
+        },
+        {
+          "s": "Какая сегодня погода?",
+          "t": {
+            "en": "What's the weather like today?"
+          }
+        },
+        {
+          "s": "Сегодня холодно и идёт снег.",
+          "t": {
+            "en": "It's cold today and it's snowing."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Сегодня ___.",
+          "a": "холодно",
+          "opts": [
+            "холодно",
+            "холодный",
+            "холодная"
+          ],
+          "t": {
+            "en": "It's cold today."
+          },
+          "why": {
+            "en": "weather → холодно, no \"it\""
+          }
+        },
+        {
+          "s": "Идёт ___.",
+          "a": "дождь",
+          "opts": [
+            "дождь",
+            "снег",
+            "погода"
+          ],
+          "t": {
+            "en": "It's raining."
+          },
+          "why": {
+            "en": "rain = дождь"
+          }
+        },
+        {
+          "s": "___ снег.",
+          "a": "Идёт",
+          "opts": [
+            "Идёт",
+            "Иду",
+            "Идёшь"
+          ],
+          "t": {
+            "en": "It's snowing."
+          },
+          "why": {
+            "en": "snow \"goes\" → идёт снег"
+          }
+        },
+        {
+          "s": "Сегодня ___.",
+          "a": "тепло",
+          "opts": [
+            "тепло",
+            "тёплый",
+            "тёплая"
+          ],
+          "t": {
+            "en": "It's warm today."
+          },
+          "why": {
+            "en": "weather → тепло, no \"it\""
+          }
+        },
+        {
+          "s": "Сегодня тепло, а завтра ___.",
+          "a": "холодно",
+          "opts": [
+            "холодно",
+            "тепло",
+            "снег"
+          ],
+          "t": {
+            "en": "It's warm today, but tomorrow it'll be cold."
+          },
+          "why": {
+            "en": "cold = холодно"
+          }
+        },
+        {
+          "s": "___ сегодня погода?",
+          "a": "Какая",
+          "opts": [
+            "Какой",
+            "Какая",
+            "Где"
+          ],
+          "t": {
+            "en": "What's the weather like today?"
+          },
+          "why": {
+            "en": "погода is feminine → какая"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Какая сегодня погода?",
+      "tok": [],
+      "r": "Kakaya segodnya pogoda?",
+      "alt": [],
+      "t": {
+        "en": [
+          "What's the weather like today?",
+          "How's the weather today?"
+        ]
+      }
+    },
+    {
+      "s": "Сегодня холодно.",
+      "tok": [],
+      "r": "Segodnya kholodno.",
+      "alt": [],
+      "t": {
+        "en": [
+          "It's cold today.",
+          "Today it's cold."
+        ]
+      }
+    },
+    {
+      "s": "Сегодня тепло.",
+      "tok": [],
+      "r": "Segodnya teplo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "It's warm today.",
+          "Today it's warm."
+        ]
+      }
+    },
+    {
+      "s": "Идёт дождь.",
+      "tok": [],
+      "r": "Idyot dozhd.",
+      "alt": [],
+      "t": {
+        "en": [
+          "It's raining."
+        ]
+      }
+    },
+    {
+      "s": "Идёт снег.",
+      "tok": [],
+      "r": "Idyot sneg.",
+      "alt": [],
+      "t": {
+        "en": [
+          "It's snowing."
+        ]
+      }
+    },
+    {
+      "s": "Это красная рубашка.",
+      "tok": [],
+      "r": "Eto krasnaya rubashka.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This is a red shirt.",
+          "That's a red shirt."
+        ]
+      }
+    },
+    {
+      "s": "Я хочу белое платье.",
+      "tok": [],
+      "r": "Ya khochu beloe plate.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'd like a white dress.",
+          "I want a white dress."
+        ]
+      }
+    },
+    {
+      "s": "Мой шарф синий.",
+      "tok": [],
+      "r": "Moy sharf siniy.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My scarf is blue."
+        ]
+      }
+    },
+    {
+      "s": "Где моя чёрная шапка?",
+      "tok": [],
+      "r": "Gde moya chyornaya shapka?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Where's my black hat?",
+          "Where is my black hat?"
+        ]
+      }
+    },
+    {
+      "s": "Сколько стоит это пальто?",
+      "tok": [],
+      "r": "Skolko stoit eto palto?",
+      "alt": [],
+      "t": {
+        "en": [
+          "How much is this coat?",
+          "How much does this coat cost?"
+        ]
+      }
+    },
+    {
+      "s": "Это пальто очень тёплое.",
+      "tok": [],
+      "r": "Eto palto ochen tyoploe.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This coat is very warm.",
+          "This coat is really warm."
+        ]
+      }
+    },
+    {
+      "s": "Брюки чёрные.",
+      "tok": [],
+      "r": "Bryuki chyornye.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The trousers are black.",
+          "The pants are black."
+        ]
+      }
+    },
+    {
+      "s": "Какой шарф ты хочешь?",
+      "tok": [],
+      "r": "Kakoy sharf ty khochesh?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Which scarf do you want?",
+          "What scarf would you like?"
+        ]
+      }
+    },
+    {
+      "s": "Я хочу красный шарф.",
+      "tok": [],
+      "r": "Ya khochu krasnyy sharf.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'd like a red scarf.",
+          "I want the red scarf."
+        ]
+      }
+    },
+    {
+      "s": "Сегодня холодно и идёт снег.",
+      "tok": [],
+      "r": "Segodnya kholodno i idyot sneg.",
+      "alt": [],
+      "t": {
+        "en": [
+          "It's cold today and it's snowing.",
+          "Today it's cold and snowing."
+        ]
+      }
+    },
+    {
+      "s": "Платье синее.",
+      "tok": [],
+      "r": "Plate sinee.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The dress is blue."
+        ]
+      }
+    },
+    {
+      "s": "Шапка тоже белая.",
+      "tok": [],
+      "r": "Shapka tozhe belaya.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The hat is white too.",
+          "The hat is also white."
+        ]
+      }
+    },
+    {
+      "s": "Это мой новый шарф.",
+      "tok": [],
+      "r": "Eto moy novyy sharf.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This is my new scarf.",
+          "That's my new scarf."
+        ]
+      }
+    },
+    {"s": "Какого цвета твоя шапка?", "tok": [], "r": "Kakogo tsveta tvoya shapka?", "alt": [], "t": {"en": ["What colour is your hat?", "What color is your hat?"]}},
+    {"s": "Моя шапка жёлтая.", "tok": [], "r": "Moya shapka zhyoltaya.", "alt": [], "t": {"en": ["My hat is yellow."]}},
+    {"s": "На улице мороз.", "tok": [], "r": "Na ulitse moroz.", "alt": [], "t": {"en": ["It's freezing outside.", "There's a frost outside."]}},
+    {"s": "Сегодня пасмурно и прохладно.", "tok": [], "r": "Segodnya pasmurno i prokhladno.", "alt": [], "t": {"en": ["It's cloudy and cool today.", "Today it's overcast and chilly."]}},
+    {"s": "Возьми зонт!", "tok": [], "r": "Vozmi zont!", "alt": [], "t": {"en": ["Take an umbrella!", "Take your umbrella!"]}},
+    {"s": "Я ношу очки.", "tok": [], "r": "Ya noshu ochki.", "alt": [], "t": {"en": ["I wear glasses."]}},
+    {"s": "Надень шарф, на улице холодно.", "tok": [], "r": "Naden sharf, na ulitse kholodno.", "alt": [], "t": {"en": ["Put on a scarf, it's cold outside.", "Put your scarf on, it's cold out."]}},
+    {"s": "Это платье тебе идёт.", "tok": [], "r": "Eto plate tebe idyot.", "alt": [], "t": {"en": ["This dress suits you.", "That dress looks good on you."]}},
+    {"s": "Мне нужны тёплые перчатки.", "tok": [], "r": "Mne nuzhny tyoplye perchatki.", "alt": [], "t": {"en": ["I need warm gloves."]}},
+    {"s": "Летом я ношу шорты и футболку.", "tok": [], "r": "Letom ya noshu shorty i futbolku.", "alt": [], "t": {"en": ["In summer I wear shorts and a T-shirt."]}},
+    {"s": "У тебя красивые сапоги.", "tok": [], "r": "U tebya krasivye sapogi.", "alt": [], "t": {"en": ["You have beautiful boots.", "Your boots are nice."]}},
+    {"s": "Это пальто слишком длинное.", "tok": [], "r": "Eto palto slishkom dlinnoe.", "alt": [], "t": {"en": ["This coat is too long."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Shopping for a cold day"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Здравствуйте! Что вы хотите?",
+        "tok": [],
+        "r": "Zdravstvuyte! Chto vy khotite?",
+        "t": {
+          "en": "Hello! What would you like?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Здравствуйте! Сегодня очень холодно. Я хочу шапку и шарф.",
+        "tok": [],
+        "r": "Zdravstvuyte! Segodnya ochen kholodno. Ya khochu shapku i sharf.",
+        "t": {
+          "en": "Hello! It's very cold today. I'd like a hat and a scarf."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Вот белая шапка. А шарф какой?",
+        "tok": [],
+        "r": "Vot belaya shapka. A sharf kakoy?",
+        "t": {
+          "en": "Here's a white hat. And what kind of scarf?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Красный, пожалуйста.",
+        "tok": [],
+        "r": "Krasnyy, pozhaluysta.",
+        "t": {
+          "en": "A red one, please."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Вот красный шарф. Это всё?",
+        "tok": [],
+        "r": "Vot krasnyy sharf. Eto vsyo?",
+        "t": {
+          "en": "Here's a red scarf. Is that all?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Да. Сколько это стоит?",
+        "tok": [],
+        "r": "Da. Skolko eto stoit?",
+        "t": {
+          "en": "Yes. How much is it?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Шапка и шарф – две тысячи рублей.",
+        "tok": [],
+        "r": "Shapka i sharf – dve tysyachi rubley.",
+        "t": {
+          "en": "The hat and the scarf are two thousand roubles."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Вот, пожалуйста. Спасибо! До свидания!",
+        "tok": [],
+        "r": "Vot, pozhaluysta. Spasibo! Do svidaniya!",
+        "t": {
+          "en": "Here you are. Thank you! Goodbye!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What's the weather like?"
+        },
+        "opts": {
+          "en": [
+            "very cold",
+            "warm",
+            "rainy"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What colour is the scarf?"
+        },
+        "opts": {
+          "en": [
+            "white",
+            "red",
+            "blue"
+          ]
+        },
+        "a": 1
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "A warm scarf"},
+    "lines": [
+      {"who": "text", "s": "Утром мама смотрит в окно: на улице снег.", "tok": [], "r": "Utrom mama smotrit v okno: na ulitse sneg.", "t": {"en": "In the morning Mum looks out of the window: there's snow outside."}},
+      {"who": "text", "s": "– Сегодня холодно! Надень шапку, шарф и перчатки.", "tok": [], "r": "– Segodnya kholodno! Naden shapku, sharf i perchatki.", "t": {"en": "\"It's cold today! Put on your hat, scarf and gloves.\""}},
+      {"who": "text", "s": "Я надеваю тёплое пальто, сапоги, шапку и красный шарф.", "tok": [], "r": "Ya nadevayu tyoploe palto, sapogi, shapku i krasnyy sharf.", "t": {"en": "I put on my warm coat, boots, hat and red scarf."}},
+      {"who": "text", "s": "А днём тепло, и на улице лужи.", "tok": [], "r": "A dnyom teplo, i na ulitse luzhi.", "t": {"en": "But in the afternoon it's warm, and there are puddles outside."}},
+      {"who": "text", "s": "Мой друг Петя гуляет в майке и в кепке.", "tok": [], "r": "Moy drug Petya gulyaet v mayke i v kepke.", "t": {"en": "My friend Petya is out in a vest top and a cap."}},
+      {"who": "text", "s": "– Тебе не холодно? – Нет, сегодня тепло!", "tok": [], "r": "– Tebe ne kholodno? – Net, segodnya teplo!", "t": {"en": "\"Aren't you cold?\" \"No, it's warm today!\""}},
+      {"who": "text", "s": "А мне в пальто слишком тепло.", "tok": [], "r": "A mne v palto slishkom teplo.", "t": {"en": "And I'm much too warm in my coat."}},
+      {"who": "text", "s": "А вечером мороз и снег.", "tok": [], "r": "A vecherom moroz i sneg.", "t": {"en": "And in the evening it's frosty and snowing."}},
+      {"who": "text", "s": "Сейчас Петя хочет мой шарф!", "tok": [], "r": "Seychas Petya khochet moy sharf!", "t": {"en": "Now Petya wants my scarf!"}}
+    ],
+    "questions": [
+      {"q": {"en": "What is Petya wearing in the afternoon?"}, "opts": {"en": ["A coat and a hat", "A vest top and a cap", "A raincoat"]}, "a": 1},
+      {"q": {"en": "What does Petya want in the evening?"}, "opts": {"en": ["An umbrella", "My scarf", "Ice cream"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u9s1", "words": ["krasnyy", "siniy", "tyomno_siniy", "goluboy", "belyy", "chyornyy", "zelyonyy", "oranzhevyy", "fioletovyy", "bezhevyy", "zolotoy", "serebryanyy", "raznotsvetnyy", "svetlyy", "tyomnyy", "yarkiy"], "grammar": ["adjectives"]},
+    {"key": "u9s2", "words": ["rubashka", "platye", "bryuki", "shorty", "kofta", "mayka", "tolstovka", "pidzhak", "zhilet", "kolgotki", "pizhama", "khalat", "kepka", "sandalii", "tapochki", "pugovitsa", "ochki", "nadevat", "mne_idyot", "novyy", "sherstyanoy", "kozhanyy", "nosit"], "grammar": []},
+    {"key": "u9s3", "words": ["pogoda", "na_ulitse", "kholodno", "teplo", "prokhladno", "pasmurno", "sneg", "luzha", "grom", "molniya", "zhara", "kholod", "moroz", "zont", "vzyat"], "grammar": ["weather"]},
+    {"key": "u9s4", "words": ["letom", "zimniy", "palto", "shuba", "pukhovik", "plashch", "shapka", "sharf", "platok", "varezhki", "perchatki", "sapogi", "snegovik", "sosulka", "lyogkiy", "slishkom", "tyoplyy", "tsvet", "zhyoltyy", "nadet", "krasivyy", "dlinnyy"], "grammar": []}
+  ]
+}

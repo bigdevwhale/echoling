@@ -1,0 +1,606 @@
+{
+  "id": "u46",
+  "level": "C1",
+  "place": "museum",
+  "title": {"en": "What matters", "ru": "Что для нас важно"},
+  "words": [
+    {"id": "zhexue", "w": "哲学", "r": "zhéxué", "k": "", "g": "", "t": {"en": ["philosophy"], "ru": ["философия"]}, "pic": ""},
+    {"id": "jiazhiguan", "w": "价值观", "r": "jiàzhíguān", "k": "", "g": "", "t": {"en": ["values", "value system"], "ru": ["ценности", "система ценностей"]}, "pic": ""},
+    {"id": "daode", "w": "道德", "r": "dàodé", "k": "", "g": "", "t": {"en": ["morality", "ethics", "moral"], "ru": ["мораль", "нравственность", "этика"]}, "pic": ""},
+    {"id": "rensheng", "w": "人生", "r": "rénshēng", "k": "", "g": "", "t": {"en": ["life (human)", "one's life"], "ru": ["жизнь (человеческая)", "судьба"]}, "pic": ""},
+    {"id": "xingfu", "w": "幸福", "r": "xìngfú", "k": "", "g": "", "t": {"en": ["happiness", "happy"], "ru": ["счастье", "счастливый"]}, "pic": "happy"},
+    {"id": "ziyou", "w": "自由", "r": "zìyóu", "k": "", "g": "", "t": {"en": ["freedom", "free"], "ru": ["свобода", "свободный"]}, "pic": ""},
+    {"id": "zhenli", "w": "真理", "r": "zhēnlǐ", "k": "", "g": "", "t": {"en": ["truth"], "ru": ["истина"]}, "pic": ""},
+    {"id": "shanliang", "w": "善良", "r": "shànliáng", "k": "", "g": "", "t": {"en": ["kind", "kind-hearted", "kindness"], "ru": ["добрый", "доброта"]}, "pic": ""},
+    {"id": "liangxin", "w": "良心", "r": "liángxīn", "k": "", "g": "", "t": {"en": ["conscience"], "ru": ["совесть"]}, "pic": ""},
+    {"id": "zunyan", "w": "尊严", "r": "zūnyán", "k": "", "g": "", "t": {"en": ["dignity"], "ru": ["достоинство"]}, "pic": ""},
+    {"id": "xinyang", "w": "信仰", "r": "xìnyǎng", "k": "", "g": "", "t": {"en": ["faith", "belief"], "ru": ["вера", "убеждения"]}, "pic": ""},
+    {"id": "mingyun", "w": "命运", "r": "mìngyùn", "k": "", "g": "", "t": {"en": ["fate", "destiny"], "ru": ["судьба", "рок"]}, "pic": ""},
+    {"id": "zhuiqiu", "w": "追求", "r": "zhuīqiú", "k": "", "g": "", "t": {"en": ["to pursue", "pursuit", "aspiration"], "ru": ["стремиться", "стремление", "добиваться"]}, "pic": ""},
+    {"id": "benzhi", "w": "本质", "r": "běnzhì", "k": "", "g": "", "t": {"en": ["essence", "nature"], "ru": ["суть", "сущность"]}, "pic": ""},
+    {"id": "cunzai", "w": "存在", "r": "cúnzài", "k": "", "g": "", "t": {"en": ["to exist", "existence"], "ru": ["существовать", "существование"]}, "pic": ""},
+    {"id": "xuanze", "w": "选择", "r": "xuǎnzé", "k": "", "g": "", "t": {"en": ["to choose", "choice"], "ru": ["выбирать", "выбор"]}, "pic": ""},
+    {"id": "ningke", "w": "宁可", "r": "nìngkě", "k": "", "g": "", "t": {"en": ["would rather"], "ru": ["лучше уж", "скорее… чем"]}, "pic": ""},
+    {"id": "mingli", "w": "名利", "r": "mínglì", "k": "", "g": "", "t": {"en": ["fame and fortune"], "ru": ["слава и богатство"]}, "pic": ""},
+    {"id": "zhi_zu_chang_le", "w": "知足常乐", "r": "zhī zú cháng lè", "k": "", "g": "", "t": {"en": ["contentment brings happiness"], "ru": ["довольствуйся малым – и будешь счастлив"]}, "pic": ""},
+    {"id": "she_ji_wei_ren", "w": "舍己为人", "r": "shě jǐ wèi rén", "k": "", "g": "", "t": {"en": ["self-sacrifice for others"], "ru": ["самопожертвование", "жертвовать собой ради других"]}, "pic": ""},
+    {"id": "shi_shi_qiu_shi", "w": "实事求是", "r": "shí shì qiú shì", "k": "", "g": "", "t": {"en": ["to be realistic", "to seek truth from facts"], "ru": ["исходить из фактов", "трезво смотреть на вещи"]}, "pic": ""},
+    {"id": "san_si_er_hou_xing", "w": "三思而后行", "r": "sān sī ér hòu xíng", "k": "", "g": "", "t": {"en": ["look before you leap", "think twice before acting"], "ru": ["семь раз отмерь – один отрежь"]}, "pic": ""},
+    {"id": "ji_suo_bu_yu", "w": "己所不欲，勿施于人", "r": "jǐ suǒ bú yù, wù shī yú rén", "k": "", "g": "", "t": {"en": ["do not do to others what you would not want done to you"], "ru": ["не делай другим того, чего не желаешь себе"]}, "pic": ""},
+    {"id": "lixing", "w": "理性", "r": "lǐxìng", "k": "", "g": "", "t": {"en": ["reason", "rational"], "ru": ["разум", "рациональный"]}, "pic": ""},
+    {"id": "ganxing", "w": "感性", "r": "gǎnxìng", "k": "", "g": "", "t": {"en": ["emotional", "sensibility"], "ru": ["чувственный", "эмоциональный"]}, "pic": ""},
+    {"id": "gainian", "w": "概念", "r": "gàiniàn", "k": "", "g": "", "t": {"en": ["concept"], "ru": ["понятие", "концепция"]}, "pic": ""},
+    {"id": "meide", "w": "美德", "r": "měidé", "k": "", "g": "", "t": {"en": ["virtue"], "ru": ["добродетель"]}, "pic": ""},
+    {"id": "zuie", "w": "罪恶", "r": "zuì'è", "k": "", "g": "", "t": {"en": ["evil", "sin", "crime"], "ru": ["зло", "грех", "преступление"]}, "pic": ""},
+    {"id": "xiee", "w": "邪恶", "r": "xié'è", "k": "", "g": "", "t": {"en": ["evil", "wicked"], "ru": ["злой", "порочный"]}, "pic": ""},
+    {"id": "zerengan", "w": "责任感", "r": "zérèngǎn", "k": "", "g": "", "t": {"en": ["sense of responsibility"], "ru": ["чувство ответственности"]}, "pic": ""},
+    {"id": "liangzhi", "w": "良知", "r": "liángzhī", "k": "", "g": "", "t": {"en": ["moral sense", "conscience"], "ru": ["нравственное чутьё", "совесть"]}, "pic": ""},
+    {"id": "yuwang", "w": "欲望", "r": "yùwàng", "k": "", "g": "", "t": {"en": ["desire", "craving"], "ru": ["желание", "вожделение"]}, "pic": ""},
+    {"id": "kunan", "w": "苦难", "r": "kǔnàn", "k": "", "g": "", "t": {"en": ["suffering", "hardship"], "ru": ["страдания", "лишения"]}, "pic": ""},
+    {"id": "siwang", "w": "死亡", "r": "sǐwáng", "k": "", "g": "", "t": {"en": ["death"], "ru": ["смерть"]}, "pic": "funeral"},
+    {"id": "duanzan", "w": "短暂", "r": "duǎnzàn", "k": "", "g": "", "t": {"en": ["brief", "fleeting"], "ru": ["краткий", "мимолётный"]}, "pic": ""},
+    {"id": "wuchang", "w": "无常", "r": "wúcháng", "k": "", "g": "", "t": {"en": ["impermanence", "transient"], "ru": ["непостоянство", "бренность"]}, "pic": ""},
+    {"id": "xuwu", "w": "虚无", "r": "xūwú", "k": "", "g": "", "t": {"en": ["nothingness", "void"], "ru": ["пустота", "небытие"]}, "pic": ""},
+    {"id": "huangmiu", "w": "荒谬", "r": "huāngmiù", "k": "", "g": "", "t": {"en": ["absurd", "preposterous"], "ru": ["абсурдный", "нелепый"]}, "pic": ""},
+    {"id": "bianzheng", "w": "辩证", "r": "biànzhèng", "k": "", "g": "", "t": {"en": ["dialectical"], "ru": ["диалектический"]}, "pic": ""},
+    {"id": "tuili", "w": "推理", "r": "tuīlǐ", "k": "", "g": "", "t": {"en": ["reasoning", "inference"], "ru": ["рассуждение", "умозаключение"]}, "pic": ""},
+    {"id": "fansi", "w": "反思", "r": "fǎnsī", "k": "", "g": "", "t": {"en": ["to reflect on", "reflection"], "ru": ["переосмыслить", "осмысление"]}, "pic": ""},
+    {"id": "lingwu", "w": "领悟", "r": "lǐngwù", "k": "", "g": "", "t": {"en": ["to grasp", "to come to understand"], "ru": ["постичь", "осознать"]}, "pic": ""},
+    {"id": "juewu", "w": "觉悟", "r": "juéwù", "k": "", "g": "", "t": {"en": ["awareness", "enlightenment"], "ru": ["осознанность", "прозрение"]}, "pic": ""},
+    {"id": "zhihui", "w": "智慧", "r": "zhìhuì", "k": "", "g": "", "t": {"en": ["wisdom"], "ru": ["мудрость"]}, "pic": ""},
+    {"id": "wuzhi_ignorance", "w": "无知", "r": "wúzhī", "k": "", "g": "", "t": {"en": ["ignorant", "ignorance"], "ru": ["невежественный", "невежество"]}, "pic": ""},
+    {"id": "juedui", "w": "绝对", "r": "juéduì", "k": "", "g": "", "t": {"en": ["absolute", "absolutely"], "ru": ["абсолютный", "абсолютно"]}, "pic": ""},
+    {"id": "geti", "w": "个体", "r": "gètǐ", "k": "", "g": "", "t": {"en": ["individual"], "ru": ["индивид", "личность"]}, "pic": ""},
+    {"id": "shehui_qiyue", "w": "社会契约", "r": "shèhuì qìyuē", "k": "", "g": "", "t": {"en": ["social contract"], "ru": ["общественный договор"]}, "pic": ""},
+    {"id": "liji", "w": "利己", "r": "lìjǐ", "k": "", "g": "", "t": {"en": ["self-interested", "egoistic"], "ru": ["эгоистичный", "своекорыстный"]}, "pic": ""},
+    {"id": "lita", "w": "利他", "r": "lìtā", "k": "", "g": "", "t": {"en": ["altruistic"], "ru": ["альтруистичный"]}, "pic": ""},
+    {"id": "wusi", "w": "无私", "r": "wúsī", "k": "", "g": "", "t": {"en": ["selfless"], "ru": ["бескорыстный", "самоотверженный"]}, "pic": ""},
+    {"id": "tanlan", "w": "贪婪", "r": "tānlán", "k": "", "g": "", "t": {"en": ["greedy", "greed"], "ru": ["жадный", "алчность"]}, "pic": ""},
+    {"id": "kezhi", "w": "克制", "r": "kèzhì", "k": "", "g": "", "t": {"en": ["to restrain oneself", "self-control"], "ru": ["сдерживаться", "самообладание"]}, "pic": ""},
+    {"id": "xiuyang", "w": "修养", "r": "xiūyǎng", "k": "", "g": "", "t": {"en": ["self-cultivation", "good breeding"], "ru": ["воспитанность", "самосовершенствование"]}, "pic": ""},
+    {"id": "pinde", "w": "品德", "r": "pǐndé", "k": "", "g": "", "t": {"en": ["moral character"], "ru": ["нравственные качества"]}, "pic": ""},
+    {"id": "renge", "w": "人格", "r": "réngé", "k": "", "g": "", "t": {"en": ["personality", "character", "dignity"], "ru": ["личность", "достоинство"]}, "pic": ""},
+    {"id": "renxing", "w": "人性", "r": "rénxìng", "k": "", "g": "", "t": {"en": ["human nature", "humanity"], "ru": ["человеческая природа", "человечность"]}, "pic": ""},
+    {"id": "benxing", "w": "本性", "r": "běnxìng", "k": "", "g": "", "t": {"en": ["inherent nature"], "ru": ["природа", "натура"]}, "pic": ""},
+    {"id": "shane", "w": "善恶", "r": "shàn'è", "k": "", "g": "", "t": {"en": ["good and evil"], "ru": ["добро и зло"]}, "pic": ""},
+    {"id": "shifei", "w": "是非", "r": "shìfēi", "k": "", "g": "", "t": {"en": ["right and wrong"], "ru": ["хорошее и дурное", "что правильно, а что нет"]}, "pic": ""},
+    {"id": "zhunze", "w": "准则", "r": "zhǔnzé", "k": "", "g": "", "t": {"en": ["norm", "code of conduct"], "ru": ["норма", "принцип поведения"]}, "pic": ""},
+    {"id": "guifan", "w": "规范", "r": "guīfàn", "k": "", "g": "", "t": {"en": ["norm", "standard"], "ru": ["норма", "стандарт"]}, "pic": ""},
+    {"id": "kuanshu", "w": "宽恕", "r": "kuānshù", "k": "", "g": "", "t": {"en": ["to forgive", "forgiveness"], "ru": ["прощать", "прощение"]}, "pic": ""},
+    {"id": "chanhui", "w": "忏悔", "r": "chànhuǐ", "k": "", "g": "", "t": {"en": ["to repent", "confession"], "ru": ["каяться", "покаяние"]}, "pic": ""},
+    {"id": "jiushu", "w": "救赎", "r": "jiùshú", "k": "", "g": "", "t": {"en": ["redemption"], "ru": ["искупление"]}, "pic": ""},
+    {"id": "xintu", "w": "信徒", "r": "xìntú", "k": "", "g": "", "t": {"en": ["believer", "follower"], "ru": ["верующий", "последователь"]}, "pic": ""},
+    {"id": "wushenlun", "w": "无神论", "r": "wúshénlùn", "k": "", "g": "", "t": {"en": ["atheism"], "ru": ["атеизм"]}, "pic": ""},
+    {"id": "shijieguan", "w": "世界观", "r": "shìjièguān", "k": "", "g": "", "t": {"en": ["worldview"], "ru": ["мировоззрение"]}, "pic": ""},
+    {"id": "renshengguan", "w": "人生观", "r": "rénshēngguān", "k": "", "g": "", "t": {"en": ["outlook on life"], "ru": ["взгляд на жизнь"]}, "pic": ""},
+    {"id": "weiwu_zhuyi", "w": "唯物主义", "r": "wéiwù zhǔyì", "k": "", "g": "", "t": {"en": ["materialism"], "ru": ["материализм"]}, "pic": ""},
+    {"id": "weixin_zhuyi", "w": "唯心主义", "r": "wéixīn zhǔyì", "k": "", "g": "", "t": {"en": ["idealism (philosophy)"], "ru": ["идеализм"]}, "pic": ""},
+    {"id": "rujia", "w": "儒家", "r": "Rújiā", "k": "", "g": "", "t": {"en": ["Confucianism", "the Confucian school"], "ru": ["конфуцианство"]}, "pic": ""},
+    {"id": "daojia", "w": "道家", "r": "Dàojiā", "k": "", "g": "", "t": {"en": ["Taoism", "the Taoist school"], "ru": ["даосизм"]}, "pic": ""},
+    {"id": "zhongyong", "w": "中庸", "r": "zhōngyōng", "k": "", "g": "", "t": {"en": ["the golden mean"], "ru": ["золотая середина"]}, "pic": ""},
+    {"id": "renai", "w": "仁爱", "r": "rén'ài", "k": "", "g": "", "t": {"en": ["benevolence", "kindness"], "ru": ["человеколюбие"]}, "pic": ""},
+    {"id": "tian_ren_he_yi", "w": "天人合一", "r": "tiān rén hé yī", "k": "", "g": "", "t": {"en": ["harmony of man and nature"], "ru": ["единство человека и природы"]}, "pic": ""},
+    {"id": "wuwei", "w": "无为", "r": "wúwéi", "k": "", "g": "", "t": {"en": ["non-action", "letting things take their course"], "ru": ["недеяние"]}, "pic": ""},
+    {"id": "ren_zhi_chang_qing", "w": "人之常情", "r": "rén zhī cháng qíng", "k": "", "g": "", "t": {"en": ["only human", "natural reaction"], "ru": ["это по-человечески понятно", "в порядке вещей"]}, "pic": ""},
+    {"id": "she_sheng_qu_yi", "w": "舍生取义", "r": "shě shēng qǔ yì", "k": "", "g": "", "t": {"en": ["to give one's life for what is right"], "ru": ["отдать жизнь за правое дело"]}, "pic": ""},
+    {"id": "jian_li_wang_yi", "w": "见利忘义", "r": "jiàn lì wàng yì", "k": "", "g": "", "t": {"en": ["to forget one's principles for profit"], "ru": ["ради выгоды забыть о совести"]}, "pic": ""},
+    {"id": "wen_xin_wu_kui", "w": "问心无愧", "r": "wèn xīn wú kuì", "k": "", "g": "", "t": {"en": ["to have a clear conscience"], "ru": ["совесть чиста"]}, "pic": ""},
+    {"id": "sui_bo_zhu_liu", "w": "随波逐流", "r": "suí bō zhú liú", "k": "", "g": "", "t": {"en": ["to drift with the current", "to follow the crowd"], "ru": ["плыть по течению"]}, "pic": ""},
+    {"id": "jianshou", "w": "坚守", "r": "jiānshǒu", "k": "", "g": "", "t": {"en": ["to hold fast to", "to stand firm"], "ru": ["твёрдо держаться", "отстаивать"]}, "pic": ""},
+    {"id": "weibei", "w": "违背", "r": "wéibèi", "k": "", "g": "", "t": {"en": ["to go against", "to violate"], "ru": ["идти против", "нарушать"]}, "pic": ""},
+    {"id": "zunxun", "w": "遵循", "r": "zūnxún", "k": "", "g": "", "t": {"en": ["to follow", "to abide by"], "ru": ["следовать", "придерживаться"]}, "pic": ""},
+    {"id": "keshou", "w": "恪守", "r": "kèshǒu", "k": "", "g": "", "t": {"en": ["to adhere strictly to"], "ru": ["неукоснительно соблюдать"]}, "pic": ""},
+    {"id": "bingchi", "w": "秉持", "r": "bǐngchí", "k": "", "g": "", "t": {"en": ["to uphold", "to hold to"], "ru": ["придерживаться", "отстаивать"]}, "pic": ""},
+    {"id": "fengxing", "w": "奉行", "r": "fèngxíng", "k": "", "g": "", "t": {"en": ["to practise", "to pursue (a principle)"], "ru": ["следовать (принципу)", "проводить"]}, "pic": ""},
+    {"id": "chongshang", "w": "崇尚", "r": "chóngshàng", "k": "", "g": "", "t": {"en": ["to value highly", "to advocate"], "ru": ["превозносить", "ценить"]}, "pic": ""},
+    {"id": "tuichong", "w": "推崇", "r": "tuīchóng", "k": "", "g": "", "t": {"en": ["to hold in high esteem"], "ru": ["высоко ставить", "чтить"]}, "pic": ""},
+    {"id": "bishi", "w": "鄙视", "r": "bǐshì", "k": "", "g": "", "t": {"en": ["to despise", "to look down on"], "ru": ["презирать"]}, "pic": ""},
+    {"id": "qushe", "w": "取舍", "r": "qǔshě", "k": "", "g": "", "t": {"en": ["choice", "trade-off"], "ru": ["выбор", "что оставить, а от чего отказаться"]}, "pic": ""},
+    {"id": "liangnan", "w": "两难", "r": "liǎngnán", "k": "", "g": "", "t": {"en": ["dilemma"], "ru": ["дилемма"]}, "pic": ""},
+    {"id": "jueze", "w": "抉择", "r": "juézé", "k": "", "g": "", "t": {"en": ["a hard choice", "decision"], "ru": ["непростой выбор", "решение"]}, "pic": ""},
+    {"id": "chuxin", "w": "初心", "r": "chūxīn", "k": "", "g": "", "t": {"en": ["original aspiration", "first intention"], "ru": ["изначальное стремление"]}, "pic": ""},
+    {"id": "shiming", "w": "使命", "r": "shǐmìng", "k": "", "g": "", "t": {"en": ["mission", "calling"], "ru": ["миссия", "предназначение"]}, "pic": ""},
+    {"id": "guisu", "w": "归宿", "r": "guīsù", "k": "", "g": "", "t": {"en": ["final home", "where one belongs"], "ru": ["пристанище", "итог"]}, "pic": ""},
+    {"id": "yizhi_will", "w": "意志", "r": "yìzhì", "k": "", "g": "", "t": {"en": ["will", "willpower"], "ru": ["воля"]}, "pic": ""},
+    {"id": "ziyou_yizhi", "w": "自由意志", "r": "zìyóu yìzhì", "k": "", "g": "", "t": {"en": ["free will"], "ru": ["свобода воли"]}, "pic": ""},
+    {"id": "suming", "w": "宿命", "r": "sùmìng", "k": "", "g": "", "t": {"en": ["fate", "predestination"], "ru": ["судьба", "предопределение"]}, "pic": ""},
+    {"id": "yinguo", "w": "因果", "r": "yīnguǒ", "k": "", "g": "", "t": {"en": ["cause and effect", "karma"], "ru": ["причина и следствие", "карма"]}, "pic": ""},
+    {"id": "cunzai_zhuyi", "w": "存在主义", "r": "cúnzài zhǔyì", "k": "", "g": "", "t": {"en": ["existentialism"], "ru": ["экзистенциализм"]}, "pic": ""},
+    {"id": "sibian", "w": "思辨", "r": "sībiàn", "k": "", "g": "", "t": {"en": ["speculative thinking"], "ru": ["умозрение", "отвлечённое рассуждение"]}, "pic": ""},
+    {"id": "beilun", "w": "悖论", "r": "bèilùn", "k": "", "g": "", "t": {"en": ["paradox"], "ru": ["парадокс"]}, "pic": ""},
+    {"id": "mingti", "w": "命题", "r": "mìngtí", "k": "", "g": "", "t": {"en": ["proposition"], "ru": ["суждение", "тезис"]}, "pic": ""},
+    {"id": "sixiangjia", "w": "思想家", "r": "sīxiǎngjiā", "k": "", "g": "", "t": {"en": ["thinker"], "ru": ["мыслитель"]}, "pic": ""},
+    {"id": "zhexuejia", "w": "哲学家", "r": "zhéxuéjiā", "k": "", "g": "", "t": {"en": ["philosopher"], "ru": ["философ"]}, "pic": ""},
+    {"id": "jingjie", "w": "境界", "r": "jìngjiè", "k": "", "g": "", "t": {"en": ["state of mind", "spiritual level"], "ru": ["уровень", "состояние духа"]}, "pic": ""},
+    {"id": "chaoyue", "w": "超越", "r": "chāoyuè", "k": "", "g": "", "t": {"en": ["to transcend", "to surpass"], "ru": ["превзойти", "выйти за пределы"]}, "pic": ""},
+    {"id": "wuyu", "w": "物欲", "r": "wùyù", "k": "", "g": "", "t": {"en": ["material desires"], "ru": ["жажда вещей", "материальные желания"]}, "pic": ""},
+    {"id": "danbo", "w": "淡泊", "r": "dànbó", "k": "", "g": "", "t": {"en": ["indifferent to fame and wealth"], "ru": ["равнодушный к славе и богатству"]}, "pic": ""},
+    {"id": "jingwei", "w": "敬畏", "r": "jìngwèi", "k": "", "g": "", "t": {"en": ["awe", "reverence"], "ru": ["благоговение", "трепет"]}, "pic": ""},
+    {"id": "qiancheng", "w": "虔诚", "r": "qiánchéng", "k": "", "g": "", "t": {"en": ["devout", "pious"], "ru": ["набожный", "искренний"]}, "pic": ""},
+    {"id": "chonggao", "w": "崇高", "r": "chónggāo", "k": "", "g": "", "t": {"en": ["lofty", "noble"], "ru": ["высокий", "благородный"]}, "pic": ""},
+    {"id": "beiwei", "w": "卑微", "r": "bēiwēi", "k": "", "g": "", "t": {"en": ["lowly", "humble"], "ru": ["ничтожный", "скромный"]}, "pic": ""},
+    {"id": "ren_ge_you_zhi", "w": "人各有志", "r": "rén gè yǒu zhì", "k": "", "g": "", "t": {"en": ["everyone has their own path"], "ru": ["у каждого своя дорога"]}, "pic": ""},
+    {"id": "fan_pu_gui_zhen", "w": "返璞归真", "r": "fǎn pú guī zhēn", "k": "", "g": "", "t": {"en": ["to return to simplicity"], "ru": ["вернуться к простоте"]}, "pic": ""},
+    {"id": "zhi_xing_he_yi", "w": "知行合一", "r": "zhī xíng hé yī", "k": "", "g": "", "t": {"en": ["unity of knowing and doing"], "ru": ["единство знания и действия"]}, "pic": ""},
+    {"id": "an_shen_li_ming", "w": "安身立命", "r": "ān shēn lì mìng", "k": "", "g": "", "t": {"en": ["to find one's place in life"], "ru": ["обрести своё место в жизни"]}, "pic": ""},
+    {"id": "shengsi", "w": "生死", "r": "shēngsǐ", "k": "", "g": "", "t": {"en": ["life and death"], "ru": ["жизнь и смерть"]}, "pic": ""},
+    {"id": "laishi", "w": "来世", "r": "láishì", "k": "", "g": "", "t": {"en": ["the next life", "afterlife"], "ru": ["загробная жизнь", "следующая жизнь"]}, "pic": ""},
+    {"id": "lunhui", "w": "轮回", "r": "lúnhuí", "k": "", "g": "", "t": {"en": ["reincarnation", "cycle of rebirth"], "ru": ["перерождение", "круговорот перерождений"]}, "pic": ""},
+    {"id": "li_yi", "w": "利益", "r": "lìyì", "k": "", "g": "", "t": {"en": ["interest", "benefit"], "ru": ["интерес", "выгода"]}, "pic": ""},
+    {"id": "daode_guan", "w": "道德观", "r": "dàodéguān", "k": "", "g": "", "t": {"en": ["moral outlook", "morals"], "ru": ["нравственные взгляды"]}, "pic": ""},
+    {"id": "shan_yi", "w": "善意", "r": "shànyì", "k": "", "g": "", "t": {"en": ["goodwill", "good intentions"], "ru": ["добрые намерения", "доброжелательность"]}, "pic": ""},
+    {"id": "e_yi", "w": "恶意", "r": "èyì", "k": "", "g": "", "t": {"en": ["malice", "ill will"], "ru": ["злой умысел", "злоба"]}, "pic": ""},
+    {"id": "xu_wei", "w": "虚伪", "r": "xūwěi", "k": "", "g": "", "t": {"en": ["hypocritical", "hypocrisy"], "ru": ["лицемерный", "лицемерие"]}, "pic": ""},
+    {"id": "zhengzhi_upright", "w": "正直", "r": "zhèngzhí", "k": "", "g": "", "t": {"en": ["upright", "honest"], "ru": ["честный", "прямой"]}, "pic": ""},
+    {"id": "xiuchi", "w": "羞耻", "r": "xiūchǐ", "k": "", "g": "", "t": {"en": ["shame", "sense of shame"], "ru": ["стыд"]}, "pic": ""},
+    {"id": "rongru", "w": "荣辱", "r": "róngrǔ", "k": "", "g": "", "t": {"en": ["honour and disgrace"], "ru": ["честь и позор"]}, "pic": ""},
+    {"id": "qijie", "w": "气节", "r": "qìjié", "k": "", "g": "", "t": {"en": ["moral integrity"], "ru": ["стойкость убеждений", "принципиальность"]}, "pic": ""},
+    {"id": "guqi", "w": "骨气", "r": "gǔqì", "k": "", "g": "", "t": {"en": ["backbone", "moral courage"], "ru": ["стержень", "чувство собственного достоинства"]}, "pic": ""},
+    {"id": "caoshou", "w": "操守", "r": "cāoshǒu", "k": "", "g": "", "t": {"en": ["personal integrity"], "ru": ["моральные устои"]}, "pic": ""},
+    {"id": "daoyi", "w": "道义", "r": "dàoyì", "k": "", "g": "", "t": {"en": ["morality and justice", "moral duty"], "ru": ["нравственный долг"]}, "pic": ""},
+    {"id": "tianli", "w": "天理", "r": "tiānlǐ", "k": "", "g": "", "t": {"en": ["natural justice", "heavenly principle"], "ru": ["высшая справедливость"]}, "pic": ""},
+    {"id": "xintiao", "w": "信条", "r": "xìntiáo", "k": "", "g": "", "t": {"en": ["creed", "tenet"], "ru": ["кредо", "жизненное правило"]}, "pic": ""},
+    {"id": "jiaotiao", "w": "教条", "r": "jiàotiáo", "k": "", "g": "", "t": {"en": ["dogma"], "ru": ["догма"]}, "pic": ""},
+    {"id": "jiaoyi_doctrine", "w": "教义", "r": "jiàoyì", "k": "", "g": "", "t": {"en": ["doctrine", "religious teaching"], "ru": ["вероучение", "доктрина"]}, "pic": ""},
+    {"id": "qimeng", "w": "启蒙", "r": "qǐméng", "k": "", "g": "", "t": {"en": ["enlightenment", "to enlighten"], "ru": ["просвещение"]}, "pic": ""},
+    {"id": "lixiang_zhuyi", "w": "理想主义", "r": "lǐxiǎng zhǔyì", "k": "", "g": "", "t": {"en": ["idealism"], "ru": ["идеализм"]}, "pic": ""},
+    {"id": "beiguan_zhuyi", "w": "悲观主义", "r": "bēiguān zhǔyì", "k": "", "g": "", "t": {"en": ["pessimism"], "ru": ["пессимизм"]}, "pic": ""},
+    {"id": "xiangle_zhuyi", "w": "享乐主义", "r": "xiǎnglè zhǔyì", "k": "", "g": "", "t": {"en": ["hedonism"], "ru": ["гедонизм"]}, "pic": ""},
+    {"id": "gongli_zhuyi", "w": "功利主义", "r": "gōnglì zhǔyì", "k": "", "g": "", "t": {"en": ["utilitarianism"], "ru": ["утилитаризм"]}, "pic": ""},
+    {"id": "geren_zhuyi", "w": "个人主义", "r": "gèrén zhǔyì", "k": "", "g": "", "t": {"en": ["individualism"], "ru": ["индивидуализм"]}, "pic": ""},
+    {"id": "xiangdui_zhuyi", "w": "相对主义", "r": "xiāngduì zhǔyì", "k": "", "g": "", "t": {"en": ["relativism"], "ru": ["релятивизм"]}, "pic": ""},
+    {"id": "huaiyilun", "w": "怀疑论", "r": "huáiyílùn", "k": "", "g": "", "t": {"en": ["scepticism"], "ru": ["скептицизм"]}, "pic": ""},
+    {"id": "xingershangxue", "w": "形而上学", "r": "xíng'érshàngxué", "k": "", "g": "", "t": {"en": ["metaphysics"], "ru": ["метафизика"]}, "pic": ""},
+    {"id": "renshilun", "w": "认识论", "r": "rènshilùn", "k": "", "g": "", "t": {"en": ["epistemology", "theory of knowledge"], "ru": ["теория познания"]}, "pic": ""},
+    {"id": "meixue", "w": "美学", "r": "měixué", "k": "", "g": "", "t": {"en": ["aesthetics"], "ru": ["эстетика"]}, "pic": ""},
+    {"id": "xudu", "w": "虚度", "r": "xūdù", "k": "", "g": "", "t": {"en": ["to waste (one's life or time)"], "ru": ["растрачивать впустую"]}, "pic": ""},
+    {"id": "xingwu", "w": "醒悟", "r": "xǐngwù", "k": "", "g": "", "t": {"en": ["to wake up to", "to come to one's senses"], "ru": ["прозреть", "образумиться"]}, "pic": ""},
+    {"id": "kanpo", "w": "看破", "r": "kànpò", "k": "", "g": "", "t": {"en": ["to see through", "to become disillusioned with"], "ru": ["разглядеть суть", "разочароваться в"]}, "pic": ""},
+    {"id": "zhizhuo", "w": "执着", "r": "zhízhuó", "k": "", "g": "", "t": {"en": ["persistent", "attached", "clinging"], "ru": ["упорный", "цепляющийся"]}, "pic": ""},
+    {"id": "zhizu", "w": "知足", "r": "zhīzú", "k": "", "g": "", "t": {"en": ["content with what one has"], "ru": ["довольный тем, что есть"]}, "pic": ""},
+    {"id": "shan_you_shan_bao", "w": "善有善报", "r": "shàn yǒu shàn bào", "k": "", "g": "", "t": {"en": ["good deeds are rewarded"], "ru": ["добро возвращается"]}, "pic": ""},
+    {"id": "ren_wu_wan_ren", "w": "人无完人", "r": "rén wú wán rén", "k": "", "g": "", "t": {"en": ["nobody is perfect"], "ru": ["идеальных людей не бывает"]}, "pic": ""},
+    {"id": "yi_de_bao_yuan", "w": "以德报怨", "r": "yǐ dé bào yuàn", "k": "", "g": "", "t": {"en": ["to repay evil with good"], "ru": ["платить добром за зло"]}, "pic": ""},
+    {"id": "junzi", "w": "君子", "r": "jūnzǐ", "k": "", "g": "", "t": {"en": ["man of honour", "gentleman"], "ru": ["благородный муж", "порядочный человек"]}, "pic": ""},
+    {"id": "xiaoren", "w": "小人", "r": "xiǎorén", "k": "", "g": "", "t": {"en": ["petty person", "scoundrel"], "ru": ["мелкий человек", "подлец"]}, "pic": ""},
+    {"id": "shiyong_zhuyi", "w": "实用主义", "r": "shíyòng zhǔyì", "k": "", "g": "", "t": {"en": ["pragmatism"], "ru": ["прагматизм"]}, "pic": ""},
+    {"id": "ting_2", "w": "挺", "r": "tǐng", "k": "", "g": "", "t": {"en": ["quite", "rather"], "ru": ["довольно", "вполне"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "yuqishuo_burushuo",
+      "title": {
+        "en": "Not so much A as B: 与其说…不如说…",
+        "ru": "Скорее не A, а B: 与其说…不如说…"
+      },
+      "note": {
+        "en": "与其说 A，不如说 B corrects a description: \"it's not so much A as B\". 与其说他聪明，不如说他努力 – \"he's not so much clever as hard-working\". Don't mix it up with 与其…不如… from the unit on money: that one compares two actions and recommends the second (与其在家等，不如自己去问). With 说 the pattern compares two ways of naming the same thing. It's typical of essays and thoughtful conversation.",
+        "ru": "与其说 A，不如说 B уточняет оценку: «скорее не A, а B». 与其说他聪明，不如说他努力 – «он не столько умный, сколько трудолюбивый». Не путай с 与其…不如… из урока о деньгах: там сравнивают два действия и советуют второе (与其在家等，不如自己去问). Со словом 说 конструкция сравнивает два способа назвать одно и то же. Это характерно для эссе и вдумчивого разговора."
+      },
+      "table": [
+        [
+          "与其说 A，不如说 B",
+          "скорее не A, а B"
+        ],
+        [
+          "与其 + action，不如 + action",
+          "чем …, лучше … (выбор действия)"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "与其说他聪明，不如说他比别人更努力。",
+          "t": {
+            "en": "He's not so much clever as more hard-working than others.",
+            "ru": "Он не столько умный, сколько трудолюбивее других."
+          }
+        },
+        {
+          "s": "这与其说是一个技术问题，不如说是一个道德问题。",
+          "t": {
+            "en": "This is less a technical question than a moral one.",
+            "ru": "Это скорее вопрос не технический, а нравственный."
+          }
+        },
+        {
+          "s": "与其说我们在选择工作，不如说是在选择一种生活。",
+          "t": {
+            "en": "We're not so much choosing a job as choosing a way of life.",
+            "ru": "Мы выбираем не столько работу, сколько образ жизни."
+          }
+        },
+        {
+          "s": "与其说这是命运，不如说是他自己的选择。",
+          "t": {
+            "en": "It's less fate than his own choice.",
+            "ru": "Это не столько судьба, сколько его собственный выбор."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "___说他聪明，不如说他努力。",
+          "a": "与其",
+          "opts": [
+            "与其",
+            "即使",
+            "尽管"
+          ],
+          "t": {
+            "en": "He's not so much clever as hard-working.",
+            "ru": "Он не столько умный, сколько трудолюбивый."
+          },
+          "why": {
+            "en": "not so much A as B → 与其说…不如说…",
+            "ru": "скорее не A, а B → 与其说…不如说…"
+          }
+        },
+        {
+          "s": "与其说他聪明，___说他努力。",
+          "a": "不如",
+          "opts": [
+            "不如",
+            "不过",
+            "不但"
+          ],
+          "t": {
+            "en": "He's not so much clever as hard-working.",
+            "ru": "Он не столько умный, сколько трудолюбивый."
+          },
+          "why": {
+            "en": "与其说 … 不如说 …",
+            "ru": "与其说 … 不如说 …"
+          }
+        },
+        {
+          "s": "这与其说是技术问题，不如说是___问题。",
+          "a": "道德",
+          "opts": [
+            "道德",
+            "善良",
+            "幸福"
+          ],
+          "t": {
+            "en": "This is less a technical question than a moral one.",
+            "ru": "Это скорее не технический вопрос, а нравственный."
+          },
+          "why": {
+            "en": "moral question → 道德问题",
+            "ru": "нравственный вопрос → 道德问题"
+          }
+        },
+        {
+          "s": "与其___是失败，不如说是一次宝贵的经验。",
+          "a": "说",
+          "opts": [
+            "说",
+            "讲",
+            "看"
+          ],
+          "t": {
+            "en": "It's less a failure than a valuable experience.",
+            "ru": "Это не столько провал, сколько ценный опыт."
+          },
+          "why": {
+            "en": "the pattern needs 说 → 与其说",
+            "ru": "в этой конструкции нужно 说 → 与其说"
+          }
+        },
+        {
+          "s": "与其在家等，___自己去问。",
+          "a": "不如",
+          "opts": [
+            "不如",
+            "不如说",
+            "而是"
+          ],
+          "t": {
+            "en": "Rather than wait at home, you'd better go and ask yourself.",
+            "ru": "Чем ждать дома, лучше самому сходить и спросить."
+          },
+          "why": {
+            "en": "choosing an action → 与其…不如 (no 说)",
+            "ru": "выбор действия → 与其…不如 (без 说)"
+          }
+        },
+        {
+          "s": "与其说这是命运，___说是他自己的选择。",
+          "a": "不如",
+          "opts": [
+            "不如",
+            "而且",
+            "并且"
+          ],
+          "t": {
+            "en": "It's less fate than his own choice.",
+            "ru": "Это не столько судьба, сколько его выбор."
+          },
+          "why": {
+            "en": "与其说 … 不如说 …",
+            "ru": "与其说 … 不如说 …"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ningke_ye",
+      "title": {
+        "en": "Would rather: 宁可…也不…, 宁可…也要…",
+        "ru": "Лучше уж…, чем…: 宁可…也不…, 宁可…也要…"
+      },
+      "note": {
+        "en": "宁可 A，也不 B: \"would rather A than B\" – you accept something unpleasant (A) to avoid something worse (B): 我宁可少赚点儿钱，也不做违反良心的事. 宁可 A，也要 B: \"even at the cost of A, I will B\": 她宁可早起一个小时，也要坚持跑步. So the first part is always the price you're willing to pay. 宁愿 means the same and is just as common.",
+        "ru": "宁可 A，也不 B: «лучше уж A, чем B» – соглашаешься на неприятное (A), лишь бы избежать худшего (B): 我宁可少赚点儿钱，也不做违反良心的事. 宁可 A，也要 B: «пусть даже A, но B обязательно»: 她宁可早起一个小时，也要坚持跑步. Первая часть – всегда цена, которую ты готов заплатить. 宁愿 значит то же самое и встречается так же часто."
+      },
+      "table": [
+        [
+          "宁可 A，也不 B",
+          "лучше уж A, чем B"
+        ],
+        [
+          "宁可 A，也要 B",
+          "пусть даже A, но B"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "我宁可少赚点儿钱，也不做违反良心的事。",
+          "t": {
+            "en": "I'd rather earn a bit less than do anything against my conscience.",
+            "ru": "Лучше буду меньше зарабатывать, чем пойду против совести."
+          }
+        },
+        {
+          "s": "他宁可饿着，也不向别人借钱。",
+          "t": {
+            "en": "He'd rather go hungry than borrow money from anyone.",
+            "ru": "Он лучше будет голодать, чем займёт у кого-то денег."
+          }
+        },
+        {
+          "s": "她宁可每天早起一个小时，也要坚持跑步。",
+          "t": {
+            "en": "She'd get up an hour earlier every day just to keep up her running.",
+            "ru": "Пусть приходится вставать на час раньше, но бегать она не бросает."
+          }
+        },
+        {
+          "s": "宁可慢一点儿，也不能出错。",
+          "t": {
+            "en": "Better slow than wrong.",
+            "ru": "Лучше медленнее, но без ошибок."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "我___少赚点儿钱，也不做违反良心的事。",
+          "a": "宁可",
+          "opts": [
+            "宁可",
+            "与其",
+            "即使"
+          ],
+          "t": {
+            "en": "I'd rather earn less than act against my conscience.",
+            "ru": "Лучше меньше зарабатывать, чем идти против совести."
+          },
+          "why": {
+            "en": "would rather → 宁可",
+            "ru": "лучше уж → 宁可"
+          }
+        },
+        {
+          "s": "他宁可饿着，___不向别人借钱。",
+          "a": "也",
+          "opts": [
+            "也",
+            "就",
+            "才"
+          ],
+          "t": {
+            "en": "He'd rather go hungry than borrow money.",
+            "ru": "Он лучше будет голодать, чем займёт денег."
+          },
+          "why": {
+            "en": "宁可 … 也不 …",
+            "ru": "宁可 … 也不 …"
+          }
+        },
+        {
+          "s": "她宁可早起一个小时，也___坚持跑步。",
+          "a": "要",
+          "opts": [
+            "要",
+            "不",
+            "没"
+          ],
+          "t": {
+            "en": "She gets up an hour earlier just to keep running.",
+            "ru": "Пусть на час раньше вставать, но бегать она будет."
+          },
+          "why": {
+            "en": "price paid for a goal → 宁可…也要…",
+            "ru": "цена ради цели → 宁可…也要…"
+          }
+        },
+        {
+          "s": "宁可慢一点儿，也不能___。",
+          "a": "出错",
+          "opts": [
+            "出错",
+            "出发",
+            "出生"
+          ],
+          "t": {
+            "en": "Better slow than wrong.",
+            "ru": "Лучше медленнее, но без ошибок."
+          },
+          "why": {
+            "en": "make a mistake → 出错",
+            "ru": "ошибиться → 出错"
+          }
+        },
+        {
+          "s": "我宁可一个人生活，也不___跟不喜欢的人结婚。",
+          "a": "愿意",
+          "opts": [
+            "愿意",
+            "可能",
+            "得"
+          ],
+          "t": {
+            "en": "I'd rather live alone than marry someone I don't love.",
+            "ru": "Лучше жить в одиночестве, чем с нелюбимым человеком."
+          },
+          "why": {
+            "en": "not willing → 不愿意",
+            "ru": "не хочу → 不愿意"
+          }
+        },
+        {
+          "s": "他___失去工作，也不肯说谎。",
+          "a": "宁可",
+          "opts": [
+            "宁可",
+            "与其",
+            "不但"
+          ],
+          "t": {
+            "en": "He'd rather lose his job than lie.",
+            "ru": "Он скорее потеряет работу, чем станет лгать."
+          },
+          "why": {
+            "en": "would rather → 宁可",
+            "ru": "скорее… чем → 宁可"
+          }
+        },
+        {
+          "s": "宁可___，也不要后悔。",
+          "a": "试一试",
+          "opts": [
+            "试一试",
+            "放弃",
+            "后悔"
+          ],
+          "t": {
+            "en": "Better to try than to regret.",
+            "ru": "Лучше попробовать, чем потом жалеть."
+          },
+          "why": {
+            "en": "the price comes first: try",
+            "ru": "в первой части – цена: попробовать"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {"s": "哲学讨论的是人生最基本的问题：我们为什么活着？", "tok": ["哲学", "讨论", "的", "是", "人生", "最", "基本", "的", "问题：", "我们", "为什么", "活着？"], "r": "Zhéxué tǎolùn de shì rénshēng zuì jīběn de wèntí: wǒmen wèi shénme huózhe?", "alt": [], "t": {"en": ["Philosophy deals with life's most basic question: why are we alive?"], "ru": ["Философия занимается самым главным вопросом жизни: зачем мы живём?"]}},
+    {"s": "每个人的价值观不同，对幸福的理解也不一样。", "tok": ["每", "个", "人", "的", "价值观", "不同，", "对", "幸福", "的", "理解", "也", "不", "一样。"], "r": "Měi ge rén de jiàzhíguān bùtóng, duì xìngfú de lǐjiě yě bù yíyàng.", "alt": [], "t": {"en": ["Everyone's values are different, and so is their idea of happiness."], "ru": ["У каждого свои ценности, и счастье все понимают по-своему."]}},
+    {"s": "有人追求名利，有人只想过平静的生活。", "tok": ["有人", "追求", "名利，", "有人", "只", "想", "过", "平静", "的", "生活。"], "r": "Yǒurén zhuīqiú mínglì, yǒurén zhǐ xiǎng guò píngjìng de shēnghuó.", "alt": [], "t": {"en": ["Some chase fame and fortune; others just want a quiet life."], "ru": ["Одни гонятся за славой и деньгами, другие хотят просто спокойной жизни."]}},
+    {"s": "自由不是想做什么就做什么，而是要对自己的选择负责。", "tok": ["自由", "不", "是", "想", "做", "什么", "就", "做", "什么，", "而是", "要", "对", "自己", "的", "选择", "负责。"], "r": "Zìyóu bú shì xiǎng zuò shénme jiù zuò shénme, érshì yào duì zìjǐ de xuǎnzé fùzé.", "alt": [], "t": {"en": ["Freedom isn't doing whatever you want – it's taking responsibility for your choices."], "ru": ["Свобода – это не делать что хочешь, а отвечать за свой выбор."]}},
+    {"s": "与其说他聪明，不如说他比别人更努力。", "tok": ["与其", "说", "他", "聪明，", "不如", "说", "他", "比", "别人", "更", "努力。"], "r": "Yǔqí shuō tā cōngming, bùrú shuō tā bǐ biérén gèng nǔlì.", "alt": [], "t": {"en": ["He's not so much clever as more hard-working than others."], "ru": ["Он не столько умный, сколько трудолюбивее других."]}},
+    {"s": "这与其说是技术问题，不如说是道德问题。", "tok": ["这", "与其", "说", "是", "技术", "问题，", "不如", "说", "是", "道德", "问题。"], "r": "Zhè yǔqí shuō shì jìshù wèntí, bùrú shuō shì dàodé wèntí.", "alt": [], "t": {"en": ["This is less a technical question than a moral one."], "ru": ["Это скорее вопрос не технический, а нравственный."]}},
+    {"s": "我宁可少赚点儿钱，也不做违反良心的事。", "tok": ["我", "宁可", "少", "赚", "点儿", "钱，", "也", "不", "做", "违反", "良心", "的", "事。"], "r": "Wǒ nìngkě shǎo zhuàn diǎnr qián, yě bú zuò wéifǎn liángxīn de shì.", "alt": [], "t": {"en": ["I'd rather earn a bit less than do anything against my conscience."], "ru": ["Лучше буду меньше зарабатывать, чем пойду против совести."]}},
+    {"s": "不管一个人多穷，他的尊严都应该得到尊重。", "tok": ["不管", "一", "个", "人", "多", "穷，", "他", "的", "尊严", "都", "应该", "得到", "尊重。"], "r": "Bùguǎn yí ge rén duō qióng, tā de zūnyán dōu yīnggāi dédào zūnzhòng.", "alt": [], "t": {"en": ["However poor a person is, their dignity deserves respect."], "ru": ["Каким бы бедным ни был человек, его достоинство нужно уважать."]}},
+    {"s": "有人相信命运，有人认为一切都靠自己。", "tok": ["有人", "相信", "命运，", "有人", "认为", "一切", "都", "靠", "自己。"], "r": "Yǒurén xiāngxìn mìngyùn, yǒurén rènwéi yíqiè dōu kào zìjǐ.", "alt": [], "t": {"en": ["Some believe in fate; others think everything is up to them."], "ru": ["Кто-то верит в судьбу, а кто-то считает, что всё зависит от него самого."]}},
+    {"s": "善良不是软弱，而是一种选择。", "tok": ["善良", "不", "是", "软弱，", "而是", "一", "种", "选择。"], "r": "Shànliáng bú shì ruǎnruò, érshì yì zhǒng xuǎnzé.", "alt": [], "t": {"en": ["Kindness isn't weakness – it's a choice."], "ru": ["Доброта – это не слабость, а выбор."]}},
+    {"s": "知足常乐的人不一定有钱，但往往过得更幸福。", "tok": ["知足常乐", "的", "人", "不", "一定", "有钱，", "但", "往往", "过", "得", "更", "幸福。"], "r": "Zhī zú cháng lè de rén bù yídìng yǒuqián, dàn wǎngwǎng guò de gèng xìngfú.", "alt": [], "t": {"en": ["People who are content with what they have aren't necessarily rich, but they tend to be happier."], "ru": ["Те, кто довольствуется малым, не обязательно богаты, но обычно живут счастливее."]}},
+    {"s": "他为了救落水的孩子牺牲了，大家都被他舍己为人的精神感动了。", "tok": ["他", "为了", "救", "落水", "的", "孩子", "牺牲", "了，", "大家", "都", "被", "他", "舍己为人", "的", "精神", "感动", "了。"], "r": "Tā wèile jiù luòshuǐ de háizi xīshēng le, dàjiā dōu bèi tā shě jǐ wèi rén de jīngshén gǎndòng le.", "alt": [], "t": {"en": ["He died saving a child who had fallen into the water, and everyone was moved by his self-sacrifice."], "ru": ["Он погиб, спасая тонувшего ребёнка, и его самопожертвование тронуло всех."]}},
+    {"s": "做研究要实事求是，不能只看对自己有利的数据。", "tok": ["做", "研究", "要", "实事求是，", "不能", "只", "看", "对", "自己", "有利", "的", "数据。"], "r": "Zuò yánjiū yào shí shì qiú shì, bù néng zhǐ kàn duì zìjǐ yǒulì de shùjù.", "alt": [], "t": {"en": ["Research has to be grounded in facts – you can't just look at the data that suit you."], "ru": ["В науке нужно исходить из фактов, а не выбирать только удобные данные."]}},
+    {"s": "己所不欲，勿施于人，这是很多文化都认同的道理。", "tok": ["己所不欲，", "勿施于人，", "这", "是", "很多", "文化", "都", "认同", "的", "道理。"], "r": "Jǐ suǒ bú yù, wù shī yú rén, zhè shì hěn duō wénhuà dōu rèntóng de dàoli.", "alt": [], "t": {"en": ["Do not do to others what you would not want done to you – a principle many cultures share."], "ru": ["Не делай другим того, чего не желаешь себе, – эту истину признают многие культуры."]}},
+    {"s": "这件事关系到你的将来，一定要三思而后行。", "tok": ["这", "件", "事", "关系到", "你", "的", "将来，", "一定", "要", "三思而后行。"], "r": "Zhè jiàn shì guānxì dào nǐ de jiānglái, yídìng yào sān sī ér hòu xíng.", "alt": [], "t": {"en": ["This affects your future, so think it over carefully before you act."], "ru": ["От этого зависит твоё будущее, так что семь раз отмерь, прежде чем решать."]}},
+    {"s": "真理往往掌握在少数人手里。", "tok": ["真理", "往往", "掌握", "在", "少数", "人", "手", "里。"], "r": "Zhēnlǐ wǎngwǎng zhǎngwò zài shǎoshù rén shǒu li.", "alt": [], "t": {"en": ["The truth is often held by a minority."], "ru": ["Истина часто бывает на стороне меньшинства."]}},
+    {"s": "很多人认为存在的就是合理的，我不这么看。", "tok": ["很多", "人", "认为", "存在", "的", "就是", "合理", "的，", "我", "不", "这么", "看。"], "r": "Hěn duō rén rènwéi cúnzài de jiùshì hélǐ de, wǒ bú zhème kàn.", "alt": [], "t": {"en": ["Many people think whatever exists is reasonable – I don't see it that way."], "ru": ["Многие считают, что всё существующее разумно, но я так не думаю."]}},
+    {"s": "我们看到的只是表面，事情的本质往往更复杂。", "tok": ["我们", "看到", "的", "只是", "表面，", "事情", "的", "本质", "往往", "更", "复杂。"], "r": "Wǒmen kàndào de zhǐshì biǎomiàn, shìqing de běnzhì wǎngwǎng gèng fùzá.", "alt": [], "t": {"en": ["What we see is only the surface – the essence of things is usually more complicated."], "ru": ["Мы видим только поверхность, а суть вещей обычно сложнее."]}},
+    {"s": "在他看来，理性比感性更可靠。", "tok": ["在", "他", "看来", "，", "理性", "比", "感性", "更", "可靠", "。"], "r": "Zài tā kànlái, lǐxìng bǐ gǎnxìng gèng kěkào.", "alt": [], "t": {"en": ["In his view, reason is more reliable than feeling."], "ru": ["По его мнению, разум надёжнее чувств."]}},
+    {"s": "很多宗教都相信人有灵魂，死亡并不是终点。", "tok": ["很多", "宗教", "都", "相信", "人", "有", "灵魂", "，", "死亡", "并", "不是", "终点", "。"], "r": "Hěn duō zōngjiào dōu xiāngxìn rén yǒu línghún, sǐwáng bìng bú shì zhōngdiǎn.", "alt": [], "t": {"en": ["Many religions believe people have a soul and death is not the end."], "ru": ["Многие религии верят, что у человека есть душа и смерть – это не конец."]}},
+    {"s": "物质生活越来越好，可是精神上的空虚却越来越明显。", "tok": ["物质", "生活", "越来越", "好", "，", "可是", "精神", "上", "的", "空虚", "却", "越来越", "明显", "。"], "r": "Wùzhì shēnghuó yuèlaiyuè hǎo, kěshì jīngshén shang de kōngxū què yuèlaiyuè míngxiǎn.", "alt": [], "t": {"en": ["Material life keeps getting better, yet the spiritual emptiness is ever more obvious."], "ru": ["Жить материально становится всё лучше, а душевная пустота всё заметнее."]}},
+    {"s": "公正和平等是一个社会最基本的原则。", "tok": ["公正", "和", "平等", "是", "一", "个", "社会", "最", "基本", "的", "原则", "。"], "r": "Gōngzhèng hé píngděng shì yí ge shèhuì zuì jīběn de yuánzé.", "alt": [], "t": {"en": ["Fairness and equality are the most basic principles of a society."], "ru": ["Справедливость и равенство – основные принципы любого общества."]}},
+    {"s": "他宁可失去工作，也不愿意违背自己的良知。", "tok": ["他", "宁可", "失去", "工作", "，", "也", "不", "愿意", "违背", "自己", "的", "良知", "。"], "r": "Tā nìngkě shīqù gōngzuò, yě bú yuànyì wéibèi zìjǐ de liángzhī.", "alt": [], "t": {"en": ["He would rather lose his job than go against his conscience."], "ru": ["Он скорее потеряет работу, чем пойдёт против совести."]}},
+    {"s": "这是一个道德两难：说真话会伤害朋友，说假话又违背原则。", "tok": ["这", "是", "一", "个", "道德", "两难", "：", "说", "真话", "会", "伤害", "朋友", "，", "说", "假话", "又", "违背", "原则", "。"], "r": "Zhè shì yí ge dàodé liǎngnán: shuō zhēnhuà huì shānghài péngyou, shuō jiǎhuà yòu wéibèi yuánzé.", "alt": [], "t": {"en": ["It's a moral dilemma: telling the truth would hurt a friend, but lying goes against my principles."], "ru": ["Это нравственная дилемма: правда ранит друга, а ложь противоречит моим принципам."]}},
+    {"s": "人生中最难的不是选择，而是取舍。", "tok": ["人生", "中", "最", "难", "的", "不是", "选择", "，", "而是", "取舍", "。"], "r": "Rénshēng zhōng zuì nán de bú shì xuǎnzé, ér shì qǔshě.", "alt": [], "t": {"en": ["The hardest thing in life is not choosing but giving something up."], "ru": ["Самое трудное в жизни – не выбрать, а от чего-то отказаться."]}},
+    {"s": "我们衡量一个人，不应该只看他有多少钱。", "tok": ["我们", "衡量", "一", "个", "人", "，", "不", "应该", "只", "看", "他", "有", "多少", "钱", "。"], "r": "Wǒmen héngliáng yí ge rén, bù yīnggāi zhǐ kàn tā yǒu duōshao qián.", "alt": [], "t": {"en": ["When we judge a person, we shouldn't only look at how much money they have."], "ru": ["Судить о человеке только по тому, сколько у него денег, нельзя."]}},
+    {"s": "你认为人的本性是善还是恶？", "tok": ["你", "认为", "人", "的", "本性", "是", "善", "还是", "恶", "？"], "r": "Nǐ rènwéi rén de běnxìng shì shàn háishi è?", "alt": [], "t": {"en": ["Do you think human nature is good or evil?"], "ru": ["Как ты думаешь, человек по природе добр или зол?"]}},
+    {"s": "儒家强调仁爱和中庸，道家则崇尚自然和无为。", "tok": ["儒家", "强调", "仁爱", "和", "中庸", "，", "道家", "则", "崇尚", "自然", "和", "无为", "。"], "r": "Rújiā qiángdiào rén'ài hé zhōngyōng, Dàojiā zé chóngshàng zìrán hé wúwéi.", "alt": [], "t": {"en": ["Confucianism stresses benevolence and the golden mean, while Taoism values nature and non-action."], "ru": ["Конфуцианство делает упор на человеколюбие и золотую середину, а даосизм превозносит естественность и недеяние."]}},
+    {"s": "只要问心无愧，别人怎么说都无所谓。", "tok": ["只要", "问心无愧", "，", "别人", "怎么", "说", "都", "无所谓", "。"], "r": "Zhǐyào wèn xīn wú kuì, biérén zěnme shuō dōu wúsuǒwèi.", "alt": [], "t": {"en": ["As long as your conscience is clear, it doesn't matter what others say."], "ru": ["Если совесть чиста, неважно, что говорят другие."]}},
+    {"s": "丢了那份工作也许是塞翁失马，你现在有时间做自己喜欢的事了。", "tok": ["丢", "了", "那", "份", "工作", "也许", "是", "塞翁失马", "，", "你", "现在", "有", "时间", "做", "自己", "喜欢", "的", "事", "了", "。"], "r": "Diū le nà fèn gōngzuò yěxǔ shì sài wēng shī mǎ, nǐ xiànzài yǒu shíjiān zuò zìjǐ xǐhuan de shì le.", "alt": [], "t": {"en": ["Losing that job may be a blessing in disguise – now you have time to do what you love."], "ru": ["Может, и к лучшему, что ты потерял ту работу: теперь есть время на любимое дело."]}},
+    {"s": "他一辈子坚守诚信，从来没有见利忘义。", "tok": ["他", "一辈子", "坚守", "诚信", "，", "从来", "没有", "见利忘义", "。"], "r": "Tā yíbèizi jiānshǒu chéngxìn, cónglái méiyǒu jiàn lì wàng yì.", "alt": [], "t": {"en": ["All his life he held fast to honesty and never sold out his principles for profit."], "ru": ["Всю жизнь он оставался честным и ни разу не поступился совестью ради выгоды."]}},
+    {"s": "与其随波逐流，不如想清楚自己到底想要什么。", "tok": ["与其", "随波逐流", "，", "不如", "想", "清楚", "自己", "到底", "想要", "什么", "。"], "r": "Yǔqí suí bō zhú liú, bùrú xiǎng qīngchu zìjǐ dàodǐ xiǎng yào shénme.", "alt": [], "t": {"en": ["Rather than drift with the crowd, work out what you really want."], "ru": ["Чем плыть по течению, лучше понять, чего ты на самом деле хочешь."]}},
+    {"s": "有人说一切都是宿命，我却相信自由意志。", "tok": ["有", "人", "说", "一切", "都", "是", "宿命", "，", "我", "却", "相信", "自由", "意志", "。"], "r": "Yǒu rén shuō yíqiè dōu shì sùmìng, wǒ què xiāngxìn zìyóu yìzhì.", "alt": [], "t": {"en": ["Some say everything is fate, but I believe in free will."], "ru": ["Кто-то говорит, что всё предрешено, а я верю в свободу воли."]}},
+    {"s": "生命是短暂的，所以更要珍惜每一天。", "tok": ["生命", "是", "短暂", "的", "，", "所以", "更", "要", "珍惜", "每", "一", "天", "。"], "r": "Shēngmìng shì duǎnzàn de, suǒyǐ gèng yào zhēnxī měi yì tiān.", "alt": [], "t": {"en": ["Life is short, so we should treasure every day all the more."], "ru": ["Жизнь коротка, поэтому каждым днём нужно дорожить тем более."]}},
+    {"s": "佛教认为世间万物都是无常的。", "tok": ["佛教", "认为", "世间", "万物", "都", "是", "无常", "的", "。"], "r": "Fójiào rènwéi shìjiān wànwù dōu shì wúcháng de.", "alt": [], "t": {"en": ["Buddhism holds that everything in the world is impermanent."], "ru": ["Буддизм учит, что всё в мире непостоянно."]}},
+    {"s": "这个论证的前提本身就有问题，结论自然站不住。", "tok": ["这个", "论证", "的", "前提", "本身", "就", "有", "问题", "，", "结论", "自然", "站", "不", "住", "。"], "r": "Zhège lùnzhèng de qiántí běnshēn jiù yǒu wèntí, jiélùn zìrán zhàn bu zhù.", "alt": [], "t": {"en": ["The premise of this argument is itself flawed, so naturally the conclusion doesn't hold."], "ru": ["Сама предпосылка этого рассуждения неверна, так что и вывод, естественно, не выдерживает критики."]}},
+    {"s": "哲学的意义就在于敢于质疑大家认为理所当然的事情。", "tok": ["哲学", "的", "意义", "就", "在于", "敢于", "质疑", "大家", "认为", "理所当然", "的", "事情", "。"], "r": "Zhéxué de yìyì jiù zàiyú gǎnyú zhìyí dàjiā rènwéi lǐsuǒdāngrán de shìqing.", "alt": [], "t": {"en": ["The point of philosophy lies in daring to question what everyone takes for granted."], "ru": ["Смысл философии – в смелости усомниться в том, что все считают само собой разумеющимся."]}},
+    {"s": "美是主观的还是客观的？哲学家们争论了两千年。", "tok": ["美", "是", "主观", "的", "还是", "客观", "的", "？", "哲学家", "们", "争论", "了", "两千", "年", "。"], "r": "Měi shì zhǔguān de háishi kèguān de? Zhéxuéjiā men zhēnglùn le liǎngqiān nián.", "alt": [], "t": {"en": ["Is beauty subjective or objective? Philosophers have argued about it for two thousand years."], "ru": ["Красота субъективна или объективна? Философы спорят об этом две тысячи лет."]}},
+    {"s": "在他看来，没有绝对的真理，一切都是相对的。", "tok": ["在", "他", "看来", "，", "没有", "绝对", "的", "真理", "，", "一切", "都", "是", "相对", "的", "。"], "r": "Zài tā kànlái, méiyǒu juéduì de zhēnlǐ, yíqiè dōu shì xiāngduì de.", "alt": [], "t": {"en": ["In his view there is no absolute truth – everything is relative."], "ru": ["По его мнению, абсолютной истины нет, всё относительно."]}},
+    {"s": "个体的利益和集体的利益发生冲突时，该怎么权衡？", "tok": ["个体", "的", "利益", "和", "集体", "的", "利益", "发生", "冲突", "时", "，", "该", "怎么", "权衡", "？"], "r": "Gètǐ de lìyì hé jítǐ de lìyì fāshēng chōngtū shí, gāi zěnme quánhéng?", "alt": [], "t": {"en": ["When the interests of the individual clash with those of the group, how should we weigh them?"], "ru": ["Как быть, когда интересы личности расходятся с интересами коллектива?"]}},
+    {"s": "年纪越大，他越淡泊名利，也越豁达了。", "tok": ["年纪", "越", "大", "，", "他", "越", "淡泊", "名利", "，", "也", "越", "豁达", "了", "。"], "r": "Niánjì yuè dà, tā yuè dànbó mínglì, yě yuè huòdá le.", "alt": [], "t": {"en": ["The older he gets, the less he cares about fame and fortune, and the more easygoing he becomes."], "ru": ["С годами он всё равнодушнее к славе и деньгам и всё спокойнее смотрит на жизнь."]}},
+    {"s": "面对死亡，她表现得非常坦然。", "tok": ["面对", "死亡", "，", "她", "表现", "得", "非常", "坦然", "。"], "r": "Miànduì sǐwáng, tā biǎoxiàn de fēicháng tǎnrán.", "alt": [], "t": {"en": ["She faced death with great calm."], "ru": ["Перед лицом смерти она держалась удивительно спокойно."]}},
+    {"s": "虚荣心太强的人往往活在别人的眼光里。", "tok": ["虚荣心", "太", "强", "的", "人", "往往", "活", "在", "别人", "的", "眼光", "里", "。"], "r": "Xūróngxīn tài qiáng de rén wǎngwǎng huó zài biérén de yǎnguāng li.", "alt": [], "t": {"en": ["People who are too vain often live through other people's eyes."], "ru": ["Слишком тщеславные люди часто живут чужими оценками."]}},
+    {"s": "贪婪是无底洞，欲望永远也满足不了。", "tok": ["贪婪", "是", "无底洞", "，", "欲望", "永远", "也", "满足", "不", "了", "。"], "r": "Tānlán shì wúdǐdòng, yùwàng yǒngyuǎn yě mǎnzú bu liǎo.", "alt": [], "t": {"en": ["Greed is a bottomless pit – desire can never be satisfied."], "ru": ["Жадность – бездонная бочка, желания никогда не насытишь."]}},
+    {"s": "能克制自己的欲望，才是真正的自由。", "tok": ["能", "克制", "自己", "的", "欲望", "，", "才", "是", "真正", "的", "自由", "。"], "r": "Néng kèzhì zìjǐ de yùwàng, cái shì zhēnzhèng de zìyóu.", "alt": [], "t": {"en": ["Being able to restrain your desires is what true freedom is."], "ru": ["Настоящая свобода – это умение обуздать свои желания."]}},
+    {"s": "宽恕别人，其实也是放过自己。", "tok": ["宽恕", "别人", "，", "其实", "也", "是", "放过", "自己", "。"], "r": "Kuānshù biérén, qíshí yě shì fàngguò zìjǐ.", "alt": [], "t": {"en": ["Forgiving others is really also letting yourself off the hook."], "ru": ["Прощая других, на самом деле отпускаешь и себя."]}},
+    {"s": "一个人有没有修养，看他怎么对待服务员就知道了。", "tok": ["一", "个", "人", "有", "没有", "修养", "，", "看", "他", "怎么", "对待", "服务员", "就", "知道", "了", "。"], "r": "Yí ge rén yǒu méiyǒu xiūyǎng, kàn tā zěnme duìdài fúwùyuán jiù zhīdào le.", "alt": [], "t": {"en": ["You can tell whether someone is well-bred by how they treat waiters."], "ru": ["Воспитан ли человек, видно по тому, как он обращается с официантами."]}},
+    {"s": "他嘴上说无私，做起来却处处利己，真虚伪。", "tok": ["他", "嘴上", "说", "无私", "，", "做", "起来", "却", "处处", "利己", "，", "真", "虚伪", "。"], "r": "Tā zuǐshang shuō wúsī, zuò qilai què chùchù lìjǐ, zhēn xūwěi.", "alt": [], "t": {"en": ["He talks about selflessness but always acts in his own interest – what a hypocrite."], "ru": ["На словах он бескорыстен, а на деле во всём ищет выгоду – сплошное лицемерие."]}},
+    {"s": "不管走多远，都不要忘记自己的初心。", "tok": ["不管", "走", "多", "远", "，", "都", "不", "要", "忘记", "自己", "的", "初心", "。"], "r": "Bùguǎn zǒu duō yuǎn, dōu bú yào wàngjì zìjǐ de chūxīn.", "alt": [], "t": {"en": ["No matter how far you go, don't forget why you started."], "ru": ["Как бы далеко ты ни зашёл, не забывай, ради чего начинал."]}},
+    {"s": "这些抽象的概念最好用具体的例子来解释。", "tok": ["这些", "抽象", "的", "概念", "最好", "用", "具体", "的", "例子", "来", "解释", "。"], "r": "Zhèxiē chōuxiàng de gàiniàn zuìhǎo yòng jùtǐ de lìzi lái jiěshì.", "alt": [], "t": {"en": ["These abstract concepts are best explained with concrete examples."], "ru": ["Такие отвлечённые понятия лучше объяснять на конкретных примерах."]}},
+    {"s": "他的想法并不肤浅，只是表达得太简单了。", "tok": ["他", "的", "想法", "并", "不", "肤浅", "，", "只是", "表达", "得", "太", "简单", "了", "。"], "r": "Tā de xiǎngfǎ bìng bù fūqiǎn, zhǐshì biǎodá de tài jiǎndān le.", "alt": [], "t": {"en": ["His ideas aren't shallow at all – he just expresses them too simply."], "ru": ["Мысли у него вовсе не поверхностные, просто он слишком упрощённо их излагает."]}},
+    {"s": "对大自然要有敬畏之心。", "tok": ["对", "大自然", "要", "有", "敬畏", "之", "心", "。"], "r": "Duì dàzìrán yào yǒu jìngwèi zhī xīn.", "alt": [], "t": {"en": ["We should hold nature in awe."], "ru": ["К природе нужно относиться с благоговением."]}},
+    {"s": "想去大城市闯一闯是人之常情，不必内疚。", "tok": ["想", "去", "大城市", "闯一闯", "是", "人之常情", "，", "不", "必", "内疚", "。"], "r": "Xiǎng qù dà chéngshì chuǎng yi chuǎng shì rén zhī cháng qíng, bú bì nèijiù.", "alt": [], "t": {"en": ["Wanting to try your luck in a big city is only natural – no need to feel guilty."], "ru": ["Хотеть попытать счастья в большом городе – это нормально, не стоит себя винить."]}},
+    {"s": "有人追求成功，有人只想安稳过日子，人各有志。", "tok": ["有", "人", "追求", "成功", "，", "有", "人", "只", "想", "安稳", "过", "日子", "，", "人各有志", "。"], "r": "Yǒu rén zhuīqiú chénggōng, yǒu rén zhǐ xiǎng ānwěn guò rìzi, rén gè yǒu zhì.", "alt": [], "t": {"en": ["Some chase success, some just want a quiet life – everyone has their own path."], "ru": ["Кто-то гонится за успехом, кто-то хочет просто спокойно жить – у каждого своя дорога."]}},
+    {"s": "知道道理容易，做到难，所以古人讲知行合一。", "tok": ["知道", "道理", "容易", "，", "做到", "难", "，", "所以", "古人", "讲", "知行合一", "。"], "r": "Zhīdào dàolǐ róngyì, zuòdào nán, suǒyǐ gǔrén jiǎng zhī xíng hé yī.", "alt": [], "t": {"en": ["Knowing what's right is easy, doing it is hard – that's why the ancients spoke of uniting knowledge and action."], "ru": ["Знать, как правильно, легко, а поступать так – трудно, поэтому древние и говорили о единстве знания и действия."]}},
+    {"s": "这不是偶然的，而是长期积累的必然结果。", "tok": ["这", "不是", "偶然", "的", "，", "而是", "长期", "积累", "的", "必然", "结果", "。"], "r": "Zhè bú shì ǒurán de, ér shì chángqī jīlěi de bìrán jiéguǒ.", "alt": [], "t": {"en": ["This is no accident but the inevitable result of years of accumulation."], "ru": ["Это не случайность, а закономерный итог долгой работы."]}}
+  ],
+  "dialog": {
+    "title": {"en": "What is happiness?", "ru": "Что такое счастье?"},
+    "lines": [
+      {"who": "local", "s": "这个展览挺特别的，墙上都是普通人写的卡片。", "tok": ["这", "个", "展览", "挺", "特别", "的，", "墙", "上", "都", "是", "普通", "人", "写", "的", "卡片。"], "r": "Zhè ge zhǎnlǎn tǐng tèbié de, qiáng shàng dōu shì pǔtōng rén xiě de kǎpiàn.", "t": {"en": "This exhibition is quite unusual – the walls are covered with cards written by ordinary people.", "ru": "Необычная выставка – все стены в открытках, которые написали обычные люди."}},
+      {"who": "pet", "s": "题目是：什么是幸福？你看这张：幸福就是每天跟家人一起吃晚饭。", "tok": ["题目", "是：", "什么", "是", "幸福？", "你", "看", "这", "张：", "幸福", "就是", "每天", "跟", "家人", "一起", "吃", "晚饭。"], "r": "Tímù shì: shénme shì xìngfú? Nǐ kàn zhè zhāng: xìngfú jiùshì měitiān gēn jiārén yìqǐ chī wǎnfàn.", "t": {"en": "The theme is \"What is happiness?\". Look at this one: happiness is having dinner with your family every day.", "ru": "Тема – «Что такое счастье?». Смотри, вот эта: счастье – это каждый день ужинать с семьёй."}},
+      {"who": "local", "s": "这张写的是：宁可穷一点儿，也要做自己喜欢的工作。", "tok": ["这", "张", "写", "的", "是：", "宁可", "穷", "一点儿，", "也", "要", "做", "自己", "喜欢", "的", "工作。"], "r": "Zhè zhāng xiě de shì: nìngkě qióng yìdiǎnr, yě yào zuò zìjǐ xǐhuan de gōngzuò.", "t": {"en": "This one says: better to be a bit poorer and do a job you love.", "ru": "А здесь написано: пусть денег будет меньше, зато работа любимая."}},
+      {"who": "pet", "s": "我挺理解他的。与其说这是关于钱的选择，不如说是关于自由的。", "tok": ["我", "挺", "理解", "他", "的。", "与其", "说", "这", "是", "关于", "钱", "的", "选择，", "不如", "说", "是", "关于", "自由", "的。"], "r": "Wǒ tǐng lǐjiě tā de. Yǔqí shuō zhè shì guānyú qián de xuǎnzé, bùrú shuō shì guānyú zìyóu de.", "t": {"en": "I understand him. It's not so much a choice about money as about freedom.", "ru": "Я его понимаю. Это выбор не столько про деньги, сколько про свободу."}},
+      {"who": "local", "s": "可是没有钱，哪儿来的自由？", "tok": ["可是", "没有", "钱，", "哪儿", "来", "的", "自由？"], "r": "Kěshì méiyǒu qián, nǎr lái de zìyóu?", "t": {"en": "But without money, where would the freedom come from?", "ru": "Но без денег откуда взяться свободе?"}},
+      {"who": "pet", "s": "这倒也是。那你呢？你觉得什么最重要？", "tok": ["这", "倒", "也是。", "那", "你", "呢？", "你", "觉得", "什么", "最", "重要？"], "r": "Zhè dào yěshì. Nà nǐ ne? Nǐ juéde shénme zuì zhòngyào?", "t": {"en": "Fair enough. What about you? What do you think matters most?", "ru": "Тоже верно. А ты? Что для тебя самое главное?"}},
+      {"who": "local", "s": "我觉得是良心。做事对得起自己的良心，晚上才睡得着。", "tok": ["我", "觉得", "是", "良心。", "做", "事", "对得起", "自己", "的", "良心，", "晚上", "才", "睡", "得", "着。"], "r": "Wǒ juéde shì liángxīn. Zuò shì duìdeqǐ zìjǐ de liángxīn, wǎnshang cái shuì de zháo.", "t": {"en": "Conscience, I think. If you act with a clear conscience, you can sleep at night.", "ru": "Совесть, наверное. Когда поступаешь по совести, ночью спится спокойно."}},
+      {"who": "pet", "s": "说得好。我奶奶常说知足常乐，她一辈子都过得很开心。", "tok": ["说", "得", "好。", "我", "奶奶", "常", "说", "知足常乐，", "她", "一辈子", "都", "过", "得", "很", "开心。"], "r": "Shuō de hǎo. Wǒ nǎinai cháng shuō zhī zú cháng lè, tā yíbèizi dōu guò de hěn kāixīn.", "t": {"en": "Well said. My grandma always says contentment brings happiness, and she's been happy all her life.", "ru": "Хорошо сказано. Моя бабушка любит говорить: довольствуйся малым – и будешь счастлив. И правда, всю жизнь прожила радостно."}},
+      {"who": "local", "s": "知足当然好，不过年轻人也应该有追求、有信仰吧？", "tok": ["知足", "当然", "好，", "不过", "年轻人", "也", "应该", "有", "追求、", "有", "信仰", "吧？"], "r": "Zhīzú dāngrán hǎo, búguò niánqīngrén yě yīnggāi yǒu zhuīqiú, yǒu xìnyǎng ba?", "t": {"en": "Being content is good, of course, but young people should have ambitions and something to believe in too, right?", "ru": "Довольствоваться малым – хорошо, но у молодых должны быть и стремления, и во что-то верить надо, разве нет?"}},
+      {"who": "pet", "s": "我看两者并不矛盾。可以有追求，也可以对现在的生活满意。", "tok": ["我", "看", "两", "者", "并", "不", "矛盾。", "可以", "有", "追求，", "也", "可以", "对", "现在", "的", "生活", "满意。"], "r": "Wǒ kàn liǎng zhě bìng bù máodùn. Kěyǐ yǒu zhuīqiú, yě kěyǐ duì xiànzài de shēnghuó mǎnyì.", "t": {"en": "I don't think the two contradict each other. You can have ambitions and still be happy with your life now.", "ru": "По-моему, одно другому не мешает. Можно к чему-то стремиться и при этом радоваться тому, что есть."}},
+      {"who": "local", "s": "有道理。我们也写一张吧，你写什么？", "tok": ["有", "道理。", "我们", "也", "写", "一", "张", "吧，", "你", "写", "什么？"], "r": "Yǒu dàoli. Wǒmen yě xiě yì zhāng ba, nǐ xiě shénme?", "t": {"en": "Good point. Let's write one too – what will you write?", "ru": "Резонно. Давай тоже напишем по открытке – что ты напишешь?"}},
+      {"who": "pet", "s": "我想写：人生没有标准答案，重要的是自己选择。", "tok": ["我", "想", "写：", "人生", "没有", "标准", "答案，", "重要", "的", "是", "自己", "选择。"], "r": "Wǒ xiǎng xiě: rénshēng méiyǒu biāozhǔn dá'àn, zhòngyào de shì zìjǐ xuǎnzé.", "t": {"en": "I'll write: life has no model answer – what matters is choosing for yourself.", "ru": "Напишу так: у жизни нет готового ответа, главное – выбирать самому."}},
+      {"who": "local", "s": "那我写：己所不欲，勿施于人。很简单，可是做到很难。", "tok": ["那", "我", "写：", "己所不欲，", "勿施于人。", "很", "简单，", "可是", "做到", "很", "难。"], "r": "Nà wǒ xiě: jǐ suǒ bú yù, wù shī yú rén. Hěn jiǎndān, kěshì zuòdào hěn nán.", "t": {"en": "Then I'll write: do not do to others what you would not want done to you. It's simple, but hard to live by.", "ru": "А я напишу: не делай другим того, чего не желаешь себе. Просто, но следовать этому трудно."}}
+    ],
+    "questions": [
+      {"q": {"en": "What is the exhibition made of?", "ru": "Из чего состоит выставка?"}, "opts": {"en": ["cards written by ordinary people", "portraits of thinkers", "old books"], "ru": ["из открыток, написанных обычными людьми", "из портретов мыслителей", "из старинных книг"]}, "a": 0},
+      {"q": {"en": "What does the pet's friend think matters most?", "ru": "Что, по мнению друга питомца, важнее всего?"}, "opts": {"en": ["money", "conscience", "freedom"], "ru": ["деньги", "совесть", "свобода"]}, "a": 1}
+    ]
+  },
+  "reading": {
+    "title": {"en": "The shoemaker's shop", "ru": "Мастерская сапожника"},
+    "lines": [
+      {"who": "text", "s": "老街上有一家很小的修鞋店，开了四十年。", "tok": ["老街", "上", "有", "一", "家", "很", "小", "的", "修鞋店，", "开了", "四十", "年。"], "r": "Lǎo jiē shang yǒu yì jiā hěn xiǎo de xiūxié diàn, kāile sìshí nián.", "t": {"en": "On the old street there is a tiny shoe repair shop that has been open for forty years.", "ru": "На старой улице есть крошечная мастерская по ремонту обуви, она работает уже сорок лет."}},
+      {"who": "text", "s": "有一天，一位有钱的老板走进来，想把这家店买下来，开咖啡馆。", "tok": ["有", "一", "天，", "一", "位", "有钱", "的", "老板", "走", "进来，", "想", "把", "这", "家", "店", "买", "下来，", "开", "咖啡馆。"], "r": "Yǒu yì tiān, yí wèi yǒuqián de lǎobǎn zǒu jìnlai, xiǎng bǎ zhè jiā diàn mǎi xiàlai, kāi kāfēiguǎn.", "t": {"en": "One day a rich businessman walked in wanting to buy the shop and open a café.", "ru": "Однажды туда зашёл богатый предприниматель: он хотел выкупить помещение и открыть кафе."}},
+      {"who": "text", "s": "他给的钱，够老师傅舒舒服服地过一辈子。", "tok": ["他", "给", "的", "钱，", "够", "老", "师傅", "舒舒服服", "地", "过", "一辈子。"], "r": "Tā gěi de qián, gòu lǎo shīfu shūshūfúfú de guò yíbèizi.", "t": {"en": "The money he offered was enough for the old craftsman to live comfortably for the rest of his life.", "ru": "Денег, которые он предлагал, старому мастеру хватило бы, чтобы безбедно прожить до конца жизни."}},
+      {"who": "text", "s": "可是老师傅笑着摇了摇头：“我宁可每天修鞋，也不想天天在家数钱。”", "tok": ["可是", "老", "师傅", "笑着", "摇了", "摇", "头：", "“我", "宁可", "每天", "修", "鞋，", "也", "不", "想", "天天", "在", "家", "数", "钱。”"], "r": "Kěshì lǎo shīfu xiàozhe yáole yáo tóu: \"Wǒ nìngkě měi tiān xiū xié, yě bù xiǎng tiāntiān zài jiā shǔ qián.\"", "t": {"en": "But the old craftsman smiled and shook his head: \"I'd rather mend shoes every day than sit at home counting money.\"", "ru": "Но старый мастер с улыбкой покачал головой: «Лучше я каждый день буду чинить обувь, чем сидеть дома и считать деньги»."}},
+      {"who": "text", "s": "老板不理解：“人生这么短暂，您为什么不去享受？”", "tok": ["老板", "不", "理解：", "“人生", "这么", "短暂，", "您", "为什么", "不", "去", "享受？”"], "r": "Lǎobǎn bù lǐjiě: \"Rénshēng zhème duǎnzàn, nín wèishénme bú qù xiǎngshòu?\"", "t": {"en": "The businessman didn't understand: \"Life is so short; why don't you go and enjoy it?\"", "ru": "Предприниматель не понял: «Жизнь так коротка, почему бы вам не пожить в своё удовольствие?»"}},
+      {"who": "text", "s": "“我就是在享受啊。每一双鞋都有一个故事，我是听故事的人。”", "tok": ["“我", "就是", "在", "享受", "啊。", "每", "一", "双", "鞋", "都", "有", "一个", "故事，", "我", "是", "听", "故事", "的", "人。”"], "r": "\"Wǒ jiùshì zài xiǎngshòu a. Měi yì shuāng xié dōu yǒu yí ge gùshi, wǒ shì tīng gùshi de rén.\"", "t": {"en": "\"I am enjoying it. Every pair of shoes has a story, and I'm the one who hears it.\"", "ru": "«Так я и живу в удовольствие. У каждой пары обуви своя история, а я тот, кто её слушает»."}},
+      {"who": "text", "s": "老板走了，心里觉得这个老人真奇怪。", "tok": ["老板", "走", "了，", "心里", "觉得", "这个", "老人", "真", "奇怪。"], "r": "Lǎobǎn zǒu le, xīnli juéde zhège lǎorén zhēn qíguài.", "t": {"en": "The businessman left, thinking the old man was really strange.", "ru": "Предприниматель ушёл, про себя решив, что старик со странностями."}},
+      {"who": "text", "s": "五年以后，他的公司没有了，朋友也都不来了。", "tok": ["五", "年", "以后，", "他", "的", "公司", "没有", "了，", "朋友", "也", "都", "不", "来", "了。"], "r": "Wǔ nián yǐhòu, tā de gōngsī méiyǒu le, péngyou yě dōu bù lái le.", "t": {"en": "Five years later his company was gone, and his friends had all stopped coming round.", "ru": "Через пять лет его компании не стало, а друзья перестали заходить."}},
+      {"who": "text", "s": "他穿着一双很旧的皮鞋，又走进了那家小店。", "tok": ["他", "穿着", "一", "双", "很", "旧", "的", "皮鞋，", "又", "走进", "了", "那", "家", "小", "店。"], "r": "Tā chuānzhe yì shuāng hěn jiù de píxié, yòu zǒujìn le nà jiā xiǎo diàn.", "t": {"en": "Wearing a very old pair of leather shoes, he walked into the little shop again.", "ru": "В стоптанных кожаных ботинках он снова вошёл в ту маленькую мастерскую."}},
+      {"who": "text", "s": "老师傅还认识他，给他倒了一杯茶：“坐吧，你的鞋有什么故事？”", "tok": ["老", "师傅", "还", "认识", "他，", "给", "他", "倒了", "一", "杯", "茶：", "“坐", "吧，", "你", "的", "鞋", "有", "什么", "故事？”"], "r": "Lǎo shīfu hái rènshi tā, gěi tā dàole yì bēi chá: \"Zuò ba, nǐ de xié yǒu shénme gùshi?\"", "t": {"en": "The old craftsman still recognised him and poured him a cup of tea: \"Sit down. What's your shoes' story?\"", "ru": "Старый мастер его узнал и налил ему чаю: «Садись. Ну, какая история у твоих ботинок?»"}}
+    ],
+    "questions": [
+      {"q": {"en": "What did the businessman want to do with the shop?", "ru": "Что предприниматель хотел сделать с мастерской?"}, "opts": {"en": ["Open a café", "Open a shoe shop", "Build a hotel"], "ru": ["Открыть кафе", "Открыть обувной магазин", "Построить гостиницу"]}, "a": 0},
+      {"q": {"en": "Why did the shoemaker refuse to sell?", "ru": "Почему сапожник отказался продавать?"}, "opts": {"en": ["The price was too low", "His son wanted the shop", "He enjoyed his work and its stories"], "ru": ["Цена была слишком низкой", "Мастерскую хотел сын", "Ему нравились его работа и истории"]}, "a": 2},
+      {"q": {"en": "How had the businessman's life changed five years later?", "ru": "Как изменилась жизнь предпринимателя через пять лет?"}, "opts": {"en": ["He became even richer", "He lost his company and friends", "He became a shoemaker"], "ru": ["Он стал ещё богаче", "Он лишился компании и друзей", "Он стал сапожником"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u46s1", "words": ["zhexue", "zhexuejia", "sixiangjia", "gainian", "benzhi", "cunzai", "cunzai_zhuyi", "zhenli", "juedui", "lixing", "ganxing", "bianzheng", "tuili", "sibian", "beilun", "mingti", "xingershangxue", "renshilun", "meixue", "weiwu_zhuyi", "weixin_zhuyi", "shijieguan", "xiangdui_zhuyi", "lixiang_zhuyi", "beiguan_zhuyi", "qimeng", "zhongyong", "renai", "zhi_xing_he_yi", "ting_2"], "grammar": []},
+    {"key": "u46s2", "words": ["jiazhiguan", "meide", "pinde", "xiuyang", "renge", "zunyan", "shanliang", "wusi", "tanlan", "kezhi", "zhengzhi_upright", "qijie", "guqi", "caoshou", "chongshang", "tuichong", "bishi", "jianshou", "keshou", "bingchi", "fengxing", "zunxun", "mingli", "wuyu", "danbo", "zhizu", "zhi_zu_chang_le", "junzi", "xiaoren", "rongru", "chonggao", "beiwei", "she_ji_wei_ren", "shi_shi_qiu_shi"], "grammar": []},
+    {"key": "u46s3", "words": ["daode", "daode_guan", "liangxin", "liangzhi", "shane", "shifei", "zhunze", "guifan", "weibei", "xiuchi", "zuie", "xiee", "shan_yi", "e_yi", "xu_wei", "daoyi", "tianli", "renxing", "benxing", "li_yi", "kuanshu", "yi_de_bao_yuan", "shan_you_shan_bao", "ren_wu_wan_ren", "ren_zhi_chang_qing", "she_sheng_qu_yi", "jian_li_wang_yi", "wen_xin_wu_kui", "ji_suo_bu_yu"], "grammar": []},
+    {"key": "u46s4", "words": ["rensheng", "renshengguan", "xingfu", "zhuiqiu", "chuxin", "shiming", "guisu", "jingjie", "chaoyue", "an_shen_li_ming", "fan_pu_gui_zhen", "wuchang", "duanzan", "xuwu", "huangmiu", "kunan", "yuwang", "xudu", "xingwu", "kanpo", "lingwu", "juewu", "zhihui", "fansi", "zhizhuo"], "grammar": ["yuqishuo_burushuo"]},
+    {"key": "u46s5", "words": ["xinyang", "xintu", "qiancheng", "jingwei", "jiushu", "chanhui", "mingyun", "suming", "yinguo", "siwang", "shengsi", "laishi", "lunhui", "rujia", "daojia", "tian_ren_he_yi", "wuwei", "jiaoyi_doctrine", "xintiao", "jiaotiao", "wushenlun", "huaiyilun", "wuzhi_ignorance"], "grammar": []},
+    {"key": "u46s6", "words": ["ziyou", "ziyou_yizhi", "yizhi_will", "xuanze", "jueze", "qushe", "liangnan", "ningke", "zerengan", "geti", "shehui_qiyue", "liji", "lita", "geren_zhuyi", "gongli_zhuyi", "xiangle_zhuyi", "shiyong_zhuyi", "sui_bo_zhu_liu", "ren_ge_you_zhi", "san_si_er_hou_xing"], "grammar": ["ningke_ye"]}
+  ]
+}

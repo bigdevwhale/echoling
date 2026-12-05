@@ -1,0 +1,1001 @@
+{
+  "id": "u24",
+  "level": "B1",
+  "place": "post",
+  "title": {
+    "en": "The job interview",
+    "ru": "Собеседование"
+  },
+  "words": [
+    {"id": "myeonjeop", "w": "면접", "r": "myeonjeop", "k": "", "g": "", "t": {"en": ["job interview", "interview"], "ru": ["собеседование"]}, "pic": ""},
+    {"id": "jiwonhada", "w": "지원하다", "r": "jiwonhada", "k": "", "g": "", "t": {"en": ["to apply"], "ru": ["подавать заявку", "откликаться на вакансию"]}, "pic": ""},
+    {"id": "iryeokseo", "w": "이력서", "r": "iryeokseo", "k": "", "g": "", "t": {"en": ["CV", "résumé"], "ru": ["резюме"]}, "pic": ""},
+    {"id": "gyeongnyeok", "w": "경력", "r": "gyeongnyeok", "k": "", "g": "", "t": {"en": ["work experience", "career"], "ru": ["опыт работы", "стаж"]}, "pic": ""},
+    {"id": "sinip_sawon", "w": "신입 사원", "r": "sinip sawon", "k": "", "g": "", "t": {"en": ["new employee", "new hire"], "ru": ["новый сотрудник", "новичок"]}, "pic": ""},
+    {"id": "buseo", "w": "부서", "r": "buseo", "k": "", "g": "", "t": {"en": ["department"], "ru": ["отдел"]}, "pic": ""},
+    {"id": "eommu", "w": "업무", "r": "eommu", "k": "", "g": "", "t": {"en": ["duties", "tasks", "work"], "ru": ["обязанности", "работа"]}, "pic": ""},
+    {"id": "jangjeom", "w": "장점", "r": "jangjeom", "k": "", "g": "", "t": {"en": ["strength", "strong point"], "ru": ["сильная сторона", "достоинство"]}, "pic": ""},
+    {"id": "danjeom", "w": "단점", "r": "danjeom", "k": "", "g": "", "t": {"en": ["weakness", "weak point"], "ru": ["слабая сторона", "недостаток"]}, "pic": ""},
+    {"id": "jagisogae", "w": "자기소개", "r": "jagisogae", "k": "", "g": "", "t": {"en": ["self-introduction"], "ru": ["рассказ о себе"]}, "pic": ""},
+    {"id": "neungnyeok", "w": "능력", "r": "neungnyeok", "k": "", "g": "", "t": {"en": ["ability", "skill"], "ru": ["способности", "умение"]}, "pic": ""},
+    {"id": "seonggyeok", "w": "성격", "r": "seonggyeok", "k": "", "g": "", "t": {"en": ["personality", "character"], "ru": ["характер"]}, "pic": ""},
+    {"id": "chaegimgam", "w": "책임감", "r": "chaegimgam", "k": "", "g": "", "t": {"en": ["sense of responsibility"], "ru": ["ответственность", "чувство долга"]}, "pic": ""},
+    {"id": "ppopda", "w": "뽑다", "r": "ppopda", "k": "", "g": "", "t": {"en": ["to hire", "to pick", "to select"], "ru": ["набирать", "выбирать", "брать"]}, "pic": ""},
+    {"id": "geumanduda", "w": "그만두다", "r": "geumanduda", "k": "", "g": "", "t": {"en": ["to quit", "to leave"], "ru": ["уволиться", "бросить"]}, "pic": "", "f": ["그만뒀습니까", "그만뒀습니다"]},
+    {"id": "chwijikhada", "w": "취직하다", "r": "chwijikhada", "k": "", "g": "", "t": {"en": ["to get a job"], "ru": ["устроиться на работу"]}, "pic": "", "f": ["취직했어요"]},
+    {"id": "yageun", "w": "야근", "r": "yageun", "k": "", "g": "", "t": {"en": ["overtime", "working late"], "ru": ["переработка", "работа допоздна"]}, "pic": ""},
+    {"id": "yeonbong", "w": "연봉", "r": "yeonbong", "k": "", "g": "", "t": {"en": ["annual salary", "salary"], "ru": ["годовая зарплата", "оклад"]}, "pic": ""},
+    {"id": "chuljang", "w": "출장", "r": "chuljang", "k": "", "g": "", "t": {"en": ["business trip"], "ru": ["командировка"]}, "pic": ""},
+    {"id": "hapgyeokhada", "w": "합격하다", "r": "hapgyeokhada", "k": "", "g": "", "t": {"en": ["to pass", "to be accepted"], "ru": ["пройти", "сдать", "быть принятым"]}, "pic": ""},
+    {"id": "alda", "w": "알다", "r": "alda", "k": "", "g": "", "t": {"en": ["to know", "to get to know"], "ru": ["знать", "узнавать"]}, "pic": "", "f": ["아는", "아는데", "아는데요"]},
+    {"id": "gujik", "w": "구직", "r": "gujik", "k": "", "g": "", "t": {"en": ["job hunting"], "ru": ["поиск работы"]}, "pic": ""},
+    {"id": "gujikja", "w": "구직자", "r": "gujikja", "k": "", "g": "", "t": {"en": ["job seeker"], "ru": ["соискатель"]}, "pic": ""},
+    {"id": "chaeyong", "w": "채용", "r": "chaeyong", "k": "", "g": "", "t": {"en": ["recruitment", "hiring"], "ru": ["набор персонала", "приём на работу"]}, "pic": ""},
+    {"id": "chaeyong_gonggo", "w": "채용 공고", "r": "chaeyong gonggo", "k": "", "g": "", "t": {"en": ["job advertisement"], "ru": ["объявление о вакансии"]}, "pic": ""},
+    {"id": "jiwonseo", "w": "지원서", "r": "jiwonseo", "k": "", "g": "", "t": {"en": ["application form"], "ru": ["заявление", "анкета соискателя"]}, "pic": ""},
+    {"id": "jiwonja", "w": "지원자", "r": "jiwonja", "k": "", "g": "", "t": {"en": ["applicant"], "ru": ["кандидат", "соискатель"]}, "pic": ""},
+    {"id": "jagisogaeseo", "w": "자기소개서", "r": "jagisogaeseo", "k": "", "g": "", "t": {"en": ["cover letter", "personal statement"], "ru": ["сопроводительное письмо"]}, "pic": "letter"},
+    {"id": "seoryu_jeonhyeong", "w": "서류 전형", "r": "seoryu jeonhyeong", "k": "", "g": "", "t": {"en": ["document screening"], "ru": ["отбор по документам"]}, "pic": ""},
+    {"id": "choejong_hapgyeok", "w": "최종 합격", "r": "choejong hapgyeok", "k": "", "g": "", "t": {"en": ["final acceptance"], "ru": ["окончательное прохождение отбора"]}, "pic": ""},
+    {"id": "bulhapgyeok", "w": "불합격", "r": "bulhapgyeok", "k": "", "g": "", "t": {"en": ["rejection", "failing"], "ru": ["отказ", "непрохождение"]}, "pic": ""},
+    {"id": "myeonjeopgwan", "w": "면접관", "r": "myeonjeopgwan", "k": "", "g": "", "t": {"en": ["interviewer"], "ru": ["интервьюер"]}, "pic": ""},
+    {"id": "myeonjeobeul_boda", "w": "면접을 보다", "r": "myeonjeobeul boda", "k": "", "g": "", "t": {"en": ["to have an interview"], "ru": ["проходить собеседование"]}, "pic": ""},
+    {"id": "jilmune_dapada", "w": "질문에 답하다", "r": "jilmune dapada", "k": "", "g": "", "t": {"en": ["to answer a question"], "ru": ["отвечать на вопрос"]}, "pic": ""},
+    {"id": "jiwon_donggi", "w": "지원 동기", "r": "jiwon donggi", "k": "", "g": "", "t": {"en": ["reason for applying"], "ru": ["мотивация (причина подачи заявки)"]}, "pic": ""},
+    {"id": "gangjeom", "w": "강점", "r": "gangjeom", "k": "", "g": "", "t": {"en": ["strong point"], "ru": ["сильная сторона"]}, "pic": ""},
+    {"id": "yakjeom", "w": "약점", "r": "yakjeom", "k": "", "g": "", "t": {"en": ["weak point"], "ru": ["слабая сторона"]}, "pic": ""},
+    {"id": "jagyeok", "w": "자격", "r": "jagyeok", "k": "", "g": "", "t": {"en": ["qualification"], "ru": ["квалификация", "право"]}, "pic": ""},
+    {"id": "geunmu_jogeon", "w": "근무 조건", "r": "geunmu jogeon", "k": "", "g": "", "t": {"en": ["working conditions"], "ru": ["условия работы"]}, "pic": ""},
+    {"id": "geunmu_sigan", "w": "근무 시간", "r": "geunmu sigan", "k": "", "g": "", "t": {"en": ["working hours"], "ru": ["рабочее время"]}, "pic": ""},
+    {"id": "jeonggyujik", "w": "정규직", "r": "jeonggyujik", "k": "", "g": "", "t": {"en": ["permanent position"], "ru": ["постоянная должность"]}, "pic": ""},
+    {"id": "gyeyakjik", "w": "계약직", "r": "gyeyakjik", "k": "", "g": "", "t": {"en": ["contract position"], "ru": ["работа по контракту"]}, "pic": ""},
+    {"id": "inteon", "w": "인턴", "r": "inteon", "k": "", "g": "", "t": {"en": ["intern", "internship"], "ru": ["стажёр", "стажировка"]}, "pic": ""},
+    {"id": "suseup_gigan", "w": "수습 기간", "r": "suseup gigan", "k": "", "g": "", "t": {"en": ["probation period"], "ru": ["испытательный срок"]}, "pic": ""},
+    {"id": "jikjangin", "w": "직장인", "r": "jikjangin", "k": "", "g": "", "t": {"en": ["office worker", "employee"], "ru": ["работающий человек", "офисный работник"]}, "pic": ""},
+    {"id": "jigwi", "w": "직위", "r": "jigwi", "k": "", "g": "", "t": {"en": ["position", "rank"], "ru": ["должность"]}, "pic": ""},
+    {"id": "jikgeup", "w": "직급", "r": "jikgeup", "k": "", "g": "", "t": {"en": ["job grade"], "ru": ["должностной уровень"]}, "pic": ""},
+    {"id": "seungjin", "w": "승진", "r": "seungjin", "k": "", "g": "", "t": {"en": ["promotion"], "ru": ["повышение"]}, "pic": ""},
+    {"id": "wolgeumnal", "w": "월급날", "r": "wolgeumnal", "k": "", "g": "", "t": {"en": ["payday"], "ru": ["день зарплаты"]}, "pic": ""},
+    {"id": "boneoseu", "w": "보너스", "r": "boneoseu", "k": "", "g": "", "t": {"en": ["bonus"], "ru": ["премия"]}, "pic": ""},
+    {"id": "bokji", "w": "복지", "r": "bokji", "k": "", "g": "", "t": {"en": ["welfare", "benefits"], "ru": ["соцпакет", "льготы"]}, "pic": ""},
+    {"id": "yeoncha", "w": "연차", "r": "yeoncha", "k": "", "g": "", "t": {"en": ["annual leave"], "ru": ["ежегодный отпуск"]}, "pic": ""},
+    {"id": "sangsa", "w": "상사", "r": "sangsa", "k": "", "g": "", "t": {"en": ["boss", "superior"], "ru": ["начальник"]}, "pic": ""},
+    {"id": "buha_jigwon", "w": "부하 직원", "r": "buha jigwon", "k": "", "g": "", "t": {"en": ["subordinate"], "ru": ["подчинённый"]}, "pic": ""},
+    {"id": "sajang", "w": "사장", "r": "sajang", "k": "", "g": "", "t": {"en": ["company president"], "ru": ["директор", "президент компании"]}, "pic": ""},
+    {"id": "daepyo", "w": "대표", "r": "daepyo", "k": "", "g": "", "t": {"en": ["representative", "CEO"], "ru": ["глава", "представитель"]}, "pic": ""},
+    {"id": "bogohada", "w": "보고하다", "r": "bogohada", "k": "", "g": "", "t": {"en": ["to report"], "ru": ["докладывать"]}, "pic": "", "f": ["보고했습니다"]},
+    {"id": "gyeoljae", "w": "결재", "r": "gyeoljae", "k": "", "g": "", "t": {"en": ["approval (of a document)"], "ru": ["утверждение", "одобрение руководства"]}, "pic": ""},
+    {"id": "magamil", "w": "마감일", "r": "magamil", "k": "", "g": "", "t": {"en": ["due date"], "ru": ["крайний срок"]}, "pic": ""},
+    {"id": "cheorihada", "w": "처리하다", "r": "cheorihada", "k": "", "g": "", "t": {"en": ["to handle", "to process"], "ru": ["обрабатывать", "разбираться"]}, "pic": ""},
+    {"id": "damdanghada", "w": "담당하다", "r": "damdanghada", "k": "", "g": "", "t": {"en": ["to be in charge of"], "ru": ["отвечать за", "заниматься"]}, "pic": ""},
+    {"id": "timwokeu", "w": "팀워크", "r": "timwokeu", "k": "", "g": "", "t": {"en": ["teamwork"], "ru": ["командная работа"]}, "pic": ""},
+    {"id": "seonggwa", "w": "성과", "r": "seonggwa", "k": "", "g": "", "t": {"en": ["results", "achievement"], "ru": ["результат", "достижение"]}, "pic": ""},
+    {"id": "siljeok", "w": "실적", "r": "siljeok", "k": "", "g": "", "t": {"en": ["performance (results)"], "ru": ["показатели"]}, "pic": ""},
+    {"id": "pyeongga", "w": "평가", "r": "pyeongga", "k": "", "g": "", "t": {"en": ["evaluation"], "ru": ["оценка"]}, "pic": ""},
+    {"id": "pyeonggahada", "w": "평가하다", "r": "pyeonggahada", "k": "", "g": "", "t": {"en": ["to evaluate"], "ru": ["оценивать"]}, "pic": ""},
+    {"id": "gyeongheomeul_ssata", "w": "경험을 쌓다", "r": "gyeongheomeul ssata", "k": "", "g": "", "t": {"en": ["to gain experience"], "ru": ["набираться опыта"]}, "pic": ""},
+    {"id": "jeonmunjeok", "w": "전문적", "r": "jeonmunjeok", "k": "", "g": "", "t": {"en": ["professional", "specialised"], "ru": ["профессиональный"]}, "pic": ""},
+    {"id": "jeokseong", "w": "적성", "r": "jeokseong", "k": "", "g": "", "t": {"en": ["aptitude"], "ru": ["склонность", "способности"]}, "pic": ""},
+    {"id": "jeokseonge_matda", "w": "적성에 맞다", "r": "jeokseonge matda", "k": "", "g": "", "t": {"en": ["to suit one's aptitude"], "ru": ["подходить по склонностям"]}, "pic": ""},
+    {"id": "yeoljeong", "w": "열정", "r": "yeoljeong", "k": "", "g": "", "t": {"en": ["passion"], "ru": ["страсть", "энтузиазм"]}, "pic": ""},
+    {"id": "seongsilhada", "w": "성실하다", "r": "seongsilhada", "k": "", "g": "", "t": {"en": ["to be sincere and hardworking"], "ru": ["быть добросовестным"]}, "pic": ""},
+    {"id": "kkomkkomhada", "w": "꼼꼼하다", "r": "kkomkkomhada", "k": "", "g": "", "t": {"en": ["to be meticulous"], "ru": ["быть дотошным", "аккуратным"]}, "pic": ""},
+    {"id": "jeokgeukjeok", "w": "적극적", "r": "jeokgeukjeok", "k": "", "g": "", "t": {"en": ["active", "proactive"], "ru": ["активный", "инициативный"]}, "pic": ""},
+    {"id": "sogeukjeok", "w": "소극적", "r": "sogeukjeok", "k": "", "g": "", "t": {"en": ["passive"], "ru": ["пассивный"]}, "pic": ""},
+    {"id": "rideosip", "w": "리더십", "r": "rideosip", "k": "", "g": "", "t": {"en": ["leadership"], "ru": ["лидерские качества"]}, "pic": ""},
+    {"id": "uisasotong", "w": "의사소통", "r": "uisasotong", "k": "", "g": "", "t": {"en": ["communication"], "ru": ["общение", "коммуникация"]}, "pic": ""},
+    {"id": "munje_haegyeol_neungnyeok", "w": "문제 해결 능력", "r": "munje haegyeol neungnyeok", "k": "", "g": "", "t": {"en": ["problem-solving skills"], "ru": ["умение решать проблемы"]}, "pic": ""},
+    {"id": "ijikada", "w": "이직하다", "r": "ijikada", "k": "", "g": "", "t": {"en": ["to change jobs"], "ru": ["сменить работу"]}, "pic": ""},
+    {"id": "toesahada", "w": "퇴사하다", "r": "toesahada", "k": "", "g": "", "t": {"en": ["to leave a company"], "ru": ["уволиться"]}, "pic": ""},
+    {"id": "sajikseo", "w": "사직서", "r": "sajikseo", "k": "", "g": "", "t": {"en": ["letter of resignation"], "ru": ["заявление об уходе"]}, "pic": ""},
+    {"id": "haegodoeda", "w": "해고되다", "r": "haegodoeda", "k": "", "g": "", "t": {"en": ["to be fired"], "ru": ["быть уволенным"]}, "pic": ""},
+    {"id": "kaltoegeun", "w": "칼퇴근", "r": "kaltoegeun", "k": "", "g": "", "t": {"en": ["leaving work right on time"], "ru": ["уход с работы минута в минуту"]}, "pic": ""},
+    {"id": "worabael", "w": "워라밸", "r": "worabael", "k": "", "g": "", "t": {"en": ["work-life balance"], "ru": ["баланс работы и личной жизни"]}, "pic": ""},
+    {"id": "eommuryang", "w": "업무량", "r": "eommuryang", "k": "", "g": "", "t": {"en": ["workload"], "ru": ["объём работы"]}, "pic": ""},
+    {"id": "jaetaekgeunmu", "w": "재택근무", "r": "jaetaekgeunmu", "k": "", "g": "", "t": {"en": ["working from home"], "ru": ["удалённая работа"]}, "pic": ""},
+    {"id": "seuteureseureul_batda", "w": "스트레스를 받다", "r": "seuteureseureul batda", "k": "", "g": "", "t": {"en": ["to be stressed"], "ru": ["испытывать стресс"]}, "pic": ""},
+    {"id": "chwieop", "w": "취업", "r": "chwieop", "k": "", "g": "", "t": {"en": ["employment", "getting a job"], "ru": ["трудоустройство"]}, "pic": ""},
+    {"id": "chwieop_junbisaeng", "w": "취업 준비생", "r": "chwieop junbisaeng", "k": "", "g": "", "t": {"en": ["job seeker (after graduation)"], "ru": ["выпускник в поисках работы"]}, "pic": ""},
+    {"id": "cheodinsang", "w": "첫인상", "r": "cheodinsang", "k": "", "g": "", "t": {"en": ["first impression"], "ru": ["первое впечатление"]}, "pic": ""},
+    {"id": "yeonbong_hyeopsang", "w": "연봉 협상", "r": "yeonbong hyeopsang", "k": "", "g": "", "t": {"en": ["salary negotiation"], "ru": ["обсуждение зарплаты"]}, "pic": ""},
+    {"id": "insabu", "w": "인사부", "r": "insabu", "k": "", "g": "", "t": {"en": ["HR department"], "ru": ["отдел кадров"]}, "pic": ""},
+    {"id": "gyeongnyeokjik", "w": "경력직", "r": "gyeongnyeokjik", "k": "", "g": "", "t": {"en": ["experienced hire"], "ru": ["сотрудник с опытом"]}, "pic": ""},
+    {"id": "jingmu", "w": "직무", "r": "jingmu", "k": "", "g": "", "t": {"en": ["job duties", "role"], "ru": ["должностные обязанности"]}, "pic": ""},
+    {"id": "jojik", "w": "조직", "r": "jojik", "k": "", "g": "", "t": {"en": ["organisation"], "ru": ["организация", "коллектив"]}, "pic": ""},
+    {"id": "gieop", "w": "기업", "r": "gieop", "k": "", "g": "", "t": {"en": ["company", "enterprise"], "ru": ["компания", "предприятие"]}, "pic": ""},
+    {"id": "daegieop", "w": "대기업", "r": "daegieop", "k": "", "g": "", "t": {"en": ["large corporation"], "ru": ["крупная компания"]}, "pic": ""},
+    {"id": "jungsogieop", "w": "중소기업", "r": "jungsogieop", "k": "", "g": "", "t": {"en": ["small or medium-sized company"], "ru": ["малое или среднее предприятие"]}, "pic": ""},
+    {"id": "changeopada", "w": "창업하다", "r": "changeopada", "k": "", "g": "", "t": {"en": ["to start a business"], "ru": ["открыть своё дело"]}, "pic": ""},
+    {"id": "jayeongeop", "w": "자영업", "r": "jayeongeop", "k": "", "g": "", "t": {"en": ["self-employment"], "ru": ["собственный бизнес", "индивидуальное предпринимательство"]}, "pic": ""},
+    {"id": "bunya", "w": "분야", "r": "bunya", "k": "", "g": "", "t": {"en": ["field", "area"], "ru": ["область", "сфера"]}, "pic": "field"},
+    {"id": "gyeongjaengnyul", "w": "경쟁률", "r": "gyeongjaengnyul", "k": "", "g": "", "t": {"en": ["competition rate (applicants per place)"], "ru": ["конкурс (число кандидатов на место)"]}, "pic": ""},
+    {"id": "ipsahada", "w": "입사하다", "r": "ipsahada", "k": "", "g": "", "t": {"en": ["to join a company"], "ru": ["поступить на работу (в компанию)"]}, "pic": ""},
+    {"id": "choejeo_imgeum", "w": "최저 임금", "r": "choejeo imgeum", "k": "", "g": "", "t": {"en": ["minimum wage"], "ru": ["минимальная зарплата"]}, "pic": ""},
+    {"id": "gwaro", "w": "과로", "r": "gwaro", "k": "", "g": "", "t": {"en": ["overwork"], "ru": ["переутомление", "переработка"]}, "pic": ""},
+    {"id": "eommureul_bundamhada", "w": "업무를 분담하다", "r": "eommureul bundamhada", "k": "", "g": "", "t": {"en": ["to share out tasks"], "ru": ["распределять обязанности"]}, "pic": ""},
+    {"id": "yeollageul_gidarida", "w": "연락을 기다리다", "r": "yeollageul gidarida", "k": "", "g": "", "t": {"en": ["to wait to hear back"], "ru": ["ждать ответа"]}, "pic": ""},
+    {"id": "eopgye", "w": "업계", "r": "eopgye", "k": "", "g": "", "t": {"en": ["industry"], "ru": ["отрасль"]}, "pic": ""},
+    {"id": "injae", "w": "인재", "r": "injae", "k": "", "g": "", "t": {"en": ["talented person", "talent"], "ru": ["талантливый специалист", "кадры"]}, "pic": ""},
+    {"id": "pyeon", "w": "편", "r": "pyeon", "k": "", "g": "", "t": {"en": ["side", "tend to be (-(으)ㄴ/는 편이다)"], "ru": ["сторона", "скорее, довольно (-(으)ㄴ/는 편이다)"]}, "pic": "", "f": ["편이다", "편이라서", "편이에요", "편이지만"]},
+    {"id": "ginjangdoeda", "w": "긴장되다", "r": "ginjangdoeda", "k": "", "g": "", "t": {"en": ["to be nervous"], "ru": ["нервничать"]}, "pic": "", "f": ["긴장돼요"]},
+    {"id": "dijain", "w": "디자인", "r": "dijain", "k": "", "g": "", "t": {"en": ["design"], "ru": ["дизайн"]}, "pic": "", "f": ["디자인을"]},
+    {"id": "mueot", "w": "무엇", "r": "mueot", "k": "", "g": "", "t": {"en": ["what"], "ru": ["что"]}, "pic": "", "f": ["무엇을", "무엇이", "무엇인가라는", "무엇입니까"]},
+    {"id": "peurojekteu", "w": "프로젝트", "r": "peurojekteu", "k": "", "g": "", "t": {"en": ["project"], "ru": ["проект"]}, "pic": "", "f": ["프로젝트", "프로젝트든", "프로젝트의"]},
+    {"id": "maketing", "w": "마케팅", "r": "maketing", "k": "", "g": "", "t": {"en": ["marketing"], "ru": ["маркетинг"]}, "pic": "", "f": ["마케팅", "마케팅을"]},
+    {"id": "gyeolgwa", "w": "결과", "r": "gyeolgwa", "k": "", "g": "", "t": {"en": ["result"], "ru": ["результат"]}, "pic": "", "f": ["결과는", "결과를"]},
+    {"id": "chultoegeun", "w": "출퇴근", "r": "chultoegeun", "k": "", "g": "", "t": {"en": ["commute (to and from work)"], "ru": ["дорога на работу и обратно"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "seumnida",
+      "title": {
+        "en": "Formal style: -(스)ㅂ니다",
+        "ru": "Официальный стиль: -(스)ㅂ니다"
+      },
+      "note": {
+        "en": "In interviews, at work meetings, in announcements and the news, Koreans use the formal ending -(스)ㅂ니다 instead of -아/어요. After a vowel add ㅂ니다, after a consonant 습니다: 합니다, 먹습니다. Stems in ㄹ drop it: 만들다 → 만듭니다. The past is -았/었습니다 (했습니다), nouns take 입니다, and questions end in -(스)ㅂ니까?: 있습니까?",
+        "ru": "На собеседовании, на совещании, в объявлениях и новостях корейцы вместо -아/어요 говорят официальным окончанием -(스)ㅂ니다. После гласной добавляем ㅂ니다, после согласной – 습니다: 합니다, 먹습니다. Основы на ㄹ его теряют: 만들다 → 만듭니다. Прошедшее – -았/었습니다 (했습니다), существительные берут 입니다, а вопросы оканчиваются на -(스)ㅂ니까?: 있습니까?"
+      },
+      "table": [
+        [
+          "하다",
+          "합니다"
+        ],
+        [
+          "먹다",
+          "먹습니다"
+        ],
+        [
+          "만들다",
+          "만듭니다"
+        ],
+        [
+          "했다",
+          "했습니다"
+        ],
+        [
+          "회사원",
+          "회사원입니다"
+        ],
+        [
+          "있다",
+          "있습니까?"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "안녕하십니까? 김민준입니다.",
+          "t": {
+            "en": "Good afternoon. My name is Kim Minjun.",
+            "ru": "Здравствуйте. Меня зовут Ким Минджун."
+          }
+        },
+        {
+          "s": "저는 삼 년 동안 은행에서 일했습니다.",
+          "t": {
+            "en": "I worked at a bank for three years.",
+            "ru": "Три года я работал в банке."
+          }
+        },
+        {
+          "s": "질문이 있습니까?",
+          "t": {
+            "en": "Do you have any questions?",
+            "ru": "У вас есть вопросы?"
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "저는 디자이너___.",
+          "a": "입니다",
+          "opts": [
+            "입니다",
+            "습니다",
+            "합니다"
+          ],
+          "t": {
+            "en": "I'm a designer.",
+            "ru": "Я дизайнер."
+          },
+          "why": {
+            "en": "noun + 입니다",
+            "ru": "существительное + 입니다"
+          }
+        },
+        {
+          "s": "저는 매일 일곱 시에 ___. (일어나다)",
+          "a": "일어납니다",
+          "opts": [
+            "일어납니다",
+            "일어나습니다",
+            "일어났니다"
+          ],
+          "t": {
+            "en": "I get up at seven every day.",
+            "ru": "Я каждый день встаю в семь."
+          },
+          "why": {
+            "en": "vowel stem: 일어나 + ㅂ니다",
+            "ru": "основа на гласную: 일어나 + ㅂ니다"
+          }
+        },
+        {
+          "s": "회의는 세 시에 ___. (시작하다)",
+          "a": "시작합니다",
+          "opts": [
+            "시작합니다",
+            "시작하습니다",
+            "시작해니다"
+          ],
+          "t": {
+            "en": "The meeting starts at three.",
+            "ru": "Совещание начинается в три."
+          },
+          "why": {
+            "en": "vowel stem: 시작하 + ㅂ니다",
+            "ru": "основа на гласную: 시작하 + ㅂ니다"
+          }
+        },
+        {
+          "s": "이 일은 조금 ___. (어렵다)",
+          "a": "어렵습니다",
+          "opts": [
+            "어렵습니다",
+            "어렵니다",
+            "어려웁니다"
+          ],
+          "t": {
+            "en": "This work is a little difficult.",
+            "ru": "Эта работа немного сложная."
+          },
+          "why": {
+            "en": "consonant stem: 어렵 + 습니다",
+            "ru": "основа на согласную: 어렵 + 습니다"
+          }
+        },
+        {
+          "s": "저는 작년에 대학교를 ___. (졸업하다)",
+          "a": "졸업했습니다",
+          "opts": [
+            "졸업했습니다",
+            "졸업했니다",
+            "졸업합니다"
+          ],
+          "t": {
+            "en": "I graduated from university last year.",
+            "ru": "В прошлом году я окончил университет."
+          },
+          "why": {
+            "en": "past: 했 + 습니다",
+            "ru": "прошедшее: 했 + 습니다"
+          }
+        },
+        {
+          "s": "경력이 ___? (있다)",
+          "a": "있습니까",
+          "opts": [
+            "있습니까",
+            "있습니다",
+            "있니까"
+          ],
+          "t": {
+            "en": "Do you have work experience?",
+            "ru": "У вас есть опыт работы?"
+          },
+          "why": {
+            "en": "question: 있 + 습니까",
+            "ru": "вопрос: 있 + 습니까"
+          }
+        },
+        {
+          "s": "저는 빵을 잘 ___. (만들다)",
+          "a": "만듭니다",
+          "opts": [
+            "만듭니다",
+            "만들습니다",
+            "만들니다"
+          ],
+          "t": {
+            "en": "I'm good at making bread.",
+            "ru": "Я хорошо пеку хлеб."
+          },
+          "why": {
+            "en": "ㄹ drops: 만들 → 만듭니다",
+            "ru": "ㄹ выпадает: 만들 → 만듭니다"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ge_doeda",
+      "title": {
+        "en": "Ended up, came to: -게 되다",
+        "ru": "Так вышло: -게 되다"
+      },
+      "note": {
+        "en": "-게 되다 says that something happened or changed not quite by your own plan – because of circumstances, a decision by others, or over time: 부산에서 일하게 됐어요 – \"I'm going to be working in Busan (it's been decided)\". Just add 게 to any stem: 가게 되다, 살게 되다, 알게 되다. It also tells how you came to like or know something: 한국어를 좋아하게 됐어요.",
+        "ru": "-게 되다 говорит, что что-то произошло или изменилось не совсем по твоей воле – из-за обстоятельств, чужого решения или со временем: 부산에서 일하게 됐어요 – «Так вышло, что я буду работать в Пусане». Просто добавь 게 к любой основе: 가게 되다, 살게 되다, 알게 되다. Ещё так рассказывают, как что-то полюбилось или стало знакомым: 한국어를 좋아하게 됐어요 – «Мне полюбился корейский»."
+      },
+      "table": [
+        [
+          "가다",
+          "가게 됐어요"
+        ],
+        [
+          "일하다",
+          "일하게 됐어요"
+        ],
+        [
+          "살다",
+          "살게 됐어요"
+        ],
+        [
+          "알다",
+          "알게 됐어요"
+        ],
+        [
+          "좋아하다",
+          "좋아하게 됐어요"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "다음 달부터 부산에서 일하게 됐어요.",
+          "t": {
+            "en": "From next month I'll be working in Busan.",
+            "ru": "Со следующего месяца я буду работать в Пусане."
+          }
+        },
+        {
+          "s": "한국 드라마를 보고 한국어를 좋아하게 됐어요.",
+          "t": {
+            "en": "Korean dramas made me fall in love with Korean.",
+            "ru": "После корейских сериалов мне полюбился корейский язык."
+          }
+        },
+        {
+          "s": "회사에서 좋은 동료들을 알게 됐어요.",
+          "t": {
+            "en": "I got to know some great colleagues at work.",
+            "ru": "На работе у меня появились хорошие коллеги."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "다음 달부터 부산에서 ___ 됐어요. (일하다)",
+          "a": "일하게",
+          "opts": [
+            "일하게",
+            "일해게",
+            "일하는"
+          ],
+          "t": {
+            "en": "From next month I'll be working in Busan.",
+            "ru": "Со следующего месяца я буду работать в Пусане."
+          },
+          "why": {
+            "en": "stem + 게 되다",
+            "ru": "основа + 게 되다"
+          }
+        },
+        {
+          "s": "출장으로 제주도에 ___ 됐어요. (가다)",
+          "a": "가게",
+          "opts": [
+            "가게",
+            "갈게",
+            "가서"
+          ],
+          "t": {
+            "en": "I've got to go to Jeju on a business trip.",
+            "ru": "Меня отправляют в командировку на Чеджудо."
+          },
+          "why": {
+            "en": "가 + 게 되다",
+            "ru": "가 + 게 되다"
+          }
+        },
+        {
+          "s": "이 일을 하면서 좋은 사람들을 많이 ___ 됐어요. (알다)",
+          "a": "알게",
+          "opts": [
+            "알게",
+            "아게",
+            "알아게"
+          ],
+          "t": {
+            "en": "Doing this job, I've met lots of good people.",
+            "ru": "На этой работе я узнал много хороших людей."
+          },
+          "why": {
+            "en": "ㄹ stays: 알 + 게",
+            "ru": "ㄹ остаётся: 알 + 게"
+          }
+        },
+        {
+          "s": "처음에는 커피를 안 좋아했는데 지금은 ___ 됐어요. (좋아하다)",
+          "a": "좋아하게",
+          "opts": [
+            "좋아하게",
+            "좋아해게",
+            "좋아할게"
+          ],
+          "t": {
+            "en": "I didn't like coffee at first, but now I've come to like it.",
+            "ru": "Сначала кофе мне не нравился, а теперь я его полюбил."
+          },
+          "why": {
+            "en": "좋아하 + 게 되다",
+            "ru": "좋아하 + 게 되다"
+          }
+        },
+        {
+          "s": "이사해서 회사 근처에 ___ 됐어요. (살다)",
+          "a": "살게",
+          "opts": [
+            "살게",
+            "사게",
+            "살아게"
+          ],
+          "t": {
+            "en": "I've moved, so now I live near the office.",
+            "ru": "После переезда я теперь живу рядом с работой."
+          },
+          "why": {
+            "en": "ㄹ stays: 살 + 게",
+            "ru": "ㄹ остаётся: 살 + 게"
+          }
+        },
+        {
+          "s": "회사를 그만두고 다른 일을 ___ 됐어요. (하다)",
+          "a": "하게",
+          "opts": [
+            "하게",
+            "해게",
+            "할게"
+          ],
+          "t": {
+            "en": "I left the company and ended up doing a different job.",
+            "ru": "Я ушёл из компании, и так вышло, что теперь занимаюсь другим делом."
+          },
+          "why": {
+            "en": "하 + 게 되다",
+            "ru": "하 + 게 되다"
+          }
+        },
+        {
+          "s": "면접에 합격해서 다음 주부터 ___ 됐어요. (출근하다)",
+          "a": "출근하게",
+          "opts": [
+            "출근하게",
+            "출근해게",
+            "출근하는"
+          ],
+          "t": {
+            "en": "I passed the interview, so I start work next week.",
+            "ru": "Собеседование пройдено – со следующей недели выхожу на работу."
+          },
+          "why": {
+            "en": "출근하 + 게 되다",
+            "ru": "출근하 + 게 되다"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "저는 이 회사의 디자인 부서에 지원하려고 합니다.",
+      "tok": [],
+      "r": "Jeoneun i hoesaui dijain buseoe jiwonharyeogo hamnida.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'd like to apply to this company's design department."
+        ],
+        "ru": [
+          "Хочу подать заявку в отдел дизайна этой компании."
+        ]
+      }
+    },
+    {
+      "s": "이력서를 이메일로 보내 주세요.",
+      "tok": [],
+      "r": "Iryeokseoreul imeillo bonae juseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Please send your CV by email."
+        ],
+        "ru": [
+          "Пришлите, пожалуйста, резюме по электронной почте."
+        ]
+      }
+    },
+    {
+      "s": "먼저 자기소개를 해 주세요.",
+      "tok": [],
+      "r": "Meonjeo jagisogaereul hae juseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "First, please introduce yourself."
+        ],
+        "ru": [
+          "Для начала расскажите о себе."
+        ]
+      }
+    },
+    {
+      "s": "저는 은행에서 오 년 동안 일한 경력이 있습니다.",
+      "tok": [],
+      "r": "Jeoneun eunhaengeseo o nyeon dongan ilhan gyeongnyeogi itseumnida.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I have five years' experience working at a bank."
+        ],
+        "ru": [
+          "У меня пять лет опыта работы в банке."
+        ]
+      }
+    },
+    {
+      "s": "제 장점은 책임감이 강한 것입니다.",
+      "tok": [],
+      "r": "Je jangjeomeun chaegimgami ganghan geosimnida.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My strength is a strong sense of responsibility."
+        ],
+        "ru": [
+          "Моя сильная сторона – ответственность."
+        ]
+      }
+    },
+    {
+      "s": "단점은 가끔 일을 너무 천천히 하는 것입니다.",
+      "tok": [],
+      "r": "Danjeomeun gakkeum ireul neomu cheoncheonhi haneun geosimnida.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My weakness is that I sometimes work too slowly."
+        ],
+        "ru": [
+          "Мой недостаток – иногда я работаю слишком медленно."
+        ]
+      }
+    },
+    {
+      "s": "이 회사는 신입 사원을 열 명 뽑을 거예요.",
+      "tok": [],
+      "r": "I hoesaneun sinip sawoneul yeol myeong ppobeul geoyeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This company is going to hire ten new employees."
+        ],
+        "ru": [
+          "Эта компания наберёт десять новых сотрудников."
+        ]
+      }
+    },
+    {
+      "s": "면접에 합격해서 은행에 취직했어요.",
+      "tok": [],
+      "r": "Myeonjeobe hapgyeokhaeseo eunhaenge chwijikhaesseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I passed the interview and got a job at a bank."
+        ],
+        "ru": [
+          "Собеседование прошло удачно, и меня взяли в банк."
+        ]
+      }
+    },
+    {
+      "s": "요즘 야근이 많아서 너무 피곤해요.",
+      "tok": [],
+      "r": "Yojeum yageuni manaseo neomu pigonhaeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I've had a lot of overtime lately, so I'm exhausted."
+        ],
+        "ru": [
+          "В последнее время много переработок, я ужасно устаю."
+        ]
+      }
+    },
+    {
+      "s": "연봉은 많지 않은데 동료들이 정말 좋아요.",
+      "tok": [],
+      "r": "Yeonbongeun manchi aneunde dongnyodeuri jeongmal joayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The salary isn't high, but my colleagues are great."
+        ],
+        "ru": [
+          "Зарплата не очень большая, зато коллеги замечательные."
+        ]
+      }
+    },
+    {
+      "s": "다음 주에 팀장님하고 부산으로 출장을 가요.",
+      "tok": [],
+      "r": "Daeum jue timjangnimhago Busaneuro chuljangeul gayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Next week I'm going on a business trip to Busan with my manager."
+        ],
+        "ru": [
+          "На следующей неделе я еду с начальником в командировку в Пусан."
+        ]
+      }
+    },
+    {
+      "s": "제 친구는 일이 너무 힘들어서 회사를 그만뒀어요.",
+      "tok": [],
+      "r": "Je chinguneun iri neomu himdeureoseo hoesareul geumandwosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My friend quit because the work was too hard."
+        ],
+        "ru": [
+          "Мой друг уволился: работа была слишком тяжёлой."
+        ]
+      }
+    },
+    {
+      "s": "신입 사원은 무슨 업무를 합니까?",
+      "tok": [],
+      "r": "Sinip sawoneun museun eommureul hamnikka?",
+      "alt": [],
+      "t": {
+        "en": [
+          "What does a new employee do?",
+          "What are a new employee's duties?"
+        ],
+        "ru": [
+          "Чем занимается новый сотрудник?"
+        ]
+      }
+    },
+    {
+      "s": "저는 성격이 밝고 사람들을 좋아합니다.",
+      "tok": [],
+      "r": "Jeoneun seonggyeogi balgo saramdeureul joahamnida.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm cheerful and I like people."
+        ],
+        "ru": [
+          "У меня лёгкий характер, и я люблю людей."
+        ]
+      }
+    },
+    {
+      "s": "저는 외국어 능력이 좋아서 이 일을 잘할 수 있습니다.",
+      "tok": [],
+      "r": "Jeoneun oegugeo neungnyeogi joaseo i ireul jalhal su itseumnida.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm good at foreign languages, so I can do this job well."
+        ],
+        "ru": [
+          "Я хорошо знаю иностранные языки, поэтому справлюсь с этой работой."
+        ]
+      }
+    },
+    {
+      "s": "이 회사에서 일하면서 많은 것을 배우게 됐어요.",
+      "tok": [],
+      "r": "I hoesaeseo ilhamyeonseo maneun geoseul baeuge dwaesseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Working at this company has taught me a lot."
+        ],
+        "ru": [
+          "Эта работа многому меня научила."
+        ]
+      }
+    },
+    {
+      "s": "언제부터 출근할 수 있습니까?",
+      "tok": [],
+      "r": "Eonjebuteo chulgeunhal su itseumnikka?",
+      "alt": [],
+      "t": {
+        "en": [
+          "When can you start work?"
+        ],
+        "ru": [
+          "Когда вы сможете выйти на работу?"
+        ]
+      }
+    },
+    {
+      "s": "내일 우체국에서 이력서를 보낼 거예요.",
+      "tok": [],
+      "r": "Naeil uchegugeseo iryeokseoreul bonael geoyeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Tomorrow I'll send my CV from the post office."
+        ],
+        "ru": [
+          "Завтра отправлю резюме с почты."
+        ]
+      }
+    },
+    {"s": "채용 공고를 보고 이 회사에 지원하게 되었습니다.", "tok": [], "r": "Chaeyong gonggoreul bogo i hoesae jiwonhage doeeotseumnida.", "alt": [], "t": {"en": ["I saw the job advertisement and came to apply to this company."], "ru": ["Я увидел объявление о вакансии и решил подать заявку в эту компанию."]}},
+    {"s": "서류 전형에 합격해서 다음 주에 면접을 봅니다.", "tok": [], "r": "Seoryu jeonhyeonge hapgyeokaeseo daeum jue myeonjeobeul bomnida.", "alt": [], "t": {"en": ["I passed the document screening, so I have an interview next week."], "ru": ["Я прошёл отбор по документам, и на следующей неделе у меня собеседование."]}},
+    {"s": "제 강점은 꼼꼼하고 책임감이 강하다는 것입니다.", "tok": [], "r": "Je gangjeomeun kkomkkomhago chaegimgami ganghadaneun geosimnida.", "alt": [], "t": {"en": ["My strong point is that I'm meticulous and have a strong sense of responsibility."], "ru": ["Моя сильная сторона – я дотошный и ответственный."]}},
+    {"s": "지원 동기가 무엇입니까?", "tok": [], "r": "Jiwon donggiga mueosimnikka?", "alt": [], "t": {"en": ["What is your reason for applying?", "Why did you apply?"], "ru": ["Почему вы решили подать заявку к нам?"]}},
+    {"s": "대학교 때 인턴으로 일하면서 경험을 쌓았습니다.", "tok": [], "r": "Daehakgyo ttae inteoneuro ilhamyeonseo gyeongheomeul ssaatseumnida.", "alt": [], "t": {"en": ["I gained experience working as an intern at university."], "ru": ["В университете я набирался опыта, работая стажёром."]}},
+    {"s": "면접관이 갑자기 어려운 질문을 해서 당황했어요.", "tok": [], "r": "Myeonjeopgwani gapjagi eoryeoun jilmuneul haeseo danghwanghaesseoyo.", "alt": [], "t": {"en": ["The interviewer suddenly asked a hard question, and I got flustered."], "ru": ["Интервьюер неожиданно задал трудный вопрос, и я растерялся."]}},
+    {"s": "첫인상이 중요하니까 정장을 입고 가세요.", "tok": [], "r": "Cheodinsangi jungyohanikka jeongjangeul ipgo gaseyo.", "alt": [], "t": {"en": ["First impressions matter, so go in a suit."], "ru": ["Первое впечатление важно, так что надевайте деловой костюм."]}},
+    {"s": "요즘은 정규직 일자리를 구하기가 정말 어려워요.", "tok": [], "r": "Yojeumeun jeonggyujik iljarireul guhagiga jeongmal eoryeowoyo.", "alt": [], "t": {"en": ["These days it's really hard to find a permanent job."], "ru": ["Сейчас очень трудно найти постоянную работу."]}},
+    {"s": "수습 기간이 끝나면 월급이 오를 거예요.", "tok": [], "r": "Suseup gigani kkeunnamyeon wolgeubi oreul geoyeyo.", "alt": [], "t": {"en": ["When the probation period ends, the salary will go up."], "ru": ["После испытательного срока зарплата вырастет."]}},
+    {"s": "이 일은 제 적성에 맞아서 일할 때마다 즐거워요.", "tok": [], "r": "I ireun je jeokseonge majaseo ilhal ttaemada jeulgeowoyo.", "alt": [], "t": {"en": ["This job suits me, so I enjoy it every time I work."], "ru": ["Эта работа мне по душе, поэтому работать всегда приятно."]}},
+    {"s": "마감일까지 보고서를 끝내야 해서 오늘도 야근해요.", "tok": [], "r": "Magamilkkaji bogoseoreul kkeunnaeya haeseo oneuldo yageunhaeyo.", "alt": [], "t": {"en": ["I have to finish the report by the deadline, so I'm working late again today."], "ru": ["Отчёт нужно сдать к сроку, так что сегодня я снова задерживаюсь на работе."]}},
+    {"s": "저는 이 프로젝트의 마케팅을 담당하고 있습니다.", "tok": [], "r": "Jeoneun i peurojekteuui maketingeul damdanghago itseumnida.", "alt": [], "t": {"en": ["I'm in charge of marketing for this project."], "ru": ["Я отвечаю за маркетинг в этом проекте."]}},
+    {"s": "업무량이 너무 많아서 결국 퇴사하게 됐어요.", "tok": [], "r": "Eommuryangi neomu manaseo gyeolguk toesahage dwaesseoyo.", "alt": [], "t": {"en": ["The workload was so heavy that I ended up leaving the company."], "ru": ["Нагрузка была такой большой, что в итоге я уволился."]}},
+    {"s": "워라밸이 좋은 회사로 이직하고 싶어요.", "tok": [], "r": "Worabaeri joeun hoesaro ijikago sipeoyo.", "alt": [], "t": {"en": ["I want to move to a company with a good work-life balance."], "ru": ["Я хочу перейти в компанию с хорошим балансом работы и жизни."]}},
+    {"s": "상사에게 회의 결과를 보고했습니다.", "tok": [], "r": "Sangsaege hoeui gyeolgwareul bogohaetseumnida.", "alt": [], "t": {"en": ["I reported the results of the meeting to my boss."], "ru": ["Я доложил начальнику о результатах совещания."]}},
+    {"s": "올해 실적이 좋아서 연말에 보너스를 받았어요.", "tok": [], "r": "Olhae siljeogi joaseo yeonmare boneoseureul badasseoyo.", "alt": [], "t": {"en": ["This year's results were good, so I got a bonus at the end of the year."], "ru": ["Показатели в этом году были хорошими, и в конце года я получил премию."]}},
+    {"s": "대기업보다 중소기업이 경쟁률이 낮은 편이에요.", "tok": [], "r": "Daegieopboda jungsogieobi gyeongjaengnyuri najeun pyeonieyo.", "alt": [], "t": {"en": ["Smaller companies tend to have less competition than big corporations."], "ru": ["В небольших компаниях конкурс обычно ниже, чем в крупных."]}},
+    {"s": "재택근무를 하니까 출퇴근 시간이 없어서 편해요.", "tok": [], "r": "Jaetaekgeunmureul hanikka chultoegeun sigani eopseoseo pyeonhaeyo.", "alt": [], "t": {"en": ["Working from home is convenient because there's no commute."], "ru": ["Работать из дома удобно – не надо тратить время на дорогу."]}},
+    {"s": "언젠가 제 이름으로 창업하는 것이 꿈입니다.", "tok": [], "r": "Eonjenga je ireumeuro changeopaneun geosi kkumimnida.", "alt": [], "t": {"en": ["My dream is to start a business under my own name someday."], "ru": ["Моя мечта – когда-нибудь открыть своё дело."]}},
+    {"s": "최종 합격 연락을 기다리고 있는데 너무 긴장돼요.", "tok": [], "r": "Choejong hapgyeok yeollageul gidarigo inneunde neomu ginjangdwaeyo.", "alt": [], "t": {"en": ["I'm waiting to hear about the final decision, and I'm so nervous."], "ru": ["Жду ответа об окончательном решении и очень волнуюсь."]}},
+    {"s": "팀원들과 업무를 잘 분담해서 일이 빨리 끝났어요.", "tok": [], "r": "Timwondeulgwa eommureul jal bundamhaeseo iri ppalli kkeunnasseoyo.", "alt": [], "t": {"en": ["We shared the tasks well among the team, so the work was finished quickly."], "ru": ["Мы хорошо распределили обязанности в команде, и работа закончилась быстро."]}},
+    {"s": "연봉 협상에서 원하는 조건을 솔직하게 말했습니다.", "tok": [], "r": "Yeonbong hyeopsangeseo wonhaneun jogeoneul soljikage malhaetseumnida.", "alt": [], "t": {"en": ["In the salary negotiation I said honestly what terms I wanted."], "ru": ["На обсуждении зарплаты я честно назвал желаемые условия."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "A job interview",
+      "ru": "На собеседовании"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "안녕하십니까? 앉으세요.",
+        "tok": [],
+        "r": "Annyeonghasimnikka? Anjeuseyo.",
+        "t": {
+          "en": "Good morning. Please have a seat.",
+          "ru": "Здравствуйте. Присаживайтесь."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "감사합니다. 처음 뵙겠습니다.",
+        "tok": [],
+        "r": "Gamsahamnida. Cheoeum boepgetseumnida.",
+        "t": {
+          "en": "Thank you. Pleased to meet you.",
+          "ru": "Спасибо. Очень приятно."
+        }
+      },
+      {
+        "who": "local",
+        "s": "먼저 자기소개를 해 주세요.",
+        "tok": [],
+        "r": "Meonjeo jagisogaereul hae juseyo.",
+        "t": {
+          "en": "First, please tell us about yourself.",
+          "ru": "Для начала расскажите немного о себе."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "저는 대학교에서 디자인을 전공했습니다. 그리고 작은 회사에서 삼 년 동안 일했습니다.",
+        "tok": [],
+        "r": "Jeoneun daehakgyoeseo dijaineul jeongonghaetseumnida. Geurigo jageun hoesaeseo sam nyeon dongan ilhaetseumnida.",
+        "t": {
+          "en": "I majored in design at university. Then I worked at a small company for three years.",
+          "ru": "В университете я изучал дизайн. Потом три года работал в небольшой компании."
+        }
+      },
+      {
+        "who": "local",
+        "s": "왜 그 회사를 그만뒀습니까?",
+        "tok": [],
+        "r": "Wae geu hoesareul geumandwotseumnikka?",
+        "t": {
+          "en": "Why did you leave that company?",
+          "ru": "Почему вы ушли из той компании?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "회사가 부산으로 이사하게 됐습니다. 저는 서울에 살고 싶어서 그만뒀습니다.",
+        "tok": [],
+        "r": "Hoesaga Busaneuro isahage dwaetseumnida. Jeoneun Seoure salgo sipeoseo geumandwotseumnida.",
+        "t": {
+          "en": "The company had to move to Busan. I wanted to stay in Seoul, so I left.",
+          "ru": "Компании пришлось переехать в Пусан. А я хотел остаться в Сеуле, поэтому уволился."
+        }
+      },
+      {
+        "who": "local",
+        "s": "그렇군요. 장점하고 단점이 뭡니까?",
+        "tok": [],
+        "r": "Geureokunyo. Jangjeomhago danjeomi mwomnikka?",
+        "t": {
+          "en": "I see. What are your strengths and weaknesses?",
+          "ru": "Понятно. Какие у вас сильные и слабые стороны?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "저는 책임감이 강합니다. 약속에 한 번도 늦은 적이 없습니다.",
+        "tok": [],
+        "r": "Jeoneun chaegimgami ganghamnida. Yaksoge han beondo neujeun jeogi eopseumnida.",
+        "t": {
+          "en": "I'm very responsible. I've never once been late for an appointment.",
+          "ru": "Я очень ответственный. Ни разу не опаздывал на встречи."
+        }
+      },
+      {
+        "who": "local",
+        "s": "단점은요?",
+        "tok": [],
+        "r": "Danjeomeunyo?",
+        "t": {
+          "en": "And your weaknesses?",
+          "ru": "А слабые стороны?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "가끔 일을 너무 많이 합니다. 그래서 야근을 자주 합니다.",
+        "tok": [],
+        "r": "Gakkeum ireul neomu mani hamnida. Geuraeseo yageuneul jaju hamnida.",
+        "t": {
+          "en": "Sometimes I work too much. So I often stay late.",
+          "ru": "Иногда я слишком много работаю, поэтому часто задерживаюсь допоздна."
+        }
+      },
+      {
+        "who": "local",
+        "s": "좋습니다. 우리 부서는 출장이 많은데 괜찮습니까?",
+        "tok": [],
+        "r": "Josseumnida. Uri buseoneun chuljangi maneunde gwaenchanseumnikka?",
+        "t": {
+          "en": "Good. Our department travels a lot – is that all right with you?",
+          "ru": "Хорошо. В нашем отделе много командировок – вас это устраивает?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "네, 괜찮습니다. 저는 여행을 좋아합니다.",
+        "tok": [],
+        "r": "Ne, gwaenchanseumnida. Jeoneun yeohaengeul joahamnida.",
+        "t": {
+          "en": "Yes, that's fine. I love travelling.",
+          "ru": "Да, вполне. Я люблю ездить."
+        }
+      },
+      {
+        "who": "local",
+        "s": "알겠습니다. 결과는 다음 주 월요일에 이메일로 보낼 거예요.",
+        "tok": [],
+        "r": "Algetseumnida. Gyeolgwaneun daeum ju woryoire imeillo bonael geoyeyo.",
+        "t": {
+          "en": "Very well. We'll email you the result next Monday.",
+          "ru": "Хорошо. Результат пришлём по почте в следующий понедельник."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "감사합니다. 좋은 하루 보내세요.",
+        "tok": [],
+        "r": "Gamsahamnida. Joeun haru bonaeseyo.",
+        "t": {
+          "en": "Thank you. Have a good day.",
+          "ru": "Спасибо. Хорошего дня."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Why did the pet leave the old job?",
+          "ru": "Почему питомец ушёл с прошлой работы?"
+        },
+        "opts": {
+          "en": [
+            "the company moved to Busan",
+            "the salary was low",
+            "there was too much overtime"
+          ],
+          "ru": [
+            "компания переехала в Пусан",
+            "платили мало",
+            "было слишком много переработок"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What does this department have a lot of?",
+          "ru": "Чего много в этом отделе?"
+        },
+        "opts": {
+          "en": [
+            "business trips",
+            "meetings",
+            "new employees"
+          ],
+          "ru": [
+            "командировок",
+            "совещаний",
+            "новичков"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "When will the pet hear the result?",
+          "ru": "Когда питомец узнает результат?"
+        },
+        "opts": {
+          "en": [
+            "next Monday",
+            "tomorrow",
+            "in a month"
+          ],
+          "ru": [
+            "в следующий понедельник",
+            "завтра",
+            "через месяц"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "The man on the subway", "ru": "Мужчина в метро"},
+    "names": ["은지", "은지는"],
+    "lines": [
+      {"who": "text", "s": "은지는 오늘 디자인 회사에 면접을 보러 갔어요.", "tok": [], "r": "Eunjineun oneul dijain hoesae myeonjeobeul boreo gasseoyo.", "t": {"en": "Today Eunji went for a job interview at a design company.", "ru": "Сегодня у Ынджи собеседование в дизайнерской компании."}},
+      {"who": "text", "s": "너무 긴장돼서 지하철에서도 자기소개를 계속 연습했어요.", "tok": [], "r": "Neomu ginjangdwaeseo jihacheoreseodo jagisogaereul gyesok yeonseupaesseoyo.", "t": {"en": "She was so nervous she kept practising her self-introduction on the subway.", "ru": "Она так волновалась, что даже в метро всё повторяла свой рассказ о себе."}},
+      {"who": "text", "s": "그때 지하철이 갑자기 서서 옆에 있는 남자의 셔츠가 커피 때문에 다 젖었어요.", "tok": [], "r": "Geuttae jihacheori gapjagi seoseo yeope inneun namjaui syeocheuga keopi ttaemune da jeojeosseoyo.", "t": {"en": "Then the train stopped suddenly, and the shirt of the man next to her got soaked with coffee.", "ru": "Вдруг поезд резко затормозил, и рубашку соседа залило кофе."}},
+      {"who": "text", "s": "은지는 그 남자에게 손수건을 주었어요.", "tok": [], "r": "Eunjineun geu namjaege sonsugeoneul jueosseoyo.", "t": {"en": "Eunji gave the man her handkerchief.", "ru": "Ынджи отдала ему свой платок."}},
+      {"who": "text", "s": "그 일 때문에 은지는 면접에 오 분 늦게 도착했어요.", "tok": [], "r": "Geu il ttaemune Eunjineun myeonjeobe o bun neutge dochakaesseoyo.", "t": {"en": "Because of that, Eunji arrived five minutes late for the interview.", "ru": "Из-за этого она опоздала на собеседование на пять минут."}},
+      {"who": "text", "s": "문을 열었어요. 면접관은… 지하철의 그 남자였어요!", "tok": [], "r": "Muneul yeoreosseoyo. Myeonjeopgwaneun… jihacheorui geu namjayeosseoyo!", "t": {"en": "She opened the door. The interviewer was… the man from the subway!", "ru": "Она открыла дверь. А собеседование проводит… тот самый мужчина из метро!"}},
+      {"who": "text", "s": "면접관: “다시 만나서 반갑습니다. 은지 씨의 장점은 무엇입니까?”", "tok": [], "r": "Myeonjeopgwan: “Dasi mannaseo bangapseumnida. Eunji ssiui jangjeomeun mueosimnikka?”", "t": {"en": "The interviewer: “Nice to see you again. What are your strengths?”", "ru": "Интервьюер: «Рад снова встретиться. Каковы ваши сильные стороны?»"}},
+      {"who": "text", "s": "은지: “저는 책임감이 있고 성격이 꼼꼼해서 실수가 적습니다. 단점은… 오늘처럼 가끔 늦습니다.”", "tok": [], "r": "Eunji: “Jeoneun chaegimgami itgo seonggyeogi kkomkkomhaeseo silsuga jeokseumnida. Danjeomeun… oneulcheoreom gakkeum neutseumnida.”", "t": {"en": "Eunji: “I'm responsible, and I'm meticulous, so I rarely make mistakes. My weakness is… that sometimes I'm late, like today.”", "ru": "Ынджи: «Я ответственная и очень аккуратная, поэтому редко ошибаюсь. А слабая сторона… иногда опаздываю, как сегодня»."}},
+      {"who": "text", "s": "면접관: “알고 있습니다. 그리고 다른 사람을 잘 돕습니다. 지하철에서 봤습니다.”", "tok": [], "r": "Myeonjeopgwan: “Algo itseumnida. Geurigo dareun sarameul jal dopseumnida. Jihacheoreseo bwatseumnida.”", "t": {"en": "The interviewer: “I know. And you're good at helping others. I saw it on the subway.”", "ru": "Интервьюер: «Знаю. А ещё вы помогаете людям. Я видел это в метро»."}},
+      {"who": "text", "s": "일주일 후에 은지는 최종 합격했어요. 그래서 그 회사에서 일하게 됐어요.", "tok": [], "r": "Iljuil hue Eunjineun choejong hapgyeokaesseoyo. Geuraeseo geu hoesaeseo ilhage dwaesseoyo.", "t": {"en": "A week later Eunji got the final offer. And so she came to work at that company.", "ru": "Через неделю Ынджи сообщили, что её берут. Так она и попала в эту компанию."}},
+      {"who": "text", "s": "그런데 손수건은 아직 못 받았어요.", "tok": [], "r": "Geureonde sonsugeoneun ajik mot badasseoyo.", "t": {"en": "She still hasn't got her handkerchief back, though.", "ru": "Правда, платок ей так и не вернули."}}
+    ],
+    "questions": [
+      {"q": {"en": "Why was Eunji late for the interview?", "ru": "Почему Ынджи опоздала на собеседование?"}, "opts": {"en": ["She helped a man on the subway", "She overslept", "The subway was closed"], "ru": ["Помогла мужчине в метро", "Проспала", "Метро закрыли"]}, "a": 0},
+      {"q": {"en": "Who was the interviewer?", "ru": "Кто проводил собеседование?"}, "opts": {"en": ["Eunji's old teacher", "The man from the subway", "A friend of Eunji's"], "ru": ["Бывший учитель Ынджи", "Мужчина из метро", "Друг Ынджи"]}, "a": 1},
+      {"q": {"en": "What does Eunji still not have back?", "ru": "Что Ынджи так и не вернули?"}, "opts": {"en": ["Her CV", "Her coffee", "Her handkerchief"], "ru": ["Резюме", "Кофе", "Платок"]}, "a": 2}
+    ]
+  },
+  "sections": [
+    {"key": "u24s1", "words": ["gujik", "gujikja", "chwieop", "chwieop_junbisaeng", "chwijikhada", "chaeyong", "chaeyong_gonggo", "jiwonhada", "jiwonseo", "jiwonja", "iryeokseo", "jagisogaeseo", "jiwon_donggi", "seoryu_jeonhyeong", "gyeongjaengnyul", "hapgyeokhada", "choejong_hapgyeok", "bulhapgyeok", "yeollageul_gidarida", "ppopda", "injae", "sinip_sawon", "gyeongnyeokjik", "pyeon", "ginjangdoeda", "dijain", "mueot", "peurojekteu", "maketing", "gyeolgwa", "chultoegeun"], "grammar": []},
+    {"key": "u24s2", "words": ["myeonjeop", "myeonjeobeul_boda", "myeonjeopgwan", "jagisogae", "jilmune_dapada", "cheodinsang", "gyeongnyeok", "gyeongheomeul_ssata", "jagyeok", "neungnyeok", "jangjeom", "danjeom", "gangjeom", "yakjeom", "seonggyeok", "chaegimgam", "seongsilhada", "kkomkkomhada", "jeokgeukjeok", "sogeukjeok", "yeoljeong", "rideosip", "uisasotong", "munje_haegyeol_neungnyeok"], "grammar": ["seumnida"]},
+    {"key": "u24s3", "words": ["seungjin", "jigwi", "jikgeup", "bunya", "eopgye", "gieop", "daegieop", "jungsogieop", "ipsahada", "inteon", "jeokseong", "jeokseonge_matda", "jeonmunjeok", "seonggwa", "siljeok", "pyeongga", "pyeonggahada", "ijikada", "changeopada", "jayeongeop"], "grammar": ["ge_doeda"]},
+    {"key": "u24s4", "words": ["geunmu_jogeon", "geunmu_sigan", "jeonggyujik", "gyeyakjik", "suseup_gigan", "yeonbong", "yeonbong_hyeopsang", "choejeo_imgeum", "wolgeumnal", "boneoseu", "bokji", "yeoncha", "yageun", "kaltoegeun", "gwaro", "worabael", "jaetaekgeunmu", "seuteureseureul_batda", "geumanduda", "toesahada", "sajikseo", "haegodoeda"], "grammar": []},
+    {"key": "u24s5", "words": ["jikjangin", "alda", "jojik", "insabu", "buseo", "sangsa", "buha_jigwon", "sajang", "daepyo", "timwokeu", "eommu", "jingmu", "eommuryang", "eommureul_bundamhada", "damdanghada", "cheorihada", "bogohada", "gyeoljae", "magamil", "chuljang"], "grammar": []}
+  ]
+}

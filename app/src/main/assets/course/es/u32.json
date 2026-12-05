@@ -1,0 +1,992 @@
+{
+  "id": "u32",
+  "level": "B2",
+  "place": "school",
+  "title": {
+    "en": "A changing society",
+    "ru": "Общество меняется"
+  },
+  "words": [
+    {"id": "la_sociedad", "w": "la sociedad", "r": "", "k": "", "g": "f", "t": {"en": ["society"], "ru": ["общество"]}, "pic": ""},
+    {"id": "la_mentalidad", "w": "la mentalidad", "r": "", "k": "", "g": "f", "t": {"en": ["mentality", "mindset", "attitude"], "ru": ["мышление", "менталитет", "взгляды"]}, "pic": ""},
+    {"id": "la_igualdad", "w": "la igualdad", "r": "", "k": "", "g": "f", "t": {"en": ["equality"], "ru": ["равенство"]}, "pic": ""},
+    {"id": "el_prejuicio", "w": "el prejuicio", "r": "", "k": "", "g": "m", "t": {"en": ["prejudice"], "ru": ["предрассудок", "предубеждение"]}, "pic": ""},
+    {"id": "la_brecha", "w": "la brecha", "r": "", "k": "", "g": "f", "t": {"en": ["gap", "divide"], "ru": ["разрыв", "пропасть"]}, "pic": ""},
+    {"id": "la_pobreza", "w": "la pobreza", "r": "", "k": "", "g": "f", "t": {"en": ["poverty"], "ru": ["бедность"]}, "pic": ""},
+    {"id": "la_diversidad", "w": "la diversidad", "r": "", "k": "", "g": "f", "t": {"en": ["diversity"], "ru": ["многообразие", "разнообразие"]}, "pic": ""},
+    {"id": "la_manifestacion", "w": "la manifestación", "r": "", "k": "", "g": "f", "t": {"en": ["demonstration", "protest march"], "ru": ["демонстрация", "митинг"]}, "pic": ""},
+    {"id": "el_voluntariado", "w": "el voluntariado", "r": "", "k": "", "g": "m", "t": {"en": ["volunteering", "volunteer work"], "ru": ["волонтёрство"]}, "pic": ""},
+    {"id": "el_avance", "w": "el avance", "r": "", "k": "", "g": "m", "t": {"en": ["advance", "progress"], "ru": ["достижение", "прогресс", "шаг вперёд"]}, "pic": ""},
+    {"id": "el_nivel_de_vida", "w": "el nivel de vida", "r": "", "k": "", "g": "m", "t": {"en": ["standard of living"], "ru": ["уровень жизни"]}, "pic": ""},
+    {"id": "la_clase_media", "w": "la clase media", "r": "", "k": "", "g": "f", "t": {"en": ["middle class"], "ru": ["средний класс"]}, "pic": ""},
+    {"id": "adaptarse", "w": "adaptarse (a)", "r": "", "k": "", "g": "", "t": {"en": ["to adapt (to)", "to adjust (to)"], "ru": ["приспосабливаться (к)", "привыкать (к)"]}, "pic": ""},
+    {"id": "evolucionar", "w": "evolucionar", "r": "", "k": "", "g": "", "t": {"en": ["to evolve", "to develop"], "ru": ["развиваться", "эволюционировать"]}, "pic": ""},
+    {"id": "mejorar", "w": "mejorar", "r": "", "k": "", "g": "", "t": {"en": ["to improve", "to get better"], "ru": ["улучшать(ся)", "становиться лучше"]}, "pic": ""},
+    {"id": "aumentar", "w": "aumentar", "r": "", "k": "", "g": "", "t": {"en": ["to increase", "to rise"], "ru": ["увеличивать(ся)", "расти"]}, "pic": ""},
+    {"id": "disminuir", "w": "disminuir", "r": "", "k": "", "g": "", "t": {"en": ["to decrease", "to fall"], "ru": ["уменьшать(ся)", "сокращаться"]}, "pic": ""},
+    {"id": "actual", "w": "actual", "r": "", "k": "", "g": "", "t": {"en": ["current", "present-day"], "ru": ["нынешний", "современный"]}, "pic": ""},
+    {"id": "hoy_en_dia", "w": "hoy en día", "r": "", "k": "", "g": "", "t": {"en": ["nowadays", "these days"], "ru": ["в наши дни", "сегодня"]}, "pic": ""},
+    {"id": "cada_vez_mas", "w": "cada vez más", "r": "", "k": "", "g": "", "t": {"en": ["more and more", "increasingly"], "ru": ["всё больше и больше", "всё более"]}, "pic": ""},
+    {"id": "a_raiz_de", "w": "a raíz de", "r": "", "k": "", "g": "", "t": {"en": ["as a result of", "following"], "ru": ["в результате", "после", "из-за"]}, "pic": ""},
+    {"id": "la_desigualdad", "w": "la desigualdad", "r": "", "k": "", "g": "f", "t": {"en": ["inequality"], "ru": ["неравенство"]}, "pic": ""},
+    {"id": "la_discriminacion", "w": "la discriminación", "r": "", "k": "", "g": "f", "t": {"en": ["discrimination"], "ru": ["дискриминация"]}, "pic": ""},
+    {"id": "el_racismo", "w": "el racismo", "r": "", "k": "", "g": "m", "t": {"en": ["racism"], "ru": ["расизм"]}, "pic": ""},
+    {"id": "el_machismo", "w": "el machismo", "r": "", "k": "", "g": "m", "t": {"en": ["sexism", "male chauvinism"], "ru": ["сексизм", "мачизм"]}, "pic": ""},
+    {"id": "el_feminismo", "w": "el feminismo", "r": "", "k": "", "g": "m", "t": {"en": ["feminism"], "ru": ["феминизм"]}, "pic": ""},
+    {"id": "la_integracion", "w": "la integración", "r": "", "k": "", "g": "f", "t": {"en": ["integration"], "ru": ["интеграция"]}, "pic": ""},
+    {"id": "la_inclusion", "w": "la inclusión", "r": "", "k": "", "g": "f", "t": {"en": ["inclusion"], "ru": ["инклюзия", "включённость"]}, "pic": ""},
+    {"id": "la_exclusion_social", "w": "la exclusión social", "r": "", "k": "", "g": "f", "t": {"en": ["social exclusion"], "ru": ["социальная изоляция", "социальное отчуждение"]}, "pic": ""},
+    {"id": "la_marginacion", "w": "la marginación", "r": "", "k": "", "g": "f", "t": {"en": ["marginalisation"], "ru": ["маргинализация", "отверженность"]}, "pic": ""},
+    {"id": "la_solidaridad", "w": "la solidaridad", "r": "", "k": "", "g": "f", "t": {"en": ["solidarity"], "ru": ["солидарность"]}, "pic": ""},
+    {"id": "el_estado_del_bienestar", "w": "el estado del bienestar", "r": "", "k": "", "g": "m", "t": {"en": ["the welfare state"], "ru": ["государство всеобщего благосостояния"]}, "pic": ""},
+    {"id": "la_natalidad", "w": "la natalidad", "r": "", "k": "", "g": "f", "t": {"en": ["birth rate"], "ru": ["рождаемость"]}, "pic": ""},
+    {"id": "el_envejecimiento", "w": "el envejecimiento", "r": "", "k": "", "g": "m", "t": {"en": ["ageing"], "ru": ["старение"]}, "pic": ""},
+    {"id": "la_esperanza_de_vida", "w": "la esperanza de vida", "r": "", "k": "", "g": "f", "t": {"en": ["life expectancy"], "ru": ["продолжительность жизни"]}, "pic": ""},
+    {"id": "la_poblacion", "w": "la población", "r": "", "k": "", "g": "f", "t": {"en": ["population"], "ru": ["население"]}, "pic": ""},
+    {"id": "la_precariedad", "w": "la precariedad", "r": "", "k": "", "g": "f", "t": {"en": ["job insecurity", "precariousness"], "ru": ["нестабильность", "ненадёжность (работы)"]}, "pic": ""},
+    {"id": "la_emancipacion", "w": "la emancipación", "r": "", "k": "", "g": "f", "t": {"en": ["leaving home", "emancipation"], "ru": ["самостоятельная жизнь", "эмансипация"]}, "pic": ""},
+    {"id": "la_familia_monoparental", "w": "la familia monoparental", "r": "", "k": "", "g": "f", "t": {"en": ["single-parent family"], "ru": ["неполная семья"]}, "pic": ""},
+    {"id": "la_conciliacion", "w": "la conciliación", "r": "", "k": "", "g": "f", "t": {"en": ["work-life balance"], "ru": ["совмещение работы и семьи"]}, "pic": ""},
+    {"id": "la_transformacion", "w": "la transformación", "r": "", "k": "", "g": "f", "t": {"en": ["transformation"], "ru": ["преобразование", "трансформация"]}, "pic": ""},
+    {"id": "la_tendencia", "w": "la tendencia", "r": "", "k": "", "g": "f", "t": {"en": ["trend", "tendency"], "ru": ["тенденция"]}, "pic": ""},
+    {"id": "los_valores", "w": "los valores", "r": "", "k": "", "g": "pl", "t": {"en": ["values"], "ru": ["ценности"]}, "pic": ""},
+    {"id": "el_estereotipo", "w": "el estereotipo", "r": "", "k": "", "g": "m", "t": {"en": ["stereotype"], "ru": ["стереотип"]}, "pic": ""},
+    {"id": "el_colectivo", "w": "el colectivo", "r": "", "k": "", "g": "m", "t": {"en": ["group", "community"], "ru": ["группа", "сообщество"]}, "pic": ""},
+    {"id": "la_ciudadania", "w": "la ciudadanía", "r": "", "k": "", "g": "f", "t": {"en": ["citizens", "citizenship"], "ru": ["граждане", "гражданство"]}, "pic": ""},
+    {"id": "la_participacion", "w": "la participación", "r": "", "k": "", "g": "f", "t": {"en": ["participation"], "ru": ["участие"]}, "pic": ""},
+    {"id": "la_protesta", "w": "la protesta", "r": "", "k": "", "g": "f", "t": {"en": ["protest"], "ru": ["протест"]}, "pic": "protest"},
+    {"id": "la_reivindicacion", "w": "la reivindicación", "r": "", "k": "", "g": "f", "t": {"en": ["demand", "claim"], "ru": ["требование"]}, "pic": ""},
+    {"id": "la_asociacion", "w": "la asociación", "r": "", "k": "", "g": "f", "t": {"en": ["association"], "ru": ["объединение", "ассоциация"]}, "pic": ""},
+    {"id": "el_activista_la_activista", "w": "el activista, la activista", "r": "", "k": "", "g": "m", "t": {"en": ["activist"], "ru": ["активист", "активистка"]}, "pic": ""},
+    {"id": "el_movimiento_social", "w": "el movimiento social", "r": "", "k": "", "g": "m", "t": {"en": ["social movement"], "ru": ["общественное движение"]}, "pic": ""},
+    {"id": "la_reforma", "w": "la reforma", "r": "", "k": "", "g": "f", "t": {"en": ["reform"], "ru": ["реформа"]}, "pic": ""},
+    {"id": "el_retroceso", "w": "el retroceso", "r": "", "k": "", "g": "m", "t": {"en": ["step backwards", "setback"], "ru": ["шаг назад", "регресс"]}, "pic": ""},
+    {"id": "la_clase_obrera", "w": "la clase obrera", "r": "", "k": "", "g": "f", "t": {"en": ["working class"], "ru": ["рабочий класс"]}, "pic": ""},
+    {"id": "el_privilegio", "w": "el privilegio", "r": "", "k": "", "g": "m", "t": {"en": ["privilege"], "ru": ["привилегия"]}, "pic": ""},
+    {"id": "la_riqueza", "w": "la riqueza", "r": "", "k": "", "g": "f", "t": {"en": ["wealth"], "ru": ["богатство"]}, "pic": ""},
+    {"id": "la_renta", "w": "la renta", "r": "", "k": "", "g": "f", "t": {"en": ["income"], "ru": ["доход"]}, "pic": ""},
+    {"id": "la_prestacion", "w": "la prestación", "r": "", "k": "", "g": "f", "t": {"en": ["benefit (payment)"], "ru": ["пособие"]}, "pic": ""},
+    {"id": "la_igualdad_de_oportunidades", "w": "la igualdad de oportunidades", "r": "", "k": "", "g": "f", "t": {"en": ["equal opportunities"], "ru": ["равенство возможностей"]}, "pic": ""},
+    {"id": "la_brecha_digital", "w": "la brecha digital", "r": "", "k": "", "g": "f", "t": {"en": ["digital divide"], "ru": ["цифровое неравенство"]}, "pic": ""},
+    {"id": "la_brecha_salarial", "w": "la brecha salarial", "r": "", "k": "", "g": "f", "t": {"en": ["pay gap"], "ru": ["разрыв в зарплатах"]}, "pic": ""},
+    {"id": "el_techo_de_cristal", "w": "el techo de cristal", "r": "", "k": "", "g": "m", "t": {"en": ["glass ceiling"], "ru": ["стеклянный потолок"]}, "pic": ""},
+    {"id": "la_violencia_de_genero", "w": "la violencia de género", "r": "", "k": "", "g": "f", "t": {"en": ["gender-based violence"], "ru": ["гендерное насилие"]}, "pic": ""},
+    {"id": "el_acoso", "w": "el acoso", "r": "", "k": "", "g": "m", "t": {"en": ["harassment", "bullying"], "ru": ["домогательства", "травля"]}, "pic": ""},
+    {"id": "la_conciencia_social", "w": "la conciencia social", "r": "", "k": "", "g": "f", "t": {"en": ["social awareness"], "ru": ["социальная ответственность", "общественное сознание"]}, "pic": ""},
+    {"id": "la_tercera_edad", "w": "la tercera edad", "r": "", "k": "", "g": "f", "t": {"en": ["old age", "the elderly"], "ru": ["пожилой возраст", "пожилые люди"]}, "pic": ""},
+    {"id": "la_movilidad_social", "w": "la movilidad social", "r": "", "k": "", "g": "f", "t": {"en": ["social mobility"], "ru": ["социальная мобильность"]}, "pic": ""},
+    {"id": "la_tasa", "w": "la tasa", "r": "", "k": "", "g": "f", "t": {"en": ["rate"], "ru": ["уровень", "показатель"]}, "pic": ""},
+    {"id": "el_porcentaje", "w": "el porcentaje", "r": "", "k": "", "g": "m", "t": {"en": ["percentage"], "ru": ["процент"]}, "pic": ""},
+    {"id": "sensibilizar", "w": "sensibilizar", "r": "", "k": "", "g": "", "t": {"en": ["to raise awareness", "to sensitise"], "ru": ["привлекать внимание", "повышать осведомлённость"]}, "pic": ""},
+    {"id": "fomentar", "w": "fomentar", "r": "", "k": "", "g": "", "t": {"en": ["to encourage", "to promote"], "ru": ["поощрять", "развивать"]}, "pic": ""},
+    {"id": "promover", "w": "promover", "r": "", "k": "", "g": "", "t": {"en": ["to promote"], "ru": ["продвигать", "содействовать"]}, "pic": ""},
+    {"id": "impulsar", "w": "impulsar", "r": "", "k": "", "g": "", "t": {"en": ["to drive", "to boost"], "ru": ["стимулировать", "продвигать"]}, "pic": "to_drive"},
+    {"id": "garantizar", "w": "garantizar", "r": "", "k": "", "g": "", "t": {"en": ["to guarantee", "to ensure"], "ru": ["гарантировать", "обеспечивать"]}, "pic": ""},
+    {"id": "luchar_por", "w": "luchar por", "r": "", "k": "", "g": "", "t": {"en": ["to fight for"], "ru": ["бороться за"]}, "pic": ""},
+    {"id": "reivindicar", "w": "reivindicar", "r": "", "k": "", "g": "", "t": {"en": ["to demand", "to stand up for"], "ru": ["требовать", "отстаивать"]}, "pic": ""},
+    {"id": "excluir", "w": "excluir", "r": "", "k": "", "g": "", "t": {"en": ["to exclude"], "ru": ["исключать"]}, "pic": ""},
+    {"id": "discriminar", "w": "discriminar", "r": "", "k": "", "g": "", "t": {"en": ["to discriminate"], "ru": ["дискриминировать"]}, "pic": ""},
+    {"id": "envejecer", "w": "envejecer", "r": "", "k": "", "g": "", "t": {"en": ["to age", "to grow old"], "ru": ["стареть"]}, "pic": ""},
+    {"id": "transformar", "w": "transformar", "r": "", "k": "", "g": "", "t": {"en": ["to transform"], "ru": ["преобразовывать"]}, "pic": ""},
+    {"id": "afectar", "w": "afectar", "r": "", "k": "", "g": "", "t": {"en": ["to affect"], "ru": ["затрагивать", "влиять"]}, "pic": ""},
+    {"id": "influir_en", "w": "influir en", "r": "", "k": "", "g": "", "t": {"en": ["to influence"], "ru": ["влиять на"]}, "pic": ""},
+    {"id": "beneficiar", "w": "beneficiar", "r": "", "k": "", "g": "", "t": {"en": ["to benefit"], "ru": ["приносить пользу"]}, "pic": ""},
+    {"id": "perjudicar", "w": "perjudicar", "r": "", "k": "", "g": "", "t": {"en": ["to harm", "to damage"], "ru": ["вредить", "наносить ущерб"]}, "pic": ""},
+    {"id": "erradicar", "w": "erradicar", "r": "", "k": "", "g": "", "t": {"en": ["to eradicate"], "ru": ["искоренять"]}, "pic": ""},
+    {"id": "reclamar", "w": "reclamar", "r": "", "k": "", "g": "", "t": {"en": ["to demand", "to call for"], "ru": ["требовать"]}, "pic": ""},
+    {"id": "manifestarse", "w": "manifestarse", "r": "", "k": "", "g": "", "t": {"en": ["to demonstrate", "to protest"], "ru": ["выходить на демонстрацию", "протестовать"]}, "pic": "protest"},
+    {"id": "convocar", "w": "convocar", "r": "", "k": "", "g": "", "t": {"en": ["to call (a strike, a meeting)"], "ru": ["созывать", "объявлять"]}, "pic": ""},
+    {"id": "solidario", "w": "solidario", "r": "", "k": "", "g": "", "t": {"en": ["supportive", "caring"], "ru": ["отзывчивый", "солидарный"]}, "pic": ""},
+    {"id": "igualitario", "w": "igualitario", "r": "", "k": "", "g": "", "t": {"en": ["egalitarian"], "ru": ["равноправный"]}, "pic": ""},
+    {"id": "injusto", "w": "injusto", "r": "", "k": "", "g": "", "t": {"en": ["unfair", "unjust"], "ru": ["несправедливый"]}, "pic": ""},
+    {"id": "desfavorecido", "w": "desfavorecido", "r": "", "k": "", "g": "", "t": {"en": ["disadvantaged"], "ru": ["малообеспеченный", "обездоленный"]}, "pic": ""},
+    {"id": "vulnerable", "w": "vulnerable", "r": "", "k": "", "g": "", "t": {"en": ["vulnerable"], "ru": ["уязвимый"]}, "pic": ""},
+    {"id": "conservador", "w": "conservador", "r": "", "k": "", "g": "", "t": {"en": ["conservative"], "ru": ["консервативный"]}, "pic": ""},
+    {"id": "progresista", "w": "progresista", "r": "", "k": "", "g": "", "t": {"en": ["progressive"], "ru": ["прогрессивный"]}, "pic": ""},
+    {"id": "tradicional", "w": "tradicional", "r": "", "k": "", "g": "", "t": {"en": ["traditional"], "ru": ["традиционный"]}, "pic": ""},
+    {"id": "inclusivo", "w": "inclusivo", "r": "", "k": "", "g": "", "t": {"en": ["inclusive"], "ru": ["инклюзивный"]}, "pic": ""},
+    {"id": "a_corto_plazo", "w": "a corto plazo", "r": "", "k": "", "g": "", "t": {"en": ["in the short term"], "ru": ["в краткосрочной перспективе"]}, "pic": ""},
+    {"id": "a_medida_que", "w": "a medida que", "r": "", "k": "", "g": "", "t": {"en": ["as (gradually)"], "ru": ["по мере того как"]}, "pic": ""},
+    {"id": "con_el_paso_del_tiempo", "w": "con el paso del tiempo", "r": "", "k": "", "g": "", "t": {"en": ["over time"], "ru": ["со временем"]}, "pic": ""},
+    {"id": "de_un_tiempo_a_esta_parte", "w": "de un tiempo a esta parte", "r": "", "k": "", "g": "", "t": {"en": ["for some time now", "lately"], "ru": ["с некоторых пор"]}, "pic": ""},
+    {"id": "ponerse_en_el_lugar_de", "w": "ponerse en el lugar de", "r": "", "k": "", "g": "", "t": {"en": ["to put oneself in someone's shoes"], "ru": ["поставить себя на место"]}, "pic": ""},
+    {"id": "quedarse_atras", "w": "quedarse atrás", "r": "", "k": "", "g": "", "t": {"en": ["to fall behind", "to be left behind"], "ru": ["отставать", "остаться позади"]}, "pic": ""},
+    {"id": "hacer_frente_a", "w": "hacer frente a", "r": "", "k": "", "g": "", "t": {"en": ["to face up to", "to tackle"], "ru": ["противостоять", "справляться с"]}, "pic": ""},
+    {"id": "tomar_conciencia", "w": "tomar conciencia", "r": "", "k": "", "g": "", "t": {"en": ["to become aware"], "ru": ["осознать"]}, "pic": ""},
+    {"id": "la_brecha_generacional", "w": "la brecha generacional", "r": "", "k": "", "g": "f", "t": {"en": ["generation gap"], "ru": ["разрыв между поколениями"]}, "pic": ""},
+    {"id": "el_relevo_generacional", "w": "el relevo generacional", "r": "", "k": "", "g": "m", "t": {"en": ["generational change", "handover"], "ru": ["смена поколений"]}, "pic": ""},
+    {"id": "la_igualdad_de_genero", "w": "la igualdad de género", "r": "", "k": "", "g": "f", "t": {"en": ["gender equality"], "ru": ["гендерное равенство"]}, "pic": ""},
+    {"id": "la_dependencia", "w": "la dependencia", "r": "", "k": "", "g": "f", "t": {"en": ["dependence", "need for care"], "ru": ["зависимость", "потребность в уходе"]}, "pic": ""},
+    {"id": "el_cuidador_la_cuidadora", "w": "el cuidador, la cuidadora", "r": "", "k": "", "g": "m", "t": {"en": ["carer"], "ru": ["сиделка", "человек, ухаживающий за больным"]}, "pic": ""},
+    {"id": "el_individualismo", "w": "el individualismo", "r": "", "k": "", "g": "m", "t": {"en": ["individualism"], "ru": ["индивидуализм"]}, "pic": ""},
+    {"id": "el_acceso_a_la_vivienda", "w": "el acceso a la vivienda", "r": "", "k": "", "g": "m", "t": {"en": ["access to housing"], "ru": ["доступ к жилью"]}, "pic": ""},
+    {"id": "el_ascensor_social", "w": "el ascensor social", "r": "", "k": "", "g": "m", "t": {"en": ["social ladder"], "ru": ["социальный лифт"]}, "pic": ""},
+    {"id": "la_paridad", "w": "la paridad", "r": "", "k": "", "g": "f", "t": {"en": ["parity", "gender balance"], "ru": ["паритет", "равное представительство"]}, "pic": ""},
+    {"id": "el_permiso_de_paternidad", "w": "el permiso de paternidad", "r": "", "k": "", "g": "m", "t": {"en": ["paternity leave"], "ru": ["отпуск по уходу за ребёнком для отца"]}, "pic": ""},
+    {"id": "el_recorte", "w": "el recorte", "r": "", "k": "", "g": "m", "t": {"en": ["cut (in spending)"], "ru": ["сокращение", "урезание"]}, "pic": "cut"},
+    {"id": "la_elite", "w": "la élite", "r": "", "k": "", "g": "f", "t": {"en": ["elite"], "ru": ["элита"]}, "pic": ""},
+    {"id": "las_personas_sin_hogar", "w": "las personas sin hogar", "r": "", "k": "", "g": "pl", "t": {"en": ["homeless people"], "ru": ["бездомные"]}, "pic": ""},
+    {"id": "marginar", "w": "marginar", "r": "", "k": "", "g": "", "t": {"en": ["to marginalise", "to leave out"], "ru": ["отталкивать", "маргинализировать"]}, "pic": ""},
+    {"id": "modernizarse", "w": "modernizarse", "r": "", "k": "", "g": "", "t": {"en": ["to modernise"], "ru": ["модернизироваться", "осовремениться"]}, "pic": ""},
+    {"id": "extenderse", "w": "extenderse", "r": "", "k": "", "g": "", "t": {"en": ["to spread"], "ru": ["распространяться"]}, "pic": "", "f": ["extendido"]},
+    {"id": "consolidarse", "w": "consolidarse", "r": "", "k": "", "g": "", "t": {"en": ["to become established", "to consolidate"], "ru": ["укрепиться", "закрепиться"]}, "pic": ""},
+    {"id": "alcanzar", "w": "alcanzar", "r": "", "k": "", "g": "", "t": {"en": ["to reach", "to achieve"], "ru": ["достичь"]}, "pic": ""},
+    {"id": "contribuir_a", "w": "contribuir a", "r": "", "k": "", "g": "", "t": {"en": ["to contribute to"], "ru": ["способствовать", "вносить вклад в"]}, "pic": ""},
+    {"id": "ampliar", "w": "ampliar", "r": "", "k": "", "g": "", "t": {"en": ["to widen", "to extend"], "ru": ["расширять"]}, "pic": ""},
+    {"id": "recortar", "w": "recortar", "r": "", "k": "", "g": "", "t": {"en": ["to cut (back)"], "ru": ["сокращать", "урезать"]}, "pic": "cut"},
+    {"id": "marginado", "w": "marginado", "r": "", "k": "", "g": "", "t": {"en": ["marginalised", "outcast"], "ru": ["отверженный", "маргинальный"]}, "pic": ""},
+    {"id": "precario", "w": "precario", "r": "", "k": "", "g": "", "t": {"en": ["precarious", "insecure"], "ru": ["нестабильный", "ненадёжный"]}, "pic": ""},
+    {"id": "digno", "w": "digno", "r": "", "k": "", "g": "", "t": {"en": ["decent", "dignified"], "ru": ["достойный"]}, "pic": ""},
+    {"id": "equitativo", "w": "equitativo", "r": "", "k": "", "g": "", "t": {"en": ["fair", "equitable"], "ru": ["справедливый", "равный"]}, "pic": ""},
+    {"id": "en_pleno_siglo_xxi", "w": "en pleno siglo XXI", "r": "", "k": "", "g": "", "t": {"en": ["in this day and age", "in the 21st century"], "ru": ["в двадцать первом веке", "в наше-то время"]}, "pic": ""},
+    {"id": "dar_marcha_atras", "w": "dar marcha atrás", "r": "", "k": "", "g": "", "t": {"en": ["to backtrack", "to go back"], "ru": ["дать задний ход", "пойти на попятную"]}, "pic": ""},
+    {"id": "queda_mucho_por_hacer", "w": "queda mucho por hacer", "r": "", "k": "", "g": "", "t": {"en": ["there is still a lot to do"], "ru": ["ещё многое предстоит сделать"]}, "pic": ""},
+    {"id": "de_cara_al_futuro", "w": "de cara al futuro", "r": "", "k": "", "g": "", "t": {"en": ["looking ahead", "for the future"], "ru": ["на будущее", "в перспективе"]}, "pic": ""},
+    {"id": "en_igualdad_de_condiciones", "w": "en igualdad de condiciones", "r": "", "k": "", "g": "", "t": {"en": ["on equal terms"], "ru": ["на равных условиях"]}, "pic": ""},
+    {"id": "abrirse_camino", "w": "abrirse camino", "r": "", "k": "", "g": "", "t": {"en": ["to make one's way", "to break through"], "ru": ["пробиться", "проложить себе дорогу"]}, "pic": ""},
+    {"id": "les", "w": "les", "r": "", "k": "", "g": "", "t": {"en": ["(to) them", "(to) you (polite, pl.)"], "ru": ["им", "вам"]}, "pic": ""},
+    {"id": "treinta", "w": "treinta", "r": "", "k": "", "g": "", "t": {"en": ["thirty"], "ru": ["тридцать"]}, "pic": ""},
+    {"id": "exacto", "w": "exacto", "r": "", "k": "", "g": "", "t": {"en": ["exact", "¡exacto! – exactly!"], "ru": ["точный", "¡exacto! – именно!"]}, "pic": ""},
+    {"id": "distinto", "w": "distinto", "r": "", "k": "", "g": "", "t": {"en": ["different"], "ru": ["другой, иной, разный"]}, "pic": "", "f": ["distinta", "distintas", "distinto"]},
+    {"id": "la_situacion", "w": "la situación", "r": "", "k": "", "g": "f", "t": {"en": ["situation"], "ru": ["положение, ситуация"]}, "pic": "", "f": ["situaciones", "situación"]},
+    {"id": "el_gobierno", "w": "el gobierno", "r": "", "k": "", "g": "m", "t": {"en": ["government"], "ru": ["правительство"]}, "pic": "", "f": ["gobiernos"]},
+    {"id": "la_educacion", "w": "la educación", "r": "", "k": "", "g": "f", "t": {"en": ["education", "upbringing, manners"], "ru": ["образование", "воспитание"]}, "pic": "", "f": ["educación"]},
+    {"id": "desaparecer", "w": "desaparecer", "r": "", "k": "", "g": "", "t": {"en": ["to disappear"], "ru": ["исчезать"]}, "pic": "", "f": ["desapareciendo", "desaparecieran"]},
+    {"id": "la_tecnologia", "w": "la tecnología", "r": "", "k": "", "g": "f", "t": {"en": ["technology"], "ru": ["технология", "техника"]}, "pic": ""},
+    {"id": "participar_en", "w": "participar (en)", "r": "", "k": "", "g": "", "t": {"en": ["to take part (in)"], "ru": ["участвовать (в)"]}, "pic": "", "f": ["participaron"]},
+    {"id": "tecnologico", "w": "tecnológico", "r": "", "k": "", "g": "", "t": {"en": ["technological"], "ru": ["технологический"]}, "pic": "", "f": ["tecnológicos"]},
+    {"id": "el_pensionista_la_pensionista", "w": "el pensionista, la pensionista", "r": "", "k": "", "g": "m", "t": {"en": ["pensioner"], "ru": ["пенсионер, пенсионерка"]}, "pic": "", "f": ["pensionistas"]},
+    {"id": "existir", "w": "existir", "r": "", "k": "", "g": "", "t": {"en": ["to exist"], "ru": ["существовать"]}, "pic": "", "f": ["existe", "existiendo", "existiera", "existieran", "existía"]},
+    {"id": "la_demanda", "w": "la demanda", "r": "", "k": "", "g": "f", "t": {"en": ["lawsuit", "claim", "demand (economics)"], "ru": ["иск", "спрос"]}, "pic": ""},
+    {"id": "el_arte", "w": "el arte", "r": "", "k": "", "g": "m", "t": {"en": ["art"], "ru": ["искусство"]}, "pic": ""},
+    {"id": "chocar_con", "w": "chocar (con)", "r": "", "k": "", "g": "", "t": {"en": ["to crash (into)", "to come up (against)"], "ru": ["врезаться, сталкиваться (с)"]}, "pic": "", "f": ["chocando"]},
+    {"id": "pretender", "w": "pretender", "r": "", "k": "", "g": "", "t": {"en": ["to aim, to intend (not «pretend»)"], "ru": ["стремиться, намереваться"]}, "pic": "", "f": ["pretendía"]},
+    {"id": "mostrar", "w": "mostrar", "r": "", "k": "", "g": "", "t": {"en": ["to show"], "ru": ["показывать"]}, "pic": "", "f": ["mostrar", "muestra"]},
+    {"id": "reflexionar", "w": "reflexionar", "r": "", "k": "", "g": "", "t": {"en": ["to reflect", "to think deeply"], "ru": ["размышлять", "задуматься"]}, "pic": "", "f": ["reflexionáramos"]},
+    {"id": "el_reparto", "w": "el reparto", "r": "", "k": "", "g": "m", "t": {"en": ["distribution", "sharing out"], "ru": ["распределение"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "subjuntivo_imperfecto",
+      "title": {
+        "en": "If only I had…: the imperfect subjunctive",
+        "ru": "Imperfecto de subjuntivo: образование"
+      },
+      "note": {
+        "en": "The imperfect subjunctive is built from the ellos form of the preterite: drop -ron and add -ra, -ras, -ra, -ramos, -rais, -ran. Hablaron → hablara, tuvieron → tuviera, fueron → fuera (for both ser and ir). The nosotros form takes an accent: habláramos, tuviéramos. You will also see forms in -se (hablase, tuviese): they mean the same and are common in writing.",
+        "ru": "Imperfecto de subjuntivo строится от формы ellos в претерите: отбрасываешь -ron и добавляешь -ra, -ras, -ra, -ramos, -rais, -ran. Hablaron → hablara, tuvieron → tuviera, fueron → fuera (и для ser, и для ir). В форме nosotros появляется ударение: habláramos, tuviéramos. Встретятся и формы на -se (hablase, tuviese) – значат то же самое и часто бывают в письменной речи."
+      },
+      "table": [
+        [
+          "hablar → hablaron",
+          "hablara, hablaras, habláramos, hablaran"
+        ],
+        [
+          "tener → tuvieron",
+          "tuviera, tuvieras, tuviéramos, tuvieran"
+        ],
+        [
+          "ser / ir → fueron",
+          "fuera, fueras, fuéramos, fueran"
+        ],
+        [
+          "hacer → hicieron",
+          "hiciera"
+        ],
+        [
+          "decir → dijeron",
+          "dijera"
+        ],
+        [
+          "haber → hubo",
+          "hubiera"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Mis abuelos querían que sus hijos estudiaran en la universidad.",
+          "t": {
+            "en": "My grandparents wanted their children to go to university.",
+            "ru": "Бабушка с дедушкой хотели, чтобы их дети учились в университете."
+          }
+        },
+        {
+          "s": "Era impensable que una mujer fuera jefa de una empresa.",
+          "t": {
+            "en": "It was unthinkable for a woman to run a company.",
+            "ru": "Было немыслимо, чтобы женщина руководила компанией."
+          }
+        },
+        {
+          "s": "Ojalá la gente tuviera menos prejuicios.",
+          "t": {
+            "en": "If only people had fewer prejudices.",
+            "ru": "Вот бы у людей было меньше предрассудков."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Mi madre quería que yo ___ medicina.",
+          "a": "estudiara",
+          "opts": [
+            "estudiara",
+            "estudié",
+            "estudie"
+          ],
+          "t": {
+            "en": "My mother wanted me to study medicine.",
+            "ru": "Мама хотела, чтобы я поступил на медицинский."
+          },
+          "why": {
+            "en": "estudiaron → estudiara",
+            "ru": "estudiaron → estudiara"
+          }
+        },
+        {
+          "s": "Nos pidieron que ___ temprano.",
+          "a": "llegáramos",
+          "opts": [
+            "llegáramos",
+            "llegamos",
+            "lleguemos"
+          ],
+          "t": {
+            "en": "They asked us to arrive early.",
+            "ru": "Нас попросили прийти пораньше."
+          },
+          "why": {
+            "en": "llegaron → llegáramos",
+            "ru": "llegaron → llegáramos"
+          }
+        },
+        {
+          "s": "Ojalá ___ más igualdad entre hombres y mujeres.",
+          "a": "hubiera",
+          "opts": [
+            "hubiera",
+            "hay",
+            "habrá"
+          ],
+          "t": {
+            "en": "If only there were more equality between men and women.",
+            "ru": "Вот бы между мужчинами и женщинами было больше равенства."
+          },
+          "why": {
+            "en": "haber → hubiera",
+            "ru": "haber → hubiera"
+          }
+        },
+        {
+          "s": "No pensaba que ___ tan difícil adaptarse.",
+          "a": "fuera",
+          "opts": [
+            "fuera",
+            "era",
+            "sea"
+          ],
+          "t": {
+            "en": "I didn't think it would be so hard to adapt.",
+            "ru": "Я не думал, что так трудно будет привыкнуть."
+          },
+          "why": {
+            "en": "fueron → fuera",
+            "ru": "fueron → fuera"
+          }
+        },
+        {
+          "s": "La profesora nos dijo que ___ un debate sobre la pobreza.",
+          "a": "hiciéramos",
+          "opts": [
+            "hiciéramos",
+            "hicimos",
+            "hagamos"
+          ],
+          "t": {
+            "en": "The teacher told us to hold a debate on poverty.",
+            "ru": "Учительница велела нам устроить дебаты о бедности."
+          },
+          "why": {
+            "en": "hicieron → hiciéramos",
+            "ru": "hicieron → hiciéramos"
+          }
+        },
+        {
+          "s": "Me sorprendió que mis padres ___ a la manifestación.",
+          "a": "vinieran",
+          "opts": [
+            "vinieran",
+            "vinieron",
+            "vengan"
+          ],
+          "t": {
+            "en": "I was surprised that my parents came to the demonstration.",
+            "ru": "Меня удивило, что родители пришли на демонстрацию."
+          },
+          "why": {
+            "en": "vinieron → vinieran",
+            "ru": "vinieron → vinieran"
+          }
+        },
+        {
+          "s": "Le pedí a mi abuelo que me ___ cómo era el pueblo antes.",
+          "a": "contara",
+          "opts": [
+            "contara",
+            "contó",
+            "cuente"
+          ],
+          "t": {
+            "en": "I asked my grandfather to tell me what the village used to be like.",
+            "ru": "Я попросил деда рассказать, каким раньше было село."
+          },
+          "why": {
+            "en": "contaron → contara",
+            "ru": "contaron → contara"
+          }
+        }
+      ]
+    },
+    {
+      "id": "concordancia_tiempos",
+      "title": {
+        "en": "Quiero que vengas, quería que vinieras: sequence of tenses",
+        "ru": "Quiero que vengas – quería que vinieras: согласование времён"
+      },
+      "note": {
+        "en": "The tense of the subjunctive follows the main verb. If the main verb is in the present, future, present perfect or imperative, use the present subjunctive: Quiero que vengas. If it is in a past tense or the conditional, use the imperfect subjunctive: Quería que vinieras, Me gustaría que vinieras. All the triggers you already know (wishes, feelings, advice, doubt) work the same way, just moved into the past.",
+        "ru": "Время субхунтива зависит от главного глагола. Если главный глагол в настоящем, будущем, perfecto или в повелительном наклонении – ставь presente de subjuntivo: Quiero que vengas. Если он в прошедшем времени или в кондиционале – imperfecto de subjuntivo: Quería que vinieras, Me gustaría que vinieras. Все знакомые тебе поводы для субхунтива (желания, чувства, советы, сомнения) работают так же, просто в прошлом."
+      },
+      "table": [
+        [
+          "quiero / querré / he querido / quiere que…",
+          "vengas (presente)"
+        ],
+        [
+          "quería / quise / había querido / querría que…",
+          "vinieras (imperfecto)"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Es importante que los jóvenes voten.",
+          "t": {
+            "en": "It's important for young people to vote.",
+            "ru": "Важно, чтобы молодёжь ходила на выборы."
+          }
+        },
+        {
+          "s": "Era importante que los jóvenes votaran.",
+          "t": {
+            "en": "It was important for young people to vote.",
+            "ru": "Было важно, чтобы молодёжь ходила на выборы."
+          }
+        },
+        {
+          "s": "Me gustaría que la sociedad evolucionara más rápido.",
+          "t": {
+            "en": "I'd like society to change faster.",
+            "ru": "Мне бы хотелось, чтобы общество менялось быстрее."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Mis padres no querían que ___ tan tarde.",
+          "a": "volviera",
+          "opts": [
+            "volviera",
+            "vuelva",
+            "volví"
+          ],
+          "t": {
+            "en": "My parents didn't want me to come home so late.",
+            "ru": "Родители не хотели, чтобы я возвращался так поздно."
+          },
+          "why": {
+            "en": "past main verb → imperfect subjunctive",
+            "ru": "главный глагол в прошлом → imperfecto de subjuntivo"
+          }
+        },
+        {
+          "s": "Te recomiendo que ___ a la charla de mañana.",
+          "a": "vayas",
+          "opts": [
+            "vayas",
+            "fueras",
+            "vas"
+          ],
+          "t": {
+            "en": "I recommend you go to tomorrow's talk.",
+            "ru": "Советую тебе сходить на завтрашнюю лекцию."
+          },
+          "why": {
+            "en": "present main verb → present subjunctive",
+            "ru": "главный глагол в настоящем → presente de subjuntivo"
+          }
+        },
+        {
+          "s": "Me gustaría que mis hijos ___ en una sociedad más justa.",
+          "a": "crecieran",
+          "opts": [
+            "crecieran",
+            "crezcan",
+            "crecen"
+          ],
+          "t": {
+            "en": "I'd like my children to grow up in a fairer society.",
+            "ru": "Мне бы хотелось, чтобы мои дети росли в более справедливом обществе."
+          },
+          "why": {
+            "en": "conditional → imperfect subjunctive",
+            "ru": "кондиционал → imperfecto de subjuntivo"
+          }
+        },
+        {
+          "s": "Fue una pena que no ___ más voluntarios.",
+          "a": "hubiera",
+          "opts": [
+            "hubiera",
+            "haya",
+            "hay"
+          ],
+          "t": {
+            "en": "It was a shame there weren't more volunteers.",
+            "ru": "Жаль, что волонтёров было так мало."
+          },
+          "why": {
+            "en": "past → imperfect subjunctive",
+            "ru": "прошлое → imperfecto de subjuntivo"
+          }
+        },
+        {
+          "s": "Es normal que las cosas ___ poco a poco.",
+          "a": "cambien",
+          "opts": [
+            "cambien",
+            "cambiaran",
+            "cambian"
+          ],
+          "t": {
+            "en": "It's normal for things to change little by little.",
+            "ru": "Это нормально, что всё меняется постепенно."
+          },
+          "why": {
+            "en": "present → present subjunctive",
+            "ru": "настоящее → presente de subjuntivo"
+          }
+        },
+        {
+          "s": "El director nos pidió que ___ un proyecto sobre la diversidad.",
+          "a": "preparáramos",
+          "opts": [
+            "preparáramos",
+            "preparemos",
+            "preparamos"
+          ],
+          "t": {
+            "en": "The head teacher asked us to prepare a project on diversity.",
+            "ru": "Директор попросил нас подготовить проект о многообразии."
+          },
+          "why": {
+            "en": "pidió (past) → imperfect subjunctive",
+            "ru": "pidió (прошлое) → imperfecto de subjuntivo"
+          }
+        },
+        {
+          "s": "Dudaba que su abuela ___ a usar el móvil.",
+          "a": "aprendiera",
+          "opts": [
+            "aprendiera",
+            "aprenda",
+            "aprendió"
+          ],
+          "t": {
+            "en": "He doubted his grandmother would learn to use a mobile.",
+            "ru": "Он сомневался, что бабушка научится пользоваться телефоном."
+          },
+          "why": {
+            "en": "past → imperfect subjunctive",
+            "ru": "прошлое → imperfecto de subjuntivo"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Hoy en día los jóvenes tienen una mentalidad muy distinta a la de sus padres.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Nowadays young people have a very different mindset from their parents."
+        ],
+        "ru": [
+          "Сегодня у молодёжи совсем другие взгляды, чем у их родителей."
+        ]
+      }
+    },
+    {
+      "s": "Cada vez más gente trabaja desde casa y vive lejos de las ciudades.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "More and more people work from home and live far from the cities."
+        ],
+        "ru": [
+          "Всё больше людей работает из дома и живёт вдали от городов."
+        ]
+      }
+    },
+    {
+      "s": "En la época de mi abuela, era raro que una mujer tuviera su propia cuenta en el banco.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "In my grandmother's day, it was unusual for a woman to have her own bank account."
+        ],
+        "ru": [
+          "Во времена моей бабушки у женщины редко был собственный счёт в банке."
+        ]
+      }
+    },
+    {
+      "s": "La brecha entre ricos y pobres ha aumentado en los últimos años.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The gap between rich and poor has widened in recent years."
+        ],
+        "ru": [
+          "Разрыв между богатыми и бедными за последние годы вырос."
+        ]
+      }
+    },
+    {
+      "s": "A raíz de la crisis, muchas familias de clase media tuvieron que adaptarse.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Following the crisis, many middle-class families had to adapt."
+        ],
+        "ru": [
+          "После кризиса многим семьям среднего класса пришлось приспосабливаться."
+        ]
+      }
+    },
+    {
+      "s": "Ojalá los prejuicios desaparecieran tan rápido como cambia la tecnología.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "If only prejudice disappeared as fast as technology changes."
+        ],
+        "ru": [
+          "Вот бы предрассудки исчезали так же быстро, как меняются технологии."
+        ]
+      }
+    },
+    {
+      "s": "La situación actual no es perfecta, pero ha mejorado mucho desde los años ochenta.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The current situation isn't perfect, but it has improved a lot since the eighties."
+        ],
+        "ru": [
+          "Нынешняя ситуация не идеальна, но с восьмидесятых годов она сильно улучшилась."
+        ]
+      }
+    },
+    {
+      "s": "Los profesores querían que los alumnos entendieran el valor de la diversidad.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The teachers wanted the pupils to understand the value of diversity."
+        ],
+        "ru": [
+          "Учителя хотели, чтобы ученики поняли ценность многообразия."
+        ]
+      }
+    },
+    {
+      "s": "El voluntariado me enseñó que la pobreza está más cerca de lo que pensamos.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Volunteering taught me that poverty is closer than we think."
+        ],
+        "ru": [
+          "Волонтёрство научило меня, что бедность ближе, чем нам кажется."
+        ]
+      }
+    },
+    {
+      "s": "Miles de personas participaron en la manifestación por la igualdad salarial.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Thousands of people took part in the demonstration for equal pay."
+        ],
+        "ru": [
+          "Тысячи людей вышли на демонстрацию за равную оплату труда."
+        ]
+      }
+    },
+    {
+      "s": "Si el nivel de vida sigue bajando, mucha gente tendrá que irse al extranjero.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "If the standard of living keeps falling, many people will have to go abroad."
+        ],
+        "ru": [
+          "Если уровень жизни продолжит падать, многим придётся уезжать за границу."
+        ]
+      }
+    },
+    {
+      "s": "Me sorprendió que mi padre aceptara tan fácilmente los avances tecnológicos.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I was surprised my father accepted technological progress so easily."
+        ],
+        "ru": [
+          "Меня удивило, что отец так легко принял все технические новинки."
+        ]
+      }
+    },
+    {
+      "s": "En los pueblos la población disminuye, mientras que en las ciudades no para de crecer.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "In villages the population is shrinking, while in the cities it keeps growing."
+        ],
+        "ru": [
+          "В деревнях население сокращается, а в городах только растёт."
+        ]
+      }
+    },
+    {
+      "s": "Las sociedades evolucionan, pero algunas costumbres no cambian nunca.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Societies evolve, but some customs never change."
+        ],
+        "ru": [
+          "Общество развивается, но некоторые обычаи не меняются никогда."
+        ]
+      }
+    },
+    {
+      "s": "Era necesario que alguien hablara del problema en voz alta.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Someone needed to talk about the problem out loud."
+        ],
+        "ru": [
+          "Нужно было, чтобы кто-то заговорил об этой проблеме вслух."
+        ]
+      }
+    },
+    {
+      "s": "La situación de los pensionistas ha empeorado con la subida de los precios.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Pensioners' situation has got worse as prices have gone up."
+        ],
+        "ru": [
+          "С ростом цен положение пенсионеров ухудшилось."
+        ]
+      }
+    },
+    {
+      "s": "Mi generación creció sin internet, y la de mis hijos no sabe vivir sin él.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "My generation grew up without the internet, and my children's can't live without it."
+        ],
+        "ru": [
+          "Моё поколение выросло без интернета, а поколение моих детей без него жить не может."
+        ]
+      }
+    },
+    {"s": "Mis abuelos nunca imaginaron que la sociedad cambiaría tan deprisa.", "tok": [], "r": "", "alt": [], "t": {"en": ["My grandparents never imagined that society would change so fast."], "ru": ["Мои бабушка с дедушкой и представить не могли, что общество так быстро изменится."]}},
+    {"s": "En pleno siglo XXI, la brecha salarial entre hombres y mujeres sigue existiendo.", "tok": [], "r": "", "alt": [], "t": {"en": ["In this day and age, the pay gap between men and women still exists."], "ru": ["В двадцать первом веке разрыв в зарплатах между мужчинами и женщинами всё ещё существует."]}},
+    {"s": "Ojalá hubiera más igualdad de oportunidades para los jóvenes de barrios desfavorecidos.", "tok": [], "r": "", "alt": [], "t": {"en": ["If only there were more equal opportunities for young people from poor neighbourhoods."], "ru": ["Хорошо бы у молодёжи из бедных районов было больше равных возможностей."]}},
+    {"s": "Los sindicatos convocaron una huelga para reclamar salarios más dignos.", "tok": [], "r": "", "alt": [], "t": {"en": ["The unions called a strike to demand fairer wages."], "ru": ["Профсоюзы объявили забастовку, требуя достойных зарплат."]}},
+    {"s": "A medida que la población envejece, aumenta la demanda de cuidadores.", "tok": [], "r": "", "alt": [], "t": {"en": ["As the population ages, the demand for carers increases."], "ru": ["По мере старения населения растёт спрос на сиделок."]}},
+    {"s": "Mi madre quería que yo estudiara una carrera con salidas, no arte.", "tok": [], "r": "", "alt": [], "t": {"en": ["My mother wanted me to study a degree with good job prospects, not art."], "ru": ["Мама хотела, чтобы я выбрала профессию с хорошими перспективами, а не искусство."]}},
+    {"s": "La baja natalidad es uno de los grandes retos del estado del bienestar.", "tok": [], "r": "", "alt": [], "t": {"en": ["The low birth rate is one of the big challenges for the welfare state."], "ru": ["Низкая рождаемость – одна из главных проблем для социального государства."]}},
+    {"s": "Muchas mujeres siguen chocando con el techo de cristal en sus empresas.", "tok": [], "r": "", "alt": [], "t": {"en": ["Many women still hit the glass ceiling in their companies."], "ru": ["Многие женщины до сих пор упираются в стеклянный потолок в своих компаниях."]}},
+    {"s": "Para entender a los demás, hay que ponerse en su lugar de vez en cuando.", "tok": [], "r": "", "alt": [], "t": {"en": ["To understand others, you have to put yourself in their shoes now and then."], "ru": ["Чтобы понимать других, иногда нужно ставить себя на их место."]}},
+    {"s": "La campaña pretendía sensibilizar a la ciudadanía sobre la violencia de género.", "tok": [], "r": "", "alt": [], "t": {"en": ["The campaign aimed to raise public awareness of gender-based violence."], "ru": ["Кампания была призвана привлечь внимание общества к гендерному насилию."]}},
+    {"s": "Si no se fomenta la inclusión, los colectivos más vulnerables se quedan atrás.", "tok": [], "r": "", "alt": [], "t": {"en": ["If inclusion isn't encouraged, the most vulnerable groups are left behind."], "ru": ["Если не поддерживать инклюзию, самые уязвимые группы остаются позади."]}},
+    {"s": "El gobierno prometió que no recortaría las prestaciones de los desempleados.", "tok": [], "r": "", "alt": [], "t": {"en": ["The government promised it wouldn't cut unemployment benefits."], "ru": ["Правительство пообещало, что не станет урезать пособия безработным."]}},
+    {"s": "De un tiempo a esta parte, la emancipación de los jóvenes se retrasa cada vez más.", "tok": [], "r": "", "alt": [], "t": {"en": ["For some time now, young people have been leaving home later and later."], "ru": ["С некоторых пор молодые люди начинают жить отдельно всё позже."]}},
+    {"s": "Me sorprendió que tantos vecinos se manifestaran a favor del nuevo parque.", "tok": [], "r": "", "alt": [], "t": {"en": ["I was surprised that so many neighbours demonstrated in favour of the new park."], "ru": ["Меня удивило, что столько соседей вышли поддержать новый парк."]}},
+    {"s": "La brecha digital afecta sobre todo a las personas de la tercera edad.", "tok": [], "r": "", "alt": [], "t": {"en": ["The digital divide mainly affects elderly people."], "ru": ["Цифровое неравенство затрагивает прежде всего пожилых людей."]}},
+    {"s": "Las asociaciones de vecinos han contribuido mucho a mejorar la convivencia.", "tok": [], "r": "", "alt": [], "t": {"en": ["Residents' associations have done a lot to improve community life."], "ru": ["Объединения жителей многое сделали для того, чтобы людям жилось вместе лучше."]}},
+    {"s": "Hace treinta años nadie habría hablado de la conciliación en el trabajo.", "tok": [], "r": "", "alt": [], "t": {"en": ["Thirty years ago nobody would have talked about work-life balance."], "ru": ["Тридцать лет назад никто бы и не заговорил о совмещении работы и семьи."]}},
+    {"s": "Es injusto que el acceso a la vivienda dependa tanto de la familia en la que naces.", "tok": [], "r": "", "alt": [], "t": {"en": ["It's unfair that access to housing depends so much on the family you're born into."], "ru": ["Несправедливо, что доступ к жилью так сильно зависит от семьи, в которой ты родился."]}},
+    {"s": "Con el paso del tiempo, muchos estereotipos han ido desapareciendo.", "tok": [], "r": "", "alt": [], "t": {"en": ["Over time, many stereotypes have gradually disappeared."], "ru": ["Со временем многие стереотипы постепенно исчезли."]}},
+    {"s": "Le pidieron al ayuntamiento que garantizara ayudas para las familias monoparentales.", "tok": [], "r": "", "alt": [], "t": {"en": ["They asked the council to guarantee support for single-parent families."], "ru": ["Мэрию попросили гарантировать помощь неполным семьям."]}},
+    {"s": "Algunos lo consideran un avance; otros, un retroceso en los derechos sociales.", "tok": [], "r": "", "alt": [], "t": {"en": ["Some see it as progress; others, as a step backwards for social rights."], "ru": ["Одни считают это шагом вперёд, другие – отступлением в социальных правах."]}},
+    {"s": "La encuesta muestra que el porcentaje de voluntarios ha crecido este año.", "tok": [], "r": "", "alt": [], "t": {"en": ["The survey shows that the percentage of volunteers has grown this year."], "ru": ["Опрос показывает, что доля волонтёров в этом году выросла."]}},
+    {"s": "Queda mucho por hacer para erradicar la pobreza infantil en nuestro país.", "tok": [], "r": "", "alt": [], "t": {"en": ["There's still a lot to do to eradicate child poverty in our country."], "ru": ["Чтобы искоренить детскую бедность в нашей стране, ещё многое предстоит сделать."]}},
+    {"s": "Mis padres son bastante conservadores, mientras que yo soy más progresista.", "tok": [], "r": "", "alt": [], "t": {"en": ["My parents are quite conservative, whereas I'm more progressive."], "ru": ["Мои родители довольно консервативны, а я придерживаюсь более прогрессивных взглядов."]}},
+    {"s": "Si el ascensor social funcionara, los hijos vivirían mejor que sus padres.", "tok": [], "r": "", "alt": [], "t": {"en": ["If the social ladder worked, children would live better than their parents."], "ru": ["Если бы социальный лифт работал, дети жили бы лучше родителей."]}},
+    {"s": "La profesora nos pidió que reflexionáramos sobre los valores de nuestra generación.", "tok": [], "r": "", "alt": [], "t": {"en": ["The teacher asked us to reflect on the values of our generation."], "ru": ["Учительница попросила нас подумать о ценностях нашего поколения."]}},
+    {"s": "El permiso de paternidad ha ayudado a que el reparto de tareas sea más igualitario.", "tok": [], "r": "", "alt": [], "t": {"en": ["Paternity leave has helped make the division of chores more equal."], "ru": ["Отпуск для отцов помог распределять домашние дела более поровну."]}},
+    {"s": "Nadie debería ser discriminado por su origen, su edad o su forma de pensar.", "tok": [], "r": "", "alt": [], "t": {"en": ["Nobody should be discriminated against for their origin, age or way of thinking."], "ru": ["Никого нельзя дискриминировать из-за происхождения, возраста или образа мыслей."]}},
+    {"s": "Cuando era joven, no tomé conciencia de lo privilegiado que era.", "tok": [], "r": "", "alt": [], "t": {"en": ["When I was young, I didn't realise how privileged I was."], "ru": ["В молодости я не осознавал, насколько я привилегирован."]}},
+    {"s": "Los recortes en educación pueden perjudicar a toda una generación.", "tok": [], "r": "", "alt": [], "t": {"en": ["Cuts in education can harm an entire generation."], "ru": ["Сокращение расходов на образование может навредить целому поколению."]}},
+    {"s": "Hay que hacer frente a la precariedad si queremos un relevo generacional.", "tok": [], "r": "", "alt": [], "t": {"en": ["We have to tackle job insecurity if we want a new generation to take over."], "ru": ["Если мы хотим смены поколений, надо бороться с нестабильностью на рынке труда."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Fifty years of school",
+      "ru": "Полвека школы"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Mira esta foto de 1975. Era mi primera clase en este colegio.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Look at this photo from 1975. It was my first class at this school.",
+          "ru": "Посмотри на это фото 1975 года. Мой первый класс в этой школе."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "¡Solo hay chicos! ¿No había chicas?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "There are only boys! Weren't there any girls?",
+          "ru": "Одни мальчики! А девочек не было?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "No. Entonces era raro que chicos y chicas estudiaran juntos.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "No. Back then it was unusual for boys and girls to study together.",
+          "ru": "Нет. Тогда мальчики и девочки редко учились вместе."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "¡Qué cambio! ¿Y cómo eran las clases?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "What a change! And what were lessons like?",
+          "ru": "Как всё изменилось! А какие были уроки?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Muy estrictas. El director quería que los alumnos no hablaran nunca sin permiso.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Very strict. The head wanted pupils never to speak without permission.",
+          "ru": "Очень строгие. Директор требовал, чтобы ученики никогда не говорили без разрешения."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Hoy en día sería imposible. Mis alumnos opinan sobre todo.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Nowadays that would be impossible. My pupils have an opinion on everything.",
+          "ru": "Сегодня это было бы невозможно. Мои ученики обо всём имеют своё мнение."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Y me parece muy bien. Yo siempre quise que mis alumnos pensaran por sí mismos.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "And I think that's great. I always wanted my pupils to think for themselves.",
+          "ru": "И правильно. Я всегда хотела, чтобы мои ученики думали своей головой."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "¿Le costó adaptarse a tantos cambios?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Was it hard for you to adapt to so many changes?",
+          "ru": "Вам было трудно привыкать к стольким переменам?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Un poco. Cuando llegaron los ordenadores, dudaba que yo aprendiera a usarlos.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "A little. When computers arrived, I doubted I'd ever learn to use them.",
+          "ru": "Немного. Когда появились компьютеры, я сомневалась, что научусь ими пользоваться."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Pero aprendió, ¿no?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "But you did learn, didn't you?",
+          "ru": "Но ведь научились?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "¡Claro! Me enseñaron mis nietos. Ahora les pido que me expliquen las redes sociales.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Of course! My grandchildren taught me. Now I ask them to explain social media to me.",
+          "ru": "Конечно! Внуки научили. Теперь прошу их объяснить мне соцсети."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "O sea, que cada generación aprende algo de la otra.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "So each generation learns something from the other.",
+          "ru": "Выходит, каждое поколение чему-то учится у другого."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Exacto. Ojalá todo el mundo lo viera así.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Exactly. If only everyone saw it that way.",
+          "ru": "Именно. Вот бы все так на это смотрели."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What was unusual in 1975?",
+          "ru": "Что было редкостью в 1975 году?"
+        },
+        "opts": {
+          "en": [
+            "boys and girls studying together",
+            "strict lessons",
+            "school photos"
+          ],
+          "ru": [
+            "совместное обучение мальчиков и девочек",
+            "строгие уроки",
+            "школьные фотографии"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "Who taught the teacher to use computers?",
+          "ru": "Кто научил учительницу пользоваться компьютерами?"
+        },
+        "opts": {
+          "en": [
+            "her grandchildren",
+            "her pupils",
+            "the head teacher"
+          ],
+          "ru": [
+            "внуки",
+            "ученики",
+            "директор"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Rosa's lessons", "ru": "Уроки Росы"},
+    "lines": [
+      {"who": "text", "s": "Cuando mi abuela Rosa era joven, en su pueblo las chicas casi nunca estudiaban en la universidad.", "tok": [], "r": "", "t": {"en": "When my grandmother Rosa was young, girls in her village hardly ever went to university.", "ru": "Когда моя бабушка Роса была молодой, девушки из её деревни почти никогда не поступали в университет."}},
+      {"who": "text", "s": "Ella quería ser médica, pero su familia pensaba que eso no era para mujeres.", "tok": [], "r": "", "t": {"en": "She wanted to be a doctor, but her family thought that wasn't for women.", "ru": "Она мечтала стать врачом, но родные считали, что это не женское дело."}},
+      {"who": "text", "s": "Hoy en día la mentalidad ha cambiado mucho, y en las facultades de Medicina hay más chicas que chicos.", "tok": [], "r": "", "t": {"en": "Nowadays attitudes have changed a lot, and there are more girls than boys in medical schools.", "ru": "Сегодня взгляды сильно изменились, и на медицинских факультетах девушек больше, чем юношей."}},
+      {"who": "text", "s": "Sin embargo, queda mucho por hacer: la brecha salarial y el techo de cristal siguen ahí.", "tok": [], "r": "", "t": {"en": "However, there is still a lot to do: the pay gap and the glass ceiling are still there.", "ru": "Но сделать предстоит ещё многое: разница в зарплатах и «стеклянный потолок» никуда не делись."}},
+      {"who": "text", "s": "A sus ochenta años, Rosa conoce bien otra desigualdad: la brecha digital.", "tok": [], "r": "", "t": {"en": "At eighty, Rosa knows another inequality well: the digital divide.", "ru": "В свои восемьдесят Роса хорошо знает другое неравенство – цифровое."}},
+      {"who": "text", "s": "Muchos mayores se quedan atrás, porque hoy casi todo se hace por internet.", "tok": [], "r": "", "t": {"en": "Many older people get left behind, because today almost everything is done online.", "ru": "Многие пожилые люди отстают, ведь сегодня почти всё делается через интернет."}},
+      {"who": "text", "s": "Por eso Rosa participa en una asociación de su barrio, donde unos jóvenes voluntarios enseñan a la tercera edad a usar el móvil.", "tok": [], "r": "", "t": {"en": "That's why Rosa takes part in a neighbourhood association, where young volunteers teach older people to use phones.", "ru": "Поэтому Роса ходит в районное общество, где молодые волонтёры учат пожилых пользоваться телефоном."}},
+      {"who": "text", "s": "Pero la semana pasada pasó algo inesperado.", "tok": [], "r": "", "t": {"en": "But last week something unexpected happened.", "ru": "Но на прошлой неделе случилось неожиданное."}},
+      {"who": "text", "s": "Un estudiante no sabía escribir una carta formal, y fue Rosa quien le ayudó.", "tok": [], "r": "", "t": {"en": "A student didn't know how to write a formal letter, and it was Rosa who helped him.", "ru": "Один студент не умел писать официальное письмо, и помогла ему именно Роса."}},
+      {"who": "text", "s": "«Vosotros me enseñáis tecnología y yo os enseño a escribir», dice ella, orgullosa.", "tok": [], "r": "", "t": {"en": "“You teach me technology and I teach you to write,” she says proudly.", "ru": "«Вы учите меня технике, а я вас – писать», – с гордостью говорит она."}},
+      {"who": "text", "s": "Quizás la solidaridad entre generaciones es el mayor avance de todos.", "tok": [], "r": "", "t": {"en": "Perhaps solidarity between generations is the greatest progress of all.", "ru": "Может быть, взаимопомощь поколений – самый большой шаг вперёд."}}
+    ],
+    "questions": [
+      {"q": {"en": "What did Rosa want to be when she was young?", "ru": "Кем Роса хотела стать в молодости?"}, "opts": {"en": ["A teacher", "A doctor", "A writer"], "ru": ["Учительницей", "Врачом", "Писательницей"]}, "a": 1},
+      {"q": {"en": "What did Rosa teach the student?", "ru": "Чему Роса научила студента?"}, "opts": {"en": ["To use a phone", "To write a formal letter", "To cook"], "ru": ["Пользоваться телефоном", "Писать официальное письмо", "Готовить"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u32s1", "words": ["la_brecha_generacional", "el_relevo_generacional", "la_mentalidad", "los_valores", "tradicional", "conservador", "progresista", "la_tercera_edad", "el_individualismo", "el_estereotipo", "el_prejuicio", "ponerse_en_el_lugar_de", "la_brecha_digital", "quedarse_atras", "hoy_en_dia", "actual", "en_pleno_siglo_xxi", "la_emancipacion", "la_precariedad", "precario", "el_acceso_a_la_vivienda", "la_conciencia_social", "tomar_conciencia", "sensibilizar"], "grammar": ["concordancia_tiempos"]},
+    {"key": "u32s2", "words": ["la_sociedad", "la_clase_media", "la_clase_obrera", "la_elite", "el_privilegio", "la_riqueza", "la_pobreza", "la_renta", "el_nivel_de_vida", "la_desigualdad", "la_brecha", "la_movilidad_social", "el_ascensor_social", "la_exclusion_social", "la_marginacion", "marginar", "marginado", "desfavorecido", "vulnerable", "las_personas_sin_hogar", "el_estado_del_bienestar", "la_prestacion", "el_recorte", "recortar", "injusto", "digno", "la_solidaridad", "solidario", "el_voluntariado", "el_colectivo", "la_ciudadania", "la_asociacion", "la_participacion"], "grammar": []},
+    {"key": "u32s3", "words": ["el_avance", "el_retroceso", "la_transformacion", "transformar", "la_tendencia", "evolucionar", "adaptarse", "modernizarse", "mejorar", "extenderse", "consolidarse", "alcanzar", "ampliar", "afectar", "influir_en", "beneficiar", "perjudicar", "cada_vez_mas", "a_raiz_de", "a_corto_plazo", "a_medida_que", "con_el_paso_del_tiempo", "de_un_tiempo_a_esta_parte", "dar_marcha_atras", "de_cara_al_futuro", "la_reforma", "fomentar", "promover", "impulsar", "garantizar", "erradicar", "contribuir_a", "hacer_frente_a", "queda_mucho_por_hacer", "abrirse_camino", "les", "tecnologico", "el_arte"], "grammar": ["subjuntivo_imperfecto"]},
+    {"key": "u32s4", "words": ["la_familia_monoparental", "la_conciliacion", "el_permiso_de_paternidad", "la_dependencia", "el_cuidador_la_cuidadora", "la_igualdad", "la_igualdad_de_genero", "la_paridad", "igualitario", "equitativo", "la_igualdad_de_oportunidades", "en_igualdad_de_condiciones", "el_machismo", "el_feminismo", "la_brecha_salarial", "el_techo_de_cristal", "la_violencia_de_genero", "el_acoso", "luchar_por", "reivindicar", "la_reivindicacion", "la_manifestacion", "manifestarse", "la_protesta", "convocar", "reclamar", "el_movimiento_social", "el_activista_la_activista", "la_educacion"], "grammar": []},
+    {"key": "u32s5", "words": ["la_poblacion", "la_natalidad", "el_envejecimiento", "envejecer", "la_esperanza_de_vida", "la_tasa", "el_porcentaje", "aumentar", "disminuir", "la_diversidad", "la_integracion", "la_inclusion", "inclusivo", "excluir", "discriminar", "la_discriminacion", "el_racismo", "treinta", "exacto", "distinto", "la_situacion", "el_gobierno", "desaparecer", "la_tecnologia", "participar_en", "el_pensionista_la_pensionista", "existir", "la_demanda", "chocar_con", "pretender", "mostrar", "reflexionar", "el_reparto"], "grammar": []}
+  ]
+}

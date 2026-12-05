@@ -1,0 +1,198 @@
+{
+  "id": "u10",
+  "level": "A1",
+  "place": "hotel",
+  "title": {"en": "At the hotel", "ru": "В отеле"},
+  "words": [
+    {"id": "otel", "w": "otel", "r": "", "k": "", "g": "", "t": {"en": ["hotel"], "ru": ["отель", "гостиница"]}, "pic": "hotel"},
+    {"id": "oda", "w": "oda", "r": "", "k": "", "g": "", "t": {"en": ["room"], "ru": ["комната", "номер"]}, "pic": "", "f": ["odada", "odadan", "odalarımız", "odamda", "odamı", "odanın", "odanız", "odanıza", "odanızda", "odası", "odayı"]},
+    {"id": "anahtar", "w": "anahtar", "r": "", "k": "", "g": "", "t": {"en": ["key"], "ru": ["ключ"]}, "pic": "key"},
+    {"id": "havlu", "w": "havlu", "r": "", "k": "", "g": "", "t": {"en": ["towel"], "ru": ["полотенце"]}, "pic": "towel"},
+    {"id": "yatak", "w": "yatak", "r": "", "k": "", "g": "", "t": {"en": ["bed"], "ru": ["кровать"]}, "pic": "bed"},
+    {"id": "dus", "w": "duş", "r": "", "k": "", "g": "", "t": {"en": ["shower"], "ru": ["душ"]}, "pic": "shower"},
+    {"id": "pencere", "w": "pencere", "r": "", "k": "", "g": "", "t": {"en": ["window"], "ru": ["окно"]}, "pic": "window"},
+    {"id": "asansor", "w": "asansör", "r": "", "k": "", "g": "", "t": {"en": ["lift", "elevator"], "ru": ["лифт"]}, "pic": "lift"},
+    {"id": "kahvalti", "w": "kahvaltı", "r": "", "k": "", "g": "", "t": {"en": ["breakfast"], "ru": ["завтрак"]}, "pic": "breakfast"},
+    {"id": "gece", "w": "gece", "r": "", "k": "", "g": "", "t": {"en": ["night", "at night"], "ru": ["ночь", "ночью"]}, "pic": ""},
+    {"id": "icin", "w": "için", "r": "", "k": "", "g": "", "t": {"en": ["for"], "ru": ["для", "на"]}, "pic": ""},
+    {"id": "yardim_etmek", "w": "yardım etmek", "r": "", "k": "", "g": "", "t": {"en": ["to help"], "ru": ["помогать"]}, "pic": "", "f": ["ediyor"]},
+    {"id": "acmak", "w": "açmak", "r": "", "k": "", "g": "", "t": {"en": ["to open", "to turn on"], "ru": ["открывать", "включать"]}, "pic": "light_switch", "f": ["açabilir", "açacak", "açar", "açma", "açsak", "açtı", "açtılar", "açtığı", "açılacak", "açılacağını", "açılan", "açıldı", "açın", "açıyor", "açıyorum"]},
+    {"id": "temiz", "w": "temiz", "r": "", "k": "", "g": "", "t": {"en": ["clean"], "ru": ["чистый"]}, "pic": ""},
+    {"id": "kirli", "w": "kirli", "r": "", "k": "", "g": "", "t": {"en": ["dirty"], "ru": ["грязный"]}, "pic": "dirty"},
+    {"id": "bozuk", "w": "bozuk", "r": "", "k": "", "g": "", "t": {"en": ["broken", "out of order"], "ru": ["сломанный", "не работает"]}, "pic": "broken"},
+    {"id": "yorgun", "w": "yorgun", "r": "", "k": "", "g": "", "t": {"en": ["tired"], "ru": ["усталый", "уставший"]}, "pic": "tired_person"},
+    {"id": "sorun", "w": "sorun", "r": "", "k": "", "g": "", "t": {"en": ["problem"], "ru": ["проблема"]}, "pic": "", "f": ["sorunlarına", "sorunlarını", "sorunlarının"]},
+    {"id": "resepsiyon", "w": "resepsiyon", "r": "", "k": "", "g": "", "t": {"en": ["reception"], "ru": ["ресепшен", "стойка регистрации"]}, "pic": ""},
+    {"id": "kat", "w": "kat", "r": "", "k": "", "g": "", "t": {"en": ["floor", "storey"], "ru": ["этаж"]}, "pic": "", "f": ["katta"]},
+    {"id": "merdiven", "w": "merdiven", "r": "", "k": "", "g": "", "t": {"en": ["stairs"], "ru": ["лестница"]}, "pic": "stairs"},
+    {"id": "banyo", "w": "banyo", "r": "", "k": "", "g": "", "t": {"en": ["bathroom"], "ru": ["ванная"]}, "pic": "bathroom"},
+    {"id": "sabun", "w": "sabun", "r": "", "k": "", "g": "", "t": {"en": ["soap"], "ru": ["мыло"]}, "pic": "soap"},
+    {"id": "dis_fircasi", "w": "diş fırçası", "r": "", "k": "", "g": "", "t": {"en": ["toothbrush"], "ru": ["зубная щётка"]}, "pic": "toothbrush"},
+    {"id": "sac_kurutma_makinesi", "w": "saç kurutma makinesi", "r": "", "k": "", "g": "", "t": {"en": ["hairdryer"], "ru": ["фен"]}, "pic": "hairdryer"},
+    {"id": "utu", "w": "ütü", "r": "", "k": "", "g": "", "t": {"en": ["iron"], "ru": ["утюг"]}, "pic": "iron"},
+    {"id": "yastik", "w": "yastık", "r": "", "k": "", "g": "", "t": {"en": ["pillow"], "ru": ["подушка"]}, "pic": "pillow"},
+    {"id": "battaniye", "w": "battaniye", "r": "", "k": "", "g": "", "t": {"en": ["blanket"], "ru": ["одеяло", "плед"]}, "pic": "blanket"},
+    {"id": "klima", "w": "klima", "r": "", "k": "", "g": "", "t": {"en": ["air conditioning"], "ru": ["кондиционер"]}, "pic": "air_conditioner"},
+    {"id": "kalorifer", "w": "kalorifer", "r": "", "k": "", "g": "", "t": {"en": ["heating", "radiator"], "ru": ["отопление", "батарея"]}, "pic": "radiator"},
+    {"id": "sicak_su", "w": "sıcak su", "r": "", "k": "", "g": "", "t": {"en": ["hot water"], "ru": ["горячая вода"]}, "pic": "hot_water"},
+    {"id": "lamba", "w": "lamba", "r": "", "k": "", "g": "", "t": {"en": ["lamp"], "ru": ["лампа"]}, "pic": "lamp"},
+    {"id": "sandalye", "w": "sandalye", "r": "", "k": "", "g": "", "t": {"en": ["chair"], "ru": ["стул"]}, "pic": "chair"},
+    {"id": "dolap", "w": "dolap", "r": "", "k": "", "g": "", "t": {"en": ["wardrobe", "cupboard"], "ru": ["шкаф"]}, "pic": "wardrobe"},
+    {"id": "priz", "w": "priz", "r": "", "k": "", "g": "", "t": {"en": ["socket"], "ru": ["розетка"]}, "pic": "socket"},
+    {"id": "balkon", "w": "balkon", "r": "", "k": "", "g": "", "t": {"en": ["balcony"], "ru": ["балкон"]}, "pic": "balcony"},
+    {"id": "tek_kisilik", "w": "tek kişilik", "r": "", "k": "", "g": "", "t": {"en": ["single (room, bed)"], "ru": ["одноместный"]}, "pic": ""},
+    {"id": "cift_kisilik", "w": "çift kişilik", "r": "", "k": "", "g": "", "t": {"en": ["double (room, bed)"], "ru": ["двухместный"]}, "pic": ""},
+    {"id": "oda_servisi", "w": "oda servisi", "r": "", "k": "", "g": "", "t": {"en": ["room service"], "ru": ["обслуживание номеров"]}, "pic": ""},
+    {"id": "giris_yapmak", "w": "giriş yapmak", "r": "", "k": "", "g": "", "t": {"en": ["to check in"], "ru": ["заселяться"]}, "pic": ""},
+    {"id": "kalmak", "w": "kalmak", "r": "", "k": "", "g": "", "t": {"en": ["to stay"], "ru": ["оставаться", "останавливаться"]}, "pic": "", "f": ["kalabiliyor", "kalacaksın"]},
+    {"id": "kapatmak", "w": "kapatmak", "r": "", "k": "", "g": "", "t": {"en": ["to close", "to turn off"], "ru": ["закрывать", "выключать"]}, "pic": "to_close", "f": ["kapatılıyor"]},
+    {"id": "getirmek", "w": "getirmek", "r": "", "k": "", "g": "", "t": {"en": ["to bring"], "ru": ["приносить"]}, "pic": "", "f": ["getirebileyim", "getirebilir", "getireceğim", "getiriyorum"]},
+    {"id": "temizlemek", "w": "temizlemek", "r": "", "k": "", "g": "", "t": {"en": ["to clean"], "ru": ["убирать", "чистить"]}, "pic": "to_clean"},
+    {"id": "unutmak", "w": "unutmak", "r": "", "k": "", "g": "", "t": {"en": ["to forget"], "ru": ["забывать"]}, "pic": "", "f": ["unutacakmışım", "unutmuşsun", "unutuluyor", "unutuyorum"]},
+    {"id": "ses", "w": "ses", "r": "", "k": "", "g": "", "t": {"en": ["sound", "noise", "voice"], "ru": ["звук", "шум", "голос"]}, "pic": ""},
+    {"id": "kapali", "w": "kapalı", "r": "", "k": "", "g": "", "t": {"en": ["closed", "off"], "ru": ["закрытый", "выключенный"]}, "pic": "closed"},
+    {"id": "ustunde", "w": "üstünde", "r": "", "k": "", "g": "", "t": {"en": ["on", "on top of"], "ru": ["на"]}, "pic": ""},
+    {"id": "altinda", "w": "altında", "r": "", "k": "", "g": "", "t": {"en": ["under"], "ru": ["под"]}, "pic": ""},
+    {"id": "yardim", "w": "yardım", "r": "", "k": "", "g": "", "t": {"en": ["help"], "ru": ["помощь"]}, "pic": ""},
+    {"id": "mumkun_mu", "w": "mümkün mü?", "r": "", "k": "", "g": "", "t": {"en": ["is it possible?"], "ru": ["можно?", "это возможно?"]}, "pic": ""},
+    {"id": "tabii", "w": "tabii", "r": "", "k": "", "g": "", "t": {"en": ["of course"], "ru": ["конечно"]}, "pic": ""},
+    {"id": "hemen", "w": "hemen", "r": "", "k": "", "g": "", "t": {"en": ["right away"], "ru": ["сразу", "сейчас же"]}, "pic": ""},
+    {"id": "sorun_degil", "w": "sorun değil", "r": "", "k": "", "g": "", "t": {"en": ["no problem"], "ru": ["ничего страшного", "без проблем"]}, "pic": ""},
+    {"id": "bir_dakika", "w": "bir dakika", "r": "", "k": "", "g": "", "t": {"en": ["just a minute"], "ru": ["минутку"]}, "pic": ""},
+    {"id": "perde", "w": "perde", "r": "", "k": "", "g": "", "t": {"en": ["curtain"], "ru": ["штора", "занавеска"]}, "pic": "curtain"},
+    {"id": "carsaf", "w": "çarşaf", "r": "", "k": "", "g": "", "t": {"en": ["bed sheet"], "ru": ["простыня"]}, "pic": "sheet"},
+    {"id": "kumanda", "w": "kumanda", "r": "", "k": "", "g": "", "t": {"en": ["remote control"], "ru": ["пульт"]}, "pic": "remote_control"},
+    {"id": "hali", "w": "halı", "r": "", "k": "", "g": "", "t": {"en": ["carpet", "rug"], "ru": ["ковёр"]}, "pic": "carpet"},
+    {"id": "kahvalti_dahil", "w": "kahvaltı dahil", "r": "", "k": "", "g": "", "t": {"en": ["breakfast included"], "ru": ["с завтраком", "завтрак включён"]}, "pic": ""},
+    {"id": "klima_calismiyor", "w": "klima çalışmıyor", "r": "", "k": "", "g": "", "t": {"en": ["the air conditioning isn't working"], "ru": ["кондиционер не работает"]}, "pic": ""},
+    {"id": "c_k_s", "w": "çıkış", "r": "", "k": "", "g": "", "t": {"en": ["exit", "check-out"], "ru": ["выход", "выезд (из отеля)"]}, "pic": ""},
+    {"id": "sifre", "w": "şifre", "r": "", "k": "", "g": "", "t": {"en": ["password"], "ru": ["пароль"]}, "pic": "", "f": ["şifremi", "şifresi"]},
+    {"id": "gurultulu", "w": "gürültülü", "r": "", "k": "", "g": "", "t": {"en": ["noisy"], "ru": ["шумный"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "genitive_nin",
+      "title": {"en": "Whose: -(n)ın, -(n)in", "ru": "Чей? Окончание -(n)ın, -(n)in"},
+      "note": {
+        "en": "To say 'Ayşe's room' or 'the key of the room', the owner takes -ın / -in / -un / -ün (-nın / -nin after a vowel), and the thing gets the 'his / her' ending: Ayşe'nin odası, otelin kahvaltısı, odanın anahtarı. This is where benim, senin, onun come from: they are 'I, you, he' with this ending.",
+        "ru": "Чтобы сказать «комната Айше» или «ключ от номера», к владельцу добавляют -ın / -in / -un / -ün (после гласной -nın / -nin), а сама вещь получает окончание «его / её»: Ayşe'nin odası, otelin kahvaltısı, odanın anahtarı. Отсюда и benim, senin, onun: это «я, ты, он» с тем же окончанием."
+      },
+      "table": [["Ayşe", "Ayşe'nin odası"], ["otel", "otelin kahvaltısı"], ["oda", "odanın anahtarı"], ["Mehmet", "Mehmet'in bavulu"], ["asansör", "asansörün kapısı"]],
+      "examples": [
+        {"s": "Odanın anahtarı burada.", "t": {"en": "The room key is here.", "ru": "Ключ от номера здесь."}},
+        {"s": "Ayşe'nin odası büyük.", "t": {"en": "Ayşe's room is big.", "ru": "У Айше большой номер."}},
+        {"s": "Otelin kahvaltısı çok güzel.", "t": {"en": "The hotel's breakfast is very good.", "ru": "В этом отеле очень хороший завтрак."}}
+      ],
+      "drills": [
+        {"s": "Oda___ anahtarı burada.", "a": "nın", "opts": ["nın", "ın", "nin"], "t": {"en": "The room key is here.", "ru": "Ключ от номера здесь."}, "why": {"en": "after a vowel a: -nın", "ru": "после гласной a: -nın"}},
+        {"s": "Otel___ kahvaltısı güzel.", "a": "in", "opts": ["in", "ın", "nin"], "t": {"en": "The hotel's breakfast is good.", "ru": "Завтрак в отеле хороший."}, "why": {"en": "consonant, last vowel e → -in", "ru": "согласная, последняя гласная e → -in"}},
+        {"s": "Ayşe'___ odası büyük.", "a": "nin", "opts": ["nin", "nın", "in"], "t": {"en": "Ayşe's room is big.", "ru": "У Айше большой номер."}, "why": {"en": "after a vowel e: -nin", "ru": "после гласной e: -nin"}},
+        {"s": "Mehmet'___ bavulu nerede?", "a": "in", "opts": ["in", "ın", "nin"], "t": {"en": "Where is Mehmet's suitcase?", "ru": "Где чемодан Мехмета?"}, "why": {"en": "Mehmet: e → -in", "ru": "Mehmet: e → -in"}},
+        {"s": "Can'___ yatağı temiz.", "a": "ın", "opts": ["ın", "in", "nın"], "t": {"en": "Can's bed is clean.", "ru": "Кровать Джана чистая."}, "why": {"en": "Can: a → -ın", "ru": "Can: a → -ın"}},
+        {"s": "Odanın anahtar___ nerede?", "a": "ı", "opts": ["ı", "ım", "sı"], "t": {"en": "Where is the room key?", "ru": "Где ключ от номера?"}, "why": {"en": "the thing gets 'his': anahtarı", "ru": "вещь получает «его»: anahtarı"}},
+        {"s": "Otelin asansör___ bozuk.", "a": "ü", "opts": ["ü", "u", "sü"], "t": {"en": "The hotel's lift is broken.", "ru": "Лифт в отеле не работает."}, "why": {"en": "asansör: ö → -ü", "ru": "asansör: ö → -ü"}}
+      ]
+    },
+    {
+      "id": "with_ile",
+      "title": {"en": "With, by: ile, -la, -le", "ru": "С кем, на чём: ile, -la, -le"},
+      "note": {
+        "en": "Ile means 'with' or 'by' (for transport). In speech it usually sticks to the word as -la / -le, or -yla / -yle after a vowel: trenle (by train), taksiyle (by taxi), arkadaşımla (with my friend), kahvaltıyla (with breakfast).",
+        "ru": "Ile значит «с» или «на» (о транспорте). В речи его обычно приклеивают к слову как -la / -le, а после гласной – -yla / -yle: trenle («на поезде»), taksiyle («на такси»), arkadaşımla («с другом»), kahvaltıyla («с завтраком»)."
+      },
+      "table": [["tren", "trenle"], ["otobüs", "otobüsle"], ["taksi", "taksiyle"], ["arkadaşım", "arkadaşımla"], ["kahvaltı", "kahvaltıyla"]],
+      "examples": [
+        {"s": "Otele taksiyle gidiyorum.", "t": {"en": "I'm going to the hotel by taxi.", "ru": "Я еду в отель на такси."}},
+        {"s": "Oda kahvaltıyla kaç lira?", "t": {"en": "How much is the room with breakfast?", "ru": "Сколько стоит номер с завтраком?"}},
+        {"s": "Arkadaşımla geliyorum.", "t": {"en": "I'm coming with my friend.", "ru": "Я приду с другом."}}
+      ],
+      "drills": [
+        {"s": "Otele taksi___ gidiyorum.", "a": "yle", "opts": ["yle", "yla", "le"], "t": {"en": "I'm going to the hotel by taxi.", "ru": "Я еду в отель на такси."}, "why": {"en": "after a vowel i: -yle", "ru": "после гласной i: -yle"}},
+        {"s": "Ankara'ya tren___ gidiyoruz.", "a": "le", "opts": ["le", "la", "yle"], "t": {"en": "We're going to Ankara by train.", "ru": "Мы едем в Анкару на поезде."}, "why": {"en": "consonant, last vowel e → -le", "ru": "согласная, последняя гласная e → -le"}},
+        {"s": "Otobüs___ geliyorum.", "a": "le", "opts": ["le", "la", "yle"], "t": {"en": "I'm coming by bus.", "ru": "Я приеду на автобусе."}, "why": {"en": "otobüs: ü → -le", "ru": "otobüs: ü → -le"}},
+        {"s": "Arkadaşım___ geliyorum.", "a": "la", "opts": ["la", "le", "yla"], "t": {"en": "I'm coming with my friend.", "ru": "Я приду с другом."}, "why": {"en": "consonant, last vowel ı → -la", "ru": "согласная, последняя гласная ı → -la"}},
+        {"s": "Oda kahvaltı___ kaç lira?", "a": "yla", "opts": ["yla", "yle", "la"], "t": {"en": "How much is the room with breakfast?", "ru": "Сколько стоит номер с завтраком?"}, "why": {"en": "after a vowel ı: -yla", "ru": "после гласной ı: -yla"}},
+        {"s": "Ayşe annesi___ geliyor.", "a": "yle", "opts": ["yle", "yla", "le"], "t": {"en": "Ayşe is coming with her mother.", "ru": "Айше приезжает с мамой."}, "why": {"en": "after a vowel i: -yle", "ru": "после гласной i: -yle"}},
+        {"s": "İzmir'e uçak___ gidiyorum.", "a": "la", "opts": ["la", "le", "yla"], "t": {"en": "I'm flying to İzmir.", "ru": "Я лечу в Измир на самолёте."}, "why": {"en": "uçak: a → -la", "ru": "uçak: a → -la"}}
+      ]
+    }
+  ],
+  "sentences": [
+    {"s": "Bir gece için oda var mı?", "tok": [], "r": "", "alt": [], "t": {"en": ["Do you have a room for one night?"], "ru": ["У вас есть номер на одну ночь?"]}},
+    {"s": "Buyurun, odanın anahtarı.", "tok": [], "r": "", "alt": [], "t": {"en": ["Here's the room key.", "Here you are, the key to your room."], "ru": ["Пожалуйста, вот ключ от номера."]}},
+    {"s": "Kahvaltı saat kaçta?", "tok": [], "r": "", "alt": [], "t": {"en": ["What time is breakfast?"], "ru": ["Во сколько завтрак?"]}},
+    {"s": "Kahvaltı saat yedide.", "tok": [], "r": "", "alt": [], "t": {"en": ["Breakfast is at seven."], "ru": ["Завтрак в семь."]}},
+    {"s": "Asansör nerede?", "tok": [], "r": "", "alt": [], "t": {"en": ["Where is the lift?", "Where's the elevator?"], "ru": ["Где лифт?"]}},
+    {"s": "Duş çalışmıyor.", "tok": [], "r": "", "alt": [], "t": {"en": ["The shower isn't working.", "The shower doesn't work."], "ru": ["Душ не работает."]}},
+    {"s": "Havlu kirli, temiz bir havlu, lütfen.", "tok": [], "r": "", "alt": [], "t": {"en": ["The towel is dirty, a clean towel, please."], "ru": ["Полотенце грязное, дайте, пожалуйста, чистое."]}},
+    {"s": "Pencereyi açıyorum.", "tok": [], "r": "", "alt": [], "t": {"en": ["I'm opening the window."], "ru": ["Я открываю окно."]}},
+    {"s": "Odada bir sorun var.", "tok": [], "r": "", "alt": [], "t": {"en": ["There's a problem in the room.", "There's a problem with my room."], "ru": ["В номере проблема.", "С номером что-то не так."]}},
+    {"s": "Çok yorgunum.", "tok": [], "r": "", "alt": [], "t": {"en": ["I'm very tired.", "I'm really tired."], "ru": ["Я очень устал.", "Я очень устала."]}},
+    {"s": "Oda temiz ve büyük.", "tok": [], "r": "", "alt": [], "t": {"en": ["The room is clean and big."], "ru": ["Номер чистый и большой."]}},
+    {"s": "Asansör bozuk.", "tok": [], "r": "", "alt": [], "t": {"en": ["The lift is broken.", "The elevator is out of order."], "ru": ["Лифт сломан.", "Лифт не работает."]}},
+    {"s": "Oda kahvaltıyla kaç lira?", "tok": [], "r": "", "alt": ["Oda kahvaltıyla ne kadar?"], "t": {"en": ["How much is the room with breakfast?"], "ru": ["Сколько стоит номер с завтраком?"]}},
+    {"s": "Otele taksiyle gidiyoruz.", "tok": [], "r": "", "alt": [], "t": {"en": ["We're going to the hotel by taxi."], "ru": ["Мы едем в отель на такси."]}},
+    {"s": "Ayşe'nin odası nerede?", "tok": [], "r": "", "alt": [], "t": {"en": ["Where is Ayşe's room?"], "ru": ["Где номер Айше?"]}},
+    {"s": "Arkadaşım bana yardım ediyor.", "tok": [], "r": "", "alt": [], "t": {"en": ["My friend is helping me."], "ru": ["Мне помогает друг.", "Друг мне помогает."]}},
+    {"s": "Asansör çalışıyor mu?", "tok": [], "r": "", "alt": [], "t": {"en": ["Is the lift working?", "Does the elevator work?"], "ru": ["Лифт работает?"]}},
+    {"s": "Bu gece otelde kalıyoruz.", "tok": [], "r": "", "alt": [], "t": {"en": ["We're staying at the hotel tonight."], "ru": ["Сегодня мы ночуем в отеле."]}},
+    {"s": "Resepsiyon nerede?", "tok": [], "r": "", "alt": [], "t": {"en": ["Where is reception?"], "ru": ["Где ресепшен?"]}},
+    {"s": "Odanız ikinci katta.", "tok": [], "r": "", "alt": [], "t": {"en": ["Your room is on the second floor."], "ru": ["Ваш номер на втором этаже."]}},
+    {"s": "Çift kişilik bir oda, lütfen.", "tok": [], "r": "", "alt": [], "t": {"en": ["A double room, please."], "ru": ["Двухместный номер, пожалуйста."]}},
+    {"s": "Klima çalışmıyor.", "tok": [], "r": "", "alt": [], "t": {"en": ["The air conditioning isn't working."], "ru": ["Кондиционер не работает."]}},
+    {"s": "Sıcak su yok.", "tok": [], "r": "", "alt": [], "t": {"en": ["There's no hot water."], "ru": ["Нет горячей воды."]}},
+    {"s": "Bir yastık daha, lütfen.", "tok": [], "r": "", "alt": [], "t": {"en": ["One more pillow, please."], "ru": ["Ещё одну подушку, пожалуйста."]}},
+    {"s": "İnternet şifresi ne?", "tok": [], "r": "", "alt": [], "t": {"en": ["What's the Wi-Fi password?"], "ru": ["Какой пароль от вайфая?", "Какой пароль от интернета?"]}},
+    {"s": "Tabii, hemen getiriyorum.", "tok": [], "r": "", "alt": [], "t": {"en": ["Of course, I'll bring it right away."], "ru": ["Конечно, сейчас принесу."]}},
+    {"s": "Oda çok gürültülü.", "tok": [], "r": "", "alt": [], "t": {"en": ["The room is very noisy."], "ru": ["В номере очень шумно."]}},
+    {"s": "Saat on birde çıkış yapıyorum.", "tok": [], "r": "", "alt": [], "t": {"en": ["I'm checking out at eleven."], "ru": ["Я выезжаю в одиннадцать."]}},
+    {"s": "Anahtar masanın üstünde.", "tok": [], "r": "", "alt": [], "t": {"en": ["The key is on the table."], "ru": ["Ключ на столе."]}},
+    {"s": "Bavul yatağın altında.", "tok": [], "r": "", "alt": [], "t": {"en": ["The suitcase is under the bed."], "ru": ["Чемодан под кроватью."]}},
+    {"s": "Geç çıkış mümkün mü?", "tok": [], "r": "", "alt": [], "t": {"en": ["Is a late check-out possible?"], "ru": ["Можно выехать попозже?"]}},
+    {"s": "Bir dakika, lütfen.", "tok": [], "r": "", "alt": [], "t": {"en": ["Just a minute, please."], "ru": ["Минутку, пожалуйста."]}},
+    {"s": "Sorun değil.", "tok": [], "r": "", "alt": [], "t": {"en": ["No problem."], "ru": ["Ничего страшного.", "Без проблем."]}}
+  ],
+  "dialog": {
+    "title": {"en": "At the hotel", "ru": "В отеле"},
+    "lines": [
+      {"who": "pet", "s": "İyi akşamlar! Bir gece için oda var mı?", "tok": [], "r": "", "t": {"en": "Good evening! Do you have a room for one night?", "ru": "Добрый вечер! У вас есть номер на одну ночь?"}},
+      {"who": "local", "s": "İyi akşamlar! Evet, var. Kahvaltı da var.", "tok": [], "r": "", "t": {"en": "Good evening! Yes, we do. Breakfast is included too.", "ru": "Добрый вечер! Да, есть. И завтрак тоже."}},
+      {"who": "pet", "s": "Harika! Kahvaltı saat kaçta?", "tok": [], "r": "", "t": {"en": "Great! What time is breakfast?", "ru": "Отлично! Во сколько завтрак?"}},
+      {"who": "local", "s": "Saat yedide. Buyurun, odanın anahtarı.", "tok": [], "r": "", "t": {"en": "At seven. Here's the room key.", "ru": "В семь. Вот, пожалуйста, ключ от номера."}},
+      {"who": "pet", "s": "Teşekkür ederim. Asansör nerede?", "tok": [], "r": "", "t": {"en": "Thank you. Where is the lift?", "ru": "Спасибо. А где лифт?"}},
+      {"who": "local", "s": "Asansör solda, ama bugün bozuk.", "tok": [], "r": "", "t": {"en": "The lift is on the left, but it's broken today.", "ru": "Лифт слева, но сегодня он не работает."}},
+      {"who": "pet", "s": "Of, çok yorgunum! Bavulum da çok büyük.", "tok": [], "r": "", "t": {"en": "Oh no, I'm so tired! And my suitcase is very big.", "ru": "Ох, я так устал! И чемодан у меня очень большой."}},
+      {"who": "local", "s": "Sorun değil, bavulu Mehmet alıyor.", "tok": [], "r": "", "t": {"en": "No problem, Mehmet will take the suitcase.", "ru": "Ничего страшного, чемодан отнесёт Мехмет."}}
+    ],
+    "questions": [
+      {"q": {"en": "What time is breakfast?", "ru": "Во сколько завтрак?"}, "opts": {"en": ["at six", "at seven", "at eight"], "ru": ["в шесть", "в семь", "в восемь"]}, "a": 1},
+      {"q": {"en": "What is the problem?", "ru": "В чём проблема?"}, "opts": {"en": ["the shower doesn't work", "the lift is broken", "there's no towel"], "ru": ["не работает душ", "сломан лифт", "нет полотенца"]}, "a": 1}
+    ]
+  },
+  "reading": {
+    "title": {"en": "A sound on the balcony", "ru": "Шорох на балконе"},
+    "names": ["Ayla", "Pamuk"],
+    "lines": [
+      {"who": "text", "s": "Gece yarısı. Ayla Hanım otelde, odası üçüncü katta.", "tok": [], "r": "", "t": {"en": "It's midnight. Mrs Ayla is at a hotel; her room is on the third floor.", "ru": "Полночь. Айла-ханым живёт в гостинице, её номер на третьем этаже."}},
+      {"who": "text", "s": "O çok yorgun, ama uyuyamıyor. Balkonda bir ses var.", "tok": [], "r": "", "t": {"en": "She's very tired, but she can't sleep. There's a sound on the balcony.", "ru": "Она очень устала, но не может уснуть: на балконе что-то шуршит."}},
+      {"who": "text", "s": "Klima mı? Hayır, klima kapalı. Pencere mi? Hayır, pencere de kapalı.", "tok": [], "r": "", "t": {"en": "The air conditioning? No, it's off. The window? No, the window is closed too.", "ru": "Кондиционер? Нет, он выключен. Окно? Нет, окно тоже закрыто."}},
+      {"who": "text", "s": "Ayla Hanım resepsiyonu arıyor: \"Odamda bir ses var! Yardım, lütfen!\"", "tok": [], "r": "", "t": {"en": "Mrs Ayla calls reception: \"There's a sound in my room! Help, please!\"", "ru": "Айла-ханым звонит на ресепшен: «У меня в номере какой-то шум! Помогите, пожалуйста!»"}},
+      {"who": "text", "s": "\"Bir dakika, hemen geliyorum.\"", "tok": [], "r": "", "t": {"en": "\"Just a minute, I'm coming right away.\"", "ru": "«Минутку, сейчас подойду»."}},
+      {"who": "text", "s": "Bir adam geliyor ve balkonun kapısını açıyor.", "tok": [], "r": "", "t": {"en": "A man comes and opens the balcony door.", "ru": "Приходит служащий и открывает балконную дверь."}},
+      {"who": "text", "s": "Balkonda küçük beyaz bir kedi var!", "tok": [], "r": "", "t": {"en": "There's a little white cat on the balcony!", "ru": "А на балконе – маленькая белая кошка!"}},
+      {"who": "text", "s": "\"Ah, bu Pamuk, otelin kedisi. Pamuk her gece bu odada uyuyor.\"", "tok": [], "r": "", "t": {"en": "\"Ah, this is Pamuk, the hotel's cat. Pamuk sleeps in this room every night.\"", "ru": "«А, это Памук, наша гостиничная кошка. Она каждую ночь спит в этом номере»."}},
+      {"who": "text", "s": "\"Sorun değil. Pamuk, gel!\"", "tok": [], "r": "", "t": {"en": "\"No problem. Pamuk, come here!\"", "ru": "«Ничего страшного. Памук, иди сюда!»"}},
+      {"who": "text", "s": "O gece Ayla Hanım ve Pamuk birlikte uyuyor.", "tok": [], "r": "", "t": {"en": "That night Mrs Ayla and Pamuk sleep together.", "ru": "В ту ночь Айла-ханым и Памук спят вместе."}}
+    ],
+    "questions": [
+      {"q": {"en": "Why can't Mrs Ayla sleep?", "ru": "Почему Айла-ханым не может уснуть?"}, "opts": {"en": ["The bed is dirty", "There's a sound on the balcony", "The air conditioning is broken"], "ru": ["Кровать грязная", "На балконе шум", "Сломался кондиционер"]}, "a": 1},
+      {"q": {"en": "Who is Pamuk?", "ru": "Кто такая Памук?"}, "opts": {"en": ["The receptionist", "The hotel's cat", "Mrs Ayla's daughter"], "ru": ["Администратор", "Гостиничная кошка", "Дочь Айлы-ханым"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u10s1", "words": ["otel", "oda", "tek_kisilik", "cift_kisilik", "gece", "kalmak", "kahvalti", "kahvalti_dahil", "icin", "balkon", "banyo", "dus", "c_k_s", "sifre"], "grammar": ["with_ile"]},
+    {"key": "u10s2", "words": ["resepsiyon", "giris_yapmak", "anahtar", "kat", "asansor", "merdiven", "oda_servisi", "yorgun", "getirmek", "yardim", "yardim_etmek", "bir_dakika", "tabii", "gurultulu"], "grammar": []},
+    {"key": "u10s3", "words": ["yatak", "yastik", "battaniye", "carsaf", "havlu", "sabun", "dis_fircasi", "sac_kurutma_makinesi", "utu", "pencere", "perde", "lamba", "sandalye", "dolap", "hali", "priz", "kumanda", "klima", "kalorifer", "ustunde", "altinda"], "grammar": ["genitive_nin"]},
+    {"key": "u10s4", "words": ["mumkun_mu", "acmak", "kapatmak", "temizlemek", "unutmak", "sorun", "sorun_degil", "bozuk", "klima_calismiyor", "sicak_su", "ses", "kapali", "temiz", "kirli", "hemen"], "grammar": []}
+  ]
+}

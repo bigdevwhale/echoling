@@ -1,0 +1,196 @@
+{
+  "id": "u6",
+  "level": "A1",
+  "place": "station",
+  "title": {"en": "On the move", "ru": "В дорогу"},
+  "words": [
+    {"id": "gicha", "w": "기차", "r": "gicha", "k": "", "g": "", "t": {"en": ["train"], "ru": ["поезд"]}, "pic": "train"},
+    {"id": "beoseu", "w": "버스", "r": "beoseu", "k": "", "g": "", "t": {"en": ["bus"], "ru": ["автобус"]}, "pic": "bus"},
+    {"id": "taeksi", "w": "택시", "r": "taeksi", "k": "", "g": "", "t": {"en": ["taxi"], "ru": ["такси"]}, "pic": "taxi"},
+    {"id": "jihacheol", "w": "지하철", "r": "jihacheol", "k": "", "g": "", "t": {"en": ["subway", "underground", "metro"], "ru": ["метро"]}, "pic": "underground"},
+    {"id": "bihaenggi", "w": "비행기", "r": "bihaenggi", "k": "", "g": "", "t": {"en": ["plane", "airplane"], "ru": ["самолёт"]}, "pic": "plane"},
+    {"id": "yeok", "w": "역", "r": "yeok", "k": "", "g": "", "t": {"en": ["station"], "ru": ["станция", "вокзал"]}, "pic": "station"},
+    {"id": "pyo", "w": "표", "r": "pyo", "k": "", "g": "", "t": {"en": ["ticket"], "ru": ["билет"]}, "pic": "ticket"},
+    {"id": "yeogwon", "w": "여권", "r": "yeogwon", "k": "", "g": "", "t": {"en": ["passport"], "ru": ["паспорт", "загранпаспорт"]}, "pic": "passport"},
+    {"id": "pyeondo", "w": "편도", "r": "pyeondo", "k": "", "g": "", "t": {"en": ["one way", "single"], "ru": ["в одну сторону"]}, "pic": ""},
+    {"id": "wangbok", "w": "왕복", "r": "wangbok", "k": "", "g": "", "t": {"en": ["return", "round trip"], "ru": ["туда и обратно"]}, "pic": ""},
+    {"id": "naeil", "w": "내일", "r": "naeil", "k": "", "g": "", "t": {"en": ["tomorrow"], "ru": ["завтра"]}, "pic": ""},
+    {"id": "tada", "w": "타다", "r": "tada", "k": "", "g": "", "t": {"en": ["to take (a bus, train)", "to ride", "to get on"], "ru": ["ехать (на чём-то)", "садиться (в транспорт)"]}, "pic": "to_ride", "f": ["탄다면", "탈", "탈까요", "탔어요", "탔을", "탔지만"]},
+    {"id": "naerida", "w": "내리다", "r": "naerida", "k": "", "g": "", "t": {"en": ["to get off"], "ru": ["выходить (из транспорта)", "сходить"]}, "pic": "", "f": ["내려요"]},
+    {"id": "meolda", "w": "멀다", "r": "meolda", "k": "", "g": "", "t": {"en": ["to be far", "far"], "ru": ["далеко", "далёкий"]}, "pic": "", "f": ["먼"]},
+    {"id": "georeoseo", "w": "걸어서", "r": "georeoseo", "k": "", "g": "", "t": {"en": ["on foot"], "ru": ["пешком"]}, "pic": ""},
+    {"id": "otobai", "w": "오토바이", "r": "otobai", "k": "", "g": "", "t": {"en": ["motorbike"], "ru": ["мотоцикл"]}, "pic": "motorbike"},
+    {"id": "gichayeok", "w": "기차역", "r": "gichayeok", "k": "", "g": "", "t": {"en": ["railway station"], "ru": ["железнодорожный вокзал"]}, "pic": "station"},
+    {"id": "beoseu_teomineol", "w": "버스 터미널", "r": "beoseu teomineol", "k": "", "g": "", "t": {"en": ["bus terminal"], "ru": ["автовокзал"]}, "pic": "bus_station"},
+    {"id": "maepyoso", "w": "매표소", "r": "maepyoso", "k": "", "g": "", "t": {"en": ["ticket office"], "ru": ["касса"]}, "pic": "ticket_office"},
+    {"id": "hoseon", "w": "호선", "r": "hoseon", "k": "", "g": "", "t": {"en": ["(subway) line"], "ru": ["линия (метро)"]}, "pic": ""},
+    {"id": "noseon", "w": "노선", "r": "noseon", "k": "", "g": "", "t": {"en": ["route"], "ru": ["маршрут"]}, "pic": ""},
+    {"id": "cheotcha", "w": "첫차", "r": "cheotcha", "k": "", "g": "", "t": {"en": ["first train", "first bus"], "ru": ["первый поезд", "первый автобус"]}, "pic": "train"},
+    {"id": "makcha", "w": "막차", "r": "makcha", "k": "", "g": "", "t": {"en": ["last train", "last bus"], "ru": ["последний поезд", "последний автобус"]}, "pic": ""},
+    {"id": "gisanim", "w": "기사님", "r": "gisanim", "k": "", "g": "", "t": {"en": ["driver (polite)"], "ru": ["водитель"]}, "pic": "driver"},
+    {"id": "seunggaek", "w": "승객", "r": "seunggaek", "k": "", "g": "", "t": {"en": ["passenger"], "ru": ["пассажир"]}, "pic": "passenger"},
+    {"id": "yogeum", "w": "요금", "r": "yogeum", "k": "", "g": "", "t": {"en": ["fare", "fee"], "ru": ["плата за проезд", "тариф"]}, "pic": ""},
+    {"id": "gyotongkadeu", "w": "교통카드", "r": "gyotongkadeu", "k": "", "g": "", "t": {"en": ["transport card"], "ru": ["транспортная карта"]}, "pic": "ticket"},
+    {"id": "chungjeonhada", "w": "충전하다", "r": "chungjeonhada", "k": "", "g": "", "t": {"en": ["to top up", "to charge"], "ru": ["пополнять", "заряжать"]}, "pic": "charge"},
+    {"id": "seoda", "w": "서다", "r": "seoda", "k": "", "g": "", "t": {"en": ["to stand", "to stop"], "ru": ["стоять", "останавливаться"]}, "pic": "stop", "f": ["섰어요"]},
+    {"id": "sewo_juseyo", "w": "세워 주세요", "r": "sewo juseyo", "k": "", "g": "", "t": {"en": ["please stop (the car)"], "ru": ["остановите, пожалуйста"]}, "pic": ""},
+    {"id": "changga", "w": "창가", "r": "changga", "k": "", "g": "", "t": {"en": ["window side", "window seat"], "ru": ["место у окна"]}, "pic": ""},
+    {"id": "tongno", "w": "통로", "r": "tongno", "k": "", "g": "", "t": {"en": ["aisle"], "ru": ["проход"]}, "pic": "aisle"},
+    {"id": "eoreun", "w": "어른", "r": "eoreun", "k": "", "g": "", "t": {"en": ["adult"], "ru": ["взрослый"]}, "pic": ""},
+    {"id": "eorini", "w": "어린이", "r": "eorini", "k": "", "g": "", "t": {"en": ["child"], "ru": ["ребёнок", "дети"]}, "pic": ""},
+    {"id": "yemaehada", "w": "예매하다", "r": "yemaehada", "k": "", "g": "", "t": {"en": ["to book (tickets)"], "ru": ["покупать билеты заранее", "бронировать"]}, "pic": ""},
+    {"id": "doro", "w": "도로", "r": "doro", "k": "", "g": "", "t": {"en": ["road"], "ru": ["дорога"]}, "pic": "road"},
+    {"id": "pyojipan", "w": "표지판", "r": "pyojipan", "k": "", "g": "", "t": {"en": ["sign", "signpost"], "ru": ["указатель", "табличка"]}, "pic": "signpost"},
+    {"id": "annaeso", "w": "안내소", "r": "annaeso", "k": "", "g": "", "t": {"en": ["information desk"], "ru": ["справочное бюро"]}, "pic": "information_desk"},
+    {"id": "daehapsil", "w": "대합실", "r": "daehapsil", "k": "", "g": "", "t": {"en": ["waiting room"], "ru": ["зал ожидания"]}, "pic": "waiting_room"},
+    {"id": "jongjeom", "w": "종점", "r": "jongjeom", "k": "", "g": "", "t": {"en": ["last stop", "terminus"], "ru": ["конечная остановка"]}, "pic": ""},
+    {"id": "anjeonbelteu", "w": "안전벨트", "r": "anjeonbelteu", "k": "", "g": "", "t": {"en": ["seat belt"], "ru": ["ремень безопасности"]}, "pic": "seat_belt"},
+    {"id": "gungnaeseon", "w": "국내선", "r": "gungnaeseon", "k": "", "g": "", "t": {"en": ["domestic flight"], "ru": ["внутренний рейс"]}, "pic": ""},
+    {"id": "gukjeseon", "w": "국제선", "r": "gukjeseon", "k": "", "g": "", "t": {"en": ["international flight"], "ru": ["международный рейс"]}, "pic": "plane"},
+    {"id": "tapseunggwon", "w": "탑승권", "r": "tapseunggwon", "k": "", "g": "", "t": {"en": ["boarding pass"], "ru": ["посадочный талон"]}, "pic": "boarding_pass"},
+    {"id": "muryo", "w": "무료", "r": "muryo", "k": "", "g": "", "t": {"en": ["free (of charge)"], "ru": ["бесплатно"]}, "pic": ""},
+    {"id": "geogi", "w": "거기", "r": "geogi", "k": "", "g": "", "t": {"en": ["there"], "ru": ["там"]}, "pic": ""},
+    {"id": "hanggu", "w": "항구", "r": "hanggu", "k": "", "g": "", "t": {"en": ["port", "harbour"], "ru": ["порт"]}, "pic": "port"},
+    {"id": "yeogaekseon", "w": "여객선", "r": "yeogaekseon", "k": "", "g": "", "t": {"en": ["ferry", "passenger ship"], "ru": ["паром", "пассажирское судно"]}, "pic": "ferry"},
+    {"id": "teureok", "w": "트럭", "r": "teureok", "k": "", "g": "", "t": {"en": ["truck", "lorry"], "ru": ["грузовик"]}, "pic": "lorry"},
+    {"id": "jeoncheol", "w": "전철", "r": "jeoncheol", "k": "", "g": "", "t": {"en": ["commuter train", "metro"], "ru": ["электричка", "метро"]}, "pic": "underground"},
+    {"id": "sinaebeoseu", "w": "시내버스", "r": "sinaebeoseu", "k": "", "g": "", "t": {"en": ["city bus"], "ru": ["городской автобус"]}, "pic": "bus"},
+    {"id": "gonghangbeoseu", "w": "공항버스", "r": "gonghangbeoseu", "k": "", "g": "", "t": {"en": ["airport bus"], "ru": ["автобус в аэропорт"]}, "pic": "bus"},
+    {"id": "hwanseung", "w": "환승", "r": "hwanseung", "k": "", "g": "", "t": {"en": ["transfer (between lines)"], "ru": ["пересадка"]}, "pic": ""},
+    {"id": "noyakjaseok", "w": "노약자석", "r": "noyakjaseok", "k": "", "g": "", "t": {"en": ["priority seat"], "ru": ["место для пожилых и инвалидов"]}, "pic": ""},
+    {"id": "suhamul", "w": "수하물", "r": "suhamul", "k": "", "g": "", "t": {"en": ["baggage", "luggage"], "ru": ["багаж"]}, "pic": "suitcase"},
+    {"id": "geiteu", "w": "게이트", "r": "geiteu", "k": "", "g": "", "t": {"en": ["gate (at an airport)"], "ru": ["выход на посадку"]}, "pic": "gate"},
+    {"id": "jiyeon", "w": "지연", "r": "jiyeon", "k": "", "g": "", "t": {"en": ["delay"], "ru": ["задержка"]}, "pic": ""},
+    {"id": "maejin", "w": "매진", "r": "maejin", "k": "", "g": "", "t": {"en": ["sold out"], "ru": ["распродано"]}, "pic": ""},
+    {"id": "gosokdoro", "w": "고속도로", "r": "gosokdoro", "k": "", "g": "", "t": {"en": ["motorway", "highway"], "ru": ["скоростная автомагистраль", "трасса"]}, "pic": "motorway"},
+    {"id": "sipda", "w": "싶다", "r": "sipda", "k": "", "g": "", "t": {"en": ["to want (to do: -고 싶다)"], "ru": ["хотеть (-고 싶다)"]}, "pic": "", "f": ["싶습니다", "싶어", "싶어서", "싶어요", "싶어져요", "싶어지는", "싶었지만", "싶으면", "싶은", "싶은데", "싶은데요"]},
+    {"id": "myeot", "w": "몇", "r": "myeot", "k": "", "g": "", "t": {"en": ["what (number)", "how many"], "ru": ["сколько", "который (час)"]}, "pic": ""},
+    {"id": "si", "w": "시", "r": "si", "k": "", "g": "", "t": {"en": ["o'clock", "hour"], "ru": ["час (о времени)"]}, "pic": "", "f": ["시까지입니다", "시예요"]},
+    {"id": "doragada", "w": "돌아가다", "r": "doragada", "k": "", "g": "", "t": {"en": ["to go back", "to return"], "ru": ["возвращаться (туда)", "ехать обратно"]}, "pic": "", "f": ["돌아가요"]}
+  ],
+  "grammar": [
+    {
+      "id": "euro",
+      "title": {"en": "By and towards: (으)로", "ru": "На чём и куда: (으)로"},
+      "note": {
+        "en": "(으)로 shows how you travel – 버스로 가요, \"I go by bus\" – and also which way you go: 오른쪽으로 가요, \"Go to the right.\" After a vowel or ㄹ use 로 (기차로, 지하철로), after any other consonant use 으로 (오른쪽으로).",
+        "ru": "(으)로 показывает, на чём едут, – 버스로 가요, «еду на автобусе», – и в какую сторону: 오른쪽으로 가요, «идите направо». После гласной или ㄹ ставят 로 (기차로, 지하철로), после остальных согласных – 으로 (오른쪽으로)."
+      },
+      "table": [["버스", "버스로"], ["기차", "기차로"], ["지하철", "지하철로"], ["오른쪽", "오른쪽으로"], ["왼쪽", "왼쪽으로"]],
+      "examples": [
+        {"s": "지하철로 가요.", "t": {"en": "I go by subway.", "ru": "Я еду на метро."}},
+        {"s": "내일 기차로 부산에 가요.", "t": {"en": "Tomorrow I'm going to Busan by train.", "ru": "Завтра я еду в Пусан на поезде."}},
+        {"s": "오른쪽으로 가요.", "t": {"en": "Go to the right.", "ru": "Идите направо."}}
+      ],
+      "drills": [
+        {"s": "버스___ 가요.", "a": "로", "opts": ["로", "으로", "를"], "t": {"en": "I go by bus.", "ru": "Я еду на автобусе."}, "why": {"en": "버스 ends in a vowel → 로", "ru": "버스 кончается на гласную → 로"}},
+        {"s": "지하철___ 가요.", "a": "로", "opts": ["로", "으로", "를"], "t": {"en": "I go by subway.", "ru": "Я еду на метро."}, "why": {"en": "After ㄹ → 로", "ru": "После ㄹ → 로"}},
+        {"s": "오른쪽___ 가요.", "a": "으로", "opts": ["로", "으로", "에서"], "t": {"en": "Go to the right.", "ru": "Идите направо."}, "why": {"en": "쪽 ends in ㄱ → 으로", "ru": "쪽 кончается на ㄱ → 으로"}},
+        {"s": "왼쪽___ 가요.", "a": "으로", "opts": ["로", "으로", "에서"], "t": {"en": "Go to the left.", "ru": "Идите налево."}, "why": {"en": "쪽 ends in ㄱ → 으로", "ru": "쪽 кончается на ㄱ → 으로"}},
+        {"s": "기차___ 부산에 가요.", "a": "로", "opts": ["로", "으로", "를"], "t": {"en": "I'm going to Busan by train.", "ru": "Я еду в Пусан на поезде."}, "why": {"en": "기차 ends in a vowel → 로", "ru": "기차 кончается на гласную → 로"}},
+        {"s": "택시___ 가요?", "a": "로", "opts": ["로", "으로", "를"], "t": {"en": "Are you going by taxi?", "ru": "Вы поедете на такси?"}, "why": {"en": "택시 ends in a vowel → 로", "ru": "택시 кончается на гласную → 로"}},
+        {"s": "비행기___ 가요.", "a": "로", "opts": ["로", "으로", "에"], "t": {"en": "I'm flying there.", "ru": "Я лечу на самолёте."}, "why": {"en": "비행기 ends in a vowel → 로", "ru": "비행기 кончается на гласную → 로"}}
+      ]
+    },
+    {
+      "id": "go_sipeoyo",
+      "title": {"en": "I want to…: -고 싶어요", "ru": "Я хочу…: -고 싶어요"},
+      "note": {
+        "en": "To say what you want to do, drop -다 from the verb and add -고 싶어요: 가다 → 가고 싶어요 (\"I want to go\"), 타다 → 타고 싶어요. The stem never changes, so this is easy. Ask with a rising voice: 뭐 먹고 싶어요? – \"What do you want to eat?\"",
+        "ru": "Чтобы сказать, что хочется сделать, отбросьте у глагола -다 и добавьте -고 싶어요: 가다 → 가고 싶어요 («хочу пойти, поехать»), 타다 → 타고 싶어요. Основа не меняется – это просто. Вопрос задают интонацией: 뭐 먹고 싶어요? – «Что вы хотите съесть?»"
+      },
+      "table": [["가다", "가고 싶어요"], ["타다", "타고 싶어요"], ["먹다", "먹고 싶어요"], ["사다", "사고 싶어요"]],
+      "examples": [
+        {"s": "택시를 타고 싶어요.", "t": {"en": "I want to take a taxi.", "ru": "Я хочу поехать на такси."}},
+        {"s": "서울에 가고 싶어요.", "t": {"en": "I want to go to Seoul.", "ru": "Я хочу поехать в Сеул."}},
+        {"s": "뭐 먹고 싶어요?", "t": {"en": "What do you want to eat?", "ru": "Что ты хочешь съесть?"}}
+      ],
+      "drills": [
+        {"s": "부산에 가___ 싶어요.", "a": "고", "opts": ["고", "요", "로"], "t": {"en": "I want to go to Busan.", "ru": "Я хочу поехать в Пусан."}, "why": {"en": "stem + 고 싶어요", "ru": "основа + 고 싶어요"}},
+        {"s": "기차를 ___ 싶어요.", "a": "타고", "opts": ["타고", "타요", "타다"], "t": {"en": "I want to take the train.", "ru": "Я хочу поехать на поезде."}, "why": {"en": "타다 → 타고 싶어요", "ru": "타다 → 타고 싶어요"}},
+        {"s": "표를 사고 ___.", "a": "싶어요", "opts": ["싶어요", "있어요", "주세요"], "t": {"en": "I want to buy a ticket.", "ru": "Я хочу купить билет."}, "why": {"en": "-고 싶어요 = want to", "ru": "-고 싶어요 – хочу"}},
+        {"s": "빵을 먹고 ___.", "a": "싶어요", "opts": ["싶어요", "있어요", "예요"], "t": {"en": "I want to eat some bread.", "ru": "Хочу съесть булочку."}, "why": {"en": "-고 싶어요 = want to", "ru": "-고 싶어요 – хочу"}},
+        {"s": "커피를 ___ 싶어요.", "a": "마시고", "opts": ["마시고", "마셔요", "마시다"], "t": {"en": "I want to drink coffee.", "ru": "Хочу выпить кофе."}, "why": {"en": "마시다 → 마시고 싶어요", "ru": "마시다 → 마시고 싶어요"}},
+        {"s": "서울에 ___ 싶어요?", "a": "가고", "opts": ["가고", "가요", "가로"], "t": {"en": "Do you want to go to Seoul?", "ru": "Ты хочешь поехать в Сеул?"}, "why": {"en": "가다 → 가고 싶어요", "ru": "가다 → 가고 싶어요"}},
+        {"s": "여기에서 ___ 싶어요.", "a": "내리고", "opts": ["내리고", "내려요", "내리다"], "t": {"en": "I want to get off here.", "ru": "Я хочу выйти здесь."}, "why": {"en": "내리다 → 내리고 싶어요", "ru": "내리다 → 내리고 싶어요"}}
+      ]
+    }
+  ],
+  "sentences": [
+    {"s": "역은 어디에 있어요?", "tok": [], "r": "Yeogeun eodie isseoyo?", "alt": ["역이 어디에 있어요?", "역은 어디 있어요?"], "t": {"en": ["Where is the station?"], "ru": ["Где вокзал?", "Где станция?"]}},
+    {"s": "지하철로 가요.", "tok": [], "r": "Jihacheollo gayo.", "alt": [], "t": {"en": ["I go by subway.", "I'm taking the subway."], "ru": ["Я еду на метро."]}},
+    {"s": "버스를 타요.", "tok": [], "r": "Beoseureul tayo.", "alt": ["버스 타요."], "t": {"en": ["I take the bus.", "I'm getting on the bus."], "ru": ["Я еду на автобусе.", "Я сажусь в автобус."]}},
+    {"s": "기차 표 한 장 주세요.", "tok": [], "r": "Gicha pyo han jang juseyo.", "alt": [], "t": {"en": ["One train ticket, please."], "ru": ["Один билет на поезд, пожалуйста."]}},
+    {"s": "부산까지 두 장 주세요.", "tok": [], "r": "Busankkaji du jang juseyo.", "alt": [], "t": {"en": ["Two tickets to Busan, please."], "ru": ["Два билета до Пусана, пожалуйста."]}},
+    {"s": "편도예요? 왕복이에요?", "tok": [], "r": "Pyeondoyeyo? Wangbogieyo?", "alt": [], "t": {"en": ["One way or return?", "Single or round trip?"], "ru": ["В одну сторону или туда и обратно?"]}},
+    {"s": "왕복 표 주세요.", "tok": [], "r": "Wangbok pyo juseyo.", "alt": [], "t": {"en": ["A return ticket, please.", "A round-trip ticket, please."], "ru": ["Билет туда и обратно, пожалуйста."]}},
+    {"s": "오늘 서울에 가요.", "tok": [], "r": "Oneul Seoure gayo.", "alt": [], "t": {"en": ["I'm going to Seoul today."], "ru": ["Сегодня я еду в Сеул."]}},
+    {"s": "내일 기차로 부산에 가요.", "tok": [], "r": "Naeil gicharo Busane gayo.", "alt": [], "t": {"en": ["Tomorrow I'm going to Busan by train."], "ru": ["Завтра я еду в Пусан на поезде."]}},
+    {"s": "택시를 타고 싶어요.", "tok": [], "r": "Taeksireul tago sipeoyo.", "alt": ["택시 타고 싶어요."], "t": {"en": ["I want to take a taxi."], "ru": ["Я хочу поехать на такси."]}},
+    {"s": "역이 멀어요?", "tok": [], "r": "Yeogi meoreoyo?", "alt": [], "t": {"en": ["Is the station far?"], "ru": ["Вокзал далеко?", "До станции далеко?"]}},
+    {"s": "네, 멀어요. 버스로 가요.", "tok": [], "r": "Ne, meoreoyo. Beoseuro gayo.", "alt": [], "t": {"en": ["Yes, it's far. Take the bus.", "Yes, it's far. Let's go by bus."], "ru": ["Да, далеко. Поезжайте на автобусе.", "Да, далеко. Поедем на автобусе."]}},
+    {"s": "여기에서 내려요.", "tok": [], "r": "Yeogieseo naeryeoyo.", "alt": ["여기서 내려요."], "t": {"en": ["I get off here.", "We get off here."], "ru": ["Я выхожу здесь.", "Нам выходить здесь."]}},
+    {"s": "여권이 있어요?", "tok": [], "r": "Yeogwoni isseoyo?", "alt": [], "t": {"en": ["Do you have your passport?"], "ru": ["У вас есть паспорт?", "Паспорт с собой?"]}},
+    {"s": "비행기로 가고 싶어요.", "tok": [], "r": "Bihaenggiro gago sipeoyo.", "alt": [], "t": {"en": ["I want to fly.", "I want to go by plane."], "ru": ["Я хочу полететь на самолёте."]}},
+    {"s": "걸어서 가요.", "tok": [], "r": "Georeoseo gayo.", "alt": [], "t": {"en": ["I'm walking.", "I go on foot."], "ru": ["Я иду пешком."]}},
+    {"s": "역은 오른쪽으로 가요.", "tok": [], "r": "Yeogeun oreunjjogeuro gayo.", "alt": [], "t": {"en": ["For the station, go right.", "The station is to the right."], "ru": ["К вокзалу – направо."]}},
+    {"s": "공항버스는 어디에서 타요?", "tok": [], "r": "Gonghangbeoseuneun eodieseo tayo?", "alt": ["공항버스는 어디서 타요?"], "t": {"en": ["Where do I catch the airport bus?"], "ru": ["Где садиться на автобус в аэропорт?"]}},
+    {"s": "지하철을 타세요.", "tok": [], "r": "Jihacheoreul taseyo.", "alt": [], "t": {"en": ["Take the subway."], "ru": ["Поезжайте на метро.", "Садитесь на метро."]}},
+    {"s": "부산까지 편도 한 장 주세요.", "tok": [], "r": "Busankkaji pyeondo han jang juseyo.", "alt": [], "t": {"en": ["One one-way ticket to Busan, please."], "ru": ["Один билет до Пусана в одну сторону, пожалуйста."]}},
+    {"s": "첫차는 몇 시예요?", "tok": [], "r": "Cheotchaneun myeot siyeyo?", "alt": [], "t": {"en": ["What time is the first train?", "What time is the first bus?"], "ru": ["Во сколько первый поезд?", "Во сколько первый автобус?"]}},
+    {"s": "막차를 타요.", "tok": [], "r": "Makchareul tayo.", "alt": [], "t": {"en": ["I'm taking the last train.", "I'm taking the last bus."], "ru": ["Я еду последним поездом.", "Я еду последним автобусом."]}},
+    {"s": "기사님, 여기서 세워 주세요.", "tok": [], "r": "Gisanim, yeogiseo sewo juseyo.", "alt": [], "t": {"en": ["Driver, please stop here."], "ru": ["Остановите здесь, пожалуйста."]}},
+    {"s": "요금이 얼마예요?", "tok": [], "r": "Yogeumi eolmayeyo?", "alt": [], "t": {"en": ["How much is the fare?"], "ru": ["Сколько стоит проезд?"]}},
+    {"s": "교통카드를 충전해 주세요.", "tok": [], "r": "Gyotongkadeureul chungjeonhae juseyo.", "alt": [], "t": {"en": ["Please top up my transport card."], "ru": ["Пополните, пожалуйста, транспортную карту."]}},
+    {"s": "창가로 주세요.", "tok": [], "r": "Changgaro juseyo.", "alt": [], "t": {"en": ["A window seat, please."], "ru": ["Место у окна, пожалуйста."]}},
+    {"s": "표가 매진이에요.", "tok": [], "r": "Pyoga maejinieyo.", "alt": [], "t": {"en": ["The tickets are sold out."], "ru": ["Билеты распроданы."]}},
+    {"s": "매표소는 저기에 있어요.", "tok": [], "r": "Maepyosoneun jeogie isseoyo.", "alt": [], "t": {"en": ["The ticket office is over there."], "ru": ["Касса вон там."]}},
+    {"s": "어른 두 명, 어린이 한 명이요.", "tok": [], "r": "Eoreun du myeong, eorini han myeongiyo.", "alt": [], "t": {"en": ["Two adults and one child."], "ru": ["Два взрослых и один детский."]}},
+    {"s": "내일 서울로 돌아가요.", "tok": [], "r": "Naeil Seoullo doragayo.", "alt": [], "t": {"en": ["I'm going back to Seoul tomorrow."], "ru": ["Завтра я возвращаюсь в Сеул."]}}
+  ],
+  "dialog": {
+    "title": {"en": "At the ticket office", "ru": "В кассе"},
+    "lines": [
+      {"who": "pet", "s": "안녕하세요. 부산까지 기차 표 있어요?", "tok": [], "r": "Annyeonghaseyo. Busankkaji gicha pyo isseoyo?", "t": {"en": "Hello. Do you have train tickets to Busan?", "ru": "Здравствуйте. Есть билеты на поезд до Пусана?"}},
+      {"who": "local", "s": "네, 있어요. 오늘 가요?", "tok": [], "r": "Ne, isseoyo. Oneul gayo?", "t": {"en": "Yes, we do. Are you going today?", "ru": "Да, есть. Едете сегодня?"}},
+      {"who": "pet", "s": "아니요, 내일 가고 싶어요.", "tok": [], "r": "Aniyo, naeil gago sipeoyo.", "t": {"en": "No, I'd like to go tomorrow.", "ru": "Нет, я хочу поехать завтра."}},
+      {"who": "local", "s": "편도예요? 왕복이에요?", "tok": [], "r": "Pyeondoyeyo? Wangbogieyo?", "t": {"en": "One way or return?", "ru": "В одну сторону или туда и обратно?"}},
+      {"who": "pet", "s": "왕복 한 장 주세요.", "tok": [], "r": "Wangbok han jang juseyo.", "t": {"en": "One return ticket, please.", "ru": "Один билет туда и обратно, пожалуйста."}},
+      {"who": "local", "s": "네, 여기 있어요.", "tok": [], "r": "Ne, yeogi isseoyo.", "t": {"en": "Here you are.", "ru": "Вот, пожалуйста."}},
+      {"who": "pet", "s": "감사합니다. 기차는 어디에서 타요?", "tok": [], "r": "Gamsahamnida. Gichaneun eodieseo tayo?", "t": {"en": "Thank you. Where do I get on the train?", "ru": "Спасибо. А где садиться на поезд?"}},
+      {"who": "local", "s": "저기 오른쪽에서 타요.", "tok": [], "r": "Jeogi oreunjjogeseo tayo.", "t": {"en": "Over there, on the right.", "ru": "Вон там, справа."}}
+    ],
+    "questions": [
+      {"q": {"en": "When does the pet want to travel?", "ru": "Когда питомец хочет поехать?"}, "opts": {"en": ["tomorrow", "today", "on the weekend"], "ru": ["завтра", "сегодня", "в выходные"]}, "a": 0},
+      {"q": {"en": "What ticket does the pet buy?", "ru": "Какой билет покупает питомец?"}, "opts": {"en": ["one return ticket", "one one-way ticket", "two tickets"], "ru": ["один туда и обратно", "один в одну сторону", "два билета"]}, "a": 0}
+    ]
+  },
+  "reading": {
+    "title": {"en": "A ticket to Busan", "ru": "Билет до Пусана"},
+    "names": ["민수는", "부산까지", "부산에", "부산역이에요", "부산이요", "서울까지", "서울로"],
+    "lines": [
+      {"who": "text", "s": "민수는 기차를 타고 싶어요.", "tok": [], "r": "Minsuneun gichareul tago sipeoyo.", "t": {"en": "Minsu wants to take a train.", "ru": "Минсу нужно на поезд."}},
+      {"who": "text", "s": "민수는 역 매표소에 가요.", "tok": [], "r": "Minsuneun yeok maepyosoe gayo.", "t": {"en": "Minsu goes to the ticket office at the station.", "ru": "Минсу идёт в кассу на вокзале."}},
+      {"who": "text", "s": "“부산까지 표 한 장 주세요. 편도요.”", "tok": [], "r": "“Busankkaji pyo han jang juseyo. Pyeondoyo.”", "t": {"en": "“One ticket to Busan, please. One way.”", "ru": "«Один билет до Пусана, пожалуйста. В одну сторону»."}},
+      {"who": "text", "s": "“부산이요? 몇 시 기차요?”", "tok": [], "r": "“Busaniyo? Myeot si gichayo?”", "t": {"en": "“To Busan? Which train?”", "ru": "«До Пусана? На какое время?»"}},
+      {"who": "text", "s": "“첫차요! 창가 주세요.”", "tok": [], "r": "“Cheotchayo! Changga juseyo.”", "t": {"en": "“The first train! A window seat, please.”", "ru": "«На самый первый! И у окна, пожалуйста»."}},
+      {"who": "text", "s": "매표소 사람이 말해요. “죄송합니다. 여기가 부산역이에요!”", "tok": [], "r": "Maepyoso sarami malhaeyo. “Joesonghamnida. Yeogiga Busanyeogieyo!”", "t": {"en": "The cashier says: “I'm sorry. This is Busan station!”", "ru": "Кассир отвечает: «Извините, но это и есть вокзал Пусана!»"}},
+      {"who": "text", "s": "민수는 부산에 있어요!", "tok": [], "r": "Minsuneun Busane isseoyo!", "t": {"en": "Minsu is already in Busan!", "ru": "Минсу уже в Пусане!"}},
+      {"who": "text", "s": "“아… 서울로 돌아가고 싶어요.”", "tok": [], "r": "“A… Seoullo doragago sipeoyo.”", "t": {"en": "“Oh… I want to go back to Seoul.”", "ru": "«А… тогда мне обратно в Сеул»."}},
+      {"who": "text", "s": "“서울까지 편도, 창가 하나요!”", "tok": [], "r": "“Seoulkkaji pyeondo, changga hanayo!”", "t": {"en": "“One way to Seoul, one window seat!”", "ru": "«До Сеула в одну сторону, у окна!»"}},
+      {"who": "text", "s": "“창가는 매진이에요. 통로 괜찮아요?”", "tok": [], "r": "“Changganeun maejinieyo. Tongno gwaenchanayo?”", "t": {"en": "“Window seats are sold out. Is an aisle seat okay?”", "ru": "«У окна мест нет. У прохода подойдёт?»"}},
+      {"who": "text", "s": "“네, 괜찮아요. 감사합니다!”", "tok": [], "r": "“Ne, gwaenchanayo. Gamsahamnida!”", "t": {"en": "“Yes, that's fine. Thank you!”", "ru": "«Да, подойдёт. Спасибо!»"}}
+    ],
+    "questions": [
+      {"q": {"en": "Where does Minsu want to go first?", "ru": "Куда Минсу сначала хочет ехать?"}, "opts": {"en": ["To Busan", "To Seoul", "To the airport"], "ru": ["В Пусан", "В Сеул", "В аэропорт"]}, "a": 0},
+      {"q": {"en": "Where is Minsu really?", "ru": "Где Минсу на самом деле?"}, "opts": {"en": ["In Seoul", "In Busan", "On a bus"], "ru": ["В Сеуле", "В Пусане", "В автобусе"]}, "a": 1},
+      {"q": {"en": "Which seat does he get in the end?", "ru": "Какое место ему достаётся?"}, "opts": {"en": ["A window seat", "No seat", "An aisle seat"], "ru": ["У окна", "Никакого", "У прохода"]}, "a": 2}
+    ]
+  },
+  "sections": [
+    {"key": "u6s1", "words": ["gicha", "beoseu", "jihacheol", "jeoncheol", "sinaebeoseu", "gonghangbeoseu", "taeksi", "gisanim", "seoda", "sewo_juseyo", "bihaenggi", "yeogaekseon", "otobai", "teureok", "tada", "georeoseo", "sipda", "myeot", "si"], "grammar": ["euro"]},
+    {"key": "u6s2", "words": ["pyo", "maepyoso", "pyeondo", "wangbok", "yemaehada", "yogeum", "gyotongkadeu", "chungjeonhada", "eoreun", "eorini", "muryo", "maejin", "yeogwon", "tapseunggwon"], "grammar": ["go_sipeoyo"]},
+    {"key": "u6s3", "words": ["naeil", "yeok", "gichayeok", "beoseu_teomineol", "daehapsil", "annaeso", "cheotcha", "makcha", "jiyeon", "hanggu", "geiteu", "gungnaeseon", "gukjeseon", "doragada"], "grammar": []},
+    {"key": "u6s4", "words": ["naerida", "seunggaek", "hoseon", "noseon", "hwanseung", "jongjeom", "changga", "tongno", "noyakjaseok", "anjeonbelteu", "suhamul", "doro", "gosokdoro", "pyojipan", "meolda", "geogi"], "grammar": []}
+  ]
+}

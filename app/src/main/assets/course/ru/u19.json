@@ -1,0 +1,774 @@
+{
+  "id": "u19",
+  "level": "A2",
+  "place": "park",
+  "title": {
+    "en": "Sport and hobbies"
+  },
+  "words": [
+    {"id": "sport", "w": "спорт", "r": "sport", "k": "", "g": "m", "t": {"en": ["sport", "sports"]}, "pic": ""},
+    {"id": "beg", "w": "бег", "r": "beg", "k": "", "g": "m", "t": {"en": ["running", "jogging"]}, "pic": "to_run"},
+    {"id": "plavanie", "w": "плавание", "r": "plavanie", "k": "", "g": "n", "t": {"en": ["swimming"]}, "pic": "to_swim"},
+    {"id": "yoga", "w": "йога", "r": "yoga", "k": "", "g": "f", "t": {"en": ["yoga"]}, "pic": "yoga"},
+    {"id": "tennis", "w": "теннис", "r": "tennis", "k": "", "g": "m", "t": {"en": ["tennis"]}, "pic": "tennis"},
+    {"id": "velosiped", "w": "велосипед", "r": "velosiped", "k": "", "g": "m", "t": {"en": ["bicycle", "bike"]}, "pic": "bicycle"},
+    {"id": "lyzhi", "w": "лыжи", "r": "lyzhi", "k": "", "g": "pl", "t": {"en": ["skis", "skiing"]}, "pic": "skis"},
+    {"id": "trenirovka", "w": "тренировка", "r": "trenirovka", "k": "", "g": "f", "t": {"en": ["training", "workout", "practice"]}, "pic": "gym"},
+    {"id": "basseyn", "w": "бассейн", "r": "basseyn", "k": "", "g": "m", "t": {"en": ["swimming pool", "pool"]}, "pic": "swimming_pool"},
+    {"id": "komanda", "w": "команда", "r": "komanda", "k": "", "g": "f", "t": {"en": ["team"]}, "pic": "team"},
+    {"id": "match", "w": "матч", "r": "match", "k": "", "g": "m", "t": {"en": ["match", "game"]}, "pic": ""},
+    {"id": "vyigrat", "w": "выиграть", "r": "vyigrat", "k": "", "g": "", "t": {"en": ["to win"]}, "pic": "to_win"},
+    {"id": "zanimatsya", "w": "заниматься", "r": "zanimatsya", "k": "", "g": "", "t": {"en": ["to do (a sport, a hobby)", "to study", "to practise"]}, "pic": "to_study"},
+    {"id": "nravitsya", "w": "нравиться", "r": "nravitsya", "k": "", "g": "", "t": {"en": ["to like (мне нравится)", "to please"]}, "pic": "", "f": ["нравятся"]},
+    {"id": "katatsya", "w": "кататься", "r": "katatsya", "k": "", "g": "", "t": {"en": ["to ride", "to go (cycling, skiing, skating)"]}, "pic": "to_ride"},
+    {"id": "risovat", "w": "рисовать", "r": "risovat", "k": "", "g": "", "t": {"en": ["to draw", "to paint"]}, "pic": "to_draw", "f": ["рисует"]},
+    {"id": "fotografirovat", "w": "фотографировать", "r": "fotografirovat", "k": "", "g": "", "t": {"en": ["to take photos", "to photograph"]}, "pic": "camera", "f": ["фотографирую"]},
+    {"id": "khobbi", "w": "хобби", "r": "khobbi", "k": "", "g": "n", "t": {"en": ["hobby"]}, "pic": ""},
+    {"id": "khokkey", "w": "хоккей", "r": "khokkey", "k": "", "g": "m", "t": {"en": ["hockey", "ice hockey"]}, "pic": "hockey"},
+    {"id": "basketbol", "w": "баскетбол", "r": "basketbol", "k": "", "g": "m", "t": {"en": ["basketball"]}, "pic": "basketball"},
+    {"id": "voleybol", "w": "волейбол", "r": "voleybol", "k": "", "g": "m", "t": {"en": ["volleyball"]}, "pic": "volleyball"},
+    {"id": "boks", "w": "бокс", "r": "boks", "k": "", "g": "m", "t": {"en": ["boxing"]}, "pic": "boxing"},
+    {"id": "gimnastika", "w": "гимнастика", "r": "gimnastika", "k": "", "g": "f", "t": {"en": ["gymnastics"]}, "pic": "gymnastics"},
+    {"id": "konki", "w": "коньки", "r": "konki", "k": "", "g": "pl", "t": {"en": ["skates", "ice skates"]}, "pic": "ice_skates"},
+    {"id": "fitnes", "w": "фитнес", "r": "fitnes", "k": "", "g": "m", "t": {"en": ["fitness", "working out"]}, "pic": "gym"},
+    {"id": "sportzal", "w": "спортзал", "r": "sportzal", "k": "", "g": "m", "t": {"en": ["gym"]}, "pic": "gym"},
+    {"id": "igrok", "w": "игрок", "r": "igrok", "k": "", "g": "m", "t": {"en": ["player"]}, "pic": ""},
+    {"id": "trener", "w": "тренер", "r": "trener", "k": "", "g": "m", "t": {"en": ["coach", "trainer"]}, "pic": "coach"},
+    {"id": "bolelshchik", "w": "болельщик", "r": "bolelshchik", "k": "", "g": "m", "t": {"en": ["fan", "supporter"]}, "pic": "fan"},
+    {"id": "gol", "w": "гол", "r": "gol", "k": "", "g": "m", "t": {"en": ["goal"]}, "pic": ""},
+    {"id": "schyot", "w": "счёт", "r": "schyot", "k": "", "g": "m", "t": {"en": ["score", "bill", "account"]}, "pic": "restaurant_bill", "f": ["счета"]},
+    {"id": "proigrat", "w": "проиграть", "r": "proigrat", "k": "", "g": "", "t": {"en": ["to lose"]}, "pic": ""},
+    {"id": "pobedit", "w": "победить", "r": "pobedit", "k": "", "g": "", "t": {"en": ["to win", "to defeat"]}, "pic": "to_win"},
+    {"id": "nichya", "w": "ничья", "r": "nichya", "k": "", "g": "f", "t": {"en": ["draw", "tie"]}, "pic": "tie"},
+    {"id": "chempionat", "w": "чемпионат", "r": "chempionat", "k": "", "g": "m", "t": {"en": ["championship"]}, "pic": ""},
+    {"id": "sorevnovanie", "w": "соревнование", "r": "sorevnovanie", "k": "", "g": "n", "t": {"en": ["competition", "contest"]}, "pic": ""},
+    {"id": "turnir", "w": "турнир", "r": "turnir", "k": "", "g": "m", "t": {"en": ["tournament"]}, "pic": "tournament"},
+    {"id": "begat", "w": "бегать", "r": "begat", "k": "", "g": "", "t": {"en": ["to run", "to go running"]}, "pic": "to_run"},
+    {"id": "prygat", "w": "прыгать", "r": "prygat", "k": "", "g": "", "t": {"en": ["to jump"]}, "pic": "to_jump"},
+    {"id": "uprazhnenie", "w": "упражнение", "r": "uprazhnenie", "k": "", "g": "n", "t": {"en": ["exercise"]}, "pic": ""},
+    {"id": "zaryadka", "w": "зарядка", "r": "zaryadka", "k": "", "g": "f", "t": {"en": ["morning exercises", "workout"]}, "pic": "gym"},
+    {"id": "raketka", "w": "ракетка", "r": "raketka", "k": "", "g": "f", "t": {"en": ["racket"]}, "pic": "racket"},
+    {"id": "vyazat", "w": "вязать", "r": "vyazat", "k": "", "g": "", "t": {"en": ["to knit"]}, "pic": "knit"},
+    {"id": "shit", "w": "шить", "r": "shit", "k": "", "g": "", "t": {"en": ["to sew"]}, "pic": "sew"},
+    {"id": "kollektsionirovat", "w": "коллекционировать", "r": "kollektsionirovat", "k": "", "g": "", "t": {"en": ["to collect"]}, "pic": ""},
+    {"id": "kruzhok", "w": "кружок", "r": "kruzhok", "k": "", "g": "m", "t": {"en": ["club", "hobby group", "circle"]}, "pic": ""},
+    {"id": "sektsiya", "w": "секция", "r": "sektsiya", "k": "", "g": "f", "t": {"en": ["sports club", "section"]}, "pic": ""},
+    {"id": "uvlechenie", "w": "увлечение", "r": "uvlechenie", "k": "", "g": "n", "t": {"en": ["hobby", "passion", "interest"]}, "pic": ""},
+    {"id": "uvlekatsya", "w": "увлекаться", "r": "uvlekatsya", "k": "", "g": "", "t": {"en": ["to be keen on", "to be into"]}, "pic": ""},
+    {"id": "interesovatsya", "w": "интересоваться", "r": "interesovatsya", "k": "", "g": "", "t": {"en": ["to be interested in"]}, "pic": "", "f": ["интересуется"]},
+    {"id": "skripka", "w": "скрипка", "r": "skripka", "k": "", "g": "f", "t": {"en": ["violin"]}, "pic": "violin"},
+    {"id": "risunok", "w": "рисунок", "r": "risunok", "k": "", "g": "m", "t": {"en": ["drawing", "picture"]}, "pic": "picture"},
+    {"id": "kraski", "w": "краски", "r": "kraski", "k": "", "g": "pl", "t": {"en": ["paints"]}, "pic": "paints"},
+    {"id": "nastolnaya_igra", "w": "настольная игра", "r": "nastolnaya igra", "k": "", "g": "f", "t": {"en": ["board game"]}, "pic": "board_game"},
+    {"id": "pazl", "w": "пазл", "r": "pazl", "k": "", "g": "m", "t": {"en": ["jigsaw puzzle", "puzzle"]}, "pic": "jigsaw_puzzle"},
+    {"id": "krossvord", "w": "кроссворд", "r": "krossvord", "k": "", "g": "m", "t": {"en": ["crossword"]}, "pic": "crossword"},
+    {"id": "medlenno", "w": "медленно", "r": "medlenno", "k": "", "g": "", "t": {"en": ["slowly"]}, "pic": "slowly"},
+    {"id": "vratar", "w": "вратарь", "r": "vratar", "k": "", "g": "m", "t": {"en": ["goalkeeper", "goalie"]}, "pic": "goalkeeper"},
+    {"id": "sportsmen", "w": "спортсмен", "r": "sportsmen", "k": "", "g": "m", "t": {"en": ["athlete", "sportsman"]}, "pic": "athlete"},
+    {"id": "chempion", "w": "чемпион", "r": "chempion", "k": "", "g": "m", "t": {"en": ["champion"]}, "pic": "trophy"},
+    {"id": "sygrat", "w": "сыграть", "r": "sygrat", "k": "", "g": "", "t": {"en": ["to play (a game, a match)"]}, "pic": "to_play"},
+    {"id": "trenirovatsya", "w": "тренироваться", "r": "trenirovatsya", "k": "", "g": "", "t": {"en": ["to train", "to practise"]}, "pic": ""},
+    {"id": "regulyarno", "w": "регулярно", "r": "regulyarno", "k": "", "g": "", "t": {"en": ["regularly"]}, "pic": ""},
+    {"id": "umet", "w": "уметь", "r": "umet", "k": "", "g": "", "t": {"en": ["can", "to know how to"]}, "pic": "", "f": ["умеет", "умеешь", "умели", "умею", "умеют"]},
+    {"id": "zakonchitsya", "w": "закончиться", "r": "zakonchitsya", "k": "", "g": "", "t": {"en": ["to end", "to finish"]}, "pic": "", "f": ["закончился"]},
+    {"id": "fotografiya", "w": "фотография", "r": "fotografiya", "k": "", "g": "f", "t": {"en": ["photo", "photograph", "photography"]}, "pic": "picture", "f": ["фотографией"]},
+    {"id": "moch", "w": "мочь", "r": "moch", "k": "", "g": "", "t": {"en": ["can", "to be able to"]}, "pic": "", "f": ["мог", "могли", "могу", "можем", "может", "можешь"]},
+    {"id": "udovolstvie", "w": "удовольствие", "r": "udovolstvie", "k": "", "g": "", "t": {"en": ["pleasure (с удовольствием – with pleasure)"]}, "pic": "", "f": ["удовольствием"]}
+  ],
+  "grammar": [
+    {
+      "id": "reflexive",
+      "title": {
+        "en": "Verbs with -ся: заниматься спортом"
+      },
+      "note": {
+        "en": "Many Russian verbs end in -ся. Conjugate the normal part, then add -ся after a consonant or -сь after a vowel: я занимаюсь, ты занимаешься, мы занимаемся, вы занимаетесь. «Заниматься» means to do a sport or hobby, or to study, and it takes the instrumental: заниматься спортом, йогой, теннисом, плаванием. «Кататься» means to ride for fun: кататься на велосипеде, на лыжах. «Чем ты занимаешься?» – What do you do (in your free time)?"
+      },
+      "table": [
+        [
+          "я",
+          "занимаюсь"
+        ],
+        [
+          "ты",
+          "занимаешься"
+        ],
+        [
+          "он, она",
+          "занимается"
+        ],
+        [
+          "мы",
+          "занимаемся"
+        ],
+        [
+          "вы",
+          "занимаетесь"
+        ],
+        [
+          "они",
+          "занимаются"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Я занимаюсь спортом три раза в неделю.",
+          "t": {
+            "en": "I do sport three times a week."
+          }
+        },
+        {
+          "s": "Чем ты занимаешься?",
+          "t": {
+            "en": "What do you do in your free time?"
+          }
+        },
+        {
+          "s": "Она занимается йогой.",
+          "t": {
+            "en": "She does yoga."
+          }
+        },
+        {
+          "s": "Зимой мы катаемся на лыжах.",
+          "t": {
+            "en": "In winter we go skiing."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Я ___ йогой.",
+          "a": "занимаюсь",
+          "opts": [
+            "занимаюсь",
+            "занимается",
+            "заниматься"
+          ],
+          "t": {
+            "en": "I do yoga."
+          },
+          "why": {
+            "en": "я → занимаюсь"
+          }
+        },
+        {
+          "s": "Чем ты ___?",
+          "a": "занимаешься",
+          "opts": [
+            "занимаешься",
+            "занимаетесь",
+            "занимаюсь"
+          ],
+          "t": {
+            "en": "What do you do in your free time?"
+          },
+          "why": {
+            "en": "ты → занимаешься"
+          }
+        },
+        {
+          "s": "Мы катаемся на ___.",
+          "a": "велосипеде",
+          "opts": [
+            "велосипед",
+            "велосипеде",
+            "велосипедом"
+          ],
+          "t": {
+            "en": "We go cycling."
+          },
+          "why": {
+            "en": "кататься на + prepositional"
+          }
+        },
+        {
+          "s": "Она занимается ___.",
+          "a": "плаванием",
+          "opts": [
+            "плавание",
+            "плаванием",
+            "плавания"
+          ],
+          "t": {
+            "en": "She does swimming."
+          },
+          "why": {
+            "en": "заниматься + instrumental"
+          }
+        },
+        {
+          "s": "Вы ___ спортом?",
+          "a": "занимаетесь",
+          "opts": [
+            "занимаетесь",
+            "занимаешься",
+            "занимаются"
+          ],
+          "t": {
+            "en": "Do you do any sport?"
+          },
+          "why": {
+            "en": "вы → занимаетесь"
+          }
+        },
+        {
+          "s": "Дети ___ на лыжах.",
+          "a": "катаются",
+          "opts": [
+            "катаются",
+            "катается",
+            "кататься"
+          ],
+          "t": {
+            "en": "The children are skiing."
+          },
+          "why": {
+            "en": "они → катаются"
+          }
+        },
+        {
+          "s": "Брат занимается ___.",
+          "a": "теннисом",
+          "opts": [
+            "теннис",
+            "тенниса",
+            "теннисом"
+          ],
+          "t": {
+            "en": "My brother plays tennis."
+          },
+          "why": {
+            "en": "заниматься + instrumental: -ом"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nravitsya",
+      "title": {
+        "en": "I like it: мне нравится"
+      },
+      "note": {
+        "en": "«Нравиться» works back to front: the thing you like is the subject, and the person who likes it goes into the dative. «Мне нравится теннис» – literally \"tennis pleases me\". If the thing is plural, use «нравятся»: «Мне нравятся эти матчи». With a verb, use «нравится» + infinitive: «Мне нравится рисовать». Nouns in the dative: masculine add -у (брату), feminine -а/-я becomes -е (маме, сестре). «Нравиться» is for liking; «любить» is stronger and lasting."
+      },
+      "table": [
+        [
+          "я",
+          "мне нравится"
+        ],
+        [
+          "ты",
+          "тебе нравится"
+        ],
+        [
+          "брат",
+          "брату нравится"
+        ],
+        [
+          "сестра",
+          "сестре нравится"
+        ],
+        [
+          "мама",
+          "маме нравятся матчи"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Мне нравится бег.",
+          "t": {
+            "en": "I like running."
+          }
+        },
+        {
+          "s": "Брату нравится футбол.",
+          "t": {
+            "en": "My brother likes football."
+          }
+        },
+        {
+          "s": "Маме нравятся эти матчи.",
+          "t": {
+            "en": "Mum likes these matches."
+          }
+        },
+        {
+          "s": "Тебе нравится танцевать?",
+          "t": {
+            "en": "Do you like dancing?"
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Мне ___ теннис.",
+          "a": "нравится",
+          "opts": [
+            "нравится",
+            "нравятся",
+            "нравиться"
+          ],
+          "t": {
+            "en": "I like tennis."
+          },
+          "why": {
+            "en": "one thing → нравится"
+          }
+        },
+        {
+          "s": "Нам ___ эти матчи.",
+          "a": "нравятся",
+          "opts": [
+            "нравится",
+            "нравятся",
+            "нравлюсь"
+          ],
+          "t": {
+            "en": "We like these matches."
+          },
+          "why": {
+            "en": "plural → нравятся"
+          }
+        },
+        {
+          "s": "___ нравится рисовать.",
+          "a": "Сестре",
+          "opts": [
+            "Сестра",
+            "Сестре",
+            "Сестру"
+          ],
+          "t": {
+            "en": "My sister likes drawing."
+          },
+          "why": {
+            "en": "the person who likes → dative: сестре"
+          }
+        },
+        {
+          "s": "___ нравится бег?",
+          "a": "Тебе",
+          "opts": [
+            "Ты",
+            "Тебе",
+            "Тебя"
+          ],
+          "t": {
+            "en": "Do you like running?"
+          },
+          "why": {
+            "en": "dative: тебе"
+          }
+        },
+        {
+          "s": "Брату ___ играть в теннис.",
+          "a": "нравится",
+          "opts": [
+            "нравится",
+            "нравятся",
+            "любит"
+          ],
+          "t": {
+            "en": "My brother likes playing tennis."
+          },
+          "why": {
+            "en": "with a verb → нравится"
+          }
+        },
+        {
+          "s": "___ нравится наша команда.",
+          "a": "Папе",
+          "opts": [
+            "Папа",
+            "Папе",
+            "Папу"
+          ],
+          "t": {
+            "en": "Dad likes our team."
+          },
+          "why": {
+            "en": "dative: папа → папе"
+          }
+        },
+        {
+          "s": "Детям очень ___ бассейн.",
+          "a": "нравится",
+          "opts": [
+            "нравится",
+            "нравятся",
+            "нравиться"
+          ],
+          "t": {
+            "en": "The children really like the pool."
+          },
+          "why": {
+            "en": "бассейн is one thing → нравится"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Чем ты занимаешься в свободное время?",
+      "tok": [],
+      "r": "Chem ty zanimaeshsya v svobodnoe vremya?",
+      "alt": [],
+      "t": {
+        "en": [
+          "What do you do in your free time?"
+        ]
+      }
+    },
+    {
+      "s": "Я занимаюсь спортом три раза в неделю.",
+      "tok": [],
+      "r": "Ya zanimayus sportom tri raza v nedelyu.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I do sport three times a week.",
+          "I work out three times a week."
+        ]
+      }
+    },
+    {
+      "s": "Утром я бегаю в парке.",
+      "tok": [],
+      "r": "Utrom ya begayu v parke.",
+      "alt": [],
+      "t": {
+        "en": [
+          "In the morning I go running in the park."
+        ]
+      }
+    },
+    {
+      "s": "Моя сестра занимается йогой.",
+      "tok": [],
+      "r": "Moya sestra zanimaetsya yogoy.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My sister does yoga."
+        ]
+      }
+    },
+    {
+      "s": "По субботам мы ходим в бассейн.",
+      "tok": [],
+      "r": "Po subbotam my khodim v basseyn.",
+      "alt": [],
+      "t": {
+        "en": [
+          "On Saturdays we go to the pool."
+        ]
+      }
+    },
+    {
+      "s": "Мне нравится кататься на велосипеде.",
+      "tok": [],
+      "r": "Mne nravitsya katatsya na velosipede.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I like cycling.",
+          "I like riding my bike."
+        ]
+      }
+    },
+    {
+      "s": "Зимой мы катаемся на лыжах в горах.",
+      "tok": [],
+      "r": "Zimoy my kataemsya na lyzhakh v gorakh.",
+      "alt": [],
+      "t": {
+        "en": [
+          "In winter we go skiing in the mountains."
+        ]
+      }
+    },
+    {
+      "s": "Брату нравится теннис, а мне – футбол.",
+      "tok": [],
+      "r": "Bratu nravitsya tennis, a mne – futbol.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My brother likes tennis, and I like football."
+        ]
+      }
+    },
+    {
+      "s": "Наша команда вчера выиграла матч!",
+      "tok": [],
+      "r": "Nasha komanda vchera vyigrala match!",
+      "alt": [],
+      "t": {
+        "en": [
+          "Our team won the match yesterday!"
+        ]
+      }
+    },
+    {
+      "s": "У тебя есть хобби?",
+      "tok": [],
+      "r": "U tebya est khobbi?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Do you have a hobby?",
+          "Have you got any hobbies?"
+        ]
+      }
+    },
+    {
+      "s": "Мне нравится рисовать и фотографировать.",
+      "tok": [],
+      "r": "Mne nravitsya risovat i fotografirovat.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I like drawing and taking photos."
+        ]
+      }
+    },
+    {
+      "s": "Тренировка начинается в семь.",
+      "tok": [],
+      "r": "Trenirovka nachinaetsya v sem.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Practice starts at seven.",
+          "Training begins at seven."
+        ]
+      }
+    },
+    {
+      "s": "Папе нравятся футбольные матчи.",
+      "tok": [],
+      "r": "Pape nravyatsya futbolnye matchi.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Dad likes football matches."
+        ]
+      }
+    },
+    {
+      "s": "Ты умеешь плавать?",
+      "tok": [],
+      "r": "Ty umeesh plavat?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Can you swim?",
+          "Do you know how to swim?"
+        ]
+      }
+    },
+    {
+      "s": "Я плохо танцую, но мне нравится.",
+      "tok": [],
+      "r": "Ya plokho tantsuyu, no mne nravitsya.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm a bad dancer, but I enjoy it."
+        ]
+      }
+    },
+    {
+      "s": "Плавание – мой любимый спорт.",
+      "tok": [],
+      "r": "Plavanie – moy lyubimyy sport.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Swimming is my favourite sport."
+        ]
+      }
+    },
+    {
+      "s": "Вам нравится заниматься спортом?",
+      "tok": [],
+      "r": "Vam nravitsya zanimatsya sportom?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Do you like doing sport?",
+          "Do you enjoy sports?"
+        ]
+      }
+    },
+    {"s": "Чем ты занимаешься в свободное время?", "tok": [], "r": "Chem ty zanimaeshsya v svobodnoe vremya?", "alt": [], "t": {"en": ["What do you do in your free time?", "What do you do in your spare time?"]}},
+    {"s": "Я занимаюсь боксом два раза в неделю.", "tok": [], "r": "Ya zanimayus boksom dva raza v nedelyu.", "alt": [], "t": {"en": ["I do boxing twice a week.", "I box twice a week."]}},
+    {"s": "Мне нравится играть в баскетбол.", "tok": [], "r": "Mne nravitsya igrat v basketbol.", "alt": [], "t": {"en": ["I like playing basketball."]}},
+    {"s": "Брат увлекается хоккеем, он вратарь.", "tok": [], "r": "Brat uvlekaetsya khokkeem, on vratar.", "alt": [], "t": {"en": ["My brother is into hockey, he's a goalkeeper."]}},
+    {"s": "Наша команда вчера проиграла.", "tok": [], "r": "Nasha komanda vchera proigrala.", "alt": [], "t": {"en": ["Our team lost yesterday."]}},
+    {"s": "Матч закончился ничьей.", "tok": [], "r": "Match zakonchilsya nichey.", "alt": [], "t": {"en": ["The match ended in a draw.", "The game ended in a tie."]}},
+    {"s": "Каждое утро я делаю зарядку.", "tok": [], "r": "Kazhdoe utro ya delayu zaryadku.", "alt": [], "t": {"en": ["I do my morning exercises every day.", "Every morning I do exercises."]}},
+    {"s": "Зимой мы катаемся на коньках.", "tok": [], "r": "Zimoy my kataemsya na konkakh.", "alt": [], "t": {"en": ["In winter we go skating."]}},
+    {"s": "Бабушка любит вязать и шить.", "tok": [], "r": "Babushka lyubit vyazat i shit.", "alt": [], "t": {"en": ["Grandma loves knitting and sewing.", "My grandmother likes to knit and sew."]}},
+    {"s": "Я хожу в спортзал после работы.", "tok": [], "r": "Ya khozhu v sportzal posle raboty.", "alt": [], "t": {"en": ["I go to the gym after work."]}},
+    {"s": "Тренер говорит, что я бегаю быстро.", "tok": [], "r": "Trener govorit, chto ya begayu bystro.", "alt": [], "t": {"en": ["The coach says I run fast."]}},
+    {"s": "Дочка учится играть на скрипке.", "tok": [], "r": "Dochka uchitsya igrat na skripke.", "alt": [], "t": {"en": ["My daughter is learning to play the violin."]}},
+    {"s": "Вечером мы играем в настольные игры.", "tok": [], "r": "Vecherom my igraem v nastolnye igry.", "alt": [], "t": {"en": ["In the evening we play board games."]}},
+    {"s": "Он интересуется фотографией и рисует.", "tok": [], "r": "On interesuetsya fotografiey i risuet.", "alt": [], "t": {"en": ["He's interested in photography and draws."]}},
+    {"s": "Папа по выходным ездит на рыбалку.", "tok": [], "r": "Papa po vykhodnym ezdit na rybalku.", "alt": [], "t": {"en": ["Dad goes fishing at weekends.", "Dad goes fishing on weekends."]}},
+    {"s": "Мой любимый спорт – волейбол.", "tok": [], "r": "Moy lyubimyy sport – voleybol.", "alt": [], "t": {"en": ["My favourite sport is volleyball.", "My favorite sport is volleyball."]}},
+    {"s": "Мы болеем за нашу команду.", "tok": [], "r": "My boleem za nashu komandu.", "alt": [], "t": {"en": ["We support our team.", "We're rooting for our team."]}},
+    {"s": "Сын ходит в секцию плавания.", "tok": [], "r": "Syn khodit v sektsiyu plavaniya.", "alt": [], "t": {"en": ["My son goes to a swimming club.", "My son takes swimming lessons at a club."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "A morning run"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Привет! Ты тоже здесь бегаешь?",
+        "tok": [],
+        "r": "Privet! Ty tozhe zdes begaesh?",
+        "t": {
+          "en": "Hi! Do you run here too?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Да, каждое утро. А ты?",
+        "tok": [],
+        "r": "Da, kazhdoe utro. A ty?",
+        "t": {
+          "en": "Yes, every morning. And you?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Обычно я катаюсь на велосипеде, но сегодня бегаю.",
+        "tok": [],
+        "r": "Obychno ya katayus na velosipede, no segodnya begayu.",
+        "t": {
+          "en": "I usually cycle, but today I'm running."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Ты занимаешься спортом?",
+        "tok": [],
+        "r": "Ty zanimaeshsya sportom?",
+        "t": {
+          "en": "Do you do any sport?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Да, я играю в теннис в команде. Тренировки три раза в неделю.",
+        "tok": [],
+        "r": "Da, ya igrayu v tennis v komande. Trenirovki tri raza v nedelyu.",
+        "t": {
+          "en": "Yes, I play tennis in a team. We train three times a week."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Здорово! А мне нравится плавание. Я хожу в бассейн.",
+        "tok": [],
+        "r": "Zdorovo! A mne nravitsya plavanie. Ya khozhu v basseyn.",
+        "t": {
+          "en": "Great! I like swimming. I go to the pool."
+        }
+      },
+      {
+        "who": "local",
+        "s": "А у тебя есть хобби?",
+        "tok": [],
+        "r": "A u tebya est khobbi?",
+        "t": {
+          "en": "And do you have a hobby?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Да, я фотографирую птиц.",
+        "tok": [],
+        "r": "Da, ya fotografiruyu ptits.",
+        "t": {
+          "en": "Yes, I photograph birds."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Как интересно! Может, будем бегать вместе?",
+        "tok": [],
+        "r": "Kak interesno! Mozhet, budem begat vmeste?",
+        "t": {
+          "en": "How interesting! Shall we run together sometime?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "С удовольствием!",
+        "tok": [],
+        "r": "S udovolstviem!",
+        "t": {
+          "en": "I'd love to!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What does the local usually do in the park?"
+        },
+        "opts": {
+          "en": [
+            "run",
+            "cycle",
+            "play tennis"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "What is the pet's hobby?"
+        },
+        "opts": {
+          "en": [
+            "photographing birds",
+            "drawing",
+            "dancing"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Dad and sport"},
+    "lines": [
+      {"who": "text", "s": "Каждый январь папа говорит: «В этом году я буду заниматься спортом!»", "tok": [], "r": "Kazhdyy yanvar papa govorit: «V etom godu ya budu zanimatsya sportom!»", "t": {"en": "Every January Dad says, \"This year I'm going to do sport!\""}},
+      {"who": "text", "s": "Он покупает кроссовки, ракетку и лыжи и идёт в спортзал.", "tok": [], "r": "On pokupaet krossovki, raketku i lyzhi i idyot v sportzal.", "t": {"en": "He buys trainers, a racket and skis and goes to the gym."}},
+      {"who": "text", "s": "В понедельник он бегает, в среду плавает в бассейне, а в пятницу играет в теннис.", "tok": [], "r": "V ponedelnik on begaet, v sredu plavaet v basseyne, a v pyatnitsu igraet v tennis.", "t": {"en": "On Monday he runs, on Wednesday he swims in the pool, and on Friday he plays tennis."}},
+      {"who": "text", "s": "Через неделю у папы болят ноги и спина.", "tok": [], "r": "Cherez nedelyu u papy bolyat nogi i spina.", "t": {"en": "A week later Dad's legs and back hurt."}},
+      {"who": "text", "s": "Через две недели он говорит: «Бег – это скучно».", "tok": [], "r": "Cherez dve nedeli on govorit: «Beg – eto skuchno».", "t": {"en": "Two weeks later he says, \"Running is boring.\""}},
+      {"who": "text", "s": "А в феврале папа уже на диване: кроссворд, пазл и шахматы.", "tok": [], "r": "A v fevrale papa uzhe na divane: krossvord, pazl i shakhmaty.", "t": {"en": "And by February Dad is back on the sofa: a crossword, a jigsaw and chess."}},
+      {"who": "text", "s": "– А спорт? – спрашиваю я.", "tok": [], "r": "– A sport? – sprashivayu ya.", "t": {"en": "\"What about sport?\" I ask."}},
+      {"who": "text", "s": "– Шахматы – это тоже спорт! – говорит папа.", "tok": [], "r": "– Shakhmaty – eto tozhe sport! – govorit papa.", "t": {"en": "\"Chess is a sport too!\" says Dad."}},
+      {"who": "text", "s": "– И я уже чемпион: вчера я выиграл у соседа!", "tok": [], "r": "– I ya uzhe chempion: vchera ya vyigral u soseda!", "t": {"en": "\"And I'm already a champion: yesterday I beat the neighbour!\""}}
+    ],
+    "questions": [
+      {"q": {"en": "What does Dad say every January?"}, "opts": {"en": ["That he'll do sport", "That he'll learn to cook", "That he'll travel"]}, "a": 0},
+      {"q": {"en": "What does Dad think is also a sport?"}, "opts": {"en": ["Crosswords", "Chess", "Yoga"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u19s1", "words": ["sport", "sportsmen", "beg", "begat", "plavanie", "basseyn", "yoga", "fitnes", "sportzal", "tennis", "raketka", "khokkey", "basketbol", "voleybol", "boks", "gimnastika", "velosiped", "lyzhi", "konki", "katatsya", "trener", "umet", "fotografiya", "moch", "udovolstvie"], "grammar": []},
+    {"key": "u19s2", "words": ["khobbi", "uvlechenie", "uvlekatsya", "interesovatsya", "nravitsya", "risovat", "risunok", "kraski", "fotografirovat", "skripka", "vyazat", "shit", "kollektsionirovat", "nastolnaya_igra", "pazl", "krossvord"], "grammar": ["nravitsya"]},
+    {"key": "u19s3", "words": ["zanimatsya", "regulyarno", "trenirovka", "trenirovatsya", "uprazhnenie", "zaryadka", "prygat", "medlenno", "sektsiya", "kruzhok"], "grammar": ["reflexive"]},
+    {"key": "u19s4", "words": ["komanda", "match", "igrok", "vratar", "bolelshchik", "gol", "schyot", "vyigrat", "pobedit", "proigrat", "nichya", "sygrat", "chempion", "chempionat", "sorevnovanie", "turnir", "zakonchitsya"], "grammar": []}
+  ]
+}

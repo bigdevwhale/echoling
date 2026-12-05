@@ -1,0 +1,844 @@
+{
+  "id": "u29",
+  "level": "B1",
+  "place": "pharmacy",
+  "title": {
+    "en": "Health and lifestyle"
+  },
+  "words": [
+    {"id": "zdorovyy", "w": "здоровый", "r": "zdorovyy", "k": "", "g": "", "t": {"en": ["healthy"]}, "pic": ""},
+    {"id": "vrednyy", "w": "вредный", "r": "vrednyy", "k": "", "g": "", "t": {"en": ["harmful", "bad for you", "unhealthy"]}, "pic": ""},
+    {"id": "poleznyy", "w": "полезный", "r": "poleznyy", "k": "", "g": "", "t": {"en": ["useful", "good for you", "healthy"]}, "pic": ""},
+    {"id": "privychka", "w": "привычка", "r": "privychka", "k": "", "g": "f", "t": {"en": ["habit"]}, "pic": ""},
+    {"id": "kurit", "w": "курить", "r": "kurit", "k": "", "g": "", "t": {"en": ["to smoke"]}, "pic": "cigarette", "f": ["курю"]},
+    {"id": "brosit", "w": "бросить", "r": "brosit", "k": "", "g": "", "t": {"en": ["to give up", "to quit", "to throw"]}, "pic": "to_throw", "f": ["брошу"]},
+    {"id": "son", "w": "сон", "r": "son", "k": "", "g": "m", "t": {"en": ["sleep", "dream"]}, "pic": "to_sleep", "f": ["сном"]},
+    {"id": "vysypatsya", "w": "высыпаться", "r": "vysypatsya", "k": "", "g": "", "t": {"en": ["to get enough sleep"]}, "pic": ""},
+    {"id": "pitanie", "w": "питание", "r": "pitanie", "k": "", "g": "n", "t": {"en": ["diet", "nutrition", "eating"]}, "pic": "diet"},
+    {"id": "frukty", "w": "фрукты", "r": "frukty", "k": "", "g": "pl", "t": {"en": ["fruit"]}, "pic": "fruit_bowl"},
+    {"id": "sladkoe", "w": "сладкое", "r": "sladkoe", "k": "", "g": "n", "t": {"en": ["sweet things", "sweets", "dessert"]}, "pic": "chocolate"},
+    {"id": "ves", "w": "вес", "r": "ves", "k": "", "g": "m", "t": {"en": ["weight"]}, "pic": ""},
+    {"id": "pokhudet", "w": "похудеть", "r": "pokhudet", "k": "", "g": "", "t": {"en": ["to lose weight"]}, "pic": ""},
+    {"id": "dvigatsya", "w": "двигаться", "r": "dvigatsya", "k": "", "g": "", "t": {"en": ["to move", "to be active"]}, "pic": ""},
+    {"id": "stress", "w": "стресс", "r": "stress", "k": "", "g": "m", "t": {"en": ["stress"]}, "pic": ""},
+    {"id": "vitaminy", "w": "витамины", "r": "vitaminy", "k": "", "g": "pl", "t": {"en": ["vitamins"]}, "pic": "vitamins"},
+    {"id": "sovet", "w": "совет", "r": "sovet", "k": "", "g": "m", "t": {"en": ["advice", "piece of advice", "tip"]}, "pic": ""},
+    {"id": "by", "w": "бы", "r": "by", "k": "", "g": "", "t": {"en": ["would"]}, "pic": ""},
+    {"id": "zdorovyy_obraz_zhizni", "w": "здоровый образ жизни", "r": "zdorovyy obraz zhizni", "k": "", "g": "m", "t": {"en": ["healthy lifestyle"]}, "pic": ""},
+    {"id": "rezhim_dnya", "w": "режим дня", "r": "rezhim dnya", "k": "", "g": "m", "t": {"en": ["daily routine"]}, "pic": ""},
+    {"id": "probezhka", "w": "пробежка", "r": "probezhka", "k": "", "g": "f", "t": {"en": ["jog", "run"]}, "pic": "jogging"},
+    {"id": "rastyazhka", "w": "растяжка", "r": "rastyazhka", "k": "", "g": "f", "t": {"en": ["stretching"]}, "pic": "stretching"},
+    {"id": "vynoslivost", "w": "выносливость", "r": "vynoslivost", "k": "", "g": "f", "t": {"en": ["stamina", "endurance"]}, "pic": ""},
+    {"id": "gibkost", "w": "гибкость", "r": "gibkost", "k": "", "g": "f", "t": {"en": ["flexibility"]}, "pic": ""},
+    {"id": "kaloriya", "w": "калория", "r": "kaloriya", "k": "", "g": "f", "t": {"en": ["calorie"]}, "pic": ""},
+    {"id": "dieta", "w": "диета", "r": "dieta", "k": "", "g": "f", "t": {"en": ["diet"]}, "pic": "diet"},
+    {"id": "sidet_na_diete", "w": "сидеть на диете", "r": "sidet na diete", "k": "", "g": "", "t": {"en": ["to be on a diet"]}, "pic": ""},
+    {"id": "golodat", "w": "голодать", "r": "golodat", "k": "", "g": "", "t": {"en": ["to fast", "to starve"]}, "pic": ""},
+    {"id": "pereedat", "w": "переедать", "r": "pereedat", "k": "", "g": "", "t": {"en": ["to overeat"]}, "pic": ""},
+    {"id": "perekus", "w": "перекус", "r": "perekus", "k": "", "g": "m", "t": {"en": ["snack"]}, "pic": "snack"},
+    {"id": "perekusit", "w": "перекусить", "r": "perekusit", "k": "", "g": "", "t": {"en": ["to have a snack", "to grab a bite"]}, "pic": ""},
+    {"id": "fastfud", "w": "фастфуд", "r": "fastfud", "k": "", "g": "m", "t": {"en": ["fast food"]}, "pic": "fast_food"},
+    {"id": "polufabrikaty", "w": "полуфабрикаты", "r": "polufabrikaty", "k": "", "g": "pl", "t": {"en": ["ready meals", "convenience food"]}, "pic": ""},
+    {"id": "belok", "w": "белок", "r": "belok", "k": "", "g": "m", "t": {"en": ["protein"]}, "pic": ""},
+    {"id": "uglevody", "w": "углеводы", "r": "uglevody", "k": "", "g": "pl", "t": {"en": ["carbohydrates"]}, "pic": ""},
+    {"id": "zhiry", "w": "жиры", "r": "zhiry", "k": "", "g": "pl", "t": {"en": ["fats"]}, "pic": ""},
+    {"id": "alkogol", "w": "алкоголь", "r": "alkogol", "k": "", "g": "m", "t": {"en": ["alcohol"]}, "pic": "alcohol"},
+    {"id": "vypivat", "w": "выпивать", "r": "vypivat", "k": "", "g": "", "t": {"en": ["to drink (alcohol)"]}, "pic": "to_drink"},
+    {"id": "trezvyy", "w": "трезвый", "r": "trezvyy", "k": "", "g": "", "t": {"en": ["sober"]}, "pic": ""},
+    {"id": "sigareta", "w": "сигарета", "r": "sigareta", "k": "", "g": "f", "t": {"en": ["cigarette"]}, "pic": "cigarette"},
+    {"id": "kofein", "w": "кофеин", "r": "kofein", "k": "", "g": "m", "t": {"en": ["caffeine"]}, "pic": ""},
+    {"id": "ustalost", "w": "усталость", "r": "ustalost", "k": "", "g": "f", "t": {"en": ["tiredness", "fatigue"]}, "pic": ""},
+    {"id": "vosstanavlivatsya", "w": "восстанавливаться", "r": "vosstanavlivatsya", "k": "", "g": "", "t": {"en": ["to recover"]}, "pic": ""},
+    {"id": "immunitet", "w": "иммунитет", "r": "immunitet", "k": "", "g": "m", "t": {"en": ["immunity", "immune system"]}, "pic": ""},
+    {"id": "profilaktika", "w": "профилактика", "r": "profilaktika", "k": "", "g": "f", "t": {"en": ["prevention"]}, "pic": ""},
+    {"id": "privivka", "w": "прививка", "r": "privivka", "k": "", "g": "f", "t": {"en": ["vaccination", "jab"]}, "pic": "syringe"},
+    {"id": "obsledovanie", "w": "обследование", "r": "obsledovanie", "k": "", "g": "n", "t": {"en": ["check-up", "examination"]}, "pic": ""},
+    {"id": "puls", "w": "пульс", "r": "puls", "k": "", "g": "m", "t": {"en": ["pulse"]}, "pic": ""},
+    {"id": "lishniy_ves", "w": "лишний вес", "r": "lishniy ves", "k": "", "g": "m", "t": {"en": ["excess weight"]}, "pic": ""},
+    {"id": "stroynyy", "w": "стройный", "r": "stroynyy", "k": "", "g": "", "t": {"en": ["slim"]}, "pic": "slim_person"},
+    {"id": "nabrat_ves", "w": "набрать вес", "r": "nabrat ves", "k": "", "g": "", "t": {"en": ["to put on weight"]}, "pic": ""},
+    {"id": "popravitsya", "w": "поправиться", "r": "popravitsya", "k": "", "g": "", "t": {"en": ["to put on weight", "to get better"]}, "pic": ""},
+    {"id": "byt_v_forme", "w": "быть в форме", "r": "byt v forme", "k": "", "g": "", "t": {"en": ["to be in shape", "to be fit"]}, "pic": ""},
+    {"id": "energichnyy", "w": "энергичный", "r": "energichnyy", "k": "", "g": "", "t": {"en": ["energetic"]}, "pic": ""},
+    {"id": "bodryy", "w": "бодрый", "r": "bodryy", "k": "", "g": "", "t": {"en": ["alert", "full of energy"]}, "pic": ""},
+    {"id": "vyalyy", "w": "вялый", "r": "vyalyy", "k": "", "g": "", "t": {"en": ["sluggish", "listless"]}, "pic": ""},
+    {"id": "sbalansirovannyy", "w": "сбалансированный", "r": "sbalansirovannyy", "k": "", "g": "", "t": {"en": ["balanced"]}, "pic": ""},
+    {"id": "umerennyy", "w": "умеренный", "r": "umerennyy", "k": "", "g": "", "t": {"en": ["moderate"]}, "pic": ""},
+    {"id": "v_meru", "w": "в меру", "r": "v meru", "k": "", "g": "", "t": {"en": ["in moderation"]}, "pic": ""},
+    {"id": "ezhednevno", "w": "ежедневно", "r": "ezhednevno", "k": "", "g": "", "t": {"en": ["daily", "every day"]}, "pic": ""},
+    {"id": "izbegat", "w": "избегать", "r": "izbegat", "k": "", "g": "", "t": {"en": ["to avoid"]}, "pic": ""},
+    {"id": "ogranichivat", "w": "ограничивать", "r": "ogranichivat", "k": "", "g": "", "t": {"en": ["to limit", "to cut down on"]}, "pic": ""},
+    {"id": "zamenit", "w": "заменить", "r": "zamenit", "k": "", "g": "", "t": {"en": ["to replace"]}, "pic": ""},
+    {"id": "napryazhenie", "w": "напряжение", "r": "napryazhenie", "k": "", "g": "n", "t": {"en": ["tension", "strain"]}, "pic": ""},
+    {"id": "samochuvstvie", "w": "самочувствие", "r": "samochuvstvie", "k": "", "g": "n", "t": {"en": ["how one feels", "wellbeing"]}, "pic": ""},
+    {"id": "vegetarianets", "w": "вегетарианец", "r": "vegetarianets", "k": "", "g": "m", "t": {"en": ["vegetarian"]}, "pic": ""},
+    {"id": "gazirovka", "w": "газировка", "r": "gazirovka", "k": "", "g": "f", "t": {"en": ["fizzy drink", "soda"]}, "pic": ""},
+    {"id": "sidyachiy_obraz_zhizni", "w": "сидячий образ жизни", "r": "sidyachiy obraz zhizni", "k": "", "g": "m", "t": {"en": ["sedentary lifestyle"]}, "pic": ""},
+    {"id": "osanka", "w": "осанка", "r": "osanka", "k": "", "g": "f", "t": {"en": ["posture"]}, "pic": ""},
+    {"id": "zrenie", "w": "зрение", "r": "zrenie", "k": "", "g": "n", "t": {"en": ["eyesight"]}, "pic": ""},
+    {"id": "vrednaya_privychka", "w": "вредная привычка", "r": "vrednaya privychka", "k": "", "g": "f", "t": {"en": ["bad habit"]}, "pic": ""},
+    {"id": "zakalivanie", "w": "закаливание", "r": "zakalivanie", "k": "", "g": "n", "t": {"en": ["toughening up (with cold water and fresh air)"]}, "pic": ""},
+    {"id": "zakalyatsya", "w": "закаляться", "r": "zakalyatsya", "k": "", "g": "", "t": {"en": ["to toughen oneself up"]}, "pic": ""},
+    {"id": "banya", "w": "баня", "r": "banya", "k": "", "g": "f", "t": {"en": ["bathhouse", "Russian sauna"]}, "pic": "sauna"},
+    {"id": "massazh", "w": "массаж", "r": "massazh", "k": "", "g": "m", "t": {"en": ["massage"]}, "pic": "massage"},
+    {"id": "abonement", "w": "абонемент", "r": "abonement", "k": "", "g": "m", "t": {"en": ["membership", "season ticket"]}, "pic": ""},
+    {"id": "fizicheskaya_nagruzka", "w": "физическая нагрузка", "r": "fizicheskaya nagruzka", "k": "", "g": "f", "t": {"en": ["physical activity", "exercise"]}, "pic": ""},
+    {"id": "ukreplyat", "w": "укреплять", "r": "ukreplyat", "k": "", "g": "", "t": {"en": ["to strengthen"]}, "pic": ""},
+    {"id": "nedosypat", "w": "недосыпать", "r": "nedosypat", "k": "", "g": "", "t": {"en": ["to not get enough sleep"]}, "pic": ""},
+    {"id": "vyspatsya", "w": "выспаться", "r": "vyspatsya", "k": "", "g": "", "t": {"en": ["to get a good night's sleep"]}, "pic": ""},
+    {"id": "rezhim_pitaniya", "w": "режим питания", "r": "rezhim pitaniya", "k": "", "g": "m", "t": {"en": ["eating schedule", "diet"]}, "pic": "diet"},
+    {"id": "obezvozhivanie", "w": "обезвоживание", "r": "obezvozhivanie", "k": "", "g": "n", "t": {"en": ["dehydration"]}, "pic": ""},
+    {"id": "zavisimyy", "w": "зависимый", "r": "zavisimyy", "k": "", "g": "", "t": {"en": ["addicted", "dependent"]}, "pic": ""},
+    {"id": "nikotin", "w": "никотин", "r": "nikotin", "k": "", "g": "m", "t": {"en": ["nicotine"]}, "pic": ""},
+    {"id": "khronicheskiy", "w": "хронический", "r": "khronicheskiy", "k": "", "g": "", "t": {"en": ["chronic"]}, "pic": ""},
+    {"id": "zabolevanie", "w": "заболевание", "r": "zabolevanie", "k": "", "g": "n", "t": {"en": ["illness", "disease"]}, "pic": ""},
+    {"id": "lechitsya", "w": "лечиться", "r": "lechitsya", "k": "", "g": "", "t": {"en": ["to undergo treatment"]}, "pic": ""},
+    {"id": "vrach_dietolog", "w": "врач-диетолог", "r": "vrach-dietolog", "k": "", "g": "m", "t": {"en": ["dietitian"]}, "pic": ""},
+    {"id": "pishchevaya_dobavka", "w": "пищевая добавка", "r": "pishchevaya dobavka", "k": "", "g": "f", "t": {"en": ["food supplement"]}, "pic": ""},
+    {"id": "portsiya", "w": "порция", "r": "portsiya", "k": "", "g": "f", "t": {"en": ["portion", "serving"]}, "pic": ""},
+    {"id": "sakhar_v_krovi", "w": "сахар в крови", "r": "sakhar v krovi", "k": "", "g": "m", "t": {"en": ["blood sugar"]}, "pic": ""},
+    {"id": "kholesterin", "w": "холестерин", "r": "kholesterin", "k": "", "g": "m", "t": {"en": ["cholesterol"]}, "pic": ""},
+    {"id": "shagomer", "w": "шагомер", "r": "shagomer", "k": "", "g": "m", "t": {"en": ["step counter", "pedometer"]}, "pic": "pedometer"},
+    {"id": "pitatelnyy", "w": "питательный", "r": "pitatelnyy", "k": "", "g": "", "t": {"en": ["nourishing", "nutritious"]}, "pic": ""},
+    {"id": "kaloriynyy", "w": "калорийный", "r": "kaloriynyy", "k": "", "g": "", "t": {"en": ["high-calorie", "fattening"]}, "pic": ""},
+    {"id": "obezzhirennyy", "w": "обезжиренный", "r": "obezzhirennyy", "k": "", "g": "", "t": {"en": ["low-fat", "fat-free"]}, "pic": ""},
+    {"id": "kletchatka", "w": "клетчатка", "r": "kletchatka", "k": "", "g": "f", "t": {"en": ["fibre"]}, "pic": ""},
+    {"id": "pokhmele", "w": "похмелье", "r": "pokhmele", "k": "", "g": "n", "t": {"en": ["hangover"]}, "pic": "hangover"},
+    {"id": "kurilshchik", "w": "курильщик", "r": "kurilshchik", "k": "", "g": "m", "t": {"en": ["smoker"]}, "pic": "cigarette"},
+    {"id": "passivnoe_kurenie", "w": "пассивное курение", "r": "passivnoe kurenie", "k": "", "g": "n", "t": {"en": ["passive smoking"]}, "pic": ""},
+    {"id": "metabolizm", "w": "метаболизм", "r": "metabolizm", "k": "", "g": "m", "t": {"en": ["metabolism"]}, "pic": ""},
+    {"id": "sustavy", "w": "суставы", "r": "sustavy", "k": "", "g": "pl", "t": {"en": ["joints"]}, "pic": ""},
+    {"id": "trenazhyor", "w": "тренажёр", "r": "trenazhyor", "k": "", "g": "m", "t": {"en": ["exercise machine"]}, "pic": "exercise_machine"},
+    {"id": "podtyanutyy", "w": "подтянутый", "r": "podtyanutyy", "k": "", "g": "", "t": {"en": ["toned", "fit"]}, "pic": ""},
+    {"id": "energetik", "w": "энергетик", "r": "energetik", "k": "", "g": "m", "t": {"en": ["energy drink"]}, "pic": ""},
+    {"id": "natoshchak", "w": "натощак", "r": "natoshchak", "k": "", "g": "", "t": {"en": ["on an empty stomach"]}, "pic": ""},
+    {"id": "dazhe", "w": "даже", "r": "dazhe", "k": "", "g": "", "t": {"en": ["even"]}, "pic": ""},
+    {"id": "posovetovat", "w": "посоветовать", "r": "posovetovat", "k": "", "g": "", "t": {"en": ["to advise", "to recommend"]}, "pic": "", "f": ["посоветовал", "посоветовали", "посоветовать", "посоветуете"]},
+    {"id": "prekrasno", "w": "прекрасно", "r": "prekrasno", "k": "", "g": "", "t": {"en": ["wonderfully", "perfectly well"]}, "pic": ""},
+    {"id": "shag", "w": "шаг", "r": "shag", "k": "", "g": "", "t": {"en": ["step"]}, "pic": "", "f": ["шаг", "шагов"]},
+    {"id": "sila", "w": "сила", "r": "sila", "k": "", "g": "", "t": {"en": ["strength", "energy"]}, "pic": "", "f": ["сил", "сила"]},
+    {"id": "vesti", "w": "вести", "r": "vesti", "k": "", "g": "", "t": {"en": ["to lead", "to keep (a diary)"]}, "pic": "", "f": ["веду", "ведёт", "вела", "вели"]},
+    {"id": "sledit", "w": "следить", "r": "sledit", "k": "", "g": "", "t": {"en": ["to watch", "to keep an eye on"]}, "pic": "", "f": ["следи", "следить"]},
+    {"id": "bessonnitsa", "w": "бессонница", "r": "bessonnitsa", "k": "", "g": "f", "t": {"en": ["insomnia"]}, "pic": "", "f": ["бессонницы"]},
+    {"id": "meditatsiya", "w": "медитация", "r": "meditatsiya", "k": "", "g": "f", "t": {"en": ["meditation"]}, "pic": "", "f": ["медитацию"]},
+    {"id": "rasslabitsya", "w": "расслабиться", "r": "rasslabitsya", "k": "", "g": "", "t": {"en": ["to relax"]}, "pic": ""},
+    {"id": "vegetarianka", "w": "вегетарианка", "r": "vegetarianka", "k": "", "g": "", "t": {"en": ["vegetarian (woman)"]}, "pic": ""},
+    {"id": "operatsiya", "w": "операция", "r": "operatsiya", "k": "", "g": "", "t": {"en": ["operation", "surgery"]}, "pic": "", "f": ["операции"]},
+    {"id": "orekh", "w": "орех", "r": "orekh", "k": "", "g": "", "t": {"en": ["nut"]}, "pic": "", "f": ["орехами"]},
+    {"id": "khotya", "w": "хотя", "r": "khotya", "k": "", "g": "", "t": {"en": ["although", "though"]}, "pic": ""},
+    {"id": "pravilno", "w": "правильно", "r": "pravilno", "k": "", "g": "", "t": {"en": ["right", "correctly"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "conditional_by",
+      "title": {
+        "en": "If I had more time…: бы"
+      },
+      "note": {
+        "en": "Real conditions use «если» with the future: «Если ты будешь больше спать, тебе станет лучше» – if you sleep more, you'll feel better. For imagined situations Russian uses the past tense plus «бы» in both halves: «Если бы у меня было время, я бы занимался спортом» – if I had time, I'd do sport. The same sentence can also mean «if I had had time, I would have…» – context tells you which. «Бы» alone makes soft wishes and advice: «Я бы выпил чаю» – I'd like some tea; «Я бы на твоём месте бросил курить» – if I were you, I'd quit smoking."
+      },
+      "table": [
+        [
+          "Если будет время,",
+          "я пойду в бассейн."
+        ],
+        [
+          "Если бы было время,",
+          "я бы пошёл в бассейн."
+        ],
+        [
+          "На твоём месте",
+          "я бы больше спал."
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Если бы я больше спал, я бы так не уставал.",
+          "t": {
+            "en": "If I slept more, I wouldn't get so tired."
+          }
+        },
+        {
+          "s": "Я бы на твоём месте бросил курить.",
+          "t": {
+            "en": "If I were you, I'd quit smoking."
+          }
+        },
+        {
+          "s": "Если ты будешь гулять каждый день, ты будешь лучше спать.",
+          "t": {
+            "en": "If you go for a walk every day, you'll sleep better."
+          }
+        },
+        {
+          "s": "Я бы с удовольствием поехала на море.",
+          "t": {
+            "en": "I'd love to go to the seaside."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Если ___ у меня было время, я бы занимался йогой.",
+          "a": "бы",
+          "opts": [
+            "бы",
+            "ли",
+            "же"
+          ],
+          "t": {
+            "en": "If I had time, I'd do yoga."
+          },
+          "why": {
+            "en": "an imagined condition → если бы"
+          }
+        },
+        {
+          "s": "Если бы я не курил, я бы ___ себя лучше.",
+          "a": "чувствовал",
+          "opts": [
+            "чувствовал",
+            "чувствую",
+            "буду чувствовать"
+          ],
+          "t": {
+            "en": "If I didn't smoke, I'd feel better."
+          },
+          "why": {
+            "en": "бы + past tense"
+          }
+        },
+        {
+          "s": "Если завтра будет хорошая погода, мы ___ в парк.",
+          "a": "пойдём",
+          "opts": [
+            "пойдём",
+            "пошли бы",
+            "пошли"
+          ],
+          "t": {
+            "en": "If the weather's nice tomorrow, we'll go to the park."
+          },
+          "why": {
+            "en": "a real condition → если + future"
+          }
+        },
+        {
+          "s": "Я бы на твоём месте ___ к врачу.",
+          "a": "сходил",
+          "opts": [
+            "сходил",
+            "схожу",
+            "сходить"
+          ],
+          "t": {
+            "en": "If I were you, I'd go and see a doctor."
+          },
+          "why": {
+            "en": "бы + past tense"
+          }
+        },
+        {
+          "s": "Если бы ты ___ меньше сладкого, ты бы похудел.",
+          "a": "ел",
+          "opts": [
+            "ел",
+            "ешь",
+            "будешь есть"
+          ],
+          "t": {
+            "en": "If you ate fewer sweet things, you'd lose weight."
+          },
+          "why": {
+            "en": "если бы + past"
+          }
+        },
+        {
+          "s": "Я ___ выпил чаю с мёдом.",
+          "a": "бы",
+          "opts": [
+            "бы",
+            "ли",
+            "если"
+          ],
+          "t": {
+            "en": "I'd like some tea with honey."
+          },
+          "why": {
+            "en": "a soft wish → бы"
+          }
+        },
+        {
+          "s": "Если ты будешь высыпаться, у тебя ___ больше сил.",
+          "a": "будет",
+          "opts": [
+            "будет",
+            "было бы",
+            "было"
+          ],
+          "t": {
+            "en": "If you get enough sleep, you'll have more energy."
+          },
+          "why": {
+            "en": "a real condition → future in both halves"
+          }
+        }
+      ]
+    },
+    {
+      "id": "superlative",
+      "title": {
+        "en": "The most, the best: самый"
+      },
+      "note": {
+        "en": "The easiest way to say «the most» is «самый» before the adjective, and both change together: самый полезный завтрак, самая вредная привычка, самое главное, самые здоровые люди. «Лучший» means the best and «худший» the worst. With verbs and adverbs use the comparative plus «всего» (than anything) or «всех» (than anyone): «Больше всего я люблю плавать» – most of all I like swimming; «Он бегает быстрее всех» – he runs the fastest. «Much more» is «гораздо» or «намного»: гораздо полезнее."
+      },
+      "table": [
+        [
+          "самый полезный",
+          "самая полезная",
+          "самые полезные"
+        ],
+        [
+          "лучший",
+          "лучшая",
+          "лучшие"
+        ],
+        [
+          "больше всего",
+          "быстрее всех",
+          "гораздо лучше"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Сон – самое лучшее лекарство.",
+          "t": {
+            "en": "Sleep is the very best medicine."
+          }
+        },
+        {
+          "s": "Курение – самая вредная привычка.",
+          "t": {
+            "en": "Smoking is the most harmful habit."
+          }
+        },
+        {
+          "s": "Больше всего я люблю овощи с рынка.",
+          "t": {
+            "en": "Most of all I love vegetables from the market."
+          }
+        },
+        {
+          "s": "Ходить пешком гораздо полезнее, чем ездить на машине.",
+          "t": {
+            "en": "Walking is much healthier than going by car."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Это ___ полезный фрукт.",
+          "a": "самый",
+          "opts": [
+            "самый",
+            "самая",
+            "самое"
+          ],
+          "t": {
+            "en": "This is the healthiest fruit."
+          },
+          "why": {
+            "en": "фрукт (m) → самый"
+          }
+        },
+        {
+          "s": "Это самая ___ привычка.",
+          "a": "вредная",
+          "opts": [
+            "вредная",
+            "вредный",
+            "вредное"
+          ],
+          "t": {
+            "en": "This is the most harmful habit."
+          },
+          "why": {
+            "en": "привычка (f) → самая вредная"
+          }
+        },
+        {
+          "s": "___ всего я люблю плавать.",
+          "a": "Больше",
+          "opts": [
+            "Больше",
+            "Самый",
+            "Много"
+          ],
+          "t": {
+            "en": "Most of all I like swimming."
+          },
+          "why": {
+            "en": "most of all → больше всего"
+          }
+        },
+        {
+          "s": "Он бегает быстрее ___.",
+          "a": "всех",
+          "opts": [
+            "всех",
+            "всего",
+            "всё"
+          ],
+          "t": {
+            "en": "He runs the fastest of all."
+          },
+          "why": {
+            "en": "faster than anyone → быстрее всех"
+          }
+        },
+        {
+          "s": "Сон – ___ лекарство.",
+          "a": "лучшее",
+          "opts": [
+            "лучшее",
+            "лучший",
+            "лучшая"
+          ],
+          "t": {
+            "en": "Sleep is the best medicine."
+          },
+          "why": {
+            "en": "лекарство (n) → лучшее"
+          }
+        },
+        {
+          "s": "Гулять ___ полезнее, чем сидеть дома.",
+          "a": "гораздо",
+          "opts": [
+            "гораздо",
+            "очень",
+            "самый"
+          ],
+          "t": {
+            "en": "Walking is much healthier than sitting at home."
+          },
+          "why": {
+            "en": "much + comparative → гораздо"
+          }
+        },
+        {
+          "s": "Это ___ здоровые люди в нашем городе.",
+          "a": "самые",
+          "opts": [
+            "самые",
+            "самый",
+            "самая"
+          ],
+          "t": {
+            "en": "These are the healthiest people in our town."
+          },
+          "why": {
+            "en": "люди (pl) → самые"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Я стараюсь есть больше овощей и фруктов.",
+      "tok": [],
+      "r": "Ya starayus est bolshe ovoshchey i fruktov.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I try to eat more vegetables and fruit."
+        ]
+      }
+    },
+    {
+      "s": "Курить очень вредно, тебе пора бросить.",
+      "tok": [],
+      "r": "Kurit ochen vredno, tebe pora brosit.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Smoking is really bad for you – it's time you quit."
+        ]
+      }
+    },
+    {
+      "s": "Мой папа бросил курить десять лет назад.",
+      "tok": [],
+      "r": "Moy papa brosil kurit desyat let nazad.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My dad gave up smoking ten years ago."
+        ]
+      }
+    },
+    {
+      "s": "Я плохо сплю и никогда не высыпаюсь.",
+      "tok": [],
+      "r": "Ya plokho splyu i nikogda ne vysypayus.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I sleep badly and never get enough sleep."
+        ]
+      }
+    },
+    {
+      "s": "Есть сладкое по вечерам – моя самая плохая привычка.",
+      "tok": [],
+      "r": "Est sladkoe po vecheram – moya samaya plokhaya privychka.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Eating sweet things in the evening is my worst habit."
+        ]
+      }
+    },
+    {
+      "s": "Если бы я меньше работал, у меня было бы меньше стресса.",
+      "tok": [],
+      "r": "Esli by ya menshe rabotal, u menya bylo by menshe stressa.",
+      "alt": [
+        "Если бы я меньше работала, у меня было бы меньше стресса."
+      ],
+      "t": {
+        "en": [
+          "If I worked less, I'd have less stress."
+        ]
+      }
+    },
+    {
+      "s": "Если ты будешь больше двигаться, тебе станет лучше.",
+      "tok": [],
+      "r": "Esli ty budesh bolshe dvigatsya, tebe stanet luchshe.",
+      "alt": [],
+      "t": {
+        "en": [
+          "If you move more, you'll feel better."
+        ]
+      }
+    },
+    {
+      "s": "Врач посоветовал мне пить витамины зимой.",
+      "tok": [],
+      "r": "Vrach posovetoval mne pit vitaminy zimoy.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The doctor advised me to take vitamins in winter."
+        ]
+      }
+    },
+    {
+      "s": "Я бы на твоём месте меньше сидел в телефоне.",
+      "tok": [],
+      "r": "Ya by na tvoyom meste menshe sidel v telefone.",
+      "alt": [],
+      "t": {
+        "en": [
+          "If I were you, I'd spend less time on my phone."
+        ]
+      }
+    },
+    {
+      "s": "Как ты думаешь, какой завтрак самый полезный?",
+      "tok": [],
+      "r": "Kak ty dumaesh, kakoy zavtrak samyy poleznyy?",
+      "alt": [],
+      "t": {
+        "en": [
+          "What do you think is the healthiest breakfast?"
+        ]
+      }
+    },
+    {
+      "s": "Я хочу похудеть на пять килограммов к лету.",
+      "tok": [],
+      "r": "Ya khochu pokhudet na pyat kilogrammov k letu.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I want to lose five kilos by the summer."
+        ]
+      }
+    },
+    {
+      "s": "Без завтрака у меня нет сил работать.",
+      "tok": [],
+      "r": "Bez zavtraka u menya net sil rabotat.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Without breakfast I have no energy to work."
+        ]
+      }
+    },
+    {
+      "s": "Больше всего мне помогает вечерняя прогулка.",
+      "tok": [],
+      "r": "Bolshe vsego mne pomogaet vechernyaya progulka.",
+      "alt": [],
+      "t": {
+        "en": [
+          "What helps me most is an evening walk."
+        ]
+      }
+    },
+    {
+      "s": "Дай мне совет: как меньше уставать на работе?",
+      "tok": [],
+      "r": "Day mne sovet: kak menshe ustavat na rabote?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Give me some advice: how can I get less tired at work?"
+        ]
+      }
+    },
+    {
+      "s": "Здоровое питание – это не диета, а образ жизни.",
+      "tok": [],
+      "r": "Zdorovoe pitanie – eto ne dieta, a obraz zhizni.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Healthy eating isn't a diet, it's a way of life."
+        ]
+      }
+    },
+    {
+      "s": "Мне нужно что-нибудь от стресса, но без рецепта.",
+      "tok": [],
+      "r": "Mne nuzhno chto-nibud ot stressa, no bez retsepta.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I need something for stress, but without a prescription."
+        ]
+      }
+    },
+    {
+      "s": "Теперь я хожу на работу пешком, а не езжу на машине.",
+      "tok": [],
+      "r": "Teper ya khozhu na rabotu peshkom, a ne ezzhu na mashine.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Now I walk to work instead of driving."
+        ]
+      }
+    },
+    {"s": "Я веду здоровый образ жизни: не курю и почти не пью.", "tok": [], "r": "Ya vedu zdorovyy obraz zhizni: ne kuryu i pochti ne pyu.", "alt": [], "t": {"en": ["I lead a healthy lifestyle: I don't smoke and hardly drink."]}},
+    {"s": "Каждое утро я делаю зарядку и выпиваю стакан воды.", "tok": [], "r": "Kazhdoe utro ya delayu zaryadku i vypivayu stakan vody.", "alt": [], "t": {"en": ["Every morning I do my exercises and drink a glass of water."]}},
+    {"s": "Врач посоветовал мне меньше есть сладкого и больше двигаться.", "tok": [], "r": "Vrach posovetoval mne menshe est sladkogo i bolshe dvigatsya.", "alt": [], "t": {"en": ["The doctor advised me to eat fewer sweets and move more."]}},
+    {"s": "Я сижу на диете уже месяц, но вес не уходит.", "tok": [], "r": "Ya sizhu na diete uzhe mesyats, no ves ne ukhodit.", "alt": [], "t": {"en": ["I've been on a diet for a month, but the weight isn't coming off."]}},
+    {"s": "Если всё время сидишь за компьютером, следи за осанкой.", "tok": [], "r": "Esli vsyo vremya sidish za kompyuterom, sledi za osankoy.", "alt": [], "t": {"en": ["If you sit at a computer all the time, watch your posture."]}},
+    {"s": "Сладкое можно, но в меру.", "tok": [], "r": "Sladkoe mozhno, no v meru.", "alt": [], "t": {"en": ["Sweets are fine, but in moderation."]}},
+    {"s": "Я стараюсь избегать фастфуда и полуфабрикатов.", "tok": [], "r": "Ya starayus izbegat fastfuda i polufabrikatov.", "alt": [], "t": {"en": ["I try to avoid fast food and ready meals."]}},
+    {"s": "Из-за бессонницы я весь день чувствую себя вялым.", "tok": [], "r": "Iz-za bessonnitsy ya ves den chuvstvuyu sebya vyalym.", "alt": ["Из-за бессонницы я весь день чувствую себя вялой."], "t": {"en": ["Because of insomnia I feel sluggish all day."]}},
+    {"s": "Раз в год нужно проходить обследование, даже если ничего не болит.", "tok": [], "r": "Raz v god nuzhno prokhodit obsledovanie, dazhe esli nichego ne bolit.", "alt": [], "t": {"en": ["You should have a check-up once a year, even if nothing hurts."]}},
+    {"s": "После бани я чувствую себя бодрым и отдохнувшим.", "tok": [], "r": "Posle bani ya chuvstvuyu sebya bodrym i otdokhnuvshim.", "alt": ["После бани я чувствую себя бодрой и отдохнувшей."], "t": {"en": ["After the bathhouse I feel fresh and rested."]}},
+    {"s": "Закаливание укрепляет иммунитет.", "tok": [], "r": "Zakalivanie ukreplyaet immunitet.", "alt": [], "t": {"en": ["Toughening up with cold water strengthens your immune system."]}},
+    {"s": "Я купил абонемент в спортзал, но хожу туда редко.", "tok": [], "r": "Ya kupil abonement v sportzal, no khozhu tuda redko.", "alt": ["Я купила абонемент в спортзал, но хожу туда редко."], "t": {"en": ["I bought a gym membership, but I rarely go."]}},
+    {"s": "Попробуй медитацию, она помогает расслабиться.", "tok": [], "r": "Poprobuy meditatsiyu, ona pomogaet rasslabitsya.", "alt": [], "t": {"en": ["Try meditation – it helps you relax."]}},
+    {"s": "У дедушки высокое давление, ему нельзя пить кофе.", "tok": [], "r": "U dedushki vysokoe davlenie, emu nelzya pit kofe.", "alt": [], "t": {"en": ["Grandpa has high blood pressure – he can't drink coffee."]}},
+    {"s": "Чтобы быть в форме, я бегаю три раза в неделю.", "tok": [], "r": "Chtoby byt v forme, ya begayu tri raza v nedelyu.", "alt": [], "t": {"en": ["To stay in shape I run three times a week."]}},
+    {"s": "За праздники я поправился на три килограмма.", "tok": [], "r": "Za prazdniki ya popravilsya na tri kilogramma.", "alt": ["За праздники я поправилась на три килограмма."], "t": {"en": ["I put on three kilos over the holidays."]}},
+    {"s": "Вредные привычки трудно бросить, но можно.", "tok": [], "r": "Vrednye privychki trudno brosit, no mozhno.", "alt": [], "t": {"en": ["Bad habits are hard to break, but it can be done."]}},
+    {"s": "Она вегетарианка уже десять лет и прекрасно себя чувствует.", "tok": [], "r": "Ona vegetarianka uzhe desyat let i prekrasno sebya chuvstvuet.", "alt": [], "t": {"en": ["She's been a vegetarian for ten years and feels great."]}},
+    {"s": "Я ограничиваю кофеин и не пью кофе после обеда.", "tok": [], "r": "Ya ogranichivayu kofein i ne pyu kofe posle obeda.", "alt": [], "t": {"en": ["I cut down on caffeine and don't drink coffee after lunch."]}},
+    {"s": "Шагомер показывает, что сегодня я прошёл десять тысяч шагов.", "tok": [], "r": "Shagomer pokazyvaet, chto segodnya ya proshyol desyat tysyach shagov.", "alt": ["Шагомер показывает, что сегодня я прошла десять тысяч шагов."], "t": {"en": ["My step counter says I've walked ten thousand steps today."]}},
+    {"s": "Как ваше самочувствие после операции?", "tok": [], "r": "Kak vashe samochuvstvie posle operatsii?", "alt": [], "t": {"en": ["How are you feeling after the operation?"]}},
+    {"s": "Лучше перекусить орехами, чем шоколадкой.", "tok": [], "r": "Luchshe perekusit orekhami, chem shokoladkoy.", "alt": [], "t": {"en": ["It's better to snack on nuts than on a chocolate bar."]}},
+    {"s": "Не забывай заботиться о себе, а не только о других.", "tok": [], "r": "Ne zabyvay zabotitsya o sebe, a ne tolko o drugikh.", "alt": [], "t": {"en": ["Don't forget to look after yourself, not just others."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Something for tiredness"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "Добрый день! Мне нужно что-нибудь от усталости.",
+        "tok": [],
+        "r": "Dobryy den! Mne nuzhno chto-nibud ot ustalosti.",
+        "t": {
+          "en": "Good afternoon! I need something for tiredness."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Здравствуйте. А почему вы так устаёте? Вы высыпаетесь?",
+        "tok": [],
+        "r": "Zdravstvuyte. A pochemu vy tak ustayote? Vy vysypaetes?",
+        "t": {
+          "en": "Hello. Why are you so tired? Do you get enough sleep?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Честно говоря, нет. Я ложусь спать в два часа ночи.",
+        "tok": [],
+        "r": "Chestno govorya, net. Ya lozhus spat v dva chasa nochi.",
+        "t": {
+          "en": "To be honest, no. I go to bed at two in the morning."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Вот в чём проблема! Тут никакие таблетки не помогут.",
+        "tok": [],
+        "r": "Vot v chyom problema! Tut nikakie tabletki ne pomogut.",
+        "t": {
+          "en": "That's the problem! No pills will help with that."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Но у меня так много работы…",
+        "tok": [],
+        "r": "No u menya tak mnogo raboty…",
+        "t": {
+          "en": "But I've got so much work…"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Я бы на вашем месте ложилась хотя бы в одиннадцать.",
+        "tok": [],
+        "r": "Ya by na vashem meste lozhilas khotya by v odinnadtsat.",
+        "t": {
+          "en": "If I were you, I'd go to bed by eleven at least."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "А что ещё вы посоветуете?",
+        "tok": [],
+        "r": "A chto eshchyo vy posovetuete?",
+        "t": {
+          "en": "What else would you recommend?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Меньше кофе, больше воды и прогулка каждый день.",
+        "tok": [],
+        "r": "Menshe kofe, bolshe vody i progulka kazhdyy den.",
+        "t": {
+          "en": "Less coffee, more water and a walk every day."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "А витамины? Может быть, они помогут?",
+        "tok": [],
+        "r": "A vitaminy? Mozhet byt, oni pomogut?",
+        "t": {
+          "en": "And vitamins? Maybe they'd help?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Можно витамин D – зимой солнца мало. Но самое главное – сон.",
+        "tok": [],
+        "r": "Mozhno vitamin D – zimoy solntsa malo. No samoe glavnoe – son.",
+        "t": {
+          "en": "You could take vitamin D – there's not much sun in winter. But the most important thing is sleep."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Понятно. Значит, сегодня – в кровать в одиннадцать!",
+        "tok": [],
+        "r": "Ponyatno. Znachit, segodnya – v krovat v odinnadtsat!",
+        "t": {
+          "en": "Got it. So tonight it's bed at eleven!"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Вот и правильно! Вот ваши витамины, по одной таблетке утром.",
+        "tok": [],
+        "r": "Vot i pravilno! Vot vashi vitaminy, po odnoy tabletke utrom.",
+        "t": {
+          "en": "That's the spirit! Here are your vitamins – one tablet each morning."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "When does the pet go to bed?"
+        },
+        "opts": {
+          "en": [
+            "at eleven",
+            "at two in the morning",
+            "at midnight"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "What does the pharmacist say matters most?"
+        },
+        "opts": {
+          "en": [
+            "vitamins",
+            "sleep",
+            "coffee"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "How should the vitamins be taken?"
+        },
+        "opts": {
+          "en": [
+            "one tablet each morning",
+            "two tablets at night",
+            "with coffee"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "A new life from Monday"},
+    "lines": [
+      {"who": "text", "s": "В январе я решил вести здоровый образ жизни.", "tok": [], "r": "V yanvare ya reshil vesti zdorovyy obraz zhizni.", "t": {"en": "In January I decided to start a healthy lifestyle."}},
+      {"who": "text", "s": "Я бросил курить, отказался от фастфуда и записался в спортзал.", "tok": [], "r": "Ya brosil kurit, otkazalsya ot fastfuda i zapisalsya v sportzal.", "t": {"en": "I quit smoking, gave up fast food and joined a gym."}},
+      {"who": "text", "s": "Каждое утро я делал пробежку, а вечером – растяжку.", "tok": [], "r": "Kazhdoe utro ya delal probezhku, a vecherom – rastyazhku.", "t": {"en": "Every morning I went for a run, and in the evening I did stretching."}},
+      {"who": "text", "s": "Первую неделю я очень гордился собой.", "tok": [], "r": "Pervuyu nedelyu ya ochen gordilsya soboy.", "t": {"en": "The first week I was very proud of myself."}},
+      {"who": "text", "s": "Но через месяц я понял, что всё время хочу сладкого и плохо высыпаюсь.", "tok": [], "r": "No cherez mesyats ya ponyal, chto vsyo vremya khochu sladkogo i plokho vysypayus.", "t": {"en": "But a month later I realised I wanted sweets all the time and wasn't getting enough sleep."}},
+      {"who": "text", "s": "Врач посмотрел на мой режим дня и покачал головой.", "tok": [], "r": "Vrach posmotrel na moy rezhim dnya i pokachal golovoy.", "t": {"en": "The doctor looked at my daily routine and shook his head."}},
+      {"who": "text", "s": "«Вы хотите изменить всё сразу, а человек так не умеет», – сказал он.", "tok": [], "r": "«Vy khotite izmenit vsyo srazu, a chelovek tak ne umeet», – skazal on.", "t": {"en": "\"You want to change everything at once, but people can't do that,\" he said."}},
+      {"who": "text", "s": "Он посоветовал менять по одной привычке в месяц.", "tok": [], "r": "On posovetoval menyat po odnoy privychke v mesyats.", "t": {"en": "He advised changing one habit a month."}},
+      {"who": "text", "s": "Теперь я сплю восемь часов, гуляю с собакой и иногда ем шоколад.", "tok": [], "r": "Teper ya splyu vosem chasov, gulyayu s sobakoy i inogda em shokolad.", "t": {"en": "Now I sleep eight hours, walk the dog and sometimes eat chocolate."}},
+      {"who": "text", "s": "Похудеть пока не получилось, но усталости больше нет.", "tok": [], "r": "Pokhudet poka ne poluchilos, no ustalosti bolshe net.", "t": {"en": "I haven't managed to lose weight yet, but the tiredness is gone."}}
+    ],
+    "questions": [
+      {"q": {"en": "What did the doctor advise?"}, "opts": {"en": ["Giving up sleep", "Changing one habit a month", "Running twice a day"]}, "a": 1},
+      {"q": {"en": "What has changed now?"}, "opts": {"en": ["He is no longer tired", "He has lost a lot of weight", "He goes to the gym every day"]}, "a": 0}
+    ]
+  },
+  "sections": [
+    {"key": "u29s1", "words": ["zdorovyy", "zdorovyy_obraz_zhizni", "rezhim_dnya", "dvigatsya", "fizicheskaya_nagruzka", "ezhednevno", "probezhka", "rastyazhka", "vynoslivost", "gibkost", "trenazhyor", "abonement", "shagomer", "byt_v_forme", "podtyanutyy", "stroynyy", "energichnyy", "ukreplyat", "ves", "lishniy_ves", "pokhudet", "nabrat_ves", "metabolizm", "zakalivanie", "zakalyatsya", "osanka", "sidyachiy_obraz_zhizni", "prekrasno", "shag", "sila", "vesti", "sledit", "bessonnitsa", "meditatsiya", "rasslabitsya", "vegetarianka"], "grammar": ["superlative"]},
+    {"key": "u29s2", "words": ["pitanie", "rezhim_pitaniya", "frukty", "sladkoe", "vitaminy", "pishchevaya_dobavka", "belok", "uglevody", "zhiry", "kletchatka", "kaloriya", "kaloriynyy", "pitatelnyy", "obezzhirennyy", "sbalansirovannyy", "dieta", "sidet_na_diete", "golodat", "pereedat", "perekus", "perekusit", "portsiya", "fastfud", "polufabrikaty", "gazirovka", "vegetarianets", "natoshchak", "vrach_dietolog", "posovetovat", "orekh", "pravilno"], "grammar": []},
+    {"key": "u29s3", "words": ["son", "vysypatsya", "vyspatsya", "nedosypat", "ustalost", "stress", "napryazhenie", "vosstanavlivatsya", "banya", "massazh", "bodryy", "vyalyy", "samochuvstvie", "operatsiya"], "grammar": []},
+    {"key": "u29s4", "words": ["zabolevanie", "khronicheskiy", "lechitsya", "popravitsya", "immunitet", "profilaktika", "privivka", "obsledovanie", "puls", "sakhar_v_krovi", "kholesterin", "sustavy", "zrenie", "obezvozhivanie"], "grammar": []},
+    {"key": "u29s5", "words": ["privychka", "vrednaya_privychka", "poleznyy", "vrednyy", "brosit", "kurit", "kurilshchik", "sigareta", "nikotin", "passivnoe_kurenie", "alkogol", "vypivat", "trezvyy", "pokhmele", "kofein", "energetik", "zavisimyy", "izbegat", "ogranichivat", "zamenit", "umerennyy", "v_meru", "sovet", "by", "dazhe", "khotya"], "grammar": ["conditional_by"]}
+  ]
+}

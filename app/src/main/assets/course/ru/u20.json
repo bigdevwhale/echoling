@@ -1,0 +1,798 @@
+{
+  "id": "u20",
+  "level": "A2",
+  "place": "hotel",
+  "title": {
+    "en": "Plans and invitations"
+  },
+  "words": [
+    {"id": "priglasit", "w": "пригласить", "r": "priglasit", "k": "", "g": "", "t": {"en": ["to invite", "to ask out"]}, "pic": "invite_guests"},
+    {"id": "priglashenie", "w": "приглашение", "r": "priglashenie", "k": "", "g": "n", "t": {"en": ["invitation"]}, "pic": "invitation"},
+    {"id": "pozvonit", "w": "позвонить", "r": "pozvonit", "k": "", "g": "", "t": {"en": ["to call", "to phone", "to ring"]}, "pic": "phone", "f": ["позвоню"]},
+    {"id": "priyti", "w": "прийти", "r": "priyti", "k": "", "g": "", "t": {"en": ["to come", "to arrive (on foot)"]}, "pic": "to_arrive", "f": ["приду", "придут", "придёт", "придёте", "пришло", "пришёл"]},
+    {"id": "vstretitsya", "w": "встретиться", "r": "vstretitsya", "k": "", "g": "", "t": {"en": ["to meet (up)"]}, "pic": ""},
+    {"id": "rad", "w": "рад", "r": "rad", "k": "", "g": "", "t": {"en": ["glad", "pleased", "happy"]}, "pic": "happy", "f": ["рада", "рады"]},
+    {"id": "svoboden", "w": "свободен", "r": "svoboden", "k": "", "g": "", "t": {"en": ["free (not busy)"]}, "pic": ""},
+    {"id": "dolzhen", "w": "должен", "r": "dolzhen", "k": "", "g": "", "t": {"en": ["must", "have to", "should"]}, "pic": "", "f": ["должны"]},
+    {"id": "kontsert", "w": "концерт", "r": "kontsert", "k": "", "g": "m", "t": {"en": ["concert", "gig"]}, "pic": "concert"},
+    {"id": "teatr", "w": "театр", "r": "teatr", "k": "", "g": "m", "t": {"en": ["theatre", "theater"]}, "pic": "theatre"},
+    {"id": "zabronirovat", "w": "забронировать", "r": "zabronirovat", "k": "", "g": "", "t": {"en": ["to book", "to reserve"]}, "pic": "", "f": ["забронирую"]},
+    {"id": "plany", "w": "планы", "r": "plany", "k": "", "g": "pl", "t": {"en": ["plans"]}, "pic": ""},
+    {"id": "obyazatelno", "w": "обязательно", "r": "obyazatelno", "k": "", "g": "", "t": {"en": ["definitely", "for sure", "without fail"]}, "pic": ""},
+    {"id": "mozhet_byt", "w": "может быть", "r": "mozhet byt", "k": "", "g": "", "t": {"en": ["maybe", "perhaps"]}, "pic": ""},
+    {"id": "skoro", "w": "скоро", "r": "skoro", "k": "", "g": "", "t": {"en": ["soon"]}, "pic": ""},
+    {"id": "poslezavtra", "w": "послезавтра", "r": "poslezavtra", "k": "", "g": "", "t": {"en": ["the day after tomorrow"]}, "pic": ""},
+    {"id": "svadba", "w": "свадьба", "r": "svadba", "k": "", "g": "f", "t": {"en": ["wedding"]}, "pic": "wedding"},
+    {"id": "yubiley", "w": "юбилей", "r": "yubiley", "k": "", "g": "m", "t": {"en": ["anniversary", "jubilee", "milestone birthday"]}, "pic": ""},
+    {"id": "novosele", "w": "новоселье", "r": "novosele", "k": "", "g": "n", "t": {"en": ["housewarming party", "housewarming"]}, "pic": ""},
+    {"id": "festival", "w": "фестиваль", "r": "festival", "k": "", "g": "m", "t": {"en": ["festival"]}, "pic": "festival"},
+    {"id": "spektakl", "w": "спектакль", "r": "spektakl", "k": "", "g": "m", "t": {"en": ["play", "performance", "show"]}, "pic": "stage_show"},
+    {"id": "sobiratsya", "w": "собираться", "r": "sobiratsya", "k": "", "g": "", "t": {"en": ["to be going to", "to intend", "to plan"]}, "pic": ""},
+    {"id": "nadeyatsya", "w": "надеяться", "r": "nadeyatsya", "k": "", "g": "", "t": {"en": ["to hope"]}, "pic": ""},
+    {"id": "poluchitsya", "w": "получиться", "r": "poluchitsya", "k": "", "g": "", "t": {"en": ["to work out", "to turn out"]}, "pic": ""},
+    {"id": "uspet", "w": "успеть", "r": "uspet", "k": "", "g": "", "t": {"en": ["to make it", "to have time", "to manage"]}, "pic": ""},
+    {"id": "otkazatsya", "w": "отказаться", "r": "otkazatsya", "k": "", "g": "", "t": {"en": ["to refuse", "to turn down", "to decline"]}, "pic": "", "f": ["откажусь"]},
+    {"id": "prinyat", "w": "принять", "r": "prinyat", "k": "", "g": "", "t": {"en": ["to accept", "to take"]}, "pic": ""},
+    {"id": "k_sozhaleniyu", "w": "к сожалению", "r": "k sozhaleniyu", "k": "", "g": "", "t": {"en": ["unfortunately"]}, "pic": ""},
+    {"id": "s_udovolstviem", "w": "с удовольствием", "r": "s udovolstviem", "k": "", "g": "", "t": {"en": ["with pleasure", "I'd love to"]}, "pic": ""},
+    {"id": "dogovorilis", "w": "договорились", "r": "dogovorilis", "k": "", "g": "", "t": {"en": ["deal", "agreed", "it's settled"]}, "pic": ""},
+    {"id": "do_vstrechi", "w": "до встречи", "r": "do vstrechi", "k": "", "g": "", "t": {"en": ["see you", "see you then"]}, "pic": ""},
+    {"id": "uvidimsya", "w": "увидимся", "r": "uvidimsya", "k": "", "g": "", "t": {"en": ["see you", "see you soon"]}, "pic": ""},
+    {"id": "sozvonitsya", "w": "созвониться", "r": "sozvonitsya", "k": "", "g": "", "t": {"en": ["to talk on the phone", "to call each other"]}, "pic": "talk_on_phone"},
+    {"id": "zaekhat", "w": "заехать", "r": "zaekhat", "k": "", "g": "", "t": {"en": ["to pick up", "to drop by (by car)"]}, "pic": "", "f": ["заеду"]},
+    {"id": "vo_skolko", "w": "во сколько", "r": "vo skolko", "k": "", "g": "", "t": {"en": ["at what time", "what time"]}, "pic": ""},
+    {"id": "rovno", "w": "ровно", "r": "rovno", "k": "", "g": "", "t": {"en": ["exactly", "sharp"]}, "pic": "sharp"},
+    {"id": "budushchiy", "w": "будущий", "r": "budushchiy", "k": "", "g": "", "t": {"en": ["future", "next"]}, "pic": ""},
+    {"id": "mechta", "w": "мечта", "r": "mechta", "k": "", "g": "f", "t": {"en": ["dream"]}, "pic": ""},
+    {"id": "navernoe", "w": "наверное", "r": "navernoe", "k": "", "g": "", "t": {"en": ["probably", "perhaps"]}, "pic": ""},
+    {"id": "tochno", "w": "точно", "r": "tochno", "k": "", "g": "", "t": {"en": ["for sure", "exactly", "definitely"]}, "pic": ""},
+    {"id": "vryad_li", "w": "вряд ли", "r": "vryad li", "k": "", "g": "", "t": {"en": ["hardly", "unlikely"]}, "pic": ""},
+    {"id": "obeshchat", "w": "обещать", "r": "obeshchat", "k": "", "g": "", "t": {"en": ["to promise"]}, "pic": ""},
+    {"id": "prikhodit", "w": "приходить", "r": "prikhodit", "k": "", "g": "", "t": {"en": ["to come", "to arrive"]}, "pic": "to_arrive"},
+    {"id": "ugoshchat", "w": "угощать", "r": "ugoshchat", "k": "", "g": "", "t": {"en": ["to treat", "to offer (food)"]}, "pic": ""},
+    {"id": "podarit", "w": "подарить", "r": "podarit", "k": "", "g": "", "t": {"en": ["to give (as a present)"]}, "pic": ""},
+    {"id": "uzhinat", "w": "ужинать", "r": "uzhinat", "k": "", "g": "", "t": {"en": ["to have dinner", "to have supper"]}, "pic": ""},
+    {"id": "predlozhit", "w": "предложить", "r": "predlozhit", "k": "", "g": "", "t": {"en": ["to suggest", "to offer", "to propose"]}, "pic": "propose"},
+    {"id": "ideya", "w": "идея", "r": "ideya", "k": "", "g": "f", "t": {"en": ["idea"]}, "pic": ""},
+    {"id": "zhenitsya", "w": "жениться", "r": "zhenitsya", "k": "", "g": "", "t": {"en": ["to get married (of a man)", "to marry"]}, "pic": "get_married"},
+    {"id": "vyyti_zamuzh", "w": "выйти замуж", "r": "vyyti zamuzh", "k": "", "g": "", "t": {"en": ["to get married (of a woman)", "to marry"]}, "pic": "get_married", "f": ["вышла"]},
+    {"id": "postupit", "w": "поступить", "r": "postupit", "k": "", "g": "", "t": {"en": ["to get into", "to enter (a university)"]}, "pic": ""},
+    {"id": "zakonchit", "w": "закончить", "r": "zakonchit", "k": "", "g": "", "t": {"en": ["to finish", "to graduate from"]}, "pic": ""},
+    {"id": "perenochevat", "w": "переночевать", "r": "perenochevat", "k": "", "g": "", "t": {"en": ["to stay the night", "to spend the night"]}, "pic": ""},
+    {"id": "osvoboditsya", "w": "освободиться", "r": "osvoboditsya", "k": "", "g": "", "t": {"en": ["to get free", "to be free"]}, "pic": ""},
+    {"id": "poranshe", "w": "пораньше", "r": "poranshe", "k": "", "g": "", "t": {"en": ["a bit earlier", "early"]}, "pic": ""},
+    {"id": "popozzhe", "w": "попозже", "r": "popozzhe", "k": "", "g": "", "t": {"en": ["a bit later", "later"]}, "pic": ""},
+    {"id": "kuda_nibud", "w": "куда-нибудь", "r": "kuda-nibud", "k": "", "g": "", "t": {"en": ["somewhere", "anywhere"]}, "pic": ""},
+    {"id": "khotelos_by", "w": "хотелось бы", "r": "khotelos by", "k": "", "g": "", "t": {"en": ["I'd like", "it would be nice"]}, "pic": ""},
+    {"id": "otprazdnovat", "w": "отпраздновать", "r": "otprazdnovat", "k": "", "g": "", "t": {"en": ["to celebrate"]}, "pic": "celebrate"},
+    {"id": "vdvoyom", "w": "вдвоём", "r": "vdvoyom", "k": "", "g": "", "t": {"en": ["the two of us", "together, just two"]}, "pic": ""},
+    {"id": "universitet", "w": "университет", "r": "universitet", "k": "", "g": "m", "t": {"en": ["university"]}, "pic": "university"},
+    {"id": "smoch", "w": "смочь", "r": "smoch", "k": "", "g": "", "t": {"en": ["to be able", "to manage"]}, "pic": "", "f": ["смогу", "сможем", "сможет"]},
+    {"id": "opozdat", "w": "опоздать", "r": "opozdat", "k": "", "g": "", "t": {"en": ["to be late", "to miss (a train)"]}, "pic": "be_late", "f": ["опоздаю"]},
+    {"id": "pouzhinat", "w": "поужинать", "r": "pouzhinat", "k": "", "g": "", "t": {"en": ["to have dinner"]}, "pic": ""},
+    {"id": "nikakoy", "w": "никакой", "r": "nikakoy", "k": "", "g": "", "t": {"en": ["no", "none (at all)"]}, "pic": "", "f": ["никакие", "никаких"]}
+  ],
+  "grammar": [
+    {
+      "id": "perf_future",
+      "title": {
+        "en": "I'll call: the perfective future"
+      },
+      "note": {
+        "en": "Perfective verbs (сделать, позвонить, пойти…) have no present tense. Conjugate them like a present-tense verb and you get the future: «Я позвоню» – I'll call (and it will get done). Compare «Я буду звонить» – I'll be calling, maybe again and again. So: сделать → я сделаю, позвонить → я позвоню, пойти → я пойду, поехать → я поеду, прийти → я приду. «Давай» plus the мы-form makes an invitation: «Давай пойдём в театр!» – Let's go to the theatre! To several people or politely say «Давайте»."
+      },
+      "table": [
+        [
+          "позвонить",
+          "я позвоню",
+          "мы позвоним"
+        ],
+        [
+          "сделать",
+          "я сделаю",
+          "мы сделаем"
+        ],
+        [
+          "пойти",
+          "я пойду",
+          "мы пойдём"
+        ],
+        [
+          "поехать",
+          "я поеду",
+          "мы поедем"
+        ],
+        [
+          "прийти",
+          "я приду",
+          "мы придём"
+        ],
+        [
+          "встретиться",
+          "я встречусь",
+          "мы встретимся"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Я позвоню тебе завтра.",
+          "t": {
+            "en": "I'll call you tomorrow."
+          }
+        },
+        {
+          "s": "Давай пойдём в кино в субботу!",
+          "t": {
+            "en": "Let's go to the cinema on Saturday!"
+          }
+        },
+        {
+          "s": "В июле мы поедем на море.",
+          "t": {
+            "en": "In July we're going to the seaside."
+          }
+        },
+        {
+          "s": "Ты придёшь на концерт?",
+          "t": {
+            "en": "Will you come to the concert?"
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Я ___ тебе вечером.",
+          "a": "позвоню",
+          "opts": [
+            "позвоню",
+            "позвонить",
+            "позвонил"
+          ],
+          "t": {
+            "en": "I'll call you tonight."
+          },
+          "why": {
+            "en": "future → я позвоню"
+          }
+        },
+        {
+          "s": "Давай ___ в театр!",
+          "a": "пойдём",
+          "opts": [
+            "пойдём",
+            "пойду",
+            "пойти"
+          ],
+          "t": {
+            "en": "Let's go to the theatre!"
+          },
+          "why": {
+            "en": "давай + the мы-form"
+          }
+        },
+        {
+          "s": "Ты ___ на вечеринку?",
+          "a": "придёшь",
+          "opts": [
+            "придёшь",
+            "приду",
+            "придёт"
+          ],
+          "t": {
+            "en": "Will you come to the party?"
+          },
+          "why": {
+            "en": "ты → придёшь"
+          }
+        },
+        {
+          "s": "Завтра мы ___ на дачу.",
+          "a": "поедем",
+          "opts": [
+            "поедем",
+            "поеду",
+            "поехали"
+          ],
+          "t": {
+            "en": "Tomorrow we'll go to the dacha."
+          },
+          "why": {
+            "en": "мы, future → поедем"
+          }
+        },
+        {
+          "s": "___ встретимся в шесть!",
+          "a": "Давай",
+          "opts": [
+            "Давай",
+            "Будем",
+            "Может"
+          ],
+          "t": {
+            "en": "Let's meet at six!"
+          },
+          "why": {
+            "en": "let's → давай"
+          }
+        },
+        {
+          "s": "Не волнуйся, я всё ___ сегодня.",
+          "a": "сделаю",
+          "opts": [
+            "сделаю",
+            "делаю",
+            "сделал"
+          ],
+          "t": {
+            "en": "Don't worry, I'll get it all done today."
+          },
+          "why": {
+            "en": "a result in the future → сделаю"
+          }
+        },
+        {
+          "s": "Они ___ в ресторан в пятницу.",
+          "a": "пойдут",
+          "opts": [
+            "пойдут",
+            "пойдём",
+            "пойти"
+          ],
+          "t": {
+            "en": "They'll go to a restaurant on Friday."
+          },
+          "why": {
+            "en": "они → пойдут"
+          }
+        }
+      ]
+    },
+    {
+      "id": "short_adj",
+      "title": {
+        "en": "Glad, free, busy: рад, свободен, занят"
+      },
+      "note": {
+        "en": "Some adjectives have a short form that comes after the person and describes a state: «Я рад» – I'm glad. They change for gender and number: рад, рада, рады; свободен, свободна, свободны; занят, занята, заняты; должен, должна, должны (must, have to). A man says «Я занят», a woman «Я занята». «Вы» always takes the plural: «Вы свободны в субботу?». «Рад» and «должен» are only used in the short form."
+      },
+      "table": [
+        [
+          "рад",
+          "рада",
+          "рады"
+        ],
+        [
+          "свободен",
+          "свободна",
+          "свободны"
+        ],
+        [
+          "занят",
+          "занята",
+          "заняты"
+        ],
+        [
+          "должен",
+          "должна",
+          "должны"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Я очень рад тебя видеть!",
+          "t": {
+            "en": "I'm so glad to see you!"
+          }
+        },
+        {
+          "s": "Ты свободна в субботу?",
+          "t": {
+            "en": "Are you free on Saturday?"
+          }
+        },
+        {
+          "s": "Извини, сегодня я занят.",
+          "t": {
+            "en": "Sorry, I'm busy today."
+          }
+        },
+        {
+          "s": "Мы должны забронировать столик.",
+          "t": {
+            "en": "We have to book a table."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Анна, ты ___ в субботу?",
+          "a": "свободна",
+          "opts": [
+            "свободен",
+            "свободна",
+            "свободны"
+          ],
+          "t": {
+            "en": "Anna, are you free on Saturday?"
+          },
+          "why": {
+            "en": "Анна → свободна"
+          }
+        },
+        {
+          "s": "Олег сегодня ___.",
+          "a": "занят",
+          "opts": [
+            "занят",
+            "занята",
+            "заняты"
+          ],
+          "t": {
+            "en": "Oleg is busy today."
+          },
+          "why": {
+            "en": "Олег → занят"
+          }
+        },
+        {
+          "s": "Мы очень ___ вас видеть!",
+          "a": "рады",
+          "opts": [
+            "рад",
+            "рада",
+            "рады"
+          ],
+          "t": {
+            "en": "We're very glad to see you!"
+          },
+          "why": {
+            "en": "мы → рады"
+          }
+        },
+        {
+          "s": "Вы ___ завтра вечером?",
+          "a": "свободны",
+          "opts": [
+            "свободен",
+            "свободна",
+            "свободны"
+          ],
+          "t": {
+            "en": "Are you free tomorrow evening?"
+          },
+          "why": {
+            "en": "вы → the plural form"
+          }
+        },
+        {
+          "s": "Она ___ позвонить маме.",
+          "a": "должна",
+          "opts": [
+            "должен",
+            "должна",
+            "должны"
+          ],
+          "t": {
+            "en": "She has to call her mum."
+          },
+          "why": {
+            "en": "она → должна"
+          }
+        },
+        {
+          "s": "Папа очень ___, что ты придёшь.",
+          "a": "рад",
+          "opts": [
+            "рад",
+            "рада",
+            "рады"
+          ],
+          "t": {
+            "en": "Dad is very glad you're coming."
+          },
+          "why": {
+            "en": "папа → рад"
+          }
+        },
+        {
+          "s": "Они ___ забронировать номер.",
+          "a": "должны",
+          "opts": [
+            "должен",
+            "должна",
+            "должны"
+          ],
+          "t": {
+            "en": "They have to book a room."
+          },
+          "why": {
+            "en": "они → должны"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Какие у тебя планы на выходные?",
+      "tok": [],
+      "r": "Kakie u tebya plany na vykhodnye?",
+      "alt": [],
+      "t": {
+        "en": [
+          "What are your plans for the weekend?"
+        ]
+      }
+    },
+    {
+      "s": "Давай пойдём в театр в пятницу!",
+      "tok": [],
+      "r": "Davay poydyom v teatr v pyatnitsu!",
+      "alt": [],
+      "t": {
+        "en": [
+          "Let's go to the theatre on Friday!"
+        ]
+      }
+    },
+    {
+      "s": "Извини, в пятницу я занята.",
+      "tok": [],
+      "r": "Izvini, v pyatnitsu ya zanyata.",
+      "alt": [
+        "Извини, в пятницу я занят."
+      ],
+      "t": {
+        "en": [
+          "Sorry, I'm busy on Friday."
+        ]
+      }
+    },
+    {
+      "s": "А в субботу ты свободна?",
+      "tok": [],
+      "r": "A v subbotu ty svobodna?",
+      "alt": [
+        "А в субботу ты свободен?"
+      ],
+      "t": {
+        "en": [
+          "What about Saturday – are you free?"
+        ]
+      }
+    },
+    {
+      "s": "Я позвоню тебе завтра утром.",
+      "tok": [],
+      "r": "Ya pozvonyu tebe zavtra utrom.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'll call you tomorrow morning."
+        ]
+      }
+    },
+    {
+      "s": "Спасибо за приглашение!",
+      "tok": [],
+      "r": "Spasibo za priglashenie!",
+      "alt": [],
+      "t": {
+        "en": [
+          "Thanks for the invitation!",
+          "Thank you for inviting me!"
+        ]
+      }
+    },
+    {
+      "s": "Я обязательно приду.",
+      "tok": [],
+      "r": "Ya obyazatelno pridu.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'll definitely come.",
+          "I'll be there for sure."
+        ]
+      }
+    },
+    {
+      "s": "Мы рады вас видеть!",
+      "tok": [],
+      "r": "My rady vas videt!",
+      "alt": [],
+      "t": {
+        "en": [
+          "We're glad to see you!",
+          "Nice to see you!"
+        ]
+      }
+    },
+    {
+      "s": "Я должен забронировать столик в ресторане.",
+      "tok": [],
+      "r": "Ya dolzhen zabronirovat stolik v restorane.",
+      "alt": [
+        "Я должна забронировать столик в ресторане."
+      ],
+      "t": {
+        "en": [
+          "I have to book a table at the restaurant."
+        ]
+      }
+    },
+    {
+      "s": "Может быть, поедем на море в июле?",
+      "tok": [],
+      "r": "Mozhet byt, poedem na more v iyule?",
+      "alt": [],
+      "t": {
+        "en": [
+          "How about going to the seaside in July?",
+          "Maybe we'll go to the seaside in July?"
+        ]
+      }
+    },
+    {
+      "s": "Давайте встретимся у театра в шесть.",
+      "tok": [],
+      "r": "Davayte vstretimsya u teatra v shest.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Let's meet outside the theatre at six."
+        ]
+      }
+    },
+    {
+      "s": "Хочу пригласить тебя на концерт.",
+      "tok": [],
+      "r": "Khochu priglasit tebya na kontsert.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'd like to invite you to a concert."
+        ]
+      }
+    },
+    {
+      "s": "Скоро у меня будет отпуск.",
+      "tok": [],
+      "r": "Skoro u menya budet otpusk.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'll have my holiday soon.",
+          "My vacation is coming up soon."
+        ]
+      }
+    },
+    {
+      "s": "Я ещё не знаю, какие у меня планы.",
+      "tok": [],
+      "r": "Ya eshchyo ne znayu, kakie u menya plany.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I don't know what my plans are yet."
+        ]
+      }
+    },
+    {
+      "s": "Завтра я забронирую номер в гостинице.",
+      "tok": [],
+      "r": "Zavtra ya zabroniruyu nomer v gostinitse.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Tomorrow I'll book a hotel room."
+        ]
+      }
+    },
+    {
+      "s": "Вы придёте к нам в воскресенье?",
+      "tok": [],
+      "r": "Vy pridyote k nam v voskresene?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Will you come round to ours on Sunday?",
+          "Will you visit us on Sunday?"
+        ]
+      }
+    },
+    {
+      "s": "Мы будем очень рады!",
+      "tok": [],
+      "r": "My budem ochen rady!",
+      "alt": [],
+      "t": {
+        "en": [
+          "We'd be delighted!",
+          "We'll be very glad!"
+        ]
+      }
+    },
+    {"s": "Что ты делаешь в субботу вечером?", "tok": [], "r": "Chto ty delaesh v subbotu vecherom?", "alt": [], "t": {"en": ["What are you doing on Saturday evening?"]}},
+    {"s": "Приходи к нам на новоселье!", "tok": [], "r": "Prikhodi k nam na novosele!", "alt": [], "t": {"en": ["Come to our housewarming!", "Come to our housewarming party!"]}},
+    {"s": "Спасибо, с удовольствием приду.", "tok": [], "r": "Spasibo, s udovolstviem pridu.", "alt": [], "t": {"en": ["Thanks, I'd love to come.", "Thank you, I'll come with pleasure."]}},
+    {"s": "К сожалению, в пятницу я не смогу.", "tok": [], "r": "K sozhaleniyu, v pyatnitsu ya ne smogu.", "alt": [], "t": {"en": ["Unfortunately I can't make it on Friday.", "Unfortunately, I can't on Friday."]}},
+    {"s": "Во сколько начинается спектакль?", "tok": [], "r": "Vo skolko nachinaetsya spektakl?", "alt": [], "t": {"en": ["What time does the play start?", "What time does the show begin?"]}},
+    {"s": "Давай встретимся ровно в семь у театра.", "tok": [], "r": "Davay vstretimsya rovno v sem u teatra.", "alt": [], "t": {"en": ["Let's meet at seven sharp outside the theatre.", "Let's meet at exactly seven by the theater."]}},
+    {"s": "Я заеду за тобой после работы.", "tok": [], "r": "Ya zaedu za toboy posle raboty.", "alt": [], "t": {"en": ["I'll pick you up after work."]}},
+    {"s": "Летом мой брат женится, свадьба в июне.", "tok": [], "r": "Letom moy brat zhenitsya, svadba v iyune.", "alt": [], "t": {"en": ["My brother is getting married this summer, the wedding is in June."]}},
+    {"s": "Я собираюсь поступить в университет.", "tok": [], "r": "Ya sobirayus postupit v universitet.", "alt": [], "t": {"en": ["I'm going to apply to university.", "I plan to get into university."]}},
+    {"s": "Наверное, мы поедем куда-нибудь на море.", "tok": [], "r": "Navernoe, my poedem kuda-nibud na more.", "alt": [], "t": {"en": ["We'll probably go somewhere to the seaside.", "We'll probably go to the sea somewhere."]}},
+    {"s": "Обещаю, что не опоздаю.", "tok": [], "r": "Obeshchayu, chto ne opozdayu.", "alt": [], "t": {"en": ["I promise I won't be late."]}},
+    {"s": "Договорились, до встречи в среду!", "tok": [], "r": "Dogovorilis, do vstrechi v sredu!", "alt": [], "t": {"en": ["Deal, see you on Wednesday!", "Agreed, see you Wednesday!"]}},
+    {"s": "Если успею, я тебе позвоню.", "tok": [], "r": "Esli uspeyu, ya tebe pozvonyu.", "alt": [], "t": {"en": ["If I have time, I'll call you.", "If I make it, I'll give you a call."]}},
+    {"s": "Давай созвонимся завтра и всё решим.", "tok": [], "r": "Davay sozvonimsya zavtra i vsyo reshim.", "alt": [], "t": {"en": ["Let's talk on the phone tomorrow and sort everything out."]}},
+    {"s": "Хотелось бы поужинать вдвоём.", "tok": [], "r": "Khotelos by pouzhinat vdvoyom.", "alt": [], "t": {"en": ["I'd like us to have dinner, just the two of us.", "It would be nice to have dinner together, just us two."]}},
+    {"s": "Он вряд ли придёт, он очень занят.", "tok": [], "r": "On vryad li pridyot, on ochen zanyat.", "alt": [], "t": {"en": ["He's unlikely to come, he's very busy.", "He probably won't come, he's very busy."]}},
+    {"s": "Это отличная идея!", "tok": [], "r": "Eto otlichnaya ideya!", "alt": [], "t": {"en": ["That's a great idea!"]}},
+    {"s": "Мы будем ждать вас в гости.", "tok": [], "r": "My budem zhdat vas v gosti.", "alt": [], "t": {"en": ["We'll be expecting you.", "We look forward to having you over."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "An invitation"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Алло! Привет, это Марина.",
+        "tok": [],
+        "r": "Allo! Privet, eto Marina.",
+        "t": {
+          "en": "Hello? Hi, it's Marina."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Привет, Марина! Как дела?",
+        "tok": [],
+        "r": "Privet, Marina! Kak dela?",
+        "t": {
+          "en": "Hi, Marina! How are you?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Хорошо! Слушай, какие у тебя планы на субботу?",
+        "tok": [],
+        "r": "Khorosho! Slushay, kakie u tebya plany na subbotu?",
+        "t": {
+          "en": "Good! Listen, what are your plans for Saturday?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Пока никаких. А что?",
+        "tok": [],
+        "r": "Poka nikakikh. A chto?",
+        "t": {
+          "en": "Nothing yet. Why?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "У меня есть два билета на концерт. Хочешь пойти?",
+        "tok": [],
+        "r": "U menya est dva bileta na kontsert. Khochesh poyti?",
+        "t": {
+          "en": "I've got two tickets to a concert. Do you want to go?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Конечно, с удовольствием! Спасибо за приглашение!",
+        "tok": [],
+        "r": "Konechno, s udovolstviem! Spasibo za priglashenie!",
+        "t": {
+          "en": "Of course, I'd love to! Thanks for the invitation!"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Концерт в семь. Давай встретимся у театра в шесть?",
+        "tok": [],
+        "r": "Kontsert v sem. Davay vstretimsya u teatra v shest?",
+        "t": {
+          "en": "The concert is at seven. Shall we meet outside the theatre at six?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Хорошо. А после концерта пойдём в ресторан?",
+        "tok": [],
+        "r": "Khorosho. A posle kontserta poydyom v restoran?",
+        "t": {
+          "en": "OK. And shall we go to a restaurant after the concert?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Отличная идея! Я забронирую столик.",
+        "tok": [],
+        "r": "Otlichnaya ideya! Ya zabroniruyu stolik.",
+        "t": {
+          "en": "Great idea! I'll book a table."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Отлично! Я позвоню тебе в субботу утром.",
+        "tok": [],
+        "r": "Otlichno! Ya pozvonyu tebe v subbotu utrom.",
+        "t": {
+          "en": "Great! I'll call you on Saturday morning."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Where does Marina invite the pet?"
+        },
+        "opts": {
+          "en": [
+            "to the theatre",
+            "to a concert",
+            "to a restaurant"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "When do they meet?"
+        },
+        "opts": {
+          "en": [
+            "at six",
+            "at seven",
+            "at eight"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "Who will book a table?"
+        },
+        "opts": {
+          "en": [
+            "the pet",
+            "nobody",
+            "Marina"
+          ]
+        },
+        "a": 2
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "No plans"},
+    "lines": [
+      {"who": "text", "s": "Аня позвонила Оле: – Привет! Какие у тебя планы на субботу?", "tok": [], "r": "Anya pozvonila Ole: – Privet! Kakie u tebya plany na subbotu?", "t": {"en": "Anya called Olya: \"Hi! What are your plans for Saturday?\""}},
+      {"who": "text", "s": "– Ой, в субботу не могу: мы с братом идём на фестиваль.", "tok": [], "r": "– Oy, v subbotu ne mogu: my s bratom idyom na festival.", "t": {"en": "\"Oh, I can't on Saturday: my brother and I are going to a festival.\""}},
+      {"who": "text", "s": "– А в воскресенье? – В воскресенье новоселье у тёти.", "tok": [], "r": "– A v voskresene? – V voskresene novosele u tyoti.", "t": {"en": "\"And on Sunday?\" \"On Sunday my aunt's having a housewarming.\""}},
+      {"who": "text", "s": "– Хорошо, созвонимся!", "tok": [], "r": "– Khorosho, sozvonimsya!", "t": {"en": "\"OK, let's talk later!\""}},
+      {"who": "text", "s": "В субботу Аня поехала на фестиваль одна.", "tok": [], "r": "V subbotu Anya poekhala na festival odna.", "t": {"en": "On Saturday Anya went to the festival on her own."}},
+      {"who": "text", "s": "Музыка, люди, шашлык… А кто это рядом? Оля с братом!", "tok": [], "r": "Muzyka, lyudi, shashlyk… A kto eto ryadom? Olya s bratom!", "t": {"en": "Music, people, kebabs… And who's that nearby? Olya and her brother!"}},
+      {"who": "text", "s": "– Оля! Ты здесь? – Аня! Ты тоже здесь?", "tok": [], "r": "– Olya! Ty zdes? – Anya! Ty tozhe zdes?", "t": {"en": "\"Olya! You're here?\" \"Anya! You're here too?\""}},
+      {"who": "text", "s": "Они весь вечер танцевали вместе.", "tok": [], "r": "Oni ves vecher tantsevali vmeste.", "t": {"en": "They danced together all evening."}},
+      {"who": "text", "s": "А потом брат Оли пригласил Аню в кино.", "tok": [], "r": "A potom brat Oli priglasil Anyu v kino.", "t": {"en": "And then Olya's brother invited Anya to the cinema."}},
+      {"who": "text", "s": "– С удовольствием! – сказала Аня. – В воскресенье у меня никаких планов!", "tok": [], "r": "– S udovolstviem! – skazala Anya. – V voskresene u menya nikakikh planov!", "t": {"en": "\"I'd love to!\" said Anya. \"I have no plans on Sunday!\""}}
+    ],
+    "questions": [
+      {"q": {"en": "Why couldn't Olya meet on Saturday?"}, "opts": {"en": ["She was ill", "She was going to a festival", "She was at work"]}, "a": 1},
+      {"q": {"en": "Who invited Anya to the cinema?"}, "opts": {"en": ["Olya", "Olya's brother", "Anya's brother"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u20s1", "words": ["plany", "sobiratsya", "budushchiy", "mechta", "nadeyatsya", "navernoe", "mozhet_byt", "tochno", "vryad_li", "obyazatelno", "skoro", "poslezavtra", "dolzhen", "obeshchat", "khotelos_by", "postupit", "universitet", "zakonchit", "opozdat", "nikakoy"], "grammar": ["perf_future"]},
+    {"key": "u20s2", "words": ["priglasit", "priglashenie", "predlozhit", "ideya", "s_udovolstviem", "k_sozhaleniyu", "otkazatsya", "prinyat", "rad", "svoboden", "osvoboditsya", "kuda_nibud", "kontsert", "teatr", "spektakl", "festival", "zabronirovat", "smoch"], "grammar": ["short_adj"]},
+    {"key": "u20s3", "words": ["vstretitsya", "pozvonit", "sozvonitsya", "vo_skolko", "rovno", "poranshe", "popozzhe", "uspet", "zaekhat", "priyti", "prikhodit", "dogovorilis", "do_vstrechi", "uvidimsya", "poluchitsya"], "grammar": []},
+    {"key": "u20s4", "words": ["svadba", "zhenitsya", "vyyti_zamuzh", "yubiley", "novosele", "otprazdnovat", "podarit", "ugoshchat", "uzhinat", "perenochevat", "vdvoyom", "pouzhinat"], "grammar": []}
+  ]
+}

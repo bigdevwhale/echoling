@@ -1,0 +1,943 @@
+{
+  "id": "u30",
+  "level": "B1",
+  "place": "museum",
+  "title": {
+    "en": "Stories, films and books",
+    "ru": "Истории, фильмы и книги"
+  },
+  "words": [
+    {"id": "der_roman", "w": "der Roman", "r": "", "k": "", "g": "m", "t": {"en": ["novel"], "ru": ["роман"]}, "pic": "novel_book"},
+    {"id": "der_krimi", "w": "der Krimi", "r": "", "k": "", "g": "m", "t": {"en": ["crime novel", "detective story"], "ru": ["детектив"]}, "pic": ""},
+    {"id": "das_maerchen", "w": "das Märchen", "r": "", "k": "", "g": "n", "t": {"en": ["fairy tale"], "ru": ["сказка"]}, "pic": "fairy_tale_book"},
+    {"id": "der_held", "w": "der Held", "r": "", "k": "", "g": "m", "t": {"en": ["hero"], "ru": ["герой"]}, "pic": ""},
+    {"id": "der_autor", "w": "der Autor", "r": "", "k": "", "g": "m", "t": {"en": ["author", "writer"], "ru": ["автор", "писатель"]}, "pic": ""},
+    {"id": "der_schauspieler", "w": "der Schauspieler", "r": "", "k": "", "g": "m", "t": {"en": ["actor"], "ru": ["актёр"]}, "pic": "actor"},
+    {"id": "die_hauptrolle", "w": "die Hauptrolle", "r": "", "k": "", "g": "f", "t": {"en": ["leading role"], "ru": ["главная роль"]}, "pic": ""},
+    {"id": "die_handlung", "w": "die Handlung", "r": "", "k": "", "g": "f", "t": {"en": ["plot"], "ru": ["сюжет"]}, "pic": ""},
+    {"id": "der_anfang", "w": "der Anfang", "r": "", "k": "", "g": "m", "t": {"en": ["beginning", "start"], "ru": ["начало"]}, "pic": ""},
+    {"id": "der_prinz", "w": "der Prinz", "r": "", "k": "", "g": "m", "t": {"en": ["prince"], "ru": ["принц", "царевич"]}, "pic": "prince"},
+    {"id": "der_junge", "w": "der Junge", "r": "", "k": "", "g": "m", "t": {"en": ["boy"], "ru": ["мальчик"]}, "pic": "boy"},
+    {"id": "der_mensch", "w": "der Mensch", "r": "", "k": "", "g": "m", "t": {"en": ["human being", "person"], "ru": ["человек"]}, "pic": ""},
+    {"id": "spannend", "w": "spannend", "r": "", "k": "", "g": "", "t": {"en": ["exciting", "gripping"], "ru": ["захватывающий", "интересный"]}, "pic": ""},
+    {"id": "lustig", "w": "lustig", "r": "", "k": "", "g": "", "t": {"en": ["funny"], "ru": ["смешной", "весёлый"]}, "pic": ""},
+    {"id": "beruehmt", "w": "berühmt", "r": "", "k": "", "g": "", "t": {"en": ["famous"], "ru": ["знаменитый", "известный"]}, "pic": "", "f": ["berühmtesten"]},
+    {"id": "handeln", "w": "handeln (von)", "r": "", "k": "", "g": "", "t": {"en": ["to be about (a book, a film)"], "ru": ["рассказывать (о)", "быть (о чём-то)"]}, "pic": ""},
+    {"id": "vorlesen", "w": "vorlesen", "r": "", "k": "", "g": "", "t": {"en": ["to read aloud"], "ru": ["читать вслух"]}, "pic": "", "f": ["vorgelesen"]},
+    {"id": "sterben", "w": "sterben", "r": "", "k": "", "g": "", "t": {"en": ["to die"], "ru": ["умирать"]}, "pic": "", "f": ["stirbt"]},
+    {"id": "die_sage", "w": "die Sage", "r": "", "k": "", "g": "f", "t": {"en": ["legend"], "ru": ["сказание", "предание"]}, "pic": ""},
+    {"id": "die_legende", "w": "die Legende", "r": "", "k": "", "g": "f", "t": {"en": ["legend"], "ru": ["легенда"]}, "pic": ""},
+    {"id": "die_fabel", "w": "die Fabel", "r": "", "k": "", "g": "f", "t": {"en": ["fable"], "ru": ["басня"]}, "pic": ""},
+    {"id": "das_hoerbuch", "w": "das Hörbuch", "r": "", "k": "", "g": "n", "t": {"en": ["audiobook"], "ru": ["аудиокнига"]}, "pic": "audiobook"},
+    {"id": "das_e_book", "w": "das E-Book", "r": "", "k": "", "g": "n", "t": {"en": ["e-book"], "ru": ["электронная книга"]}, "pic": "e_book"},
+    {"id": "die_fortsetzung", "w": "die Fortsetzung", "r": "", "k": "", "g": "f", "t": {"en": ["sequel", "continuation"], "ru": ["продолжение"]}, "pic": ""},
+    {"id": "die_verfilmung", "w": "die Verfilmung", "r": "", "k": "", "g": "f", "t": {"en": ["film adaptation"], "ru": ["экранизация"]}, "pic": ""},
+    {"id": "der_spielfilm", "w": "der Spielfilm", "r": "", "k": "", "g": "m", "t": {"en": ["feature film"], "ru": ["художественный фильм"]}, "pic": ""},
+    {"id": "der_dokumentarfilm", "w": "der Dokumentarfilm", "r": "", "k": "", "g": "m", "t": {"en": ["documentary"], "ru": ["документальный фильм"]}, "pic": "documentary"},
+    {"id": "der_zeichentrickfilm", "w": "der Zeichentrickfilm", "r": "", "k": "", "g": "m", "t": {"en": ["cartoon", "animated film"], "ru": ["мультфильм"]}, "pic": "cartoon"},
+    {"id": "der_thriller", "w": "der Thriller", "r": "", "k": "", "g": "m", "t": {"en": ["thriller"], "ru": ["триллер"]}, "pic": ""},
+    {"id": "der_horrorfilm", "w": "der Horrorfilm", "r": "", "k": "", "g": "m", "t": {"en": ["horror film"], "ru": ["фильм ужасов"]}, "pic": "horror_film"},
+    {"id": "der_liebesfilm", "w": "der Liebesfilm", "r": "", "k": "", "g": "m", "t": {"en": ["romantic film"], "ru": ["фильм о любви", "мелодрама"]}, "pic": ""},
+    {"id": "der_science_fiction_film", "w": "der Science-Fiction-Film", "r": "", "k": "", "g": "m", "t": {"en": ["science fiction film"], "ru": ["научно-фантастический фильм"]}, "pic": ""},
+    {"id": "der_fantasyroman", "w": "der Fantasyroman", "r": "", "k": "", "g": "m", "t": {"en": ["fantasy novel"], "ru": ["фэнтези-роман"]}, "pic": ""},
+    {"id": "die_schauspielerin", "w": "die Schauspielerin", "r": "", "k": "", "g": "f", "t": {"en": ["actress"], "ru": ["актриса"]}, "pic": "actor"},
+    {"id": "der_darsteller", "w": "der Darsteller", "r": "", "k": "", "g": "m", "t": {"en": ["actor", "performer"], "ru": ["исполнитель роли"]}, "pic": "actor"},
+    {"id": "die_nebenrolle", "w": "die Nebenrolle", "r": "", "k": "", "g": "f", "t": {"en": ["supporting role"], "ru": ["роль второго плана"]}, "pic": ""},
+    {"id": "der_boesewicht", "w": "der Bösewicht", "r": "", "k": "", "g": "m", "t": {"en": ["villain"], "ru": ["злодей"]}, "pic": ""},
+    {"id": "die_hexe", "w": "die Hexe", "r": "", "k": "", "g": "f", "t": {"en": ["witch"], "ru": ["ведьма"]}, "pic": "witch"},
+    {"id": "der_zauberer", "w": "der Zauberer", "r": "", "k": "", "g": "m", "t": {"en": ["wizard", "magician"], "ru": ["волшебник", "колдун"]}, "pic": "wizard"},
+    {"id": "der_drache", "w": "der Drache", "r": "", "k": "", "g": "m", "t": {"en": ["dragon"], "ru": ["дракон"]}, "pic": "dragon"},
+    {"id": "der_koenig", "w": "der König", "r": "", "k": "", "g": "m", "t": {"en": ["king"], "ru": ["король"]}, "pic": "king"},
+    {"id": "die_koenigin", "w": "die Königin", "r": "", "k": "", "g": "f", "t": {"en": ["queen"], "ru": ["королева"]}, "pic": "queen"},
+    {"id": "die_prinzessin", "w": "die Prinzessin", "r": "", "k": "", "g": "f", "t": {"en": ["princess"], "ru": ["принцесса"]}, "pic": "princess"},
+    {"id": "der_schatz", "w": "der Schatz", "r": "", "k": "", "g": "m", "t": {"en": ["treasure"], "ru": ["сокровище"]}, "pic": "treasure_chest"},
+    {"id": "das_geheimnis", "w": "das Geheimnis", "r": "", "k": "", "g": "n", "t": {"en": ["secret", "mystery"], "ru": ["тайна", "секрет"]}, "pic": ""},
+    {"id": "der_moerder", "w": "der Mörder", "r": "", "k": "", "g": "m", "t": {"en": ["murderer"], "ru": ["убийца"]}, "pic": ""},
+    {"id": "der_kommissar", "w": "der Kommissar", "r": "", "k": "", "g": "m", "t": {"en": ["detective inspector"], "ru": ["комиссар", "инспектор полиции"]}, "pic": "detective"},
+    {"id": "das_verbrechen", "w": "das Verbrechen", "r": "", "k": "", "g": "n", "t": {"en": ["crime"], "ru": ["преступление"]}, "pic": ""},
+    {"id": "die_spannung", "w": "die Spannung", "r": "", "k": "", "g": "f", "t": {"en": ["suspense", "tension"], "ru": ["напряжение", "интрига"]}, "pic": ""},
+    {"id": "die_szene", "w": "die Szene", "r": "", "k": "", "g": "f", "t": {"en": ["scene"], "ru": ["сцена"]}, "pic": ""},
+    {"id": "das_happy_end", "w": "das Happy End", "r": "", "k": "", "g": "n", "t": {"en": ["happy ending"], "ru": ["счастливый конец"]}, "pic": ""},
+    {"id": "der_kritiker", "w": "der Kritiker", "r": "", "k": "", "g": "m", "t": {"en": ["critic"], "ru": ["критик"]}, "pic": ""},
+    {"id": "der_untertitel", "w": "der Untertitel", "r": "", "k": "", "g": "m", "t": {"en": ["subtitle"], "ru": ["субтитры"]}, "pic": ""},
+    {"id": "die_originalfassung", "w": "die Originalfassung", "r": "", "k": "", "g": "f", "t": {"en": ["original version"], "ru": ["оригинальная версия"]}, "pic": ""},
+    {"id": "die_synchronisation", "w": "die Synchronisation", "r": "", "k": "", "g": "f", "t": {"en": ["dubbing"], "ru": ["дубляж"]}, "pic": ""},
+    {"id": "die_premiere", "w": "die Premiere", "r": "", "k": "", "g": "f", "t": {"en": ["premiere"], "ru": ["премьера"]}, "pic": "premiere_carpet"},
+    {"id": "das_publikum", "w": "das Publikum", "r": "", "k": "", "g": "n", "t": {"en": ["audience"], "ru": ["публика", "зрители"]}, "pic": ""},
+    {"id": "die_buecherei", "w": "die Bücherei", "r": "", "k": "", "g": "f", "t": {"en": ["public library"], "ru": ["библиотека"]}, "pic": ""},
+    {"id": "die_buchhandlung", "w": "die Buchhandlung", "r": "", "k": "", "g": "f", "t": {"en": ["bookshop"], "ru": ["книжный магазин"]}, "pic": "bookshop"},
+    {"id": "sich_abspielen", "w": "sich abspielen", "r": "", "k": "", "g": "", "t": {"en": ["to take place", "to unfold"], "ru": ["разыгрываться", "происходить"]}, "pic": ""},
+    {"id": "drehen", "w": "drehen", "r": "", "k": "", "g": "", "t": {"en": ["to shoot (a film)"], "ru": ["снимать (фильм)"]}, "pic": "", "f": ["gedreht"]},
+    {"id": "verfilmen", "w": "verfilmen", "r": "", "k": "", "g": "", "t": {"en": ["to adapt for the screen"], "ru": ["экранизировать"]}, "pic": ""},
+    {"id": "zaubern", "w": "zaubern", "r": "", "k": "", "g": "", "t": {"en": ["to do magic"], "ru": ["колдовать"]}, "pic": ""},
+    {"id": "verzaubern", "w": "verzaubern", "r": "", "k": "", "g": "", "t": {"en": ["to enchant", "to put a spell on"], "ru": ["заколдовать", "очаровать"]}, "pic": ""},
+    {"id": "besiegen", "w": "besiegen", "r": "", "k": "", "g": "", "t": {"en": ["to defeat"], "ru": ["победить"]}, "pic": ""},
+    {"id": "entfuehren", "w": "entführen", "r": "", "k": "", "g": "", "t": {"en": ["to kidnap"], "ru": ["похитить"]}, "pic": ""},
+    {"id": "ermorden", "w": "ermorden", "r": "", "k": "", "g": "", "t": {"en": ["to murder"], "ru": ["убить"]}, "pic": ""},
+    {"id": "aufklaeren", "w": "aufklären", "r": "", "k": "", "g": "", "t": {"en": ["to solve", "to clear up"], "ru": ["раскрыть", "распутать"]}, "pic": "", "f": ["aufzuklären"]},
+    {"id": "verraten", "w": "verraten", "r": "", "k": "", "g": "", "t": {"en": ["to give away", "to betray"], "ru": ["выдать", "раскрыть", "предать"]}, "pic": "", "f": ["verrät"]},
+    {"id": "ausleihen", "w": "ausleihen", "r": "", "k": "", "g": "", "t": {"en": ["to borrow"], "ru": ["брать почитать", "брать на время"]}, "pic": "borrow", "f": ["leihe"]},
+    {"id": "verschlingen", "w": "verschlingen", "r": "", "k": "", "g": "", "t": {"en": ["to devour (a book)"], "ru": ["проглотить (книгу)"]}, "pic": "", "f": ["verschlungen"]},
+    {"id": "unterhaltsam", "w": "unterhaltsam", "r": "", "k": "", "g": "", "t": {"en": ["entertaining"], "ru": ["развлекательный", "занимательный"]}, "pic": ""},
+    {"id": "gruselig", "w": "gruselig", "r": "", "k": "", "g": "", "t": {"en": ["creepy", "scary"], "ru": ["жуткий", "страшный"]}, "pic": ""},
+    {"id": "ueberraschend", "w": "überraschend", "r": "", "k": "", "g": "", "t": {"en": ["surprising"], "ru": ["неожиданный"]}, "pic": ""},
+    {"id": "vorhersehbar", "w": "vorhersehbar", "r": "", "k": "", "g": "", "t": {"en": ["predictable"], "ru": ["предсказуемый"]}, "pic": ""},
+    {"id": "bewegend", "w": "bewegend", "r": "", "k": "", "g": "", "t": {"en": ["moving"], "ru": ["трогательный"]}, "pic": ""},
+    {"id": "sehenswert", "w": "sehenswert", "r": "", "k": "", "g": "", "t": {"en": ["worth seeing"], "ru": ["стоящий", "заслуживающий внимания"]}, "pic": ""},
+    {"id": "lesenswert", "w": "lesenswert", "r": "", "k": "", "g": "", "t": {"en": ["worth reading"], "ru": ["стоит прочитать"]}, "pic": ""},
+    {"id": "es_war_einmal", "w": "es war einmal", "r": "", "k": "", "g": "", "t": {"en": ["once upon a time"], "ru": ["жил-был", "давным-давно"]}, "pic": ""},
+    {"id": "und_wenn_sie_nicht_gestorben_sind", "w": "und wenn sie nicht gestorben sind", "r": "", "k": "", "g": "", "t": {"en": ["and they lived happily ever after"], "ru": ["и жили они долго и счастливо"]}, "pic": ""},
+    {"id": "das_drehbuch", "w": "das Drehbuch", "r": "", "k": "", "g": "n", "t": {"en": ["screenplay", "script"], "ru": ["сценарий"]}, "pic": ""},
+    {"id": "der_trailer", "w": "der Trailer", "r": "", "k": "", "g": "m", "t": {"en": ["trailer"], "ru": ["трейлер"]}, "pic": ""},
+    {"id": "die_filmmusik", "w": "die Filmmusik", "r": "", "k": "", "g": "f", "t": {"en": ["film score", "soundtrack"], "ru": ["музыка к фильму"]}, "pic": ""},
+    {"id": "die_auszeichnung", "w": "die Auszeichnung", "r": "", "k": "", "g": "f", "t": {"en": ["award"], "ru": ["награда"]}, "pic": ""},
+    {"id": "preisgekroent", "w": "preisgekrönt", "r": "", "k": "", "g": "", "t": {"en": ["award-winning"], "ru": ["удостоенный награды"]}, "pic": ""},
+    {"id": "das_filmfestival", "w": "das Filmfestival", "r": "", "k": "", "g": "n", "t": {"en": ["film festival"], "ru": ["кинофестиваль"]}, "pic": ""},
+    {"id": "die_vorstellung", "w": "die Vorstellung", "r": "", "k": "", "g": "f", "t": {"en": ["showing", "performance"], "ru": ["сеанс", "спектакль"]}, "pic": ""},
+    {"id": "der_hoehepunkt", "w": "der Höhepunkt", "r": "", "k": "", "g": "m", "t": {"en": ["climax", "highlight"], "ru": ["кульминация"]}, "pic": ""},
+    {"id": "die_wendung", "w": "die Wendung", "r": "", "k": "", "g": "f", "t": {"en": ["twist", "turn"], "ru": ["поворот (сюжета)"]}, "pic": ""},
+    {"id": "sich_ausdenken", "w": "sich ausdenken", "r": "", "k": "", "g": "", "t": {"en": ["to make up", "to invent"], "ru": ["придумать"]}, "pic": ""},
+    {"id": "die_staffel", "w": "die Staffel", "r": "", "k": "", "g": "f", "t": {"en": ["season (of a series)"], "ru": ["сезон"]}, "pic": "four_seasons"},
+    {"id": "der_streamingdienst", "w": "der Streamingdienst", "r": "", "k": "", "g": "m", "t": {"en": ["streaming service"], "ru": ["стриминговый сервис"]}, "pic": ""},
+    {"id": "der_schauplatz", "w": "der Schauplatz", "r": "", "k": "", "g": "m", "t": {"en": ["setting", "scene"], "ru": ["место действия"]}, "pic": ""},
+    {"id": "die_gutenachtgeschichte", "w": "die Gutenachtgeschichte", "r": "", "k": "", "g": "f", "t": {"en": ["bedtime story"], "ru": ["сказка на ночь"]}, "pic": ""},
+    {"id": "die_leseratte", "w": "die Leseratte", "r": "", "k": "", "g": "f", "t": {"en": ["bookworm"], "ru": ["книжный червь", "любитель чтения"]}, "pic": "bookworm"},
+    {"id": "das_taschenbuch", "w": "das Taschenbuch", "r": "", "k": "", "g": "n", "t": {"en": ["paperback"], "ru": ["книга в мягкой обложке"]}, "pic": "book"},
+    {"id": "das_lesezeichen", "w": "das Lesezeichen", "r": "", "k": "", "g": "n", "t": {"en": ["bookmark"], "ru": ["закладка"]}, "pic": "bookmark"},
+    {"id": "der_klappentext", "w": "der Klappentext", "r": "", "k": "", "g": "m", "t": {"en": ["blurb"], "ru": ["аннотация на обложке"]}, "pic": ""},
+    {"id": "blaettern", "w": "blättern", "r": "", "k": "", "g": "", "t": {"en": ["to leaf through"], "ru": ["листать"]}, "pic": ""},
+    {"id": "am_stueck_schauen", "w": "am Stück schauen", "r": "", "k": "", "g": "", "t": {"en": ["to binge-watch"], "ru": ["смотреть запоем"]}, "pic": ""},
+    {"id": "regie_fuehren", "w": "Regie führen", "r": "", "k": "", "g": "", "t": {"en": ["to direct"], "ru": ["быть режиссёром", "ставить"]}, "pic": ""},
+    {"id": "der_cliffhanger", "w": "der Cliffhanger", "r": "", "k": "", "g": "m", "t": {"en": ["cliffhanger"], "ru": ["клиффхэнгер", "обрыв на самом интересном месте"]}, "pic": ""},
+    {"id": "die_episode", "w": "die Episode", "r": "", "k": "", "g": "f", "t": {"en": ["episode"], "ru": ["эпизод"]}, "pic": ""},
+    {"id": "der_ich_erzaehler", "w": "der Ich-Erzähler", "r": "", "k": "", "g": "m", "t": {"en": ["first-person narrator"], "ru": ["повествование от первого лица", "рассказчик-герой"]}, "pic": ""},
+    {"id": "der_buecherwurm", "w": "der Bücherwurm", "r": "", "k": "", "g": "m", "t": {"en": ["bookworm"], "ru": ["книжный червь"]}, "pic": "bookworm"},
+    {"id": "die_maerchenfigur", "w": "die Märchenfigur", "r": "", "k": "", "g": "f", "t": {"en": ["fairy-tale character"], "ru": ["сказочный персонаж"]}, "pic": ""},
+    {"id": "worum", "w": "worum", "r": "", "k": "", "g": "", "t": {"en": ["what about"], "ru": ["о чём (worum geht es – о чём речь)"]}, "pic": ""},
+    {"id": "bose", "w": "böse", "r": "", "k": "", "g": "", "t": {"en": ["evil, wicked", "angry"], "ru": ["злой"]}, "pic": ""},
+    {"id": "arm_armer", "w": "arm, ärmer", "r": "", "k": "", "g": "", "t": {"en": ["poor"], "ru": ["бедный"]}, "pic": "", "f": ["armen", "armer", "ärmer", "ärmeren"]},
+    {"id": "die_zwanzigerjahre", "w": "die Zwanzigerjahre", "r": "", "k": "", "g": "", "t": {"en": ["the twenties"], "ru": ["двадцатые годы"]}, "pic": "", "f": ["zwanzigerjahre"]},
+    {"id": "der_museumsladen", "w": "der Museumsladen", "r": "", "k": "", "g": "", "t": {"en": ["museum shop"], "ru": ["музейный магазин"]}, "pic": "", "f": ["museumsladen"]},
+    {"id": "der_taeter", "w": "der Täter", "r": "", "k": "", "g": "m", "t": {"en": ["perpetrator"], "ru": ["преступник", "виновник"]}, "pic": ""},
+    {"id": "retten", "w": "retten", "r": "", "k": "", "g": "", "t": {"en": ["to save", "to rescue"], "ru": ["спасать"]}, "pic": "", "f": ["rettet"]},
+    {"id": "die_hauptfigur", "w": "die Hauptfigur", "r": "", "k": "", "g": "f", "t": {"en": ["main character"], "ru": ["главный герой", "главный персонаж"]}, "pic": ""},
+    {"id": "diskutieren", "w": "diskutieren", "r": "", "k": "", "g": "", "t": {"en": ["to discuss", "to debate"], "ru": ["обсуждать", "спорить"]}, "pic": "", "f": ["diskutiert"]}
+  ],
+  "grammar": [
+    {
+      "id": "bevor_nachdem_waehrend",
+      "title": {
+        "en": "Before, while, after: bevor, während, nachdem",
+        "ru": "До, во время, после: bevor, während, nachdem"
+      },
+      "note": {
+        "en": "These three words start clauses with the verb at the end. bevor = before, während = while (at the same time), nachdem = after. With nachdem the clause is one step further in the past: if the main clause is in the present, use the Perfekt after nachdem; if the main clause is in the past, use the Plusquamperfekt: Nachdem er das Buch gelesen hatte, sah er den Film.",
+        "ru": "Эти три слова вводят придаточные с глаголом в конце. bevor – «перед тем как», während – «пока, в то время как» (одновременно), nachdem – «после того как». С nachdem придаточное стоит на шаг дальше в прошлом: если главное предложение в настоящем, после nachdem нужен Perfekt; если в прошедшем – Plusquamperfekt: Nachdem er das Buch gelesen hatte, sah er den Film."
+      },
+      "table": [
+        [
+          "bevor",
+          "Bevor der Film beginnt, kaufen wir Popcorn."
+        ],
+        [
+          "während",
+          "Während er liest, hört er Musik."
+        ],
+        [
+          "nachdem",
+          "Nachdem er das Buch gelesen hatte, sah er den Film."
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Bevor ich schlafe, lese ich immer ein paar Seiten.",
+          "t": {
+            "en": "Before I go to sleep, I always read a few pages.",
+            "ru": "Перед сном я всегда читаю несколько страниц."
+          }
+        },
+        {
+          "s": "Während der Film lief, hat niemand gesprochen.",
+          "t": {
+            "en": "While the film was on, nobody spoke.",
+            "ru": "Пока шёл фильм, все молчали."
+          }
+        },
+        {
+          "s": "Nachdem die Prinzessin den Frosch geküsst hatte, wurde er ein Prinz.",
+          "t": {
+            "en": "After the princess had kissed the frog, he turned into a prince.",
+            "ru": "После того как принцесса поцеловала лягушонка, он превратился в принца."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "___ ich ins Bett gehe, lese ich noch ein Kapitel.",
+          "a": "Bevor",
+          "opts": [
+            "Bevor",
+            "Nachdem",
+            "Während"
+          ],
+          "t": {
+            "en": "Before I go to bed, I read one more chapter.",
+            "ru": "Перед тем как лечь спать, я читаю ещё одну главу."
+          },
+          "why": {
+            "en": "first reading, then bed → bevor",
+            "ru": "сначала чтение, потом сон → bevor"
+          }
+        },
+        {
+          "s": "___ er das Buch gelesen hatte, sah er den Film.",
+          "a": "Nachdem",
+          "opts": [
+            "Nachdem",
+            "Bevor",
+            "Während"
+          ],
+          "t": {
+            "en": "After he had read the book, he watched the film.",
+            "ru": "Прочитав книгу, он посмотрел фильм."
+          },
+          "why": {
+            "en": "Plusquamperfekt in the clause → nachdem",
+            "ru": "Plusquamperfekt в придаточном → nachdem"
+          }
+        },
+        {
+          "s": "___ der Film lief, aß sie Popcorn.",
+          "a": "Während",
+          "opts": [
+            "Während",
+            "Nachdem",
+            "Bevor"
+          ],
+          "t": {
+            "en": "While the film was on, she ate popcorn.",
+            "ru": "Пока шёл фильм, она ела попкорн."
+          },
+          "why": {
+            "en": "at the same time → während",
+            "ru": "одновременно → während"
+          }
+        },
+        {
+          "s": "Nachdem wir gegessen ___, gingen wir ins Kino.",
+          "a": "hatten",
+          "opts": [
+            "hatten",
+            "haben",
+            "waren"
+          ],
+          "t": {
+            "en": "After we had eaten, we went to the cinema.",
+            "ru": "Поужинав, мы пошли в кино."
+          },
+          "why": {
+            "en": "main clause in the past → nachdem + Plusquamperfekt",
+            "ru": "главное в прошедшем → nachdem + Plusquamperfekt"
+          }
+        },
+        {
+          "s": "Nachdem der Held aufgewacht ___, suchte er den Prinzen.",
+          "a": "war",
+          "opts": [
+            "war",
+            "hatte",
+            "ist"
+          ],
+          "t": {
+            "en": "After the hero had woken up, he looked for the prince.",
+            "ru": "Проснувшись, герой отправился искать принца."
+          },
+          "why": {
+            "en": "aufwachen → sein → war",
+            "ru": "aufwachen → sein → war"
+          }
+        },
+        {
+          "s": "Lies das Buch, ___ du den Film siehst!",
+          "a": "bevor",
+          "opts": [
+            "bevor",
+            "nachdem",
+            "während"
+          ],
+          "t": {
+            "en": "Read the book before you see the film!",
+            "ru": "Прочитай книгу, прежде чем смотреть фильм!"
+          },
+          "why": {
+            "en": "first the book → bevor",
+            "ru": "сначала книга → bevor"
+          }
+        },
+        {
+          "s": "Nachdem ich das Buch gelesen habe, ___ ich den Film.",
+          "a": "sehe",
+          "opts": [
+            "sehe",
+            "sah",
+            "hatte gesehen"
+          ],
+          "t": {
+            "en": "Once I've read the book, I'll watch the film.",
+            "ru": "Когда дочитаю книгу, посмотрю фильм."
+          },
+          "why": {
+            "en": "nachdem + Perfekt → main clause in the present",
+            "ru": "nachdem + Perfekt → главное в настоящем"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n_deklination",
+      "title": {
+        "en": "The n-declension: den Helden, dem Jungen",
+        "ru": "n-склонение: den Helden, dem Jungen"
+      },
+      "note": {
+        "en": "A group of masculine nouns adds -n or -en in every case except the nominative singular. Mostly these are people and animals ending in -e (der Junge, der Kollege, der Kunde) plus some others: der Mensch, der Held, der Prinz, der Student, der Nachbar. Herr becomes Herrn. Careful: not all people words belong here – der Autor and der Lehrer are normal.",
+        "ru": "Группа существительных мужского рода получает -n или -en во всех падежах, кроме именительного единственного числа. Чаще всего это люди и животные на -e (der Junge, der Kollege, der Kunde) и ещё несколько слов: der Mensch, der Held, der Prinz, der Student, der Nachbar. Herr превращается в Herrn. Осторожно: не все слова про людей сюда входят – der Autor и der Lehrer склоняются обычно."
+      },
+      "table": [
+        [
+          "Nom",
+          "der Held",
+          "der Junge"
+        ],
+        [
+          "Akk",
+          "den Helden",
+          "den Jungen"
+        ],
+        [
+          "Dat",
+          "dem Helden",
+          "dem Jungen"
+        ],
+        [
+          "Gen",
+          "des Helden",
+          "des Jungen"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Am Ende rettet die Prinzessin den Helden.",
+          "t": {
+            "en": "In the end the princess saves the hero.",
+            "ru": "В конце принцесса спасает героя."
+          }
+        },
+        {
+          "s": "Ich habe dem Jungen ein Buch geschenkt.",
+          "t": {
+            "en": "I gave the boy a book.",
+            "ru": "Я подарил мальчику книгу."
+          }
+        },
+        {
+          "s": "Der Roman erzählt die Geschichte eines jungen Menschen.",
+          "t": {
+            "en": "The novel tells the story of a young person.",
+            "ru": "Роман рассказывает историю молодого человека."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Die Prinzessin liebt den ___.",
+          "a": "Prinzen",
+          "opts": [
+            "Prinzen",
+            "Prinz",
+            "Prinze"
+          ],
+          "t": {
+            "en": "The princess loves the prince.",
+            "ru": "Принцесса любит принца."
+          },
+          "why": {
+            "en": "accusative → den Prinzen",
+            "ru": "винительный → den Prinzen"
+          }
+        },
+        {
+          "s": "Ich gebe dem ___ einen Apfel.",
+          "a": "Jungen",
+          "opts": [
+            "Jungen",
+            "Junge",
+            "Junges"
+          ],
+          "t": {
+            "en": "I give the boy an apple.",
+            "ru": "Я даю мальчику яблоко."
+          },
+          "why": {
+            "en": "dative → dem Jungen",
+            "ru": "дательный → dem Jungen"
+          }
+        },
+        {
+          "s": "Der Film handelt von einem ___ ohne Namen.",
+          "a": "Helden",
+          "opts": [
+            "Helden",
+            "Held",
+            "Heldes"
+          ],
+          "t": {
+            "en": "The film is about a hero with no name.",
+            "ru": "Фильм о безымянном герое."
+          },
+          "why": {
+            "en": "von + dative → einem Helden",
+            "ru": "von + дательный → einem Helden"
+          }
+        },
+        {
+          "s": "Das ist das Pferd des ___.",
+          "a": "Prinzen",
+          "opts": [
+            "Prinzen",
+            "Prinz",
+            "Prinzes"
+          ],
+          "t": {
+            "en": "That's the prince's horse.",
+            "ru": "Это конь принца."
+          },
+          "why": {
+            "en": "genitive → des Prinzen",
+            "ru": "родительный → des Prinzen"
+          }
+        },
+        {
+          "s": "Hast du schon mit ___ Müller gesprochen?",
+          "a": "Herrn",
+          "opts": [
+            "Herrn",
+            "Herr",
+            "Herren"
+          ],
+          "t": {
+            "en": "Have you spoken to Mr Müller yet?",
+            "ru": "Ты уже поговорил с господином Мюллером?"
+          },
+          "why": {
+            "en": "Herr → mit Herrn",
+            "ru": "Herr → mit Herrn"
+          }
+        },
+        {
+          "s": "Kennst du unseren neuen ___?",
+          "a": "Kollegen",
+          "opts": [
+            "Kollegen",
+            "Kollege",
+            "Kollegem"
+          ],
+          "t": {
+            "en": "Do you know our new colleague?",
+            "ru": "Ты знаешь нашего нового коллегу?"
+          },
+          "why": {
+            "en": "accusative → den Kollegen",
+            "ru": "винительный → den Kollegen"
+          }
+        },
+        {
+          "s": "Jeder ___ braucht Freunde.",
+          "a": "Mensch",
+          "opts": [
+            "Mensch",
+            "Menschen",
+            "Menschs"
+          ],
+          "t": {
+            "en": "Everyone needs friends.",
+            "ru": "Каждому человеку нужны друзья."
+          },
+          "why": {
+            "en": "nominative singular → no ending",
+            "ru": "именительный, ед. ч. → без окончания"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Mein Opa hat mir jeden Abend Märchen vorgelesen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "My grandpa read me fairy tales every evening."
+        ],
+        "ru": [
+          "Дедушка каждый вечер читал мне сказки."
+        ]
+      }
+    },
+    {
+      "s": "Der Roman handelt von einem Jungen, der allein in Berlin lebt.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The novel is about a boy who lives alone in Berlin."
+        ],
+        "ru": [
+          "Роман о мальчике, который один живёт в Берлине."
+        ]
+      }
+    },
+    {
+      "s": "Kannst du mir einen spannenden Krimi empfehlen?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Can you recommend a gripping crime novel?"
+        ],
+        "ru": [
+          "Посоветуешь захватывающий детектив?"
+        ]
+      }
+    },
+    {
+      "s": "Am Anfang ist der Film ein bisschen langweilig.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The film is a bit boring at the beginning."
+        ],
+        "ru": [
+          "Вначале фильм немного скучный."
+        ]
+      }
+    },
+    {
+      "s": "Das Ende des Buches hat mich sehr überrascht.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The ending of the book really surprised me."
+        ],
+        "ru": [
+          "Конец книги меня очень удивил."
+        ]
+      }
+    },
+    {
+      "s": "Der Schauspieler in der Hauptrolle ist sehr berühmt.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The actor in the leading role is very famous."
+        ],
+        "ru": [
+          "Актёр в главной роли очень знаменит."
+        ]
+      }
+    },
+    {
+      "s": "Die Handlung ist kompliziert, aber sehr spannend.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The plot is complicated but very exciting."
+        ],
+        "ru": [
+          "Сюжет запутанный, но очень увлекательный."
+        ]
+      }
+    },
+    {
+      "s": "Wer ist eigentlich der Autor dieses Romans?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Who actually wrote this novel?"
+        ],
+        "ru": [
+          "А кто автор этого романа?"
+        ]
+      }
+    },
+    {
+      "s": "Am Ende stirbt der Held, und ich musste weinen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "At the end the hero dies, and I cried."
+        ],
+        "ru": [
+          "В конце герой умирает – я не смогла сдержать слёз.",
+          "В конце герой умирает, и я заплакал."
+        ]
+      }
+    },
+    {
+      "s": "Bevor ich den Film sehe, möchte ich das Buch lesen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Before I see the film, I want to read the book."
+        ],
+        "ru": [
+          "Прежде чем смотреть фильм, хочу прочитать книгу."
+        ]
+      }
+    },
+    {
+      "s": "Nachdem wir den Film gesehen hatten, haben wir lange diskutiert.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "After we'd seen the film, we talked about it for a long time."
+        ],
+        "ru": [
+          "После фильма мы долго его обсуждали."
+        ]
+      }
+    },
+    {
+      "s": "Der Film war so lustig, dass wir die ganze Zeit gelacht haben.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The film was so funny that we laughed the whole time."
+        ],
+        "ru": [
+          "Фильм был такой смешной, что мы хохотали без остановки."
+        ]
+      }
+    },
+    {
+      "s": "Es war einmal ein armer Prinz, der in einem alten Schloss wohnte.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Once upon a time there was a poor prince who lived in an old castle."
+        ],
+        "ru": [
+          "Жил-был бедный принц, и жил он в старом замке."
+        ]
+      }
+    },
+    {
+      "s": "Erzähl mir die Geschichte noch einmal von Anfang an!",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Tell me the story again from the beginning!"
+        ],
+        "ru": [
+          "Расскажи мне эту историю ещё раз с самого начала!"
+        ]
+      }
+    },
+    {
+      "s": "In diesem Film spielt ein berühmter Schauspieler aus Österreich.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "A famous Austrian actor is in this film."
+        ],
+        "ru": [
+          "В этом фильме играет знаменитый австрийский актёр."
+        ]
+      }
+    },
+    {
+      "s": "Ich lese lieber Romane als Krimis.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I prefer reading novels to crime stories."
+        ],
+        "ru": [
+          "Романы я читаю охотнее, чем детективы."
+        ]
+      }
+    },
+    {
+      "s": "Jeder Mensch hat seine eigene Geschichte.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Everyone has their own story."
+        ],
+        "ru": [
+          "У каждого человека своя история."
+        ]
+      }
+    },
+    {"s": "Der Film spielt im Berlin der Zwanzigerjahre.", "tok": [], "r": "", "alt": [], "t": {"en": ["The film is set in 1920s Berlin."], "ru": ["Действие фильма происходит в Берлине двадцатых годов."]}},
+    {"s": "Hast du die Verfilmung schon gesehen, oder nur das Buch gelesen?", "tok": [], "r": "", "alt": [], "t": {"en": ["Have you seen the film adaptation yet, or only read the book?"], "ru": ["Ты уже видел экранизацию или только читал книгу?"]}},
+    {"s": "Das Buch war viel besser als der Film.", "tok": [], "r": "", "alt": [], "t": {"en": ["The book was much better than the film."], "ru": ["Книга была гораздо лучше фильма."]}},
+    {"s": "Verrate mir bitte nicht das Ende!", "tok": [], "r": "", "alt": [], "t": {"en": ["Please don't tell me the ending!"], "ru": ["Только не рассказывай мне, чем всё кончится!"]}},
+    {"s": "Ich habe den Roman an einem Wochenende verschlungen.", "tok": [], "r": "", "alt": [], "t": {"en": ["I devoured the novel in one weekend."], "ru": ["Я проглотил этот роман за одни выходные."]}},
+    {"s": "Am Schluss besiegt der Held den Drachen und rettet die Prinzessin.", "tok": [], "r": "", "alt": [], "t": {"en": ["In the end the hero defeats the dragon and rescues the princess."], "ru": ["В конце герой побеждает дракона и спасает принцессу."]}},
+    {"s": "Es war einmal ein König, der drei Töchter hatte.", "tok": [], "r": "", "alt": [], "t": {"en": ["Once upon a time there was a king who had three daughters."], "ru": ["Жил-был король, и было у него три дочери."]}},
+    {"s": "Ich schaue Filme am liebsten in der Originalfassung mit Untertiteln.", "tok": [], "r": "", "alt": [], "t": {"en": ["I prefer watching films in the original version with subtitles."], "ru": ["Я больше всего люблю смотреть фильмы в оригинале с субтитрами."]}},
+    {"s": "Der Kommissar braucht nur zwei Tage, um den Fall aufzuklären.", "tok": [], "r": "", "alt": [], "t": {"en": ["The inspector needs only two days to solve the case."], "ru": ["Комиссару нужно всего два дня, чтобы раскрыть дело."]}},
+    {"s": "Die Handlung war leider sehr vorhersehbar.", "tok": [], "r": "", "alt": [], "t": {"en": ["Unfortunately the plot was very predictable."], "ru": ["К сожалению, сюжет был очень предсказуемым."]}},
+    {"s": "Wer hat bei diesem Film Regie geführt?", "tok": [], "r": "", "alt": [], "t": {"en": ["Who directed this film?"], "ru": ["Кто снял этот фильм?"]}},
+    {"s": "In dieser Szene musste ich fast weinen, so bewegend war sie.", "tok": [], "r": "", "alt": [], "t": {"en": ["I almost cried in that scene, it was so moving."], "ru": ["На этой сцене я чуть не расплакался, настолько она трогательная."]}},
+    {"s": "Ich leihe mir jede Woche zwei Bücher in der Bücherei aus.", "tok": [], "r": "", "alt": [], "t": {"en": ["Every week I borrow two books from the library."], "ru": ["Каждую неделю я беру в библиотеке две книги."]}},
+    {"s": "Den ersten Teil fand ich super, aber die Fortsetzung war langweilig.", "tok": [], "r": "", "alt": [], "t": {"en": ["I thought the first part was great, but the sequel was boring."], "ru": ["Первая часть мне очень понравилась, а продолжение было скучным."]}},
+    {"s": "Im Auto höre ich gern Hörbücher.", "tok": [], "r": "", "alt": [], "t": {"en": ["I like listening to audiobooks in the car."], "ru": ["В машине я люблю слушать аудиокниги."]}},
+    {"s": "Die Kritiker waren begeistert, aber das Publikum nicht.", "tok": [], "r": "", "alt": [], "t": {"en": ["The critics were thrilled, but the audience wasn't."], "ru": ["Критики были в восторге, а публика нет."]}},
+    {"s": "Kinder lieben gruselige Geschichten über Hexen und Zauberer.", "tok": [], "r": "", "alt": [], "t": {"en": ["Children love creepy stories about witches and wizards."], "ru": ["Дети обожают страшные истории про ведьм и волшебников."]}},
+    {"s": "Der Film wurde in einem alten Schloss in Bayern gedreht.", "tok": [], "r": "", "alt": [], "t": {"en": ["The film was shot in an old castle in Bavaria."], "ru": ["Фильм снимали в старинном замке в Баварии."]}},
+    {"s": "Die Hauptfigur ist eine junge Ärztin, die ein Geheimnis hat.", "tok": [], "r": "", "alt": [], "t": {"en": ["The main character is a young doctor who has a secret."], "ru": ["Главная героиня – молодая врач, у которой есть тайна."]}},
+    {"s": "Bis zur letzten Seite wusste ich nicht, wer der Täter war.", "tok": [], "r": "", "alt": [], "t": {"en": ["Until the last page I didn't know who the culprit was."], "ru": ["До последней страницы я не знал, кто преступник."]}},
+    {"s": "Diese Serie ist wirklich sehenswert.", "tok": [], "r": "", "alt": [], "t": {"en": ["This series is really worth watching."], "ru": ["Этот сериал действительно стоит посмотреть."]}},
+    {"s": "Gestern war die Premiere, und alle Schauspieler waren da.", "tok": [], "r": "", "alt": [], "t": {"en": ["The premiere was yesterday, and all the actors were there."], "ru": ["Вчера была премьера, и все актёры пришли."]}},
+    {"s": "Was für Bücher liest du am liebsten?", "tok": [], "r": "", "alt": [], "t": {"en": ["What kind of books do you like reading best?"], "ru": ["Какие книги ты любишь читать больше всего?"]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "The fairy-tale exhibition",
+      "ru": "Выставка сказок"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Hier sehen Sie unsere Ausstellung über deutsche Märchen.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Here you can see our exhibition on German fairy tales.",
+          "ru": "Здесь наша выставка, посвящённая немецким сказкам."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Oh, „Hänsel und Gretel“! Das hat mir meine Mutter oft vorgelesen.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Oh, 'Hansel and Gretel'! My mother often read that to me.",
+          "ru": "О, «Гензель и Гретель»! Мама мне часто её читала."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Es ist eins der berühmtesten deutschen Märchen.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "It's one of the most famous German fairy tales.",
+          "ru": "Это одна из самых известных немецких сказок."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Worum geht es da noch mal genau?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "What's it about again, exactly?",
+          "ru": "Напомните, о чём она?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Zwei Kinder verlaufen sich im Wald und finden ein Haus aus Lebkuchen.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Two children get lost in the forest and find a house made of gingerbread.",
+          "ru": "Двое детей заблудились в лесу и нашли пряничный домик."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Ach ja, und dort wohnt eine böse Hexe!",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Oh yes, and a wicked witch lives there!",
+          "ru": "Ах да, а там живёт злая ведьма!"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Genau. Sie will den Jungen essen, aber am Ende ist Gretel die Heldin.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Exactly. She wants to eat the boy, but in the end Gretel is the heroine.",
+          "ru": "Именно. Она хочет съесть мальчика, но в конце героиней становится Гретель."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Stimmt! Das Ende fand ich als Kind besonders spannend.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "That's right! As a child I found the ending especially exciting.",
+          "ru": "Точно! В детстве концовка казалась мне самой захватывающей."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Wussten Sie, dass viele Märchen früher viel grausamer waren?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Did you know that many fairy tales used to be much crueller?",
+          "ru": "А вы знаете, что раньше многие сказки были гораздо страшнее?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Wirklich? Das wusste ich nicht.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Really? I didn't know that.",
+          "ru": "Правда? Впервые слышу."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Ja. Erst später hat man die Geschichten für Kinder netter gemacht.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Yes. Only later were the stories made gentler for children.",
+          "ru": "Да. Лишь потом истории смягчили для детей."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Interessant! Kann man hier auch Bücher kaufen?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Interesting! Can you buy books here too?",
+          "ru": "Интересно! А здесь можно купить книги?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Ja, im Museumsladen gleich neben dem Ausgang.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Yes, in the museum shop right next to the exit.",
+          "ru": "Да, в музейном магазине у самого выхода."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What do the children find in the forest?",
+          "ru": "Что дети находят в лесу?"
+        },
+        "opts": {
+          "en": [
+            "a gingerbread house",
+            "a castle",
+            "a prince"
+          ],
+          "ru": [
+            "пряничный домик",
+            "замок",
+            "принца"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "Who is the heroine at the end?",
+          "ru": "Кто становится героиней в конце?"
+        },
+        "opts": {
+          "en": [
+            "Gretel",
+            "the witch",
+            "the mother"
+          ],
+          "ru": [
+            "Гретель",
+            "ведьма",
+            "мама"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "A new ending", "ru": "Новый конец"},
+    "names": ["Mias"],
+    "lines": [
+      {"who": "text", "s": "Jeden Abend liest Opa Fritz seiner Enkelin Mia eine Gutenachtgeschichte vor.", "tok": [], "r": "", "t": {"en": "Every evening Grandpa Fritz reads his granddaughter Mia a bedtime story.", "ru": "Каждый вечер дедушка Фриц читает внучке Мии сказку на ночь."}},
+      {"who": "text", "s": "Gestern las er ein Märchen über einen Drachen, eine Prinzessin und einen Prinzen.", "tok": [], "r": "", "t": {"en": "Yesterday he read a fairy tale about a dragon, a princess and a prince.", "ru": "Вчера он читал сказку про дракона, принцессу и принца."}},
+      {"who": "text", "s": "„Es war einmal ein König, der hatte eine schöne Tochter …“", "tok": [], "r": "", "t": {"en": "\"Once upon a time there was a king who had a beautiful daughter…\"", "ru": "«Жил-был король, и была у него прекрасная дочь…»"}},
+      {"who": "text", "s": "Ein böser Drache entführte die Prinzessin, und ein junger Held sollte sie retten.", "tok": [], "r": "", "t": {"en": "An evil dragon kidnapped the princess, and a young hero was supposed to save her.", "ru": "Злой дракон похитил принцессу, и спасти её должен был юный герой."}},
+      {"who": "text", "s": "Aber Mia war nicht zufrieden: „Warum muss die Prinzessin immer warten?“", "tok": [], "r": "", "t": {"en": "But Mia wasn't happy: \"Why does the princess always have to wait?\"", "ru": "Но Мия была недовольна: «Почему принцесса всегда должна ждать?»"}},
+      {"who": "text", "s": "„Dann erzähl du die Geschichte“, sagte Opa.", "tok": [], "r": "", "t": {"en": "\"Then you tell the story,\" said Grandpa.", "ru": "«Тогда рассказывай ты», – сказал дедушка."}},
+      {"who": "text", "s": "In Mias Geschichte besiegt die Prinzessin den Drachen allein und rettet den Prinzen.", "tok": [], "r": "", "t": {"en": "In Mia's story the princess defeats the dragon on her own and saves the prince.", "ru": "В сказке Мии принцесса сама побеждает дракона и спасает принца."}},
+      {"who": "text", "s": "Danach werden die Prinzessin und der Drache Freunde.", "tok": [], "r": "", "t": {"en": "After that the princess and the dragon become friends.", "ru": "А потом принцесса и дракон становятся друзьями."}},
+      {"who": "text", "s": "Opa lachte: „Das ist eine Wendung! Und wenn sie nicht gestorben sind …“", "tok": [], "r": "", "t": {"en": "Grandpa laughed: \"What a twist! And if they haven't died…\"", "ru": "Дедушка засмеялся: «Вот это поворот! И если они не умерли…»"}},
+      {"who": "text", "s": "„… dann leben sie noch heute“, sagte Mia und machte die Augen zu.", "tok": [], "r": "", "t": {"en": "\"…then they're still alive today,\" said Mia and closed her eyes.", "ru": "«…то живут и поныне», – сказала Мия и закрыла глаза."}}
+    ],
+    "questions": [
+      {"q": {"en": "What didn't Mia like about the fairy tale?", "ru": "Что Мии не понравилось в сказке?"}, "opts": {"en": ["The dragon was too scary", "The princess always has to wait", "It was too long"], "ru": ["Дракон был слишком страшным", "Принцесса всегда ждёт", "Сказка была слишком длинной"]}, "a": 1},
+      {"q": {"en": "What happens in Mia's story?", "ru": "Что происходит в сказке Мии?"}, "opts": {"en": ["The prince saves the princess", "The princess defeats the dragon", "The king dies"], "ru": ["Принц спасает принцессу", "Принцесса побеждает дракона", "Король умирает"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u30s1", "words": ["der_spielfilm", "der_dokumentarfilm", "der_zeichentrickfilm", "der_thriller", "der_horrorfilm", "der_liebesfilm", "der_science_fiction_film", "der_schauspieler", "die_schauspielerin", "der_darsteller", "die_hauptrolle", "die_nebenrolle", "die_szene", "drehen", "regie_fuehren", "das_drehbuch", "der_trailer", "die_filmmusik", "der_untertitel", "die_originalfassung", "die_synchronisation", "das_publikum", "die_vorstellung", "die_staffel", "die_episode", "der_streamingdienst", "am_stueck_schauen", "der_museumsladen", "diskutieren"], "grammar": []},
+    {"key": "u30s2", "words": ["der_roman", "der_krimi", "der_fantasyroman", "das_maerchen", "die_sage", "die_legende", "die_fabel", "der_autor", "das_hoerbuch", "das_e_book", "das_taschenbuch", "das_lesezeichen", "der_klappentext", "blaettern", "verschlingen", "die_leseratte", "der_buecherwurm", "die_buecherei", "die_buchhandlung", "ausleihen", "vorlesen", "die_gutenachtgeschichte", "die_fortsetzung", "die_verfilmung", "verfilmen"], "grammar": []},
+    {"key": "u30s3", "words": ["es_war_einmal", "und_wenn_sie_nicht_gestorben_sind", "der_anfang", "das_happy_end", "die_handlung", "handeln", "sich_abspielen", "der_schauplatz", "die_spannung", "der_hoehepunkt", "die_wendung", "der_cliffhanger", "der_ich_erzaehler", "sich_ausdenken", "das_geheimnis", "verraten", "worum"], "grammar": ["bevor_nachdem_waehrend"]},
+    {"key": "u30s4", "words": ["der_held", "der_boesewicht", "der_mensch", "der_junge", "der_prinz", "die_prinzessin", "der_koenig", "die_koenigin", "die_hexe", "der_zauberer", "der_drache", "die_maerchenfigur", "der_schatz", "zaubern", "verzaubern", "besiegen", "entfuehren", "sterben", "der_moerder", "ermorden", "das_verbrechen", "der_kommissar", "aufklaeren", "bose"], "grammar": ["n_deklination"]},
+    {"key": "u30s5", "words": ["der_kritiker", "spannend", "lustig", "beruehmt", "unterhaltsam", "gruselig", "ueberraschend", "vorhersehbar", "bewegend", "sehenswert", "lesenswert", "die_auszeichnung", "preisgekroent", "die_premiere", "das_filmfestival", "arm_armer", "die_zwanzigerjahre", "der_taeter", "retten", "die_hauptfigur"], "grammar": []}
+  ]
+}

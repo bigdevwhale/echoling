@@ -1,0 +1,191 @@
+{
+  "id": "u5",
+  "level": "A1",
+  "place": "post",
+  "title": {"en": "Where is it?", "ru": "Где это?"},
+  "words": [
+    {"id": "ucheguk", "w": "우체국", "r": "ucheguk", "k": "", "g": "", "t": {"en": ["post office"], "ru": ["почта", "почтовое отделение"]}, "pic": "post_office"},
+    {"id": "eunhaeng", "w": "은행", "r": "eunhaeng", "k": "", "g": "", "t": {"en": ["bank"], "ru": ["банк"]}, "pic": "bank"},
+    {"id": "hwajangsil", "w": "화장실", "r": "hwajangsil", "k": "", "g": "", "t": {"en": ["toilet", "restroom", "bathroom"], "ru": ["туалет"]}, "pic": "toilet"},
+    {"id": "byeongwon", "w": "병원", "r": "byeongwon", "k": "", "g": "", "t": {"en": ["hospital", "clinic"], "ru": ["больница", "поликлиника"]}, "pic": "hospital"},
+    {"id": "hakgyo", "w": "학교", "r": "hakgyo", "k": "", "g": "", "t": {"en": ["school"], "ru": ["школа"]}, "pic": "school"},
+    {"id": "eodi", "w": "어디", "r": "eodi", "k": "", "g": "", "t": {"en": ["where"], "ru": ["где", "куда"]}, "pic": ""},
+    {"id": "jeogi", "w": "저기", "r": "jeogi", "k": "", "g": "", "t": {"en": ["over there", "there"], "ru": ["вон там", "там"]}, "pic": ""},
+    {"id": "oreunjjok", "w": "오른쪽", "r": "oreunjjok", "k": "", "g": "", "t": {"en": ["right", "the right side"], "ru": ["справа", "правая сторона", "направо"]}, "pic": ""},
+    {"id": "oenjjok", "w": "왼쪽", "r": "oenjjok", "k": "", "g": "", "t": {"en": ["left", "the left side"], "ru": ["слева", "левая сторона", "налево"]}, "pic": ""},
+    {"id": "ap", "w": "앞", "r": "ap", "k": "", "g": "", "t": {"en": ["front", "in front of"], "ru": ["перед", "впереди"]}, "pic": ""},
+    {"id": "pyeonji", "w": "편지", "r": "pyeonji", "k": "", "g": "", "t": {"en": ["letter"], "ru": ["письмо"]}, "pic": "letter"},
+    {"id": "upyo", "w": "우표", "r": "upyo", "k": "", "g": "", "t": {"en": ["stamp", "postage stamp"], "ru": ["марка", "почтовая марка"]}, "pic": "stamp"},
+    {"id": "sangja", "w": "상자", "r": "sangja", "k": "", "g": "", "t": {"en": ["box", "parcel"], "ru": ["коробка", "посылка"]}, "pic": "box"},
+    {"id": "jang", "w": "장", "r": "jang", "k": "", "g": "", "t": {"en": ["sheet (counter for stamps, tickets)", "sheet"], "ru": ["лист (счётное слово для марок, билетов)", "штука"]}, "pic": "sheet"},
+    {"id": "gada", "w": "가다", "r": "gada", "k": "", "g": "", "t": {"en": ["to go"], "ru": ["идти", "ехать"]}, "pic": "", "f": ["간", "갈", "갈게요", "갈까요", "갈래요", "갔는데", "갔더니", "갔던", "갔어요", "갔을"]},
+    {"id": "oda", "w": "오다", "r": "oda", "k": "", "g": "", "t": {"en": ["to come"], "ru": ["приходить", "прийти"]}, "pic": "", "f": ["온", "온다고", "올", "와서", "와야", "와요", "왔는데", "왔다", "왔습니다", "왔어요", "왔을"]},
+    {"id": "bonaeda", "w": "보내다", "r": "bonaeda", "k": "", "g": "", "t": {"en": ["to send"], "ru": ["отправлять", "посылать"]}, "pic": "to_send"},
+    {"id": "gyohoe", "w": "교회", "r": "gyohoe", "k": "", "g": "", "t": {"en": ["church"], "ru": ["церковь"]}, "pic": "church"},
+    {"id": "daesagwan", "w": "대사관", "r": "daesagwan", "k": "", "g": "", "t": {"en": ["embassy"], "ru": ["посольство"]}, "pic": "embassy"},
+    {"id": "sicheong", "w": "시청", "r": "sicheong", "k": "", "g": "", "t": {"en": ["city hall"], "ru": ["мэрия"]}, "pic": "town_hall"},
+    {"id": "gwangjang", "w": "광장", "r": "gwangjang", "k": "", "g": "", "t": {"en": ["square (in a town)"], "ru": ["площадь"]}, "pic": ""},
+    {"id": "geori", "w": "거리", "r": "geori", "k": "", "g": "", "t": {"en": ["street"], "ru": ["улица"]}, "pic": "street"},
+    {"id": "mit", "w": "밑", "r": "mit", "k": "", "g": "", "t": {"en": ["under", "bottom"], "ru": ["под", "низ"]}, "pic": ""},
+    {"id": "an_inside", "w": "안", "r": "an", "k": "", "g": "", "t": {"en": ["inside"], "ru": ["внутри"]}, "pic": ""},
+    {"id": "ppareuda", "w": "빠르다", "r": "ppareuda", "k": "", "g": "", "t": {"en": ["to be fast"], "ru": ["быстрый"]}, "pic": "", "f": ["빠른"]},
+    {"id": "neurida", "w": "느리다", "r": "neurida", "k": "", "g": "", "t": {"en": ["to be slow"], "ru": ["медленный"]}, "pic": ""},
+    {"id": "hanggongpyeon", "w": "항공편", "r": "hanggongpyeon", "k": "", "g": "", "t": {"en": ["airmail", "by air"], "ru": ["авиапочта", "самолётом"]}, "pic": ""},
+    {"id": "eolmana", "w": "얼마나", "r": "eolmana", "k": "", "g": "", "t": {"en": ["how (much, long)"], "ru": ["сколько", "как долго"]}, "pic": ""},
+    {"id": "eotteoke", "w": "어떻게", "r": "eotteoke", "k": "", "g": "", "t": {"en": ["how"], "ru": ["как"]}, "pic": ""},
+    {"id": "deureogada", "w": "들어가다", "r": "deureogada", "k": "", "g": "", "t": {"en": ["to go in", "to enter"], "ru": ["входить"]}, "pic": ""},
+    {"id": "nagada", "w": "나가다", "r": "nagada", "k": "", "g": "", "t": {"en": ["to go out", "to leave"], "ru": ["выходить"]}, "pic": ""},
+    {"id": "ellibeiteo", "w": "엘리베이터", "r": "ellibeiteo", "k": "", "g": "", "t": {"en": ["elevator", "lift"], "ru": ["лифт"]}, "pic": "lift"},
+    {"id": "jul", "w": "줄", "r": "jul", "k": "", "g": "", "t": {"en": ["line", "queue"], "ru": ["очередь"]}, "pic": "queue"},
+    {"id": "beonhopyo", "w": "번호표", "r": "beonhopyo", "k": "", "g": "", "t": {"en": ["number ticket (for a queue)"], "ru": ["талон (в очереди)"]}, "pic": ""},
+    {"id": "changgu", "w": "창구", "r": "changgu", "k": "", "g": "", "t": {"en": ["counter", "service window"], "ru": ["окошко", "стойка"]}, "pic": ""},
+    {"id": "syupeo", "w": "슈퍼", "r": "syupeo", "k": "", "g": "", "t": {"en": ["grocery store", "corner shop"], "ru": ["магазин продуктов"]}, "pic": "grocery_store"},
+    {"id": "seongdang", "w": "성당", "r": "seongdang", "k": "", "g": "", "t": {"en": ["Catholic church", "cathedral"], "ru": ["католическая церковь", "собор"]}, "pic": "cathedral"},
+    {"id": "jeol", "w": "절", "r": "jeol", "k": "", "g": "", "t": {"en": ["Buddhist temple"], "ru": ["буддийский храм"]}, "pic": "buddhist_temple"},
+    {"id": "gung", "w": "궁", "r": "gung", "k": "", "g": "", "t": {"en": ["palace"], "ru": ["дворец"]}, "pic": "palace"},
+    {"id": "bunsu", "w": "분수", "r": "bunsu", "k": "", "g": "", "t": {"en": ["fountain"], "ru": ["фонтан"]}, "pic": "fountain"},
+    {"id": "bonaeneun_saram", "w": "보내는 사람", "r": "bonaeneun saram", "k": "", "g": "", "t": {"en": ["sender"], "ru": ["отправитель"]}, "pic": ""},
+    {"id": "banneun_saram", "w": "받는 사람", "r": "banneun saram", "k": "", "g": "", "t": {"en": ["recipient", "addressee"], "ru": ["получатель"]}, "pic": ""},
+    {"id": "ppareunupyeon", "w": "빠른우편", "r": "ppareunupyeon", "k": "", "g": "", "t": {"en": ["express mail"], "ru": ["срочная почта"]}, "pic": ""},
+    {"id": "uchetong", "w": "우체통", "r": "uchetong", "k": "", "g": "", "t": {"en": ["postbox", "mailbox"], "ru": ["почтовый ящик"]}, "pic": "letterbox"},
+    {"id": "teipeu", "w": "테이프", "r": "teipeu", "k": "", "g": "", "t": {"en": ["tape", "sticky tape"], "ru": ["скотч", "клейкая лента"]}, "pic": "tape"},
+    {"id": "jikjin", "w": "직진", "r": "jikjin", "k": "", "g": "", "t": {"en": ["going straight ahead"], "ru": ["прямо (движение прямо)"]}, "pic": ""},
+    {"id": "anjjok", "w": "안쪽", "r": "anjjok", "k": "", "g": "", "t": {"en": ["inner side", "further in"], "ru": ["внутренняя сторона", "в глубине"]}, "pic": ""},
+    {"id": "bakkat", "w": "바깥", "r": "bakkat", "k": "", "g": "", "t": {"en": ["outside", "the outdoors"], "ru": ["снаружи", "улица"]}, "pic": ""},
+    {"id": "eseukeolleiteo", "w": "에스컬레이터", "r": "eseukeolleiteo", "k": "", "g": "", "t": {"en": ["escalator"], "ru": ["эскалатор"]}, "pic": "escalator"},
+    {"id": "jeongyukjeom", "w": "정육점", "r": "jeongyukjeom", "k": "", "g": "", "t": {"en": ["butcher's"], "ru": ["мясная лавка"]}, "pic": "butcher"},
+    {"id": "mungujeom", "w": "문구점", "r": "mungujeom", "k": "", "g": "", "t": {"en": ["stationery shop"], "ru": ["канцелярский магазин"]}, "pic": ""},
+    {"id": "angyeongjeom", "w": "안경점", "r": "angyeongjeom", "k": "", "g": "", "t": {"en": ["optician's"], "ru": ["магазин оптики"]}, "pic": "optician"},
+    {"id": "dongsang", "w": "동상", "r": "dongsang", "k": "", "g": "", "t": {"en": ["statue"], "ru": ["памятник", "статуя"]}, "pic": "statue"},
+    {"id": "maeul", "w": "마을", "r": "maeul", "k": "", "g": "", "t": {"en": ["village"], "ru": ["деревня", "посёлок"]}, "pic": "village"},
+    {"id": "ollagada", "w": "올라가다", "r": "ollagada", "k": "", "g": "", "t": {"en": ["to go up"], "ru": ["подниматься"]}, "pic": ""},
+    {"id": "naeryeogada", "w": "내려가다", "r": "naeryeogada", "k": "", "g": "", "t": {"en": ["to go down"], "ru": ["спускаться"]}, "pic": ""},
+    {"id": "jipbaewon", "w": "집배원", "r": "jipbaewon", "k": "", "g": "", "t": {"en": ["postman", "mail carrier"], "ru": ["почтальон"]}, "pic": "postman"},
+    {"id": "upyeonyogeum", "w": "우편요금", "r": "upyeonyogeum", "k": "", "g": "", "t": {"en": ["postage"], "ru": ["стоимость пересылки", "почтовый сбор"]}, "pic": ""},
+    {"id": "pyeonjibongtu", "w": "편지봉투", "r": "pyeonjibongtu", "k": "", "g": "", "t": {"en": ["envelope"], "ru": ["конверт"]}, "pic": "envelope"}
+  ],
+  "grammar": [
+    {
+      "id": "e_iseoyo",
+      "title": {"en": "Where things are: 에 있어요", "ru": "Где находится: 에 있어요"},
+      "note": {
+        "en": "To say where something is, add 에 (\"at, in\") to the place and finish with 있어요: 은행은 저기에 있어요 – \"The bank is over there.\" Ask with 어디에 있어요? – \"Where is it?\" With 여기, 저기 and 어디 people often drop 에: 저기 있어요.",
+        "ru": "Чтобы сказать, где что находится, к месту добавляют 에 («в, на, у») и заканчивают глаголом 있어요: 은행은 저기에 있어요 – «Банк вон там». Спрашивают так: 어디에 있어요? – «Где это?» После 여기, 저기 и 어디 частицу 에 часто опускают: 저기 있어요."
+      },
+      "examples": [
+        {"s": "우체국은 어디에 있어요?", "t": {"en": "Where is the post office?", "ru": "Где находится почта?"}},
+        {"s": "은행은 저기에 있어요.", "t": {"en": "The bank is over there.", "ru": "Банк вон там."}},
+        {"s": "화장실은 오른쪽에 있어요.", "t": {"en": "The toilet is on the right.", "ru": "Туалет справа."}}
+      ],
+      "drills": [
+        {"s": "은행은 여기___ 있어요.", "a": "에", "opts": ["에", "를", "는"], "t": {"en": "The bank is here.", "ru": "Банк здесь."}, "why": {"en": "Place + 에 + 있어요", "ru": "Место + 에 + 있어요"}},
+        {"s": "화장실이 ___에 있어요?", "a": "어디", "opts": ["어디", "뭐", "누구"], "t": {"en": "Where is the toilet?", "ru": "Где туалет?"}, "why": {"en": "어디 = where", "ru": "어디 – где"}},
+        {"s": "병원은 왼쪽___ 있어요.", "a": "에", "opts": ["에", "를", "는"], "t": {"en": "The hospital is on the left.", "ru": "Больница слева."}, "why": {"en": "Place + 에 + 있어요", "ru": "Место + 에 + 있어요"}},
+        {"s": "우체국은 학교 앞___ 있어요.", "a": "에", "opts": ["에", "을", "이"], "t": {"en": "The post office is in front of the school.", "ru": "Почта перед школой."}, "why": {"en": "학교 앞에 = in front of the school", "ru": "학교 앞에 – перед школой"}},
+        {"s": "학교는 ___에 있어요. (over there)", "a": "저기", "opts": ["저기", "여기", "어디"], "t": {"en": "The school is over there.", "ru": "Школа вон там."}, "why": {"en": "저기 = over there", "ru": "저기 – вон там"}},
+        {"s": "엄마는 집___ 있어요.", "a": "에", "opts": ["에", "를", "가"], "t": {"en": "Mum is at home.", "ru": "Мама дома."}, "why": {"en": "Place + 에 + 있어요", "ru": "Место + 에 + 있어요"}},
+        {"s": "우체국은 오른쪽에 ___.", "a": "있어요", "opts": ["있어요", "이에요", "주세요"], "t": {"en": "The post office is on the right.", "ru": "Почта справа."}, "why": {"en": "Location → 있어요", "ru": "Местонахождение → 있어요"}}
+      ]
+    },
+    {
+      "id": "e_eseo",
+      "title": {"en": "Going to and doing at: 에 / 에서", "ru": "Куда и где: 에 / 에서"},
+      "note": {
+        "en": "With 가요 (go) and 와요 (come), 에 marks where you go: 우체국에 가요 – \"I'm going to the post office.\" When you do something at a place, use 에서: 우체국에서 편지를 보내요 – \"I send a letter at the post office.\" Note the forms: 가다 → 가요, 오다 → 와요, 보내다 → 보내요.",
+        "ru": "С глаголами 가요 («иду, еду») и 와요 («прихожу») частица 에 показывает направление: 우체국에 가요 – «Я иду на почту». Если в каком-то месте что-то делают, нужна частица 에서: 우체국에서 편지를 보내요 – «Я отправляю письмо на почте». Запомните формы: 가다 → 가요, 오다 → 와요, 보내다 → 보내요."
+      },
+      "table": [["가다", "가요"], ["오다", "와요"], ["보내다", "보내요"]],
+      "examples": [
+        {"s": "우체국에 가요.", "t": {"en": "I'm going to the post office.", "ru": "Я иду на почту."}},
+        {"s": "우체국에서 편지를 보내요.", "t": {"en": "I send letters at the post office.", "ru": "Я отправляю письмо на почте."}},
+        {"s": "시장에서 사과를 사요.", "t": {"en": "I buy apples at the market.", "ru": "Я покупаю яблоки на рынке."}}
+      ],
+      "drills": [
+        {"s": "우체국___ 가요.", "a": "에", "opts": ["에", "에서", "을"], "t": {"en": "I'm going to the post office.", "ru": "Я иду на почту."}, "why": {"en": "Going somewhere → 에", "ru": "Куда идём → 에"}},
+        {"s": "우체국___ 편지를 보내요.", "a": "에서", "opts": ["에", "에서", "을"], "t": {"en": "I send a letter at the post office.", "ru": "Я отправляю письмо на почте."}, "why": {"en": "Doing something at a place → 에서", "ru": "Действие в каком-то месте → 에서"}},
+        {"s": "집___ 빵을 먹어요.", "a": "에서", "opts": ["에", "에서", "을"], "t": {"en": "I eat bread at home.", "ru": "Я ем хлеб дома."}, "why": {"en": "Eating at home is an action → 에서", "ru": "Едим дома – это действие → 에서"}},
+        {"s": "친구가 집___ 와요.", "a": "에", "opts": ["에", "에서", "을"], "t": {"en": "My friend is coming to my place.", "ru": "Ко мне домой приходит друг."}, "why": {"en": "Coming somewhere → 에", "ru": "Куда приходят → 에"}},
+        {"s": "학교___ 가요.", "a": "에", "opts": ["에", "에서", "는"], "t": {"en": "I'm going to school.", "ru": "Я иду в школу."}, "why": {"en": "Going somewhere → 에", "ru": "Куда идём → 에"}},
+        {"s": "시장___ 사과를 사요.", "a": "에서", "opts": ["에", "에서", "는"], "t": {"en": "I buy apples at the market.", "ru": "Я покупаю яблоки на рынке."}, "why": {"en": "Buying at a place → 에서", "ru": "Покупаем где-то → 에서"}},
+        {"s": "친구가 ___. (오다)", "a": "와요", "opts": ["와요", "오아요", "오요"], "t": {"en": "My friend is coming.", "ru": "Друг идёт к нам."}, "why": {"en": "오 + 아요 → 와요", "ru": "오 + 아요 → 와요"}}
+      ]
+    }
+  ],
+  "sentences": [
+    {"s": "우체국은 어디에 있어요?", "tok": [], "r": "Uchegugeun eodie isseoyo?", "alt": ["우체국은 어디 있어요?", "우체국이 어디에 있어요?"], "t": {"en": ["Where is the post office?"], "ru": ["Где почта?", "Где находится почта?"]}},
+    {"s": "저기에 있어요.", "tok": [], "r": "Jeogie isseoyo.", "alt": ["저기 있어요."], "t": {"en": ["It's over there."], "ru": ["Вон там."]}},
+    {"s": "화장실은 어디예요?", "tok": [], "r": "Hwajangsireun eodiyeyo?", "alt": ["화장실은 어디에 있어요?"], "t": {"en": ["Where's the toilet?", "Where is the restroom?"], "ru": ["Где туалет?"]}},
+    {"s": "오른쪽에 있어요.", "tok": [], "r": "Oreunjjoge isseoyo.", "alt": [], "t": {"en": ["It's on the right."], "ru": ["Справа."]}},
+    {"s": "은행은 왼쪽에 있어요.", "tok": [], "r": "Eunhaengeun oenjjoge isseoyo.", "alt": [], "t": {"en": ["The bank is on the left."], "ru": ["Банк слева."]}},
+    {"s": "병원은 학교 앞에 있어요.", "tok": [], "r": "Byeongwoneun hakgyo ape isseoyo.", "alt": [], "t": {"en": ["The hospital is in front of the school."], "ru": ["Больница напротив школы.", "Больница перед школой."]}},
+    {"s": "우체국에 가요.", "tok": [], "r": "Ucheguge gayo.", "alt": [], "t": {"en": ["I'm going to the post office."], "ru": ["Я иду на почту."]}},
+    {"s": "우체국에서 편지를 보내요.", "tok": [], "r": "Uchegugeseo pyeonjireul bonaeyo.", "alt": [], "t": {"en": ["I send a letter at the post office.", "I'm sending a letter from the post office."], "ru": ["Я отправляю письмо на почте."]}},
+    {"s": "우표 두 장 주세요.", "tok": [], "r": "Upyo du jang juseyo.", "alt": [], "t": {"en": ["Two stamps, please."], "ru": ["Две марки, пожалуйста."]}},
+    {"s": "상자를 보내요.", "tok": [], "r": "Sangjareul bonaeyo.", "alt": [], "t": {"en": ["I'm sending a parcel.", "I'm sending a box."], "ru": ["Я отправляю посылку."]}},
+    {"s": "친구가 집에 와요.", "tok": [], "r": "Chinguga jibe wayo.", "alt": [], "t": {"en": ["A friend is coming to my place.", "My friend is coming over."], "ru": ["Ко мне в гости идёт друг.", "Ко мне приходит подруга."]}},
+    {"s": "여기에 은행이 있어요?", "tok": [], "r": "Yeogie eunhaengi isseoyo?", "alt": ["여기 은행이 있어요?"], "t": {"en": ["Is there a bank here?"], "ru": ["Здесь есть банк?"]}},
+    {"s": "아니요, 여기 없어요.", "tok": [], "r": "Aniyo, yeogi eopseoyo.", "alt": ["아니요, 여기에 없어요."], "t": {"en": ["No, there isn't one here.", "No, not here."], "ru": ["Нет, здесь нет."]}},
+    {"s": "시장에서 사과를 사요.", "tok": [], "r": "Sijangeseo sagwareul sayo.", "alt": [], "t": {"en": ["I buy apples at the market."], "ru": ["Я покупаю яблоки на рынке."]}},
+    {"s": "어디 가요?", "tok": [], "r": "Eodi gayo?", "alt": ["어디에 가요?"], "t": {"en": ["Where are you going?"], "ru": ["Куда вы идёте?", "Куда идёшь?"]}},
+    {"s": "학교에 가요.", "tok": [], "r": "Hakgyoe gayo.", "alt": [], "t": {"en": ["I'm going to school."], "ru": ["Я иду в школу."]}},
+    {"s": "엄마는 은행에 있어요.", "tok": [], "r": "Eommaneun eunhaenge isseoyo.", "alt": [], "t": {"en": ["Mum is at the bank."], "ru": ["Мама в банке."]}},
+    {"s": "우체통은 어디에 있어요?", "tok": [], "r": "Uchetongeun eodie isseoyo?", "alt": ["우체통이 어디에 있어요?"], "t": {"en": ["Where is the postbox?"], "ru": ["Где почтовый ящик?"]}},
+    {"s": "우체국 앞에 있어요.", "tok": [], "r": "Ucheguk ape isseoyo.", "alt": [], "t": {"en": ["It's in front of the post office."], "ru": ["Перед почтой."]}},
+    {"s": "에스컬레이터는 오른쪽에 있어요.", "tok": [], "r": "Eseukeolleiteoneun oreunjjoge isseoyo.", "alt": [], "t": {"en": ["The escalator is on the right."], "ru": ["Эскалатор справа."]}},
+    {"s": "엘리베이터는 안쪽에 있어요.", "tok": [], "r": "Ellibeiteoneun anjjoge isseoyo.", "alt": [], "t": {"en": ["The elevator is further inside."], "ru": ["Лифт в глубине здания."]}},
+    {"s": "우체국까지 어떻게 가요?", "tok": [], "r": "Uchegukkkaji eotteoke gayo?", "alt": [], "t": {"en": ["How do I get to the post office?"], "ru": ["Как пройти на почту?", "Как добраться до почты?"]}},
+    {"s": "여기에서 직진하세요.", "tok": [], "r": "Yeogieseo jikjinhaseyo.", "alt": ["여기서 직진하세요."], "t": {"en": ["Go straight from here."], "ru": ["Отсюда идите прямо."]}},
+    {"s": "이 편지를 러시아에 보내요.", "tok": [], "r": "I pyeonjireul Reosiae bonaeyo.", "alt": [], "t": {"en": ["I'm sending this letter to Russia."], "ru": ["Я отправляю это письмо в Россию."]}},
+    {"s": "빠른우편으로 보내 주세요.", "tok": [], "r": "Ppareunupyeoneuro bonae juseyo.", "alt": [], "t": {"en": ["Please send it by express mail."], "ru": ["Отправьте, пожалуйста, срочной почтой."]}},
+    {"s": "우편요금이 얼마예요?", "tok": [], "r": "Upyeonyogeumi eolmayeyo?", "alt": [], "t": {"en": ["How much is the postage?"], "ru": ["Сколько стоит отправка?"]}},
+    {"s": "집배원이 와요.", "tok": [], "r": "Jipbaewoni wayo.", "alt": [], "t": {"en": ["The postman is coming."], "ru": ["Идёт почтальон."]}},
+    {"s": "문구점에서 테이프를 사요.", "tok": [], "r": "Mungujeomeseo teipeureul sayo.", "alt": [], "t": {"en": ["I buy tape at the stationery shop."], "ru": ["Я покупаю скотч в канцелярском магазине."]}},
+    {"s": "우리 마을에 성당이 있어요.", "tok": [], "r": "Uri maeure seongdangi isseoyo.", "alt": [], "t": {"en": ["There's a Catholic church in our village."], "ru": ["В нашей деревне есть католическая церковь."]}},
+    {"s": "고양이가 상자 밑에 있어요.", "tok": [], "r": "Goyangiga sangja mite isseoyo.", "alt": [], "t": {"en": ["The cat is under the box."], "ru": ["Кошка под коробкой."]}}
+  ],
+  "dialog": {
+    "title": {"en": "Looking for the post office", "ru": "Где тут почта?"},
+    "lines": [
+      {"who": "pet", "s": "저기요! 우체국은 어디에 있어요?", "tok": [], "r": "Jeogiyo! Uchegugeun eodie isseoyo?", "t": {"en": "Excuse me! Where is the post office?", "ru": "Извините! Где тут почта?"}},
+      {"who": "local", "s": "우체국이요? 저기 은행 앞에 있어요.", "tok": [], "r": "Uchegugiyo? Jeogi eunhaeng ape isseoyo.", "t": {"en": "The post office? Over there, in front of the bank.", "ru": "Почта? Вон там, напротив банка."}},
+      {"who": "pet", "s": "감사합니다!", "tok": [], "r": "Gamsahamnida!", "t": {"en": "Thank you!", "ru": "Спасибо!"}},
+      {"who": "local", "s": "안녕하세요. 편지를 보내요?", "tok": [], "r": "Annyeonghaseyo. Pyeonjireul bonaeyo?", "t": {"en": "Hello. Are you sending a letter?", "ru": "Здравствуйте. Письмо отправляете?"}},
+      {"who": "pet", "s": "네. 우표 한 장 주세요.", "tok": [], "r": "Ne. Upyo han jang juseyo.", "t": {"en": "Yes. One stamp, please.", "ru": "Да. Одну марку, пожалуйста."}},
+      {"who": "local", "s": "천 원이에요.", "tok": [], "r": "Cheon wonieyo.", "t": {"en": "That's 1,000 won.", "ru": "Тысяча вон."}},
+      {"who": "pet", "s": "여기 있어요. 화장실은 어디에 있어요?", "tok": [], "r": "Yeogi isseoyo. Hwajangsireun eodie isseoyo?", "t": {"en": "Here you are. Where's the toilet?", "ru": "Вот, пожалуйста. А где туалет?"}},
+      {"who": "local", "s": "왼쪽에 있어요.", "tok": [], "r": "Oenjjoge isseoyo.", "t": {"en": "It's on the left.", "ru": "Слева."}}
+    ],
+    "questions": [
+      {"q": {"en": "Where is the post office?", "ru": "Где находится почта?"}, "opts": {"en": ["in front of the bank", "next to the school", "behind the hospital"], "ru": ["напротив банка", "рядом со школой", "за больницей"]}, "a": 0},
+      {"q": {"en": "Where is the toilet?", "ru": "Где туалет?"}, "opts": {"en": ["on the left", "on the right", "over there by the bank"], "ru": ["слева", "справа", "у банка"]}, "a": 0}
+    ]
+  },
+  "reading": {
+    "title": {"en": "The man by the bank", "ru": "Мужчина у банка"},
+    "names": ["안나", "안나는"],
+    "lines": [
+      {"who": "text", "s": "안나는 러시아에 편지를 보내요.", "tok": [], "r": "Annaneun reosiae pyeonjireul bonaeyo.", "t": {"en": "Anna is sending a letter to Russia.", "ru": "Анна отправляет письмо в Россию."}},
+      {"who": "text", "s": "“저기요, 우체국이 어디에 있어요?”", "tok": [], "r": "“Jeogiyo, uchegugi eodie isseoyo?”", "t": {"en": "“Excuse me, where is the post office?”", "ru": "«Простите, где здесь почта?»"}},
+      {"who": "text", "s": "한 아저씨가 말해요. “은행 앞에 있어요. 왼쪽이에요.”", "tok": [], "r": "Han ajeossiga malhaeyo. “Eunhaeng ape isseoyo. Oenjjogieyo.”", "t": {"en": "A man says: “It's in front of the bank. On the left.”", "ru": "Какой-то мужчина отвечает: «Перед банком. Слева»."}},
+      {"who": "text", "s": "안나는 은행 앞에 가요.", "tok": [], "r": "Annaneun eunhaeng ape gayo.", "t": {"en": "Anna goes to the front of the bank.", "ru": "Анна идёт к банку."}},
+      {"who": "text", "s": "우체국 안에 사람이 아주 많아요.", "tok": [], "r": "Ucheguk ane sarami aju manayo.", "t": {"en": "There are lots of people inside the post office.", "ru": "На почте очень много народу."}},
+      {"who": "text", "s": "안나 번호표는 구십구예요.", "tok": [], "r": "Anna beonhopyoneun gusipguyeyo.", "t": {"en": "Anna's number ticket is ninety-nine.", "ru": "У Анны талончик номер девяносто девять."}},
+      {"who": "text", "s": "안나는 창구 앞에 가요. 창구에 누가 있어요?", "tok": [], "r": "Annaneun changgu ape gayo. Changgue nuga isseoyo?", "t": {"en": "Anna goes up to the counter. Who is behind it?", "ru": "Анна подходит к окошку. А кто там сидит?"}},
+      {"who": "text", "s": "은행 앞 아저씨예요!", "tok": [], "r": "Eunhaeng ap ajeossiyeyo!", "t": {"en": "The man from in front of the bank!", "ru": "Тот самый мужчина от банка!"}},
+      {"who": "text", "s": "“안녕하세요! 편지예요? 우표 여기 있어요.”", "tok": [], "r": "“Annyeonghaseyo! Pyeonjiyeyo? Upyo yeogi isseoyo.”", "t": {"en": "“Hello! A letter? Here's a stamp.”", "ru": "«Здравствуйте! Письмо? Вот марка»."}},
+      {"who": "text", "s": "“아저씨, 우체국 사람이에요?” “네, 집배원이에요!”", "tok": [], "r": "“Ajeossi, ucheguk saramieyo?” “Ne, jipbaewonieyo!”", "t": {"en": "“Do you work at the post office?” “Yes, I'm a postman!”", "ru": "«Так вы с почты?» «Да, я почтальон!»"}},
+      {"who": "text", "s": "“감사합니다! 안녕히 계세요!”", "tok": [], "r": "“Gamsahamnida! Annyeonghi gyeseyo!”", "t": {"en": "“Thank you! Goodbye!”", "ru": "«Спасибо! До свидания!»"}}
+    ],
+    "questions": [
+      {"q": {"en": "Where is the post office?", "ru": "Где находится почта?"}, "opts": {"en": ["Next to the hospital", "Behind the school", "In front of the bank"], "ru": ["Рядом с больницей", "За школой", "Перед банком"]}, "a": 2},
+      {"q": {"en": "Who is behind the counter?", "ru": "Кто сидит в окошке?"}, "opts": {"en": ["The man who showed the way", "Anna's friend", "A student"], "ru": ["Мужчина, который показал дорогу", "Подруга Анны", "Студент"]}, "a": 0},
+      {"q": {"en": "Where is Anna's letter going?", "ru": "Куда Анна отправляет письмо?"}, "opts": {"en": ["To America", "To Russia", "To China"], "ru": ["В Америку", "В Россию", "В Китай"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u5s1", "words": ["hakgyo", "byeongwon", "eunhaeng", "hwajangsil", "syupeo", "jeongyukjeom", "mungujeom", "angyeongjeom", "gyohoe", "seongdang", "jeol", "gung", "daesagwan", "sicheong", "gwangjang", "maeul", "bunsu", "dongsang"], "grammar": []},
+    {"key": "u5s2", "words": ["eodi", "jeogi", "ap", "mit", "an_inside", "anjjok", "bakkat", "ellibeiteo", "eseukeolleiteo", "ollagada", "naeryeogada"], "grammar": ["e_iseoyo"]},
+    {"key": "u5s3", "words": ["gada", "oda", "geori", "oreunjjok", "oenjjok", "jikjin", "eotteoke", "eolmana", "deureogada", "nagada", "ppareuda", "neurida"], "grammar": ["e_eseo"]},
+    {"key": "u5s4", "words": ["ucheguk", "pyeonji", "pyeonjibongtu", "upyo", "jang", "sangja", "teipeu", "bonaeda", "bonaeneun_saram", "banneun_saram", "uchetong", "jipbaewon", "upyeonyogeum", "hanggongpyeon", "ppareunupyeon", "jul", "beonhopyo", "changgu"], "grammar": []}
+  ]
+}

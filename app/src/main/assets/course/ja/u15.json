@@ -1,0 +1,201 @@
+{
+  "id": "u15",
+  "level": "A2",
+  "place": "post",
+  "title": {"en": "Around my town", "ru": "Мой город"},
+  "words": [
+    {"id": "machi", "w": "町", "r": "machi", "k": "まち", "g": "", "t": {"en": ["town", "neighbourhood"], "ru": ["город, городок", "район"]}, "pic": ""},
+    {"id": "michi", "w": "道", "r": "michi", "k": "みち", "g": "", "t": {"en": ["road, street", "the way"], "ru": ["дорога, улица", "путь"]}, "pic": ""},
+    {"id": "kado", "w": "角", "r": "kado", "k": "かど", "g": "", "t": {"en": ["corner"], "ru": ["угол"]}, "pic": ""},
+    {"id": "shingou", "w": "信号", "r": "shingō", "k": "しんごう", "g": "", "t": {"en": ["traffic lights"], "ru": ["светофор"]}, "pic": "traffic_lights"},
+    {"id": "kousaten", "w": "交差点", "r": "kōsaten", "k": "こうさてん", "g": "", "t": {"en": ["intersection", "crossroads"], "ru": ["перекрёсток"]}, "pic": "crossroads"},
+    {"id": "hashi", "w": "橋", "r": "hashi", "k": "はし", "g": "", "t": {"en": ["bridge"], "ru": ["мост"]}, "pic": "bridge"},
+    {"id": "magaru", "w": "曲がる", "r": "magaru", "k": "まがる", "g": "", "t": {"en": ["to turn"], "ru": ["поворачивать", "свернуть"]}, "pic": ""},
+    {"id": "wataru", "w": "渡る", "r": "wataru", "k": "わたる", "g": "", "t": {"en": ["to cross"], "ru": ["переходить", "перейти"]}, "pic": "to_cross"},
+    {"id": "sumu", "w": "住む", "r": "sumu", "k": "すむ", "g": "", "t": {"en": ["to live (somewhere)"], "ru": ["жить, проживать"]}, "pic": "house"},
+    {"id": "suupaa", "w": "スーパー", "r": "sūpā", "k": "スーパー", "g": "", "t": {"en": ["supermarket"], "ru": ["супермаркет"]}, "pic": "supermarket"},
+    {"id": "tatemono", "w": "建物", "r": "tatemono", "k": "たてもの", "g": "", "t": {"en": ["building"], "ru": ["здание"]}, "pic": "office_building"},
+    {"id": "tonari", "w": "隣", "r": "tonari", "k": "となり", "g": "", "t": {"en": ["next to", "next door"], "ru": ["рядом", "по соседству"]}, "pic": ""},
+    {"id": "kozutsumi", "w": "小包", "r": "kozutsumi", "k": "こづつみ", "g": "", "t": {"en": ["parcel", "package"], "ru": ["посылка", "бандероль"]}, "pic": "box"},
+    {"id": "okuru", "w": "送る", "r": "okuru", "k": "おくる", "g": "", "t": {"en": ["to send"], "ru": ["отправлять", "посылать"]}, "pic": "to_send"},
+    {"id": "aku", "w": "開く", "r": "aku", "k": "あく", "g": "", "t": {"en": ["to open (by itself)", "to be open"], "ru": ["открываться", "быть открытым"]}, "pic": ""},
+    {"id": "shimaru", "w": "閉まる", "r": "shimaru", "k": "しまる", "g": "", "t": {"en": ["to close (by itself)", "to be closed"], "ru": ["закрываться", "быть закрытым"]}, "pic": "to_close"},
+    {"id": "shiru", "w": "知る", "r": "shiru", "k": "しる", "g": "", "t": {"en": ["to know", "to get to know"], "ru": ["знать", "узнать"]}, "pic": ""},
+    {"id": "mukou", "w": "向こう", "r": "mukō", "k": "むこう", "g": "", "t": {"en": ["the other side", "over there", "beyond"], "ru": ["на той стороне", "напротив", "там"]}, "pic": ""},
+    {"id": "ushiro", "w": "後ろ", "r": "ushiro", "k": "うしろ", "g": "", "t": {"en": ["behind", "back"], "ru": ["сзади", "за"]}, "pic": "back"},
+    {"id": "yoko", "w": "横", "r": "yoko", "k": "よこ", "g": "", "t": {"en": ["side", "next to"], "ru": ["сбоку", "рядом", "около"]}, "pic": ""},
+    {"id": "aida", "w": "間", "r": "aida", "k": "あいだ", "g": "", "t": {"en": ["between", "among"], "ru": ["между"]}, "pic": ""},
+    {"id": "tsukiatari", "w": "突き当たり", "r": "tsukiatari", "k": "つきあたり", "g": "", "t": {"en": ["end (of a street or corridor)"], "ru": ["конец (улицы, коридора)", "тупик"]}, "pic": ""},
+    {"id": "temae", "w": "手前", "r": "temae", "k": "てまえ", "g": "", "t": {"en": ["this side (of)", "just before"], "ru": ["перед", "не доходя до"]}, "pic": ""},
+    {"id": "higashi", "w": "東", "r": "higashi", "k": "ひがし", "g": "", "t": {"en": ["east"], "ru": ["восток"]}, "pic": ""},
+    {"id": "nishi", "w": "西", "r": "nishi", "k": "にし", "g": "", "t": {"en": ["west"], "ru": ["запад"]}, "pic": ""},
+    {"id": "minami", "w": "南", "r": "minami", "k": "みなみ", "g": "", "t": {"en": ["south"], "ru": ["юг"]}, "pic": ""},
+    {"id": "kita", "w": "北", "r": "kita", "k": "きた", "g": "", "t": {"en": ["north"], "ru": ["север"]}, "pic": ""},
+    {"id": "toori", "w": "通り", "r": "tōri", "k": "とおり", "g": "", "t": {"en": ["street", "avenue"], "ru": ["улица", "проспект"]}, "pic": "street"},
+    {"id": "hodou", "w": "歩道", "r": "hodō", "k": "ほどう", "g": "", "t": {"en": ["pavement", "sidewalk"], "ru": ["тротуар"]}, "pic": "pavement"},
+    {"id": "saka", "w": "坂", "r": "saka", "k": "さか", "g": "", "t": {"en": ["slope", "hill (road)"], "ru": ["склон", "подъём", "горка"]}, "pic": "hill"},
+    {"id": "chuushajou", "w": "駐車場", "r": "chūshajō", "k": "ちゅうしゃじょう", "g": "", "t": {"en": ["car park", "parking lot"], "ru": ["парковка", "стоянка"]}, "pic": "car_park"},
+    {"id": "hanaya", "w": "花屋", "r": "hanaya", "k": "はなや", "g": "", "t": {"en": ["florist", "flower shop"], "ru": ["цветочный магазин"]}, "pic": "florist"},
+    {"id": "biyouin", "w": "美容院", "r": "biyōin", "k": "びよういん", "g": "", "t": {"en": ["hair salon", "beauty salon"], "ru": ["парикмахерская", "салон красоты"]}, "pic": "hairdresser"},
+    {"id": "eigakan", "w": "映画館", "r": "eigakan", "k": "えいがかん", "g": "", "t": {"en": ["cinema", "movie theater"], "ru": ["кинотеатр"]}, "pic": "cinema"},
+    {"id": "kuyakusho", "w": "区役所", "r": "kuyakusho", "k": "くやくしょ", "g": "", "t": {"en": ["ward office", "local council office"], "ru": ["районная администрация", "управа"]}, "pic": ""},
+    {"id": "shoubousho", "w": "消防署", "r": "shōbōsho", "k": "しょうぼうしょ", "g": "", "t": {"en": ["fire station"], "ru": ["пожарная часть"]}, "pic": "fire_station"},
+    {"id": "madoguchi", "w": "窓口", "r": "madoguchi", "k": "まどぐち", "g": "", "t": {"en": ["counter", "window (service)"], "ru": ["окошко", "стойка обслуживания"]}, "pic": "window"},
+    {"id": "bangou", "w": "番号", "r": "bangō", "k": "ばんごう", "g": "", "t": {"en": ["number"], "ru": ["номер"]}, "pic": ""},
+    {"id": "sokutatsu", "w": "速達", "r": "sokutatsu", "k": "そくたつ", "g": "", "t": {"en": ["express mail", "special delivery"], "ru": ["срочная почта", "экспресс-доставка"]}, "pic": ""},
+    {"id": "koukuubin", "w": "航空便", "r": "kōkūbin", "k": "こうくうびん", "g": "", "t": {"en": ["airmail"], "ru": ["авиапочта"]}, "pic": ""},
+    {"id": "funabin", "w": "船便", "r": "funabin", "k": "ふなびん", "g": "", "t": {"en": ["sea mail", "surface mail"], "ru": ["морская почта", "доставка морем"]}, "pic": ""},
+    {"id": "takuhaibin", "w": "宅配便", "r": "takuhaibin", "k": "たくはいびん", "g": "", "t": {"en": ["courier delivery", "parcel delivery"], "ru": ["курьерская доставка", "посылка"]}, "pic": "parcel"},
+    {"id": "todoku", "w": "届く", "r": "todoku", "k": "とどく", "g": "", "t": {"en": ["to arrive (be delivered)", "to reach"], "ru": ["приходить (о посылке, письме)", "доходить"]}, "pic": "to_arrive"},
+    {"id": "orosu", "w": "下ろす", "r": "orosu", "k": "おろす", "g": "", "t": {"en": ["to withdraw (money)", "to take down"], "ru": ["снимать (деньги)", "снять"]}, "pic": ""},
+    {"id": "azukeru", "w": "預ける", "r": "azukeru", "k": "あずける", "g": "", "t": {"en": ["to deposit", "to leave (in someone's care)"], "ru": ["класть на хранение", "сдавать", "положить (деньги в банк)"]}, "pic": ""},
+    {"id": "kouza", "w": "口座", "r": "kōza", "k": "こうざ", "g": "", "t": {"en": ["bank account", "account"], "ru": ["банковский счёт", "счёт"]}, "pic": ""},
+    {"id": "eigyou_jikan", "w": "営業時間", "r": "eigyō jikan", "k": "えいぎょうじかん", "g": "", "t": {"en": ["opening hours", "business hours"], "ru": ["часы работы", "время работы"]}, "pic": ""},
+    {"id": "mayou", "w": "迷う", "r": "mayou", "k": "まよう", "g": "", "t": {"en": ["to get lost", "to be unsure"], "ru": ["заблудиться", "сомневаться"]}, "pic": "get_lost"},
+    {"id": "mejirushi", "w": "目印", "r": "mejirushi", "k": "めじるし", "g": "", "t": {"en": ["landmark", "sign to look for"], "ru": ["ориентир", "примета"]}, "pic": ""},
+    {"id": "mieru", "w": "見える", "r": "mieru", "k": "みえる", "g": "", "t": {"en": ["to be visible", "can see"], "ru": ["виднеться", "быть видным", "видно"]}, "pic": ""},
+    {"id": "sugiru", "w": "過ぎる", "r": "sugiru", "k": "すぎる", "g": "", "t": {"en": ["to pass (by)", "to go past"], "ru": ["проходить мимо", "миновать"]}, "pic": ""},
+    {"id": "tomaru_stop", "w": "止まる", "r": "tomaru", "k": "とまる", "g": "", "t": {"en": ["to stop", "to come to a halt"], "ru": ["останавливаться", "остановиться"]}, "pic": "stop"},
+    {"id": "benri", "w": "便利", "r": "benri", "k": "べんり", "g": "", "t": {"en": ["convenient", "handy"], "ru": ["удобный", "удобно"]}, "pic": ""},
+    {"id": "fuben", "w": "不便", "r": "fuben", "k": "ふべん", "g": "", "t": {"en": ["inconvenient"], "ru": ["неудобный", "неудобно"]}, "pic": ""},
+    {"id": "hiroi", "w": "広い", "r": "hiroi", "k": "ひろい", "g": "", "t": {"en": ["wide", "spacious", "broad"], "ru": ["широкий", "просторный"]}, "pic": ""},
+    {"id": "semai", "w": "狭い", "r": "semai", "k": "せまい", "g": "", "t": {"en": ["narrow", "cramped", "small (space)"], "ru": ["узкий", "тесный"]}, "pic": ""},
+    {"id": "futatsume", "w": "二つ目", "r": "futatsume", "k": "ふたつめ", "g": "", "t": {"en": ["the second (one)"], "ru": ["второй (по счёту)"]}, "pic": ""},
+    {"id": "eetiiemu", "w": "ATM", "r": "ētīemu", "k": "エーティーエム", "g": "", "t": {"en": ["ATM", "cash machine"], "ru": ["банкомат"]}, "pic": "cash_machine"},
+    {"id": "chika", "w": "地下", "r": "chika", "k": "ちか", "g": "", "t": {"en": ["underground", "basement"], "ru": ["подземный этаж", "подвал", "под землёй"]}, "pic": "underground"},
+    {"id": "hiroba", "w": "広場", "r": "hiroba", "k": "ひろば", "g": "", "t": {"en": ["square", "plaza"], "ru": ["площадь"]}, "pic": ""},
+    {"id": "aruku", "w": "歩く", "r": "aruku", "k": "あるく", "g": "", "t": {"en": ["to walk"], "ru": ["идти пешком", "ходить"]}, "pic": "to_walk"},
+    {"id": "manshon", "w": "マンション", "r": "manshon", "k": "マンション", "g": "", "t": {"en": ["apartment building", "flat (owned)"], "ru": ["многоквартирный дом", "квартира"]}, "pic": "apartment_block"}
+  ],
+  "grammar": [
+    {
+      "id": "te_imasu",
+      "title": {"en": "〜ています – ongoing actions and states", "ru": "〜ています – действие в процессе и состояние"},
+      "note": {
+        "en": "The て-form + います has two jobs. With actions it means “is doing right now”: 母は手紙を書いています – “Mum is writing a letter.” With verbs of change it describes the state that results: 住んでいます – “I live (I've settled there)”, 開いています – “it's open”, 閉まっています – “it's closed”. “I know” is always 知っています, but “I don't know” is simply 知りません.",
+        "ru": "て-форма + います делает две вещи. С действиями она значит «делает прямо сейчас»: 母は手紙を書いています – «Мама пишет письмо». С глаголами перемены – состояние, которое после неё осталось: 住んでいます – «живу (поселился и живу)», 開いています – «открыто», 閉まっています – «закрыто». «Знаю» – всегда 知っています, а «не знаю» – просто 知りません."
+      },
+      "table": [["書く", "書いています"], ["待つ", "待っています"], ["住む", "住んでいます"], ["開く", "開いています"], ["閉まる", "閉まっています"], ["知る", "知っています / 知りません"]],
+      "examples": [
+        {"s": "私は駅の近くに住んでいます。", "t": {"en": "I live near the station.", "ru": "Я живу недалеко от станции."}},
+        {"s": "母は今、手紙を書いています。", "t": {"en": "Mum is writing a letter now.", "ru": "Мама сейчас пишет письмо."}},
+        {"s": "郵便局は九時から開いています。", "t": {"en": "The post office is open from nine.", "ru": "Почта работает с девяти."}},
+        {"s": "銀行はもう閉まっています。", "t": {"en": "The bank is already closed.", "ru": "Банк уже закрыт."}}
+      ],
+      "drills": [
+        {"s": "私は京都に住ん___います。", "a": "で", "opts": ["で", "て", "に"], "t": {"en": "I live in Kyoto.", "ru": "Я живу в Киото."}, "why": {"en": "む → んで: 住む → 住んで.", "ru": "む → んで: 住む → 住んで."}},
+        {"s": "銀行はもう閉まって___。", "a": "います", "opts": ["います", "あります", "です"], "t": {"en": "The bank is already closed.", "ru": "Банк уже закрыт."}, "why": {"en": "A state: て-form + います.", "ru": "Состояние: て-форма + います."}},
+        {"s": "母は今、手紙を___います。", "a": "書いて", "opts": ["書いて", "書いで", "書きて"], "t": {"en": "Mum is writing a letter now.", "ru": "Мама сейчас пишет письмо."}, "why": {"en": "く → いて: 書く → 書いて.", "ru": "く → いて: 書く → 書いて."}},
+        {"s": "郵便局は___いますか。", "a": "開いて", "opts": ["開いて", "開けて", "開って"], "t": {"en": "Is the post office open?", "ru": "Почта открыта?"}, "why": {"en": "Being open is 開く → 開いています; 開ける means opening something yourself.", "ru": "«Быть открытым» – 開く → 開いています; 開ける – открывать что-то самому."}},
+        {"s": "先生の名前を知って___か。", "a": "います", "opts": ["います", "ます", "あります"], "t": {"en": "Do you know the teacher's name?", "ru": "Ты знаешь, как зовут учителя?"}, "why": {"en": "“Know” is 知っています.", "ru": "«Знать» – 知っています."}},
+        {"s": "いいえ、知り___。", "a": "ません", "opts": ["ません", "ていません", "ないです"], "t": {"en": "No, I don't know.", "ru": "Нет, не знаю."}, "why": {"en": "“I don't know” is simply 知りません.", "ru": "«Не знаю» – просто 知りません."}},
+        {"s": "友だちが駅で___います。", "a": "待って", "opts": ["待って", "待んで", "待ちて"], "t": {"en": "A friend is waiting at the station.", "ru": "Друг ждёт на станции."}, "why": {"en": "つ → って: 待つ → 待って.", "ru": "つ → って: 待つ → 待って."}}
+      ]
+    },
+    {
+      "id": "to_conditional",
+      "title": {"en": "〜と – “do this, and then…” (giving directions)", "ru": "〜と – «сделаете это – и…» (объясняем дорогу)"},
+      "note": {
+        "en": "Dictionary form + と links an action to what always or naturally follows it: まっすぐ行くと、駅があります – “Go straight on and you'll find the station.” It's the standard way to give directions. The second half can't be a request or a wish – only something that simply happens. For a negative condition use the ない-form: 曲がらないと – “if you don't turn”.",
+        "ru": "Словарная форма + と связывает действие с тем, что за ним всегда или естественно следует: まっすぐ行くと、駅があります – «Пойдёте прямо – и будет станция». Так обычно и объясняют дорогу. Во второй части не бывает просьбы или желания – только то, что само собой происходит. Отрицательное условие – через ない-форму: 曲がらないと – «если не свернуть»."
+      },
+      "table": [["まっすぐ行く", "まっすぐ行くと"], ["右に曲がる", "右に曲がると"], ["橋を渡る", "橋を渡ると"], ["曲がらない", "曲がらないと"]],
+      "examples": [
+        {"s": "まっすぐ行くと、駅があります。", "t": {"en": "Go straight on and you'll find the station.", "ru": "Пойдёте прямо – и будет станция."}},
+        {"s": "次の角を右に曲がると、郵便局があります。", "t": {"en": "Turn right at the next corner and there's the post office.", "ru": "Свернёте направо на следующем углу – там почта."}},
+        {"s": "橋を渡ると、左に図書館があります。", "t": {"en": "Cross the bridge and the library is on the left.", "ru": "Перейдёте мост – слева будет библиотека."}}
+      ],
+      "drills": [
+        {"s": "まっすぐ行く___、駅があります。", "a": "と", "opts": ["と", "て", "から"], "t": {"en": "Go straight on and you'll find the station.", "ru": "Пойдёте прямо – и будет станция."}, "why": {"en": "Dictionary form + と: “and then you'll find…”.", "ru": "Словарная форма + と: «и тогда будет…»."}},
+        {"s": "次の角を右に___と、郵便局があります。", "a": "曲がる", "opts": ["曲がる", "曲がって", "曲がります"], "t": {"en": "Turn right at the next corner and there's the post office.", "ru": "Свернёте направо на следующем углу – там почта."}, "why": {"en": "と follows the dictionary form.", "ru": "Перед と – словарная форма."}},
+        {"s": "橋を___と、左に図書館があります。", "a": "渡る", "opts": ["渡る", "渡り", "渡って"], "t": {"en": "Cross the bridge and the library is on the left.", "ru": "Перейдёте мост – слева будет библиотека."}, "why": {"en": "渡ります → 渡る + と.", "ru": "渡ります → 渡る + と."}},
+        {"s": "信号を左に曲がると、スーパーが___。", "a": "あります", "opts": ["あります", "います", "ください"], "t": {"en": "Turn left at the lights and there's a supermarket.", "ru": "Свернёте у светофора налево – там супермаркет."}, "why": {"en": "After と comes what simply is – a building: あります.", "ru": "После と – то, что просто есть; здание – あります."}},
+        {"s": "この道をまっすぐ___と、公園に着きます。", "a": "行く", "opts": ["行く", "行って", "行き"], "t": {"en": "Follow this road straight on and you'll reach the park.", "ru": "Идите прямо по этой улице – и выйдете к парку."}, "why": {"en": "行きます → 行く + と.", "ru": "行きます → 行く + と."}},
+        {"s": "ここを曲がら___と、駅に着きません。", "a": "ない", "opts": ["ない", "なく", "ません"], "t": {"en": "If you don't turn here, you won't get to the station.", "ru": "Если здесь не свернуть, до станции не дойдёте."}, "why": {"en": "Negative condition: ない-form + と.", "ru": "Отрицательное условие: ない-форма + と."}}
+      ]
+    }
+  ],
+  "sentences": [
+    {"s": "私は駅の近くに住んでいます。", "tok": ["私", "は", "駅", "の", "近く", "に", "住んで", "います。"], "r": "Watashi wa eki no chikaku ni sunde imasu.", "alt": [], "t": {"en": ["I live near the station.", "I live close to the station."], "ru": ["Я живу недалеко от станции.", "Я живу рядом со станцией."]}},
+    {"s": "兄は今、東京に住んでいます。", "tok": ["兄", "は", "今、", "東京", "に", "住んで", "います。"], "r": "Ani wa ima, Tōkyō ni sunde imasu.", "alt": [], "t": {"en": ["My brother lives in Tokyo now.", "My older brother is living in Tokyo now."], "ru": ["Брат сейчас живёт в Токио."]}},
+    {"s": "この町に図書館はありますか。", "tok": ["この", "町", "に", "図書館", "は", "あります", "か。"], "r": "Kono machi ni toshokan wa arimasu ka.", "alt": [], "t": {"en": ["Is there a library in this town?", "Does this town have a library?"], "ru": ["В этом городе есть библиотека?"]}},
+    {"s": "まっすぐ行くと、駅があります。", "tok": ["まっすぐ", "行く", "と、", "駅", "が", "あります。"], "r": "Massugu iku to, eki ga arimasu.", "alt": [], "t": {"en": ["Go straight on and you'll find the station.", "If you go straight, there's the station."], "ru": ["Пойдёте прямо – и будет станция."]}},
+    {"s": "次の角を右に曲がってください。", "tok": ["次", "の", "角", "を", "右", "に", "曲がって", "ください。"], "r": "Tsugi no kado o migi ni magatte kudasai.", "alt": [], "t": {"en": ["Please turn right at the next corner.", "Take the next right, please."], "ru": ["На следующем углу сверните направо."]}},
+    {"s": "橋を渡ると、左に図書館があります。", "tok": ["橋", "を", "渡る", "と、", "左", "に", "図書館", "が", "あります。"], "r": "Hashi o wataru to, hidari ni toshokan ga arimasu.", "alt": [], "t": {"en": ["Cross the bridge and the library is on the left.", "After the bridge, the library is on your left."], "ru": ["Перейдёте мост – слева будет библиотека."]}},
+    {"s": "交差点を渡って、まっすぐ行ってください。", "tok": ["交差点", "を", "渡って、", "まっすぐ", "行って", "ください。"], "r": "Kōsaten o watatte, massugu itte kudasai.", "alt": [], "t": {"en": ["Cross at the intersection and go straight on.", "Cross the crossroads and keep going straight."], "ru": ["Перейдите перекрёсток и идите прямо."]}},
+    {"s": "信号を左に曲がると、スーパーがあります。", "tok": ["信号", "を", "左", "に", "曲がる", "と、", "スーパー", "が", "あります。"], "r": "Shingō o hidari ni magaru to, sūpā ga arimasu.", "alt": [], "t": {"en": ["Turn left at the traffic lights and there's a supermarket.", "If you turn left at the lights, you'll see a supermarket."], "ru": ["Свернёте у светофора налево – там супермаркет."]}},
+    {"s": "郵便局は九時から開いています。", "tok": ["郵便局", "は", "九時", "から", "開いて", "います。"], "r": "Yūbinkyoku wa kuji kara aite imasu.", "alt": [], "t": {"en": ["The post office is open from nine.", "The post office opens at nine."], "ru": ["Почта работает с девяти."]}},
+    {"s": "銀行はもう閉まっています。", "tok": ["銀行", "は", "もう", "閉まって", "います。"], "r": "Ginkō wa mō shimatte imasu.", "alt": [], "t": {"en": ["The bank is already closed.", "The bank has closed already."], "ru": ["Банк уже закрыт."]}},
+    {"s": "スーパーは夜十時まで開いています。", "tok": ["スーパー", "は", "夜", "十時", "まで", "開いて", "います。"], "r": "Sūpā wa yoru jūji made aite imasu.", "alt": [], "t": {"en": ["The supermarket is open until 10 p.m.", "The supermarket stays open till ten at night."], "ru": ["Супермаркет работает до десяти вечера."]}},
+    {"s": "この小包を京都に送りたいです。", "tok": ["この", "小包", "を", "京都", "に", "送りたい", "です。"], "r": "Kono kozutsumi o Kyōto ni okuritai desu.", "alt": [], "t": {"en": ["I'd like to send this parcel to Kyoto.", "I want to send this package to Kyoto."], "ru": ["Я хочу отправить эту посылку в Киото."]}},
+    {"s": "交番は郵便局の隣です。", "tok": ["交番", "は", "郵便局", "の", "隣", "です。"], "r": "Kōban wa yūbinkyoku no tonari desu.", "alt": [], "t": {"en": ["The police box is next to the post office.", "The police box is next door to the post office."], "ru": ["Полицейская будка рядом с почтой."]}},
+    {"s": "駅の前に大きい建物があります。", "tok": ["駅", "の", "前", "に", "大きい", "建物", "が", "あります。"], "r": "Eki no mae ni ōkii tatemono ga arimasu.", "alt": [], "t": {"en": ["There's a big building in front of the station.", "In front of the station stands a large building."], "ru": ["Перед станцией стоит большое здание."]}},
+    {"s": "すみません、図書館への道を知っていますか。", "tok": ["すみません、", "図書館", "へ", "の", "道", "を", "知って", "います", "か。"], "r": "Sumimasen, toshokan e no michi o shitte imasu ka.", "alt": [], "t": {"en": ["Excuse me, do you know the way to the library?", "Excuse me, do you know how to get to the library?"], "ru": ["Простите, вы не знаете, как пройти к библиотеке?"]}},
+    {"s": "すみません、私もこの町は知りません。", "tok": ["すみません、", "私", "も", "この", "町", "は", "知りません。"], "r": "Sumimasen, watashi mo kono machi wa shirimasen.", "alt": [], "t": {"en": ["Sorry, I don't know this town either.", "I'm sorry, I'm not from around here either."], "ru": ["Простите, я тоже не знаю этот город.", "Извините, я сам здесь не местный."]}},
+    {"s": "友だちが駅で待っています。", "tok": ["友だち", "が", "駅", "で", "待って", "います。"], "r": "Tomodachi ga eki de matte imasu.", "alt": [], "t": {"en": ["A friend is waiting for me at the station.", "My friend is waiting at the station."], "ru": ["На станции меня ждёт друг.", "Друг ждёт на станции."]}},
+    {"s": "この道をまっすぐ行くと、右に銀行があります。", "tok": ["この", "道", "を", "まっすぐ", "行く", "と、", "右", "に", "銀行", "が", "あります。"], "r": "Kono michi o massugu iku to, migi ni ginkō ga arimasu.", "alt": [], "t": {"en": ["If you go straight along this road, there's a bank on the right.", "Go straight down this street and you'll find a bank on the right."], "ru": ["Если пойдёте прямо по этой улице, справа будет банк.", "Идите прямо по этой дороге – справа будет банк."]}},
+    {"s": "二つ目の角を左に曲がってください。", "tok": ["二つ目", "の", "角", "を", "左", "に", "曲がって", "ください。"], "r": "Futatsume no kado o hidari ni magatte kudasai.", "alt": [], "t": {"en": ["Please turn left at the second corner.", "Take the second left, please."], "ru": ["На втором углу поверните налево.", "Поверните налево на втором повороте."]}},
+    {"s": "郵便局は銀行と本屋の間にあります。", "tok": ["郵便局", "は", "銀行", "と", "本屋", "の", "間", "に", "あります。"], "r": "Yūbinkyoku wa ginkō to hon'ya no aida ni arimasu.", "alt": [], "t": {"en": ["The post office is between the bank and the bookshop."], "ru": ["Почта находится между банком и книжным магазином.", "Почта – между банком и книжным."]}},
+    {"s": "道の突き当たりに映画館があります。", "tok": ["道", "の", "突き当たり", "に", "映画館", "が", "あります。"], "r": "Michi no tsukiatari ni eigakan ga arimasu.", "alt": [], "t": {"en": ["There's a cinema at the end of the street."], "ru": ["В конце улицы есть кинотеатр."]}},
+    {"s": "すみません、道に迷いました。", "tok": ["すみません、", "道", "に", "迷いました。"], "r": "Sumimasen, michi ni mayoimashita.", "alt": [], "t": {"en": ["Excuse me, I'm lost.", "Excuse me, I've lost my way."], "ru": ["Извините, я заблудился.", "Извините, я заблудилась."]}},
+    {"s": "駅の北口の前にコンビニがあります。", "tok": ["駅", "の", "北口", "の", "前", "に", "コンビニ", "が", "あります。"], "r": "Eki no kitaguchi no mae ni konbini ga arimasu.", "alt": [], "t": {"en": ["There's a convenience store in front of the station's north exit."], "ru": ["У северного выхода вокзала есть круглосуточный магазин.", "Перед северным выходом со станции есть минимаркет."]}},
+    {"s": "この荷物を速達で送りたいです。", "tok": ["この", "荷物", "を", "速達", "で", "送りたい", "です。"], "r": "Kono nimotsu o sokutatsu de okuritai desu.", "alt": [], "t": {"en": ["I'd like to send this package by express mail."], "ru": ["Я хочу отправить эту посылку срочной почтой.", "Хочу отправить эту посылку экспресс-доставкой."]}},
+    {"s": "航空便と船便、どちらが安いですか。", "tok": ["航空便", "と", "船便、", "どちら", "が", "安い", "です", "か。"], "r": "Kōkūbin to funabin, dochira ga yasui desu ka.", "alt": [], "t": {"en": ["Which is cheaper, airmail or sea mail?"], "ru": ["Что дешевле – авиапочта или морем?", "Как дешевле – самолётом или морем?"]}},
+    {"s": "銀行でお金を下ろしました。", "tok": ["銀行", "で", "お金", "を", "下ろしました。"], "r": "Ginkō de okane o oroshimashita.", "alt": [], "t": {"en": ["I withdrew some money at the bank.", "I took out money at the bank."], "ru": ["Я снял деньги в банке.", "Я сняла деньги в банке."]}},
+    {"s": "ATMは駅の中にもあります。", "tok": ["ATM", "は", "駅", "の", "中", "に", "も", "あります。"], "r": "Ētīemu wa eki no naka ni mo arimasu.", "alt": [], "t": {"en": ["There are ATMs inside the station too."], "ru": ["Банкоматы есть и внутри вокзала.", "В здании станции тоже есть банкомат."]}},
+    {"s": "銀行の営業時間は三時までです。", "tok": ["銀行", "の", "営業時間", "は", "三時", "まで", "です。"], "r": "Ginkō no eigyō jikan wa sanji made desu.", "alt": [], "t": {"en": ["The bank is open until three.", "The bank's opening hours end at three."], "ru": ["Банк работает до трёх."]}},
+    {"s": "この橋を渡ると、大きい公園が見えます。", "tok": ["この", "橋", "を", "渡る", "と、", "大きい", "公園", "が", "見えます。"], "r": "Kono hashi o wataru to, ōkii kōen ga miemasu.", "alt": [], "t": {"en": ["When you cross this bridge, you'll see a big park.", "Cross this bridge and you'll see a large park."], "ru": ["Перейдёте этот мост – и увидите большой парк.", "Если перейти мост, будет виден большой парк."]}},
+    {"s": "姉は駅の近くのマンションに住んでいます。", "tok": ["姉", "は", "駅", "の", "近く", "の", "マンション", "に", "住んで", "います。"], "r": "Ane wa eki no chikaku no manshon ni sunde imasu.", "alt": [], "t": {"en": ["My older sister lives in a flat near the station.", "My big sister lives in an apartment near the station."], "ru": ["Старшая сестра живёт в квартире недалеко от вокзала.", "Моя старшая сестра живёт в доме рядом со станцией."]}},
+    {"s": "この町は駅が近くて、便利です。", "tok": ["この", "町", "は", "駅", "が", "近くて、", "便利", "です。"], "r": "Kono machi wa eki ga chikakute, benri desu.", "alt": [], "t": {"en": ["This town is convenient because the station is close.", "The station is nearby, so this town is convenient."], "ru": ["В этом городке станция рядом, это удобно.", "Здесь удобно: станция близко."]}},
+    {"s": "道が狭いから、気をつけてください。", "tok": ["道", "が", "狭い", "から、", "気をつけて", "ください。"], "r": "Michi ga semai kara, ki o tsukete kudasai.", "alt": [], "t": {"en": ["The road is narrow, so please be careful."], "ru": ["Дорога узкая, будьте осторожны.", "Улица узкая, будьте внимательны."]}},
+    {"s": "大きい赤い建物が目印です。", "tok": ["大きい", "赤い", "建物", "が", "目印", "です。"], "r": "Ōkii akai tatemono ga mejirushi desu.", "alt": [], "t": {"en": ["The big red building is the landmark.", "Look out for the big red building."], "ru": ["Ориентир – большое красное здание.", "Ориентируйтесь на большое красное здание."]}},
+    {"s": "宅配便は明日の午後に届きます。", "tok": ["宅配便", "は", "明日", "の", "午後", "に", "届きます。"], "r": "Takuhaibin wa ashita no gogo ni todokimasu.", "alt": [], "t": {"en": ["The parcel will arrive tomorrow afternoon."], "ru": ["Посылка придёт завтра после обеда.", "Посылку доставят завтра во второй половине дня."]}},
+    {"s": "図書館は月曜日が休みです。", "tok": ["図書館", "は", "月曜日", "が", "休み", "です。"], "r": "Toshokan wa getsuyōbi ga yasumi desu.", "alt": [], "t": {"en": ["The library is closed on Mondays."], "ru": ["Библиотека не работает по понедельникам.", "В понедельник у библиотеки выходной."]}}
+  ],
+  "dialog": {
+    "title": {"en": "At the post office", "ru": "На почте"},
+    "lines": [
+      {"who": "pet", "s": "すみません、この小包を京都に送りたいです。", "tok": ["すみません、", "この", "小包", "を", "京都", "に", "送りたい", "です。"], "r": "Sumimasen, kono kozutsumi o Kyōto ni okuritai desu.", "t": {"en": "Excuse me, I'd like to send this parcel to Kyoto.", "ru": "Здравствуйте, я хочу отправить эту посылку в Киото."}},
+      {"who": "local", "s": "はい、八百円です。", "tok": ["はい、", "八百円", "です。"], "r": "Hai, happyaku-en desu.", "t": {"en": "Certainly. That's 800 yen.", "ru": "Хорошо. С вас восемьсот иен."}},
+      {"who": "pet", "s": "それから、銀行はどこですか。", "tok": ["それから、", "銀行", "は", "どこ", "です", "か。"], "r": "Sorekara, ginkō wa doko desu ka.", "t": {"en": "Also, where is the bank?", "ru": "И ещё: где здесь банк?"}},
+      {"who": "local", "s": "この道をまっすぐ行くと、大きい交差点があります。", "tok": ["この", "道", "を", "まっすぐ", "行く", "と、", "大きい", "交差点", "が", "あります。"], "r": "Kono michi o massugu iku to, ōkii kōsaten ga arimasu.", "t": {"en": "Go straight along this road and you'll come to a big intersection.", "ru": "Идите прямо по этой улице – будет большой перекрёсток."}},
+      {"who": "pet", "s": "交差点を渡りますか。", "tok": ["交差点", "を", "渡ります", "か。"], "r": "Kōsaten o watarimasu ka.", "t": {"en": "Do I cross it?", "ru": "Перекрёсток переходить?"}},
+      {"who": "local", "s": "はい。渡って、右に曲がると、銀行があります。", "tok": ["はい。", "渡って、", "右", "に", "曲がる", "と、", "銀行", "が", "あります。"], "r": "Hai. Watatte, migi ni magaru to, ginkō ga arimasu.", "t": {"en": "Yes. Cross it, turn right and there's the bank.", "ru": "Да. Перейдёте, свернёте направо – там и банк."}},
+      {"who": "pet", "s": "銀行は何時まで開いていますか。", "tok": ["銀行", "は", "何時", "まで", "開いて", "います", "か。"], "r": "Ginkō wa nanji made aite imasu ka.", "t": {"en": "Until what time is the bank open?", "ru": "А до скольки работает банк?"}},
+      {"who": "local", "s": "三時までです。あ、今、三時十分ですね。", "tok": ["三時", "まで", "です。", "あ、", "今、", "三時", "十分", "です", "ね。"], "r": "Sanji made desu. A, ima, sanji juppun desu ne.", "t": {"en": "Until three. Oh, it's ten past three now.", "ru": "До трёх. Ой, а сейчас уже десять минут четвёртого."}},
+      {"who": "pet", "s": "えっ、もう閉まっていますか。", "tok": ["えっ、", "もう", "閉まって", "います", "か。"], "r": "E', mō shimatte imasu ka.", "t": {"en": "What, is it closed already?", "ru": "Что, уже закрыт?"}},
+      {"who": "local", "s": "はい。でも、明日は九時から開いていますよ。", "tok": ["はい。", "でも、", "明日", "は", "九時", "から", "開いて", "います", "よ。"], "r": "Hai. Demo, ashita wa kuji kara aite imasu yo.", "t": {"en": "Yes. But tomorrow it's open from nine.", "ru": "Да. Но завтра он работает с девяти."}}
+    ],
+    "questions": [
+      {"q": {"en": "Where is the pet sending the parcel?", "ru": "Куда питомец отправляет посылку?"}, "opts": {"en": ["to Tokyo", "abroad", "to Kyoto"], "ru": ["в Токио", "за границу", "в Киото"]}, "a": 2},
+      {"q": {"en": "How much does it cost?", "ru": "Сколько стоит отправка?"}, "opts": {"en": ["300 yen", "800 yen", "1,000 yen"], "ru": ["300 иен", "800 иен", "1000 иен"]}, "a": 1},
+      {"q": {"en": "Is the bank open now?", "ru": "Банк сейчас открыт?"}, "opts": {"en": ["yes, until five", "no, it closed at three"], "ru": ["да, до пяти", "нет, закрылся в три"]}, "a": 1}
+    ]
+  },
+  "reading": {
+    "title": {"en": "Lost at the florist's", "ru": "Заблудилась в цветах"},
+    "lines": [
+      {"who": "text", "s": "ケンさんは新しい町に住んでいます。", "tok": ["ケン", "さん", "は", "新しい", "町", "に", "住んで", "います。"], "r": "Ken-san wa atarashii machi ni sunde imasu.", "t": {"en": "Ken lives in a new town.", "ru": "Кэн живёт в новом городе."}},
+      {"who": "text", "s": "今日、おばあさんがケンさんのマンションへ来ます。", "tok": ["今日、", "おばあさん", "が", "ケン", "さん", "の", "マンション", "へ", "来ます。"], "r": "Kyō, obāsan ga Ken-san no manshon e kimasu.", "t": {"en": "Today his grandmother is coming to his apartment building.", "ru": "Сегодня к нему в гости приезжает бабушка."}},
+      {"who": "text", "s": "ケンさんはおばあさんに地図を書きました。", "tok": ["ケン", "さん", "は", "おばあさん", "に", "地図", "を", "書きました。"], "r": "Ken-san wa obāsan ni chizu o kakimashita.", "t": {"en": "Ken drew her a map.", "ru": "Кэн нарисовал ей схему."}},
+      {"who": "text", "s": "「駅の西口を出て、まっすぐ行ってください。二つ目の信号を右に曲がると、橋があります。」", "tok": ["「駅", "の", "西口", "を", "出て、", "まっすぐ", "行って", "ください。", "二つ目", "の", "信号", "を", "右", "に", "曲がる", "と、", "橋", "が", "あります。」"], "r": "\"Eki no nishiguchi o dete, massugu itte kudasai. Futatsume no shingō o migi ni magaru to, hashi ga arimasu.\"", "t": {"en": "\"Leave the station by the west exit and go straight on. Turn right at the second traffic lights and you'll see a bridge.\"", "ru": "«Выходи через западный выход и иди прямо. На втором светофоре поверни направо – там будет мост»."}},
+      {"who": "text", "s": "「橋を渡ると、左に花屋が見えます。マンションは花屋の隣です。」", "tok": ["「橋", "を", "渡る", "と、", "左", "に", "花屋", "が", "見えます。", "マンション", "は", "花屋", "の", "隣", "です。」"], "r": "\"Hashi o wataru to, hidari ni hanaya ga miemasu. Manshon wa hanaya no tonari desu.\"", "t": {"en": "\"Cross the bridge and you'll see a florist on the left. My building is next to the florist.\"", "ru": "«За мостом слева увидишь цветочный магазин. Мой дом – рядом с ним»."}},
+      {"who": "text", "s": "一時間待ちました。おばあさんはまだ来ません。", "tok": ["一時間", "待ちました。", "おばあさん", "は", "まだ", "来ません。"], "r": "Ichijikan machimashita. Obāsan wa mada kimasen.", "t": {"en": "He waited an hour. Grandma still hasn't come.", "ru": "Прошёл час. Бабушки всё нет."}},
+      {"who": "text", "s": "ケンさんは心配で、外に出ました。", "tok": ["ケン", "さん", "は", "心配", "で、", "外", "に", "出ました。"], "r": "Ken-san wa shinpai de, soto ni demashita.", "t": {"en": "Worried, Ken went outside.", "ru": "Кэн забеспокоился и вышел на улицу."}},
+      {"who": "text", "s": "おばあさんは花屋の前に立っています。花を見ています。", "tok": ["おばあさん", "は", "花屋", "の", "前", "に", "立って", "います。", "花", "を", "見て", "います。"], "r": "Obāsan wa hanaya no mae ni tatte imasu. Hana o mite imasu.", "t": {"en": "Grandma is standing in front of the florist's. She is looking at the flowers.", "ru": "Бабушка стоит у цветочного магазина и разглядывает цветы."}},
+      {"who": "text", "s": "「道は簡単でしたよ。」", "tok": ["「道", "は", "簡単", "でした", "よ。」"], "r": "\"Michi wa kantan deshita yo.\"", "t": {"en": "\"The way was easy.\"", "ru": "«Дорогу я нашла легко»."}},
+      {"who": "text", "s": "「花がきれいで、花屋で迷いました！」", "tok": ["「花", "が", "きれい", "で、", "花屋", "で", "迷いました！」"], "r": "\"Hana ga kirei de, hanaya de mayoimashita!\"", "t": {"en": "\"The flowers were so pretty that I got lost in the florist's!\"", "ru": "«А вот в цветочном заблудилась – такая красота!»"}}
+    ],
+    "questions": [
+      {"q": {"en": "How did Ken explain the way?", "ru": "Как Кэн объяснил дорогу?"}, "opts": {"en": ["He drew a map", "He sent a photo", "He met her at the station"], "ru": ["Нарисовал схему", "Прислал фото", "Встретил её на вокзале"]}, "a": 0},
+      {"q": {"en": "Where is Ken's building?", "ru": "Где дом Кэна?"}, "opts": {"en": ["Next to the station", "Next to the florist", "Behind the bridge on the right"], "ru": ["Рядом с вокзалом", "Рядом с цветочным магазином", "За мостом справа"]}, "a": 1},
+      {"q": {"en": "Why was Grandma late?", "ru": "Почему бабушка задержалась?"}, "opts": {"en": ["She took the wrong train", "She was looking at the flowers", "She couldn't find the bridge"], "ru": ["Села не на тот поезд", "Засмотрелась на цветы", "Не нашла мост"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u15s1", "words": ["tatemono", "manshon", "toori", "michi", "hiroba", "hashi", "saka", "suupaa", "hanaya", "eigakan", "chuushajou", "chika", "shoubousho"], "grammar": []},
+    {"key": "u15s2", "words": ["aruku", "magaru", "wataru", "sugiru", "tomaru_stop", "kado", "shingou", "kousaten", "hodou", "tsukiatari", "temae", "futatsume", "mukou", "tonari", "yoko", "ushiro", "aida", "mejirushi", "mieru", "mayou", "higashi", "nishi", "minami", "kita"], "grammar": ["to_conditional"]},
+    {"key": "u15s3", "words": ["kuyakusho", "madoguchi", "bangou", "kozutsumi", "okuru", "todoku", "eetiiemu", "orosu", "azukeru", "kouza", "biyouin", "eigyou_jikan", "aku", "shimaru", "shiru"], "grammar": ["te_imasu"]},
+    {"key": "u15s4", "words": ["machi", "sumu", "benri", "fuben", "hiroi", "semai", "sokutatsu", "koukuubin", "funabin", "takuhaibin"], "grammar": []}
+  ]
+}

@@ -1,0 +1,944 @@
+{
+  "id": "u48",
+  "level": "C1",
+  "place": "hotel",
+  "title": {
+    "en": "Business and negotiation"
+  },
+  "words": [
+    {"id": "postavshchik", "w": "поставщик", "r": "postavshchik", "k": "", "g": "m", "t": {"en": ["supplier"]}, "pic": ""},
+    {"id": "zakazchik", "w": "заказчик", "r": "zakazchik", "k": "", "g": "m", "t": {"en": ["client", "customer (who commissions work)"]}, "pic": ""},
+    {"id": "neustoyka", "w": "неустойка", "r": "neustoyka", "k": "", "g": "f", "t": {"en": ["penalty (for breach of contract)"]}, "pic": ""},
+    {"id": "ubytok", "w": "убыток", "r": "ubytok", "k": "", "g": "m", "t": {"en": ["loss"]}, "pic": ""},
+    {"id": "vstrechnoe_predlozhenie", "w": "встречное предложение", "r": "vstrechnoe predlozhenie", "k": "", "g": "n", "t": {"en": ["counteroffer"]}, "pic": ""},
+    {"id": "kommercheskoe_predlozhenie", "w": "коммерческое предложение", "r": "kommercheskoe predlozhenie", "k": "", "g": "n", "t": {"en": ["business proposal", "quote"]}, "pic": ""},
+    {"id": "dolya_rynka", "w": "доля рынка", "r": "dolya rynka", "k": "", "g": "f", "t": {"en": ["market share"]}, "pic": ""},
+    {"id": "optovyy", "w": "оптовый", "r": "optovyy", "k": "", "g": "", "t": {"en": ["wholesale"]}, "pic": ""},
+    {"id": "poyti_navstrechu", "w": "пойти навстречу", "r": "poyti navstrechu", "k": "", "g": "", "t": {"en": ["to meet someone halfway", "to accommodate"]}, "pic": ""},
+    {"id": "udarit_po_rukam", "w": "ударить по рукам", "r": "udarit po rukam", "k": "", "g": "", "t": {"en": ["to shake on it", "to strike a deal"]}, "pic": ""},
+    {"id": "srok_postavki", "w": "срок поставки", "r": "srok postavki", "k": "", "g": "m", "t": {"en": ["delivery time", "lead time"]}, "pic": ""},
+    {"id": "biznes_plan", "w": "бизнес-план", "r": "biznes-plan", "k": "", "g": "m", "t": {"en": ["business plan"]}, "pic": ""},
+    {"id": "biznes_model", "w": "бизнес-модель", "r": "biznes-model", "k": "", "g": "f", "t": {"en": ["business model"]}, "pic": ""},
+    {"id": "startap", "w": "стартап", "r": "startap", "k": "", "g": "m", "t": {"en": ["start-up"]}, "pic": ""},
+    {"id": "uchreditel", "w": "учредитель", "r": "uchreditel", "k": "", "g": "m", "t": {"en": ["founder (of a company)"]}, "pic": ""},
+    {"id": "souchreditel", "w": "соучредитель", "r": "souchreditel", "k": "", "g": "m", "t": {"en": ["co-founder"]}, "pic": ""},
+    {"id": "sovladelets", "w": "совладелец", "r": "sovladelets", "k": "", "g": "m", "t": {"en": ["co-owner"]}, "pic": ""},
+    {"id": "top_menedzher", "w": "топ-менеджер", "r": "top-menedzher", "k": "", "g": "m", "t": {"en": ["top manager", "senior executive"]}, "pic": ""},
+    {"id": "upravlenets", "w": "управленец", "r": "upravlenets", "k": "", "g": "m", "t": {"en": ["manager", "executive"]}, "pic": ""},
+    {"id": "menedzhment", "w": "менеджмент", "r": "menedzhment", "k": "", "g": "m", "t": {"en": ["management"]}, "pic": ""},
+    {"id": "korporatsiya", "w": "корпорация", "r": "korporatsiya", "k": "", "g": "f", "t": {"en": ["corporation"]}, "pic": ""},
+    {"id": "kholding", "w": "холдинг", "r": "kholding", "k": "", "g": "m", "t": {"en": ["holding company"]}, "pic": ""},
+    {"id": "dochernyaya_kompaniya", "w": "дочерняя компания", "r": "dochernyaya kompaniya", "k": "", "g": "f", "t": {"en": ["subsidiary"]}, "pic": ""},
+    {"id": "yuridicheskoe_litso", "w": "юридическое лицо", "r": "yuridicheskoe litso", "k": "", "g": "n", "t": {"en": ["legal entity"]}, "pic": ""},
+    {"id": "ooo", "w": "ООО", "r": "OOO", "k": "", "g": "n", "t": {"en": ["limited liability company (LLC)"]}, "pic": ""},
+    {"id": "ustavnyy_kapital", "w": "уставный капитал", "r": "ustavnyy kapital", "k": "", "g": "m", "t": {"en": ["authorised capital"]}, "pic": ""},
+    {"id": "kapital", "w": "капитал", "r": "kapital", "k": "", "g": "m", "t": {"en": ["capital"]}, "pic": ""},
+    {"id": "aktivy", "w": "активы", "r": "aktivy", "k": "", "g": "pl", "t": {"en": ["assets"]}, "pic": ""},
+    {"id": "passivy", "w": "пассивы", "r": "passivy", "k": "", "g": "pl", "t": {"en": ["liabilities"]}, "pic": ""},
+    {"id": "oborotnye_sredstva", "w": "оборотные средства", "r": "oborotnye sredstva", "k": "", "g": "pl", "t": {"en": ["working capital"]}, "pic": ""},
+    {"id": "denezhnyy_potok", "w": "денежный поток", "r": "denezhnyy potok", "k": "", "g": "m", "t": {"en": ["cash flow"]}, "pic": ""},
+    {"id": "chistaya_pribyl", "w": "чистая прибыль", "r": "chistaya pribyl", "k": "", "g": "f", "t": {"en": ["net profit"]}, "pic": ""},
+    {"id": "valovoy", "w": "валовой", "r": "valovoy", "k": "", "g": "", "t": {"en": ["gross"]}, "pic": ""},
+    {"id": "marzha", "w": "маржа", "r": "marzha", "k": "", "g": "f", "t": {"en": ["margin"]}, "pic": ""},
+    {"id": "rentabelnost", "w": "рентабельность", "r": "rentabelnost", "k": "", "g": "f", "t": {"en": ["profitability"]}, "pic": ""},
+    {"id": "okupaemost", "w": "окупаемость", "r": "okupaemost", "k": "", "g": "f", "t": {"en": ["payback", "return on investment"]}, "pic": ""},
+    {"id": "izderzhki", "w": "издержки", "r": "izderzhki", "k": "", "g": "pl", "t": {"en": ["costs", "expenses"]}, "pic": ""},
+    {"id": "sokrashchenie_izderzhek", "w": "сокращение издержек", "r": "sokrashchenie izderzhek", "k": "", "g": "n", "t": {"en": ["cost-cutting"]}, "pic": ""},
+    {"id": "tochka_bezubytochnosti", "w": "точка безубыточности", "r": "tochka bezubytochnosti", "k": "", "g": "f", "t": {"en": ["break-even point"]}, "pic": ""},
+    {"id": "vyyti_v_plyus", "w": "выйти в плюс", "r": "vyyti v plyus", "k": "", "g": "", "t": {"en": ["to go into profit", "to break even"]}, "pic": ""},
+    {"id": "uyti_v_minus", "w": "уйти в минус", "r": "uyti v minus", "k": "", "g": "", "t": {"en": ["to go into the red"]}, "pic": ""},
+    {"id": "na_plavu", "w": "на плаву", "r": "na plavu", "k": "", "g": "", "t": {"en": ["afloat"]}, "pic": ""},
+    {"id": "derzhatsya_na_plavu", "w": "держаться на плаву", "r": "derzhatsya na plavu", "k": "", "g": "", "t": {"en": ["to stay afloat"]}, "pic": ""},
+    {"id": "sliyanie", "w": "слияние", "r": "sliyanie", "k": "", "g": "n", "t": {"en": ["merger"]}, "pic": ""},
+    {"id": "pogloshchenie", "w": "поглощение", "r": "pogloshchenie", "k": "", "g": "n", "t": {"en": ["takeover", "acquisition"]}, "pic": ""},
+    {"id": "sliyaniya_i_pogloshcheniya", "w": "слияния и поглощения", "r": "sliyaniya i pogloshcheniya", "k": "", "g": "pl", "t": {"en": ["mergers and acquisitions"]}, "pic": ""},
+    {"id": "kontrolnyy_paket_aktsiy", "w": "контрольный пакет акций", "r": "kontrolnyy paket aktsiy", "k": "", "g": "m", "t": {"en": ["controlling stake"]}, "pic": ""},
+    {"id": "dividendy", "w": "дивиденды", "r": "dividendy", "k": "", "g": "pl", "t": {"en": ["dividends"]}, "pic": ""},
+    {"id": "kotirovki", "w": "котировки", "r": "kotirovki", "k": "", "g": "pl", "t": {"en": ["quotations", "share prices"]}, "pic": ""},
+    {"id": "kapitalizatsiya", "w": "капитализация", "r": "kapitalizatsiya", "k": "", "g": "f", "t": {"en": ["market capitalisation"]}, "pic": ""},
+    {"id": "venchurnyy", "w": "венчурный", "r": "venchurnyy", "k": "", "g": "", "t": {"en": ["venture (capital)"]}, "pic": ""},
+    {"id": "privlech_investitsii", "w": "привлечь инвестиции", "r": "privlech investitsii", "k": "", "g": "", "t": {"en": ["to attract investment"]}, "pic": ""},
+    {"id": "raund_finansirovaniya", "w": "раунд финансирования", "r": "raund finansirovaniya", "k": "", "g": "m", "t": {"en": ["funding round"]}, "pic": ""},
+    {"id": "masshtabirovat", "w": "масштабировать", "r": "masshtabirovat", "k": "", "g": "", "t": {"en": ["to scale (up)"]}, "pic": ""},
+    {"id": "masshtabirovanie", "w": "масштабирование", "r": "masshtabirovanie", "k": "", "g": "n", "t": {"en": ["scaling"]}, "pic": ""},
+    {"id": "vykhod_na_rynok", "w": "выход на рынок", "r": "vykhod na rynok", "k": "", "g": "m", "t": {"en": ["market entry"]}, "pic": ""},
+    {"id": "rynochnaya_nisha", "w": "рыночная ниша", "r": "rynochnaya nisha", "k": "", "g": "f", "t": {"en": ["market niche"]}, "pic": ""},
+    {"id": "zanyat_nishu", "w": "занять нишу", "r": "zanyat nishu", "k": "", "g": "", "t": {"en": ["to occupy a niche"]}, "pic": ""},
+    {"id": "konkurentnoe_preimushchestvo", "w": "конкурентное преимущество", "r": "konkurentnoe preimushchestvo", "k": "", "g": "n", "t": {"en": ["competitive advantage"]}, "pic": ""},
+    {"id": "konkurentosposobnyy", "w": "конкурентоспособный", "r": "konkurentosposobnyy", "k": "", "g": "", "t": {"en": ["competitive"]}, "pic": ""},
+    {"id": "monopolist", "w": "монополист", "r": "monopolist", "k": "", "g": "m", "t": {"en": ["monopolist"]}, "pic": ""},
+    {"id": "demping", "w": "демпинг", "r": "demping", "k": "", "g": "m", "t": {"en": ["dumping", "undercutting"]}, "pic": ""},
+    {"id": "tsenovaya_politika", "w": "ценовая политика", "r": "tsenovaya politika", "k": "", "g": "f", "t": {"en": ["pricing policy"]}, "pic": ""},
+    {"id": "tsenoobrazovanie", "w": "ценообразование", "r": "tsenoobrazovanie", "k": "", "g": "n", "t": {"en": ["pricing"]}, "pic": ""},
+    {"id": "sebestoimost_produktsii", "w": "себестоимость продукции", "r": "sebestoimost produktsii", "k": "", "g": "f", "t": {"en": ["production cost"]}, "pic": ""},
+    {"id": "spros_padaet", "w": "спрос падает", "r": "spros padaet", "k": "", "g": "", "t": {"en": ["demand is falling"]}, "pic": ""},
+    {"id": "autsorsing", "w": "аутсорсинг", "r": "autsorsing", "k": "", "g": "m", "t": {"en": ["outsourcing"]}, "pic": ""},
+    {"id": "franshiza", "w": "франшиза", "r": "franshiza", "k": "", "g": "f", "t": {"en": ["franchise"]}, "pic": ""},
+    {"id": "distribyutor", "w": "дистрибьютор", "r": "distribyutor", "k": "", "g": "m", "t": {"en": ["distributor"]}, "pic": ""},
+    {"id": "logistika", "w": "логистика", "r": "logistika", "k": "", "g": "f", "t": {"en": ["logistics"]}, "pic": ""},
+    {"id": "tsepochka_postavok", "w": "цепочка поставок", "r": "tsepochka postavok", "k": "", "g": "f", "t": {"en": ["supply chain"]}, "pic": ""},
+    {"id": "zakupka", "w": "закупка", "r": "zakupka", "k": "", "g": "f", "t": {"en": ["purchase", "procurement"]}, "pic": ""},
+    {"id": "zakupochnaya_tsena", "w": "закупочная цена", "r": "zakupochnaya tsena", "k": "", "g": "f", "t": {"en": ["purchase price"]}, "pic": ""},
+    {"id": "optovik", "w": "оптовик", "r": "optovik", "k": "", "g": "m", "t": {"en": ["wholesaler"]}, "pic": ""},
+    {"id": "partiya_tovara", "w": "партия товара", "r": "partiya tovara", "k": "", "g": "f", "t": {"en": ["batch", "consignment"]}, "pic": ""},
+    {"id": "debitorskaya_zadolzhennost", "w": "дебиторская задолженность", "r": "debitorskaya zadolzhennost", "k": "", "g": "f", "t": {"en": ["accounts receivable"]}, "pic": ""},
+    {"id": "kreditorskaya_zadolzhennost", "w": "кредиторская задолженность", "r": "kreditorskaya zadolzhennost", "k": "", "g": "f", "t": {"en": ["accounts payable"]}, "pic": ""},
+    {"id": "otsrochka_platezha", "w": "отсрочка платежа", "r": "otsrochka platezha", "k": "", "g": "f", "t": {"en": ["deferred payment"]}, "pic": ""},
+    {"id": "audit", "w": "аудит", "r": "audit", "k": "", "g": "m", "t": {"en": ["audit"]}, "pic": ""},
+    {"id": "auditor", "w": "аудитор", "r": "auditor", "k": "", "g": "m", "t": {"en": ["auditor"]}, "pic": ""},
+    {"id": "otchyot_o_pribylyakh_i_ubytkakh", "w": "отчёт о прибылях и убытках", "r": "otchyot o pribylyakh i ubytkakh", "k": "", "g": "m", "t": {"en": ["profit and loss statement"]}, "pic": ""},
+    {"id": "kvartalnyy", "w": "квартальный", "r": "kvartalnyy", "k": "", "g": "", "t": {"en": ["quarterly"]}, "pic": ""},
+    {"id": "finansovyy_god", "w": "финансовый год", "r": "finansovyy god", "k": "", "g": "m", "t": {"en": ["financial year"]}, "pic": ""},
+    {"id": "klyuchevye_pokazateli_effektivnosti", "w": "ключевые показатели эффективности", "r": "klyuchevye pokazateli effektivnosti", "k": "", "g": "pl", "t": {"en": ["key performance indicators"]}, "pic": ""},
+    {"id": "strategicheskoe_planirovanie", "w": "стратегическое планирование", "r": "strategicheskoe planirovanie", "k": "", "g": "n", "t": {"en": ["strategic planning"]}, "pic": ""},
+    {"id": "antikrizisnyy", "w": "антикризисный", "r": "antikrizisnyy", "k": "", "g": "", "t": {"en": ["crisis (adj.)", "anti-crisis"]}, "pic": ""},
+    {"id": "restrukturizatsiya", "w": "реструктуризация", "r": "restrukturizatsiya", "k": "", "g": "f", "t": {"en": ["restructuring"]}, "pic": ""},
+    {"id": "rebrending", "w": "ребрендинг", "r": "rebrending", "k": "", "g": "m", "t": {"en": ["rebranding"]}, "pic": ""},
+    {"id": "delovaya_reputatsiya", "w": "деловая репутация", "r": "delovaya reputatsiya", "k": "", "g": "f", "t": {"en": ["business reputation"]}, "pic": ""},
+    {"id": "delovoy_partnyor", "w": "деловой партнёр", "r": "delovoy partnyor", "k": "", "g": "m", "t": {"en": ["business partner"]}, "pic": ""},
+    {"id": "delovaya_etika", "w": "деловая этика", "r": "delovaya etika", "k": "", "g": "f", "t": {"en": ["business ethics"]}, "pic": ""},
+    {"id": "delovoy_etiket", "w": "деловой этикет", "r": "delovoy etiket", "k": "", "g": "m", "t": {"en": ["business etiquette"]}, "pic": ""},
+    {"id": "peregovornaya_pozitsiya", "w": "переговорная позиция", "r": "peregovornaya pozitsiya", "k": "", "g": "f", "t": {"en": ["negotiating position"]}, "pic": ""},
+    {"id": "s_pozitsii_sily", "w": "с позиции силы", "r": "s pozitsii sily", "k": "", "g": "", "t": {"en": ["from a position of strength"]}, "pic": ""},
+    {"id": "rychag_davleniya", "w": "рычаг давления", "r": "rychag davleniya", "k": "", "g": "m", "t": {"en": ["leverage"]}, "pic": ""},
+    {"id": "kozyr", "w": "козырь", "r": "kozyr", "k": "", "g": "m", "t": {"en": ["trump card"]}, "pic": ""},
+    {"id": "kozyr_v_rukave", "w": "козырь в рукаве", "r": "kozyr v rukave", "k": "", "g": "m", "t": {"en": ["ace up one's sleeve"]}, "pic": ""},
+    {"id": "nizhnyaya_granitsa", "w": "нижняя граница", "r": "nizhnyaya granitsa", "k": "", "g": "f", "t": {"en": ["bottom line", "walk-away point"]}, "pic": ""},
+    {"id": "torg_umesten", "w": "торг уместен", "r": "torg umesten", "k": "", "g": "", "t": {"en": ["the price is negotiable"]}, "pic": ""},
+    {"id": "sbit_tsenu", "w": "сбить цену", "r": "sbit tsenu", "k": "", "g": "", "t": {"en": ["to knock down the price"]}, "pic": ""},
+    {"id": "zavyshat", "w": "завышать", "r": "zavyshat", "k": "", "g": "", "t": {"en": ["to inflate (a price)"]}, "pic": ""},
+    {"id": "zanizhat", "w": "занижать", "r": "zanizhat", "k": "", "g": "", "t": {"en": ["to understate", "to lowball"]}, "pic": ""},
+    {"id": "vygodnye_usloviya", "w": "выгодные условия", "r": "vygodnye usloviya", "k": "", "g": "pl", "t": {"en": ["favourable terms"]}, "pic": ""},
+    {"id": "na_vygodnykh_usloviyakh", "w": "на выгодных условиях", "r": "na vygodnykh usloviyakh", "k": "", "g": "", "t": {"en": ["on favourable terms"]}, "pic": ""},
+    {"id": "oboyudnyy", "w": "обоюдный", "r": "oboyudnyy", "k": "", "g": "", "t": {"en": ["mutual"]}, "pic": ""},
+    {"id": "na_vzaimnoy_osnove", "w": "на взаимной основе", "r": "na vzaimnoy osnove", "k": "", "g": "", "t": {"en": ["on a mutual basis"]}, "pic": ""},
+    {"id": "besproigryshnyy", "w": "беспроигрышный", "r": "besproigryshnyy", "k": "", "g": "", "t": {"en": ["win-win", "no-lose"]}, "pic": ""},
+    {"id": "vyigryshnyy", "w": "выигрышный", "r": "vyigryshnyy", "k": "", "g": "", "t": {"en": ["advantageous", "winning"]}, "pic": ""},
+    {"id": "poyti_na_ustupki", "w": "пойти на уступки", "r": "poyti na ustupki", "k": "", "g": "", "t": {"en": ["to make concessions"]}, "pic": ""},
+    {"id": "sdat_pozitsii", "w": "сдать позиции", "r": "sdat pozitsii", "k": "", "g": "", "t": {"en": ["to give ground"]}, "pic": ""},
+    {"id": "stoyat_na_svoyom", "w": "стоять на своём", "r": "stoyat na svoyom", "k": "", "g": "", "t": {"en": ["to stand one's ground"]}, "pic": ""},
+    {"id": "tyanut_vremya", "w": "тянуть время", "r": "tyanut vremya", "k": "", "g": "", "t": {"en": ["to stall", "to play for time"]}, "pic": ""},
+    {"id": "vyzhidatelnaya_pozitsiya", "w": "выжидательная позиция", "r": "vyzhidatelnaya pozitsiya", "k": "", "g": "f", "t": {"en": ["wait-and-see stance"]}, "pic": ""},
+    {"id": "zhyostkie_peregovory", "w": "жёсткие переговоры", "r": "zhyostkie peregovory", "k": "", "g": "pl", "t": {"en": ["tough negotiations"]}, "pic": ""},
+    {"id": "tupik", "w": "тупик", "r": "tupik", "k": "", "g": "m", "t": {"en": ["deadlock", "impasse"]}, "pic": ""},
+    {"id": "vyyti_iz_tupika", "w": "выйти из тупика", "r": "vyyti iz tupika", "k": "", "g": "", "t": {"en": ["to break the deadlock"]}, "pic": ""},
+    {"id": "proshchupat_pochvu", "w": "прощупать почву", "r": "proshchupat pochvu", "k": "", "g": "", "t": {"en": ["to test the waters", "to sound out"]}, "pic": ""},
+    {"id": "protokol_o_namereniyakh", "w": "протокол о намерениях", "r": "protokol o namereniyakh", "k": "", "g": "m", "t": {"en": ["memorandum of understanding"]}, "pic": ""},
+    {"id": "memorandum", "w": "меморандум", "r": "memorandum", "k": "", "g": "m", "t": {"en": ["memorandum"]}, "pic": ""},
+    {"id": "oferta", "w": "оферта", "r": "oferta", "k": "", "g": "f", "t": {"en": ["offer (formal)", "public offer"]}, "pic": ""},
+    {"id": "aktsept", "w": "акцепт", "r": "aktsept", "k": "", "g": "m", "t": {"en": ["acceptance (of an offer)"]}, "pic": ""},
+    {"id": "tendernaya_dokumentatsiya", "w": "тендерная документация", "r": "tendernaya dokumentatsiya", "k": "", "g": "f", "t": {"en": ["tender documents"]}, "pic": ""},
+    {"id": "kommercheskaya_tayna", "w": "коммерческая тайна", "r": "kommercheskaya tayna", "k": "", "g": "f", "t": {"en": ["trade secret"]}, "pic": ""},
+    {"id": "soglashenie_o_nerazglashenii", "w": "соглашение о неразглашении", "r": "soglashenie o nerazglashenii", "k": "", "g": "n", "t": {"en": ["non-disclosure agreement"]}, "pic": ""},
+    {"id": "fors_mazhor", "w": "форс-мажор", "r": "fors-mazhor", "k": "", "g": "m", "t": {"en": ["force majeure"]}, "pic": ""},
+    {"id": "shtrafnye_sanktsii", "w": "штрафные санкции", "r": "shtrafnye sanktsii", "k": "", "g": "pl", "t": {"en": ["penalties"]}, "pic": ""},
+    {"id": "rastorzhenie", "w": "расторжение", "r": "rastorzhenie", "k": "", "g": "n", "t": {"en": ["termination (of a contract)"]}, "pic": ""},
+    {"id": "prolongirovat", "w": "пролонгировать", "r": "prolongirovat", "k": "", "g": "", "t": {"en": ["to extend (a contract)"]}, "pic": ""},
+    {"id": "yurist_kompanii", "w": "юрист компании", "r": "yurist kompanii", "k": "", "g": "m", "t": {"en": ["company lawyer"]}, "pic": ""},
+    {"id": "dolzhnaya_proverka", "w": "должная проверка", "r": "dolzhnaya proverka", "k": "", "g": "f", "t": {"en": ["due diligence"]}, "pic": ""},
+    {"id": "konflikt_interesov", "w": "конфликт интересов", "r": "konflikt interesov", "k": "", "g": "m", "t": {"en": ["conflict of interest"]}, "pic": ""},
+    {"id": "otkat", "w": "откат", "r": "otkat", "k": "", "g": "m", "t": {"en": ["kickback"]}, "pic": ""},
+    {"id": "korruptsionnyy", "w": "коррупционный", "r": "korruptsionnyy", "k": "", "g": "", "t": {"en": ["corrupt (adj.)"]}, "pic": ""},
+    {"id": "likvidnost", "w": "ликвидность", "r": "likvidnost", "k": "", "g": "f", "t": {"en": ["liquidity"]}, "pic": ""},
+    {"id": "neplatyozhesposobnyy", "w": "неплатёжеспособный", "r": "neplatyozhesposobnyy", "k": "", "g": "", "t": {"en": ["insolvent"]}, "pic": ""},
+    {"id": "platyozhesposobnost", "w": "платёжеспособность", "r": "platyozhesposobnost", "k": "", "g": "f", "t": {"en": ["solvency"]}, "pic": ""},
+    {"id": "kreditosposobnost", "w": "кредитоспособность", "r": "kreditosposobnost", "k": "", "g": "f", "t": {"en": ["creditworthiness"]}, "pic": ""},
+    {"id": "likvidatsiya", "w": "ликвидация", "r": "likvidatsiya", "k": "", "g": "f", "t": {"en": ["liquidation", "winding up"]}, "pic": ""},
+    {"id": "riskovannyy", "w": "рискованный", "r": "riskovannyy", "k": "", "g": "", "t": {"en": ["risky"]}, "pic": ""},
+    {"id": "pribylnyy", "w": "прибыльный", "r": "pribylnyy", "k": "", "g": "", "t": {"en": ["profitable"]}, "pic": ""},
+    {"id": "ubytochnyy", "w": "убыточный", "r": "ubytochnyy", "k": "", "g": "", "t": {"en": ["loss-making"]}, "pic": ""},
+    {"id": "dokhodnyy", "w": "доходный", "r": "dokhodnyy", "k": "", "g": "", "t": {"en": ["lucrative", "profitable"]}, "pic": ""},
+    {"id": "vyvesti_na_rynok", "w": "вывести на рынок", "r": "vyvesti na rynok", "k": "", "g": "", "t": {"en": ["to bring to market"]}, "pic": ""},
+    {"id": "s_nulya", "w": "с нуля", "r": "s nulya", "k": "", "g": "", "t": {"en": ["from scratch"]}, "pic": ""},
+    {"id": "raskrutit", "w": "раскрутить", "r": "raskrutit", "k": "", "g": "", "t": {"en": ["to promote", "to get off the ground (colloq.)"]}, "pic": ""},
+    {"id": "vorochat_millionami", "w": "ворочать миллионами", "r": "vorochat millionami", "k": "", "g": "", "t": {"en": ["to deal in millions"]}, "pic": ""},
+    {"id": "ni_za_kakie_dengi", "w": "ни за какие деньги", "r": "ni za kakie dengi", "k": "", "g": "", "t": {"en": ["not for any money"]}, "pic": ""},
+    {"id": "dengi_ne_pakhnut", "w": "деньги не пахнут", "r": "dengi ne pakhnut", "k": "", "g": "", "t": {"en": ["money has no smell"]}, "pic": ""},
+    {"id": "po_rukam", "w": "по рукам", "r": "po rukam", "k": "", "g": "", "t": {"en": ["it's a deal"]}, "pic": ""},
+    {"id": "izbezhat", "w": "избежать", "r": "izbezhat", "k": "", "g": "", "t": {"en": ["to avoid"]}, "pic": ""},
+    {"id": "pereschityvat", "w": "пересчитывать", "r": "pereschityvat", "k": "", "g": "", "t": {"en": ["to recalculate"]}, "pic": ""},
+    {"id": "teryat", "w": "терять", "r": "teryat", "k": "", "g": "", "t": {"en": ["to lose"]}, "pic": "", "f": ["теряем"]},
+    {"id": "prodolzhitsya", "w": "продолжиться", "r": "prodolzhitsya", "k": "", "g": "", "t": {"en": ["to continue", "to resume"]}, "pic": "", "f": ["продолжились"]},
+    {"id": "vostochnyy", "w": "восточный", "r": "vostochnyy", "k": "", "g": "", "t": {"en": ["eastern"]}, "pic": "", "f": ["восточном"]},
+    {"id": "produmat", "w": "продумать", "r": "produmat", "k": "", "g": "", "t": {"en": ["to think through"]}, "pic": ""},
+    {"id": "privlech", "w": "привлечь", "r": "privlech", "k": "", "g": "", "t": {"en": ["to attract"]}, "pic": "", "f": ["привлёк"]},
+    {"id": "uderzhatsya", "w": "удержаться", "r": "uderzhatsya", "k": "", "g": "", "t": {"en": ["to hold on", "to stay"]}, "pic": ""},
+    {"id": "upravlyat", "w": "управлять", "r": "upravlyat", "k": "", "g": "", "t": {"en": ["to manage", "to run"]}, "pic": "", "f": ["управляет"]},
+    {"id": "otkrovennyy", "w": "откровенный", "r": "otkrovennyy", "k": "", "g": "", "t": {"en": ["frank", "outright"]}, "pic": "", "f": ["откровенным"]},
+    {"id": "vytesnit", "w": "вытеснить", "r": "vytesnit", "k": "", "g": "", "t": {"en": ["to push out", "to oust"]}, "pic": ""},
+    {"id": "tshchatelnyy", "w": "тщательный", "r": "tshchatelnyy", "k": "", "g": "", "t": {"en": ["thorough"]}, "pic": "", "f": ["тщательную"]},
+    {"id": "prostranstvo", "w": "пространство", "r": "prostranstvo", "k": "", "g": "", "t": {"en": ["space"]}, "pic": "", "f": ["пространства"]},
+    {"id": "manyovr", "w": "манёвр", "r": "manyovr", "k": "", "g": "", "t": {"en": ["manoeuvre"]}, "pic": "", "f": ["манёвра"]},
+    {"id": "pripryatat", "w": "припрятать", "r": "pripryatat", "k": "", "g": "", "t": {"en": ["to hide away", "to stash"]}, "pic": "", "f": ["припрятан"]},
+    {"id": "sorvat", "w": "сорвать", "r": "sorvat", "k": "", "g": "", "t": {"en": ["to disrupt", "to tear off (сорвать сроки – to miss deadlines)"]}, "pic": "", "f": ["сорвёт"]},
+    {"id": "chlen", "w": "член", "r": "chlen", "k": "", "g": "", "t": {"en": ["member"]}, "pic": ""},
+    {"id": "vladet", "w": "владеть", "r": "vladet", "k": "", "g": "", "t": {"en": ["to own", "to possess"]}, "pic": "", "f": ["владеет"]},
+    {"id": "bessmyslenno", "w": "бессмысленно", "r": "bessmyslenno", "k": "", "g": "", "t": {"en": ["pointless"]}, "pic": ""},
+    {"id": "zamanchivo", "w": "заманчиво", "r": "zamanchivo", "k": "", "g": "", "t": {"en": ["tempting"]}, "pic": ""},
+    {"id": "polprotsenta", "w": "полпроцента", "r": "polprotsenta", "k": "", "g": "", "t": {"en": ["half a per cent"]}, "pic": ""},
+    {"id": "podvodnyy", "w": "подводный", "r": "podvodnyy", "k": "", "g": "", "t": {"en": ["underwater (подводные камни – hidden pitfalls)"]}, "pic": "", "f": ["подводных"]}
+  ],
+  "grammar": [
+    {
+      "id": "formal_conditions",
+      "title": {
+        "en": "Provided that, in case of: conditions in contracts"
+      },
+      "note": {
+        "en": "Business Russian has more precise ways to say «if». «При условии, что» – provided that: «Мы дадим скидку при условии, что вы оплатите заранее». «В случае если» + clause or «в случае» + genitive – in the event of: «в случае задержки поставки», «в случае если заказчик откажется». «При» + prepositional is short and formal: «при оплате наличными» (when paying in cash), «при заказе от ста штук». «Если только не» – unless: «Цена не изменится, если только курс не вырастет». And «иначе» – otherwise: «Нужна предоплата, иначе мы не начнём работу»."
+      },
+      "table": [
+        [
+          "при условии, что…",
+          "provided that"
+        ],
+        [
+          "в случае если… / в случае + gen.",
+          "in the event of"
+        ],
+        [
+          "при + prep.",
+          "when, with"
+        ],
+        [
+          "если только не…",
+          "unless"
+        ],
+        [
+          "иначе",
+          "otherwise"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Мы готовы снизить цену на пять процентов при условии, что вы закажете оптовую партию.",
+          "t": {
+            "en": "We're prepared to lower the price by five per cent provided that you order a wholesale batch."
+          }
+        },
+        {
+          "s": "В случае задержки поставки поставщик выплачивает неустойку.",
+          "t": {
+            "en": "In the event of late delivery, the supplier pays a penalty."
+          }
+        },
+        {
+          "s": "При заказе от тысячи штук доставка бесплатная.",
+          "t": {
+            "en": "Delivery is free on orders of a thousand units or more."
+          }
+        },
+        {
+          "s": "Сделка состоится, если только инвестор в последний момент не передумает.",
+          "t": {
+            "en": "The deal will go through unless the investor changes his mind at the last moment."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Скидка возможна при ___, что оплата будет до пятницы.",
+          "a": "условии",
+          "opts": [
+            "условии",
+            "условие",
+            "условия"
+          ],
+          "t": {
+            "en": "A discount is possible provided payment is made by Friday."
+          },
+          "why": {
+            "en": "при условии, что"
+          }
+        },
+        {
+          "s": "В случае ___ договора вы платите неустойку.",
+          "a": "нарушения",
+          "opts": [
+            "нарушения",
+            "нарушение",
+            "нарушением"
+          ],
+          "t": {
+            "en": "In the event of a breach of contract you pay a penalty."
+          },
+          "why": {
+            "en": "в случае + genitive"
+          }
+        },
+        {
+          "s": "___ оплате картой комиссия не взимается.",
+          "a": "При",
+          "opts": [
+            "При",
+            "В случае",
+            "Если"
+          ],
+          "t": {
+            "en": "No fee is charged when paying by card."
+          },
+          "why": {
+            "en": "при + prepositional"
+          }
+        },
+        {
+          "s": "Нужна предоплата, ___ мы не сможем начать производство.",
+          "a": "иначе",
+          "opts": [
+            "иначе",
+            "если",
+            "при условии"
+          ],
+          "t": {
+            "en": "We need an advance payment, otherwise we won't be able to start production."
+          },
+          "why": {
+            "en": "otherwise → иначе"
+          }
+        },
+        {
+          "s": "Цены не изменятся, если только курс ___ вырастет.",
+          "a": "не",
+          "opts": [
+            "не",
+            "ни",
+            "бы"
+          ],
+          "t": {
+            "en": "Prices won't change unless the exchange rate goes up."
+          },
+          "why": {
+            "en": "если только не – unless"
+          }
+        },
+        {
+          "s": "В случае ___ заказчик откажется, предоплата не возвращается.",
+          "a": "если",
+          "opts": [
+            "если",
+            "что",
+            "когда"
+          ],
+          "t": {
+            "en": "If the client withdraws, the advance payment is non-refundable."
+          },
+          "why": {
+            "en": "в случае если + clause"
+          }
+        },
+        {
+          "s": "Мы подпишем договор при условии, ___ вы сократите срок поставки.",
+          "a": "что",
+          "opts": [
+            "что",
+            "если",
+            "как"
+          ],
+          "t": {
+            "en": "We'll sign the contract provided you shorten the delivery time."
+          },
+          "why": {
+            "en": "при условии, что"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verb_government",
+      "title": {
+        "en": "Pay for, agree to: which case after which verb"
+      },
+      "note": {
+        "en": "Many business verbs come with a fixed preposition and case, and close pairs differ. «Оплатить счёт» (accusative, no preposition), but «заплатить за счёт». «Согласиться на условия» (to accept terms) – «согласиться с мнением» (to agree with). «Отказаться от предложения» (to turn down), but «отказать клиенту в скидке» (to refuse someone something: dative + в + prepositional). «Настаивать на снижении цены» (to insist on), «рассчитывать на скидку» (to count on), «влиять на решение», «зависеть от поставщика». Learn each verb together with its little phrase."
+      },
+      "table": [
+        [
+          "оплатить что",
+          "оплатить счёт"
+        ],
+        [
+          "заплатить за что",
+          "заплатить за доставку"
+        ],
+        [
+          "согласиться на что / с кем, чем",
+          "на условия / с вами"
+        ],
+        [
+          "отказаться от чего",
+          "от предложения"
+        ],
+        [
+          "отказать кому в чём",
+          "клиенту в скидке"
+        ],
+        [
+          "настаивать на чём",
+          "на скидке"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Счёт нужно оплатить в течение пяти рабочих дней.",
+          "t": {
+            "en": "The invoice must be paid within five working days."
+          }
+        },
+        {
+          "s": "Мы не можем согласиться на такие условия.",
+          "t": {
+            "en": "We can't accept terms like these."
+          }
+        },
+        {
+          "s": "Банк отказал нам в кредите, и пришлось искать инвестора.",
+          "t": {
+            "en": "The bank refused us a loan, and we had to look for an investor."
+          }
+        },
+        {
+          "s": "Поставщик настаивает на стопроцентной предоплате.",
+          "t": {
+            "en": "The supplier is insisting on full payment in advance."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Вы уже оплатили ___?",
+          "a": "счёт",
+          "opts": [
+            "счёт",
+            "за счёт",
+            "счёта"
+          ],
+          "t": {
+            "en": "Have you already paid the invoice?"
+          },
+          "why": {
+            "en": "оплатить что → accusative"
+          }
+        },
+        {
+          "s": "Сколько вы заплатили ___ доставку?",
+          "a": "за",
+          "opts": [
+            "за",
+            "на",
+            "о"
+          ],
+          "t": {
+            "en": "How much did you pay for delivery?"
+          },
+          "why": {
+            "en": "заплатить за что"
+          }
+        },
+        {
+          "s": "Мы согласны ___ ваши условия.",
+          "a": "на",
+          "opts": [
+            "на",
+            "с",
+            "за"
+          ],
+          "t": {
+            "en": "We accept your terms."
+          },
+          "why": {
+            "en": "согласиться на условия"
+          }
+        },
+        {
+          "s": "Я полностью согласен ___ вами.",
+          "a": "с",
+          "opts": [
+            "с",
+            "на",
+            "за"
+          ],
+          "t": {
+            "en": "I completely agree with you."
+          },
+          "why": {
+            "en": "согласиться с кем"
+          }
+        },
+        {
+          "s": "Компания отказалась ___ сделки.",
+          "a": "от",
+          "opts": [
+            "от",
+            "на",
+            "в"
+          ],
+          "t": {
+            "en": "The company pulled out of the deal."
+          },
+          "why": {
+            "en": "отказаться от чего"
+          }
+        },
+        {
+          "s": "Нам отказали ___ отсрочке платежа.",
+          "a": "в",
+          "opts": [
+            "в",
+            "от",
+            "на"
+          ],
+          "t": {
+            "en": "We were refused a deferral of payment."
+          },
+          "why": {
+            "en": "отказать кому в чём"
+          }
+        },
+        {
+          "s": "Заказчик настаивает ___ скидке.",
+          "a": "на",
+          "opts": [
+            "на",
+            "о",
+            "в"
+          ],
+          "t": {
+            "en": "The client is insisting on a discount."
+          },
+          "why": {
+            "en": "настаивать на чём"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Сделку обсуждали три месяца, а подписали за пятнадцать минут.",
+      "tok": [],
+      "r": "Sdelku obsuzhdali tri mesyatsa, a podpisali za pyatnadtsat minut.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The deal was discussed for three months and signed in fifteen minutes."
+        ]
+      }
+    },
+    {
+      "s": "Мы ищем надёжного поставщика, который сможет работать с нами долгие годы.",
+      "tok": [],
+      "r": "My ishchem nadyozhnogo postavshchika, kotoryy smozhet rabotat s nami dolgie gody.",
+      "alt": [],
+      "t": {
+        "en": [
+          "We're looking for a reliable supplier who can work with us for many years."
+        ]
+      }
+    },
+    {
+      "s": "Заказчик в последний момент поменял требования, и смету пришлось пересчитывать.",
+      "tok": [],
+      "r": "Zakazchik v posledniy moment pomenyal trebovaniya, i smetu prishlos pereschityvat.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The client changed the requirements at the last minute, and the estimate had to be recalculated."
+        ]
+      }
+    },
+    {
+      "s": "Без предоплаты мы не начинаем работу, это наше правило.",
+      "tok": [],
+      "r": "Bez predoplaty my ne nachinaem rabotu, eto nashe pravilo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "We don't start work without an advance payment – that's our rule."
+        ]
+      }
+    },
+    {
+      "s": "Если товар не придёт вовремя, по договору нам положена неустойка.",
+      "tok": [],
+      "r": "Esli tovar ne pridyot vovremya, po dogovoru nam polozhena neustoyka.",
+      "alt": [],
+      "t": {
+        "en": [
+          "If the goods don't arrive on time, under the contract we're entitled to a penalty."
+        ]
+      }
+    },
+    {
+      "s": "В прошлом году компания впервые получила прибыль, а не убыток.",
+      "tok": [],
+      "r": "V proshlom godu kompaniya vpervye poluchila pribyl, a ne ubytok.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Last year the company made a profit for the first time instead of a loss."
+        ]
+      }
+    },
+    {
+      "s": "В декабре выручка магазина обычно в два раза выше, чем летом.",
+      "tok": [],
+      "r": "V dekabre vyruchka magazina obychno v dva raza vyshe, chem letom.",
+      "alt": [],
+      "t": {
+        "en": [
+          "In December the shop's revenue is usually twice as high as in summer."
+        ]
+      }
+    },
+    {
+      "s": "Наш главный конкурент снизил цены, и мы теряем клиентов.",
+      "tok": [],
+      "r": "Nash glavnyy konkurent snizil tseny, i my teryaem klientov.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Our main competitor has cut its prices, and we're losing customers."
+        ]
+      }
+    },
+    {
+      "s": "Мы готовы пойти на уступку, но только в вопросе сроков, а не цены.",
+      "tok": [],
+      "r": "My gotovy poyti na ustupku, no tolko v voprose srokov, a ne tseny.",
+      "alt": [],
+      "t": {
+        "en": [
+          "We're prepared to make a concession, but only on deadlines, not on price."
+        ]
+      }
+    },
+    {
+      "s": "Через два дня партнёры прислали встречное предложение, и переговоры продолжились.",
+      "tok": [],
+      "r": "Cherez dva dnya partnyory prislali vstrechnoe predlozhenie, i peregovory prodolzhilis.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Two days later the partners sent a counteroffer, and the negotiations continued."
+        ]
+      }
+    },
+    {
+      "s": "Отправьте нам, пожалуйста, коммерческое предложение с ценами и сроками поставки.",
+      "tok": [],
+      "r": "Otpravte nam, pozhaluysta, kommercheskoe predlozhenie s tsenami i srokami postavki.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Please send us a proposal with prices and delivery times."
+        ]
+      }
+    },
+    {
+      "s": "Чтобы убедить инвестора, нужен не красивый слайд, а понятный план.",
+      "tok": [],
+      "r": "Chtoby ubedit investora, nuzhen ne krasivyy slayd, a ponyatnyy plan.",
+      "alt": [],
+      "t": {
+        "en": [
+          "To convince an investor you need a clear plan, not a pretty slide."
+        ]
+      }
+    },
+    {
+      "s": "За пять лет компания увеличила долю рынка с трёх до двенадцати процентов.",
+      "tok": [],
+      "r": "Za pyat let kompaniya uvelichila dolyu rynka s tryokh do dvenadtsati protsentov.",
+      "alt": [],
+      "t": {
+        "en": [
+          "In five years the company increased its market share from three to twelve per cent."
+        ]
+      }
+    },
+    {
+      "s": "По оптовым ценам выгоднее покупать сразу на весь год.",
+      "tok": [],
+      "r": "Po optovym tsenam vygodnee pokupat srazu na ves god.",
+      "alt": [],
+      "t": {
+        "en": [
+          "At wholesale prices it's more economical to buy for the whole year at once."
+        ]
+      }
+    },
+    {
+      "s": "Нам нужно сотрудничество на взаимовыгодных условиях, а не разовая сделка.",
+      "tok": [],
+      "r": "Nam nuzhno sotrudnichestvo na vzaimovygodnykh usloviyakh, a ne razovaya sdelka.",
+      "alt": [],
+      "t": {
+        "en": [
+          "We need cooperation on mutually beneficial terms, not a one-off deal."
+        ]
+      }
+    },
+    {
+      "s": "Это наше окончательное предложение, больше уступок не будет.",
+      "tok": [],
+      "r": "Eto nashe okonchatelnoe predlozhenie, bolshe ustupok ne budet.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This is our final offer – there won't be any more concessions."
+        ]
+      }
+    },
+    {
+      "s": "На восточном базаре торговаться не только можно, но и нужно.",
+      "tok": [],
+      "r": "Na vostochnom bazare torgovatsya ne tolko mozhno, no i nuzhno.",
+      "alt": [],
+      "t": {
+        "en": [
+          "At an oriental bazaar haggling isn't just allowed, it's expected."
+        ]
+      }
+    },
+    {
+      "s": "Ну что, ударим по рукам, и пойдём отмечать?",
+      "tok": [],
+      "r": "Nu chto, udarim po rukam, i poydyom otmechat?",
+      "alt": [],
+      "t": {
+        "en": [
+          "So, shall we shake on it and go and celebrate?"
+        ]
+      }
+    },
+    {"s": "Прежде чем идти к инвесторам, нужно продумать бизнес-модель и подготовить подробный бизнес-план.", "tok": [], "r": "Prezhde chem idti k investoram, nuzhno produmat biznes-model i podgotovit podrobnyy biznes-plan.", "alt": [], "t": {"en": ["Before going to investors, you need to think through the business model and prepare a detailed business plan."]}},
+    {"s": "Стартап привлёк инвестиции в первом же раунде финансирования.", "tok": [], "r": "Startap privlyok investitsii v pervom zhe raunde finansirovaniya.", "alt": [], "t": {"en": ["The start-up attracted investment in its very first funding round."]}},
+    {"s": "Пока компания не вышла на точку безубыточности, каждая лишняя трата бьёт по денежному потоку.", "tok": [], "r": "Poka kompaniya ne vyshla na tochku bezubytochnosti, kazhdaya lishnyaya trata byot po denezhnomu potoku.", "alt": [], "t": {"en": ["Until the company reaches break-even, every extra expense hits the cash flow."]}},
+    {"s": "В кризис главное – удержаться на плаву, а о росте можно подумать потом.", "tok": [], "r": "V krizis glavnoe – uderzhatsya na plavu, a o roste mozhno podumat potom.", "alt": [], "t": {"en": ["In a crisis the main thing is to stay afloat", "growth can wait."]}},
+    {"s": "После слияния двух банков тысячи сотрудников опасаются сокращений.", "tok": [], "r": "Posle sliyaniya dvukh bankov tysyachi sotrudnikov opasayutsya sokrashcheniy.", "alt": [], "t": {"en": ["After the merger of the two banks thousands of employees fear layoffs."]}},
+    {"s": "Фонд купил контрольный пакет акций и теперь фактически управляет компанией.", "tok": [], "r": "Fond kupil kontrolnyy paket aktsiy i teper fakticheski upravlyaet kompaniey.", "alt": [], "t": {"en": ["The fund bought a controlling stake and now effectively runs the company."]}},
+    {"s": "Наше главное конкурентное преимущество – скорость, а не цена.", "tok": [], "r": "Nashe glavnoe konkurentnoe preimushchestvo – skorost, a ne tsena.", "alt": [], "t": {"en": ["Our main competitive advantage is speed, not price."]}},
+    {"s": "Конкуренты занимаются откровенным демпингом, чтобы вытеснить нас с рынка.", "tok": [], "r": "Konkurenty zanimayutsya otkrovennym dempingom, chtoby vytesnit nas s rynka.", "alt": [], "t": {"en": ["Our competitors are openly dumping prices to push us out of the market."]}},
+    {"s": "Рентабельность упала, потому что издержки растут быстрее выручки.", "tok": [], "r": "Rentabelnost upala, potomu chto izderzhki rastut bystree vyruchki.", "alt": [], "t": {"en": ["Profitability has fallen because costs are growing faster than revenue."]}},
+    {"s": "Реструктуризация долгов позволила избежать банкротства.", "tok": [], "r": "Restrukturizatsiya dolgov pozvolila izbezhat bankrotstva.", "alt": [], "t": {"en": ["Restructuring the debts made it possible to avoid bankruptcy."]}},
+    {"s": "Перед сделкой юристы провели тщательную проверку и нашли серьёзные риски.", "tok": [], "r": "Pered sdelkoy yuristy proveli tshchatelnuyu proverku i nashli seryoznye riski.", "alt": [], "t": {"en": ["Before the deal the lawyers carried out thorough due diligence and found serious risks."]}},
+    {"s": "Мы ведём переговоры с позиции силы: у нас есть другой покупатель.", "tok": [], "r": "My vedyom peregovory s pozitsii sily: u nas est drugoy pokupatel.", "alt": [], "t": {"en": ["We are negotiating from a position of strength: we have another buyer."]}},
+    {"s": "Не раскрывайте сразу нижнюю границу, иначе вам не оставят пространства для манёвра.", "tok": [], "r": "Ne raskryvayte srazu nizhnyuyu granitsu, inache vam ne ostavyat prostranstva dlya manyovra.", "alt": [], "t": {"en": ["Don't reveal your walk-away point right away, or you'll be left with no room to manoeuvre."]}},
+    {"s": "Они явно тянут время, надеясь, что мы первыми пойдём на уступки.", "tok": [], "r": "Oni yavno tyanut vremya, nadeyas, chto my pervymi poydyom na ustupki.", "alt": [], "t": {"en": ["They are clearly stalling, hoping that we will be the first to make concessions."]}},
+    {"s": "Цена указана предварительно, торг уместен.", "tok": [], "r": "Tsena ukazana predvaritelno, torg umesten.", "alt": [], "t": {"en": ["The price is preliminary", "it's negotiable."]}},
+    {"s": "Нам удалось сбить цену на пятнадцать процентов и получить отсрочку платежа.", "tok": [], "r": "Nam udalos sbit tsenu na pyatnadtsat protsentov i poluchit otsrochku platezha.", "alt": [], "t": {"en": ["We managed to knock fifteen percent off the price and get deferred payment."]}},
+    {"s": "Переговоры зашли в тупик, и только личная встреча директоров помогла выйти из него.", "tok": [], "r": "Peregovory zashli v tupik, i tolko lichnaya vstrecha direktorov pomogla vyyti iz nego.", "alt": [], "t": {"en": ["The negotiations reached a deadlock, and only a face-to-face meeting of the directors helped break it."]}},
+    {"s": "На первой встрече мы просто прощупали почву и ничего конкретного не обещали.", "tok": [], "r": "Na pervoy vstreche my prosto proshchupali pochvu i nichego konkretnogo ne obeshchali.", "alt": [], "t": {"en": ["At the first meeting we just tested the waters and promised nothing concrete."]}},
+    {"s": "Такое соглашение беспроигрышно для обеих сторон, поэтому его подпишут быстро.", "tok": [], "r": "Takoe soglashenie besproigryshno dlya obeikh storon, poetomu ego podpishut bystro.", "alt": [], "t": {"en": ["Such an agreement is a win-win for both sides, so it will be signed quickly."]}},
+    {"s": "У них в рукаве явно припрятан козырь, иначе они не вели бы себя так уверенно.", "tok": [], "r": "U nikh v rukave yavno pripryatan kozyr, inache oni ne veli by sebya tak uverenno.", "alt": [], "t": {"en": ["They clearly have an ace up their sleeve, otherwise they wouldn't be acting so confidently."]}},
+    {"s": "Перед подписанием контракта нас попросили подписать соглашение о неразглашении.", "tok": [], "r": "Pered podpisaniem kontrakta nas poprosili podpisat soglashenie o nerazglashenii.", "alt": [], "t": {"en": ["Before signing the contract we were asked to sign a non-disclosure agreement."]}},
+    {"s": "Наводнение признали форс-мажором, поэтому штрафные санкции применять не стали.", "tok": [], "r": "Navodnenie priznali fors-mazhorom, poetomu shtrafnye sanktsii primenyat ne stali.", "alt": [], "t": {"en": ["The flood was recognised as force majeure, so no penalties were applied."]}},
+    {"s": "Если поставщик снова сорвёт сроки, мы будем вынуждены расторгнуть договор.", "tok": [], "r": "Esli postavshchik snova sorvyot sroki, my budem vynuzhdeny rastorgnut dogovor.", "alt": [], "t": {"en": ["If the supplier misses the deadlines again, we will be forced to terminate the contract."]}},
+    {"s": "Член правления не может голосовать по этому вопросу из-за конфликта интересов.", "tok": [], "r": "Chlen pravleniya ne mozhet golosovat po etomu voprosu iz-za konflikta interesov.", "alt": [], "t": {"en": ["The board member cannot vote on this issue because of a conflict of interest."]}},
+    {"s": "Прозрачность сделки важна не меньше, чем её выгода.", "tok": [], "r": "Prozrachnost sdelki vazhna ne menshe, chem eyo vygoda.", "alt": [], "t": {"en": ["The transparency of a deal matters no less than its profit."]}},
+    {"s": "Этот проект окупится не раньше чем через пять лет.", "tok": [], "r": "Etot proekt okupitsya ne ranshe chem cherez pyat let.", "alt": [], "t": {"en": ["This project won't pay for itself for at least five years."]}},
+    {"s": "Она построила бизнес с нуля и теперь владеет сетью из сорока кафе.", "tok": [], "r": "Ona postroila biznes s nulya i teper vladeet setyu iz soroka kafe.", "alt": [], "t": {"en": ["She built the business from scratch and now owns a chain of forty cafés."]}},
+    {"s": "Масштабировать убыточную модель бессмысленно: так вы просто быстрее потеряете деньги.", "tok": [], "r": "Masshtabirovat ubytochnuyu model bessmyslenno: tak vy prosto bystree poteryaete dengi.", "alt": [], "t": {"en": ["There is no point scaling a loss-making model: you'll just lose money faster."]}},
+    {"s": "Квартальный отчёт показал, что компания впервые за два года вышла в плюс.", "tok": [], "r": "Kvartalnyy otchyot pokazal, chto kompaniya vpervye za dva goda vyshla v plyus.", "alt": [], "t": {"en": ["The quarterly report showed that the company had gone into profit for the first time in two years."]}},
+    {"s": "Аутсорсинг логистики позволил нам заметно сократить издержки.", "tok": [], "r": "Autsorsing logistiki pozvolil nam zametno sokratit izderzhki.", "alt": [], "t": {"en": ["Outsourcing logistics allowed us to cut costs noticeably."]}},
+    {"s": "Деловая репутация строится годами, а теряется за один день.", "tok": [], "r": "Delovaya reputatsiya stroitsya godami, a teryaetsya za odin den.", "alt": [], "t": {"en": ["A business reputation takes years to build and a single day to lose."]}},
+    {"s": "Мы долго не могли найти общий язык, пока не поняли, чего на самом деле боится другая сторона.", "tok": [], "r": "My dolgo ne mogli nayti obshchiy yazyk, poka ne ponyali, chego na samom dele boitsya drugaya storona.", "alt": [], "t": {"en": ["We couldn't find common ground for a long time, until we understood what the other side was really afraid of."]}},
+    {"s": "Ни за какие деньги я не продам долю в компании, которую создал своими руками.", "tok": [], "r": "Ni za kakie dengi ya ne prodam dolyu v kompanii, kotoruyu sozdal svoimi rukami.", "alt": [], "t": {"en": ["Not for any money will I sell my stake in a company I built with my own hands."]}},
+    {"s": "«Деньги не пахнут», – цинично ответил он на вопрос о происхождении капитала.", "tok": [], "r": "«Dengi ne pakhnut», – tsinichno otvetil on na vopros o proiskhozhdenii kapitala.", "alt": [], "t": {"en": ["«Money has no smell», he answered cynically when asked about the origin of his capital."]}},
+    {"s": "Стороны подписали протокол о намерениях, но до настоящего договора ещё далеко.", "tok": [], "r": "Storony podpisali protokol o namereniyakh, no do nastoyashchego dogovora eshchyo daleko.", "alt": [], "t": {"en": ["The parties signed a memorandum of understanding, but a real contract is still a long way off."]}},
+    {"s": "Пятнадцать процентов и поставка за наш счёт? По рукам!", "tok": [], "r": "Pyatnadtsat protsentov i postavka za nash schyot? Po rukam!", "alt": [], "t": {"en": ["Fifteen percent and delivery at our expense? It's a deal!"]}},
+    {"s": "Предложение выглядит заманчиво, но я бы не стал рисковать всем капиталом сразу.", "tok": [], "r": "Predlozhenie vyglyadit zamanchivo, no ya by ne stal riskovat vsem kapitalom srazu.", "alt": [], "t": {"en": ["The offer looks tempting, but I wouldn't risk all the capital at once."]}},
+    {"s": "Новый продукт вывели на рынок за три месяца, хотя обычно на это уходит год.", "tok": [], "r": "Novyy produkt vyveli na rynok za tri mesyatsa, khotya obychno na eto ukhodit god.", "alt": [], "t": {"en": ["The new product was brought to market in three months, although that usually takes a year."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Negotiating in the hotel conference room"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Мы изучили ваше коммерческое предложение. Качество нас устраивает, а вот цена – не очень.",
+        "tok": [],
+        "r": "My izuchili vashe kommercheskoe predlozhenie. Kachestvo nas ustraivaet, a vot tsena – ne ochen.",
+        "t": {
+          "en": "We've looked at your proposal. The quality suits us, but the price, not so much."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Понимаю. Что именно вас смущает?",
+        "tok": [],
+        "r": "Ponimayu. Chto imenno vas smushchaet?",
+        "t": {
+          "en": "I understand. What exactly concerns you?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Конкуренты предлагают то же самое на десять процентов дешевле.",
+        "tok": [],
+        "r": "Konkurenty predlagayut to zhe samoe na desyat protsentov deshevle.",
+        "t": {
+          "en": "Competitors are offering the same thing ten per cent cheaper."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Возможно. Но у них срок поставки два месяца, а у нас – две недели.",
+        "tok": [],
+        "r": "Vozmozhno. No u nikh srok postavki dva mesyatsa, a u nas – dve nedeli.",
+        "t": {
+          "en": "Possibly. But their delivery time is two months, and ours is two weeks."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Это аргумент. И всё же мы рассчитываем на скидку.",
+        "tok": [],
+        "r": "Eto argument. I vsyo zhe my rasschityvaem na skidku.",
+        "t": {
+          "en": "That's a point. All the same, we're counting on a discount."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Мы можем пойти вам навстречу: пять процентов при условии, что вы закажете партию на весь год.",
+        "tok": [],
+        "r": "My mozhem poyti vam navstrechu: pyat protsentov pri uslovii, chto vy zakazhete partiyu na ves god.",
+        "t": {
+          "en": "We can meet you halfway: five per cent provided that you order for the whole year."
+        }
+      },
+      {
+        "who": "local",
+        "s": "На весь год сразу? Тогда нам нужна отсрочка платежа.",
+        "tok": [],
+        "r": "Na ves god srazu? Togda nam nuzhna otsrochka platezha.",
+        "t": {
+          "en": "For the whole year at once? Then we'd need deferred payment."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Без предоплаты мы не работаем. Но можем разбить её на две части.",
+        "tok": [],
+        "r": "Bez predoplaty my ne rabotaem. No mozhem razbit eyo na dve chasti.",
+        "t": {
+          "en": "We don't work without an advance payment. But we can split it into two instalments."
+        }
+      },
+      {
+        "who": "local",
+        "s": "А в случае задержки поставки?",
+        "tok": [],
+        "r": "A v sluchae zaderzhki postavki?",
+        "t": {
+          "en": "And in the event of late delivery?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Неустойка – полпроцента за каждый день. Мы уверены в своих сроках.",
+        "tok": [],
+        "r": "Neustoyka – polprotsenta za kazhdyy den. My uvereny v svoikh srokakh.",
+        "t": {
+          "en": "A penalty of half a per cent for every day. We're confident in our deadlines."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Хорошо. Если наш юрист не найдёт подводных камней, будем считать, что договорились.",
+        "tok": [],
+        "r": "Khorosho. Esli nash yurist ne naydyot podvodnykh kamney, budem schitat, chto dogovorilis.",
+        "t": {
+          "en": "All right. If our lawyer doesn't find any hidden snags, let's consider it agreed."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Отлично. Тогда я пришлю окончательный вариант договора сегодня вечером.",
+        "tok": [],
+        "r": "Otlichno. Togda ya prishlyu okonchatelnyy variant dogovora segodnya vecherom.",
+        "t": {
+          "en": "Excellent. Then I'll send the final version of the contract this evening."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Ну что, ударим по рукам? А подпишем после проверки.",
+        "tok": [],
+        "r": "Nu chto, udarim po rukam? A podpishem posle proverki.",
+        "t": {
+          "en": "So, shall we shake on it? And we'll sign after the review."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What is the seller's main advantage over competitors?"
+        },
+        "opts": {
+          "en": [
+            "lower price",
+            "faster delivery",
+            "better quality"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "What discount does the seller offer and on what condition?"
+        },
+        "opts": {
+          "en": [
+            "10% for paying in advance",
+            "5% for a whole-year order",
+            "5% for paying in cash"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "What happens if delivery is late?"
+        },
+        "opts": {
+          "en": [
+            "the deal is cancelled",
+            "the supplier pays a penalty",
+            "nothing"
+          ]
+        },
+        "a": 1
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Staying afloat"},
+    "lines": [
+      {"who": "text", "s": "Три года назад два друга открыли небольшую булочную и гордо назвали её стартапом.", "tok": [], "r": "Tri goda nazad dva druga otkryli nebolshuyu bulochnuyu i gordo nazvali eyo startapom.", "t": {"en": "Three years ago two friends opened a small bakery and proudly called it a startup."}},
+      {"who": "text", "s": "Бизнес-план выглядел прекрасно: свежий хлеб, доставка к завтраку и подписка на месяц.", "tok": [], "r": "Biznes-plan vyglyadel prekrasno: svezhiy khleb, dostavka k zavtraku i podpiska na mesyats.", "t": {"en": "The business plan looked great: fresh bread, delivery for breakfast and a monthly subscription."}},
+      {"who": "text", "s": "Но издержки оказались вдвое выше, чем они рассчитывали, и в первый же год булочная ушла в минус.", "tok": [], "r": "No izderzhki okazalis vdvoe vyshe, chem oni rasschityvali, i v pervyy zhe god bulochnaya ushla v minus.", "t": {"en": "But costs turned out to be twice as high as they had calculated, and in its very first year the bakery went into the red."}},
+      {"who": "text", "s": "Соучредители спорили, ссорились и уже думали закрываться.", "tok": [], "r": "Souchrediteli sporili, ssorilis i uzhe dumali zakryvatsya.", "t": {"en": "The co-founders argued, quarrelled and were already thinking of closing."}},
+      {"who": "text", "s": "Спасло их неожиданное письмо от крупной сети кафе.", "tok": [], "r": "Spaslo ikh neozhidannoe pismo ot krupnoy seti kafe.", "t": {"en": "An unexpected letter from a large café chain saved them."}},
+      {"who": "text", "s": "Сеть хотела покупать у них круассаны оптом – по цене, которая сначала показалась смешной.", "tok": [], "r": "Set khotela pokupat u nikh kruassany optom – po tsene, kotoraya snachala pokazalas smeshnoy.", "t": {"en": "The chain wanted to buy croissants from them wholesale – at a price that seemed laughable at first."}},
+      {"who": "text", "s": "Друзья сделали встречное предложение, и после недели переговоров стороны ударили по рукам.", "tok": [], "r": "Druzya sdelali vstrechnoe predlozhenie, i posle nedeli peregovorov storony udarili po rukam.", "t": {"en": "The friends made a counter-offer, and after a week of negotiations the two sides shook hands on it."}},
+      {"who": "text", "s": "Через полгода булочная прошла точку безубыточности, а ещё через год начала приносить чистую прибыль.", "tok": [], "r": "Cherez polgoda bulochnaya proshla tochku bezubytochnosti, a eshchyo cherez god nachala prinosit chistuyu pribyl.", "t": {"en": "Six months later the bakery passed break-even point, and a year after that it began to make a net profit."}},
+      {"who": "text", "s": "Но по утрам друзья по-прежнему сами пекут хлеб – говорят, это лучшая часть бизнеса.", "tok": [], "r": "No po utram druzya po-prezhnemu sami pekut khleb – govoryat, eto luchshaya chast biznesa.", "t": {"en": "But in the mornings the friends still bake the bread themselves – they say it's the best part of the business."}}
+    ],
+    "questions": [
+      {"q": {"en": "What went wrong in the first year?"}, "opts": {"en": ["Costs were twice as high as planned", "Nobody liked the bread", "The co-founders left"]}, "a": 0},
+      {"q": {"en": "What saved the bakery?"}, "opts": {"en": ["A bank loan", "A new investor", "A wholesale deal with a café chain"]}, "a": 2}
+    ]
+  },
+  "sections": [
+    {"key": "u48s1", "words": ["torg_umesten", "sbit_tsenu", "zavyshat", "zanizhat", "poyti_na_ustupki", "poyti_navstrechu", "vstrechnoe_predlozhenie", "kommercheskoe_predlozhenie", "peregovornaya_pozitsiya", "s_pozitsii_sily", "rychag_davleniya", "kozyr", "kozyr_v_rukave", "nizhnyaya_granitsa", "stoyat_na_svoyom", "sdat_pozitsii", "tyanut_vremya", "vyzhidatelnaya_pozitsiya", "zhyostkie_peregovory", "tupik", "vyyti_iz_tupika", "proshchupat_pochvu", "oboyudnyy", "na_vzaimnoy_osnove", "besproigryshnyy", "vyigryshnyy", "vygodnye_usloviya", "na_vygodnykh_usloviyakh", "udarit_po_rukam", "po_rukam"], "grammar": ["verb_government"]},
+    {"key": "u48s2", "words": ["zakazchik", "postavshchik", "otsrochka_platezha", "srok_postavki", "oferta", "aktsept", "protokol_o_namereniyakh", "memorandum", "tendernaya_dokumentatsiya", "soglashenie_o_nerazglashenii", "kommercheskaya_tayna", "prolongirovat", "rastorzhenie", "yurist_kompanii", "zakupka", "zakupochnaya_tsena", "partiya_tovara", "optovyy", "optovik", "distribyutor", "logistika", "tsepochka_postavok", "sorvat"], "grammar": ["formal_conditions"]},
+    {"key": "u48s3", "words": ["chistaya_pribyl", "ubytok", "valovoy", "marzha", "rentabelnost", "okupaemost", "pribylnyy", "ubytochnyy", "dokhodnyy", "izderzhki", "sokrashchenie_izderzhek", "tochka_bezubytochnosti", "vyyti_v_plyus", "uyti_v_minus", "kapital", "ustavnyy_kapital", "aktivy", "passivy", "oborotnye_sredstva", "denezhnyy_potok", "debitorskaya_zadolzhennost", "kreditorskaya_zadolzhennost", "audit", "auditor", "otchyot_o_pribylyakh_i_ubytkakh", "kvartalnyy", "finansovyy_god", "privlech_investitsii", "raund_finansirovaniya", "venchurnyy", "dividendy", "kotirovki", "kapitalizatsiya", "kontrolnyy_paket_aktsiy"], "grammar": []},
+    {"key": "u48s4", "words": ["konkurentnoe_preimushchestvo", "konkurentosposobnyy", "dolya_rynka", "vykhod_na_rynok", "vyvesti_na_rynok", "rynochnaya_nisha", "zanyat_nishu", "monopolist", "demping", "tsenovaya_politika", "tsenoobrazovanie", "sebestoimost_produktsii", "spros_padaet", "sliyanie", "pogloshchenie", "sliyaniya_i_pogloshcheniya", "franshiza", "autsorsing", "rebrending", "startap", "s_nulya", "raskrutit", "masshtabirovat", "masshtabirovanie", "biznes_plan", "biznes_model", "pereschityvat", "teryat", "prodolzhitsya", "produmat", "privlech", "upravlyat", "otkrovennyy", "vytesnit", "tshchatelnyy", "vladet"], "grammar": []},
+    {"key": "u48s5", "words": ["riskovannyy", "fors_mazhor", "neustoyka", "shtrafnye_sanktsii", "dolzhnaya_proverka", "konflikt_interesov", "otkat", "korruptsionnyy", "likvidnost", "platyozhesposobnost", "neplatyozhesposobnyy", "kreditosposobnost", "likvidatsiya", "na_plavu", "derzhatsya_na_plavu", "antikrizisnyy", "restrukturizatsiya", "delovaya_reputatsiya", "izbezhat", "uderzhatsya"], "grammar": []},
+    {"key": "u48s6", "words": ["menedzhment", "upravlenets", "top_menedzher", "uchreditel", "souchreditel", "sovladelets", "korporatsiya", "kholding", "dochernyaya_kompaniya", "yuridicheskoe_litso", "ooo", "strategicheskoe_planirovanie", "klyuchevye_pokazateli_effektivnosti", "delovoy_partnyor", "delovaya_etika", "delovoy_etiket", "vorochat_millionami", "ni_za_kakie_dengi", "dengi_ne_pakhnut", "vostochnyy", "prostranstvo", "manyovr", "pripryatat", "chlen", "bessmyslenno", "zamanchivo", "polprotsenta", "podvodnyy"], "grammar": []}
+  ]
+}

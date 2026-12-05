@@ -1,0 +1,805 @@
+{
+  "id": "u16",
+  "level": "A2",
+  "place": "home",
+  "title": {
+    "en": "Last weekend"
+  },
+  "words": [
+    {"id": "vykhodnye", "w": "выходные", "r": "vykhodnye", "k": "", "g": "pl", "t": {"en": ["weekend", "days off"]}, "pic": ""},
+    {"id": "vchera", "w": "вчера", "r": "vchera", "k": "", "g": "", "t": {"en": ["yesterday"]}, "pic": ""},
+    {"id": "proshlyy", "w": "прошлый", "r": "proshlyy", "k": "", "g": "", "t": {"en": ["last", "past"]}, "pic": ""},
+    {"id": "ubirat", "w": "убирать", "r": "ubirat", "k": "", "g": "", "t": {"en": ["to tidy", "to clean (up)"]}, "pic": "tidy"},
+    {"id": "sdelat", "w": "сделать", "r": "sdelat", "k": "", "g": "", "t": {"en": ["to do", "to make", "to get done"]}, "pic": ""},
+    {"id": "prochitat", "w": "прочитать", "r": "prochitat", "k": "", "g": "", "t": {"en": ["to read (through)", "to finish reading"]}, "pic": "to_read"},
+    {"id": "prigotovit", "w": "приготовить", "r": "prigotovit", "k": "", "g": "", "t": {"en": ["to cook", "to make (a meal)"]}, "pic": "to_cook"},
+    {"id": "kvartira", "w": "квартира", "r": "kvartira", "k": "", "g": "f", "t": {"en": ["flat", "apartment"]}, "pic": "apartment_block"},
+    {"id": "gosti", "w": "гости", "r": "gosti", "k": "", "g": "pl", "t": {"en": ["guests", "visitors"]}, "pic": ""},
+    {"id": "den_rozhdeniya", "w": "день рождения", "r": "den rozhdeniya", "k": "", "g": "m", "t": {"en": ["birthday"]}, "pic": "birthday"},
+    {"id": "podarok", "w": "подарок", "r": "podarok", "k": "", "g": "m", "t": {"en": ["present", "gift"]}, "pic": "gift"},
+    {"id": "vecherinka", "w": "вечеринка", "r": "vecherinka", "k": "", "g": "f", "t": {"en": ["party"]}, "pic": "party"},
+    {"id": "veselo", "w": "весело", "r": "veselo", "k": "", "g": "", "t": {"en": ["fun", "a good time", "cheerful"]}, "pic": ""},
+    {"id": "skuchno", "w": "скучно", "r": "skuchno", "k": "", "g": "", "t": {"en": ["boring", "bored"]}, "pic": ""},
+    {"id": "dolgo", "w": "долго", "r": "dolgo", "k": "", "g": "", "t": {"en": ["for a long time", "long"]}, "pic": ""},
+    {"id": "pozavchera", "w": "позавчера", "r": "pozavchera", "k": "", "g": "", "t": {"en": ["the day before yesterday"]}, "pic": ""},
+    {"id": "nedavno", "w": "недавно", "r": "nedavno", "k": "", "g": "", "t": {"en": ["recently", "not long ago"]}, "pic": ""},
+    {"id": "togda", "w": "тогда", "r": "togda", "k": "", "g": "", "t": {"en": ["then", "at that time"]}, "pic": ""},
+    {"id": "uborka", "w": "уборка", "r": "uborka", "k": "", "g": "f", "t": {"en": ["cleaning", "tidying up"]}, "pic": ""},
+    {"id": "vstat", "w": "встать", "r": "vstat", "k": "", "g": "", "t": {"en": ["to get up", "to stand up"]}, "pic": "get_out_of_bed"},
+    {"id": "prosnutsya", "w": "проснуться", "r": "prosnutsya", "k": "", "g": "", "t": {"en": ["to wake up"]}, "pic": "to_wake_up"},
+    {"id": "lech", "w": "лечь", "r": "lech", "k": "", "g": "", "t": {"en": ["to go to bed", "to lie down"]}, "pic": "to_sleep", "f": ["лёг"]},
+    {"id": "pozdno", "w": "поздно", "r": "pozdno", "k": "", "g": "", "t": {"en": ["late"]}, "pic": ""},
+    {"id": "rano", "w": "рано", "r": "rano", "k": "", "g": "", "t": {"en": ["early"]}, "pic": ""},
+    {"id": "otdokhnut", "w": "отдохнуть", "r": "otdokhnut", "k": "", "g": "", "t": {"en": ["to rest", "to have a rest"]}, "pic": "rest_hammock"},
+    {"id": "pogulyat", "w": "погулять", "r": "pogulyat", "k": "", "g": "", "t": {"en": ["to go for a walk", "to have a walk"]}, "pic": "to_walk"},
+    {"id": "skhodit", "w": "сходить", "r": "skhodit", "k": "", "g": "", "t": {"en": ["to go (and come back)", "to pop out"]}, "pic": ""},
+    {"id": "sezdit", "w": "съездить", "r": "sezdit", "k": "", "g": "", "t": {"en": ["to go (and come back)", "to make a trip"]}, "pic": ""},
+    {"id": "navestit", "w": "навестить", "r": "navestit", "k": "", "g": "", "t": {"en": ["to visit", "to go and see"]}, "pic": "to_visit"},
+    {"id": "zayti", "w": "зайти", "r": "zayti", "k": "", "g": "", "t": {"en": ["to drop in", "to call in"]}, "pic": "", "f": ["зашли", "зашёл"]},
+    {"id": "ubratsya", "w": "убраться", "r": "ubratsya", "k": "", "g": "", "t": {"en": ["to tidy up", "to clean up"]}, "pic": "to_clean"},
+    {"id": "propylesosit", "w": "пропылесосить", "r": "propylesosit", "k": "", "g": "", "t": {"en": ["to vacuum", "to hoover"]}, "pic": "vacuum"},
+    {"id": "posuda", "w": "посуда", "r": "posuda", "k": "", "g": "f", "t": {"en": ["dishes", "crockery"]}, "pic": ""},
+    {"id": "stirat", "w": "стирать", "r": "stirat", "k": "", "g": "", "t": {"en": ["to do the laundry", "to wash (clothes)"]}, "pic": "do_laundry"},
+    {"id": "pogladit", "w": "погладить", "r": "pogladit", "k": "", "g": "", "t": {"en": ["to iron", "to stroke"]}, "pic": "iron"},
+    {"id": "divan", "w": "диван", "r": "divan", "k": "", "g": "m", "t": {"en": ["sofa", "couch"]}, "pic": "sofa"},
+    {"id": "televizor", "w": "телевизор", "r": "televizor", "k": "", "g": "m", "t": {"en": ["TV", "television"]}, "pic": "television"},
+    {"id": "igra", "w": "игра", "r": "igra", "k": "", "g": "f", "t": {"en": ["game"]}, "pic": ""},
+    {"id": "otmetit", "w": "отметить", "r": "otmetit", "k": "", "g": "", "t": {"en": ["to celebrate", "to mark"]}, "pic": "celebrate"},
+    {"id": "sobratsya", "w": "собраться", "r": "sobratsya", "k": "", "g": "", "t": {"en": ["to get together", "to gather"]}, "pic": ""},
+    {"id": "pogovorit", "w": "поговорить", "r": "pogovorit", "k": "", "g": "", "t": {"en": ["to talk", "to have a chat"]}, "pic": ""},
+    {"id": "ponravitsya", "w": "понравиться", "r": "ponravitsya", "k": "", "g": "", "t": {"en": ["to like (perfective)"]}, "pic": ""},
+    {"id": "uzhasno", "w": "ужасно", "r": "uzhasno", "k": "", "g": "", "t": {"en": ["terribly", "awful"]}, "pic": ""},
+    {"id": "zamechatelno", "w": "замечательно", "r": "zamechatelno", "k": "", "g": "", "t": {"en": ["wonderful", "wonderfully"]}, "pic": ""},
+    {"id": "tak_sebe", "w": "так себе", "r": "tak sebe", "k": "", "g": "", "t": {"en": ["so-so", "not great"]}, "pic": ""},
+    {"id": "stranno", "w": "странно", "r": "stranno", "k": "", "g": "", "t": {"en": ["strange", "strangely"]}, "pic": ""},
+    {"id": "sosed", "w": "сосед", "r": "sosed", "k": "", "g": "m", "t": {"en": ["neighbour", "neighbor"]}, "pic": "neighbour"},
+    {"id": "roditeli", "w": "родители", "r": "roditeli", "k": "", "g": "pl", "t": {"en": ["parents"]}, "pic": "family"},
+    {"id": "noch", "w": "ночь", "r": "noch", "k": "", "g": "f", "t": {"en": ["night"]}, "pic": ""},
+    {"id": "v_gostyakh", "w": "в гостях", "r": "v gostyakh", "k": "", "g": "", "t": {"en": ["at someone's place", "visiting"]}, "pic": ""},
+    {"id": "shashlyk", "w": "шашлык", "r": "shashlyk", "k": "", "g": "m", "t": {"en": ["barbecue", "shish kebab"]}, "pic": "barbecue"},
+    {"id": "sest", "w": "съесть", "r": "sest", "k": "", "g": "", "t": {"en": ["to eat (up)"]}, "pic": "to_eat", "f": ["съели"]},
+    {"id": "vypit", "w": "выпить", "r": "vypit", "k": "", "g": "", "t": {"en": ["to drink (up)"]}, "pic": "to_drink", "f": ["выпьем"]},
+    {"id": "poigrat", "w": "поиграть", "r": "poigrat", "k": "", "g": "", "t": {"en": ["to play (for a while)"]}, "pic": "to_play"},
+    {"id": "ispech", "w": "испечь", "r": "ispech", "k": "", "g": "", "t": {"en": ["to bake"]}, "pic": "bake", "f": ["испекла"]},
+    {"id": "syurpriz", "w": "сюрприз", "r": "syurpriz", "k": "", "g": "m", "t": {"en": ["surprise"]}, "pic": "surprise"},
+    {"id": "uznat", "w": "узнать", "r": "uznat", "k": "", "g": "", "t": {"en": ["to find out", "to learn", "to recognise"]}, "pic": ""},
+    {"id": "vstretit", "w": "встретить", "r": "vstretit", "k": "", "g": "", "t": {"en": ["to meet", "to run into"]}, "pic": ""},
+    {"id": "ves_2", "w": "весь", "r": "ves", "k": "", "g": "", "t": {"en": ["all", "whole"]}, "pic": "", "f": ["все", "всем", "всему", "всех", "всю", "вся", "всём"]},
+    {"id": "restoran", "w": "ресторан", "r": "restoran", "k": "", "g": "m", "t": {"en": ["restaurant"]}, "pic": "restaurant", "f": ["ресторане"]},
+    {"id": "ustat", "w": "устать", "r": "ustat", "k": "", "g": "", "t": {"en": ["to get tired", "to be tired"]}, "pic": "", "f": ["устал"]},
+    {"id": "staryy", "w": "старый", "r": "staryy", "k": "", "g": "", "t": {"en": ["old"]}, "pic": "", "f": ["старого"]},
+    {"id": "tantsevat", "w": "танцевать", "r": "tantsevat", "k": "", "g": "", "t": {"en": ["to dance"]}, "pic": "to_dance", "f": ["танцевали", "танцую"]}
+  ],
+  "grammar": [
+    {
+      "id": "past_tense",
+      "title": {
+        "en": "Past tense: был, была, были"
+      },
+      "note": {
+        "en": "The Russian past tense is easy: drop -ть from the infinitive and add -л. It doesn't change for I, you or he – it changes for gender and number, like an adjective: он читал, она читала, они читали. So a man says «Я был дома» and a woman says «Я была дома». Polite «вы» always takes -ли: «Вы были дома?». A few verbs are irregular, for example идти → шёл, шла, шли."
+      },
+      "table": [
+        [
+          "быть",
+          "был, была",
+          "были"
+        ],
+        [
+          "делать",
+          "делал, делала",
+          "делали"
+        ],
+        [
+          "читать",
+          "читал, читала",
+          "читали"
+        ],
+        [
+          "спать",
+          "спал, спала",
+          "спали"
+        ],
+        [
+          "идти",
+          "шёл, шла",
+          "шли"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Вчера я был дома.",
+          "t": {
+            "en": "I was at home yesterday."
+          }
+        },
+        {
+          "s": "В субботу она долго спала.",
+          "t": {
+            "en": "On Saturday she slept in."
+          }
+        },
+        {
+          "s": "Мы смотрели фильм.",
+          "t": {
+            "en": "We watched a film."
+          }
+        },
+        {
+          "s": "Вы были на вечеринке?",
+          "t": {
+            "en": "Were you at the party?"
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Вчера Анна ___ дома.",
+          "a": "была",
+          "opts": [
+            "был",
+            "была",
+            "были"
+          ],
+          "t": {
+            "en": "Anna was at home yesterday."
+          },
+          "why": {
+            "en": "Анна is a woman → была"
+          }
+        },
+        {
+          "s": "В субботу мы ___ фильм.",
+          "a": "смотрели",
+          "opts": [
+            "смотрел",
+            "смотрела",
+            "смотрели"
+          ],
+          "t": {
+            "en": "On Saturday we watched a film."
+          },
+          "why": {
+            "en": "мы → -ли"
+          }
+        },
+        {
+          "s": "Мой брат долго ___.",
+          "a": "спал",
+          "opts": [
+            "спал",
+            "спала",
+            "спали"
+          ],
+          "t": {
+            "en": "My brother slept for a long time."
+          },
+          "why": {
+            "en": "брат is a man → спал"
+          }
+        },
+        {
+          "s": "Вы ___ на вечеринке?",
+          "a": "были",
+          "opts": [
+            "был",
+            "была",
+            "были"
+          ],
+          "t": {
+            "en": "Were you at the party?"
+          },
+          "why": {
+            "en": "polite вы → -ли"
+          }
+        },
+        {
+          "s": "Мария весь день ___ квартиру.",
+          "a": "убирала",
+          "opts": [
+            "убирал",
+            "убирала",
+            "убирали"
+          ],
+          "t": {
+            "en": "Maria was cleaning the flat all day."
+          },
+          "why": {
+            "en": "Мария → -ла"
+          }
+        },
+        {
+          "s": "Вчера ___ дождь.",
+          "a": "шёл",
+          "opts": [
+            "шёл",
+            "шла",
+            "шли"
+          ],
+          "t": {
+            "en": "It rained yesterday."
+          },
+          "why": {
+            "en": "дождь is masculine → шёл"
+          }
+        },
+        {
+          "s": "Олег, где ты ___ вчера?",
+          "a": "был",
+          "opts": [
+            "был",
+            "была",
+            "были"
+          ],
+          "t": {
+            "en": "Oleg, where were you yesterday?"
+          },
+          "why": {
+            "en": "Олег is a man → был"
+          }
+        }
+      ]
+    },
+    {
+      "id": "aspect_past",
+      "title": {
+        "en": "Doing or done: читал or прочитал"
+      },
+      "note": {
+        "en": "Most Russian verbs come in pairs. The imperfective (читать, смотреть, делать, готовить) is about the process, a habit, or simply whether something happened: «Вчера я читал» – I was reading, I did some reading. The perfective, usually with a prefix (прочитать, посмотреть, сделать, приготовить), is about a finished result: «Я прочитал книгу» – I've read the book, I finished it. Ask yourself: am I talking about the activity or about the result? «Долго» and «весь день» go with the imperfective; «уже» often comes with the perfective."
+      },
+      "table": [
+        [
+          "читать",
+          "прочитать"
+        ],
+        [
+          "смотреть",
+          "посмотреть"
+        ],
+        [
+          "делать",
+          "сделать"
+        ],
+        [
+          "готовить",
+          "приготовить"
+        ],
+        [
+          "убирать",
+          "убрать"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Я весь вечер читал книгу.",
+          "t": {
+            "en": "I spent the whole evening reading a book."
+          }
+        },
+        {
+          "s": "Я уже прочитал эту книгу.",
+          "t": {
+            "en": "I've already finished this book."
+          }
+        },
+        {
+          "s": "Мы долго убирали квартиру.",
+          "t": {
+            "en": "We spent a long time cleaning the flat."
+          }
+        },
+        {
+          "s": "Смотри, мама приготовила торт!",
+          "t": {
+            "en": "Look, Mum has made a cake!"
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Вчера Иван весь день ___ книгу.",
+          "a": "читал",
+          "opts": [
+            "читал",
+            "прочитал",
+            "читала"
+          ],
+          "t": {
+            "en": "Yesterday Ivan was reading a book all day."
+          },
+          "why": {
+            "en": "весь день – a process → читал"
+          }
+        },
+        {
+          "s": "Иван уже ___ эту книгу. Хочешь?",
+          "a": "прочитал",
+          "opts": [
+            "читал",
+            "прочитал",
+            "прочитала"
+          ],
+          "t": {
+            "en": "Ivan has already finished this book. Do you want it?"
+          },
+          "why": {
+            "en": "уже, finished → прочитал"
+          }
+        },
+        {
+          "s": "Смотри, мама ___ торт!",
+          "a": "приготовила",
+          "opts": [
+            "готовила",
+            "приготовила",
+            "приготовил"
+          ],
+          "t": {
+            "en": "Look, Mum has made a cake!"
+          },
+          "why": {
+            "en": "a result you can see → приготовила"
+          }
+        },
+        {
+          "s": "Мы долго ___ квартиру.",
+          "a": "убирали",
+          "opts": [
+            "убирали",
+            "убрали",
+            "убирал"
+          ],
+          "t": {
+            "en": "We spent a long time cleaning the flat."
+          },
+          "why": {
+            "en": "долго → imperfective: убирали"
+          }
+        },
+        {
+          "s": "Петя, ты уже ___ уроки?",
+          "a": "сделал",
+          "opts": [
+            "делал",
+            "сделал",
+            "сделала"
+          ],
+          "t": {
+            "en": "Petya, have you done your homework yet?"
+          },
+          "why": {
+            "en": "уже, a result → сделал"
+          }
+        },
+        {
+          "s": "Вечером мы ___ телевизор.",
+          "a": "смотрели",
+          "opts": [
+            "смотрели",
+            "посмотрели",
+            "смотрел"
+          ],
+          "t": {
+            "en": "In the evening we watched TV."
+          },
+          "why": {
+            "en": "an activity, no result → смотрели"
+          }
+        },
+        {
+          "s": "Лена, что ты ___ в выходные?",
+          "a": "делала",
+          "opts": [
+            "делала",
+            "сделала",
+            "делал"
+          ],
+          "t": {
+            "en": "Lena, what did you do at the weekend?"
+          },
+          "why": {
+            "en": "asking about activities → делала"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Что ты делал в выходные?",
+      "tok": [],
+      "r": "Chto ty delal v vykhodnye?",
+      "alt": [
+        "Что ты делала в выходные?"
+      ],
+      "t": {
+        "en": [
+          "What did you do at the weekend?",
+          "What did you do over the weekend?"
+        ]
+      }
+    },
+    {
+      "s": "В субботу я долго спала.",
+      "tok": [],
+      "r": "V subbotu ya dolgo spala.",
+      "alt": [
+        "В субботу я долго спал."
+      ],
+      "t": {
+        "en": [
+          "On Saturday I had a long lie-in.",
+          "I slept late on Saturday."
+        ]
+      }
+    },
+    {
+      "s": "Утром мы убирали квартиру.",
+      "tok": [],
+      "r": "Utrom my ubirali kvartiru.",
+      "alt": [],
+      "t": {
+        "en": [
+          "In the morning we cleaned the flat.",
+          "We tidied the apartment in the morning."
+        ]
+      }
+    },
+    {
+      "s": "Вечером у нас были гости.",
+      "tok": [],
+      "r": "Vecherom u nas byli gosti.",
+      "alt": [],
+      "t": {
+        "en": [
+          "We had guests over in the evening.",
+          "In the evening we had visitors."
+        ]
+      }
+    },
+    {
+      "s": "Я приготовила большой пирог.",
+      "tok": [],
+      "r": "Ya prigotovila bolshoy pirog.",
+      "alt": [
+        "Я приготовил большой пирог."
+      ],
+      "t": {
+        "en": [
+          "I baked a big pie.",
+          "I made a big pie."
+        ]
+      }
+    },
+    {
+      "s": "В воскресенье был день рождения брата.",
+      "tok": [],
+      "r": "V voskresene byl den rozhdeniya brata.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Sunday was my brother's birthday."
+        ]
+      }
+    },
+    {
+      "s": "Мы купили ему подарок – новую гитару.",
+      "tok": [],
+      "r": "My kupili emu podarok – novuyu gitaru.",
+      "alt": [],
+      "t": {
+        "en": [
+          "We bought him a present – a new guitar."
+        ]
+      }
+    },
+    {
+      "s": "На вечеринке было очень весело.",
+      "tok": [],
+      "r": "Na vecherinke bylo ochen veselo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The party was great fun.",
+          "We had a great time at the party."
+        ]
+      }
+    },
+    {
+      "s": "А я весь день был дома.",
+      "tok": [],
+      "r": "A ya ves den byl doma.",
+      "alt": [
+        "А я весь день была дома."
+      ],
+      "t": {
+        "en": [
+          "And I was at home all day."
+        ]
+      }
+    },
+    {
+      "s": "Было немного скучно.",
+      "tok": [],
+      "r": "Bylo nemnogo skuchno.",
+      "alt": [],
+      "t": {
+        "en": [
+          "It was a bit boring.",
+          "I was a little bored."
+        ]
+      }
+    },
+    {
+      "s": "Вчера я прочитал интересную книгу.",
+      "tok": [],
+      "r": "Vchera ya prochital interesnuyu knigu.",
+      "alt": [
+        "Вчера я прочитала интересную книгу."
+      ],
+      "t": {
+        "en": [
+          "Yesterday I finished an interesting book.",
+          "I read an interesting book yesterday."
+        ]
+      }
+    },
+    {
+      "s": "Мы посмотрели новый фильм.",
+      "tok": [],
+      "r": "My posmotreli novyy film.",
+      "alt": [],
+      "t": {
+        "en": [
+          "We watched a new film.",
+          "We saw a new movie."
+        ]
+      }
+    },
+    {
+      "s": "Ты уже сделал уроки?",
+      "tok": [],
+      "r": "Ty uzhe sdelal uroki?",
+      "alt": [
+        "Ты уже сделала уроки?"
+      ],
+      "t": {
+        "en": [
+          "Have you done your homework yet?"
+        ]
+      }
+    },
+    {
+      "s": "В прошлую субботу шёл дождь.",
+      "tok": [],
+      "r": "V proshluyu subbotu shyol dozhd.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Last Saturday it rained.",
+          "It was raining last Saturday."
+        ]
+      }
+    },
+    {
+      "s": "Где вы были вчера вечером?",
+      "tok": [],
+      "r": "Gde vy byli vchera vecherom?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Where were you last night?",
+          "Where were you yesterday evening?"
+        ]
+      }
+    },
+    {
+      "s": "Мы долго гуляли в парке.",
+      "tok": [],
+      "r": "My dolgo gulyali v parke.",
+      "alt": [],
+      "t": {
+        "en": [
+          "We went for a long walk in the park."
+        ]
+      }
+    },
+    {
+      "s": "Вчера вечером я никуда не ходил.",
+      "tok": [],
+      "r": "Vchera vecherom ya nikuda ne khodil.",
+      "alt": [
+        "Вчера вечером я никуда не ходила."
+      ],
+      "t": {
+        "en": [
+          "I didn't go anywhere last night."
+        ]
+      }
+    },
+    {
+      "s": "Это были хорошие выходные!",
+      "tok": [],
+      "r": "Eto byli khoroshie vykhodnye!",
+      "alt": [],
+      "t": {
+        "en": [
+          "It was a lovely weekend!",
+          "That was a good weekend!"
+        ]
+      }
+    },
+    {"s": "Что ты делал в выходные?", "tok": [], "r": "Chto ty delal v vykhodnye?", "alt": [], "t": {"en": ["What did you do at the weekend?", "What did you do over the weekend?"]}},
+    {"s": "В субботу я долго спал и встал поздно.", "tok": [], "r": "V subbotu ya dolgo spal i vstal pozdno.", "alt": [], "t": {"en": ["On Saturday I slept in and got up late.", "On Saturday I slept for a long time and got up late."]}},
+    {"s": "Мы ездили на дачу и жарили шашлык.", "tok": [], "r": "My ezdili na dachu i zharili shashlyk.", "alt": [], "t": {"en": ["We went to the dacha and had a barbecue."]}},
+    {"s": "Вчера вечером мы были в гостях у друзей.", "tok": [], "r": "Vchera vecherom my byli v gostyakh u druzey.", "alt": [], "t": {"en": ["Last night we were at our friends' place.", "Yesterday evening we visited friends."]}},
+    {"s": "Я убралась в квартире и помыла посуду.", "tok": [], "r": "Ya ubralas v kvartire i pomyla posudu.", "alt": [], "t": {"en": ["I tidied the flat and did the dishes.", "I cleaned the apartment and washed the dishes."]}},
+    {"s": "Позавчера я навестил бабушку.", "tok": [], "r": "Pozavchera ya navestil babushku.", "alt": [], "t": {"en": ["The day before yesterday I visited my grandmother."]}},
+    {"s": "Фильм мне не понравился, было скучно.", "tok": [], "r": "Film mne ne ponravilsya, bylo skuchno.", "alt": [], "t": {"en": ["I didn't like the film, it was boring.", "I didn't like the movie, it was boring."]}},
+    {"s": "Мы отметили день рождения папы в ресторане.", "tok": [], "r": "My otmetili den rozhdeniya papy v restorane.", "alt": [], "t": {"en": ["We celebrated Dad's birthday at a restaurant."]}},
+    {"s": "Весь день шёл дождь, и мы сидели дома.", "tok": [], "r": "Ves den shyol dozhd, i my sideli doma.", "alt": [], "t": {"en": ["It rained all day, so we stayed at home.", "It was raining all day and we stayed in."]}},
+    {"s": "В воскресенье мы ходили на пикник в парк.", "tok": [], "r": "V voskresene my khodili na piknik v park.", "alt": [], "t": {"en": ["On Sunday we went for a picnic in the park."]}},
+    {"s": "Как прошли выходные? – Так себе.", "tok": [], "r": "Kak proshli vykhodnye? – Tak sebe.", "alt": [], "t": {"en": ["How was your weekend? – So-so."]}},
+    {"s": "Я рано лёг, потому что очень устал.", "tok": [], "r": "Ya rano lyog, potomu chto ochen ustal.", "alt": [], "t": {"en": ["I went to bed early because I was very tired."]}},
+    {"s": "Мама испекла торт, и мы съели его за час.", "tok": [], "r": "Mama ispekla tort, i my seli ego za chas.", "alt": [], "t": {"en": ["Mum baked a cake and we ate it in an hour.", "Mom baked a cake and we ate it within an hour."]}},
+    {"s": "Недавно я встретил старого друга.", "tok": [], "r": "Nedavno ya vstretil starogo druga.", "alt": [], "t": {"en": ["I recently ran into an old friend.", "Recently I met an old friend."]}},
+    {"s": "Сосед зашёл к нам вечером.", "tok": [], "r": "Sosed zashyol k nam vecherom.", "alt": [], "t": {"en": ["Our neighbour dropped in in the evening.", "The neighbor came round in the evening."]}},
+    {"s": "Ночью мы смотрели телевизор.", "tok": [], "r": "Nochyu my smotreli televizor.", "alt": [], "t": {"en": ["At night we watched TV."]}},
+    {"s": "Было отлично, мы много танцевали.", "tok": [], "r": "Bylo otlichno, my mnogo tantsevali.", "alt": [], "t": {"en": ["It was great, we danced a lot."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Monday morning"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Привет! Как прошли выходные?",
+        "tok": [],
+        "r": "Privet! Kak proshli vykhodnye?",
+        "t": {
+          "en": "Hi! How was your weekend?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Отлично! В субботу был день рождения сестры.",
+        "tok": [],
+        "r": "Otlichno! V subbotu byl den rozhdeniya sestry.",
+        "t": {
+          "en": "Great! Saturday was my sister's birthday."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Да? И что вы делали?",
+        "tok": [],
+        "r": "Da? I chto vy delali?",
+        "t": {
+          "en": "Really? And what did you do?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Мама приготовила большой торт, у нас были гости.",
+        "tok": [],
+        "r": "Mama prigotovila bolshoy tort, u nas byli gosti.",
+        "t": {
+          "en": "Mum made a big cake, and we had guests."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Здорово! А какой подарок вы купили?",
+        "tok": [],
+        "r": "Zdorovo! A kakoy podarok vy kupili?",
+        "t": {
+          "en": "Great! And what present did you buy?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Мы купили ей красивый шарф. А ты что делал?",
+        "tok": [],
+        "r": "My kupili ey krasivyy sharf. A ty chto delal?",
+        "t": {
+          "en": "We bought her a nice scarf. And what did you do?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "В субботу я убирал квартиру, а в воскресенье весь день спал.",
+        "tok": [],
+        "r": "V subbotu ya ubiral kvartiru, a v voskresene ves den spal.",
+        "t": {
+          "en": "On Saturday I cleaned the flat, and on Sunday I slept all day."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Было скучно?",
+        "tok": [],
+        "r": "Bylo skuchno?",
+        "t": {
+          "en": "Was it boring?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Немного. Но я хорошо отдохнул!",
+        "tok": [],
+        "r": "Nemnogo. No ya khorosho otdokhnul!",
+        "t": {
+          "en": "A little. But I had a good rest!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Whose birthday was it?"
+        },
+        "opts": {
+          "en": [
+            "the pet's sister's",
+            "the pet's brother's",
+            "Mum's"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What present did they buy?"
+        },
+        "opts": {
+          "en": [
+            "a guitar",
+            "a scarf",
+            "a book"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "What did the friend do on Sunday?"
+        },
+        "opts": {
+          "en": [
+            "cleaned the flat",
+            "went to a party",
+            "slept all day"
+          ]
+        },
+        "a": 2
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "A quiet birthday"},
+    "lines": [
+      {"who": "text", "s": "В субботу у меня был день рождения.", "tok": [], "r": "V subbotu u menya byl den rozhdeniya.", "t": {"en": "On Saturday it was my birthday."}},
+      {"who": "text", "s": "Утром я ждал друзей, но они не звонили.", "tok": [], "r": "Utrom ya zhdal druzey, no oni ne zvonili.", "t": {"en": "In the morning I waited for my friends, but they didn't call."}},
+      {"who": "text", "s": "«Все забыли», – сказал я кошке.", "tok": [], "r": "«Vse zabyli», – skazal ya koshke.", "t": {"en": "\"Everyone's forgotten,\" I told the cat."}},
+      {"who": "text", "s": "Весь день я убирал квартиру, потом смотрел телевизор на диване.", "tok": [], "r": "Ves den ya ubiral kvartiru, potom smotrel televizor na divane.", "t": {"en": "All day I cleaned the flat, then watched TV on the sofa."}},
+      {"who": "text", "s": "Было скучно. Я лёг спать рано, в девять.", "tok": [], "r": "Bylo skuchno. Ya lyog spat rano, v devyat.", "t": {"en": "It was boring. I went to bed early, at nine."}},
+      {"who": "text", "s": "В одиннадцать часов я проснулся: в дверь звонили.", "tok": [], "r": "V odinnadtsat chasov ya prosnulsya: v dver zvonili.", "t": {"en": "At eleven o'clock I woke up: someone was ringing the doorbell."}},
+      {"who": "text", "s": "Там были все мои друзья – с тортом и музыкой! А вот и подарок – новая гитара!", "tok": [], "r": "Tam byli vse moi druzya – s tortom i muzykoy! A vot i podarok – novaya gitara!", "t": {"en": "All my friends were there – with a cake and music! And here was the present – a new guitar!"}},
+      {"who": "text", "s": "– Сюрприз! Мы весь день готовили вечеринку!", "tok": [], "r": "– Syurpriz! My ves den gotovili vecherinku!", "t": {"en": "\"Surprise! We've been getting the party ready all day!\""}},
+      {"who": "text", "s": "Мы съели весь торт, танцевали и пели до трёх часов ночи.", "tok": [], "r": "My seli ves tort, tantsevali i peli do tryokh chasov nochi.", "t": {"en": "We ate the whole cake, danced and sang until three in the morning."}},
+      {"who": "text", "s": "А в воскресенье я спал весь день.", "tok": [], "r": "A v voskresene ya spal ves den.", "t": {"en": "And on Sunday I slept all day."}}
+    ],
+    "questions": [
+      {"q": {"en": "Why was the narrator sad in the morning?"}, "opts": {"en": ["It was raining", "His friends didn't call", "He was ill"]}, "a": 1},
+      {"q": {"en": "What did the friends bring?"}, "opts": {"en": ["Flowers", "A cake, music and a guitar", "Pizza"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u16s1", "words": ["vykhodnye", "otdokhnut", "pogulyat", "skhodit", "sezdit", "navestit", "zayti", "v_gostyakh", "gosti", "roditeli", "sosed", "vecherinka", "den_rozhdeniya", "podarok", "otmetit", "sobratsya", "shashlyk", "vstretit", "pogovorit", "ves_2", "restoran", "tantsevat"], "grammar": []},
+    {"key": "u16s2", "words": ["kvartira", "ubirat", "uborka", "ubratsya", "propylesosit", "posuda", "stirat", "pogladit", "prigotovit", "ispech", "sest", "vypit", "divan", "televizor", "prochitat", "igra", "poigrat"], "grammar": ["aspect_past"]},
+    {"key": "u16s3", "words": ["vchera", "pozavchera", "proshlyy", "nedavno", "togda", "noch", "prosnutsya", "vstat", "lech", "rano", "pozdno", "sdelat", "uznat", "ustat", "staryy"], "grammar": ["past_tense"]},
+    {"key": "u16s4", "words": ["veselo", "skuchno", "uzhasno", "zamechatelno", "tak_sebe", "stranno", "ponravitsya", "dolgo", "syurpriz"], "grammar": []}
+  ]
+}

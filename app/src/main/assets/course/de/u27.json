@@ -1,0 +1,955 @@
+{
+  "id": "u27",
+  "level": "B1",
+  "place": "market",
+  "title": {
+    "en": "Traditions and festivals",
+    "ru": "Традиции и праздники"
+  },
+  "words": [
+    {"id": "die_tradition", "w": "die Tradition", "r": "", "k": "", "g": "f", "t": {"en": ["tradition"], "ru": ["традиция"]}, "pic": ""},
+    {"id": "der_brauch", "w": "der Brauch", "r": "", "k": "", "g": "m", "t": {"en": ["custom"], "ru": ["обычай"]}, "pic": ""},
+    {"id": "der_weihnachtsmarkt", "w": "der Weihnachtsmarkt", "r": "", "k": "", "g": "m", "t": {"en": ["Christmas market"], "ru": ["рождественская ярмарка"]}, "pic": ""},
+    {"id": "weihnachten", "w": "Weihnachten", "r": "", "k": "", "g": "", "t": {"en": ["Christmas"], "ru": ["Рождество"]}, "pic": "christmas"},
+    {"id": "ostern", "w": "Ostern", "r": "", "k": "", "g": "", "t": {"en": ["Easter"], "ru": ["Пасха"]}, "pic": ""},
+    {"id": "der_karneval", "w": "der Karneval", "r": "", "k": "", "g": "m", "t": {"en": ["carnival"], "ru": ["карнавал"]}, "pic": "carnival_mask"},
+    {"id": "die_kerze", "w": "die Kerze", "r": "", "k": "", "g": "f", "t": {"en": ["candle"], "ru": ["свеча"]}, "pic": "candle"},
+    {"id": "das_feuerwerk", "w": "das Feuerwerk", "r": "", "k": "", "g": "n", "t": {"en": ["fireworks"], "ru": ["фейерверк", "салют"]}, "pic": "fireworks"},
+    {"id": "das_kostuem", "w": "das Kostüm", "r": "", "k": "", "g": "n", "t": {"en": ["costume", "fancy dress"], "ru": ["костюм (маскарадный)"]}, "pic": "costume"},
+    {"id": "der_gluehwein", "w": "der Glühwein", "r": "", "k": "", "g": "m", "t": {"en": ["mulled wine"], "ru": ["глинтвейн"]}, "pic": ""},
+    {"id": "das_plaetzchen", "w": "das Plätzchen", "r": "", "k": "", "g": "n", "t": {"en": ["biscuit", "cookie (Christmas)"], "ru": ["печенье (рождественское)"]}, "pic": "biscuit"},
+    {"id": "die_stimmung", "w": "die Stimmung", "r": "", "k": "", "g": "f", "t": {"en": ["mood", "atmosphere"], "ru": ["настроение", "атмосфера"]}, "pic": ""},
+    {"id": "schmuecken", "w": "schmücken", "r": "", "k": "", "g": "", "t": {"en": ["to decorate"], "ru": ["украшать", "наряжать (ёлку)"]}, "pic": "decorate_tree", "f": ["geschmückt"]},
+    {"id": "sich_verkleiden", "w": "sich verkleiden", "r": "", "k": "", "g": "", "t": {"en": ["to dress up (in costume)"], "ru": ["наряжаться", "переодеваться (в костюм)"]}, "pic": "dress_up"},
+    {"id": "anzuenden", "w": "anzünden", "r": "", "k": "", "g": "", "t": {"en": ["to light"], "ru": ["зажигать"]}, "pic": "", "f": ["zünden"]},
+    {"id": "gratulieren", "w": "gratulieren", "r": "", "k": "", "g": "", "t": {"en": ["to congratulate"], "ru": ["поздравлять"]}, "pic": ""},
+    {"id": "schenken", "w": "schenken", "r": "", "k": "", "g": "", "t": {"en": ["to give (as a present)"], "ru": ["дарить"]}, "pic": ""},
+    {"id": "typisch", "w": "typisch", "r": "", "k": "", "g": "", "t": {"en": ["typical"], "ru": ["типичный"]}, "pic": ""},
+    {"id": "bunt", "w": "bunt", "r": "", "k": "", "g": "", "t": {"en": ["colourful"], "ru": ["пёстрый", "разноцветный"]}, "pic": "colourful_parrot"},
+    {"id": "religioes", "w": "religiös", "r": "", "k": "", "g": "", "t": {"en": ["religious"], "ru": ["религиозный"]}, "pic": ""},
+    {"id": "das_volksfest", "w": "das Volksfest", "r": "", "k": "", "g": "n", "t": {"en": ["funfair", "folk festival"], "ru": ["народное гулянье"]}, "pic": "amusement_park"},
+    {"id": "das_oktoberfest", "w": "das Oktoberfest", "r": "", "k": "", "g": "n", "t": {"en": ["Oktoberfest"], "ru": ["Октоберфест"]}, "pic": ""},
+    {"id": "die_zeremonie", "w": "die Zeremonie", "r": "", "k": "", "g": "f", "t": {"en": ["ceremony"], "ru": ["церемония"]}, "pic": ""},
+    {"id": "das_ritual", "w": "das Ritual", "r": "", "k": "", "g": "n", "t": {"en": ["ritual"], "ru": ["ритуал"]}, "pic": ""},
+    {"id": "die_sitte", "w": "die Sitte", "r": "", "k": "", "g": "f", "t": {"en": ["custom"], "ru": ["обычай"]}, "pic": ""},
+    {"id": "die_kultur", "w": "die Kultur", "r": "", "k": "", "g": "f", "t": {"en": ["culture"], "ru": ["культура"]}, "pic": ""},
+    {"id": "die_religion", "w": "die Religion", "r": "", "k": "", "g": "f", "t": {"en": ["religion"], "ru": ["религия"]}, "pic": ""},
+    {"id": "der_glaube", "w": "der Glaube", "r": "", "k": "", "g": "m", "t": {"en": ["faith", "belief"], "ru": ["вера"]}, "pic": ""},
+    {"id": "der_gottesdienst", "w": "der Gottesdienst", "r": "", "k": "", "g": "m", "t": {"en": ["church service"], "ru": ["богослужение"]}, "pic": ""},
+    {"id": "der_advent", "w": "der Advent", "r": "", "k": "", "g": "m", "t": {"en": ["Advent"], "ru": ["адвент", "предрождественское время"]}, "pic": ""},
+    {"id": "der_adventskranz", "w": "der Adventskranz", "r": "", "k": "", "g": "m", "t": {"en": ["Advent wreath"], "ru": ["рождественский венок"]}, "pic": "advent_wreath"},
+    {"id": "der_adventskalender", "w": "der Adventskalender", "r": "", "k": "", "g": "m", "t": {"en": ["Advent calendar"], "ru": ["адвент-календарь"]}, "pic": ""},
+    {"id": "der_heiligabend", "w": "der Heiligabend", "r": "", "k": "", "g": "m", "t": {"en": ["Christmas Eve"], "ru": ["сочельник"]}, "pic": ""},
+    {"id": "der_weihnachtsbaum", "w": "der Weihnachtsbaum", "r": "", "k": "", "g": "m", "t": {"en": ["Christmas tree"], "ru": ["рождественская ёлка"]}, "pic": "christmas_tree"},
+    {"id": "der_tannenbaum", "w": "der Tannenbaum", "r": "", "k": "", "g": "m", "t": {"en": ["fir tree", "Christmas tree"], "ru": ["ёлка"]}, "pic": "fir_tree"},
+    {"id": "der_nikolaus", "w": "der Nikolaus", "r": "", "k": "", "g": "m", "t": {"en": ["St Nicholas"], "ru": ["Святой Николай"]}, "pic": ""},
+    {"id": "der_weihnachtsmann", "w": "der Weihnachtsmann", "r": "", "k": "", "g": "m", "t": {"en": ["Father Christmas", "Santa Claus"], "ru": ["Дед Мороз", "Санта-Клаус"]}, "pic": "santa"},
+    {"id": "das_christkind", "w": "das Christkind", "r": "", "k": "", "g": "n", "t": {"en": ["Christ Child (bringing presents)"], "ru": ["младенец Христос (приносящий подарки)"]}, "pic": ""},
+    {"id": "der_osterhase", "w": "der Osterhase", "r": "", "k": "", "g": "m", "t": {"en": ["Easter bunny"], "ru": ["пасхальный заяц"]}, "pic": "easter_bunny"},
+    {"id": "das_osterei", "w": "das Osterei", "r": "", "k": "", "g": "n", "t": {"en": ["Easter egg"], "ru": ["пасхальное яйцо"]}, "pic": "easter_egg"},
+    {"id": "der_fasching", "w": "der Fasching", "r": "", "k": "", "g": "m", "t": {"en": ["carnival (southern Germany)"], "ru": ["масленичный карнавал"]}, "pic": "carnival_mask"},
+    {"id": "die_fastenzeit", "w": "die Fastenzeit", "r": "", "k": "", "g": "f", "t": {"en": ["Lent"], "ru": ["Великий пост"]}, "pic": ""},
+    {"id": "der_neujahrstag", "w": "der Neujahrstag", "r": "", "k": "", "g": "m", "t": {"en": ["New Year's Day"], "ru": ["Новый год (1 января)"]}, "pic": ""},
+    {"id": "der_vorsatz", "w": "der Vorsatz", "r": "", "k": "", "g": "m", "t": {"en": ["resolution"], "ru": ["намерение", "зарок"]}, "pic": "", "f": ["vorsätze"]},
+    {"id": "der_jahreswechsel", "w": "der Jahreswechsel", "r": "", "k": "", "g": "m", "t": {"en": ["turn of the year"], "ru": ["смена года", "Новый год"]}, "pic": ""},
+    {"id": "die_hochzeitsfeier", "w": "die Hochzeitsfeier", "r": "", "k": "", "g": "f", "t": {"en": ["wedding reception"], "ru": ["свадебное торжество"]}, "pic": "wedding_party"},
+    {"id": "das_jubilaeum", "w": "das Jubiläum", "r": "", "k": "", "g": "n", "t": {"en": ["anniversary", "jubilee"], "ru": ["юбилей"]}, "pic": ""},
+    {"id": "die_taufe", "w": "die Taufe", "r": "", "k": "", "g": "f", "t": {"en": ["baptism", "christening"], "ru": ["крещение"]}, "pic": "christening"},
+    {"id": "die_beerdigung", "w": "die Beerdigung", "r": "", "k": "", "g": "f", "t": {"en": ["funeral"], "ru": ["похороны"]}, "pic": "funeral"},
+    {"id": "der_muttertag", "w": "der Muttertag", "r": "", "k": "", "g": "m", "t": {"en": ["Mother's Day"], "ru": ["День матери"]}, "pic": ""},
+    {"id": "der_nationalfeiertag", "w": "der Nationalfeiertag", "r": "", "k": "", "g": "m", "t": {"en": ["national holiday"], "ru": ["национальный праздник"]}, "pic": ""},
+    {"id": "der_tag_der_deutschen_einheit", "w": "der Tag der Deutschen Einheit", "r": "", "k": "", "g": "m", "t": {"en": ["German Unity Day"], "ru": ["День германского единства"]}, "pic": ""},
+    {"id": "die_dekoration", "w": "die Dekoration", "r": "", "k": "", "g": "f", "t": {"en": ["decoration"], "ru": ["украшения", "декор"]}, "pic": ""},
+    {"id": "die_girlande", "w": "die Girlande", "r": "", "k": "", "g": "f", "t": {"en": ["garland"], "ru": ["гирлянда"]}, "pic": "garland"},
+    {"id": "die_laterne", "w": "die Laterne", "r": "", "k": "", "g": "f", "t": {"en": ["lantern"], "ru": ["фонарик"]}, "pic": "lantern"},
+    {"id": "der_lebkuchen", "w": "der Lebkuchen", "r": "", "k": "", "g": "m", "t": {"en": ["gingerbread"], "ru": ["пряник"]}, "pic": "gingerbread"},
+    {"id": "der_stollen", "w": "der Stollen", "r": "", "k": "", "g": "m", "t": {"en": ["Christmas stollen"], "ru": ["штоллен (рождественский кекс)"]}, "pic": "stollen"},
+    {"id": "das_festessen", "w": "das Festessen", "r": "", "k": "", "g": "n", "t": {"en": ["festive meal", "banquet"], "ru": ["праздничный ужин"]}, "pic": "banquet"},
+    {"id": "das_brauchtum", "w": "das Brauchtum", "r": "", "k": "", "g": "n", "t": {"en": ["customs", "traditions"], "ru": ["обычаи", "народные традиции"]}, "pic": "customs"},
+    {"id": "die_gemeinschaft", "w": "die Gemeinschaft", "r": "", "k": "", "g": "f", "t": {"en": ["community"], "ru": ["общность", "сообщество"]}, "pic": ""},
+    {"id": "die_vielfalt", "w": "die Vielfalt", "r": "", "k": "", "g": "f", "t": {"en": ["diversity"], "ru": ["разнообразие"]}, "pic": ""},
+    {"id": "das_erbe", "w": "das Erbe", "r": "", "k": "", "g": "n", "t": {"en": ["heritage"], "ru": ["наследие"]}, "pic": ""},
+    {"id": "der_ursprung", "w": "der Ursprung", "r": "", "k": "", "g": "m", "t": {"en": ["origin"], "ru": ["происхождение", "корни"]}, "pic": ""},
+    {"id": "die_bedeutung", "w": "die Bedeutung", "r": "", "k": "", "g": "f", "t": {"en": ["meaning", "significance"], "ru": ["значение", "смысл"]}, "pic": ""},
+    {"id": "das_symbol", "w": "das Symbol", "r": "", "k": "", "g": "n", "t": {"en": ["symbol"], "ru": ["символ"]}, "pic": ""},
+    {"id": "der_aberglaube", "w": "der Aberglaube", "r": "", "k": "", "g": "m", "t": {"en": ["superstition"], "ru": ["суеверие"]}, "pic": ""},
+    {"id": "der_gluecksbringer", "w": "der Glücksbringer", "r": "", "k": "", "g": "m", "t": {"en": ["lucky charm"], "ru": ["талисман"]}, "pic": ""},
+    {"id": "das_hufeisen", "w": "das Hufeisen", "r": "", "k": "", "g": "n", "t": {"en": ["horseshoe"], "ru": ["подкова"]}, "pic": "horseshoe"},
+    {"id": "der_schornsteinfeger", "w": "der Schornsteinfeger", "r": "", "k": "", "g": "m", "t": {"en": ["chimney sweep"], "ru": ["трубочист"]}, "pic": "chimney_sweep"},
+    {"id": "die_tracht", "w": "die Tracht", "r": "", "k": "", "g": "f", "t": {"en": ["traditional costume"], "ru": ["национальный костюм"]}, "pic": "traditional_dress"},
+    {"id": "das_dirndl", "w": "das Dirndl", "r": "", "k": "", "g": "n", "t": {"en": ["dirndl"], "ru": ["дирндль"]}, "pic": "dirndl"},
+    {"id": "die_lederhose", "w": "die Lederhose", "r": "", "k": "", "g": "f", "t": {"en": ["lederhosen"], "ru": ["кожаные шорты"]}, "pic": "lederhosen"},
+    {"id": "die_blaskapelle", "w": "die Blaskapelle", "r": "", "k": "", "g": "f", "t": {"en": ["brass band"], "ru": ["духовой оркестр"]}, "pic": "brass_band"},
+    {"id": "die_volksmusik", "w": "die Volksmusik", "r": "", "k": "", "g": "f", "t": {"en": ["folk music"], "ru": ["народная музыка"]}, "pic": ""},
+    {"id": "begehen", "w": "begehen", "r": "", "k": "", "g": "", "t": {"en": ["to celebrate", "to observe (a holiday)"], "ru": ["отмечать (праздник)"]}, "pic": "celebrate"},
+    {"id": "stattfinden", "w": "stattfinden", "r": "", "k": "", "g": "", "t": {"en": ["to take place"], "ru": ["проходить", "состояться"]}, "pic": ""},
+    {"id": "verbinden", "w": "verbinden (mit)", "r": "", "k": "", "g": "", "t": {"en": ["to associate (with)"], "ru": ["связывать (с)"]}, "pic": ""},
+    {"id": "zurueckgehen", "w": "zurückgehen (auf)", "r": "", "k": "", "g": "", "t": {"en": ["to go back (to)", "to originate (in)"], "ru": ["восходить (к)"]}, "pic": "", "f": ["zurückgegangen"]},
+    {"id": "sich_versammeln", "w": "sich versammeln", "r": "", "k": "", "g": "", "t": {"en": ["to gather"], "ru": ["собираться"]}, "pic": ""},
+    {"id": "beschenken", "w": "beschenken", "r": "", "k": "", "g": "", "t": {"en": ["to give presents to"], "ru": ["одаривать"]}, "pic": ""},
+    {"id": "verzieren", "w": "verzieren", "r": "", "k": "", "g": "", "t": {"en": ["to decorate"], "ru": ["украшать"]}, "pic": "decorate_tree"},
+    {"id": "sich_wuenschen", "w": "sich wünschen", "r": "", "k": "", "g": "", "t": {"en": ["to wish for"], "ru": ["желать", "хотеть в подарок"]}, "pic": ""},
+    {"id": "beten", "w": "beten", "r": "", "k": "", "g": "", "t": {"en": ["to pray"], "ru": ["молиться"]}, "pic": "pray"},
+    {"id": "festlich", "w": "festlich", "r": "", "k": "", "g": "", "t": {"en": ["festive"], "ru": ["праздничный"]}, "pic": ""},
+    {"id": "feierlich", "w": "feierlich", "r": "", "k": "", "g": "", "t": {"en": ["solemn", "ceremonial"], "ru": ["торжественный"]}, "pic": ""},
+    {"id": "traditionell", "w": "traditionell", "r": "", "k": "", "g": "", "t": {"en": ["traditional"], "ru": ["традиционный"]}, "pic": ""},
+    {"id": "kulturell", "w": "kulturell", "r": "", "k": "", "g": "", "t": {"en": ["cultural"], "ru": ["культурный"]}, "pic": ""},
+    {"id": "heilig", "w": "heilig", "r": "", "k": "", "g": "", "t": {"en": ["holy"], "ru": ["святой", "священный"]}, "pic": ""},
+    {"id": "einheimisch", "w": "einheimisch", "r": "", "k": "", "g": "", "t": {"en": ["local", "native"], "ru": ["местный"]}, "pic": ""},
+    {"id": "aberglaeubisch", "w": "abergläubisch", "r": "", "k": "", "g": "", "t": {"en": ["superstitious"], "ru": ["суеверный"]}, "pic": ""},
+    {"id": "frohe_weihnachten", "w": "Frohe Weihnachten!", "r": "", "k": "", "g": "", "t": {"en": ["Merry Christmas!"], "ru": ["С Рождеством!"]}, "pic": ""},
+    {"id": "frohe_ostern", "w": "Frohe Ostern!", "r": "", "k": "", "g": "", "t": {"en": ["Happy Easter!"], "ru": ["С Пасхой!"]}, "pic": ""},
+    {"id": "guten_rutsch", "w": "Guten Rutsch!", "r": "", "k": "", "g": "", "t": {"en": ["Happy New Year! (said before New Year)"], "ru": ["С наступающим!"]}, "pic": ""},
+    {"id": "prost_neujahr", "w": "Prost Neujahr!", "r": "", "k": "", "g": "", "t": {"en": ["Happy New Year! (toast)"], "ru": ["С Новым годом!"]}, "pic": ""},
+    {"id": "ein_fest_feiern", "w": "ein Fest feiern", "r": "", "k": "", "g": "", "t": {"en": ["to throw a party", "to celebrate"], "ru": ["устроить праздник"]}, "pic": "celebrate"},
+    {"id": "eine_tradition_pflegen", "w": "eine Tradition pflegen", "r": "", "k": "", "g": "", "t": {"en": ["to keep up a tradition"], "ru": ["хранить традицию"]}, "pic": "", "f": ["gepflegt"]},
+    {"id": "die_bescherung", "w": "die Bescherung", "r": "", "k": "", "g": "f", "t": {"en": ["giving out of Christmas presents"], "ru": ["раздача рождественских подарков"]}, "pic": ""},
+    {"id": "das_sternsingen", "w": "das Sternsingen", "r": "", "k": "", "g": "n", "t": {"en": ["carol singing (Epiphany)"], "ru": ["хождение колядовщиков"]}, "pic": ""},
+    {"id": "der_martinstag", "w": "der Martinstag", "r": "", "k": "", "g": "m", "t": {"en": ["St Martin's Day"], "ru": ["День святого Мартина"]}, "pic": ""},
+    {"id": "das_erntedankfest", "w": "das Erntedankfest", "r": "", "k": "", "g": "n", "t": {"en": ["harvest festival"], "ru": ["праздник урожая"]}, "pic": ""},
+    {"id": "die_kirmes", "w": "die Kirmes", "r": "", "k": "", "g": "f", "t": {"en": ["funfair"], "ru": ["ярмарка", "народное гулянье"]}, "pic": "amusement_park"},
+    {"id": "das_riesenrad", "w": "das Riesenrad", "r": "", "k": "", "g": "n", "t": {"en": ["Ferris wheel"], "ru": ["колесо обозрения"]}, "pic": "ferris_wheel"},
+    {"id": "der_polterabend", "w": "der Polterabend", "r": "", "k": "", "g": "m", "t": {"en": ["eve-of-wedding party"], "ru": ["вечеринка накануне свадьбы (с битьём посуды)"]}, "pic": ""},
+    {"id": "der_junggesellenabschied", "w": "der Junggesellenabschied", "r": "", "k": "", "g": "m", "t": {"en": ["stag or hen party"], "ru": ["мальчишник", "девичник"]}, "pic": ""},
+    {"id": "die_brautjungfer", "w": "die Brautjungfer", "r": "", "k": "", "g": "f", "t": {"en": ["bridesmaid"], "ru": ["подружка невесты"]}, "pic": ""},
+    {"id": "der_trauzeuge", "w": "der Trauzeuge", "r": "", "k": "", "g": "m", "t": {"en": ["best man", "witness"], "ru": ["свидетель на свадьбе"]}, "pic": ""},
+    {"id": "die_gastfreundschaft", "w": "die Gastfreundschaft", "r": "", "k": "", "g": "f", "t": {"en": ["hospitality"], "ru": ["гостеприимство"]}, "pic": ""},
+    {"id": "das_gastgeschenk", "w": "das Gastgeschenk", "r": "", "k": "", "g": "n", "t": {"en": ["gift for one's host"], "ru": ["подарок хозяевам"]}, "pic": ""},
+    {"id": "der_gastgeber", "w": "der Gastgeber", "r": "", "k": "", "g": "m", "t": {"en": ["host"], "ru": ["хозяин (приёма)"]}, "pic": ""},
+    {"id": "wegen", "w": "wegen", "r": "", "k": "", "g": "", "t": {"en": ["because of"], "ru": ["из-за"]}, "pic": ""},
+    {"id": "des", "w": "des", "r": "", "k": "", "g": "", "t": {"en": ["the (genitive masc./neut.)"], "ru": ["(определённый артикль, род. п. м. и ср. р.)"]}, "pic": ""},
+    {"id": "statt", "w": "statt", "r": "", "k": "", "g": "", "t": {"en": ["instead of", "(stattfinden) take place"], "ru": ["вместо", "(stattfinden) проходить, состояться"]}, "pic": ""},
+    {"id": "wusste", "w": "wusste", "r": "", "k": "", "g": "", "t": {"en": ["knew (wissen – know)"], "ru": ["знал (wissen – знать)"]}, "pic": "", "f": ["gewusst", "wussten"]},
+    {"id": "die_mitternacht", "w": "die Mitternacht", "r": "", "k": "", "g": "", "t": {"en": ["midnight"], "ru": ["полночь"]}, "pic": "", "f": ["mitternacht"]},
+    {"id": "bedeuten", "w": "bedeuten", "r": "", "k": "", "g": "", "t": {"en": ["mean"], "ru": ["значить, означать"]}, "pic": "", "f": ["bedeutet"]},
+    {"id": "ziehen", "w": "ziehen", "r": "", "k": "", "g": "", "t": {"en": ["pull", "move, go"], "ru": ["тянуть", "идти, тянуться (шествием)"]}, "pic": "", "f": ["gezogen", "zogen"]},
+    {"id": "die_sorte", "w": "die Sorte", "r": "", "k": "", "g": "", "t": {"en": ["kind, sort"], "ru": ["сорт, вид"]}, "pic": "", "f": ["sorten"]},
+    {"id": "verstecken", "w": "verstecken", "r": "", "k": "", "g": "", "t": {"en": ["hide"], "ru": ["прятать"]}, "pic": ""},
+    {"id": "riechen", "w": "riechen", "r": "", "k": "", "g": "", "t": {"en": ["smell"], "ru": ["пахнуть", "нюхать"]}, "pic": "", "f": ["riecht"]},
+    {"id": "gebrannt", "w": "gebrannt", "r": "", "k": "", "g": "", "t": {"en": ["roasted (gebrannte Mandeln – candied almonds)"], "ru": ["жжёный (gebrannte Mandeln – жареный миндаль в сахаре)"]}, "pic": "", "f": ["gebrannten"]},
+    {"id": "die_umzuge", "w": "die Umzüge", "r": "", "k": "", "g": "", "t": {"en": ["processions, parades"], "ru": ["шествия"]}, "pic": "", "f": ["umzügen"]},
+    {"id": "euer", "w": "euer", "r": "", "k": "", "g": "", "t": {"en": ["your (plural)"], "ru": ["ваш (вас несколько)"]}, "pic": "", "f": ["eurer"]},
+    {"id": "wunderbar", "w": "wunderbar", "r": "", "k": "", "g": "", "t": {"en": ["wonderful"], "ru": ["чудесный"]}, "pic": ""},
+    {"id": "das_mittelalter", "w": "das Mittelalter", "r": "", "k": "", "g": "n", "t": {"en": ["the Middle Ages"], "ru": ["Средневековье", "Средние века"]}, "pic": ""},
+    {"id": "das_ende", "w": "das Ende", "r": "", "k": "", "g": "n", "t": {"en": ["end", "ending"], "ru": ["конец", "финал"]}, "pic": ""},
+    {"id": "die_heimat", "w": "die Heimat", "r": "", "k": "", "g": "f", "t": {"en": ["home country", "homeland"], "ru": ["родина", "родной край"]}, "pic": ""},
+    {"id": "die_generation", "w": "die Generation", "r": "", "k": "", "g": "f", "t": {"en": ["generation"], "ru": ["поколение"]}, "pic": "", "f": ["generationen"]}
+  ],
+  "grammar": [
+    {
+      "id": "adjektiv_unbestimmt",
+      "title": {
+        "en": "Adjectives after ein, kein, mein: ein schönes Fest",
+        "ru": "Прилагательные после ein, kein, mein: ein schönes Fest"
+      },
+      "note": {
+        "en": "ein, kein and mein don't show the gender in three places: masculine nominative (ein) and neuter nominative and accusative (ein). There the adjective takes over and shows it itself: ein alter Brauch, ein schönes Fest. Everywhere else the endings are the same as after der/die/das: eine alte Tradition, einen alten Brauch, mit einem guten Freund, meine besten Freunde.",
+        "ru": "У ein, kein и mein в трёх местах род не виден: мужской род в именительном (ein) и средний род в именительном и винительном (ein). Там род показывает само прилагательное: ein alter Brauch, ein schönes Fest. Во всех остальных случаях окончания те же, что после der/die/das: eine alte Tradition, einen alten Brauch, mit einem guten Freund, meine besten Freunde."
+      },
+      "table": [
+        [
+          "ein bunter Markt",
+          "einen bunten Markt",
+          "einem bunten Markt"
+        ],
+        [
+          "eine alte Tradition",
+          "eine alte Tradition",
+          "einer alten Tradition"
+        ],
+        [
+          "ein schönes Fest",
+          "ein schönes Fest",
+          "einem schönen Fest"
+        ],
+        [
+          "meine besten Freunde",
+          "meine besten Freunde",
+          "meinen besten Freunden"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Das ist ein alter Brauch aus Bayern.",
+          "t": {
+            "en": "That's an old custom from Bavaria.",
+            "ru": "Это старинный баварский обычай."
+          }
+        },
+        {
+          "s": "Wir haben einen kleinen Weihnachtsbaum gekauft.",
+          "t": {
+            "en": "We bought a small Christmas tree.",
+            "ru": "Мы купили маленькую ёлку."
+          }
+        },
+        {
+          "s": "Meine Tochter trägt ein buntes Kostüm.",
+          "t": {
+            "en": "My daughter is wearing a colourful costume.",
+            "ru": "Моя дочка в пёстром костюме."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Das ist ein ___ Brauch.",
+          "a": "alter",
+          "opts": [
+            "alter",
+            "alte",
+            "alten"
+          ],
+          "t": {
+            "en": "That's an old custom.",
+            "ru": "Это старинный обычай."
+          },
+          "why": {
+            "en": "ein + masculine nominative → -er",
+            "ru": "ein + муж. р., именительный → -er"
+          }
+        },
+        {
+          "s": "Sie trägt ein ___ Kostüm.",
+          "a": "buntes",
+          "opts": [
+            "buntes",
+            "bunte",
+            "bunten"
+          ],
+          "t": {
+            "en": "She's wearing a colourful costume.",
+            "ru": "На ней пёстрый костюм."
+          },
+          "why": {
+            "en": "ein + neuter → -es",
+            "ru": "ein + ср. р. → -es"
+          }
+        },
+        {
+          "s": "Wir kaufen einen ___ Baum.",
+          "a": "kleinen",
+          "opts": [
+            "kleinen",
+            "kleiner",
+            "kleine"
+          ],
+          "t": {
+            "en": "We're buying a small tree.",
+            "ru": "Мы покупаем маленькую ёлку."
+          },
+          "why": {
+            "en": "einen + masculine accusative → -en",
+            "ru": "einen + муж. р., винительный → -en"
+          }
+        },
+        {
+          "s": "Karneval ist eine ___ Tradition in Köln.",
+          "a": "alte",
+          "opts": [
+            "alte",
+            "alter",
+            "alten"
+          ],
+          "t": {
+            "en": "Carnival is an old tradition in Cologne.",
+            "ru": "Карнавал – давняя традиция в Кёльне."
+          },
+          "why": {
+            "en": "eine + feminine → -e",
+            "ru": "eine + жен. р. → -e"
+          }
+        },
+        {
+          "s": "Ich wünsche dir ein ___ Weihnachtsfest!",
+          "a": "frohes",
+          "opts": [
+            "frohes",
+            "frohe",
+            "frohen"
+          ],
+          "t": {
+            "en": "I wish you a merry Christmas!",
+            "ru": "Счастливого Рождества!"
+          },
+          "why": {
+            "en": "ein + neuter → -es",
+            "ru": "ein + ср. р. → -es"
+          }
+        },
+        {
+          "s": "Wir feiern mit unseren ___ Freunden.",
+          "a": "besten",
+          "opts": [
+            "besten",
+            "beste",
+            "bester"
+          ],
+          "t": {
+            "en": "We celebrate with our best friends.",
+            "ru": "Мы празднуем с лучшими друзьями."
+          },
+          "why": {
+            "en": "dative plural → -en",
+            "ru": "дательный, мн. ч. → -en"
+          }
+        },
+        {
+          "s": "Das war ein ___ Abend!",
+          "a": "toller",
+          "opts": [
+            "toller",
+            "tolle",
+            "tollen"
+          ],
+          "t": {
+            "en": "That was a great evening!",
+            "ru": "Какой был чудесный вечер!"
+          },
+          "why": {
+            "en": "ein + masculine nominative → -er",
+            "ru": "ein + муж. р., именительный → -er"
+          }
+        }
+      ]
+    },
+    {
+      "id": "genitiv",
+      "title": {
+        "en": "The genitive: am Ende des Jahres",
+        "ru": "Родительный падеж: am Ende des Jahres"
+      },
+      "note": {
+        "en": "The genitive shows that something belongs to something: das Ende des Jahres (the end of the year). Masculine and neuter use des/eines and the noun adds -s or -es; feminine and plural use der/einer with no change to the noun. With names just add -s: Annas Familie. The prepositions wegen, während and trotz take the genitive in writing; in everyday speech you'll also hear the dative.",
+        "ru": "Родительный падеж (Genitiv) показывает принадлежность: das Ende des Jahres – «конец года». Мужской и средний род – des/eines, а к существительному добавляется -s или -es; женский род и множественное число – der/einer, само слово не меняется. К именам просто добавляют -s: Annas Familie – «семья Анны». Предлоги wegen, während и trotz на письме требуют родительного; в разговоре часто услышишь и дательный."
+      },
+      "table": [
+        [
+          "m",
+          "der Brauch",
+          "des Brauchs"
+        ],
+        [
+          "n",
+          "das Fest",
+          "des Festes"
+        ],
+        [
+          "f",
+          "die Stadt",
+          "der Stadt"
+        ],
+        [
+          "Pl",
+          "die Leute",
+          "der Leute"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Am Ende des Jahres gibt es überall Feuerwerk.",
+          "t": {
+            "en": "At the end of the year there are fireworks everywhere.",
+            "ru": "В конце года повсюду салюты."
+          }
+        },
+        {
+          "s": "Während der Weihnachtszeit sind die Märkte voll.",
+          "t": {
+            "en": "During the Christmas season the markets are full.",
+            "ru": "Во время рождественских праздников на ярмарках полно народу."
+          }
+        },
+        {
+          "s": "Wegen des Wetters feiern wir dieses Jahr drinnen.",
+          "t": {
+            "en": "Because of the weather we're celebrating indoors this year.",
+            "ru": "Из-за погоды в этом году празднуем дома."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Das ist das Haus ___ Familie.",
+          "a": "meiner",
+          "opts": [
+            "meiner",
+            "meine",
+            "meinem"
+          ],
+          "t": {
+            "en": "That's my family's house.",
+            "ru": "Это дом моей семьи."
+          },
+          "why": {
+            "en": "die Familie → genitive meiner",
+            "ru": "die Familie → родительный meiner"
+          }
+        },
+        {
+          "s": "Am Anfang ___ Jahres feiern wir Silvester.",
+          "a": "des",
+          "opts": [
+            "des",
+            "der",
+            "dem"
+          ],
+          "t": {
+            "en": "At the beginning of the year we celebrate New Year.",
+            "ru": "В начале года мы встречаем Новый год."
+          },
+          "why": {
+            "en": "das Jahr → des Jahres",
+            "ru": "das Jahr → des Jahres"
+          }
+        },
+        {
+          "s": "Wegen ___ Regens bleiben wir zu Hause.",
+          "a": "des",
+          "opts": [
+            "des",
+            "dem",
+            "der"
+          ],
+          "t": {
+            "en": "Because of the rain we're staying at home.",
+            "ru": "Из-за дождя мы остаёмся дома."
+          },
+          "why": {
+            "en": "wegen + genitive; der Regen → des Regens",
+            "ru": "wegen + родительный; der Regen → des Regens"
+          }
+        },
+        {
+          "s": "Während ___ Feiertage ist alles geschlossen.",
+          "a": "der",
+          "opts": [
+            "der",
+            "die",
+            "den"
+          ],
+          "t": {
+            "en": "During the holidays everything is closed.",
+            "ru": "В праздники всё закрыто."
+          },
+          "why": {
+            "en": "plural genitive → der",
+            "ru": "родительный мн. ч. → der"
+          }
+        },
+        {
+          "s": "Wie heißt der Name ___ Festes?",
+          "a": "des",
+          "opts": [
+            "des",
+            "der",
+            "dem"
+          ],
+          "t": {
+            "en": "What's the name of the festival?",
+            "ru": "Как называется этот праздник?"
+          },
+          "why": {
+            "en": "das Fest → des Festes",
+            "ru": "das Fest → des Festes"
+          }
+        },
+        {
+          "s": "___ Plätzchen sind die besten!",
+          "a": "Omas",
+          "opts": [
+            "Omas",
+            "Oma",
+            "Omas'"
+          ],
+          "t": {
+            "en": "Grandma's biscuits are the best!",
+            "ru": "Бабушкино печенье – самое вкусное!"
+          },
+          "why": {
+            "en": "name/person + -s",
+            "ru": "имя или «бабушка» + -s"
+          }
+        },
+        {
+          "s": "Der Markt ist in der Mitte ___ Stadt.",
+          "a": "der",
+          "opts": [
+            "der",
+            "des",
+            "die"
+          ],
+          "t": {
+            "en": "The market is in the middle of the town.",
+            "ru": "Ярмарка – в центре города."
+          },
+          "why": {
+            "en": "die Stadt → der Stadt",
+            "ru": "die Stadt → der Stadt"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Weihnachten feiern wir immer bei meinen Großeltern.",
+      "tok": [],
+      "r": "",
+      "alt": [
+        "Wir feiern Weihnachten immer bei meinen Großeltern."
+      ],
+      "t": {
+        "en": [
+          "We always celebrate Christmas at my grandparents'."
+        ],
+        "ru": [
+          "Рождество мы всегда встречаем у бабушки с дедушкой."
+        ]
+      }
+    },
+    {
+      "s": "Auf dem Weihnachtsmarkt trinken wir Glühwein und essen Plätzchen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "At the Christmas market we drink mulled wine and eat biscuits."
+        ],
+        "ru": [
+          "На рождественской ярмарке мы пьём глинтвейн и едим печенье."
+        ]
+      }
+    },
+    {
+      "s": "Zu Silvester gibt es um Mitternacht ein großes Feuerwerk.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "On New Year's Eve there's a big firework display at midnight."
+        ],
+        "ru": [
+          "В новогоднюю ночь в полночь устраивают большой салют."
+        ]
+      }
+    },
+    {
+      "s": "Im Februar verkleiden sich in Köln viele Leute für den Karneval.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "In February lots of people in Cologne dress up for carnival."
+        ],
+        "ru": [
+          "В феврале в Кёльне многие наряжаются на карнавал."
+        ]
+      }
+    },
+    {
+      "s": "Das ist ein alter Brauch aus meiner Heimat.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "This is an old custom from my home country."
+        ],
+        "ru": [
+          "Это старинный обычай с моей родины."
+        ]
+      }
+    },
+    {
+      "s": "Zu Ostern schenken wir den Kindern bunte Eier.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "At Easter we give the children coloured eggs."
+        ],
+        "ru": [
+          "На Пасху мы дарим детям крашеные яйца."
+        ]
+      }
+    },
+    {
+      "s": "Am Abend zünden wir alle Kerzen an.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "In the evening we light all the candles."
+        ],
+        "ru": [
+          "Вечером мы зажигаем все свечи."
+        ]
+      }
+    },
+    {
+      "s": "Ich gratuliere dir herzlich zum Geburtstag!",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Happy birthday!",
+          "Many happy returns!"
+        ],
+        "ru": [
+          "Поздравляю тебя с днём рождения!",
+          "С днём рождения!"
+        ]
+      }
+    },
+    {
+      "s": "Welche Traditionen gibt es in deinem Land?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "What traditions are there in your country?"
+        ],
+        "ru": [
+          "Какие традиции есть у вас в стране?"
+        ]
+      }
+    },
+    {
+      "s": "Die Stimmung auf dem Fest war einfach toll.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The atmosphere at the festival was just great."
+        ],
+        "ru": [
+          "Атмосфера на празднике была просто замечательная."
+        ]
+      }
+    },
+    {
+      "s": "Wir haben den ganzen Abend den Baum geschmückt.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "We spent the whole evening decorating the tree."
+        ],
+        "ru": [
+          "Мы весь вечер наряжали ёлку."
+        ]
+      }
+    },
+    {
+      "s": "Wegen des Wetters feiern wir dieses Jahr drinnen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Because of the weather we're celebrating indoors this year."
+        ],
+        "ru": [
+          "Из-за погоды в этом году празднуем в помещении."
+        ]
+      }
+    },
+    {
+      "s": "Am Ende des Jahres sind alle Geschäfte voll.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "At the end of the year all the shops are packed."
+        ],
+        "ru": [
+          "В конце года во всех магазинах полно народу."
+        ]
+      }
+    },
+    {
+      "s": "Pünktlich sein – das ist typisch deutsch, oder?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Being on time – that's typically German, isn't it?"
+        ],
+        "ru": [
+          "Быть пунктуальным – это так по-немецки, правда?"
+        ]
+      }
+    },
+    {
+      "s": "Für viele Menschen ist Ostern ein religiöses Fest.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "For many people Easter is a religious holiday."
+        ],
+        "ru": [
+          "Для многих Пасха – религиозный праздник."
+        ]
+      }
+    },
+    {
+      "s": "Als was verkleidest du dich dieses Jahr?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "What are you dressing up as this year?"
+        ],
+        "ru": [
+          "Кем ты нарядишься в этом году?"
+        ]
+      }
+    },
+    {
+      "s": "Meine Mutter backt jedes Jahr fünf Sorten Plätzchen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Every year my mother bakes five kinds of biscuits."
+        ],
+        "ru": [
+          "Мама каждый год печёт пять видов печенья."
+        ]
+      }
+    },
+    {"s": "Bei uns zu Hause wird der Weihnachtsbaum erst am Heiligabend geschmückt.", "tok": [], "r": "", "alt": [], "t": {"en": ["At our house the Christmas tree isn't decorated until Christmas Eve."], "ru": ["У нас дома ёлку наряжают только в сочельник."]}},
+    {"s": "In Deutschland bringt in manchen Regionen das Christkind die Geschenke.", "tok": [], "r": "", "alt": [], "t": {"en": ["In some regions of Germany the Christ Child brings the presents."], "ru": ["В некоторых регионах Германии подарки приносит младенец Христос."]}},
+    {"s": "Am ersten Advent zünden wir die erste Kerze am Adventskranz an.", "tok": [], "r": "", "alt": [], "t": {"en": ["On the first Sunday of Advent we light the first candle on the Advent wreath."], "ru": ["В первое воскресенье адвента мы зажигаем первую свечу на венке."]}},
+    {"s": "Das Oktoberfest findet jedes Jahr in München statt.", "tok": [], "r": "", "alt": [], "t": {"en": ["Oktoberfest takes place in Munich every year."], "ru": ["Октоберфест каждый год проходит в Мюнхене."]}},
+    {"s": "Viele Leute tragen auf dem Volksfest Dirndl oder Lederhosen.", "tok": [], "r": "", "alt": [], "t": {"en": ["Many people wear dirndls or lederhosen at the folk festival."], "ru": ["На народном гулянье многие ходят в дирндлях или кожаных шортах."]}},
+    {"s": "Dieser Brauch geht auf das Mittelalter zurück.", "tok": [], "r": "", "alt": [], "t": {"en": ["This custom goes back to the Middle Ages."], "ru": ["Этот обычай восходит к Средневековью."]}},
+    {"s": "Um Mitternacht stoßen wir mit Sekt auf das neue Jahr an.", "tok": [], "r": "", "alt": [], "t": {"en": ["At midnight we toast the new year with sparkling wine."], "ru": ["В полночь мы поднимаем бокалы с игристым за Новый год."]}},
+    {"s": "Hast du schon gute Vorsätze für das neue Jahr?", "tok": [], "r": "", "alt": [], "t": {"en": ["Do you have any New Year's resolutions yet?"], "ru": ["У тебя уже есть планы начать что-то с нового года?"]}},
+    {"s": "Am 6. Dezember stellen Kinder ihre Stiefel vor die Tür.", "tok": [], "r": "", "alt": [], "t": {"en": ["On 6 December children put their boots outside the door."], "ru": ["Шестого декабря дети выставляют сапоги за дверь."]}},
+    {"s": "Meine Oma ist sehr abergläubisch und hat Angst vor Freitag, dem 13.", "tok": [], "r": "", "alt": [], "t": {"en": ["My grandma is very superstitious and is afraid of Friday the 13th."], "ru": ["Бабушка очень суеверная и боится пятницы, тринадцатого."]}},
+    {"s": "Einen Schornsteinfeger zu sehen soll Glück bringen.", "tok": [], "r": "", "alt": [], "t": {"en": ["Seeing a chimney sweep is supposed to bring luck."], "ru": ["Говорят, увидеть трубочиста – к удаче."]}},
+    {"s": "Welche Feiertage sind in deinem Land besonders wichtig?", "tok": [], "r": "", "alt": [], "t": {"en": ["Which holidays are especially important in your country?"], "ru": ["Какие праздники особенно важны в твоей стране?"]}},
+    {"s": "Zu Ostern verstecken die Eltern bunte Eier im Garten.", "tok": [], "r": "", "alt": [], "t": {"en": ["At Easter parents hide coloured eggs in the garden."], "ru": ["На Пасху родители прячут в саду крашеные яйца."]}},
+    {"s": "Der Tag der Deutschen Einheit ist am 3. Oktober.", "tok": [], "r": "", "alt": [], "t": {"en": ["German Unity Day is on 3 October."], "ru": ["День германского единства отмечают третьего октября."]}},
+    {"s": "Die Hochzeitsfeier fand in einem alten Schloss statt.", "tok": [], "r": "", "alt": [], "t": {"en": ["The wedding reception took place in an old castle."], "ru": ["Свадьба проходила в старинном замке."]}},
+    {"s": "Auf dem Weihnachtsmarkt riecht es nach Lebkuchen und gebrannten Mandeln.", "tok": [], "r": "", "alt": [], "t": {"en": ["The Christmas market smells of gingerbread and roasted almonds."], "ru": ["На рождественской ярмарке пахнет пряниками и жареным миндалём."]}},
+    {"s": "Wir backen jedes Jahr zusammen Plätzchen und verzieren sie.", "tok": [], "r": "", "alt": [], "t": {"en": ["Every year we bake biscuits together and decorate them."], "ru": ["Каждый год мы вместе печём печенье и украшаем его."]}},
+    {"s": "Diese Tradition wird in unserer Familie seit Generationen gepflegt.", "tok": [], "r": "", "alt": [], "t": {"en": ["This tradition has been kept up in our family for generations."], "ru": ["Эту традицию в нашей семье хранят уже много поколений."]}},
+    {"s": "Im Februar feiert man im Rheinland Karneval mit großen Umzügen.", "tok": [], "r": "", "alt": [], "t": {"en": ["In February people in the Rhineland celebrate carnival with big parades."], "ru": ["В феврале в Рейнской области празднуют карнавал с большими шествиями."]}},
+    {"s": "Was bedeutet dieses Symbol in eurer Kultur?", "tok": [], "r": "", "alt": [], "t": {"en": ["What does this symbol mean in your culture?"], "ru": ["Что означает этот символ в вашей культуре?"]}},
+    {"s": "Ich wünsche dir frohe Weihnachten und einen guten Rutsch!", "tok": [], "r": "", "alt": [], "t": {"en": ["I wish you a merry Christmas and a happy New Year!"], "ru": ["Желаю тебе счастливого Рождества и весёлого Нового года!"]}},
+    {"s": "Im November ziehen Kinder mit Laternen durch die Straßen.", "tok": [], "r": "", "alt": [], "t": {"en": ["In November children walk through the streets with lanterns."], "ru": ["В ноябре дети ходят по улицам с фонариками."]}},
+    {"s": "Die kulturelle Vielfalt in dieser Stadt gefällt mir sehr.", "tok": [], "r": "", "alt": [], "t": {"en": ["I really like the cultural diversity in this city."], "ru": ["Мне очень нравится культурное разнообразие этого города."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "At the Christmas market",
+      "ru": "На рождественской ярмарке"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Na, ist das dein erster Weihnachtsmarkt?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "So, is this your first Christmas market?",
+          "ru": "Ну что, это твоя первая рождественская ярмарка?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Ja! Die Stimmung ist wunderbar. Was trinken denn hier alle?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Yes! The atmosphere is wonderful. What is everyone drinking here?",
+          "ru": "Да! Атмосфера чудесная. А что тут все пьют?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Das ist Glühwein – warmer Wein mit Gewürzen. Möchtest du einen?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "That's mulled wine – warm wine with spices. Would you like one?",
+          "ru": "Это глинтвейн – горячее вино со специями. Хочешь?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Gern! Und was sind das für kleine braune Kuchen?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I'd love one! And what are those little brown cakes?",
+          "ru": "С удовольствием! А что это за маленькие коричневые пряники?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Das sind Lebkuchen, ein typisches Gebäck aus Nürnberg.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "That's Lebkuchen, a typical gingerbread from Nuremberg.",
+          "ru": "Это лебкухен – типичные нюрнбергские пряники."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Lecker! Gibt es so einen Markt in jeder Stadt?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Delicious! Is there a market like this in every town?",
+          "ru": "Вкусно! А такая ярмарка есть в каждом городе?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Fast. Das ist eine sehr alte Tradition, schon seit dem Mittelalter.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Almost. It's a very old tradition, going back to the Middle Ages.",
+          "ru": "Почти. Это очень старая традиция, ещё со Средневековья."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Und was macht ihr an Weihnachten zu Hause?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "And what do you do at home at Christmas?",
+          "ru": "А что вы делаете на Рождество дома?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Wir schmücken den Baum und zünden die Kerzen an. Dann gibt es Geschenke.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "We decorate the tree and light the candles. Then there are presents.",
+          "ru": "Наряжаем ёлку и зажигаем свечи. А потом – подарки."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Bei uns bekommen die Kinder die Geschenke erst an Neujahr.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Where I'm from, children only get their presents at New Year.",
+          "ru": "А у нас дети получают подарки только на Новый год."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Wirklich? Das wusste ich nicht.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Really? I didn't know that.",
+          "ru": "Правда? Не знал."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Ja, das ist ein Brauch aus meiner Heimat.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Yes, it's a custom from my home country.",
+          "ru": "Да, это обычай с моей родины."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What is Glühwein?",
+          "ru": "Что такое глинтвейн?"
+        },
+        "opts": {
+          "en": [
+            "warm wine with spices",
+            "hot chocolate",
+            "apple juice"
+          ],
+          "ru": [
+            "горячее вино со специями",
+            "горячий шоколад",
+            "яблочный сок"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "When do children get presents in the pet's home country?",
+          "ru": "Когда дети получают подарки на родине питомца?"
+        },
+        "opts": {
+          "en": [
+            "at New Year",
+            "on Christmas Eve",
+            "at Easter"
+          ],
+          "ru": [
+            "на Новый год",
+            "в сочельник",
+            "на Пасху"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Shoes outside the door", "ru": "Обувь за дверью"},
+    "names": ["Ana", "Portugal"],
+    "lines": [
+      {"who": "text", "s": "Ana kommt aus Portugal und wohnt seit Oktober in Leipzig.", "tok": [], "r": "", "t": {"en": "Ana is from Portugal and has lived in Leipzig since October.", "ru": "Ана из Португалии и с октября живёт в Лейпциге."}},
+      {"who": "text", "s": "Am fünften Dezember sah sie vor jeder Tür im Haus Schuhe und Stiefel.", "tok": [], "r": "", "t": {"en": "On the fifth of December she saw shoes and boots outside every door in the building.", "ru": "Пятого декабря она увидела у каждой двери в доме ботинки и сапоги."}},
+      {"who": "text", "s": "Sie wusste nicht, was das bedeutet, und fragte ihre Nachbarin.", "tok": [], "r": "", "t": {"en": "She didn't know what it meant and asked her neighbour.", "ru": "Она не знала, что это значит, и спросила соседку."}},
+      {"who": "text", "s": "„Das ist ein alter Brauch“, erklärte die Nachbarin.", "tok": [], "r": "", "t": {"en": "\"It's an old custom,\" the neighbour explained.", "ru": "«Это старый обычай», – объяснила соседка."}},
+      {"who": "text", "s": "„In der Nacht kommt der Nikolaus und versteckt kleine Geschenke in den Stiefeln.“", "tok": [], "r": "", "t": {"en": "\"At night Saint Nicholas comes and hides little presents in the boots.\"", "ru": "«Ночью приходит святой Николай и прячет в сапоги маленькие подарки»."}},
+      {"who": "text", "s": "Ana fand die Tradition schön, aber sie hatte nur ihre alten Turnschuhe.", "tok": [], "r": "", "t": {"en": "Ana liked the tradition, but she only had her old trainers.", "ru": "Ане традиция понравилась, но у неё были только старые кроссовки."}},
+      {"who": "text", "s": "Am Morgen waren die Turnschuhe voll: Plätzchen, Lebkuchen und eine kleine Kerze.", "tok": [], "r": "", "t": {"en": "In the morning the trainers were full: biscuits, gingerbread and a small candle.", "ru": "Утром кроссовки были полны: печенье, пряники и маленькая свечка."}},
+      {"who": "text", "s": "Dabei war auch ein Brief: „Herzlich willkommen im Haus! Frohe Weihnachten!“", "tok": [], "r": "", "t": {"en": "There was a letter too: \"Welcome to the building! Merry Christmas!\"", "ru": "А ещё письмо: «Добро пожаловать в наш дом! Счастливого Рождества!»"}},
+      {"who": "text", "s": "Seitdem backt Ana jedes Jahr im Advent Plätzchen für alle Nachbarn.", "tok": [], "r": "", "t": {"en": "Since then Ana has baked biscuits for all the neighbours every year in Advent.", "ru": "С тех пор Ана каждый год в Адвент печёт печенье для всех соседей."}}
+    ],
+    "questions": [
+      {"q": {"en": "What did Ana see on the fifth of December?", "ru": "Что Ана увидела пятого декабря?"}, "opts": {"en": ["A Christmas tree", "Shoes and boots outside the doors", "Fireworks"], "ru": ["Ёлку", "Обувь у дверей", "Фейерверк"]}, "a": 1},
+      {"q": {"en": "What does Ana do every year now?", "ru": "Что Ана теперь делает каждый год?"}, "opts": {"en": ["She bakes biscuits for the neighbours", "She goes to Portugal", "She buys new trainers"], "ru": ["Печёт печенье для соседей", "Уезжает в Португалию", "Покупает новые кроссовки"]}, "a": 0}
+    ]
+  },
+  "sections": [
+    {"key": "u27s1", "words": ["weihnachten", "der_advent", "der_heiligabend", "ostern", "der_karneval", "der_fasching", "die_fastenzeit", "der_neujahrstag", "der_jahreswechsel", "der_muttertag", "der_martinstag", "das_erntedankfest", "der_nationalfeiertag", "der_tag_der_deutschen_einheit", "das_volksfest", "die_kirmes", "das_riesenrad", "das_feuerwerk", "die_stimmung", "begehen", "stattfinden", "ein_fest_feiern", "festlich", "wegen", "des", "die_mitternacht", "die_umzuge", "das_ende"], "grammar": ["genitiv"]},
+    {"key": "u27s2", "words": ["die_tradition", "eine_tradition_pflegen", "der_brauch", "die_sitte", "das_brauchtum", "das_ritual", "die_zeremonie", "die_religion", "religioes", "der_glaube", "beten", "der_gottesdienst", "heilig", "feierlich", "der_aberglaube", "aberglaeubisch", "der_gluecksbringer", "das_hufeisen", "der_schornsteinfeger", "die_kerze", "anzuenden", "die_laterne", "der_adventskranz", "der_adventskalender", "der_weihnachtsbaum", "der_tannenbaum", "schmuecken", "verzieren", "die_dekoration", "die_girlande", "die_generation"], "grammar": []},
+    {"key": "u27s3", "words": ["der_weihnachtsmarkt", "der_gluehwein", "das_plaetzchen", "der_lebkuchen", "der_stollen", "das_festessen", "das_osterei", "der_osterhase", "das_oktoberfest", "prost_neujahr", "guten_rutsch", "die_sorte", "riechen", "gebrannt"], "grammar": []},
+    {"key": "u27s4", "words": ["schenken", "beschenken", "die_bescherung", "gratulieren", "sich_wuenschen", "frohe_weihnachten", "frohe_ostern", "der_vorsatz", "der_nikolaus", "der_weihnachtsmann", "das_christkind", "das_sternsingen", "das_gastgeschenk", "die_hochzeitsfeier", "das_jubilaeum", "die_taufe", "die_beerdigung", "der_polterabend", "der_junggesellenabschied", "die_brautjungfer", "der_trauzeuge"], "grammar": ["adjektiv_unbestimmt"]},
+    {"key": "u27s5", "words": ["die_kultur", "kulturell", "die_vielfalt", "das_erbe", "der_ursprung", "zurueckgehen", "die_bedeutung", "das_symbol", "verbinden", "die_gemeinschaft", "sich_versammeln", "einheimisch", "typisch", "traditionell", "bunt", "die_tracht", "das_dirndl", "die_lederhose", "das_kostuem", "sich_verkleiden", "die_blaskapelle", "die_volksmusik", "die_gastfreundschaft", "der_gastgeber", "statt", "wusste", "bedeuten", "ziehen", "verstecken", "euer", "wunderbar", "das_mittelalter", "die_heimat"], "grammar": []}
+  ]
+}

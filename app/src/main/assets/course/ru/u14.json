@@ -1,0 +1,787 @@
+{
+  "id": "u14",
+  "level": "A2",
+  "place": "station",
+  "title": {
+    "en": "Holiday plans"
+  },
+  "words": [
+    {"id": "otpusk", "w": "отпуск", "r": "otpusk", "k": "", "g": "m", "t": {"en": ["holiday", "vacation", "time off work"]}, "pic": ""},
+    {"id": "kanikuly", "w": "каникулы", "r": "kanikuly", "k": "", "g": "pl", "t": {"en": ["school holidays", "vacation", "break"]}, "pic": ""},
+    {"id": "more", "w": "море", "r": "more", "k": "", "g": "n", "t": {"en": ["sea", "seaside"]}, "pic": "sea"},
+    {"id": "gora", "w": "гора", "r": "gora", "k": "", "g": "f", "t": {"en": ["mountain"]}, "pic": "mountain"},
+    {"id": "strana", "w": "страна", "r": "strana", "k": "", "g": "f", "t": {"en": ["country"]}, "pic": ""},
+    {"id": "puteshestvovat", "w": "путешествовать", "r": "puteshestvovat", "k": "", "g": "", "t": {"en": ["to travel"]}, "pic": "to_travel"},
+    {"id": "ezdit", "w": "ездить", "r": "ezdit", "k": "", "g": "", "t": {"en": ["to go (by transport, regularly)", "to travel", "to drive"]}, "pic": "to_travel", "f": ["езжу"]},
+    {"id": "letet", "w": "лететь", "r": "letet", "k": "", "g": "", "t": {"en": ["to fly"]}, "pic": "to_fly", "f": ["летим", "летит", "лечу"]},
+    {"id": "otdykhat", "w": "отдыхать", "r": "otdykhat", "k": "", "g": "", "t": {"en": ["to rest", "to relax", "to be on holiday"]}, "pic": "rest_hammock"},
+    {"id": "mesyats", "w": "месяц", "r": "mesyats", "k": "", "g": "m", "t": {"en": ["month"]}, "pic": ""},
+    {"id": "god", "w": "год", "r": "god", "k": "", "g": "m", "t": {"en": ["year"]}, "pic": "", "f": ["года", "году"]},
+    {"id": "poezdka", "w": "поездка", "r": "poezdka", "k": "", "g": "f", "t": {"en": ["trip", "journey"]}, "pic": "road_trip"},
+    {"id": "ryukzak", "w": "рюкзак", "r": "ryukzak", "k": "", "g": "m", "t": {"en": ["backpack", "rucksack"]}, "pic": "bag"},
+    {"id": "dacha", "w": "дача", "r": "dacha", "k": "", "g": "f", "t": {"en": ["dacha", "country house", "summer house"]}, "pic": "house"},
+    {"id": "babushka", "w": "бабушка", "r": "babushka", "k": "", "g": "f", "t": {"en": ["grandmother", "granny", "grandma"]}, "pic": "grandmother"},
+    {"id": "kazhdyy", "w": "каждый", "r": "kazhdyy", "k": "", "g": "", "t": {"en": ["every", "each"]}, "pic": ""},
+    {"id": "sleduyushchiy", "w": "следующий", "r": "sleduyushchiy", "k": "", "g": "", "t": {"en": ["next", "following"]}, "pic": ""},
+    {"id": "aeroport", "w": "аэропорт", "r": "aeroport", "k": "", "g": "m", "t": {"en": ["airport"]}, "pic": "airport"},
+    {"id": "puteshestvie", "w": "путешествие", "r": "puteshestvie", "k": "", "g": "n", "t": {"en": ["journey", "trip", "travel"]}, "pic": "road_trip"},
+    {"id": "turist", "w": "турист", "r": "turist", "k": "", "g": "m", "t": {"en": ["tourist"]}, "pic": "tourist"},
+    {"id": "ekskursiya", "w": "экскурсия", "r": "ekskursiya", "k": "", "g": "f", "t": {"en": ["guided tour", "excursion"]}, "pic": "tourist"},
+    {"id": "gid", "w": "гид", "r": "gid", "k": "", "g": "m", "t": {"en": ["guide", "tour guide"]}, "pic": "tour_guide"},
+    {"id": "plyazh", "w": "пляж", "r": "plyazh", "k": "", "g": "m", "t": {"en": ["beach"]}, "pic": "beach"},
+    {"id": "ostrov", "w": "остров", "r": "ostrov", "k": "", "g": "m", "t": {"en": ["island"]}, "pic": "island"},
+    {"id": "ozero", "w": "озеро", "r": "ozero", "k": "", "g": "n", "t": {"en": ["lake"]}, "pic": "lake"},
+    {"id": "bereg", "w": "берег", "r": "bereg", "k": "", "g": "m", "t": {"en": ["shore", "coast", "bank"]}, "pic": "beach"},
+    {"id": "palatka", "w": "палатка", "r": "palatka", "k": "", "g": "f", "t": {"en": ["tent"]}, "pic": "tent"},
+    {"id": "pokhod", "w": "поход", "r": "pokhod", "k": "", "g": "m", "t": {"en": ["hike", "hiking trip"]}, "pic": "hike"},
+    {"id": "zagorat", "w": "загорать", "r": "zagorat", "k": "", "g": "", "t": {"en": ["to sunbathe", "to get a tan"]}, "pic": "to_sunbathe"},
+    {"id": "kupatsya", "w": "купаться", "r": "kupatsya", "k": "", "g": "", "t": {"en": ["to swim", "to bathe"]}, "pic": "to_swim"},
+    {"id": "viza", "w": "виза", "r": "viza", "k": "", "g": "f", "t": {"en": ["visa"]}, "pic": ""},
+    {"id": "putyovka", "w": "путёвка", "r": "putyovka", "k": "", "g": "f", "t": {"en": ["package holiday", "holiday voucher"]}, "pic": ""},
+    {"id": "turagentstvo", "w": "турагентство", "r": "turagentstvo", "k": "", "g": "n", "t": {"en": ["travel agency"]}, "pic": "travel_agency"},
+    {"id": "reys", "w": "рейс", "r": "reys", "k": "", "g": "m", "t": {"en": ["flight"]}, "pic": ""},
+    {"id": "khostel", "w": "хостел", "r": "khostel", "k": "", "g": "m", "t": {"en": ["hostel"]}, "pic": "hostel_bunk"},
+    {"id": "dostoprimechatelnost", "w": "достопримечательность", "r": "dostoprimechatelnost", "k": "", "g": "f", "t": {"en": ["sight", "place of interest"]}, "pic": ""},
+    {"id": "za_granitsey", "w": "за границей", "r": "za granitsey", "k": "", "g": "", "t": {"en": ["abroad"]}, "pic": "", "f": ["границу"]},
+    {"id": "suvenir", "w": "сувенир", "r": "suvenir", "k": "", "g": "m", "t": {"en": ["souvenir"]}, "pic": "souvenir"},
+    {"id": "fotoapparat", "w": "фотоаппарат", "r": "fotoapparat", "k": "", "g": "m", "t": {"en": ["camera"]}, "pic": "camera"},
+    {"id": "veshchi", "w": "вещи", "r": "veshchi", "k": "", "g": "pl", "t": {"en": ["things", "luggage", "belongings"]}, "pic": "suitcase"},
+    {"id": "sobirat", "w": "собирать", "r": "sobirat", "k": "", "g": "", "t": {"en": ["to pack", "to collect", "to gather"]}, "pic": "to_pack"},
+    {"id": "vylet", "w": "вылет", "r": "vylet", "k": "", "g": "m", "t": {"en": ["departure (of a flight)"]}, "pic": ""},
+    {"id": "prilyot", "w": "прилёт", "r": "prilyot", "k": "", "g": "m", "t": {"en": ["arrival (of a flight)"]}, "pic": ""},
+    {"id": "marshrut", "w": "маршрут", "r": "marshrut", "k": "", "g": "m", "t": {"en": ["route"]}, "pic": ""},
+    {"id": "sever", "w": "север", "r": "sever", "k": "", "g": "m", "t": {"en": ["north"]}, "pic": ""},
+    {"id": "yug", "w": "юг", "r": "yug", "k": "", "g": "m", "t": {"en": ["south"]}, "pic": "", "f": ["юге"]},
+    {"id": "zapad", "w": "запад", "r": "zapad", "k": "", "g": "m", "t": {"en": ["west"]}, "pic": ""},
+    {"id": "vostok", "w": "восток", "r": "vostok", "k": "", "g": "m", "t": {"en": ["east"]}, "pic": ""},
+    {"id": "strakhovka", "w": "страховка", "r": "strakhovka", "k": "", "g": "f", "t": {"en": ["insurance"]}, "pic": "insurance_umbrella"},
+    {"id": "valyuta", "w": "валюта", "r": "valyuta", "k": "", "g": "f", "t": {"en": ["currency", "foreign currency"]}, "pic": ""},
+    {"id": "obmenyat", "w": "обменять", "r": "obmenyat", "k": "", "g": "", "t": {"en": ["to exchange", "to change (money)"]}, "pic": ""},
+    {"id": "posetit", "w": "посетить", "r": "posetit", "k": "", "g": "", "t": {"en": ["to visit"]}, "pic": "to_visit"},
+    {"id": "pobyvat", "w": "побывать", "r": "pobyvat", "k": "", "g": "", "t": {"en": ["to visit", "to have been (to)"]}, "pic": "to_visit"},
+    {"id": "provesti", "w": "провести", "r": "provesti", "k": "", "g": "", "t": {"en": ["to spend (time)"]}, "pic": "", "f": ["провели"]},
+    {"id": "vernutsya", "w": "вернуться", "r": "vernutsya", "k": "", "g": "", "t": {"en": ["to come back", "to return"]}, "pic": "", "f": ["вернётесь"]},
+    {"id": "ostatsya", "w": "остаться", "r": "ostatsya", "k": "", "g": "", "t": {"en": ["to stay", "to remain"]}, "pic": ""},
+    {"id": "otel", "w": "отель", "r": "otel", "k": "", "g": "m", "t": {"en": ["hotel"]}, "pic": "hotel"},
+    {"id": "lager", "w": "лагерь", "r": "lager", "k": "", "g": "m", "t": {"en": ["camp"]}, "pic": "campsite"},
+    {"id": "nedorogoy", "w": "недорогой", "r": "nedorogoy", "k": "", "g": "", "t": {"en": ["inexpensive", "cheap"]}, "pic": ""},
+    {"id": "otlichnyy", "w": "отличный", "r": "otlichnyy", "k": "", "g": "", "t": {"en": ["excellent", "great"]}, "pic": ""},
+    {"id": "spokoynyy", "w": "спокойный", "r": "spokoynyy", "k": "", "g": "", "t": {"en": ["calm", "quiet", "peaceful"]}, "pic": ""},
+    {"id": "tselyy", "w": "целый", "r": "tselyy", "k": "", "g": "", "t": {"en": ["whole", "entire"]}, "pic": ""},
+    {"id": "planirovat", "w": "планировать", "r": "planirovat", "k": "", "g": "", "t": {"en": ["to plan"]}, "pic": ""},
+    {"id": "reshit", "w": "решить", "r": "reshit", "k": "", "g": "", "t": {"en": ["to decide"]}, "pic": "", "f": ["решено"]},
+    {"id": "vid", "w": "вид", "r": "vid", "k": "", "g": "m", "t": {"en": ["view", "look"]}, "pic": "", "f": ["видом"]},
+    {"id": "sezon", "w": "сезон", "r": "sezon", "k": "", "g": "m", "t": {"en": ["season"]}, "pic": "four_seasons"},
+    {"id": "turisticheskiy", "w": "туристический", "r": "turisticheskiy", "k": "", "g": "", "t": {"en": ["tourist", "travel"]}, "pic": "tourist"},
+    {"id": "samostoyatelno", "w": "самостоятельно", "r": "samostoyatelno", "k": "", "g": "", "t": {"en": ["on one's own", "independently"]}, "pic": ""},
+    {"id": "kogda_nibud", "w": "когда-нибудь", "r": "kogda-nibud", "k": "", "g": "", "t": {"en": ["ever", "some day"]}, "pic": ""},
+    {"id": "dengi", "w": "деньги", "r": "dengi", "k": "", "g": "pl", "t": {"en": ["money"]}, "pic": "money"},
+    {"id": "byt", "w": "быть", "r": "byt", "k": "", "g": "", "t": {"en": ["to be"]}, "pic": "", "f": ["будем", "будет", "будешь", "буду", "будут", "будь", "был", "была", "были", "было"]},
+    {"id": "poekhat", "w": "поехать", "r": "poekhat", "k": "", "g": "", "t": {"en": ["to go (set off by transport)", "to go"]}, "pic": "", "f": ["поедем", "поехать"]},
+    {"id": "nikuda", "w": "никуда", "r": "nikuda", "k": "", "g": "", "t": {"en": ["nowhere", "not anywhere"]}, "pic": ""},
+    {"id": "interesno", "w": "интересно", "r": "interesno", "k": "", "g": "", "t": {"en": ["interesting"]}, "pic": ""},
+    {"id": "poluchit", "w": "получить", "r": "poluchit", "k": "", "g": "", "t": {"en": ["to receive", "to get"]}, "pic": "", "f": ["полученные"]},
+    {"id": "zabyt", "w": "забыть", "r": "zabyt", "k": "", "g": "", "t": {"en": ["to forget"]}, "pic": "", "f": ["забудь", "забудьте"]},
+    {"id": "glavnyy", "w": "главный", "r": "glavnyy", "k": "", "g": "", "t": {"en": ["main", "chief", "leading"]}, "pic": "", "f": ["главная", "главное", "главные"]},
+    {"id": "privezti", "w": "привезти", "r": "privezti", "k": "", "g": "", "t": {"en": ["to bring (by transport)"]}, "pic": "", "f": ["привези"]}
+  ],
+  "grammar": [
+    {
+      "id": "budu_future",
+      "title": {
+        "en": "Future: буду + infinitive"
+      },
+      "note": {
+        "en": "To talk about plans and about things that will be going on, Russian uses the future of быть plus an infinitive: «Я буду отдыхать» – I'm going to relax, I'll be relaxing. Only «буду» changes: я буду, ты будешь, он/она будет, мы будем, вы будете, они будут. The main verb stays in the infinitive. On its own «буду» simply means \"will be\": «Завтра я буду дома»."
+      },
+      "table": [
+        [
+          "я",
+          "буду"
+        ],
+        [
+          "ты",
+          "будешь"
+        ],
+        [
+          "он, она",
+          "будет"
+        ],
+        [
+          "мы",
+          "будем"
+        ],
+        [
+          "вы",
+          "будете"
+        ],
+        [
+          "они",
+          "будут"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "В отпуске я буду отдыхать.",
+          "t": {
+            "en": "On holiday I'm going to relax."
+          }
+        },
+        {
+          "s": "Мы будем жить у бабушки.",
+          "t": {
+            "en": "We'll stay at Granny's."
+          }
+        },
+        {
+          "s": "Что вы будете делать в субботу?",
+          "t": {
+            "en": "What will you be doing on Saturday?"
+          }
+        },
+        {
+          "s": "Завтра я буду дома.",
+          "t": {
+            "en": "I'll be at home tomorrow."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Я ___ отдыхать на море.",
+          "a": "буду",
+          "opts": [
+            "буду",
+            "будешь",
+            "будет"
+          ],
+          "t": {
+            "en": "I'm going to relax by the sea."
+          },
+          "why": {
+            "en": "я → буду"
+          }
+        },
+        {
+          "s": "Что ты ___ делать в отпуске?",
+          "a": "будешь",
+          "opts": [
+            "буду",
+            "будешь",
+            "будете"
+          ],
+          "t": {
+            "en": "What will you do on holiday?"
+          },
+          "why": {
+            "en": "ты → будешь"
+          }
+        },
+        {
+          "s": "Мы ___ жить на даче.",
+          "a": "будем",
+          "opts": [
+            "будем",
+            "будете",
+            "будут"
+          ],
+          "t": {
+            "en": "We'll stay at the dacha."
+          },
+          "why": {
+            "en": "мы → будем"
+          }
+        },
+        {
+          "s": "Они ___ путешествовать месяц.",
+          "a": "будут",
+          "opts": [
+            "будет",
+            "будем",
+            "будут"
+          ],
+          "t": {
+            "en": "They'll travel for a month."
+          },
+          "why": {
+            "en": "они → будут"
+          }
+        },
+        {
+          "s": "Вы ___ завтракать в гостинице?",
+          "a": "будете",
+          "opts": [
+            "будешь",
+            "будете",
+            "будем"
+          ],
+          "t": {
+            "en": "Will you have breakfast at the hotel?"
+          },
+          "why": {
+            "en": "вы → будете"
+          }
+        },
+        {
+          "s": "Она будет ___ на море.",
+          "a": "отдыхать",
+          "opts": [
+            "отдыхать",
+            "отдыхает",
+            "отдыхаю"
+          ],
+          "t": {
+            "en": "She'll be relaxing by the sea."
+          },
+          "why": {
+            "en": "after будет → the infinitive"
+          }
+        },
+        {
+          "s": "Завтра я ___ дома.",
+          "a": "буду",
+          "opts": [
+            "буду",
+            "есть",
+            "будет"
+          ],
+          "t": {
+            "en": "I'll be at home tomorrow."
+          },
+          "why": {
+            "en": "will be → буду"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ekhat_ezdit",
+      "title": {
+        "en": "Going by transport: ехать or ездить"
+      },
+      "note": {
+        "en": "Russian has two verbs for going somewhere by transport. «Ехать» is one trip in one direction, happening now or planned: «Я еду на море» – I'm going to the seaside. «Ездить» is for repeated, habitual or round trips: «Каждый год я езжу на море» – I go to the seaside every year. Watch the stem change: я езжу, but ты ездишь, они ездят. For flying the one-trip verb is «лететь»: я лечу, ты летишь, мы летим."
+      },
+      "table": [
+        [
+          "я",
+          "еду",
+          "езжу"
+        ],
+        [
+          "ты",
+          "едешь",
+          "ездишь"
+        ],
+        [
+          "он, она",
+          "едет",
+          "ездит"
+        ],
+        [
+          "мы",
+          "едем",
+          "ездим"
+        ],
+        [
+          "вы",
+          "едете",
+          "ездите"
+        ],
+        [
+          "они",
+          "едут",
+          "ездят"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Сейчас я еду в аэропорт.",
+          "t": {
+            "en": "I'm on my way to the airport now."
+          }
+        },
+        {
+          "s": "Каждый год мы ездим на море.",
+          "t": {
+            "en": "We go to the seaside every year."
+          }
+        },
+        {
+          "s": "Ты часто ездишь к бабушке?",
+          "t": {
+            "en": "Do you often go to see your granny?"
+          }
+        },
+        {
+          "s": "Завтра мы летим на море.",
+          "t": {
+            "en": "Tomorrow we're flying to the seaside."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Каждый год я ___ на море.",
+          "a": "езжу",
+          "opts": [
+            "еду",
+            "езжу",
+            "ездить"
+          ],
+          "t": {
+            "en": "I go to the seaside every year."
+          },
+          "why": {
+            "en": "every year → ездить: я езжу"
+          }
+        },
+        {
+          "s": "Сейчас я ___ в аэропорт.",
+          "a": "еду",
+          "opts": [
+            "еду",
+            "езжу",
+            "едут"
+          ],
+          "t": {
+            "en": "I'm on my way to the airport now."
+          },
+          "why": {
+            "en": "now, one direction → ехать: я еду"
+          }
+        },
+        {
+          "s": "Мы часто ___ на дачу.",
+          "a": "ездим",
+          "opts": [
+            "едем",
+            "ездим",
+            "ездят"
+          ],
+          "t": {
+            "en": "We often go to the dacha."
+          },
+          "why": {
+            "en": "часто → ездить: мы ездим"
+          }
+        },
+        {
+          "s": "Куда ты ___ завтра?",
+          "a": "едешь",
+          "opts": [
+            "едешь",
+            "ездишь",
+            "едет"
+          ],
+          "t": {
+            "en": "Where are you going tomorrow?"
+          },
+          "why": {
+            "en": "one planned trip → ехать"
+          }
+        },
+        {
+          "s": "Они каждую неделю ___ к бабушке.",
+          "a": "ездят",
+          "opts": [
+            "едут",
+            "ездят",
+            "ездим"
+          ],
+          "t": {
+            "en": "They go to see Granny every week."
+          },
+          "why": {
+            "en": "every week → ездить: они ездят"
+          }
+        },
+        {
+          "s": "Завтра мы ___ на самолёте.",
+          "a": "летим",
+          "opts": [
+            "летим",
+            "лечу",
+            "летят"
+          ],
+          "t": {
+            "en": "Tomorrow we're flying."
+          },
+          "why": {
+            "en": "мы → летим"
+          }
+        },
+        {
+          "s": "Вы часто ___ в горы?",
+          "a": "ездите",
+          "opts": [
+            "едете",
+            "ездите",
+            "ездим"
+          ],
+          "t": {
+            "en": "Do you often go to the mountains?"
+          },
+          "why": {
+            "en": "часто → ездить: вы ездите"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Куда ты едешь в отпуск?",
+      "tok": [],
+      "r": "Kuda ty edesh v otpusk?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Where are you going on holiday?",
+          "Where are you going for your vacation?"
+        ]
+      }
+    },
+    {
+      "s": "В отпуске я буду отдыхать на море.",
+      "tok": [],
+      "r": "V otpuske ya budu otdykhat na more.",
+      "alt": [],
+      "t": {
+        "en": [
+          "On holiday I'm going to relax by the sea."
+        ]
+      }
+    },
+    {
+      "s": "Каждый год мы ездим на дачу.",
+      "tok": [],
+      "r": "Kazhdyy god my ezdim na dachu.",
+      "alt": [],
+      "t": {
+        "en": [
+          "We go to the dacha every year."
+        ]
+      }
+    },
+    {
+      "s": "Мы будем жить у бабушки неделю.",
+      "tok": [],
+      "r": "My budem zhit u babushki nedelyu.",
+      "alt": [],
+      "t": {
+        "en": [
+          "We'll stay at Granny's for a week."
+        ]
+      }
+    },
+    {
+      "s": "Завтра я лечу в другую страну.",
+      "tok": [],
+      "r": "Zavtra ya lechu v druguyu stranu.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Tomorrow I'm flying to another country."
+        ]
+      }
+    },
+    {
+      "s": "Я очень люблю путешествовать.",
+      "tok": [],
+      "r": "Ya ochen lyublyu puteshestvovat.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I love travelling.",
+          "I really love to travel."
+        ]
+      }
+    },
+    {
+      "s": "В следующем году мы едем в горы.",
+      "tok": [],
+      "r": "V sleduyushchem godu my edem v gory.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Next year we're going to the mountains."
+        ]
+      }
+    },
+    {
+      "s": "Ты часто ездишь к бабушке?",
+      "tok": [],
+      "r": "Ty chasto ezdish k babushke?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Do you often go to see your granny?",
+          "Do you visit your grandma often?"
+        ]
+      }
+    },
+    {
+      "s": "Вот мой рюкзак и карта.",
+      "tok": [],
+      "r": "Vot moy ryukzak i karta.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Here's my backpack and the map."
+        ]
+      }
+    },
+    {
+      "s": "Скажите, как ехать в аэропорт?",
+      "tok": [],
+      "r": "Skazhite, kak ekhat v aeroport?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Excuse me, how do I get to the airport?"
+        ]
+      }
+    },
+    {
+      "s": "Ехать на поезде – это интересно.",
+      "tok": [],
+      "r": "Ekhat na poezde – eto interesno.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Travelling by train is interesting.",
+          "Going by train is fun."
+        ]
+      }
+    },
+    {
+      "s": "У меня отпуск две недели.",
+      "tok": [],
+      "r": "U menya otpusk dve nedeli.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My holiday is two weeks long.",
+          "I have two weeks off."
+        ]
+      }
+    },
+    {
+      "s": "Что ты будешь делать в отпуске?",
+      "tok": [],
+      "r": "Chto ty budesh delat v otpuske?",
+      "alt": [],
+      "t": {
+        "en": [
+          "What will you do on holiday?",
+          "What are you going to do on your vacation?"
+        ]
+      }
+    },
+    {
+      "s": "Я буду читать и гулять.",
+      "tok": [],
+      "r": "Ya budu chitat i gulyat.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'll read and go for walks."
+        ]
+      }
+    },
+    {
+      "s": "В этом году мы никуда не едем.",
+      "tok": [],
+      "r": "V etom godu my nikuda ne edem.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This year we're not going anywhere."
+        ]
+      }
+    },
+    {
+      "s": "Каждое утро мы будем плавать в море.",
+      "tok": [],
+      "r": "Kazhdoe utro my budem plavat v more.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Every morning we'll swim in the sea."
+        ]
+      }
+    },
+    {
+      "s": "Наш самолёт летит в восемь.",
+      "tok": [],
+      "r": "Nash samolyot letit v vosem.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Our plane leaves at eight.",
+          "Our flight is at eight."
+        ]
+      }
+    },
+    {"s": "Этим летом мы поедем на море.", "tok": [], "r": "Etim letom my poedem na more.", "alt": [], "t": {"en": ["This summer we're going to the seaside.", "We'll go to the sea this summer."]}},
+    {"s": "Я буду загорать на пляже и купаться.", "tok": [], "r": "Ya budu zagorat na plyazhe i kupatsya.", "alt": [], "t": {"en": ["I'm going to sunbathe on the beach and swim."]}},
+    {"s": "Нам нужно получить визу.", "tok": [], "r": "Nam nuzhno poluchit vizu.", "alt": [], "t": {"en": ["We need to get a visa."]}},
+    {"s": "Мы купили путёвку в турагентстве.", "tok": [], "r": "My kupili putyovku v turagentstve.", "alt": [], "t": {"en": ["We bought a package holiday at a travel agency."]}},
+    {"s": "Наш рейс в семь утра.", "tok": [], "r": "Nash reys v sem utra.", "alt": [], "t": {"en": ["Our flight is at seven in the morning.", "Our flight is at 7 a.m."]}},
+    {"s": "Не забудь обменять деньги.", "tok": [], "r": "Ne zabud obmenyat dengi.", "alt": [], "t": {"en": ["Don't forget to change money.", "Don't forget to exchange some money."]}},
+    {"s": "В отпуске я хочу посетить музеи.", "tok": [], "r": "V otpuske ya khochu posetit muzei.", "alt": [], "t": {"en": ["On holiday I want to visit museums.", "I want to visit museums on my vacation."]}},
+    {"s": "Ты когда-нибудь был за границей?", "tok": [], "r": "Ty kogda-nibud byl za granitsey?", "alt": [], "t": {"en": ["Have you ever been abroad?"]}},
+    {"s": "Мы будем жить в палатке на берегу озера.", "tok": [], "r": "My budem zhit v palatke na beregu ozera.", "alt": [], "t": {"en": ["We'll be staying in a tent on the shore of a lake.", "We'll live in a tent by the lake."]}},
+    {"s": "Номер с видом на море стоит дороже.", "tok": [], "r": "Nomer s vidom na more stoit dorozhe.", "alt": [], "t": {"en": ["A room with a sea view costs more."]}},
+    {"s": "Я хочу провести неделю в горах.", "tok": [], "r": "Ya khochu provesti nedelyu v gorakh.", "alt": [], "t": {"en": ["I want to spend a week in the mountains."]}},
+    {"s": "Летом туристов здесь очень много.", "tok": [], "r": "Letom turistov zdes ochen mnogo.", "alt": [], "t": {"en": ["In summer there are a lot of tourists here."]}},
+    {"s": "Гид покажет нам главные достопримечательности.", "tok": [], "r": "Gid pokazhet nam glavnye dostoprimechatelnosti.", "alt": [], "t": {"en": ["The guide will show us the main sights."]}},
+    {"s": "Мы путешествуем самостоятельно.", "tok": [], "r": "My puteshestvuem samostoyatelno.", "alt": [], "t": {"en": ["We travel on our own.", "We travel independently."]}},
+    {"s": "Ты уже собрал вещи?", "tok": [], "r": "Ty uzhe sobral veshchi?", "alt": [], "t": {"en": ["Have you packed yet?", "Have you packed your things yet?"]}},
+    {"s": "Мы решили поехать на юг.", "tok": [], "r": "My reshili poekhat na yug.", "alt": [], "t": {"en": ["We've decided to go south.", "We decided to go south."]}},
+    {"s": "Привези мне какой-нибудь сувенир!", "tok": [], "r": "Privezi mne kakoy-nibud suvenir!", "alt": [], "t": {"en": ["Bring me back a souvenir!", "Bring me some souvenir!"]}},
+    {"s": "Когда вы вернётесь из поездки?", "tok": [], "r": "Kogda vy vernyotes iz poezdki?", "alt": [], "t": {"en": ["When will you be back from your trip?", "When are you coming back from your trip?"]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Before the holidays"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Привет! Ты скоро едешь в отпуск?",
+        "tok": [],
+        "r": "Privet! Ty skoro edesh v otpusk?",
+        "t": {
+          "en": "Hi! Are you going on holiday soon?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Да, в субботу! Мы едем на море.",
+        "tok": [],
+        "r": "Da, v subbotu! My edem na more.",
+        "t": {
+          "en": "Yes, on Saturday! We're going to the seaside."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Здорово! На поезде?",
+        "tok": [],
+        "r": "Zdorovo! Na poezde?",
+        "t": {
+          "en": "Great! By train?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Нет, мы летим на самолёте. А ты?",
+        "tok": [],
+        "r": "Net, my letim na samolyote. A ty?",
+        "t": {
+          "en": "No, we're flying. What about you?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Я каждый год езжу к бабушке на дачу.",
+        "tok": [],
+        "r": "Ya kazhdyy god ezzhu k babushke na dachu.",
+        "t": {
+          "en": "I go to my granny's dacha every year."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "И что ты будешь там делать?",
+        "tok": [],
+        "r": "I chto ty budesh tam delat?",
+        "t": {
+          "en": "And what will you do there?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Буду отдыхать, читать и гулять. А ты будешь плавать?",
+        "tok": [],
+        "r": "Budu otdykhat, chitat i gulyat. A ty budesh plavat?",
+        "t": {
+          "en": "I'll rest, read and go for walks. Will you swim?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Конечно! Каждый день буду плавать в море.",
+        "tok": [],
+        "r": "Konechno! Kazhdyy den budu plavat v more.",
+        "t": {
+          "en": "Of course! I'll swim in the sea every day."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Хорошего отдыха!",
+        "tok": [],
+        "r": "Khoroshego otdykha!",
+        "t": {
+          "en": "Have a good holiday!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "How is the pet travelling?"
+        },
+        "opts": {
+          "en": [
+            "by train",
+            "by plane",
+            "by car"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "Where does the friend go every year?"
+        },
+        "opts": {
+          "en": [
+            "to the sea",
+            "to the mountains",
+            "to Granny's dacha"
+          ]
+        },
+        "a": 2
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Where shall we go?"},
+    "lines": [
+      {"who": "text", "s": "В следующем месяце у нас отпуск. Куда поехать?", "tok": [], "r": "V sleduyushchem mesyatse u nas otpusk. Kuda poekhat?", "t": {"en": "Next month we're on holiday. Where shall we go?"}},
+      {"who": "text", "s": "Папа хочет в горы: поход, палатка, рюкзак.", "tok": [], "r": "Papa khochet v gory: pokhod, palatka, ryukzak.", "t": {"en": "Dad wants to go to the mountains: hiking, a tent, a rucksack."}},
+      {"who": "text", "s": "Мама хочет на море: пляж, отель и книга.", "tok": [], "r": "Mama khochet na more: plyazh, otel i kniga.", "t": {"en": "Mum wants to go to the sea: a beach, a hotel and a book."}},
+      {"who": "text", "s": "А я хочу за границу, в большой город с музеями.", "tok": [], "r": "A ya khochu za granitsu, v bolshoy gorod s muzeyami.", "t": {"en": "And I want to go abroad, to a big city with museums."}},
+      {"who": "text", "s": "Мы говорим и говорим целый вечер.", "tok": [], "r": "My govorim i govorim tselyy vecher.", "t": {"en": "We talk and talk all evening."}},
+      {"who": "text", "s": "Деньги есть только на одну поездку.", "tok": [], "r": "Dengi est tolko na odnu poezdku.", "t": {"en": "There's only money for one trip."}},
+      {"who": "text", "s": "Вечером звонит бабушка.", "tok": [], "r": "Vecherom zvonit babushka.", "t": {"en": "In the evening Grandma calls."}},
+      {"who": "text", "s": "– Рядом с моей дачей есть озеро и большая гора.", "tok": [], "r": "– Ryadom s moey dachey est ozero i bolshaya gora.", "t": {"en": "\"There's a lake and a big hill near my dacha.\""}},
+      {"who": "text", "s": "– Будет и пляж, и поход, и палатка. А экскурсия по даче – бесплатно!", "tok": [], "r": "– Budet i plyazh, i pokhod, i palatka. A ekskursiya po dache – besplatno!", "t": {"en": "\"You'll have a beach, a hike and a tent. And a tour of the dacha is free!\""}},
+      {"who": "text", "s": "Решено: мы едем к бабушке на дачу. Как каждый год!", "tok": [], "r": "Resheno: my edem k babushke na dachu. Kak kazhdyy god!", "t": {"en": "It's decided: we're going to Grandma's dacha. Like every year!"}}
+    ],
+    "questions": [
+      {"q": {"en": "What does Dad want?"}, "opts": {"en": ["The sea", "The mountains", "A big city"]}, "a": 1},
+      {"q": {"en": "Where does the family go in the end?"}, "opts": {"en": ["Abroad", "To the sea", "To Grandma's dacha"]}, "a": 2}
+    ]
+  },
+  "sections": [
+    {"key": "u14s1", "words": ["otpusk", "kanikuly", "otdykhat", "puteshestvovat", "puteshestvie", "strana", "za_granitsey", "more", "gora", "ostrov", "ozero", "dacha", "babushka", "lager", "otel", "khostel", "nedorogoy", "sever", "yug", "zapad", "vostok", "sezon", "poekhat", "nikuda", "interesno", "poluchit"], "grammar": ["budu_future"]},
+    {"key": "u14s2", "words": ["veshchi", "sobirat", "ryukzak", "palatka", "fotoapparat", "viza", "strakhovka", "dengi", "valyuta", "obmenyat", "zabyt"], "grammar": []},
+    {"key": "u14s3", "words": ["poezdka", "ezdit", "letet", "aeroport", "reys", "vylet", "prilyot", "marshrut", "turagentstvo", "putyovka", "samostoyatelno", "planirovat", "reshit", "mesyats", "god", "kazhdyy", "sleduyushchiy"], "grammar": ["ekhat_ezdit"]},
+    {"key": "u14s4", "words": ["turist", "ekskursiya", "gid", "dostoprimechatelnost", "posetit", "pobyvat", "provesti", "ostatsya", "vernutsya", "plyazh", "bereg", "zagorat", "kupatsya", "pokhod", "suvenir", "vid", "otlichnyy", "spokoynyy", "tselyy", "turisticheskiy", "kogda_nibud", "byt", "glavnyy", "privezti"], "grammar": []}
+  ]
+}

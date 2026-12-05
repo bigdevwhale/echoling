@@ -1,0 +1,199 @@
+{
+  "id": "u2",
+  "level": "A1",
+  "place": "home",
+  "title": {"en": "My family", "ru": "Моя семья"},
+  "words": [
+    {"id": "famiglia", "w": "la famiglia", "r": "", "k": "", "g": "f", "t": {"en": ["family"], "ru": ["семья"]}, "pic": "family"},
+    {"id": "madre", "w": "la madre", "r": "", "k": "", "g": "f", "t": {"en": ["mother", "mum"], "ru": ["мама", "мать"]}, "pic": "mother"},
+    {"id": "padre", "w": "il padre", "r": "", "k": "", "g": "m", "t": {"en": ["father", "dad"], "ru": ["папа", "отец"]}, "pic": "father"},
+    {"id": "fratello", "w": "il fratello", "r": "", "k": "", "g": "m", "t": {"en": ["brother"], "ru": ["брат"]}, "pic": "brother"},
+    {"id": "sorella", "w": "la sorella", "r": "", "k": "", "g": "f", "t": {"en": ["sister"], "ru": ["сестра"]}, "pic": "sister"},
+    {"id": "figlio", "w": "il figlio", "r": "", "k": "", "g": "m", "t": {"en": ["son"], "ru": ["сын"]}, "pic": "son"},
+    {"id": "figlia", "w": "la figlia", "r": "", "k": "", "g": "f", "t": {"en": ["daughter"], "ru": ["дочь", "дочка"]}, "pic": "daughter"},
+    {"id": "marito", "w": "il marito", "r": "", "k": "", "g": "m", "t": {"en": ["husband"], "ru": ["муж"]}, "pic": ""},
+    {"id": "moglie", "w": "la moglie", "r": "", "k": "", "g": "f", "t": {"en": ["wife"], "ru": ["жена"]}, "pic": "wife"},
+    {"id": "amica", "w": "l'amica", "r": "", "k": "", "g": "f", "t": {"en": ["friend (female)", "friend"], "ru": ["подруга"]}, "pic": "friends", "f": ["un'amica"]},
+    {"id": "casa", "w": "la casa", "r": "", "k": "", "g": "f", "t": {"en": ["house", "home"], "ru": ["дом"]}, "pic": "house"},
+    {"id": "cane", "w": "il cane", "r": "", "k": "", "g": "m", "t": {"en": ["dog"], "ru": ["собака", "пёс"]}, "pic": "dog"},
+    {"id": "gatto", "w": "il gatto", "r": "", "k": "", "g": "m", "t": {"en": ["cat"], "ru": ["кот", "кошка"]}, "pic": "cat"},
+    {"id": "chi", "w": "chi", "r": "", "k": "", "g": "", "t": {"en": ["who"], "ru": ["кто"]}, "pic": ""},
+    {"id": "anche", "w": "anche", "r": "", "k": "", "g": "", "t": {"en": ["also", "too"], "ru": ["тоже", "также"]}, "pic": ""},
+    {"id": "papa", "w": "il papà", "r": "", "k": "", "g": "m", "t": {"en": ["dad"], "ru": ["папа"]}, "pic": "father"},
+    {"id": "genitori", "w": "i genitori", "r": "", "k": "", "g": "pl", "t": {"en": ["parents"], "ru": ["родители"]}, "pic": "family"},
+    {"id": "cugino", "w": "il cugino", "r": "", "k": "", "g": "m", "t": {"en": ["cousin (male)"], "ru": ["двоюродный брат"]}, "pic": ""},
+    {"id": "cugina", "w": "la cugina", "r": "", "k": "", "g": "f", "t": {"en": ["cousin (female)"], "ru": ["двоюродная сестра"]}, "pic": ""},
+    {"id": "nipote", "w": "il / la nipote", "r": "", "k": "", "g": "", "t": {"en": ["nephew", "niece", "grandchild"], "ru": ["племянник", "племянница", "внук"]}, "pic": "grandchild"},
+    {"id": "uomo", "w": "l'uomo", "r": "", "k": "", "g": "m", "t": {"en": ["man"], "ru": ["мужчина", "человек"]}, "pic": "man"},
+    {"id": "donna", "w": "la donna", "r": "", "k": "", "g": "f", "t": {"en": ["woman"], "ru": ["женщина"]}, "pic": "woman"},
+    {"id": "persona", "w": "la persona", "r": "", "k": "", "g": "f", "t": {"en": ["person"], "ru": ["человек"]}, "pic": ""},
+    {"id": "gente", "w": "la gente", "r": "", "k": "", "g": "f", "t": {"en": ["people"], "ru": ["люди"]}, "pic": ""},
+    {"id": "bambina", "w": "la bambina", "r": "", "k": "", "g": "f", "t": {"en": ["little girl", "girl"], "ru": ["девочка"]}, "pic": "girl"},
+    {"id": "fidanzato", "w": "il fidanzato", "r": "", "k": "", "g": "m", "t": {"en": ["boyfriend", "fiancé"], "ru": ["парень", "жених"]}, "pic": ""},
+    {"id": "fidanzata", "w": "la fidanzata", "r": "", "k": "", "g": "f", "t": {"en": ["girlfriend", "fiancée"], "ru": ["девушка", "невеста"]}, "pic": ""},
+    {"id": "sposato", "w": "sposato", "r": "", "k": "", "g": "", "t": {"en": ["married"], "ru": ["женатый", "замужем"]}, "pic": "get_married"},
+    {"id": "mio", "w": "mio", "r": "", "k": "", "g": "", "t": {"en": ["my"], "ru": ["мой"]}, "pic": "", "f": ["mia", "mie", "miei"]},
+    {"id": "tuo", "w": "tuo", "r": "", "k": "", "g": "", "t": {"en": ["your"], "ru": ["твой"]}, "pic": "", "f": ["tua", "tuoi"]},
+    {"id": "suo", "w": "suo", "r": "", "k": "", "g": "", "t": {"en": ["his", "her", "your (polite)"], "ru": ["его", "её", "ваш"]}, "pic": "", "f": ["sua", "sue", "suoi"]},
+    {"id": "nostro", "w": "nostro", "r": "", "k": "", "g": "", "t": {"en": ["our"], "ru": ["наш"]}, "pic": ""},
+    {"id": "questo", "w": "questo", "r": "", "k": "", "g": "", "t": {"en": ["this"], "ru": ["этот", "это"]}, "pic": ""},
+    {"id": "quello", "w": "quello", "r": "", "k": "", "g": "", "t": {"en": ["that"], "ru": ["тот", "то"]}, "pic": "", "f": ["quegli"]},
+    {"id": "giovane", "w": "giovane", "r": "", "k": "", "g": "", "t": {"en": ["young"], "ru": ["молодой"]}, "pic": ""},
+    {"id": "vecchio", "w": "vecchio", "r": "", "k": "", "g": "", "t": {"en": ["old"], "ru": ["старый", "пожилой"]}, "pic": ""},
+    {"id": "alto", "w": "alto", "r": "", "k": "", "g": "", "t": {"en": ["tall", "high"], "ru": ["высокий"]}, "pic": "tall"},
+    {"id": "basso", "w": "basso", "r": "", "k": "", "g": "", "t": {"en": ["short", "low"], "ru": ["низкий", "невысокий"]}, "pic": ""},
+    {"id": "bello", "w": "bello", "r": "", "k": "", "g": "", "t": {"en": ["beautiful", "handsome", "nice"], "ru": ["красивый", "хороший"]}, "pic": ""},
+    {"id": "simpatico", "w": "simpatico", "r": "", "k": "", "g": "", "t": {"en": ["nice", "friendly"], "ru": ["симпатичный", "приятный"]}, "pic": ""},
+    {"id": "carino", "w": "carino", "r": "", "k": "", "g": "", "t": {"en": ["cute", "pretty", "nice"], "ru": ["милый", "симпатичный"]}, "pic": ""},
+    {"id": "maggiore", "w": "maggiore", "r": "", "k": "", "g": "", "t": {"en": ["older", "elder"], "ru": ["старший"]}, "pic": ""},
+    {"id": "minore", "w": "minore", "r": "", "k": "", "g": "", "t": {"en": ["younger"], "ru": ["младший"]}, "pic": ""},
+    {"id": "abitare", "w": "abitare", "r": "", "k": "", "g": "", "t": {"en": ["to live"], "ru": ["жить", "проживать"]}, "pic": ""},
+    {"id": "foto", "w": "la foto", "r": "", "k": "", "g": "f", "t": {"en": ["photo"], "ru": ["фото", "фотография"]}, "pic": "picture"},
+    {"id": "appartamento", "w": "l'appartamento", "r": "", "k": "", "g": "m", "t": {"en": ["flat", "apartment"], "ru": ["квартира"]}, "pic": "apartment_block"},
+    {"id": "porta", "w": "la porta", "r": "", "k": "", "g": "f", "t": {"en": ["door"], "ru": ["дверь"]}, "pic": "door"},
+    {"id": "tavolo", "w": "il tavolo", "r": "", "k": "", "g": "m", "t": {"en": ["table"], "ru": ["стол"]}, "pic": "table"},
+    {"id": "sedia", "w": "la sedia", "r": "", "k": "", "g": "f", "t": {"en": ["chair"], "ru": ["стул"]}, "pic": "chair"},
+    {"id": "lampada", "w": "la lampada", "r": "", "k": "", "g": "f", "t": {"en": ["lamp"], "ru": ["лампа"]}, "pic": "lamp"},
+    {"id": "vostro", "w": "vostro", "r": "", "k": "", "g": "", "t": {"en": ["your (plural)"], "ru": ["ваш"]}, "pic": ""},
+    {"id": "bebe", "w": "il bebè", "r": "", "k": "", "g": "m", "t": {"en": ["baby"], "ru": ["малыш", "младенец"]}, "pic": "baby"},
+    {"id": "fratellino", "w": "il fratellino", "r": "", "k": "", "g": "m", "t": {"en": ["little brother"], "ru": ["братишка", "младший брат"]}, "pic": ""},
+    {"id": "sorellina", "w": "la sorellina", "r": "", "k": "", "g": "f", "t": {"en": ["little sister"], "ru": ["сестрёнка", "младшая сестра"]}, "pic": "sister"},
+    {"id": "gemello", "w": "il gemello", "r": "", "k": "", "g": "m", "t": {"en": ["twin"], "ru": ["близнец"]}, "pic": "twins"},
+    {"id": "divorziato", "w": "divorziato", "r": "", "k": "", "g": "", "t": {"en": ["divorced"], "ru": ["разведённый", "в разводе"]}, "pic": ""},
+    {"id": "capelli", "w": "i capelli", "r": "", "k": "", "g": "pl", "t": {"en": ["hair"], "ru": ["волосы"]}, "pic": "hair"},
+    {"id": "cucina", "w": "la cucina", "r": "", "k": "", "g": "f", "t": {"en": ["kitchen", "cooking", "cuisine"], "ru": ["кухня"]}, "pic": "kitchen"},
+    {"id": "divano", "w": "il divano", "r": "", "k": "", "g": "m", "t": {"en": ["sofa", "couch"], "ru": ["диван"]}, "pic": "sofa"},
+    {"id": "vicino_di_casa", "w": "il vicino di casa", "r": "", "k": "", "g": "m", "t": {"en": ["neighbour"], "ru": ["сосед"]}, "pic": "neighbour"},
+    {"id": "piccolo", "w": "piccolo", "r": "", "k": "", "g": "", "t": {"en": ["small", "little"], "ru": ["маленький"]}, "pic": "", "f": ["piccola"]},
+    {"id": "con", "w": "con", "r": "", "k": "", "g": "", "t": {"en": ["with"], "ru": ["с"]}, "pic": ""},
+    {"id": "una_un", "w": "una, un'", "r": "", "k": "", "g": "", "t": {"en": ["a", "an (f.)", "one"], "ru": ["неопределённый артикль (ж. р.)", "одна"]}, "pic": "", "f": ["l'una", "una"]},
+    {"id": "sul", "w": "sul", "r": "", "k": "", "g": "", "t": {"en": ["on the (su + il)"], "ru": ["на (su + il", "также sullo, sulla, sui, sugli, sulle, sull')"]}, "pic": "", "f": ["sui", "sulla", "sulle"]},
+    {"id": "del", "w": "del", "r": "", "k": "", "g": "", "t": {"en": ["of the (di + article)"], "ru": ["di + артикль (также dello, della, dei, degli, delle, dell')"]}, "pic": "", "f": ["degli", "dei", "del", "della"]}
+  ],
+  "grammar": [
+    {
+      "id": "definite_article",
+      "title": {"en": "Gender and \"the\": il, la, lo, l'", "ru": "Род и определённый артикль: il, la, lo, l'"},
+      "note": {
+        "en": "Every Italian noun is masculine or feminine. Most nouns in -o are masculine (il gatto), most in -a are feminine (la casa); nouns in -e can be either, so learn them with the article (il padre, la madre). \"The\" is il for masculine, la for feminine, and l' before a vowel (l'amico, l'amica). Masculine nouns starting with z or s + consonant take lo: lo zio (the uncle).",
+        "ru": "У каждого итальянского существительного есть род – мужской или женский (среднего рода нет). Слова на -o обычно мужского рода (il gatto), на -a – женского (la casa). Слова на -e бывают обоих родов, поэтому их учат сразу с артиклем: il padre, la madre. Артикль мужского рода – il, женского – la, а перед гласной – l': l'amico, l'amica. Если слово мужского рода начинается на z или на s + согласная, ставят lo: lo zio – дядя."
+      },
+      "table": [["m", "il gatto", "lo zio"], ["f", "la casa", "la madre"], ["m / f + vowel", "l'amico", "l'amica"]],
+      "examples": [
+        {"s": "Il cane e il gatto.", "t": {"en": "The dog and the cat.", "ru": "Собака и кот."}},
+        {"s": "La casa di Marco.", "t": {"en": "Marco's house.", "ru": "Дом Марко."}},
+        {"s": "L'amico di Anna è Luca.", "t": {"en": "Anna's friend is Luca.", "ru": "Друг Анны – Лука."}},
+        {"s": "Lo zio di Paolo.", "t": {"en": "Paolo's uncle.", "ru": "Дядя Паоло."}}
+      ],
+      "drills": [
+        {"s": "___ cane", "a": "il", "opts": ["il", "la", "l'"], "t": {"en": "the dog", "ru": "собака"}, "why": {"en": "cane is masculine → il", "ru": "cane – мужской род → il"}},
+        {"s": "___ casa", "a": "la", "opts": ["il", "la", "lo"], "t": {"en": "the house", "ru": "дом"}, "why": {"en": "-a, feminine → la", "ru": "На -a, женский род → la"}},
+        {"s": "___ amico", "a": "l'", "opts": ["il", "lo", "l'"], "t": {"en": "the friend", "ru": "друг"}, "why": {"en": "Before a vowel → l'", "ru": "Перед гласной → l'"}},
+        {"s": "___ famiglia", "a": "la", "opts": ["la", "il", "l'"], "t": {"en": "the family", "ru": "семья"}, "why": {"en": "-a, feminine → la", "ru": "На -a, женский род → la"}},
+        {"s": "___ zio", "a": "lo", "opts": ["il", "lo", "la"], "t": {"en": "the uncle", "ru": "дядя"}, "why": {"en": "Masculine + z → lo", "ru": "Мужской род + z → lo"}},
+        {"s": "___ moglie", "a": "la", "opts": ["il", "la", "lo"], "t": {"en": "the wife", "ru": "жена"}, "why": {"en": "moglie is feminine → la", "ru": "moglie – женский род → la"}},
+        {"s": "___ amica", "a": "l'", "opts": ["la", "l'", "lo"], "t": {"en": "the (female) friend", "ru": "подруга"}, "why": {"en": "Before a vowel → l', even for feminine", "ru": "Перед гласной → l', даже в женском роде"}},
+        {"s": "___ padre", "a": "il", "opts": ["la", "il", "l'"], "t": {"en": "the father", "ru": "отец"}, "why": {"en": "padre is masculine → il", "ru": "padre – мужской род → il"}}
+      ]
+    },
+    {
+      "id": "questo_possessives",
+      "title": {"en": "This is my…: questo, mio", "ru": "Это мой…: questo, mio"},
+      "note": {
+        "en": "\"This is…\" is questo è… for a masculine noun and questa è… for a feminine one. \"My\" is mio/mia, \"your\" is tuo/tua – they agree with the thing owned, not with the owner. Normally the article stays: il mio cane, la mia casa. But with one family member it drops: mio padre, mia sorella.",
+        "ru": "«Это…» – questo è…, если слово мужского рода, и questa è…, если женского. «Мой» – mio/mia, «твой» – tuo/tua; они согласуются с тем, что принадлежит, а не с владельцем. Обычно артикль остаётся: il mio cane, la mia casa. Но перед словами, обозначающими одного члена семьи, его нет: mio padre, mia sorella."
+      },
+      "table": [["m", "questo è il mio cane", "mio padre"], ["f", "questa è la mia casa", "mia madre"], ["m / f", "il tuo / la tua", "tuo fratello / tua sorella"]],
+      "examples": [
+        {"s": "Questa è mia madre.", "t": {"en": "This is my mother.", "ru": "Это моя мама."}},
+        {"s": "Questo è il mio gatto.", "t": {"en": "This is my cat.", "ru": "Это мой кот."}},
+        {"s": "È tuo fratello?", "t": {"en": "Is he your brother?", "ru": "Это твой брат?"}},
+        {"s": "Questa è la tua casa?", "t": {"en": "Is this your house?", "ru": "Это твой дом?"}}
+      ],
+      "drills": [
+        {"s": "Questa è ___ madre.", "a": "mia", "opts": ["mio", "mia", "la mia"], "t": {"en": "This is my mother.", "ru": "Это моя мама."}, "why": {"en": "Family member, feminine → mia, no article", "ru": "Член семьи, женский род → mia без артикля"}},
+        {"s": "Questo è ___ padre.", "a": "mio", "opts": ["mio", "mia", "il mio"], "t": {"en": "This is my father.", "ru": "Это мой папа."}, "why": {"en": "Family member, masculine → mio, no article", "ru": "Член семьи, мужской род → mio без артикля"}},
+        {"s": "Questo è ___ cane.", "a": "il mio", "opts": ["mio", "il mio", "la mia"], "t": {"en": "This is my dog.", "ru": "Это моя собака."}, "why": {"en": "Not family → keep the article: il mio", "ru": "Не родственник → артикль остаётся: il mio"}},
+        {"s": "Ecco ___ casa.", "a": "la mia", "opts": ["mia", "la mia", "il mio"], "t": {"en": "Here's my house.", "ru": "Вот мой дом."}, "why": {"en": "casa is feminine, not family → la mia", "ru": "casa – женский род, не родственник → la mia"}},
+        {"s": "È ___ fratello?", "a": "tuo", "opts": ["tuo", "tua", "il tuo"], "t": {"en": "Is he your brother?", "ru": "Это твой брат?"}, "why": {"en": "Family member, masculine → tuo", "ru": "Член семьи, мужской род → tuo"}},
+        {"s": "___ è mia sorella.", "a": "Questa", "opts": ["Questo", "Questa", "Questi"], "t": {"en": "This is my sister.", "ru": "Это моя сестра."}, "why": {"en": "sorella is feminine → questa", "ru": "sorella – женский род → questa"}},
+        {"s": "___ è mio marito.", "a": "Questo", "opts": ["Questo", "Questa", "Questi"], "t": {"en": "This is my husband.", "ru": "Это мой муж."}, "why": {"en": "marito is masculine → questo", "ru": "marito – мужской род → questo"}},
+        {"s": "Questa è ___ figlia?", "a": "tua", "opts": ["tuo", "tua", "la tua"], "t": {"en": "Is this your daughter?", "ru": "Это твоя дочь?"}, "why": {"en": "Family member, feminine → tua", "ru": "Член семьи, женский род → tua"}}
+      ]
+    }
+  ],
+  "sentences": [
+    {"s": "Questa è mia madre.", "tok": [], "r": "", "alt": [], "t": {"en": ["This is my mother.", "This is my mum."], "ru": ["Это моя мама."]}},
+    {"s": "Questo è mio padre.", "tok": [], "r": "", "alt": [], "t": {"en": ["This is my father.", "This is my dad."], "ru": ["Это мой папа.", "Это мой отец."]}},
+    {"s": "Chi è?", "tok": [], "r": "", "alt": [], "t": {"en": ["Who is it?", "Who's that?"], "ru": ["Кто это?"]}},
+    {"s": "Lui è mio fratello Marco.", "tok": [], "r": "", "alt": ["È mio fratello Marco."], "t": {"en": ["He's my brother Marco.", "This is my brother Marco."], "ru": ["Это мой брат Марко."]}},
+    {"s": "Lei è mia sorella Anna.", "tok": [], "r": "", "alt": ["È mia sorella Anna."], "t": {"en": ["She's my sister Anna.", "This is my sister Anna."], "ru": ["Это моя сестра Анна."]}},
+    {"s": "Questo è il mio cane.", "tok": [], "r": "", "alt": [], "t": {"en": ["This is my dog."], "ru": ["Это моя собака.", "Это мой пёс."]}},
+    {"s": "Questo è il tuo gatto?", "tok": [], "r": "", "alt": ["È il tuo gatto?"], "t": {"en": ["Is this your cat?"], "ru": ["Это твой кот?", "Это твоя кошка?"]}},
+    {"s": "Sì, è il mio gatto.", "tok": [], "r": "", "alt": [], "t": {"en": ["Yes, it's my cat."], "ru": ["Да, это мой кот.", "Да, это моя кошка."]}},
+    {"s": "Ecco la mia casa.", "tok": [], "r": "", "alt": [], "t": {"en": ["Here's my house.", "This is my home."], "ru": ["Вот мой дом."]}},
+    {"s": "Questa è la mia amica Sara.", "tok": [], "r": "", "alt": [], "t": {"en": ["This is my friend Sara."], "ru": ["Это моя подруга Сара."]}},
+    {"s": "Chi è lui?", "tok": [], "r": "", "alt": [], "t": {"en": ["Who's he?", "Who is he?"], "ru": ["Кто он?", "А он кто?"]}},
+    {"s": "È mio marito, Paolo.", "tok": [], "r": "", "alt": [], "t": {"en": ["He's my husband, Paolo.", "That's my husband, Paolo."], "ru": ["Это мой муж, Паоло."]}},
+    {"s": "Lei è mia moglie, Giulia.", "tok": [], "r": "", "alt": ["Questa è mia moglie, Giulia."], "t": {"en": ["This is my wife, Giulia.", "She's my wife, Giulia."], "ru": ["Это моя жена, Джулия."]}},
+    {"s": "Questa è tua figlia?", "tok": [], "r": "", "alt": ["È tua figlia?"], "t": {"en": ["Is this your daughter?"], "ru": ["Это твоя дочь?", "Это твоя дочка?"]}},
+    {"s": "Sì, e questo è mio figlio.", "tok": [], "r": "", "alt": [], "t": {"en": ["Yes, and this is my son."], "ru": ["Да, а это мой сын."]}},
+    {"s": "Anche Luca è un amico.", "tok": [], "r": "", "alt": [], "t": {"en": ["Luca is a friend too.", "Luca is also a friend."], "ru": ["Лука тоже друг."]}},
+    {"s": "Ciao, mamma! Come stai?", "tok": [], "r": "", "alt": [], "t": {"en": ["Hi, Mum! How are you?", "Hi, Mom! How are you?"], "ru": ["Привет, мама! Как дела?", "Привет, мам! Как ты?"]}},
+    {"s": "Questi sono i miei genitori.", "tok": [], "r": "", "alt": [], "t": {"en": ["These are my parents."], "ru": ["Это мои родители."]}},
+    {"s": "Mio fratello maggiore si chiama Luca.", "tok": [], "r": "", "alt": [], "t": {"en": ["My older brother is called Luca."], "ru": ["Моего старшего брата зовут Лука."]}},
+    {"s": "Lei è mia cugina Sara.", "tok": [], "r": "", "alt": [], "t": {"en": ["She is my cousin Sara."], "ru": ["Это моя двоюродная сестра Сара."]}},
+    {"s": "Mia sorella è sposata.", "tok": [], "r": "", "alt": [], "t": {"en": ["My sister is married."], "ru": ["Моя сестра замужем."]}},
+    {"s": "Il mio papà è alto.", "tok": [], "r": "", "alt": [], "t": {"en": ["My dad is tall."], "ru": ["Мой папа высокий."]}},
+    {"s": "Il mio vicino di casa è vecchio ma simpatico.", "tok": [], "r": "", "alt": [], "t": {"en": ["My neighbour is old but nice."], "ru": ["Мой сосед пожилой, но очень приятный."]}},
+    {"s": "Abito con mia madre.", "tok": [], "r": "", "alt": [], "t": {"en": ["I live with my mother."], "ru": ["Я живу с мамой."]}},
+    {"s": "Dove abiti?", "tok": [], "r": "", "alt": [], "t": {"en": ["Where do you live?"], "ru": ["Где ты живёшь?"]}},
+    {"s": "Questa è la nostra casa.", "tok": [], "r": "", "alt": [], "t": {"en": ["This is our house."], "ru": ["Это наш дом."]}},
+    {"s": "Il gatto è sul divano.", "tok": [], "r": "", "alt": [], "t": {"en": ["The cat is on the sofa."], "ru": ["Кошка на диване.", "Кот на диване."]}},
+    {"s": "Chi è quella donna?", "tok": [], "r": "", "alt": [], "t": {"en": ["Who is that woman?"], "ru": ["Кто эта женщина?", "Кто та женщина?"]}},
+    {"s": "Ecco una foto della mia famiglia.", "tok": [], "r": "", "alt": [], "t": {"en": ["Here is a photo of my family."], "ru": ["Вот фотография моей семьи."]}},
+    {"s": "La cucina è piccola.", "tok": [], "r": "", "alt": [], "t": {"en": ["The kitchen is small."], "ru": ["Кухня маленькая."]}}
+  ],
+  "dialog": {
+    "title": {"en": "Family photos", "ru": "Семейные фото"},
+    "lines": [
+      {"who": "local", "s": "Ecco la mia famiglia!", "tok": [], "r": "", "t": {"en": "Here's my family!", "ru": "Вот моя семья!"}},
+      {"who": "pet", "s": "Chi è lui?", "tok": [], "r": "", "t": {"en": "Who's he?", "ru": "А он кто?"}},
+      {"who": "local", "s": "È mio padre. E questa è mia madre.", "tok": [], "r": "", "t": {"en": "That's my father. And this is my mother.", "ru": "Это мой папа. А это моя мама."}},
+      {"who": "pet", "s": "E lei? Chi è?", "tok": [], "r": "", "t": {"en": "And her? Who is she?", "ru": "А она? Кто это?"}},
+      {"who": "local", "s": "È mia sorella, Sara.", "tok": [], "r": "", "t": {"en": "That's my sister, Sara.", "ru": "Это моя сестра Сара."}},
+      {"who": "pet", "s": "E questo è il tuo cane?", "tok": [], "r": "", "t": {"en": "And is this your dog?", "ru": "А это твоя собака?"}},
+      {"who": "local", "s": "Sì! Si chiama Bobo.", "tok": [], "r": "", "t": {"en": "Yes! His name is Bobo.", "ru": "Да! Его зовут Бобо."}},
+      {"who": "pet", "s": "Ciao, Bobo!", "tok": [], "r": "", "t": {"en": "Hi, Bobo!", "ru": "Привет, Бобо!"}}
+    ],
+    "questions": [
+      {"q": {"en": "Who is Sara?", "ru": "Кто такая Сара?"}, "opts": {"en": ["his sister", "his mother", "his friend"], "ru": ["его сестра", "его мама", "его подруга"]}, "a": 0},
+      {"q": {"en": "What is the dog's name?", "ru": "Как зовут собаку?"}, "opts": {"en": ["Bobo", "Paolo", "Marco"], "ru": ["Бобо", "Паоло", "Марко"]}, "a": 0}
+    ]
+  },
+  "reading": {
+    "title": {"en": "Whose sofa?", "ru": "Чей диван?"},
+    "lines": [
+      {"who": "text", "s": "Ciao! Sono Sara. Questa è la mia famiglia.", "tok": [], "r": "", "t": {"en": "Hi! I'm Sara. This is my family.", "ru": "Привет! Я Сара. Это моя семья."}},
+      {"who": "text", "s": "Mio padre è alto e simpatico.", "tok": [], "r": "", "t": {"en": "My father is tall and nice.", "ru": "Мой папа высокий и добрый."}},
+      {"who": "text", "s": "Mia madre è piccola e bella.", "tok": [], "r": "", "t": {"en": "My mother is small and pretty.", "ru": "Моя мама маленькая и красивая."}},
+      {"who": "text", "s": "Mio fratello si chiama Marco.", "tok": [], "r": "", "t": {"en": "My brother's name is Marco.", "ru": "Моего брата зовут Марко."}},
+      {"who": "text", "s": "Abito con i miei genitori e con Marco.", "tok": [], "r": "", "t": {"en": "I live with my parents and with Marco.", "ru": "Я живу с родителями и с Марко."}},
+      {"who": "text", "s": "E chi è questo sul divano?", "tok": [], "r": "", "t": {"en": "And who is this on the sofa?", "ru": "А кто это на диване?"}},
+      {"who": "text", "s": "È Bobo, il nostro cane. Bobo è vecchio e piccolo.", "tok": [], "r": "", "t": {"en": "It's Bobo, our dog. Bobo is old and small.", "ru": "Это Бобо, наш пёс. Бобо старенький и маленький."}},
+      {"who": "text", "s": "Il divano è del cane, non della famiglia!", "tok": [], "r": "", "t": {"en": "The sofa belongs to the dog, not to the family!", "ru": "Диван принадлежит псу, а не семье!"}},
+      {"who": "text", "s": "E papà? Papà è sulla sedia.", "tok": [], "r": "", "t": {"en": "And Dad? Dad is on the chair.", "ru": "А папа? Папа сидит на стуле."}}
+    ],
+    "questions": [
+      {"q": {"en": "Who is Marco?", "ru": "Кто такой Марко?"}, "opts": {"en": ["Sara's father", "Sara's brother", "The dog"], "ru": ["Папа Сары", "Брат Сары", "Пёс"]}, "a": 1},
+      {"q": {"en": "Who is on the sofa?", "ru": "Кто на диване?"}, "opts": {"en": ["Dad", "Bobo the dog", "Mum"], "ru": ["Папа", "Пёс Бобо", "Мама"]}, "a": 1},
+      {"q": {"en": "Where is Dad?", "ru": "Где папа?"}, "opts": {"en": ["On the chair", "On the sofa", "At the door"], "ru": ["На стуле", "На диване", "У двери"]}, "a": 0}
+    ]
+  },
+  "sections": [
+    {"key": "u2s1", "words": ["famiglia", "madre", "padre", "papa", "genitori", "figlio", "figlia", "fratello", "sorella", "fratellino", "sorellina", "gemello", "bebe", "bambina", "con"], "grammar": ["definite_article"]},
+    {"key": "u2s2", "words": ["marito", "moglie", "sposato", "divorziato", "fidanzato", "fidanzata", "cugino", "cugina", "nipote", "amica", "vicino_di_casa", "uomo", "donna", "persona", "gente", "chi"], "grammar": []},
+    {"key": "u2s3", "words": ["giovane", "vecchio", "maggiore", "minore", "alto", "basso", "bello", "carino", "simpatico", "capelli", "foto", "questo", "quello", "anche", "una_un", "del"], "grammar": []},
+    {"key": "u2s4", "words": ["casa", "abitare", "appartamento", "cucina", "porta", "tavolo", "sedia", "lampada", "divano", "cane", "gatto", "mio", "tuo", "suo", "nostro", "vostro", "piccolo", "sul"], "grammar": ["questo_possessives"]}
+  ]
+}

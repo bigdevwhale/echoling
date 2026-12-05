@@ -1,0 +1,873 @@
+{
+  "id": "u25",
+  "level": "B1",
+  "place": "museum",
+  "title": {
+    "en": "Media and the internet"
+  },
+  "words": [
+    {"id": "novosti", "w": "новости", "r": "novosti", "k": "", "g": "pl", "t": {"en": ["news"]}, "pic": "newspaper"},
+    {"id": "statya", "w": "статья", "r": "statya", "k": "", "g": "f", "t": {"en": ["article"]}, "pic": ""},
+    {"id": "zhurnal", "w": "журнал", "r": "zhurnal", "k": "", "g": "m", "t": {"en": ["magazine", "journal"]}, "pic": ""},
+    {"id": "gazeta", "w": "газета", "r": "gazeta", "k": "", "g": "f", "t": {"en": ["newspaper", "paper"]}, "pic": "newspaper"},
+    {"id": "sayt", "w": "сайт", "r": "sayt", "k": "", "g": "m", "t": {"en": ["website", "site"]}, "pic": ""},
+    {"id": "internet", "w": "интернет", "r": "internet", "k": "", "g": "m", "t": {"en": ["internet", "the web"]}, "pic": "computer"},
+    {"id": "set", "w": "сеть", "r": "set", "k": "", "g": "f", "t": {"en": ["network", "the net", "social media (соцсети)"]}, "pic": "", "f": ["сетью", "сетями"]},
+    {"id": "soobshchenie", "w": "сообщение", "r": "soobshchenie", "k": "", "g": "n", "t": {"en": ["message", "text"]}, "pic": ""},
+    {"id": "video", "w": "видео", "r": "video", "k": "", "g": "n", "t": {"en": ["video"]}, "pic": ""},
+    {"id": "blog", "w": "блог", "r": "blog", "k": "", "g": "m", "t": {"en": ["blog"]}, "pic": ""},
+    {"id": "podpisatsya", "w": "подписаться", "r": "podpisatsya", "k": "", "g": "", "t": {"en": ["to subscribe", "to follow"]}, "pic": "", "f": ["подпишись"]},
+    {"id": "chitatel", "w": "читатель", "r": "chitatel", "k": "", "g": "m", "t": {"en": ["reader"]}, "pic": ""},
+    {"id": "opublikovat", "w": "опубликовать", "r": "opublikovat", "k": "", "g": "", "t": {"en": ["to publish", "to post"]}, "pic": ""},
+    {"id": "reklama", "w": "реклама", "r": "reklama", "k": "", "g": "f", "t": {"en": ["advertising", "ads", "advert"]}, "pic": ""},
+    {"id": "peredacha", "w": "передача", "r": "peredacha", "k": "", "g": "f", "t": {"en": ["programme", "show (TV, radio)", "program"]}, "pic": ""},
+    {"id": "vedushchiy", "w": "ведущий", "r": "vedushchiy", "k": "", "g": "m", "t": {"en": ["presenter", "host"]}, "pic": ""},
+    {"id": "skachat", "w": "скачать", "r": "skachat", "k": "", "g": "", "t": {"en": ["to download"]}, "pic": ""},
+    {"id": "parol", "w": "пароль", "r": "parol", "k": "", "g": "m", "t": {"en": ["password"]}, "pic": ""},
+    {"id": "ssylka", "w": "ссылка", "r": "ssylka", "k": "", "g": "f", "t": {"en": ["link"]}, "pic": ""},
+    {"id": "zagolovok", "w": "заголовок", "r": "zagolovok", "k": "", "g": "m", "t": {"en": ["headline", "title"]}, "pic": ""},
+    {"id": "pravda", "w": "правда", "r": "pravda", "k": "", "g": "f", "t": {"en": ["truth", "true"]}, "pic": ""},
+    {"id": "televidenie", "w": "телевидение", "r": "televidenie", "k": "", "g": "n", "t": {"en": ["television"]}, "pic": "television"},
+    {"id": "kanal", "w": "канал", "r": "kanal", "k": "", "g": "m", "t": {"en": ["channel"]}, "pic": ""},
+    {"id": "efir", "w": "эфир", "r": "efir", "k": "", "g": "m", "t": {"en": ["broadcast", "airtime"]}, "pic": ""},
+    {"id": "v_pryamom_efire", "w": "в прямом эфире", "r": "v pryamom efire", "k": "", "g": "", "t": {"en": ["live (on air)"]}, "pic": ""},
+    {"id": "vypusk", "w": "выпуск", "r": "vypusk", "k": "", "g": "m", "t": {"en": ["edition", "issue", "bulletin"]}, "pic": ""},
+    {"id": "intervyu", "w": "интервью", "r": "intervyu", "k": "", "g": "n", "t": {"en": ["interview"]}, "pic": "job_interview"},
+    {"id": "redaktsiya", "w": "редакция", "r": "redaktsiya", "k": "", "g": "f", "t": {"en": ["editorial office", "editors"]}, "pic": ""},
+    {"id": "informatsiya", "w": "информация", "r": "informatsiya", "k": "", "g": "f", "t": {"en": ["information"]}, "pic": ""},
+    {"id": "proiskhodit", "w": "происходить", "r": "proiskhodit", "k": "", "g": "", "t": {"en": ["to happen", "to take place"]}, "pic": "", "f": ["происходят"]},
+    {"id": "soobshchat", "w": "сообщать", "r": "soobshchat", "k": "", "g": "", "t": {"en": ["to report", "to inform"]}, "pic": ""},
+    {"id": "obyavit", "w": "объявить", "r": "obyavit", "k": "", "g": "", "t": {"en": ["to announce"]}, "pic": ""},
+    {"id": "slukh", "w": "слух", "r": "slukh", "k": "", "g": "m", "t": {"en": ["rumour"]}, "pic": ""},
+    {"id": "feyk", "w": "фейк", "r": "feyk", "k": "", "g": "m", "t": {"en": ["fake (news)"]}, "pic": ""},
+    {"id": "lenta_novostey", "w": "лента новостей", "r": "lenta novostey", "k": "", "g": "f", "t": {"en": ["news feed"]}, "pic": ""},
+    {"id": "sotsseti", "w": "соцсети", "r": "sotsseti", "k": "", "g": "pl", "t": {"en": ["social media", "social networks"]}, "pic": ""},
+    {"id": "post", "w": "пост", "r": "post", "k": "", "g": "m", "t": {"en": ["post (online)"]}, "pic": ""},
+    {"id": "layk", "w": "лайк", "r": "layk", "k": "", "g": "m", "t": {"en": ["like (online)"]}, "pic": ""},
+    {"id": "kommentariy", "w": "комментарий", "r": "kommentariy", "k": "", "g": "m", "t": {"en": ["comment"]}, "pic": ""},
+    {"id": "kommentirovat", "w": "комментировать", "r": "kommentirovat", "k": "", "g": "", "t": {"en": ["to comment"]}, "pic": ""},
+    {"id": "podpischik", "w": "подписчик", "r": "podpischik", "k": "", "g": "m", "t": {"en": ["follower", "subscriber"]}, "pic": ""},
+    {"id": "akkaunt", "w": "аккаунт", "r": "akkaunt", "k": "", "g": "m", "t": {"en": ["account"]}, "pic": ""},
+    {"id": "profil", "w": "профиль", "r": "profil", "k": "", "g": "m", "t": {"en": ["profile"]}, "pic": ""},
+    {"id": "zagruzit", "w": "загрузить", "r": "zagruzit", "k": "", "g": "", "t": {"en": ["to upload", "to load"]}, "pic": ""},
+    {"id": "vylozhit", "w": "выложить", "r": "vylozhit", "k": "", "g": "", "t": {"en": ["to post", "to put online"]}, "pic": ""},
+    {"id": "podelitsya", "w": "поделиться", "r": "podelitsya", "k": "", "g": "", "t": {"en": ["to share"]}, "pic": ""},
+    {"id": "perepisyvatsya", "w": "переписываться", "r": "perepisyvatsya", "k": "", "g": "", "t": {"en": ["to text", "to chat", "to correspond"]}, "pic": "chat_friends"},
+    {"id": "chat", "w": "чат", "r": "chat", "k": "", "g": "m", "t": {"en": ["chat", "group chat"]}, "pic": "chat_bubbles", "f": ["чатам", "чате"]},
+    {"id": "poiskovik", "w": "поисковик", "r": "poiskovik", "k": "", "g": "m", "t": {"en": ["search engine"]}, "pic": "search_engine"},
+    {"id": "brauzer", "w": "браузер", "r": "brauzer", "k": "", "g": "m", "t": {"en": ["browser"]}, "pic": "computer"},
+    {"id": "virus", "w": "вирус", "r": "virus", "k": "", "g": "m", "t": {"en": ["virus"]}, "pic": "virus"},
+    {"id": "vzlomat", "w": "взломать", "r": "vzlomat", "k": "", "g": "", "t": {"en": ["to hack"]}, "pic": ""},
+    {"id": "khaker", "w": "хакер", "r": "khaker", "k": "", "g": "m", "t": {"en": ["hacker"]}, "pic": "hacker"},
+    {"id": "bezopasnost", "w": "безопасность", "r": "bezopasnost", "k": "", "g": "f", "t": {"en": ["security", "safety"]}, "pic": ""},
+    {"id": "lichnye_dannye", "w": "личные данные", "r": "lichnye dannye", "k": "", "g": "pl", "t": {"en": ["personal data"]}, "pic": ""},
+    {"id": "zaviset", "w": "зависеть", "r": "zaviset", "k": "", "g": "", "t": {"en": ["to depend"]}, "pic": "", "f": ["зависит"]},
+    {"id": "v_seti", "w": "в сети", "r": "v seti", "k": "", "g": "", "t": {"en": ["online"]}, "pic": ""},
+    {"id": "translyatsiya", "w": "трансляция", "r": "translyatsiya", "k": "", "g": "f", "t": {"en": ["broadcast", "live stream"]}, "pic": ""},
+    {"id": "podkast", "w": "подкаст", "r": "podkast", "k": "", "g": "m", "t": {"en": ["podcast"]}, "pic": "podcast"},
+    {"id": "slushatel", "w": "слушатель", "r": "slushatel", "k": "", "g": "m", "t": {"en": ["listener"]}, "pic": ""},
+    {"id": "znamenitost", "w": "знаменитость", "r": "znamenitost", "k": "", "g": "f", "t": {"en": ["celebrity"]}, "pic": ""},
+    {"id": "skandal", "w": "скандал", "r": "skandal", "k": "", "g": "m", "t": {"en": ["scandal"]}, "pic": ""},
+    {"id": "obsuzhdat", "w": "обсуждать", "r": "obsuzhdat", "k": "", "g": "", "t": {"en": ["to discuss"]}, "pic": ""},
+    {"id": "obsuzhdenie", "w": "обсуждение", "r": "obsuzhdenie", "k": "", "g": "n", "t": {"en": ["discussion"]}, "pic": ""},
+    {"id": "kritikovat", "w": "критиковать", "r": "kritikovat", "k": "", "g": "", "t": {"en": ["to criticise"]}, "pic": ""},
+    {"id": "otpisatsya", "w": "отписаться", "r": "otpisatsya", "k": "", "g": "", "t": {"en": ["to unsubscribe"]}, "pic": ""},
+    {"id": "bloger", "w": "блогер", "r": "bloger", "k": "", "g": "m", "t": {"en": ["blogger"]}, "pic": ""},
+    {"id": "obnovlenie", "w": "обновление", "r": "obnovlenie", "k": "", "g": "n", "t": {"en": ["update"]}, "pic": ""},
+    {"id": "obnovit", "w": "обновить", "r": "obnovit", "k": "", "g": "", "t": {"en": ["to update"]}, "pic": ""},
+    {"id": "udalit", "w": "удалить", "r": "udalit", "k": "", "g": "", "t": {"en": ["to delete"]}, "pic": ""},
+    {"id": "skrinshot", "w": "скриншот", "r": "skrinshot", "k": "", "g": "m", "t": {"en": ["screenshot"]}, "pic": ""},
+    {"id": "uvedomlenie", "w": "уведомление", "r": "uvedomlenie", "k": "", "g": "n", "t": {"en": ["notification"]}, "pic": ""},
+    {"id": "planshet", "w": "планшет", "r": "planshet", "k": "", "g": "m", "t": {"en": ["tablet"]}, "pic": "medicine"},
+    {"id": "podklyuchitsya", "w": "подключиться", "r": "podklyuchitsya", "k": "", "g": "", "t": {"en": ["to connect", "to log on"]}, "pic": ""},
+    {"id": "svyaz", "w": "связь", "r": "svyaz", "k": "", "g": "f", "t": {"en": ["connection", "signal"]}, "pic": ""},
+    {"id": "vypusk_novostey", "w": "выпуск новостей", "r": "vypusk novostey", "k": "", "g": "m", "t": {"en": ["news bulletin"]}, "pic": ""},
+    {"id": "glavnaya_novost", "w": "главная новость", "r": "glavnaya novost", "k": "", "g": "f", "t": {"en": ["top story", "headline news"]}, "pic": ""},
+    {"id": "tabloid", "w": "таблоид", "r": "tabloid", "k": "", "g": "m", "t": {"en": ["tabloid"]}, "pic": ""},
+    {"id": "zhyoltaya_pressa", "w": "жёлтая пресса", "r": "zhyoltaya pressa", "k": "", "g": "f", "t": {"en": ["gutter press", "tabloids"]}, "pic": ""},
+    {"id": "pressa", "w": "пресса", "r": "pressa", "k": "", "g": "f", "t": {"en": ["the press"]}, "pic": ""},
+    {"id": "tirazh", "w": "тираж", "r": "tirazh", "k": "", "g": "m", "t": {"en": ["print run", "circulation"]}, "pic": ""},
+    {"id": "podpiska", "w": "подписка", "r": "podpiska", "k": "", "g": "f", "t": {"en": ["subscription"]}, "pic": ""},
+    {"id": "onlayn", "w": "онлайн", "r": "onlayn", "k": "", "g": "", "t": {"en": ["online"]}, "pic": ""},
+    {"id": "zaregistrirovatsya", "w": "зарегистрироваться", "r": "zaregistrirovatsya", "k": "", "g": "", "t": {"en": ["to sign up", "to register"]}, "pic": ""},
+    {"id": "voyti_v_akkaunt", "w": "войти в аккаунт", "r": "voyti v akkaunt", "k": "", "g": "", "t": {"en": ["to log in"]}, "pic": ""},
+    {"id": "vyyti_iz_akkaunta", "w": "выйти из аккаунта", "r": "vyyti iz akkaunta", "k": "", "g": "", "t": {"en": ["to log out"]}, "pic": ""},
+    {"id": "listat", "w": "листать", "r": "listat", "k": "", "g": "", "t": {"en": ["to scroll", "to flip through"]}, "pic": "scroll_phone"},
+    {"id": "lenta", "w": "лента", "r": "lenta", "k": "", "g": "f", "t": {"en": ["feed"]}, "pic": ""},
+    {"id": "mem", "w": "мем", "r": "mem", "k": "", "g": "m", "t": {"en": ["meme"]}, "pic": ""},
+    {"id": "virusnyy", "w": "вирусный", "r": "virusnyy", "k": "", "g": "", "t": {"en": ["viral"]}, "pic": ""},
+    {"id": "troll", "w": "тролль", "r": "troll", "k": "", "g": "m", "t": {"en": ["troll"]}, "pic": ""},
+    {"id": "anonimnyy", "w": "анонимный", "r": "anonimnyy", "k": "", "g": "", "t": {"en": ["anonymous"]}, "pic": ""},
+    {"id": "proverit_fakty", "w": "проверить факты", "r": "proverit fakty", "k": "", "g": "", "t": {"en": ["to fact-check", "to check the facts"]}, "pic": ""},
+    {"id": "utechka", "w": "утечка", "r": "utechka", "k": "", "g": "f", "t": {"en": ["leak"]}, "pic": "leak"},
+    {"id": "spam", "w": "спам", "r": "spam", "k": "", "g": "m", "t": {"en": ["spam"]}, "pic": ""},
+    {"id": "vlozhenie", "w": "вложение", "r": "vlozhenie", "k": "", "g": "n", "t": {"en": ["attachment"]}, "pic": ""},
+    {"id": "zhurnalistika", "w": "журналистика", "r": "zhurnalistika", "k": "", "g": "f", "t": {"en": ["journalism"]}, "pic": ""},
+    {"id": "novostnoy", "w": "новостной", "r": "novostnoy", "k": "", "g": "", "t": {"en": ["news (adj.)"]}, "pic": ""},
+    {"id": "opros", "w": "опрос", "r": "opros", "k": "", "g": "m", "t": {"en": ["poll", "survey"]}, "pic": ""},
+    {"id": "obzor", "w": "обзор", "r": "obzor", "k": "", "g": "m", "t": {"en": ["review", "overview"]}, "pic": ""},
+    {"id": "tok_shou", "w": "ток-шоу", "r": "tok-shou", "k": "", "g": "n", "t": {"en": ["talk show"]}, "pic": ""},
+    {"id": "telezritel", "w": "телезритель", "r": "telezritel", "k": "", "g": "m", "t": {"en": ["TV viewer"]}, "pic": ""},
+    {"id": "pereklyuchat", "w": "переключать", "r": "pereklyuchat", "k": "", "g": "", "t": {"en": ["to switch (channels)"]}, "pic": ""},
+    {"id": "messendzher", "w": "мессенджер", "r": "messendzher", "k": "", "g": "m", "t": {"en": ["messaging app"]}, "pic": ""},
+    {"id": "videozvonok", "w": "видеозвонок", "r": "videozvonok", "k": "", "g": "m", "t": {"en": ["video call"]}, "pic": ""},
+    {"id": "avatarka", "w": "аватарка", "r": "avatarka", "k": "", "g": "f", "t": {"en": ["profile picture"]}, "pic": ""},
+    {"id": "kheshteg", "w": "хештег", "r": "kheshteg", "k": "", "g": "m", "t": {"en": ["hashtag"]}, "pic": ""},
+    {"id": "repost", "w": "репост", "r": "repost", "k": "", "g": "m", "t": {"en": ["repost", "share"]}, "pic": ""},
+    {"id": "vkladka", "w": "вкладка", "r": "vkladka", "k": "", "g": "f", "t": {"en": ["tab (in a browser)"]}, "pic": ""},
+    {"id": "rezervnaya_kopiya", "w": "резервная копия", "r": "rezervnaya kopiya", "k": "", "g": "f", "t": {"en": ["backup"]}, "pic": ""},
+    {"id": "moshennik", "w": "мошенник", "r": "moshennik", "k": "", "g": "m", "t": {"en": ["scammer", "fraudster"]}, "pic": ""},
+    {"id": "prislat", "w": "прислать", "r": "prislat", "k": "", "g": "", "t": {"en": ["to send"]}, "pic": "", "f": ["прислали", "прислать", "пришли", "пришлю", "пришлёте"]},
+    {"id": "ponyat", "w": "понять", "r": "ponyat", "k": "", "g": "", "t": {"en": ["to understand"]}, "pic": "", "f": ["понял"]},
+    {"id": "podrostok", "w": "подросток", "r": "podrostok", "k": "", "g": "", "t": {"en": ["teenager"]}, "pic": "", "f": ["подростки", "подросток"]},
+    {"id": "mer", "w": "мэр", "r": "mer", "k": "", "g": "m", "t": {"en": ["mayor"]}, "pic": "", "f": ["мэр", "мэра", "мэру"]},
+    {"id": "meshat", "w": "мешать", "r": "meshat", "k": "", "g": "", "t": {"en": ["to disturb", "to get in the way"]}, "pic": "", "f": ["мешает", "мешало", "мешают"]},
+    {"id": "ved", "w": "ведь", "r": "ved", "k": "", "g": "", "t": {"en": ["after all", "you know"]}, "pic": ""},
+    {"id": "vsyo_taki", "w": "всё-таки", "r": "vsyo-taki", "k": "", "g": "", "t": {"en": ["still", "after all"]}, "pic": ""},
+    {"id": "verit", "w": "верить", "r": "verit", "k": "", "g": "", "t": {"en": ["to believe"]}, "pic": "", "f": ["верит", "верите", "верить", "веришь", "верь", "верьте", "верю", "верят"]},
+    {"id": "ostanovitsya", "w": "остановиться", "r": "ostanovitsya", "k": "", "g": "", "t": {"en": ["to stop"]}, "pic": ""},
+    {"id": "bumazhnyy", "w": "бумажный", "r": "bumazhnyy", "k": "", "g": "", "t": {"en": ["paper (adj.)"]}, "pic": "paper", "f": ["бумажные"]},
+    {"id": "zadavat", "w": "задавать", "r": "zadavat", "k": "", "g": "", "t": {"en": ["to ask (a question)", "to set"]}, "pic": "", "f": ["задаёт"]},
+    {"id": "vopros", "w": "вопрос", "r": "vopros", "k": "", "g": "m", "t": {"en": ["question", "issue", "matter"]}, "pic": "", "f": ["вопросы"]},
+    {"id": "pishetsya", "w": "пишется", "r": "pishetsya", "k": "", "g": "", "t": {"en": ["is spelt", "is written"]}, "pic": ""},
+    {"id": "proveryat", "w": "проверять", "r": "proveryat", "k": "", "g": "", "t": {"en": ["to check"]}, "pic": "", "f": ["проверяет", "проверяйте", "проверяла", "проверять", "проверяю"]},
+    {"id": "istochnik", "w": "источник", "r": "istochnik", "k": "", "g": "m", "t": {"en": ["source"]}, "pic": ""},
+    {"id": "pokazyvat", "w": "показывать", "r": "pokazyvat", "k": "", "g": "", "t": {"en": ["to show"]}, "pic": "", "f": ["показывает", "показывали", "показывают"]},
+    {"id": "ofitsialno", "w": "официально", "r": "ofitsialno", "k": "", "g": "", "t": {"en": ["officially"]}, "pic": ""},
+    {"id": "zavisimost", "w": "зависимость", "r": "zavisimost", "k": "", "g": "f", "t": {"en": ["addiction", "dependence"]}, "pic": "", "f": ["зависимости"]},
+    {"id": "vliyat", "w": "влиять", "r": "vliyat", "k": "", "g": "", "t": {"en": ["to influence", "to affect"]}, "pic": "", "f": ["влияют"]},
+    {"id": "mnenie", "w": "мнение", "r": "mnenie", "k": "", "g": "n", "t": {"en": ["opinion", "view"]}, "pic": "", "f": ["мнением"]},
+    {"id": "prilozhenie", "w": "приложение", "r": "prilozhenie", "k": "", "g": "n", "t": {"en": ["app", "application"]}, "pic": "phone"},
+    {"id": "svoboda", "w": "свобода", "r": "svoboda", "k": "", "g": "", "t": {"en": ["freedom"]}, "pic": "", "f": ["свободы"]},
+    {"id": "otklyuchit", "w": "отключить", "r": "otklyuchit", "k": "", "g": "", "t": {"en": ["to switch off", "to disable"]}, "pic": "", "f": ["отключи"]},
+    {"id": "soglasen", "w": "согласен", "r": "soglasen", "k": "", "g": "", "t": {"en": ["agree (согласен, согласна)"]}, "pic": "", "f": ["согласен", "согласна"]},
+    {"id": "avtor", "w": "автор", "r": "avtor", "k": "", "g": "m", "t": {"en": ["author"]}, "pic": "", "f": ["автора"]}
+  ],
+  "grammar": [
+    {
+      "id": "passive_sya",
+      "title": {
+        "en": "Is sold, is updated: -ся with things"
+      },
+      "note": {
+        "en": "Imperfective verbs with -ся often have a passive meaning when the subject is a thing: «Газеты продаются в киоске» – newspapers are sold at the kiosk; «Новости обновляются каждый час» – the news is updated every hour. The endings are -ется / -ются (or -ится / -ятся), so keep an eye on singular and plural. Everyday speech often prefers the «они»-form with no subject instead: «Здесь продают газеты» – they sell papers here. Very common: «Как это называется?» – what's this called? «Как пишется ваша фамилия?» – how is your surname spelt?"
+      },
+      "table": [
+        [
+          "продавать",
+          "продаётся",
+          "продаются"
+        ],
+        [
+          "обновлять",
+          "обновляется",
+          "обновляются"
+        ],
+        [
+          "публиковать",
+          "публикуется",
+          "публикуются"
+        ],
+        [
+          "писать",
+          "пишется",
+          "пишутся"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Как пишется это слово?",
+          "t": {
+            "en": "How is this word spelt?"
+          }
+        },
+        {
+          "s": "Новости на сайте обновляются каждый час.",
+          "t": {
+            "en": "The news on the site is updated every hour."
+          }
+        },
+        {
+          "s": "Где продаются билеты на выставку?",
+          "t": {
+            "en": "Where are tickets for the exhibition sold?"
+          }
+        },
+        {
+          "s": "Новые статьи публикуются каждое утро.",
+          "t": {
+            "en": "New articles are published every morning."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Газеты ___ в киоске у метро.",
+          "a": "продаются",
+          "opts": [
+            "продаются",
+            "продаётся",
+            "продавался"
+          ],
+          "t": {
+            "en": "Newspapers are sold at the kiosk by the metro."
+          },
+          "why": {
+            "en": "газеты (plural) → продаются"
+          }
+        },
+        {
+          "s": "Как ___ ваша фамилия?",
+          "a": "пишется",
+          "opts": [
+            "пишется",
+            "пишутся",
+            "пишет"
+          ],
+          "t": {
+            "en": "How is your surname spelt?"
+          },
+          "why": {
+            "en": "one thing, passive → пишется"
+          }
+        },
+        {
+          "s": "Сайт ___ каждый день.",
+          "a": "обновляется",
+          "opts": [
+            "обновляется",
+            "обновляются",
+            "обновляет"
+          ],
+          "t": {
+            "en": "The website is updated every day."
+          },
+          "why": {
+            "en": "сайт is updated → обновляется"
+          }
+        },
+        {
+          "s": "Новости ___ каждый час.",
+          "a": "обновляются",
+          "opts": [
+            "обновляются",
+            "обновляется",
+            "обновляем"
+          ],
+          "t": {
+            "en": "The news is updated every hour."
+          },
+          "why": {
+            "en": "новости is plural → обновляются"
+          }
+        },
+        {
+          "s": "Этот журнал ___ во всех магазинах.",
+          "a": "продаётся",
+          "opts": [
+            "продаётся",
+            "продаются",
+            "продаёт"
+          ],
+          "t": {
+            "en": "This magazine is sold in all shops."
+          },
+          "why": {
+            "en": "журнал (singular) → продаётся"
+          }
+        },
+        {
+          "s": "Музей ___ в десять часов.",
+          "a": "открывается",
+          "opts": [
+            "открывается",
+            "открываются",
+            "открывает"
+          ],
+          "t": {
+            "en": "The museum opens at ten o'clock."
+          },
+          "why": {
+            "en": "the museum (one thing) opens → открывается"
+          }
+        },
+        {
+          "s": "Как это ___ по-русски?",
+          "a": "называется",
+          "opts": [
+            "называется",
+            "называются",
+            "называет"
+          ],
+          "t": {
+            "en": "What's this called in Russian?"
+          },
+          "why": {
+            "en": "one thing → называется"
+          }
+        }
+      ]
+    },
+    {
+      "id": "short_participles",
+      "title": {
+        "en": "It's written, it's closed: написан, закрыт"
+      },
+      "note": {
+        "en": "For a finished result Russian uses short passive participles, made from perfective verbs: написать → написан, закрыть → закрыт, открыть → открыт, опубликовать → опубликован, продать → продан. They change for gender and number, like рад: написан, написана, написано, написаны. Past and future are made with быть: «Статья была опубликована вчера», «Сайт будет открыт завтра». They're everywhere on signs and in the news: «Закрыто», «Все билеты проданы»."
+      },
+      "table": [
+        [
+          "написать",
+          "написан, написана",
+          "написано, написаны"
+        ],
+        [
+          "закрыть",
+          "закрыт, закрыта",
+          "закрыто, закрыты"
+        ],
+        [
+          "опубликовать",
+          "опубликован, опубликована",
+          "опубликовано, опубликованы"
+        ],
+        [
+          "продать",
+          "продан, продана",
+          "продано, проданы"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Статья была опубликована вчера вечером.",
+          "t": {
+            "en": "The article was published last night."
+          }
+        },
+        {
+          "s": "Музей сегодня закрыт.",
+          "t": {
+            "en": "The museum is closed today."
+          }
+        },
+        {
+          "s": "Эта книга написана очень простым языком.",
+          "t": {
+            "en": "This book is written in very simple language."
+          }
+        },
+        {
+          "s": "Все билеты уже проданы.",
+          "t": {
+            "en": "All the tickets are already sold.|The tickets are sold out."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Магазин сегодня ___.",
+          "a": "закрыт",
+          "opts": [
+            "закрыт",
+            "закрыта",
+            "закрыто"
+          ],
+          "t": {
+            "en": "The shop is closed today."
+          },
+          "why": {
+            "en": "магазин (m) → закрыт"
+          }
+        },
+        {
+          "s": "Статья была ___ вчера.",
+          "a": "опубликована",
+          "opts": [
+            "опубликован",
+            "опубликована",
+            "опубликованы"
+          ],
+          "t": {
+            "en": "The article was published yesterday."
+          },
+          "why": {
+            "en": "статья (f) → опубликована"
+          }
+        },
+        {
+          "s": "Окно ___.",
+          "a": "открыто",
+          "opts": [
+            "открыт",
+            "открыта",
+            "открыто"
+          ],
+          "t": {
+            "en": "The window is open."
+          },
+          "why": {
+            "en": "окно (n) → открыто"
+          }
+        },
+        {
+          "s": "Все билеты уже ___.",
+          "a": "проданы",
+          "opts": [
+            "продан",
+            "продана",
+            "проданы"
+          ],
+          "t": {
+            "en": "All the tickets are already sold."
+          },
+          "why": {
+            "en": "билеты (pl) → проданы"
+          }
+        },
+        {
+          "s": "Это письмо ___ по-английски.",
+          "a": "написано",
+          "opts": [
+            "написан",
+            "написано",
+            "написаны"
+          ],
+          "t": {
+            "en": "This letter is written in English."
+          },
+          "why": {
+            "en": "письмо (n) → написано"
+          }
+        },
+        {
+          "s": "Аптека ___ до девяти.",
+          "a": "открыта",
+          "opts": [
+            "открыта",
+            "открыт",
+            "открыто"
+          ],
+          "t": {
+            "en": "The pharmacy is open until nine."
+          },
+          "why": {
+            "en": "аптека (f) → открыта"
+          }
+        },
+        {
+          "s": "Эта новость ___ на всех сайтах.",
+          "a": "опубликована",
+          "opts": [
+            "опубликована",
+            "опубликован",
+            "опубликовано"
+          ],
+          "t": {
+            "en": "This story has been published on every site."
+          },
+          "why": {
+            "en": "новость (f) → опубликована"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Я читаю новости в интернете каждое утро.",
+      "tok": [],
+      "r": "Ya chitayu novosti v internete kazhdoe utro.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I read the news online every morning."
+        ]
+      }
+    },
+    {
+      "s": "Ты видел эту статью? Пришли мне ссылку!",
+      "tok": [],
+      "r": "Ty videl etu statyu? Prishli mne ssylku!",
+      "alt": [
+        "Ты видела эту статью? Пришли мне ссылку!"
+      ],
+      "t": {
+        "en": [
+          "Have you seen this article? Send me the link!"
+        ]
+      }
+    },
+    {
+      "s": "Мой дедушка до сих пор читает бумажные газеты.",
+      "tok": [],
+      "r": "Moy dedushka do sikh por chitaet bumazhnye gazety.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My grandpa still reads paper newspapers."
+        ]
+      }
+    },
+    {
+      "s": "На этом сайте слишком много рекламы.",
+      "tok": [],
+      "r": "Na etom sayte slishkom mnogo reklamy.",
+      "alt": [],
+      "t": {
+        "en": [
+          "There are too many ads on this website.",
+          "There's too much advertising on this site."
+        ]
+      }
+    },
+    {
+      "s": "Я подписался на интересный блог о путешествиях.",
+      "tok": [],
+      "r": "Ya podpisalsya na interesnyy blog o puteshestviyakh.",
+      "alt": [
+        "Я подписалась на интересный блог о путешествиях."
+      ],
+      "t": {
+        "en": [
+          "I've subscribed to an interesting travel blog.",
+          "I follow an interesting travel blog."
+        ]
+      }
+    },
+    {
+      "s": "Не верь всему, что пишут в интернете.",
+      "tok": [],
+      "r": "Ne ver vsemu, chto pishut v internete.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Don't believe everything you read online."
+        ]
+      }
+    },
+    {
+      "s": "Как понять, правда это или нет?",
+      "tok": [],
+      "r": "Kak ponyat, pravda eto ili net?",
+      "alt": [],
+      "t": {
+        "en": [
+          "How can you tell whether it's true or not?"
+        ]
+      }
+    },
+    {
+      "s": "Эта передача идёт по субботам в девять вечера.",
+      "tok": [],
+      "r": "Eta peredacha idyot po subbotam v devyat vechera.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This programme is on Saturdays at nine p.m."
+        ]
+      }
+    },
+    {
+      "s": "Ведущий задаёт гостям очень интересные вопросы.",
+      "tok": [],
+      "r": "Vedushchiy zadayot gostyam ochen interesnye voprosy.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The host asks the guests really interesting questions."
+        ]
+      }
+    },
+    {
+      "s": "Статья была опубликована в журнале в прошлом месяце.",
+      "tok": [],
+      "r": "Statya byla opublikovana v zhurnale v proshlom mesyatse.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The article was published in the magazine last month."
+        ]
+      }
+    },
+    {
+      "s": "Этот блог каждый день читают тысячи людей.",
+      "tok": [],
+      "r": "Etot blog kazhdyy den chitayut tysyachi lyudey.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Thousands of people read this blog every day."
+        ]
+      }
+    },
+    {
+      "s": "Я забыл пароль и не могу открыть почту.",
+      "tok": [],
+      "r": "Ya zabyl parol i ne mogu otkryt pochtu.",
+      "alt": [
+        "Я забыла пароль и не могу открыть почту."
+      ],
+      "t": {
+        "en": [
+          "I've forgotten my password and can't open my email."
+        ]
+      }
+    },
+    {
+      "s": "Скачай это видео, пока у тебя есть интернет.",
+      "tok": [],
+      "r": "Skachay eto video, poka u tebya est internet.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Download this video while you've still got internet."
+        ]
+      }
+    },
+    {
+      "s": "Я отправил тебе сообщение, а ты не ответил.",
+      "tok": [],
+      "r": "Ya otpravil tebe soobshchenie, a ty ne otvetil.",
+      "alt": [
+        "Я отправила тебе сообщение, а ты не ответила."
+      ],
+      "t": {
+        "en": [
+          "I sent you a message and you didn't reply."
+        ]
+      }
+    },
+    {
+      "s": "Скажите, пожалуйста, как пишется ваша фамилия?",
+      "tok": [],
+      "r": "Skazhite, pozhaluysta, kak pishetsya vasha familiya?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Could you tell me how your surname is spelt, please?"
+        ]
+      }
+    },
+    {
+      "s": "Сегодня музей закрыт, все сотрудники отдыхают.",
+      "tok": [],
+      "r": "Segodnya muzey zakryt, vse sotrudniki otdykhayut.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The museum is closed today – all the staff have the day off."
+        ]
+      }
+    },
+    {
+      "s": "Какой интересный заголовок, надо прочитать эту статью!",
+      "tok": [],
+      "r": "Kakoy interesnyy zagolovok, nado prochitat etu statyu!",
+      "alt": [],
+      "t": {
+        "en": [
+          "What an interesting headline – I must read this article!"
+        ]
+      }
+    },
+    {"s": "Ты веришь всему, что пишут в соцсетях?", "tok": [], "r": "Ty verish vsemu, chto pishut v sotssetyakh?", "alt": [], "t": {"en": ["Do you believe everything you read on social media?"]}},
+    {"s": "Всегда проверяйте источник информации.", "tok": [], "r": "Vsegda proveryayte istochnik informatsii.", "alt": [], "t": {"en": ["Always check the source of the information."]}},
+    {"s": "Этот матч показывали в прямом эфире по первому каналу.", "tok": [], "r": "Etot match pokazyvali v pryamom efire po pervomu kanalu.", "alt": [], "t": {"en": ["The match was shown live on Channel One."]}},
+    {"s": "Мой аккаунт взломали, и кто-то писал моим друзьям.", "tok": [], "r": "Moy akkaunt vzlomali, i kto-to pisal moim druzyam.", "alt": [], "t": {"en": ["My account was hacked and someone was messaging my friends."]}},
+    {"s": "Это просто слух, официально ещё ничего не объявили.", "tok": [], "r": "Eto prosto slukh, ofitsialno eshchyo nichego ne obyavili.", "alt": [], "t": {"en": ["It's just a rumour – nothing's been announced officially yet."]}},
+    {"s": "Я выложила фотографии из отпуска, посмотри!", "tok": [], "r": "Ya vylozhila fotografii iz otpuska, posmotri!", "alt": ["Я выложил фотографии из отпуска, посмотри!"], "t": {"en": ["I've posted my holiday photos – take a look!"]}},
+    {"s": "Он часами листает ленту и не может остановиться.", "tok": [], "r": "On chasami listaet lentu i ne mozhet ostanovitsya.", "alt": [], "t": {"en": ["He scrolls the feed for hours and can't stop."]}},
+    {"s": "Многие подростки страдают от зависимости от телефона.", "tok": [], "r": "Mnogie podrostki stradayut ot zavisimosti ot telefona.", "alt": [], "t": {"en": ["Many teenagers suffer from phone addiction."]}},
+    {"s": "Блогеры сегодня сильно влияют на мнение молодёжи.", "tok": [], "r": "Blogery segodnya silno vliyayut na mnenie molodyozhi.", "alt": [], "t": {"en": ["Bloggers today have a strong influence on young people's opinions."]}},
+    {"s": "Давай обсудим это не в чате, а лично.", "tok": [], "r": "Davay obsudim eto ne v chate, a lichno.", "alt": [], "t": {"en": ["Let's discuss it in person, not in the chat."]}},
+    {"s": "Я отписался от этого канала, там одна реклама.", "tok": [], "r": "Ya otpisalsya ot etogo kanala, tam odna reklama.", "alt": ["Я отписалась от этого канала, там одна реклама."], "t": {"en": ["I unsubscribed from that channel – it's nothing but ads."]}},
+    {"s": "Приложение не работает, нужно скачать обновление.", "tok": [], "r": "Prilozhenie ne rabotaet, nuzhno skachat obnovlenie.", "alt": [], "t": {"en": ["The app isn't working – you need to download the update."]}},
+    {"s": "Поделись ссылкой, я тоже хочу послушать этот подкаст.", "tok": [], "r": "Podelis ssylkoy, ya tozhe khochu poslushat etot podkast.", "alt": [], "t": {"en": ["Share the link – I want to listen to that podcast too."]}},
+    {"s": "Без свободы слова нет настоящей журналистики.", "tok": [], "r": "Bez svobody slova net nastoyashchey zhurnalistiki.", "alt": [], "t": {"en": ["Without freedom of speech there's no real journalism."]}},
+    {"s": "Не стоит писать в сети свои личные данные.", "tok": [], "r": "Ne stoit pisat v seti svoi lichnye dannye.", "alt": [], "t": {"en": ["It's not a good idea to post your personal data online."]}},
+    {"s": "Видео стало вирусным за один день.", "tok": [], "r": "Video stalo virusnym za odin den.", "alt": [], "t": {"en": ["The video went viral in a single day."]}},
+    {"s": "Журналисты взяли интервью у мэра города.", "tok": [], "r": "Zhurnalisty vzyali intervyu u mera goroda.", "alt": [], "t": {"en": ["Journalists interviewed the city mayor."]}},
+    {"s": "Что происходит? Почему у меня нет связи?", "tok": [], "r": "Chto proiskhodit? Pochemu u menya net svyazi?", "alt": [], "t": {"en": ["What's going on? Why have I got no signal?"]}},
+    {"s": "Жёлтая пресса всегда ищет скандалы.", "tok": [], "r": "Zhyoltaya pressa vsegda ishchet skandaly.", "alt": [], "t": {"en": ["The tabloids are always looking for scandals."]}},
+    {"s": "Отключи уведомления, они мешают работать.", "tok": [], "r": "Otklyuchi uvedomleniya, oni meshayut rabotat.", "alt": [], "t": {"en": ["Turn off notifications – they stop you from working."]}},
+    {"s": "Редакция не согласна с мнением автора статьи.", "tok": [], "r": "Redaktsiya ne soglasna s mneniem avtora stati.", "alt": [], "t": {"en": ["The editors do not share the opinion of the article's author."]}},
+    {"s": "Мы с другом переписываемся каждый день.", "tok": [], "r": "My s drugom perepisyvaemsya kazhdyy den.", "alt": [], "t": {"en": ["My friend and I text each other every day."]}},
+    {"s": "Сделай скриншот и пришли мне.", "tok": [], "r": "Sdelay skrinshot i prishli mne.", "alt": [], "t": {"en": ["Take a screenshot and send it to me."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "News of the day"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Новость дня: в нашем парке откроют новый музей!",
+        "tok": [],
+        "r": "Novost dnya: v nashem parke otkroyut novyy muzey!",
+        "t": {
+          "en": "News of the day: they're opening a new museum in our park!"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Правда? А где ты это прочитал?",
+        "tok": [],
+        "r": "Pravda? A gde ty eto prochital?",
+        "t": {
+          "en": "Really? Where did you read that?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "В одном блоге. Его читают тысячи людей.",
+        "tok": [],
+        "r": "V odnom bloge. Ego chitayut tysyachi lyudey.",
+        "t": {
+          "en": "On a blog. Thousands of people read it."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Блоги – это не всегда правда. На сайте города есть статья?",
+        "tok": [],
+        "r": "Blogi – eto ne vsegda pravda. Na sayte goroda est statya?",
+        "t": {
+          "en": "Blogs aren't always true. Is there an article on the city's website?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Сейчас посмотрю… Да, вот: «Решение будет принято в мае».",
+        "tok": [],
+        "r": "Seychas posmotryu… Da, vot: «Reshenie budet prinyato v mae».",
+        "t": {
+          "en": "Let me check… Yes, here: «A decision will be made in May»."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Значит, ещё ничего не решено.",
+        "tok": [],
+        "r": "Znachit, eshchyo nichego ne resheno.",
+        "t": {
+          "en": "So nothing's been decided yet."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Хм, а ведь правда… Но в блоге был такой красивый заголовок!",
+        "tok": [],
+        "r": "Khm, a ved pravda… No v bloge byl takoy krasivyy zagolovok!",
+        "t": {
+          "en": "Hm, that's true… But the blog had such a great headline!"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Вот поэтому я всегда проверяю новости на нескольких сайтах.",
+        "tok": [],
+        "r": "Vot poetomu ya vsegda proveryayu novosti na neskolkikh saytakh.",
+        "t": {
+          "en": "That's exactly why I always check the news on several sites."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Умно. А если музей всё-таки откроют, я пришлю тебе ссылку.",
+        "tok": [],
+        "r": "Umno. A esli muzey vsyo-taki otkroyut, ya prishlyu tebe ssylku.",
+        "t": {
+          "en": "Smart. And if they do open the museum, I'll send you the link."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Давай! И подпишись на новости города.",
+        "tok": [],
+        "r": "Davay! I podpishis na novosti goroda.",
+        "t": {
+          "en": "Sure! And subscribe to the city news."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Уже подписался. Теперь буду читать только правду!",
+        "tok": [],
+        "r": "Uzhe podpisalsya. Teper budu chitat tolko pravdu!",
+        "t": {
+          "en": "Already done. From now on I'll only read the truth!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Where did the friend read the news?"
+        },
+        "opts": {
+          "en": [
+            "in a newspaper",
+            "on a blog",
+            "on the city's website"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "What does the city's website say?"
+        },
+        "opts": {
+          "en": [
+            "the museum is already open",
+            "a decision will be made in May",
+            "the park will close"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "What does the pet always do?"
+        },
+        "opts": {
+          "en": [
+            "checks the news on several sites",
+            "reads paper newspapers",
+            "watches the news on TV"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Grandma the blogger"},
+    "lines": [
+      {"who": "text", "s": "Мой брат Артём – блогер. Он каждый день делает новое видео и мечтает о тысяче подписчиков.", "tok": [], "r": "Moy brat Artyom – bloger. On kazhdyy den delaet novoe video i mechtaet o tysyache podpischikov.", "t": {"en": "My brother Artyom is a blogger. He makes a new video every day and dreams of a thousand subscribers."}},
+      {"who": "text", "s": "Но подписчиков у него всего сто двадцать, и все они – его друзья.", "tok": [], "r": "No podpischikov u nego vsego sto dvadtsat, i vse oni – ego druzya.", "t": {"en": "But he has only a hundred and twenty subscribers, and they're all his friends."}},
+      {"who": "text", "s": "В воскресенье мы были в гостях у бабушки. Её кот Пушок спал в бабушкиной шапке.", "tok": [], "r": "V voskresene my byli v gostyakh u babushki. Eyo kot Pushok spal v babushkinoy shapke.", "t": {"en": "On Sunday we were visiting Grandma. Her cat Pushok was asleep in her hat."}},
+      {"who": "text", "s": "– Сними, пожалуйста, видео и пришли мне, – попросила бабушка.", "tok": [], "r": "– Snimi, pozhaluysta, video i prishli mne, – poprosila babushka.", "t": {"en": "\"Please make a video and send it to me,\" Grandma asked."}},
+      {"who": "text", "s": "Артём снял видео и сделал бабушке аккаунт в соцсетях.", "tok": [], "r": "Artyom snyal video i sdelal babushke akkaunt v sotssetyakh.", "t": {"en": "Artyom shot the video and set Grandma up with a social media account."}},
+      {"who": "text", "s": "Вечером бабушка выложила это видео.", "tok": [], "r": "Vecherom babushka vylozhila eto video.", "t": {"en": "In the evening Grandma posted the video."}},
+      {"who": "text", "s": "Утром у видео было пятьдесят тысяч лайков и тысячи комментариев.", "tok": [], "r": "Utrom u video bylo pyatdesyat tysyach laykov i tysyachi kommentariev.", "t": {"en": "By the morning the video had fifty thousand likes and thousands of comments."}},
+      {"who": "text", "s": "Про Пушка написали на новостных сайтах, а потом у бабушки взяли интервью для телевидения.", "tok": [], "r": "Pro Pushka napisali na novostnykh saytakh, a potom u babushki vzyali intervyu dlya televideniya.", "t": {"en": "News websites wrote about Pushok, and then Grandma was interviewed for television."}},
+      {"who": "text", "s": "Сейчас у бабушки сто тысяч подписчиков, и каждый день ей пишут новые читатели.", "tok": [], "r": "Seychas u babushki sto tysyach podpischikov, i kazhdyy den ey pishut novye chitateli.", "t": {"en": "Now Grandma has a hundred thousand subscribers, and new followers write to her every day."}},
+      {"who": "text", "s": "Артём не верит своим глазам: – Бабушка, как ты это сделала?", "tok": [], "r": "Artyom ne verit svoim glazam: – Babushka, kak ty eto sdelala?", "t": {"en": "Artyom can't believe his eyes: \"Grandma, how did you do it?\""}},
+      {"who": "text", "s": "– Я? Я ничего не делала, – говорит бабушка. – Всё сделал Пушок. А тебе, внук, нужен кот!", "tok": [], "r": "– Ya? Ya nichego ne delala, – govorit babushka. – Vsyo sdelal Pushok. A tebe, vnuk, nuzhen kot!", "t": {"en": "\"Me? I didn't do anything,\" says Grandma. \"Pushok did it all. What you need, grandson, is a cat!\""}}
+    ],
+    "questions": [
+      {"q": {"en": "How many subscribers did Artyom have?"}, "opts": {"en": ["120", "1,000", "100,000"]}, "a": 0},
+      {"q": {"en": "What was in Grandma's video?"}, "opts": {"en": ["Grandma cooking", "Her cat asleep in her hat", "Artyom singing"]}, "a": 1},
+      {"q": {"en": "Who, according to Grandma, did all the work?"}, "opts": {"en": ["Artyom", "The cat", "Grandma herself"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u25s1", "words": ["novosti", "gazeta", "zhurnal", "statya", "zagolovok", "glavnaya_novost", "vypusk_novostey", "vypusk", "lenta_novostey", "novostnoy", "redaktsiya", "zhurnalistika", "pressa", "tirazh", "podpiska", "chitatel", "intervyu", "informatsiya", "proiskhodit", "soobshchat", "obyavit", "prislat", "podrostok", "mer", "meshat", "vsyo_taki", "ostanovitsya", "bumazhnyy", "pishetsya", "proveryat", "istochnik", "zavisimost", "vliyat", "mnenie", "svoboda", "otklyuchit", "soglasen", "avtor"], "grammar": []},
+    {"key": "u25s2", "words": ["televidenie", "kanal", "peredacha", "vedushchiy", "efir", "v_pryamom_efire", "translyatsiya", "tok_shou", "telezritel", "pereklyuchat", "video", "podkast", "slushatel", "obzor", "opros", "zadavat", "vopros"], "grammar": []},
+    {"key": "u25s3", "words": ["internet", "set", "sayt", "onlayn", "v_seti", "brauzer", "vkladka", "poiskovik", "ssylka", "skachat", "zagruzit", "obnovlenie", "obnovit", "udalit", "skrinshot", "planshet", "podklyuchitsya", "svyaz", "parol", "zaregistrirovatsya", "voyti_v_akkaunt", "vyyti_iz_akkaunta", "rezervnaya_kopiya", "vlozhenie", "spam", "virus", "verit", "pokazyvat", "prilozhenie"], "grammar": ["passive_sya"]},
+    {"key": "u25s4", "words": ["sotsseti", "akkaunt", "profil", "avatarka", "post", "opublikovat", "vylozhit", "podelitsya", "repost", "layk", "kommentariy", "kommentirovat", "kheshteg", "podpisatsya", "otpisatsya", "podpischik", "bloger", "blog", "lenta", "listat", "mem", "virusnyy", "uvedomlenie", "soobshchenie", "chat", "perepisyvatsya", "messendzher", "videozvonok"], "grammar": []},
+    {"key": "u25s5", "words": ["reklama", "pravda", "feyk", "slukh", "proverit_fakty", "zhyoltaya_pressa", "tabloid", "znamenitost", "skandal", "obsuzhdat", "obsuzhdenie", "kritikovat", "troll", "anonimnyy", "moshennik", "vzlomat", "khaker", "utechka", "bezopasnost", "lichnye_dannye", "zaviset", "ponyat", "ved", "ofitsialno"], "grammar": ["short_participles"]}
+  ]
+}

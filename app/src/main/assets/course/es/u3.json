@@ -1,0 +1,198 @@
+{
+  "id": "u3",
+  "level": "A1",
+  "place": "bakery",
+  "title": {"en": "At the bakery", "ru": "В булочной"},
+  "words": [
+    {"id": "el_pan", "w": "el pan", "r": "", "k": "", "g": "m", "t": {"en": ["bread"], "ru": ["хлеб"]}, "pic": "bread"},
+    {"id": "el_agua", "w": "el agua", "r": "", "k": "", "g": "f", "t": {"en": ["water"], "ru": ["вода"]}, "pic": "water"},
+    {"id": "la_leche", "w": "la leche", "r": "", "k": "", "g": "f", "t": {"en": ["milk"], "ru": ["молоко"]}, "pic": "milk"},
+    {"id": "el_queso", "w": "el queso", "r": "", "k": "", "g": "m", "t": {"en": ["cheese"], "ru": ["сыр"]}, "pic": "cheese"},
+    {"id": "la_manzana", "w": "la manzana", "r": "", "k": "", "g": "f", "t": {"en": ["apple"], "ru": ["яблоко"]}, "pic": "apple"},
+    {"id": "el_pastel", "w": "el pastel", "r": "", "k": "", "g": "m", "t": {"en": ["cake", "pastry"], "ru": ["пирожное", "торт"]}, "pic": "cake"},
+    {"id": "el_bocadillo", "w": "el bocadillo", "r": "", "k": "", "g": "m", "t": {"en": ["sandwich", "filled roll"], "ru": ["бутерброд", "сэндвич"]}, "pic": "sandwich"},
+    {"id": "el_zumo", "w": "el zumo", "r": "", "k": "", "g": "m", "t": {"en": ["juice"], "ru": ["сок"]}, "pic": "juice"},
+    {"id": "el_chocolate", "w": "el chocolate", "r": "", "k": "", "g": "m", "t": {"en": ["chocolate"], "ru": ["шоколад"]}, "pic": "chocolate"},
+    {"id": "querer", "w": "querer", "r": "", "k": "", "g": "", "t": {"en": ["to want", "would like"], "ru": ["хотеть"]}, "pic": "", "f": ["quiero", "quise", "quiso"]},
+    {"id": "con", "w": "con", "r": "", "k": "", "g": "", "t": {"en": ["with"], "ru": ["с"]}, "pic": ""},
+    {"id": "sin", "w": "sin", "r": "", "k": "", "g": "", "t": {"en": ["without"], "ru": ["без"]}, "pic": ""},
+    {"id": "de", "w": "de", "r": "", "k": "", "g": "", "t": {"en": ["of", "from"], "ru": ["из", "с"]}, "pic": ""},
+    {"id": "tambien", "w": "también", "r": "", "k": "", "g": "", "t": {"en": ["too", "also"], "ru": ["тоже", "также"]}, "pic": ""},
+    {"id": "algo_mas", "w": "¿algo más?", "r": "", "k": "", "g": "", "t": {"en": ["anything else?"], "ru": ["что-нибудь ещё?"]}, "pic": ""},
+    {"id": "nada_mas", "w": "nada más", "r": "", "k": "", "g": "", "t": {"en": ["nothing else", "that's all"], "ru": ["больше ничего", "это всё"]}, "pic": ""},
+    {"id": "aqui", "w": "aquí", "r": "", "k": "", "g": "", "t": {"en": ["here"], "ru": ["здесь", "тут", "вот"]}, "pic": ""},
+    {"id": "la_cerveza", "w": "la cerveza", "r": "", "k": "", "g": "f", "t": {"en": ["beer"], "ru": ["пиво"]}, "pic": "beer"},
+    {"id": "el_vino", "w": "el vino", "r": "", "k": "", "g": "m", "t": {"en": ["wine"], "ru": ["вино"]}, "pic": "wine"},
+    {"id": "el_refresco", "w": "el refresco", "r": "", "k": "", "g": "m", "t": {"en": ["soft drink", "soda"], "ru": ["газировка", "прохладительный напиток"]}, "pic": ""},
+    {"id": "el_cruasan", "w": "el cruasán", "r": "", "k": "", "g": "m", "t": {"en": ["croissant"], "ru": ["круассан"]}, "pic": "croissant"},
+    {"id": "la_galleta", "w": "la galleta", "r": "", "k": "", "g": "f", "t": {"en": ["biscuit", "cookie"], "ru": ["печенье"]}, "pic": "biscuit"},
+    {"id": "la_magdalena", "w": "la magdalena", "r": "", "k": "", "g": "f", "t": {"en": ["muffin", "fairy cake"], "ru": ["кекс", "маффин"]}, "pic": "muffin"},
+    {"id": "la_barra_de_pan", "w": "la barra de pan", "r": "", "k": "", "g": "f", "t": {"en": ["loaf", "baguette"], "ru": ["батон", "багет"]}, "pic": "bread"},
+    {"id": "la_mermelada", "w": "la mermelada", "r": "", "k": "", "g": "f", "t": {"en": ["jam"], "ru": ["варенье", "джем"]}, "pic": "jam"},
+    {"id": "la_pizza", "w": "la pizza", "r": "", "k": "", "g": "f", "t": {"en": ["pizza"], "ru": ["пицца"]}, "pic": "pizza"},
+    {"id": "el_helado", "w": "el helado", "r": "", "k": "", "g": "m", "t": {"en": ["ice cream"], "ru": ["мороженое"]}, "pic": "icecream"},
+    {"id": "la_pera", "w": "la pera", "r": "", "k": "", "g": "f", "t": {"en": ["pear"], "ru": ["груша"]}, "pic": "pear"},
+    {"id": "beber", "w": "beber", "r": "", "k": "", "g": "", "t": {"en": ["to drink"], "ru": ["пить"]}, "pic": "to_drink"},
+    {"id": "pedir", "w": "pedir", "r": "", "k": "", "g": "", "t": {"en": ["to order", "to ask for"], "ru": ["заказывать", "просить"]}, "pic": "", "f": ["pidamos", "pidan", "pide", "piden", "pidiendo", "pidieron", "pidió", "pido"]},
+    {"id": "me_pone", "w": "¿me pone…?", "r": "", "k": "", "g": "", "t": {"en": ["can I have…?", "I'll have…"], "ru": ["мне, пожалуйста…", "можно мне…?"]}, "pic": ""},
+    {"id": "que_desea", "w": "¿qué desea?", "r": "", "k": "", "g": "", "t": {"en": ["what would you like?", "can I help you?"], "ru": ["что желаете?", "что вам предложить?"]}, "pic": ""},
+    {"id": "para_llevar", "w": "para llevar", "r": "", "k": "", "g": "", "t": {"en": ["to take away", "to go"], "ru": ["с собой"]}, "pic": ""},
+    {"id": "tener_hambre", "w": "tener hambre", "r": "", "k": "", "g": "", "t": {"en": ["to be hungry"], "ru": ["хотеть есть", "быть голодным"]}, "pic": ""},
+    {"id": "tener_sed", "w": "tener sed", "r": "", "k": "", "g": "", "t": {"en": ["to be thirsty"], "ru": ["хотеть пить"]}, "pic": "thirsty"},
+    {"id": "las_patatas_fritas", "w": "las patatas fritas", "r": "", "k": "", "g": "pl", "t": {"en": ["chips", "fries", "crisps"], "ru": ["картошка фри", "чипсы"]}, "pic": "chips"},
+    {"id": "mas", "w": "más", "r": "", "k": "", "g": "", "t": {"en": ["more"], "ru": ["ещё", "больше"]}, "pic": ""},
+    {"id": "la_tostada", "w": "la tostada", "r": "", "k": "", "g": "f", "t": {"en": ["toast"], "ru": ["тост", "поджаренный хлеб"]}, "pic": "bread"},
+    {"id": "el_churro", "w": "el churro", "r": "", "k": "", "g": "m", "t": {"en": ["churro"], "ru": ["чуррос"]}, "pic": "churro"},
+    {"id": "la_empanada", "w": "la empanada", "r": "", "k": "", "g": "f", "t": {"en": ["pasty", "empanada"], "ru": ["пирожок", "эмпанада"]}, "pic": ""},
+    {"id": "el_bollo", "w": "el bollo", "r": "", "k": "", "g": "m", "t": {"en": ["bun", "pastry"], "ru": ["булочка"]}, "pic": "bun"},
+    {"id": "la_napolitana", "w": "la napolitana", "r": "", "k": "", "g": "f", "t": {"en": ["pain au chocolat", "chocolate pastry"], "ru": ["слойка с шоколадом"]}, "pic": "pain_au_chocolat"},
+    {"id": "el_bizcocho", "w": "el bizcocho", "r": "", "k": "", "g": "m", "t": {"en": ["sponge cake"], "ru": ["бисквит"]}, "pic": "cake"},
+    {"id": "el_yogur", "w": "el yogur", "r": "", "k": "", "g": "m", "t": {"en": ["yoghurt", "yogurt"], "ru": ["йогурт"]}, "pic": "yogurt"},
+    {"id": "la_miel", "w": "la miel", "r": "", "k": "", "g": "f", "t": {"en": ["honey"], "ru": ["мёд"]}, "pic": "honey"},
+    {"id": "la_aceituna", "w": "la aceituna", "r": "", "k": "", "g": "f", "t": {"en": ["olive"], "ru": ["оливка", "маслина"]}, "pic": "olive"},
+    {"id": "el_chorizo", "w": "el chorizo", "r": "", "k": "", "g": "m", "t": {"en": ["chorizo"], "ru": ["чоризо", "колбаса чоризо"]}, "pic": "sausage"},
+    {"id": "la_hamburguesa", "w": "la hamburguesa", "r": "", "k": "", "g": "f", "t": {"en": ["hamburger", "burger"], "ru": ["гамбургер", "бургер"]}, "pic": "hamburger"},
+    {"id": "el_sandwich", "w": "el sándwich", "r": "", "k": "", "g": "m", "t": {"en": ["sandwich"], "ru": ["сэндвич", "бутерброд"]}, "pic": "sandwich"},
+    {"id": "la_tapa", "w": "la tapa", "r": "", "k": "", "g": "f", "t": {"en": ["tapa", "snack"], "ru": ["тапа", "закуска"]}, "pic": "snack"},
+    {"id": "la_racion", "w": "la ración", "r": "", "k": "", "g": "f", "t": {"en": ["portion"], "ru": ["порция"]}, "pic": ""},
+    {"id": "la_paella", "w": "la paella", "r": "", "k": "", "g": "f", "t": {"en": ["paella"], "ru": ["паэлья"]}, "pic": "paella"},
+    {"id": "el_gazpacho", "w": "el gazpacho", "r": "", "k": "", "g": "m", "t": {"en": ["gazpacho"], "ru": ["гаспачо"]}, "pic": ""},
+    {"id": "la_limonada", "w": "la limonada", "r": "", "k": "", "g": "f", "t": {"en": ["lemonade"], "ru": ["лимонад"]}, "pic": "juice"},
+    {"id": "el_batido", "w": "el batido", "r": "", "k": "", "g": "m", "t": {"en": ["milkshake", "smoothie"], "ru": ["молочный коктейль"]}, "pic": "milkshake"},
+    {"id": "la_infusion", "w": "la infusión", "r": "", "k": "", "g": "f", "t": {"en": ["herbal tea"], "ru": ["травяной чай", "отвар"]}, "pic": "tea"},
+    {"id": "el_agua_con_gas", "w": "el agua con gas", "r": "", "k": "", "g": "f", "t": {"en": ["sparkling water"], "ru": ["газированная вода", "вода с газом"]}, "pic": ""},
+    {"id": "la_pasteleria", "w": "la pastelería", "r": "", "k": "", "g": "f", "t": {"en": ["cake shop", "patisserie"], "ru": ["кондитерская"]}, "pic": "bakery"},
+    {"id": "la_merienda", "w": "la merienda", "r": "", "k": "", "g": "f", "t": {"en": ["afternoon snack"], "ru": ["полдник"]}, "pic": ""},
+    {"id": "el_almuerzo", "w": "el almuerzo", "r": "", "k": "", "g": "m", "t": {"en": ["lunch", "mid-morning snack"], "ru": ["обед", "второй завтрак"]}, "pic": ""},
+    {"id": "el_tenedor", "w": "el tenedor", "r": "", "k": "", "g": "m", "t": {"en": ["fork"], "ru": ["вилка"]}, "pic": "fork"},
+    {"id": "la_mantequilla", "w": "la mantequilla", "r": "", "k": "", "g": "f", "t": {"en": ["butter"], "ru": ["сливочное масло", "масло"]}, "pic": "butter"},
+    {"id": "el_limon", "w": "el limón", "r": "", "k": "", "g": "m", "t": {"en": ["lemon"], "ru": ["лимон"]}, "pic": "lemon"},
+    {"id": "la_sopa", "w": "la sopa", "r": "", "k": "", "g": "f", "t": {"en": ["soup"], "ru": ["суп"]}, "pic": "soup"},
+    {"id": "el_trozo", "w": "el trozo", "r": "", "k": "", "g": "m", "t": {"en": ["piece"], "ru": ["кусок", "кусочек"]}, "pic": ""},
+    {"id": "dulce", "w": "dulce", "r": "", "k": "", "g": "", "t": {"en": ["sweet"], "ru": ["сладкий"]}, "pic": ""},
+    {"id": "caliente", "w": "caliente", "r": "", "k": "", "g": "", "t": {"en": ["hot"], "ru": ["горячий"]}, "pic": "hot_weather"},
+    {"id": "la_tortilla", "w": "la tortilla", "r": "", "k": "", "g": "f", "t": {"en": ["omelette", "Spanish omelette"], "ru": ["тортилья", "омлет"]}, "pic": "omelette"},
+    {"id": "la_tarta", "w": "la tarta", "r": "", "k": "", "g": "f", "t": {"en": ["cake", "tart"], "ru": ["торт"]}, "pic": "cake"},
+    {"id": "unas", "w": "unas", "r": "", "k": "", "g": "", "t": {"en": ["some, a few (fem.)"], "ru": ["несколько, какие-то (ж. р.)"]}, "pic": ""},
+    {"id": "delicioso", "w": "delicioso", "r": "", "k": "", "g": "", "t": {"en": ["delicious"], "ru": ["очень вкусный", "восхитительный"]}, "pic": "delicious_food", "f": ["deliciosa"]}
+  ],
+  "grammar": [
+    {
+      "id": "plurals",
+      "title": {"en": "Plurals: -s and -es", "ru": "Множественное число: -s и -es"},
+      "note": {
+        "en": "Nouns ending in a vowel add -s: manzana → manzanas. Nouns ending in a consonant add -es: pastel → pasteles. The articles change too: el → los, la → las, un → unos, una → unas. Unos / unas means 'some'.",
+        "ru": "Если слово оканчивается на гласную, во множественном числе добавляется -s: manzana → manzanas. Если на согласную – -es: pastel → pasteles. Артикли тоже меняются: el → los, la → las, un → unos, una → unas. Unos / unas значит «несколько»."
+      },
+      "table": [["el pastel", "los pasteles"], ["la manzana", "las manzanas"], ["un bocadillo", "unos bocadillos"], ["el pan", "los panes"]],
+      "examples": [
+        {"s": "Tengo unas manzanas.", "t": {"en": "I have some apples.", "ru": "У меня есть несколько яблок."}},
+        {"s": "¿Tienes los bocadillos?", "t": {"en": "Have you got the sandwiches?", "ru": "Бутерброды у тебя?"}},
+        {"s": "Mi madre tiene unos gatos.", "t": {"en": "My mother has some cats.", "ru": "У моей мамы есть кошки."}}
+      ],
+      "drills": [
+        {"s": "Quiero unas ___.", "a": "manzanas", "opts": ["manzana", "manzanas", "manzanaes"], "t": {"en": "I'd like some apples.", "ru": "Мне несколько яблок."}, "why": {"en": "vowel at the end → +s", "ru": "на гласную → +s"}},
+        {"s": "Quiero unos ___.", "a": "pasteles", "opts": ["pastel", "pastels", "pasteles"], "t": {"en": "I'd like some cakes.", "ru": "Мне несколько пирожных."}, "why": {"en": "consonant at the end → +es", "ru": "на согласную → +es"}},
+        {"s": "___ bocadillos, por favor.", "a": "Los", "opts": ["El", "Los", "Las"], "t": {"en": "The sandwiches, please.", "ru": "Бутерброды, пожалуйста."}, "why": {"en": "el → los", "ru": "el → los"}},
+        {"s": "¿Tienes ___ manzanas?", "a": "las", "opts": ["la", "las", "los"], "t": {"en": "Have you got the apples?", "ru": "Яблоки у тебя?"}, "why": {"en": "la → las", "ru": "la → las"}},
+        {"s": "Tengo ___ amigos aquí.", "a": "unos", "opts": ["un", "unos", "unas"], "t": {"en": "I have some friends here.", "ru": "У меня здесь есть друзья."}, "why": {"en": "un → unos", "ru": "un → unos"}},
+        {"s": "Ella tiene unas ___.", "a": "hermanas", "opts": ["hermana", "hermanas", "hermanaes"], "t": {"en": "She has sisters.", "ru": "У неё есть сёстры."}, "why": {"en": "vowel at the end → +s", "ru": "на гласную → +s"}}
+      ]
+    },
+    {
+      "id": "querer_present",
+      "title": {"en": "To want: querer", "ru": "Глагол querer – «хотеть»"},
+      "note": {
+        "en": "Querer means 'to want'. In yo, tú and él forms the e of the stem becomes ie: quiero, quieres, quiere. In a shop or café Quiero…, por favor is a normal, polite way to order. The shop assistant asks: ¿Algo más?",
+        "ru": "Querer значит «хотеть». В формах yo, tú и él гласная e в корне превращается в ie: quiero, quieres, quiere. В магазине или кафе фраза Quiero…, por favor звучит вполне вежливо – это обычный способ заказать. Продавец спросит: ¿Algo más? – «Что-нибудь ещё?»"
+      },
+      "table": [["yo", "quiero"], ["tú", "quieres"], ["él / ella / usted", "quiere"]],
+      "examples": [
+        {"s": "Quiero un café, por favor.", "t": {"en": "I'd like a coffee, please.", "ru": "Мне кофе, пожалуйста."}},
+        {"s": "¿Quieres un bocadillo?", "t": {"en": "Do you want a sandwich?", "ru": "Хочешь бутерброд?"}},
+        {"s": "Ella quiere agua.", "t": {"en": "She wants water.", "ru": "Она хочет воды."}}
+      ],
+      "drills": [
+        {"s": "Yo ___ un zumo.", "a": "quiero", "opts": ["quiero", "quieres", "quiere"], "t": {"en": "I want a juice.", "ru": "Я хочу сок."}, "why": {"en": "yo → quiero", "ru": "yo → quiero"}},
+        {"s": "¿Tú ___ un pastel?", "a": "quieres", "opts": ["quiero", "quieres", "quiere"], "t": {"en": "Do you want a cake?", "ru": "Хочешь пирожное?"}, "why": {"en": "tú → quieres", "ru": "tú → quieres"}},
+        {"s": "Mi hermana ___ leche.", "a": "quiere", "opts": ["quiero", "quieres", "quiere"], "t": {"en": "My sister wants milk.", "ru": "Моя сестра хочет молока."}, "why": {"en": "mi hermana = ella → quiere", "ru": "mi hermana = ella → quiere"}},
+        {"s": "¿Usted ___ algo más?", "a": "quiere", "opts": ["quiero", "quieres", "quiere"], "t": {"en": "Would you like anything else?", "ru": "Вам что-нибудь ещё?"}, "why": {"en": "usted → quiere", "ru": "usted → quiere"}},
+        {"s": "Ella no ___ queso.", "a": "quiere", "opts": ["quiere", "quieres", "querer"], "t": {"en": "She doesn't want cheese.", "ru": "Она не хочет сыра."}, "why": {"en": "ella → quiere", "ru": "ella → quiere"}},
+        {"s": "Yo ___ un bocadillo de queso.", "a": "quiero", "opts": ["quero", "quiero", "quiere"], "t": {"en": "I'd like a cheese sandwich.", "ru": "Мне бутерброд с сыром."}, "why": {"en": "e → ie: quiero", "ru": "e → ie: quiero"}}
+      ]
+    }
+  ],
+  "sentences": [
+    {"s": "Quiero pan, por favor.", "tok": [], "r": "", "alt": [], "t": {"en": ["I'd like some bread, please.", "Bread, please."], "ru": ["Мне хлеба, пожалуйста.", "Хлеб, пожалуйста."]}},
+    {"s": "Un bocadillo de queso, por favor.", "tok": [], "r": "", "alt": [], "t": {"en": ["A cheese sandwich, please."], "ru": ["Бутерброд с сыром, пожалуйста."]}},
+    {"s": "¿Quieres un zumo?", "tok": [], "r": "", "alt": [], "t": {"en": ["Do you want a juice?", "Would you like some juice?"], "ru": ["Хочешь сока?", "Хочешь сок?"]}},
+    {"s": "Un café con leche, por favor.", "tok": [], "r": "", "alt": [], "t": {"en": ["A coffee with milk, please.", "A white coffee, please."], "ru": ["Кофе с молоком, пожалуйста."]}},
+    {"s": "¿Quiere algo más?", "tok": [], "r": "", "alt": ["¿Algo más?"], "t": {"en": ["Would you like anything else?", "Anything else?"], "ru": ["Вам что-нибудь ещё?", "Что-нибудь ещё?"]}},
+    {"s": "Nada más, gracias.", "tok": [], "r": "", "alt": [], "t": {"en": ["That's all, thanks.", "Nothing else, thank you."], "ru": ["Больше ничего, спасибо.", "Это всё, спасибо."]}},
+    {"s": "Un café sin leche, por favor.", "tok": [], "r": "", "alt": [], "t": {"en": ["A coffee without milk, please.", "A black coffee, please."], "ru": ["Кофе без молока, пожалуйста.", "Чёрный кофе, пожалуйста."]}},
+    {"s": "Mi hijo quiere un pastel de chocolate.", "tok": [], "r": "", "alt": [], "t": {"en": ["My son wants a chocolate cake."], "ru": ["Мой сын хочет шоколадное пирожное.", "Сын хочет шоколадный торт."]}},
+    {"s": "Yo también quiero un pastel.", "tok": [], "r": "", "alt": [], "t": {"en": ["I want a cake too.", "I'd like a cake too."], "ru": ["Я тоже хочу пирожное."]}},
+    {"s": "Unas manzanas, por favor.", "tok": [], "r": "", "alt": [], "t": {"en": ["Some apples, please."], "ru": ["Несколько яблок, пожалуйста.", "Мне яблок, пожалуйста."]}},
+    {"s": "¿Tiene bocadillos de queso?", "tok": [], "r": "", "alt": [], "t": {"en": ["Do you have cheese sandwiches?", "Have you got any cheese sandwiches?"], "ru": ["У вас есть бутерброды с сыром?"]}},
+    {"s": "Ella no quiere leche.", "tok": [], "r": "", "alt": [], "t": {"en": ["She doesn't want milk.", "She doesn't want any milk."], "ru": ["Она не хочет молока.", "Молока она не хочет."]}},
+    {"s": "Aquí tiene el pan.", "tok": [], "r": "", "alt": [], "t": {"en": ["Here's your bread.", "Here you are, the bread."], "ru": ["Вот ваш хлеб.", "Вот, пожалуйста, хлеб."]}},
+    {"s": "Quiero los bocadillos y el zumo.", "tok": [], "r": "", "alt": [], "t": {"en": ["I'd like the sandwiches and the juice."], "ru": ["Мне бутерброды и сок."]}},
+    {"s": "¿Quieres agua o zumo?", "tok": [], "r": "", "alt": [], "t": {"en": ["Do you want water or juice?", "Would you like water or juice?"], "ru": ["Тебе воды или сока?", "Хочешь воды или сока?"]}},
+    {"s": "Una manzana y un zumo, por favor.", "tok": [], "r": "", "alt": [], "t": {"en": ["An apple and a juice, please."], "ru": ["Одно яблоко и сок, пожалуйста.", "Яблоко и сок, пожалуйста."]}},
+    {"s": "¿Me pone un café, por favor?", "tok": [], "r": "", "alt": [], "t": {"en": ["Can I have a coffee, please?", "A coffee, please."], "ru": ["Мне кофе, пожалуйста.", "Можно мне кофе, пожалуйста?"]}},
+    {"s": "Para llevar, por favor.", "tok": [], "r": "", "alt": [], "t": {"en": ["To take away, please.", "To go, please."], "ru": ["С собой, пожалуйста."]}},
+    {"s": "Tengo mucha hambre.", "tok": [], "r": "", "alt": [], "t": {"en": ["I'm very hungry.", "I am very hungry."], "ru": ["Я очень хочу есть.", "Я очень голоден."]}},
+    {"s": "¿Tienes sed?", "tok": [], "r": "", "alt": [], "t": {"en": ["Are you thirsty?"], "ru": ["Хочешь пить?"]}},
+    {"s": "Quiero un trozo de tarta.", "tok": [], "r": "", "alt": [], "t": {"en": ["I want a piece of cake.", "I'd like a piece of cake."], "ru": ["Мне кусочек торта.", "Я хочу кусок торта."]}},
+    {"s": "La sopa está muy caliente.", "tok": [], "r": "", "alt": [], "t": {"en": ["The soup is very hot."], "ru": ["Суп очень горячий."]}},
+    {"s": "¿Qué desea?", "tok": [], "r": "", "alt": [], "t": {"en": ["What would you like?", "What can I get you?"], "ru": ["Что желаете?", "Что вам предложить?"]}},
+    {"s": "Una cerveza y un vino, por favor.", "tok": [], "r": "", "alt": [], "t": {"en": ["A beer and a wine, please."], "ru": ["Пиво и вино, пожалуйста.", "Одно пиво и одно вино, пожалуйста."]}},
+    {"s": "El pastel es muy dulce.", "tok": [], "r": "", "alt": [], "t": {"en": ["The cake is very sweet."], "ru": ["Торт очень сладкий.", "Пирожное очень сладкое."]}},
+    {"s": "Bebo agua con limón.", "tok": [], "r": "", "alt": [], "t": {"en": ["I drink water with lemon."], "ru": ["Я пью воду с лимоном."]}},
+    {"s": "La tortilla está deliciosa.", "tok": [], "r": "", "alt": [], "t": {"en": ["The omelette is delicious.", "The tortilla is delicious."], "ru": ["Тортилья очень вкусная."]}},
+    {"s": "¿Quieres pan con mantequilla?", "tok": [], "r": "", "alt": [], "t": {"en": ["Do you want bread and butter?", "Would you like bread with butter?"], "ru": ["Хочешь хлеба с маслом?"]}},
+    {"s": "¿Tiene un tenedor, por favor?", "tok": [], "r": "", "alt": [], "t": {"en": ["Do you have a fork, please?", "Could I have a fork, please?"], "ru": ["У вас есть вилка?", "Можно вилку, пожалуйста?"]}},
+    {"s": "Mi hija pide un helado.", "tok": [], "r": "", "alt": [], "t": {"en": ["My daughter orders an ice cream.", "My daughter asks for an ice cream."], "ru": ["Моя дочь заказывает мороженое.", "Моя дочь просит мороженое."]}}
+  ],
+  "dialog": {
+    "title": {"en": "At the bakery", "ru": "В булочной"},
+    "lines": [
+      {"who": "local", "s": "Hola, buenos días.", "tok": [], "r": "", "t": {"en": "Hello, good morning.", "ru": "Здравствуйте, доброе утро."}},
+      {"who": "pet", "s": "Hola. Quiero pan, por favor.", "tok": [], "r": "", "t": {"en": "Hello. I'd like some bread, please.", "ru": "Здравствуйте. Мне хлеба, пожалуйста."}},
+      {"who": "local", "s": "Aquí tiene. ¿Algo más?", "tok": [], "r": "", "t": {"en": "Here you are. Anything else?", "ru": "Пожалуйста. Что-нибудь ещё?"}},
+      {"who": "pet", "s": "Sí, un bocadillo de queso.", "tok": [], "r": "", "t": {"en": "Yes, a cheese sandwich.", "ru": "Да, бутерброд с сыром."}},
+      {"who": "local", "s": "¿Y quiere un zumo también?", "tok": [], "r": "", "t": {"en": "And would you like a juice too?", "ru": "А сок тоже возьмёте?"}},
+      {"who": "pet", "s": "No, gracias. Agua, por favor.", "tok": [], "r": "", "t": {"en": "No, thanks. Water, please.", "ru": "Нет, спасибо. Воды, пожалуйста."}},
+      {"who": "local", "s": "Aquí tiene. ¿Algo más?", "tok": [], "r": "", "t": {"en": "Here you are. Anything else?", "ru": "Пожалуйста. Что-нибудь ещё?"}},
+      {"who": "pet", "s": "Nada más, gracias.", "tok": [], "r": "", "t": {"en": "That's all, thank you.", "ru": "Больше ничего, спасибо."}}
+    ],
+    "questions": [
+      {"q": {"en": "What kind of sandwich does the pet buy?", "ru": "Какой бутерброд покупает питомец?"}, "opts": {"en": ["cheese", "chocolate", "apple"], "ru": ["с сыром", "с шоколадом", "с яблоком"]}, "a": 0},
+      {"q": {"en": "What does the pet take to drink?", "ru": "Что питомец берёт попить?"}, "opts": {"en": ["juice", "water", "milk"], "ru": ["сок", "воду", "молоко"]}, "a": 1}
+    ]
+  },
+  "reading": {
+    "title": {"en": "A loaf of bread", "ru": "Батон хлеба"},
+    "lines": [
+      {"who": "text", "s": "Mamá quiere una barra de pan.", "tok": [], "r": "", "t": {"en": "Mum wants a loaf of bread.", "ru": "Маме нужен батон хлеба."}},
+      {"who": "text", "s": "Pablo tiene hambre.", "tok": [], "r": "", "t": {"en": "Pablo is hungry.", "ru": "Пабло голоден."}},
+      {"who": "text", "s": "En la pastelería: «Hola, ¿qué desea?»", "tok": [], "r": "", "t": {"en": "At the bakery: \"Hello, what would you like?\"", "ru": "В пекарне: «Здравствуйте, что желаете?»"}},
+      {"who": "text", "s": "«Un cruasán con chocolate, por favor.»", "tok": [], "r": "", "t": {"en": "\"A chocolate croissant, please.\"", "ru": "«Круассан с шоколадом, пожалуйста»."}},
+      {"who": "text", "s": "«¿Algo más?» «Sí, una magdalena y un zumo de manzana.»", "tok": [], "r": "", "t": {"en": "\"Anything else?\" \"Yes, a muffin and an apple juice.\"", "ru": "«Что-нибудь ещё?» – «Да, кекс и яблочный сок»."}},
+      {"who": "text", "s": "Pablo pide también un churro y un trozo de tarta.", "tok": [], "r": "", "t": {"en": "Pablo also asks for a churro and a piece of cake.", "ru": "А ещё Пабло просит чуррос и кусок торта."}},
+      {"who": "text", "s": "«¿Algo más?» «No, nada más, gracias.»", "tok": [], "r": "", "t": {"en": "\"Anything else?\" \"No, nothing else, thank you.\"", "ru": "«Что-нибудь ещё?» – «Нет, больше ничего, спасибо»."}},
+      {"who": "text", "s": "En casa, mamá: «¿Y el pan?»", "tok": [], "r": "", "t": {"en": "At home, Mum: \"And the bread?\"", "ru": "Дома мама спрашивает: «А хлеб?»"}},
+      {"who": "text", "s": "¡Uy! Pablo no tiene pan... pero no tiene hambre.", "tok": [], "r": "", "t": {"en": "Oops! Pablo has no bread... but he isn't hungry.", "ru": "Ой! Хлеба у Пабло нет... зато он больше не голоден."}}
+    ],
+    "questions": [
+      {"q": {"en": "What does Mum want?", "ru": "Что нужно маме?"}, "opts": {"en": ["A cake", "A loaf of bread", "Some juice"], "ru": ["Торт", "Батон хлеба", "Сок"]}, "a": 1},
+      {"q": {"en": "What does Pablo bring home?", "ru": "Что Пабло приносит домой?"}, "opts": {"en": ["Bread", "A croissant", "Nothing"], "ru": ["Хлеб", "Круассан", "Ничего"]}, "a": 2}
+    ]
+  },
+  "sections": [
+    {"key": "u3s1", "words": ["el_pan", "la_barra_de_pan", "la_pasteleria", "el_pastel", "la_tarta", "el_bizcocho", "el_cruasan", "la_napolitana", "la_magdalena", "el_bollo", "la_galleta", "el_churro", "la_empanada", "el_chocolate", "dulce", "el_trozo", "unas"], "grammar": ["plurals"]},
+    {"key": "u3s2", "words": ["la_leche", "el_zumo", "el_agua", "el_agua_con_gas", "la_tostada", "la_mantequilla", "la_mermelada", "la_miel", "el_yogur", "el_queso", "la_manzana", "la_pera", "el_limon", "la_limonada", "el_batido", "la_infusion", "caliente", "beber", "la_merienda", "el_almuerzo"], "grammar": []},
+    {"key": "u3s3", "words": ["tener_hambre", "tener_sed", "el_tenedor", "con", "sin", "la_sopa", "la_tortilla", "la_paella", "el_gazpacho", "la_pizza", "la_hamburguesa", "el_bocadillo", "el_sandwich", "las_patatas_fritas", "el_helado"], "grammar": []},
+    {"key": "u3s4", "words": ["querer", "que_desea", "me_pone", "pedir", "la_tapa", "la_racion", "la_aceituna", "el_chorizo", "la_cerveza", "el_vino", "el_refresco", "mas", "algo_mas", "nada_mas", "tambien", "aqui", "para_llevar", "de", "delicioso"], "grammar": ["querer_present"]}
+  ]
+}

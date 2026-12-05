@@ -1,0 +1,601 @@
+{
+  "id": "u50",
+  "level": "C1",
+  "place": "market",
+  "title": {"en": "A living language", "ru": "Живой язык"},
+  "words": [
+    {"id": "fangyan", "w": "方言", "r": "fāngyán", "k": "", "g": "", "t": {"en": ["dialect"], "ru": ["диалект"]}, "pic": ""},
+    {"id": "putonghua", "w": "普通话", "r": "pǔtōnghuà", "k": "", "g": "", "t": {"en": ["Mandarin", "standard Chinese"], "ru": ["путунхуа", "стандартный китайский"]}, "pic": ""},
+    {"id": "kouyin", "w": "口音", "r": "kǒuyīn", "k": "", "g": "", "t": {"en": ["accent"], "ru": ["акцент", "выговор"]}, "pic": ""},
+    {"id": "liyu", "w": "俚语", "r": "lǐyǔ", "k": "", "g": "", "t": {"en": ["slang"], "ru": ["сленг", "жаргон"]}, "pic": ""},
+    {"id": "wangluo_yongyu", "w": "网络用语", "r": "wǎngluò yòngyǔ", "k": "", "g": "", "t": {"en": ["internet slang"], "ru": ["интернет-сленг"]}, "pic": ""},
+    {"id": "liuxingyu", "w": "流行语", "r": "liúxíngyǔ", "k": "", "g": "", "t": {"en": ["buzzword", "catchphrase"], "ru": ["модное словечко", "крылатое выражение"]}, "pic": ""},
+    {"id": "fantizi", "w": "繁体字", "r": "fántǐzì", "k": "", "g": "", "t": {"en": ["traditional characters"], "ru": ["полные (традиционные) иероглифы"]}, "pic": ""},
+    {"id": "jiantizi", "w": "简体字", "r": "jiǎntǐzì", "k": "", "g": "", "t": {"en": ["simplified characters"], "ru": ["упрощённые иероглифы"]}, "pic": ""},
+    {"id": "pinyin", "w": "拼音", "r": "pīnyīn", "k": "", "g": "", "t": {"en": ["pinyin"], "ru": ["пиньинь"]}, "pic": ""},
+    {"id": "shengdiao", "w": "声调", "r": "shēngdiào", "k": "", "g": "", "t": {"en": ["tone"], "ru": ["тон"]}, "pic": ""},
+    {"id": "wenyanwen", "w": "文言文", "r": "wényánwén", "k": "", "g": "", "t": {"en": ["classical Chinese"], "ru": ["вэньянь", "древнекитайский письменный язык"]}, "pic": ""},
+    {"id": "baihua", "w": "白话", "r": "báihuà", "k": "", "g": "", "t": {"en": ["vernacular Chinese"], "ru": ["байхуа", "разговорный письменный язык"]}, "pic": ""},
+    {"id": "yanbian", "w": "演变", "r": "yǎnbiàn", "k": "", "g": "", "t": {"en": ["to evolve", "evolution"], "ru": ["эволюционировать", "развитие", "эволюция"]}, "pic": ""},
+    {"id": "qiyuan", "w": "起源", "r": "qǐyuán", "k": "", "g": "", "t": {"en": ["origin", "to originate"], "ru": ["происхождение", "возникновение"]}, "pic": ""},
+    {"id": "jieci", "w": "借词", "r": "jiècí", "k": "", "g": "", "t": {"en": ["loanword"], "ru": ["заимствованное слово"]}, "pic": ""},
+    {"id": "didao", "w": "地道", "r": "dìdao", "k": "", "g": "", "t": {"en": ["authentic", "native-like"], "ru": ["настоящий", "аутентичный", "как у носителя"]}, "pic": ""},
+    {"id": "suowei", "w": "所谓", "r": "suǒwèi", "k": "", "g": "", "t": {"en": ["so-called", "what is called"], "ru": ["так называемый", "то, что называют"]}, "pic": ""},
+    {"id": "yilai_firstly", "w": "一来", "r": "yīlái", "k": "", "g": "", "t": {"en": ["for one thing"], "ru": ["во-первых", "с одной стороны"]}, "pic": ""},
+    {"id": "erlai", "w": "二来", "r": "èrlái", "k": "", "g": "", "t": {"en": ["for another"], "ru": ["во-вторых", "да и"]}, "pic": ""},
+    {"id": "nan_qiang_bei_diao", "w": "南腔北调", "r": "nán qiāng běi diào", "k": "", "g": "", "t": {"en": ["a mix of accents"], "ru": ["кто во что горазд (о говорах)", "смесь акцентов"]}, "pic": ""},
+    {"id": "yao_wen_jiao_zi", "w": "咬文嚼字", "r": "yǎo wén jiáo zì", "k": "", "g": "", "t": {"en": ["to be pedantic about wording", "to split hairs"], "ru": ["цепляться к словам", "буквоедство"]}, "pic": ""},
+    {"id": "yue_ding_su_cheng", "w": "约定俗成", "r": "yuē dìng sú chéng", "k": "", "g": "", "t": {"en": ["established by usage", "accepted through custom"], "ru": ["так сложилось", "закреплено обычаем"]}, "pic": ""},
+    {"id": "zi_zheng_qiang_yuan", "w": "字正腔圆", "r": "zì zhèng qiāng yuán", "k": "", "g": "", "t": {"en": ["clear, perfect pronunciation"], "ru": ["чёткое, правильное произношение"]}, "pic": ""},
+    {"id": "yuyanxue", "w": "语言学", "r": "yǔyánxué", "k": "", "g": "", "t": {"en": ["linguistics"], "ru": ["языкознание", "лингвистика"]}, "pic": ""},
+    {"id": "yuyanxuejia", "w": "语言学家", "r": "yǔyánxuéjiā", "k": "", "g": "", "t": {"en": ["linguist"], "ru": ["лингвист"]}, "pic": ""},
+    {"id": "muyuzhe", "w": "母语者", "r": "mǔyǔzhě", "k": "", "g": "", "t": {"en": ["native speaker"], "ru": ["носитель языка"]}, "pic": ""},
+    {"id": "yuxi", "w": "语系", "r": "yǔxì", "k": "", "g": "", "t": {"en": ["language family"], "ru": ["языковая семья"]}, "pic": ""},
+    {"id": "bushou", "w": "部首", "r": "bùshǒu", "k": "", "g": "", "t": {"en": ["radical (of a character)"], "ru": ["ключ иероглифа"]}, "pic": ""},
+    {"id": "bihua", "w": "笔画", "r": "bǐhuà", "k": "", "g": "", "t": {"en": ["stroke (of a character)"], "ru": ["черта (иероглифа)"]}, "pic": ""},
+    {"id": "bishun", "w": "笔顺", "r": "bǐshùn", "k": "", "g": "", "t": {"en": ["stroke order"], "ru": ["порядок черт"]}, "pic": ""},
+    {"id": "xingshengzi", "w": "形声字", "r": "xíngshēngzì", "k": "", "g": "", "t": {"en": ["phono-semantic character"], "ru": ["фоноидеограмма"]}, "pic": ""},
+    {"id": "xiangxingzi", "w": "象形字", "r": "xiàngxíngzì", "k": "", "g": "", "t": {"en": ["pictograph"], "ru": ["пиктограмма"]}, "pic": ""},
+    {"id": "jiaguwen", "w": "甲骨文", "r": "jiǎgǔwén", "k": "", "g": "", "t": {"en": ["oracle bone script"], "ru": ["надписи на гадательных костях"]}, "pic": ""},
+    {"id": "ziti_script", "w": "字体", "r": "zìtǐ", "k": "", "g": "", "t": {"en": ["script", "typeface"], "ru": ["почерк", "шрифт"]}, "pic": ""},
+    {"id": "yiti_zi", "w": "异体字", "r": "yìtǐzì", "k": "", "g": "", "t": {"en": ["variant character"], "ru": ["вариантный иероглиф"]}, "pic": ""},
+    {"id": "cuobiezi", "w": "错别字", "r": "cuòbiézì", "k": "", "g": "", "t": {"en": ["wrongly written character", "typo"], "ru": ["ошибка в иероглифе", "опечатка"]}, "pic": ""},
+    {"id": "duoyinzi", "w": "多音字", "r": "duōyīnzì", "k": "", "g": "", "t": {"en": ["character with several readings"], "ru": ["иероглиф с несколькими чтениями"]}, "pic": ""},
+    {"id": "tongyinzi", "w": "同音字", "r": "tóngyīnzì", "k": "", "g": "", "t": {"en": ["homophone (character)"], "ru": ["омофон"]}, "pic": ""},
+    {"id": "ciyuan", "w": "词源", "r": "cíyuán", "k": "", "g": "", "t": {"en": ["etymology"], "ru": ["этимология"]}, "pic": ""},
+    {"id": "ciyi", "w": "词义", "r": "cíyì", "k": "", "g": "", "t": {"en": ["meaning of a word"], "ru": ["значение слова"]}, "pic": ""},
+    {"id": "yuyin", "w": "语音", "r": "yǔyīn", "k": "", "g": "", "t": {"en": ["pronunciation", "phonetics"], "ru": ["произношение", "фонетика"]}, "pic": ""},
+    {"id": "yudiao", "w": "语调", "r": "yǔdiào", "k": "", "g": "", "t": {"en": ["intonation"], "ru": ["интонация"]}, "pic": ""},
+    {"id": "qingsheng", "w": "轻声", "r": "qīngshēng", "k": "", "g": "", "t": {"en": ["neutral tone"], "ru": ["нейтральный тон"]}, "pic": ""},
+    {"id": "biandiao", "w": "变调", "r": "biàndiào", "k": "", "g": "", "t": {"en": ["tone sandhi"], "ru": ["изменение тона"]}, "pic": ""},
+    {"id": "erhua", "w": "儿化", "r": "érhuà", "k": "", "g": "", "t": {"en": ["erhua (adding -r to syllables)"], "ru": ["эризация"]}, "pic": ""},
+    {"id": "juanshe", "w": "卷舌", "r": "juǎnshé", "k": "", "g": "", "t": {"en": ["retroflex", "to curl the tongue"], "ru": ["ретрофлексный", "с загнутым языком"]}, "pic": ""},
+    {"id": "pinxie", "w": "拼写", "r": "pīnxiě", "k": "", "g": "", "t": {"en": ["spelling", "to spell"], "ru": ["написание", "писать по буквам"]}, "pic": ""},
+    {"id": "zhuyin", "w": "注音", "r": "zhùyīn", "k": "", "g": "", "t": {"en": ["phonetic notation"], "ru": ["фонетическая транскрипция"]}, "pic": ""},
+    {"id": "yuyan_huanjing", "w": "语言环境", "r": "yǔyán huánjìng", "k": "", "g": "", "t": {"en": ["language environment"], "ru": ["языковая среда"]}, "pic": ""},
+    {"id": "yugan", "w": "语感", "r": "yǔgǎn", "k": "", "g": "", "t": {"en": ["feel for a language"], "ru": ["чувство языка"]}, "pic": ""},
+    {"id": "tuhua", "w": "土话", "r": "tǔhuà", "k": "", "g": "", "t": {"en": ["local dialect", "patois"], "ru": ["местный говор"]}, "pic": ""},
+    {"id": "xiangyin", "w": "乡音", "r": "xiāngyīn", "k": "", "g": "", "t": {"en": ["accent of one's hometown"], "ru": ["родной говор"]}, "pic": ""},
+    {"id": "guanhua", "w": "官话", "r": "guānhuà", "k": "", "g": "", "t": {"en": ["Mandarin (historical)", "officialese"], "ru": ["гуаньхуа (старый столичный язык)", "казённый язык"]}, "pic": ""},
+    {"id": "guoyu", "w": "国语", "r": "guóyǔ", "k": "", "g": "", "t": {"en": ["national language"], "ru": ["государственный язык", "гоюй"]}, "pic": ""},
+    {"id": "yueyu", "w": "粤语", "r": "Yuèyǔ", "k": "", "g": "", "t": {"en": ["Cantonese"], "ru": ["кантонский язык"]}, "pic": ""},
+    {"id": "minnanhua", "w": "闽南话", "r": "Mǐnnánhuà", "k": "", "g": "", "t": {"en": ["Southern Min", "Hokkien"], "ru": ["южноминьский язык"]}, "pic": ""},
+    {"id": "kejiahua", "w": "客家话", "r": "Kèjiāhuà", "k": "", "g": "", "t": {"en": ["Hakka"], "ru": ["хакка"]}, "pic": ""},
+    {"id": "dongbeihua", "w": "东北话", "r": "Dōngběihuà", "k": "", "g": "", "t": {"en": ["Northeastern dialect"], "ru": ["северо-восточный говор"]}, "pic": ""},
+    {"id": "sichuanhua", "w": "四川话", "r": "Sìchuānhuà", "k": "", "g": "", "t": {"en": ["Sichuan dialect"], "ru": ["сычуаньский диалект"]}, "pic": ""},
+    {"id": "jingqiang", "w": "京腔", "r": "jīngqiāng", "k": "", "g": "", "t": {"en": ["Beijing accent"], "ru": ["пекинский выговор"]}, "pic": ""},
+    {"id": "gangqiang", "w": "港腔", "r": "gǎngqiāng", "k": "", "g": "", "t": {"en": ["Hong Kong accent"], "ru": ["гонконгский акцент"]}, "pic": ""},
+    {"id": "taiwanqiang", "w": "台湾腔", "r": "Táiwānqiāng", "k": "", "g": "", "t": {"en": ["Taiwanese accent"], "ru": ["тайваньский акцент"]}, "pic": ""},
+    {"id": "hanghua", "w": "行话", "r": "hánghuà", "k": "", "g": "", "t": {"en": ["jargon", "trade talk"], "ru": ["профессиональный жаргон"]}, "pic": ""},
+    {"id": "heihua", "w": "黑话", "r": "hēihuà", "k": "", "g": "", "t": {"en": ["argot", "thieves' cant"], "ru": ["воровской жаргон", "арго"]}, "pic": ""},
+    {"id": "suoxie", "w": "缩写", "r": "suōxiě", "k": "", "g": "", "t": {"en": ["abbreviation"], "ru": ["сокращение", "аббревиатура"]}, "pic": ""},
+    {"id": "jiancheng", "w": "简称", "r": "jiǎnchēng", "k": "", "g": "", "t": {"en": ["short form", "abbreviated name"], "ru": ["сокращённое название"]}, "pic": ""},
+    {"id": "wailaici", "w": "外来词", "r": "wàiláicí", "k": "", "g": "", "t": {"en": ["loanword"], "ru": ["заимствованное слово"]}, "pic": ""},
+    {"id": "yinyi", "w": "音译", "r": "yīnyì", "k": "", "g": "", "t": {"en": ["transliteration", "phonetic loan"], "ru": ["транслитерация", "звуковое заимствование"]}, "pic": ""},
+    {"id": "yiyi_translation", "w": "意译", "r": "yìyì", "k": "", "g": "", "t": {"en": ["free translation", "semantic loan"], "ru": ["смысловой перевод", "калька"]}, "pic": ""},
+    {"id": "fanyi_qiang", "w": "翻译腔", "r": "fānyìqiāng", "k": "", "g": "", "t": {"en": ["translationese"], "ru": ["переводной язык", "калькированная речь"]}, "pic": ""},
+    {"id": "xinci", "w": "新词", "r": "xīncí", "k": "", "g": "", "t": {"en": ["new word", "neologism"], "ru": ["неологизм"]}, "pic": ""},
+    {"id": "zaoci", "w": "造词", "r": "zàocí", "k": "", "g": "", "t": {"en": ["to coin a word"], "ru": ["придумать слово"]}, "pic": ""},
+    {"id": "meng_cute", "w": "萌", "r": "méng", "k": "", "g": "", "t": {"en": ["cute", "adorable"], "ru": ["милый", "мимишный"]}, "pic": ""},
+    {"id": "gei_li", "w": "给力", "r": "gěilì", "k": "", "g": "", "t": {"en": ["awesome", "great"], "ru": ["отпад", "классно"]}, "pic": ""},
+    {"id": "keng_slang", "w": "坑", "r": "kēng", "k": "", "g": "", "t": {"en": ["to rip off", "trap (slang)"], "ru": ["подстава", "кинуть"]}, "pic": ""},
+    {"id": "chigua", "w": "吃瓜", "r": "chīguā", "k": "", "g": "", "t": {"en": ["to watch drama unfold (slang)"], "ru": ["наблюдать за скандалом со стороны"]}, "pic": ""},
+    {"id": "chigua_qunzhong", "w": "吃瓜群众", "r": "chīguā qúnzhòng", "k": "", "g": "", "t": {"en": ["onlookers", "spectators (slang)"], "ru": ["зеваки", "сторонние наблюдатели"]}, "pic": ""},
+    {"id": "yongyuan_de_shen", "w": "永远的神", "r": "yǒngyuǎn de shén", "k": "", "g": "", "t": {"en": ["the GOAT", "the best ever (slang)"], "ru": ["лучший всех времён", "легенда"]}, "pic": "goat"},
+    {"id": "neijuan", "w": "内卷", "r": "nèijuǎn", "k": "", "g": "", "t": {"en": ["involution", "rat race"], "ru": ["бессмысленная гонка", "крысиные бега"]}, "pic": ""},
+    {"id": "dagongren", "w": "打工人", "r": "dǎgōngrén", "k": "", "g": "", "t": {"en": ["working stiff", "wage worker (slang)"], "ru": ["офисный работяга"]}, "pic": ""},
+    {"id": "zhanan", "w": "渣男", "r": "zhānán", "k": "", "g": "", "t": {"en": ["jerk", "scumbag (of men)"], "ru": ["подлец", "мерзавец (о мужчине)"]}, "pic": ""},
+    {"id": "ma_bao", "w": "妈宝", "r": "mābǎo", "k": "", "g": "", "t": {"en": ["mummy's boy"], "ru": ["маменькин сынок"]}, "pic": ""},
+    {"id": "xueba", "w": "学霸", "r": "xuébà", "k": "", "g": "", "t": {"en": ["top student", "nerd"], "ru": ["отличник", "зубрила"]}, "pic": ""},
+    {"id": "xuezha", "w": "学渣", "r": "xuézhā", "k": "", "g": "", "t": {"en": ["poor student"], "ru": ["двоечник"]}, "pic": ""},
+    {"id": "tuhao", "w": "土豪", "r": "tǔháo", "k": "", "g": "", "t": {"en": ["nouveau riche"], "ru": ["нувориш", "богатей"]}, "pic": ""},
+    {"id": "gaofushuai", "w": "高富帅", "r": "gāo fù shuài", "k": "", "g": "", "t": {"en": ["tall, rich and handsome"], "ru": ["красавец-богач"]}, "pic": ""},
+    {"id": "baifumei", "w": "白富美", "r": "bái fù měi", "k": "", "g": "", "t": {"en": ["fair, rich and pretty"], "ru": ["богатая красотка"]}, "pic": ""},
+    {"id": "dalao", "w": "大佬", "r": "dàlǎo", "k": "", "g": "", "t": {"en": ["big shot", "expert"], "ru": ["авторитет", "профи"]}, "pic": ""},
+    {"id": "xiaobai", "w": "小白", "r": "xiǎobái", "k": "", "g": "", "t": {"en": ["newbie", "novice"], "ru": ["новичок", "чайник"]}, "pic": ""},
+    {"id": "huoxing_wen", "w": "火星文", "r": "huǒxīngwén", "k": "", "g": "", "t": {"en": ["internet gibberish"], "ru": ["«марсианское письмо» (интернет-шифр)"]}, "pic": ""},
+    {"id": "bihui", "w": "避讳", "r": "bìhuì", "k": "", "g": "", "t": {"en": ["taboo word", "to avoid saying"], "ru": ["табу", "избегать слова"]}, "pic": ""},
+    {"id": "weiwanyu", "w": "委婉语", "r": "wěiwǎnyǔ", "k": "", "g": "", "t": {"en": ["euphemism"], "ru": ["эвфемизм"]}, "pic": ""},
+    {"id": "cusu", "w": "粗俗", "r": "cūsú", "k": "", "g": "", "t": {"en": ["vulgar"], "ru": ["грубый", "вульгарный"]}, "pic": ""},
+    {"id": "zanghua", "w": "脏话", "r": "zānghuà", "k": "", "g": "", "t": {"en": ["swear word", "dirty word"], "ru": ["ругательство", "мат"]}, "pic": ""},
+    {"id": "guwen", "w": "古文", "r": "gǔwén", "k": "", "g": "", "t": {"en": ["classical prose"], "ru": ["древние тексты", "классическая проза"]}, "pic": ""},
+    {"id": "gudai_hanyu", "w": "古代汉语", "r": "gǔdài Hànyǔ", "k": "", "g": "", "t": {"en": ["Classical Chinese"], "ru": ["древнекитайский язык"]}, "pic": ""},
+    {"id": "xiandai_hanyu", "w": "现代汉语", "r": "xiàndài Hànyǔ", "k": "", "g": "", "t": {"en": ["modern Chinese"], "ru": ["современный китайский язык"]}, "pic": ""},
+    {"id": "baihuawen", "w": "白话文", "r": "báihuàwén", "k": "", "g": "", "t": {"en": ["vernacular writing"], "ru": ["литература на байхуа", "разговорный письменный язык"]}, "pic": ""},
+    {"id": "wenzi_gaige", "w": "文字改革", "r": "wénzì gǎigé", "k": "", "g": "", "t": {"en": ["script reform"], "ru": ["реформа письменности"]}, "pic": ""},
+    {"id": "jianhua", "w": "简化", "r": "jiǎnhuà", "k": "", "g": "", "t": {"en": ["to simplify"], "ru": ["упрощать"]}, "pic": ""},
+    {"id": "guifanhua", "w": "规范化", "r": "guīfànhuà", "k": "", "g": "", "t": {"en": ["standardisation"], "ru": ["нормализация", "стандартизация"]}, "pic": ""},
+    {"id": "biaozhunyin", "w": "标准音", "r": "biāozhǔnyīn", "k": "", "g": "", "t": {"en": ["standard pronunciation"], "ru": ["нормативное произношение"]}, "pic": ""},
+    {"id": "shichuan", "w": "失传", "r": "shīchuán", "k": "", "g": "", "t": {"en": ["to be lost (to history)"], "ru": ["утрачен", "кануть в забвение"]}, "pic": ""},
+    {"id": "binwei_yuyan", "w": "濒危语言", "r": "bīnwēi yǔyán", "k": "", "g": "", "t": {"en": ["endangered language"], "ru": ["исчезающий язык"]}, "pic": ""},
+    {"id": "shuangyu", "w": "双语", "r": "shuāngyǔ", "k": "", "g": "", "t": {"en": ["bilingual"], "ru": ["двуязычный"]}, "pic": ""},
+    {"id": "yuyan_tiancai", "w": "语言天赋", "r": "yǔyán tiānfù", "k": "", "g": "", "t": {"en": ["gift for languages"], "ru": ["способности к языкам"]}, "pic": ""},
+    {"id": "duanju", "w": "断句", "r": "duànjù", "k": "", "g": "", "t": {"en": ["to punctuate", "to parse a sentence"], "ru": ["расставлять паузы", "членить фразу"]}, "pic": ""},
+    {"id": "biaodian", "w": "标点", "r": "biāodiǎn", "k": "", "g": "", "t": {"en": ["punctuation"], "ru": ["пунктуация"]}, "pic": ""},
+    {"id": "mo_leng_liang_ke", "w": "模棱两可", "r": "mó léng liǎng kě", "k": "", "g": "", "t": {"en": ["ambiguous", "equivocal"], "ru": ["двусмысленный", "уклончивый"]}, "pic": ""},
+    {"id": "zhibai", "w": "直白", "r": "zhíbái", "k": "", "g": "", "t": {"en": ["blunt", "plain-spoken"], "ru": ["прямолинейный", "в лоб"]}, "pic": ""},
+    {"id": "wenzou", "w": "文绉绉", "r": "wénzhōuzhōu", "k": "", "g": "", "t": {"en": ["bookish", "pedantic"], "ru": ["книжный", "высокопарный"]}, "pic": ""},
+    {"id": "tu_tacky", "w": "土", "r": "tǔ", "k": "", "g": "", "t": {"en": ["unfashionable", "tacky"], "ru": ["деревенский", "немодный"]}, "pic": ""},
+    {"id": "yangqi", "w": "洋气", "r": "yángqi", "k": "", "g": "", "t": {"en": ["stylish", "Western-looking"], "ru": ["модный", "заграничный"]}, "pic": ""},
+    {"id": "jiedi", "w": "接地气", "r": "jiē dìqì", "k": "", "g": "", "t": {"en": ["down-to-earth"], "ru": ["приземлённый", "близкий к народу"]}, "pic": ""},
+    {"id": "gaoda_shang", "w": "高大上", "r": "gāo dà shàng", "k": "", "g": "", "t": {"en": ["classy", "posh (slang)"], "ru": ["пафосный", "шикарный"]}, "pic": ""},
+    {"id": "lao_wai", "w": "老外", "r": "lǎowài", "k": "", "g": "", "t": {"en": ["foreigner (informal)"], "ru": ["иностранец (разг.)"]}, "pic": ""},
+    {"id": "shi_li_bu_tong_feng", "w": "十里不同风，百里不同俗", "r": "shí lǐ bù tóng fēng, bǎi lǐ bù tóng sú", "k": "", "g": "", "t": {"en": ["customs differ from place to place"], "ru": ["что ни город, то норов"]}, "pic": ""},
+    {"id": "yi_zi_qian_jin", "w": "一字千金", "r": "yí zì qiān jīn", "k": "", "g": "", "t": {"en": ["every word is worth gold"], "ru": ["каждое слово на вес золота"]}, "pic": ""},
+    {"id": "yan_jian_yi_gai", "w": "言简意赅", "r": "yán jiǎn yì gāi", "k": "", "g": "", "t": {"en": ["concise and to the point"], "ru": ["кратко и ёмко"]}, "pic": ""},
+    {"id": "wen_bu_dui_ti", "w": "文不对题", "r": "wén bú duì tí", "k": "", "g": "", "t": {"en": ["off the point"], "ru": ["не по теме"]}, "pic": ""},
+    {"id": "yu_wu_lun_ci", "w": "语无伦次", "r": "yǔ wú lún cì", "k": "", "g": "", "t": {"en": ["incoherent"], "ru": ["говорить бессвязно"]}, "pic": ""},
+    {"id": "yi_zai_yan_wai", "w": "意在言外", "r": "yì zài yán wài", "k": "", "g": "", "t": {"en": ["the meaning is between the lines"], "ru": ["смысл между строк"]}, "pic": ""},
+    {"id": "ji_tong_ya_jiang", "w": "鸡同鸭讲", "r": "jī tóng yā jiǎng", "k": "", "g": "", "t": {"en": ["talking at cross purposes"], "ru": ["разговор глухого с немым"]}, "pic": ""},
+    {"id": "ban_wen_ban_bai", "w": "半文半白", "r": "bàn wén bàn bái", "k": "", "g": "", "t": {"en": ["half classical, half vernacular"], "ru": ["наполовину книжный, наполовину разговорный"]}, "pic": ""},
+    {"id": "difang_tese", "w": "地方特色", "r": "dìfāng tèsè", "k": "", "g": "", "t": {"en": ["local flavour"], "ru": ["местный колорит"]}, "pic": ""},
+    {"id": "liuxing_wenhua", "w": "流行文化", "r": "liúxíng wénhuà", "k": "", "g": "", "t": {"en": ["pop culture"], "ru": ["массовая культура"]}, "pic": ""},
+    {"id": "danmu", "w": "弹幕", "r": "dànmù", "k": "", "g": "", "t": {"en": ["bullet comments (on videos)"], "ru": ["комментарии поверх видео"]}, "pic": ""},
+    {"id": "zimu_ci", "w": "字母词", "r": "zìmǔcí", "k": "", "g": "", "t": {"en": ["word written in Latin letters"], "ru": ["слово из латинских букв"]}, "pic": ""},
+    {"id": "pinyin_shuru", "w": "拼音输入法", "r": "pīnyīn shūrùfǎ", "k": "", "g": "", "t": {"en": ["pinyin input method"], "ru": ["ввод через пиньинь"]}, "pic": ""},
+    {"id": "ti_bi_wang_zi", "w": "提笔忘字", "r": "tí bǐ wàng zì", "k": "", "g": "", "t": {"en": ["to forget how to write characters"], "ru": ["взять кисть и забыть иероглиф"]}, "pic": ""},
+    {"id": "fangyanqu", "w": "方言区", "r": "fāngyánqū", "k": "", "g": "", "t": {"en": ["dialect area"], "ru": ["диалектная зона"]}, "pic": ""},
+    {"id": "jiaxianghua", "w": "家乡话", "r": "jiāxiānghuà", "k": "", "g": "", "t": {"en": ["home dialect"], "ru": ["родной говор"]}, "pic": ""},
+    {"id": "dangdihua", "w": "当地话", "r": "dāngdìhuà", "k": "", "g": "", "t": {"en": ["local speech"], "ru": ["местный говор"]}, "pic": ""},
+    {"id": "guyin", "w": "古音", "r": "gǔyīn", "k": "", "g": "", "t": {"en": ["ancient pronunciation"], "ru": ["древнее произношение"]}, "pic": ""},
+    {"id": "rusheng", "w": "入声", "r": "rùshēng", "k": "", "g": "", "t": {"en": ["entering tone"], "ru": ["входящий тон"]}, "pic": ""},
+    {"id": "shengmu", "w": "声母", "r": "shēngmǔ", "k": "", "g": "", "t": {"en": ["initial (consonant)"], "ru": ["инициаль"]}, "pic": ""},
+    {"id": "yunmu", "w": "韵母", "r": "yùnmǔ", "k": "", "g": "", "t": {"en": ["final (of a syllable)"], "ru": ["финаль"]}, "pic": ""},
+    {"id": "cixing", "w": "词性", "r": "cíxìng", "k": "", "g": "", "t": {"en": ["part of speech"], "ru": ["часть речи"]}, "pic": ""},
+    {"id": "xuci", "w": "虚词", "r": "xūcí", "k": "", "g": "", "t": {"en": ["function word"], "ru": ["служебное слово"]}, "pic": ""},
+    {"id": "shici", "w": "实词", "r": "shící", "k": "", "g": "", "t": {"en": ["content word"], "ru": ["знаменательное слово"]}, "pic": ""},
+    {"id": "jushi", "w": "句式", "r": "jùshì", "k": "", "g": "", "t": {"en": ["sentence pattern"], "ru": ["модель предложения"]}, "pic": ""},
+    {"id": "yongfa", "w": "用法", "r": "yòngfǎ", "k": "", "g": "", "t": {"en": ["usage"], "ru": ["употребление"]}, "pic": ""},
+    {"id": "dapei", "w": "搭配", "r": "dāpèi", "k": "", "g": "", "t": {"en": ["collocation", "to go together"], "ru": ["сочетаемость", "сочетаться"]}, "pic": ""},
+    {"id": "zhengzong", "w": "正宗", "r": "zhèngzōng", "k": "", "g": "", "t": {"en": ["authentic", "genuine"], "ru": ["настоящий", "подлинный"]}, "pic": ""},
+    {"id": "suyu", "w": "俗语", "r": "súyǔ", "k": "", "g": "", "t": {"en": ["common saying"], "ru": ["поговорка"]}, "pic": ""},
+    {"id": "dengmi", "w": "灯谜", "r": "dēngmí", "k": "", "g": "", "t": {"en": ["lantern riddle"], "ru": ["загадка на фонаре"]}, "pic": ""},
+    {"id": "yuyan_jiechu", "w": "语言接触", "r": "yǔyán jiēchù", "k": "", "g": "", "t": {"en": ["language contact"], "ru": ["языковые контакты"]}, "pic": ""},
+    {"id": "hunyong", "w": "混用", "r": "hùnyòng", "k": "", "g": "", "t": {"en": ["to mix (languages)", "to use interchangeably"], "ru": ["смешивать", "путать"]}, "pic": "mix"},
+    {"id": "jiaza", "w": "夹杂", "r": "jiāzá", "k": "", "g": "", "t": {"en": ["to be mixed with"], "ru": ["вперемешку с", "вкрапления"]}, "pic": ""},
+    {"id": "fangkuaizi", "w": "方块字", "r": "fāngkuàizì", "k": "", "g": "", "t": {"en": ["square characters (Chinese script)"], "ru": ["квадратные знаки (иероглифы)"]}, "pic": ""},
+    {"id": "pinyin_wenzi", "w": "拼音文字", "r": "pīnyīn wénzì", "k": "", "g": "", "t": {"en": ["alphabetic writing"], "ru": ["буквенное письмо"]}, "pic": ""},
+    {"id": "yuanyuan", "w": "渊源", "r": "yuānyuán", "k": "", "g": "", "t": {"en": ["origins", "roots"], "ru": ["истоки", "корни"]}, "pic": ""},
+    {"id": "dai_dai_xiang_chuan", "w": "代代相传", "r": "dài dài xiāng chuán", "k": "", "g": "", "t": {"en": ["passed down from generation to generation"], "ru": ["передаваться из поколения в поколение"]}, "pic": ""},
+    {"id": "zhi_hu_zhe_ye", "w": "之乎者也", "r": "zhī hū zhě yě", "k": "", "g": "", "t": {"en": ["pedantic classical phrasing"], "ru": ["книжные словеса", "заумь"]}, "pic": ""},
+    {"id": "kouchi_qingxi", "w": "口齿清晰", "r": "kǒuchǐ qīngxī", "k": "", "g": "", "t": {"en": ["clear enunciation"], "ru": ["чёткая дикция"]}, "pic": ""},
+    {"id": "sucheng", "w": "俗称", "r": "súchēng", "k": "", "g": "", "t": {"en": ["commonly called"], "ru": ["в просторечии называется"]}, "pic": ""},
+    {"id": "shengpizi", "w": "生僻字", "r": "shēngpìzì", "k": "", "g": "", "t": {"en": ["rare character"], "ru": ["редкий иероглиф"]}, "pic": ""},
+    {"id": "changyongzi", "w": "常用字", "r": "chángyòngzì", "k": "", "g": "", "t": {"en": ["common character"], "ru": ["употребительный иероглиф"]}, "pic": ""},
+    {"id": "xianzhi_yu", "w": "地名", "r": "dìmíng", "k": "", "g": "", "t": {"en": ["place name"], "ru": ["топоним", "название места"]}, "pic": ""},
+    {"id": "ciyu", "w": "词语", "r": "cíyǔ", "k": "", "g": "", "t": {"en": ["words and expressions", "term"], "ru": ["слова и выражения", "словосочетание"]}, "pic": ""},
+    {"id": "dalu", "w": "大陆", "r": "dàlù", "k": "", "g": "", "t": {"en": ["mainland", "continent"], "ru": ["материк", "материковый Китай"]}, "pic": ""},
+    {"id": "wuyu_2", "w": "吴语", "r": "Wúyǔ", "k": "", "g": "", "t": {"en": ["Wu (Chinese dialect group)"], "ru": ["у (группа китайских диалектов)"]}, "pic": ""},
+    {"id": "feijin", "w": "费劲", "r": "fèijìn", "k": "", "g": "", "t": {"en": ["take great effort"], "ru": ["трудно", "требует усилий"]}, "pic": ""},
+    {"id": "waisheng", "w": "外甥", "r": "wàisheng", "k": "", "g": "", "t": {"en": ["nephew (sister's son)"], "ru": ["племянник (сын сестры)"]}, "pic": ""},
+    {"id": "jiujiu", "w": "舅舅", "r": "jiùjiu", "k": "", "g": "", "t": {"en": ["uncle (mother's brother)"], "ru": ["дядя (брат матери)"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "suowei",
+      "title": {
+        "en": "So-called: 所谓",
+        "ru": "Так называемый: 所谓"
+      },
+      "note": {
+        "en": "所谓 has two jobs. First, it introduces a term in order to define it: 所谓方言，就是某个地区的人说的话 – \"a dialect is the speech of a particular region\"; 是指 (\"refers to\") works in the second half too. Second, 所谓的 + word expresses doubt or irony: 他所谓的\"专家\" – \"his so-called expert\". Don't confuse it with 无所谓, \"it doesn't matter, I don't mind\".",
+        "ru": "У 所谓 две работы. Во-первых, оно вводит термин, чтобы его объяснить: 所谓方言，就是某个地区的人说的话 – «диалект – это речь жителей определённой местности»; во второй части годится и 是指 («означает»). Во-вторых, 所谓的 + слово выражает сомнение или иронию: 他所谓的“专家” – «его так называемый эксперт». Не путай с 无所谓 – «всё равно, мне неважно»."
+      },
+      "table": [
+        [
+          "所谓 X，就是 / 是指 Y",
+          "X – это Y (определение)"
+        ],
+        [
+          "(someone) 所谓的 X",
+          "так называемый X (с иронией)"
+        ],
+        [
+          "无所谓",
+          "всё равно, неважно"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "所谓方言，就是某个地区的人说的话。",
+          "t": {
+            "en": "A dialect is the speech of people in a particular region.",
+            "ru": "Диалект – это то, как говорят в определённой местности."
+          }
+        },
+        {
+          "s": "所谓网络用语，是指在网上流行起来的说法。",
+          "t": {
+            "en": "Internet slang refers to expressions that caught on online.",
+            "ru": "Интернет-сленг – это выражения, которые прижились в Сети."
+          }
+        },
+        {
+          "s": "他所谓的“地道北京话”，其实是从电视上学的。",
+          "t": {
+            "en": "His so-called \"authentic Beijing dialect\" actually came from TV.",
+            "ru": "Его так называемый «настоящий пекинский говор» на самом деле выучен по телевизору."
+          }
+        },
+        {
+          "s": "说普通话还是说方言，对我来说无所谓。",
+          "t": {
+            "en": "Whether we speak Mandarin or dialect doesn't matter to me.",
+            "ru": "Говорить на путунхуа или на диалекте – мне всё равно."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "___方言，就是某个地区的人说的话。",
+          "a": "所谓",
+          "opts": [
+            "所谓",
+            "所以",
+            "所有"
+          ],
+          "t": {
+            "en": "A dialect is the speech of a particular region.",
+            "ru": "Диалект – это речь определённой местности."
+          },
+          "why": {
+            "en": "defining a term → 所谓 X，就是 Y",
+            "ru": "определяешь термин → 所谓 X，就是 Y"
+          }
+        },
+        {
+          "s": "所谓网络用语，是___在网上流行起来的说法。",
+          "a": "指",
+          "opts": [
+            "指",
+            "说",
+            "讲"
+          ],
+          "t": {
+            "en": "Internet slang refers to expressions that caught on online.",
+            "ru": "Интернет-сленг – это выражения, прижившиеся в Сети."
+          },
+          "why": {
+            "en": "refers to → 是指",
+            "ru": "означает → 是指"
+          }
+        },
+        {
+          "s": "他___的“专家”，其实什么都不懂。",
+          "a": "所谓",
+          "opts": [
+            "所谓",
+            "所以",
+            "所有"
+          ],
+          "t": {
+            "en": "His so-called expert actually knows nothing.",
+            "ru": "Его так называемый эксперт на самом деле ничего не смыслит."
+          },
+          "why": {
+            "en": "ironic so-called → 所谓的",
+            "ru": "ироничное «так называемый» → 所谓的"
+          }
+        },
+        {
+          "s": "所谓“借词”，___从别的语言借来的词。",
+          "a": "就是",
+          "opts": [
+            "就是",
+            "所以",
+            "而且"
+          ],
+          "t": {
+            "en": "A loanword is a word borrowed from another language.",
+            "ru": "Заимствование – это слово, взятое из другого языка."
+          },
+          "why": {
+            "en": "所谓 X，就是 Y",
+            "ru": "所谓 X，就是 Y"
+          }
+        },
+        {
+          "s": "去哪儿吃都行，我___。",
+          "a": "无所谓",
+          "opts": [
+            "无所谓",
+            "所谓",
+            "不所谓"
+          ],
+          "t": {
+            "en": "Wherever we eat is fine – I don't mind.",
+            "ru": "Где поесть – мне всё равно."
+          },
+          "why": {
+            "en": "I don't mind → 无所谓",
+            "ru": "мне всё равно → 无所谓"
+          }
+        },
+        {
+          "s": "他所谓___“地道北京话”，其实是从电视上学的。",
+          "a": "的",
+          "opts": [
+            "的",
+            "地",
+            "得"
+          ],
+          "t": {
+            "en": "His so-called authentic Beijing dialect came from TV.",
+            "ru": "Его так называемый пекинский говор – из телевизора."
+          },
+          "why": {
+            "en": "所谓 + 的 + noun",
+            "ru": "所谓 + 的 + существительное"
+          }
+        }
+      ]
+    },
+    {
+      "id": "yilai_erlai",
+      "title": {
+        "en": "For one thing…, for another…: 一来…二来…",
+        "ru": "Во-первых…, во-вторых…: 一来…二来…"
+      },
+      "note": {
+        "en": "一来…，二来… gives two reasons, usually after the statement they explain: 我喜欢在市场买菜，一来新鲜，二来便宜 – \"I like buying food at the market: for one thing it's fresh, for another it's cheap\". It sounds natural in speech and in relaxed writing, and you can add 三来 for a third reason. Compare 首先…其次… (a formal list of points) and 一方面…另一方面… (two sides of one matter).",
+        "ru": "一来…，二来… приводит две причины, обычно после того, что они объясняют: 我喜欢在市场买菜，一来新鲜，二来便宜 – «люблю покупать продукты на рынке: во-первых, свежее, во-вторых, дешевле». Звучит естественно и в разговоре, и в непринуждённом тексте; можно добавить 三来 для третьей причины. Сравни с 首先…其次… (официальный перечень доводов) и 一方面…另一方面… (две стороны одного дела)."
+      },
+      "table": [
+        [
+          "statement，一来 A，二来 B",
+          "…: во-первых, A, во-вторых, B"
+        ],
+        [
+          "首先 …，其次 …",
+          "во-первых…, во-вторых… (офиц.)"
+        ],
+        [
+          "一方面 …，另一方面 …",
+          "с одной стороны…, с другой…"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "我喜欢在市场买菜，一来新鲜，二来可以跟摊主聊天。",
+          "t": {
+            "en": "I like buying food at the market: it's fresh, and I can chat with the stallholders.",
+            "ru": "Люблю покупать продукты на рынке: и свежее, и с продавцами можно поболтать."
+          }
+        },
+        {
+          "s": "学点儿方言很有用，一来能听懂老人说话，二来当地人会觉得亲切。",
+          "t": {
+            "en": "Learning a bit of dialect is useful: you can understand old people, and locals warm to you.",
+            "ru": "Немного знать диалект полезно: и стариков понимаешь, и местные относятся теплее."
+          }
+        },
+        {
+          "s": "他不发语音，一来怕口音重，二来打字更方便。",
+          "t": {
+            "en": "He doesn't send voice messages – for one thing he's worried about his strong accent, for another typing is easier.",
+            "ru": "Он не шлёт голосовые: во-первых, стесняется акцента, во-вторых, печатать удобнее."
+          }
+        },
+        {
+          "s": "一来时间太晚，二来下雨，我们就不去了。",
+          "t": {
+            "en": "It's too late, and it's raining besides, so we won't go.",
+            "ru": "Уже поздно, да и дождь идёт, так что мы не пойдём."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "我喜欢在市场买菜，___新鲜，二来便宜。",
+          "a": "一来",
+          "opts": [
+            "一来",
+            "一边",
+            "一旦"
+          ],
+          "t": {
+            "en": "I like the market: it's fresh and cheap.",
+            "ru": "Люблю рынок: и свежее, и дешевле."
+          },
+          "why": {
+            "en": "first reason → 一来",
+            "ru": "первая причина → 一来"
+          }
+        },
+        {
+          "s": "我喜欢在市场买菜，一来新鲜，___便宜。",
+          "a": "二来",
+          "opts": [
+            "二来",
+            "后来",
+            "将来"
+          ],
+          "t": {
+            "en": "I like the market: it's fresh and cheap.",
+            "ru": "Люблю рынок: и свежее, и дешевле."
+          },
+          "why": {
+            "en": "一来 … 二来 …",
+            "ru": "一来 … 二来 …"
+          }
+        },
+        {
+          "s": "一来时间太晚，二来下雨，我们就不去___。",
+          "a": "了",
+          "opts": [
+            "了",
+            "过",
+            "着"
+          ],
+          "t": {
+            "en": "It's late and raining, so we won't go.",
+            "ru": "Поздно, да и дождь, так что не пойдём."
+          },
+          "why": {
+            "en": "change of plan → 了",
+            "ru": "изменение планов → 了"
+          }
+        },
+        {
+          "s": "他不发语音，一来怕口音___，二来打字更方便。",
+          "a": "重",
+          "opts": [
+            "重",
+            "深",
+            "多"
+          ],
+          "t": {
+            "en": "He doesn't send voice messages: his accent is strong, and typing is easier.",
+            "ru": "Он не шлёт голосовые: и акцент сильный, и печатать удобнее."
+          },
+          "why": {
+            "en": "strong accent → 口音重",
+            "ru": "сильный акцент → 口音重"
+          }
+        },
+        {
+          "s": "学方言很有用，一来能听懂老人说话，二来当地人会觉得___。",
+          "a": "亲切",
+          "opts": [
+            "亲切",
+            "尴尬",
+            "草率"
+          ],
+          "t": {
+            "en": "Learning dialect helps: you understand old people, and locals warm to you.",
+            "ru": "Диалект полезен: и стариков понимаешь, и местным приятно."
+          },
+          "why": {
+            "en": "warm, friendly → 亲切",
+            "ru": "тёплый, родной → 亲切"
+          }
+        },
+        {
+          "s": "我不想搬家，一来习惯了这里，___房租便宜。",
+          "a": "二来",
+          "opts": [
+            "二来",
+            "后来",
+            "本来"
+          ],
+          "t": {
+            "en": "I don't want to move: I'm used to it here, and the rent is cheap.",
+            "ru": "Не хочу переезжать: и привычно здесь, и аренда дешёвая."
+          },
+          "why": {
+            "en": "second reason → 二来",
+            "ru": "вторая причина → 二来"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {"s": "中国的方言很多，不同地方的人有时候互相听不懂。", "tok": ["中国", "的", "方言", "很多，", "不同", "地方", "的", "人", "有时候", "互相", "听", "不", "懂。"], "r": "Zhōngguó de fāngyán hěn duō, bùtóng dìfang de rén yǒu shíhou hùxiāng tīng bu dǒng.", "alt": [], "t": {"en": ["China has many dialects, and people from different places sometimes can't understand each other."], "ru": ["В Китае множество диалектов, и люди из разных мест порой не понимают друг друга."]}},
+    {"s": "现在的普通话是以北京语音为标准音的。", "tok": ["现在", "的", "普通话", "是", "以", "北京", "语音", "为", "标准音", "的。"], "r": "Xiànzài de pǔtōnghuà shì yǐ Běijīng yǔyīn wéi biāozhǔnyīn de.", "alt": [], "t": {"en": ["Today's Mandarin takes Beijing pronunciation as its standard."], "ru": ["Нормой произношения в современном путунхуа считается пекинское."]}},
+    {"s": "他说话带一点儿南方口音，不过很好懂。", "tok": ["他", "说话", "带", "一点儿", "南方", "口音，", "不过", "很", "好", "懂。"], "r": "Tā shuōhuà dài yìdiǎnr nánfāng kǒuyīn, búguò hěn hǎo dǒng.", "alt": [], "t": {"en": ["He speaks with a slight southern accent, but he's easy to understand."], "ru": ["Он говорит с лёгким южным акцентом, но понимать его легко."]}},
+    {"s": "年轻人的流行语变得太快，去年的说法今年就过时了。", "tok": ["年轻人", "的", "流行语", "变", "得", "太", "快，", "去年", "的", "说法", "今年", "就", "过时", "了。"], "r": "Niánqīngrén de liúxíngyǔ biàn de tài kuài, qùnián de shuōfǎ jīnnián jiù guòshí le.", "alt": [], "t": {"en": ["Young people's buzzwords change so fast that last year's expressions are already outdated."], "ru": ["Молодёжные словечки меняются так быстро, что прошлогодние уже устарели."]}},
+    {"s": "很多网络用语来自方言或者外语的谐音。", "tok": ["很多", "网络用语", "来自", "方言", "或者", "外语", "的", "谐音。"], "r": "Hěn duō wǎngluò yòngyǔ láizì fāngyán huòzhě wàiyǔ de xiéyīn.", "alt": [], "t": {"en": ["A lot of internet slang comes from puns on dialect or foreign words."], "ru": ["Многое в интернет-сленге пошло от созвучий с диалектами или иностранными словами."]}},
+    {"s": "中国大陆现在用简体字，不过很多书法作品还是用繁体字。", "tok": ["中国", "大陆", "现在", "用", "简体字，", "不过", "很多", "书法", "作品", "还是", "用", "繁体字。"], "r": "Zhōngguó dàlù xiànzài yòng jiǎntǐzì, búguò hěn duō shūfǎ zuòpǐn háishi yòng fántǐzì.", "alt": [], "t": {"en": ["Mainland China uses simplified characters now, but much calligraphy is still written in traditional ones."], "ru": ["В материковом Китае сейчас пишут упрощёнными иероглифами, но в каллиграфии часто используют полные."]}},
+    {"s": "学中文的人都知道，声调错了，意思可能完全不同。", "tok": ["学", "中文", "的", "人", "都", "知道，", "声调", "错", "了，", "意思", "可能", "完全", "不同。"], "r": "Xué Zhōngwén de rén dōu zhīdào, shēngdiào cuò le, yìsi kěnéng wánquán bùtóng.", "alt": [], "t": {"en": ["Anyone learning Chinese knows that if you get the tone wrong, the meaning can change completely."], "ru": ["Все, кто учит китайский, знают: ошибёшься в тоне – и смысл может стать совсем другим."]}},
+    {"s": "拼音只是工具，真正的中文还是汉字。", "tok": ["拼音", "只是", "工具，", "真正", "的", "中文", "还是", "汉字。"], "r": "Pīnyīn zhǐshì gōngjù, zhēnzhèng de Zhōngwén háishi Hànzì.", "alt": [], "t": {"en": ["Pinyin is only a tool – real Chinese is still the characters."], "ru": ["Пиньинь – это лишь инструмент, настоящий китайский – это всё-таки иероглифы."]}},
+    {"s": "所谓文言文，就是古代的书面语，跟现在说的话差别很大。", "tok": ["所谓", "文言文，", "就是", "古代", "的", "书面语，", "跟", "现在", "说", "的", "话", "差别", "很", "大。"], "r": "Suǒwèi wényánwén, jiùshì gǔdài de shūmiànyǔ, gēn xiànzài shuō de huà chābié hěn dà.", "alt": [], "t": {"en": ["Classical Chinese is the written language of ancient times, and it's very different from how people speak now."], "ru": ["Вэньянь – это древний письменный язык, он сильно отличается от современной речи."]}},
+    {"s": "一百多年前，人们开始用白话写文章。", "tok": ["一百", "多", "年", "前，", "人们", "开始", "用", "白话", "写", "文章。"], "r": "Yìbǎi duō nián qián, rénmen kāishǐ yòng báihuà xiě wénzhāng.", "alt": [], "t": {"en": ["A little over a hundred years ago, people began writing in the vernacular."], "ru": ["Чуть больше ста лет назад стали писать на байхуа – языке, близком к разговорному."]}},
+    {"s": "汉字的起源可以追溯到三千多年以前。", "tok": ["汉字", "的", "起源", "可以", "追溯", "到", "三千", "多", "年", "以前。"], "r": "Hànzì de qǐyuán kěyǐ zhuīsù dào sānqiān duō nián yǐqián.", "alt": [], "t": {"en": ["The origins of Chinese characters go back more than three thousand years."], "ru": ["Истоки китайской письменности уходят в глубь веков больше чем на три тысячи лет."]}},
+    {"s": "语言一直在演变，很多词的意思跟古代不一样了。", "tok": ["语言", "一直", "在", "演变，", "很多", "词", "的", "意思", "跟", "古代", "不", "一样", "了。"], "r": "Yǔyán yìzhí zài yǎnbiàn, hěn duō cí de yìsi gēn gǔdài bù yíyàng le.", "alt": [], "t": {"en": ["Language keeps evolving, and many words no longer mean what they did in ancient times."], "ru": ["Язык постоянно меняется, и многие слова значат уже не то, что в древности."]}},
+    {"s": "沙发、咖啡和巧克力都是从外语来的借词。", "tok": ["沙发、", "咖啡", "和", "巧克力", "都", "是", "从", "外语", "来", "的", "借词。"], "r": "Shāfā, kāfēi hé qiǎokèlì dōu shì cóng wàiyǔ lái de jiècí.", "alt": [], "t": {"en": ["\"Sofa\", \"coffee\" and \"chocolate\" are all loanwords from foreign languages."], "ru": ["«Диван», «кофе» и «шоколад» в китайском – заимствования из иностранных языков."]}},
+    {"s": "想说得地道，光背课本不够，还得多跟当地人聊天。", "tok": ["想", "说", "得", "地道，", "光", "背", "课本", "不够，", "还", "得", "多", "跟", "当地人", "聊天。"], "r": "Xiǎng shuō de dìdao, guāng bèi kèběn bú gòu, hái děi duō gēn dāngdìrén liáotiān.", "alt": [], "t": {"en": ["If you want to sound native, memorizing the textbook isn't enough – you have to talk to locals a lot."], "ru": ["Чтобы говорить как местный, мало зубрить учебник – надо побольше общаться с носителями."]}},
+    {"s": "很多用法其实没有什么道理，是约定俗成的。", "tok": ["很多", "用法", "其实", "没有", "什么", "道理，", "是", "约定俗成", "的。"], "r": "Hěn duō yòngfǎ qíshí méiyǒu shénme dàoli, shì yuē dìng sú chéng de.", "alt": [], "t": {"en": ["Many usages don't really follow any logic – they're just established by custom."], "ru": ["Во многих случаях никакой логики нет – просто так сложилось."]}},
+    {"s": "写东西当然要认真，可也别太咬文嚼字。", "tok": ["写", "东西", "当然", "要", "认真，", "可", "也", "别", "太", "咬文嚼字。"], "r": "Xiě dōngxi dāngrán yào rènzhēn, kě yě bié tài yǎo wén jiáo zì.", "alt": [], "t": {"en": ["Of course you should write carefully, but don't get too hung up on every word."], "ru": ["Писать, конечно, надо старательно, но и цепляться к каждому слову не стоит."]}},
+    {"s": "电视台的播音员说话字正腔圆，听起来特别舒服。", "tok": ["电视台", "的", "播音员", "说话", "字正腔圆，", "听", "起来", "特别", "舒服。"], "r": "Diànshìtái de bōyīnyuán shuōhuà zì zhèng qiāng yuán, tīng qǐlai tèbié shūfu.", "alt": [], "t": {"en": ["TV newsreaders have such clear, perfect pronunciation that they're a pleasure to listen to."], "ru": ["У телевизионных дикторов такое чёткое и правильное произношение, что слушать одно удовольствие."]}},
+    {"s": "我们班的同学来自全国各地，说起话来南腔北调的。", "tok": ["我们", "班", "的", "同学", "来自", "全国", "各地，", "说", "起", "话", "来", "南腔北调", "的。"], "r": "Wǒmen bān de tóngxué láizì quánguó gèdì, shuō qǐ huà lái nán qiāng běi diào de.", "alt": [], "t": {"en": ["My classmates come from all over the country, so when they talk you hear every accent going."], "ru": ["Мои однокурсники съехались со всей страны, и говорят они кто во что горазд."]}},
+    {"s": "语言学家认为，汉语属于汉藏语系。", "tok": ["语言学家", "认为", "，", "汉语", "属于", "汉藏", "语系", "。"], "r": "Yǔyánxuéjiā rènwéi, Hànyǔ shǔyú Hàn-Zàng yǔxì.", "alt": [], "t": {"en": ["Linguists consider Chinese part of the Sino-Tibetan language family."], "ru": ["Лингвисты относят китайский к сино-тибетской семье языков."]}},
+    {"s": "甲骨文是目前发现的最早的成熟汉字。", "tok": ["甲骨文", "是", "目前", "发现", "的", "最", "早", "的", "成熟", "汉字", "。"], "r": "Jiǎgǔwén shì mùqián fāxiàn de zuì zǎo de chéngshú hànzì.", "alt": [], "t": {"en": ["Oracle bone script is the earliest mature Chinese writing found so far."], "ru": ["Надписи на гадательных костях – самые ранние из найденных зрелых иероглифов."]}},
+    {"s": "大部分汉字是形声字，一半表示意思，一半表示读音。", "tok": ["大部分", "汉字", "是", "形声字", "，", "一", "半", "表示", "意思", "，", "一", "半", "表示", "读音", "。"], "r": "Dà bùfen hànzì shì xíngshēngzì, yí bàn biǎoshì yìsi, yí bàn biǎoshì dúyīn.", "alt": [], "t": {"en": ["Most characters are phono-semantic: one part shows meaning, the other the sound."], "ru": ["Большинство иероглифов – фоноидеограммы: одна часть указывает на смысл, другая на звучание."]}},
+    {"s": "查字典的时候，可以先找部首，再数笔画。", "tok": ["查", "字典", "的", "时候", "，", "可以", "先", "找", "部首", "，", "再", "数", "笔画", "。"], "r": "Chá zìdiǎn de shíhou, kěyǐ xiān zhǎo bùshǒu, zài shǔ bǐhuà.", "alt": [], "t": {"en": ["When using a dictionary, first find the radical, then count the strokes."], "ru": ["Ищешь в словаре – сначала найди ключ, потом посчитай черты."]}},
+    {"s": "上海人说吴语，广东人说粤语，北方人听起来像外语。", "tok": ["上海人", "说", "吴语", "，", "广东人", "说", "粤语", "，", "北方", "人", "听", "起来", "像", "外语", "。"], "r": "Shànghǎirén shuō Wúyǔ, Guǎngdōngrén shuō Yuèyǔ, běifāng rén tīng qilai xiàng wàiyǔ.", "alt": [], "t": {"en": ["Shanghai people speak Wu and Cantonese people speak Cantonese – to northerners it sounds like a foreign language."], "ru": ["Шанхайцы говорят на у, жители Гуандуна – на кантонском, и северянам это кажется иностранным языком."]}},
+    {"s": "他在北京住了十年，一开口就是地道的京腔。", "tok": ["他", "在", "北京", "住", "了", "十", "年", "，", "一", "开口", "就是", "地道", "的", "京腔", "。"], "r": "Tā zài Běijīng zhù le shí nián, yì kāikǒu jiùshì dìdao de jīngqiāng.", "alt": [], "t": {"en": ["He lived in Beijing for ten years, and the moment he speaks you hear a genuine Beijing accent."], "ru": ["Он десять лет прожил в Пекине, и стоит ему заговорить – чистый пекинский выговор."]}},
+    {"s": "离开家乡几十年了，他的乡音一直没改。", "tok": ["离开", "家乡", "几十", "年", "了", "，", "他", "的", "乡音", "一直", "没", "改", "。"], "r": "Líkāi jiāxiāng jǐshí nián le, tā de xiāngyīn yìzhí méi gǎi.", "alt": [], "t": {"en": ["He left his hometown decades ago, but he never lost his local accent."], "ru": ["Он уехал из родных мест десятки лет назад, а говор так и остался."]}},
+    {"s": "北京话的儿化特别多，南方人学起来很费劲。", "tok": ["北京话", "的", "儿化", "特别", "多", "，", "南方", "人", "学", "起来", "很", "费劲", "。"], "r": "Běijīnghuà de érhuà tèbié duō, nánfāng rén xué qilai hěn fèijìn.", "alt": [], "t": {"en": ["The Beijing dialect has lots of erhua, which southerners find hard to learn."], "ru": ["В пекинском говоре очень много эризации, южанам её освоить непросто."]}},
+    {"s": "普通话里有不少多音字，同一个字在不同的词里读音不一样。", "tok": ["普通话", "里", "有", "不少", "多音字", "，", "同", "一", "个", "字", "在", "不同", "的", "词", "里", "读音", "不", "一样", "。"], "r": "Pǔtōnghuà li yǒu bù shǎo duōyīnzì, tóng yí ge zì zài bùtóng de cí li dúyīn bù yíyàng.", "alt": [], "t": {"en": ["Mandarin has many characters with several readings – the same character is read differently in different words."], "ru": ["В путунхуа немало иероглифов с несколькими чтениями: один и тот же знак в разных словах читается по-разному."]}},
+    {"s": "这个句子有歧义，断句不同，意思就完全相反。", "tok": ["这个", "句子", "有", "歧义", "，", "断句", "不", "同", "，", "意思", "就", "完全", "相反", "。"], "r": "Zhège jùzi yǒu qíyì, duànjù bù tóng, yìsi jiù wánquán xiāngfǎn.", "alt": [], "t": {"en": ["This sentence is ambiguous – parse it differently and the meaning is the opposite."], "ru": ["Это предложение двусмысленно: поставь паузу иначе – и смысл станет противоположным."]}},
+    {"s": "学语言不能只背单词，还要在语境里体会词义。", "tok": ["学", "语言", "不能", "只", "背", "单词", "，", "还要", "在", "语境", "里", "体会", "词义", "。"], "r": "Xué yǔyán bù néng zhǐ bèi dāncí, hái yào zài yǔjìng li tǐhuì cíyì.", "alt": [], "t": {"en": ["Learning a language isn't just memorising words – you have to feel their meaning in context."], "ru": ["Учить язык – это не только зубрить слова, нужно ещё чувствовать их смысл в контексте."]}},
+    {"s": "在国外长大的孩子，中文说得流利，但语感还是差一点。", "tok": ["在", "国外", "长大", "的", "孩子", "，", "中文", "说", "得", "流利", "，", "但", "语感", "还是", "差", "一点", "。"], "r": "Zài guówài zhǎngdà de háizi, Zhōngwén shuō de liúlì, dàn yǔgǎn háishi chà yìdiǎn.", "alt": [], "t": {"en": ["Kids who grow up abroad speak fluent Chinese but their feel for the language is still a bit off."], "ru": ["Дети, выросшие за границей, говорят по-китайски бегло, но чувства языка им всё же немного не хватает."]}},
+    {"s": "沙发、咖啡、巧克力都是音译的外来词。", "tok": ["沙发", "、", "咖啡", "、", "巧克力", "都", "是", "音译", "的", "外来词", "。"], "r": "Shāfā, kāfēi, qiǎokèlì dōu shì yīnyì de wàiláicí.", "alt": [], "t": {"en": ["Sofa, coffee and chocolate are all phonetic loanwords."], "ru": ["«Диван», «кофе» и «шоколад» – всё это звуковые заимствования."]}},
+    {"s": "这篇文章翻译腔太重，读起来一点都不像中文。", "tok": ["这", "篇", "文章", "翻译腔", "太", "重", "，", "读", "起来", "一点", "都", "不", "像", "中文", "。"], "r": "Zhè piān wénzhāng fānyìqiāng tài zhòng, dú qilai yìdiǎn dōu bú xiàng Zhōngwén.", "alt": [], "t": {"en": ["This article reads like a bad translation – it doesn't sound Chinese at all."], "ru": ["В этой статье сплошные кальки, читается совсем не по-китайски."]}},
+    {"s": "每年都有新的网络流行语出现，但大部分很快就过时了。", "tok": ["每", "年", "都", "有", "新", "的", "网络", "流行语", "出现", "，", "但", "大部分", "很", "快", "就", "过时", "了", "。"], "r": "Měi nián dōu yǒu xīn de wǎngluò liúxíngyǔ chūxiàn, dàn dà bùfen hěn kuài jiù guòshí le.", "alt": [], "t": {"en": ["Every year new internet buzzwords appear, but most go out of date quickly."], "ru": ["Каждый год появляются новые сетевые словечки, но большинство быстро устаревает."]}},
+    {"s": "这个梗你都不知道？你也太落伍了吧！", "tok": ["这个", "梗", "你", "都", "不", "知道", "？", "你", "也", "太", "落伍", "了", "吧", "！"], "r": "Zhège gěng nǐ dōu bù zhīdào? Nǐ yě tài luòwǔ le ba!", "alt": [], "t": {"en": ["You don't even know this meme? You're so behind the times!"], "ru": ["Ты даже этот мем не знаешь? Ну ты и отстал от жизни!"]}},
+    {"s": "年轻人喜欢在网上吐槽工作，自称“打工人”。", "tok": ["年轻人", "喜欢", "在", "网上", "吐槽", "工作", "，", "自称", "“", "打工人", "”", "。"], "r": "Niánqīngrén xǐhuan zài wǎngshang tǔcáo gōngzuò, zìchēng \"dǎgōngrén\".", "alt": [], "t": {"en": ["Young people love to rant about work online and call themselves \"working stiffs\"."], "ru": ["Молодёжь любит ворчать в сети на работу и называет себя «работягами»."]}},
+    {"s": "“内卷”本来是一个学术词，后来变成了人人都说的流行语。", "tok": ["“", "内卷", "”", "本来", "是", "一个", "学术", "词", "，", "后来", "变成", "了", "人人", "都", "说", "的", "流行语", "。"], "r": "\"Nèijuǎn\" běnlái shì yí ge xuéshù cí, hòulái biànchéng le rénrén dōu shuō de liúxíngyǔ.", "alt": [], "t": {"en": ["\"Involution\" was originally an academic term, but it became a buzzword everyone uses."], "ru": ["«Нэйцзюань» изначально был научным термином, а потом стал словечком, которое у всех на устах."]}},
+    {"s": "大家都在网上争论，我就是个吃瓜群众。", "tok": ["大家", "都", "在", "网上", "争论", "，", "我", "就是", "个", "吃瓜", "群众", "。"], "r": "Dàjiā dōu zài wǎngshang zhēnglùn, wǒ jiù shì ge chīguā qúnzhòng.", "alt": [], "t": {"en": ["Everyone's arguing online – I'm just watching from the sidelines."], "ru": ["Все спорят в интернете, а я просто наблюдаю со стороны."]}},
+    {"s": "他是我们班的学霸，每次考试都是第一。", "tok": ["他", "是", "我们", "班", "的", "学霸", "，", "每次", "考试", "都", "是", "第一", "。"], "r": "Tā shì wǒmen bān de xuébà, měi cì kǎoshì dōu shì dì yī.", "alt": [], "t": {"en": ["He's the top student in our class – first in every exam."], "ru": ["Он у нас в классе главный отличник, на каждом экзамене первый."]}},
+    {"s": "我是个小白，什么都不懂，请大佬们指点一下。", "tok": ["我", "是", "个", "小白", "，", "什么", "都", "不", "懂", "，", "请", "大佬", "们", "指点", "一下", "。"], "r": "Wǒ shì ge xiǎobái, shénme dōu bù dǒng, qǐng dàlǎo men zhǐdiǎn yíxià.", "alt": [], "t": {"en": ["I'm a total newbie and don't know anything – could the experts give me some pointers?"], "ru": ["Я полный новичок и ничего не понимаю, подскажите, знатоки."]}},
+    {"s": "中国人说话比较含蓄，很多意思意在言外。", "tok": ["中国人", "说话", "比较", "含蓄", "，", "很多", "意思", "意在言外", "。"], "r": "Zhōngguórén shuōhuà bǐjiào hánxù, hěn duō yìsi yì zài yán wài.", "alt": [], "t": {"en": ["Chinese people tend to speak indirectly – a lot is left between the lines."], "ru": ["Китайцы говорят довольно сдержанно, многое остаётся между строк."]}},
+    {"s": "他说话太直白了，一点都不委婉。", "tok": ["他", "说话", "太", "直白", "了", "，", "一点", "都", "不", "委婉", "。"], "r": "Tā shuōhuà tài zhíbái le, yìdiǎn dōu bù wěiwǎn.", "alt": [], "t": {"en": ["He speaks too bluntly, with no tact at all."], "ru": ["Он говорит слишком прямо, без всякой деликатности."]}},
+    {"s": "写邮件不用那么文绉绉的，简单明了就行。", "tok": ["写", "邮件", "不", "用", "那么", "文绉绉", "的", "，", "简单", "明了", "就", "行", "。"], "r": "Xiě yóujiàn bú yòng nàme wénzhōuzhōu de, jiǎndān míngliǎo jiù xíng.", "alt": [], "t": {"en": ["No need to be so bookish in an email – simple and clear is fine."], "ru": ["В письме не нужно так высокопарно, достаточно просто и ясно."]}},
+    {"s": "这位领导讲话很接地气，老百姓都听得懂。", "tok": ["这", "位", "领导", "讲话", "很", "接地气", "，", "老百姓", "都", "听", "得", "懂", "。"], "r": "Zhè wèi lǐngdǎo jiǎnghuà hěn jiē dìqì, lǎobǎixìng dōu tīng de dǒng.", "alt": [], "t": {"en": ["This official speaks in a down-to-earth way that ordinary people understand."], "ru": ["Этот руководитель говорит простым языком, понятным всем."]}},
+    {"s": "很多歇后语用的是谐音，比如“外甥打灯笼，照舅”。", "tok": ["很多", "歇后语", "用", "的", "是", "谐音", "，", "比如", "“", "外甥", "打", "灯笼，", "照舅", "”", "。"], "r": "Hěn duō xiēhòuyǔ yòng de shì xiéyīn, bǐrú \"wàisheng dǎ dēnglong, zhào jiù\".", "alt": [], "t": {"en": ["Many two-part sayings rely on puns, such as \"a nephew carrying a lantern, lighting his uncle\", which sounds like \"as before\"."], "ru": ["Многие недоговорки строятся на созвучии: «племянник несёт фонарь – светит дяде» звучит как «по-старому»."]}},
+    {"s": "很多成语背后都有一个典故，了解典故才能用对。", "tok": ["很多", "成语", "背后", "都", "有", "一", "个", "典故", "，", "了解", "典故", "才", "能", "用", "对", "。"], "r": "Hěn duō chéngyǔ bèihòu dōu yǒu yí ge diǎngù, liǎojiě diǎngù cái néng yòng duì.", "alt": [], "t": {"en": ["Many idioms have a story behind them, and you need to know it to use them correctly."], "ru": ["За многими чэнъюями стоит история, и только зная её, можно употреблять их правильно."]}},
+    {"s": "一百多年前，白话文运动让书面语和口语越来越接近。", "tok": ["一百", "多", "年", "前", "，", "白话文", "运动", "让", "书面语", "和", "口语", "越来越", "接近", "。"], "r": "Yìbǎi duō nián qián, báihuàwén yùndòng ràng shūmiànyǔ hé kǒuyǔ yuèlaiyuè jiējìn.", "alt": [], "t": {"en": ["Over a hundred years ago, the vernacular movement brought written and spoken language closer together."], "ru": ["Больше ста лет назад движение за байхуа сблизило письменный язык с разговорным."]}},
+    {"s": "上世纪五十年代的文字改革，把很多繁体字简化了。", "tok": ["上", "世纪", "五十", "年代", "的", "文字", "改革", "，", "把", "很多", "繁体字", "简化", "了", "。"], "r": "Shàng shìjì wǔshí niándài de wénzì gǎigé, bǎ hěn duō fántǐzì jiǎnhuà le.", "alt": [], "t": {"en": ["The script reform of the 1950s simplified many traditional characters."], "ru": ["Реформа письменности пятидесятых годов прошлого века упростила множество полных иероглифов."]}},
+    {"s": "有些地方方言会说的人越来越少，已经成了濒危语言。", "tok": ["有些", "地方", "方言", "会说", "的", "人", "越来越", "少", "，", "已经", "成", "了", "濒危", "语言", "。"], "r": "Yǒuxiē dìfang fāngyán huì shuō de rén yuèlaiyuè shǎo, yǐjīng chéng le bīnwēi yǔyán.", "alt": [], "t": {"en": ["Fewer and fewer people speak some local dialects, which have become endangered."], "ru": ["На некоторых местных диалектах говорит всё меньше людей, они уже под угрозой исчезновения."]}},
+    {"s": "天天用拼音输入法打字，很多人都提笔忘字了。", "tok": ["天天", "用", "拼音", "输入法", "打字", "，", "很多", "人", "都", "提笔忘字", "了", "。"], "r": "Tiāntiān yòng pīnyīn shūrùfǎ dǎzì, hěn duō rén dōu tí bǐ wàng zì le.", "alt": [], "t": {"en": ["Typing with pinyin every day, many people forget how to write characters by hand."], "ru": ["Каждый день печатая через пиньинь, многие уже не могут вспомнить, как пишется иероглиф."]}},
+    {"s": "他的口头禅是“随便”，问他什么都这么说。", "tok": ["他", "的", "口头禅", "是", "“", "随便", "”", "，", "问", "他", "什么", "都", "这么", "说", "。"], "r": "Tā de kǒutóuchán shì \"suíbiàn\", wèn tā shénme dōu zhème shuō.", "alt": [], "t": {"en": ["His pet phrase is \"whatever\" – he says it no matter what you ask."], "ru": ["Его любимое словечко – «как хочешь», что ни спроси, он так отвечает."]}},
+    {"s": "我说普通话，他说家乡话，简直是鸡同鸭讲。", "tok": ["我", "说", "普通话", "，", "他", "说", "家乡话", "，", "简直", "是", "鸡同鸭讲", "。"], "r": "Wǒ shuō pǔtōnghuà, tā shuō jiāxiānghuà, jiǎnzhí shì jī tóng yā jiǎng.", "alt": [], "t": {"en": ["I spoke Mandarin and he spoke his home dialect – we were talking past each other."], "ru": ["Я говорил на путунхуа, он на своём говоре – полное непонимание."]}},
+    {"s": "到了别的地方，就要入乡随俗，学几句当地话。", "tok": ["到", "了", "别的", "地方", "，", "就", "要", "入乡随俗", "，", "学", "几", "句", "当地", "话", "。"], "r": "Dào le bié de dìfang, jiù yào rù xiāng suí sú, xué jǐ jù dāngdì huà.", "alt": [], "t": {"en": ["When you go somewhere new, do as the locals do and learn a few phrases of the local speech."], "ru": ["Приехал в новое место – живи по местным обычаям и выучи пару фраз на местном говоре."]}},
+    {"s": "在正式场合说脏话，会让人觉得很没有修养。", "tok": ["在", "正式", "场合", "说", "脏话", "，", "会", "让", "人", "觉得", "很", "没有", "修养", "。"], "r": "Zài zhèngshì chǎnghé shuō zānghuà, huì ràng rén juéde hěn méiyǒu xiūyǎng.", "alt": [], "t": {"en": ["Swearing on formal occasions makes people think you're ill-mannered."], "ru": ["Ругаться в официальной обстановке – значит показать себя невоспитанным."]}},
+    {"s": "他太紧张了，回答问题时语无伦次。", "tok": ["他", "太", "紧张", "了", "，", "回答", "问题", "时", "语无伦次", "。"], "r": "Tā tài jǐnzhāng le, huídá wèntí shí yǔ wú lún cì.", "alt": [], "t": {"en": ["He was so nervous that he answered incoherently."], "ru": ["Он так волновался, что отвечал бессвязно."]}},
+    {"s": "好的标题应该言简意赅，让人一眼就明白。", "tok": ["好", "的", "标题", "应该", "言简意赅", "，", "让", "人", "一", "眼", "就", "明白", "。"], "r": "Hǎo de biāotí yīnggāi yán jiǎn yì gāi, ràng rén yì yǎn jiù míngbai.", "alt": [], "t": {"en": ["A good headline should be concise and to the point, clear at a glance."], "ru": ["Хороший заголовок должен быть кратким и ёмким, чтобы всё было ясно с первого взгляда."]}},
+    {"s": "弹幕里全是网络用语，我一半都看不懂。", "tok": ["弹幕", "里", "全是", "网络", "用语", "，", "我", "一", "半", "都", "看", "不", "懂", "。"], "r": "Dànmù li quán shì wǎngluò yòngyǔ, wǒ yí bàn dōu kàn bu dǒng.", "alt": [], "t": {"en": ["The bullet comments are all internet slang – I don't understand half of them."], "ru": ["В комментариях поверх видео сплошной сетевой сленг, половины я не понимаю."]}}
+  ],
+  "dialog": {
+    "title": {"en": "What did the old man say?", "ru": "Что сказал дедушка?"},
+    "lines": [
+      {"who": "pet", "s": "刚才那位大爷说的话，我一句也没听懂。", "tok": ["刚才", "那", "位", "大爷", "说", "的", "话，", "我", "一", "句", "也", "没", "听", "懂。"], "r": "Gāngcái nà wèi dàye shuō de huà, wǒ yí jù yě méi tīng dǒng.", "t": {"en": "I didn't understand a single word that old man just said.", "ru": "Из того, что сказал этот дедушка, мне ни слова не понятно."}},
+      {"who": "local", "s": "他说的是本地方言。别说你，我也只能听懂一半。", "tok": ["他", "说", "的", "是", "本地", "方言。", "别说", "你，", "我", "也", "只", "能", "听", "懂", "一半。"], "r": "Tā shuō de shì běndì fāngyán. Biéshuō nǐ, wǒ yě zhǐ néng tīng dǒng yíbàn.", "t": {"en": "He was speaking the local dialect. Never mind you – I can only understand half of it myself.", "ru": "Он говорил на местном диалекте. Да что ты – я и сам понимаю только половину."}},
+      {"who": "pet", "s": "我还以为是我的中文太差了。", "tok": ["我", "还", "以为", "是", "我", "的", "中文", "太", "差", "了。"], "r": "Wǒ hái yǐwéi shì wǒ de Zhōngwén tài chà le.", "t": {"en": "And I thought my Chinese was just too poor.", "ru": "А я-то думаю, что это у меня китайский никуда не годится."}},
+      {"who": "local", "s": "哪儿啊。这里的老人一来不习惯说普通话，二来觉得说方言更亲切。", "tok": ["哪儿", "啊。", "这里", "的", "老人", "一来", "不", "习惯", "说", "普通话，", "二来", "觉得", "说", "方言", "更", "亲切。"], "r": "Nǎr a. Zhèlǐ de lǎorén yīlái bù xíguàn shuō pǔtōnghuà, èrlái juéde shuō fāngyán gèng qīnqiè.", "t": {"en": "Not at all. The old people here aren't used to speaking Mandarin, and besides, dialect feels warmer to them.", "ru": "Да что ты. Здешние старики, во-первых, не привыкли к путунхуа, а во-вторых, на диалекте им как-то роднее."}},
+      {"who": "pet", "s": "那他最后那句是什么意思？他一边说一边笑。", "tok": ["那", "他", "最后", "那", "句", "是", "什么", "意思？", "他", "一边", "说", "一边", "笑。"], "r": "Nà tā zuìhòu nà jù shì shénme yìsi? Tā yìbiān shuō yìbiān xiào.", "t": {"en": "So what did his last sentence mean? He was laughing as he said it.", "ru": "А что значила его последняя фраза? Он говорил и смеялся."}},
+      {"who": "local", "s": "他说你的中文很地道，还问你是不是在中国长大的。", "tok": ["他", "说", "你", "的", "中文", "很", "地道，", "还", "问", "你", "是不是", "在", "中国", "长大", "的。"], "r": "Tā shuō nǐ de Zhōngwén hěn dìdao, hái wèn nǐ shì bu shì zài Zhōngguó zhǎngdà de.", "t": {"en": "He said your Chinese is really authentic and asked whether you grew up in China.", "ru": "Он сказал, что ты говоришь по-китайски как местный, и спросил, не в Китае ли прошло твоё детство."}},
+      {"who": "pet", "s": "真的吗？太夸张了吧！", "tok": ["真的", "吗？", "太", "夸张", "了", "吧！"], "r": "Zhēn de ma? Tài kuāzhāng le ba!", "t": {"en": "Really? That's a huge exaggeration!", "ru": "Правда? Ну это он загнул!"}},
+      {"who": "local", "s": "他是客气。不过你的声调确实很准，字正腔圆的。", "tok": ["他", "是", "客气。", "不过", "你", "的", "声调", "确实", "很", "准，", "字正腔圆", "的。"], "r": "Tā shì kèqi. Búguò nǐ de shēngdiào quèshí hěn zhǔn, zì zhèng qiāng yuán de.", "t": {"en": "He was being polite. But your tones really are accurate – very clear pronunciation.", "ru": "Это он из вежливости. Но тоны у тебя и правда точные, произношение чистое."}},
+      {"who": "pet", "s": "谢谢！对了，刚才那个年轻摊主说这个西瓜绝绝子，这是什么意思？", "tok": ["谢谢！", "对了，", "刚才", "那", "个", "年轻", "摊主", "说", "这", "个", "西瓜", "绝绝子，", "这", "是", "什么", "意思？"], "r": "Xièxie! Duì le, gāngcái nà ge niánqīng tānzhǔ shuō zhè ge xīguā juéjuézǐ, zhè shì shénme yìsi?", "t": {"en": "Thanks! Oh, and that young stallholder said this watermelon was \"juejuezi\" – what does that mean?", "ru": "Спасибо! Кстати, тот молодой продавец сказал про арбуз «цзюэцзюэцзы» – это что значит?"}},
+      {"who": "local", "s": "那是网络用语，也算是一种俚语，意思是好得不得了。不过已经有点儿过时了。", "tok": ["那", "是", "网络用语，", "也", "算", "是", "一", "种", "俚语，", "意思", "是", "好", "得", "不得了。", "不过", "已经", "有点儿", "过时", "了。"], "r": "Nà shì wǎngluò yòngyǔ, yě suàn shì yì zhǒng lǐyǔ, yìsi shì hǎo de bùdéliǎo. Búguò yǐjīng yǒudiǎnr guòshí le.", "t": {"en": "That's internet slang – a kind of slang, really – it means incredibly good. Though it's already a bit dated.", "ru": "Это интернет-сленг, жаргон по сути, значит «бомба, просто супер». Хотя уже немного устарело."}},
+      {"who": "pet", "s": "原来如此。网上的流行语我永远学不完。", "tok": ["原来", "如此。", "网上", "的", "流行语", "我", "永远", "学", "不", "完。"], "r": "Yuánlái rúcǐ. Wǎngshang de liúxíngyǔ wǒ yǒngyuǎn xué bu wán.", "t": {"en": "I see. I'll never finish learning all the online buzzwords.", "ru": "Вот оно что. Все эти словечки из интернета мне никогда не выучить."}},
+      {"who": "local", "s": "没关系。所谓地道，不是会说多少流行语，而是说得自然。", "tok": ["没关系。", "所谓", "地道，", "不", "是", "会", "说", "多少", "流行语，", "而是", "说", "得", "自然。"], "r": "Méi guānxi. Suǒwèi dìdao, bú shì huì shuō duōshao liúxíngyǔ, érshì shuō de zìrán.", "t": {"en": "Never mind. Sounding native isn't about how many buzzwords you know – it's about speaking naturally.", "ru": "Ничего страшного. Говорить как местный – это не знать кучу модных словечек, а говорить естественно."}},
+      {"who": "pet", "s": "有道理。那我先学会怎么用方言说谢谢。", "tok": ["有", "道理。", "那", "我", "先", "学会", "怎么", "用", "方言", "说", "谢谢。"], "r": "Yǒu dàoli. Nà wǒ xiān xuéhuì zěnme yòng fāngyán shuō xièxie.", "t": {"en": "Good point. Then first I'll learn how to say thank you in the dialect.", "ru": "Резонно. Тогда для начала научусь говорить «спасибо» на диалекте."}},
+      {"who": "local", "s": "好，我教你。走，我们再去跟大爷买点儿桃子，你自己试试。", "tok": ["好，", "我", "教", "你。", "走，", "我们", "再", "去", "跟", "大爷", "买", "点儿", "桃子，", "你", "自己", "试试。"], "r": "Hǎo, wǒ jiāo nǐ. Zǒu, wǒmen zài qù gēn dàye mǎi diǎnr táozi, nǐ zìjǐ shìshi.", "t": {"en": "Fine, I'll teach you. Come on, let's buy some peaches from the old man, and you can try it yourself.", "ru": "Давай научу. Пойдём купим у дедушки персиков – сам и попробуешь."}}
+    ],
+    "questions": [
+      {"q": {"en": "Why do the old people at the market speak dialect?", "ru": "Почему старики на рынке говорят на диалекте?"}, "opts": {"en": ["they aren't used to Mandarin, and dialect feels warmer", "they don't like foreigners", "Mandarin is forbidden there"], "ru": ["они не привыкли к путунхуа, а диалект им роднее", "они не любят иностранцев", "там запрещён путунхуа"]}, "a": 0},
+      {"q": {"en": "What does the slang word the stallholder used mean?", "ru": "Что значит сленговое слово, которое сказал продавец?"}, "opts": {"en": ["too expensive", "incredibly good", "not fresh"], "ru": ["слишком дорого", "просто супер", "несвежий"]}, "a": 1}
+    ]
+  },
+  "reading": {
+    "title": {"en": "The fish-seller's sign", "ru": "Вывеска рыбника"},
+    "lines": [
+      {"who": "text", "s": "菜市场里有一个卖鱼的老黄，说话带着很重的南方口音。", "tok": ["菜市场", "里", "有", "一个", "卖", "鱼", "的", "老", "黄，", "说话", "带着", "很", "重", "的", "南方", "口音。"], "r": "Càishìchǎng li yǒu yí ge mài yú de Lǎo Huáng, shuōhuà dàizhe hěn zhòng de nánfāng kǒuyīn.", "t": {"en": "At the market there's a fish-seller called Old Huang who speaks with a strong southern accent.", "ru": "На рынке торгует рыбой старина Хуан, у него сильный южный акцент."}},
+      {"who": "text", "s": "他的鱼很新鲜，可是生意一直不太好。", "tok": ["他", "的", "鱼", "很", "新鲜，", "可是", "生意", "一直", "不", "太", "好。"], "r": "Tā de yú hěn xīnxiān, kěshì shēngyi yìzhí bú tài hǎo.", "t": {"en": "His fish is very fresh, but business has never been great.", "ru": "Рыба у него свежайшая, но торговля всегда шла так себе."}},
+      {"who": "text", "s": "有一天，他在摊前挂了一块牌子，上面写着四个大字。", "tok": ["有", "一", "天，", "他", "在", "摊", "前", "挂了", "一", "块", "牌子，", "上面", "写着", "四", "个", "大", "字。"], "r": "Yǒu yì tiān, tā zài tān qián guàle yí kuài páizi, shàngmian xiězhe sì ge dà zì.", "t": {"en": "One day he hung a sign in front of his stall with four big characters on it.", "ru": "Однажды он повесил перед прилавком табличку с четырьмя крупными иероглифами."}},
+      {"who": "text", "s": "其中一个字写错了，是一个很明显的错别字。", "tok": ["其中", "一个", "字", "写错", "了，", "是", "一个", "很", "明显", "的", "错别字。"], "r": "Qízhōng yí ge zì xiěcuò le, shì yí ge hěn míngxiǎn de cuòbiézì.", "t": {"en": "One of the characters was written wrong – a very obvious mistake.", "ru": "Один из иероглифов был написан неправильно – ошибка сразу бросалась в глаза."}},
+      {"who": "text", "s": "从那天起，每天都有人停下来告诉他：“师傅，你这个字写错了！”", "tok": ["从", "那", "天", "起，", "每天", "都", "有", "人", "停", "下来", "告诉", "他：", "“师傅，", "你", "这个", "字", "写错", "了！”"], "r": "Cóng nà tiān qǐ, měi tiān dōu yǒu rén tíng xiàlai gàosu tā: \"Shīfu, nǐ zhège zì xiěcuò le!\"", "t": {"en": "From that day on, people stopped every day to tell him: \"Hey, you've written this character wrong!\"", "ru": "С того дня каждый день кто-нибудь останавливался и говорил ему: «Хозяин, а у вас тут ошибка!»"}},
+      {"who": "text", "s": "有的人还认真地给他讲笔画和部首。", "tok": ["有", "的", "人", "还", "认真", "地", "给", "他", "讲", "笔画", "和", "部首。"], "r": "Yǒu de rén hái rènzhēn de gěi tā jiǎng bǐhuà hé bùshǒu.", "t": {"en": "Some even seriously explained the strokes and the radical to him.", "ru": "Кое-кто даже обстоятельно объяснял ему черты и ключи."}},
+      {"who": "text", "s": "老黄总是笑着说谢谢，然后问：“要不要买条鱼？”", "tok": ["老", "黄", "总是", "笑着", "说", "谢谢，", "然后", "问：", "“要", "不要", "买", "条", "鱼？”"], "r": "Lǎo Huáng zǒngshì xiàozhe shuō xièxie, ránhòu wèn: \"Yào bu yào mǎi tiáo yú?\"", "t": {"en": "Old Huang always thanked them with a smile and then asked: \"Would you like to buy a fish?\"", "ru": "Старина Хуан с улыбкой благодарил и спрашивал: «Рыбку не возьмёте?»"}},
+      {"who": "text", "s": "他们说了半天，不好意思就这样走，常常就买了一条。", "tok": ["他们", "说", "了", "半天，", "不好意思", "就", "这样", "走，", "常常", "就", "买", "了", "一", "条。"], "r": "Tāmen shuōle bàntiān, bù hǎoyìsi jiù zhèyàng zǒu, chángcháng jiù mǎile yì tiáo.", "t": {"en": "Having talked for so long, they felt awkward just leaving, and often bought one.", "ru": "Проговорив столько времени, неловко было просто уйти, и многие покупали рыбину."}},
+      {"who": "text", "s": "我问他为什么不改。他说：“一来我的普通话不好，别人不爱跟我聊天。”", "tok": ["我", "问", "他", "为什么", "不", "改。", "他", "说：", "“一来", "我", "的", "普通话", "不", "好，", "别人", "不", "爱", "跟", "我", "聊天。”"], "r": "Wǒ wèn tā wèishénme bù gǎi. Tā shuō: \"Yīlái wǒ de pǔtōnghuà bù hǎo, biérén bú ài gēn wǒ liáotiān.\"", "t": {"en": "I asked him why he didn't fix it. He said: \"For one thing, my Mandarin isn't good, so people don't like chatting with me.\"", "ru": "Я спросил, почему он не исправит. Он ответил: «Во-первых, на путунхуа я говорю плохо, со мной не очень-то хотят болтать»."}},
+      {"who": "text", "s": "“二来，改对了，谁还会停下来教我写字呢？”", "tok": ["“二来，", "改对", "了，", "谁", "还", "会", "停", "下来", "教", "我", "写字", "呢？”"], "r": "\"Èrlái, gǎiduì le, shéi hái huì tíng xiàlai jiāo wǒ xiězì ne?\"", "t": {"en": "\"And for another, if I corrected it, who would stop to teach me how to write?\"", "ru": "«А во-вторых, если исправлю, кто ж тогда остановится поучить меня писать?»"}}
+    ],
+    "questions": [
+      {"q": {"en": "What was special about Old Huang's sign?", "ru": "Что было особенного в вывеске старины Хуана?"}, "opts": {"en": ["It was very large", "It had a wrong character on purpose", "It was written in dialect"], "ru": ["Она была очень большой", "В ней нарочно была ошибка", "Она была написана на диалекте"]}, "a": 1},
+      {"q": {"en": "Why does Old Huang not correct the sign?", "ru": "Почему старина Хуан не исправляет вывеску?"}, "opts": {"en": ["He doesn't know the right character", "He has no time", "The mistake makes people stop and talk to him"], "ru": ["Он не знает, как правильно", "Ему некогда", "Из-за ошибки люди останавливаются и разговаривают с ним"]}, "a": 2}
+    ]
+  },
+  "sections": [
+    {"key": "u50s1", "words": ["yuyanxue", "yuyanxuejia", "yuxi", "yuyin", "pinyin", "shengdiao", "qingsheng", "biandiao", "erhua", "juanshe", "shengmu", "yunmu", "yudiao", "zhuyin", "cixing", "xuci", "shici", "jushi", "yongfa", "dapei", "ciyi", "ciyu", "yugan", "muyuzhe", "didao", "yuyan_huanjing", "yuyan_tiancai", "suowei", "dalu", "wuyu_2", "feijin", "waisheng", "jiujiu"], "grammar": ["suowei"]},
+    {"key": "u50s2", "words": ["fangyan", "fangyanqu", "putonghua", "guoyu", "guanhua", "kouyin", "xiangyin", "tuhua", "jiaxianghua", "dangdihua", "yueyu", "minnanhua", "kejiahua", "dongbeihua", "sichuanhua", "jingqiang", "gangqiang", "taiwanqiang", "biaozhunyin", "zi_zheng_qiang_yuan", "kouchi_qingxi", "nan_qiang_bei_diao", "ji_tong_ya_jiang", "shi_li_bu_tong_feng", "difang_tese", "xianzhi_yu", "zhengzong"], "grammar": []},
+    {"key": "u50s3", "words": ["liyu", "wangluo_yongyu", "liuxingyu", "huoxing_wen", "danmu", "zimu_ci", "suoxie", "jiancheng", "meng_cute", "gei_li", "keng_slang", "chigua", "chigua_qunzhong", "yongyuan_de_shen", "neijuan", "dagongren", "zhanan", "ma_bao", "xueba", "xuezha", "tuhao", "gaofushuai", "baifumei", "dalao", "xiaobai", "gaoda_shang"], "grammar": []},
+    {"key": "u50s4", "words": ["qiyuan", "yuanyuan", "yanbian", "ciyuan", "jieci", "wailaici", "yinyi", "yiyi_translation", "fanyi_qiang", "xinci", "zaoci", "wenyanwen", "guwen", "gudai_hanyu", "xiandai_hanyu", "baihua", "baihuawen", "ban_wen_ban_bai", "zhi_hu_zhe_ye", "jiaguwen", "xiangxingzi", "xingshengzi", "fangkuaizi", "pinyin_wenzi", "guyin", "rusheng", "shichuan", "binwei_yuyan", "yuyan_jiechu", "hunyong", "jiaza", "dai_dai_xiang_chuan"], "grammar": []},
+    {"key": "u50s5", "words": ["fantizi", "jiantizi", "jianhua", "wenzi_gaige", "guifanhua", "yue_ding_su_cheng", "bushou", "bihua", "bishun", "ziti_script", "yiti_zi", "cuobiezi", "duoyinzi", "tongyinzi", "shengpizi", "changyongzi", "pinxie", "biaodian", "duanju", "pinyin_shuru", "ti_bi_wang_zi", "yao_wen_jiao_zi", "yi_zi_qian_jin"], "grammar": []},
+    {"key": "u50s6", "words": ["shuangyu", "lao_wai", "hanghua", "heihua", "tu_tacky", "yangqi", "jiedi", "wenzou", "zhibai", "bihui", "weiwanyu", "cusu", "zanghua", "mo_leng_liang_ke", "yan_jian_yi_gai", "wen_bu_dui_ti", "yu_wu_lun_ci", "yi_zai_yan_wai", "liuxing_wenhua", "suyu", "sucheng", "dengmi", "yilai_firstly", "erlai"], "grammar": ["yilai_erlai"]}
+  ]
+}

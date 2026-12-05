@@ -1,0 +1,986 @@
+{
+  "id": "u21",
+  "level": "B1",
+  "place": "home",
+  "title": {
+    "en": "Do you remember?",
+    "ru": "А помнишь?"
+  },
+  "words": [
+    {"id": "chueok", "w": "추억", "r": "chueok", "k": "", "g": "", "t": {"en": ["fond memory", "memory"], "ru": ["воспоминание", "память"]}, "pic": ""},
+    {"id": "gieok", "w": "기억", "r": "gieok", "k": "", "g": "", "t": {"en": ["memory", "recollection"], "ru": ["память", "воспоминание"]}, "pic": ""},
+    {"id": "gieongnada", "w": "기억나다", "r": "gieongnada", "k": "", "g": "", "t": {"en": ["to remember", "to come to mind"], "ru": ["вспоминаться", "помнить"]}, "pic": ""},
+    {"id": "itda_forget", "w": "잊다", "r": "itda", "k": "", "g": "", "t": {"en": ["to forget"], "ru": ["забывать", "забыть"]}, "pic": ""},
+    {"id": "eorida", "w": "어리다", "r": "eorida", "k": "", "g": "", "t": {"en": ["to be young", "to be little"], "ru": ["быть маленьким", "юный"]}, "pic": "", "f": ["어렸을", "어릴"]},
+    {"id": "eorin_sijeol", "w": "어린 시절", "r": "eorin sijeol", "k": "", "g": "", "t": {"en": ["childhood"], "ru": ["детство"]}, "pic": ""},
+    {"id": "gohyang", "w": "고향", "r": "gohyang", "k": "", "g": "", "t": {"en": ["hometown", "home town"], "ru": ["родные места", "родной город"]}, "pic": ""},
+    {"id": "halmeoni", "w": "할머니", "r": "halmeoni", "k": "", "g": "", "t": {"en": ["grandmother", "grandma"], "ru": ["бабушка"]}, "pic": "grandmother"},
+    {"id": "harabeoji", "w": "할아버지", "r": "harabeoji", "k": "", "g": "", "t": {"en": ["grandfather", "grandpa"], "ru": ["дедушка"]}, "pic": "grandfather"},
+    {"id": "gyeongheom", "w": "경험", "r": "gyeongheom", "k": "", "g": "", "t": {"en": ["experience"], "ru": ["опыт"]}, "pic": ""},
+    {"id": "cheoeum", "w": "처음", "r": "cheoeum", "k": "", "g": "", "t": {"en": ["for the first time", "first"], "ru": ["впервые", "в первый раз"]}, "pic": ""},
+    {"id": "yennal", "w": "옛날", "r": "yennal", "k": "", "g": "", "t": {"en": ["the old days", "long ago"], "ru": ["старые времена", "давным-давно"]}, "pic": ""},
+    {"id": "aelbeom", "w": "앨범", "r": "aelbeom", "k": "", "g": "", "t": {"en": ["photo album", "album"], "ru": ["фотоальбом", "альбом"]}, "pic": "photo_album"},
+    {"id": "isahada", "w": "이사하다", "r": "isahada", "k": "", "g": "", "t": {"en": ["to move house", "to move"], "ru": ["переезжать"]}, "pic": ""},
+    {"id": "jarada", "w": "자라다", "r": "jarada", "k": "", "g": "", "t": {"en": ["to grow up"], "ru": ["расти", "вырасти"]}, "pic": ""},
+    {"id": "geuripda", "w": "그립다", "r": "geuripda", "k": "", "g": "", "t": {"en": ["to miss", "to long for"], "ru": ["скучать", "тосковать"]}, "pic": ""},
+    {"id": "haengbokhada", "w": "행복하다", "r": "haengbokhada", "k": "", "g": "", "t": {"en": ["to be happy", "happy"], "ru": ["быть счастливым", "счастливый"]}, "pic": "happy", "f": ["행복으로", "행복은", "행복을", "행복한", "행복했어요"]},
+    {"id": "teukbyeolhada", "w": "특별하다", "r": "teukbyeolhada", "k": "", "g": "", "t": {"en": ["to be special", "special"], "ru": ["особенный"]}, "pic": "", "f": ["특별한"]},
+    {"id": "noriteo", "w": "놀이터", "r": "noriteo", "k": "", "g": "", "t": {"en": ["playground"], "ru": ["детская площадка"]}, "pic": "playground"},
+    {"id": "sigol", "w": "시골", "r": "sigol", "k": "", "g": "", "t": {"en": ["the countryside", "village"], "ru": ["деревня", "сельская местность"]}, "pic": "village"},
+    {"id": "chodeunghakgyo", "w": "초등학교", "r": "chodeunghakgyo", "k": "", "g": "", "t": {"en": ["primary school", "elementary school"], "ru": ["начальная школа"]}, "pic": "school"},
+    {"id": "gyeokda", "w": "겪다", "r": "gyeokda", "k": "", "g": "", "t": {"en": ["to go through", "to experience"], "ru": ["пережить", "испытать"]}, "pic": ""},
+    {"id": "gyeongheomhada", "w": "경험하다", "r": "gyeongheomhada", "k": "", "g": "", "t": {"en": ["to experience"], "ru": ["испытать на себе", "пережить"]}, "pic": ""},
+    {"id": "tteooreuda", "w": "떠오르다", "r": "tteooreuda", "k": "", "g": "", "t": {"en": ["to come to mind", "to rise"], "ru": ["вспоминаться", "приходить на ум"]}, "pic": ""},
+    {"id": "hoesanghada", "w": "회상하다", "r": "hoesanghada", "k": "", "g": "", "t": {"en": ["to recall", "to look back on"], "ru": ["вспоминать", "оглядываться на прошлое"]}, "pic": ""},
+    {"id": "iphak", "w": "입학", "r": "iphak", "k": "", "g": "", "t": {"en": ["entering school", "admission"], "ru": ["поступление (в школу или вуз)"]}, "pic": ""},
+    {"id": "sachungi", "w": "사춘기", "r": "sachungi", "k": "", "g": "", "t": {"en": ["adolescence", "puberty"], "ru": ["переходный возраст"]}, "pic": ""},
+    {"id": "cheongsonyeon", "w": "청소년", "r": "cheongsonyeon", "k": "", "g": "", "t": {"en": ["teenager", "young people"], "ru": ["подросток", "молодёжь"]}, "pic": ""},
+    {"id": "hakchang_sijeol", "w": "학창 시절", "r": "hakchang sijeol", "k": "", "g": "", "t": {"en": ["school days"], "ru": ["школьные годы"]}, "pic": ""},
+    {"id": "jeolmeun_sijeol", "w": "젊은 시절", "r": "jeolmeun sijeol", "k": "", "g": "", "t": {"en": ["one's youth"], "ru": ["молодость", "молодые годы"]}, "pic": ""},
+    {"id": "insaeng", "w": "인생", "r": "insaeng", "k": "", "g": "", "t": {"en": ["life (one's whole life)"], "ru": ["жизнь", "судьба"]}, "pic": ""},
+    {"id": "pyeongsaeng", "w": "평생", "r": "pyeongsaeng", "k": "", "g": "", "t": {"en": ["lifetime", "all one's life"], "ru": ["вся жизнь", "всю жизнь"]}, "pic": ""},
+    {"id": "sungan", "w": "순간", "r": "sungan", "k": "", "g": "", "t": {"en": ["moment", "instant"], "ru": ["миг", "момент"]}, "pic": ""},
+    {"id": "sijeol", "w": "시절", "r": "sijeol", "k": "", "g": "", "t": {"en": ["days", "period of life"], "ru": ["пора", "времена"]}, "pic": ""},
+    {"id": "sewol", "w": "세월", "r": "sewol", "k": "", "g": "", "t": {"en": ["time", "the years"], "ru": ["годы", "время"]}, "pic": ""},
+    {"id": "heureuda", "w": "흐르다", "r": "heureuda", "k": "", "g": "", "t": {"en": ["to flow", "to pass (time)"], "ru": ["течь", "проходить (о времени)"]}, "pic": "", "f": ["흘러도"]},
+    {"id": "geudaero", "w": "그대로", "r": "geudaero", "k": "", "g": "", "t": {"en": ["as it is", "unchanged"], "ru": ["как есть", "без изменений"]}, "pic": ""},
+    {"id": "yeojeonhi", "w": "여전히", "r": "yeojeonhi", "k": "", "g": "", "t": {"en": ["still", "as before"], "ru": ["по-прежнему"]}, "pic": ""},
+    {"id": "mundeuk", "w": "문득", "r": "mundeuk", "k": "", "g": "", "t": {"en": ["suddenly (a thought)", "all of a sudden"], "ru": ["вдруг", "внезапно (о мысли)"]}, "pic": ""},
+    {"id": "geu_muryeop", "w": "그 무렵", "r": "geu muryeop", "k": "", "g": "", "t": {"en": ["around that time"], "ru": ["примерно тогда", "в ту пору"]}, "pic": ""},
+    {"id": "dongchang", "w": "동창", "r": "dongchang", "k": "", "g": "", "t": {"en": ["schoolmate", "alumnus"], "ru": ["одноклассник", "однокашник"]}, "pic": ""},
+    {"id": "sokkupchingu", "w": "소꿉친구", "r": "sokkupchingu", "k": "", "g": "", "t": {"en": ["childhood friend"], "ru": ["друг детства"]}, "pic": ""},
+    {"id": "cheotsarang", "w": "첫사랑", "r": "cheotsarang", "k": "", "g": "", "t": {"en": ["first love"], "ru": ["первая любовь"]}, "pic": ""},
+    {"id": "silpae", "w": "실패", "r": "silpae", "k": "", "g": "", "t": {"en": ["failure"], "ru": ["неудача", "провал"]}, "pic": ""},
+    {"id": "seonggong", "w": "성공", "r": "seonggong", "k": "", "g": "", "t": {"en": ["success"], "ru": ["успех"]}, "pic": ""},
+    {"id": "huhoe", "w": "후회", "r": "huhoe", "k": "", "g": "", "t": {"en": ["regret"], "ru": ["сожаление"]}, "pic": ""},
+    {"id": "ppudeutada", "w": "뿌듯하다", "r": "ppudeutada", "k": "", "g": "", "t": {"en": ["to feel proud and satisfied"], "ru": ["гордиться", "чувствовать удовлетворение"]}, "pic": ""},
+    {"id": "jarangseureopda", "w": "자랑스럽다", "r": "jarangseureopda", "k": "", "g": "", "t": {"en": ["to be proud"], "ru": ["гордиться", "быть гордым"]}, "pic": ""},
+    {"id": "geurium", "w": "그리움", "r": "geurium", "k": "", "g": "", "t": {"en": ["longing", "nostalgia"], "ru": ["тоска", "ностальгия"]}, "pic": ""},
+    {"id": "hyangsubyeong", "w": "향수병", "r": "hyangsubyeong", "k": "", "g": "", "t": {"en": ["homesickness"], "ru": ["тоска по дому"]}, "pic": ""},
+    {"id": "natseolda", "w": "낯설다", "r": "natseolda", "k": "", "g": "", "t": {"en": ["to be unfamiliar", "to be strange"], "ru": ["быть незнакомым", "быть чужим"]}, "pic": ""},
+    {"id": "iksukada", "w": "익숙하다", "r": "iksukada", "k": "", "g": "", "t": {"en": ["to be used to", "to be familiar"], "ru": ["привыкнуть", "быть знакомым"]}, "pic": ""},
+    {"id": "dongnipada", "w": "독립하다", "r": "dongnipada", "k": "", "g": "", "t": {"en": ["to become independent"], "ru": ["стать самостоятельным"]}, "pic": ""},
+    {"id": "jachwihada", "w": "자취하다", "r": "jachwihada", "k": "", "g": "", "t": {"en": ["to live on one's own"], "ru": ["жить отдельно", "жить самостоятельно"]}, "pic": ""},
+    {"id": "gundae", "w": "군대", "r": "gundae", "k": "", "g": "", "t": {"en": ["the army", "military service"], "ru": ["армия"]}, "pic": ""},
+    {"id": "jedaehada", "w": "제대하다", "r": "jedaehada", "k": "", "g": "", "t": {"en": ["to be discharged from the army"], "ru": ["демобилизоваться", "вернуться из армии"]}, "pic": ""},
+    {"id": "ilgijang", "w": "일기장", "r": "ilgijang", "k": "", "g": "", "t": {"en": ["diary (notebook)"], "ru": ["дневник"]}, "pic": "diary"},
+    {"id": "ganjikada", "w": "간직하다", "r": "ganjikada", "k": "", "g": "", "t": {"en": ["to keep", "to cherish"], "ru": ["хранить", "беречь"]}, "pic": ""},
+    {"id": "bogwanhada", "w": "보관하다", "r": "bogwanhada", "k": "", "g": "", "t": {"en": ["to store", "to keep"], "ru": ["хранить"]}, "pic": ""},
+    {"id": "doedollida", "w": "되돌리다", "r": "doedollida", "k": "", "g": "", "t": {"en": ["to turn back"], "ru": ["повернуть назад", "вернуть"]}, "pic": ""},
+    {"id": "cheoldeulda", "w": "철들다", "r": "cheoldeulda", "k": "", "g": "", "t": {"en": ["to grow up", "to mature"], "ru": ["повзрослеть", "набраться ума"]}, "pic": ""},
+    {"id": "seongjanghada", "w": "성장하다", "r": "seongjanghada", "k": "", "g": "", "t": {"en": ["to grow", "to develop"], "ru": ["расти", "развиваться"]}, "pic": ""},
+    {"id": "honnada", "w": "혼나다", "r": "honnada", "k": "", "g": "", "t": {"en": ["to get told off"], "ru": ["получить нагоняй", "получить выговор"]}, "pic": "", "f": ["혼났어요"]},
+    {"id": "chingchanbatda", "w": "칭찬받다", "r": "chingchanbatda", "k": "", "g": "", "t": {"en": ["to be praised"], "ru": ["получить похвалу"]}, "pic": ""},
+    {"id": "saengsaenghada", "w": "생생하다", "r": "saengsaenghada", "k": "", "g": "", "t": {"en": ["to be vivid"], "ru": ["быть живым и ярким (о воспоминании)"]}, "pic": ""},
+    {"id": "huimihada", "w": "희미하다", "r": "huimihada", "k": "", "g": "", "t": {"en": ["to be faint", "to be dim"], "ru": ["быть смутным", "быть туманным"]}, "pic": ""},
+    {"id": "insang", "w": "인상", "r": "insang", "k": "", "g": "", "t": {"en": ["impression"], "ru": ["впечатление"]}, "pic": ""},
+    {"id": "sojunghada", "w": "소중하다", "r": "sojunghada", "k": "", "g": "", "t": {"en": ["to be precious"], "ru": ["быть дорогим", "быть ценным"]}, "pic": ""},
+    {"id": "gyegi", "w": "계기", "r": "gyegi", "k": "", "g": "", "t": {"en": ["occasion", "turning point"], "ru": ["повод", "толчок"]}, "pic": ""},
+    {"id": "jeonhwanjeom", "w": "전환점", "r": "jeonhwanjeom", "k": "", "g": "", "t": {"en": ["turning point"], "ru": ["поворотный момент"]}, "pic": ""},
+    {"id": "gosaenghada", "w": "고생하다", "r": "gosaenghada", "k": "", "g": "", "t": {"en": ["to have a hard time"], "ru": ["мучиться", "натерпеться"]}, "pic": "", "f": ["고생했어요"]},
+    {"id": "igyeonaeda", "w": "이겨내다", "r": "igyeonaeda", "k": "", "g": "", "t": {"en": ["to get through", "to overcome"], "ru": ["выдержать", "справиться"]}, "pic": ""},
+    {"id": "dojeonhada", "w": "도전하다", "r": "dojeonhada", "k": "", "g": "", "t": {"en": ["to take on a challenge"], "ru": ["бросить себе вызов", "решиться попробовать"]}, "pic": ""},
+    {"id": "yonggi", "w": "용기", "r": "yonggi", "k": "", "g": "", "t": {"en": ["courage"], "ru": ["смелость", "мужество"]}, "pic": ""},
+    {"id": "iruda", "w": "이루다", "r": "iruda", "k": "", "g": "", "t": {"en": ["to achieve", "to fulfil"], "ru": ["осуществить", "добиться"]}, "pic": ""},
+    {"id": "uyeonhi", "w": "우연히", "r": "uyeonhi", "k": "", "g": "", "t": {"en": ["by chance"], "ru": ["случайно"]}, "pic": ""},
+    {"id": "machim", "w": "마침", "r": "machim", "k": "", "g": "", "t": {"en": ["just then", "at the right moment"], "ru": ["как раз"]}, "pic": ""},
+    {"id": "deudieo", "w": "드디어", "r": "deudieo", "k": "", "g": "", "t": {"en": ["finally", "at last"], "ru": ["наконец"]}, "pic": ""},
+    {"id": "wollae", "w": "원래", "r": "wollae", "k": "", "g": "", "t": {"en": ["originally"], "ru": ["изначально", "вообще-то"]}, "pic": ""},
+    {"id": "hanttae", "w": "한때", "r": "hanttae", "k": "", "g": "", "t": {"en": ["once", "at one time"], "ru": ["когда-то", "одно время"]}, "pic": ""},
+    {"id": "oraejeon", "w": "오래전", "r": "oraejeon", "k": "", "g": "", "t": {"en": ["long ago"], "ru": ["давно"]}, "pic": ""},
+    {"id": "eolma_jeon", "w": "얼마 전", "r": "eolma jeon", "k": "", "g": "", "t": {"en": ["not long ago"], "ru": ["недавно"]}, "pic": ""},
+    {"id": "eoneusae", "w": "어느새", "r": "eoneusae", "k": "", "g": "", "t": {"en": ["before one knows it"], "ru": ["незаметно", "сам не заметил как"]}, "pic": ""},
+    {"id": "madang", "w": "마당", "r": "madang", "k": "", "g": "", "t": {"en": ["yard", "courtyard"], "ru": ["двор"]}, "pic": "courtyard"},
+    {"id": "sonja", "w": "손자", "r": "sonja", "k": "", "g": "", "t": {"en": ["grandson"], "ru": ["внук"]}, "pic": ""},
+    {"id": "sonnyeo", "w": "손녀", "r": "sonnyeo", "k": "", "g": "", "t": {"en": ["granddaughter"], "ru": ["внучка"]}, "pic": ""},
+    {"id": "doragasida", "w": "돌아가시다", "r": "doragasida", "k": "", "g": "", "t": {"en": ["to pass away (honorific)"], "ru": ["скончаться", "уйти из жизни"]}, "pic": ""},
+    {"id": "ginyeomsajin", "w": "기념사진", "r": "ginyeomsajin", "k": "", "g": "", "t": {"en": ["souvenir photo"], "ru": ["памятное фото"]}, "pic": ""},
+    {"id": "chueogeul_ssata", "w": "추억을 쌓다", "r": "chueogeul ssata", "k": "", "g": "", "t": {"en": ["to make memories"], "ru": ["копить воспоминания", "создавать воспоминания"]}, "pic": ""},
+    {"id": "chueoge_jamgida", "w": "추억에 잠기다", "r": "chueoge jamgida", "k": "", "g": "", "t": {"en": ["to be lost in memories"], "ru": ["погрузиться в воспоминания"]}, "pic": ""},
+    {"id": "geu_sijeol", "w": "그 시절", "r": "geu sijeol", "k": "", "g": "", "t": {"en": ["those days"], "ru": ["те времена"]}, "pic": ""},
+    {"id": "yunyeongi", "w": "유년기", "r": "yunyeongi", "k": "", "g": "", "t": {"en": ["early childhood"], "ru": ["раннее детство"]}, "pic": ""},
+    {"id": "eoreuni_doeda", "w": "어른이 되다", "r": "eoreuni doeda", "k": "", "g": "", "t": {"en": ["to become an adult"], "ru": ["стать взрослым"]}, "pic": ""},
+    {"id": "gieoge_namda", "w": "기억에 남다", "r": "gieoge namda", "k": "", "g": "", "t": {"en": ["to stay in one's memory"], "ru": ["запомниться", "остаться в памяти"]}, "pic": ""},
+    {"id": "gieogeul_tteoollida", "w": "기억을 떠올리다", "r": "gieogeul tteoollida", "k": "", "g": "", "t": {"en": ["to bring back a memory"], "ru": ["вспомнить", "воскресить в памяти"]}, "pic": ""},
+    {"id": "cheoeumeuro", "w": "처음으로", "r": "cheoeumeuro", "k": "", "g": "", "t": {"en": ["for the first time ever"], "ru": ["впервые"]}, "pic": ""},
+    {"id": "itji_motada", "w": "잊지 못하다", "r": "itji motada", "k": "", "g": "", "t": {"en": ["to be unable to forget"], "ru": ["не суметь забыть"]}, "pic": ""},
+    {"id": "cheongchun", "w": "청춘", "r": "cheongchun", "k": "", "g": "", "t": {"en": ["youth", "one's springtime"], "ru": ["юность", "молодость"]}, "pic": ""},
+    {"id": "jungnyeon", "w": "중년", "r": "jungnyeon", "k": "", "g": "", "t": {"en": ["middle age"], "ru": ["средний возраст"]}, "pic": ""},
+    {"id": "nonyeon", "w": "노년", "r": "nonyeon", "k": "", "g": "", "t": {"en": ["old age"], "ru": ["старость"]}, "pic": ""},
+    {"id": "hwangap", "w": "환갑", "r": "hwangap", "k": "", "g": "", "t": {"en": ["60th birthday"], "ru": ["шестидесятилетие"]}, "pic": ""},
+    {"id": "dorikyeo_bomyeon", "w": "돌이켜 보면", "r": "dorikyeo bomyeon", "k": "", "g": "", "t": {"en": ["looking back"], "ru": ["если оглянуться назад", "оглядываясь назад"]}, "pic": ""},
+    {"id": "doesaegida", "w": "되새기다", "r": "doesaegida", "k": "", "g": "", "t": {"en": ["to reflect on", "to go over again"], "ru": ["вновь обдумывать", "перебирать в памяти"]}, "pic": ""},
+    {"id": "geuriwohada", "w": "그리워하다", "r": "geuriwohada", "k": "", "g": "", "t": {"en": ["to miss (someone)"], "ru": ["скучать", "тосковать"]}, "pic": ""},
+    {"id": "gieongnyeok", "w": "기억력", "r": "gieongnyeok", "k": "", "g": "", "t": {"en": ["memory (ability to remember)"], "ru": ["память (способность помнить)"]}, "pic": ""},
+    {"id": "yeollagi_kkeunkida", "w": "연락이 끊기다", "r": "yeollagi kkeunkida", "k": "", "g": "", "t": {"en": ["to lose touch"], "ru": ["потерять связь"]}, "pic": ""},
+    {"id": "jaehoe", "w": "재회", "r": "jaehoe", "k": "", "g": "", "t": {"en": ["reunion"], "ru": ["воссоединение", "новая встреча"]}, "pic": ""},
+    {"id": "cheot_wolgeup", "w": "첫 월급", "r": "cheot wolgeup", "k": "", "g": "", "t": {"en": ["first salary"], "ru": ["первая зарплата"]}, "pic": ""},
+    {"id": "cheot_jikjang", "w": "첫 직장", "r": "cheot jikjang", "k": "", "g": "", "t": {"en": ["first job"], "ru": ["первая работа"]}, "pic": ""},
+    {"id": "inyeon", "w": "인연", "r": "inyeon", "k": "", "g": "", "t": {"en": ["bond", "fate that brings people together"], "ru": ["судьба", "связь (между людьми)"]}, "pic": ""},
+    {"id": "ichida", "w": "잊히다", "r": "ichida", "k": "", "g": "", "t": {"en": ["to be forgotten"], "ru": ["забываться", "быть забытым"]}, "pic": ""},
+    {"id": "modeun", "w": "모든", "r": "modeun", "k": "", "g": "", "t": {"en": ["all", "every"], "ru": ["все", "весь"]}, "pic": ""},
+    {"id": "jeok", "w": "적", "r": "jeok", "k": "", "g": "", "t": {"en": ["experience (-(으)ㄴ 적이 있다/없다)"], "ru": ["опыт (-(으)ㄴ 적이 있다 – доводилось)"]}, "pic": "", "f": ["적도", "적이"]},
+    {"id": "gyeolguk", "w": "결국", "r": "gyeolguk", "k": "", "g": "", "t": {"en": ["in the end", "after all"], "ru": ["в конце концов", "в итоге"]}, "pic": ""},
+    {"id": "jeomjeom", "w": "점점", "r": "jeomjeom", "k": "", "g": "", "t": {"en": ["gradually", "more and more"], "ru": ["постепенно", "всё больше"]}, "pic": ""},
+    {"id": "daehakgyo", "w": "대학교", "r": "daehakgyo", "k": "", "g": "", "t": {"en": ["university"], "ru": ["университет"]}, "pic": "", "f": ["대학교에"]},
+    {"id": "anta", "w": "않다", "r": "anta", "k": "", "g": "", "t": {"en": ["not (-지 않다)"], "ru": ["не (-지 않다)"]}, "pic": "", "f": ["않게", "않고", "않기로", "않아서", "않아요", "않으려고", "않은데"]},
+    {"id": "taeeonada", "w": "태어나다", "r": "taeeonada", "k": "", "g": "", "t": {"en": ["to be born"], "ru": ["родиться"]}, "pic": "", "f": ["태어나서"]},
+    {"id": "naeda", "w": "내다", "r": "naeda", "k": "", "g": "", "t": {"en": ["to put out", "to pay", "to muster (courage: 용기를 내다)"], "ru": ["выпускать", "платить", "набираться (смелости: 용기를 내다)"]}, "pic": "", "f": ["내지", "낸", "낼", "낼게요", "냈어요"]},
+    {"id": "beorida", "w": "버리다", "r": "beorida", "k": "", "g": "", "t": {"en": ["to throw away", "to drop (litter)"], "ru": ["выбрасывать"]}, "pic": "", "f": ["버려도", "버려서", "버려야", "버려요", "버려진", "버렸어요", "버리지", "버린", "버릴"]},
+    {"id": "yejeon", "w": "예전", "r": "yejeon", "k": "", "g": "", "t": {"en": ["the old days", "before"], "ru": ["раньше", "прежде"]}, "pic": "", "f": ["예전에는"]}
+  ],
+  "grammar": [
+    {
+      "id": "eun_jeok_itda",
+      "title": {
+        "en": "Have you ever…?: -(으)ㄴ 적이 있어요",
+        "ru": "Бывало ли: -(으)ㄴ 적이 있어요"
+      },
+      "note": {
+        "en": "To talk about something you have (or have never) done in your life, take the past modifier -(으)ㄴ and add 적이 있어요 or 적이 없어요. After a vowel add ㄴ, after a consonant 은: 가다 → 간 적이 있어요, 먹다 → 먹은 적이 있어요. Stems in ㄹ lose it (살다 → 산 적), and 듣다 becomes 들은 적. With 한 번도 (\"not even once\") it means \"never\": 한 번도 간 적이 없어요.",
+        "ru": "Чтобы рассказать о своём опыте – что-то уже случалось или не случалось ни разу, – возьми определительную форму прошедшего -(으)ㄴ и добавь 적이 있어요 или 적이 없어요. После гласной – ㄴ, после согласной – 은: 가다 → 간 적이 있어요, 먹다 → 먹은 적이 있어요. У основ на ㄹ она выпадает (살다 → 산 적), а 듣다 превращается в 들은 적. Вместе с 한 번도 («ни разу») получается «никогда»: 한 번도 간 적이 없어요."
+      },
+      "table": [
+        [
+          "가다",
+          "간 적이 있어요"
+        ],
+        [
+          "먹다",
+          "먹은 적이 있어요"
+        ],
+        [
+          "살다",
+          "산 적이 있어요"
+        ],
+        [
+          "듣다",
+          "들은 적이 있어요"
+        ],
+        [
+          "하다",
+          "한 적이 없어요"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "저는 제주도에 간 적이 있어요.",
+          "t": {
+            "en": "I've been to Jeju Island.",
+            "ru": "Я бывал на Чеджудо."
+          }
+        },
+        {
+          "s": "김치를 만든 적이 있어요?",
+          "t": {
+            "en": "Have you ever made kimchi?",
+            "ru": "Ты когда-нибудь делал кимчхи?"
+          }
+        },
+        {
+          "s": "이 노래는 한 번도 들은 적이 없어요.",
+          "t": {
+            "en": "I've never heard this song.",
+            "ru": "Эту песню я ни разу не слышал."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "서울에 ___ 적이 있어요. (가다)",
+          "a": "간",
+          "opts": [
+            "간",
+            "가는",
+            "갈"
+          ],
+          "t": {
+            "en": "I've been to Seoul.",
+            "ru": "Я бывал в Сеуле."
+          },
+          "why": {
+            "en": "vowel stem: 가 + ㄴ 적",
+            "ru": "основа на гласную: 가 + ㄴ 적"
+          }
+        },
+        {
+          "s": "그 영화는 ___ 적이 없어요. (보다)",
+          "a": "본",
+          "opts": [
+            "본",
+            "보은",
+            "볼"
+          ],
+          "t": {
+            "en": "I've never seen that film.",
+            "ru": "Этот фильм я не видел."
+          },
+          "why": {
+            "en": "vowel stem: 보 + ㄴ 적",
+            "ru": "основа на гласную: 보 + ㄴ 적"
+          }
+        },
+        {
+          "s": "한국 음식을 ___ 적이 있어요? (먹다)",
+          "a": "먹은",
+          "opts": [
+            "먹은",
+            "먹는",
+            "먹을"
+          ],
+          "t": {
+            "en": "Have you ever eaten Korean food?",
+            "ru": "Ты когда-нибудь пробовал корейскую еду?"
+          },
+          "why": {
+            "en": "consonant stem: 먹 + 은 적",
+            "ru": "основа на согласную: 먹 + 은 적"
+          }
+        },
+        {
+          "s": "시골에서 ___ 적이 있어요. (살다)",
+          "a": "산",
+          "opts": [
+            "산",
+            "살은",
+            "사는"
+          ],
+          "t": {
+            "en": "I've lived in the countryside.",
+            "ru": "Мне доводилось жить в деревне."
+          },
+          "why": {
+            "en": "ㄹ drops: 살 → 산 적",
+            "ru": "ㄹ выпадает: 살 → 산 적"
+          }
+        },
+        {
+          "s": "이 노래는 ___ 적이 없어요. (듣다)",
+          "a": "들은",
+          "opts": [
+            "들은",
+            "듣은",
+            "든"
+          ],
+          "t": {
+            "en": "I've never heard this song.",
+            "ru": "Эту песню я не слышал."
+          },
+          "why": {
+            "en": "듣다 → 들은 (ㄷ becomes ㄹ)",
+            "ru": "듣다 → 들은 (ㄷ меняется на ㄹ)"
+          }
+        },
+        {
+          "s": "케이크를 ___ 적이 있어요. (만들다)",
+          "a": "만든",
+          "opts": [
+            "만든",
+            "만들은",
+            "만들"
+          ],
+          "t": {
+            "en": "I've made a cake before.",
+            "ru": "Я уже пёк торт."
+          },
+          "why": {
+            "en": "ㄹ drops: 만들 → 만든 적",
+            "ru": "ㄹ выпадает: 만들 → 만든 적"
+          }
+        },
+        {
+          "s": "길을 ___ 적이 있어요? (잃어버리다)",
+          "a": "잃어버린",
+          "opts": [
+            "잃어버린",
+            "잃어버리은",
+            "잃어버릴"
+          ],
+          "t": {
+            "en": "Have you ever got lost?",
+            "ru": "Ты когда-нибудь терялся?"
+          },
+          "why": {
+            "en": "vowel stem: 잃어버리 + ㄴ 적",
+            "ru": "основа на гласную: 잃어버리 + ㄴ 적"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eul_ttae",
+      "title": {
+        "en": "When…: -(으)ㄹ 때",
+        "ru": "Когда…: -(으)ㄹ 때"
+      },
+      "note": {
+        "en": "-(으)ㄹ 때 means \"when, at the time when\". Add ㄹ 때 after a vowel and 을 때 after a consonant: 가다 → 갈 때, 먹다 → 먹을 때; ㄹ stems just add 때: 살다 → 살 때. For something already finished, put the past inside: 왔을 때 – \"when I came\", 어렸을 때 – \"when I was little\". After a noun use just 때: 방학 때, 학생 때.",
+        "ru": "-(으)ㄹ 때 значит «когда, в то время как». После гласной добавляем ㄹ 때, после согласной – 을 때: 가다 → 갈 때, 먹다 → 먹을 때; основы на ㄹ получают просто 때: 살다 → 살 때. Если действие уже завершилось, внутрь ставим прошедшее: 왔을 때 – «когда я приехал», 어렸을 때 – «когда я был маленьким». После существительного – просто 때: 방학 때 («на каникулах»), 학생 때 («в студенчестве»)."
+      },
+      "table": [
+        [
+          "가다",
+          "갈 때"
+        ],
+        [
+          "먹다",
+          "먹을 때"
+        ],
+        [
+          "살다",
+          "살 때"
+        ],
+        [
+          "어리다",
+          "어렸을 때"
+        ],
+        [
+          "학생",
+          "학생 때"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "어렸을 때 할머니 집에 자주 갔어요.",
+          "t": {
+            "en": "When I was little, I often went to my grandmother's.",
+            "ru": "В детстве я часто ездил к бабушке."
+          }
+        },
+        {
+          "s": "피곤할 때 음악을 들어요.",
+          "t": {
+            "en": "When I'm tired, I listen to music.",
+            "ru": "Когда я устаю, я слушаю музыку."
+          }
+        },
+        {
+          "s": "처음 서울에 왔을 때 길을 자주 잃어버렸어요.",
+          "t": {
+            "en": "When I first came to Seoul, I often got lost.",
+            "ru": "Когда я только приехал в Сеул, я часто терялся."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "저는 ___ 때 시골에서 살았어요. (어리다)",
+          "a": "어렸을",
+          "opts": [
+            "어렸을",
+            "어려서",
+            "어린"
+          ],
+          "t": {
+            "en": "When I was little, I lived in the countryside.",
+            "ru": "В детстве я жил в деревне."
+          },
+          "why": {
+            "en": "finished past: 어렸 + 을 때",
+            "ru": "прошедшее: 어렸 + 을 때"
+          }
+        },
+        {
+          "s": "피곤___ 때 일찍 자요.",
+          "a": "할",
+          "opts": [
+            "할",
+            "한",
+            "하는"
+          ],
+          "t": {
+            "en": "When I'm tired, I go to bed early.",
+            "ru": "Когда устаю, я рано ложусь спать."
+          },
+          "why": {
+            "en": "하 + ㄹ 때 → 할 때",
+            "ru": "하 + ㄹ 때 → 할 때"
+          }
+        },
+        {
+          "s": "밥을 ___ 때 음악을 들어요. (먹다)",
+          "a": "먹을",
+          "opts": [
+            "먹을",
+            "먹는",
+            "먹은"
+          ],
+          "t": {
+            "en": "I listen to music when I eat.",
+            "ru": "Во время еды я слушаю музыку."
+          },
+          "why": {
+            "en": "consonant stem: 먹 + 을 때",
+            "ru": "основа на согласную: 먹 + 을 때"
+          }
+        },
+        {
+          "s": "서울에 ___ 때 이 사진을 찍었어요. (살다)",
+          "a": "살",
+          "opts": [
+            "살",
+            "살을",
+            "사는"
+          ],
+          "t": {
+            "en": "I took this photo when I lived in Seoul.",
+            "ru": "Эту фотографию я сделал, когда жил в Сеуле."
+          },
+          "why": {
+            "en": "ㄹ stem: just 때 → 살 때",
+            "ru": "основа на ㄹ: просто 때 → 살 때"
+          }
+        },
+        {
+          "s": "한국에 처음 ___ 때 정말 추웠어요. (오다)",
+          "a": "왔을",
+          "opts": [
+            "왔을",
+            "온",
+            "오을"
+          ],
+          "t": {
+            "en": "When I first came to Korea, it was really cold.",
+            "ru": "Когда я впервые приехал в Корею, было ужасно холодно."
+          },
+          "why": {
+            "en": "finished event: 왔 + 을 때",
+            "ru": "завершённое действие: 왔 + 을 때"
+          }
+        },
+        {
+          "s": "시간이 ___ 때 산책해요. (있다)",
+          "a": "있을",
+          "opts": [
+            "있을",
+            "있는",
+            "있어"
+          ],
+          "t": {
+            "en": "When I have time, I go for a walk.",
+            "ru": "Когда есть время, я гуляю."
+          },
+          "why": {
+            "en": "consonant stem: 있 + 을 때",
+            "ru": "основа на согласную: 있 + 을 때"
+          }
+        },
+        {
+          "s": "날씨가 ___ 때 공원에 가요. (좋다)",
+          "a": "좋을",
+          "opts": [
+            "좋을",
+            "좋은",
+            "좋는"
+          ],
+          "t": {
+            "en": "When the weather is nice, I go to the park.",
+            "ru": "В хорошую погоду я хожу в парк."
+          },
+          "why": {
+            "en": "consonant stem: 좋 + 을 때",
+            "ru": "основа на согласную: 좋 + 을 때"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "어렸을 때 저는 시골에서 할머니하고 살았어요.",
+      "tok": [],
+      "r": "Eoryeosseul ttae jeoneun sigoreseo halmeonihago sarasseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "When I was little, I lived with my grandmother in the countryside."
+        ],
+        "ru": [
+          "В детстве я жил с бабушкой в деревне."
+        ]
+      }
+    },
+    {
+      "s": "할아버지 집 앞에 작은 놀이터가 있었어요.",
+      "tok": [],
+      "r": "Harabeoji jip ape jageun noriteoga isseosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "There was a small playground in front of my grandfather's house."
+        ],
+        "ru": [
+          "Перед дедушкиным домом была маленькая детская площадка."
+        ]
+      }
+    },
+    {
+      "s": "저는 부산에서 태어나서 서울에서 자랐어요.",
+      "tok": [],
+      "r": "Jeoneun Busaneseo taeeonaseo Seoureseo jarasseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I was born in Busan and grew up in Seoul."
+        ],
+        "ru": [
+          "Я родился в Пусане, а вырос в Сеуле."
+        ]
+      }
+    },
+    {
+      "s": "초등학교 때 친구들이 아직 기억나요.",
+      "tok": [],
+      "r": "Chodeunghakgyo ttae chingudeuri ajik gieongnayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I still remember my friends from primary school.",
+          "I still remember my primary school friends."
+        ],
+        "ru": [
+          "Я до сих пор помню друзей из начальной школы."
+        ]
+      }
+    },
+    {
+      "s": "열 살 때 가족하고 서울로 이사했어요.",
+      "tok": [],
+      "r": "Yeol sal ttae gajokhago Seoullo isahaesseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "When I was ten, my family moved to Seoul.",
+          "We moved to Seoul when I was ten."
+        ],
+        "ru": [
+          "Когда мне было десять, мы всей семьёй переехали в Сеул."
+        ]
+      }
+    },
+    {
+      "s": "이 앨범에는 어린 시절 사진이 많아요.",
+      "tok": [],
+      "r": "I aelbeomeneun eorin sijeol sajini manayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "There are lots of childhood photos in this album."
+        ],
+        "ru": [
+          "В этом альбоме много детских фотографий."
+        ]
+      }
+    },
+    {
+      "s": "비행기를 처음 탔을 때 다섯 살이었어요.",
+      "tok": [],
+      "r": "Bihaenggireul cheoeum tasseul ttae daseot sarieosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I was five when I first flew.",
+          "I was five the first time I was on a plane."
+        ],
+        "ru": [
+          "Впервые я полетел на самолёте в пять лет."
+        ]
+      }
+    },
+    {
+      "s": "혼자 외국에 간 적이 있어요?",
+      "tok": [],
+      "r": "Honja oeguge gan jeogi isseoyo?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Have you ever been abroad on your own?"
+        ],
+        "ru": [
+          "Ты когда-нибудь ездил за границу один?"
+        ]
+      }
+    },
+    {
+      "s": "저는 아직 한 번도 바다에서 수영한 적이 없어요.",
+      "tok": [],
+      "r": "Jeoneun ajik han beondo badaeseo suyeonghan jeogi eopseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I've never swum in the sea yet.",
+          "I've never once swum in the sea."
+        ],
+        "ru": [
+          "Я ещё ни разу не плавал в море."
+        ]
+      }
+    },
+    {
+      "s": "고향 음식이 가끔 그리워요.",
+      "tok": [],
+      "r": "Gohyang eumsigi gakkeum geuriwoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Sometimes I miss the food from home."
+        ],
+        "ru": [
+          "Иногда я скучаю по еде из родных мест."
+        ]
+      }
+    },
+    {
+      "s": "그 여름은 저한테 정말 특별한 추억이에요.",
+      "tok": [],
+      "r": "Geu yeoreumeun jeohante jeongmal teukbyeolhan chueogieyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "That summer is a very special memory for me."
+        ],
+        "ru": [
+          "То лето для меня – особое воспоминание."
+        ]
+      }
+    },
+    {
+      "s": "옛날 일은 잘 기억이 안 나요.",
+      "tok": [],
+      "r": "Yennal ireun jal gieogi an nayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I can't really remember things from long ago."
+        ],
+        "ru": [
+          "Давние события я плохо помню."
+        ]
+      }
+    },
+    {
+      "s": "미안해요, 그 친구 이름을 잊어버렸어요.",
+      "tok": [],
+      "r": "Mianhaeyo, geu chingu ireumeul ijeobeoryeosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Sorry, I've forgotten that friend's name."
+        ],
+        "ru": [
+          "Прости, я забыл, как зовут того друга."
+        ]
+      }
+    },
+    {
+      "s": "우리는 이 집에서 행복한 추억을 많이 만들었어요.",
+      "tok": [],
+      "r": "Urineun i jibeseo haengbokhan chueogeul mani mandeureosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "We made lots of happy memories in this house."
+        ],
+        "ru": [
+          "В этом доме у нас было много счастливых минут."
+        ]
+      }
+    },
+    {
+      "s": "어렸을 때 꿈이 뭐였어요?",
+      "tok": [],
+      "r": "Eoryeosseul ttae kkumi mwoyeosseoyo?",
+      "alt": [],
+      "t": {
+        "en": [
+          "What was your dream when you were little?",
+          "What did you dream of as a child?"
+        ],
+        "ru": [
+          "О чём ты мечтал в детстве?"
+        ]
+      }
+    },
+    {
+      "s": "저는 학생 때 혼자 여행한 경험이 있어요.",
+      "tok": [],
+      "r": "Jeoneun haksaeng ttae honja yeohaenghan gyeongheomi isseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I have travelled alone, back when I was a student.",
+          "As a student I had the experience of travelling alone."
+        ],
+        "ru": [
+          "В студенчестве мне довелось путешествовать одному."
+        ]
+      }
+    },
+    {
+      "s": "시간이 있을 때 옛날 사진을 봐요.",
+      "tok": [],
+      "r": "Sigani isseul ttae yennal sajineul bwayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "When I have time, I look through old photos."
+        ],
+        "ru": [
+          "Когда есть время, я пересматриваю старые фотографии."
+        ]
+      }
+    },
+    {
+      "s": "우리가 처음 만났을 때 일곱 살이었어요.",
+      "tok": [],
+      "r": "Uriga cheoeum mannasseul ttae ilgop sarieosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "We were seven when we first met."
+        ],
+        "ru": [
+          "Когда мы познакомились, нам было по семь лет."
+        ]
+      }
+    },
+    {"s": "그 일은 아직도 생생하게 기억나요.", "tok": [], "r": "Geu ireun ajikdo saengsaenghage gieongnayo.", "alt": [], "t": {"en": ["I still remember it vividly.", "That still comes back to me vividly."], "ru": ["Я до сих пор ярко это помню.", "Это до сих пор живо у меня в памяти."]}},
+    {"s": "학창 시절에 저는 장난을 많이 쳐서 자주 혼났어요.", "tok": [], "r": "Hakchang sijeore jeoneun jangnaneul mani chyeoseo jaju honnasseoyo.", "alt": [], "t": {"en": ["In my school days I played a lot of pranks, so I often got told off."], "ru": ["В школьные годы я много шалил, и мне часто влетало."]}},
+    {"s": "처음으로 혼자 배낭여행을 갔을 때 정말 많은 것을 깨달았어요.", "tok": [], "r": "Cheoeumeuro honja baenangnyeohaengeul gasseul ttae jeongmal maneun geoseul kkaedarasseoyo.", "alt": [], "t": {"en": ["When I went backpacking alone for the first time, I realised a lot."], "ru": ["Когда я впервые поехал один в путешествие с рюкзаком, я многое понял."]}},
+    {"s": "대학교에 입학했을 때 모든 것이 낯설었어요.", "tok": [], "r": "Daehakgyoe ipakaesseul ttae modeun geosi natseoreosseoyo.", "alt": [], "t": {"en": ["When I started university, everything felt unfamiliar."], "ru": ["Когда я поступил в университет, всё казалось чужим."]}},
+    {"s": "혼자 자취하면서 많이 철들었어요.", "tok": [], "r": "Honja jachwihamyeonseo mani cheoldeureosseoyo.", "alt": [], "t": {"en": ["Living on my own, I grew up a lot."], "ru": ["Когда я стал жить один, я сильно повзрослел."]}},
+    {"s": "그 사건이 제 인생의 전환점이 되었어요.", "tok": [], "r": "Geu sageoni je insaengui jeonhwanjeomi doeeosseoyo.", "alt": [], "t": {"en": ["That event became a turning point in my life."], "ru": ["То событие стало поворотным моментом в моей жизни."]}},
+    {"s": "세월이 흘러도 고향은 그대로예요.", "tok": [], "r": "Sewori heulleodo gohyangeun geudaeroyeyo.", "alt": [], "t": {"en": ["Even though the years have passed, my hometown is unchanged."], "ru": ["Годы прошли, а родной город всё такой же."]}},
+    {"s": "옛날 사진을 보면 추억에 잠기게 돼요.", "tok": [], "r": "Yennal sajineul bomyeon chueoge jamgige dwaeyo.", "alt": [], "t": {"en": ["When I look at old photos, I get lost in memories."], "ru": ["Когда смотрю старые фотографии, погружаюсь в воспоминания."]}},
+    {"s": "어렸을 때의 기억이 점점 희미해져요.", "tok": [], "r": "Eoryeosseul ttaeui gieogi jeomjeom huimihaejyeoyo.", "alt": [], "t": {"en": ["My childhood memories are slowly fading."], "ru": ["Детские воспоминания постепенно тускнеют."]}},
+    {"s": "동창을 우연히 길에서 만났어요.", "tok": [], "r": "Dongchangeul uyeonhi gireseo mannasseoyo.", "alt": [], "t": {"en": ["I ran into an old schoolmate on the street by chance."], "ru": ["Я случайно встретил на улице одноклассника."]}},
+    {"s": "첫사랑은 평생 잊지 못할 것 같아요.", "tok": [], "r": "Cheotsarangeun pyeongsaeng itji motal geot gatayo.", "alt": [], "t": {"en": ["I don't think I'll ever forget my first love."], "ru": ["Кажется, первую любовь я не забуду никогда."]}},
+    {"s": "그때 용기를 내지 못한 것이 아직도 아쉬워요.", "tok": [], "r": "Geuttae yonggireul naeji motan geosi ajikdo aswiwoyo.", "alt": [], "t": {"en": ["I still regret not finding the courage back then."], "ru": ["Мне до сих пор жаль, что тогда я не решился."]}},
+    {"s": "힘든 시절을 이겨내고 결국 꿈을 이루었어요.", "tok": [], "r": "Himdeun sijeoreul igyeonaego gyeolguk kkumeul irueosseoyo.", "alt": [], "t": {"en": ["I got through hard times and finally made my dream come true."], "ru": ["Я пережил трудные времена и в итоге осуществил мечту."]}},
+    {"s": "외국에서 사는 동안 향수병 때문에 고생했어요.", "tok": [], "r": "Oegugeseo saneun dongan hyangsubyeong ttaemune gosaenghaesseoyo.", "alt": [], "t": {"en": ["While I lived abroad, I suffered from homesickness."], "ru": ["Пока я жил за границей, я мучился от тоски по дому."]}},
+    {"s": "할머니는 제가 군대에 있을 때 돌아가셨어요.", "tok": [], "r": "Halmeonineun jega gundaee isseul ttae doragasyeosseoyo.", "alt": [], "t": {"en": ["My grandmother passed away while I was in the army."], "ru": ["Бабушка умерла, когда я был в армии."]}},
+    {"s": "일기장을 버리지 않고 아직도 간직하고 있어요.", "tok": [], "r": "Ilgijangeul beoriji anko ajikdo ganjikago isseoyo.", "alt": [], "t": {"en": ["I didn't throw my diaries away", "I still keep them."], "ru": ["Я не выбросил дневники и до сих пор их храню."]}},
+    {"s": "가족과 함께 여행하면서 좋은 추억을 많이 쌓았어요.", "tok": [], "r": "Gajokgwa hamkke yeohaenghamyeonseo joeun chueogeul mani ssaasseoyo.", "alt": [], "t": {"en": ["We made lots of good memories travelling as a family."], "ru": ["Путешествуя всей семьёй, мы накопили много хороших воспоминаний."]}},
+    {"s": "시간을 되돌릴 수 있다면 다시 학생이 되고 싶어요.", "tok": [], "r": "Siganeul doedollil su itdamyeon dasi haksaengi doego sipeoyo.", "alt": [], "t": {"en": ["If I could turn back time, I'd like to be a student again."], "ru": ["Если бы можно было повернуть время вспять, я снова стал бы студентом."]}},
+    {"s": "처음 실패했을 때는 힘들었지만 그 경험이 소중해요.", "tok": [], "r": "Cheoeum silpaehaesseul ttaeneun himdeureotjiman geu gyeongheomi sojunghaeyo.", "alt": [], "t": {"en": ["My first failure was hard, but that experience is precious to me."], "ru": ["Первая неудача далась тяжело, но этот опыт мне дорог."]}},
+    {"s": "어느새 아이들이 다 커서 어른이 되었어요.", "tok": [], "r": "Eoneusae aideuri da keoseo eoreuni doeeosseoyo.", "alt": [], "t": {"en": ["Before I knew it, the children had grown up and become adults."], "ru": ["Не успел оглянуться, как дети выросли и стали взрослыми."]}},
+    {"s": "그 여행은 제 기억에 가장 오래 남을 거예요.", "tok": [], "r": "Geu yeohaengeun je gieoge gajang orae nameul geoyeyo.", "alt": [], "t": {"en": ["That trip will stay in my memory the longest."], "ru": ["Эта поездка запомнится мне надолго.", "Эта поездка останется в памяти дольше всего."]}},
+    {"s": "예전에는 이 골목에서 친구들과 늦게까지 놀았어요.", "tok": [], "r": "Yejeoneneun i golmogeseo chingudeulgwa neutgekkaji norasseoyo.", "alt": [], "t": {"en": ["In the old days I played in this alley with friends until late."], "ru": ["Раньше мы с друзьями играли в этом переулке допоздна."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Old photos",
+      "ru": "Старые фотографии"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "서연 씨, 이 앨범은 뭐예요?",
+        "tok": [],
+        "r": "Seoyeon ssi, i aelbeomeun mwoyeyo?",
+        "t": {
+          "en": "Seoyeon, what's this album?",
+          "ru": "Сонён, а что это за альбом?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "제 어린 시절 사진이에요. 같이 볼까요?",
+        "tok": [],
+        "r": "Je eorin sijeol sajinieyo. Gachi bolkkayo?",
+        "t": {
+          "en": "These are my childhood photos. Shall we look at them together?",
+          "ru": "Это мои детские фотографии. Посмотрим вместе?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "좋아요! 이 아이가 서연 씨예요?",
+        "tok": [],
+        "r": "Joayo! I aiga Seoyeon ssiyeyo?",
+        "t": {
+          "en": "Sure! Is this little girl you?",
+          "ru": "Давай! Эта девочка – ты?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "네, 다섯 살 때예요. 그때 시골에서 할머니하고 살았어요.",
+        "tok": [],
+        "r": "Ne, daseot sal ttaeyeyo. Geuttae sigoreseo halmeonihago sarasseoyo.",
+        "t": {
+          "en": "Yes, I'm five there. Back then I lived with my grandmother in the countryside.",
+          "ru": "Да, тут мне пять. Тогда я жила с бабушкой в деревне."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "와, 집 앞에 강이 있어요!",
+        "tok": [],
+        "r": "Wa, jip ape gangi isseoyo!",
+        "t": {
+          "en": "Wow, there's a river in front of the house!",
+          "ru": "Ого, прямо перед домом река!"
+        }
+      },
+      {
+        "who": "local",
+        "s": "네, 여름에 그 강에서 자주 수영했어요. 정말 행복했어요.",
+        "tok": [],
+        "r": "Ne, yeoreume geu gangeseo jaju suyeonghaesseoyo. Jeongmal haengbokhaesseoyo.",
+        "t": {
+          "en": "Yes, in summer I often swam in that river. I was really happy.",
+          "ru": "Да, летом я часто купалась в этой реке. Я была очень счастлива."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "저는 강에서 수영한 적이 없어요. 시골에서 산 적도 없어요.",
+        "tok": [],
+        "r": "Jeoneun gangeseo suyeonghan jeogi eopseoyo. Sigoreseo san jeokdo eopseoyo.",
+        "t": {
+          "en": "I've never swum in a river. I've never lived in the countryside either.",
+          "ru": "А я ни разу не купался в реке. И в деревне никогда не жил."
+        }
+      },
+      {
+        "who": "local",
+        "s": "정말요? 그럼 어렸을 때 어디에서 자랐어요?",
+        "tok": [],
+        "r": "Jeongmallyo? Geureom eoryeosseul ttae eodieseo jarasseoyo?",
+        "t": {
+          "en": "Really? So where did you grow up?",
+          "ru": "Правда? А где ты рос?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "서울에서 자랐어요. 집 앞 놀이터에서 친구들하고 매일 놀았어요.",
+        "tok": [],
+        "r": "Seoureseo jarasseoyo. Jip ap noriteoeseo chingudeulhago maeil norasseoyo.",
+        "t": {
+          "en": "I grew up in Seoul. I played with friends at the playground by our house every day.",
+          "ru": "Я вырос в Сеуле. Каждый день играл с друзьями на площадке у дома."
+        }
+      },
+      {
+        "who": "local",
+        "s": "할머니가 아직 그 집에 사세요. 다음 달에 같이 갈까요?",
+        "tok": [],
+        "r": "Halmeoniga ajik geu jibe saseyo. Daeum dare gachi galkkayo?",
+        "t": {
+          "en": "My grandmother still lives in that house. Shall we go there together next month?",
+          "ru": "Бабушка до сих пор живёт в том доме. Хочешь, съездим туда вместе в следующем месяце?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "정말요? 좋아요! 그 강에서 꼭 수영하고 싶어요.",
+        "tok": [],
+        "r": "Jeongmallyo? Joayo! Geu gangeseo kkok suyeonghago sipeoyo.",
+        "t": {
+          "en": "Really? Great! I'd love to swim in that river.",
+          "ru": "Правда? Здорово! Очень хочу искупаться в той реке."
+        }
+      },
+      {
+        "who": "local",
+        "s": "할머니도 손님을 정말 좋아하세요.",
+        "tok": [],
+        "r": "Halmeonido sonnimeul jeongmal joahaseyo.",
+        "t": {
+          "en": "My grandmother loves having guests, too.",
+          "ru": "А бабушка очень любит гостей."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Where did Seoyeon live as a child?",
+          "ru": "Где Сонён жила в детстве?"
+        },
+        "opts": {
+          "en": [
+            "in the countryside with her grandmother",
+            "in Seoul",
+            "in Busan"
+          ],
+          "ru": [
+            "в деревне с бабушкой",
+            "в Сеуле",
+            "в Пусане"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What has the pet never done?",
+          "ru": "Чего питомец никогда не делал?"
+        },
+        "opts": {
+          "en": [
+            "swum in a river",
+            "played at a playground",
+            "looked at old photos"
+          ],
+          "ru": [
+            "не купался в реке",
+            "не играл на площадке",
+            "не смотрел старые фото"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What do they decide to do?",
+          "ru": "Что они решают?"
+        },
+        "opts": {
+          "en": [
+            "visit the grandmother next month",
+            "move to the countryside",
+            "make a new album"
+          ],
+          "ru": [
+            "съездить к бабушке в следующем месяце",
+            "переехать в деревню",
+            "сделать новый альбом"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "The photo at the playground", "ru": "Фотография на детской площадке"},
+    "names": ["현우", "현우가", "현우는"],
+    "lines": [
+      {"who": "text", "s": "지난 주말에 현우는 오랜만에 시골에 있는 할머니 집에 갔어요.", "tok": [], "r": "Jinan jumare Hyeonuneun oraenmane sigore inneun halmeoni jibe gasseoyo.", "t": {"en": "Last weekend Hyunwoo went to his grandmother's house in the countryside for the first time in ages.", "ru": "В прошлые выходные Хёну впервые за долгое время поехал к бабушке в деревню."}},
+      {"who": "text", "s": "현우는 그 집에서 태어나서 초등학교에 입학할 때까지 자랐어요.", "tok": [], "r": "Hyeonuneun geu jibeseo taeeonaseo chodeunghakgyoe ipakal ttaekkaji jarasseoyo.", "t": {"en": "Hyunwoo was born in that house and grew up there until he started primary school.", "ru": "Он родился в этом доме и жил там, пока не пошёл в школу."}},
+      {"who": "text", "s": "마당도, 마당의 큰 나무도 여전히 그대로였어요.", "tok": [], "r": "Madangdo, madangui keun namudo yeojeonhi geudaeroyeosseoyo.", "t": {"en": "The yard and the big tree in it were still just the same.", "ru": "Двор и большое дерево во дворе остались точно такими же."}},
+      {"who": "text", "s": "저녁에 현우는 방에서 옛날 앨범을 우연히 찾았어요.", "tok": [], "r": "Jeonyeoge Hyeonuneun bangeseo yennal aelbeomeul uyeonhi chajasseoyo.", "t": {"en": "In the evening Hyunwoo happened to find an old photo album in his room.", "ru": "Вечером Хёну случайно нашёл в комнате старый альбом."}},
+      {"who": "text", "s": "앨범에는 놀이터에서 찍은 사진이 한 장 있었어요. 남자아이와 여자아이가 같이 그네를 타고 있었어요.", "tok": [], "r": "Aelbeomeneun noriteoeseo jjigeun sajini han jang isseosseoyo. Namjaaiwa yeojaaiga gachi geunereul tago isseosseoyo.", "t": {"en": "In it was a photo taken at a playground. A little boy and a little girl were on the swings together.", "ru": "В нём была фотография с детской площадки: мальчик и девочка вместе качаются на качелях."}},
+      {"who": "text", "s": "“할머니, 이 남자아이가 저예요? 이 여자아이는 누구예요? 전혀 기억이 안 나요.”", "tok": [], "r": "“Halmeoni, i namjaaiga jeoyeyo? I yeojaaineun nuguyeyo? Jeonhyeo gieogi an nayo.”", "t": {"en": "“Grandma, is this boy me? Who's this girl? I don't remember at all.”", "ru": "«Бабушка, это я? А что за девочка? Совсем не помню»."}},
+      {"who": "text", "s": "할머니가 말씀하셨어요. “그건 현우가 아니에요. 아빠가 어렸을 때 사진이에요.”", "tok": [], "r": "Halmeoniga malsseumhasyeosseoyo. “Geugeon Hyeonuga anieyo. Appaga eoryeosseul ttae sajinieyo.”", "t": {"en": "Grandma said: “That's not you. It's a photo of your dad when he was little.”", "ru": "Бабушка отвечает: «Это не ты. Это твой папа в детстве»."}},
+      {"who": "text", "s": "“그리고 이 여자아이는 현우 엄마예요. 두 사람은 소꿉친구였어요.”", "tok": [], "r": "“Geurigo i yeojaaineun Hyeonu eommayeyo. Du sarameun sokkupchinguyeosseoyo.”", "t": {"en": "“And this girl is your mum. They were childhood friends.”", "ru": "«А девочка – твоя мама. Они дружили с самого детства»."}},
+      {"who": "text", "s": "결국 엄마의 첫사랑은… 아빠였어요!", "tok": [], "r": "Gyeolguk eommaui cheotsarangeun… appayeosseoyo!", "t": {"en": "So Mum's first love was… Dad!", "ru": "Выходит, мамина первая любовь – это папа!"}},
+      {"who": "text", "s": "그날 밤 현우는 문득 부모님이 보고 싶어서 전화했어요.", "tok": [], "r": "Geunal bam Hyeonuneun mundeuk bumonimi bogo sipeoseo jeonhwahaesseoyo.", "t": {"en": "That night Hyunwoo suddenly missed his parents and called them.", "ru": "В тот вечер Хёну вдруг захотелось услышать родителей, и он им позвонил."}},
+      {"who": "text", "s": "“엄마, 아빠! 놀이터 사진 봤어요!”", "tok": [], "r": "“Eomma, appa! Noriteo sajin bwasseoyo!”", "t": {"en": "“Mum, Dad! I've seen the playground photo!”", "ru": "«Мам, пап! Я видел фотографию с площадки!»"}}
+    ],
+    "questions": [
+      {"q": {"en": "Where does Hyunwoo's grandmother live?", "ru": "Где живёт бабушка Хёну?"}, "opts": {"en": ["In the countryside", "In Seoul", "By the sea"], "ru": ["В деревне", "В Сеуле", "У моря"]}, "a": 0},
+      {"q": {"en": "Who is the boy in the photo?", "ru": "Кто этот мальчик на фото?"}, "opts": {"en": ["Hyunwoo", "Hyunwoo's dad", "Hyunwoo's grandfather"], "ru": ["Сам Хёну", "Папа Хёну", "Дедушка Хёну"]}, "a": 1},
+      {"q": {"en": "What does Hyunwoo find out?", "ru": "Что узнаёт Хёну?"}, "opts": {"en": ["He has a sister", "His grandmother was a teacher", "His parents were childhood friends"], "ru": ["У него есть сестра", "Бабушка была учительницей", "Его родители дружили с детства"]}, "a": 2}
+    ]
+  },
+  "sections": [
+    {"key": "u21s1", "words": ["eorida", "eorin_sijeol", "yunyeongi", "gohyang", "sigol", "madang", "noriteo", "chodeunghakgyo", "iphak", "hakchang_sijeol", "sachungi", "cheongsonyeon", "jarada", "honnada", "chingchanbatda", "cheoldeulda", "seongjanghada", "eoreuni_doeda", "sijeol", "geu_sijeol", "ilgijang", "modeun", "jeok", "gyeolguk", "jeomjeom", "daehakgyo", "anta", "taeeonada", "naeda", "beorida", "yejeon"], "grammar": ["eul_ttae"]},
+    {"key": "u21s2", "words": ["gieok", "chueok", "gieongnada", "itda_forget", "ichida", "itji_motada", "gieongnyeok", "tteooreuda", "gieogeul_tteoollida", "gieoge_namda", "hoesanghada", "chueoge_jamgida", "chueogeul_ssata", "geuripda", "geurium", "hyangsubyeong", "saengsaenghada", "huimihada", "insang", "mundeuk", "aelbeom", "ginyeomsajin", "ganjikada", "bogwanhada", "sojunghada"], "grammar": []},
+    {"key": "u21s3", "words": ["gyeongheom", "gyeongheomhada", "cheoeum", "cheoeumeuro", "isahada", "dongnipada", "jachwihada", "natseolda", "iksukada", "gundae", "jedaehada", "cheot_jikjang", "cheot_wolgeup", "gyegi", "jeonhwanjeom", "gyeokda", "gosaenghada", "igyeonaeda", "dojeonhada", "yonggi", "iruda", "silpae", "seonggong", "huhoe", "ppudeutada", "jarangseureopda"], "grammar": ["eun_jeok_itda"]},
+    {"key": "u21s4", "words": ["yennal", "oraejeon", "eolma_jeon", "hanttae", "wollae", "geu_muryeop", "eoneusae", "sewol", "heureuda", "geudaero", "yeojeonhi", "insaeng", "pyeongsaeng", "sungan", "cheongchun", "jeolmeun_sijeol", "jungnyeon", "nonyeon", "hwangap", "teukbyeolhada", "haengbokhada", "dorikyeo_bomyeon", "doesaegida", "doedollida"], "grammar": []},
+    {"key": "u21s5", "words": ["halmeoni", "harabeoji", "sonja", "sonnyeo", "doragasida", "dongchang", "sokkupchingu", "cheotsarang", "yeollagi_kkeunkida", "geuriwohada", "uyeonhi", "machim", "deudieo", "jaehoe", "inyeon"], "grammar": []}
+  ]
+}

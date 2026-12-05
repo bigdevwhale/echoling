@@ -1,0 +1,882 @@
+{
+  "id": "u11",
+  "level": "A2",
+  "place": "shop",
+  "title": {
+    "en": "Shopping for clothes",
+    "ru": "Покупаем одежду"
+  },
+  "words": [
+    {"id": "chima", "w": "치마", "r": "chima", "k": "", "g": "", "t": {"en": ["skirt"], "ru": ["юбка"]}, "pic": "skirt"},
+    {"id": "wonpiseu", "w": "원피스", "r": "wonpiseu", "k": "", "g": "", "t": {"en": ["dress"], "ru": ["платье"]}, "pic": "dress"},
+    {"id": "yangmal", "w": "양말", "r": "yangmal", "k": "", "g": "", "t": {"en": ["socks"], "ru": ["носки"]}, "pic": "socks"},
+    {"id": "gabang", "w": "가방", "r": "gabang", "k": "", "g": "", "t": {"en": ["bag"], "ru": ["сумка"]}, "pic": "bag"},
+    {"id": "janggap", "w": "장갑", "r": "janggap", "k": "", "g": "", "t": {"en": ["gloves"], "ru": ["перчатки"]}, "pic": "gloves"},
+    {"id": "mokdori", "w": "목도리", "r": "mokdori", "k": "", "g": "", "t": {"en": ["scarf"], "ru": ["шарф"]}, "pic": "scarf"},
+    {"id": "baekhwajeom", "w": "백화점", "r": "baekhwajeom", "k": "", "g": "", "t": {"en": ["department store"], "ru": ["универмаг", "торговый центр"]}, "pic": "shopping_centre"},
+    {"id": "taruisil", "w": "탈의실", "r": "taruisil", "k": "", "g": "", "t": {"en": ["fitting room", "changing room"], "ru": ["примерочная"]}, "pic": "fitting_room"},
+    {"id": "saijeu", "w": "사이즈", "r": "saijeu", "k": "", "g": "", "t": {"en": ["size"], "ru": ["размер"]}, "pic": ""},
+    {"id": "harin", "w": "할인", "r": "harin", "k": "", "g": "", "t": {"en": ["discount", "sale"], "ru": ["скидка", "распродажа"]}, "pic": "sale_tag"},
+    {"id": "kadeu", "w": "카드", "r": "kadeu", "k": "", "g": "", "t": {"en": ["card", "bank card"], "ru": ["карта", "карточка"]}, "pic": "bank_card"},
+    {"id": "hyeongeum", "w": "현금", "r": "hyeongeum", "k": "", "g": "", "t": {"en": ["cash"], "ru": ["наличные"]}, "pic": "money"},
+    {"id": "noransaek", "w": "노란색", "r": "noransaek", "k": "", "g": "", "t": {"en": ["yellow"], "ru": ["жёлтый", "жёлтый цвет"]}, "pic": "yellow"},
+    {"id": "yeppeuda", "w": "예쁘다", "r": "yeppeuda", "k": "", "g": "", "t": {"en": ["to be pretty", "pretty"], "ru": ["красивый", "быть красивым"]}, "pic": "", "f": ["예뻐서요", "예뻐요", "예쁜"]},
+    {"id": "jjalda", "w": "짧다", "r": "jjalda", "k": "", "g": "", "t": {"en": ["to be short", "short"], "ru": ["короткий", "быть коротким"]}, "pic": ""},
+    {"id": "gilda", "w": "길다", "r": "gilda", "k": "", "g": "", "t": {"en": ["to be long", "long"], "ru": ["длинный", "быть длинным"]}, "pic": "", "f": ["긴"]},
+    {"id": "sinda", "w": "신다", "r": "sinda", "k": "", "g": "", "t": {"en": ["to put on (shoes, socks)", "to wear (shoes)"], "ru": ["обувать", "надевать (обувь, носки)"]}, "pic": "to_wear"},
+    {"id": "eoullida", "w": "어울리다", "r": "eoullida", "k": "", "g": "", "t": {"en": ["to suit", "to look good on"], "ru": ["идти (кому-то)", "подходить"]}, "pic": "", "f": ["어울려요"]},
+    {"id": "jeil", "w": "제일", "r": "jeil", "k": "", "g": "", "t": {"en": ["the most", "best"], "ru": ["самый", "больше всего"]}, "pic": ""},
+    {"id": "tisyeocheu", "w": "티셔츠", "r": "tisyeocheu", "k": "", "g": "", "t": {"en": ["T-shirt"], "ru": ["футболка"]}, "pic": "t_shirt"},
+    {"id": "cheongbaji", "w": "청바지", "r": "cheongbaji", "k": "", "g": "", "t": {"en": ["jeans"], "ru": ["джинсы"]}, "pic": "jeans"},
+    {"id": "seuweteo", "w": "스웨터", "r": "seuweteo", "k": "", "g": "", "t": {"en": ["sweater", "jumper"], "ru": ["свитер"]}, "pic": "jumper"},
+    {"id": "jaekit", "w": "재킷", "r": "jaekit", "k": "", "g": "", "t": {"en": ["jacket"], "ru": ["куртка", "пиджак"]}, "pic": "coat"},
+    {"id": "beullauseu", "w": "블라우스", "r": "beullauseu", "k": "", "g": "", "t": {"en": ["blouse"], "ru": ["блузка"]}, "pic": "blouse"},
+    {"id": "undonghwa", "w": "운동화", "r": "undonghwa", "k": "", "g": "", "t": {"en": ["trainers", "sneakers"], "ru": ["кроссовки"]}, "pic": "trainers"},
+    {"id": "gudu", "w": "구두", "r": "gudu", "k": "", "g": "", "t": {"en": ["shoes", "dress shoes"], "ru": ["туфли"]}, "pic": "shoes"},
+    {"id": "bucheu", "w": "부츠", "r": "bucheu", "k": "", "g": "", "t": {"en": ["boots"], "ru": ["сапоги", "ботинки"]}, "pic": "boots"},
+    {"id": "saendeul", "w": "샌들", "r": "saendeul", "k": "", "g": "", "t": {"en": ["sandals"], "ru": ["сандалии", "босоножки"]}, "pic": "sandals"},
+    {"id": "belteu", "w": "벨트", "r": "belteu", "k": "", "g": "", "t": {"en": ["belt"], "ru": ["ремень", "пояс"]}, "pic": "belt"},
+    {"id": "nektai", "w": "넥타이", "r": "nektai", "k": "", "g": "", "t": {"en": ["tie"], "ru": ["галстук"]}, "pic": "tie"},
+    {"id": "angyeong", "w": "안경", "r": "angyeong", "k": "", "g": "", "t": {"en": ["glasses"], "ru": ["очки"]}, "pic": "glasses"},
+    {"id": "banji", "w": "반지", "r": "banji", "k": "", "g": "", "t": {"en": ["ring"], "ru": ["кольцо"]}, "pic": "ring"},
+    {"id": "mokgeori", "w": "목걸이", "r": "mokgeori", "k": "", "g": "", "t": {"en": ["necklace"], "ru": ["ожерелье", "цепочка"]}, "pic": "necklace"},
+    {"id": "gwigeori", "w": "귀걸이", "r": "gwigeori", "k": "", "g": "", "t": {"en": ["earrings", "earring"], "ru": ["серьги", "серёжки"]}, "pic": "earrings"},
+    {"id": "sogot", "w": "속옷", "r": "sogot", "k": "", "g": "", "t": {"en": ["underwear"], "ru": ["нижнее бельё"]}, "pic": "underwear"},
+    {"id": "jamot", "w": "잠옷", "r": "jamot", "k": "", "g": "", "t": {"en": ["pyjamas", "pajamas"], "ru": ["пижама"]}, "pic": "pyjamas"},
+    {"id": "choroksaek", "w": "초록색", "r": "choroksaek", "k": "", "g": "", "t": {"en": ["green"], "ru": ["зелёный"]}, "pic": ""},
+    {"id": "hoesaek", "w": "회색", "r": "hoesaek", "k": "", "g": "", "t": {"en": ["grey", "gray"], "ru": ["серый"]}, "pic": "grey"},
+    {"id": "galsaek", "w": "갈색", "r": "galsaek", "k": "", "g": "", "t": {"en": ["brown"], "ru": ["коричневый"]}, "pic": "brown"},
+    {"id": "bunhongsaek", "w": "분홍색", "r": "bunhongsaek", "k": "", "g": "", "t": {"en": ["pink"], "ru": ["розовый"]}, "pic": "pink"},
+    {"id": "borasaek", "w": "보라색", "r": "borasaek", "k": "", "g": "", "t": {"en": ["purple"], "ru": ["фиолетовый"]}, "pic": "purple"},
+    {"id": "saekkkal", "w": "색깔", "r": "saekkkal", "k": "", "g": "", "t": {"en": ["colour", "color"], "ru": ["цвет"]}, "pic": ""},
+    {"id": "jeomwon", "w": "점원", "r": "jeomwon", "k": "", "g": "", "t": {"en": ["shop assistant", "clerk"], "ru": ["продавец", "продавщица"]}, "pic": "shop_assistant"},
+    {"id": "gage", "w": "가게", "r": "gage", "k": "", "g": "", "t": {"en": ["shop", "store"], "ru": ["магазин", "лавка"]}, "pic": "shop"},
+    {"id": "otgage", "w": "옷가게", "r": "otgage", "k": "", "g": "", "t": {"en": ["clothes shop"], "ru": ["магазин одежды"]}, "pic": ""},
+    {"id": "gagyeok", "w": "가격", "r": "gagyeok", "k": "", "g": "", "t": {"en": ["price"], "ru": ["цена"]}, "pic": ""},
+    {"id": "seil", "w": "세일", "r": "seil", "k": "", "g": "", "t": {"en": ["sale"], "ru": ["распродажа"]}, "pic": "sale_tag"},
+    {"id": "gyesandae", "w": "계산대", "r": "gyesandae", "k": "", "g": "", "t": {"en": ["checkout", "till"], "ru": ["касса"]}, "pic": "cashier"},
+    {"id": "syopinghada", "w": "쇼핑하다", "r": "syopinghada", "k": "", "g": "", "t": {"en": ["to go shopping", "to shop"], "ru": ["ходить по магазинам", "делать покупки"]}, "pic": ""},
+    {"id": "goreuda", "w": "고르다", "r": "goreuda", "k": "", "g": "", "t": {"en": ["to choose", "to pick"], "ru": ["выбирать"]}, "pic": "", "f": ["골라"]},
+    {"id": "ibeo_boda", "w": "입어 보다", "r": "ibeo boda", "k": "", "g": "", "t": {"en": ["to try on"], "ru": ["примерять", "примерить"]}, "pic": "try_on"},
+    {"id": "beotda", "w": "벗다", "r": "beotda", "k": "", "g": "", "t": {"en": ["to take off"], "ru": ["снимать"]}, "pic": "take_off_coat"},
+    {"id": "kkida", "w": "끼다", "r": "kkida", "k": "", "g": "", "t": {"en": ["to wear (gloves, a ring)", "to be tight"], "ru": ["надевать (перчатки, кольцо)", "жать"]}, "pic": "to_wear"},
+    {"id": "heolleonghada", "w": "헐렁하다", "r": "heolleonghada", "k": "", "g": "", "t": {"en": ["to be loose", "baggy"], "ru": ["быть свободным", "мешковатый"]}, "pic": ""},
+    {"id": "dukkeopda", "w": "두껍다", "r": "dukkeopda", "k": "", "g": "", "t": {"en": ["to be thick"], "ru": ["толстый", "плотный"]}, "pic": "", "f": ["두꺼워요"]},
+    {"id": "yalda", "w": "얇다", "r": "yalda", "k": "", "g": "", "t": {"en": ["to be thin"], "ru": ["тонкий"]}, "pic": ""},
+    {"id": "pyeonhada", "w": "편하다", "r": "pyeonhada", "k": "", "g": "", "t": {"en": ["to be comfortable"], "ru": ["удобный"]}, "pic": "", "f": ["편히"]},
+    {"id": "sae", "w": "새", "r": "sae", "k": "", "g": "", "t": {"en": ["new"], "ru": ["новый"]}, "pic": ""},
+    {"id": "maeume_deulda", "w": "마음에 들다", "r": "maeume deulda", "k": "", "g": "", "t": {"en": ["to like", "to be to one's liking"], "ru": ["нравиться"]}, "pic": "", "f": ["드는", "드는데"]},
+    {"id": "yuhaeng", "w": "유행", "r": "yuhaeng", "k": "", "g": "", "t": {"en": ["fashion", "trend"], "ru": ["мода"]}, "pic": ""},
+    {"id": "julmuni", "w": "줄무늬", "r": "julmuni", "k": "", "g": "", "t": {"en": ["stripes"], "ru": ["полоска", "полоски"]}, "pic": "stripes"},
+    {"id": "gajuk", "w": "가죽", "r": "gajuk", "k": "", "g": "", "t": {"en": ["leather"], "ru": ["кожа"]}, "pic": "leather"},
+    {"id": "kkakka_juseyo", "w": "깎아 주세요", "r": "kkakka juseyo", "k": "", "g": "", "t": {"en": ["please give me a discount", "can you make it cheaper?"], "ru": ["сделайте скидку", "уступите, пожалуйста"]}, "pic": ""},
+    {"id": "pojanghada", "w": "포장하다", "r": "pojanghada", "k": "", "g": "", "t": {"en": ["to wrap", "to pack"], "ru": ["упаковывать", "заворачивать"]}, "pic": "wrap"},
+    {"id": "bongtu", "w": "봉투", "r": "bongtu", "k": "", "g": "", "t": {"en": ["bag", "envelope"], "ru": ["пакет", "конверт"]}, "pic": "bag"},
+    {"id": "geoul", "w": "거울", "r": "geoul", "k": "", "g": "", "t": {"en": ["mirror"], "ru": ["зеркало"]}, "pic": "mirror"},
+    {"id": "eotteon", "w": "어떤", "r": "eotteon", "k": "", "g": "", "t": {"en": ["what kind of", "which"], "ru": ["какой"]}, "pic": ""},
+    {"id": "biseuthada", "w": "비슷하다", "r": "biseuthada", "k": "", "g": "", "t": {"en": ["to be similar"], "ru": ["похожий"]}, "pic": ""},
+    {"id": "yojeum", "w": "요즘", "r": "yojeum", "k": "", "g": "", "t": {"en": ["these days", "lately"], "ru": ["сейчас", "в последнее время"]}, "pic": ""},
+    {"id": "apeuda", "w": "아프다", "r": "apeuda", "k": "", "g": "", "t": {"en": ["to hurt", "to be ill", "sick"], "ru": ["болеть", "быть больным"]}, "pic": "", "f": ["아파서", "아파요", "아팠던", "아팠어요", "아팠지만"]},
+    {"id": "jeongmal", "w": "정말", "r": "jeongmal", "k": "", "g": "", "t": {"en": ["really", "truly"], "ru": ["правда", "очень", "действительно"]}, "pic": ""},
+    {"id": "dareun", "w": "다른", "r": "dareun", "k": "", "g": "", "t": {"en": ["other", "different"], "ru": ["другой"]}, "pic": ""},
+    {"id": "bal", "w": "발", "r": "bal", "k": "", "g": "", "t": {"en": ["foot"], "ru": ["нога (ступня)", "ступня"]}, "pic": "foot", "f": ["발이"]},
+    {"id": "jogeum", "w": "조금", "r": "jogeum", "k": "", "g": "", "t": {"en": ["a little", "a bit"], "ru": ["немного", "чуть-чуть"]}, "pic": "", "f": ["조금만"]},
+    {"id": "seonmul", "w": "선물", "r": "seonmul", "k": "", "g": "", "t": {"en": ["present", "gift"], "ru": ["подарок"]}, "pic": "gift", "f": ["선물이에요"]},
+    {"id": "piryohada", "w": "필요하다", "r": "piryohada", "k": "", "g": "", "t": {"en": ["to need", "to be necessary"], "ru": ["нужный", "быть нужным"]}, "pic": "", "f": ["필요", "필요가", "필요하세요", "필요한", "필요해요"]},
+    {"id": "chatda", "w": "찾다", "r": "chatda", "k": "", "g": "", "t": {"en": ["to look for", "to find"], "ru": ["искать", "найти"]}, "pic": "", "f": ["찾으세요"]}
+  ],
+  "grammar": [
+    {
+      "id": "go_and",
+      "title": {
+        "en": "And: -고",
+        "ru": "Соединяем «и»: -고"
+      },
+      "note": {
+        "en": "To join two actions or two descriptions, add 고 to the verb stem (the dictionary form without 다): 싸다 → 싸고, 입다 → 입고. Only the last verb takes the ending 요 and the tense. 이 치마는 싸고 예뻐요 means \"This skirt is cheap and pretty.\"",
+        "ru": "Чтобы соединить два действия или два признака, добавьте 고 к основе глагола (словарная форма без 다): 싸다 → 싸고, 입다 → 입고. Окончание 요 и время ставятся только у последнего глагола. 이 치마는 싸고 예뻐요 – «Эта юбка дешёвая и красивая»."
+      },
+      "table": [
+        [
+          "싸다",
+          "싸고"
+        ],
+        [
+          "예쁘다",
+          "예쁘고"
+        ],
+        [
+          "길다",
+          "길고"
+        ],
+        [
+          "입다",
+          "입고"
+        ],
+        [
+          "신다",
+          "신고"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "이 치마는 싸고 예뻐요.",
+          "t": {
+            "en": "This skirt is cheap and pretty.",
+            "ru": "Эта юбка дешёвая и красивая."
+          }
+        },
+        {
+          "s": "저는 바지를 입고 동생은 원피스를 입어요.",
+          "t": {
+            "en": "I'm wearing trousers and my sister is wearing a dress.",
+            "ru": "Я в брюках, а сестрёнка в платье."
+          }
+        },
+        {
+          "s": "이 가방은 크고 좋아요.",
+          "t": {
+            "en": "This bag is big and nice.",
+            "ru": "Эта сумка большая и хорошая."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "이 원피스는 ___ 예뻐요. (싸다)",
+          "a": "싸고",
+          "opts": [
+            "싸고",
+            "싸요",
+            "싸다"
+          ],
+          "t": {
+            "en": "This dress is cheap and pretty.",
+            "ru": "Это платье дешёвое и красивое."
+          },
+          "why": {
+            "en": "stem 싸 + 고 → 싸고",
+            "ru": "основа 싸 + 고 → 싸고"
+          }
+        },
+        {
+          "s": "목도리가 ___ 좋아요. (길다)",
+          "a": "길고",
+          "opts": [
+            "길고",
+            "길어고",
+            "길어요"
+          ],
+          "t": {
+            "en": "The scarf is long and nice.",
+            "ru": "Шарф длинный и хороший."
+          },
+          "why": {
+            "en": "stem 길 + 고 → 길고",
+            "ru": "основа 길 + 고 → 길고"
+          }
+        },
+        {
+          "s": "신발이 ___ 비싸요. (작다)",
+          "a": "작고",
+          "opts": [
+            "작고",
+            "작아고",
+            "작아요"
+          ],
+          "t": {
+            "en": "The shoes are small and expensive.",
+            "ru": "Ботинки маленькие и дорогие."
+          },
+          "why": {
+            "en": "stem 작 + 고 → 작고",
+            "ru": "основа 작 + 고 → 작고"
+          }
+        },
+        {
+          "s": "셔츠를 ___ 모자를 써요. (입다)",
+          "a": "입고",
+          "opts": [
+            "입고",
+            "입어고",
+            "입어요"
+          ],
+          "t": {
+            "en": "I put on a shirt and a hat.",
+            "ru": "Я надеваю рубашку и шапку."
+          },
+          "why": {
+            "en": "only the last verb takes 요: 입고",
+            "ru": "요 только у последнего глагола: 입고"
+          }
+        },
+        {
+          "s": "이 가방은 ___ 싸요. (크다)",
+          "a": "크고",
+          "opts": [
+            "크고",
+            "커고",
+            "커요"
+          ],
+          "t": {
+            "en": "This bag is big and cheap.",
+            "ru": "Эта сумка большая и дешёвая."
+          },
+          "why": {
+            "en": "고 goes on the stem: 크 + 고",
+            "ru": "고 крепится к основе: 크 + 고"
+          }
+        },
+        {
+          "s": "양말을 ___ 신발을 신어요. (신다)",
+          "a": "신고",
+          "opts": [
+            "신고",
+            "신어고",
+            "신다고"
+          ],
+          "t": {
+            "en": "I put on socks and then shoes.",
+            "ru": "Я надеваю носки, потом ботинки."
+          },
+          "why": {
+            "en": "stem 신 + 고 → 신고",
+            "ru": "основа 신 + 고 → 신고"
+          }
+        },
+        {
+          "s": "치마가 ___ 예뻐요. (짧다)",
+          "a": "짧고",
+          "opts": [
+            "짧고",
+            "짧아고",
+            "짧아요"
+          ],
+          "t": {
+            "en": "The skirt is short and pretty.",
+            "ru": "Юбка короткая и красивая."
+          },
+          "why": {
+            "en": "stem 짧 + 고 → 짧고",
+            "ru": "основа 짧 + 고 → 짧고"
+          }
+        }
+      ]
+    },
+    {
+      "id": "boda_deo",
+      "title": {
+        "en": "Comparing: 보다 더, 제일",
+        "ru": "Сравнение: 보다 더, 제일"
+      },
+      "note": {
+        "en": "To say \"more … than\", put 보다 right after the thing you compare with and 더 (\"more\") before the adjective: 바지가 치마보다 더 비싸요 – \"The trousers are more expensive than the skirt.\" The order of the two nouns can change; 보다 always marks the one that has less. For \"the most\" use 제일: 이 가방이 제일 예뻐요.",
+        "ru": "Чтобы сказать «больше, чем…», поставьте 보다 сразу после того, с чем сравниваете, а 더 («больше, более») – перед прилагательным: 바지가 치마보다 더 비싸요 – «Брюки дороже юбки». Порядок существительных может меняться, но 보다 всегда стоит у того, чего «меньше». «Самый» – это 제일: 이 가방이 제일 예뻐요 – «Эта сумка самая красивая»."
+      },
+      "table": [
+        [
+          "A보다 더 …",
+          "more … than A"
+        ],
+        [
+          "제일 …",
+          "the most …"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "이 코트가 저 코트보다 더 비싸요.",
+          "t": {
+            "en": "This coat is more expensive than that one.",
+            "ru": "Это пальто дороже того."
+          }
+        },
+        {
+          "s": "현금보다 카드가 더 좋아요.",
+          "t": {
+            "en": "I prefer a card to cash.",
+            "ru": "Мне удобнее картой, чем наличными."
+          }
+        },
+        {
+          "s": "이 가방이 제일 예뻐요.",
+          "t": {
+            "en": "This bag is the prettiest.",
+            "ru": "Эта сумка самая красивая."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "바지가 치마___ 더 비싸요.",
+          "a": "보다",
+          "opts": [
+            "보다",
+            "하고",
+            "에서"
+          ],
+          "t": {
+            "en": "The trousers are more expensive than the skirt.",
+            "ru": "Брюки дороже юбки."
+          },
+          "why": {
+            "en": "than → 보다",
+            "ru": "«чем» → 보다"
+          }
+        },
+        {
+          "s": "이 신발이 ___ 예뻐요. (the most)",
+          "a": "제일",
+          "opts": [
+            "제일",
+            "보다",
+            "너무"
+          ],
+          "t": {
+            "en": "These shoes are the prettiest.",
+            "ru": "Эти туфли самые красивые."
+          },
+          "why": {
+            "en": "the most → 제일",
+            "ru": "самый → 제일"
+          }
+        },
+        {
+          "s": "저는 커피___ 차가 더 좋아요.",
+          "a": "보다",
+          "opts": [
+            "보다",
+            "를",
+            "에"
+          ],
+          "t": {
+            "en": "I like tea more than coffee.",
+            "ru": "Чай я люблю больше, чем кофе."
+          },
+          "why": {
+            "en": "보다 goes after the thing that is liked less",
+            "ru": "보다 стоит после того, что нравится меньше"
+          }
+        },
+        {
+          "s": "이 원피스가 저 원피스보다 ___ 길어요.",
+          "a": "더",
+          "opts": [
+            "더",
+            "제일",
+            "너무"
+          ],
+          "t": {
+            "en": "This dress is longer than that one.",
+            "ru": "Это платье длиннее того."
+          },
+          "why": {
+            "en": "보다 … 더 = more … than",
+            "ru": "보다 … 더 = более… чем"
+          }
+        },
+        {
+          "s": "백화점이 시장보다 더 ___. (비싸다)",
+          "a": "비싸요",
+          "opts": [
+            "비싸요",
+            "비싸고",
+            "비싸다요"
+          ],
+          "t": {
+            "en": "The department store is more expensive than the market.",
+            "ru": "В универмаге дороже, чем на рынке."
+          },
+          "why": {
+            "en": "the sentence ends: 비싸요",
+            "ru": "предложение заканчивается: 비싸요"
+          }
+        },
+        {
+          "s": "빨간색 목도리가 ___ 좋아요. (the best)",
+          "a": "제일",
+          "opts": [
+            "제일",
+            "더",
+            "보다"
+          ],
+          "t": {
+            "en": "I like the red scarf best.",
+            "ru": "Красный шарф мне нравится больше всех."
+          },
+          "why": {
+            "en": "the best → 제일",
+            "ru": "больше всего → 제일"
+          }
+        },
+        {
+          "s": "동생이 저보다 더 ___. (크다)",
+          "a": "커요",
+          "opts": [
+            "커요",
+            "크요",
+            "크고"
+          ],
+          "t": {
+            "en": "My younger brother is taller than me.",
+            "ru": "Младший брат выше меня."
+          },
+          "why": {
+            "en": "크다 → 커요",
+            "ru": "크다 → 커요"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "이 원피스 입어도 돼요?",
+      "tok": [],
+      "r": "I wonpiseu ibeodo dwaeyo?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Can I try on this dress?",
+          "May I try this dress on?"
+        ],
+        "ru": [
+          "Можно примерить это платье?"
+        ]
+      }
+    },
+    {
+      "s": "탈의실이 어디에 있어요?",
+      "tok": [],
+      "r": "Taruisiri eodie isseoyo?",
+      "alt": [
+        "탈의실은 어디에 있어요?"
+      ],
+      "t": {
+        "en": [
+          "Where is the fitting room?"
+        ],
+        "ru": [
+          "Где примерочная?"
+        ]
+      }
+    },
+    {
+      "s": "이 치마는 너무 짧아요.",
+      "tok": [],
+      "r": "I chimaneun neomu jjalbayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This skirt is too short."
+        ],
+        "ru": [
+          "Эта юбка слишком короткая."
+        ]
+      }
+    },
+    {
+      "s": "이 바지 다른 사이즈 있어요?",
+      "tok": [],
+      "r": "I baji dareun saijeu isseoyo?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Do you have these trousers in another size?"
+        ],
+        "ru": [
+          "У вас есть эти брюки другого размера?"
+        ]
+      }
+    },
+    {
+      "s": "노란색 원피스가 너무 예뻐요.",
+      "tok": [],
+      "r": "Noransaek wonpiseuga neomu yeppeoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The yellow dress is so pretty."
+        ],
+        "ru": [
+          "Жёлтое платье такое красивое!"
+        ]
+      }
+    },
+    {
+      "s": "이 목도리는 길고 싸요.",
+      "tok": [],
+      "r": "I mokdorineun gilgo ssayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This scarf is long and cheap."
+        ],
+        "ru": [
+          "Этот шарф длинный и недорогой."
+        ]
+      }
+    },
+    {
+      "s": "저는 바지를 입고 동생은 치마를 입어요.",
+      "tok": [],
+      "r": "Jeoneun bajireul ipgo dongsaengeun chimareul ibeoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I wear trousers and my sister wears a skirt."
+        ],
+        "ru": [
+          "Я ношу брюки, а сестрёнка – юбку."
+        ]
+      }
+    },
+    {
+      "s": "이 가방이 저 가방보다 더 비싸요.",
+      "tok": [],
+      "r": "I gabangi jeo gabangboda deo bissayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This bag is more expensive than that one."
+        ],
+        "ru": [
+          "Эта сумка дороже той."
+        ]
+      }
+    },
+    {
+      "s": "백화점보다 시장이 더 싸요.",
+      "tok": [],
+      "r": "Baekhwajeomboda sijangi deo ssayo.",
+      "alt": [
+        "시장이 백화점보다 더 싸요."
+      ],
+      "t": {
+        "en": [
+          "The market is cheaper than the department store."
+        ],
+        "ru": [
+          "На рынке дешевле, чем в универмаге."
+        ]
+      }
+    },
+    {
+      "s": "이 모자가 제일 예뻐요.",
+      "tok": [],
+      "r": "I mojaga jeil yeppeoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This hat is the prettiest."
+        ],
+        "ru": [
+          "Эта шапка самая красивая."
+        ]
+      }
+    },
+    {
+      "s": "그 코트가 정말 잘 어울려요.",
+      "tok": [],
+      "r": "Geu koteuga jeongmal jal eoullyeoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "That coat really suits you."
+        ],
+        "ru": [
+          "Это пальто вам очень идёт."
+        ]
+      }
+    },
+    {
+      "s": "장갑하고 양말을 사고 싶어요.",
+      "tok": [],
+      "r": "Janggaphago yangmareul sago sipeoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I want to buy gloves and socks."
+        ],
+        "ru": [
+          "Я хочу купить перчатки и носки."
+        ]
+      }
+    },
+    {
+      "s": "지금 할인 있어요?",
+      "tok": [],
+      "r": "Jigeum harin isseoyo?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Is there a sale on now?",
+          "Are there any discounts now?"
+        ],
+        "ru": [
+          "Сейчас есть скидки?"
+        ]
+      }
+    },
+    {
+      "s": "카드로 해도 돼요?",
+      "tok": [],
+      "r": "Kadeuro haedo dwaeyo?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Can I pay by card?"
+        ],
+        "ru": [
+          "Можно картой?"
+        ]
+      }
+    },
+    {
+      "s": "현금이 없어요. 카드 돼요?",
+      "tok": [],
+      "r": "Hyeongeumi eopseoyo. Kadeu dwaeyo?",
+      "alt": [],
+      "t": {
+        "en": [
+          "I don't have cash. Do you take cards?"
+        ],
+        "ru": [
+          "У меня нет наличных. Картой можно?"
+        ]
+      }
+    },
+    {
+      "s": "양말을 신고 신발을 신어요.",
+      "tok": [],
+      "r": "Yangmareul singo sinbareul sineoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I put on my socks and then my shoes."
+        ],
+        "ru": [
+          "Я надеваю носки, а потом обувь."
+        ]
+      }
+    },
+    {
+      "s": "어제 백화점에서 목도리를 샀어요.",
+      "tok": [],
+      "r": "Eoje baekhwajeomeseo mokdorireul sasseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I bought a scarf at the department store yesterday."
+        ],
+        "ru": [
+          "Вчера я купил шарф в универмаге.",
+          "Вчера я купила шарф в универмаге."
+        ]
+      }
+    },
+    {"s": "이 티셔츠는 얼마예요?", "tok": [], "r": "I tisyeocheuneun eolmayeyo?", "alt": [], "t": {"en": ["How much is this T-shirt?"], "ru": ["Сколько стоит эта футболка?"]}},
+    {"s": "청바지를 입어 보고 싶어요.", "tok": [], "r": "Cheongbajireul ibeo bogo sipeoyo.", "alt": [], "t": {"en": ["I'd like to try on the jeans.", "I want to try the jeans on."], "ru": ["Я хочу примерить джинсы."]}},
+    {"s": "이 운동화는 가볍고 편해요.", "tok": [], "r": "I undonghwaneun gabyeopgo pyeonhaeyo.", "alt": [], "t": {"en": ["These trainers are light and comfortable."], "ru": ["Эти кроссовки лёгкие и удобные."]}},
+    {"s": "빨간색보다 회색이 더 어울려요.", "tok": [], "r": "Ppalgansaekboda hoesaegi deo eoullyeoyo.", "alt": [], "t": {"en": ["Grey suits you better than red."], "ru": ["Серый идёт тебе больше, чем красный.", "Серый вам идёт больше красного."]}},
+    {"s": "어떤 색깔을 좋아하세요?", "tok": [], "r": "Eotteon saekkkareul joahaseyo?", "alt": [], "t": {"en": ["What colour do you like?"], "ru": ["Какой цвет вам нравится?"]}},
+    {"s": "이 스웨터는 너무 두꺼워요.", "tok": [], "r": "I seuweteoneun neomu dukkeowoyo.", "alt": [], "t": {"en": ["This sweater is too thick."], "ru": ["Этот свитер слишком толстый."]}},
+    {"s": "이 바지는 좀 헐렁해요.", "tok": [], "r": "I bajineun jom heolleonghaeyo.", "alt": [], "t": {"en": ["These trousers are a bit loose."], "ru": ["Эти брюки немного великоваты.", "Эти брюки немного свободные."]}},
+    {"s": "구두가 작아서 발이 아파요.", "tok": [], "r": "Guduga jagaseo bari apayo.", "alt": [], "t": {"en": ["The shoes are small, so my feet hurt."], "ru": ["Туфли маленькие, и у меня болят ноги."]}},
+    {"s": "저 가게는 오늘 세일해요.", "tok": [], "r": "Jeo gageneun oneul seilhaeyo.", "alt": [], "t": {"en": ["That shop has a sale today."], "ru": ["В том магазине сегодня распродажа."]}},
+    {"s": "조금만 깎아 주세요.", "tok": [], "r": "Jogeumman kkakka juseyo.", "alt": [], "t": {"en": ["Could you give me a small discount?"], "ru": ["Сделайте, пожалуйста, небольшую скидку."]}},
+    {"s": "이 재킷이 마음에 들어요.", "tok": [], "r": "I jaekisi maeume deureoyo.", "alt": [], "t": {"en": ["I like this jacket."], "ru": ["Мне нравится эта куртка."]}},
+    {"s": "선물이에요. 포장해 주세요.", "tok": [], "r": "Seonmurieyo. Pojanghae juseyo.", "alt": [], "t": {"en": ["It's a present. Please wrap it."], "ru": ["Это подарок. Упакуйте, пожалуйста."]}},
+    {"s": "봉투 필요하세요?", "tok": [], "r": "Bongtu piryohaseyo?", "alt": [], "t": {"en": ["Do you need a bag?"], "ru": ["Вам нужен пакет?", "Пакет нужен?"]}},
+    {"s": "계산대는 저쪽에 있어요.", "tok": [], "r": "Gyesandaeneun jeojjoge isseoyo.", "alt": [], "t": {"en": ["The checkout is over there."], "ru": ["Касса вон там."]}},
+    {"s": "주말에 친구하고 쇼핑했어요.", "tok": [], "r": "Jumare chinguhago syopinghaesseoyo.", "alt": [], "t": {"en": ["I went shopping with a friend at the weekend."], "ru": ["В выходные я ходил по магазинам с другом.", "На выходных я ходила по магазинам с подругой."]}},
+    {"s": "요즘 줄무늬 셔츠가 유행이에요.", "tok": [], "r": "Yojeum julmuni syeocheuga yuhaengieyo.", "alt": [], "t": {"en": ["Striped shirts are in fashion these days."], "ru": ["Сейчас в моде рубашки в полоску."]}},
+    {"s": "거울 좀 봐도 돼요?", "tok": [], "r": "Geoul jom bwado dwaeyo?", "alt": [], "t": {"en": ["May I look in the mirror?"], "ru": ["Можно посмотреть в зеркало?"]}},
+    {"s": "이 가방은 가죽이라서 비싸요.", "tok": [], "r": "I gabangeun gajugiraseo bissayo.", "alt": [], "t": {"en": ["This bag is leather, so it's expensive."], "ru": ["Эта сумка кожаная, поэтому дорогая."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "In the fitting room",
+      "ru": "В примерочной"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "어서 오세요! 뭐 찾으세요?",
+        "tok": [],
+        "r": "Eoseo oseyo! Mwo chajeuseyo?",
+        "t": {
+          "en": "Welcome! What are you looking for?",
+          "ru": "Здравствуйте! Что ищете?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "원피스를 사고 싶어요.",
+        "tok": [],
+        "r": "Wonpiseureul sago sipeoyo.",
+        "t": {
+          "en": "I'd like to buy a dress.",
+          "ru": "Я хочу купить платье."
+        }
+      },
+      {
+        "who": "local",
+        "s": "이 노란색 원피스 어때요? 지금 할인해요.",
+        "tok": [],
+        "r": "I noransaek wonpiseu eottaeyo? Jigeum harinhaeyo.",
+        "t": {
+          "en": "How about this yellow dress? It's on sale now.",
+          "ru": "Как вам это жёлтое платье? Сейчас на него скидка."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "예뻐요! 입어도 돼요?",
+        "tok": [],
+        "r": "Yeppeoyo! Ibeodo dwaeyo?",
+        "t": {
+          "en": "It's pretty! Can I try it on?",
+          "ru": "Красивое! Можно примерить?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "네, 탈의실은 저기 있어요.",
+        "tok": [],
+        "r": "Ne, taruisireun jeogi isseoyo.",
+        "t": {
+          "en": "Sure, the fitting room is over there.",
+          "ru": "Конечно, примерочная вон там."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "음… 너무 짧아요. 파란색 원피스가 더 길어요?",
+        "tok": [],
+        "r": "Eum… neomu jjalbayo. Paransaek wonpiseuga deo gireoyo?",
+        "t": {
+          "en": "Hmm… it's too short. Is the blue dress longer?",
+          "ru": "Хм… слишком короткое. А синее платье длиннее?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "네, 파란색이 더 길고 정말 잘 어울려요.",
+        "tok": [],
+        "r": "Ne, paransaegi deo gilgo jeongmal jal eoullyeoyo.",
+        "t": {
+          "en": "Yes, the blue one is longer and it really suits you.",
+          "ru": "Да, синее длиннее, и оно вам очень идёт."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "좋아요, 파란색 주세요. 카드 돼요?",
+        "tok": [],
+        "r": "Joayo, paransaek juseyo. Kadeu dwaeyo?",
+        "t": {
+          "en": "Great, I'll take the blue one. Do you take cards?",
+          "ru": "Отлично, давайте синее. Картой можно?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "네, 돼요. 감사합니다!",
+        "tok": [],
+        "r": "Ne, dwaeyo. Gamsahamnida!",
+        "t": {
+          "en": "Yes, of course. Thank you!",
+          "ru": "Да, конечно. Спасибо!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Which dress does the pet buy?",
+          "ru": "Какое платье покупает питомец?"
+        },
+        "opts": {
+          "en": [
+            "the blue one",
+            "the yellow one",
+            "neither"
+          ],
+          "ru": [
+            "синее",
+            "жёлтое",
+            "никакое"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What was wrong with the yellow dress?",
+          "ru": "Что не так с жёлтым платьем?"
+        },
+        "opts": {
+          "en": [
+            "it was too short",
+            "it was too expensive",
+            "it was too big"
+          ],
+          "ru": [
+            "оно слишком короткое",
+            "оно слишком дорогое",
+            "оно велико"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "How does the pet pay?",
+          "ru": "Как питомец платит?"
+        },
+        "opts": {
+          "en": [
+            "by card",
+            "in cash",
+            "he doesn't pay"
+          ],
+          "ru": [
+            "картой",
+            "наличными",
+            "никак не платит"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "The same scarf", "ru": "Одинаковые шарфы"},
+    "names": ["민수", "민수는"],
+    "lines": [
+      {"who": "text", "s": "민수는 백화점에서 엄마 선물을 찾아요.", "tok": [], "r": "Minsuneun baekhwajeomeseo eomma seonmureul chajayo.", "t": {"en": "Minsu is looking for a present for his mum at the department store.", "ru": "Минсу ищет в универмаге подарок маме."}},
+      {"who": "text", "s": "점원: “어떤 선물을 찾아요?”", "tok": [], "r": "Jeomwon: “Eotteon seonmureul chajayo?”", "t": {"en": "The shop assistant: “What kind of present are you looking for?”", "ru": "Продавщица: «Какой подарок ищете?»"}},
+      {"who": "text", "s": "“요즘 날씨가 추워요. 엄마 목도리가 필요해요.”", "tok": [], "r": "“Yojeum nalssiga chuwoyo. Eomma mokdoriga piryohaeyo.”", "t": {"en": "“It's cold these days. Mum needs a scarf.”", "ru": "«Сейчас холодно. Маме нужен шарф»."}},
+      {"who": "text", "s": "“이 회색 목도리는 짧고 싸요. 이 분홍색 목도리는 길고 예뻐요.”", "tok": [], "r": "“I hoesaek mokdorineun jjalgo ssayo. I bunhongsaek mokdorineun gilgo yeppeoyo.”", "t": {"en": "“This grey scarf is short and cheap. This pink one is long and pretty.”", "ru": "«Этот серый шарф короткий и недорогой. А этот розовый – длинный и красивый»."}},
+      {"who": "text", "s": "분홍색 목도리가 회색 목도리보다 더 예뻐요. 그리고 이 가게에서 제일 비싸요.", "tok": [], "r": "Bunhongsaek mokdoriga hoesaek mokdoriboda deo yeppeoyo. Geurigo i gageeseo jeil bissayo.", "t": {"en": "The pink scarf is prettier than the grey one. And it's the most expensive in the shop.", "ru": "Розовый красивее серого. И дороже всего в магазине."}},
+      {"who": "text", "s": "민수는 분홍색 목도리가 마음에 들어요. 세일이에요! 할인도 돼요.", "tok": [], "r": "Minsuneun bunhongsaek mokdoriga maeume deureoyo. Seirieyo! Harindo dwaeyo.", "t": {"en": "Minsu likes the pink scarf. There's a sale! He gets a discount too.", "ru": "Минсу нравится розовый. А тут распродажа – ещё и скидка!"}},
+      {"who": "text", "s": "계산대 앞에 누가 있어요? 엄마예요!", "tok": [], "r": "Gyesandae ape nuga isseoyo? Eommayeyo!", "t": {"en": "Who's at the checkout? Mum!", "ru": "А кто это у кассы? Мама!"}},
+      {"who": "text", "s": "엄마도 분홍색 목도리를 사요! 똑같은 목도리예요.", "tok": [], "r": "Eommado bunhongsaek mokdorireul sayo! Ttokgateun mokdoriyeyo.", "t": {"en": "Mum is buying a pink scarf too! The very same scarf.", "ru": "Мама тоже покупает розовый шарф! Точно такой же."}},
+      {"who": "text", "s": "“어, 민수! 이거 민수 선물이에요!”", "tok": [], "r": "“Eo, Minsu! Igeo Minsu seonmurieyo!”", "t": {"en": "“Oh, Minsu! This is a present for you!”", "ru": "«Ой, Минсу! А это тебе подарок!»"}},
+      {"who": "text", "s": "엄마와 민수는 똑같은 목도리를 해요.", "tok": [], "r": "Eommawa Minsuneun ttokgateun mokdorireul haeyo.", "t": {"en": "Mum and Minsu put on the same scarves.", "ru": "Мама и Минсу надевают одинаковые шарфы."}},
+      {"who": "text", "s": "점원: “정말 잘 어울려요! 엄마하고 아들이 똑같아요!”", "tok": [], "r": "Jeomwon: “Jeongmal jal eoullyeoyo! Eommahago adeuri ttokgatayo!”", "t": {"en": "The shop assistant: “They really suit you! Mother and son look the same!”", "ru": "Продавщица: «Вам очень идёт! Мама и сын – одно лицо!»"}}
+    ],
+    "questions": [
+      {"q": {"en": "Why does Mum need a scarf?", "ru": "Зачем маме шарф?"}, "opts": {"en": ["She lost hers", "It's her birthday", "It's cold these days"], "ru": ["Она потеряла свой", "У неё день рождения", "Сейчас холодно"]}, "a": 2},
+      {"q": {"en": "Which scarf is the most expensive?", "ru": "Какой шарф самый дорогой?"}, "opts": {"en": ["The pink one", "The grey one", "They cost the same"], "ru": ["Розовый", "Серый", "Они стоят одинаково"]}, "a": 0},
+      {"q": {"en": "What is Mum buying?", "ru": "Что покупает мама?"}, "opts": {"en": ["Grey gloves", "The same pink scarf for Minsu", "A bag"], "ru": ["Серые перчатки", "Такой же розовый шарф для Минсу", "Сумку"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u11s1", "words": ["otgage", "gage", "baekhwajeom", "jeomwon", "syopinghada", "goreuda", "saijeu", "tisyeocheu", "cheongbaji", "chima", "wonpiseu", "beullauseu", "seuweteo", "jaekit", "sogot", "jamot", "apeuda", "jeongmal", "dareun", "bal", "chatda"], "grammar": ["go_and"]},
+    {"key": "u11s2", "words": ["taruisil", "ibeo_boda", "beotda", "geoul", "eoullida", "jjalda", "gilda", "heolleonghada", "pyeonhada", "maeume_deulda", "sinda", "yangmal", "undonghwa", "gudu", "bucheu", "saendeul", "kkida", "janggap", "banji"], "grammar": []},
+    {"key": "u11s3", "words": ["eotteon", "saekkkal", "noransaek", "choroksaek", "hoesaek", "galsaek", "bunhongsaek", "borasaek", "yeppeuda", "sae", "yuhaeng", "yojeum", "julmuni", "gajuk", "dukkeopda", "yalda", "biseuthada", "jeil"], "grammar": ["boda_deo"]},
+    {"key": "u11s4", "words": ["gyesandae", "gagyeok", "harin", "seil", "kkakka_juseyo", "kadeu", "hyeongeum", "pojanghada", "bongtu", "gabang", "belteu", "nektai", "mokdori", "angyeong", "mokgeori", "gwigeori", "jogeum", "seonmul", "piryohada"], "grammar": []}
+  ]
+}

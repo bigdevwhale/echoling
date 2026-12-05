@@ -1,0 +1,901 @@
+{
+  "id": "u33",
+  "level": "B2",
+  "place": "museum",
+  "title": {
+    "en": "Science and technology"
+  },
+  "words": [
+    {"id": "nauka", "w": "наука", "r": "nauka", "k": "", "g": "f", "t": {"en": ["science"]}, "pic": ""},
+    {"id": "issledovat", "w": "исследовать", "r": "issledovat", "k": "", "g": "", "t": {"en": ["to research", "to study", "to explore"]}, "pic": ""},
+    {"id": "otkrytie", "w": "открытие", "r": "otkrytie", "k": "", "g": "n", "t": {"en": ["discovery"]}, "pic": ""},
+    {"id": "izobretenie", "w": "изобретение", "r": "izobretenie", "k": "", "g": "n", "t": {"en": ["invention"]}, "pic": ""},
+    {"id": "izobresti", "w": "изобрести", "r": "izobresti", "k": "", "g": "", "t": {"en": ["to invent"]}, "pic": "", "f": ["изобрёл"]},
+    {"id": "eksperiment", "w": "эксперимент", "r": "eksperiment", "k": "", "g": "m", "t": {"en": ["experiment"]}, "pic": ""},
+    {"id": "teoriya", "w": "теория", "r": "teoriya", "k": "", "g": "f", "t": {"en": ["theory"]}, "pic": ""},
+    {"id": "dannye", "w": "данные", "r": "dannye", "k": "", "g": "pl", "t": {"en": ["data"]}, "pic": ""},
+    {"id": "ustroystvo", "w": "устройство", "r": "ustroystvo", "k": "", "g": "n", "t": {"en": ["device", "gadget"]}, "pic": ""},
+    {"id": "iskusstvennyy_intellekt", "w": "искусственный интеллект", "r": "iskusstvennyy intellekt", "k": "", "g": "m", "t": {"en": ["artificial intelligence", "AI"]}, "pic": ""},
+    {"id": "razvitie", "w": "развитие", "r": "razvitie", "k": "", "g": "n", "t": {"en": ["development", "progress"]}, "pic": ""},
+    {"id": "laboratoriya", "w": "лаборатория", "r": "laboratoriya", "k": "", "g": "f", "t": {"en": ["laboratory", "lab"]}, "pic": ""},
+    {"id": "kosmos", "w": "космос", "r": "kosmos", "k": "", "g": "m", "t": {"en": ["space", "outer space"]}, "pic": "star"},
+    {"id": "tochnyy", "w": "точный", "r": "tochnyy", "k": "", "g": "", "t": {"en": ["precise", "exact", "accurate"]}, "pic": "", "f": ["точен"]},
+    {"id": "ispolzovat", "w": "использовать", "r": "ispolzovat", "k": "", "g": "", "t": {"en": ["to use"]}, "pic": "", "f": ["используют"]},
+    {"id": "sozdat", "w": "создать", "r": "sozdat", "k": "", "g": "", "t": {"en": ["to create", "to build"]}, "pic": ""},
+    {"id": "nauchnyy", "w": "научный", "r": "nauchnyy", "k": "", "g": "", "t": {"en": ["scientific"]}, "pic": ""},
+    {"id": "issledovatel", "w": "исследователь", "r": "issledovatel", "k": "", "g": "m", "t": {"en": ["researcher"]}, "pic": ""},
+    {"id": "vydvinut_gipotezu", "w": "выдвинуть гипотезу", "r": "vydvinut gipotezu", "k": "", "g": "", "t": {"en": ["to put forward a hypothesis"]}, "pic": ""},
+    {"id": "nablyudenie", "w": "наблюдение", "r": "nablyudenie", "k": "", "g": "n", "t": {"en": ["observation"]}, "pic": ""},
+    {"id": "nablyudat", "w": "наблюдать", "r": "nablyudat", "k": "", "g": "", "t": {"en": ["to observe", "to watch"]}, "pic": ""},
+    {"id": "izmeryat", "w": "измерять", "r": "izmeryat", "k": "", "g": "", "t": {"en": ["to measure"]}, "pic": "measure_tape"},
+    {"id": "izmerenie", "w": "измерение", "r": "izmerenie", "k": "", "g": "n", "t": {"en": ["measurement"]}, "pic": ""},
+    {"id": "vychislyat", "w": "вычислять", "r": "vychislyat", "k": "", "g": "", "t": {"en": ["to calculate", "to compute"]}, "pic": ""},
+    {"id": "raschyot", "w": "расчёт", "r": "raschyot", "k": "", "g": "m", "t": {"en": ["calculation"]}, "pic": ""},
+    {"id": "analizirovat", "w": "анализировать", "r": "analizirovat", "k": "", "g": "", "t": {"en": ["to analyse"]}, "pic": ""},
+    {"id": "metod", "w": "метод", "r": "metod", "k": "", "g": "m", "t": {"en": ["method"]}, "pic": ""},
+    {"id": "zakon_prirody", "w": "закон природы", "r": "zakon prirody", "k": "", "g": "m", "t": {"en": ["law of nature"]}, "pic": ""},
+    {"id": "veshchestvo", "w": "вещество", "r": "veshchestvo", "k": "", "g": "n", "t": {"en": ["substance"]}, "pic": ""},
+    {"id": "molekula", "w": "молекула", "r": "molekula", "k": "", "g": "f", "t": {"en": ["molecule"]}, "pic": ""},
+    {"id": "atom", "w": "атом", "r": "atom", "k": "", "g": "m", "t": {"en": ["atom"]}, "pic": "atom"},
+    {"id": "kletka", "w": "клетка", "r": "kletka", "k": "", "g": "f", "t": {"en": ["cell"]}, "pic": ""},
+    {"id": "gen", "w": "ген", "r": "gen", "k": "", "g": "m", "t": {"en": ["gene"]}, "pic": ""},
+    {"id": "genetika", "w": "генетика", "r": "genetika", "k": "", "g": "f", "t": {"en": ["genetics"]}, "pic": "dna"},
+    {"id": "vselennaya", "w": "вселенная", "r": "vselennaya", "k": "", "g": "f", "t": {"en": ["universe"]}, "pic": ""},
+    {"id": "sputnik", "w": "спутник", "r": "sputnik", "k": "", "g": "m", "t": {"en": ["satellite"]}, "pic": "satellite"},
+    {"id": "orbita", "w": "орбита", "r": "orbita", "k": "", "g": "f", "t": {"en": ["orbit"]}, "pic": ""},
+    {"id": "raketa", "w": "ракета", "r": "raketa", "k": "", "g": "f", "t": {"en": ["rocket"]}, "pic": "rocket"},
+    {"id": "zapusk", "w": "запуск", "r": "zapusk", "k": "", "g": "m", "t": {"en": ["launch"]}, "pic": ""},
+    {"id": "kosmonavt", "w": "космонавт", "r": "kosmonavt", "k": "", "g": "m", "t": {"en": ["cosmonaut", "astronaut"]}, "pic": "cosmonaut"},
+    {"id": "nevesomost", "w": "невесомость", "r": "nevesomost", "k": "", "g": "f", "t": {"en": ["weightlessness"]}, "pic": ""},
+    {"id": "teleskop", "w": "телескоп", "r": "teleskop", "k": "", "g": "m", "t": {"en": ["telescope"]}, "pic": "telescope"},
+    {"id": "mikroskop", "w": "микроскоп", "r": "mikroskop", "k": "", "g": "m", "t": {"en": ["microscope"]}, "pic": "microscope"},
+    {"id": "pribor", "w": "прибор", "r": "pribor", "k": "", "g": "m", "t": {"en": ["instrument", "device"]}, "pic": ""},
+    {"id": "oborudovanie", "w": "оборудование", "r": "oborudovanie", "k": "", "g": "n", "t": {"en": ["equipment"]}, "pic": ""},
+    {"id": "datchik", "w": "датчик", "r": "datchik", "k": "", "g": "m", "t": {"en": ["sensor"]}, "pic": ""},
+    {"id": "mekhanizm", "w": "механизм", "r": "mekhanizm", "k": "", "g": "m", "t": {"en": ["mechanism"]}, "pic": ""},
+    {"id": "dvigatel", "w": "двигатель", "r": "dvigatel", "k": "", "g": "m", "t": {"en": ["engine", "motor"]}, "pic": "engine"},
+    {"id": "istochnik_energii", "w": "источник энергии", "r": "istochnik energii", "k": "", "g": "m", "t": {"en": ["source of energy", "energy source"]}, "pic": ""},
+    {"id": "akkumulyator", "w": "аккумулятор", "r": "akkumulyator", "k": "", "g": "m", "t": {"en": ["battery (rechargeable)"]}, "pic": "battery"},
+    {"id": "programmnoe_obespechenie", "w": "программное обеспечение", "r": "programmnoe obespechenie", "k": "", "g": "n", "t": {"en": ["software"]}, "pic": ""},
+    {"id": "kod", "w": "код", "r": "kod", "k": "", "g": "m", "t": {"en": ["code"]}, "pic": ""},
+    {"id": "algoritm", "w": "алгоритм", "r": "algoritm", "k": "", "g": "m", "t": {"en": ["algorithm"]}, "pic": ""},
+    {"id": "baza_dannykh", "w": "база данных", "r": "baza dannykh", "k": "", "g": "f", "t": {"en": ["database"]}, "pic": ""},
+    {"id": "server", "w": "сервер", "r": "server", "k": "", "g": "m", "t": {"en": ["server"]}, "pic": "server"},
+    {"id": "oblachnoe_khranilishche", "w": "облачное хранилище", "r": "oblachnoe khranilishche", "k": "", "g": "n", "t": {"en": ["cloud storage"]}, "pic": ""},
+    {"id": "neyroset", "w": "нейросеть", "r": "neyroset", "k": "", "g": "f", "t": {"en": ["neural network", "AI model"]}, "pic": ""},
+    {"id": "robot", "w": "робот", "r": "robot", "k": "", "g": "m", "t": {"en": ["robot"]}, "pic": "robot"},
+    {"id": "avtomatizatsiya", "w": "автоматизация", "r": "avtomatizatsiya", "k": "", "g": "f", "t": {"en": ["automation"]}, "pic": ""},
+    {"id": "avtomaticheskiy", "w": "автоматический", "r": "avtomaticheskiy", "k": "", "g": "", "t": {"en": ["automatic"]}, "pic": ""},
+    {"id": "tsifrovoy", "w": "цифровой", "r": "tsifrovoy", "k": "", "g": "", "t": {"en": ["digital"]}, "pic": ""},
+    {"id": "virtualnyy", "w": "виртуальный", "r": "virtualnyy", "k": "", "g": "", "t": {"en": ["virtual"]}, "pic": ""},
+    {"id": "virtualnaya_realnost", "w": "виртуальная реальность", "r": "virtualnaya realnost", "k": "", "g": "f", "t": {"en": ["virtual reality"]}, "pic": "vr_headset"},
+    {"id": "bezopasnost_dannykh", "w": "безопасность данных", "r": "bezopasnost dannykh", "k": "", "g": "f", "t": {"en": ["data security"]}, "pic": ""},
+    {"id": "vzlom", "w": "взлом", "r": "vzlom", "k": "", "g": "m", "t": {"en": ["hacking", "break-in"]}, "pic": ""},
+    {"id": "shifrovanie", "w": "шифрование", "r": "shifrovanie", "k": "", "g": "n", "t": {"en": ["encryption"]}, "pic": ""},
+    {"id": "funktsiya", "w": "функция", "r": "funktsiya", "k": "", "g": "f", "t": {"en": ["function", "feature"]}, "pic": ""},
+    {"id": "interfeys", "w": "интерфейс", "r": "interfeys", "k": "", "g": "m", "t": {"en": ["interface"]}, "pic": ""},
+    {"id": "polzovatel", "w": "пользователь", "r": "polzovatel", "k": "", "g": "m", "t": {"en": ["user"]}, "pic": ""},
+    {"id": "razrabotchik", "w": "разработчик", "r": "razrabotchik", "k": "", "g": "m", "t": {"en": ["developer"]}, "pic": ""},
+    {"id": "razrabotat", "w": "разработать", "r": "razrabotat", "k": "", "g": "", "t": {"en": ["to develop", "to design"]}, "pic": ""},
+    {"id": "razrabotka", "w": "разработка", "r": "razrabotka", "k": "", "g": "f", "t": {"en": ["development"]}, "pic": ""},
+    {"id": "vnedryat", "w": "внедрять", "r": "vnedryat", "k": "", "g": "", "t": {"en": ["to introduce", "to implement"]}, "pic": ""},
+    {"id": "vnedrenie", "w": "внедрение", "r": "vnedrenie", "k": "", "g": "n", "t": {"en": ["introduction", "implementation"]}, "pic": ""},
+    {"id": "innovatsiya", "w": "инновация", "r": "innovatsiya", "k": "", "g": "f", "t": {"en": ["innovation"]}, "pic": ""},
+    {"id": "innovatsionnyy", "w": "инновационный", "r": "innovatsionnyy", "k": "", "g": "", "t": {"en": ["innovative"]}, "pic": ""},
+    {"id": "peredovoy", "w": "передовой", "r": "peredovoy", "k": "", "g": "", "t": {"en": ["cutting-edge", "advanced"]}, "pic": ""},
+    {"id": "proryv", "w": "прорыв", "r": "proryv", "k": "", "g": "m", "t": {"en": ["breakthrough"]}, "pic": ""},
+    {"id": "izobretatel", "w": "изобретатель", "r": "izobretatel", "k": "", "g": "m", "t": {"en": ["inventor"]}, "pic": ""},
+    {"id": "patent", "w": "патент", "r": "patent", "k": "", "g": "m", "t": {"en": ["patent"]}, "pic": ""},
+    {"id": "nobelevskaya_premiya", "w": "Нобелевская премия", "r": "Nobelevskaya premiya", "k": "", "g": "f", "t": {"en": ["Nobel Prize"]}, "pic": ""},
+    {"id": "grant", "w": "грант", "r": "grant", "k": "", "g": "m", "t": {"en": ["grant"]}, "pic": ""},
+    {"id": "finansirovanie", "w": "финансирование", "r": "finansirovanie", "k": "", "g": "n", "t": {"en": ["funding"]}, "pic": ""},
+    {"id": "nauchnaya_statya", "w": "научная статья", "r": "nauchnaya statya", "k": "", "g": "f", "t": {"en": ["research paper", "scientific article"]}, "pic": ""},
+    {"id": "publikovat", "w": "публиковать", "r": "publikovat", "k": "", "g": "", "t": {"en": ["to publish"]}, "pic": ""},
+    {"id": "konferentsiya", "w": "конференция", "r": "konferentsiya", "k": "", "g": "f", "t": {"en": ["conference"]}, "pic": ""},
+    {"id": "ekspert", "w": "эксперт", "r": "ekspert", "k": "", "g": "m", "t": {"en": ["expert"]}, "pic": ""},
+    {"id": "teoreticheskiy", "w": "теоретический", "r": "teoreticheskiy", "k": "", "g": "", "t": {"en": ["theoretical"]}, "pic": ""},
+    {"id": "prakticheskiy", "w": "практический", "r": "prakticheskiy", "k": "", "g": "", "t": {"en": ["practical"]}, "pic": ""},
+    {"id": "primenenie", "w": "применение", "r": "primenenie", "k": "", "g": "n", "t": {"en": ["application", "use"]}, "pic": ""},
+    {"id": "primenyat", "w": "применять", "r": "primenyat", "k": "", "g": "", "t": {"en": ["to apply", "to use"]}, "pic": ""},
+    {"id": "na_praktike", "w": "на практике", "r": "na praktike", "k": "", "g": "", "t": {"en": ["in practice"]}, "pic": ""},
+    {"id": "v_teorii", "w": "в теории", "r": "v teorii", "k": "", "g": "", "t": {"en": ["in theory"]}, "pic": ""},
+    {"id": "etika", "w": "этика", "r": "etika", "k": "", "g": "f", "t": {"en": ["ethics"]}, "pic": ""},
+    {"id": "eticheskiy", "w": "этический", "r": "eticheskiy", "k": "", "g": "", "t": {"en": ["ethical"]}, "pic": ""},
+    {"id": "klonirovanie", "w": "клонирование", "r": "klonirovanie", "k": "", "g": "n", "t": {"en": ["cloning"]}, "pic": ""},
+    {"id": "gennaya_inzheneriya", "w": "генная инженерия", "r": "gennaya inzheneriya", "k": "", "g": "f", "t": {"en": ["genetic engineering"]}, "pic": ""},
+    {"id": "vaktsina", "w": "вакцина", "r": "vaktsina", "k": "", "g": "f", "t": {"en": ["vaccine"]}, "pic": "syringe"},
+    {"id": "nepredskazuemyy", "w": "непредсказуемый", "r": "nepredskazuemyy", "k": "", "g": "", "t": {"en": ["unpredictable"]}, "pic": ""},
+    {"id": "predskazyvat", "w": "предсказывать", "r": "predskazyvat", "k": "", "g": "", "t": {"en": ["to predict", "to forecast"]}, "pic": ""},
+    {"id": "tochnost", "w": "точность", "r": "tochnost", "k": "", "g": "f", "t": {"en": ["accuracy", "precision"]}, "pic": ""},
+    {"id": "pogreshnost", "w": "погрешность", "r": "pogreshnost", "k": "", "g": "f", "t": {"en": ["margin of error", "error"]}, "pic": ""},
+    {"id": "obrazets", "w": "образец", "r": "obrazets", "k": "", "g": "m", "t": {"en": ["sample", "specimen"]}, "pic": ""},
+    {"id": "gravitatsiya", "w": "гравитация", "r": "gravitatsiya", "k": "", "g": "f", "t": {"en": ["gravity"]}, "pic": ""},
+    {"id": "skorost_sveta", "w": "скорость света", "r": "skorost sveta", "k": "", "g": "f", "t": {"en": ["speed of light"]}, "pic": ""},
+    {"id": "svetovoy_god", "w": "световой год", "r": "svetovoy god", "k": "", "g": "m", "t": {"en": ["light year"]}, "pic": ""},
+    {"id": "issledovatelskiy_tsentr", "w": "исследовательский центр", "r": "issledovatelskiy tsentr", "k": "", "g": "m", "t": {"en": ["research centre"]}, "pic": ""},
+    {"id": "nauchno_populyarnyy", "w": "научно-популярный", "r": "nauchno-populyarnyy", "k": "", "g": "", "t": {"en": ["popular-science"]}, "pic": ""},
+    {"id": "obnaruzhit", "w": "обнаружить", "r": "obnaruzhit", "k": "", "g": "", "t": {"en": ["to discover", "to detect"]}, "pic": ""},
+    {"id": "vyyasnit", "w": "выяснить", "r": "vyyasnit", "k": "", "g": "", "t": {"en": ["to find out", "to establish"]}, "pic": ""},
+    {"id": "dokazano", "w": "доказано", "r": "dokazano", "k": "", "g": "", "t": {"en": ["proven", "it has been proven"]}, "pic": ""},
+    {"id": "po_dannym", "w": "по данным", "r": "po dannym", "k": "", "g": "", "t": {"en": ["according to (data)", "according to figures"]}, "pic": ""},
+    {"id": "uchyonye_dokazali", "w": "учёные доказали", "r": "uchyonye dokazali", "k": "", "g": "", "t": {"en": ["scientists have proven"]}, "pic": ""},
+    {"id": "sdelat_otkrytie", "w": "сделать открытие", "r": "sdelat otkrytie", "k": "", "g": "", "t": {"en": ["to make a discovery"]}, "pic": ""},
+    {"id": "provesti_eksperiment", "w": "провести эксперимент", "r": "provesti eksperiment", "k": "", "g": "", "t": {"en": ["to carry out an experiment"]}, "pic": ""},
+    {"id": "podtverditsya", "w": "подтвердиться", "r": "podtverditsya", "k": "", "g": "", "t": {"en": ["to be confirmed", "to prove true"]}, "pic": ""},
+    {"id": "nauchnyy_progress", "w": "научный прогресс", "r": "nauchnyy progress", "k": "", "g": "m", "t": {"en": ["scientific progress"]}, "pic": ""},
+    {"id": "tekhnicheskiy", "w": "технический", "r": "tekhnicheskiy", "k": "", "g": "", "t": {"en": ["technical"]}, "pic": ""},
+    {"id": "tekhnika", "w": "техника", "r": "tekhnika", "k": "", "g": "f", "t": {"en": ["machinery", "technology", "technique"]}, "pic": ""},
+    {"id": "vysokie_tekhnologii", "w": "высокие технологии", "r": "vysokie tekhnologii", "k": "", "g": "pl", "t": {"en": ["high technology", "high tech"]}, "pic": ""},
+    {"id": "gadzhet", "w": "гаджет", "r": "gadzhet", "k": "", "g": "m", "t": {"en": ["gadget"]}, "pic": ""},
+    {"id": "smart_chasy", "w": "смарт-часы", "r": "smart-chasy", "k": "", "g": "pl", "t": {"en": ["smartwatch"]}, "pic": "smartwatch"},
+    {"id": "besprovodnoy", "w": "беспроводной", "r": "besprovodnoy", "k": "", "g": "", "t": {"en": ["wireless"]}, "pic": "wireless_headphones"},
+    {"id": "podklyuchenie", "w": "подключение", "r": "podklyuchenie", "k": "", "g": "n", "t": {"en": ["connection"]}, "pic": ""},
+    {"id": "iskusstvennyy", "w": "искусственный", "r": "iskusstvennyy", "k": "", "g": "", "t": {"en": ["artificial"]}, "pic": ""},
+    {"id": "estestvennyy", "w": "естественный", "r": "estestvennyy", "k": "", "g": "", "t": {"en": ["natural"]}, "pic": ""},
+    {"id": "opasatsya", "w": "опасаться", "r": "opasatsya", "k": "", "g": "", "t": {"en": ["to fear", "to be wary of"]}, "pic": ""},
+    {"id": "kvantovyy", "w": "квантовый", "r": "kvantovyy", "k": "", "g": "", "t": {"en": ["quantum"]}, "pic": ""},
+    {"id": "chip", "w": "чип", "r": "chip", "k": "", "g": "m", "t": {"en": ["chip", "microchip"]}, "pic": ""},
+    {"id": "mikroorganizm", "w": "микроорганизм", "r": "mikroorganizm", "k": "", "g": "m", "t": {"en": ["microorganism"]}, "pic": ""},
+    {"id": "khimicheskaya_reaktsiya", "w": "химическая реакция", "r": "khimicheskaya reaktsiya", "k": "", "g": "f", "t": {"en": ["chemical reaction"]}, "pic": ""},
+    {"id": "dron", "w": "дрон", "r": "dron", "k": "", "g": "m", "t": {"en": ["drone"]}, "pic": "drone"},
+    {"id": "bespilotnyy_avtomobil", "w": "беспилотный автомобиль", "r": "bespilotnyy avtomobil", "k": "", "g": "m", "t": {"en": ["self-driving car", "driverless car"]}, "pic": ""},
+    {"id": "vyglyadet", "w": "выглядеть", "r": "vyglyadet", "k": "", "g": "", "t": {"en": ["to look (appear)"]}, "pic": "", "f": ["выглядеть", "выглядит"]},
+    {"id": "nekotorye", "w": "некоторые", "r": "nekotorye", "k": "", "g": "", "t": {"en": ["some", "certain"]}, "pic": "", "f": ["некоторых"]},
+    {"id": "reshat", "w": "решать", "r": "reshat", "k": "", "g": "", "t": {"en": ["to solve", "to decide"]}, "pic": "", "f": ["решает", "решают"]},
+    {"id": "ponadobitsya", "w": "понадобиться", "r": "ponadobitsya", "k": "", "g": "", "t": {"en": ["to be needed", "to take (time)"]}, "pic": "", "f": ["понадобилось", "понадобится"]},
+    {"id": "povtorit", "w": "повторить", "r": "povtorit", "k": "", "g": "", "t": {"en": ["to repeat"]}, "pic": "", "f": ["повторили", "повторён"]},
+    {"id": "povedenie", "w": "поведение", "r": "povedenie", "k": "", "g": "n", "t": {"en": ["behaviour"]}, "pic": ""},
+    {"id": "posledstvie", "w": "последствие", "r": "posledstvie", "k": "", "g": "n", "t": {"en": ["consequence", "effect"]}, "pic": "", "f": ["последствия"]},
+    {"id": "khranitsya", "w": "храниться", "r": "khranitsya", "k": "", "g": "", "t": {"en": ["to be kept", "to be stored"]}, "pic": "", "f": ["хранятся"]},
+    {"id": "nastolko", "w": "настолько", "r": "nastolko", "k": "", "g": "", "t": {"en": ["so (much)"]}, "pic": ""},
+    {"id": "oprovergnut", "w": "опровергнуть", "r": "oprovergnut", "k": "", "g": "", "t": {"en": ["to refute", "to disprove"]}, "pic": "", "f": ["опровергли"]},
+    {"id": "tekst", "w": "текст", "r": "tekst", "k": "", "g": "", "t": {"en": ["text"]}, "pic": "", "f": ["текстов", "тексты"]},
+    {"id": "voznikat", "w": "возникать", "r": "voznikat", "k": "", "g": "", "t": {"en": ["to arise", "to come up"]}, "pic": "", "f": ["возникает"]},
+    {"id": "massa", "w": "масса", "r": "massa", "k": "", "g": "", "t": {"en": ["mass", "lots (of)"]}, "pic": ""},
+    {"id": "redkiy", "w": "редкий", "r": "redkiy", "k": "", "g": "", "t": {"en": ["rare"]}, "pic": "", "f": ["редких"]},
+    {"id": "pozvolyat", "w": "позволять", "r": "pozvolyat", "k": "", "g": "", "t": {"en": ["to allow", "to make possible"]}, "pic": "", "f": ["позволяет"]},
+    {"id": "galaktika", "w": "галактика", "r": "galaktika", "k": "", "g": "", "t": {"en": ["galaxy"]}, "pic": "", "f": ["галактики"]},
+    {"id": "milliard", "w": "миллиард", "r": "milliard", "k": "", "g": "", "t": {"en": ["billion"]}, "pic": "", "f": ["миллиардах"]},
+    {"id": "perenesti", "w": "перенести", "r": "perenesti", "k": "", "g": "", "t": {"en": ["to postpone", "to reschedule", "to move"]}, "pic": "", "f": ["перенесли"]},
+    {"id": "kosmodrom", "w": "космодром", "r": "kosmodrom", "k": "", "g": "", "t": {"en": ["spaceport", "cosmodrome"]}, "pic": "", "f": ["космодроме"]},
+    {"id": "vidno", "w": "видно", "r": "vidno", "k": "", "g": "", "t": {"en": ["(it) can be seen", "visible"]}, "pic": "", "f": ["видны"]},
+    {"id": "zakrytsya", "w": "закрыться", "r": "zakrytsya", "k": "", "g": "", "t": {"en": ["to close", "to shut down"]}, "pic": "", "f": ["закрылись"]},
+    {"id": "vypustit", "w": "выпустить", "r": "vypustit", "k": "", "g": "", "t": {"en": ["to release", "to let out"]}, "pic": ""},
+    {"id": "sokratit", "w": "сократить", "r": "sokratit", "k": "", "g": "", "t": {"en": ["to cut", "to reduce"]}, "pic": "", "f": ["сократило", "сократим", "сократить"]},
+    {"id": "kolichestvo", "w": "количество", "r": "kolichestvo", "k": "", "g": "", "t": {"en": ["number", "amount"]}, "pic": ""},
+    {"id": "vyzyvat", "w": "вызывать", "r": "vyzyvat", "k": "", "g": "", "t": {"en": ["to cause", "to call"]}, "pic": "", "f": ["вызывает"]},
+    {"id": "sotyy", "w": "сотый", "r": "sotyy", "k": "", "g": "", "t": {"en": ["hundredth"]}, "pic": "", "f": ["сотой"]},
+    {"id": "dolya", "w": "доля", "r": "dolya", "k": "", "g": "", "t": {"en": ["share", "fraction"]}, "pic": "", "f": ["доли"]},
+    {"id": "mezhdunarodnyy", "w": "международный", "r": "mezhdunarodnyy", "k": "", "g": "", "t": {"en": ["international"]}, "pic": "", "f": ["международной"]},
+    {"id": "effektivnyy", "w": "эффективный", "r": "effektivnyy", "k": "", "g": "", "t": {"en": ["effective", "efficient"]}, "pic": "", "f": ["эффективнее"]},
+    {"id": "proizvodstvo", "w": "производство", "r": "proizvodstvo", "k": "", "g": "n", "t": {"en": ["production", "manufacturing"]}, "pic": ""},
+    {"id": "bakteriya", "w": "бактерия", "r": "bakteriya", "k": "", "g": "", "t": {"en": ["bacterium"]}, "pic": "", "f": ["бактерии"]},
+    {"id": "antibiotik", "w": "антибиотик", "r": "antibiotik", "k": "", "g": "", "t": {"en": ["antibiotic"]}, "pic": "", "f": ["антибиотиков"]},
+    {"id": "nevozmozhnyy", "w": "невозможный", "r": "nevozmozhnyy", "k": "", "g": "", "t": {"en": ["impossible (adj.)"]}, "pic": "", "f": ["невозможна", "невозможными"]},
+    {"id": "propadat", "w": "пропадать", "r": "propadat", "k": "", "g": "", "t": {"en": ["to disappear", "to drop out"]}, "pic": "", "f": ["пропадает"]},
+    {"id": "kalendar", "w": "календарь", "r": "kalendar", "k": "", "g": "", "t": {"en": ["calendar"]}, "pic": "", "f": ["календари"]},
+    {"id": "ispytanie", "w": "испытание", "r": "ispytanie", "k": "", "g": "", "t": {"en": ["test", "trial"]}, "pic": "", "f": ["испытания"]},
+    {"id": "institut", "w": "институт", "r": "institut", "k": "", "g": "", "t": {"en": ["institute"]}, "pic": "", "f": ["институт", "института"]},
+    {"id": "khitryy", "w": "хитрый", "r": "khitryy", "k": "", "g": "", "t": {"en": ["cunning", "crafty"]}, "pic": "", "f": ["хитро"]},
+    {"id": "vezhlivyy", "w": "вежливый", "r": "vezhlivyy", "k": "", "g": "", "t": {"en": ["polite"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "participles_passive",
+      "title": {
+        "en": "A discovered planet: passive participles"
+      },
+      "note": {
+        "en": "Passive participles describe a thing that something is done to. The past ones are the most common: from perfective verbs with -нный, -енный or -тый: написать → написанный, построить → построенный, изобрести → изобретённый, открыть → открытый. They are the full forms of the short participles you know (написан, открыт) and work like adjectives before or after the noun: «открытая дверь», «книга, написанная в 1900 году». Present passive participles end in -емый/-имый and come from imperfective verbs: использовать → используемый, любить → любимый. They are bookish, except for a few everyday words like «любимый»."
+      },
+      "table": [
+        [
+          "написать",
+          "написанный"
+        ],
+        [
+          "построить",
+          "построенный"
+        ],
+        [
+          "открыть",
+          "открытый"
+        ],
+        [
+          "использовать",
+          "используемый"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Это первый компьютер, созданный в нашей стране.",
+          "t": {
+            "en": "This is the first computer built in our country."
+          }
+        },
+        {
+          "s": "Результаты, полученные в лаборатории, нужно проверить ещё раз.",
+          "t": {
+            "en": "The results obtained in the lab need to be checked again."
+          }
+        },
+        {
+          "s": "Открытая недавно планета похожа на Землю.",
+          "t": {
+            "en": "The recently discovered planet is similar to Earth."
+          }
+        },
+        {
+          "s": "Технологии, используемые в этом устройстве, очень дорогие.",
+          "t": {
+            "en": "The technologies used in this device are very expensive."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Это статья, ___ известным учёным.",
+          "a": "написанная",
+          "opts": [
+            "написанная",
+            "написанный",
+            "написанную"
+          ],
+          "t": {
+            "en": "This is an article written by a famous scientist."
+          },
+          "why": {
+            "en": "статья (f, nom) → написанная"
+          }
+        },
+        {
+          "s": "В музее стоит первый телефон, ___ больше ста лет назад.",
+          "a": "изобретённый",
+          "opts": [
+            "изобретённый",
+            "изобретённая",
+            "изобретённого"
+          ],
+          "t": {
+            "en": "The museum has the first telephone, invented over a hundred years ago."
+          },
+          "why": {
+            "en": "телефон (m, nom) → изобретённый"
+          }
+        },
+        {
+          "s": "Мы обсудили результаты, ___ в лаборатории.",
+          "a": "полученные",
+          "opts": [
+            "полученные",
+            "полученных",
+            "полученный"
+          ],
+          "t": {
+            "en": "We discussed the results obtained in the lab."
+          },
+          "why": {
+            "en": "обсудили что? результаты (acc pl) → полученные"
+          }
+        },
+        {
+          "s": "Учёные изучают недавно ___ планету.",
+          "a": "открытую",
+          "opts": [
+            "открытую",
+            "открытая",
+            "открытой"
+          ],
+          "t": {
+            "en": "Scientists are studying the recently discovered planet."
+          },
+          "why": {
+            "en": "изучают что? планету → открытую"
+          }
+        },
+        {
+          "s": "Это часто ___ метод в нашей лаборатории.",
+          "a": "используемый",
+          "opts": [
+            "используемый",
+            "использованный",
+            "используемая"
+          ],
+          "t": {
+            "en": "This is a method often used in our lab."
+          },
+          "why": {
+            "en": "it's used regularly → present: используемый"
+          }
+        },
+        {
+          "s": "Мы живём в доме, ___ в прошлом веке.",
+          "a": "построенном",
+          "opts": [
+            "построенном",
+            "построенный",
+            "построенного"
+          ],
+          "t": {
+            "en": "We live in a house built in the last century."
+          },
+          "why": {
+            "en": "в + prepositional: в построенном доме"
+          }
+        },
+        {
+          "s": "Это моя ___ книга о космосе.",
+          "a": "любимая",
+          "opts": [
+            "любимая",
+            "любимый",
+            "любимую"
+          ],
+          "t": {
+            "en": "This is my favourite book about space."
+          },
+          "why": {
+            "en": "книга (f) → любимая"
+          }
+        }
+      ]
+    },
+    {
+      "id": "passive_agent",
+      "title": {
+        "en": "Proved by scientists: who did it"
+      },
+      "note": {
+        "en": "In a passive sentence the doer goes into the instrumental with no preposition: «Теория была доказана молодым учёным» – the theory was proved by a young scientist; «открытие, сделанное группой исследователей» – a discovery made by a group of researchers. With -ся verbs it works the same way, mostly in writing: «Эксперимент проводится студентами». When the doer doesn't matter, scientific style likes impersonal forms: «Было доказано, что…» (it has been proved that…), «Считается, что…» (it is believed that…)."
+      },
+      "table": [
+        [
+          "Теория доказана",
+          "учёным"
+        ],
+        [
+          "Открытие сделано",
+          "группой исследователей"
+        ],
+        [
+          "Было доказано, что…",
+          "Считается, что…"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Эта теория была впервые предложена русским учёным.",
+          "t": {
+            "en": "This theory was first proposed by a Russian scientist."
+          }
+        },
+        {
+          "s": "Приложение было создано двумя студентами за одно лето.",
+          "t": {
+            "en": "The app was built by two students in a single summer."
+          }
+        },
+        {
+          "s": "Было доказано, что сон влияет на память.",
+          "t": {
+            "en": "It has been proved that sleep affects memory."
+          }
+        },
+        {
+          "s": "Считается, что искусственный интеллект изменит многие профессии.",
+          "t": {
+            "en": "It's believed that artificial intelligence will change many professions."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Теория была доказана молодым ___.",
+          "a": "учёным",
+          "opts": [
+            "учёным",
+            "учёного",
+            "учёный"
+          ],
+          "t": {
+            "en": "The theory was proved by a young scientist."
+          },
+          "why": {
+            "en": "by whom → instrumental: учёным"
+          }
+        },
+        {
+          "s": "Приложение создано двумя ___.",
+          "a": "студентами",
+          "opts": [
+            "студентами",
+            "студентов",
+            "студентам"
+          ],
+          "t": {
+            "en": "The app was built by two students."
+          },
+          "why": {
+            "en": "by whom → instrumental plural"
+          }
+        },
+        {
+          "s": "Открытие было сделано группой ___.",
+          "a": "исследователей",
+          "opts": [
+            "исследователей",
+            "исследователями",
+            "исследователи"
+          ],
+          "t": {
+            "en": "The discovery was made by a group of researchers."
+          },
+          "why": {
+            "en": "группой кого? → genitive: исследователей"
+          }
+        },
+        {
+          "s": "Эксперимент проводится ___ лаборатории.",
+          "a": "сотрудниками",
+          "opts": [
+            "сотрудниками",
+            "сотрудников",
+            "сотрудникам"
+          ],
+          "t": {
+            "en": "The experiment is carried out by the lab staff."
+          },
+          "why": {
+            "en": "by whom → instrumental: сотрудниками"
+          }
+        },
+        {
+          "s": "Было ___, что сон влияет на память.",
+          "a": "доказано",
+          "opts": [
+            "доказано",
+            "доказана",
+            "доказан"
+          ],
+          "t": {
+            "en": "It has been proved that sleep affects memory."
+          },
+          "why": {
+            "en": "impersonal → neuter: было доказано"
+          }
+        },
+        {
+          "s": "___, что это изобретение изменило мир.",
+          "a": "Считается",
+          "opts": [
+            "Считается",
+            "Считаю",
+            "Считались"
+          ],
+          "t": {
+            "en": "It's believed that this invention changed the world."
+          },
+          "why": {
+            "en": "impersonal «it is believed» → считается"
+          }
+        },
+        {
+          "s": "Роман был написан ___ писателем.",
+          "a": "известным",
+          "opts": [
+            "известным",
+            "известного",
+            "известный"
+          ],
+          "t": {
+            "en": "The novel was written by a famous writer."
+          },
+          "why": {
+            "en": "instrumental: известным писателем"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Наука развивается так быстро, что учебники устаревают уже через несколько лет.",
+      "tok": [],
+      "r": "Nauka razvivaetsya tak bystro, chto uchebniki ustarevayut uzhe cherez neskolko let.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Science is moving so fast that textbooks are out of date within a few years."
+        ]
+      }
+    },
+    {
+      "s": "Учёные провели эксперимент, но результаты пока никто не проверил.",
+      "tok": [],
+      "r": "Uchyonye proveli eksperiment, no rezultaty poka nikto ne proveril.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The scientists carried out an experiment, but nobody has checked the results yet."
+        ]
+      }
+    },
+    {
+      "s": "Это открытие было сделано почти случайно, во время совсем другого исследования.",
+      "tok": [],
+      "r": "Eto otkrytie bylo sdelano pochti sluchayno, vo vremya sovsem drugogo issledovaniya.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The discovery was made almost by chance, during a completely different study."
+        ]
+      }
+    },
+    {
+      "s": "Чтобы доказать свою теорию, ему понадобилось больше десяти лет.",
+      "tok": [],
+      "r": "Chtoby dokazat svoyu teoriyu, emu ponadobilos bolshe desyati let.",
+      "alt": [],
+      "t": {
+        "en": [
+          "It took him more than ten years to prove his theory."
+        ]
+      }
+    },
+    {
+      "s": "В этом зале музея собраны изобретения, изменившие нашу жизнь.",
+      "tok": [],
+      "r": "V etom zale muzeya sobrany izobreteniya, izmenivshie nashu zhizn.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This hall of the museum holds inventions that changed our lives."
+        ]
+      }
+    },
+    {
+      "s": "Многие считают, что искусственный интеллект скоро заменит людей на работе.",
+      "tok": [],
+      "r": "Mnogie schitayut, chto iskusstvennyy intellekt skoro zamenit lyudey na rabote.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Many people think artificial intelligence will soon replace people at work."
+        ]
+      }
+    },
+    {
+      "s": "Данные, собранные за последний год, показывают совсем другую картину.",
+      "tok": [],
+      "r": "Dannye, sobrannye za posledniy god, pokazyvayut sovsem druguyu kartinu.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The data collected over the last year show a completely different picture."
+        ]
+      }
+    },
+    {
+      "s": "Я пользуюсь этим приложением каждый день, хотя и не знаю, как оно работает.",
+      "tok": [],
+      "r": "Ya polzuyus etim prilozheniem kazhdyy den, khotya i ne znayu, kak ono rabotaet.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I use this app every day, though I don't know how it works."
+        ]
+      }
+    },
+    {
+      "s": "В лаборатории работают двадцать человек, и большинство из них – молодые учёные.",
+      "tok": [],
+      "r": "V laboratorii rabotayut dvadtsat chelovek, i bolshinstvo iz nikh – molodye uchyonye.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Twenty people work in the lab, and most of them are young scientists."
+        ]
+      }
+    },
+    {
+      "s": "Для точных измерений в лаборатории нужны очень дорогие устройства.",
+      "tok": [],
+      "r": "Dlya tochnykh izmereniy v laboratorii nuzhny ochen dorogie ustroystva.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Precise measurements in the lab require very expensive devices."
+        ]
+      }
+    },
+    {
+      "s": "Развитие технологий не всегда делает нашу жизнь проще.",
+      "tok": [],
+      "r": "Razvitie tekhnologiy ne vsegda delaet nashu zhizn proshche.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The development of technology doesn't always make our lives simpler."
+        ]
+      }
+    },
+    {
+      "s": "Первый человек полетел в космос в тысяча девятьсот шестьдесят первом году.",
+      "tok": [],
+      "r": "Pervyy chelovek poletel v kosmos v tysyacha devyatsot shestdesyat pervom godu.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The first man flew into space in 1961."
+        ]
+      }
+    },
+    {
+      "s": "Кто изобрёл телефон – вопрос, о котором до сих пор спорят.",
+      "tok": [],
+      "r": "Kto izobryol telefon – vopros, o kotorom do sikh por sporyat.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Who invented the telephone is a question people still argue about."
+        ]
+      }
+    },
+    {
+      "s": "Эту технологию сейчас используют не только учёные, но и врачи.",
+      "tok": [],
+      "r": "Etu tekhnologiyu seychas ispolzuyut ne tolko uchyonye, no i vrachi.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This technology is now used not only by scientists but also by doctors."
+        ]
+      }
+    },
+    {
+      "s": "Было доказано, что дети, которые много читают, лучше учатся в школе.",
+      "tok": [],
+      "r": "Bylo dokazano, chto deti, kotorye mnogo chitayut, luchshe uchatsya v shkole.",
+      "alt": [],
+      "t": {
+        "en": [
+          "It has been proved that children who read a lot do better at school."
+        ]
+      }
+    },
+    {
+      "s": "Если результат нельзя повторить, это ещё не научное открытие.",
+      "tok": [],
+      "r": "Esli rezultat nelzya povtorit, eto eshchyo ne nauchnoe otkrytie.",
+      "alt": [],
+      "t": {
+        "en": [
+          "If a result can't be repeated, it isn't yet a scientific discovery."
+        ]
+      }
+    },
+    {
+      "s": "Чтобы создать такое устройство, команде инженеров понадобилось три года.",
+      "tok": [],
+      "r": "Chtoby sozdat takoe ustroystvo, komande inzhenerov ponadobilos tri goda.",
+      "alt": [],
+      "t": {
+        "en": [
+          "It took a team of engineers three years to build such a device."
+        ]
+      }
+    },
+    {"s": "Учёные выдвинули гипотезу, которую пока никому не удалось опровергнуть.", "tok": [], "r": "Uchyonye vydvinuli gipotezu, kotoruyu poka nikomu ne udalos oprovergnut.", "alt": [], "t": {"en": ["Scientists put forward a hypothesis that nobody has managed to refute yet."]}},
+    {"s": "Чтобы проверить теорию, исследователи провели серию экспериментов.", "tok": [], "r": "Chtoby proverit teoriyu, issledovateli proveli seriyu eksperimentov.", "alt": [], "t": {"en": ["To test the theory, the researchers carried out a series of experiments."]}},
+    {"s": "По данным последнего исследования, нейросети уже пишут треть всех текстов в сети.", "tok": [], "r": "Po dannym poslednego issledovaniya, neyroseti uzhe pishut tret vsekh tekstov v seti.", "alt": [], "t": {"en": ["According to the latest study, neural networks already write a third of all texts online."]}},
+    {"s": "В теории всё выглядит просто, но на практике возникает масса проблем.", "tok": [], "r": "V teorii vsyo vyglyadit prosto, no na praktike voznikaet massa problem.", "alt": [], "t": {"en": ["In theory it all looks simple, but in practice lots of problems come up."]}},
+    {"s": "Это открытие стало настоящим прорывом в лечении редких болезней.", "tok": [], "r": "Eto otkrytie stalo nastoyashchim proryvom v lechenii redkikh bolezney.", "alt": [], "t": {"en": ["This discovery was a real breakthrough in treating rare diseases."]}},
+    {"s": "Новый телескоп позволяет увидеть галактики, которые находятся в миллиардах световых лет от нас.", "tok": [], "r": "Novyy teleskop pozvolyaet uvidet galaktiki, kotorye nakhodyatsya v milliardakh svetovykh let ot nas.", "alt": [], "t": {"en": ["The new telescope makes it possible to see galaxies billions of light years away from us."]}},
+    {"s": "Запуск ракеты перенесли из-за плохой погоды на космодроме.", "tok": [], "r": "Zapusk rakety perenesli iz-za plokhoy pogody na kosmodrome.", "alt": [], "t": {"en": ["The rocket launch was postponed because of bad weather at the spaceport."]}},
+    {"s": "Космонавты провели на орбите полгода и вернулись на Землю здоровыми.", "tok": [], "r": "Kosmonavty proveli na orbite polgoda i vernulis na Zemlyu zdorovymi.", "alt": [], "t": {"en": ["The cosmonauts spent six months in orbit and returned to Earth healthy."]}},
+    {"s": "Под микроскопом видно, как клетки делятся.", "tok": [], "r": "Pod mikroskopom vidno, kak kletki delyatsya.", "alt": [], "t": {"en": ["Under the microscope you can see the cells dividing."]}},
+    {"s": "Без государственного финансирования многие проекты просто бы закрылись.", "tok": [], "r": "Bez gosudarstvennogo finansirovaniya mnogie proekty prosto by zakrylis.", "alt": [], "t": {"en": ["Without state funding many projects would simply have shut down."]}},
+    {"s": "Разработчики обещают выпустить обновление программы к концу месяца.", "tok": [], "r": "Razrabotchiki obeshchayut vypustit obnovlenie programmy k kontsu mesyatsa.", "alt": [], "t": {"en": ["The developers promise to release a software update by the end of the month."]}},
+    {"s": "Хакеры взломали базу данных и получили доступ к личным данным клиентов.", "tok": [], "r": "Khakery vzlomali bazu dannykh i poluchili dostup k lichnym dannym klientov.", "alt": [], "t": {"en": ["Hackers broke into the database and got access to customers' personal data."]}},
+    {"s": "Внедрение роботов на заводе сократило количество рабочих мест.", "tok": [], "r": "Vnedrenie robotov na zavode sokratilo kolichestvo rabochikh mest.", "alt": [], "t": {"en": ["Bringing robots into the factory has cut the number of jobs."]}},
+    {"s": "Многие опасаются, что автоматизация оставит людей без работы.", "tok": [], "r": "Mnogie opasayutsya, chto avtomatizatsiya ostavit lyudey bez raboty.", "alt": [], "t": {"en": ["Many fear that automation will leave people out of work."]}},
+    {"s": "Генная инженерия вызывает много споров, особенно с этической точки зрения.", "tok": [], "r": "Gennaya inzheneriya vyzyvaet mnogo sporov, osobenno s eticheskoy tochki zreniya.", "alt": [], "t": {"en": ["Genetic engineering is very controversial, especially from an ethical point of view."]}},
+    {"s": "Результаты эксперимента подтвердились, когда его повторили в другой лаборатории.", "tok": [], "r": "Rezultaty eksperimenta podtverdilis, kogda ego povtorili v drugoy laboratorii.", "alt": [], "t": {"en": ["The results of the experiment were confirmed when it was repeated in another lab."]}},
+    {"s": "Этот прибор измеряет температуру с точностью до сотой доли градуса.", "tok": [], "r": "Etot pribor izmeryaet temperaturu s tochnostyu do sotoy doli gradusa.", "alt": [], "t": {"en": ["This instrument measures temperature accurate to a hundredth of a degree."]}},
+    {"s": "Беспилотные автомобили пока не умеют предсказывать поведение пешеходов.", "tok": [], "r": "Bespilotnye avtomobili poka ne umeyut predskazyvat povedenie peshekhodov.", "alt": [], "t": {"en": ["Self-driving cars still can't predict how pedestrians will behave."]}},
+    {"s": "Он прочитал доклад на международной конференции по искусственному интеллекту.", "tok": [], "r": "On prochital doklad na mezhdunarodnoy konferentsii po iskusstvennomu intellektu.", "alt": [], "t": {"en": ["He gave a talk at an international conference on artificial intelligence."]}},
+    {"s": "Её статью опубликовали в одном из самых известных научных журналов.", "tok": [], "r": "Eyo statyu opublikovali v odnom iz samykh izvestnykh nauchnykh zhurnalov.", "alt": [], "t": {"en": ["Her paper was published in one of the best-known scientific journals."]}},
+    {"s": "Солнечные батареи становятся дешевле и эффективнее с каждым годом.", "tok": [], "r": "Solnechnye batarei stanovyatsya deshevle i effektivnee s kazhdym godom.", "alt": [], "t": {"en": ["Solar panels are getting cheaper and more efficient every year."]}},
+    {"s": "Изобретатель получил патент, но не смог найти деньги на производство.", "tok": [], "r": "Izobretatel poluchil patent, no ne smog nayti dengi na proizvodstvo.", "alt": [], "t": {"en": ["The inventor got a patent but couldn't find the money for production."]}},
+    {"s": "Последствия некоторых технологий совершенно непредсказуемы.", "tok": [], "r": "Posledstviya nekotorykh tekhnologiy sovershenno nepredskazuemy.", "alt": [], "t": {"en": ["The consequences of some technologies are completely unpredictable."]}},
+    {"s": "Учёным удалось выяснить, почему некоторые бактерии не боятся антибиотиков.", "tok": [], "r": "Uchyonym udalos vyyasnit, pochemu nekotorye bakterii ne boyatsya antibiotikov.", "alt": [], "t": {"en": ["Scientists managed to find out why some bacteria aren't affected by antibiotics."]}},
+    {"s": "Все фотографии хранятся в облачном хранилище, так что потерять их невозможно.", "tok": [], "r": "Vse fotografii khranyatsya v oblachnom khranilishche, tak chto poteryat ikh nevozmozhno.", "alt": [], "t": {"en": ["All the photos are kept in cloud storage, so it's impossible to lose them."]}},
+    {"s": "Я люблю научно-популярные книги, потому что они объясняют сложное простыми словами.", "tok": [], "r": "Ya lyublyu nauchno-populyarnye knigi, potomu chto oni obyasnyayut slozhnoe prostymi slovami.", "alt": [], "t": {"en": ["I love popular-science books because they explain complicated things in simple words."]}},
+    {"s": "Интерфейс приложения настолько удобный, что разберётся даже ребёнок.", "tok": [], "r": "Interfeys prilozheniya nastolko udobnyy, chto razberyotsya dazhe rebyonok.", "alt": [], "t": {"en": ["The app's interface is so convenient that even a child can figure it out."]}},
+    {"s": "Квантовые компьютеры смогут решать задачи, которые сегодня считаются невозможными.", "tok": [], "r": "Kvantovye kompyutery smogut reshat zadachi, kotorye segodnya schitayutsya nevozmozhnymi.", "alt": [], "t": {"en": ["Quantum computers will be able to solve problems that are considered impossible today."]}},
+    {"s": "Беспроводное подключение в лаборатории постоянно пропадает.", "tok": [], "r": "Besprovodnoe podklyuchenie v laboratorii postoyanno propadaet.", "alt": [], "t": {"en": ["The wireless connection in the lab keeps dropping."]}},
+    {"s": "Наблюдения за звёздами помогли древним людям создать первые календари.", "tok": [], "r": "Nablyudeniya za zvyozdami pomogli drevnim lyudyam sozdat pervye kalendari.", "alt": [], "t": {"en": ["Watching the stars helped ancient people create the first calendars."]}},
+    {"s": "Эта вакцина прошла все испытания и теперь применяется во всём мире.", "tok": [], "r": "Eta vaktsina proshla vse ispytaniya i teper primenyaetsya vo vsyom mire.", "alt": [], "t": {"en": ["This vaccine has passed all the trials and is now used all over the world."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "At the science museum"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Смотри, это первый компьютер, созданный в нашем городе. Он занимал целую комнату!",
+        "tok": [],
+        "r": "Smotri, eto pervyy kompyuter, sozdannyy v nashem gorode. On zanimal tseluyu komnatu!",
+        "t": {
+          "en": "Look, this is the first computer built in our city. It took up a whole room!"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Ничего себе! А сейчас телефон в кармане сильнее его в тысячи раз.",
+        "tok": [],
+        "r": "Nichego sebe! A seychas telefon v karmane silnee ego v tysyachi raz.",
+        "t": {
+          "en": "Wow! And now the phone in your pocket is thousands of times more powerful."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Да. Кстати, на нём работали учёные из соседнего института.",
+        "tok": [],
+        "r": "Da. Kstati, na nyom rabotali uchyonye iz sosednego instituta.",
+        "t": {
+          "en": "Yes. By the way, scientists from the institute next door worked on it."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "А что они исследовали?",
+        "tok": [],
+        "r": "A chto oni issledovali?",
+        "t": {
+          "en": "What were they researching?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Погоду. Считается, что первые точные прогнозы были сделаны именно здесь.",
+        "tok": [],
+        "r": "Pogodu. Schitaetsya, chto pervye tochnye prognozy byli sdelany imenno zdes.",
+        "t": {
+          "en": "The weather. It's believed the first accurate forecasts were made right here."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Интересно. А этот зал о чём?",
+        "tok": [],
+        "r": "Interesno. A etot zal o chyom?",
+        "t": {
+          "en": "Interesting. And what's this hall about?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Об искусственном интеллекте. Здесь можно поговорить с роботом.",
+        "tok": [],
+        "r": "Ob iskusstvennom intellekte. Zdes mozhno pogovorit s robotom.",
+        "t": {
+          "en": "Artificial intelligence. You can talk to a robot here."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Давай попробуем! Робот, ты умнее человека?",
+        "tok": [],
+        "r": "Davay poprobuem! Robot, ty umnee cheloveka?",
+        "t": {
+          "en": "Let's try! Robot, are you smarter than a human?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Он отвечает: «Это вопрос, на который у учёных пока нет ответа».",
+        "tok": [],
+        "r": "On otvechaet: «Eto vopros, na kotoryy u uchyonykh poka net otveta».",
+        "t": {
+          "en": "It answers: «That's a question scientists don't have an answer to yet.»"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Хитрый ответ. Наверное, его создатели боялись спорить с посетителями.",
+        "tok": [],
+        "r": "Khitryy otvet. Navernoe, ego sozdateli boyalis sporit s posetitelyami.",
+        "t": {
+          "en": "A crafty answer. His creators were probably afraid to argue with the visitors."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Или он просто вежливый. Пойдём дальше, там зал о космосе.",
+        "tok": [],
+        "r": "Ili on prosto vezhlivyy. Poydyom dalshe, tam zal o kosmose.",
+        "t": {
+          "en": "Or he's just polite. Let's keep going – there's a hall about space."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Пойдём. Но сначала я спрошу у него, где здесь кафе.",
+        "tok": [],
+        "r": "Poydyom. No snachala ya sproshu u nego, gde zdes kafe.",
+        "t": {
+          "en": "Let's go. But first I'll ask him where the café is."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What was special about the old computer?"
+        },
+        "opts": {
+          "en": [
+            "it took up a whole room",
+            "it was very small",
+            "it could talk"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What did the scientists study with it?"
+        },
+        "opts": {
+          "en": [
+            "space",
+            "the weather",
+            "artificial intelligence"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "How does the robot answer the question?"
+        },
+        "opts": {
+          "en": [
+            "he says yes",
+            "he says scientists don't know yet",
+            "he refuses to answer"
+          ]
+        },
+        "a": 1
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "A happy accident"},
+    "lines": [
+      {"who": "text", "s": "Молодой исследователь целый год проводил один и тот же эксперимент.", "tok": [], "r": "Molodoy issledovatel tselyy god provodil odin i tot zhe eksperiment.", "t": {"en": "A young researcher spent a whole year carrying out the same experiment."}},
+      {"who": "text", "s": "Он хотел создать новое вещество для батареек, но ничего не получалось.", "tok": [], "r": "On khotel sozdat novoe veshchestvo dlya batareek, no nichego ne poluchalos.", "t": {"en": "He wanted to create a new substance for batteries, but nothing worked."}},
+      {"who": "text", "s": "Данные каждый раз были те же самые, и руководитель лаборатории уже советовал закрыть тему.", "tok": [], "r": "Dannye kazhdyy raz byli te zhe samye, i rukovoditel laboratorii uzhe sovetoval zakryt temu.", "t": {"en": "The data were the same every time, and the head of the lab was already advising him to drop the topic."}},
+      {"who": "text", "s": "Однажды вечером он оставил прибор включённым и ушёл домой.", "tok": [], "r": "Odnazhdy vecherom on ostavil pribor vklyuchyonnym i ushyol domoy.", "t": {"en": "One evening he left the device switched on and went home."}},
+      {"who": "text", "s": "Утром он увидел, что вещество изменило цвет.", "tok": [], "r": "Utrom on uvidel, chto veshchestvo izmenilo tsvet.", "t": {"en": "In the morning he saw that the substance had changed colour."}},
+      {"who": "text", "s": "Сначала он подумал, что всё испортил.", "tok": [], "r": "Snachala on podumal, chto vsyo isportil.", "t": {"en": "At first he thought he had ruined everything."}},
+      {"who": "text", "s": "Но измерения показали, что новое вещество хранит энергию в десять раз дольше.", "tok": [], "r": "No izmereniya pokazali, chto novoe veshchestvo khranit energiyu v desyat raz dolshe.", "t": {"en": "But measurements showed that the new substance stored energy ten times longer."}},
+      {"who": "text", "s": "Через два года его открытие использовали в новых устройствах.", "tok": [], "r": "Cherez dva goda ego otkrytie ispolzovali v novykh ustroystvakh.", "t": {"en": "Two years later his discovery was used in new devices."}},
+      {"who": "text", "s": "Теперь он говорит студентам, что наука – это точные методы и немного удачи.", "tok": [], "r": "Teper on govorit studentam, chto nauka – eto tochnye metody i nemnogo udachi.", "t": {"en": "Now he tells students that science is precise methods and a bit of luck."}}
+    ],
+    "questions": [
+      {"q": {"en": "What did the researcher forget to do?"}, "opts": {"en": ["Switch off the device", "Write down the data", "Lock the lab"]}, "a": 0},
+      {"q": {"en": "What did the new substance do?"}, "opts": {"en": ["Changed colour every day", "Made batteries cheaper", "Stored energy ten times longer"]}, "a": 2}
+    ]
+  },
+  "sections": [
+    {"key": "u33s1", "words": ["nauka", "nauchnyy", "issledovatel", "issledovat", "issledovatelskiy_tsentr", "otkrytie", "sdelat_otkrytie", "obnaruzhit", "kosmos", "vselennaya", "gravitatsiya", "skorost_sveta", "svetovoy_god", "sputnik", "orbita", "raketa", "zapusk", "kosmonavt", "nevesomost", "teleskop", "genetika", "gen", "kletka", "molekula", "atom", "veshchestvo", "mikroorganizm", "khimicheskaya_reaktsiya", "kvantovyy", "zakon_prirody", "nobelevskaya_premiya", "reshat", "ponadobitsya", "posledstvie", "vidno", "zakrytsya", "vypustit", "effektivnyy", "nevozmozhnyy", "khitryy", "vezhlivyy"], "grammar": ["participles_passive"]},
+    {"key": "u33s2", "words": ["eksperiment", "provesti_eksperiment", "laboratoriya", "teoriya", "teoreticheskiy", "v_teorii", "vydvinut_gipotezu", "metod", "nablyudenie", "nablyudat", "izmeryat", "izmerenie", "vychislyat", "raschyot", "analizirovat", "dannye", "po_dannym", "dokazano", "uchyonye_dokazali", "podtverditsya", "vyyasnit", "tochnyy", "tochnost", "pogreshnost", "obrazets", "mikroskop", "nekotorye", "povtorit", "oprovergnut", "tekst", "redkiy", "pozvolyat", "galaktika", "milliard", "bakteriya", "antibiotik"], "grammar": ["passive_agent"]},
+    {"key": "u33s3", "words": ["tekhnika", "tekhnicheskiy", "vysokie_tekhnologii", "izobretenie", "izobresti", "izobretatel", "patent", "sozdat", "ispolzovat", "ustroystvo", "pribor", "oborudovanie", "datchik", "mekhanizm", "dvigatel", "istochnik_energii", "akkumulyator", "gadzhet", "smart_chasy", "besprovodnoy", "robot", "dron", "bespilotnyy_avtomobil", "avtomatizatsiya", "avtomaticheskiy", "chip", "innovatsiya", "innovatsionnyy", "peredovoy", "proryv", "sotyy", "dolya", "kalendar"], "grammar": []},
+    {"key": "u33s4", "words": ["tsifrovoy", "programmnoe_obespechenie", "kod", "algoritm", "baza_dannykh", "server", "oblachnoe_khranilishche", "iskusstvennyy_intellekt", "neyroset", "virtualnyy", "virtualnaya_realnost", "bezopasnost_dannykh", "vzlom", "shifrovanie", "funktsiya", "interfeys", "polzovatel", "razrabotchik", "razrabotat", "razrabotka", "podklyuchenie", "khranitsya", "nastolko", "propadat"], "grammar": []},
+    {"key": "u33s5", "words": ["razvitie", "nauchnyy_progress", "primenenie", "primenyat", "prakticheskiy", "na_praktike", "vnedryat", "vnedrenie", "nauchnaya_statya", "publikovat", "konferentsiya", "ekspert", "grant", "finansirovanie", "nauchno_populyarnyy", "etika", "eticheskiy", "klonirovanie", "gennaya_inzheneriya", "vaktsina", "iskusstvennyy", "estestvennyy", "nepredskazuemyy", "predskazyvat", "opasatsya", "vyglyadet", "povedenie", "voznikat", "massa", "perenesti", "kosmodrom", "sokratit", "kolichestvo", "vyzyvat", "mezhdunarodnyy", "proizvodstvo", "ispytanie", "institut"], "grammar": []}
+  ]
+}

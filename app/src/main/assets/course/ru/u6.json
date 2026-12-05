@@ -1,0 +1,781 @@
+{
+  "id": "u6",
+  "level": "A1",
+  "place": "station",
+  "title": {
+    "en": "On the move"
+  },
+  "words": [
+    {"id": "vokzal", "w": "вокзал", "r": "vokzal", "k": "", "g": "m", "t": {"en": ["station", "railway station"]}, "pic": "station"},
+    {"id": "poezd", "w": "поезд", "r": "poezd", "k": "", "g": "m", "t": {"en": ["train"]}, "pic": "train"},
+    {"id": "avtobus", "w": "автобус", "r": "avtobus", "k": "", "g": "m", "t": {"en": ["bus"]}, "pic": "bus"},
+    {"id": "taksi", "w": "такси", "r": "taksi", "k": "", "g": "n", "t": {"en": ["taxi"]}, "pic": "taxi"},
+    {"id": "mashina", "w": "машина", "r": "mashina", "k": "", "g": "f", "t": {"en": ["car"]}, "pic": "car"},
+    {"id": "samolyot", "w": "самолёт", "r": "samolyot", "k": "", "g": "m", "t": {"en": ["plane", "airplane"]}, "pic": "plane"},
+    {"id": "metro", "w": "метро", "r": "metro", "k": "", "g": "n", "t": {"en": ["metro", "underground", "subway"]}, "pic": "underground"},
+    {"id": "bilet", "w": "билет", "r": "bilet", "k": "", "g": "m", "t": {"en": ["ticket"]}, "pic": "ticket"},
+    {"id": "pasport", "w": "паспорт", "r": "pasport", "k": "", "g": "m", "t": {"en": ["passport"]}, "pic": "passport"},
+    {"id": "chemodan", "w": "чемодан", "r": "chemodan", "k": "", "g": "m", "t": {"en": ["suitcase"]}, "pic": "suitcase"},
+    {"id": "ekhat", "w": "ехать", "r": "ekhat", "k": "", "g": "", "t": {"en": ["to go (by transport)", "to ride", "to travel"]}, "pic": "to_ride", "f": ["едем", "едет", "едете", "едешь", "еду", "едут"]},
+    {"id": "kuda", "w": "куда", "r": "kuda", "k": "", "g": "", "t": {"en": ["where to", "where"]}, "pic": ""},
+    {"id": "tuda", "w": "туда", "r": "tuda", "k": "", "g": "", "t": {"en": ["there (to there)", "one way"]}, "pic": ""},
+    {"id": "obratno", "w": "обратно", "r": "obratno", "k": "", "g": "", "t": {"en": ["back"]}, "pic": "back"},
+    {"id": "segodnya", "w": "сегодня", "r": "segodnya", "k": "", "g": "", "t": {"en": ["today"]}, "pic": ""},
+    {"id": "zavtra", "w": "завтра", "r": "zavtra", "k": "", "g": "", "t": {"en": ["tomorrow"]}, "pic": ""},
+    {"id": "stantsiya", "w": "станция", "r": "stantsiya", "k": "", "g": "f", "t": {"en": ["station", "stop (metro)"]}, "pic": "station"},
+    {"id": "tramvay", "w": "трамвай", "r": "tramvay", "k": "", "g": "m", "t": {"en": ["tram", "streetcar"]}, "pic": "tram"},
+    {"id": "trolleybus", "w": "троллейбус", "r": "trolleybus", "k": "", "g": "m", "t": {"en": ["trolleybus"]}, "pic": "trolleybus"},
+    {"id": "elektrichka", "w": "электричка", "r": "elektrichka", "k": "", "g": "f", "t": {"en": ["suburban train", "local train"]}, "pic": "train"},
+    {"id": "korabl", "w": "корабль", "r": "korabl", "k": "", "g": "m", "t": {"en": ["ship"]}, "pic": "ship"},
+    {"id": "lodka", "w": "лодка", "r": "lodka", "k": "", "g": "f", "t": {"en": ["boat"]}, "pic": "boat"},
+    {"id": "vagon", "w": "вагон", "r": "vagon", "k": "", "g": "m", "t": {"en": ["carriage", "car (of a train)", "coach"]}, "pic": "car"},
+    {"id": "tuda_i_obratno", "w": "туда и обратно", "r": "tuda i obratno", "k": "", "g": "", "t": {"en": ["return", "round trip", "there and back"]}, "pic": ""},
+    {"id": "v_odin_konets", "w": "в один конец", "r": "v odin konets", "k": "", "g": "", "t": {"en": ["one way", "single"]}, "pic": ""},
+    {"id": "otpravlenie", "w": "отправление", "r": "otpravlenie", "k": "", "g": "n", "t": {"en": ["departure"]}, "pic": ""},
+    {"id": "pribytie", "w": "прибытие", "r": "pribytie", "k": "", "g": "n", "t": {"en": ["arrival"]}, "pic": ""},
+    {"id": "passazhir", "w": "пассажир", "r": "passazhir", "k": "", "g": "m", "t": {"en": ["passenger"]}, "pic": "passenger"},
+    {"id": "proezdnoy", "w": "проездной", "r": "proezdnoy", "k": "", "g": "m", "t": {"en": ["travel pass", "travel card"]}, "pic": "ticket"},
+    {"id": "skolko_ekhat", "w": "сколько ехать?", "r": "skolko ekhat?", "k": "", "g": "", "t": {"en": ["how long does it take?", "how long is the ride?"]}, "pic": ""},
+    {"id": "kilometr", "w": "километр", "r": "kilometr", "k": "", "g": "m", "t": {"en": ["kilometre", "kilometer"]}, "pic": ""},
+    {"id": "otsyuda", "w": "отсюда", "r": "otsyuda", "k": "", "g": "", "t": {"en": ["from here"]}, "pic": ""},
+    {"id": "doekhat", "w": "доехать", "r": "doekhat", "k": "", "g": "", "t": {"en": ["to get to", "to reach"]}, "pic": ""},
+    {"id": "mototsikl", "w": "мотоцикл", "r": "mototsikl", "k": "", "g": "m", "t": {"en": ["motorbike", "motorcycle"]}, "pic": "motorbike"},
+    {"id": "posadka", "w": "посадка", "r": "posadka", "k": "", "g": "f", "t": {"en": ["boarding"]}, "pic": "boarding"},
+    {"id": "vzroslyy", "w": "взрослый", "r": "vzroslyy", "k": "", "g": "", "t": {"en": ["adult", "grown-up"]}, "pic": ""},
+    {"id": "detskiy", "w": "детский", "r": "detskiy", "k": "", "g": "", "t": {"en": ["children's", "child (ticket)"]}, "pic": ""},
+    {"id": "besplatno", "w": "бесплатно", "r": "besplatno", "k": "", "g": "", "t": {"en": ["free", "for free", "free of charge"]}, "pic": ""},
+    {"id": "vyzvat", "w": "вызвать", "r": "vyzvat", "k": "", "g": "", "t": {"en": ["to call (a taxi)", "to call"]}, "pic": "", "f": ["вызовите"]},
+    {"id": "sest_x", "w": "сесть", "r": "sest", "k": "", "g": "", "t": {"en": ["to sit down", "to get on", "to take (a bus)"]}, "pic": "to_sit"},
+    {"id": "liniya", "w": "линия", "r": "liniya", "k": "", "g": "f", "t": {"en": ["line"]}, "pic": ""},
+    {"id": "eskalator", "w": "эскалатор", "r": "eskalator", "k": "", "g": "m", "t": {"en": ["escalator"]}, "pic": "escalator"},
+    {"id": "uekhat", "w": "уехать", "r": "uekhat", "k": "", "g": "", "t": {"en": ["to leave", "to go away"]}, "pic": ""},
+    {"id": "udobno", "w": "удобно", "r": "udobno", "k": "", "g": "", "t": {"en": ["convenient", "comfortable"]}, "pic": ""},
+    {"id": "tablo", "w": "табло", "r": "tablo", "k": "", "g": "n", "t": {"en": ["departure board", "board"]}, "pic": ""},
+    {"id": "put", "w": "путь", "r": "put", "k": "", "g": "m", "t": {"en": ["track", "platform", "way"]}, "pic": "platform", "f": ["пути"]},
+    {"id": "kamera_khraneniya", "w": "камера хранения", "r": "kamera khraneniya", "k": "", "g": "", "t": {"en": ["left luggage", "luggage storage"]}, "pic": "left_luggage"},
+    {"id": "konduktor", "w": "кондуктор", "r": "konduktor", "k": "", "g": "m", "t": {"en": ["conductor (on a bus)", "conductor"]}, "pic": "conductor"},
+    {"id": "kontrolyor", "w": "контролёр", "r": "kontrolyor", "k": "", "g": "m", "t": {"en": ["ticket inspector"]}, "pic": "ticket_inspector"},
+    {"id": "avtovokzal", "w": "автовокзал", "r": "avtovokzal", "k": "", "g": "m", "t": {"en": ["bus station", "coach station"]}, "pic": "bus_station"},
+    {"id": "marshrutka", "w": "маршрутка", "r": "marshrutka", "k": "", "g": "f", "t": {"en": ["minibus", "shared taxi"]}, "pic": "minibus"},
+    {"id": "samokat", "w": "самокат", "r": "samokat", "k": "", "g": "m", "t": {"en": ["scooter", "kick scooter"]}, "pic": "scooter"},
+    {"id": "vertolyot", "w": "вертолёт", "r": "vertolyot", "k": "", "g": "m", "t": {"en": ["helicopter"]}, "pic": "helicopter"},
+    {"id": "parom", "w": "паром", "r": "parom", "k": "", "g": "m", "t": {"en": ["ferry"]}, "pic": "ferry"},
+    {"id": "port", "w": "порт", "r": "port", "k": "", "g": "m", "t": {"en": ["port", "harbour"]}, "pic": "port"},
+    {"id": "priezzhat", "w": "приезжать", "r": "priezzhat", "k": "", "g": "", "t": {"en": ["to arrive", "to come (by transport)"]}, "pic": "to_arrive"},
+    {"id": "uezzhat", "w": "уезжать", "r": "uezzhat", "k": "", "g": "", "t": {"en": ["to leave", "to go away (by transport)"]}, "pic": ""},
+    {"id": "priletat", "w": "прилетать", "r": "priletat", "k": "", "g": "", "t": {"en": ["to arrive (by plane)", "to fly in"]}, "pic": "to_arrive"},
+    {"id": "uletat", "w": "улетать", "r": "uletat", "k": "", "g": "", "t": {"en": ["to fly away", "to depart (by plane)"]}, "pic": "to_fly"},
+    {"id": "otpravlyatsya", "w": "отправляться", "r": "otpravlyatsya", "k": "", "g": "", "t": {"en": ["to depart", "to leave"]}, "pic": ""},
+    {"id": "peshkom", "w": "пешком", "r": "peshkom", "k": "", "g": "", "t": {"en": ["on foot"]}, "pic": ""},
+    {"id": "cherez", "w": "через", "r": "cherez", "k": "", "g": "", "t": {"en": ["across", "through", "in (time)"]}, "pic": ""},
+    {"id": "chas", "w": "час", "r": "chas", "k": "", "g": "m", "t": {"en": ["hour"]}, "pic": "", "f": ["часов"]},
+    {"id": "bystro", "w": "быстро", "r": "bystro", "k": "", "g": "", "t": {"en": ["fast", "quickly"]}, "pic": ""},
+    {"id": "zhdat", "w": "ждать", "r": "zhdat", "k": "", "g": "", "t": {"en": ["to wait", "to expect"]}, "pic": "wait", "f": ["жду", "ждут", "ждём", "ждёт"]},
+    {"id": "idti", "w": "идти", "r": "idti", "k": "", "g": "", "t": {"en": ["to go (on foot)", "to walk", "to fall (rain, snow)"]}, "pic": "to_walk", "f": ["идите", "иду", "идём", "идёт", "шли", "шёл"]}
+  ],
+  "grammar": [
+    {
+      "id": "ekhat_na",
+      "title": {
+        "en": "Going by: еду на поезде"
+      },
+      "note": {
+        "en": "«Ехать» means to go by some kind of transport (not on foot). Its forms are built on «ед-»: я еду, ты едешь. To say how you travel, use «на» and the «-е» ending you know from places: «на поезде», «на машине», «на автобусе». «Такси» and «метро» never change: «на такси», «на метро»."
+      },
+      "table": [
+        [
+          "я",
+          "еду"
+        ],
+        [
+          "ты",
+          "едешь"
+        ],
+        [
+          "он / она",
+          "едет"
+        ],
+        [
+          "мы",
+          "едем"
+        ],
+        [
+          "вы",
+          "едете"
+        ],
+        [
+          "они",
+          "едут"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Я еду на поезде.",
+          "t": {
+            "en": "I'm going by train."
+          }
+        },
+        {
+          "s": "Папа едет на машине.",
+          "t": {
+            "en": "Dad is going by car."
+          }
+        },
+        {
+          "s": "Мы едем на метро.",
+          "t": {
+            "en": "We're going by metro."
+          }
+        },
+        {
+          "s": "Вы едете сегодня?",
+          "t": {
+            "en": "Are you going today?"
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Я ___ на вокзал.",
+          "a": "еду",
+          "opts": [
+            "еду",
+            "едешь",
+            "едет"
+          ],
+          "t": {
+            "en": "I'm going to the station."
+          },
+          "why": {
+            "en": "я → еду"
+          }
+        },
+        {
+          "s": "Куда ты ___?",
+          "a": "едешь",
+          "opts": [
+            "еду",
+            "едешь",
+            "едут"
+          ],
+          "t": {
+            "en": "Where are you going?"
+          },
+          "why": {
+            "en": "ты → едешь"
+          }
+        },
+        {
+          "s": "Мы ___ в Москву.",
+          "a": "едем",
+          "opts": [
+            "едем",
+            "едете",
+            "едут"
+          ],
+          "t": {
+            "en": "We're going to Moscow."
+          },
+          "why": {
+            "en": "мы → едем"
+          }
+        },
+        {
+          "s": "Вы ___ сегодня?",
+          "a": "едете",
+          "opts": [
+            "едет",
+            "едете",
+            "едем"
+          ],
+          "t": {
+            "en": "Are you going today?"
+          },
+          "why": {
+            "en": "вы → едете"
+          }
+        },
+        {
+          "s": "Я еду на ___.",
+          "a": "поезде",
+          "opts": [
+            "поезд",
+            "поезде",
+            "поезду"
+          ],
+          "t": {
+            "en": "I'm going by train."
+          },
+          "why": {
+            "en": "на + поезд → на поезде"
+          }
+        },
+        {
+          "s": "Папа едет на ___.",
+          "a": "машине",
+          "opts": [
+            "машина",
+            "машине",
+            "машину"
+          ],
+          "t": {
+            "en": "Dad is going by car."
+          },
+          "why": {
+            "en": "на + машина → на машине"
+          }
+        },
+        {
+          "s": "Брат и сестра ___ на автобусе.",
+          "a": "едут",
+          "opts": [
+            "едет",
+            "едем",
+            "едут"
+          ],
+          "t": {
+            "en": "My brother and sister are going by bus."
+          },
+          "why": {
+            "en": "они → едут"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kuda_gde",
+      "title": {
+        "en": "Где? or Куда? – at or to"
+      },
+      "note": {
+        "en": "Russian keeps \"where at\" and \"where to\" apart. «Где?» asks where something is: «в Москве», «на почте» (ending «-е»). «Куда?» asks where you are going: «в Москву», «на почту» – feminine words take «-у», masculine ones stay the same: «на вокзал», «в парк». So: «Я живу в Москве», but «Я еду в Москву»."
+      },
+      "table": [
+        [
+          "где?",
+          "в Москве",
+          "на почте"
+        ],
+        [
+          "куда?",
+          "в Москву",
+          "на почту"
+        ],
+        [
+          "где?",
+          "в парке",
+          "на вокзале"
+        ],
+        [
+          "куда?",
+          "в парк",
+          "на вокзал"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Я еду в Москву.",
+          "t": {
+            "en": "I'm going to Moscow."
+          }
+        },
+        {
+          "s": "Я живу в Москве.",
+          "t": {
+            "en": "I live in Moscow."
+          }
+        },
+        {
+          "s": "Куда ты едешь? – На вокзал.",
+          "t": {
+            "en": "Where are you going? – To the station."
+          }
+        },
+        {
+          "s": "Где мой билет?",
+          "t": {
+            "en": "Where's my ticket?"
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Я еду в ___.",
+          "a": "Москву",
+          "opts": [
+            "Москва",
+            "Москве",
+            "Москву"
+          ],
+          "t": {
+            "en": "I'm going to Moscow."
+          },
+          "why": {
+            "en": "going to → в Москву"
+          }
+        },
+        {
+          "s": "Я живу в ___.",
+          "a": "Москве",
+          "opts": [
+            "Москва",
+            "Москве",
+            "Москву"
+          ],
+          "t": {
+            "en": "I live in Moscow."
+          },
+          "why": {
+            "en": "being in → в Москве"
+          }
+        },
+        {
+          "s": "Мы едем на ___.",
+          "a": "почту",
+          "opts": [
+            "почта",
+            "почте",
+            "почту"
+          ],
+          "t": {
+            "en": "We're going to the post office."
+          },
+          "why": {
+            "en": "going to → на почту"
+          }
+        },
+        {
+          "s": "Мама на ___.",
+          "a": "почте",
+          "opts": [
+            "почта",
+            "почте",
+            "почту"
+          ],
+          "t": {
+            "en": "Mum is at the post office."
+          },
+          "why": {
+            "en": "being at → на почте"
+          }
+        },
+        {
+          "s": "___ ты едешь?",
+          "a": "Куда",
+          "opts": [
+            "Где",
+            "Куда",
+            "Кто"
+          ],
+          "t": {
+            "en": "Where are you going?"
+          },
+          "why": {
+            "en": "where to → куда"
+          }
+        },
+        {
+          "s": "___ мой билет?",
+          "a": "Где",
+          "opts": [
+            "Где",
+            "Куда",
+            "Кто"
+          ],
+          "t": {
+            "en": "Where's my ticket?"
+          },
+          "why": {
+            "en": "where is → где"
+          }
+        },
+        {
+          "s": "Анна едет в ___.",
+          "a": "школу",
+          "opts": [
+            "школа",
+            "школе",
+            "школу"
+          ],
+          "t": {
+            "en": "Anna is going to school."
+          },
+          "why": {
+            "en": "going to → в школу"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Где вокзал?",
+      "tok": [],
+      "r": "Gde vokzal?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Where's the station?",
+          "Where is the railway station?"
+        ]
+      }
+    },
+    {
+      "s": "Я еду на вокзал.",
+      "tok": [],
+      "r": "Ya edu na vokzal.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm going to the station.",
+          "I'm on my way to the station."
+        ]
+      }
+    },
+    {
+      "s": "Куда ты едешь?",
+      "tok": [],
+      "r": "Kuda ty edesh?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Where are you going?",
+          "Where are you off to?"
+        ]
+      }
+    },
+    {
+      "s": "Мы едем в Москву.",
+      "tok": [],
+      "r": "My edem v Moskvu.",
+      "alt": [],
+      "t": {
+        "en": [
+          "We're going to Moscow.",
+          "We are travelling to Moscow."
+        ]
+      }
+    },
+    {
+      "s": "Я еду на поезде.",
+      "tok": [],
+      "r": "Ya edu na poezde.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm going by train.",
+          "I'm taking the train."
+        ]
+      }
+    },
+    {
+      "s": "Папа едет на машине.",
+      "tok": [],
+      "r": "Papa edet na mashine.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Dad is going by car.",
+          "Dad's driving."
+        ]
+      }
+    },
+    {
+      "s": "Один билет, пожалуйста.",
+      "tok": [],
+      "r": "Odin bilet, pozhaluysta.",
+      "alt": [],
+      "t": {
+        "en": [
+          "One ticket, please.",
+          "A ticket, please."
+        ]
+      }
+    },
+    {
+      "s": "Билет туда и обратно, пожалуйста.",
+      "tok": [],
+      "r": "Bilet tuda i obratno, pozhaluysta.",
+      "alt": [],
+      "t": {
+        "en": [
+          "A return ticket, please.",
+          "A round-trip ticket, please."
+        ]
+      }
+    },
+    {
+      "s": "Сколько стоит билет?",
+      "tok": [],
+      "r": "Skolko stoit bilet?",
+      "alt": [],
+      "t": {
+        "en": [
+          "How much is a ticket?",
+          "How much does the ticket cost?"
+        ]
+      }
+    },
+    {
+      "s": "Вы едете сегодня?",
+      "tok": [],
+      "r": "Vy edete segodnya?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Are you going today?",
+          "Are you leaving today?"
+        ]
+      }
+    },
+    {
+      "s": "Нет, я еду завтра.",
+      "tok": [],
+      "r": "Net, ya edu zavtra.",
+      "alt": [],
+      "t": {
+        "en": [
+          "No, I'm going tomorrow.",
+          "No, I'm leaving tomorrow."
+        ]
+      }
+    },
+    {
+      "s": "Вот мой паспорт.",
+      "tok": [],
+      "r": "Vot moy pasport.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Here's my passport.",
+          "Here is my passport."
+        ]
+      }
+    },
+    {
+      "s": "Где мой чемодан?",
+      "tok": [],
+      "r": "Gde moy chemodan?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Where's my suitcase?",
+          "Where is my suitcase?"
+        ]
+      }
+    },
+    {
+      "s": "Мы едем на метро.",
+      "tok": [],
+      "r": "My edem na metro.",
+      "alt": [],
+      "t": {
+        "en": [
+          "We're going by metro.",
+          "We're taking the underground.",
+          "We're taking the subway."
+        ]
+      }
+    },
+    {
+      "s": "Анна едет в парк на автобусе.",
+      "tok": [],
+      "r": "Anna edet v park na avtobuse.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Anna is taking the bus to the park.",
+          "Anna is going to the park by bus."
+        ]
+      }
+    },
+    {
+      "s": "Я хочу такси.",
+      "tok": [],
+      "r": "Ya khochu taksi.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'd like a taxi.",
+          "I want a taxi."
+        ]
+      }
+    },
+    {
+      "s": "Сестра едет в город на такси.",
+      "tok": [],
+      "r": "Sestra edet v gorod na taksi.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My sister is taking a taxi into town.",
+          "My sister is going to town by taxi."
+        ]
+      }
+    },
+    {
+      "s": "Где автобус?",
+      "tok": [],
+      "r": "Gde avtobus?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Where's the bus?",
+          "Where is the bus?"
+        ]
+      }
+    },
+    {"s": "Где станция метро?", "tok": [], "r": "Gde stantsiya metro?", "alt": [], "t": {"en": ["Where is the metro station?", "Where's the underground station?"]}},
+    {"s": "Я еду на трамвае.", "tok": [], "r": "Ya edu na tramvae.", "alt": [], "t": {"en": ["I'm going by tram.", "I'm taking the tram."]}},
+    {"s": "Один билет до Москвы, пожалуйста.", "tok": [], "r": "Odin bilet do Moskvy, pozhaluysta.", "alt": [], "t": {"en": ["One ticket to Moscow, please.", "A ticket to Moscow, please."]}},
+    {"s": "Туда и обратно?", "tok": [], "r": "Tuda i obratno?", "alt": [], "t": {"en": ["Return?", "Round trip?"]}},
+    {"s": "Нет, в один конец.", "tok": [], "r": "Net, v odin konets.", "alt": [], "t": {"en": ["No, one way.", "No, a single."]}},
+    {"s": "Поезд через час.", "tok": [], "r": "Poezd cherez chas.", "alt": [], "t": {"en": ["The train is in an hour.", "The train leaves in an hour."]}},
+    {"s": "Как доехать до центра?", "tok": [], "r": "Kak doekhat do tsentra?", "alt": [], "t": {"en": ["How do I get to the centre?", "How can I get to the city centre?"]}},
+    {"s": "Мы идём пешком.", "tok": [], "r": "My idyom peshkom.", "alt": [], "t": {"en": ["We're walking.", "We're going on foot."]}},
+    {"s": "Я жду автобус.", "tok": [], "r": "Ya zhdu avtobus.", "alt": [], "t": {"en": ["I'm waiting for the bus."]}},
+    {"s": "Метро – это быстро и удобно.", "tok": [], "r": "Metro – eto bystro i udobno.", "alt": [], "t": {"en": ["The metro is fast and convenient.", "The underground is quick and convenient."]}},
+    {"s": "Вызовите, пожалуйста, такси.", "tok": [], "r": "Vyzovite, pozhaluysta, taksi.", "alt": [], "t": {"en": ["Please call a taxi.", "Could you call a taxi, please?"]}},
+    {"s": "Ваш поезд на третьем пути.", "tok": [], "r": "Vash poezd na tretem puti.", "alt": [], "t": {"en": ["Your train is on track three.", "Your train is at platform three."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "At the ticket office"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Здравствуйте! Куда вы едете?",
+        "tok": [],
+        "r": "Zdravstvuyte! Kuda vy edete?",
+        "t": {
+          "en": "Hello! Where are you going?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "В Москву. Один билет, пожалуйста.",
+        "tok": [],
+        "r": "V Moskvu. Odin bilet, pozhaluysta.",
+        "t": {
+          "en": "To Moscow. One ticket, please."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Сегодня или завтра?",
+        "tok": [],
+        "r": "Segodnya ili zavtra?",
+        "t": {
+          "en": "Today or tomorrow?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Сегодня. Сколько стоит билет?",
+        "tok": [],
+        "r": "Segodnya. Skolko stoit bilet?",
+        "t": {
+          "en": "Today. How much is a ticket?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Туда – две тысячи рублей.",
+        "tok": [],
+        "r": "Tuda – dve tysyachi rubley.",
+        "t": {
+          "en": "One way is two thousand roubles."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "А туда и обратно?",
+        "tok": [],
+        "r": "A tuda i obratno?",
+        "t": {
+          "en": "And a return?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Четыре тысячи. Вот ваш билет.",
+        "tok": [],
+        "r": "Chetyre tysyachi. Vot vash bilet.",
+        "t": {
+          "en": "Four thousand. Here's your ticket."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Спасибо! А где поезд?",
+        "tok": [],
+        "r": "Spasibo! A gde poezd?",
+        "t": {
+          "en": "Thank you! And where's the train?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Поезд там. Счастливого пути!",
+        "tok": [],
+        "r": "Poezd tam. Schastlivogo puti!",
+        "t": {
+          "en": "The train is over there. Have a good trip!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Where is the pet going?"
+        },
+        "opts": {
+          "en": [
+            "to the park",
+            "to Moscow",
+            "to school"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "When is the pet travelling?"
+        },
+        "opts": {
+          "en": [
+            "today",
+            "tomorrow",
+            "on Monday"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "The train to Moscow"},
+    "lines": [
+      {"who": "text", "s": "Сегодня я еду в Москву.", "tok": [], "r": "Segodnya ya edu v Moskvu.", "t": {"en": "Today I'm going to Moscow."}},
+      {"who": "text", "s": "Утром я еду на вокзал на такси.", "tok": [], "r": "Utrom ya edu na vokzal na taksi.", "t": {"en": "In the morning I take a taxi to the station."}},
+      {"who": "text", "s": "Вот мой чемодан, вот паспорт, вот билет.", "tok": [], "r": "Vot moy chemodan, vot pasport, vot bilet.", "t": {"en": "Here's my suitcase, here's my passport, here's my ticket."}},
+      {"who": "text", "s": "Где мой поезд? Я вижу табло.", "tok": [], "r": "Gde moy poezd? Ya vizhu tablo.", "t": {"en": "Where's my train? I look at the board."}},
+      {"who": "text", "s": "Поезда на Москву нет.", "tok": [], "r": "Poezda na Moskvu net.", "t": {"en": "There's no train to Moscow."}},
+      {"who": "text", "s": "Я жду час. Поезда нет.", "tok": [], "r": "Ya zhdu chas. Poezda net.", "t": {"en": "I wait an hour. Still no train."}},
+      {"who": "text", "s": "– Извините, где поезд на Москву?", "tok": [], "r": "– Izvinite, gde poezd na Moskvu?", "t": {"en": "\"Excuse me, where's the train to Moscow?\""}},
+      {"who": "text", "s": "– Ваш билет на завтра!", "tok": [], "r": "– Vash bilet na zavtra!", "t": {"en": "\"Your ticket is for tomorrow!\""}},
+      {"who": "text", "s": "Хорошо. Сегодня – обратно, а завтра – в Москву!", "tok": [], "r": "Khorosho. Segodnya – obratno, a zavtra – v Moskvu!", "t": {"en": "All right. Today – back home, and tomorrow – to Moscow!"}}
+    ],
+    "questions": [
+      {"q": {"en": "How does the traveller get to the station?"}, "opts": {"en": ["By bus", "By taxi", "On foot"]}, "a": 1},
+      {"q": {"en": "Why is there no train?"}, "opts": {"en": ["It is late", "The ticket is for tomorrow", "The station is closed"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u6s1", "words": ["ekhat", "mashina", "taksi", "avtobus", "tramvay", "trolleybus", "marshrutka", "metro", "poezd", "elektrichka", "samolyot", "vertolyot", "korabl", "lodka", "parom", "mototsikl", "samokat", "peshkom", "zhdat", "idti"], "grammar": ["ekhat_na"]},
+    {"key": "u6s2", "words": ["bilet", "tuda_i_obratno", "v_odin_konets", "proezdnoy", "vzroslyy", "detskiy", "besplatno", "pasport", "konduktor", "kontrolyor", "vokzal", "avtovokzal", "stantsiya", "liniya", "tablo", "put"], "grammar": []},
+    {"key": "u6s3", "words": ["otpravlenie", "pribytie", "otpravlyatsya", "priezzhat", "uezzhat", "priletat", "uletat", "uekhat", "segodnya", "zavtra", "chas", "bystro", "skolko_ekhat"], "grammar": []},
+    {"key": "u6s4", "words": ["kuda", "tuda", "obratno", "otsyuda", "doekhat", "cherez", "kilometr", "passazhir", "chemodan", "kamera_khraneniya", "vagon", "posadka", "sest_x", "udobno", "eskalator", "vyzvat", "port"], "grammar": ["kuda_gde"]}
+  ]
+}

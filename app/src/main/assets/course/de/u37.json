@@ -1,0 +1,976 @@
+{
+  "id": "u37",
+  "level": "B2",
+  "place": "museum",
+  "title": {
+    "en": "History and memory",
+    "ru": "История и память"
+  },
+  "words": [
+    {"id": "die_vergangenheit", "w": "die Vergangenheit", "r": "", "k": "", "g": "f", "t": {"en": ["past"], "ru": ["прошлое"]}, "pic": ""},
+    {"id": "die_gegenwart", "w": "die Gegenwart", "r": "", "k": "", "g": "f", "t": {"en": ["present"], "ru": ["настоящее"]}, "pic": ""},
+    {"id": "die_zukunft", "w": "die Zukunft", "r": "", "k": "", "g": "f", "t": {"en": ["future"], "ru": ["будущее"]}, "pic": ""},
+    {"id": "der_frieden", "w": "der Frieden", "r": "", "k": "", "g": "m", "t": {"en": ["peace"], "ru": ["мир"]}, "pic": ""},
+    {"id": "die_mauer", "w": "die Mauer", "r": "", "k": "", "g": "f", "t": {"en": ["wall"], "ru": ["стена"]}, "pic": ""},
+    {"id": "der_zeitzeuge", "w": "der Zeitzeuge", "r": "", "k": "", "g": "m", "t": {"en": ["contemporary witness", "eyewitness"], "ru": ["очевидец", "свидетель эпохи"]}, "pic": ""},
+    {"id": "das_jahrzehnt", "w": "das Jahrzehnt", "r": "", "k": "", "g": "n", "t": {"en": ["decade"], "ru": ["десятилетие"]}, "pic": ""},
+    {"id": "der_kaiser", "w": "der Kaiser", "r": "", "k": "", "g": "m", "t": {"en": ["emperor"], "ru": ["император", "кайзер"]}, "pic": ""},
+    {"id": "die_diktatur", "w": "die Diktatur", "r": "", "k": "", "g": "f", "t": {"en": ["dictatorship"], "ru": ["диктатура"]}, "pic": ""},
+    {"id": "die_demokratie", "w": "die Demokratie", "r": "", "k": "", "g": "f", "t": {"en": ["democracy"], "ru": ["демократия"]}, "pic": ""},
+    {"id": "die_freiheit", "w": "die Freiheit", "r": "", "k": "", "g": "f", "t": {"en": ["freedom"], "ru": ["свобода"]}, "pic": ""},
+    {"id": "die_revolution", "w": "die Revolution", "r": "", "k": "", "g": "f", "t": {"en": ["revolution"], "ru": ["революция"]}, "pic": ""},
+    {"id": "das_denkmal", "w": "das Denkmal", "r": "", "k": "", "g": "n", "t": {"en": ["monument", "memorial"], "ru": ["памятник"]}, "pic": ""},
+    {"id": "fluechten", "w": "flüchten", "r": "", "k": "", "g": "", "t": {"en": ["to flee"], "ru": ["бежать", "спасаться бегством"]}, "pic": "", "f": ["geflüchtet"]},
+    {"id": "zerstoeren", "w": "zerstören", "r": "", "k": "", "g": "", "t": {"en": ["to destroy"], "ru": ["разрушать", "уничтожать"]}, "pic": ""},
+    {"id": "erobern", "w": "erobern", "r": "", "k": "", "g": "", "t": {"en": ["to conquer"], "ru": ["завоёвывать"]}, "pic": ""},
+    {"id": "historisch", "w": "historisch", "r": "", "k": "", "g": "", "t": {"en": ["historical", "historic"], "ru": ["исторический"]}, "pic": ""},
+    {"id": "ehemalig", "w": "ehemalig", "r": "", "k": "", "g": "", "t": {"en": ["former"], "ru": ["бывший"]}, "pic": ""},
+    {"id": "damalig", "w": "damalig", "r": "", "k": "", "g": "", "t": {"en": ["of that time", "then"], "ru": ["тогдашний"]}, "pic": ""},
+    {"id": "in_erinnerung_bleiben", "w": "in Erinnerung bleiben", "r": "", "k": "", "g": "", "t": {"en": ["to be remembered", "to stay in one's memory"], "ru": ["остаться в памяти", "запомниться"]}, "pic": ""},
+    {"id": "die_antike", "w": "die Antike", "r": "", "k": "", "g": "f", "t": {"en": ["antiquity"], "ru": ["античность", "древность"]}, "pic": ""},
+    {"id": "die_neuzeit", "w": "die Neuzeit", "r": "", "k": "", "g": "f", "t": {"en": ["the modern age", "early modern period"], "ru": ["Новое время"]}, "pic": ""},
+    {"id": "das_zeitalter", "w": "das Zeitalter", "r": "", "k": "", "g": "n", "t": {"en": ["age", "era"], "ru": ["эпоха", "век"]}, "pic": ""},
+    {"id": "die_aera", "w": "die Ära", "r": "", "k": "", "g": "f", "t": {"en": ["era"], "ru": ["эра", "эпоха"]}, "pic": ""},
+    {"id": "das_reich", "w": "das Reich", "r": "", "k": "", "g": "n", "t": {"en": ["empire", "realm"], "ru": ["империя", "государство"]}, "pic": ""},
+    {"id": "das_koenigreich", "w": "das Königreich", "r": "", "k": "", "g": "n", "t": {"en": ["kingdom"], "ru": ["королевство"]}, "pic": ""},
+    {"id": "der_herrscher", "w": "der Herrscher", "r": "", "k": "", "g": "m", "t": {"en": ["ruler"], "ru": ["правитель"]}, "pic": "ruler"},
+    {"id": "die_herrschaft", "w": "die Herrschaft", "r": "", "k": "", "g": "f", "t": {"en": ["rule", "reign"], "ru": ["господство", "правление"]}, "pic": ""},
+    {"id": "der_adel", "w": "der Adel", "r": "", "k": "", "g": "m", "t": {"en": ["nobility", "aristocracy"], "ru": ["дворянство", "знать"]}, "pic": ""},
+    {"id": "die_monarchie", "w": "die Monarchie", "r": "", "k": "", "g": "f", "t": {"en": ["monarchy"], "ru": ["монархия"]}, "pic": ""},
+    {"id": "die_republik", "w": "die Republik", "r": "", "k": "", "g": "f", "t": {"en": ["republic"], "ru": ["республика"]}, "pic": ""},
+    {"id": "die_verfassung", "w": "die Verfassung", "r": "", "k": "", "g": "f", "t": {"en": ["constitution"], "ru": ["конституция"]}, "pic": ""},
+    {"id": "die_wiedervereinigung", "w": "die Wiedervereinigung", "r": "", "k": "", "g": "f", "t": {"en": ["reunification"], "ru": ["воссоединение"]}, "pic": ""},
+    {"id": "die_teilung", "w": "die Teilung", "r": "", "k": "", "g": "f", "t": {"en": ["division", "partition"], "ru": ["раздел", "разделение"]}, "pic": ""},
+    {"id": "der_mauerfall", "w": "der Mauerfall", "r": "", "k": "", "g": "m", "t": {"en": ["fall of the Berlin Wall"], "ru": ["падение Берлинской стены"]}, "pic": ""},
+    {"id": "die_besatzung", "w": "die Besatzung", "r": "", "k": "", "g": "f", "t": {"en": ["occupation"], "ru": ["оккупация"]}, "pic": ""},
+    {"id": "die_befreiung", "w": "die Befreiung", "r": "", "k": "", "g": "f", "t": {"en": ["liberation"], "ru": ["освобождение"]}, "pic": ""},
+    {"id": "der_widerstand", "w": "der Widerstand", "r": "", "k": "", "g": "m", "t": {"en": ["resistance"], "ru": ["сопротивление"]}, "pic": ""},
+    {"id": "die_unterdrueckung", "w": "die Unterdrückung", "r": "", "k": "", "g": "f", "t": {"en": ["oppression"], "ru": ["угнетение"]}, "pic": ""},
+    {"id": "die_verfolgung", "w": "die Verfolgung", "r": "", "k": "", "g": "f", "t": {"en": ["persecution"], "ru": ["преследование", "гонения"]}, "pic": ""},
+    {"id": "das_opfer", "w": "das Opfer", "r": "", "k": "", "g": "n", "t": {"en": ["victim"], "ru": ["жертва"]}, "pic": ""},
+    {"id": "die_schuld", "w": "die Schuld", "r": "", "k": "", "g": "f", "t": {"en": ["guilt"], "ru": ["вина"]}, "pic": ""},
+    {"id": "die_aufarbeitung", "w": "die Aufarbeitung", "r": "", "k": "", "g": "f", "t": {"en": ["coming to terms with", "reappraisal"], "ru": ["осмысление", "переосмысление прошлого"]}, "pic": ""},
+    {"id": "das_gedenken", "w": "das Gedenken", "r": "", "k": "", "g": "n", "t": {"en": ["remembrance", "commemoration"], "ru": ["память", "поминовение"]}, "pic": ""},
+    {"id": "die_gedenkstaette", "w": "die Gedenkstätte", "r": "", "k": "", "g": "f", "t": {"en": ["memorial site"], "ru": ["мемориал", "памятное место"]}, "pic": ""},
+    {"id": "der_gedenktag", "w": "der Gedenktag", "r": "", "k": "", "g": "m", "t": {"en": ["day of remembrance"], "ru": ["день памяти"]}, "pic": ""},
+    {"id": "das_mahnmal", "w": "das Mahnmal", "r": "", "k": "", "g": "n", "t": {"en": ["memorial"], "ru": ["мемориал", "памятник-предостережение"]}, "pic": ""},
+    {"id": "die_erinnerungskultur", "w": "die Erinnerungskultur", "r": "", "k": "", "g": "f", "t": {"en": ["culture of remembrance"], "ru": ["культура памяти"]}, "pic": ""},
+    {"id": "die_ueberlieferung", "w": "die Überlieferung", "r": "", "k": "", "g": "f", "t": {"en": ["tradition", "handing down"], "ru": ["предание", "традиция"]}, "pic": ""},
+    {"id": "der_vorfahre", "w": "der Vorfahre", "r": "", "k": "", "g": "m", "t": {"en": ["ancestor"], "ru": ["предок"]}, "pic": ""},
+    {"id": "der_aufstand", "w": "der Aufstand", "r": "", "k": "", "g": "m", "t": {"en": ["uprising", "revolt"], "ru": ["восстание"]}, "pic": ""},
+    {"id": "die_schlacht", "w": "die Schlacht", "r": "", "k": "", "g": "f", "t": {"en": ["battle"], "ru": ["битва", "сражение"]}, "pic": ""},
+    {"id": "die_armee", "w": "die Armee", "r": "", "k": "", "g": "f", "t": {"en": ["army"], "ru": ["армия"]}, "pic": "soldier"},
+    {"id": "die_niederlage", "w": "die Niederlage", "r": "", "k": "", "g": "f", "t": {"en": ["defeat"], "ru": ["поражение"]}, "pic": ""},
+    {"id": "der_sieg", "w": "der Sieg", "r": "", "k": "", "g": "m", "t": {"en": ["victory"], "ru": ["победа"]}, "pic": "trophy"},
+    {"id": "die_kapitulation", "w": "die Kapitulation", "r": "", "k": "", "g": "f", "t": {"en": ["surrender", "capitulation"], "ru": ["капитуляция"]}, "pic": ""},
+    {"id": "der_waffenstillstand", "w": "der Waffenstillstand", "r": "", "k": "", "g": "m", "t": {"en": ["ceasefire", "armistice"], "ru": ["перемирие"]}, "pic": ""},
+    {"id": "der_friedensvertrag", "w": "der Friedensvertrag", "r": "", "k": "", "g": "m", "t": {"en": ["peace treaty"], "ru": ["мирный договор"]}, "pic": ""},
+    {"id": "das_buendnis", "w": "das Bündnis", "r": "", "k": "", "g": "n", "t": {"en": ["alliance"], "ru": ["союз", "альянс"]}, "pic": ""},
+    {"id": "die_kolonie", "w": "die Kolonie", "r": "", "k": "", "g": "f", "t": {"en": ["colony"], "ru": ["колония"]}, "pic": ""},
+    {"id": "der_kolonialismus", "w": "der Kolonialismus", "r": "", "k": "", "g": "m", "t": {"en": ["colonialism"], "ru": ["колониализм"]}, "pic": ""},
+    {"id": "die_eroberung", "w": "die Eroberung", "r": "", "k": "", "g": "f", "t": {"en": ["conquest"], "ru": ["завоевание"]}, "pic": ""},
+    {"id": "die_industrialisierung", "w": "die Industrialisierung", "r": "", "k": "", "g": "f", "t": {"en": ["industrialisation", "industrialization"], "ru": ["индустриализация"]}, "pic": ""},
+    {"id": "die_aufklaerung", "w": "die Aufklärung", "r": "", "k": "", "g": "f", "t": {"en": ["the Enlightenment"], "ru": ["Просвещение"]}, "pic": ""},
+    {"id": "die_reformation", "w": "die Reformation", "r": "", "k": "", "g": "f", "t": {"en": ["the Reformation"], "ru": ["Реформация"]}, "pic": ""},
+    {"id": "das_archiv", "w": "das Archiv", "r": "", "k": "", "g": "n", "t": {"en": ["archive"], "ru": ["архив"]}, "pic": ""},
+    {"id": "die_ausgrabung", "w": "die Ausgrabung", "r": "", "k": "", "g": "f", "t": {"en": ["excavation"], "ru": ["раскопки"]}, "pic": ""},
+    {"id": "der_historiker", "w": "der Historiker", "r": "", "k": "", "g": "m", "t": {"en": ["historian"], "ru": ["историк"]}, "pic": ""},
+    {"id": "die_chronik", "w": "die Chronik", "r": "", "k": "", "g": "f", "t": {"en": ["chronicle"], "ru": ["хроника", "летопись"]}, "pic": ""},
+    {"id": "die_vertreibung", "w": "die Vertreibung", "r": "", "k": "", "g": "f", "t": {"en": ["expulsion"], "ru": ["изгнание", "выселение"]}, "pic": ""},
+    {"id": "die_hungersnot", "w": "die Hungersnot", "r": "", "k": "", "g": "f", "t": {"en": ["famine"], "ru": ["голод", "массовый голод"]}, "pic": "hunger"},
+    {"id": "der_wiederaufbau", "w": "der Wiederaufbau", "r": "", "k": "", "g": "m", "t": {"en": ["reconstruction", "rebuilding"], "ru": ["восстановление"]}, "pic": ""},
+    {"id": "das_wirtschaftswunder", "w": "das Wirtschaftswunder", "r": "", "k": "", "g": "n", "t": {"en": ["economic miracle"], "ru": ["экономическое чудо"]}, "pic": ""},
+    {"id": "der_kalte_krieg", "w": "der Kalte Krieg", "r": "", "k": "", "g": "", "t": {"en": ["the Cold War"], "ru": ["холодная война"]}, "pic": ""},
+    {"id": "der_eiserne_vorhang", "w": "der Eiserne Vorhang", "r": "", "k": "", "g": "", "t": {"en": ["the Iron Curtain"], "ru": ["железный занавес"]}, "pic": ""},
+    {"id": "die_wende", "w": "die Wende", "r": "", "k": "", "g": "f", "t": {"en": ["the turning point of 1989", "change"], "ru": ["поворот", "перемены 1989 года"]}, "pic": "coins_change"},
+    {"id": "die_gruendung", "w": "die Gründung", "r": "", "k": "", "g": "f", "t": {"en": ["founding", "foundation"], "ru": ["основание", "создание"]}, "pic": ""},
+    {"id": "herrschen", "w": "herrschen", "r": "", "k": "", "g": "", "t": {"en": ["to rule", "to prevail"], "ru": ["править", "господствовать"]}, "pic": ""},
+    {"id": "regieren", "w": "regieren", "r": "", "k": "", "g": "", "t": {"en": ["to govern", "to reign"], "ru": ["править", "управлять"]}, "pic": ""},
+    {"id": "unterdruecken", "w": "unterdrücken", "r": "", "k": "", "g": "", "t": {"en": ["to oppress", "to suppress"], "ru": ["угнетать", "подавлять"]}, "pic": ""},
+    {"id": "befreien", "w": "befreien", "r": "", "k": "", "g": "", "t": {"en": ["to liberate", "to free"], "ru": ["освободить", "освобождать"]}, "pic": ""},
+    {"id": "besetzen", "w": "besetzen", "r": "", "k": "", "g": "", "t": {"en": ["to occupy"], "ru": ["оккупировать", "занять"]}, "pic": ""},
+    {"id": "kapitulieren", "w": "kapitulieren", "r": "", "k": "", "g": "", "t": {"en": ["to surrender"], "ru": ["капитулировать", "сдаться"]}, "pic": ""},
+    {"id": "aufarbeiten", "w": "aufarbeiten", "r": "", "k": "", "g": "", "t": {"en": ["to come to terms with", "to work through"], "ru": ["осмыслить", "переосмыслить"]}, "pic": "", "f": ["aufzuarbeiten"]},
+    {"id": "ueberliefern", "w": "überliefern", "r": "", "k": "", "g": "", "t": {"en": ["to hand down", "to pass on"], "ru": ["передавать", "сохранять в предании"]}, "pic": ""},
+    {"id": "ausbrechen", "w": "ausbrechen", "r": "", "k": "", "g": "", "t": {"en": ["to break out"], "ru": ["разразиться", "вспыхнуть"]}, "pic": "", "f": ["ausbrach"]},
+    {"id": "sich_ereignen", "w": "sich ereignen", "r": "", "k": "", "g": "", "t": {"en": ["to happen", "to occur"], "ru": ["происходить", "случаться"]}, "pic": ""},
+    {"id": "praegen", "w": "prägen", "r": "", "k": "", "g": "", "t": {"en": ["to shape", "to mark"], "ru": ["формировать", "накладывать отпечаток"]}, "pic": "", "f": ["geprägt"]},
+    {"id": "entstehen", "w": "entstehen", "r": "", "k": "", "g": "", "t": {"en": ["to arise", "to come into being"], "ru": ["возникать", "появляться"]}, "pic": ""},
+    {"id": "untergehen", "w": "untergehen", "r": "", "k": "", "g": "", "t": {"en": ["to fall", "to perish"], "ru": ["погибнуть", "пасть"]}, "pic": "fall_down"},
+    {"id": "der_untergang", "w": "der Untergang", "r": "", "k": "", "g": "m", "t": {"en": ["fall", "downfall"], "ru": ["гибель", "крах"]}, "pic": ""},
+    {"id": "mittelalterlich", "w": "mittelalterlich", "r": "", "k": "", "g": "", "t": {"en": ["medieval"], "ru": ["средневековый"]}, "pic": ""},
+    {"id": "antik", "w": "antik", "r": "", "k": "", "g": "", "t": {"en": ["ancient", "antique"], "ru": ["античный", "древний"]}, "pic": "antique"},
+    {"id": "koeniglich", "w": "königlich", "r": "", "k": "", "g": "", "t": {"en": ["royal"], "ru": ["королевский"]}, "pic": ""},
+    {"id": "politisch", "w": "politisch", "r": "", "k": "", "g": "", "t": {"en": ["political"], "ru": ["политический"]}, "pic": ""},
+    {"id": "militaerisch", "w": "militärisch", "r": "", "k": "", "g": "", "t": {"en": ["military"], "ru": ["военный"]}, "pic": ""},
+    {"id": "friedlich", "w": "friedlich", "r": "", "k": "", "g": "", "t": {"en": ["peaceful"], "ru": ["мирный"]}, "pic": ""},
+    {"id": "gewaltsam", "w": "gewaltsam", "r": "", "k": "", "g": "", "t": {"en": ["violent", "by force"], "ru": ["насильственный"]}, "pic": ""},
+    {"id": "legendaer", "w": "legendär", "r": "", "k": "", "g": "", "t": {"en": ["legendary"], "ru": ["легендарный"]}, "pic": ""},
+    {"id": "bedeutend", "w": "bedeutend", "r": "", "k": "", "g": "", "t": {"en": ["significant", "important"], "ru": ["значительный", "выдающийся"]}, "pic": ""},
+    {"id": "entscheidend", "w": "entscheidend", "r": "", "k": "", "g": "", "t": {"en": ["decisive"], "ru": ["решающий"]}, "pic": ""},
+    {"id": "unvorstellbar", "w": "unvorstellbar", "r": "", "k": "", "g": "", "t": {"en": ["unimaginable"], "ru": ["невообразимый"]}, "pic": ""},
+    {"id": "einst", "w": "einst", "r": "", "k": "", "g": "", "t": {"en": ["once", "at one time"], "ru": ["некогда", "когда-то"]}, "pic": ""},
+    {"id": "seinerzeit", "w": "seinerzeit", "r": "", "k": "", "g": "", "t": {"en": ["at that time", "back then"], "ru": ["в своё время", "тогда"]}, "pic": ""},
+    {"id": "aus_der_geschichte_lernen", "w": "aus der Geschichte lernen", "r": "", "k": "", "g": "", "t": {"en": ["to learn from history"], "ru": ["учиться у истории"]}, "pic": ""},
+    {"id": "geschichte_schreiben", "w": "Geschichte schreiben", "r": "", "k": "", "g": "", "t": {"en": ["to make history"], "ru": ["войти в историю", "творить историю"]}, "pic": ""},
+    {"id": "eine_lehre_ziehen_aus", "w": "eine Lehre ziehen aus", "r": "", "k": "", "g": "", "t": {"en": ["to learn a lesson from"], "ru": ["извлечь урок из"]}, "pic": ""},
+    {"id": "in_die_geschichte_eingehen", "w": "in die Geschichte eingehen", "r": "", "k": "", "g": "", "t": {"en": ["to go down in history"], "ru": ["войти в историю"]}, "pic": "", "f": ["eingegangen"]},
+    {"id": "der_zeitgeist", "w": "der Zeitgeist", "r": "", "k": "", "g": "m", "t": {"en": ["spirit of the age", "zeitgeist"], "ru": ["дух времени"]}, "pic": ""},
+    {"id": "die_nostalgie", "w": "die Nostalgie", "r": "", "k": "", "g": "f", "t": {"en": ["nostalgia"], "ru": ["ностальгия"]}, "pic": ""},
+    {"id": "die_gedenktafel", "w": "die Gedenktafel", "r": "", "k": "", "g": "f", "t": {"en": ["memorial plaque"], "ru": ["мемориальная доска"]}, "pic": ""},
+    {"id": "der_zeitzeugenbericht", "w": "der Zeitzeugenbericht", "r": "", "k": "", "g": "m", "t": {"en": ["eyewitness account"], "ru": ["свидетельство очевидца"]}, "pic": ""},
+    {"id": "die_ruine", "w": "die Ruine", "r": "", "k": "", "g": "f", "t": {"en": ["ruin"], "ru": ["руины", "развалины"]}, "pic": "ruin"},
+    {"id": "der_ritter", "w": "der Ritter", "r": "", "k": "", "g": "m", "t": {"en": ["knight"], "ru": ["рыцарь"]}, "pic": "knight"},
+    {"id": "die_weltgeschichte", "w": "die Weltgeschichte", "r": "", "k": "", "g": "f", "t": {"en": ["world history"], "ru": ["всемирная история"]}, "pic": ""},
+    {"id": "die_vorgeschichte", "w": "die Vorgeschichte", "r": "", "k": "", "g": "f", "t": {"en": ["prehistory", "background"], "ru": ["предыстория"]}, "pic": ""},
+    {"id": "die_bilanz", "w": "die Bilanz", "r": "", "k": "", "g": "f", "t": {"en": ["assessment", "balance"], "ru": ["итог", "баланс"]}, "pic": ""},
+    {"id": "die_nachkriegszeit", "w": "die Nachkriegszeit", "r": "", "k": "", "g": "f", "t": {"en": ["post-war period"], "ru": ["послевоенное время"]}, "pic": ""},
+    {"id": "die_vorkriegszeit", "w": "die Vorkriegszeit", "r": "", "k": "", "g": "f", "t": {"en": ["pre-war period"], "ru": ["довоенное время"]}, "pic": ""},
+    {"id": "die_spaltung", "w": "die Spaltung", "r": "", "k": "", "g": "f", "t": {"en": ["split", "division"], "ru": ["раскол"]}, "pic": ""},
+    {"id": "der_umbruch", "w": "der Umbruch", "r": "", "k": "", "g": "m", "t": {"en": ["upheaval", "radical change"], "ru": ["перелом", "переворот"]}, "pic": ""},
+    {"id": "der_nationalsozialismus", "w": "der Nationalsozialismus", "r": "", "k": "", "g": "m", "t": {"en": ["National Socialism", "Nazism"], "ru": ["национал-социализм"]}, "pic": ""},
+    {"id": "die_grenzoeffnung", "w": "die Grenzöffnung", "r": "", "k": "", "g": "f", "t": {"en": ["opening of the border"], "ru": ["открытие границы"]}, "pic": ""},
+    {"id": "der_machthaber", "w": "der Machthaber", "r": "", "k": "", "g": "m", "t": {"en": ["ruler", "person in power"], "ru": ["правитель", "власть имущий"]}, "pic": "ruler"},
+    {"id": "die_unabhaengigkeit", "w": "die Unabhängigkeit", "r": "", "k": "", "g": "f", "t": {"en": ["independence"], "ru": ["независимость"]}, "pic": ""},
+    {"id": "der_zerfall", "w": "der Zerfall", "r": "", "k": "", "g": "m", "t": {"en": ["collapse", "disintegration"], "ru": ["распад"]}, "pic": ""},
+    {"id": "die_grossmacht", "w": "die Großmacht", "r": "", "k": "", "g": "f", "t": {"en": ["great power", "superpower"], "ru": ["великая держава"]}, "pic": ""},
+    {"id": "die_gefangenschaft", "w": "die Gefangenschaft", "r": "", "k": "", "g": "f", "t": {"en": ["captivity"], "ru": ["плен"]}, "pic": ""},
+    {"id": "das_zeitdokument", "w": "das Zeitdokument", "r": "", "k": "", "g": "n", "t": {"en": ["document of its time"], "ru": ["документ эпохи"]}, "pic": ""},
+    {"id": "die_zeitgeschichte", "w": "die Zeitgeschichte", "r": "", "k": "", "g": "f", "t": {"en": ["contemporary history"], "ru": ["новейшая история"]}, "pic": ""},
+    {"id": "das_wahlrecht", "w": "das Wahlrecht", "r": "", "k": "", "g": "n", "t": {"en": ["right to vote", "suffrage"], "ru": ["избирательное право"]}, "pic": ""},
+    {"id": "die_aufruestung", "w": "die Aufrüstung", "r": "", "k": "", "g": "f", "t": {"en": ["armament", "military build-up"], "ru": ["вооружение", "гонка вооружений"]}, "pic": ""},
+    {"id": "der_ostblock", "w": "der Ostblock", "r": "", "k": "", "g": "m", "t": {"en": ["the Eastern Bloc"], "ru": ["Восточный блок"]}, "pic": ""},
+    {"id": "solange", "w": "solange", "r": "", "k": "", "g": "", "t": {"en": ["as long as"], "ru": ["пока, до тех пор пока"]}, "pic": ""},
+    {"id": "sobald", "w": "sobald", "r": "", "k": "", "g": "", "t": {"en": ["as soon as"], "ru": ["как только"]}, "pic": ""},
+    {"id": "die_selbstverstandlichkeit", "w": "die Selbstverständlichkeit", "r": "", "k": "", "g": "", "t": {"en": ["matter of course"], "ru": ["нечто само собой разумеющееся"]}, "pic": "", "f": ["selbstverständlichkeit"]},
+    {"id": "die_bombe", "w": "die Bombe", "r": "", "k": "", "g": "", "t": {"en": ["bomb"], "ru": ["бомба"]}, "pic": "", "f": ["bomben"]},
+    {"id": "das_volk", "w": "das Volk", "r": "", "k": "", "g": "", "t": {"en": ["people, nation"], "ru": ["народ"]}, "pic": "", "f": ["volk"]},
+    {"id": "aufs", "w": "aufs", "r": "", "k": "", "g": "", "t": {"en": ["onto the, to the (auf + das)"], "ru": ["(auf + das) на"]}, "pic": ""},
+    {"id": "niederlegen", "w": "niederlegen", "r": "", "k": "", "g": "", "t": {"en": ["lay down"], "ru": ["возлагать, класть"]}, "pic": "", "f": ["nieder"]},
+    {"id": "heimlich", "w": "heimlich", "r": "", "k": "", "g": "", "t": {"en": ["secretly"], "ru": ["тайком, тайно"]}, "pic": ""},
+    {"id": "der_soldat", "w": "der Soldat", "r": "", "k": "", "g": "", "t": {"en": ["soldier"], "ru": ["солдат"]}, "pic": "", "f": ["soldaten"]},
+    {"id": "der_rest", "w": "der Rest", "r": "", "k": "", "g": "", "t": {"en": ["rest, remains"], "ru": ["остаток"]}, "pic": "", "f": ["rest", "reste"]},
+    {"id": "die_romer", "w": "die Römer", "r": "", "k": "", "g": "", "t": {"en": ["the Romans"], "ru": ["римляне"]}, "pic": "", "f": ["römer"]},
+    {"id": "kampfen", "w": "kämpfen", "r": "", "k": "", "g": "", "t": {"en": ["fight"], "ru": ["бороться, сражаться"]}, "pic": "", "f": ["gekämpft", "kämpfen"]},
+    {"id": "gefangen", "w": "gefangen", "r": "", "k": "", "g": "", "t": {"en": ["captive (gefangen halten – hold prisoner)"], "ru": ["пленный (gefangen halten – держать в плену)"]}, "pic": ""},
+    {"id": "zwingen", "w": "zwingen", "r": "", "k": "", "g": "", "t": {"en": ["force"], "ru": ["заставлять, вынуждать"]}, "pic": "", "f": ["gezwungen", "zwingt"]},
+    {"id": "erlangen", "w": "erlangen", "r": "", "k": "", "g": "", "t": {"en": ["gain, attain"], "ru": ["обретать, добиваться"]}, "pic": "", "f": ["erlangten"]},
+    {"id": "judisch", "w": "jüdisch", "r": "", "k": "", "g": "", "t": {"en": ["Jewish"], "ru": ["еврейский"]}, "pic": "", "f": ["jüdische"]},
+    {"id": "der_abenteuerspielplatz", "w": "der Abenteuerspielplatz", "r": "", "k": "", "g": "", "t": {"en": ["adventure playground"], "ru": ["площадка для игр и приключений"]}, "pic": "", "f": ["abenteuerspielplatz"]},
+    {"id": "die_wahl", "w": "die Wahl", "r": "", "k": "", "g": "", "t": {"en": ["choice", "election"], "ru": ["выбор", "выборы"]}, "pic": "", "f": ["wahl"]},
+    {"id": "sechsunddrei_ig", "w": "sechsunddreißig", "r": "", "k": "", "g": "", "t": {"en": ["thirty-six"], "ru": ["тридцать шесть"]}, "pic": ""},
+    {"id": "beschreiben", "w": "beschreiben", "r": "", "k": "", "g": "", "t": {"en": ["describe"], "ru": ["описывать"]}, "pic": "", "f": ["beschreibt"]},
+    {"id": "unterzeichnen", "w": "unterzeichnen", "r": "", "k": "", "g": "", "t": {"en": ["to sign"], "ru": ["подписать", "подписывать"]}, "pic": "sign_document", "f": ["unterzeichnet"]},
+    {"id": "die_grenze", "w": "die Grenze", "r": "", "k": "", "g": "f", "t": {"en": ["border", "limit"], "ru": ["граница", "предел"]}, "pic": ""},
+    {"id": "belegen", "w": "belegen", "r": "", "k": "", "g": "", "t": {"en": ["to prove", "to back up"], "ru": ["подтверждать", "доказывать"]}, "pic": ""},
+    {"id": "die_zensur", "w": "die Zensur", "r": "", "k": "", "g": "f", "t": {"en": ["censorship"], "ru": ["цензура"]}, "pic": ""},
+    {"id": "die_propaganda", "w": "die Propaganda", "r": "", "k": "", "g": "f", "t": {"en": ["propaganda"], "ru": ["пропаганда"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "konjunktiv1_rede",
+      "title": {
+        "en": "Reported speech: Konjunktiv I",
+        "ru": "Косвенная речь: Konjunktiv I"
+      },
+      "note": {
+        "en": "In news, reports and history books, other people's words are reported with Konjunktiv I. It is formed from the infinitive stem + e: er komme, sie habe, es gebe; sein is special: er sei, sie seien. It shows: this is what they said, not necessarily the truth. For the past use habe / sei + Partizip II: Er sagte, er habe nichts gewusst. If Konjunktiv I looks the same as the normal present (mostly in the plural: sie haben), use Konjunktiv II instead: Sie sagten, sie hätten Angst gehabt.",
+        "ru": "В новостях, отчётах и книгах по истории чужие слова передают через Konjunktiv I. Он образуется от основы инфинитива + e: er komme, sie habe, es gebe; у sein особые формы: er sei, sie seien. Он показывает: так сказали, но это не обязательно правда. Для прошлого – habe / sei + Partizip II: Er sagte, er habe nichts gewusst. Если Konjunktiv I совпадает с обычным настоящим (чаще всего во мн. ч.: sie haben), бери вместо него Konjunktiv II: Sie sagten, sie hätten Angst gehabt."
+      },
+      "table": [
+        [
+          "sein",
+          "er sei",
+          "sie seien"
+        ],
+        [
+          "haben",
+          "er habe",
+          "sie hätten (II)"
+        ],
+        [
+          "kommen",
+          "er komme",
+          "sie kämen (II)"
+        ],
+        [
+          "past",
+          "er habe gesehen",
+          "er sei geflohen"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Der Zeitzeuge erzählte, er sei 1961 mit seiner Familie in den Westen geflüchtet.",
+          "t": {
+            "en": "The witness said he had fled to the West with his family in 1961.",
+            "ru": "Очевидец рассказал, что в 1961 году бежал с семьёй на Запад."
+          }
+        },
+        {
+          "s": "Die Regierung behauptete damals, es gebe keine Probleme.",
+          "t": {
+            "en": "At the time the government claimed there were no problems.",
+            "ru": "Правительство тогда утверждало, будто никаких проблем нет."
+          }
+        },
+        {
+          "s": "Viele sagten später, sie hätten von nichts gewusst.",
+          "t": {
+            "en": "Later many said they had known nothing about it.",
+            "ru": "Позже многие говорили, что ничего не знали."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Der Minister sagte, die Lage ___ unter Kontrolle.",
+          "a": "sei",
+          "opts": [
+            "sei",
+            "ist",
+            "seien"
+          ],
+          "t": {
+            "en": "The minister said the situation was under control.",
+            "ru": "Министр заявил, что ситуация под контролем."
+          },
+          "why": {
+            "en": "reported speech: sein → sei",
+            "ru": "косвенная речь: sein → sei"
+          }
+        },
+        {
+          "s": "Sie erzählte, sie ___ als Kind im Krieg gehungert.",
+          "a": "habe",
+          "opts": [
+            "habe",
+            "hat",
+            "sei"
+          ],
+          "t": {
+            "en": "She said she had gone hungry as a child during the war.",
+            "ru": "Она рассказала, что в детстве во время войны голодала."
+          },
+          "why": {
+            "en": "past: habe + Partizip II",
+            "ru": "прошлое: habe + Partizip II"
+          }
+        },
+        {
+          "s": "Er behauptet, er ___ den Kaiser einmal gesehen.",
+          "a": "habe",
+          "opts": [
+            "habe",
+            "sei",
+            "hätten"
+          ],
+          "t": {
+            "en": "He claims he once saw the emperor.",
+            "ru": "Он утверждает, что однажды видел кайзера."
+          },
+          "why": {
+            "en": "sehen takes haben → habe",
+            "ru": "sehen с haben → habe"
+          }
+        },
+        {
+          "s": "Die Zeitzeugen sagten, sie ___ große Angst gehabt.",
+          "a": "hätten",
+          "opts": [
+            "hätten",
+            "haben",
+            "habe"
+          ],
+          "t": {
+            "en": "The witnesses said they had been very afraid.",
+            "ru": "Очевидцы говорили, что им было очень страшно."
+          },
+          "why": {
+            "en": "sie haben = indicative → use hätten",
+            "ru": "sie haben = индикатив → hätten"
+          }
+        },
+        {
+          "s": "Im Bericht heißt es, die Brücke ___ 1945 zerstört worden.",
+          "a": "sei",
+          "opts": [
+            "sei",
+            "habe",
+            "ist"
+          ],
+          "t": {
+            "en": "The report says the bridge was destroyed in 1945.",
+            "ru": "В докладе говорится, что мост был разрушен в 1945 году."
+          },
+          "why": {
+            "en": "passive past: sei … worden",
+            "ru": "пассив в прошлом: sei … worden"
+          }
+        },
+        {
+          "s": "Mein Opa meint, früher ___ alles besser gewesen.",
+          "a": "sei",
+          "opts": [
+            "sei",
+            "habe",
+            "ist gewesen"
+          ],
+          "t": {
+            "en": "My grandpa thinks everything used to be better.",
+            "ru": "Дед считает, что раньше всё было лучше."
+          },
+          "why": {
+            "en": "sein → sei gewesen",
+            "ru": "sein → sei gewesen"
+          }
+        },
+        {
+          "s": "Der Historiker schreibt, es ___ keine sicheren Quellen.",
+          "a": "gebe",
+          "opts": [
+            "gebe",
+            "gibt es",
+            "gäbe es"
+          ],
+          "t": {
+            "en": "The historian writes that there are no reliable sources.",
+            "ru": "Историк пишет, что надёжных источников нет."
+          },
+          "why": {
+            "en": "es gibt → es gebe",
+            "ru": "es gibt → es gebe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "seit_bis_sobald",
+      "title": {
+        "en": "Since, until, as soon as: seit, bis, sobald, solange",
+        "ru": "С тех пор как, пока не, как только: seit, bis, sobald, solange"
+      },
+      "note": {
+        "en": "More time conjunctions, all with the verb at the end. seit / seitdem = since (something started and is still true): Seit die Mauer gefallen ist, … bis = until: Warte, bis ich zurück bin. sobald = as soon as: Sobald ich Zeit habe, rufe ich dich an. solange = as long as (for the whole time): Solange es Zeugen gibt, bleibt die Geschichte lebendig. With seit the main clause is often in the present, because the situation continues.",
+        "ru": "Ещё несколько временных союзов, у всех глагол в конце. seit / seitdem – «с тех пор как» (что-то началось и продолжается): Seit die Mauer gefallen ist, … bis – «пока не, до тех пор пока»: Warte, bis ich zurück bin. sobald – «как только»: Sobald ich Zeit habe, rufe ich dich an. solange – «пока, всё то время, что»: Solange es Zeugen gibt, bleibt die Geschichte lebendig. С seit главное предложение часто стоит в настоящем времени, ведь ситуация продолжается."
+      },
+      "table": [
+        [
+          "seit(dem)",
+          "since"
+        ],
+        [
+          "bis",
+          "until"
+        ],
+        [
+          "sobald",
+          "as soon as"
+        ],
+        [
+          "solange",
+          "as long as"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Seit die Mauer gefallen ist, kann man frei durch die Stadt gehen.",
+          "t": {
+            "en": "Since the Wall fell, you can walk freely through the city.",
+            "ru": "С тех пор как пала стена, по городу можно ходить свободно."
+          }
+        },
+        {
+          "s": "Bis das Denkmal fertig war, vergingen zwanzig Jahre.",
+          "t": {
+            "en": "Twenty years passed before the monument was finished.",
+            "ru": "Прошло двадцать лет, пока памятник достроили."
+          }
+        },
+        {
+          "s": "Solange wir uns erinnern, ist die Vergangenheit nicht vorbei.",
+          "t": {
+            "en": "As long as we remember, the past isn't over.",
+            "ru": "Пока мы помним, прошлое не уходит."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "___ ich in Berlin wohne, gehe ich oft ins Museum.",
+          "a": "Seit",
+          "opts": [
+            "Seit",
+            "Bis",
+            "Sobald"
+          ],
+          "t": {
+            "en": "Since I've been living in Berlin, I often go to the museum.",
+            "ru": "С тех пор как я живу в Берлине, часто хожу в музей."
+          },
+          "why": {
+            "en": "started and still true → seit",
+            "ru": "началось и продолжается → seit"
+          }
+        },
+        {
+          "s": "Ich rufe dich an, ___ ich angekommen bin.",
+          "a": "sobald",
+          "opts": [
+            "sobald",
+            "seit",
+            "solange"
+          ],
+          "t": {
+            "en": "I'll call you as soon as I've arrived.",
+            "ru": "Позвоню, как только приеду."
+          },
+          "why": {
+            "en": "as soon as → sobald",
+            "ru": "как только → sobald"
+          }
+        },
+        {
+          "s": "Wir warten hier, ___ die Führung beginnt.",
+          "a": "bis",
+          "opts": [
+            "bis",
+            "seit",
+            "solange"
+          ],
+          "t": {
+            "en": "We'll wait here until the tour starts.",
+            "ru": "Подождём здесь, пока не начнётся экскурсия."
+          },
+          "why": {
+            "en": "until → bis",
+            "ru": "пока не → bis"
+          }
+        },
+        {
+          "s": "___ der Krieg dauerte, lebte die Familie auf dem Land.",
+          "a": "Solange",
+          "opts": [
+            "Solange",
+            "Sobald",
+            "Seit"
+          ],
+          "t": {
+            "en": "As long as the war lasted, the family lived in the country.",
+            "ru": "Всё время, пока шла война, семья жила в деревне."
+          },
+          "why": {
+            "en": "the whole time → solange",
+            "ru": "всё время → solange"
+          }
+        },
+        {
+          "s": "Seitdem er im Ruhestand ist, ___ er Bücher über Geschichte.",
+          "a": "schreibt",
+          "opts": [
+            "schreibt",
+            "er schreibt",
+            "geschrieben"
+          ],
+          "t": {
+            "en": "Since he retired, he's been writing books on history.",
+            "ru": "С тех пор как он на пенсии, пишет книги по истории."
+          },
+          "why": {
+            "en": "clause in position 1 → verb next",
+            "ru": "придаточное на первом месте → сразу глагол"
+          }
+        },
+        {
+          "s": "Sobald die Grenze offen war, ___ Tausende in den Westen.",
+          "a": "fuhren",
+          "opts": [
+            "fuhren",
+            "sie fuhren",
+            "fahren sind"
+          ],
+          "t": {
+            "en": "As soon as the border was open, thousands drove to the West.",
+            "ru": "Как только открыли границу, тысячи людей поехали на Запад."
+          },
+          "why": {
+            "en": "clause in position 1 → verb next",
+            "ru": "придаточное на первом месте → сразу глагол"
+          }
+        },
+        {
+          "s": "Ich bleibe, ___ du mich brauchst.",
+          "a": "solange",
+          "opts": [
+            "solange",
+            "sobald",
+            "seit"
+          ],
+          "t": {
+            "en": "I'll stay as long as you need me.",
+            "ru": "Я останусь, пока я тебе нужна."
+          },
+          "why": {
+            "en": "as long as → solange",
+            "ru": "пока, всё то время → solange"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Wer die Vergangenheit nicht kennt, kann die Gegenwart nicht verstehen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Anyone who doesn't know the past can't understand the present."
+        ],
+        "ru": [
+          "Кто не знает прошлого, не поймёт и настоящего."
+        ]
+      }
+    },
+    {
+      "s": "Im letzten Jahrhundert hat Europa zwei schreckliche Kriege erlebt.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "In the last century Europe went through two terrible wars."
+        ],
+        "ru": [
+          "В прошлом веке Европа пережила две страшные войны."
+        ]
+      }
+    },
+    {
+      "s": "Nach Jahrzehnten der Diktatur wurde das Land endlich eine Demokratie.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "After decades of dictatorship the country finally became a democracy."
+        ],
+        "ru": [
+          "После десятилетий диктатуры страна наконец стала демократией."
+        ]
+      }
+    },
+    {
+      "s": "Meine Großeltern sind nach dem Krieg mit fast nichts in diese Stadt geflüchtet.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "After the war my grandparents fled to this city with almost nothing."
+        ],
+        "ru": [
+          "После войны бабушка с дедушкой бежали в этот город почти ни с чем."
+        ]
+      }
+    },
+    {
+      "s": "Die Altstadt wurde im Krieg fast völlig zerstört und danach wieder aufgebaut.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The old town was almost completely destroyed in the war and rebuilt afterwards."
+        ],
+        "ru": [
+          "Старый город почти полностью разрушили в войну, а потом восстановили."
+        ]
+      }
+    },
+    {
+      "s": "Von der ehemaligen Mauer ist heute nur noch ein kurzes Stück übrig.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Today only a short section of the former Wall is left."
+        ],
+        "ru": [
+          "От бывшей стены сегодня остался лишь небольшой кусок."
+        ]
+      }
+    },
+    {
+      "s": "Der damalige Kaiser wollte das ganze Land erobern, aber er verlor alles.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The emperor of that time wanted to conquer the whole country, but he lost everything."
+        ],
+        "ru": [
+          "Тогдашний император хотел завоевать всю страну, но потерял всё."
+        ]
+      }
+    },
+    {
+      "s": "Dieses Denkmal erinnert an die Menschen, die für die Freiheit gestorben sind.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "This monument commemorates the people who died for freedom."
+        ],
+        "ru": [
+          "Этот памятник посвящён людям, погибшим за свободу."
+        ]
+      }
+    },
+    {
+      "s": "Für ihre Arbeit nutzt die Historikerin vor allem Briefe und Tagebücher als Quellen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "For her work the historian mainly uses letters and diaries as sources."
+        ],
+        "ru": [
+          "В работе историк опирается прежде всего на письма и дневники."
+        ]
+      }
+    },
+    {
+      "s": "Der Tag, an dem die Grenze geöffnet wurde, ist mir für immer in Erinnerung geblieben.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The day the border was opened has stayed in my memory forever."
+        ],
+        "ru": [
+          "День, когда открыли границу, я запомнил навсегда."
+        ]
+      }
+    },
+    {
+      "s": "Ohne die friedliche Revolution von 1989 sähe Europa heute ganz anders aus.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Without the peaceful revolution of 1989, Europe would look very different today."
+        ],
+        "ru": [
+          "Без мирной революции 1989 года Европа сегодня выглядела бы совсем иначе."
+        ]
+      }
+    },
+    {
+      "s": "Wir leben seit fast achtzig Jahren in Frieden, das ist keine Selbstverständlichkeit.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "We've lived in peace for almost eighty years, that can't be taken for granted."
+        ],
+        "ru": [
+          "Мы живём в мире почти восемьдесят лет, и это не само собой разумеется."
+        ]
+      }
+    },
+    {
+      "s": "In der Schule fand ich Geschichte langweilig, heute lese ich gern historische Romane.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "At school I found history boring, today I like reading historical novels."
+        ],
+        "ru": [
+          "В школе история казалась мне скучной, а теперь я с удовольствием читаю исторические романы."
+        ]
+      }
+    },
+    {
+      "s": "Die Zeitzeugin sagte, sie habe den Lärm der Bomben nie vergessen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The witness said she had never forgotten the noise of the bombs."
+        ],
+        "ru": [
+          "Очевидица рассказала, что так и не смогла забыть грохот бомб."
+        ]
+      }
+    },
+    {
+      "s": "Man darf die Fehler der Vergangenheit in der Zukunft nicht wiederholen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "We mustn't repeat the mistakes of the past in the future."
+        ],
+        "ru": [
+          "Нельзя повторять в будущем ошибки прошлого."
+        ]
+      }
+    },
+    {
+      "s": "Das Schloss gehörte früher einer reichen Familie, heute ist es ein Museum.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The castle used to belong to a rich family, today it's a museum."
+        ],
+        "ru": [
+          "Замок раньше принадлежал богатой семье, а сегодня в нём музей."
+        ]
+      }
+    },
+    {
+      "s": "Sobald die letzten Zeitzeugen gestorben sind, bleiben uns nur noch ihre Geschichten.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Once the last witnesses have died, all we'll have left is their stories."
+        ],
+        "ru": [
+          "Когда уйдут последние очевидцы, у нас останутся только их рассказы."
+        ]
+      }
+    },
+    {"s": "Im Mittelalter herrschten Könige und Adel, das einfache Volk hatte kaum Rechte.", "tok": [], "r": "", "alt": [], "t": {"en": ["In the Middle Ages kings and nobility ruled, ordinary people had hardly any rights."], "ru": ["В Средние века правили короли и знать, у простого народа почти не было прав."]}},
+    {"s": "Der Zeitzeuge erzählte, er habe den Mauerfall im Fernsehen gesehen.", "tok": [], "r": "", "alt": [], "t": {"en": ["The eyewitness said he had seen the fall of the Wall on television."], "ru": ["Свидетель рассказал, что видел падение стены по телевизору."]}},
+    {"s": "Seit die Grenze offen ist, kann man ohne Kontrolle in den Westen fahren.", "tok": [], "r": "", "alt": [], "t": {"en": ["Since the border has been open you can travel to the West without checks."], "ru": ["С тех пор как граница открыта, на Запад можно ездить без проверок."]}},
+    {"s": "Sobald der Krieg ausbrach, flüchtete die Familie aufs Land.", "tok": [], "r": "", "alt": [], "t": {"en": ["As soon as the war broke out, the family fled to the countryside."], "ru": ["Как только началась война, семья бежала в деревню."]}},
+    {"s": "Nach der Niederlage lag die Stadt in Ruinen und der Wiederaufbau dauerte Jahrzehnte.", "tok": [], "r": "", "alt": [], "t": {"en": ["After the defeat the city lay in ruins and the reconstruction took decades."], "ru": ["После поражения город лежал в руинах, и восстановление заняло десятилетия."]}},
+    {"s": "Die Wiedervereinigung war für viele Menschen ein Wendepunkt in ihrem Leben.", "tok": [], "r": "", "alt": [], "t": {"en": ["Reunification was a turning point in many people's lives."], "ru": ["Для многих людей воссоединение стало переломом в жизни."]}},
+    {"s": "Am Gedenktag legen Schüler Blumen am Mahnmal nieder.", "tok": [], "r": "", "alt": [], "t": {"en": ["On the day of remembrance pupils lay flowers at the memorial."], "ru": ["В день памяти школьники возлагают цветы к мемориалу."]}},
+    {"s": "Die Aufarbeitung der Vergangenheit ist in Deutschland bis heute ein wichtiges Thema.", "tok": [], "r": "", "alt": [], "t": {"en": ["Coming to terms with the past is still an important topic in Germany today."], "ru": ["Осмысление прошлого в Германии до сих пор остаётся важной темой."]}},
+    {"s": "Die Historikerin sagte, die Quellen seien widersprüchlich.", "tok": [], "r": "", "alt": [], "t": {"en": ["The historian said the sources were contradictory."], "ru": ["Историк сказала, что источники противоречат друг другу."]}},
+    {"s": "Im Archiv fanden sie Briefe, die die Verfolgung der Familie belegen.", "tok": [], "r": "", "alt": [], "t": {"en": ["In the archive they found letters that prove the family's persecution."], "ru": ["В архиве нашли письма, подтверждающие, что семью преследовали."]}},
+    {"s": "Viele Opfer schwiegen jahrelang, während die Täter ein normales Leben führten.", "tok": [], "r": "", "alt": [], "t": {"en": ["Many victims stayed silent for years while the perpetrators led normal lives."], "ru": ["Многие жертвы годами молчали, а виновные жили обычной жизнью."]}},
+    {"s": "Die Industrialisierung hat das Leben auf dem Land völlig verändert.", "tok": [], "r": "", "alt": [], "t": {"en": ["Industrialisation completely changed life in the countryside."], "ru": ["Индустриализация полностью изменила жизнь в деревне."]}},
+    {"s": "Solange die Zensur herrschte, durfte niemand offen über die Diktatur schreiben.", "tok": [], "r": "", "alt": [], "t": {"en": ["As long as censorship prevailed, nobody was allowed to write openly about the dictatorship."], "ru": ["Пока действовала цензура, никто не смел открыто писать о диктатуре."]}},
+    {"s": "Der Kalte Krieg hat das Denken einer ganzen Generation geprägt.", "tok": [], "r": "", "alt": [], "t": {"en": ["The Cold War shaped the thinking of a whole generation."], "ru": ["Холодная война сформировала мышление целого поколения."]}},
+    {"s": "Hinter dem Eisernen Vorhang hörten viele heimlich westliches Radio.", "tok": [], "r": "", "alt": [], "t": {"en": ["Behind the Iron Curtain many people secretly listened to Western radio."], "ru": ["За железным занавесом многие тайком слушали западное радио."]}},
+    {"s": "Bis der Waffenstillstand unterzeichnet wurde, starben noch Tausende Soldaten.", "tok": [], "r": "", "alt": [], "t": {"en": ["Thousands more soldiers died before the ceasefire was signed."], "ru": ["Пока не подписали перемирие, погибли ещё тысячи солдат."]}},
+    {"s": "Bei den Ausgrabungen entdeckte man die Reste einer antiken Stadt.", "tok": [], "r": "", "alt": [], "t": {"en": ["During the excavations the remains of an ancient city were discovered."], "ru": ["При раскопках обнаружили остатки античного города."]}},
+    {"s": "Die Römer haben einst große Teile Europas erobert.", "tok": [], "r": "", "alt": [], "t": {"en": ["The Romans once conquered large parts of Europe."], "ru": ["Римляне некогда завоевали большую часть Европы."]}},
+    {"s": "Der Untergang des Reiches kam nicht plötzlich, sondern im Laufe von Jahrhunderten.", "tok": [], "r": "", "alt": [], "t": {"en": ["The fall of the empire did not come suddenly but over centuries."], "ru": ["Империя пала не вдруг, а на протяжении столетий."]}},
+    {"s": "Mein Großvater behauptete, er habe im Widerstand gekämpft.", "tok": [], "r": "", "alt": [], "t": {"en": ["My grandfather claimed he had fought in the resistance."], "ru": ["Дед утверждал, что воевал в Сопротивлении."]}},
+    {"s": "Diese Gedenkstätte erinnert an die Menschen, die hier gefangen gehalten wurden.", "tok": [], "r": "", "alt": [], "t": {"en": ["This memorial site commemorates the people who were held prisoner here."], "ru": ["Этот мемориал хранит память о людях, которых здесь держали в заключении."]}},
+    {"s": "Die friedliche Revolution von 1989 ist in die Geschichte eingegangen.", "tok": [], "r": "", "alt": [], "t": {"en": ["The peaceful revolution of 1989 went down in history."], "ru": ["Мирная революция 1989 года вошла в историю."]}},
+    {"s": "Wer nicht aus der Geschichte lernt, ist gezwungen, sie zu wiederholen.", "tok": [], "r": "", "alt": [], "t": {"en": ["Those who do not learn from history are condemned to repeat it."], "ru": ["Кто не учится у истории, обречён её повторить."]}},
+    {"s": "Damals glaubten viele der Propaganda, heute kann man das kaum nachvollziehen.", "tok": [], "r": "", "alt": [], "t": {"en": ["Back then many believed the propaganda, today it is hard to understand."], "ru": ["Тогда многие верили пропаганде, сегодня это трудно понять."]}},
+    {"s": "Die Verfassung garantiert seit 1949 die Würde des Menschen.", "tok": [], "r": "", "alt": [], "t": {"en": ["Since 1949 the constitution has guaranteed human dignity."], "ru": ["С 1949 года конституция гарантирует достоинство человека."]}},
+    {"s": "Mit dem Zerfall der Sowjetunion erlangten viele Länder ihre Unabhängigkeit.", "tok": [], "r": "", "alt": [], "t": {"en": ["With the collapse of the Soviet Union many countries gained their independence."], "ru": ["С распадом Советского Союза многие страны обрели независимость."]}},
+    {"s": "Meine Eltern sprechen oft voller Nostalgie über die Nachkriegszeit.", "tok": [], "r": "", "alt": [], "t": {"en": ["My parents often talk about the post-war period full of nostalgia."], "ru": ["Родители часто с ностальгией вспоминают послевоенное время."]}},
+    {"s": "An diesem Haus erinnert eine Gedenktafel an eine jüdische Familie, die vertrieben wurde.", "tok": [], "r": "", "alt": [], "t": {"en": ["On this house a plaque commemorates a Jewish family who were driven out."], "ru": ["Мемориальная доска на этом доме напоминает о еврейской семье, которую изгнали."]}},
+    {"s": "Die Burg wurde im 12. Jahrhundert gegründet und später gewaltsam zerstört.", "tok": [], "r": "", "alt": [], "t": {"en": ["The castle was founded in the 12th century and later violently destroyed."], "ru": ["Замок основали в XII веке, а позже его разрушили."]}},
+    {"s": "Frauen in Deutschland haben erst seit 1918 das Wahlrecht.", "tok": [], "r": "", "alt": [], "t": {"en": ["Women in Germany have only had the right to vote since 1918."], "ru": ["Женщины в Германии получили избирательное право только в 1918 году."]}},
+    {"s": "Aus diesem Fehler sollten wir endlich eine Lehre ziehen.", "tok": [], "r": "", "alt": [], "t": {"en": ["We should finally learn a lesson from this mistake."], "ru": ["Из этой ошибки нам пора наконец извлечь урок."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Voices of the witnesses",
+      "ru": "Голоса очевидцев"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Guten Tag. In diesem Raum hören Sie Interviews mit Zeitzeugen aus der Nachkriegszeit.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Good afternoon. In this room you can listen to interviews with witnesses from the post-war period.",
+          "ru": "Добрый день. В этом зале можно послушать интервью с очевидцами послевоенных лет."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Sind das alles Menschen aus dieser Stadt?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Are these all people from this city?",
+          "ru": "Это всё жители нашего города?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Ja. Die Frau auf dem ersten Bildschirm erzählt, sie habe als Kind in den Ruinen gespielt.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Yes. The woman on the first screen says she played in the ruins as a child.",
+          "ru": "Да. Женщина на первом экране рассказывает, что в детстве играла среди развалин."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "In den Ruinen? War das nicht gefährlich?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "In the ruins? Wasn't that dangerous?",
+          "ru": "Среди развалин? Разве это было не опасно?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Sehr. Aber sie sagt, für die Kinder sei es damals ein großer Abenteuerspielplatz gewesen.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Very. But she says that for the children back then it was one big adventure playground.",
+          "ru": "Очень. Но она говорит, что для детей тогда это была одна большая площадка для приключений."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Und der Mann daneben?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "And the man next to her?",
+          "ru": "А мужчина рядом?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Er ist 1953 als junger Mann aus dem Osten geflüchtet. Er meint, er habe keine andere Wahl gehabt.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "He fled from the East as a young man in 1953. He says he had no other choice.",
+          "ru": "Он бежал с Востока совсем молодым, в 1953 году. Говорит, что другого выхода у него не было."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Hat er seine Familie danach wiedergesehen?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Did he see his family again afterwards?",
+          "ru": "А с семьёй он потом увиделся?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Erst nach sechsunddreißig Jahren, als die Mauer fiel. Diesen Moment beschreibt er am Ende des Interviews.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Only after thirty-six years, when the Wall fell. He describes that moment at the end of the interview.",
+          "ru": "Только через тридцать шесть лет, когда пала стена. Об этой минуте он рассказывает в конце интервью."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Das muss ich hören. Solange es noch solche Zeugen gibt, sollte man ihnen zuhören.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I have to hear that. As long as there are still witnesses like that, we should listen to them.",
+          "ru": "Это я должна услышать. Пока такие очевидцы ещё есть, их надо слушать."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Genau deshalb haben wir dieses Archiv angelegt. Die Kopfhörer liegen rechts.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "That's exactly why we set up this archive. The headphones are on the right.",
+          "ru": "Именно поэтому мы и собрали этот архив. Наушники справа."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Where did the woman play as a child?",
+          "ru": "Где женщина играла в детстве?"
+        },
+        "opts": {
+          "en": [
+            "in the ruins",
+            "in a park",
+            "at the museum"
+          ],
+          "ru": [
+            "среди развалин",
+            "в парке",
+            "в музее"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "When did the man see his family again?",
+          "ru": "Когда мужчина снова увидел семью?"
+        },
+        "opts": {
+          "en": [
+            "when the Wall fell",
+            "in 1953",
+            "never"
+          ],
+          "ru": [
+            "когда пала стена",
+            "в 1953 году",
+            "никогда"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Two brothers and a border", "ru": "Два брата и граница"},
+    "lines": [
+      {"who": "text", "s": "Mein Großvater ist in einem kleinen Dorf an der Grenze aufgewachsen.", "tok": [], "r": "", "t": {"en": "My grandfather grew up in a small village on the border.", "ru": "Мой дедушка вырос в маленькой деревне у самой границы."}},
+      {"who": "text", "s": "Nach der Teilung lag plötzlich eine Grenze zwischen seinem Dorf und dem Dorf seines Bruders.", "tok": [], "r": "", "t": {"en": "After the division a border suddenly lay between his village and his brother's village.", "ru": "После раздела между его деревней и деревней его брата вдруг пролегла граница."}},
+      {"who": "text", "s": "Die Brüder durften sich jahrelang nicht besuchen.", "tok": [], "r": "", "t": {"en": "For years the brothers weren't allowed to visit each other.", "ru": "Много лет братьям нельзя было навещать друг друга."}},
+      {"who": "text", "s": "Sie schrieben sich Briefe, aber wegen der Zensur kamen viele nie an.", "tok": [], "r": "", "t": {"en": "They wrote each other letters, but because of censorship many never arrived.", "ru": "Они писали друг другу письма, но из-за цензуры многие так и не дошли."}},
+      {"who": "text", "s": "Jeden Sonntag stand mein Großvater auf einem Hügel und sah zum anderen Dorf.", "tok": [], "r": "", "t": {"en": "Every Sunday my grandfather stood on a hill and looked towards the other village.", "ru": "Каждое воскресенье дедушка стоял на холме и смотрел в сторону другой деревни."}},
+      {"who": "text", "s": "Dann kam der Mauerfall, und die Grenze wurde geöffnet.", "tok": [], "r": "", "t": {"en": "Then the Wall fell, and the border was opened.", "ru": "Потом пала Стена, и границу открыли."}},
+      {"who": "text", "s": "Am ersten Tag lief mein Großvater zu Fuß über das Feld.", "tok": [], "r": "", "t": {"en": "On the first day my grandfather walked across the field.", "ru": "В первый же день дедушка пешком пошёл через поле."}},
+      {"who": "text", "s": "In der Mitte stand ein alter Mann mit einer Blume in der Hand: sein Bruder.", "tok": [], "r": "", "t": {"en": "In the middle stood an old man with a flower in his hand: his brother.", "ru": "Посередине стоял старик с цветком в руке – его брат."}},
+      {"who": "text", "s": "Heute steht an dieser Stelle ein kleines Denkmal mit einer Gedenktafel.", "tok": [], "r": "", "t": {"en": "Today there is a small memorial with a plaque on that spot.", "ru": "Сегодня на этом месте стоит небольшой памятник с мемориальной доской."}},
+      {"who": "text", "s": "Darauf steht: „Hier war einst die Grenze. Hier haben sich zwei Brüder wiedergesehen.“", "tok": [], "r": "", "t": {"en": "It says: \"Here was once the border. Here two brothers saw each other again.\"", "ru": "На ней написано: «Здесь когда-то проходила граница. Здесь снова встретились два брата»."}}
+    ],
+    "questions": [
+      {"q": {"en": "Why did many letters never arrive?", "ru": "Почему многие письма не доходили?"}, "opts": {"en": ["Because of censorship", "Because of the weather", "Because the address was wrong"], "ru": ["Из-за цензуры", "Из-за погоды", "Из-за неверного адреса"]}, "a": 0},
+      {"q": {"en": "Who was waiting in the middle of the field?", "ru": "Кто ждал посреди поля?"}, "opts": {"en": ["A soldier", "The grandfather's brother", "A journalist"], "ru": ["Солдат", "Брат дедушки", "Журналист"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u37s1", "words": ["das_jahrzehnt", "das_zeitalter", "die_aera", "die_weltgeschichte", "die_antike", "antik", "mittelalterlich", "der_ritter", "die_neuzeit", "die_reformation", "die_aufklaerung", "die_industrialisierung", "das_reich", "das_koenigreich", "koeniglich", "der_kaiser", "der_herrscher", "die_herrschaft", "herrschen", "regieren", "der_machthaber", "der_adel", "die_monarchie", "die_grossmacht", "die_kolonie", "der_kolonialismus", "die_gruendung", "die_unabhaengigkeit", "der_zerfall", "der_untergang", "untergehen", "der_zeitgeist", "die_vorkriegszeit", "die_nachkriegszeit", "der_nationalsozialismus", "der_ostblock"], "grammar": []},
+    {"key": "u37s2", "words": ["der_frieden", "die_revolution", "der_aufstand", "ausbrechen", "sich_ereignen", "die_schlacht", "die_armee", "militaerisch", "die_aufruestung", "die_niederlage", "der_sieg", "die_kapitulation", "kapitulieren", "der_waffenstillstand", "der_friedensvertrag", "das_buendnis", "die_eroberung", "erobern", "zerstoeren", "besetzen", "die_besatzung", "die_befreiung", "befreien", "der_widerstand", "der_kalte_krieg", "der_eiserne_vorhang", "die_mauer", "die_teilung", "die_spaltung", "der_mauerfall", "die_grenzoeffnung", "die_wende", "die_wiedervereinigung", "gewaltsam", "friedlich", "heimlich", "kampfen"], "grammar": []},
+    {"key": "u37s3", "words": ["die_vergangenheit", "in_erinnerung_bleiben", "das_gedenken", "der_gedenktag", "die_gedenkstaette", "das_denkmal", "das_mahnmal", "die_gedenktafel", "die_erinnerungskultur", "die_nostalgie", "die_ruine", "die_ueberlieferung", "ueberliefern", "der_vorfahre", "legendaer", "in_die_geschichte_eingehen", "geschichte_schreiben", "niederlegen"], "grammar": []},
+    {"key": "u37s4", "words": ["das_archiv", "die_chronik", "das_zeitdokument", "der_zeitzeuge", "der_zeitzeugenbericht", "der_historiker", "die_ausgrabung", "die_zeitgeschichte", "die_vorgeschichte", "historisch", "einst", "seinerzeit", "damalig", "ehemalig"], "grammar": ["konjunktiv1_rede"]},
+    {"key": "u37s5", "words": ["aus_der_geschichte_lernen", "eine_lehre_ziehen_aus", "die_bilanz", "die_gegenwart", "die_zukunft", "die_schuld", "das_opfer", "die_aufarbeitung", "aufarbeiten", "die_unterdrueckung", "unterdruecken", "die_verfolgung", "fluechten", "die_vertreibung", "die_hungersnot", "die_gefangenschaft", "der_wiederaufbau", "das_wirtschaftswunder", "praegen", "entstehen", "der_umbruch", "das_wahlrecht", "die_freiheit", "die_demokratie", "die_diktatur", "die_republik", "die_verfassung", "politisch", "bedeutend", "entscheidend", "unvorstellbar", "solange", "sobald", "die_selbstverstandlichkeit", "die_bombe", "das_volk", "aufs", "der_soldat", "der_rest", "die_romer", "gefangen", "zwingen", "erlangen", "judisch", "der_abenteuerspielplatz", "die_wahl", "sechsunddrei_ig", "beschreiben", "unterzeichnen", "die_grenze", "belegen", "die_zensur", "die_propaganda"], "grammar": ["seit_bis_sobald"]}
+  ]
+}

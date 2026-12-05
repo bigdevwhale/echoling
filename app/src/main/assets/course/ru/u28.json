@@ -1,0 +1,876 @@
+{
+  "id": "u28",
+  "level": "B1",
+  "place": "station",
+  "title": {
+    "en": "Travel problems"
+  },
+  "words": [
+    {"id": "zaderzhivatsya", "w": "задерживаться", "r": "zaderzhivatsya", "k": "", "g": "", "t": {"en": ["to be delayed", "to be late"]}, "pic": "be_late"},
+    {"id": "otmenit", "w": "отменить", "r": "otmenit", "k": "", "g": "", "t": {"en": ["to cancel"]}, "pic": ""},
+    {"id": "raspisanie", "w": "расписание", "r": "raspisanie", "k": "", "g": "n", "t": {"en": ["timetable", "schedule"]}, "pic": ""},
+    {"id": "platforma", "w": "платформа", "r": "platforma", "k": "", "g": "f", "t": {"en": ["platform"]}, "pic": "platform"},
+    {"id": "bagazh", "w": "багаж", "r": "bagazh", "k": "", "g": "m", "t": {"en": ["luggage", "baggage"]}, "pic": "suitcase"},
+    {"id": "poteryat", "w": "потерять", "r": "poteryat", "k": "", "g": "", "t": {"en": ["to lose"]}, "pic": ""},
+    {"id": "ukrast", "w": "украсть", "r": "ukrast", "k": "", "g": "", "t": {"en": ["to steal"]}, "pic": "thief", "f": ["украли"]},
+    {"id": "zhaloba", "w": "жалоба", "r": "zhaloba", "k": "", "g": "f", "t": {"en": ["complaint"]}, "pic": ""},
+    {"id": "vernut", "w": "вернуть", "r": "vernut", "k": "", "g": "", "t": {"en": ["to give back", "to return", "to refund"]}, "pic": ""},
+    {"id": "peresadka", "w": "пересадка", "r": "peresadka", "k": "", "g": "f", "t": {"en": ["change (of trains)", "connection", "transfer"]}, "pic": "coins_change"},
+    {"id": "voyti", "w": "войти", "r": "voyti", "k": "", "g": "", "t": {"en": ["to go in", "to enter", "to get on"]}, "pic": "", "f": ["вошла", "вошёл"]},
+    {"id": "mesto", "w": "место", "r": "mesto", "k": "", "g": "n", "t": {"en": ["seat", "place", "space"]}, "pic": "seat"},
+    {"id": "slomatsya", "w": "сломаться", "r": "slomatsya", "k": "", "g": "", "t": {"en": ["to break down", "to break"]}, "pic": "break_down"},
+    {"id": "neispravnyy", "w": "неисправный", "r": "neispravnyy", "k": "", "g": "", "t": {"en": ["faulty", "out of order"]}, "pic": ""},
+    {"id": "neispravnost", "w": "неисправность", "r": "neispravnost", "k": "", "g": "f", "t": {"en": ["fault", "malfunction"]}, "pic": ""},
+    {"id": "slomannyy", "w": "сломанный", "r": "slomannyy", "k": "", "g": "", "t": {"en": ["broken"]}, "pic": "broken"},
+    {"id": "polomka", "w": "поломка", "r": "polomka", "k": "", "g": "f", "t": {"en": ["breakdown"]}, "pic": "broken_down_car"},
+    {"id": "avariya", "w": "авария", "r": "avariya", "k": "", "g": "f", "t": {"en": ["accident", "crash"]}, "pic": "car_accident"},
+    {"id": "zaderzhka", "w": "задержка", "r": "zaderzhka", "k": "", "g": "f", "t": {"en": ["delay"]}, "pic": ""},
+    {"id": "otmena", "w": "отмена", "r": "otmena", "k": "", "g": "f", "t": {"en": ["cancellation"]}, "pic": ""},
+    {"id": "peresest", "w": "пересесть", "r": "peresest", "k": "", "g": "", "t": {"en": ["to change (trains, buses)"]}, "pic": ""},
+    {"id": "registratsiya", "w": "регистрация", "r": "registratsiya", "k": "", "g": "f", "t": {"en": ["check-in", "registration"]}, "pic": ""},
+    {"id": "terminal", "w": "терминал", "r": "terminal", "k": "", "g": "m", "t": {"en": ["terminal"]}, "pic": ""},
+    {"id": "vykhod_na_posadku", "w": "выход на посадку", "r": "vykhod na posadku", "k": "", "g": "m", "t": {"en": ["(departure) gate"]}, "pic": "gate"},
+    {"id": "obyavlenie", "w": "объявление", "r": "obyavlenie", "k": "", "g": "n", "t": {"en": ["announcement"]}, "pic": ""},
+    {"id": "provodnik", "w": "проводник", "r": "provodnik", "k": "", "g": "m", "t": {"en": ["(train) attendant", "conductor"]}, "pic": "conductor"},
+    {"id": "oshtrafovat", "w": "оштрафовать", "r": "oshtrafovat", "k": "", "g": "", "t": {"en": ["to fine"]}, "pic": ""},
+    {"id": "kompensatsiya", "w": "компенсация", "r": "kompensatsiya", "k": "", "g": "f", "t": {"en": ["compensation"]}, "pic": ""},
+    {"id": "vozvrat", "w": "возврат", "r": "vozvrat", "k": "", "g": "m", "t": {"en": ["refund", "return"]}, "pic": ""},
+    {"id": "potrebovat", "w": "потребовать", "r": "potrebovat", "k": "", "g": "", "t": {"en": ["to demand"]}, "pic": ""},
+    {"id": "trebovat", "w": "требовать", "r": "trebovat", "k": "", "g": "", "t": {"en": ["to demand", "to require"]}, "pic": "", "f": ["требует", "требую", "требуя"]},
+    {"id": "pretenziya", "w": "претензия", "r": "pretenziya", "k": "", "g": "f", "t": {"en": ["complaint", "claim"]}, "pic": ""},
+    {"id": "oformit", "w": "оформить", "r": "oformit", "k": "", "g": "", "t": {"en": ["to process", "to fill in (paperwork)"]}, "pic": "fill_in_form"},
+    {"id": "obratitsya", "w": "обратиться", "r": "obratitsya", "k": "", "g": "", "t": {"en": ["to contact", "to turn to"]}, "pic": ""},
+    {"id": "sluzhba_podderzhki", "w": "служба поддержки", "r": "sluzhba podderzhki", "k": "", "g": "f", "t": {"en": ["customer support"]}, "pic": "call_centre"},
+    {"id": "razobratsya", "w": "разобраться", "r": "razobratsya", "k": "", "g": "", "t": {"en": ["to sort out", "to figure out"]}, "pic": "", "f": ["разберётся"]},
+    {"id": "nedorazumenie", "w": "недоразумение", "r": "nedorazumenie", "k": "", "g": "n", "t": {"en": ["misunderstanding"]}, "pic": ""},
+    {"id": "putanitsa", "w": "путаница", "r": "putanitsa", "k": "", "g": "f", "t": {"en": ["mix-up", "confusion"]}, "pic": ""},
+    {"id": "pereputat", "w": "перепутать", "r": "pereputat", "k": "", "g": "", "t": {"en": ["to mix up", "to confuse"]}, "pic": ""},
+    {"id": "bronirovanie", "w": "бронирование", "r": "bronirovanie", "k": "", "g": "n", "t": {"en": ["booking", "reservation"]}, "pic": ""},
+    {"id": "podtverzhdenie", "w": "подтверждение", "r": "podtverzhdenie", "k": "", "g": "n", "t": {"en": ["confirmation"]}, "pic": ""},
+    {"id": "byuro_nakhodok", "w": "бюро находок", "r": "byuro nakhodok", "k": "", "g": "n", "t": {"en": ["lost property office"]}, "pic": ""},
+    {"id": "propast", "w": "пропасть", "r": "propast", "k": "", "g": "", "t": {"en": ["to go missing", "to disappear"]}, "pic": "", "f": ["пропал"]},
+    {"id": "dokumenty", "w": "документы", "r": "dokumenty", "k": "", "g": "pl", "t": {"en": ["documents", "papers"]}, "pic": ""},
+    {"id": "tamozhnya", "w": "таможня", "r": "tamozhnya", "k": "", "g": "f", "t": {"en": ["customs"]}, "pic": "customs"},
+    {"id": "dosmotr", "w": "досмотр", "r": "dosmotr", "k": "", "g": "m", "t": {"en": ["security check", "inspection"]}, "pic": "security_check"},
+    {"id": "ruchnaya_klad", "w": "ручная кладь", "r": "ruchnaya klad", "k": "", "g": "f", "t": {"en": ["hand luggage"]}, "pic": "suitcase"},
+    {"id": "pereves", "w": "перевес", "r": "pereves", "k": "", "g": "m", "t": {"en": ["excess baggage"]}, "pic": "suitcase"},
+    {"id": "povrezhdyonnyy", "w": "повреждённый", "r": "povrezhdyonnyy", "k": "", "g": "", "t": {"en": ["damaged"]}, "pic": "broken"},
+    {"id": "povredit", "w": "повредить", "r": "povredit", "k": "", "g": "", "t": {"en": ["to damage"]}, "pic": ""},
+    {"id": "razbitsya", "w": "разбиться", "r": "razbitsya", "k": "", "g": "", "t": {"en": ["to break", "to smash"]}, "pic": ""},
+    {"id": "zastryat", "w": "застрять", "r": "zastryat", "k": "", "g": "", "t": {"en": ["to get stuck"]}, "pic": ""},
+    {"id": "protekat", "w": "протекать", "r": "protekat", "k": "", "g": "", "t": {"en": ["to leak"]}, "pic": ""},
+    {"id": "bespokoit", "w": "беспокоить", "r": "bespokoit", "k": "", "g": "", "t": {"en": ["to disturb", "to bother"]}, "pic": "", "f": ["беспокою"]},
+    {"id": "nedovolnyy", "w": "недовольный", "r": "nedovolnyy", "k": "", "g": "", "t": {"en": ["dissatisfied", "unhappy"]}, "pic": "", "f": ["недоволен"]},
+    {"id": "vozmushchyonnyy", "w": "возмущённый", "r": "vozmushchyonnyy", "k": "", "g": "", "t": {"en": ["indignant", "outraged"]}, "pic": ""},
+    {"id": "bezobrazie", "w": "безобразие", "r": "bezobrazie", "k": "", "g": "n", "t": {"en": ["disgrace", "outrage"]}, "pic": ""},
+    {"id": "obman", "w": "обман", "r": "obman", "k": "", "g": "m", "t": {"en": ["deception", "scam"]}, "pic": ""},
+    {"id": "obmanut", "w": "обмануть", "r": "obmanut", "k": "", "g": "", "t": {"en": ["to cheat", "to deceive"]}, "pic": "cheat"},
+    {"id": "pereplatit", "w": "переплатить", "r": "pereplatit", "k": "", "g": "", "t": {"en": ["to overpay"]}, "pic": ""},
+    {"id": "khamstvo", "w": "хамство", "r": "khamstvo", "k": "", "g": "n", "t": {"en": ["rudeness", "boorishness"]}, "pic": ""},
+    {"id": "terpet", "w": "терпеть", "r": "terpet", "k": "", "g": "", "t": {"en": ["to put up with", "to tolerate"]}, "pic": "", "f": ["терплю"]},
+    {"id": "ozhidanie", "w": "ожидание", "r": "ozhidanie", "k": "", "g": "n", "t": {"en": ["waiting", "expectation"]}, "pic": ""},
+    {"id": "zal_ozhidaniya", "w": "зал ожидания", "r": "zal ozhidaniya", "k": "", "g": "m", "t": {"en": ["waiting room", "departure lounge"]}, "pic": "waiting_room"},
+    {"id": "beskonechnyy", "w": "бесконечный", "r": "beskonechnyy", "k": "", "g": "", "t": {"en": ["endless"]}, "pic": ""},
+    {"id": "vynuzhden", "w": "вынужден", "r": "vynuzhden", "k": "", "g": "", "t": {"en": ["forced to", "obliged to"]}, "pic": ""},
+    {"id": "puteshestvennik", "w": "путешественник", "r": "puteshestvennik", "k": "", "g": "m", "t": {"en": ["traveller"]}, "pic": ""},
+    {"id": "obezd", "w": "объезд", "r": "obezd", "k": "", "g": "m", "t": {"en": ["detour", "diversion"]}, "pic": ""},
+    {"id": "remontnye_raboty", "w": "ремонтные работы", "r": "remontnye raboty", "k": "", "g": "pl", "t": {"en": ["repair works", "roadworks"]}, "pic": "roadworks"},
+    {"id": "nepogoda", "w": "непогода", "r": "nepogoda", "k": "", "g": "f", "t": {"en": ["bad weather"]}, "pic": ""},
+    {"id": "propustit_reys", "w": "пропустить рейс", "r": "propustit reys", "k": "", "g": "", "t": {"en": ["to miss a flight"]}, "pic": ""},
+    {"id": "peresadochnyy_reys", "w": "пересадочный рейс", "r": "peresadochnyy reys", "k": "", "g": "m", "t": {"en": ["connecting flight"]}, "pic": ""},
+    {"id": "stykovka", "w": "стыковка", "r": "stykovka", "k": "", "g": "f", "t": {"en": ["connection (between flights)"]}, "pic": ""},
+    {"id": "sboy", "w": "сбой", "r": "sboy", "k": "", "g": "m", "t": {"en": ["failure", "glitch"]}, "pic": ""},
+    {"id": "v_svyazi_s", "w": "в связи с", "r": "v svyazi s", "k": "", "g": "", "t": {"en": ["due to", "owing to"]}, "pic": ""},
+    {"id": "po_tekhnicheskim_prichinam", "w": "по техническим причинам", "r": "po tekhnicheskim prichinam", "k": "", "g": "", "t": {"en": ["for technical reasons"]}, "pic": ""},
+    {"id": "kniga_zhalob", "w": "книга жалоб", "r": "kniga zhalob", "k": "", "g": "f", "t": {"en": ["complaints book"]}, "pic": ""},
+    {"id": "obmenyat_bilet", "w": "обменять билет", "r": "obmenyat bilet", "k": "", "g": "", "t": {"en": ["to change a ticket"]}, "pic": ""},
+    {"id": "doplatit", "w": "доплатить", "r": "doplatit", "k": "", "g": "", "t": {"en": ["to pay extra"]}, "pic": ""},
+    {"id": "nepriyatnost", "w": "неприятность", "r": "nepriyatnost", "k": "", "g": "f", "t": {"en": ["trouble", "unpleasant incident"]}, "pic": ""},
+    {"id": "ograbit", "w": "ограбить", "r": "ograbit", "k": "", "g": "", "t": {"en": ["to rob"]}, "pic": "robber"},
+    {"id": "vor", "w": "вор", "r": "vor", "k": "", "g": "m", "t": {"en": ["thief"]}, "pic": "thief"},
+    {"id": "karmannik", "w": "карманник", "r": "karmannik", "k": "", "g": "m", "t": {"en": ["pickpocket"]}, "pic": "thief"},
+    {"id": "zayavit_v_politsiyu", "w": "заявить в полицию", "r": "zayavit v politsiyu", "k": "", "g": "", "t": {"en": ["to report to the police"]}, "pic": ""},
+    {"id": "konsulstvo", "w": "консульство", "r": "konsulstvo", "k": "", "g": "n", "t": {"en": ["consulate"]}, "pic": ""},
+    {"id": "posolstvo", "w": "посольство", "r": "posolstvo", "k": "", "g": "n", "t": {"en": ["embassy"]}, "pic": "embassy"},
+    {"id": "evakuator", "w": "эвакуатор", "r": "evakuator", "k": "", "g": "m", "t": {"en": ["tow truck"]}, "pic": "tow_truck"},
+    {"id": "shina", "w": "шина", "r": "shina", "k": "", "g": "f", "t": {"en": ["tyre"]}, "pic": "tyre"},
+    {"id": "spustilo_koleso", "w": "спустило колесо", "r": "spustilo koleso", "k": "", "g": "", "t": {"en": ["(got) a flat tyre"]}, "pic": ""},
+    {"id": "isportit", "w": "испортить", "r": "isportit", "k": "", "g": "", "t": {"en": ["to spoil", "to ruin"]}, "pic": ""},
+    {"id": "isporchennyy", "w": "испорченный", "r": "isporchennyy", "k": "", "g": "", "t": {"en": ["ruined", "spoilt"]}, "pic": ""},
+    {"id": "otzyv", "w": "отзыв", "r": "otzyv", "k": "", "g": "m", "t": {"en": ["review", "feedback"]}, "pic": ""},
+    {"id": "obsluzhivanie", "w": "обслуживание", "r": "obsluzhivanie", "k": "", "g": "n", "t": {"en": ["service"]}, "pic": ""},
+    {"id": "nekachestvennyy", "w": "некачественный", "r": "nekachestvennyy", "k": "", "g": "", "t": {"en": ["poor-quality", "substandard"]}, "pic": ""},
+    {"id": "pereselit", "w": "переселить", "r": "pereselit", "k": "", "g": "", "t": {"en": ["to move (someone to another room)"]}, "pic": ""},
+    {"id": "vyselitsya", "w": "выселиться", "r": "vyselitsya", "k": "", "g": "", "t": {"en": ["to check out (of a hotel)"]}, "pic": ""},
+    {"id": "zalog", "w": "залог", "r": "zalog", "k": "", "g": "m", "t": {"en": ["deposit", "security"]}, "pic": ""},
+    {"id": "probit_bilet", "w": "пробить билет", "r": "probit bilet", "k": "", "g": "", "t": {"en": ["to validate a ticket"]}, "pic": ""},
+    {"id": "otkazat", "w": "отказать", "r": "otkazat", "k": "", "g": "", "t": {"en": ["to refuse", "to turn down"]}, "pic": ""},
+    {"id": "otkaz", "w": "отказ", "r": "otkaz", "k": "", "g": "m", "t": {"en": ["refusal"]}, "pic": ""},
+    {"id": "sorvatsya", "w": "сорваться", "r": "sorvatsya", "k": "", "g": "", "t": {"en": ["to fall through (of plans)"]}, "pic": "", "f": ["сорвусь"]},
+    {"id": "nochnoy_reys", "w": "ночной рейс", "r": "nochnoy reys", "k": "", "g": "m", "t": {"en": ["night flight", "red-eye"]}, "pic": ""},
+    {"id": "ono", "w": "оно", "r": "ono", "k": "", "g": "", "t": {"en": ["it (neuter)"]}, "pic": ""},
+    {"id": "prishlos", "w": "пришлось", "r": "prishlos", "k": "", "g": "", "t": {"en": ["had to (мне пришлось – I had to)"]}, "pic": "", "f": ["придётся"]},
+    {"id": "zal", "w": "зал", "r": "zal", "k": "", "g": "", "t": {"en": ["hall", "room"]}, "pic": "", "f": ["зала", "зале"]},
+    {"id": "dostavit", "w": "доставить", "r": "dostavit", "k": "", "g": "", "t": {"en": ["to deliver", "to cause"]}, "pic": "", "f": ["доставленные"]},
+    {"id": "nakonets", "w": "наконец", "r": "nakonets", "k": "", "g": "", "t": {"en": ["finally", "at last"]}, "pic": ""},
+    {"id": "zhe", "w": "же", "r": "zhe", "k": "", "g": "", "t": {"en": ["(emphasis) then", "after all (где же – where on earth)"]}, "pic": ""},
+    {"id": "predstavlyat", "w": "представлять", "r": "predstavlyat", "k": "", "g": "", "t": {"en": ["to imagine", "to present"]}, "pic": "", "f": ["представляешь"]},
+    {"id": "zaderzhat", "w": "задержать", "r": "zaderzhat", "k": "", "g": "", "t": {"en": ["to detain", "to stop"]}, "pic": "stop", "f": ["задержали"]},
+    {"id": "stena", "w": "стена", "r": "stena", "k": "", "g": "", "t": {"en": ["wall"]}, "pic": "", "f": ["стенах", "стеной"]},
+    {"id": "vesit", "w": "весить", "r": "vesit", "k": "", "g": "", "t": {"en": ["to weigh"]}, "pic": "", "f": ["весил"]},
+    {"id": "prinosit", "w": "приносить", "r": "prinosit", "k": "", "g": "", "t": {"en": ["to bring (приносим извинения – we apologise)"]}, "pic": "", "f": ["приносим", "приносят"]},
+    {"id": "neudobstvo", "w": "неудобство", "r": "neudobstvo", "k": "", "g": "n", "t": {"en": ["inconvenience"]}, "pic": "", "f": ["неудобства"]},
+    {"id": "administrator", "w": "администратор", "r": "administrator", "k": "", "g": "m", "t": {"en": ["receptionist", "manager on duty"]}, "pic": "", "f": ["администраторов"]},
+    {"id": "inache", "w": "иначе", "r": "inache", "k": "", "g": "", "t": {"en": ["otherwise", "differently"]}, "pic": ""},
+    {"id": "zabrat", "w": "забрать", "r": "zabrat", "k": "", "g": "", "t": {"en": ["to take (away)", "to pick up"]}, "pic": "", "f": ["забрали", "забрать"]},
+    {"id": "lokomotiv", "w": "локомотив", "r": "lokomotiv", "k": "", "g": "", "t": {"en": ["locomotive", "engine"]}, "pic": ""},
+    {"id": "poiskat", "w": "поискать", "r": "poiskat", "k": "", "g": "", "t": {"en": ["to look for (a while)"]}, "pic": "", "f": ["поищите"]},
+    {"id": "raznitsa", "w": "разница", "r": "raznitsa", "k": "", "g": "", "t": {"en": ["difference"]}, "pic": "", "f": ["разницу"]},
+    {"id": "tsena", "w": "цена", "r": "tsena", "k": "", "g": "f", "t": {"en": ["price"]}, "pic": "", "f": ["цене", "цены"]},
+    {"id": "doplachivat", "w": "доплачивать", "r": "doplachivat", "k": "", "g": "", "t": {"en": ["to pay extra"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "motion_prefixes",
+      "title": {
+        "en": "Came, left, got off: prefixed verbs of motion"
+      },
+      "note": {
+        "en": "Add a prefix to идти or ехать and you get a direction: при- (arrive), у- (leave), в- (go in), вы- (go out), пере- (cross), под- (come up to), от- (move away), до- (reach). With a prefix идти turns into -йти: прийти, уйти, войти, выйти, перейти. These are perfective; the imperfective partners use -ходить and -езжать: приходить, уходить, выходить; приезжать, уезжать. «Поезд уже ушёл» – the train has already left; «Поезда уходят каждый час» – trains leave every hour. Many prefixes match a preposition: в… в, вы… из, от… от, под… к."
+      },
+      "table": [
+        [
+          "при-",
+          "прийти / приходить",
+          "приехать / приезжать"
+        ],
+        [
+          "у-",
+          "уйти / уходить",
+          "уехать / уезжать"
+        ],
+        [
+          "в-",
+          "войти / входить",
+          "въехать / въезжать"
+        ],
+        [
+          "вы-",
+          "выйти / выходить",
+          "выехать / выезжать"
+        ],
+        [
+          "пере-",
+          "перейти / переходить",
+          "переехать / переезжать"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Наш поезд уже ушёл!",
+          "t": {
+            "en": "Our train has already left!"
+          }
+        },
+        {
+          "s": "Вы выходите на следующей остановке?",
+          "t": {
+            "en": "Are you getting off at the next stop?"
+          }
+        },
+        {
+          "s": "Автобус приехал на час позже.",
+          "t": {
+            "en": "The bus arrived an hour late."
+          }
+        },
+        {
+          "s": "Перейдите, пожалуйста, на третью платформу.",
+          "t": {
+            "en": "Please go across to platform three."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Мы опоздали, поезд уже ___.",
+          "a": "ушёл",
+          "opts": [
+            "ушёл",
+            "пришёл",
+            "вошёл"
+          ],
+          "t": {
+            "en": "We're late – the train has already left."
+          },
+          "why": {
+            "en": "у- = leave: ушёл"
+          }
+        },
+        {
+          "s": "Когда ___ поезд из Москвы?",
+          "a": "приходит",
+          "opts": [
+            "приходит",
+            "уходит",
+            "выходит"
+          ],
+          "t": {
+            "en": "When does the train from Moscow get in?"
+          },
+          "why": {
+            "en": "при- = arrive"
+          }
+        },
+        {
+          "s": "Вы ___ на следующей остановке?",
+          "a": "выходите",
+          "opts": [
+            "выходите",
+            "входите",
+            "приходите"
+          ],
+          "t": {
+            "en": "Are you getting off at the next stop?"
+          },
+          "why": {
+            "en": "вы- = out: выходите"
+          }
+        },
+        {
+          "s": "___ улицу только на зелёный свет.",
+          "a": "Переходите",
+          "opts": [
+            "Переходите",
+            "Приходите",
+            "Уходите"
+          ],
+          "t": {
+            "en": "Only cross the street when the light is green."
+          },
+          "why": {
+            "en": "пере- = across"
+          }
+        },
+        {
+          "s": "Наконец-то ты ___! Мы тебя так ждали.",
+          "a": "приехал",
+          "opts": [
+            "приехал",
+            "уехал",
+            "переехал"
+          ],
+          "t": {
+            "en": "You're finally here! We've been waiting for you."
+          },
+          "why": {
+            "en": "при- = arrive"
+          }
+        },
+        {
+          "s": "Пассажиры ___ в вагон.",
+          "a": "входят",
+          "opts": [
+            "входят",
+            "выходят",
+            "переходят"
+          ],
+          "t": {
+            "en": "The passengers are getting into the carriage."
+          },
+          "why": {
+            "en": "в- = in, with в + accusative"
+          }
+        },
+        {
+          "s": "Автобус ___ от остановки, и я опоздал.",
+          "a": "отъехал",
+          "opts": [
+            "отъехал",
+            "подъехал",
+            "заехал"
+          ],
+          "t": {
+            "en": "The bus pulled away from the stop and I was late."
+          },
+          "why": {
+            "en": "от- … от = away from"
+          }
+        }
+      ]
+    },
+    {
+      "id": "to_nibud",
+      "title": {
+        "en": "Someone, anyone: -то and -нибудь"
+      },
+      "note": {
+        "en": "«Кто-то, что-то, где-то, когда-то» point to something real but unknown: «Кто-то взял мой чемодан» – someone (I don't know who) has taken my suitcase. «Кто-нибудь, что-нибудь, где-нибудь, когда-нибудь» mean «any, at all»: they come in questions, requests and the future, when it isn't clear yet whether such a person or thing exists. «Здесь кто-нибудь говорит по-английски?» – does anyone here speak English? «Купи что-нибудь поесть» – buy something to eat. In statements about the past and present, -то is the usual choice."
+      },
+      "table": [
+        [
+          "кто-то",
+          "кто-нибудь"
+        ],
+        [
+          "что-то",
+          "что-нибудь"
+        ],
+        [
+          "где-то",
+          "где-нибудь"
+        ],
+        [
+          "когда-то",
+          "когда-нибудь"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Кто-то взял мою сумку!",
+          "t": {
+            "en": "Someone has taken my bag!"
+          }
+        },
+        {
+          "s": "Здесь кто-нибудь говорит по-английски?",
+          "t": {
+            "en": "Does anyone here speak English?"
+          }
+        },
+        {
+          "s": "Я где-то потерял билет.",
+          "t": {
+            "en": "I've lost my ticket somewhere."
+          }
+        },
+        {
+          "s": "Можно что-нибудь сделать?",
+          "t": {
+            "en": "Can anything be done?"
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "___ украл мой кошелёк!",
+          "a": "Кто-то",
+          "opts": [
+            "Кто-то",
+            "Кто-нибудь",
+            "Никто"
+          ],
+          "t": {
+            "en": "Someone has stolen my wallet!"
+          },
+          "why": {
+            "en": "a real but unknown person → кто-то"
+          }
+        },
+        {
+          "s": "Здесь ___ говорит по-английски?",
+          "a": "кто-нибудь",
+          "opts": [
+            "кто-нибудь",
+            "кто-то",
+            "никто"
+          ],
+          "t": {
+            "en": "Does anyone here speak English?"
+          },
+          "why": {
+            "en": "a question: anyone at all? → кто-нибудь"
+          }
+        },
+        {
+          "s": "Я ___ потерял паспорт.",
+          "a": "где-то",
+          "opts": [
+            "где-то",
+            "где-нибудь",
+            "нигде"
+          ],
+          "t": {
+            "en": "I've lost my passport somewhere."
+          },
+          "why": {
+            "en": "a real place I don't know → где-то"
+          }
+        },
+        {
+          "s": "Купи мне ___ в дорогу.",
+          "a": "что-нибудь",
+          "opts": [
+            "что-нибудь",
+            "что-то",
+            "ничего"
+          ],
+          "t": {
+            "en": "Buy me something for the journey."
+          },
+          "why": {
+            "en": "a request, anything will do → что-нибудь"
+          }
+        },
+        {
+          "s": "Вам ___ звонил, пока вас не было.",
+          "a": "кто-то",
+          "opts": [
+            "кто-то",
+            "кто-нибудь",
+            "никто"
+          ],
+          "t": {
+            "en": "Someone called you while you were out."
+          },
+          "why": {
+            "en": "it really happened → кто-то"
+          }
+        },
+        {
+          "s": "Вы ___ были в Сибири?",
+          "a": "когда-нибудь",
+          "opts": [
+            "когда-нибудь",
+            "когда-то",
+            "никогда"
+          ],
+          "t": {
+            "en": "Have you ever been to Siberia?"
+          },
+          "why": {
+            "en": "a question: ever → когда-нибудь"
+          }
+        },
+        {
+          "s": "В сумке ___ звонит – это твой телефон?",
+          "a": "что-то",
+          "opts": [
+            "что-то",
+            "что-нибудь",
+            "ничего"
+          ],
+          "t": {
+            "en": "Something's ringing in the bag – is it your phone?"
+          },
+          "why": {
+            "en": "it's happening now → что-то"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Представляешь, наш поезд задерживается на два часа!",
+      "tok": [],
+      "r": "Predstavlyaesh, nash poezd zaderzhivaetsya na dva chasa!",
+      "alt": [],
+      "t": {
+        "en": [
+          "Can you believe it, our train is delayed by two hours!"
+        ]
+      }
+    },
+    {
+      "s": "Мы опоздали на поезд, потому что была пробка.",
+      "tok": [],
+      "r": "My opozdali na poezd, potomu chto byla probka.",
+      "alt": [],
+      "t": {
+        "en": [
+          "We missed the train because of a traffic jam."
+        ]
+      }
+    },
+    {
+      "s": "Рейс отменили, и никто ничего не объясняет.",
+      "tok": [],
+      "r": "Reys otmenili, i nikto nichego ne obyasnyaet.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The flight's been cancelled and nobody's explaining anything."
+        ]
+      }
+    },
+    {
+      "s": "С какой платформы уходит поезд на Казань?",
+      "tok": [],
+      "r": "S kakoy platformy ukhodit poezd na Kazan?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Which platform does the train to Kazan leave from?"
+        ]
+      }
+    },
+    {
+      "s": "Где-то в аэропорту потеряли мой багаж.",
+      "tok": [],
+      "r": "Gde-to v aeroportu poteryali moy bagazh.",
+      "alt": [],
+      "t": {
+        "en": [
+          "They've lost my luggage somewhere in the airport."
+        ]
+      }
+    },
+    {
+      "s": "Извините, а здесь кто-нибудь говорит по-английски?",
+      "tok": [],
+      "r": "Izvinite, a zdes kto-nibud govorit po-angliyski?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Excuse me, does anyone here speak English?"
+        ]
+      }
+    },
+    {
+      "s": "У меня украли кошелёк прямо в метро.",
+      "tok": [],
+      "r": "U menya ukrali koshelyok pryamo v metro.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My wallet got stolen right there in the metro."
+        ]
+      }
+    },
+    {
+      "s": "Я хочу написать жалобу на вашего сотрудника.",
+      "tok": [],
+      "r": "Ya khochu napisat zhalobu na vashego sotrudnika.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I want to make a complaint about one of your staff."
+        ]
+      }
+    },
+    {
+      "s": "Верните мне, пожалуйста, деньги за билет.",
+      "tok": [],
+      "r": "Vernite mne, pozhaluysta, dengi za bilet.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Please refund my ticket.",
+          "Please give me my money back for the ticket."
+        ]
+      }
+    },
+    {
+      "s": "В Москве у нас пересадка на другой поезд.",
+      "tok": [],
+      "r": "V Moskve u nas peresadka na drugoy poezd.",
+      "alt": [],
+      "t": {
+        "en": [
+          "In Moscow we change to another train."
+        ]
+      }
+    },
+    {
+      "s": "Мы стоим в очереди уже сорок минут!",
+      "tok": [],
+      "r": "My stoim v ocheredi uzhe sorok minut!",
+      "alt": [],
+      "t": {
+        "en": [
+          "We've been standing in the queue for forty minutes!"
+        ]
+      }
+    },
+    {
+      "s": "По дороге на дачу у нас сломалась машина.",
+      "tok": [],
+      "r": "Po doroge na dachu u nas slomalas mashina.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Our car broke down on the way to the dacha."
+        ]
+      }
+    },
+    {
+      "s": "Выходите из вагона, это последняя станция.",
+      "tok": [],
+      "r": "Vykhodite iz vagona, eto poslednyaya stantsiya.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Please leave the carriage – this is the last stop."
+        ]
+      }
+    },
+    {
+      "s": "Можно что-нибудь сделать? Мне очень нужно уехать сегодня.",
+      "tok": [],
+      "r": "Mozhno chto-nibud sdelat? Mne ochen nuzhno uekhat segodnya.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Can anything be done? I really need to leave today."
+        ]
+      }
+    },
+    {
+      "s": "У меня билет на это место, а оно занято.",
+      "tok": [],
+      "r": "U menya bilet na eto mesto, a ono zanyato.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I have a ticket for this seat, but someone's sitting in it."
+        ]
+      }
+    },
+    {
+      "s": "Не жалуйтесь, сегодня все поезда опаздывают.",
+      "tok": [],
+      "r": "Ne zhaluytes, segodnya vse poezda opazdyvayut.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Don't complain – all the trains are late today."
+        ]
+      }
+    },
+    {
+      "s": "Мы наконец приехали в гостиницу в три часа ночи.",
+      "tok": [],
+      "r": "My nakonets priekhali v gostinitsu v tri chasa nochi.",
+      "alt": [],
+      "t": {
+        "en": [
+          "We finally got to the hotel at three in the morning."
+        ]
+      }
+    },
+    {"s": "Рейс задержали по техническим причинам.", "tok": [], "r": "Reys zaderzhali po tekhnicheskim prichinam.", "alt": [], "t": {"en": ["The flight was delayed for technical reasons."]}},
+    {"s": "Мы пропустили стыковку и застряли в аэропорту на всю ночь.", "tok": [], "r": "My propustili stykovku i zastryali v aeroportu na vsyu noch.", "alt": [], "t": {"en": ["We missed our connection and were stuck at the airport all night."]}},
+    {"s": "Мой чемодан пропал, нужно идти в бюро находок.", "tok": [], "r": "Moy chemodan propal, nuzhno idti v byuro nakhodok.", "alt": [], "t": {"en": ["My suitcase has gone missing – I need to go to the lost property office."]}},
+    {"s": "Я требую вернуть деньги за испорченный отпуск!", "tok": [], "r": "Ya trebuyu vernut dengi za isporchennyy otpusk!", "alt": [], "t": {"en": ["I demand a refund for my ruined holiday!"]}},
+    {"s": "Извините за недоразумение, мы перепутали вашу бронь.", "tok": [], "r": "Izvinite za nedorazumenie, my pereputali vashu bron.", "alt": [], "t": {"en": ["Sorry for the misunderstanding – we mixed up your booking."]}},
+    {"s": "В номере не работает кондиционер, и протекает кран.", "tok": [], "r": "V nomere ne rabotaet konditsioner, i protekaet kran.", "alt": [], "t": {"en": ["The air conditioning in the room doesn't work and the tap is leaking."]}},
+    {"s": "Контролёр оштрафовал меня, потому что я забыл пробить билет.", "tok": [], "r": "Kontrolyor oshtrafoval menya, potomu chto ya zabyl probit bilet.", "alt": ["Контролёр оштрафовал меня, потому что я забыла пробить билет."], "t": {"en": ["The inspector fined me because I forgot to validate my ticket."]}},
+    {"s": "В метро у меня украли кошелёк, это был карманник.", "tok": [], "r": "V metro u menya ukrali koshelyok, eto byl karmannik.", "alt": [], "t": {"en": ["My wallet was stolen on the metro – it was a pickpocket."]}},
+    {"s": "Если потеряете паспорт, обратитесь в консульство.", "tok": [], "r": "Esli poteryaete pasport, obratites v konsulstvo.", "alt": [], "t": {"en": ["If you lose your passport, contact the consulate."]}},
+    {"s": "Простите, что беспокою, но за стеной очень шумно.", "tok": [], "r": "Prostite, chto bespokoyu, no za stenoy ochen shumno.", "alt": [], "t": {"en": ["Sorry to bother you, but it's very noisy next door."]}},
+    {"s": "Пришлось доплатить за перевес, мой чемодан весил двадцать пять килограммов.", "tok": [], "r": "Prishlos doplatit za pereves, moy chemodan vesil dvadtsat pyat kilogrammov.", "alt": [], "t": {"en": ["I had to pay extra for excess baggage – my suitcase weighed twenty-five kilos."]}},
+    {"s": "В связи с непогодой все рейсы отменены.", "tok": [], "r": "V svyazi s nepogodoy vse reysy otmeneny.", "alt": [], "t": {"en": ["Due to bad weather all flights have been cancelled."]}},
+    {"s": "По дороге у нас спустило колесо, и мы вызвали эвакуатор.", "tok": [], "r": "Po doroge u nas spustilo koleso, i my vyzvali evakuator.", "alt": [], "t": {"en": ["On the way we got a flat tyre and called a tow truck."]}},
+    {"s": "Приносим извинения за доставленные неудобства.", "tok": [], "r": "Prinosim izvineniya za dostavlennye neudobstva.", "alt": [], "t": {"en": ["We apologise for any inconvenience caused."]}},
+    {"s": "Мы вынуждены были переночевать в зале ожидания.", "tok": [], "r": "My vynuzhdeny byli perenochevat v zale ozhidaniya.", "alt": [], "t": {"en": ["We had to spend the night in the waiting room."]}},
+    {"s": "Это безобразие! Я жду уже сорок минут!", "tok": [], "r": "Eto bezobrazie! Ya zhdu uzhe sorok minut!", "alt": [], "t": {"en": ["This is outrageous! I've been waiting for forty minutes!"]}},
+    {"s": "Не терплю хамства, особенно от администраторов.", "tok": [], "r": "Ne terplyu khamstva, osobenno ot administratorov.", "alt": [], "t": {"en": ["I can't stand rudeness, especially from receptionists."]}},
+    {"s": "Сохраните квитанцию, без неё вам не вернут деньги.", "tok": [], "r": "Sokhranite kvitantsiyu, bez neyo vam ne vernut dengi.", "alt": [], "t": {"en": ["Keep the receipt – without it you won't get a refund."]}},
+    {"s": "Хорошо, что у нас была страховка, иначе лечение стоило бы очень дорого.", "tok": [], "r": "Khorosho, chto u nas byla strakhovka, inache lechenie stoilo by ochen dorogo.", "alt": [], "t": {"en": ["It's a good thing we had insurance, otherwise the treatment would have cost a fortune."]}},
+    {"s": "Из-за ремонтных работ автобус едет в объезд.", "tok": [], "r": "Iz-za remontnykh rabot avtobus edet v obezd.", "alt": [], "t": {"en": ["Because of roadworks the bus is taking a diversion."]}},
+    {"s": "Я напишу жалобу в книгу жалоб.", "tok": [], "r": "Ya napishu zhalobu v knigu zhalob.", "alt": [], "t": {"en": ["I'll write a complaint in the complaints book."]}},
+    {"s": "Можно обменять билет на более ранний поезд?", "tok": [], "r": "Mozhno obmenyat bilet na bolee ranniy poezd?", "alt": [], "t": {"en": ["Can I change my ticket for an earlier train?"]}},
+    {"s": "На досмотре у меня забрали бутылку воды.", "tok": [], "r": "Na dosmotre u menya zabrali butylku vody.", "alt": [], "t": {"en": ["They took my bottle of water off me at the security check."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "A cancelled train"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "Здравствуйте! Мой поезд на Петербург отменили. Что мне делать?",
+        "tok": [],
+        "r": "Zdravstvuyte! Moy poezd na Peterburg otmenili. Chto mne delat?",
+        "t": {
+          "en": "Hello! My train to St Petersburg has been cancelled. What should I do?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Здравствуйте. Да, к сожалению, сломался локомотив.",
+        "tok": [],
+        "r": "Zdravstvuyte. Da, k sozhaleniyu, slomalsya lokomotiv.",
+        "t": {
+          "en": "Hello. Yes, I'm afraid the engine broke down."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Но мне очень нужно уехать сегодня!",
+        "tok": [],
+        "r": "No mne ochen nuzhno uekhat segodnya!",
+        "t": {
+          "en": "But I really need to leave today!"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Есть поезд в девять вечера, но мест мало.",
+        "tok": [],
+        "r": "Est poezd v devyat vechera, no mest malo.",
+        "t": {
+          "en": "There's a train at nine p.m., but there aren't many seats left."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Хорошо, давайте. Можно поменять билет?",
+        "tok": [],
+        "r": "Khorosho, davayte. Mozhno pomenyat bilet?",
+        "t": {
+          "en": "OK, let's do that. Can I change my ticket?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Можно. Ваш паспорт, пожалуйста.",
+        "tok": [],
+        "r": "Mozhno. Vash pasport, pozhaluysta.",
+        "t": {
+          "en": "Yes, you can. Your passport, please."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Вот… Ой, где же он? Кажется, где-то в чемодане…",
+        "tok": [],
+        "r": "Vot… Oy, gde zhe on? Kazhetsya, gde-to v chemodane…",
+        "t": {
+          "en": "Here… Oh, where is it? I think it's somewhere in my suitcase…"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Не волнуйтесь, поищите спокойно.",
+        "tok": [],
+        "r": "Ne volnuytes, poishchite spokoyno.",
+        "t": {
+          "en": "Don't worry, take your time."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Вот он, наконец! Извините.",
+        "tok": [],
+        "r": "Vot on, nakonets! Izvinite.",
+        "t": {
+          "en": "Here it is, at last! Sorry."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Ничего. Вот ваш новый билет: вагон пять, место двенадцать.",
+        "tok": [],
+        "r": "Nichego. Vot vash novyy bilet: vagon pyat, mesto dvenadtsat.",
+        "t": {
+          "en": "No problem. Here's your new ticket: carriage five, seat twelve."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "А разницу в цене нужно доплачивать?",
+        "tok": [],
+        "r": "A raznitsu v tsene nuzhno doplachivat?",
+        "t": {
+          "en": "Do I need to pay the difference in price?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Нет, ничего не нужно. Это наша вина, а не ваша.",
+        "tok": [],
+        "r": "Net, nichego ne nuzhno. Eto nasha vina, a ne vasha.",
+        "t": {
+          "en": "No, nothing. It's our fault, not yours."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Спасибо большое! А с какой платформы он уходит?",
+        "tok": [],
+        "r": "Spasibo bolshoe! A s kakoy platformy on ukhodit?",
+        "t": {
+          "en": "Thank you so much! And which platform does it leave from?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "С третьей. Приходите за полчаса до отправления.",
+        "tok": [],
+        "r": "S tretey. Prikhodite za polchasa do otpravleniya.",
+        "t": {
+          "en": "Platform three. Come half an hour before departure."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Why was the train cancelled?"
+        },
+        "opts": {
+          "en": [
+            "the engine broke down",
+            "there was too much snow",
+            "there were no passengers"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "When does the new train leave?"
+        },
+        "opts": {
+          "en": [
+            "at nine a.m.",
+            "at nine p.m.",
+            "tomorrow"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "How much extra does the pet pay?"
+        },
+        "opts": {
+          "en": [
+            "nothing",
+            "half the price",
+            "the full price"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Someone else's suitcase"},
+    "lines": [
+      {"who": "text", "s": "В прошлом месяце я летела в Казань с пересадкой в Москве.", "tok": [], "r": "V proshlom mesyatse ya letela v Kazan s peresadkoy v Moskve.", "t": {"en": "Last month I flew to Kazan with a change in Moscow."}},
+      {"who": "text", "s": "Первый рейс задержали на два часа, и на второй я почти опоздала.", "tok": [], "r": "Pervyy reys zaderzhali na dva chasa, i na vtoroy ya pochti opozdala.", "t": {"en": "The first flight was delayed by two hours, and I almost missed the second one."}},
+      {"who": "text", "s": "В Казани я долго ждала у ленты, но мой чемодан так и не появился.", "tok": [], "r": "V Kazani ya dolgo zhdala u lenty, no moy chemodan tak i ne poyavilsya.", "t": {"en": "In Kazan I waited at the belt for a long time, but my suitcase never appeared."}},
+      {"who": "text", "s": "Я пошла в службу поддержки и написала жалобу.", "tok": [], "r": "Ya poshla v sluzhbu podderzhki i napisala zhalobu.", "t": {"en": "I went to customer support and wrote a complaint."}},
+      {"who": "text", "s": "Девушка обещала, что багаж найдут и вернут через день.", "tok": [], "r": "Devushka obeshchala, chto bagazh naydut i vernut cherez den.", "t": {"en": "The young woman promised that the luggage would be found and returned in a day."}},
+      {"who": "text", "s": "Прошло три дня, но мне никто не позвонил.", "tok": [], "r": "Proshlo tri dnya, no mne nikto ne pozvonil.", "t": {"en": "Three days passed, but nobody called me."}},
+      {"who": "text", "s": "Я уже хотела требовать компенсацию, но тут в дверь позвонили.", "tok": [], "r": "Ya uzhe khotela trebovat kompensatsiyu, no tut v dver pozvonili.", "t": {"en": "I was about to demand compensation but just then the doorbell rang."}},
+      {"who": "text", "s": "За дверью был мужчина с моим чемоданом в руках.", "tok": [], "r": "Za dveryu byl muzhchina s moim chemodanom v rukakh.", "t": {"en": "At the door was a man holding my suitcase."}},
+      {"who": "text", "s": "Он объяснил, что в Москве по ошибке взял мой чемодан – у него был точно такой же.", "tok": [], "r": "On obyasnil, chto v Moskve po oshibke vzyal moy chemodan – u nego byl tochno takoy zhe.", "t": {"en": "He explained that in Moscow he had taken my suitcase by mistake – he had exactly the same one."}},
+      {"who": "text", "s": "А его чемодан всё это время лежал в бюро находок.", "tok": [], "r": "A ego chemodan vsyo eto vremya lezhal v byuro nakhodok.", "t": {"en": "And his suitcase had been in the lost property office the whole time."}}
+    ],
+    "questions": [
+      {"q": {"en": "What happened to the first flight?"}, "opts": {"en": ["It was cancelled", "It left early", "It was delayed by two hours"]}, "a": 2},
+      {"q": {"en": "Who brought the suitcase back?"}, "opts": {"en": ["The police", "A man who had taken it by mistake", "An airport employee"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u28s1", "words": ["zaderzhivatsya", "zaderzhka", "otmenit", "otmena", "raspisanie", "platforma", "peresadka", "peresest", "peresadochnyy_reys", "stykovka", "propustit_reys", "nochnoy_reys", "terminal", "registratsiya", "vykhod_na_posadku", "obyavlenie", "zal_ozhidaniya", "ozhidanie", "beskonechnyy", "v_svyazi_s", "po_tekhnicheskim_prichinam", "nepogoda", "sboy", "obezd", "remontnye_raboty", "sorvatsya", "dostavit", "predstavlyat", "zaderzhat", "stena", "prinosit", "neudobstvo", "administrator", "inache", "zabrat", "lokomotiv", "poiskat"], "grammar": ["motion_prefixes"]},
+    {"key": "u28s2", "words": ["bagazh", "ruchnaya_klad", "pereves", "poteryat", "propast", "byuro_nakhodok", "povrezhdyonnyy", "povredit", "razbitsya", "tamozhnya", "dosmotr", "dokumenty", "ukrast", "vor", "karmannik", "ograbit", "zayavit_v_politsiyu", "konsulstvo", "posolstvo", "zal", "nakonets", "zhe", "raznitsa", "tsena", "doplachivat"], "grammar": []},
+    {"key": "u28s3", "words": ["bronirovanie", "podtverzhdenie", "mesto", "slomatsya", "slomannyy", "neispravnyy", "neispravnost", "polomka", "protekat", "zastryat", "bespokoit", "pereselit", "vyselitsya", "zalog", "isportit", "isporchennyy", "obsluzhivanie", "nekachestvennyy"], "grammar": []},
+    {"key": "u28s4", "words": ["zhaloba", "kniga_zhalob", "pretenziya", "trebovat", "potrebovat", "vernut", "vozvrat", "kompensatsiya", "doplatit", "pereplatit", "obman", "obmanut", "khamstvo", "bezobrazie", "nedovolnyy", "vozmushchyonnyy", "otzyv", "otkazat", "otkaz", "oshtrafovat", "prishlos", "vesit"], "grammar": []},
+    {"key": "u28s5", "words": ["voyti", "obratitsya", "sluzhba_podderzhki", "razobratsya", "oformit", "nedorazumenie", "putanitsa", "pereputat", "obmenyat_bilet", "probit_bilet", "provodnik", "terpet", "vynuzhden", "nepriyatnost", "puteshestvennik", "avariya", "evakuator", "shina", "spustilo_koleso", "ono"], "grammar": ["to_nibud"]}
+  ]
+}

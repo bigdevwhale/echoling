@@ -1,0 +1,882 @@
+{
+  "id": "u14",
+  "level": "A2",
+  "place": "station",
+  "title": {
+    "en": "Holiday plans",
+    "ru": "Планы на отпуск"
+  },
+  "words": [
+    {"id": "yeohaeng", "w": "여행", "r": "yeohaeng", "k": "", "g": "", "t": {"en": ["trip", "travel", "journey"], "ru": ["путешествие", "поездка"]}, "pic": "road_trip"},
+    {"id": "hyuga", "w": "휴가", "r": "hyuga", "k": "", "g": "", "t": {"en": ["holiday", "vacation", "leave"], "ru": ["отпуск"]}, "pic": ""},
+    {"id": "banghak", "w": "방학", "r": "banghak", "k": "", "g": "", "t": {"en": ["school holidays", "vacation"], "ru": ["каникулы"]}, "pic": ""},
+    {"id": "bada", "w": "바다", "r": "bada", "k": "", "g": "", "t": {"en": ["sea"], "ru": ["море"]}, "pic": "sea"},
+    {"id": "san", "w": "산", "r": "san", "k": "", "g": "", "t": {"en": ["mountain"], "ru": ["гора", "горы"]}, "pic": "mountain"},
+    {"id": "seom", "w": "섬", "r": "seom", "k": "", "g": "", "t": {"en": ["island"], "ru": ["остров"]}, "pic": "island"},
+    {"id": "gyehoek", "w": "계획", "r": "gyehoek", "k": "", "g": "", "t": {"en": ["plan"], "ru": ["план"]}, "pic": ""},
+    {"id": "jim", "w": "짐", "r": "jim", "k": "", "g": "", "t": {"en": ["luggage", "bags"], "ru": ["багаж", "вещи"]}, "pic": "suitcase"},
+    {"id": "kaerieo", "w": "캐리어", "r": "kaerieo", "k": "", "g": "", "t": {"en": ["suitcase"], "ru": ["чемодан"]}, "pic": "suitcase"},
+    {"id": "sukso", "w": "숙소", "r": "sukso", "k": "", "g": "", "t": {"en": ["accommodation", "place to stay"], "ru": ["жильё", "где остановиться"]}, "pic": ""},
+    {"id": "sajin", "w": "사진", "r": "sajin", "k": "", "g": "", "t": {"en": ["photo", "picture"], "ru": ["фотография", "фото"]}, "pic": "camera"},
+    {"id": "jjikda", "w": "찍다", "r": "jjikda", "k": "", "g": "", "t": {"en": ["to take (a photo)"], "ru": ["фотографировать", "снимать"]}, "pic": ""},
+    {"id": "chulbalhada", "w": "출발하다", "r": "chulbalhada", "k": "", "g": "", "t": {"en": ["to depart", "to leave"], "ru": ["отправляться", "отъезжать"]}, "pic": ""},
+    {"id": "dochakhada", "w": "도착하다", "r": "dochakhada", "k": "", "g": "", "t": {"en": ["to arrive"], "ru": ["прибывать", "приезжать"]}, "pic": "to_arrive"},
+    {"id": "tteonada", "w": "떠나다", "r": "tteonada", "k": "", "g": "", "t": {"en": ["to leave", "to set off"], "ru": ["уезжать", "отправляться в путь"]}, "pic": "", "f": ["떠난", "떠날", "떠났어요"]},
+    {"id": "gugyeonghada", "w": "구경하다", "r": "gugyeonghada", "k": "", "g": "", "t": {"en": ["to look around", "to see the sights"], "ru": ["осматривать", "смотреть достопримечательности"]}, "pic": ""},
+    {"id": "daeum_ju", "w": "다음 주", "r": "daeum ju", "k": "", "g": "", "t": {"en": ["next week"], "ru": ["на следующей неделе", "следующая неделя"]}, "pic": ""},
+    {"id": "honja", "w": "혼자", "r": "honja", "k": "", "g": "", "t": {"en": ["alone", "by oneself"], "ru": ["один", "одна", "в одиночку"]}, "pic": "alone"},
+    {"id": "myeochil", "w": "며칠", "r": "myeochil", "k": "", "g": "", "t": {"en": ["how many days", "a few days"], "ru": ["сколько дней", "несколько дней"]}, "pic": ""},
+    {"id": "gidaedoeda", "w": "기대되다", "r": "gidaedoeda", "k": "", "g": "", "t": {"en": ["to look forward to", "can't wait"], "ru": ["ждать с нетерпением", "предвкушать"]}, "pic": "", "f": ["기대돼요"]},
+    {"id": "gonghang", "w": "공항", "r": "gonghang", "k": "", "g": "", "t": {"en": ["airport"], "ru": ["аэропорт"]}, "pic": "airport"},
+    {"id": "hanggonggwon", "w": "항공권", "r": "hanggonggwon", "k": "", "g": "", "t": {"en": ["plane ticket", "air ticket"], "ru": ["авиабилет"]}, "pic": "ticket"},
+    {"id": "bija", "w": "비자", "r": "bija", "k": "", "g": "", "t": {"en": ["visa"], "ru": ["виза"]}, "pic": ""},
+    {"id": "haeoe", "w": "해외", "r": "haeoe", "k": "", "g": "", "t": {"en": ["abroad", "overseas"], "ru": ["заграница", "за границей"]}, "pic": ""},
+    {"id": "oeguk", "w": "외국", "r": "oeguk", "k": "", "g": "", "t": {"en": ["foreign country", "abroad"], "ru": ["другая страна", "заграница"]}, "pic": ""},
+    {"id": "gwangwang", "w": "관광", "r": "gwangwang", "k": "", "g": "", "t": {"en": ["sightseeing", "tourism"], "ru": ["туризм", "осмотр достопримечательностей"]}, "pic": "tourist"},
+    {"id": "gwangwanggaek", "w": "관광객", "r": "gwangwanggaek", "k": "", "g": "", "t": {"en": ["tourist"], "ru": ["турист"]}, "pic": "tourist"},
+    {"id": "gwangwangji", "w": "관광지", "r": "gwangwangji", "k": "", "g": "", "t": {"en": ["tourist spot", "tourist attraction"], "ru": ["туристическое место", "достопримечательность"]}, "pic": ""},
+    {"id": "gaideu", "w": "가이드", "r": "gaideu", "k": "", "g": "", "t": {"en": ["guide"], "ru": ["гид", "экскурсовод"]}, "pic": ""},
+    {"id": "yeohaengsa", "w": "여행사", "r": "yeohaengsa", "k": "", "g": "", "t": {"en": ["travel agency"], "ru": ["турагентство"]}, "pic": "travel_agency"},
+    {"id": "haebyeon", "w": "해변", "r": "haebyeon", "k": "", "g": "", "t": {"en": ["beach"], "ru": ["пляж"]}, "pic": "beach"},
+    {"id": "hosu", "w": "호수", "r": "hosu", "k": "", "g": "", "t": {"en": ["lake"], "ru": ["озеро"]}, "pic": "lake"},
+    {"id": "bangmulgwan", "w": "박물관", "r": "bangmulgwan", "k": "", "g": "", "t": {"en": ["museum"], "ru": ["музей"]}, "pic": "museum"},
+    {"id": "oncheon", "w": "온천", "r": "oncheon", "k": "", "g": "", "t": {"en": ["hot spring"], "ru": ["горячий источник"]}, "pic": "hot_spring"},
+    {"id": "kaemping", "w": "캠핑", "r": "kaemping", "k": "", "g": "", "t": {"en": ["camping"], "ru": ["кемпинг", "поход с палаткой"]}, "pic": "tent"},
+    {"id": "tenteu", "w": "텐트", "r": "tenteu", "k": "", "g": "", "t": {"en": ["tent"], "ru": ["палатка"]}, "pic": "tent"},
+    {"id": "baenang", "w": "배낭", "r": "baenang", "k": "", "g": "", "t": {"en": ["backpack", "rucksack"], "ru": ["рюкзак"]}, "pic": "backpack"},
+    {"id": "baenangnyeohaeng", "w": "배낭여행", "r": "baenangnyeohaeng", "k": "", "g": "", "t": {"en": ["backpacking"], "ru": ["путешествие с рюкзаком"]}, "pic": "backpack"},
+    {"id": "ginyeompum", "w": "기념품", "r": "ginyeompum", "k": "", "g": "", "t": {"en": ["souvenir"], "ru": ["сувенир"]}, "pic": "souvenir"},
+    {"id": "yeopseo", "w": "엽서", "r": "yeopseo", "k": "", "g": "", "t": {"en": ["postcard"], "ru": ["открытка"]}, "pic": "postcard"},
+    {"id": "hwanjeonhada", "w": "환전하다", "r": "hwanjeonhada", "k": "", "g": "", "t": {"en": ["to exchange money"], "ru": ["менять деньги", "обменивать валюту"]}, "pic": "", "f": ["환전할"]},
+    {"id": "dalleo", "w": "달러", "r": "dalleo", "k": "", "g": "", "t": {"en": ["dollar", "dollars"], "ru": ["доллар", "доллары"]}, "pic": ""},
+    {"id": "renteoka", "w": "렌터카", "r": "renteoka", "k": "", "g": "", "t": {"en": ["rental car", "hire car"], "ru": ["машина напрокат", "прокатная машина"]}, "pic": ""},
+    {"id": "siganpyo", "w": "시간표", "r": "siganpyo", "k": "", "g": "", "t": {"en": ["timetable", "schedule"], "ru": ["расписание"]}, "pic": ""},
+    {"id": "chulguk", "w": "출국", "r": "chulguk", "k": "", "g": "", "t": {"en": ["departure (from a country)"], "ru": ["выезд из страны", "вылет"]}, "pic": ""},
+    {"id": "ipguk", "w": "입국", "r": "ipguk", "k": "", "g": "", "t": {"en": ["entry (into a country)", "arrival"], "ru": ["въезд в страну", "прибытие"]}, "pic": ""},
+    {"id": "gyeongchi", "w": "경치", "r": "gyeongchi", "k": "", "g": "", "t": {"en": ["scenery", "view"], "ru": ["пейзаж", "вид"]}, "pic": ""},
+    {"id": "yagyeong", "w": "야경", "r": "yagyeong", "k": "", "g": "", "t": {"en": ["night view"], "ru": ["ночной вид", "вид на ночной город"]}, "pic": ""},
+    {"id": "ilchul", "w": "일출", "r": "ilchul", "k": "", "g": "", "t": {"en": ["sunrise"], "ru": ["рассвет", "восход солнца"]}, "pic": "sunrise"},
+    {"id": "ilbak_iil", "w": "1박 2일", "r": "ilbak iil", "k": "", "g": "", "t": {"en": ["two days and one night", "an overnight trip"], "ru": ["два дня и одна ночь", "поездка с ночёвкой"]}, "pic": ""},
+    {"id": "mukda", "w": "묵다", "r": "mukda", "k": "", "g": "", "t": {"en": ["to stay (at a place)"], "ru": ["остановиться", "жить (в гостинице)"]}, "pic": ""},
+    {"id": "meomulda", "w": "머물다", "r": "meomulda", "k": "", "g": "", "t": {"en": ["to stay", "to remain"], "ru": ["оставаться", "пробыть"]}, "pic": ""},
+    {"id": "jimeul_ssada", "w": "짐을 싸다", "r": "jimeul ssada", "k": "", "g": "", "t": {"en": ["to pack (one's bags)"], "ru": ["собирать вещи", "паковать чемодан"]}, "pic": "to_pack"},
+    {"id": "chaenggida", "w": "챙기다", "r": "chaenggida", "k": "", "g": "", "t": {"en": ["to take (with you)", "to pack"], "ru": ["брать с собой", "не забыть взять"]}, "pic": "to_pack", "f": ["챙겨"]},
+    {"id": "billida", "w": "빌리다", "r": "billida", "k": "", "g": "", "t": {"en": ["to borrow", "to rent"], "ru": ["брать напрокат", "одалживать"]}, "pic": "borrow", "f": ["빌려서"]},
+    {"id": "doraoda", "w": "돌아오다", "r": "doraoda", "k": "", "g": "", "t": {"en": ["to come back", "to return"], "ru": ["возвращаться"]}, "pic": "", "f": ["돌아와요"]},
+    {"id": "jeulgida", "w": "즐기다", "r": "jeulgida", "k": "", "g": "", "t": {"en": ["to enjoy"], "ru": ["наслаждаться", "получать удовольствие"]}, "pic": "", "f": ["즐겨"]},
+    {"id": "botong", "w": "보통", "r": "botong", "k": "", "g": "", "t": {"en": ["usually", "normally"], "ru": ["обычно"]}, "pic": ""},
+    {"id": "kkok", "w": "꼭", "r": "kkok", "k": "", "g": "", "t": {"en": ["definitely", "by all means"], "ru": ["обязательно"]}, "pic": ""},
+    {"id": "ama", "w": "아마", "r": "ama", "k": "", "g": "", "t": {"en": ["probably", "maybe"], "ru": ["наверное", "возможно"]}, "pic": ""},
+    {"id": "beolsseo", "w": "벌써", "r": "beolsseo", "k": "", "g": "", "t": {"en": ["already"], "ru": ["уже"]}, "pic": ""},
+    {"id": "danyeooda", "w": "다녀오다", "r": "danyeooda", "k": "", "g": "", "t": {"en": ["to go and come back", "to visit"], "ru": ["съездить", "сходить"]}, "pic": "to_visit"},
+    {"id": "hyugeso", "w": "휴게소", "r": "hyugeso", "k": "", "g": "", "t": {"en": ["motorway rest area", "service station"], "ru": ["придорожная зона отдыха"]}, "pic": ""},
+    {"id": "gosokbeoseu", "w": "고속버스", "r": "gosokbeoseu", "k": "", "g": "", "t": {"en": ["express bus", "coach"], "ru": ["междугородний автобус", "экспресс-автобус"]}, "pic": "coach"},
+    {"id": "gungnae", "w": "국내", "r": "gungnae", "k": "", "g": "", "t": {"en": ["domestic", "within the country"], "ru": ["внутри страны", "внутренний"]}, "pic": ""},
+    {"id": "badatga", "w": "바닷가", "r": "badatga", "k": "", "g": "", "t": {"en": ["seaside", "seashore"], "ru": ["берег моря", "морское побережье"]}, "pic": "beach"},
+    {"id": "jeulgeoun_yeohaeng_doeseyo", "w": "즐거운 여행 되세요", "r": "jeulgeoun yeohaeng doeseyo", "k": "", "g": "", "t": {"en": ["have a nice trip"], "ru": ["счастливого пути", "приятной поездки"]}, "pic": ""},
+    {"id": "geoyeyo", "w": "거예요", "r": "geoyeyo", "k": "", "g": "", "t": {"en": ["will", "going to (-(으)ㄹ 거예요)"], "ru": ["буду, будет (-(으)ㄹ 거예요)"]}, "pic": "", "f": ["겁니다"]},
+    {"id": "ttae", "w": "때", "r": "ttae", "k": "", "g": "", "t": {"en": ["time", "when (-(으)ㄹ 때)"], "ru": ["время", "когда (-(으)ㄹ 때)"]}, "pic": "", "f": ["때가", "때는", "때도", "때마다", "때만", "때부터", "때에도", "때예요", "때의", "때처럼"]},
+    {"id": "jamkkan", "w": "잠깐", "r": "jamkkan", "k": "", "g": "", "t": {"en": ["for a moment", "briefly"], "ru": ["ненадолго", "на минутку"]}, "pic": ""},
+    {"id": "inteonet", "w": "인터넷", "r": "inteonet", "k": "", "g": "", "t": {"en": ["the internet", "online"], "ru": ["интернет"]}, "pic": "", "f": ["인터넷으로"]},
+    {"id": "yeoreum", "w": "여름", "r": "yeoreum", "k": "", "g": "", "t": {"en": ["summer"], "ru": ["лето"]}, "pic": "", "f": ["여름에"]},
+    {"id": "bam", "w": "밤", "r": "bam", "k": "", "g": "", "t": {"en": ["night"], "ru": ["ночь"]}, "pic": "", "f": ["밤에"]},
+    {"id": "areumdapda", "w": "아름답다", "r": "areumdapda", "k": "", "g": "", "t": {"en": ["to be beautiful", "beautiful"], "ru": ["красивый", "прекрасный"]}, "pic": "", "f": ["아름다운", "아름다워요"]},
+    {"id": "bumonim", "w": "부모님", "r": "bumonim", "k": "", "g": "", "t": {"en": ["parents"], "ru": ["родители"]}, "pic": "", "f": ["부모님께"]},
+    {"id": "deurida", "w": "드리다", "r": "deurida", "k": "", "g": "", "t": {"en": ["to give (to an elder)"], "ru": ["дарить", "давать (старшим)"]}, "pic": "", "f": ["드려서", "드려요", "드리려고", "드린", "드릴", "드릴게요", "드립니다"]},
+    {"id": "hoe", "w": "회", "r": "hoe", "k": "", "g": "", "t": {"en": ["raw fish", "sashimi"], "ru": ["сырая рыба (хве)", "сашими"]}, "pic": "", "f": ["회를"]},
+    {"id": "got", "w": "곧", "r": "got", "k": "", "g": "", "t": {"en": ["soon"], "ru": ["скоро"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "eul_geoyeyo",
+      "title": {
+        "en": "Will: -(으)ㄹ 거예요",
+        "ru": "Будущее время: -(으)ㄹ 거예요"
+      },
+      "note": {
+        "en": "To talk about the future, add ㄹ 거예요 to a stem ending in a vowel and 을 거예요 to a stem ending in a consonant: 가다 → 갈 거예요, 찍다 → 찍을 거예요. Stems ending in ㄹ just add 거예요: 만들다 → 만들 거예요. Use it for plans (\"I'll go\") and for guesses about the future (\"It'll rain\").",
+        "ru": "Будущее время образуется так: к основе на гласную добавляем ㄹ 거예요, к основе на согласную – 을 거예요: 가다 → 갈 거예요, 찍다 → 찍을 거예요. Основы на ㄹ просто получают 거예요: 만들다 → 만들 거예요. Так говорят и о планах («поеду»), и о предположениях («пойдёт дождь»)."
+      },
+      "table": [
+        [
+          "가다",
+          "갈 거예요"
+        ],
+        [
+          "보다",
+          "볼 거예요"
+        ],
+        [
+          "찍다",
+          "찍을 거예요"
+        ],
+        [
+          "만들다",
+          "만들 거예요"
+        ],
+        [
+          "하다",
+          "할 거예요"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "다음 주에 부산에 갈 거예요.",
+          "t": {
+            "en": "I'm going to Busan next week.",
+            "ru": "На следующей неделе я поеду в Пусан."
+          }
+        },
+        {
+          "s": "바다에서 사진을 많이 찍을 거예요.",
+          "t": {
+            "en": "I'll take lots of photos at the sea.",
+            "ru": "На море я буду много фотографировать."
+          }
+        },
+        {
+          "s": "내일은 비가 올 거예요.",
+          "t": {
+            "en": "It'll rain tomorrow.",
+            "ru": "Завтра будет дождь."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "주말에 산에 ___. (가다)",
+          "a": "갈 거예요",
+          "opts": [
+            "갈 거예요",
+            "가을 거예요",
+            "갔어요"
+          ],
+          "t": {
+            "en": "I'll go to the mountains at the weekend.",
+            "ru": "На выходных я поеду в горы."
+          },
+          "why": {
+            "en": "vowel stem: 가 + ㄹ 거예요",
+            "ru": "основа на гласную: 가 + ㄹ 거예요"
+          }
+        },
+        {
+          "s": "바다에서 사진을 ___. (찍다)",
+          "a": "찍을 거예요",
+          "opts": [
+            "찍을 거예요",
+            "찍 거예요",
+            "찍어 거예요"
+          ],
+          "t": {
+            "en": "I'll take photos at the sea.",
+            "ru": "На море я буду фотографировать."
+          },
+          "why": {
+            "en": "consonant stem: 찍 + 을 거예요",
+            "ru": "основа на согласную: 찍 + 을 거예요"
+          }
+        },
+        {
+          "s": "내일 친구하고 영화를 ___. (보다)",
+          "a": "볼 거예요",
+          "opts": [
+            "볼 거예요",
+            "보을 거예요",
+            "봤 거예요"
+          ],
+          "t": {
+            "en": "Tomorrow I'll see a film with a friend.",
+            "ru": "Завтра я пойду с другом в кино."
+          },
+          "why": {
+            "en": "보 + ㄹ → 볼 거예요",
+            "ru": "보 + ㄹ → 볼 거예요"
+          }
+        },
+        {
+          "s": "이번 휴가에 뭐 ___? (하다)",
+          "a": "할 거예요",
+          "opts": [
+            "할 거예요",
+            "하을 거예요",
+            "해 거예요"
+          ],
+          "t": {
+            "en": "What will you do this holiday?",
+            "ru": "Что будешь делать в этот отпуск?"
+          },
+          "why": {
+            "en": "하 + ㄹ → 할 거예요",
+            "ru": "하 + ㄹ → 할 거예요"
+          }
+        },
+        {
+          "s": "섬에서 삼 일 동안 ___. (있다)",
+          "a": "있을 거예요",
+          "opts": [
+            "있을 거예요",
+            "있 거예요",
+            "있어 거예요"
+          ],
+          "t": {
+            "en": "I'll stay on the island for three days.",
+            "ru": "Я пробуду на острове три дня."
+          },
+          "why": {
+            "en": "consonant stem: 있 + 을 거예요",
+            "ru": "основа на согласную: 있 + 을 거예요"
+          }
+        },
+        {
+          "s": "저녁에 카레를 ___. (만들다)",
+          "a": "만들 거예요",
+          "opts": [
+            "만들 거예요",
+            "만들을 거예요",
+            "만드을 거예요"
+          ],
+          "t": {
+            "en": "I'll make curry tonight.",
+            "ru": "Вечером я приготовлю карри."
+          },
+          "why": {
+            "en": "ㄹ stem: just 거예요",
+            "ru": "основа на ㄹ: просто 거예요"
+          }
+        },
+        {
+          "s": "기차가 열 시에 ___. (도착하다)",
+          "a": "도착할 거예요",
+          "opts": [
+            "도착할 거예요",
+            "도착했 거예요",
+            "도착하을 거예요"
+          ],
+          "t": {
+            "en": "The train will arrive at ten.",
+            "ru": "Поезд прибудет в десять."
+          },
+          "why": {
+            "en": "하 + ㄹ → 할 거예요",
+            "ru": "하 + ㄹ → 할 거예요"
+          }
+        }
+      ]
+    },
+    {
+      "id": "euryeogo",
+      "title": {
+        "en": "Planning to: -(으)려고 해요",
+        "ru": "Собираюсь: -(으)려고 해요"
+      },
+      "note": {
+        "en": "To say what you intend or plan to do, add 려고 해요 after a vowel and 으려고 해요 after a consonant: 가다 → 가려고 해요, 찍다 → 찍으려고 해요. Stems ending in ㄹ take just 려고: 만들다 → 만들려고 해요. It sounds softer than -(으)ㄹ 거예요, like \"I'm planning to…\" or \"I'm thinking of…\".",
+        "ru": "Чтобы сказать о намерении, добавляем 려고 해요 после гласной и 으려고 해요 после согласной: 가다 → 가려고 해요, 찍다 → 찍으려고 해요. Основы на ㄹ получают просто 려고: 만들다 → 만들려고 해요. Звучит мягче, чем -(으)ㄹ 거예요, – «собираюсь», «думаю…»."
+      },
+      "table": [
+        [
+          "가다",
+          "가려고 해요"
+        ],
+        [
+          "쉬다",
+          "쉬려고 해요"
+        ],
+        [
+          "찍다",
+          "찍으려고 해요"
+        ],
+        [
+          "만들다",
+          "만들려고 해요"
+        ],
+        [
+          "구경하다",
+          "구경하려고 해요"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "방학에 제주도에 가려고 해요.",
+          "t": {
+            "en": "I'm planning to go to Jeju during the holidays.",
+            "ru": "На каникулах я собираюсь на Чеджу."
+          }
+        },
+        {
+          "s": "이번 주말에는 집에서 쉬려고 해요.",
+          "t": {
+            "en": "This weekend I'm going to rest at home.",
+            "ru": "В эти выходные думаю отдохнуть дома."
+          }
+        },
+        {
+          "s": "산에서 사진을 찍으려고 해요.",
+          "t": {
+            "en": "I'm planning to take photos in the mountains.",
+            "ru": "Хочу пофотографировать в горах."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "여름에 바다에 ___ 해요. (가다)",
+          "a": "가려고",
+          "opts": [
+            "가려고",
+            "가으려고",
+            "가어려고"
+          ],
+          "t": {
+            "en": "I'm planning to go to the sea in summer.",
+            "ru": "Летом я собираюсь на море."
+          },
+          "why": {
+            "en": "vowel stem: 가 + 려고",
+            "ru": "основа на гласную: 가 + 려고"
+          }
+        },
+        {
+          "s": "사진을 많이 ___ 해요. (찍다)",
+          "a": "찍으려고",
+          "opts": [
+            "찍으려고",
+            "찍려고",
+            "찍어려고"
+          ],
+          "t": {
+            "en": "I'm planning to take lots of photos.",
+            "ru": "Собираюсь много фотографировать."
+          },
+          "why": {
+            "en": "consonant stem: 찍 + 으려고",
+            "ru": "основа на согласную: 찍 + 으려고"
+          }
+        },
+        {
+          "s": "이번 방학에는 집에서 ___ 해요. (쉬다)",
+          "a": "쉬려고",
+          "opts": [
+            "쉬려고",
+            "쉬으려고",
+            "쉬어려고"
+          ],
+          "t": {
+            "en": "This holiday I'm going to rest at home.",
+            "ru": "В эти каникулы думаю отдохнуть дома."
+          },
+          "why": {
+            "en": "vowel stem: 쉬 + 려고",
+            "ru": "основа на гласную: 쉬 + 려고"
+          }
+        },
+        {
+          "s": "서울을 ___ 해요. (구경하다)",
+          "a": "구경하려고",
+          "opts": [
+            "구경하려고",
+            "구경해려고",
+            "구경하으려고"
+          ],
+          "t": {
+            "en": "I'm going to look around Seoul.",
+            "ru": "Собираюсь осмотреть Сеул."
+          },
+          "why": {
+            "en": "하 + 려고 → 하려고",
+            "ru": "하 + 려고 → 하려고"
+          }
+        },
+        {
+          "s": "친구하고 케이크를 ___ 해요. (만들다)",
+          "a": "만들려고",
+          "opts": [
+            "만들려고",
+            "만들으려고",
+            "만드려고"
+          ],
+          "t": {
+            "en": "I'm going to make a cake with a friend.",
+            "ru": "Мы с другом собираемся испечь торт."
+          },
+          "why": {
+            "en": "ㄹ stem: 만들 + 려고",
+            "ru": "основа на ㄹ: 만들 + 려고"
+          }
+        },
+        {
+          "s": "내일 아침 일찍 ___ 해요. (떠나다)",
+          "a": "떠나려고",
+          "opts": [
+            "떠나려고",
+            "떠나으려고",
+            "떠나서"
+          ],
+          "t": {
+            "en": "I'm planning to leave early tomorrow morning.",
+            "ru": "Завтра хочу выехать рано утром."
+          },
+          "why": {
+            "en": "vowel stem: 떠나 + 려고",
+            "ru": "основа на гласную: 떠나 + 려고"
+          }
+        },
+        {
+          "s": "혼자 여행을 ___ 해요. (하다)",
+          "a": "하려고",
+          "opts": [
+            "하려고",
+            "해려고",
+            "하으려고"
+          ],
+          "t": {
+            "en": "I'm planning to travel alone.",
+            "ru": "Я собираюсь путешествовать одна."
+          },
+          "why": {
+            "en": "하 + 려고 → 하려고",
+            "ru": "하 + 려고 → 하려고"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "다음 주에 휴가를 갈 거예요.",
+      "tok": [],
+      "r": "Daeum jue hyugareul gal geoyeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm going on holiday next week."
+        ],
+        "ru": [
+          "На следующей неделе я ухожу в отпуск."
+        ]
+      }
+    },
+    {
+      "s": "방학에 부산에 가려고 해요.",
+      "tok": [],
+      "r": "Banghage Busane garyeogo haeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm planning to go to Busan in the holidays."
+        ],
+        "ru": [
+          "На каникулах собираюсь в Пусан."
+        ]
+      }
+    },
+    {
+      "s": "이번 여행 계획이 뭐예요?",
+      "tok": [],
+      "r": "Ibeon yeohaeng gyehoegi mwoyeyo?",
+      "alt": [],
+      "t": {
+        "en": [
+          "What are your plans for this trip?"
+        ],
+        "ru": [
+          "Какие у тебя планы на эту поездку?"
+        ]
+      }
+    },
+    {
+      "s": "기차가 몇 시에 출발해요?",
+      "tok": [],
+      "r": "Gichaga myeot sie chulbalhaeyo?",
+      "alt": [],
+      "t": {
+        "en": [
+          "What time does the train leave?"
+        ],
+        "ru": [
+          "Во сколько отходит поезд?"
+        ]
+      }
+    },
+    {
+      "s": "부산에 열두 시에 도착할 거예요.",
+      "tok": [],
+      "r": "Busane yeoldu sie dochakhal geoyeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "We'll arrive in Busan at twelve."
+        ],
+        "ru": [
+          "В Пусан мы приедем в двенадцать."
+        ]
+      }
+    },
+    {
+      "s": "바다에서 수영할 거예요.",
+      "tok": [],
+      "r": "Badaeseo suyeonghal geoyeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm going to swim in the sea."
+        ],
+        "ru": [
+          "Буду купаться в море."
+        ]
+      }
+    },
+    {
+      "s": "산에서 사진을 많이 찍으려고 해요.",
+      "tok": [],
+      "r": "Saneseo sajineul mani jjigeuryeogo haeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm planning to take lots of photos in the mountains."
+        ],
+        "ru": [
+          "В горах собираюсь много фотографировать."
+        ]
+      }
+    },
+    {
+      "s": "섬에서 삼 일 동안 있을 거예요.",
+      "tok": [],
+      "r": "Seomeseo sam il dongan isseul geoyeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'll stay on the island for three days."
+        ],
+        "ru": [
+          "На острове я пробуду три дня."
+        ]
+      }
+    },
+    {
+      "s": "며칠 동안 여행해요?",
+      "tok": [],
+      "r": "Myeochil dongan yeohaenghaeyo?",
+      "alt": [],
+      "t": {
+        "en": [
+          "How many days are you travelling for?"
+        ],
+        "ru": [
+          "На сколько дней едешь?"
+        ]
+      }
+    },
+    {
+      "s": "저는 혼자 여행하고 싶어요.",
+      "tok": [],
+      "r": "Jeoneun honja yeohaenghago sipeoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I want to travel alone."
+        ],
+        "ru": [
+          "Я хочу путешествовать один.",
+          "Я хочу путешествовать одна."
+        ]
+      }
+    },
+    {
+      "s": "짐이 너무 많아요.",
+      "tok": [],
+      "r": "Jimi neomu manayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I have too much luggage."
+        ],
+        "ru": [
+          "У меня слишком много вещей."
+        ]
+      }
+    },
+    {
+      "s": "캐리어가 커서 무거워요.",
+      "tok": [],
+      "r": "Kaerieoga keoseo mugeowoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The suitcase is big, so it's heavy."
+        ],
+        "ru": [
+          "Чемодан большой, поэтому тяжёлый."
+        ]
+      }
+    },
+    {
+      "s": "숙소는 벌써 예약했어요.",
+      "tok": [],
+      "r": "Suksoneun beolsseo yeyakhaesseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I've already booked a place to stay."
+        ],
+        "ru": [
+          "Жильё я уже забронировал.",
+          "Жильё я уже забронировала."
+        ]
+      }
+    },
+    {
+      "s": "내일 아침 일찍 떠날 거예요.",
+      "tok": [],
+      "r": "Naeil achim iljjik tteonal geoyeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'll leave early tomorrow morning."
+        ],
+        "ru": [
+          "Завтра рано утром я уезжаю."
+        ]
+      }
+    },
+    {
+      "s": "제주도에 가서 바다를 구경하려고 해요.",
+      "tok": [],
+      "r": "Jejudoe gaseo badareul gugyeongharyeogo haeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm going to go to Jeju and see the sea."
+        ],
+        "ru": [
+          "Хочу съездить на Чеджу и посмотреть на море."
+        ]
+      }
+    },
+    {
+      "s": "여행이 정말 기대돼요!",
+      "tok": [],
+      "r": "Yeohaengi jeongmal gidaedwaeyo!",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm really looking forward to the trip!"
+        ],
+        "ru": [
+          "Жду не дождусь поездки!"
+        ]
+      }
+    },
+    {
+      "s": "기차표는 인터넷으로 샀어요.",
+      "tok": [],
+      "r": "Gichapyoneun inteoneseuro sasseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I bought the train ticket online."
+        ],
+        "ru": [
+          "Билет на поезд я купил в интернете.",
+          "Билет на поезд я купила в интернете."
+        ]
+      }
+    },
+    {"s": "이번 여름에 해외로 여행을 갈 거예요.", "tok": [], "r": "Ibeon yeoreume haeoero yeohaengeul gal geoyeyo.", "alt": [], "t": {"en": ["I'm going to travel abroad this summer."], "ru": ["Этим летом я поеду за границу."]}},
+    {"s": "바다를 보려고 부산에 가요.", "tok": [], "r": "Badareul boryeogo busane gayo.", "alt": [], "t": {"en": ["I'm going to Busan to see the sea."], "ru": ["Я еду в Пусан, чтобы посмотреть на море."]}},
+    {"s": "비행기 표가 싸서 벌써 예약했어요.", "tok": [], "r": "Bihaenggi pyoga ssaseo beolsseo yeyakaesseoyo.", "alt": [], "t": {"en": ["The plane tickets were cheap, so I've already booked."], "ru": ["Билеты на самолёт были дешёвые, и я уже забронировал."]}},
+    {"s": "공항에서 돈을 환전할 거예요.", "tok": [], "r": "Gonghangeseo doneul hwanjeonhal geoyeyo.", "alt": [], "t": {"en": ["I'll exchange money at the airport."], "ru": ["Я поменяю деньги в аэропорту."]}},
+    {"s": "제주도에서 일주일 동안 머물 거예요.", "tok": [], "r": "Jejudoeseo iljuil dongan meomul geoyeyo.", "alt": [], "t": {"en": ["I'm going to stay on Jeju Island for a week."], "ru": ["Я пробуду на Чеджу неделю."]}},
+    {"s": "오늘 밤에 짐을 싸야 해요.", "tok": [], "r": "Oneul bame jimeul ssaya haeyo.", "alt": [], "t": {"en": ["I have to pack tonight."], "ru": ["Сегодня вечером мне надо собрать вещи."]}},
+    {"s": "여권하고 비자를 꼭 챙기세요.", "tok": [], "r": "Yeogwonhago bijareul kkok chaenggiseyo.", "alt": [], "t": {"en": ["Make sure you take your passport and visa."], "ru": ["Обязательно возьмите паспорт и визу."]}},
+    {"s": "친구하고 1박 2일로 캠핑을 가요.", "tok": [], "r": "Chinguhago ilbak iillo kaempingeul gayo.", "alt": [], "t": {"en": ["I'm going camping with a friend for a night."], "ru": ["Я еду с другом в поход с ночёвкой."]}},
+    {"s": "일출을 보려고 일찍 일어날 거예요.", "tok": [], "r": "Ilchureul boryeogo iljjik ireonal geoyeyo.", "alt": [], "t": {"en": ["I'll get up early to watch the sunrise."], "ru": ["Я встану рано, чтобы посмотреть рассвет."]}},
+    {"s": "거기는 경치가 정말 아름다워요.", "tok": [], "r": "Geogineun gyeongchiga jeongmal areumdawoyo.", "alt": [], "t": {"en": ["The scenery there is really beautiful."], "ru": ["Там очень красивые виды."]}},
+    {"s": "부모님께 드리려고 기념품을 샀어요.", "tok": [], "r": "Bumonimkke deuriryeogo ginyeompumeul sasseoyo.", "alt": [], "t": {"en": ["I bought souvenirs to give to my parents."], "ru": ["Я купил сувениры для родителей."]}},
+    {"s": "언제 한국에 돌아와요?", "tok": [], "r": "Eonje hanguge dorawayo?", "alt": [], "t": {"en": ["When are you coming back to Korea?"], "ru": ["Когда ты вернёшься в Корею?"]}},
+    {"s": "공항까지 고속버스로 가면 편해요.", "tok": [], "r": "Gonghangkkaji gosokbeoseuro gamyeon pyeonhaeyo.", "alt": [], "t": {"en": ["It's easy to get to the airport by express bus."], "ru": ["До аэропорта удобно ехать на экспресс-автобусе."]}},
+    {"s": "휴게소에서 잠깐 쉬었다가 갈까요?", "tok": [], "r": "Hyugesoeseo jamkkan swieottaga galkkayo?", "alt": [], "t": {"en": ["Shall we take a short break at the rest area?"], "ru": ["Может, немного отдохнём в зоне отдыха и поедем дальше?"]}},
+    {"s": "이번 휴가는 아마 국내 여행을 할 거예요.", "tok": [], "r": "Ibeon hyuganeun ama gungnae yeohaengeul hal geoyeyo.", "alt": [], "t": {"en": ["This holiday I'll probably travel within the country."], "ru": ["В этот отпуск я, наверное, поеду куда-нибудь по стране."]}},
+    {"s": "렌터카를 빌려서 섬을 구경할 거예요.", "tok": [], "r": "Renteokareul billyeoseo seomeul gugyeonghal geoyeyo.", "alt": [], "t": {"en": ["I'm going to rent a car and look around the island."], "ru": ["Я возьму машину напрокат и объеду остров."]}},
+    {"s": "보통 휴가 때 온천에 가요.", "tok": [], "r": "Botong hyuga ttae oncheone gayo.", "alt": [], "t": {"en": ["I usually go to a hot spring on holiday."], "ru": ["В отпуск я обычно езжу на горячие источники."]}},
+    {"s": "즐거운 여행 되세요!", "tok": [], "r": "Jeulgeoun yeohaeng doeseyo!", "alt": [], "t": {"en": ["Have a nice trip!"], "ru": ["Счастливого пути!", "Приятной поездки!"]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Off to the sea",
+      "ru": "Едем на море"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "와, 짐이 많아요! 어디 가요?",
+        "tok": [],
+        "r": "Wa, jimi manayo! Eodi gayo?",
+        "t": {
+          "en": "Wow, that's a lot of luggage! Where are you going?",
+          "ru": "Ого, сколько вещей! Куда едешь?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "휴가예요. 부산에 가요.",
+        "tok": [],
+        "r": "Hyugayeyo. Busane gayo.",
+        "t": {
+          "en": "I'm on holiday. I'm going to Busan.",
+          "ru": "У меня отпуск. Еду в Пусан."
+        }
+      },
+      {
+        "who": "local",
+        "s": "부산에서 뭐 할 거예요?",
+        "tok": [],
+        "r": "Busaneseo mwo hal geoyeyo?",
+        "t": {
+          "en": "What will you do in Busan?",
+          "ru": "Что будешь делать в Пусане?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "바다를 구경하고 회를 먹을 거예요.",
+        "tok": [],
+        "r": "Badareul gugyeonghago hoereul meogeul geoyeyo.",
+        "t": {
+          "en": "I'll look at the sea and eat raw fish.",
+          "ru": "Буду смотреть на море и есть сырую рыбу."
+        }
+      },
+      {
+        "who": "local",
+        "s": "며칠 동안 있을 거예요?",
+        "tok": [],
+        "r": "Myeochil dongan isseul geoyeyo?",
+        "t": {
+          "en": "How many days will you stay?",
+          "ru": "Сколько дней там пробудешь?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "사 일 동안 있을 거예요. 그리고 제주도에도 가려고 해요.",
+        "tok": [],
+        "r": "Sa il dongan isseul geoyeyo. Geurigo Jejudoedo garyeogo haeyo.",
+        "t": {
+          "en": "Four days. And I'm planning to go to Jeju too.",
+          "ru": "Четыре дня. А потом думаю ещё на Чеджу."
+        }
+      },
+      {
+        "who": "local",
+        "s": "제주도에는 비행기로 가요?",
+        "tok": [],
+        "r": "Jejudoeneun bihaenggiro gayo?",
+        "t": {
+          "en": "Are you flying to Jeju?",
+          "ru": "На Чеджу полетишь на самолёте?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "아니요, 배로 가려고 해요. 바다를 좋아해서요.",
+        "tok": [],
+        "r": "Aniyo, baero garyeogo haeyo. Badareul joahaeseoyo.",
+        "t": {
+          "en": "No, I'm planning to go by boat. Because I love the sea.",
+          "ru": "Нет, хочу поплыть на пароме. Я люблю море."
+        }
+      },
+      {
+        "who": "local",
+        "s": "좋네요! 사진 많이 찍으세요.",
+        "tok": [],
+        "r": "Jonneyo! Sajin mani jjigeuseyo.",
+        "t": {
+          "en": "Nice! Take lots of photos.",
+          "ru": "Здорово! Фотографируй побольше."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "네! 기차가 곧 출발해요. 안녕히 계세요!",
+        "tok": [],
+        "r": "Ne! Gichaga got chulbalhaeyo. Annyeonghi gyeseyo!",
+        "t": {
+          "en": "I will! My train is leaving soon. Goodbye!",
+          "ru": "Обязательно! Поезд скоро отходит. До свидания!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "How long will the pet stay in Busan?",
+          "ru": "Сколько питомец пробудет в Пусане?"
+        },
+        "opts": {
+          "en": [
+            "four days",
+            "three days",
+            "a week"
+          ],
+          "ru": [
+            "четыре дня",
+            "три дня",
+            "неделю"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "How does the pet plan to get to Jeju?",
+          "ru": "Как питомец собирается добраться до Чеджу?"
+        },
+        "opts": {
+          "en": [
+            "by boat",
+            "by plane",
+            "by train"
+          ],
+          "ru": [
+            "на пароме",
+            "на самолёте",
+            "на поезде"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "A trip for one", "ru": "Поездка в одиночку"},
+    "names": ["지은", "지은아", "지은은", "지은의"],
+    "lines": [
+      {"who": "text", "s": "다음 주에 지은은 휴가예요.", "tok": [], "r": "Daeum jue Jieuneun hyugayeyo.", "t": {"en": "Next week Jieun is on holiday.", "ru": "На следующей неделе у Джиын отпуск."}},
+      {"who": "text", "s": "지은은 혼자 섬에 여행을 가려고 해요. 혼자 바다를 보고 싶어요.", "tok": [], "r": "Jieuneun honja seome yeohaengeul garyeogo haeyo. Honja badareul bogo sipeoyo.", "t": {"en": "Jieun is planning a trip to an island on her own. She wants to look at the sea by herself.", "ru": "Джиын собирается одна на остров. Хочется побыть наедине с морем."}},
+      {"who": "text", "s": "해변에서 사진을 찍고, 밤에는 야경을 구경할 거예요.", "tok": [], "r": "Haebyeoneseo sajineul jjikgo, bameneun yagyeongeul gugyeonghal geoyeyo.", "t": {"en": "She'll take photos on the beach and look at the night view in the evening.", "ru": "Днём будет фотографировать на пляже, а вечером любоваться огнями."}},
+      {"who": "text", "s": "회도 꼭 먹을 거예요!", "tok": [], "r": "Hoedo kkok meogeul geoyeyo!", "t": {"en": "And she'll definitely eat raw fish!", "ru": "И обязательно поест свежей рыбы!"}},
+      {"who": "text", "s": "오늘 지은은 짐을 싸요. 배낭 하나, 캐리어 하나.", "tok": [], "r": "Oneul Jieuneun jimeul ssayo. Baenang hana, kaerieo hana.", "t": {"en": "Today Jieun is packing. One backpack, one suitcase.", "ru": "Сегодня Джиын собирает вещи: один рюкзак и один чемодан."}},
+      {"who": "text", "s": "부모님에게는 섬에서 엽서를 보내려고 해요.", "tok": [], "r": "Bumonimegeneun seomeseo yeopseoreul bonaeryeogo haeyo.", "t": {"en": "She's going to send her parents a postcard from the island.", "ru": "Родителям она собирается прислать с острова открытку."}},
+      {"who": "text", "s": "저녁에 엄마가 지은 방에 왔어요.", "tok": [], "r": "Jeonyeoge eommaga Jieun bange wasseoyo.", "t": {"en": "In the evening Mum came into Jieun's room.", "ru": "Вечером к ней в комнату заходит мама."}},
+      {"who": "text", "s": "“지은아, 다음 주에 섬에 가요? 우리도 갈 거예요! 아빠도 휴가예요!”", "tok": [], "r": "“Jieuna, daeum jue seome gayo? Urido gal geoyeyo! Appado hyugayeyo!”", "t": {"en": "“Jieun, you're going to the island next week? We're coming too! Dad's on holiday as well!”", "ru": "«Джиын, ты на следующей неделе на остров? Мы тоже поедем! У папы как раз отпуск!»"}},
+      {"who": "text", "s": "아빠: “회는 아빠가 살 거예요!”", "tok": [], "r": "Appa: “Hoeneun appaga sal geoyeyo!”", "t": {"en": "Dad: “The raw fish is on me!”", "ru": "Папа: «Рыба за мой счёт!»"}},
+      {"who": "text", "s": "지은의 혼자 여행은… 아마 다음에요.", "tok": [], "r": "Jieunui honja yeohaengeun… ama daeumeyo.", "t": {"en": "Jieun's trip for one… maybe next time.", "ru": "Поездка в одиночку… видимо, в другой раз."}},
+      {"who": "text", "s": "엽서는 필요 없어요. 부모님하고 같이 갈 거예요!", "tok": [], "r": "Yeopseoneun piryo eopseoyo. Bumonimhago gachi gal geoyeyo!", "t": {"en": "No need for a postcard. She'll be going with her parents!", "ru": "А открытка не понадобится: родители едут с ней!"}}
+    ],
+    "questions": [
+      {"q": {"en": "What did Jieun want at first?", "ru": "Чего сначала хотела Джиын?"}, "opts": {"en": ["To go with friends", "To stay at home", "To travel alone"], "ru": ["Поехать с друзьями", "Остаться дома", "Поехать одна"]}, "a": 2},
+      {"q": {"en": "Why is the postcard no longer needed?", "ru": "Почему открытка больше не нужна?"}, "opts": {"en": ["Her parents are coming too", "The island has no post office", "She forgot her parents' address"], "ru": ["Родители едут с ней", "На острове нет почты", "Она забыла адрес родителей"]}, "a": 0},
+      {"q": {"en": "What does Dad promise?", "ru": "Что обещает папа?"}, "opts": {"en": ["To take photos", "To pay for the raw fish", "To carry the suitcase"], "ru": ["Фотографировать", "Заплатить за рыбу", "Нести чемодан"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u14s1", "words": ["yeohaeng", "hyuga", "banghak", "gyehoek", "daeum_ju", "haeoe", "oeguk", "gungnae", "bada", "san", "seom", "gwangwangji", "yeohaengsa", "baenangnyeohaeng", "honja", "ama", "gidaedoeda", "geoyeyo", "jamkkan", "inteonet", "yeoreum", "areumdapda", "bumonim", "deurida", "hoe", "got"], "grammar": ["euryeogo"]},
+    {"key": "u14s2", "words": ["jim", "kaerieo", "baenang", "jimeul_ssada", "chaenggida", "bija", "hwanjeonhada", "dalleo", "kaemping", "tenteu", "kkok", "beolsseo", "bam"], "grammar": []},
+    {"key": "u14s3", "words": ["gonghang", "hanggonggwon", "chulbalhada", "dochakhada", "tteonada", "chulguk", "ipguk", "siganpyo", "gosokbeoseu", "hyugeso", "renteoka", "billida", "sukso", "mukda", "meomulda", "ilbak_iil", "myeochil", "doraoda", "danyeooda", "jeulgeoun_yeohaeng_doeseyo"], "grammar": []},
+    {"key": "u14s4", "words": ["gugyeonghada", "gwangwang", "gwangwanggaek", "gaideu", "haebyeon", "badatga", "hosu", "oncheon", "bangmulgwan", "gyeongchi", "yagyeong", "ilchul", "sajin", "jjikda", "ginyeompum", "yeopseo", "jeulgida", "botong", "ttae"], "grammar": ["eul_geoyeyo"]}
+  ]
+}

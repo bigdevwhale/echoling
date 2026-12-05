@@ -1,0 +1,979 @@
+{
+  "id": "u35",
+  "level": "B2",
+  "place": "post",
+  "title": {
+    "en": "Law, rules and rights",
+    "ru": "Законы, правила и права"
+  },
+  "words": [
+    {"id": "legge", "w": "la legge", "r": "", "k": "", "g": "f", "t": {"en": ["law"], "ru": ["закон"]}, "pic": ""},
+    {"id": "diritto", "w": "il diritto", "r": "", "k": "", "g": "m", "t": {"en": ["right", "law (the subject)"], "ru": ["право"]}, "pic": ""},
+    {"id": "dovere_n", "w": "il dovere", "r": "", "k": "", "g": "m", "t": {"en": ["duty"], "ru": ["долг", "обязанность"]}, "pic": ""},
+    {"id": "regola", "w": "la regola", "r": "", "k": "", "g": "f", "t": {"en": ["rule"], "ru": ["правило"]}, "pic": ""},
+    {"id": "divieto", "w": "il divieto", "r": "", "k": "", "g": "m", "t": {"en": ["ban", "prohibition"], "ru": ["запрет"]}, "pic": ""},
+    {"id": "permesso", "w": "il permesso", "r": "", "k": "", "g": "m", "t": {"en": ["permit", "permission"], "ru": ["разрешение", "пропуск"]}, "pic": ""},
+    {"id": "firma", "w": "la firma", "r": "", "k": "", "g": "f", "t": {"en": ["signature"], "ru": ["подпись"]}, "pic": ""},
+    {"id": "documento", "w": "il documento", "r": "", "k": "", "g": "m", "t": {"en": ["document", "ID"], "ru": ["документ"]}, "pic": ""},
+    {"id": "denuncia", "w": "la denuncia", "r": "", "k": "", "g": "f", "t": {"en": ["police report", "complaint"], "ru": ["заявление (в полицию)", "жалоба"]}, "pic": ""},
+    {"id": "reato", "w": "il reato", "r": "", "k": "", "g": "m", "t": {"en": ["crime", "offence"], "ru": ["преступление", "правонарушение"]}, "pic": ""},
+    {"id": "giudice", "w": "il giudice", "r": "", "k": "", "g": "m", "t": {"en": ["judge"], "ru": ["судья"]}, "pic": ""},
+    {"id": "tribunale", "w": "il tribunale", "r": "", "k": "", "g": "m", "t": {"en": ["court", "courthouse"], "ru": ["суд"]}, "pic": ""},
+    {"id": "cittadino", "w": "il cittadino", "r": "", "k": "", "g": "m", "t": {"en": ["citizen"], "ru": ["гражданин", "житель"]}, "pic": ""},
+    {"id": "burocrazia", "w": "la burocrazia", "r": "", "k": "", "g": "f", "t": {"en": ["bureaucracy", "red tape"], "ru": ["бюрократия"]}, "pic": ""},
+    {"id": "sportello", "w": "lo sportello", "r": "", "k": "", "g": "m", "t": {"en": ["counter", "window (in an office)"], "ru": ["окошко", "стойка"]}, "pic": ""},
+    {"id": "scadenza", "w": "la scadenza", "r": "", "k": "", "g": "f", "t": {"en": ["deadline", "expiry date"], "ru": ["срок", "окончание срока"]}, "pic": ""},
+    {"id": "rispettare", "w": "rispettare", "r": "", "k": "", "g": "", "t": {"en": ["to respect", "to obey"], "ru": ["уважать", "соблюдать"]}, "pic": ""},
+    {"id": "violare", "w": "violare", "r": "", "k": "", "g": "", "t": {"en": ["to break", "to violate"], "ru": ["нарушать"]}, "pic": ""},
+    {"id": "vietato", "w": "vietato", "r": "", "k": "", "g": "", "t": {"en": ["forbidden", "prohibited"], "ru": ["запрещённый", "запрещено"]}, "pic": ""},
+    {"id": "in_regola", "w": "in regola", "r": "", "k": "", "g": "", "t": {"en": ["in order", "valid"], "ru": ["в порядке", "по правилам"]}, "pic": ""},
+    {"id": "codice_civile", "w": "il codice civile", "r": "", "k": "", "g": "m", "t": {"en": ["civil code"], "ru": ["гражданский кодекс"]}, "pic": ""},
+    {"id": "codice_penale", "w": "il codice penale", "r": "", "k": "", "g": "m", "t": {"en": ["criminal code"], "ru": ["уголовный кодекс"]}, "pic": ""},
+    {"id": "regolamento", "w": "il regolamento", "r": "", "k": "", "g": "m", "t": {"en": ["regulations", "rules"], "ru": ["регламент", "правила"]}, "pic": ""},
+    {"id": "decreto", "w": "il decreto", "r": "", "k": "", "g": "m", "t": {"en": ["decree"], "ru": ["указ", "постановление"]}, "pic": ""},
+    {"id": "liberta_di_parola", "w": "la libertà di parola", "r": "", "k": "", "g": "f", "t": {"en": ["freedom of speech"], "ru": ["свобода слова"]}, "pic": ""},
+    {"id": "diritti_umani", "w": "i diritti umani", "r": "", "k": "", "g": "pl", "t": {"en": ["human rights"], "ru": ["права человека"]}, "pic": ""},
+    {"id": "privacy_dei_dati", "w": "la privacy dei dati", "r": "", "k": "", "g": "f", "t": {"en": ["data privacy"], "ru": ["защита персональных данных"]}, "pic": ""},
+    {"id": "pubblico_ministero", "w": "il pubblico ministero", "r": "", "k": "", "g": "m", "t": {"en": ["public prosecutor"], "ru": ["прокурор"]}, "pic": ""},
+    {"id": "imputato", "w": "l'imputato", "r": "", "k": "", "g": "m", "t": {"en": ["defendant", "the accused"], "ru": ["обвиняемый", "подсудимый"]}, "pic": ""},
+    {"id": "accusa", "w": "l'accusa", "r": "", "k": "", "g": "f", "t": {"en": ["charge", "prosecution"], "ru": ["обвинение"]}, "pic": "charge"},
+    {"id": "difesa", "w": "la difesa", "r": "", "k": "", "g": "f", "t": {"en": ["defence"], "ru": ["защита"]}, "pic": ""},
+    {"id": "processo", "w": "il processo", "r": "", "k": "", "g": "m", "t": {"en": ["trial"], "ru": ["судебный процесс", "суд"]}, "pic": ""},
+    {"id": "sentenza", "w": "la sentenza", "r": "", "k": "", "g": "f", "t": {"en": ["verdict", "ruling"], "ru": ["приговор", "решение суда"]}, "pic": ""},
+    {"id": "condanna", "w": "la condanna", "r": "", "k": "", "g": "f", "t": {"en": ["sentence", "conviction"], "ru": ["приговор", "осуждение"]}, "pic": ""},
+    {"id": "assoluzione", "w": "l'assoluzione", "r": "", "k": "", "g": "f", "t": {"en": ["acquittal"], "ru": ["оправдание"]}, "pic": ""},
+    {"id": "pena", "w": "la pena", "r": "", "k": "", "g": "f", "t": {"en": ["penalty", "sentence"], "ru": ["наказание", "срок"]}, "pic": "penalty_kick"},
+    {"id": "carcere", "w": "il carcere", "r": "", "k": "", "g": "m", "t": {"en": ["prison"], "ru": ["тюрьма"]}, "pic": "prison"},
+    {"id": "sanzione", "w": "la sanzione", "r": "", "k": "", "g": "f", "t": {"en": ["sanction", "penalty"], "ru": ["санкция", "взыскание"]}, "pic": "penalty_kick"},
+    {"id": "ricorso", "w": "il ricorso", "r": "", "k": "", "g": "m", "t": {"en": ["appeal"], "ru": ["апелляция", "жалоба"]}, "pic": ""},
+    {"id": "causa", "w": "la causa", "r": "", "k": "", "g": "f", "t": {"en": ["lawsuit", "case"], "ru": ["иск", "судебное дело"]}, "pic": ""},
+    {"id": "truffa_aggravata", "w": "la truffa aggravata", "r": "", "k": "", "g": "f", "t": {"en": ["aggravated fraud"], "ru": ["мошенничество при отягчающих обстоятельствах"]}, "pic": ""},
+    {"id": "corruzione", "w": "la corruzione", "r": "", "k": "", "g": "f", "t": {"en": ["corruption", "bribery"], "ru": ["коррупция", "взяточничество"]}, "pic": ""},
+    {"id": "innocente", "w": "l'innocente", "r": "", "k": "", "g": "m", "t": {"en": ["innocent person"], "ru": ["невиновный"]}, "pic": ""},
+    {"id": "carabiniere", "w": "il carabiniere", "r": "", "k": "", "g": "m", "t": {"en": ["carabiniere (military police officer)"], "ru": ["карабинер"]}, "pic": "police_officer"},
+    {"id": "agente", "w": "l'agente", "r": "", "k": "", "g": "m", "t": {"en": ["officer", "agent"], "ru": ["полицейский", "агент"]}, "pic": "police_officer"},
+    {"id": "questura", "w": "la questura", "r": "", "k": "", "g": "f", "t": {"en": ["police headquarters"], "ru": ["квестура", "управление полиции"]}, "pic": "police_station"},
+    {"id": "codice_fiscale", "w": "il codice fiscale", "r": "", "k": "", "g": "m", "t": {"en": ["tax code", "tax ID number"], "ru": ["налоговый код", "ИНН"]}, "pic": ""},
+    {"id": "marca_da_bollo", "w": "la marca da bollo", "r": "", "k": "", "g": "f", "t": {"en": ["revenue stamp", "duty stamp"], "ru": ["гербовая марка"]}, "pic": ""},
+    {"id": "autocertificazione", "w": "l'autocertificazione", "r": "", "k": "", "g": "f", "t": {"en": ["self-declaration"], "ru": ["декларация под личную ответственность"]}, "pic": ""},
+    {"id": "fotocopia", "w": "la fotocopia", "r": "", "k": "", "g": "f", "t": {"en": ["photocopy"], "ru": ["ксерокопия"]}, "pic": "photocopier"},
+    {"id": "ufficio_anagrafe", "w": "l'ufficio anagrafe", "r": "", "k": "", "g": "m", "t": {"en": ["registry office"], "ru": ["ЗАГС", "отдел регистрации населения"]}, "pic": ""},
+    {"id": "residenza", "w": "la residenza", "r": "", "k": "", "g": "f", "t": {"en": ["residence", "registered address"], "ru": ["место жительства", "прописка"]}, "pic": ""},
+    {"id": "pratica", "w": "la pratica", "r": "", "k": "", "g": "f", "t": {"en": ["paperwork", "file"], "ru": ["дело", "документы"]}, "pic": ""},
+    {"id": "orario_di_apertura", "w": "l'orario di apertura", "r": "", "k": "", "g": "m", "t": {"en": ["opening hours"], "ru": ["часы работы"]}, "pic": ""},
+    {"id": "obbligo", "w": "l'obbligo", "r": "", "k": "", "g": "m", "t": {"en": ["obligation", "duty"], "ru": ["обязанность", "обязательство"]}, "pic": ""},
+    {"id": "responsabilita_civile", "w": "la responsabilità civile", "r": "", "k": "", "g": "f", "t": {"en": ["civil liability"], "ru": ["гражданская ответственность"]}, "pic": ""},
+    {"id": "danno", "w": "il danno", "r": "", "k": "", "g": "m", "t": {"en": ["damage", "harm"], "ru": ["ущерб", "вред"]}, "pic": ""},
+    {"id": "uguaglianza_davanti_alla_legge", "w": "l'uguaglianza davanti alla legge", "r": "", "k": "", "g": "f", "t": {"en": ["equality before the law"], "ru": ["равенство перед законом"]}, "pic": ""},
+    {"id": "discriminazione_sul_lavoro", "w": "la discriminazione sul lavoro", "r": "", "k": "", "g": "f", "t": {"en": ["workplace discrimination"], "ru": ["дискриминация на работе"]}, "pic": ""},
+    {"id": "accusare", "w": "accusare", "r": "", "k": "", "g": "", "t": {"en": ["to accuse", "to charge"], "ru": ["обвинять"]}, "pic": "charge"},
+    {"id": "condannare", "w": "condannare", "r": "", "k": "", "g": "", "t": {"en": ["to sentence", "to convict"], "ru": ["приговаривать", "осуждать"]}, "pic": ""},
+    {"id": "assolvere", "w": "assolvere", "r": "", "k": "", "g": "", "t": {"en": ["to acquit"], "ru": ["оправдывать"]}, "pic": "", "f": ["assolto"]},
+    {"id": "arrestare", "w": "arrestare", "r": "", "k": "", "g": "", "t": {"en": ["to arrest"], "ru": ["арестовывать"]}, "pic": "arrest"},
+    {"id": "fare_ricorso", "w": "fare ricorso", "r": "", "k": "", "g": "", "t": {"en": ["to appeal", "to lodge an appeal"], "ru": ["подать апелляцию", "обжаловать"]}, "pic": ""},
+    {"id": "fare_causa", "w": "fare causa", "r": "", "k": "", "g": "", "t": {"en": ["to sue"], "ru": ["подать в суд", "судиться"]}, "pic": ""},
+    {"id": "sanzionare", "w": "sanzionare", "r": "", "k": "", "g": "", "t": {"en": ["to penalize", "to sanction"], "ru": ["наказывать", "налагать взыскание"]}, "pic": ""},
+    {"id": "consentire", "w": "consentire", "r": "", "k": "", "g": "", "t": {"en": ["to allow", "to permit"], "ru": ["разрешать", "позволять"]}, "pic": ""},
+    {"id": "autorizzare", "w": "autorizzare", "r": "", "k": "", "g": "", "t": {"en": ["to authorize"], "ru": ["разрешать", "санкционировать"]}, "pic": ""},
+    {"id": "nfrangere", "w": "infrangere", "r": "", "k": "", "g": "", "t": {"en": ["to break (a rule)"], "ru": ["нарушать"]}, "pic": ""},
+    {"id": "trasgredire", "w": "trasgredire", "r": "", "k": "", "g": "", "t": {"en": ["to break", "to disobey"], "ru": ["нарушать", "преступать"]}, "pic": ""},
+    {"id": "presentare_domanda", "w": "presentare domanda", "r": "", "k": "", "g": "", "t": {"en": ["to apply", "to submit an application"], "ru": ["подать заявление"]}, "pic": ""},
+    {"id": "rilasciare", "w": "rilasciare", "r": "", "k": "", "g": "", "t": {"en": ["to issue"], "ru": ["выдавать (документ)"]}, "pic": ""},
+    {"id": "convalidare", "w": "convalidare", "r": "", "k": "", "g": "", "t": {"en": ["to validate"], "ru": ["подтверждать", "заверять"]}, "pic": ""},
+    {"id": "prorogare", "w": "prorogare", "r": "", "k": "", "g": "", "t": {"en": ["to extend", "to postpone"], "ru": ["продлевать", "откладывать"]}, "pic": ""},
+    {"id": "entrare_in_vigore", "w": "entrare in vigore", "r": "", "k": "", "g": "", "t": {"en": ["to come into force"], "ru": ["вступать в силу"]}, "pic": ""},
+    {"id": "gale", "w": "legale", "r": "", "k": "", "g": "", "t": {"en": ["legal"], "ru": ["законный", "юридический"]}, "pic": ""},
+    {"id": "legale", "w": "illegale", "r": "", "k": "", "g": "", "t": {"en": ["illegal"], "ru": ["незаконный"]}, "pic": ""},
+    {"id": "abusivo", "w": "abusivo", "r": "", "k": "", "g": "", "t": {"en": ["unauthorized", "illegal"], "ru": ["самовольный", "незаконный"]}, "pic": ""},
+    {"id": "civile", "w": "civile", "r": "", "k": "", "g": "", "t": {"en": ["civil"], "ru": ["гражданский"]}, "pic": ""},
+    {"id": "nnocente", "w": "innocente", "r": "", "k": "", "g": "", "t": {"en": ["innocent"], "ru": ["невиновный"]}, "pic": ""},
+    {"id": "scaduto", "w": "scaduto", "r": "", "k": "", "g": "", "t": {"en": ["expired"], "ru": ["просроченный"]}, "pic": ""},
+    {"id": "ufficiale", "w": "ufficiale", "r": "", "k": "", "g": "", "t": {"en": ["official"], "ru": ["официальный"]}, "pic": ""},
+    {"id": "burocratico", "w": "burocratico", "r": "", "k": "", "g": "", "t": {"en": ["bureaucratic"], "ru": ["бюрократический"]}, "pic": ""},
+    {"id": "tollerato", "w": "tollerato", "r": "", "k": "", "g": "", "t": {"en": ["tolerated"], "ru": ["допустимый", "терпимый"]}, "pic": ""},
+    {"id": "a_norma_di_legge", "w": "a norma di legge", "r": "", "k": "", "g": "", "t": {"en": ["in accordance with the law", "legally compliant"], "ru": ["по закону", "в соответствии с законом"]}, "pic": ""},
+    {"id": "ai_sensi_di", "w": "ai sensi di", "r": "", "k": "", "g": "", "t": {"en": ["under", "pursuant to"], "ru": ["согласно", "в соответствии с"]}, "pic": ""},
+    {"id": "n_vigore", "w": "in vigore", "r": "", "k": "", "g": "", "t": {"en": ["in force"], "ru": ["действующий", "в силе"]}, "pic": ""},
+    {"id": "a_tutti_gli_effetti", "w": "a tutti gli effetti", "r": "", "k": "", "g": "", "t": {"en": ["in every respect", "fully"], "ru": ["во всех отношениях", "полноправно"]}, "pic": ""},
+    {"id": "salvo", "w": "salvo", "r": "", "k": "", "g": "", "t": {"en": ["except", "unless"], "ru": ["кроме", "за исключением"]}, "pic": ""},
+    {"id": "fatta_la_legge_trovato_l_inganno", "w": "fatta la legge, trovato l'inganno", "r": "", "k": "", "g": "", "t": {"en": ["every law has its loophole"], "ru": ["закон что дышло", "на каждый закон найдётся лазейка"]}, "pic": ""},
+    {"id": "farla_franca", "w": "farla franca", "r": "", "k": "", "g": "", "t": {"en": ["to get away with it"], "ru": ["выйти сухим из воды", "остаться безнаказанным"]}, "pic": ""},
+    {"id": "legge_e_uguale_per_tutti", "w": "la legge è uguale per tutti", "r": "", "k": "", "g": "", "t": {"en": ["the law is the same for everyone"], "ru": ["закон един для всех"]}, "pic": ""},
+    {"id": "mettersi_in_regola", "w": "mettersi in regola", "r": "", "k": "", "g": "", "t": {"en": ["to get one's papers in order", "to comply"], "ru": ["привести документы в порядок", "оформиться по закону"]}, "pic": ""},
+    {"id": "cavillo", "w": "il cavillo", "r": "", "k": "", "g": "m", "t": {"en": ["loophole", "technicality"], "ru": ["лазейка", "юридическая зацепка"]}, "pic": ""},
+    {"id": "lacuna_normativa", "w": "la lacuna normativa", "r": "", "k": "", "g": "f", "t": {"en": ["legal loophole", "gap in the law"], "ru": ["пробел в законодательстве"]}, "pic": ""},
+    {"id": "diritto_di_voto", "w": "il diritto di voto", "r": "", "k": "", "g": "m", "t": {"en": ["right to vote"], "ru": ["избирательное право", "право голоса"]}, "pic": ""},
+    {"id": "stato_di_diritto", "w": "lo stato di diritto", "r": "", "k": "", "g": "m", "t": {"en": ["rule of law"], "ru": ["правовое государство"]}, "pic": ""},
+    {"id": "legislazione", "w": "la legislazione", "r": "", "k": "", "g": "f", "t": {"en": ["legislation"], "ru": ["законодательство"]}, "pic": ""},
+    {"id": "disegno_di_legge", "w": "il disegno di legge", "r": "", "k": "", "g": "m", "t": {"en": ["bill (draft law)"], "ru": ["законопроект"]}, "pic": "restaurant_bill"},
+    {"id": "magistrato", "w": "il magistrato", "r": "", "k": "", "g": "m", "t": {"en": ["magistrate", "judge"], "ru": ["судья", "магистрат"]}, "pic": "judge"},
+    {"id": "giuria", "w": "la giuria", "r": "", "k": "", "g": "f", "t": {"en": ["jury"], "ru": ["присяжные", "жюри"]}, "pic": ""},
+    {"id": "udienza", "w": "l'udienza", "r": "", "k": "", "g": "f", "t": {"en": ["hearing"], "ru": ["судебное заседание", "слушание"]}, "pic": ""},
+    {"id": "interrogatorio", "w": "l'interrogatorio", "r": "", "k": "", "g": "m", "t": {"en": ["questioning", "interrogation"], "ru": ["допрос"]}, "pic": ""},
+    {"id": "indagato", "w": "l'indagato", "r": "", "k": "", "g": "m", "t": {"en": ["suspect (under investigation)"], "ru": ["подозреваемый", "фигурант дела"]}, "pic": ""},
+    {"id": "sospettato", "w": "il sospettato", "r": "", "k": "", "g": "m", "t": {"en": ["suspect"], "ru": ["подозреваемый"]}, "pic": ""},
+    {"id": "alibi", "w": "l'alibi", "r": "", "k": "", "g": "m", "t": {"en": ["alibi"], "ru": ["алиби"]}, "pic": ""},
+    {"id": "movente", "w": "il movente", "r": "", "k": "", "g": "m", "t": {"en": ["motive"], "ru": ["мотив (преступления)"]}, "pic": ""},
+    {"id": "cauzione", "w": "la cauzione", "r": "", "k": "", "g": "f", "t": {"en": ["bail", "deposit"], "ru": ["залог"]}, "pic": ""},
+    {"id": "arresti_domiciliari", "w": "gli arresti domiciliari", "r": "", "k": "", "g": "pl", "t": {"en": ["house arrest"], "ru": ["домашний арест"]}, "pic": ""},
+    {"id": "ergastolo", "w": "l'ergastolo", "r": "", "k": "", "g": "m", "t": {"en": ["life sentence", "life imprisonment"], "ru": ["пожизненное заключение"]}, "pic": ""},
+    {"id": "prescrizione", "w": "la prescrizione", "r": "", "k": "", "g": "f", "t": {"en": ["statute of limitations"], "ru": ["срок давности"]}, "pic": ""},
+    {"id": "rapina", "w": "la rapina", "r": "", "k": "", "g": "f", "t": {"en": ["robbery"], "ru": ["ограбление", "разбой"]}, "pic": ""},
+    {"id": "spaccio", "w": "lo spaccio", "r": "", "k": "", "g": "m", "t": {"en": ["drug dealing"], "ru": ["сбыт наркотиков"]}, "pic": ""},
+    {"id": "vandalismo", "w": "il vandalismo", "r": "", "k": "", "g": "m", "t": {"en": ["vandalism"], "ru": ["вандализм"]}, "pic": ""},
+    {"id": "violazione", "w": "la violazione", "r": "", "k": "", "g": "f", "t": {"en": ["violation", "breach"], "ru": ["нарушение"]}, "pic": ""},
+    {"id": "infrazione", "w": "l'infrazione", "r": "", "k": "", "g": "f", "t": {"en": ["offence", "infringement"], "ru": ["правонарушение"]}, "pic": ""},
+    {"id": "contravvenzione", "w": "la contravvenzione", "r": "", "k": "", "g": "f", "t": {"en": ["fine", "minor offence"], "ru": ["штраф", "административное нарушение"]}, "pic": ""},
+    {"id": "notaio", "w": "il notaio", "r": "", "k": "", "g": "m", "t": {"en": ["notary"], "ru": ["нотариус"]}, "pic": ""},
+    {"id": "testamento", "w": "il testamento", "r": "", "k": "", "g": "m", "t": {"en": ["will"], "ru": ["завещание"]}, "pic": ""},
+    {"id": "delega", "w": "la delega", "r": "", "k": "", "g": "f", "t": {"en": ["proxy", "power of attorney"], "ru": ["доверенность"]}, "pic": ""},
+    {"id": "timbro", "w": "il timbro", "r": "", "k": "", "g": "m", "t": {"en": ["stamp"], "ru": ["печать", "штамп"]}, "pic": "stamp"},
+    {"id": "autenticare", "w": "autenticare", "r": "", "k": "", "g": "", "t": {"en": ["to certify", "to authenticate"], "ru": ["заверять"]}, "pic": ""},
+    {"id": "richiedente", "w": "il richiedente", "r": "", "k": "", "g": "m", "t": {"en": ["applicant"], "ru": ["заявитель"]}, "pic": ""},
+    {"id": "contratto_d_affitto", "w": "il contratto d'affitto", "r": "", "k": "", "g": "m", "t": {"en": ["lease", "rental agreement"], "ru": ["договор аренды"]}, "pic": ""},
+    {"id": "sfratto", "w": "lo sfratto", "r": "", "k": "", "g": "m", "t": {"en": ["eviction"], "ru": ["выселение"]}, "pic": ""},
+    {"id": "sfrattare", "w": "sfrattare", "r": "", "k": "", "g": "", "t": {"en": ["to evict"], "ru": ["выселять"]}, "pic": ""},
+    {"id": "obbligare", "w": "obbligare", "r": "", "k": "", "g": "", "t": {"en": ["to oblige", "to force"], "ru": ["обязывать", "заставлять"]}, "pic": ""},
+    {"id": "esentare", "w": "esentare", "r": "", "k": "", "g": "", "t": {"en": ["to exempt"], "ru": ["освобождать (от обязанности)"]}, "pic": ""},
+    {"id": "esente", "w": "esente", "r": "", "k": "", "g": "", "t": {"en": ["exempt"], "ru": ["освобождённый"]}, "pic": ""},
+    {"id": "revocare", "w": "revocare", "r": "", "k": "", "g": "", "t": {"en": ["to revoke", "to withdraw"], "ru": ["отзывать", "аннулировать"]}, "pic": ""},
+    {"id": "punire", "w": "punire", "r": "", "k": "", "g": "", "t": {"en": ["to punish"], "ru": ["наказывать"]}, "pic": ""},
+    {"id": "perseguire", "w": "perseguire", "r": "", "k": "", "g": "", "t": {"en": ["to prosecute", "to pursue"], "ru": ["преследовать (по закону)"]}, "pic": ""},
+    {"id": "evadere", "w": "evadere", "r": "", "k": "", "g": "", "t": {"en": ["to escape", "to evade"], "ru": ["сбежать", "уклоняться"]}, "pic": ""},
+    {"id": "commettere_un_reato", "w": "commettere un reato", "r": "", "k": "", "g": "", "t": {"en": ["to commit a crime"], "ru": ["совершить преступление"]}, "pic": ""},
+    {"id": "arbitrario", "w": "arbitrario", "r": "", "k": "", "g": "", "t": {"en": ["arbitrary"], "ru": ["произвольный"]}, "pic": ""},
+    {"id": "n_nero", "w": "in nero", "r": "", "k": "", "g": "", "t": {"en": ["off the books", "undeclared"], "ru": ["нелегально", "без оформления"]}, "pic": ""},
+    {"id": "di_diritto", "w": "di diritto", "r": "", "k": "", "g": "", "t": {"en": ["by right", "automatically"], "ru": ["по праву", "автоматически"]}, "pic": ""},
+    {"id": "n_buona_fede", "w": "in buona fede", "r": "", "k": "", "g": "", "t": {"en": ["in good faith"], "ru": ["добросовестно", "без злого умысла"]}, "pic": ""},
+    {"id": "cogliere_sul_fatto", "w": "cogliere sul fatto", "r": "", "k": "", "g": "", "t": {"en": ["to catch red-handed"], "ru": ["поймать с поличным"]}, "pic": ""},
+    {"id": "permesso_di_soggiorno", "w": "il permesso di soggiorno", "r": "", "k": "", "g": "m", "t": {"en": ["residence permit"], "ru": ["вид на жительство"]}, "pic": ""},
+    {"id": "clausola", "w": "la clausola", "r": "", "k": "", "g": "f", "t": {"en": ["clause"], "ru": ["пункт (договора)", "оговорка"]}, "pic": ""},
+    {"id": "ingiusto", "w": "ingiusto", "r": "", "k": "", "g": "", "t": {"en": ["unfair", "unjust"], "ru": ["несправедливый"]}, "pic": "", "f": ["ingiusta"]},
+    {"id": "approvare", "w": "approvare", "r": "", "k": "", "g": "", "t": {"en": ["to approve"], "ru": ["утвердить", "одобрить"]}, "pic": "", "f": ["approvato"]},
+    {"id": "a_patto_che", "w": "a patto che", "r": "", "k": "", "g": "", "t": {"en": ["provided that"], "ru": ["при условии, что"]}, "pic": ""},
+    {"id": "condizione", "w": "la condizione", "r": "", "k": "", "g": "f", "t": {"en": ["condition", "term"], "ru": ["условие"]}, "pic": ""},
+    {"id": "mi_raccomando", "w": "mi raccomando", "r": "", "k": "", "g": "", "t": {"en": ["please, be sure to", "remember"], "ru": ["очень прошу", "смотри не забудь"]}, "pic": ""},
+    {"id": "richiedere", "w": "richiedere", "r": "", "k": "", "g": "", "t": {"en": ["to require", "to request"], "ru": ["требовать", "запрашивать"]}, "pic": "", "f": ["richiede"]},
+    {"id": "la_sosta", "w": "la sosta", "r": "", "k": "", "g": "", "t": {"en": ["stop", "parking (divieto di sosta – no parking)"], "ru": ["стоянка", "остановка (divieto di sosta – стоянка запрещена)"]}, "pic": "", "f": ["sosta"]},
+    {"id": "la_telecamera", "w": "la telecamera", "r": "", "k": "", "g": "", "t": {"en": ["camera (CCTV, TV)"], "ru": ["камера (видеонаблюдения)"]}, "pic": "", "f": ["telecamere"]},
+    {"id": "l_allagamento", "w": "l'allagamento", "r": "", "k": "", "g": "", "t": {"en": ["flooding"], "ru": ["затопление"]}, "pic": "", "f": ["dall'allagamento"]},
+    {"id": "la_riva", "w": "la riva", "r": "", "k": "", "g": "", "t": {"en": ["shore", "bank (in riva al mare – by the sea)"], "ru": ["берег (in riva al mare – на берегу моря)"]}, "pic": "", "f": ["riva"]},
+    {"id": "la_furbizia", "w": "la furbizia", "r": "", "k": "", "g": "", "t": {"en": ["cunning", "slyness"], "ru": ["хитрость"]}, "pic": "", "f": ["furbizia"]}
+  ],
+  "grammar": [
+    {
+      "id": "indefiniti_congiuntivo",
+      "title": {
+        "en": "Whoever, whatever, wherever: -unque + subjunctive",
+        "ru": "Chiunque, qualunque, dovunque + congiuntivo"
+      },
+      "note": {
+        "en": "The words ending in -unque introduce a clause with the subjunctive: chiunque (whoever, anyone who), qualunque or qualsiasi + noun (whatever, any), dovunque or ovunque (wherever), comunque (however, whichever way). Chiunque entri deve firmare. Qualunque cosa tu faccia, rispetta le regole. Comunque vada, ti aiuto. Qualsiasi and qualunque never change: qualsiasi documento, qualsiasi legge. Without a clause after them they need no subjunctive: Puoi chiamare chiunque.",
+        "ru": "Слова на -unque вводят придаточное с congiuntivo: chiunque («кто бы ни», «любой, кто»), qualunque или qualsiasi + существительное («какой бы ни», «любой»), dovunque или ovunque («где бы ни», «куда бы ни»), comunque («как бы ни»). Chiunque entri deve firmare – «Каждый, кто входит, должен расписаться». Qualunque cosa tu faccia, rispetta le regole – «Что бы ты ни делал, соблюдай правила». Comunque vada, ti aiuto – «Как бы ни сложилось, я тебе помогу». Qualsiasi и qualunque не изменяются: qualsiasi documento, qualsiasi legge. Если придаточного нет, congiuntivo не нужен: Puoi chiamare chiunque – «Можешь позвонить кому угодно»."
+      },
+      "table": [
+        [
+          "chiunque + congiuntivo",
+          "whoever"
+        ],
+        [
+          "qualunque / qualsiasi + noun",
+          "whatever, any"
+        ],
+        [
+          "dovunque / ovunque",
+          "wherever"
+        ],
+        [
+          "comunque",
+          "however, whichever way"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Chiunque abbia visto l'incidente deve contattare la polizia.",
+          "t": {
+            "en": "Anyone who saw the accident must contact the police.",
+            "ru": "Все, кто видел аварию, должны обратиться в полицию."
+          }
+        },
+        {
+          "s": "Qualunque cosa succeda, non firmare niente senza un avvocato.",
+          "t": {
+            "en": "Whatever happens, don't sign anything without a lawyer.",
+            "ru": "Что бы ни случилось, ничего не подписывай без адвоката."
+          }
+        },
+        {
+          "s": "Dovunque tu vada, porta sempre un documento.",
+          "t": {
+            "en": "Wherever you go, always carry some ID.",
+            "ru": "Куда бы ты ни шёл, всегда носи с собой документ."
+          }
+        },
+        {
+          "s": "Comunque vada, ti aiuterò.",
+          "t": {
+            "en": "However it turns out, I'll help you.",
+            "ru": "Как бы там ни было, я тебе помогу."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Chiunque ___ la legge deve pagare.",
+          "a": "violi",
+          "opts": [
+            "violi",
+            "viola",
+            "violerebbe"
+          ],
+          "t": {
+            "en": "Whoever breaks the law has to pay.",
+            "ru": "Кто нарушает закон, тот должен отвечать."
+          },
+          "why": {
+            "en": "chiunque + congiuntivo",
+            "ru": "chiunque + congiuntivo"
+          }
+        },
+        {
+          "s": "Qualunque cosa tu ___, io sono dalla tua parte.",
+          "a": "decida",
+          "opts": [
+            "decida",
+            "decidi",
+            "deciderai"
+          ],
+          "t": {
+            "en": "Whatever you decide, I'm on your side.",
+            "ru": "Что бы ты ни решил, я на твоей стороне."
+          },
+          "why": {
+            "en": "qualunque cosa + congiuntivo",
+            "ru": "qualunque cosa + congiuntivo"
+          }
+        },
+        {
+          "s": "Dovunque tu ___, troverai la burocrazia.",
+          "a": "vada",
+          "opts": [
+            "vada",
+            "vai",
+            "andrai"
+          ],
+          "t": {
+            "en": "Wherever you go, you'll find red tape.",
+            "ru": "Куда бы ты ни поехал, везде будет бюрократия."
+          },
+          "why": {
+            "en": "dovunque + congiuntivo",
+            "ru": "dovunque + congiuntivo"
+          }
+        },
+        {
+          "s": "___ vadano le cose, domani presentiamo la domanda.",
+          "a": "Comunque",
+          "opts": [
+            "Comunque",
+            "Chiunque",
+            "Qualunque"
+          ],
+          "t": {
+            "en": "However things go, we're handing in the application tomorrow.",
+            "ru": "Как бы ни сложилось, завтра мы подаём заявление."
+          },
+          "why": {
+            "en": "however, whichever way → comunque",
+            "ru": "«как бы ни» → comunque"
+          }
+        },
+        {
+          "s": "Puoi chiedere a ___ impiegato, ti dirà la stessa cosa.",
+          "a": "qualsiasi",
+          "opts": [
+            "qualsiasi",
+            "chiunque",
+            "dovunque"
+          ],
+          "t": {
+            "en": "You can ask any clerk, they'll tell you the same thing.",
+            "ru": "Спроси любого служащего – тебе скажут то же самое."
+          },
+          "why": {
+            "en": "qualsiasi + noun = any",
+            "ru": "qualsiasi + сущ. – «любой»"
+          }
+        },
+        {
+          "s": "Chiunque ___ stato, ha lasciato la porta aperta.",
+          "a": "sia",
+          "opts": [
+            "sia",
+            "è",
+            "sarà"
+          ],
+          "t": {
+            "en": "Whoever it was left the door open.",
+            "ru": "Кто бы это ни был, он оставил дверь открытой."
+          },
+          "why": {
+            "en": "chiunque + congiuntivo passato",
+            "ru": "chiunque + congiuntivo passato"
+          }
+        },
+        {
+          "s": "Qualsiasi documento tu ___, porta anche una fotocopia.",
+          "a": "presenti",
+          "opts": [
+            "presenti",
+            "presenterai",
+            "hai presentato"
+          ],
+          "t": {
+            "en": "Whatever document you submit, bring a photocopy too.",
+            "ru": "Какой бы документ ты ни подавал, возьми и копию."
+          },
+          "why": {
+            "en": "qualsiasi + noun + congiuntivo",
+            "ru": "qualsiasi + сущ. + congiuntivo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "congiunzioni_condizionali",
+      "title": {
+        "en": "Should, unless, in case: qualora, a meno che",
+        "ru": "Qualora, a meno che: «в случае если», «если только не»"
+      },
+      "note": {
+        "en": "Besides se, Italian has other ways to set a condition, all followed by the subjunctive: qualora (should, in the event that – typical of rules and contracts), nel caso in cui or nel caso che (in case), a condizione che (on condition that), a meno che non (unless – here non doesn't make the sentence negative), salvo che (unless, except if). Qualora il pagamento non arrivi entro il 30, il contratto sarà annullato. You already know purché and a patto che.",
+        "ru": "Кроме se, условие можно ввести и другими союзами, и все они требуют congiuntivo: qualora («в случае если» – любимое слово правил и договоров), nel caso in cui или nel caso che («на случай если»), a condizione che («при условии, что»), a meno che non («если только не»; это non не делает фразу отрицательной), salvo che («разве что», «за исключением случая, когда»). Qualora il pagamento non arrivi entro il 30, il contratto sarà annullato – «Если оплата не поступит до 30-го числа, договор будет расторгнут». Purché и a patto che ты уже знаешь."
+      },
+      "table": [
+        [
+          "qualora",
+          "should, in the event that"
+        ],
+        [
+          "nel caso in cui",
+          "in case"
+        ],
+        [
+          "a condizione che",
+          "on condition that"
+        ],
+        [
+          "a meno che non",
+          "unless"
+        ],
+        [
+          "salvo che",
+          "unless, except if"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Qualora perdesse la tessera, deve fare subito denuncia.",
+          "t": {
+            "en": "Should you lose the card, you must report it at once.",
+            "ru": "В случае утери карты нужно сразу заявить об этом."
+          }
+        },
+        {
+          "s": "Nel caso in cui il documento sia scaduto, bisogna rinnovarlo.",
+          "t": {
+            "en": "If the document has expired, it needs to be renewed.",
+            "ru": "Если документ просрочен, его нужно продлить."
+          }
+        },
+        {
+          "s": "Ti presto la macchina a condizione che tu me la riporti stasera.",
+          "t": {
+            "en": "I'll lend you the car on condition that you bring it back tonight.",
+            "ru": "Я дам тебе машину при условии, что вечером ты её вернёшь."
+          }
+        },
+        {
+          "s": "Domani vengo in ufficio, a meno che non ci sia sciopero.",
+          "t": {
+            "en": "I'll come to the office tomorrow, unless there's a strike.",
+            "ru": "Завтра приду в офис, если только не будет забастовки."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Arriverò alle nove, a meno che il treno non ___ in ritardo.",
+          "a": "sia",
+          "opts": [
+            "sia",
+            "è",
+            "sarà"
+          ],
+          "t": {
+            "en": "I'll arrive at nine, unless the train is late.",
+            "ru": "Приеду в девять, если только поезд не опоздает."
+          },
+          "why": {
+            "en": "a meno che non + congiuntivo",
+            "ru": "a meno che non + congiuntivo"
+          }
+        },
+        {
+          "s": "___ il pacco non arrivi entro venerdì, contatti l'ufficio postale.",
+          "a": "Qualora",
+          "opts": [
+            "Qualora",
+            "Anche se",
+            "Perché"
+          ],
+          "t": {
+            "en": "Should the parcel not arrive by Friday, contact the post office.",
+            "ru": "Если посылка не придёт до пятницы, обратитесь на почту."
+          },
+          "why": {
+            "en": "formal 'should' → qualora",
+            "ru": "официальное «в случае если» → qualora"
+          }
+        },
+        {
+          "s": "Puoi usare la sala a condizione che la ___ pulita.",
+          "a": "lasci",
+          "opts": [
+            "lasci",
+            "lascerai",
+            "lasciavi"
+          ],
+          "t": {
+            "en": "You can use the hall on condition that you leave it clean.",
+            "ru": "Можешь пользоваться залом при условии, что оставишь его чистым."
+          },
+          "why": {
+            "en": "a condizione che + congiuntivo",
+            "ru": "a condizione che + congiuntivo"
+          }
+        },
+        {
+          "s": "Nel caso in cui ___ bisogno di aiuto, chiama questo numero.",
+          "a": "avessi",
+          "opts": [
+            "avessi",
+            "avrai",
+            "hai"
+          ],
+          "t": {
+            "en": "In case you need help, call this number.",
+            "ru": "Если тебе понадобится помощь, звони по этому номеру."
+          },
+          "why": {
+            "en": "nel caso in cui + congiuntivo",
+            "ru": "nel caso in cui + congiuntivo"
+          }
+        },
+        {
+          "s": "Non puoi entrare, ___ tu non abbia il permesso.",
+          "a": "a meno che",
+          "opts": [
+            "a meno che",
+            "perché",
+            "dopo che"
+          ],
+          "t": {
+            "en": "You can't go in unless you have a permit.",
+            "ru": "Без пропуска войти нельзя."
+          },
+          "why": {
+            "en": "unless → a meno che non",
+            "ru": "«если только не» → a meno che non"
+          }
+        },
+        {
+          "s": "Qualora il cliente non ___, il contratto viene annullato.",
+          "a": "paghi",
+          "opts": [
+            "paghi",
+            "paga",
+            "pagherà"
+          ],
+          "t": {
+            "en": "Should the client fail to pay, the contract is cancelled.",
+            "ru": "Если клиент не заплатит, договор расторгается."
+          },
+          "why": {
+            "en": "qualora + congiuntivo",
+            "ru": "qualora + congiuntivo"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Per rinnovare il passaporto bisogna presentare la domanda allo sportello.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "To renew your passport you have to hand in the application at the counter."
+        ],
+        "ru": [
+          "Чтобы продлить паспорт, нужно подать заявление в окошке."
+        ]
+      }
+    },
+    {
+      "s": "È vietato fumare in tutti gli uffici pubblici, anche vicino alle finestre.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Smoking is forbidden in all public offices, even near the windows."
+        ],
+        "ru": [
+          "Курить запрещено во всех государственных учреждениях, даже у окна."
+        ]
+      }
+    },
+    {
+      "s": "Ogni cittadino ha dei diritti, ma anche dei doveri verso gli altri.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Every citizen has rights, but also duties towards others."
+        ],
+        "ru": [
+          "У каждого гражданина есть права, но есть и обязанности перед другими."
+        ]
+      }
+    },
+    {
+      "s": "Chiunque abbia informazioni sul furto è pregato di contattare la polizia.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Anyone with information about the theft is asked to contact the police."
+        ],
+        "ru": [
+          "Всех, кто располагает сведениями о краже, просят обратиться в полицию."
+        ]
+      }
+    },
+    {
+      "s": "Il modulo non è valido senza la firma di entrambi i genitori.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The form isn't valid without both parents' signatures."
+        ],
+        "ru": [
+          "Без подписи обоих родителей бланк недействителен."
+        ]
+      }
+    },
+    {
+      "s": "A volte la burocrazia è così lenta che un semplice certificato richiede settimane.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Sometimes bureaucracy is so slow that a simple certificate takes weeks."
+        ],
+        "ru": [
+          "Порой бюрократия так медлительна, что простую справку ждёшь неделями."
+        ]
+      }
+    },
+    {
+      "s": "Ho fatto denuncia perché mi hanno rubato il portafoglio sull'autobus.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I reported it to the police because my wallet was stolen on the bus."
+        ],
+        "ru": [
+          "Я написал заявление в полицию: у меня в автобусе украли кошелёк."
+        ]
+      }
+    },
+    {
+      "s": "Guidare senza patente è un reato, non una semplice multa.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Driving without a licence is a crime, not just a fine."
+        ],
+        "ru": [
+          "Езда без прав – это преступление, а не просто штраф."
+        ]
+      }
+    },
+    {
+      "s": "Il giudice ha deciso che l'azienda deve rimborsare tutti i clienti.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The judge ruled that the company must refund all its customers."
+        ],
+        "ru": [
+          "Судья постановил, что компания должна вернуть деньги всем клиентам."
+        ]
+      }
+    },
+    {
+      "s": "Il permesso di soggiorno va rinnovato almeno due mesi prima della scadenza.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The residence permit must be renewed at least two months before it expires."
+        ],
+        "ru": [
+          "Вид на жительство нужно продлевать не позднее чем за два месяца до окончания срока."
+        ]
+      }
+    },
+    {
+      "s": "Le regole valgono per tutti, anche per chi ha amici importanti.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The rules apply to everyone, even to people with important friends."
+        ],
+        "ru": [
+          "Правила одни для всех, даже для тех, у кого влиятельные друзья."
+        ]
+      }
+    },
+    {
+      "s": "Non rispettare un divieto di sosta può costare caro.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Ignoring a no-parking sign can cost you dearly."
+        ],
+        "ru": [
+          "За парковку в неположенном месте можно дорого заплатить."
+        ]
+      }
+    },
+    {
+      "s": "Allo sportello mi hanno detto che i miei documenti non sono in regola.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "At the counter they told me my papers aren't in order."
+        ],
+        "ru": [
+          "В окошке мне сказали, что у меня не в порядке документы."
+        ]
+      }
+    },
+    {
+      "s": "Il tribunale si trova accanto alla posta, in fondo alla piazza.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The courthouse is next to the post office, at the far end of the square."
+        ],
+        "ru": [
+          "Суд находится рядом с почтой, в конце площади."
+        ]
+      }
+    },
+    {
+      "s": "L'assicurazione è obbligatoria per chiunque abbia una macchina.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Insurance is compulsory for anyone who has a car."
+        ],
+        "ru": [
+          "Страховка обязательна для всех, у кого есть машина."
+        ]
+      }
+    },
+    {
+      "s": "Hanno violato la legge sulla privacy e adesso rischiano una multa enorme.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "They broke the privacy law and now face a huge fine."
+        ],
+        "ru": [
+          "Они нарушили закон о персональных данных, и теперь им грозит огромный штраф."
+        ]
+      }
+    },
+    {
+      "s": "Firmi qui, per favore, e scriva la data sotto la firma.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Sign here, please, and write the date under your signature."
+        ],
+        "ru": [
+          "Распишитесь здесь, пожалуйста, и поставьте дату под подписью."
+        ]
+      }
+    },
+    {"s": "Chiunque abbia visto l'incidente è pregato di contattare la polizia.", "tok": [], "r": "", "alt": [], "t": {"en": ["Anyone who saw the accident is asked to contact the police."], "ru": ["Всех, кто видел аварию, просят связаться с полицией."]}},
+    {"s": "Qualora il permesso di soggiorno fosse scaduto, dovrà presentare domanda di rinnovo in questura.", "tok": [], "r": "", "alt": [], "t": {"en": ["Should your residence permit have expired, you'll have to apply for renewal at police headquarters."], "ru": ["Если вид на жительство истёк, нужно подать заявление о продлении в квестуру."]}},
+    {"s": "Il nuovo regolamento entrerà in vigore dal primo gennaio.", "tok": [], "r": "", "alt": [], "t": {"en": ["The new regulations will come into force on the first of January."], "ru": ["Новый регламент вступит в силу с первого января."]}},
+    {"s": "Il testimone ha cambiato versione durante il processo.", "tok": [], "r": "", "alt": [], "t": {"en": ["The witness changed his story during the trial."], "ru": ["Свидетель изменил показания в ходе процесса."]}},
+    {"s": "A meno che non ci siano nuove prove, l'imputato verrà assolto.", "tok": [], "r": "", "alt": [], "t": {"en": ["Unless there's new evidence, the defendant will be acquitted."], "ru": ["Если не появятся новые доказательства, подсудимого оправдают."]}},
+    {"s": "Ho dovuto fare la fila per due ore per un semplice timbro.", "tok": [], "r": "", "alt": [], "t": {"en": ["I had to queue for two hours for a simple stamp."], "ru": ["Мне пришлось два часа стоять в очереди ради простой печати."]}},
+    {"s": "Compili il modulo, alleghi una fotocopia del documento e firmi in fondo.", "tok": [], "r": "", "alt": [], "t": {"en": ["Fill in the form, attach a photocopy of your ID and sign at the bottom."], "ru": ["Заполните бланк, приложите ксерокопию документа и распишитесь внизу."]}},
+    {"s": "Dovunque tu vada in Europa, i tuoi diritti di consumatore sono tutelati.", "tok": [], "r": "", "alt": [], "t": {"en": ["Wherever you go in Europe, your consumer rights are protected."], "ru": ["Куда бы ты ни поехал в Европе, твои права потребителя защищены."]}},
+    {"s": "Se infrangi il divieto di sosta, rischi una multa salata.", "tok": [], "r": "", "alt": [], "t": {"en": ["If you break the parking ban, you risk a hefty fine."], "ru": ["Если нарушишь запрет на стоянку, рискуешь получить солидный штраф."]}},
+    {"s": "La sentenza è stata ingiusta, perciò l'avvocato farà ricorso.", "tok": [], "r": "", "alt": [], "t": {"en": ["The verdict was unfair, so the lawyer will appeal."], "ru": ["Приговор был несправедливым, поэтому адвокат подаст апелляцию."]}},
+    {"s": "Per ottenere la residenza bisogna andare all'ufficio anagrafe del comune.", "tok": [], "r": "", "alt": [], "t": {"en": ["To get registered residence you have to go to the town hall's registry office."], "ru": ["Чтобы оформить место жительства, нужно идти в отдел регистрации мэрии."]}},
+    {"s": "Ha cercato di farla franca, ma le telecamere l'hanno ripreso.", "tok": [], "r": "", "alt": [], "t": {"en": ["He tried to get away with it, but the cameras filmed him."], "ru": ["Он пытался выйти сухим из воды, но его засняли камеры."]}},
+    {"s": "Leggi bene ogni clausola del contratto prima di firmare.", "tok": [], "r": "", "alt": [], "t": {"en": ["Read every clause of the contract carefully before signing."], "ru": ["Прежде чем подписывать, внимательно прочитай каждый пункт договора."]}},
+    {"s": "Qualunque decisione prenda il giudice, la rispetteremo.", "tok": [], "r": "", "alt": [], "t": {"en": ["Whatever decision the judge makes, we'll respect it."], "ru": ["Какое бы решение ни принял судья, мы его примем."]}},
+    {"s": "Il vicino ci ha fatto causa per un albero che toglie luce al suo giardino.", "tok": [], "r": "", "alt": [], "t": {"en": ["Our neighbour sued us over a tree that takes the light from his garden."], "ru": ["Сосед подал на нас в суд из-за дерева, которое затеняет его сад."]}},
+    {"s": "Fatta la legge, trovato l'inganno: c'è sempre qualcuno che trova un cavillo.", "tok": [], "r": "", "alt": [], "t": {"en": ["Every law has its loophole: there's always someone who finds a technicality."], "ru": ["Закон что дышло: всегда найдётся тот, кто отыщет лазейку."]}},
+    {"s": "La Costituzione garantisce la libertà di parola a tutti i cittadini.", "tok": [], "r": "", "alt": [], "t": {"en": ["The constitution guarantees freedom of speech to all citizens."], "ru": ["Конституция гарантирует свободу слова всем гражданам."]}},
+    {"s": "In caso di furto, va sporta denuncia entro quarantotto ore.", "tok": [], "r": "", "alt": [], "t": {"en": ["In case of theft, you must report it within forty-eight hours."], "ru": ["В случае кражи заявление в полицию нужно подать в течение сорока восьми часов."]}},
+    {"s": "Hanno arrestato il borseggiatore mentre scendeva dall'autobus.", "tok": [], "r": "", "alt": [], "t": {"en": ["They arrested the pickpocket as he was getting off the bus."], "ru": ["Карманника задержали, когда он выходил из автобуса."]}},
+    {"s": "L'assicurazione dovrà risarcire tutti i danni causati dall'allagamento.", "tok": [], "r": "", "alt": [], "t": {"en": ["The insurance will have to compensate for all the damage caused by the flooding."], "ru": ["Страховая обязана возместить весь ущерб от затопления."]}},
+    {"s": "Spedisco il ricorso con raccomandata, così ho la ricevuta.", "tok": [], "r": "", "alt": [], "t": {"en": ["I'm sending the appeal by registered letter, so I'll have the receipt."], "ru": ["Я отправлю жалобу заказным письмом, чтобы у меня осталась квитанция."]}},
+    {"s": "Il parlamento ha approvato una legge che abolisce quella vecchia tassa.", "tok": [], "r": "", "alt": [], "t": {"en": ["Parliament passed a law abolishing that old tax."], "ru": ["Парламент принял закон, отменяющий этот старый налог."]}},
+    {"s": "Ci hanno concesso una proroga, a patto che paghiamo entro marzo.", "tok": [], "r": "", "alt": [], "t": {"en": ["They granted us an extension, provided we pay by March."], "ru": ["Нам дали отсрочку при условии, что мы заплатим до марта."]}},
+    {"s": "La legge è uguale per tutti, almeno sulla carta.", "tok": [], "r": "", "alt": [], "t": {"en": ["The law is the same for everyone, at least on paper."], "ru": ["Закон един для всех – по крайней мере на бумаге."]}},
+    {"s": "Il comune non può rilasciare la carta d'identità senza il codice fiscale.", "tok": [], "r": "", "alt": [], "t": {"en": ["The town hall can't issue an identity card without the tax code."], "ru": ["Мэрия не может выдать удостоверение личности без налогового кода."]}},
+    {"s": "Costruire una casa abusiva in riva al mare è un reato, non una furbizia.", "tok": [], "r": "", "alt": [], "t": {"en": ["Building an unauthorized house by the sea is a crime, not a clever trick."], "ru": ["Самовольно построить дом на берегу моря – это преступление, а не хитрость."]}},
+    {"s": "Nel caso in cui il pacco arrivi danneggiato, ha diritto a un risarcimento.", "tok": [], "r": "", "alt": [], "t": {"en": ["If the parcel arrives damaged, you're entitled to compensation."], "ru": ["Если посылка придёт повреждённой, вы имеете право на компенсацию."]}},
+    {"s": "Lo stato di diritto vuol dire che nessuno è al di sopra della legge.", "tok": [], "r": "", "alt": [], "t": {"en": ["The rule of law means nobody is above the law."], "ru": ["Правовое государство значит, что никто не стоит выше закона."]}},
+    {"s": "Il datore di lavoro è stato condannato per discriminazione sul lavoro.", "tok": [], "r": "", "alt": [], "t": {"en": ["The employer was convicted of workplace discrimination."], "ru": ["Работодателя осудили за дискриминацию на работе."]}},
+    {"s": "Basta un'autocertificazione, non serve più il certificato originale.", "tok": [], "r": "", "alt": [], "t": {"en": ["A self-declaration is enough, the original certificate is no longer needed."], "ru": ["Достаточно декларации под личную ответственность, оригинал справки больше не нужен."]}},
+    {"s": "Una legge troppo severa rischia di non essere rispettata da nessuno.", "tok": [], "r": "", "alt": [], "t": {"en": ["A law that's too strict risks being obeyed by nobody."], "ru": ["Слишком суровый закон рискует тем, что его никто не будет соблюдать."]}},
+    {"s": "Prima di mettersi in regola ci vogliono mesi di pratiche e marche da bollo.", "tok": [], "r": "", "alt": [], "t": {"en": ["Getting your papers in order takes months of paperwork and duty stamps."], "ru": ["Чтобы оформить всё по закону, нужны месяцы бумажной волокиты и гербовые марки."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "A parcel at the post office",
+      "ru": "Посылка на почте"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "Buongiorno, devo ritirare un pacco. Ecco l'avviso.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Good morning, I need to collect a parcel. Here's the notice.",
+          "ru": "Здравствуйте, мне нужно получить посылку. Вот извещение."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Mi serve anche un documento d'identità, per favore.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I'll need an ID document as well, please.",
+          "ru": "Ещё мне нужен документ, удостоверяющий личность."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Ho solo la patente… va bene lo stesso?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I've only got my driving licence… will that do?",
+          "ru": "У меня только права… подойдут?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Sì, qualsiasi documento con foto va bene, a condizione che non sia scaduto.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Yes, any document with a photo is fine, provided it hasn't expired.",
+          "ru": "Да, подойдёт любой документ с фотографией, если он не просрочен."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Ah. È scaduta il mese scorso. Non ho avuto tempo di rinnovarla.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Oh. It expired last month. I haven't had time to renew it.",
+          "ru": "Ой. Они закончились в прошлом месяце. Я не успел их продлить."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Mi dispiace, allora non posso darle il pacco. Sono le regole.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I'm sorry, then I can't give you the parcel. Those are the rules.",
+          "ru": "Простите, тогда я не могу выдать вам посылку. Таковы правила."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Ma dentro ci sono le medicine di mia madre! Non c'è un'altra soluzione?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "But my mother's medicine is inside! Isn't there any other way?",
+          "ru": "Но там лекарства для мамы! Неужели ничего нельзя сделать?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Può delegare chiunque abbia un documento valido. Basta compilare questo modulo.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "You can authorise anyone with a valid document. You just need to fill in this form.",
+          "ru": "Вы можете поручить получение любому, у кого есть действующий документ. Достаточно заполнить этот бланк."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Perfetto, mia moglie ha la carta d'identità. Torno con lei nel pomeriggio.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Perfect, my wife has her ID card. I'll come back with her this afternoon.",
+          "ru": "Отлично, у жены есть удостоверение личности. Вернусь с ней после обеда."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Si ricordi che il pacco resta qui solo fino a venerdì.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Remember the parcel only stays here until Friday.",
+          "ru": "Имейте в виду, посылка хранится здесь только до пятницы."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "E qualora non riuscissimo a venire entro venerdì?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "And should we not manage to come by Friday?",
+          "ru": "А если мы не успеем до пятницы?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Torna al mittente. Quindi venga oggi stesso, mi raccomando!",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "It goes back to the sender. So do come today!",
+          "ru": "Её вернут отправителю. Так что приходите сегодня же, очень прошу!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Why can't he collect the parcel?",
+          "ru": "Почему он не может получить посылку?"
+        },
+        "opts": {
+          "en": [
+            "his licence has expired",
+            "he forgot the notice",
+            "the office is closing"
+          ],
+          "ru": [
+            "у него просрочены права",
+            "он забыл извещение",
+            "почта закрывается"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "Who will come back with him in the afternoon?",
+          "ru": "Кто вернётся с ним после обеда?"
+        },
+        "opts": {
+          "en": [
+            "his wife",
+            "his mother",
+            "his sister"
+          ],
+          "ru": [
+            "жена",
+            "мама",
+            "сестра"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "The appeal", "ru": "Обжалование"},
+    "lines": [
+      {"who": "text", "s": "Un lunedì mattina ho trovato una multa sulla mia macchina.", "tok": [], "r": "", "t": {"en": "One Monday morning I found a fine on my car.", "ru": "Однажды в понедельник утром я нашёл на машине штраф."}},
+      {"who": "text", "s": "Secondo il vigile, avevo parcheggiato in una zona vietata.", "tok": [], "r": "", "t": {"en": "According to the traffic warden, I had parked in a no-parking zone.", "ru": "Регулировщик решил, что я встал там, где парковаться нельзя."}},
+      {"who": "text", "s": "Ma la sera prima il cartello non c'era: era nuovo, di quella mattina.", "tok": [], "r": "", "t": {"en": "But the evening before, the sign hadn't been there: it was new, from that very morning.", "ru": "Но накануне вечером знака не было: его поставили только этим утром."}},
+      {"who": "text", "s": "Ho deciso di fare ricorso.", "tok": [], "r": "", "t": {"en": "I decided to appeal.", "ru": "Я решил обжаловать штраф."}},
+      {"who": "text", "s": "Sono andato in municipio, allo sportello giusto.", "tok": [], "r": "", "t": {"en": "I went to the town hall, to the right counter.", "ru": "Я пошёл в мэрию, к нужному окошку."}},
+      {"who": "text", "s": "Ho fatto la fila per un'ora, ho compilato tre moduli e ho mostrato le foto.", "tok": [], "r": "", "t": {"en": "I queued for an hour, filled in three forms and showed the photos.", "ru": "Простоял час в очереди, заполнил три бланка и показал фотографии."}},
+      {"who": "text", "s": "L'impiegata mi ha detto che serviva anche una marca da bollo.", "tok": [], "r": "", "t": {"en": "The clerk told me I also needed a revenue stamp.", "ru": "Сотрудница сказала, что нужна ещё гербовая марка."}},
+      {"who": "text", "s": "Sono tornato il giorno dopo, con la marca da bollo e una fotocopia di ogni documento.", "tok": [], "r": "", "t": {"en": "I came back the next day with the revenue stamp and a photocopy of every document.", "ru": "Я вернулся на следующий день с маркой и копией каждого документа."}},
+      {"who": "text", "s": "Dopo due mesi è arrivata la risposta: avevo ragione e non dovevo pagare la multa.", "tok": [], "r": "", "t": {"en": "Two months later the answer came: I was right and didn't have to pay the fine.", "ru": "Через два месяца пришёл ответ: я прав и платить штраф не нужно."}},
+      {"who": "text", "s": "Lo stesso giorno, però, ho trovato un'altra multa: la mia patente era scaduta.", "tok": [], "r": "", "t": {"en": "That same day, though, I found another fine: my driving licence had expired.", "ru": "Но в тот же день я получил новый штраф: у меня истекли права."}}
+    ],
+    "questions": [
+      {"q": {"en": "Why did the narrator think the fine was unfair?", "ru": "Почему рассказчик считал штраф несправедливым?"}, "opts": {"en": ["The sign was new", "He wasn't driving", "The warden was wrong about the car"], "ru": ["Знак был новый", "За рулём был не он", "Регулировщик перепутал машину"]}, "a": 0},
+      {"q": {"en": "What did he need on his first visit?", "ru": "Чего ему не хватило в первый раз?"}, "opts": {"en": ["A photo", "A revenue stamp", "His passport"], "ru": ["Фотографии", "Гербовой марки", "Паспорта"]}, "a": 1},
+      {"q": {"en": "Why did he get a second fine?", "ru": "За что он получил второй штраф?"}, "opts": {"en": ["For speeding", "For parking again", "His driving licence had expired"], "ru": ["За превышение скорости", "Снова за парковку", "У него истекли права"]}, "a": 2}
+    ]
+  },
+  "sections": [
+    {"key": "u35s1", "words": ["legge", "regola", "regolamento", "decreto", "legislazione", "disegno_di_legge", "codice_civile", "codice_penale", "entrare_in_vigore", "n_vigore", "obbligo", "obbligare", "divieto", "vietato", "permesso", "consentire", "autorizzare", "tollerato", "esentare", "esente", "violare", "violazione", "nfrangere", "trasgredire", "gale", "legale", "abusivo", "a_norma_di_legge", "ai_sensi_di", "cavillo", "lacuna_normativa", "fatta_la_legge_trovato_l_inganno", "salvo", "mi_raccomando"], "grammar": []},
+    {"key": "u35s2", "words": ["tribunale", "giudice", "magistrato", "giuria", "pubblico_ministero", "imputato", "accusa", "accusare", "difesa", "processo", "udienza", "sentenza", "condanna", "condannare", "assoluzione", "assolvere", "nnocente", "innocente", "ricorso", "fare_ricorso", "causa", "fare_causa", "prescrizione", "alibi", "pena", "cauzione", "arresti_domiciliari", "ergastolo", "carcere"], "grammar": []},
+    {"key": "u35s3", "words": ["reato", "commettere_un_reato", "rapina", "spaccio", "vandalismo", "truffa_aggravata", "corruzione", "evadere", "denuncia", "carabiniere", "agente", "questura", "arrestare", "indagato", "sospettato", "interrogatorio", "movente", "punire", "perseguire", "sanzione", "sanzionare", "infrazione", "contravvenzione", "farla_franca", "cogliere_sul_fatto", "n_nero"], "grammar": []},
+    {"key": "u35s4", "words": ["diritto", "dovere_n", "rispettare", "diritti_umani", "liberta_di_parola", "diritto_di_voto", "stato_di_diritto", "uguaglianza_davanti_alla_legge", "legge_e_uguale_per_tutti", "discriminazione_sul_lavoro", "privacy_dei_dati", "cittadino", "di_diritto", "arbitrario", "civile", "responsabilita_civile", "danno", "n_buona_fede", "a_tutti_gli_effetti", "a_patto_che"], "grammar": ["indefiniti_congiuntivo"]},
+    {"key": "u35s5", "words": ["documento", "firma", "burocrazia", "burocratico", "sportello", "pratica", "orario_di_apertura", "scadenza", "scaduto", "prorogare", "convalidare", "rilasciare", "revocare", "presentare_domanda", "richiedente", "in_regola", "mettersi_in_regola", "codice_fiscale", "marca_da_bollo", "timbro", "autocertificazione", "fotocopia", "ufficio_anagrafe", "residenza", "ufficiale", "autenticare", "notaio", "testamento", "delega", "contratto_d_affitto", "sfratto", "sfrattare", "permesso_di_soggiorno", "clausola", "ingiusto", "approvare", "condizione", "richiedere", "la_sosta", "la_telecamera", "l_allagamento", "la_riva", "la_furbizia"], "grammar": ["congiunzioni_condizionali"]}
+  ]
+}

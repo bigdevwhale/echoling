@@ -1,0 +1,987 @@
+{
+  "id": "u32",
+  "level": "B2",
+  "place": "school",
+  "title": {
+    "en": "Society and change",
+    "ru": "Общество и перемены"
+  },
+  "words": [
+    {"id": "societa", "w": "la società", "r": "", "k": "", "g": "f", "t": {"en": ["society"], "ru": ["общество"]}, "pic": ""},
+    {"id": "cambiamento", "w": "il cambiamento", "r": "", "k": "", "g": "m", "t": {"en": ["change"], "ru": ["перемена", "изменение"]}, "pic": ""},
+    {"id": "disuguaglianza", "w": "la disuguaglianza", "r": "", "k": "", "g": "f", "t": {"en": ["inequality"], "ru": ["неравенство"]}, "pic": ""},
+    {"id": "poverta", "w": "la povertà", "r": "", "k": "", "g": "f", "t": {"en": ["poverty"], "ru": ["бедность"]}, "pic": ""},
+    {"id": "parita", "w": "la parità", "r": "", "k": "", "g": "f", "t": {"en": ["equality", "parity"], "ru": ["равенство", "равноправие"]}, "pic": ""},
+    {"id": "istruzione", "w": "l'istruzione", "r": "", "k": "", "g": "f", "t": {"en": ["education", "schooling"], "ru": ["образование"]}, "pic": ""},
+    {"id": "pensione", "w": "la pensione", "r": "", "k": "", "g": "f", "t": {"en": ["pension", "retirement"], "ru": ["пенсия"]}, "pic": ""},
+    {"id": "pensionato", "w": "il pensionato", "r": "", "k": "", "g": "m", "t": {"en": ["pensioner", "retired person"], "ru": ["пенсионер"]}, "pic": ""},
+    {"id": "disoccupazione", "w": "la disoccupazione", "r": "", "k": "", "g": "f", "t": {"en": ["unemployment"], "ru": ["безработица"]}, "pic": ""},
+    {"id": "giovani", "w": "i giovani", "r": "", "k": "", "g": "pl", "t": {"en": ["young people", "the young"], "ru": ["молодёжь", "молодые люди"]}, "pic": ""},
+    {"id": "volontariato", "w": "il volontariato", "r": "", "k": "", "g": "m", "t": {"en": ["voluntary work", "volunteering"], "ru": ["волонтёрство"]}, "pic": ""},
+    {"id": "mentalita", "w": "la mentalità", "r": "", "k": "", "g": "f", "t": {"en": ["mentality", "mindset"], "ru": ["менталитет", "образ мыслей"]}, "pic": ""},
+    {"id": "progresso", "w": "il progresso", "r": "", "k": "", "g": "m", "t": {"en": ["progress"], "ru": ["прогресс"]}, "pic": ""},
+    {"id": "migliorare", "w": "migliorare", "r": "", "k": "", "g": "", "t": {"en": ["to improve", "to get better"], "ru": ["улучшать", "улучшаться"]}, "pic": ""},
+    {"id": "peggiorare", "w": "peggiorare", "r": "", "k": "", "g": "", "t": {"en": ["to get worse", "to worsen"], "ru": ["ухудшаться", "ухудшать"]}, "pic": ""},
+    {"id": "aumentare", "w": "aumentare", "r": "", "k": "", "g": "", "t": {"en": ["to increase", "to rise"], "ru": ["расти", "увеличивать"]}, "pic": ""},
+    {"id": "diminuire", "w": "diminuire", "r": "", "k": "", "g": "", "t": {"en": ["to decrease", "to fall"], "ru": ["уменьшаться", "снижаться"]}, "pic": ""},
+    {"id": "affrontare", "w": "affrontare", "r": "", "k": "", "g": "", "t": {"en": ["to face", "to tackle"], "ru": ["решать", "браться за", "сталкиваться"]}, "pic": ""},
+    {"id": "adattarsi", "w": "adattarsi", "r": "", "k": "", "g": "", "t": {"en": ["to adapt"], "ru": ["приспосабливаться", "привыкать"]}, "pic": ""},
+    {"id": "attuale", "w": "attuale", "r": "", "k": "", "g": "", "t": {"en": ["current", "present-day"], "ru": ["нынешний", "актуальный"]}, "pic": ""},
+    {"id": "sociale", "w": "sociale", "r": "", "k": "", "g": "", "t": {"en": ["social"], "ru": ["социальный", "общественный"]}, "pic": ""},
+    {"id": "al_giorno_d_oggi", "w": "al giorno d'oggi", "r": "", "k": "", "g": "", "t": {"en": ["nowadays", "these days"], "ru": ["в наше время", "сегодня"]}, "pic": ""},
+    {"id": "popolazione", "w": "la popolazione", "r": "", "k": "", "g": "f", "t": {"en": ["population"], "ru": ["население"]}, "pic": ""},
+    {"id": "invecchiamento", "w": "l'invecchiamento", "r": "", "k": "", "g": "m", "t": {"en": ["ageing"], "ru": ["старение"]}, "pic": ""},
+    {"id": "natalita", "w": "la natalità", "r": "", "k": "", "g": "f", "t": {"en": ["birth rate"], "ru": ["рождаемость"]}, "pic": ""},
+    {"id": "nucleo_familiare", "w": "il nucleo familiare", "r": "", "k": "", "g": "m", "t": {"en": ["household", "family unit"], "ru": ["семья", "домохозяйство"]}, "pic": ""},
+    {"id": "convivenza", "w": "la convivenza", "r": "", "k": "", "g": "f", "t": {"en": ["living together", "coexistence"], "ru": ["совместное проживание", "сосуществование"]}, "pic": ""},
+    {"id": "valori", "w": "i valori", "r": "", "k": "", "g": "pl", "t": {"en": ["values"], "ru": ["ценности"]}, "pic": ""},
+    {"id": "emancipazione", "w": "l'emancipazione", "r": "", "k": "", "g": "f", "t": {"en": ["emancipation"], "ru": ["эмансипация", "освобождение"]}, "pic": ""},
+    {"id": "discriminazione", "w": "la discriminazione", "r": "", "k": "", "g": "f", "t": {"en": ["discrimination"], "ru": ["дискриминация"]}, "pic": ""},
+    {"id": "razzismo", "w": "il razzismo", "r": "", "k": "", "g": "m", "t": {"en": ["racism"], "ru": ["расизм"]}, "pic": ""},
+    {"id": "inclusione", "w": "l'inclusione", "r": "", "k": "", "g": "f", "t": {"en": ["inclusion"], "ru": ["инклюзия", "вовлечённость"]}, "pic": ""},
+    {"id": "emarginazione", "w": "l'emarginazione", "r": "", "k": "", "g": "f", "t": {"en": ["marginalization", "social exclusion"], "ru": ["маргинализация", "изоляция от общества"]}, "pic": ""},
+    {"id": "solidarieta", "w": "la solidarietà", "r": "", "k": "", "g": "f", "t": {"en": ["solidarity"], "ru": ["солидарность"]}, "pic": ""},
+    {"id": "ceto_medio", "w": "il ceto medio", "r": "", "k": "", "g": "m", "t": {"en": ["middle class"], "ru": ["средний класс"]}, "pic": ""},
+    {"id": "classe_sociale", "w": "la classe sociale", "r": "", "k": "", "g": "f", "t": {"en": ["social class"], "ru": ["социальный класс"]}, "pic": ""},
+    {"id": "divario", "w": "il divario", "r": "", "k": "", "g": "m", "t": {"en": ["gap"], "ru": ["разрыв"]}, "pic": ""},
+    {"id": "precarieta", "w": "la precarietà", "r": "", "k": "", "g": "f", "t": {"en": ["job insecurity", "precariousness"], "ru": ["нестабильность", "неуверенность в завтрашнем дне"]}, "pic": ""},
+    {"id": "mobilita_sociale", "w": "la mobilità sociale", "r": "", "k": "", "g": "f", "t": {"en": ["social mobility"], "ru": ["социальная мобильность"]}, "pic": ""},
+    {"id": "pari_opportunita", "w": "le pari opportunità", "r": "", "k": "", "g": "pl", "t": {"en": ["equal opportunities"], "ru": ["равные возможности"]}, "pic": ""},
+    {"id": "stato_sociale", "w": "lo stato sociale", "r": "", "k": "", "g": "m", "t": {"en": ["welfare state"], "ru": ["социальное государство"]}, "pic": ""},
+    {"id": "sanita", "w": "la sanità", "r": "", "k": "", "g": "f", "t": {"en": ["healthcare", "health service"], "ru": ["здравоохранение"]}, "pic": ""},
+    {"id": "violenza", "w": "la violenza", "r": "", "k": "", "g": "f", "t": {"en": ["violence"], "ru": ["насилие"]}, "pic": ""},
+    {"id": "protesta", "w": "la protesta", "r": "", "k": "", "g": "f", "t": {"en": ["protest"], "ru": ["протест"]}, "pic": "protest"},
+    {"id": "evoluzione", "w": "l'evoluzione", "r": "", "k": "", "g": "f", "t": {"en": ["evolution", "development"], "ru": ["эволюция", "развитие"]}, "pic": ""},
+    {"id": "trasformazione", "w": "la trasformazione", "r": "", "k": "", "g": "f", "t": {"en": ["transformation"], "ru": ["преобразование", "трансформация"]}, "pic": ""},
+    {"id": "individualismo", "w": "l'individualismo", "r": "", "k": "", "g": "m", "t": {"en": ["individualism"], "ru": ["индивидуализм"]}, "pic": ""},
+    {"id": "comunita", "w": "la comunità", "r": "", "k": "", "g": "f", "t": {"en": ["community"], "ru": ["сообщество", "община"]}, "pic": ""},
+    {"id": "cittadinanza", "w": "la cittadinanza", "r": "", "k": "", "g": "f", "t": {"en": ["citizenship"], "ru": ["гражданство"]}, "pic": ""},
+    {"id": "associazione", "w": "l'associazione", "r": "", "k": "", "g": "f", "t": {"en": ["association", "organization"], "ru": ["ассоциация", "общественная организация"]}, "pic": ""},
+    {"id": "volontario", "w": "il volontario", "r": "", "k": "", "g": "m", "t": {"en": ["volunteer"], "ru": ["волонтёр", "доброволец"]}, "pic": ""},
+    {"id": "beneficenza", "w": "la beneficenza", "r": "", "k": "", "g": "f", "t": {"en": ["charity"], "ru": ["благотворительность"]}, "pic": ""},
+    {"id": "senzatetto", "w": "il senzatetto", "r": "", "k": "", "g": "m", "t": {"en": ["homeless person"], "ru": ["бездомный"]}, "pic": "homeless_person"},
+    {"id": "fascia_d_eta", "w": "la fascia d'età", "r": "", "k": "", "g": "f", "t": {"en": ["age group"], "ru": ["возрастная группа"]}, "pic": ""},
+    {"id": "coetaneo", "w": "il coetaneo", "r": "", "k": "", "g": "m", "t": {"en": ["peer", "person of the same age"], "ru": ["ровесник", "сверстник"]}, "pic": ""},
+    {"id": "divario_generazionale", "w": "il divario generazionale", "r": "", "k": "", "g": "m", "t": {"en": ["generation gap"], "ru": ["разрыв между поколениями"]}, "pic": ""},
+    {"id": "diversita", "w": "la diversità", "r": "", "k": "", "g": "f", "t": {"en": ["diversity"], "ru": ["разнообразие", "многообразие"]}, "pic": ""},
+    {"id": "tolleranza", "w": "la tolleranza", "r": "", "k": "", "g": "f", "t": {"en": ["tolerance"], "ru": ["терпимость", "толерантность"]}, "pic": ""},
+    {"id": "uguaglianza", "w": "l'uguaglianza", "r": "", "k": "", "g": "f", "t": {"en": ["equality"], "ru": ["равенство"]}, "pic": ""},
+    {"id": "giustizia_sociale", "w": "la giustizia sociale", "r": "", "k": "", "g": "f", "t": {"en": ["social justice"], "ru": ["социальная справедливость"]}, "pic": ""},
+    {"id": "privilegio", "w": "il privilegio", "r": "", "k": "", "g": "m", "t": {"en": ["privilege"], "ru": ["привилегия"]}, "pic": ""},
+    {"id": "svantaggio", "w": "lo svantaggio", "r": "", "k": "", "g": "m", "t": {"en": ["disadvantage"], "ru": ["недостаток", "невыгодное положение"]}, "pic": ""},
+    {"id": "passo_avanti", "w": "il passo avanti", "r": "", "k": "", "g": "m", "t": {"en": ["step forward"], "ru": ["шаг вперёд"]}, "pic": ""},
+    {"id": "modernizzarsi", "w": "modernizzarsi", "r": "", "k": "", "g": "", "t": {"en": ["to modernize"], "ru": ["модернизироваться", "осовремениваться"]}, "pic": ""},
+    {"id": "emanciparsi", "w": "emanciparsi", "r": "", "k": "", "g": "", "t": {"en": ["to become independent", "to emancipate oneself"], "ru": ["становиться самостоятельным", "освобождаться"]}, "pic": ""},
+    {"id": "discriminare", "w": "discriminare", "r": "", "k": "", "g": "", "t": {"en": ["to discriminate"], "ru": ["дискриминировать"]}, "pic": ""},
+    {"id": "escludere", "w": "escludere", "r": "", "k": "", "g": "", "t": {"en": ["to exclude", "to rule out"], "ru": ["исключать"]}, "pic": ""},
+    {"id": "emarginare", "w": "emarginare", "r": "", "k": "", "g": "", "t": {"en": ["to marginalize", "to push to the margins"], "ru": ["отторгать", "вытеснять на обочину"]}, "pic": ""},
+    {"id": "manifestare", "w": "manifestare", "r": "", "k": "", "g": "", "t": {"en": ["to demonstrate", "to show"], "ru": ["выходить на демонстрацию", "проявлять"]}, "pic": ""},
+    {"id": "scioperare", "w": "scioperare", "r": "", "k": "", "g": "", "t": {"en": ["to go on strike"], "ru": ["бастовать"]}, "pic": ""},
+    {"id": "rivendicare", "w": "rivendicare", "r": "", "k": "", "g": "", "t": {"en": ["to claim", "to demand"], "ru": ["требовать", "отстаивать"]}, "pic": ""},
+    {"id": "ttare", "w": "lottare", "r": "", "k": "", "g": "", "t": {"en": ["to fight", "to struggle"], "ru": ["бороться"]}, "pic": "fight"},
+    {"id": "battersi_per", "w": "battersi per", "r": "", "k": "", "g": "", "t": {"en": ["to fight for", "to campaign for"], "ru": ["бороться за", "выступать за"]}, "pic": ""},
+    {"id": "favorire", "w": "favorire", "r": "", "k": "", "g": "", "t": {"en": ["to favour", "to encourage"], "ru": ["способствовать", "благоприятствовать"]}, "pic": ""},
+    {"id": "ostacolare", "w": "ostacolare", "r": "", "k": "", "g": "", "t": {"en": ["to hinder", "to obstruct"], "ru": ["препятствовать", "мешать"]}, "pic": ""},
+    {"id": "colmare_il_divario", "w": "colmare il divario", "r": "", "k": "", "g": "", "t": {"en": ["to close the gap", "to bridge the gap"], "ru": ["сократить разрыв", "преодолеть разрыв"]}, "pic": ""},
+    {"id": "convivere", "w": "convivere", "r": "", "k": "", "g": "", "t": {"en": ["to live together", "to coexist"], "ru": ["жить вместе", "сосуществовать"]}, "pic": ""},
+    {"id": "mettere_in_discussione", "w": "mettere in discussione", "r": "", "k": "", "g": "", "t": {"en": ["to question", "to challenge"], "ru": ["подвергать сомнению", "пересматривать"]}, "pic": ""},
+    {"id": "sensibilizzare", "w": "sensibilizzare", "r": "", "k": "", "g": "", "t": {"en": ["to raise awareness"], "ru": ["привлекать внимание", "просвещать"]}, "pic": ""},
+    {"id": "coinvolgere", "w": "coinvolgere", "r": "", "k": "", "g": "", "t": {"en": ["to involve"], "ru": ["вовлекать", "привлекать"]}, "pic": ""},
+    {"id": "mpegnarsi", "w": "impegnarsi", "r": "", "k": "", "g": "", "t": {"en": ["to commit oneself", "to make an effort"], "ru": ["стараться", "брать на себя обязательство"]}, "pic": ""},
+    {"id": "contribuire", "w": "contribuire", "r": "", "k": "", "g": "", "t": {"en": ["to contribute"], "ru": ["вносить вклад", "способствовать"]}, "pic": ""},
+    {"id": "conservatore", "w": "conservatore", "r": "", "k": "", "g": "", "t": {"en": ["conservative"], "ru": ["консервативный"]}, "pic": ""},
+    {"id": "progressista", "w": "progressista", "r": "", "k": "", "g": "", "t": {"en": ["progressive"], "ru": ["прогрессивный"]}, "pic": ""},
+    {"id": "tollerante", "w": "tollerante", "r": "", "k": "", "g": "", "t": {"en": ["tolerant"], "ru": ["терпимый"]}, "pic": ""},
+    {"id": "svantaggiato", "w": "svantaggiato", "r": "", "k": "", "g": "", "t": {"en": ["disadvantaged"], "ru": ["малообеспеченный", "находящийся в невыгодном положении"]}, "pic": ""},
+    {"id": "benestante", "w": "benestante", "r": "", "k": "", "g": "", "t": {"en": ["well-off", "affluent"], "ru": ["состоятельный", "обеспеченный"]}, "pic": ""},
+    {"id": "solidale", "w": "solidale", "r": "", "k": "", "g": "", "t": {"en": ["supportive", "showing solidarity"], "ru": ["солидарный", "отзывчивый"]}, "pic": ""},
+    {"id": "ndividualista", "w": "individualista", "r": "", "k": "", "g": "", "t": {"en": ["individualistic"], "ru": ["индивидуалистичный"]}, "pic": ""},
+    {"id": "collettivo", "w": "collettivo", "r": "", "k": "", "g": "", "t": {"en": ["collective"], "ru": ["коллективный", "общий"]}, "pic": ""},
+    {"id": "generazionale", "w": "generazionale", "r": "", "k": "", "g": "", "t": {"en": ["generational"], "ru": ["поколенческий", "между поколениями"]}, "pic": ""},
+    {"id": "demografico", "w": "demografico", "r": "", "k": "", "g": "", "t": {"en": ["demographic"], "ru": ["демографический"]}, "pic": ""},
+    {"id": "rurale", "w": "rurale", "r": "", "k": "", "g": "", "t": {"en": ["rural"], "ru": ["сельский"]}, "pic": ""},
+    {"id": "nclusivo", "w": "inclusivo", "r": "", "k": "", "g": "", "t": {"en": ["inclusive"], "ru": ["инклюзивный", "открытый для всех"]}, "pic": ""},
+    {"id": "equo", "w": "equo", "r": "", "k": "", "g": "", "t": {"en": ["fair", "equitable"], "ru": ["справедливый"]}, "pic": ""},
+    {"id": "diffuso", "w": "diffuso", "r": "", "k": "", "g": "", "t": {"en": ["widespread"], "ru": ["распространённый"]}, "pic": ""},
+    {"id": "radicato", "w": "radicato", "r": "", "k": "", "g": "", "t": {"en": ["deep-rooted", "ingrained"], "ru": ["укоренившийся"]}, "pic": ""},
+    {"id": "n_aumento", "w": "in aumento", "r": "", "k": "", "g": "", "t": {"en": ["on the rise", "increasing"], "ru": ["растущий", "на подъёме"]}, "pic": ""},
+    {"id": "n_calo", "w": "in calo", "r": "", "k": "", "g": "", "t": {"en": ["falling", "declining"], "ru": ["снижающийся", "сокращающийся"]}, "pic": ""},
+    {"id": "sempre_piu", "w": "sempre più", "r": "", "k": "", "g": "", "t": {"en": ["more and more", "increasingly"], "ru": ["всё больше", "всё более"]}, "pic": ""},
+    {"id": "sempre_meno", "w": "sempre meno", "r": "", "k": "", "g": "", "t": {"en": ["less and less", "fewer and fewer"], "ru": ["всё меньше"]}, "pic": ""},
+    {"id": "man_mano_che", "w": "man mano che", "r": "", "k": "", "g": "", "t": {"en": ["as", "gradually as"], "ru": ["по мере того как"]}, "pic": ""},
+    {"id": "nel_corso_degli_anni", "w": "nel corso degli anni", "r": "", "k": "", "g": "", "t": {"en": ["over the years"], "ru": ["с годами", "на протяжении лет"]}, "pic": ""},
+    {"id": "tuttora", "w": "tuttora", "r": "", "k": "", "g": "", "t": {"en": ["still", "to this day"], "ru": ["до сих пор", "по сей день"]}, "pic": ""},
+    {"id": "a_lungo_andare", "w": "a lungo andare", "r": "", "k": "", "g": "", "t": {"en": ["in the long run"], "ru": ["в долгосрочной перспективе", "со временем"]}, "pic": ""},
+    {"id": "di_pari_passo", "w": "di pari passo", "r": "", "k": "", "g": "", "t": {"en": ["hand in hand", "at the same pace"], "ru": ["параллельно", "рука об руку"]}, "pic": ""},
+    {"id": "fare_passi_da_gigante", "w": "fare passi da gigante", "r": "", "k": "", "g": "", "t": {"en": ["to make huge strides"], "ru": ["делать огромные успехи", "шагать семимильными шагами"]}, "pic": ""},
+    {"id": "essere_al_passo_con_i_tempi", "w": "essere al passo con i tempi", "r": "", "k": "", "g": "", "t": {"en": ["to keep up with the times"], "ru": ["идти в ногу со временем"]}, "pic": ""},
+    {"id": "ricambio_generazionale", "w": "il ricambio generazionale", "r": "", "k": "", "g": "m", "t": {"en": ["generational turnover"], "ru": ["смена поколений"]}, "pic": ""},
+    {"id": "tasso", "w": "il tasso", "r": "", "k": "", "g": "m", "t": {"en": ["rate"], "ru": ["уровень", "показатель"]}, "pic": ""},
+    {"id": "calo", "w": "il calo", "r": "", "k": "", "g": "m", "t": {"en": ["drop", "decline"], "ru": ["спад", "снижение"]}, "pic": ""},
+    {"id": "femminismo", "w": "il femminismo", "r": "", "k": "", "g": "m", "t": {"en": ["feminism"], "ru": ["феминизм"]}, "pic": ""},
+    {"id": "maschilismo", "w": "il maschilismo", "r": "", "k": "", "g": "m", "t": {"en": ["male chauvinism", "sexism"], "ru": ["мужской шовинизм", "сексизм"]}, "pic": ""},
+    {"id": "omofobia", "w": "l'omofobia", "r": "", "k": "", "g": "f", "t": {"en": ["homophobia"], "ru": ["гомофобия"]}, "pic": ""},
+    {"id": "diritti_civili", "w": "i diritti civili", "r": "", "k": "", "g": "pl", "t": {"en": ["civil rights"], "ru": ["гражданские права"]}, "pic": ""},
+    {"id": "partecipazione", "w": "la partecipazione", "r": "", "k": "", "g": "f", "t": {"en": ["participation"], "ru": ["участие"]}, "pic": ""},
+    {"id": "arretratezza", "w": "l'arretratezza", "r": "", "k": "", "g": "f", "t": {"en": ["backwardness"], "ru": ["отсталость"]}, "pic": ""},
+    {"id": "arretrato", "w": "arretrato", "r": "", "k": "", "g": "", "t": {"en": ["backward", "behind the times"], "ru": ["отсталый"]}, "pic": ""},
+    {"id": "all_avanguardia", "w": "all'avanguardia", "r": "", "k": "", "g": "", "t": {"en": ["cutting-edge", "ahead of its time"], "ru": ["передовой", "опередивший время"]}, "pic": ""},
+    {"id": "antiquato", "w": "antiquato", "r": "", "k": "", "g": "", "t": {"en": ["old-fashioned", "antiquated"], "ru": ["старомодный", "устаревший"]}, "pic": ""},
+    {"id": "superato", "w": "superato", "r": "", "k": "", "g": "", "t": {"en": ["outdated", "obsolete"], "ru": ["отживший", "устаревший"]}, "pic": ""},
+    {"id": "punto_di_riferimento", "w": "il punto di riferimento", "r": "", "k": "", "g": "m", "t": {"en": ["reference point", "role model"], "ru": ["ориентир", "пример для подражания"]}, "pic": ""},
+    {"id": "ascensore_sociale", "w": "l'ascensore sociale", "r": "", "k": "", "g": "m", "t": {"en": ["social ladder", "social mobility"], "ru": ["социальный лифт"]}, "pic": ""},
+    {"id": "dignita", "w": "la dignità", "r": "", "k": "", "g": "f", "t": {"en": ["dignity"], "ru": ["достоинство"]}, "pic": ""},
+    {"id": "fasce_deboli", "w": "le fasce deboli", "r": "", "k": "", "g": "pl", "t": {"en": ["vulnerable groups"], "ru": ["уязвимые слои населения"]}, "pic": ""},
+    {"id": "squilibrio", "w": "lo squilibrio", "r": "", "k": "", "g": "m", "t": {"en": ["imbalance"], "ru": ["дисбаланс", "перекос"]}, "pic": ""},
+    {"id": "adeguarsi", "w": "adeguarsi", "r": "", "k": "", "g": "", "t": {"en": ["to adjust", "to conform"], "ru": ["приспосабливаться", "подстраиваться"]}, "pic": ""},
+    {"id": "stravolgere", "w": "stravolgere", "r": "", "k": "", "g": "", "t": {"en": ["to turn upside down", "to overturn"], "ru": ["перевернуть", "коренным образом изменить"]}, "pic": ""},
+    {"id": "opporsi", "w": "opporsi", "r": "", "k": "", "g": "", "t": {"en": ["to oppose", "to object"], "ru": ["противиться", "выступать против"]}, "pic": ""},
+    {"id": "rispecchiare", "w": "rispecchiare", "r": "", "k": "", "g": "", "t": {"en": ["to reflect", "to mirror"], "ru": ["отражать"]}, "pic": ""},
+    {"id": "aggravarsi", "w": "aggravarsi", "r": "", "k": "", "g": "", "t": {"en": ["to worsen", "to get worse"], "ru": ["обостряться", "ухудшаться"]}, "pic": ""},
+    {"id": "diffondersi", "w": "diffondersi", "r": "", "k": "", "g": "", "t": {"en": ["to spread"], "ru": ["распространяться"]}, "pic": ""},
+    {"id": "emergere", "w": "emergere", "r": "", "k": "", "g": "", "t": {"en": ["to emerge"], "ru": ["проявляться", "возникать"]}, "pic": ""},
+    {"id": "vulnerabile", "w": "vulnerabile", "r": "", "k": "", "g": "", "t": {"en": ["vulnerable"], "ru": ["уязвимый"]}, "pic": ""},
+    {"id": "giovanile", "w": "giovanile", "r": "", "k": "", "g": "", "t": {"en": ["youth", "juvenile"], "ru": ["молодёжный", "юношеский"]}, "pic": ""},
+    {"id": "paritario", "w": "paritario", "r": "", "k": "", "g": "", "t": {"en": ["egalitarian", "equal"], "ru": ["равноправный"]}, "pic": ""},
+    {"id": "niquo", "w": "iniquo", "r": "", "k": "", "g": "", "t": {"en": ["unfair", "unjust"], "ru": ["несправедливый"]}, "pic": ""},
+    {"id": "graduale", "w": "graduale", "r": "", "k": "", "g": "", "t": {"en": ["gradual"], "ru": ["постепенный"]}, "pic": ""},
+    {"id": "radicale", "w": "radicale", "r": "", "k": "", "g": "", "t": {"en": ["radical"], "ru": ["радикальный", "коренной"]}, "pic": ""},
+    {"id": "rreversibile", "w": "irreversibile", "r": "", "k": "", "g": "", "t": {"en": ["irreversible"], "ru": ["необратимый"]}, "pic": ""},
+    {"id": "fare_la_differenza", "w": "fare la differenza", "r": "", "k": "", "g": "", "t": {"en": ["to make a difference"], "ru": ["играть решающую роль", "менять ситуацию"]}, "pic": ""},
+    {"id": "nel_bene_e_nel_male", "w": "nel bene e nel male", "r": "", "k": "", "g": "", "t": {"en": ["for better or worse"], "ru": ["к добру или к худу", "и в хорошем, и в плохом"]}, "pic": ""},
+    {"id": "col_passare_del_tempo", "w": "col passare del tempo", "r": "", "k": "", "g": "", "t": {"en": ["with time", "as time goes by"], "ru": ["со временем", "с течением времени"]}, "pic": ""},
+    {"id": "rispetto_al_passato", "w": "rispetto al passato", "r": "", "k": "", "g": "", "t": {"en": ["compared with the past"], "ru": ["по сравнению с прошлым"]}, "pic": ""},
+    {"id": "tornare_indietro", "w": "tornare indietro", "r": "", "k": "", "g": "", "t": {"en": ["to go back", "to turn back the clock"], "ru": ["вернуться назад", "повернуть время вспять"]}, "pic": ""},
+    {"id": "riforma", "w": "la riforma", "r": "", "k": "", "g": "f", "t": {"en": ["reform"], "ru": ["реформа"]}, "pic": ""},
+    {"id": "governo", "w": "il governo", "r": "", "k": "", "g": "m", "t": {"en": ["government"], "ru": ["правительство"]}, "pic": ""},
+    {"id": "fenomeno", "w": "il fenomeno", "r": "", "k": "", "g": "m", "t": {"en": ["phenomenon"], "ru": ["явление", "феномен"]}, "pic": ""},
+    {"id": "tecnologia", "w": "la tecnologia", "r": "", "k": "", "g": "f", "t": {"en": ["technology"], "ru": ["технология", "техника"]}, "pic": ""},
+    {"id": "tecnologico", "w": "tecnologico", "r": "", "k": "", "g": "", "t": {"en": ["technological"], "ru": ["технологический", "технический"]}, "pic": "", "f": ["tecnologici"]},
+    {"id": "abolire", "w": "abolire", "r": "", "k": "", "g": "", "t": {"en": ["to abolish"], "ru": ["отменять", "упразднять"]}, "pic": "", "f": ["abolisce", "abolito"]},
+    {"id": "mpoverirsi", "w": "impoverirsi", "r": "", "k": "", "g": "", "t": {"en": ["to become poorer"], "ru": ["беднеть", "нищать"]}, "pic": "", "f": ["impoverisse"]},
+    {"id": "soprattutto", "w": "soprattutto", "r": "", "k": "", "g": "", "t": {"en": ["above all", "especially"], "ru": ["особенно", "прежде всего"]}, "pic": ""},
+    {"id": "la_situazione", "w": "la situazione", "r": "", "k": "", "g": "", "t": {"en": ["situation"], "ru": ["ситуация", "положение"]}, "pic": "", "f": ["situazione"]},
+    {"id": "faticare", "w": "faticare", "r": "", "k": "", "g": "", "t": {"en": ["to struggle", "to find it hard"], "ru": ["с трудом справляться"]}, "pic": "", "f": ["faticano"]},
+    {"id": "rendere", "w": "rendere", "r": "", "k": "", "g": "", "t": {"en": ["to make (+ adjective)", "to give back"], "ru": ["делать (каким-то)", "возвращать"]}, "pic": "", "f": ["rende"]},
+    {"id": "instabile", "w": "instabile", "r": "", "k": "", "g": "", "t": {"en": ["unstable"], "ru": ["нестабильный"]}, "pic": ""},
+    {"id": "proclamare", "w": "proclamare", "r": "", "k": "", "g": "", "t": {"en": ["to proclaim", "to call (a strike)"], "ru": ["объявлять", "провозглашать"]}, "pic": "", "f": ["proclamato"]},
+    {"id": "la_difficolta", "w": "la difficoltà", "r": "", "k": "", "g": "", "t": {"en": ["difficulty"], "ru": ["трудность"]}, "pic": "", "f": ["difficoltà"]},
+    {"id": "affatto", "w": "affatto", "r": "", "k": "", "g": "", "t": {"en": ["(non… affatto) not at all"], "ru": ["(non… affatto) совсем не"]}, "pic": ""},
+    {"id": "procedere", "w": "procedere", "r": "", "k": "", "g": "", "t": {"en": ["to proceed", "to go on"], "ru": ["двигаться", "идти вперёд"]}, "pic": "", "f": ["procedono"]},
+    {"id": "domestico", "w": "domestico", "r": "", "k": "", "g": "", "t": {"en": ["domestic", "household"], "ru": ["домашний", "бытовой"]}, "pic": "", "f": ["domestica"]},
+    {"id": "l_accesso", "w": "l'accesso", "r": "", "k": "", "g": "", "t": {"en": ["access"], "ru": ["доступ"]}, "pic": "", "f": ["accesso"]},
+    {"id": "trentacinque", "w": "trentacinque", "r": "", "k": "", "g": "", "t": {"en": ["thirty-five"], "ru": ["тридцать пять"]}, "pic": ""},
+    {"id": "impossibile", "w": "impossibile", "r": "", "k": "", "g": "", "t": {"en": ["impossible"], "ru": ["невозможный"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "periodo_ipotetico_irreale",
+      "title": {
+        "en": "If I had known…: the unreal past",
+        "ru": "Если бы я знал…: нереальное условие в прошлом"
+      },
+      "note": {
+        "en": "For things that did not happen in the past, use se + congiuntivo trapassato, and the condizionale passato for the result: Se avessi saputo, sarei venuto – if I had known, I would have come. The two parts can swap places: Sarei venuto, se avessi saputo. Never put the conditional after se. In relaxed speech many Italians use the imperfetto in both parts (Se lo sapevo, venivo) – understand it, but write the standard form.",
+        "ru": "О том, чего в прошлом не случилось, говорят так: se + congiuntivo trapassato, а результат – в condizionale passato: Se avessi saputo, sarei venuto – «Если бы я знал, я бы пришёл». Части можно менять местами: Sarei venuto, se avessi saputo. Condizionale после se не ставится никогда. В непринуждённой речи итальянцы часто ставят imperfetto в обе части (Se lo sapevo, venivo) – такое надо понимать, но писать лучше по правилам."
+      },
+      "table": [
+        [
+          "se + congiuntivo trapassato",
+          "condizionale passato"
+        ],
+        [
+          "se avessi saputo",
+          "sarei venuto"
+        ],
+        [
+          "se fossimo partiti prima",
+          "saremmo arrivati in tempo"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Se avessi saputo della riunione, sarei venuto.",
+          "t": {
+            "en": "If I'd known about the meeting, I'd have come.",
+            "ru": "Если бы я знал о собрании, я бы пришёл."
+          }
+        },
+        {
+          "s": "Se mia nonna avesse potuto studiare, sarebbe diventata medico.",
+          "t": {
+            "en": "If my grandmother had been able to study, she'd have become a doctor.",
+            "ru": "Если бы бабушка могла учиться, она стала бы врачом."
+          }
+        },
+        {
+          "s": "Non avremmo perso il treno, se fossimo partiti prima.",
+          "t": {
+            "en": "We wouldn't have missed the train if we'd left earlier.",
+            "ru": "Мы бы не опоздали на поезд, если бы выехали раньше."
+          }
+        },
+        {
+          "s": "Se lo sapevo, non venivo.",
+          "t": {
+            "en": "If I'd known, I wouldn't have come.",
+            "ru": "Знал бы – не пришёл бы."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Se ___ studiato di più, avrei superato l'esame.",
+          "a": "avessi",
+          "opts": [
+            "avessi",
+            "avrei",
+            "ho"
+          ],
+          "t": {
+            "en": "If I'd studied more, I'd have passed the exam.",
+            "ru": "Если бы я больше занимался, я бы сдал экзамен."
+          },
+          "why": {
+            "en": "se + congiuntivo trapassato",
+            "ru": "после se – congiuntivo trapassato"
+          }
+        },
+        {
+          "s": "Se fossimo partiti prima, ___ arrivati in tempo.",
+          "a": "saremmo",
+          "opts": [
+            "saremmo",
+            "fossimo",
+            "siamo"
+          ],
+          "t": {
+            "en": "If we'd left earlier, we'd have arrived on time.",
+            "ru": "Если бы мы выехали раньше, мы бы успели."
+          },
+          "why": {
+            "en": "the result in the past → condizionale passato",
+            "ru": "результат в прошлом → condizionale passato"
+          }
+        },
+        {
+          "s": "Se il comune ___ ascoltato i cittadini, il parco non sarebbe stato chiuso.",
+          "a": "avesse",
+          "opts": [
+            "avesse",
+            "avrebbe",
+            "abbia"
+          ],
+          "t": {
+            "en": "If the council had listened to the residents, the park wouldn't have been closed.",
+            "ru": "Если бы мэрия прислушалась к жителям, парк бы не закрыли."
+          },
+          "why": {
+            "en": "se + avesse ascoltato",
+            "ru": "se + avesse ascoltato"
+          }
+        },
+        {
+          "s": "Mio nonno ___ fatto l'università, se avesse avuto i soldi.",
+          "a": "avrebbe",
+          "opts": [
+            "avrebbe",
+            "avesse",
+            "aveva"
+          ],
+          "t": {
+            "en": "My grandfather would have gone to university if he'd had the money.",
+            "ru": "Дедушка пошёл бы в университет, если бы у него были деньги."
+          },
+          "why": {
+            "en": "the result → avrebbe fatto",
+            "ru": "результат → avrebbe fatto"
+          }
+        },
+        {
+          "s": "Se tu me l'___ chiesto, ti avrei aiutato.",
+          "a": "avessi",
+          "opts": [
+            "avessi",
+            "avresti",
+            "hai"
+          ],
+          "t": {
+            "en": "If you'd asked me, I'd have helped you.",
+            "ru": "Если бы ты попросил, я бы тебе помог."
+          },
+          "why": {
+            "en": "se + avessi chiesto",
+            "ru": "se + avessi chiesto"
+          }
+        },
+        {
+          "s": "Se fossero nate cent'anni fa, non ___ potuto votare.",
+          "a": "avrebbero",
+          "opts": [
+            "avrebbero",
+            "avessero",
+            "hanno"
+          ],
+          "t": {
+            "en": "If they'd been born a hundred years ago, they wouldn't have been able to vote.",
+            "ru": "Родись они сто лет назад, они не могли бы голосовать."
+          },
+          "why": {
+            "en": "the result → avrebbero potuto",
+            "ru": "результат → avrebbero potuto"
+          }
+        },
+        {
+          "s": "Se ___ andata a quella festa, avrei conosciuto tuo cugino.",
+          "a": "fossi",
+          "opts": [
+            "fossi",
+            "avessi",
+            "sarei"
+          ],
+          "t": {
+            "en": "If I'd gone to that party, I'd have met your cousin.",
+            "ru": "Если бы я пошла на ту вечеринку, я бы познакомилась с твоим двоюродным братом."
+          },
+          "why": {
+            "en": "andare takes essere: fossi andata",
+            "ru": "andare спрягается с essere: fossi andata"
+          }
+        }
+      ]
+    },
+    {
+      "id": "periodo_ipotetico_misto",
+      "title": {
+        "en": "If I had…, I would now…: mixed conditions",
+        "ru": "Смешанное условие: прошлое и настоящее"
+      },
+      "note": {
+        "en": "The two halves of an if-sentence don't have to be in the same time. A past condition can have a present result: Se avessi studiato medicina, ora farei il medico. A present condition – often a trait that is always true – can have a past result: Se fossi più coraggioso, avrei cambiato lavoro anni fa. Pick each tense by its own time: words like ora, oggi, adesso point to the condizionale presente; ieri, l'anno scorso to the condizionale passato.",
+        "ru": "Половины условного предложения не обязаны относиться к одному времени. Условие в прошлом может давать результат в настоящем: Se avessi studiato medicina, ora farei il medico – «Если бы я выучился на врача, сейчас работал бы врачом». А условие в настоящем – часто черта характера – может давать результат в прошлом: Se fossi più coraggioso, avrei cambiato lavoro anni fa – «Будь я смелее, давно бы сменил работу». Время выбирай для каждой части отдельно: ora, oggi, adesso подсказывают condizionale presente, ieri, l'anno scorso – condizionale passato."
+      },
+      "table": [
+        [
+          "passato → presente",
+          "se avessi studiato, ora farei…"
+        ],
+        [
+          "presente → passato",
+          "se fossi più coraggioso, avrei cambiato…"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Se avessi accettato quel lavoro, adesso vivrei a Milano.",
+          "t": {
+            "en": "If I'd accepted that job, I'd be living in Milan now.",
+            "ru": "Если бы я тогда согласился на ту работу, сейчас жил бы в Милане."
+          }
+        },
+        {
+          "s": "Se non fosse così timida, avrebbe già parlato con lui.",
+          "t": {
+            "en": "If she weren't so shy, she'd have spoken to him already.",
+            "ru": "Не будь она такой застенчивой, она бы уже с ним поговорила."
+          }
+        },
+        {
+          "s": "Se fossimo nati negli anni Cinquanta, oggi saremmo in pensione.",
+          "t": {
+            "en": "If we'd been born in the fifties, we'd be retired today.",
+            "ru": "Родись мы в пятидесятые, сейчас были бы уже на пенсии."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Se avessi studiato le lingue, oggi ___ un lavoro migliore.",
+          "a": "avrei",
+          "opts": [
+            "avrei",
+            "avrei avuto",
+            "avessi"
+          ],
+          "t": {
+            "en": "If I'd studied languages, I'd have a better job today.",
+            "ru": "Если бы я учил языки, сейчас у меня была бы работа получше."
+          },
+          "why": {
+            "en": "oggi → result in the present: avrei",
+            "ru": "oggi → результат в настоящем: avrei"
+          }
+        },
+        {
+          "s": "Se non avessimo venduto la casa, adesso ___ lì.",
+          "a": "vivremmo",
+          "opts": [
+            "vivremmo",
+            "avremmo vissuto",
+            "vivessimo"
+          ],
+          "t": {
+            "en": "If we hadn't sold the house, we'd be living there now.",
+            "ru": "Если бы мы не продали дом, сейчас жили бы там."
+          },
+          "why": {
+            "en": "adesso → condizionale presente",
+            "ru": "adesso → condizionale presente"
+          }
+        },
+        {
+          "s": "Se ___ più paziente, non avrei litigato con lui ieri.",
+          "a": "fossi",
+          "opts": [
+            "fossi",
+            "fossi stato",
+            "sarei"
+          ],
+          "t": {
+            "en": "If I were more patient, I wouldn't have argued with him yesterday.",
+            "ru": "Будь я терпеливее, я бы вчера с ним не поссорился."
+          },
+          "why": {
+            "en": "a trait in the present → fossi",
+            "ru": "черта характера в настоящем → fossi"
+          }
+        },
+        {
+          "s": "Se avesse preso quella medicina, ora ___ meglio.",
+          "a": "starebbe",
+          "opts": [
+            "starebbe",
+            "sarebbe stato",
+            "stesse"
+          ],
+          "t": {
+            "en": "If he'd taken that medicine, he'd be feeling better now.",
+            "ru": "Если бы он принял то лекарство, сейчас ему было бы лучше."
+          },
+          "why": {
+            "en": "ora → starebbe",
+            "ru": "ora → starebbe"
+          }
+        },
+        {
+          "s": "Se parlassi bene l'inglese, ___ quel posto all'estero l'anno scorso.",
+          "a": "avrei accettato",
+          "opts": [
+            "avrei accettato",
+            "accetterei",
+            "avessi accettato"
+          ],
+          "t": {
+            "en": "If I spoke good English, I'd have taken that job abroad last year.",
+            "ru": "Если бы я хорошо говорил по-английски, я бы в прошлом году согласился на ту работу за границей."
+          },
+          "why": {
+            "en": "l'anno scorso → condizionale passato",
+            "ru": "l'anno scorso → condizionale passato"
+          }
+        },
+        {
+          "s": "Se fossi andato a letto prima, adesso non ___ così stanco.",
+          "a": "saresti",
+          "opts": [
+            "saresti",
+            "saresti stato",
+            "fossi"
+          ],
+          "t": {
+            "en": "If you'd gone to bed earlier, you wouldn't be so tired now.",
+            "ru": "Если бы ты лёг пораньше, сейчас не был бы таким уставшим."
+          },
+          "why": {
+            "en": "adesso → saresti",
+            "ru": "adesso → saresti"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "La società è cambiata moltissimo negli ultimi trent'anni, soprattutto per le donne.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Society has changed enormously in the last thirty years, especially for women."
+        ],
+        "ru": [
+          "За последние тридцать лет общество очень изменилось, особенно для женщин."
+        ]
+      }
+    },
+    {
+      "s": "Al giorno d'oggi molti giovani vivono con i genitori fino a trent'anni.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Nowadays many young people live with their parents until they're thirty."
+        ],
+        "ru": [
+          "Сегодня многие молодые люди живут с родителями лет до тридцати."
+        ]
+      }
+    },
+    {
+      "s": "Se mia nonna avesse potuto studiare, sarebbe diventata insegnante.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "If my grandmother had been able to study, she'd have become a teacher."
+        ],
+        "ru": [
+          "Если бы бабушка могла учиться, она стала бы учительницей."
+        ]
+      }
+    },
+    {
+      "s": "La disoccupazione è diminuita, ma gli stipendi non sono aumentati.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Unemployment has fallen, but salaries haven't gone up."
+        ],
+        "ru": [
+          "Безработица снизилась, но зарплаты не выросли."
+        ]
+      }
+    },
+    {
+      "s": "Ogni generazione pensa che quella successiva abbia una vita più facile.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Every generation thinks the next one has an easier life."
+        ],
+        "ru": [
+          "Каждое поколение считает, что следующему живётся легче."
+        ]
+      }
+    },
+    {
+      "s": "La parità tra uomini e donne è ancora lontana in molti settori.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Equality between men and women is still a long way off in many sectors."
+        ],
+        "ru": [
+          "До равенства мужчин и женщин во многих сферах ещё далеко."
+        ]
+      }
+    },
+    {
+      "s": "Senza un'istruzione di qualità è difficile uscire dalla povertà.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Without a good education it's hard to escape poverty."
+        ],
+        "ru": [
+          "Без хорошего образования трудно выбраться из бедности."
+        ]
+      }
+    },
+    {
+      "s": "Gli anziani a volte faticano ad adattarsi ai cambiamenti tecnologici.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Elderly people sometimes struggle to adapt to technological change."
+        ],
+        "ru": [
+          "Пожилым людям порой трудно привыкнуть к новым технологиям."
+        ]
+      }
+    },
+    {
+      "s": "Se avessimo affrontato il problema prima, oggi la situazione sarebbe migliore.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "If we'd tackled the problem earlier, the situation would be better today."
+        ],
+        "ru": [
+          "Если бы мы взялись за проблему раньше, сегодня положение было бы лучше."
+        ]
+      }
+    },
+    {
+      "s": "Mio nonno è in pensione, ma fa volontariato tre volte a settimana.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "My grandfather is retired, but he volunteers three times a week."
+        ],
+        "ru": [
+          "Дедушка на пенсии, но три раза в неделю работает волонтёром."
+        ]
+      }
+    },
+    {
+      "s": "Il progresso non serve a niente se aumenta la disuguaglianza.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Progress is no use if it increases inequality."
+        ],
+        "ru": [
+          "Прогресс ничего не стоит, если растёт неравенство."
+        ]
+      }
+    },
+    {
+      "s": "È una questione di mentalità più che di soldi.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "It's a question of mentality more than money."
+        ],
+        "ru": [
+          "Тут дело скорее в образе мыслей, чем в деньгах."
+        ]
+      }
+    },
+    {
+      "s": "Secondo molti la qualità della vita è peggiorata nelle grandi città.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Many people think the quality of life has got worse in big cities."
+        ],
+        "ru": [
+          "Многие считают, что в больших городах жить стало хуже."
+        ]
+      }
+    },
+    {
+      "s": "Se non ci fossero i volontari, molti pensionati sarebbero completamente soli.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "If it weren't for the volunteers, many pensioners would be completely alone."
+        ],
+        "ru": [
+          "Если бы не волонтёры, многие пенсионеры остались бы совсем одни."
+        ]
+      }
+    },
+    {
+      "s": "I problemi sociali attuali non si risolvono in un anno.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Today's social problems can't be solved in a year."
+        ],
+        "ru": [
+          "Нынешние социальные проблемы за год не решишь."
+        ]
+      }
+    },
+    {
+      "s": "Se fossi nato in un'altra epoca, avrei avuto una vita completamente diversa.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "If I'd been born in another era, I'd have had a completely different life."
+        ],
+        "ru": [
+          "Родись я в другую эпоху, жизнь у меня была бы совсем другой."
+        ]
+      }
+    },
+    {
+      "s": "Per migliorare la scuola bisogna ascoltare anche gli studenti.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "To improve schools, you have to listen to the students too."
+        ],
+        "ru": [
+          "Чтобы школа стала лучше, нужно прислушиваться и к ученикам."
+        ]
+      }
+    },
+    {"s": "Al giorno d'oggi sempre più giovani restano a vivere con i genitori fino a trent'anni.", "tok": [], "r": "", "alt": [], "t": {"en": ["Nowadays more and more young people live with their parents until they're thirty."], "ru": ["Сейчас всё больше молодых людей живут с родителями до тридцати лет."]}},
+    {"s": "Se avessi avuto un posto fisso, avrei comprato casa molto prima.", "tok": [], "r": "", "alt": [], "t": {"en": ["If I'd had a permanent job, I would have bought a house much earlier."], "ru": ["Будь у меня постоянная работа, я купил бы квартиру гораздо раньше."]}},
+    {"s": "Il calo della natalità e l'invecchiamento della popolazione preoccupano il governo.", "tok": [], "r": "", "alt": [], "t": {"en": ["The falling birth rate and the ageing population worry the government."], "ru": ["Снижение рождаемости и старение населения беспокоят правительство."]}},
+    {"s": "Un tempo il divorzio era un tabù, ormai è un fenomeno diffuso.", "tok": [], "r": "", "alt": [], "t": {"en": ["Divorce used to be taboo; by now it's a widespread phenomenon."], "ru": ["Когда-то развод был табу, а теперь это обычное явление."]}},
+    {"s": "I sindacati hanno proclamato uno sciopero per protestare contro la riforma delle pensioni.", "tok": [], "r": "", "alt": [], "t": {"en": ["The unions called a strike to protest against the pension reform."], "ru": ["Профсоюзы объявили забастовку в знак протеста против пенсионной реформы."]}},
+    {"s": "Se lo stato sociale non garantisse la sanità pubblica, molte famiglie sarebbero in difficoltà.", "tok": [], "r": "", "alt": [], "t": {"en": ["If the welfare state didn't guarantee public healthcare, many families would be struggling."], "ru": ["Если бы государство не обеспечивало бесплатную медицину, многим семьям пришлось бы туго."]}},
+    {"s": "Il divario tra ricchi e poveri è in aumento anche nei paesi benestanti.", "tok": [], "r": "", "alt": [], "t": {"en": ["The gap between rich and poor is growing even in wealthy countries."], "ru": ["Разрыв между богатыми и бедными растёт даже в благополучных странах."]}},
+    {"s": "Mia nonna si è battuta per l'emancipazione delle donne quando non era affatto di moda.", "tok": [], "r": "", "alt": [], "t": {"en": ["My grandmother fought for women's emancipation when it wasn't fashionable at all."], "ru": ["Моя бабушка боролась за права женщин, когда это было совсем не модно."]}},
+    {"s": "I pregiudizi più radicati sono quelli che non mettiamo mai in discussione.", "tok": [], "r": "", "alt": [], "t": {"en": ["The most deep-rooted prejudices are the ones we never question."], "ru": ["Самые укоренившиеся предрассудки – те, которые мы никогда не подвергаем сомнению."]}},
+    {"s": "Man mano che la città si modernizza, i vecchi quartieri cambiano volto.", "tok": [], "r": "", "alt": [], "t": {"en": ["As the city modernizes, the old neighbourhoods change their face."], "ru": ["По мере того как город обновляется, старые кварталы меняют облик."]}},
+    {"s": "L'associazione cerca volontari per aiutare i senzatetto durante l'inverno.", "tok": [], "r": "", "alt": [], "t": {"en": ["The association is looking for volunteers to help homeless people over the winter."], "ru": ["Общественная организация ищет волонтёров, чтобы помогать бездомным зимой."]}},
+    {"s": "La tecnologia e la società non sempre procedono di pari passo.", "tok": [], "r": "", "alt": [], "t": {"en": ["Technology and society don't always move forward hand in hand."], "ru": ["Технологии и общество не всегда развиваются параллельно."]}},
+    {"s": "Se non avessero abolito quella legge, oggi le donne guadagnerebbero ancora meno.", "tok": [], "r": "", "alt": [], "t": {"en": ["If they hadn't abolished that law, women would earn even less today."], "ru": ["Если бы тот закон не отменили, женщины сегодня зарабатывали бы ещё меньше."]}},
+    {"s": "La precarietà rende difficile progettare il futuro e mettere su famiglia.", "tok": [], "r": "", "alt": [], "t": {"en": ["Job insecurity makes it hard to plan the future and start a family."], "ru": ["Нестабильность мешает строить планы и заводить семью."]}},
+    {"s": "Il divario generazionale si vede soprattutto nel modo di comunicare.", "tok": [], "r": "", "alt": [], "t": {"en": ["The generation gap shows above all in the way people communicate."], "ru": ["Разрыв между поколениями особенно заметен в том, как люди общаются."]}},
+    {"s": "Una società inclusiva non esclude nessuno per il genere o l'origine.", "tok": [], "r": "", "alt": [], "t": {"en": ["An inclusive society doesn't exclude anyone because of gender or background."], "ru": ["Открытое общество никого не отвергает из-за пола или происхождения."]}},
+    {"s": "Mio padre è piuttosto conservatore, mentre mia madre è sempre stata progressista.", "tok": [], "r": "", "alt": [], "t": {"en": ["My father is rather conservative, while my mother has always been progressive."], "ru": ["Мой отец довольно консервативен, а мама всегда была прогрессивных взглядов."]}},
+    {"s": "A lungo andare la discriminazione danneggia tutta la comunità, non solo chi la subisce.", "tok": [], "r": "", "alt": [], "t": {"en": ["In the long run discrimination harms the whole community, not just those who suffer it."], "ru": ["Со временем дискриминация вредит всему обществу, а не только тем, кого она касается."]}},
+    {"s": "Nel corso degli anni il ruolo del padre in famiglia è cambiato molto.", "tok": [], "r": "", "alt": [], "t": {"en": ["Over the years the father's role in the family has changed a lot."], "ru": ["С годами роль отца в семье сильно изменилась."]}},
+    {"s": "Le pari opportunità restano tuttora più un obiettivo che una realtà.", "tok": [], "r": "", "alt": [], "t": {"en": ["Equal opportunities are still more a goal than a reality."], "ru": ["Равные возможности до сих пор скорее цель, чем реальность."]}},
+    {"s": "Molti miei coetanei non credono più nella mobilità sociale.", "tok": [], "r": "", "alt": [], "t": {"en": ["Many people my age no longer believe in social mobility."], "ru": ["Многие мои ровесники больше не верят в социальную мобильность."]}},
+    {"s": "La campagna serve a sensibilizzare i cittadini sul problema della violenza domestica.", "tok": [], "r": "", "alt": [], "t": {"en": ["The campaign is meant to raise public awareness of domestic violence."], "ru": ["Кампания призвана привлечь внимание граждан к проблеме домашнего насилия."]}},
+    {"s": "Se il ceto medio si impoverisse ancora, la società diventerebbe più instabile.", "tok": [], "r": "", "alt": [], "t": {"en": ["If the middle class grew any poorer, society would become more unstable."], "ru": ["Если средний класс обеднеет ещё сильнее, общество станет менее стабильным."]}},
+    {"s": "Bisogna coinvolgere gli anziani invece di emarginarli.", "tok": [], "r": "", "alt": [], "t": {"en": ["We need to involve older people instead of pushing them to the margins."], "ru": ["Пожилых людей нужно вовлекать, а не вытеснять на обочину."]}},
+    {"s": "La medicina ha fatto passi da gigante, ma l'accesso alle cure non è equo.", "tok": [], "r": "", "alt": [], "t": {"en": ["Medicine has made huge strides, but access to treatment isn't fair."], "ru": ["Медицина шагнула далеко вперёд, но доступ к лечению по-прежнему неравный."]}},
+    {"s": "La mia scuola è multiculturale: in classe si parlano sei lingue diverse.", "tok": [], "r": "", "alt": [], "t": {"en": ["My school is multicultural: six different languages are spoken in class."], "ru": ["Моя школа многонациональная: в классе говорят на шести языках."]}},
+    {"s": "Se avessimo tramandato meglio le nostre tradizioni, i ragazzi le conoscerebbero ancora.", "tok": [], "r": "", "alt": [], "t": {"en": ["If we had passed on our traditions better, young people would still know them."], "ru": ["Если бы мы лучше передавали свои традиции, молодёжь бы их до сих пор знала."]}},
+    {"s": "Chi vive in zone rurali spesso deve spostarsi per trovare lavoro.", "tok": [], "r": "", "alt": [], "t": {"en": ["People who live in rural areas often have to move to find work."], "ru": ["Жителям сельской местности часто приходится уезжать в поисках работы."]}},
+    {"s": "L'individualismo è aumentato, ma è cresciuta anche la voglia di solidarietà.", "tok": [], "r": "", "alt": [], "t": {"en": ["Individualism has increased, but so has the desire for solidarity."], "ru": ["Индивидуализма стало больше, но выросло и стремление к солидарности."]}},
+    {"s": "Lo smartphone ha segnato una svolta nelle abitudini di tutte le fasce d'età.", "tok": [], "r": "", "alt": [], "t": {"en": ["The smartphone marked a turning point in the habits of every age group."], "ru": ["Смартфон стал переломным моментом в привычках всех возрастов."]}},
+    {"s": "Per essere al passo con i tempi, anche le aziende più tradizionali devono cambiare.", "tok": [], "r": "", "alt": [], "t": {"en": ["To keep up with the times, even the most traditional companies have to change."], "ru": ["Чтобы идти в ногу со временем, меняться приходится даже самым консервативным компаниям."]}},
+    {"s": "Ogni piccolo passo avanti contribuisce a colmare il divario.", "tok": [], "r": "", "alt": [], "t": {"en": ["Every small step forward helps to close the gap."], "ru": ["Каждый маленький шаг вперёд помогает сократить разрыв."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "A teacher's last year",
+      "ru": "Последний год учительницы"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "Professoressa, è vero che va in pensione a giugno?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Is it true you're retiring in June?",
+          "ru": "Правда, что вы в июне уходите на пенсию?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Sì, dopo trentacinque anni in questa scuola. Mi sembra impossibile.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Yes, after thirty-five years at this school. I can hardly believe it.",
+          "ru": "Да, после тридцати пяти лет в этой школе. Даже не верится."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Com'è cambiata la scuola in tutto questo tempo?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "How has school changed in all that time?",
+          "ru": "Как изменилась школа за это время?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Moltissimo. Quando ho cominciato, le classi avevano trenta studenti e nessun computer.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Enormously. When I started, classes had thirty students and no computers.",
+          "ru": "Очень сильно. Когда я начинала, в классах было по тридцать учеников и ни одного компьютера."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "E i ragazzi? Sono peggiorati, come dicono tutti?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "And the kids? Have they got worse, like everyone says?",
+          "ru": "А ребята? Стали хуже, как все говорят?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Per niente. Sono diversi, ma più aperti e più attenti alle disuguaglianze.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Not at all. They're different, but more open and more aware of inequality.",
+          "ru": "Ничуть. Они другие, но более открытые и острее чувствуют неравенство."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Lei ha sempre voluto fare l'insegnante?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Did you always want to be a teacher?",
+          "ru": "Вы всегда хотели быть учительницей?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "No! Se avessi avuto più coraggio, avrei studiato medicina.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "No! If I'd had more courage, I'd have studied medicine.",
+          "ru": "Нет! Будь у меня больше смелости, я бы пошла на медицинский."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "E non si è mai pentita?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "And have you never regretted it?",
+          "ru": "И ни разу не пожалели?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Mai. Se avessi fatto il medico, oggi non conoscerei centinaia di ex studenti in tutta la città.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Never. If I'd become a doctor, I wouldn't know hundreds of former students all over town today.",
+          "ru": "Никогда. Стань я врачом, сейчас не знала бы сотни бывших учеников по всему городу."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Che cosa consiglierebbe alla scuola del futuro?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "What would you advise the school of the future?",
+          "ru": "Что бы вы посоветовали школе будущего?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Di ascoltare di più i ragazzi. Hanno idee migliori delle nostre, anche se non lo ammetteremo mai.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "To listen to the kids more. Their ideas are better than ours, even if we'll never admit it.",
+          "ru": "Больше слушать ребят. Идеи у них лучше наших, хоть мы в этом никогда и не признаемся."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "How long has she taught at the school?",
+          "ru": "Сколько лет она проработала в этой школе?"
+        },
+        "opts": {
+          "en": [
+            "35 years",
+            "30 years",
+            "25 years"
+          ],
+          "ru": [
+            "35 лет",
+            "30 лет",
+            "25 лет"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What would she have studied with more courage?",
+          "ru": "Что бы она изучала, будь у неё больше смелости?"
+        },
+        "opts": {
+          "en": [
+            "medicine",
+            "law",
+            "languages"
+          ],
+          "ru": [
+            "медицину",
+            "право",
+            "языки"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What does she advise the school of the future?",
+          "ru": "Что она советует школе будущего?"
+        },
+        "opts": {
+          "en": [
+            "to listen to the students more",
+            "to buy more computers",
+            "to make the classes bigger"
+          ],
+          "ru": [
+            "больше слушать учеников",
+            "купить больше компьютеров",
+            "сделать классы больше"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Under one roof", "ru": "Под одной крышей"},
+    "lines": [
+      {"who": "text", "s": "In molte città italiane la popolazione invecchia e tanti pensionati vivono da soli.", "tok": [], "r": "", "t": {"en": "In many Italian cities the population is ageing and many pensioners live alone.", "ru": "Во многих итальянских городах население стареет, и многие пенсионеры живут одни."}},
+      {"who": "text", "s": "Allo stesso tempo, i giovani faticano a pagare una camera in città.", "tok": [], "r": "", "t": {"en": "At the same time, young people struggle to pay for a room in the city.", "ru": "В то же время молодёжи трудно платить за комнату в городе."}},
+      {"who": "text", "s": "Un'associazione di Bologna ha avuto una bella idea.", "tok": [], "r": "", "t": {"en": "An association in Bologna came up with a good idea.", "ru": "Одна ассоциация из Болоньи придумала хорошую вещь."}},
+      {"who": "text", "s": "Ogni studente vive senza pagare a casa di un anziano e lo aiuta con la spesa, il computer e il cellulare.", "tok": [], "r": "", "t": {"en": "Each student lives for free in an elderly person's home and helps them with the shopping, the computer and the mobile phone.", "ru": "Студент бесплатно живёт у пожилого человека и помогает ему с покупками, компьютером и телефоном."}},
+      {"who": "text", "s": "Il progetto è nato cinque anni fa e oggi coinvolge più di trecento persone.", "tok": [], "r": "", "t": {"en": "The project started five years ago and today involves more than three hundred people.", "ru": "Проект появился пять лет назад, и сейчас в нём участвует больше трёхсот человек."}},
+      {"who": "text", "s": "All'inizio molti avevano paura della convivenza tra generazioni così diverse.", "tok": [], "r": "", "t": {"en": "At first many were afraid of generations so different living together.", "ru": "Поначалу многие боялись, что такие разные поколения не уживутся."}},
+      {"who": "text", "s": "Invece è nata una vera solidarietà.", "tok": [], "r": "", "t": {"en": "Instead, real solidarity was born.", "ru": "А вместо этого возникла настоящая взаимовыручка."}},
+      {"who": "text", "s": "Luca, ventidue anni, racconta: «Con la signora Anna ho imparato a cucinare, e lei ha imparato a mandare messaggi alla nipote.»", "tok": [], "r": "", "t": {"en": "Luca, twenty-two, says: \"With Signora Anna I learned to cook, and she learned to send messages to her granddaughter.\"", "ru": "Двадцатидвухлетний Лука рассказывает: «С синьорой Анной я научился готовить, а она научилась писать сообщения внучке»."}},
+      {"who": "text", "s": "«Il divario generazionale? Da noi non c'è.»", "tok": [], "r": "", "t": {"en": "\"The generation gap? Not at our place.\"", "ru": "«Разрыв между поколениями? У нас его нет»."}},
+      {"who": "text", "s": "Secondo i volontari, è un piccolo passo avanti verso una società meno sola.", "tok": [], "r": "", "t": {"en": "According to the volunteers, it's a small step towards a less lonely society.", "ru": "Волонтёры считают, что это маленький шаг к обществу, где меньше одиноких."}}
+    ],
+    "questions": [
+      {"q": {"en": "What does the student give in exchange for the room?", "ru": "Чем студент платит за жильё?"}, "opts": {"en": ["Money", "Help with shopping and technology", "Lessons at university"], "ru": ["Деньгами", "Помощью с покупками и техникой", "Уроками в университете"]}, "a": 1},
+      {"q": {"en": "What did Signora Anna learn?", "ru": "Чему научилась синьора Анна?"}, "opts": {"en": ["To cook", "To ride a bike", "To send messages to her granddaughter"], "ru": ["Готовить", "Кататься на велосипеде", "Писать сообщения внучке"]}, "a": 2}
+    ]
+  },
+  "sections": [
+    {"key": "u32s1", "words": ["giovani", "giovanile", "pensionato", "pensione", "invecchiamento", "fascia_d_eta", "coetaneo", "divario_generazionale", "ricambio_generazionale", "generazionale", "valori", "mentalita", "conservatore", "progressista", "antiquato", "superato", "essere_al_passo_con_i_tempi", "tornare_indietro", "rispetto_al_passato", "col_passare_del_tempo", "punto_di_riferimento", "disoccupazione", "precarieta"], "grammar": ["periodo_ipotetico_misto"]},
+    {"key": "u32s2", "words": ["societa", "sociale", "comunita", "cittadinanza", "classe_sociale", "ceto_medio", "benestante", "disuguaglianza", "poverta", "senzatetto", "fasce_deboli", "svantaggiato", "svantaggio", "vulnerabile", "privilegio", "emarginazione", "emarginare", "escludere", "discriminazione", "discriminare", "razzismo", "inclusione", "nclusivo", "diversita", "tolleranza", "tollerante", "solidarieta", "solidale", "volontariato", "volontario", "associazione", "beneficenza", "mobilita_sociale", "ascensore_sociale", "stato_sociale", "sanita", "istruzione", "giustizia_sociale", "equo", "niquo", "dignita", "violenza"], "grammar": []},
+    {"key": "u32s3", "words": ["cambiamento", "progresso", "evoluzione", "trasformazione", "passo_avanti", "fare_passi_da_gigante", "migliorare", "peggiorare", "aumentare", "diminuire", "aggravarsi", "man_mano_che", "nel_corso_degli_anni", "a_lungo_andare", "di_pari_passo", "tuttora", "al_giorno_d_oggi", "attuale", "adattarsi", "adeguarsi", "affrontare", "stravolgere", "diffondersi", "diffuso", "emergere", "radicato", "graduale", "radicale", "rreversibile", "rispecchiare", "fare_la_differenza", "nel_bene_e_nel_male", "mettere_in_discussione", "partecipazione", "sensibilizzare", "coinvolgere", "mpegnarsi", "contribuire", "favorire", "ostacolare", "collettivo", "tecnologico", "faticare"], "grammar": ["periodo_ipotetico_irreale"]},
+    {"key": "u32s4", "words": ["nucleo_familiare", "convivenza", "convivere", "natalita", "parita", "uguaglianza", "pari_opportunita", "paritario", "emancipazione", "emanciparsi", "femminismo", "maschilismo", "omofobia", "diritti_civili", "individualismo", "ndividualista", "protesta", "manifestare", "scioperare", "rivendicare", "ttare", "battersi_per", "opporsi"], "grammar": []},
+    {"key": "u32s5", "words": ["popolazione", "demografico", "rurale", "arretratezza", "arretrato", "modernizzarsi", "all_avanguardia", "squilibrio", "divario", "colmare_il_divario", "tasso", "calo", "n_aumento", "n_calo", "sempre_piu", "sempre_meno", "riforma", "governo", "fenomeno", "tecnologia", "abolire", "mpoverirsi", "soprattutto", "la_situazione", "rendere", "instabile", "proclamare", "la_difficolta", "affatto", "procedere", "domestico", "l_accesso", "trentacinque", "impossibile"], "grammar": []}
+  ]
+}

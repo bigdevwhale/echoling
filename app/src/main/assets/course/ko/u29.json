@@ -1,0 +1,976 @@
+{
+  "id": "u29",
+  "level": "B1",
+  "place": "pharmacy",
+  "title": {
+    "en": "Healthy habits",
+    "ru": "Здоровые привычки"
+  },
+  "words": [
+    {"id": "geonganghada", "w": "건강하다", "r": "geonganghada", "k": "", "g": "", "t": {"en": ["to be healthy", "healthy"], "ru": ["здоровый", "крепкий"]}, "pic": ""},
+    {"id": "seupgwan", "w": "습관", "r": "seupgwan", "k": "", "g": "", "t": {"en": ["habit"], "ru": ["привычка"]}, "pic": ""},
+    {"id": "dambae", "w": "담배", "r": "dambae", "k": "", "g": "", "t": {"en": ["cigarette", "smoking"], "ru": ["сигарета", "курение"]}, "pic": ""},
+    {"id": "piuda", "w": "피우다", "r": "piuda", "k": "", "g": "", "t": {"en": ["to smoke"], "ru": ["курить"]}, "pic": ""},
+    {"id": "sul", "w": "술", "r": "sul", "k": "", "g": "", "t": {"en": ["alcohol", "drink"], "ru": ["алкоголь", "спиртное"]}, "pic": ""},
+    {"id": "kkeunta", "w": "끊다", "r": "kkeunta", "k": "", "g": "", "t": {"en": ["to quit", "to give up"], "ru": ["бросать"]}, "pic": ""},
+    {"id": "sal", "w": "살", "r": "sal", "k": "", "g": "", "t": {"en": ["weight", "fat"], "ru": ["вес", "лишний вес"]}, "pic": ""},
+    {"id": "jjida", "w": "찌다", "r": "jjida", "k": "", "g": "", "t": {"en": ["to put on (weight)"], "ru": ["поправляться", "набирать вес"]}, "pic": "", "f": ["쪄서", "쪘어요"]},
+    {"id": "ppaeda", "w": "빼다", "r": "ppaeda", "k": "", "g": "", "t": {"en": ["to lose (weight)"], "ru": ["сбрасывать", "худеть"]}, "pic": ""},
+    {"id": "daieoteu", "w": "다이어트", "r": "daieoteu", "k": "", "g": "", "t": {"en": ["diet"], "ru": ["диета"]}, "pic": ""},
+    {"id": "gyuchikjeogeuro", "w": "규칙적으로", "r": "gyuchikjeogeuro", "k": "", "g": "", "t": {"en": ["regularly"], "ru": ["регулярно", "по режиму"]}, "pic": ""},
+    {"id": "seuteureseu", "w": "스트레스", "r": "seuteureseu", "k": "", "g": "", "t": {"en": ["stress"], "ru": ["стресс"]}, "pic": ""},
+    {"id": "siksa", "w": "식사", "r": "siksa", "k": "", "g": "", "t": {"en": ["meal"], "ru": ["еда", "приём пищи"]}, "pic": ""},
+    {"id": "mom", "w": "몸", "r": "mom", "k": "", "g": "", "t": {"en": ["body"], "ru": ["тело", "организм"]}, "pic": ""},
+    {"id": "bitamin", "w": "비타민", "r": "bitamin", "k": "", "g": "", "t": {"en": ["vitamin", "vitamins"], "ru": ["витамин", "витамины"]}, "pic": ""},
+    {"id": "gyedan", "w": "계단", "r": "gyedan", "k": "", "g": "", "t": {"en": ["stairs"], "ru": ["лестница"]}, "pic": ""},
+    {"id": "saenghwal_bangsik", "w": "생활 방식", "r": "saenghwal bangsik", "k": "", "g": "", "t": {"en": ["lifestyle", "way of life"], "ru": ["образ жизни"]}, "pic": ""},
+    {"id": "geongang_gwalli", "w": "건강 관리", "r": "geongang gwalli", "k": "", "g": "", "t": {"en": ["health care", "looking after one's health"], "ru": ["забота о здоровье"]}, "pic": ""},
+    {"id": "geongang_geomjin", "w": "건강 검진", "r": "geongang geomjin", "k": "", "g": "", "t": {"en": ["health check-up"], "ru": ["медосмотр"]}, "pic": ""},
+    {"id": "chejung", "w": "체중", "r": "chejung", "k": "", "g": "", "t": {"en": ["body weight"], "ru": ["вес (тела)"]}, "pic": ""},
+    {"id": "chejunggye", "w": "체중계", "r": "chejunggye", "k": "", "g": "", "t": {"en": ["bathroom scales"], "ru": ["весы (напольные)"]}, "pic": "bathroom_scales"},
+    {"id": "biman", "w": "비만", "r": "biman", "k": "", "g": "", "t": {"en": ["obesity"], "ru": ["ожирение"]}, "pic": ""},
+    {"id": "gwachejung", "w": "과체중", "r": "gwachejung", "k": "", "g": "", "t": {"en": ["overweight"], "ru": ["лишний вес"]}, "pic": ""},
+    {"id": "cheryeok", "w": "체력", "r": "cheryeok", "k": "", "g": "", "t": {"en": ["stamina", "physical strength"], "ru": ["выносливость", "физическая форма"]}, "pic": ""},
+    {"id": "myeonyeongnyeok", "w": "면역력", "r": "myeonyeongnyeok", "k": "", "g": "", "t": {"en": ["immunity"], "ru": ["иммунитет"]}, "pic": ""},
+    {"id": "yeongyang", "w": "영양", "r": "yeongyang", "k": "", "g": "", "t": {"en": ["nutrition"], "ru": ["питание"]}, "pic": ""},
+    {"id": "yeongyangso", "w": "영양소", "r": "yeongyangso", "k": "", "g": "", "t": {"en": ["nutrient"], "ru": ["питательное вещество"]}, "pic": ""},
+    {"id": "danbaekjil", "w": "단백질", "r": "danbaekjil", "k": "", "g": "", "t": {"en": ["protein"], "ru": ["белок"]}, "pic": ""},
+    {"id": "tansuhwamul", "w": "탄수화물", "r": "tansuhwamul", "k": "", "g": "", "t": {"en": ["carbohydrates"], "ru": ["углеводы"]}, "pic": ""},
+    {"id": "kallori", "w": "칼로리", "r": "kallori", "k": "", "g": "", "t": {"en": ["calorie"], "ru": ["калория"]}, "pic": ""},
+    {"id": "sikdan", "w": "식단", "r": "sikdan", "k": "", "g": "", "t": {"en": ["diet (meal plan)"], "ru": ["рацион", "меню"]}, "pic": "diet"},
+    {"id": "sikseupgwan", "w": "식습관", "r": "sikseupgwan", "k": "", "g": "", "t": {"en": ["eating habits"], "ru": ["пищевые привычки"]}, "pic": ""},
+    {"id": "gyunhyeong", "w": "균형", "r": "gyunhyeong", "k": "", "g": "", "t": {"en": ["balance"], "ru": ["баланс", "равновесие"]}, "pic": ""},
+    {"id": "golgoru", "w": "골고루", "r": "golgoru", "k": "", "g": "", "t": {"en": ["evenly", "a bit of everything"], "ru": ["понемногу всего", "разнообразно"]}, "pic": ""},
+    {"id": "gwasikada", "w": "과식하다", "r": "gwasikada", "k": "", "g": "", "t": {"en": ["to overeat"], "ru": ["переедать"]}, "pic": ""},
+    {"id": "poksik", "w": "폭식", "r": "poksik", "k": "", "g": "", "t": {"en": ["binge eating"], "ru": ["обжорство"]}, "pic": ""},
+    {"id": "yasik", "w": "야식", "r": "yasik", "k": "", "g": "", "t": {"en": ["late-night snack"], "ru": ["ночной перекус"]}, "pic": ""},
+    {"id": "inseuteonteu_eumsik", "w": "인스턴트 음식", "r": "inseuteonteu eumsik", "k": "", "g": "", "t": {"en": ["instant food"], "ru": ["еда быстрого приготовления"]}, "pic": ""},
+    {"id": "gagongsikpum", "w": "가공식품", "r": "gagongsikpum", "k": "", "g": "", "t": {"en": ["processed food"], "ru": ["полуфабрикаты", "обработанные продукты"]}, "pic": ""},
+    {"id": "singgeopge_meokda", "w": "싱겁게 먹다", "r": "singgeopge meokda", "k": "", "g": "", "t": {"en": ["to eat less salty food"], "ru": ["есть менее солёное"]}, "pic": ""},
+    {"id": "jjage_meokda", "w": "짜게 먹다", "r": "jjage meokda", "k": "", "g": "", "t": {"en": ["to eat salty food"], "ru": ["есть солёное"]}, "pic": ""},
+    {"id": "kapein", "w": "카페인", "r": "kapein", "k": "", "g": "", "t": {"en": ["caffeine"], "ru": ["кофеин"]}, "pic": ""},
+    {"id": "geumju", "w": "금주", "r": "geumju", "k": "", "g": "", "t": {"en": ["abstinence from alcohol"], "ru": ["отказ от алкоголя"]}, "pic": ""},
+    {"id": "gwaeumhada", "w": "과음하다", "r": "gwaeumhada", "k": "", "g": "", "t": {"en": ["to drink too much"], "ru": ["перебрать", "много выпить"]}, "pic": "", "f": ["과음을"]},
+    {"id": "sukchwi", "w": "숙취", "r": "sukchwi", "k": "", "g": "", "t": {"en": ["hangover"], "ru": ["похмелье"]}, "pic": "hangover"},
+    {"id": "undong_bujok", "w": "운동 부족", "r": "undong bujok", "k": "", "g": "", "t": {"en": ["lack of exercise"], "ru": ["недостаток движения"]}, "pic": ""},
+    {"id": "kkujunhada", "w": "꾸준하다", "r": "kkujunhada", "k": "", "g": "", "t": {"en": ["to be consistent"], "ru": ["быть постоянным"]}, "pic": ""},
+    {"id": "geunyuk", "w": "근육", "r": "geunyuk", "k": "", "g": "", "t": {"en": ["muscle"], "ru": ["мышца"]}, "pic": "muscle"},
+    {"id": "geullyeok_undong", "w": "근력 운동", "r": "geullyeok undong", "k": "", "g": "", "t": {"en": ["strength training"], "ru": ["силовые упражнения"]}, "pic": ""},
+    {"id": "yusanso_undong", "w": "유산소 운동", "r": "yusanso undong", "k": "", "g": "", "t": {"en": ["cardio"], "ru": ["кардиотренировка"]}, "pic": ""},
+    {"id": "deungnokada", "w": "등록하다", "r": "deungnokada", "k": "", "g": "", "t": {"en": ["to register", "to sign up"], "ru": ["записаться", "зарегистрироваться"]}, "pic": ""},
+    {"id": "ttameul_heullida", "w": "땀을 흘리다", "r": "ttameul heullida", "k": "", "g": "", "t": {"en": ["to sweat"], "ru": ["потеть"]}, "pic": "sweat"},
+    {"id": "geotgi_undong", "w": "걷기 운동", "r": "geotgi undong", "k": "", "g": "", "t": {"en": ["walking (as exercise)"], "ru": ["ходьба (как тренировка)"]}, "pic": ""},
+    {"id": "man_bo_geotgi", "w": "만 보 걷기", "r": "man bo geotgi", "k": "", "g": "", "t": {"en": ["walking 10,000 steps"], "ru": ["десять тысяч шагов в день"]}, "pic": ""},
+    {"id": "jase", "w": "자세", "r": "jase", "k": "", "g": "", "t": {"en": ["posture"], "ru": ["осанка", "поза"]}, "pic": ""},
+    {"id": "ppeogeunhada", "w": "뻐근하다", "r": "ppeogeunhada", "k": "", "g": "", "t": {"en": ["to feel stiff"], "ru": ["ломить", "затекать"]}, "pic": ""},
+    {"id": "piro", "w": "피로", "r": "piro", "k": "", "g": "", "t": {"en": ["fatigue"], "ru": ["усталость"]}, "pic": ""},
+    {"id": "piroga_ssaida", "w": "피로가 쌓이다", "r": "piroga ssaida", "k": "", "g": "", "t": {"en": ["fatigue builds up"], "ru": ["накапливается усталость"]}, "pic": ""},
+    {"id": "sumyeon_bujok", "w": "수면 부족", "r": "sumyeon bujok", "k": "", "g": "", "t": {"en": ["lack of sleep"], "ru": ["недосып"]}, "pic": ""},
+    {"id": "saenghwal_rideum", "w": "생활 리듬", "r": "saenghwal rideum", "k": "", "g": "", "t": {"en": ["daily rhythm"], "ru": ["режим дня"]}, "pic": ""},
+    {"id": "seuteureseureul_pulda", "w": "스트레스를 풀다", "r": "seuteureseureul pulda", "k": "", "g": "", "t": {"en": ["to relieve stress"], "ru": ["снимать стресс"]}, "pic": "", "f": ["푼다"]},
+    {"id": "ginjangeul_pulda", "w": "긴장을 풀다", "r": "ginjangeul pulda", "k": "", "g": "", "t": {"en": ["to relax"], "ru": ["расслабиться"]}, "pic": "relax"},
+    {"id": "chungbunhada", "w": "충분하다", "r": "chungbunhada", "k": "", "g": "", "t": {"en": ["to be enough"], "ru": ["быть достаточным"]}, "pic": "", "f": ["충분한"]},
+    {"id": "murihada", "w": "무리하다", "r": "murihada", "k": "", "g": "", "t": {"en": ["to overdo it"], "ru": ["перенапрягаться"]}, "pic": ""},
+    {"id": "keondisyeon", "w": "컨디션", "r": "keondisyeon", "k": "", "g": "", "t": {"en": ["condition (how one feels)"], "ru": ["самочувствие"]}, "pic": ""},
+    {"id": "jilbyeong", "w": "질병", "r": "jilbyeong", "k": "", "g": "", "t": {"en": ["disease"], "ru": ["болезнь"]}, "pic": ""},
+    {"id": "yebanghada", "w": "예방하다", "r": "yebanghada", "k": "", "g": "", "t": {"en": ["to prevent"], "ru": ["предотвращать"]}, "pic": ""},
+    {"id": "yebang_jeopjong", "w": "예방 접종", "r": "yebang jeopjong", "k": "", "g": "", "t": {"en": ["vaccination"], "ru": ["прививка"]}, "pic": "syringe"},
+    {"id": "seonginbyeong", "w": "성인병", "r": "seonginbyeong", "k": "", "g": "", "t": {"en": ["lifestyle disease"], "ru": ["болезни образа жизни"]}, "pic": ""},
+    {"id": "gohyeorap", "w": "고혈압", "r": "gohyeorap", "k": "", "g": "", "t": {"en": ["high blood pressure"], "ru": ["гипертония"]}, "pic": "blood_pressure"},
+    {"id": "dangnyobyeong", "w": "당뇨병", "r": "dangnyobyeong", "k": "", "g": "", "t": {"en": ["diabetes"], "ru": ["диабет"]}, "pic": ""},
+    {"id": "hyeorap", "w": "혈압", "r": "hyeorap", "k": "", "g": "", "t": {"en": ["blood pressure"], "ru": ["давление (кровяное)"]}, "pic": "blood_pressure"},
+    {"id": "mome_jota", "w": "몸에 좋다", "r": "mome jota", "k": "", "g": "", "t": {"en": ["to be good for you"], "ru": ["полезно для здоровья"]}, "pic": ""},
+    {"id": "mome_nappeuda", "w": "몸에 나쁘다", "r": "mome nappeuda", "k": "", "g": "", "t": {"en": ["to be bad for you"], "ru": ["вредно для здоровья"]}, "pic": ""},
+    {"id": "hyogwa", "w": "효과", "r": "hyogwa", "k": "", "g": "", "t": {"en": ["effect"], "ru": ["эффект", "действие"]}, "pic": ""},
+    {"id": "hyogwaga_itda", "w": "효과가 있다", "r": "hyogwaga itda", "k": "", "g": "", "t": {"en": ["to be effective"], "ru": ["помогать", "действовать"]}, "pic": ""},
+    {"id": "yeongyangje", "w": "영양제", "r": "yeongyangje", "k": "", "g": "", "t": {"en": ["supplement"], "ru": ["витамины", "БАД"]}, "pic": ""},
+    {"id": "hanyak", "w": "한약", "r": "hanyak", "k": "", "g": "", "t": {"en": ["herbal medicine (Korean)"], "ru": ["корейская травяная медицина"]}, "pic": ""},
+    {"id": "maeumui_yeoyu", "w": "마음의 여유", "r": "maeumui yeoyu", "k": "", "g": "", "t": {"en": ["peace of mind"], "ru": ["душевное спокойствие"]}, "pic": ""},
+    {"id": "mokpyo_chejung", "w": "목표 체중", "r": "mokpyo chejung", "k": "", "g": "", "t": {"en": ["target weight"], "ru": ["целевой вес"]}, "pic": ""},
+    {"id": "yoyo_hyeonsang", "w": "요요 현상", "r": "yoyo hyeonsang", "k": "", "g": "", "t": {"en": ["yo-yo effect"], "ru": ["эффект йо-йо"]}, "pic": ""},
+    {"id": "achimeul_georeuda", "w": "아침을 거르다", "r": "achimeul georeuda", "k": "", "g": "", "t": {"en": ["to skip breakfast"], "ru": ["пропускать завтрак"]}, "pic": ""},
+    {"id": "kkini", "w": "끼니", "r": "kkini", "k": "", "g": "", "t": {"en": ["meal (one of the day's meals)"], "ru": ["приём пищи"]}, "pic": "food"},
+    {"id": "sinche_hwaldong", "w": "신체 활동", "r": "sinche hwaldong", "k": "", "g": "", "t": {"en": ["physical activity"], "ru": ["физическая активность"]}, "pic": ""},
+    {"id": "jwasik_saenghwal", "w": "좌식 생활", "r": "jwasik saenghwal", "k": "", "g": "", "t": {"en": ["sedentary lifestyle"], "ru": ["сидячий образ жизни"]}, "pic": ""},
+    {"id": "jeoyeomsik", "w": "저염식", "r": "jeoyeomsik", "k": "", "g": "", "t": {"en": ["low-salt diet"], "ru": ["бессолевая диета"]}, "pic": ""},
+    {"id": "chaesikjuuija", "w": "채식주의자", "r": "chaesikjuuija", "k": "", "g": "", "t": {"en": ["vegetarian"], "ru": ["вегетарианец"]}, "pic": ""},
+    {"id": "yuginong", "w": "유기농", "r": "yuginong", "k": "", "g": "", "t": {"en": ["organic"], "ru": ["органический", "органика"]}, "pic": ""},
+    {"id": "jecheol_eumsik", "w": "제철 음식", "r": "jecheol eumsik", "k": "", "g": "", "t": {"en": ["seasonal food"], "ru": ["сезонные продукты"]}, "pic": ""},
+    {"id": "sohwa", "w": "소화", "r": "sohwa", "k": "", "g": "", "t": {"en": ["digestion"], "ru": ["пищеварение"]}, "pic": ""},
+    {"id": "gumda", "w": "굶다", "r": "gumda", "k": "", "g": "", "t": {"en": ["to go hungry", "to skip meals"], "ru": ["голодать"]}, "pic": ""},
+    {"id": "sosikada", "w": "소식하다", "r": "sosikada", "k": "", "g": "", "t": {"en": ["to eat small amounts"], "ru": ["есть мало"]}, "pic": ""},
+    {"id": "subun", "w": "수분", "r": "subun", "k": "", "g": "", "t": {"en": ["moisture", "fluids"], "ru": ["жидкость", "влага"]}, "pic": ""},
+    {"id": "hyeoldang", "w": "혈당", "r": "hyeoldang", "k": "", "g": "", "t": {"en": ["blood sugar"], "ru": ["сахар в крови"]}, "pic": ""},
+    {"id": "heubyeon", "w": "흡연", "r": "heubyeon", "k": "", "g": "", "t": {"en": ["smoking"], "ru": ["курение"]}, "pic": "cigarette"},
+    {"id": "eumju", "w": "음주", "r": "eumju", "k": "", "g": "", "t": {"en": ["drinking (alcohol)"], "ru": ["употребление алкоголя"]}, "pic": ""},
+    {"id": "jungdok", "w": "중독", "r": "jungdok", "k": "", "g": "", "t": {"en": ["addiction"], "ru": ["зависимость"]}, "pic": ""},
+    {"id": "giuni_eopda", "w": "기운이 없다", "r": "giuni eopda", "k": "", "g": "", "t": {"en": ["to have no energy"], "ru": ["нет сил"]}, "pic": ""},
+    {"id": "hwallyeok", "w": "활력", "r": "hwallyeok", "k": "", "g": "", "t": {"en": ["vitality", "energy"], "ru": ["бодрость", "жизненная энергия"]}, "pic": ""},
+    {"id": "jageukjeogida", "w": "자극적이다", "r": "jageukjeogida", "k": "", "g": "", "t": {"en": ["to be spicy and strong (food)"], "ru": ["быть острым", "слишком пряным"]}, "pic": ""},
+    {"id": "gireumjida", "w": "기름지다", "r": "gireumjida", "k": "", "g": "", "t": {"en": ["to be greasy"], "ru": ["быть жирным"]}, "pic": ""},
+    {"id": "dambaekada", "w": "담백하다", "r": "dambaekada", "k": "", "g": "", "t": {"en": ["to be light (taste)"], "ru": ["быть лёгким", "нежирным"]}, "pic": "", "f": ["담백한"]},
+    {"id": "chejil", "w": "체질", "r": "chejil", "k": "", "g": "", "t": {"en": ["physical constitution"], "ru": ["телосложение", "конституция"]}, "pic": ""},
+    {"id": "geongangsik", "w": "건강식", "r": "geongangsik", "k": "", "g": "", "t": {"en": ["healthy food"], "ru": ["здоровая еда"]}, "pic": ""},
+    {"id": "yeodeun", "w": "여든", "r": "yeodeun", "k": "", "g": "", "t": {"en": ["eighty (native number)"], "ru": ["восемьдесят"]}, "pic": "", "f": ["여든이세요"]},
+    {"id": "japida", "w": "잡히다", "r": "japida", "k": "", "g": "", "t": {"en": ["to be caught", "to be held (균형 잡힌 – balanced)"], "ru": ["быть пойманным", "держаться (균형 잡힌 – сбалансированный)"]}, "pic": "", "f": ["잡힌"]},
+    {"id": "chungbunhi", "w": "충분히", "r": "chungbunhi", "k": "", "g": "", "t": {"en": ["enough", "fully"], "ru": ["вполне", "достаточно"]}, "pic": ""},
+    {"id": "kong", "w": "콩", "r": "kong", "k": "", "g": "", "t": {"en": ["bean", "soy"], "ru": ["фасоль", "соя", "бобы"]}, "pic": "", "f": ["콩으로"]}
+  ],
+  "grammar": [
+    {
+      "id": "gi_ttaemune",
+      "title": {
+        "en": "Because: -기 때문에",
+        "ru": "Потому что: -기 때문에"
+      },
+      "note": {
+        "en": "-기 때문에 gives a clear, strong reason: 담배를 피우기 때문에 기침을 해요 – \"he coughs because he smokes\". Add it straight to the stem; for the past use -았/었기 때문에 (잤기 때문에). After a noun use just 때문에 – \"because of\": 스트레스 때문에. Like -아/어서, it cannot come before \"let's\" or \"please do\" – use -(으)니까 there.",
+        "ru": "-기 때문에 называет ясную, весомую причину: 담배를 피우기 때문에 기침을 해요 – «Он кашляет, потому что курит». Его добавляют прямо к основе; в прошедшем – -았/었기 때문에 (잤기 때문에). После существительного – просто 때문에, «из-за»: 스트레스 때문에. Как и после -아/어서, после него нельзя «давай» или «сделай» – там нужен -(으)니까."
+      },
+      "table": [
+        [
+          "피곤하다",
+          "피곤하기 때문에"
+        ],
+        [
+          "먹다",
+          "먹기 때문에"
+        ],
+        [
+          "바빴다",
+          "바빴기 때문에"
+        ],
+        [
+          "스트레스",
+          "스트레스 때문에"
+        ],
+        [
+          "감기",
+          "감기 때문에"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "담배를 피우기 때문에 기침을 자주 해요.",
+          "t": {
+            "en": "He coughs a lot because he smokes.",
+            "ru": "Он часто кашляет, потому что курит."
+          }
+        },
+        {
+          "s": "어제 늦게 잤기 때문에 너무 피곤해요.",
+          "t": {
+            "en": "I'm exhausted because I went to bed late last night.",
+            "ru": "Сил нет – вчера поздно лёг спать."
+          }
+        },
+        {
+          "s": "스트레스 때문에 잠을 못 자요.",
+          "t": {
+            "en": "I can't sleep because of stress.",
+            "ru": "Из-за стресса я не могу уснуть."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "요즘 일이 ___ 때문에 운동을 못 해요. (많다)",
+          "a": "많기",
+          "opts": [
+            "많기",
+            "많아서",
+            "많은"
+          ],
+          "t": {
+            "en": "I can't exercise because I have so much work these days.",
+            "ru": "Сейчас столько работы, что на спорт времени нет."
+          },
+          "why": {
+            "en": "stem + 기 때문에",
+            "ru": "основа + 기 때문에"
+          }
+        },
+        {
+          "s": "담배를 ___ 때문에 기침을 해요. (피우다)",
+          "a": "피우기",
+          "opts": [
+            "피우기",
+            "피워서",
+            "피우는"
+          ],
+          "t": {
+            "en": "He coughs because he smokes.",
+            "ru": "Он кашляет, потому что курит."
+          },
+          "why": {
+            "en": "stem + 기 때문에",
+            "ru": "основа + 기 때문에"
+          }
+        },
+        {
+          "s": "어제 늦게 ___ 때문에 피곤해요. (자다, past)",
+          "a": "잤기",
+          "opts": [
+            "잤기",
+            "자기",
+            "잔"
+          ],
+          "t": {
+            "en": "I'm tired because I went to bed late yesterday.",
+            "ru": "Я устал: вчера поздно лёг."
+          },
+          "why": {
+            "en": "past: 잤 + 기 때문에",
+            "ru": "прошедшее: 잤 + 기 때문에"
+          }
+        },
+        {
+          "s": "스트레스 ___ 잠을 못 자요.",
+          "a": "때문에",
+          "opts": [
+            "때문에",
+            "기 때문에",
+            "이기 때문에"
+          ],
+          "t": {
+            "en": "I can't sleep because of stress.",
+            "ru": "Из-за стресса я не могу уснуть."
+          },
+          "why": {
+            "en": "noun + 때문에",
+            "ru": "существительное + 때문에"
+          }
+        },
+        {
+          "s": "비가 ___ 때문에 집에서 운동했어요. (오다, past)",
+          "a": "왔기",
+          "opts": [
+            "왔기",
+            "오기",
+            "와서"
+          ],
+          "t": {
+            "en": "It was raining, so I exercised at home.",
+            "ru": "Шёл дождь, поэтому я занимался дома."
+          },
+          "why": {
+            "en": "past: 왔 + 기 때문에",
+            "ru": "прошедшее: 왔 + 기 때문에"
+          }
+        },
+        {
+          "s": "채소를 많이 ___ 때문에 건강해요. (먹다)",
+          "a": "먹기",
+          "opts": [
+            "먹기",
+            "먹어",
+            "먹는"
+          ],
+          "t": {
+            "en": "She's healthy because she eats lots of vegetables.",
+            "ru": "Она здорова, потому что ест много овощей."
+          },
+          "why": {
+            "en": "stem + 기 때문에",
+            "ru": "основа + 기 때문에"
+          }
+        },
+        {
+          "s": "커피를 너무 많이 ___ 때문에 잠이 안 와요. (마시다, past)",
+          "a": "마셨기",
+          "opts": [
+            "마셨기",
+            "마시기",
+            "마셔서"
+          ],
+          "t": {
+            "en": "I can't fall asleep because I drank too much coffee.",
+            "ru": "Не могу уснуть – слишком много кофе выпил."
+          },
+          "why": {
+            "en": "past: 마셨 + 기 때문에",
+            "ru": "прошедшее: 마셨 + 기 때문에"
+          }
+        }
+      ]
+    },
+    {
+      "id": "giro_hada",
+      "title": {
+        "en": "Decided to: -기로 하다",
+        "ru": "Решил, договорились: -기로 하다"
+      },
+      "note": {
+        "en": "-기로 하다 means \"to decide to\" or, with someone else, \"to agree to\". It is almost always in the past: 담배를 끊기로 했어요 – \"I've decided to quit smoking\". Add 기로 하다 straight to the verb stem. For \"decided not to\" put 안 in front: 안 먹기로 했어요. With 친구하고 it means a plan you made together: 친구하고 만나기로 했어요.",
+        "ru": "-기로 하다 значит «решить» или, если вдвоём, «договориться». Почти всегда стоит в прошедшем: 담배를 끊기로 했어요 – «Я решил бросить курить». 기로 하다 добавляют прямо к основе глагола. «Решил не…» – с 안 впереди: 안 먹기로 했어요. С 친구하고 – это общий план: 친구하고 만나기로 했어요 – «Мы с другом договорились встретиться»."
+      },
+      "table": [
+        [
+          "끊다",
+          "끊기로 했어요"
+        ],
+        [
+          "운동하다",
+          "운동하기로 했어요"
+        ],
+        [
+          "줄이다",
+          "줄이기로 했어요"
+        ],
+        [
+          "만나다",
+          "만나기로 했어요"
+        ],
+        [
+          "안 먹다",
+          "안 먹기로 했어요"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "올해부터 담배를 끊기로 했어요.",
+          "t": {
+            "en": "I've decided to quit smoking this year.",
+            "ru": "С этого года я решил бросить курить."
+          }
+        },
+        {
+          "s": "친구하고 매일 아침 같이 걷기로 했어요.",
+          "t": {
+            "en": "My friend and I have agreed to walk together every morning.",
+            "ru": "Мы с другом договорились каждое утро гулять вместе."
+          }
+        },
+        {
+          "s": "밤에는 단것을 안 먹기로 했어요.",
+          "t": {
+            "en": "I've decided not to eat sweets at night.",
+            "ru": "Я решил не есть сладкое по вечерам."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "내일부터 담배를 ___ 했어요. (끊다)",
+          "a": "끊기로",
+          "opts": [
+            "끊기로",
+            "끊기를",
+            "끊는"
+          ],
+          "t": {
+            "en": "I've decided to quit smoking from tomorrow.",
+            "ru": "С завтрашнего дня я решил бросить курить."
+          },
+          "why": {
+            "en": "stem + 기로 하다",
+            "ru": "основа + 기로 하다"
+          }
+        },
+        {
+          "s": "매일 삼십 분씩 ___ 했어요. (운동하다)",
+          "a": "운동하기로",
+          "opts": [
+            "운동하기로",
+            "운동하기를",
+            "운동하는"
+          ],
+          "t": {
+            "en": "I've decided to exercise for thirty minutes every day.",
+            "ru": "Я решил заниматься по полчаса каждый день."
+          },
+          "why": {
+            "en": "stem + 기로 하다",
+            "ru": "основа + 기로 하다"
+          }
+        },
+        {
+          "s": "커피를 하루에 한 잔만 ___ 했어요. (마시다)",
+          "a": "마시기로",
+          "opts": [
+            "마시기로",
+            "마시기에",
+            "마셔로"
+          ],
+          "t": {
+            "en": "I've decided to drink only one cup of coffee a day.",
+            "ru": "Я решил пить только одну чашку кофе в день."
+          },
+          "why": {
+            "en": "stem + 기로 하다",
+            "ru": "основа + 기로 하다"
+          }
+        },
+        {
+          "s": "친구하고 토요일에 ___ 했어요. (만나다)",
+          "a": "만나기로",
+          "opts": [
+            "만나기로",
+            "만나로",
+            "만나기는"
+          ],
+          "t": {
+            "en": "My friend and I have agreed to meet on Saturday.",
+            "ru": "Мы с другом договорились встретиться в субботу."
+          },
+          "why": {
+            "en": "stem + 기로 하다",
+            "ru": "основа + 기로 하다"
+          }
+        },
+        {
+          "s": "술을 ___ 했어요. (줄이다)",
+          "a": "줄이기로",
+          "opts": [
+            "줄이기로",
+            "줄여로",
+            "줄이는로"
+          ],
+          "t": {
+            "en": "I've decided to cut down on alcohol.",
+            "ru": "Я решил меньше пить."
+          },
+          "why": {
+            "en": "stem + 기로 하다",
+            "ru": "основа + 기로 하다"
+          }
+        },
+        {
+          "s": "밤 열 시 이후에는 휴대폰을 안 ___ 했어요. (보다)",
+          "a": "보기로",
+          "opts": [
+            "보기로",
+            "봐로",
+            "보는로"
+          ],
+          "t": {
+            "en": "I've decided not to look at my phone after ten at night.",
+            "ru": "Я решил после десяти вечера не брать в руки телефон."
+          },
+          "why": {
+            "en": "안 + stem + 기로 하다",
+            "ru": "안 + основа + 기로 하다"
+          }
+        },
+        {
+          "s": "우리 가족은 주말마다 같이 ___ 했어요. (등산하다)",
+          "a": "등산하기로",
+          "opts": [
+            "등산하기로",
+            "등산해기로",
+            "등산하로"
+          ],
+          "t": {
+            "en": "My family has agreed to go hiking together every weekend.",
+            "ru": "Мы всей семьёй договорились каждые выходные ходить в горы."
+          },
+          "why": {
+            "en": "stem + 기로 하다",
+            "ru": "основа + 기로 하다"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "건강을 위해서 규칙적으로 운동하세요.",
+      "tok": [],
+      "r": "Geongangeul wihaeseo gyuchikjeogeuro undonghaseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Exercise regularly for your health."
+        ],
+        "ru": [
+          "Ради здоровья занимайся спортом регулярно."
+        ]
+      }
+    },
+    {
+      "s": "아빠는 작년에 담배를 끊었어요.",
+      "tok": [],
+      "r": "Appaneun jangnyeone dambaereul kkeuneosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Dad gave up smoking last year."
+        ],
+        "ru": [
+          "Папа бросил курить в прошлом году."
+        ]
+      }
+    },
+    {
+      "s": "술을 너무 많이 마시면 몸에 안 좋아요.",
+      "tok": [],
+      "r": "Sureul neomu mani masimyeon mome an joayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Drinking too much is bad for you."
+        ],
+        "ru": [
+          "Много пить вредно для здоровья."
+        ]
+      }
+    },
+    {
+      "s": "겨울에 살이 많이 쪄서 다이어트를 시작했어요.",
+      "tok": [],
+      "r": "Gyeoure sari mani jjyeoseo daieoteureul sijakhaesseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I put on a lot of weight over the winter, so I've started a diet."
+        ],
+        "ru": [
+          "За зиму я сильно поправился, поэтому сел на диету."
+        ]
+      }
+    },
+    {
+      "s": "살을 빼기 위해서 저녁을 가볍게 먹어요.",
+      "tok": [],
+      "r": "Sareul ppaegi wihaeseo jeonyeogeul gabyeopge meogeoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "To lose weight, I have a light dinner."
+        ],
+        "ru": [
+          "Чтобы похудеть, я ужинаю чем-нибудь лёгким."
+        ]
+      }
+    },
+    {
+      "s": "매일 채소하고 과일을 먹는 습관이 중요해요.",
+      "tok": [],
+      "r": "Maeil chaesohago gwaireul meongneun seupgwani jungyohaeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "It's important to get into the habit of eating fruit and vegetables every day."
+        ],
+        "ru": [
+          "Важно привыкнуть каждый день есть овощи и фрукты."
+        ]
+      }
+    },
+    {
+      "s": "요즘 스트레스 때문에 잠을 잘 못 자요.",
+      "tok": [],
+      "r": "Yojeum seuteureseu ttaemune jameul jal mot jayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I can't sleep well these days because of stress."
+        ],
+        "ru": [
+          "Последнее время из-за стресса я плохо сплю."
+        ]
+      }
+    },
+    {
+      "s": "주말에는 집에서 푹 쉬었어요.",
+      "tok": [],
+      "r": "Jumareneun jibeseo puk swieosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "At the weekend I had a proper rest at home."
+        ],
+        "ru": [
+          "На выходных я как следует отдохнул дома."
+        ]
+      }
+    },
+    {
+      "s": "아침 식사를 거르지 마세요.",
+      "tok": [],
+      "r": "Achim siksareul georeuji maseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Don't skip breakfast."
+        ],
+        "ru": [
+          "Не пропускай завтрак."
+        ]
+      }
+    },
+    {
+      "s": "요즘 감기가 유행이니까 조심하세요.",
+      "tok": [],
+      "r": "Yojeum gamgiga yuhaenginikka josimhaseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "There's a cold going round, so look after yourself."
+        ],
+        "ru": [
+          "Сейчас ходит простуда, так что береги себя."
+        ]
+      }
+    },
+    {
+      "s": "엘리베이터 대신 계단을 이용하세요.",
+      "tok": [],
+      "r": "Ellibeiteo daesin gyedaneul iyonghaseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Use the stairs instead of the lift."
+        ],
+        "ru": [
+          "Вместо лифта ходи по лестнице."
+        ]
+      }
+    },
+    {
+      "s": "약사가 비타민을 하루에 한 번 먹으라고 했어요.",
+      "tok": [],
+      "r": "Yaksaga bitamineul harue han beon meogeurago haesseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The pharmacist told me to take the vitamins once a day."
+        ],
+        "ru": [
+          "Фармацевт сказал принимать витамины раз в день."
+        ]
+      }
+    },
+    {
+      "s": "할아버지는 여든 살인데 아직 정말 건강하세요.",
+      "tok": [],
+      "r": "Harabeojineun yeodeun sarinde ajik jeongmal geonganghaseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Grandpa is eighty, but he's still very healthy."
+        ],
+        "ru": [
+          "Дедушке восемьдесят, а он до сих пор крепкий."
+        ]
+      }
+    },
+    {
+      "s": "몸이 피곤하기 때문에 오늘은 일찍 자기로 했어요.",
+      "tok": [],
+      "r": "Momi pigonhagi ttaemune oneureun iljjik jagiro haesseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm worn out, so I've decided to go to bed early tonight."
+        ],
+        "ru": [
+          "Я вымотался, поэтому решил сегодня лечь пораньше."
+        ]
+      }
+    },
+    {
+      "s": "저는 올해부터 술을 안 마시기로 했어요.",
+      "tok": [],
+      "r": "Jeoneun olhaebuteo sureul an masigiro haesseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I've decided not to drink alcohol from this year on."
+        ],
+        "ru": [
+          "С этого года я решил не пить."
+        ]
+      }
+    },
+    {
+      "s": "밥을 빨리 먹는 습관은 건강에 안 좋아요.",
+      "tok": [],
+      "r": "Babeul ppalli meongneun seupgwaneun geongange an joayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Eating too fast is a bad habit for your health."
+        ],
+        "ru": [
+          "Есть впопыхах – вредная привычка."
+        ]
+      }
+    },
+    {
+      "s": "의사가 짠 음식을 줄이라고 했어요.",
+      "tok": [],
+      "r": "Uisaga jjan eumsigeul jurirago haesseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The doctor told me to cut down on salty food."
+        ],
+        "ru": [
+          "Врач велел есть поменьше солёного."
+        ]
+      }
+    },
+    {
+      "s": "잠을 푹 자면 스트레스가 줄어요.",
+      "tok": [],
+      "r": "Jameul puk jamyeon seuteureseuga jureoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "If you sleep well, your stress goes down."
+        ],
+        "ru": [
+          "Если как следует высыпаться, стресса становится меньше."
+        ]
+      }
+    },
+    {"s": "운동 부족 때문에 체력이 많이 떨어졌어요.", "tok": [], "r": "Undong bujok ttaemune cheryeogi mani tteoreojyeosseoyo.", "alt": [], "t": {"en": ["My stamina has dropped a lot because I don't exercise enough."], "ru": ["Из-за недостатка движения я сильно потерял форму."]}},
+    {"s": "건강 검진 결과 혈압이 높아서 짜게 먹지 않기로 했어요.", "tok": [], "r": "Geongang geomjin gyeolgwa hyeorabi nopaseo jjage meokji ankiro haesseoyo.", "alt": [], "t": {"en": ["My check-up showed high blood pressure, so I decided not to eat salty food."], "ru": ["Медосмотр показал высокое давление, и я решил не есть солёного."]}},
+    {"s": "요즘 야식을 자주 먹어서 살이 많이 쪘어요.", "tok": [], "r": "Yojeum yasigeul jaju meogeoseo sari mani jjyeosseoyo.", "alt": [], "t": {"en": ["I've been eating late-night snacks a lot recently and put on a lot of weight."], "ru": ["Последнее время я часто ем по ночам и сильно поправился."]}},
+    {"s": "아침을 거르면 점심에 과식하게 돼요.", "tok": [], "r": "Achimeul georeumyeon jeomsime gwasikage dwaeyo.", "alt": [], "t": {"en": ["If I skip breakfast, I end up overeating at lunch."], "ru": ["Если пропускаю завтрак, то в обед переедаю."]}},
+    {"s": "균형 잡힌 식단을 위해서 채소와 단백질을 골고루 먹어요.", "tok": [], "r": "Gyunhyeong japin sikdaneul wihaeseo chaesowa danbaekjireul golgoru meogeoyo.", "alt": [], "t": {"en": ["For a balanced diet I eat a bit of everything, vegetables and protein."], "ru": ["Ради сбалансированного питания я ем понемногу всего – и овощи, и белок."]}},
+    {"s": "하루 종일 앉아서 일하기 때문에 허리가 자주 아파요.", "tok": [], "r": "Haru jongil anjaseo ilhagi ttaemune heoriga jaju apayo.", "alt": [], "t": {"en": ["I sit at work all day, so my lower back often hurts."], "ru": ["Я весь день работаю сидя, поэтому у меня часто болит поясница."]}},
+    {"s": "매일 만 보 걷기를 목표로 하고 있어요.", "tok": [], "r": "Maeil man bo geotgireul mokpyoro hago isseoyo.", "alt": [], "t": {"en": ["I'm aiming to walk ten thousand steps a day."], "ru": ["Я ставлю себе цель проходить десять тысяч шагов в день."]}},
+    {"s": "어제 과음을 해서 오늘 숙취가 너무 심해요.", "tok": [], "r": "Eoje gwaeumeul haeseo oneul sukchwiga neomu simhaeyo.", "alt": [], "t": {"en": ["I drank too much yesterday, so my hangover is terrible today."], "ru": ["Вчера я перебрал, и сегодня у меня жуткое похмелье."]}},
+    {"s": "금연을 결심한 지 벌써 일 년이 됐어요.", "tok": [], "r": "Geumyeoneul gyeolsimhan ji beolsseo il nyeoni dwaesseoyo.", "alt": [], "t": {"en": ["It's already been a year since I decided to quit smoking."], "ru": ["Прошёл уже год с тех пор, как я решил бросить курить."]}},
+    {"s": "수면 부족이 계속되면 면역력이 떨어진다고 해요.", "tok": [], "r": "Sumyeon bujogi gyesokdoemyeon myeonyeongnyeogi tteoreojindago haeyo.", "alt": [], "t": {"en": ["They say ongoing lack of sleep weakens your immunity."], "ru": ["Говорят, если постоянно недосыпать, падает иммунитет."]}},
+    {"s": "피로가 쌓였을 때는 무리하지 말고 충분히 쉬세요.", "tok": [], "r": "Piroga ssayeosseul ttaeneun murihaji malgo chungbunhi swiseyo.", "alt": [], "t": {"en": ["When fatigue builds up, don't overdo it – rest properly."], "ru": ["Когда накопилась усталость, не перенапрягайтесь и хорошо отдохните."]}},
+    {"s": "무리하게 다이어트를 하면 요요 현상이 오기 쉬워요.", "tok": [], "r": "Murihage daieoteureul hamyeon yoyo hyeonsangi ogi swiwoyo.", "alt": [], "t": {"en": ["If you diet too hard, the yo-yo effect is likely."], "ru": ["Если слишком резко худеть, легко получить эффект йо-йо."]}},
+    {"s": "인스턴트 음식이나 가공식품은 되도록 안 먹으려고 해요.", "tok": [], "r": "Inseuteonteu eumsigina gagongsikpumeun doedorok an meogeuryeogo haeyo.", "alt": [], "t": {"en": ["I try not to eat instant or processed food as much as possible."], "ru": ["Я стараюсь по возможности не есть еду быстрого приготовления и полуфабрикаты."]}},
+    {"s": "근력 운동과 유산소 운동을 같이 하면 효과가 더 좋아요.", "tok": [], "r": "Geullyeok undonggwa yusanso undongeul gachi hamyeon hyogwaga deo joayo.", "alt": [], "t": {"en": ["Doing strength training and cardio together works better."], "ru": ["Если совмещать силовые и кардиотренировки, эффект лучше."]}},
+    {"s": "오래 컴퓨터를 하면 목하고 어깨가 뻐근해요.", "tok": [], "r": "Orae keompyuteoreul hamyeon mokago eokkaega ppeogeunhaeyo.", "alt": [], "t": {"en": ["If I'm at the computer a long time, my neck and shoulders get stiff."], "ru": ["Если долго сижу за компьютером, затекают шея и плечи."]}},
+    {"s": "카페인 때문에 밤에 잠이 안 와서 커피를 줄이기로 했어요.", "tok": [], "r": "Kapein ttaemune bame jami an waseo keopireul jurigiro haesseoyo.", "alt": [], "t": {"en": ["Caffeine keeps me awake at night, so I decided to cut down on coffee."], "ru": ["Из-за кофеина я не могу уснуть ночью, поэтому решил пить меньше кофе."]}},
+    {"s": "요즘 기운이 없어서 영양제를 챙겨 먹고 있어요.", "tok": [], "r": "Yojeum giuni eopseoseo yeongyangjereul chaenggyeo meokgo isseoyo.", "alt": [], "t": {"en": ["I've had no energy lately, so I've been taking supplements."], "ru": ["Последнее время нет сил, и я не забываю пить витамины."]}},
+    {"s": "성인병을 예방하려면 생활 습관부터 바꿔야 해요.", "tok": [], "r": "Seonginbyeongeul yebangharyeomyeon saenghwal seupgwanbuteo bakkwoya haeyo.", "alt": [], "t": {"en": ["To prevent lifestyle diseases, you have to start by changing your habits."], "ru": ["Чтобы предотвратить болезни образа жизни, нужно начать с привычек."]}},
+    {"s": "저는 고기를 안 먹는 채식주의자라서 콩으로 단백질을 보충해요.", "tok": [], "r": "Jeoneun gogireul an meongneun chaesikjuuijaraseo kongeuro danbaekjireul bochunghaeyo.", "alt": [], "t": {"en": ["I'm a vegetarian who doesn't eat meat, so I get protein from beans."], "ru": ["Я вегетарианец и не ем мяса, поэтому белок получаю из бобовых."]}},
+    {"s": "자세가 나쁘면 허리 건강에 안 좋아요.", "tok": [], "r": "Jasega nappeumyeon heori geongange an joayo.", "alt": [], "t": {"en": ["Bad posture is bad for your back."], "ru": ["Плохая осанка вредит спине."]}},
+    {"s": "기름진 음식보다 담백한 음식이 몸에 좋아요.", "tok": [], "r": "Gireumjin eumsikboda dambaekan eumsigi mome joayo.", "alt": [], "t": {"en": ["Light food is better for you than greasy food."], "ru": ["Лёгкая еда полезнее жирной."]}},
+    {"s": "퇴근 후에 산책을 하면서 스트레스를 풀어요.", "tok": [], "r": "Toegeun hue sanchaegeul hamyeonseo seuteureseureul pureoyo.", "alt": [], "t": {"en": ["After work I relieve stress by going for a walk."], "ru": ["После работы я снимаю стресс, гуляя."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "At the pharmacy",
+      "ru": "В аптеке"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "어서 오세요. 어디가 불편하세요?",
+        "tok": [],
+        "r": "Eoseo oseyo. Eodiga bulpyeonhaseyo?",
+        "t": {
+          "en": "Hello. What seems to be the problem?",
+          "ru": "Здравствуйте. Что вас беспокоит?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "요즘 너무 피곤하고 잠을 잘 못 자요.",
+        "tok": [],
+        "r": "Yojeum neomu pigonhago jameul jal mot jayo.",
+        "t": {
+          "en": "I've been so tired lately, and I can't sleep well.",
+          "ru": "Последнее время я ужасно устаю и плохо сплю."
+        }
+      },
+      {
+        "who": "local",
+        "s": "언제부터 그랬어요?",
+        "tok": [],
+        "r": "Eonjebuteo geuraesseoyo?",
+        "t": {
+          "en": "Since when?",
+          "ru": "С каких пор?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "한 달쯤 됐어요. 일이 많기 때문에 야근을 자주 해요.",
+        "tok": [],
+        "r": "Han daljjeum dwaesseoyo. Iri manki ttaemune yageuneul jaju haeyo.",
+        "t": {
+          "en": "About a month. I have a lot of work, so I often stay late.",
+          "ru": "Где-то месяц. Работы много, часто задерживаюсь допоздна."
+        }
+      },
+      {
+        "who": "local",
+        "s": "저녁은 보통 몇 시에 드세요?",
+        "tok": [],
+        "r": "Jeonyeogeun botong myeot sie deuseyo?",
+        "t": {
+          "en": "What time do you usually have dinner?",
+          "ru": "А ужинаете обычно во сколько?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "열 시쯤 먹어요. 그리고 커피를 하루에 다섯 잔 마셔요.",
+        "tok": [],
+        "r": "Yeol sijjeum meogeoyo. Geurigo keopireul harue daseot jan masyeoyo.",
+        "t": {
+          "en": "Around ten. And I drink five cups of coffee a day.",
+          "ru": "Часов в десять. И ещё пью по пять чашек кофе в день."
+        }
+      },
+      {
+        "who": "local",
+        "s": "커피가 너무 많아요. 오후에는 커피를 마시지 마세요.",
+        "tok": [],
+        "r": "Keopiga neomu manayo. Ohueneun keopireul masiji maseyo.",
+        "t": {
+          "en": "That's too much coffee. Don't drink any in the afternoon.",
+          "ru": "Это слишком много. После обеда кофе не пейте."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "네. 약도 먹어야 해요?",
+        "tok": [],
+        "r": "Ne. Yakdo meogeoya haeyo?",
+        "t": {
+          "en": "OK. Do I need to take any medicine too?",
+          "ru": "Хорошо. А лекарства какие-нибудь нужны?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "이 비타민을 아침 식사 후에 한 알씩 드세요. 그리고 규칙적으로 운동하세요.",
+        "tok": [],
+        "r": "I bitamineul achim siksa hue han alssik deuseyo. Geurigo gyuchikjeogeuro undonghaseyo.",
+        "t": {
+          "en": "Take one of these vitamins after breakfast. And exercise regularly.",
+          "ru": "Принимайте по одной таблетке этих витаминов после завтрака. И регулярно занимайтесь спортом."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "운동할 시간이 없는데요.",
+        "tok": [],
+        "r": "Undonghal sigani eomneundeyo.",
+        "t": {
+          "en": "But I don't have time to exercise.",
+          "ru": "Но у меня нет времени на спорт."
+        }
+      },
+      {
+        "who": "local",
+        "s": "엘리베이터 대신 계단으로 다니세요. 그것도 운동이에요.",
+        "tok": [],
+        "r": "Ellibeiteo daesin gyedaneuro daniseyo. Geugeotdo undongieyo.",
+        "t": {
+          "en": "Take the stairs instead of the lift. That counts as exercise too.",
+          "ru": "Ходите по лестнице вместо лифта. Это тоже спорт."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "좋은 생각이에요. 오늘부터 계단으로 다니기로 했어요!",
+        "tok": [],
+        "r": "Joeun saenggagieyo. Oneulbuteo gyedaneuro danigiro haesseoyo!",
+        "t": {
+          "en": "Good idea. From today I'm taking the stairs!",
+          "ru": "Отличная мысль. С сегодняшнего дня хожу только по лестнице!"
+        }
+      },
+      {
+        "who": "local",
+        "s": "좋아요. 그리고 밤에는 푹 주무세요.",
+        "tok": [],
+        "r": "Joayo. Geurigo bameneun puk jumuseyo.",
+        "t": {
+          "en": "Great. And get a good night's sleep.",
+          "ru": "Вот и хорошо. И высыпайтесь как следует."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What's the pet's problem?",
+          "ru": "На что жалуется питомец?"
+        },
+        "opts": {
+          "en": [
+            "he's tired and sleeps badly",
+            "he has a cough",
+            "his leg hurts"
+          ],
+          "ru": [
+            "устаёт и плохо спит",
+            "кашляет",
+            "болит нога"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "How much coffee does he drink?",
+          "ru": "Сколько кофе он пьёт?"
+        },
+        "opts": {
+          "en": [
+            "five cups a day",
+            "one cup a day",
+            "none at all"
+          ],
+          "ru": [
+            "пять чашек в день",
+            "одну чашку в день",
+            "совсем не пьёт"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What does the pharmacist suggest instead of a gym?",
+          "ru": "Что фармацевт советует вместо спортзала?"
+        },
+        "opts": {
+          "en": [
+            "taking the stairs",
+            "swimming",
+            "yoga at home"
+          ],
+          "ru": [
+            "ходить по лестнице",
+            "плавать",
+            "заниматься йогой дома"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Grandpa's secret", "ru": "Дедушкин секрет"},
+    "lines": [
+      {"who": "text", "s": "우리 할아버지는 올해 여든이세요.", "tok": [], "r": "Uri harabeojineun olhae yeodeuniseyo.", "t": {"en": "My grandfather turns eighty this year.", "ru": "Моему дедушке в этом году восемьдесят."}},
+      {"who": "text", "s": "그런데 아직도 매일 아침 계단을 걸어서 오 층까지 올라가세요.", "tok": [], "r": "Geureonde ajikdo maeil achim gyedaneul georeoseo o cheungkkaji ollagaseyo.", "t": {"en": "Yet every morning he still walks up the stairs to the fifth floor.", "ru": "Но он до сих пор каждое утро поднимается пешком на пятый этаж."}},
+      {"who": "text", "s": "건강 검진 결과도 항상 좋아서 의사 선생님도 놀라세요.", "tok": [], "r": "Geongang geomjin gyeolgwado hangsang joaseo uisa seonsaengnimdo nollaseyo.", "t": {"en": "His check-up results are always so good that even the doctor is surprised.", "ru": "Результаты обследований у него всегда такие хорошие, что даже врач удивляется."}},
+      {"who": "text", "s": "사람들은 할아버지께 왜 그렇게 건강하시냐고 자주 물어봐요.", "tok": [], "r": "Saramdeureun harabeojikke wae geureoke geonganghasinyago jaju mureobwayo.", "t": {"en": "People often ask him why he is so healthy.", "ru": "Люди часто спрашивают дедушку, почему он такой здоровый."}},
+      {"who": "text", "s": "할아버지는 규칙적으로 식사하고 야식을 먹지 않으세요.", "tok": [], "r": "Harabeojineun gyuchikjeogeuro siksahago yasigeul meokji aneuseyo.", "t": {"en": "He eats at regular times and never has late-night snacks.", "ru": "Он ест по часам и никогда не перекусывает на ночь."}},
+      {"who": "text", "s": "술과 담배는 오십에 끊으셨어요.", "tok": [], "r": "Sulgwa dambaeneun osibe kkeuneusyeosseoyo.", "t": {"en": "He gave up drinking and smoking at fifty.", "ru": "Пить и курить он бросил в пятьдесят."}},
+      {"who": "text", "s": "음식은 싱겁게 드시고 채소를 골고루 드세요.", "tok": [], "r": "Eumsigeun singgeopge deusigo chaesoreul golgoru deuseyo.", "t": {"en": "He eats his food lightly salted and has all kinds of vegetables.", "ru": "Он ест несолёную пищу и самые разные овощи."}},
+      {"who": "text", "s": "하지만 할아버지는 가장 중요한 것이 음식이 아니라고 하세요.", "tok": [], "r": "Hajiman harabeojineun gajang jungyohan geosi eumsigi anirago haseyo.", "t": {"en": "But he says the most important thing isn't food.", "ru": "Но дедушка говорит, что самое важное – вовсе не еда."}},
+      {"who": "text", "s": "\"십 년 전에 체중계를 버린 게 제일 잘한 일이야.\"", "tok": [], "r": "\"Sip nyeon jeone chejunggyereul beorin ge jeil jalhan iriya.\"", "t": {"en": "\"Throwing away my scales ten years ago was the best thing I ever did.\"", "ru": "«Лучшее, что я сделал, – выбросил весы десять лет назад»."}},
+      {"who": "text", "s": "\"살이 찌는지 신경 쓰지 않으니까 스트레스가 없어.\"", "tok": [], "r": "\"Sari jjineunji singyeong sseuji aneunikka seuteureseuga eopseo.\"", "t": {"en": "\"I don't worry about putting on weight, so I have no stress.\"", "ru": "«Не думаю, поправился я или нет, вот и никакого стресса»."}},
+      {"who": "text", "s": "그 말을 듣고 저도 오늘 체중계를 침대 밑에 넣었어요.", "tok": [], "r": "Geu mareul deutgo jeodo oneul chejunggyereul chimdae mite neoeosseoyo.", "t": {"en": "After hearing that, today I put my scales under the bed too.", "ru": "Услышав это, я сегодня тоже убрала весы под кровать."}}
+    ],
+    "questions": [
+      {"q": {"en": "How old is the grandfather?", "ru": "Сколько лет дедушке?"}, "opts": {"en": ["Fifty", "Seventy", "Eighty"], "ru": ["Пятьдесят", "Семьдесят", "Восемьдесят"]}, "a": 2},
+      {"q": {"en": "What does he say matters most?", "ru": "Что, по его словам, важнее всего?"}, "opts": {"en": ["Vitamins", "Not worrying about his weight", "Eating a lot of meat"], "ru": ["Витамины", "Не переживать из-за веса", "Есть много мяса"]}, "a": 1},
+      {"q": {"en": "What did the narrator do?", "ru": "Что сделала рассказчица?"}, "opts": {"en": ["Bought new scales", "Put the scales under the bed", "Gave up coffee"], "ru": ["Купила новые весы", "Убрала весы под кровать", "Бросила пить кофе"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u29s1", "words": ["geonganghada", "mom", "mome_jota", "mome_nappeuda", "saenghwal_bangsik", "geongang_gwalli", "geongang_geomjin", "cheryeok", "hwallyeok", "gyuchikjeogeuro", "kkujunhada", "undong_bujok", "sinche_hwaldong", "jwasik_saenghwal", "gyedan", "geotgi_undong", "man_bo_geotgi", "geunyuk", "geullyeok_undong", "yusanso_undong", "deungnokada", "ttameul_heullida", "jase", "yeodeun", "kong"], "grammar": []},
+    {"key": "u29s2", "words": ["siksa", "kkini", "bitamin", "yeongyang", "yeongyangso", "danbaekjil", "tansuhwamul", "kallori", "sikdan", "gyunhyeong", "golgoru", "geongangsik", "jecheol_eumsik", "yuginong", "chaesikjuuija", "jeoyeomsik", "singgeopge_meokda", "jjage_meokda", "jageukjeogida", "gireumjida", "dambaekada", "inseuteonteu_eumsik", "gagongsikpum", "sohwa", "subun", "japida"], "grammar": []},
+    {"key": "u29s3", "words": ["chungbunhada", "sumyeon_bujok", "kapein", "saenghwal_rideum", "piro", "piroga_ssaida", "giuni_eopda", "keondisyeon", "ppeogeunhada", "murihada", "seuteureseu", "seuteureseureul_pulda", "ginjangeul_pulda", "maeumui_yeoyu", "chungbunhi"], "grammar": []},
+    {"key": "u29s4", "words": ["jilbyeong", "yebanghada", "yebang_jeopjong", "myeonyeongnyeok", "seonginbyeong", "biman", "gwachejung", "hyeorap", "gohyeorap", "hyeoldang", "dangnyobyeong", "chejil", "hyogwa", "hyogwaga_itda", "yeongyangje", "hanyak"], "grammar": ["gi_ttaemune"]},
+    {"key": "u29s5", "words": ["seupgwan", "kkeunta", "dambae", "piuda", "heubyeon", "sul", "eumju", "gwaeumhada", "sukchwi", "geumju", "jungdok", "sal", "jjida", "ppaeda", "daieoteu", "chejung", "chejunggye", "mokpyo_chejung", "yoyo_hyeonsang", "sikseupgwan", "gwasikada", "poksik", "yasik", "achimeul_georeuda", "gumda", "sosikada"], "grammar": ["giro_hada"]}
+  ]
+}

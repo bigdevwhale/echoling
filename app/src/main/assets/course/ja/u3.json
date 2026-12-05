@@ -1,0 +1,198 @@
+{
+  "id": "u3",
+  "level": "A1",
+  "place": "bakery",
+  "title": {"en": "Food and drink", "ru": "Еда и напитки"},
+  "words": [
+    {"id": "pan", "w": "パン", "r": "pan", "k": "パン", "g": "", "t": {"en": ["bread", "bun"], "ru": ["хлеб", "булочка"]}, "pic": "bread"},
+    {"id": "keeki", "w": "ケーキ", "r": "kēki", "k": "ケーキ", "g": "", "t": {"en": ["cake"], "ru": ["торт", "пирожное"]}, "pic": "cake"},
+    {"id": "mizu", "w": "水", "r": "mizu", "k": "みず", "g": "", "t": {"en": ["water"], "ru": ["вода"]}, "pic": "water"},
+    {"id": "ocha", "w": "お茶", "r": "ocha", "k": "おちゃ", "g": "", "t": {"en": ["tea", "green tea"], "ru": ["чай", "зелёный чай"]}, "pic": "tea"},
+    {"id": "gyuunyuu", "w": "牛乳", "r": "gyūnyū", "k": "ぎゅうにゅう", "g": "", "t": {"en": ["milk"], "ru": ["молоко"]}, "pic": "milk"},
+    {"id": "juusu", "w": "ジュース", "r": "jūsu", "k": "ジュース", "g": "", "t": {"en": ["juice"], "ru": ["сок"]}, "pic": "juice"},
+    {"id": "tamago", "w": "卵", "r": "tamago", "k": "たまご", "g": "", "t": {"en": ["egg"], "ru": ["яйцо"]}, "pic": "egg"},
+    {"id": "ringo", "w": "りんご", "r": "ringo", "k": "りんご", "g": "", "t": {"en": ["apple"], "ru": ["яблоко"]}, "pic": "apple"},
+    {"id": "sandoicchi", "w": "サンドイッチ", "r": "sandoicchi", "k": "サンドイッチ", "g": "", "t": {"en": ["sandwich"], "ru": ["сэндвич", "бутерброд"]}, "pic": "sandwich"},
+    {"id": "chiizu", "w": "チーズ", "r": "chīzu", "k": "チーズ", "g": "", "t": {"en": ["cheese"], "ru": ["сыр"]}, "pic": "cheese"},
+    {"id": "asagohan", "w": "朝ご飯", "r": "asagohan", "k": "あさごはん", "g": "", "t": {"en": ["breakfast"], "ru": ["завтрак"]}, "pic": "breakfast"},
+    {"id": "kudasai", "w": "ください", "r": "kudasai", "k": "ください", "g": "", "t": {"en": ["please give me", "please"], "ru": ["дайте, пожалуйста", "пожалуйста"]}, "pic": ""},
+    {"id": "taberu", "w": "食べる", "r": "taberu", "k": "たべる", "g": "", "t": {"en": ["to eat"], "ru": ["есть", "кушать"]}, "pic": "to_eat"},
+    {"id": "nomu", "w": "飲む", "r": "nomu", "k": "のむ", "g": "", "t": {"en": ["to drink"], "ru": ["пить"]}, "pic": "to_drink"},
+    {"id": "oishii", "w": "おいしい", "r": "oishii", "k": "おいしい", "g": "", "t": {"en": ["tasty", "delicious"], "ru": ["вкусный"]}, "pic": "delicious_food"},
+    {"id": "mainichi", "w": "毎日", "r": "mainichi", "k": "まいにち", "g": "", "t": {"en": ["every day"], "ru": ["каждый день"]}, "pic": ""},
+    {"id": "sarada", "w": "サラダ", "r": "sarada", "k": "サラダ", "g": "", "t": {"en": ["salad"], "ru": ["салат"]}, "pic": "salad"},
+    {"id": "chokoreeto", "w": "チョコレート", "r": "chokorēto", "k": "チョコレート", "g": "", "t": {"en": ["chocolate"], "ru": ["шоколад"]}, "pic": "chocolate"},
+    {"id": "aisukuriimu", "w": "アイスクリーム", "r": "aisukurīmu", "k": "アイスクリーム", "g": "", "t": {"en": ["ice cream"], "ru": ["мороженое"]}, "pic": "icecream"},
+    {"id": "koucha", "w": "紅茶", "r": "kōcha", "k": "こうちゃ", "g": "", "t": {"en": ["black tea", "tea"], "ru": ["чёрный чай", "чай"]}, "pic": "tea"},
+    {"id": "biiru", "w": "ビール", "r": "bīru", "k": "ビール", "g": "", "t": {"en": ["beer"], "ru": ["пиво"]}, "pic": "beer"},
+    {"id": "wain", "w": "ワイン", "r": "wain", "k": "ワイン", "g": "", "t": {"en": ["wine"], "ru": ["вино"]}, "pic": "wine"},
+    {"id": "naifu", "w": "ナイフ", "r": "naifu", "k": "ナイフ", "g": "", "t": {"en": ["knife"], "ru": ["нож"]}, "pic": "knife"},
+    {"id": "okashi", "w": "お菓子", "r": "okashi", "k": "おかし", "g": "", "t": {"en": ["sweets", "snacks"], "ru": ["сладости", "конфеты"]}, "pic": "candy"},
+    {"id": "obentou", "w": "お弁当", "r": "obentō", "k": "おべんとう", "g": "", "t": {"en": ["lunch box", "packed lunch"], "ru": ["обед с собой", "ланч-бокс"]}, "pic": "lunch_box"},
+    {"id": "sushi", "w": "寿司", "r": "sushi", "k": "すし", "g": "", "t": {"en": ["sushi"], "ru": ["суши"]}, "pic": "sushi"},
+    {"id": "raamen", "w": "ラーメン", "r": "rāmen", "k": "ラーメン", "g": "", "t": {"en": ["ramen", "noodle soup"], "ru": ["рамен", "лапша"]}, "pic": "ramen"},
+    {"id": "tenpura", "w": "天ぷら", "r": "tenpura", "k": "てんぷら", "g": "", "t": {"en": ["tempura"], "ru": ["тэмпура"]}, "pic": "tempura"},
+    {"id": "nomimono", "w": "飲み物", "r": "nomimono", "k": "のみもの", "g": "", "t": {"en": ["drink", "beverage"], "ru": ["напиток"]}, "pic": "drinks"},
+    {"id": "tabemono", "w": "食べ物", "r": "tabemono", "k": "たべもの", "g": "", "t": {"en": ["food"], "ru": ["еда"]}, "pic": "food"},
+    {"id": "menyuu", "w": "メニュー", "r": "menyū", "k": "メニュー", "g": "", "t": {"en": ["menu"], "ru": ["меню"]}, "pic": ""},
+    {"id": "onaka_ga_suku", "w": "お腹がすく", "r": "onaka ga suku", "k": "おなかがすく", "g": "", "t": {"en": ["to get hungry"], "ru": ["проголодаться"]}, "pic": ""},
+    {"id": "pasuta", "w": "パスタ", "r": "pasuta", "k": "パスタ", "g": "", "t": {"en": ["pasta"], "ru": ["паста", "макароны"]}, "pic": "pasta"},
+    {"id": "piza", "w": "ピザ", "r": "piza", "k": "ピザ", "g": "", "t": {"en": ["pizza"], "ru": ["пицца"]}, "pic": "pizza"},
+    {"id": "hanbaagaa", "w": "ハンバーガー", "r": "hanbāgā", "k": "ハンバーガー", "g": "", "t": {"en": ["hamburger", "burger"], "ru": ["гамбургер", "бургер"]}, "pic": "hamburger"},
+    {"id": "udon", "w": "うどん", "r": "udon", "k": "うどん", "g": "", "t": {"en": ["udon noodles"], "ru": ["удон", "пшеничная лапша"]}, "pic": "noodles"},
+    {"id": "onigiri", "w": "おにぎり", "r": "onigiri", "k": "おにぎり", "g": "", "t": {"en": ["rice ball"], "ru": ["онигири", "рисовый колобок"]}, "pic": "rice_ball"},
+    {"id": "misoshiru", "w": "味噌汁", "r": "misoshiru", "k": "みそしる", "g": "", "t": {"en": ["miso soup"], "ru": ["мисо-суп"]}, "pic": "miso_soup"},
+    {"id": "nattou", "w": "納豆", "r": "nattō", "k": "なっとう", "g": "", "t": {"en": ["natto", "fermented soybeans"], "ru": ["натто", "ферментированные соевые бобы"]}, "pic": ""},
+    {"id": "sashimi", "w": "刺身", "r": "sashimi", "k": "さしみ", "g": "", "t": {"en": ["sashimi", "raw fish"], "ru": ["сашими", "сырая рыба"]}, "pic": "sushi"},
+    {"id": "yakitori", "w": "焼き鳥", "r": "yakitori", "k": "やきとり", "g": "", "t": {"en": ["grilled chicken skewers", "yakitori"], "ru": ["якитори", "куриные шашлычки"]}, "pic": "skewers"},
+    {"id": "sake", "w": "酒", "r": "sake", "k": "さけ", "g": "", "t": {"en": ["alcohol", "sake"], "ru": ["алкоголь", "сакэ"]}, "pic": "alcohol"},
+    {"id": "mazui", "w": "まずい", "r": "mazui", "k": "まずい", "g": "", "t": {"en": ["tastes bad"], "ru": ["невкусный"]}, "pic": ""},
+    {"id": "atatakai_food", "w": "温かい", "r": "atatakai", "k": "あたたかい", "g": "", "t": {"en": ["warm (food, drinks)"], "ru": ["тёплый", "горячий"]}, "pic": "warm_mug"},
+    {"id": "yuugohan", "w": "夕ご飯", "r": "yūgohan", "k": "ゆうごはん", "g": "", "t": {"en": ["dinner", "evening meal"], "ru": ["ужин"]}, "pic": ""},
+    {"id": "dezaato", "w": "デザート", "r": "dezāto", "k": "デザート", "g": "", "t": {"en": ["dessert"], "ru": ["десерт"]}, "pic": "cake"},
+    {"id": "kukkii", "w": "クッキー", "r": "kukkī", "k": "クッキー", "g": "", "t": {"en": ["cookie", "biscuit"], "ru": ["печенье"]}, "pic": "biscuit"},
+    {"id": "koora", "w": "コーラ", "r": "kōra", "k": "コーラ", "g": "", "t": {"en": ["cola"], "ru": ["кола"]}, "pic": "juice"},
+    {"id": "kappu", "w": "カップ", "r": "kappu", "k": "カップ", "g": "", "t": {"en": ["cup", "mug"], "ru": ["чашка", "кружка"]}, "pic": "cup"},
+    {"id": "gurasu", "w": "グラス", "r": "gurasu", "k": "グラス", "g": "", "t": {"en": ["glass"], "ru": ["бокал", "стакан"]}, "pic": "glass"},
+    {"id": "okawari", "w": "お代わり", "r": "okawari", "k": "おかわり", "g": "", "t": {"en": ["second helping", "refill"], "ru": ["добавка", "ещё порция"]}, "pic": ""},
+    {"id": "chuumon", "w": "注文", "r": "chūmon", "k": "ちゅうもん", "g": "", "t": {"en": ["order"], "ru": ["заказ"]}, "pic": ""},
+    {"id": "ippai", "w": "一杯", "r": "ippai", "k": "いっぱい", "g": "", "t": {"en": ["a cup", "a glass", "a bowl"], "ru": ["одна чашка", "один стакан"]}, "pic": "cup"},
+    {"id": "shokudou", "w": "食堂", "r": "shokudō", "k": "しょくどう", "g": "", "t": {"en": ["canteen", "cafeteria"], "ru": ["столовая"]}, "pic": "canteen"},
+    {"id": "onaka_ga_ippai", "w": "お腹がいっぱい", "r": "onaka ga ippai", "k": "おなかがいっぱい", "g": "", "t": {"en": ["full (after eating)"], "ru": ["наелся", "сыт"]}, "pic": "full_glass"},
+    {"id": "nodo_ga_kawaku", "w": "のどが渇く", "r": "nodo ga kawaku", "k": "のどがかわく", "g": "", "t": {"en": ["to be thirsty"], "ru": ["хотеть пить", "испытывать жажду"]}, "pic": "thirsty"},
+    {"id": "shokuji", "w": "食事", "r": "shokuji", "k": "しょくじ", "g": "", "t": {"en": ["meal"], "ru": ["еда", "приём пищи"]}, "pic": "food"},
+    {"id": "yooguruto", "w": "ヨーグルト", "r": "yōguruto", "k": "ヨーグルト", "g": "", "t": {"en": ["yogurt"], "ru": ["йогурт"]}, "pic": "yogurt"},
+    {"id": "jamu", "w": "ジャム", "r": "jamu", "k": "ジャム", "g": "", "t": {"en": ["jam"], "ru": ["варенье", "джем"]}, "pic": "jam"},
+    {"id": "hamu", "w": "ハム", "r": "hamu", "k": "ハム", "g": "", "t": {"en": ["ham"], "ru": ["ветчина"]}, "pic": "ham"},
+    {"id": "irasshaimase", "w": "いらっしゃいませ", "r": "irasshaimase", "k": "いらっしゃいませ", "g": "", "t": {"en": ["welcome (said by shop staff)", "welcome"], "ru": ["добро пожаловать (говорят продавцы)", "здравствуйте"]}, "pic": ""},
+    {"id": "ryouri", "w": "料理", "r": "ryōri", "k": "りょうり", "g": "", "t": {"en": ["cooking", "dish", "cuisine"], "ru": ["готовка, стряпня", "блюдо", "кухня (национальная)"]}, "pic": ""},
+    {"id": "yasai", "w": "野菜", "r": "yasai", "k": "やさい", "g": "", "t": {"en": ["vegetables"], "ru": ["овощи"]}, "pic": ""},
+    {"id": "satou", "w": "砂糖", "r": "satō", "k": "さとう", "g": "", "t": {"en": ["sugar"], "ru": ["сахар"]}, "pic": "sugar"},
+    {"id": "amai", "w": "甘い", "r": "amai", "k": "あまい", "g": "", "t": {"en": ["sweet"], "ru": ["сладкий"]}, "pic": ""},
+    {"id": "tsumetai", "w": "冷たい", "r": "tsumetai", "k": "つめたい", "g": "", "t": {"en": ["cold (to the touch, drinks)"], "ru": ["холодный"]}, "pic": "cold_person"},
+    {"id": "sukoshi", "w": "少し", "r": "sukoshi", "k": "すこし", "g": "", "t": {"en": ["a little", "a bit"], "ru": ["немного", "чуть-чуть"]}, "pic": ""},
+    {"id": "onaka", "w": "お腹", "r": "onaka", "k": "おなか", "g": "", "t": {"en": ["stomach", "tummy"], "ru": ["живот"]}, "pic": "stomach"},
+    {"id": "sakana_ryori", "w": "魚料理", "r": "sakana ryōri", "k": "さかなりょうり", "g": "", "t": {"en": ["fish dish"], "ru": ["рыбное блюдо"]}, "pic": ""},
+    {"id": "niku_ryori", "w": "肉料理", "r": "niku ryōri", "k": "にくりょうり", "g": "", "t": {"en": ["meat dish"], "ru": ["мясное блюдо"]}, "pic": ""},
+    {"id": "ohashi", "w": "お箸", "r": "ohashi", "k": "おはし", "g": "", "t": {"en": ["chopsticks (polite)"], "ru": ["палочки (для еды)"]}, "pic": ""},
+    {"id": "tsukurimasu", "w": "作ります", "r": "tsukurimasu", "k": "つくります", "g": "", "t": {"en": ["make", "cook (polite)"], "ru": ["делать", "готовить (вежл.)"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "o_kudasai",
+      "title": {"en": "〜をください – asking for things", "ru": "〜をください – как попросить что-то"},
+      "note": {
+        "en": "To ask for something, say the thing + を + ください (“please give me”): パンをください。 を marks the object of the sentence; it is written を but read “o”. お願いします sounds a little softer: 水をお願いします。 To name two things, join them with と – “and”: パンと牛乳をください。 と joins nouns only.",
+        "ru": "Чтобы попросить что-то, говорят: предмет + を + ください («дайте, пожалуйста»): パンをください。 Частица を отмечает прямое дополнение; пишется を, а читается «о». Чуть мягче звучит お願いします: 水をお願いします。 Если предметов два, их соединяют частицей と – «и»: パンと牛乳をください。 と соединяет только существительные."
+      },
+      "table": [["パンをください。", "Pan o kudasai."], ["水をお願いします。", "Mizu o onegaishimasu."], ["パンと牛乳をください。", "Pan to gyūnyū o kudasai."]],
+      "examples": [
+        {"s": "ケーキをください。", "t": {"en": "Cake, please.", "ru": "Торт, пожалуйста."}},
+        {"s": "水をお願いします。", "t": {"en": "Water, please.", "ru": "Воды, пожалуйста."}},
+        {"s": "パンと牛乳をください。", "t": {"en": "Bread and milk, please.", "ru": "Хлеб и молоко, пожалуйста."}}
+      ],
+      "drills": [
+        {"s": "ケーキ___ください。", "a": "を", "opts": ["を", "は", "と"], "t": {"en": "Cake, please.", "ru": "Торт, пожалуйста."}, "why": {"en": "The thing you ask for takes を.", "ru": "То, что просят, отмечается を."}},
+        {"s": "水を___。", "a": "お願いします", "opts": ["お願いします", "です", "と"], "t": {"en": "Water, please.", "ru": "Воды, пожалуйста."}, "why": {"en": "〜をお願いします = …, please.", "ru": "〜をお願いします – «…, пожалуйста»."}},
+        {"s": "パン___牛乳をください。", "a": "と", "opts": ["と", "を", "の"], "t": {"en": "Bread and milk, please.", "ru": "Хлеб и молоко, пожалуйста."}, "why": {"en": "と = and, between two nouns.", "ru": "と – «и» между двумя существительными."}},
+        {"s": "お茶___ください。", "a": "を", "opts": ["を", "と", "か"], "t": {"en": "Tea, please.", "ru": "Чай, пожалуйста."}, "why": {"en": "Thing + を + ください.", "ru": "Предмет + を + ください."}},
+        {"s": "卵とパン___ください。", "a": "を", "opts": ["を", "と", "は"], "t": {"en": "Eggs and bread, please.", "ru": "Яйца и хлеб, пожалуйста."}, "why": {"en": "を comes once, after the whole list.", "ru": "を ставится один раз – после всего перечня."}},
+        {"s": "すみません、コーヒーを___。", "a": "ください", "opts": ["ください", "です", "か"], "t": {"en": "Excuse me, a coffee, please.", "ru": "Извините, кофе, пожалуйста."}, "why": {"en": "ください = please give me.", "ru": "ください – «дайте, пожалуйста»."}}
+      ]
+    },
+    {
+      "id": "masu_verbs",
+      "title": {"en": "Verbs: 〜ます and 〜ません", "ru": "Глаголы: 〜ます и 〜ません"},
+      "note": {
+        "en": "Polite verbs end in ます: 食べます – “eat”, 飲みます – “drink”. The same form is used for habits and for the future: “I eat” and “I'll eat”. For “don't”, change ます to ません. For a question, add か: 飲みますか。 The verb always comes at the very end: 私はパンを食べます。",
+        "ru": "Вежливые глаголы оканчиваются на ます: 食べます – «ем», 飲みます – «пью». Эта форма означает и привычное действие, и будущее: «ем» и «буду есть». Отрицание – ません вместо ます. Вопрос – с か на конце: 飲みますか。 Глагол всегда стоит в самом конце: 私はパンを食べます。 – «Я ем хлеб»."
+      },
+      "table": [["食べる", "食べます", "食べません"], ["飲む", "飲みます", "飲みません"]],
+      "examples": [
+        {"s": "私はパンを食べます。", "t": {"en": "I eat bread.", "ru": "Я ем хлеб."}},
+        {"s": "母はお茶を飲みます。", "t": {"en": "My mother drinks tea.", "ru": "Мама пьёт чай."}},
+        {"s": "父はコーヒーを飲みません。", "t": {"en": "My father doesn't drink coffee.", "ru": "Папа не пьёт кофе."}}
+      ],
+      "drills": [
+        {"s": "私はパンを食べ___。", "a": "ます", "opts": ["ます", "ません", "です"], "t": {"en": "I eat bread.", "ru": "Я ем хлеб."}, "why": {"en": "“Eat” – 食べます.", "ru": "«Ем» – 食べます."}},
+        {"s": "父はコーヒーを飲み___。", "a": "ません", "opts": ["ません", "ます", "です"], "t": {"en": "My father doesn't drink coffee.", "ru": "Папа не пьёт кофе."}, "why": {"en": "“Doesn't” – ません.", "ru": "Отрицание – ません."}},
+        {"s": "牛乳を飲みます___。", "a": "か", "opts": ["か", "を", "は"], "t": {"en": "Do you drink milk?", "ru": "Вы пьёте молоко?"}, "why": {"en": "か at the end makes a question.", "ru": "か в конце делает вопрос."}},
+        {"s": "母はお茶を___。", "a": "飲みます", "opts": ["飲みます", "食べます", "ください"], "t": {"en": "My mother drinks tea.", "ru": "Мама пьёт чай."}, "why": {"en": "Tea is drunk: 飲みます.", "ru": "Чай пьют: 飲みます."}},
+        {"s": "妹はケーキを___。", "a": "食べます", "opts": ["食べます", "飲みます", "です"], "t": {"en": "My younger sister eats cake.", "ru": "Младшая сестра ест торт."}, "why": {"en": "Cake is eaten: 食べます.", "ru": "Торт едят: 食べます."}},
+        {"s": "私は水___飲みます。", "a": "を", "opts": ["を", "は", "と"], "t": {"en": "I drink water.", "ru": "Я пью воду."}, "why": {"en": "What you drink takes を.", "ru": "То, что пьют, отмечается を."}}
+      ]
+    }
+  ],
+  "sentences": [
+    {"s": "パンをください。", "tok": ["パン", "を", "ください。"], "r": "Pan o kudasai.", "alt": [], "t": {"en": ["Bread, please.", "Some bread, please."], "ru": ["Хлеб, пожалуйста.", "Дайте, пожалуйста, хлеб."]}},
+    {"s": "このケーキをください。", "tok": ["この", "ケーキ", "を", "ください。"], "r": "Kono kēki o kudasai.", "alt": [], "t": {"en": ["This cake, please.", "I'll have this cake, please."], "ru": ["Вот это пирожное, пожалуйста.", "Дайте, пожалуйста, этот торт."]}},
+    {"s": "水をお願いします。", "tok": ["水", "を", "お願いします。"], "r": "Mizu o onegaishimasu.", "alt": [], "t": {"en": ["Water, please.", "Some water, please."], "ru": ["Воды, пожалуйста."]}},
+    {"s": "私はパンを食べます。", "tok": ["私", "は", "パン", "を", "食べます。"], "r": "Watashi wa pan o tabemasu.", "alt": [], "t": {"en": ["I eat bread.", "I'll have bread."], "ru": ["Я ем хлеб.", "Я буду хлеб."]}},
+    {"s": "母はお茶を飲みます。", "tok": ["母", "は", "お茶", "を", "飲みます。"], "r": "Haha wa ocha o nomimasu.", "alt": [], "t": {"en": ["My mother drinks tea.", "My mum drinks tea."], "ru": ["Мама пьёт чай."]}},
+    {"s": "父はコーヒーを飲みません。", "tok": ["父", "は", "コーヒー", "を", "飲みません。"], "r": "Chichi wa kōhī o nomimasen.", "alt": [], "t": {"en": ["My father doesn't drink coffee.", "My dad doesn't drink coffee."], "ru": ["Папа не пьёт кофе."]}},
+    {"s": "牛乳を飲みますか。", "tok": ["牛乳", "を", "飲みます", "か。"], "r": "Gyūnyū o nomimasu ka.", "alt": [], "t": {"en": ["Do you drink milk?", "Will you have some milk?"], "ru": ["Вы пьёте молоко?", "Будете молоко?"]}},
+    {"s": "はい、毎日飲みます。", "tok": ["はい、", "毎日", "飲みます。"], "r": "Hai, mainichi nomimasu.", "alt": [], "t": {"en": ["Yes, I drink it every day."], "ru": ["Да, пью каждый день."]}},
+    {"s": "このケーキはおいしいです。", "tok": ["この", "ケーキ", "は", "おいしい", "です。"], "r": "Kono kēki wa oishii desu.", "alt": [], "t": {"en": ["This cake is delicious.", "This cake is tasty."], "ru": ["Этот торт очень вкусный.", "Это пирожное вкусное."]}},
+    {"s": "朝ご飯はパンと卵です。", "tok": ["朝ご飯", "は", "パン", "と", "卵", "です。"], "r": "Asagohan wa pan to tamago desu.", "alt": [], "t": {"en": ["Breakfast is bread and eggs.", "For breakfast there's bread and eggs."], "ru": ["На завтрак хлеб и яйца."]}},
+    {"s": "卵を食べますか。", "tok": ["卵", "を", "食べます", "か。"], "r": "Tamago o tabemasu ka.", "alt": [], "t": {"en": ["Do you eat eggs?", "Will you have an egg?"], "ru": ["Вы едите яйца?", "Будете яйцо?"]}},
+    {"s": "いいえ、食べません。", "tok": ["いいえ、", "食べません。"], "r": "Iie, tabemasen.", "alt": [], "t": {"en": ["No, I don't.", "No, I don't eat them."], "ru": ["Нет, не ем.", "Нет, не буду."]}},
+    {"s": "りんごジュースをください。", "tok": ["りんご", "ジュース", "を", "ください。"], "r": "Ringo jūsu o kudasai.", "alt": [], "t": {"en": ["Apple juice, please.", "An apple juice, please."], "ru": ["Яблочный сок, пожалуйста."]}},
+    {"s": "サンドイッチと水をください。", "tok": ["サンドイッチ", "と", "水", "を", "ください。"], "r": "Sandoicchi to mizu o kudasai.", "alt": [], "t": {"en": ["A sandwich and water, please.", "A sandwich and some water, please."], "ru": ["Сэндвич и воду, пожалуйста."]}},
+    {"s": "チーズのサンドイッチをお願いします。", "tok": ["チーズ", "の", "サンドイッチ", "を", "お願いします。"], "r": "Chīzu no sandoicchi o onegaishimasu.", "alt": [], "t": {"en": ["A cheese sandwich, please."], "ru": ["Сэндвич с сыром, пожалуйста.", "Бутерброд с сыром, пожалуйста."]}},
+    {"s": "毎日コーヒーを飲みます。", "tok": ["毎日", "コーヒー", "を", "飲みます。"], "r": "Mainichi kōhī o nomimasu.", "alt": [], "t": {"en": ["I drink coffee every day."], "ru": ["Я каждый день пью кофе."]}},
+    {"s": "妹はケーキを食べます。", "tok": ["妹", "は", "ケーキ", "を", "食べます。"], "r": "Imōto wa kēki o tabemasu.", "alt": [], "t": {"en": ["My younger sister eats cake.", "My little sister is having cake."], "ru": ["Младшая сестра ест торт.", "Сестрёнка будет пирожное."]}},
+    {"s": "何を飲みますか。", "tok": ["何", "を", "飲みます", "か。"], "r": "Nani o nomimasu ka.", "alt": [], "t": {"en": ["What will you drink?", "What would you like to drink?"], "ru": ["Что будете пить?", "Что вы пьёте?"]}},
+    {"s": "魚を食べます。", "tok": ["魚", "を", "食べます。"], "r": "Sakana o tabemasu.", "alt": [], "t": {"en": ["I eat fish."], "ru": ["Я ем рыбу."]}},
+    {"s": "肉は食べません。", "tok": ["肉", "は", "食べません。"], "r": "Niku wa tabemasen.", "alt": [], "t": {"en": ["I don't eat meat."], "ru": ["Мясо я не ем."]}},
+    {"s": "紅茶をください。", "tok": ["紅茶", "を", "ください。"], "r": "Kōcha o kudasai.", "alt": [], "t": {"en": ["Tea, please.", "Black tea, please."], "ru": ["Чай, пожалуйста.", "Чёрный чай, пожалуйста."]}},
+    {"s": "このケーキは甘いです。", "tok": ["この", "ケーキ", "は", "甘い", "です。"], "r": "Kono kēki wa amai desu.", "alt": [], "t": {"en": ["This cake is sweet."], "ru": ["Этот торт сладкий."]}},
+    {"s": "冷たい水をください。", "tok": ["冷たい", "水", "を", "ください。"], "r": "Tsumetai mizu o kudasai.", "alt": [], "t": {"en": ["Cold water, please."], "ru": ["Холодной воды, пожалуйста."]}},
+    {"s": "毎日野菜を食べます。", "tok": ["毎日", "野菜", "を", "食べます。"], "r": "Mainichi yasai o tabemasu.", "alt": [], "t": {"en": ["I eat vegetables every day."], "ru": ["Я каждый день ем овощи."]}},
+    {"s": "箸をお願いします。", "tok": ["箸", "を", "お願いします。"], "r": "Hashi o onegaishimasu.", "alt": [], "t": {"en": ["Chopsticks, please."], "ru": ["Палочки, пожалуйста."]}},
+    {"s": "砂糖を少しください。", "tok": ["砂糖", "を", "少し", "ください。"], "r": "Satō o sukoshi kudasai.", "alt": [], "t": {"en": ["A little sugar, please."], "ru": ["Немного сахара, пожалуйста."]}},
+    {"s": "お腹がすきました。", "tok": ["お腹", "が", "すきました。"], "r": "Onaka ga sukimashita.", "alt": [], "t": {"en": ["I'm hungry."], "ru": ["Я проголодался.", "Я проголодалась.", "Есть хочется."]}},
+    {"s": "メニューをお願いします。", "tok": ["メニュー", "を", "お願いします。"], "r": "Menyū o onegaishimasu.", "alt": [], "t": {"en": ["The menu, please."], "ru": ["Меню, пожалуйста."]}},
+    {"s": "このラーメンはおいしいです。", "tok": ["この", "ラーメン", "は", "おいしい", "です。"], "r": "Kono rāmen wa oishii desu.", "alt": [], "t": {"en": ["This ramen is delicious."], "ru": ["Этот рамен очень вкусный."]}},
+    {"s": "母は料理を作ります。", "tok": ["母", "は", "料理", "を", "作ります。"], "r": "Haha wa ryōri o tsukurimasu.", "alt": [], "t": {"en": ["My mother cooks."], "ru": ["Мама готовит."]}}
+  ],
+  "dialog": {
+    "title": {"en": "At the bakery", "ru": "В пекарне"},
+    "lines": [
+      {"who": "local", "s": "いらっしゃいませ。", "tok": ["いらっしゃいませ。"], "r": "Irasshaimase.", "t": {"en": "Welcome!", "ru": "Добро пожаловать!"}},
+      {"who": "pet", "s": "すみません、このパンはおいしいですか。", "tok": ["すみません、", "この", "パン", "は", "おいしい", "です", "か。"], "r": "Sumimasen, kono pan wa oishii desu ka.", "t": {"en": "Excuse me, is this bread good?", "ru": "Извините, этот хлеб вкусный?"}},
+      {"who": "local", "s": "はい、おいしいです。", "tok": ["はい、", "おいしい", "です。"], "r": "Hai, oishii desu.", "t": {"en": "Yes, it's delicious.", "ru": "Да, очень вкусный."}},
+      {"who": "pet", "s": "このパンとチーズのサンドイッチをください。", "tok": ["この", "パン", "と", "チーズ", "の", "サンドイッチ", "を", "ください。"], "r": "Kono pan to chīzu no sandoicchi o kudasai.", "t": {"en": "This bread and a cheese sandwich, please.", "ru": "Этот хлеб и сэндвич с сыром, пожалуйста."}},
+      {"who": "local", "s": "何を飲みますか。", "tok": ["何", "を", "飲みます", "か。"], "r": "Nani o nomimasu ka.", "t": {"en": "What would you like to drink?", "ru": "Что будете пить?"}},
+      {"who": "pet", "s": "牛乳をお願いします。", "tok": ["牛乳", "を", "お願いします。"], "r": "Gyūnyū o onegaishimasu.", "t": {"en": "Milk, please.", "ru": "Молоко, пожалуйста."}},
+      {"who": "local", "s": "はい、どうぞ。", "tok": ["はい、", "どうぞ。"], "r": "Hai, dōzo.", "t": {"en": "Here you are.", "ru": "Вот, пожалуйста."}},
+      {"who": "pet", "s": "ありがとうございます。", "tok": ["ありがとう", "ございます。"], "r": "Arigatō gozaimasu.", "t": {"en": "Thank you.", "ru": "Спасибо."}}
+    ],
+    "questions": [
+      {"q": {"en": "What does the pet drink?", "ru": "Что будет пить питомец?"}, "opts": {"en": ["milk", "coffee", "juice"], "ru": ["молоко", "кофе", "сок"]}, "a": 0},
+      {"q": {"en": "What kind of sandwich does the pet order?", "ru": "Какой сэндвич заказывает питомец?"}, "opts": {"en": ["egg", "cheese", "apple"], "ru": ["с яйцом", "с сыром", "с яблоком"]}, "a": 1}
+    ]
+  },
+  "reading": {
+    "title": {"en": "A sweet breakfast", "ru": "Сладкий завтрак"},
+    "lines": [
+      {"who": "text", "s": "私は毎日、朝ご飯にパンを食べます。", "tok": ["私", "は", "毎日、", "朝ご飯", "に", "パン", "を", "食べます。"], "r": "Watashi wa mainichi, asagohan ni pan o tabemasu.", "t": {"en": "Every day I have bread for breakfast.", "ru": "Каждый день я ем на завтрак хлеб."}},
+      {"who": "text", "s": "卵とチーズも食べます。", "tok": ["卵", "と", "チーズ", "も", "食べます。"], "r": "Tamago to chīzu mo tabemasu.", "t": {"en": "I also eat eggs and cheese.", "ru": "Ещё ем яйца и сыр."}},
+      {"who": "text", "s": "コーヒーは飲みません。お茶を飲みます。", "tok": ["コーヒー", "は", "飲みません。", "お茶", "を", "飲みます。"], "r": "Kōhī wa nomimasen. Ocha o nomimasu.", "t": {"en": "I don't drink coffee. I drink tea.", "ru": "Кофе я не пью. Пью чай."}},
+      {"who": "text", "s": "「すみません、パンをください。」", "tok": ["「すみません、", "パン", "を", "ください。」"], "r": "\"Sumimasen, pan o kudasai.\"", "t": {"en": "\"Excuse me, bread, please.\"", "ru": "«Извините, мне хлеба, пожалуйста»."}},
+      {"who": "text", "s": "「すみません、パンはありません。ケーキはおいしいですよ。」", "tok": ["「すみません、", "パン", "は", "ありません。", "ケーキ", "は", "おいしい", "です", "よ。」"], "r": "\"Sumimasen, pan wa arimasen. Kēki wa oishii desu yo.\"", "t": {"en": "\"Sorry, there's no bread. But the cake is tasty!\"", "ru": "«Простите, хлеба нет. Зато торт очень вкусный!»"}},
+      {"who": "text", "s": "「じゃあ、ケーキとチョコレートをください。」", "tok": ["「じゃあ、", "ケーキ", "と", "チョコレート", "を", "ください。」"], "r": "\"Jā, kēki to chokorēto o kudasai.\"", "t": {"en": "\"Well then, cake and chocolate, please.\"", "ru": "«Ну тогда торт и шоколад, пожалуйста»."}},
+      {"who": "text", "s": "朝ご飯はケーキです。", "tok": ["朝ご飯", "は", "ケーキ", "です。"], "r": "Asagohan wa kēki desu.", "t": {"en": "Breakfast is cake.", "ru": "На завтрак у меня торт."}},
+      {"who": "text", "s": "甘い朝ご飯です。おいしいです！", "tok": ["甘い", "朝ご飯", "です。", "おいしい", "です！"], "r": "Amai asagohan desu. Oishii desu!", "t": {"en": "A sweet breakfast. Tasty!", "ru": "Сладкий завтрак. И очень вкусный!"}}
+    ],
+    "questions": [
+      {"q": {"en": "What does the narrator drink every day?", "ru": "Что рассказчик пьёт каждый день?"}, "opts": {"en": ["Coffee", "Tea", "Milk"], "ru": ["Кофе", "Чай", "Молоко"]}, "a": 1},
+      {"q": {"en": "Why is breakfast cake today?", "ru": "Почему сегодня на завтрак торт?"}, "opts": {"en": ["There's no bread", "It's a birthday", "The narrator doesn't like bread"], "ru": ["Хлеба нет", "Сегодня день рождения", "Рассказчик не любит хлеб"]}, "a": 0}
+    ]
+  },
+  "sections": [
+    {"key": "u3s1", "words": ["pan", "sandoicchi", "hanbaagaa", "piza", "pasuta", "keeki", "kukkii", "okashi", "chokoreeto", "aisukuriimu", "dezaato", "amai", "sakana_ryori", "niku_ryori", "ohashi", "tsukurimasu"], "grammar": []},
+    {"key": "u3s2", "words": ["asagohan", "tamago", "chiizu", "hamu", "jamu", "yooguruto", "ringo", "nomu", "nomimono", "mizu", "ocha", "koucha", "gyuunyuu", "juusu", "koora", "satou", "mainichi"], "grammar": ["masu_verbs"]},
+    {"key": "u3s3", "words": ["taberu", "tabemono", "shokuji", "yuugohan", "ryouri", "oishii", "mazui", "atatakai_food", "tsumetai", "onaka", "onaka_ga_suku", "onaka_ga_ippai", "nodo_ga_kawaku", "kappu", "gurasu", "naifu", "okawari", "obentou"], "grammar": []},
+    {"key": "u3s4", "words": ["irasshaimase", "menyuu", "kudasai", "chuumon", "ippai", "sukoshi", "shokudou", "sushi", "sashimi", "raamen", "udon", "tenpura", "onigiri", "misoshiru", "nattou", "yakitori", "sarada", "yasai", "biiru", "wain", "sake"], "grammar": ["o_kudasai"]}
+  ]
+}

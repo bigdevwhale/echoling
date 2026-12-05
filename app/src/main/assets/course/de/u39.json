@@ -1,0 +1,990 @@
+{
+  "id": "u39",
+  "level": "B2",
+  "place": "station",
+  "title": {
+    "en": "Global issues: climate, migration",
+    "ru": "Мировые проблемы: климат, миграция"
+  },
+  "words": [
+    {"id": "die_duerre", "w": "die Dürre", "r": "", "k": "", "g": "f", "t": {"en": ["drought"], "ru": ["засуха"]}, "pic": ""},
+    {"id": "der_meeresspiegel", "w": "der Meeresspiegel", "r": "", "k": "", "g": "m", "t": {"en": ["sea level"], "ru": ["уровень моря"]}, "pic": ""},
+    {"id": "der_co2_ausstoss", "w": "der CO₂-Ausstoß", "r": "", "k": "", "g": "m", "t": {"en": ["CO₂ emissions"], "ru": ["выбросы CO₂"]}, "pic": ""},
+    {"id": "die_migration", "w": "die Migration", "r": "", "k": "", "g": "f", "t": {"en": ["migration"], "ru": ["миграция"]}, "pic": ""},
+    {"id": "der_fluechtling", "w": "der Flüchtling", "r": "", "k": "", "g": "m", "t": {"en": ["refugee"], "ru": ["беженец"]}, "pic": ""},
+    {"id": "das_asyl", "w": "das Asyl", "r": "", "k": "", "g": "n", "t": {"en": ["asylum"], "ru": ["убежище"]}, "pic": ""},
+    {"id": "die_integration", "w": "die Integration", "r": "", "k": "", "g": "f", "t": {"en": ["integration"], "ru": ["интеграция"]}, "pic": ""},
+    {"id": "einwandern", "w": "einwandern", "r": "", "k": "", "g": "", "t": {"en": ["to immigrate"], "ru": ["иммигрировать", "переселяться"]}, "pic": "", "f": ["eingewandert"]},
+    {"id": "die_ungleichheit", "w": "die Ungleichheit", "r": "", "k": "", "g": "f", "t": {"en": ["inequality"], "ru": ["неравенство"]}, "pic": ""},
+    {"id": "der_hunger", "w": "der Hunger", "r": "", "k": "", "g": "m", "t": {"en": ["hunger", "famine"], "ru": ["голод"]}, "pic": ""},
+    {"id": "die_katastrophe", "w": "die Katastrophe", "r": "", "k": "", "g": "f", "t": {"en": ["disaster", "catastrophe"], "ru": ["катастрофа", "бедствие"]}, "pic": ""},
+    {"id": "weltweit", "w": "weltweit", "r": "", "k": "", "g": "", "t": {"en": ["worldwide", "global"], "ru": ["во всём мире", "мировой"]}, "pic": ""},
+    {"id": "nachhaltig", "w": "nachhaltig", "r": "", "k": "", "g": "", "t": {"en": ["sustainable", "lasting"], "ru": ["устойчивый", "экологичный"]}, "pic": ""},
+    {"id": "verursachen", "w": "verursachen", "r": "", "k": "", "g": "", "t": {"en": ["to cause"], "ru": ["вызывать", "быть причиной"]}, "pic": ""},
+    {"id": "an_einem_strang_ziehen", "w": "an einem Strang ziehen", "r": "", "k": "", "g": "", "t": {"en": ["to pull together", "to work towards the same goal"], "ru": ["действовать сообща", "тянуть в одну сторону"]}, "pic": ""},
+    {"id": "die_emission", "w": "die Emission", "r": "", "k": "", "g": "f", "t": {"en": ["emission"], "ru": ["выброс", "эмиссия"]}, "pic": ""},
+    {"id": "der_brennstoff", "w": "der Brennstoff", "r": "", "k": "", "g": "m", "t": {"en": ["fuel"], "ru": ["топливо"]}, "pic": "petrol_station"},
+    {"id": "die_kohle", "w": "die Kohle", "r": "", "k": "", "g": "f", "t": {"en": ["coal"], "ru": ["уголь"]}, "pic": "coal"},
+    {"id": "das_erdoel", "w": "das Erdöl", "r": "", "k": "", "g": "n", "t": {"en": ["crude oil", "petroleum"], "ru": ["нефть"]}, "pic": ""},
+    {"id": "das_erdgas", "w": "das Erdgas", "r": "", "k": "", "g": "n", "t": {"en": ["natural gas"], "ru": ["природный газ"]}, "pic": ""},
+    {"id": "die_windkraft", "w": "die Windkraft", "r": "", "k": "", "g": "f", "t": {"en": ["wind power"], "ru": ["энергия ветра"]}, "pic": "wind_turbine"},
+    {"id": "die_abholzung", "w": "die Abholzung", "r": "", "k": "", "g": "f", "t": {"en": ["deforestation"], "ru": ["вырубка лесов"]}, "pic": ""},
+    {"id": "das_artensterben", "w": "das Artensterben", "r": "", "k": "", "g": "n", "t": {"en": ["extinction of species"], "ru": ["вымирание видов"]}, "pic": ""},
+    {"id": "die_artenvielfalt", "w": "die Artenvielfalt", "r": "", "k": "", "g": "f", "t": {"en": ["biodiversity"], "ru": ["биоразнообразие"]}, "pic": ""},
+    {"id": "das_oekosystem", "w": "das Ökosystem", "r": "", "k": "", "g": "n", "t": {"en": ["ecosystem"], "ru": ["экосистема"]}, "pic": ""},
+    {"id": "die_verschwendung", "w": "die Verschwendung", "r": "", "k": "", "g": "f", "t": {"en": ["waste", "wastefulness"], "ru": ["расточительство", "пустая трата"]}, "pic": ""},
+    {"id": "das_unwetter", "w": "das Unwetter", "r": "", "k": "", "g": "n", "t": {"en": ["severe weather", "storm"], "ru": ["непогода", "буря"]}, "pic": "storm"},
+    {"id": "die_naturkatastrophe", "w": "die Naturkatastrophe", "r": "", "k": "", "g": "f", "t": {"en": ["natural disaster"], "ru": ["стихийное бедствие"]}, "pic": ""},
+    {"id": "die_klimakrise", "w": "die Klimakrise", "r": "", "k": "", "g": "f", "t": {"en": ["climate crisis"], "ru": ["климатический кризис"]}, "pic": ""},
+    {"id": "der_klimaschutz", "w": "der Klimaschutz", "r": "", "k": "", "g": "m", "t": {"en": ["climate protection"], "ru": ["защита климата"]}, "pic": ""},
+    {"id": "das_klimaziel", "w": "das Klimaziel", "r": "", "k": "", "g": "n", "t": {"en": ["climate target"], "ru": ["климатическая цель"]}, "pic": ""},
+    {"id": "das_abkommen", "w": "das Abkommen", "r": "", "k": "", "g": "n", "t": {"en": ["agreement", "accord"], "ru": ["соглашение"]}, "pic": ""},
+    {"id": "der_gipfel", "w": "der Gipfel", "r": "", "k": "", "g": "m", "t": {"en": ["summit"], "ru": ["саммит"]}, "pic": ""},
+    {"id": "die_vereinten_nationen", "w": "die Vereinten Nationen", "r": "", "k": "", "g": "", "t": {"en": ["the United Nations"], "ru": ["Организация Объединённых Наций", "ООН"]}, "pic": ""},
+    {"id": "die_massnahme", "w": "die Maßnahme", "r": "", "k": "", "g": "f", "t": {"en": ["measure"], "ru": ["мера"]}, "pic": ""},
+    {"id": "das_verbot", "w": "das Verbot", "r": "", "k": "", "g": "n", "t": {"en": ["ban", "prohibition"], "ru": ["запрет"]}, "pic": ""},
+    {"id": "der_aktivist", "w": "der Aktivist", "r": "", "k": "", "g": "m", "t": {"en": ["activist"], "ru": ["активист"]}, "pic": ""},
+    {"id": "das_entwicklungsland", "w": "das Entwicklungsland", "r": "", "k": "", "g": "n", "t": {"en": ["developing country"], "ru": ["развивающаяся страна"]}, "pic": "", "f": ["entwicklungsländer"]},
+    {"id": "die_industrienation", "w": "die Industrienation", "r": "", "k": "", "g": "f", "t": {"en": ["industrialised nation", "industrialized nation"], "ru": ["промышленно развитая страна"]}, "pic": ""},
+    {"id": "das_bevoelkerungswachstum", "w": "das Bevölkerungswachstum", "r": "", "k": "", "g": "n", "t": {"en": ["population growth"], "ru": ["рост населения"]}, "pic": ""},
+    {"id": "der_buergerkrieg", "w": "der Bürgerkrieg", "r": "", "k": "", "g": "m", "t": {"en": ["civil war"], "ru": ["гражданская война"]}, "pic": ""},
+    {"id": "die_flucht", "w": "die Flucht", "r": "", "k": "", "g": "f", "t": {"en": ["flight", "escape"], "ru": ["бегство"]}, "pic": ""},
+    {"id": "die_fluchtursache", "w": "die Fluchtursache", "r": "", "k": "", "g": "f", "t": {"en": ["cause of flight", "reason for fleeing"], "ru": ["причина бегства"]}, "pic": ""},
+    {"id": "der_migrant", "w": "der Migrant", "r": "", "k": "", "g": "m", "t": {"en": ["migrant"], "ru": ["мигрант"]}, "pic": ""},
+    {"id": "die_zuwanderung", "w": "die Zuwanderung", "r": "", "k": "", "g": "f", "t": {"en": ["immigration"], "ru": ["иммиграция", "приток мигрантов"]}, "pic": ""},
+    {"id": "die_einwanderung", "w": "die Einwanderung", "r": "", "k": "", "g": "f", "t": {"en": ["immigration"], "ru": ["иммиграция"]}, "pic": ""},
+    {"id": "die_auswanderung", "w": "die Auswanderung", "r": "", "k": "", "g": "f", "t": {"en": ["emigration"], "ru": ["эмиграция"]}, "pic": ""},
+    {"id": "der_asylantrag", "w": "der Asylantrag", "r": "", "k": "", "g": "m", "t": {"en": ["asylum application"], "ru": ["заявление о предоставлении убежища"]}, "pic": ""},
+    {"id": "die_aufenthaltserlaubnis", "w": "die Aufenthaltserlaubnis", "r": "", "k": "", "g": "f", "t": {"en": ["residence permit"], "ru": ["вид на жительство"]}, "pic": ""},
+    {"id": "die_staatsangehoerigkeit", "w": "die Staatsangehörigkeit", "r": "", "k": "", "g": "f", "t": {"en": ["citizenship", "nationality"], "ru": ["гражданство"]}, "pic": ""},
+    {"id": "die_abschiebung", "w": "die Abschiebung", "r": "", "k": "", "g": "f", "t": {"en": ["deportation"], "ru": ["депортация", "высылка"]}, "pic": ""},
+    {"id": "das_aufnahmeland", "w": "das Aufnahmeland", "r": "", "k": "", "g": "n", "t": {"en": ["host country"], "ru": ["принимающая страна"]}, "pic": ""},
+    {"id": "der_rassismus", "w": "der Rassismus", "r": "", "k": "", "g": "m", "t": {"en": ["racism"], "ru": ["расизм"]}, "pic": ""},
+    {"id": "das_menschenrecht", "w": "das Menschenrecht", "r": "", "k": "", "g": "n", "t": {"en": ["human right"], "ru": ["право человека"]}, "pic": ""},
+    {"id": "die_hilfsorganisation", "w": "die Hilfsorganisation", "r": "", "k": "", "g": "f", "t": {"en": ["aid organisation", "aid organization"], "ru": ["благотворительная организация", "гуманитарная организация"]}, "pic": ""},
+    {"id": "die_entwicklungshilfe", "w": "die Entwicklungshilfe", "r": "", "k": "", "g": "f", "t": {"en": ["development aid"], "ru": ["помощь развивающимся странам"]}, "pic": ""},
+    {"id": "gerecht", "w": "gerecht", "r": "", "k": "", "g": "", "t": {"en": ["fair", "just"], "ru": ["справедливый"]}, "pic": ""},
+    {"id": "ungerecht", "w": "ungerecht", "r": "", "k": "", "g": "", "t": {"en": ["unfair", "unjust"], "ru": ["несправедливый"]}, "pic": ""},
+    {"id": "fliehen", "w": "fliehen", "r": "", "k": "", "g": "", "t": {"en": ["to flee"], "ru": ["бежать", "спасаться бегством"]}, "pic": "flee", "f": ["floh"]},
+    {"id": "verringern", "w": "verringern", "r": "", "k": "", "g": "", "t": {"en": ["to reduce"], "ru": ["уменьшать", "сокращать"]}, "pic": ""},
+    {"id": "sich_anpassen_an", "w": "sich anpassen an", "r": "", "k": "", "g": "", "t": {"en": ["to adapt to"], "ru": ["приспосабливаться к"]}, "pic": ""},
+    {"id": "ansteigen", "w": "ansteigen", "r": "", "k": "", "g": "", "t": {"en": ["to rise"], "ru": ["подниматься", "расти"]}, "pic": ""},
+    {"id": "schmelzen", "w": "schmelzen", "r": "", "k": "", "g": "", "t": {"en": ["to melt"], "ru": ["таять"]}, "pic": "to_melt"},
+    {"id": "abschieben", "w": "abschieben", "r": "", "k": "", "g": "", "t": {"en": ["to deport"], "ru": ["депортировать"]}, "pic": ""},
+    {"id": "integrieren", "w": "integrieren", "r": "", "k": "", "g": "", "t": {"en": ["to integrate"], "ru": ["интегрировать"]}, "pic": ""},
+    {"id": "warnen_vor", "w": "warnen vor", "r": "", "k": "", "g": "", "t": {"en": ["to warn about", "to warn against"], "ru": ["предупреждать о"]}, "pic": ""},
+    {"id": "bekaempfen", "w": "bekämpfen", "r": "", "k": "", "g": "", "t": {"en": ["to fight", "to combat"], "ru": ["бороться с"]}, "pic": "fight"},
+    {"id": "verhindern", "w": "verhindern", "r": "", "k": "", "g": "", "t": {"en": ["to prevent"], "ru": ["предотвращать", "не допустить"]}, "pic": ""},
+    {"id": "verheerend", "w": "verheerend", "r": "", "k": "", "g": "", "t": {"en": ["devastating"], "ru": ["разрушительный", "катастрофический"]}, "pic": ""},
+    {"id": "akut", "w": "akut", "r": "", "k": "", "g": "", "t": {"en": ["acute", "urgent"], "ru": ["острый", "насущный"]}, "pic": ""},
+    {"id": "global", "w": "global", "r": "", "k": "", "g": "", "t": {"en": ["global"], "ru": ["глобальный"]}, "pic": ""},
+    {"id": "multikulturell", "w": "multikulturell", "r": "", "k": "", "g": "", "t": {"en": ["multicultural"], "ru": ["многокультурный"]}, "pic": ""},
+    {"id": "unumkehrbar", "w": "unumkehrbar", "r": "", "k": "", "g": "", "t": {"en": ["irreversible"], "ru": ["необратимый"]}, "pic": ""},
+    {"id": "die_augen_verschliessen_vor", "w": "die Augen verschließen vor", "r": "", "k": "", "g": "", "t": {"en": ["to turn a blind eye to"], "ru": ["закрывать глаза на"]}, "pic": ""},
+    {"id": "verantwortung_uebernehmen", "w": "Verantwortung übernehmen", "r": "", "k": "", "g": "", "t": {"en": ["to take responsibility"], "ru": ["брать на себя ответственность"]}, "pic": ""},
+    {"id": "es_ist_fuenf_vor_zwoelf", "w": "Es ist fünf vor zwölf", "r": "", "k": "", "g": "", "t": {"en": ["it's the eleventh hour", "time is running out"], "ru": ["время на исходе", "осталось совсем мало времени"]}, "pic": ""},
+    {"id": "ein_tropfen_auf_den_heissen_stein", "w": "ein Tropfen auf den heißen Stein", "r": "", "k": "", "g": "", "t": {"en": ["a drop in the ocean"], "ru": ["капля в море"]}, "pic": ""},
+    {"id": "die_gletscherschmelze", "w": "die Gletscherschmelze", "r": "", "k": "", "g": "f", "t": {"en": ["melting of glaciers"], "ru": ["таяние ледников"]}, "pic": "glacier"},
+    {"id": "der_anstieg", "w": "der Anstieg", "r": "", "k": "", "g": "m", "t": {"en": ["rise", "increase"], "ru": ["рост", "подъём"]}, "pic": ""},
+    {"id": "die_erneuerung", "w": "die Erneuerung", "r": "", "k": "", "g": "f", "t": {"en": ["renewal"], "ru": ["обновление"]}, "pic": ""},
+    {"id": "der_ausstieg", "w": "der Ausstieg", "r": "", "k": "", "g": "m", "t": {"en": ["phase-out", "exit"], "ru": ["отказ", "выход"]}, "pic": "exit_door"},
+    {"id": "der_kohleausstieg", "w": "der Kohleausstieg", "r": "", "k": "", "g": "m", "t": {"en": ["coal phase-out"], "ru": ["отказ от угля"]}, "pic": ""},
+    {"id": "die_wasserknappheit", "w": "die Wasserknappheit", "r": "", "k": "", "g": "f", "t": {"en": ["water shortage"], "ru": ["нехватка воды"]}, "pic": ""},
+    {"id": "die_ernte", "w": "die Ernte", "r": "", "k": "", "g": "f", "t": {"en": ["harvest"], "ru": ["урожай"]}, "pic": "harvest"},
+    {"id": "der_schlepper", "w": "der Schlepper", "r": "", "k": "", "g": "m", "t": {"en": ["people smuggler"], "ru": ["контрабандист людей", "проводник нелегалов"]}, "pic": ""},
+    {"id": "die_willkommenskultur", "w": "die Willkommenskultur", "r": "", "k": "", "g": "f", "t": {"en": ["culture of welcome"], "ru": ["культура гостеприимства к мигрантам"]}, "pic": ""},
+    {"id": "die_parallelgesellschaft", "w": "die Parallelgesellschaft", "r": "", "k": "", "g": "f", "t": {"en": ["parallel society"], "ru": ["параллельное общество"]}, "pic": ""},
+    {"id": "die_zivilgesellschaft", "w": "die Zivilgesellschaft", "r": "", "k": "", "g": "f", "t": {"en": ["civil society"], "ru": ["гражданское общество"]}, "pic": ""},
+    {"id": "der_permafrost", "w": "der Permafrost", "r": "", "k": "", "g": "m", "t": {"en": ["permafrost"], "ru": ["вечная мерзлота"]}, "pic": ""},
+    {"id": "die_wuestenbildung", "w": "die Wüstenbildung", "r": "", "k": "", "g": "f", "t": {"en": ["desertification"], "ru": ["опустынивание"]}, "pic": ""},
+    {"id": "der_hochwasserschutz", "w": "der Hochwasserschutz", "r": "", "k": "", "g": "m", "t": {"en": ["flood protection"], "ru": ["защита от наводнений"]}, "pic": ""},
+    {"id": "der_deich", "w": "der Deich", "r": "", "k": "", "g": "m", "t": {"en": ["dike", "dyke"], "ru": ["дамба"]}, "pic": ""},
+    {"id": "der_klimafluechtling", "w": "der Klimaflüchtling", "r": "", "k": "", "g": "m", "t": {"en": ["climate refugee"], "ru": ["климатический беженец"]}, "pic": ""},
+    {"id": "der_klimagipfel", "w": "der Klimagipfel", "r": "", "k": "", "g": "m", "t": {"en": ["climate summit"], "ru": ["климатический саммит"]}, "pic": ""},
+    {"id": "der_emissionshandel", "w": "der Emissionshandel", "r": "", "k": "", "g": "m", "t": {"en": ["emissions trading"], "ru": ["торговля квотами на выбросы"]}, "pic": ""},
+    {"id": "die_waermepumpe", "w": "die Wärmepumpe", "r": "", "k": "", "g": "f", "t": {"en": ["heat pump"], "ru": ["тепловой насос"]}, "pic": ""},
+    {"id": "die_kernenergie", "w": "die Kernenergie", "r": "", "k": "", "g": "f", "t": {"en": ["nuclear energy"], "ru": ["атомная энергия"]}, "pic": ""},
+    {"id": "das_atomkraftwerk", "w": "das Atomkraftwerk", "r": "", "k": "", "g": "n", "t": {"en": ["nuclear power plant"], "ru": ["атомная электростанция"]}, "pic": "nuclear_plant"},
+    {"id": "die_ueberfischung", "w": "die Überfischung", "r": "", "k": "", "g": "f", "t": {"en": ["overfishing"], "ru": ["чрезмерный вылов рыбы"]}, "pic": ""},
+    {"id": "die_massentierhaltung", "w": "die Massentierhaltung", "r": "", "k": "", "g": "f", "t": {"en": ["factory farming"], "ru": ["промышленное животноводство"]}, "pic": ""},
+    {"id": "das_pestizid", "w": "das Pestizid", "r": "", "k": "", "g": "n", "t": {"en": ["pesticide"], "ru": ["пестицид"]}, "pic": ""},
+    {"id": "die_lebensgrundlage", "w": "die Lebensgrundlage", "r": "", "k": "", "g": "f", "t": {"en": ["livelihood", "basis of life"], "ru": ["средства к существованию"]}, "pic": ""},
+    {"id": "die_lebensmittelverschwendung", "w": "die Lebensmittelverschwendung", "r": "", "k": "", "g": "f", "t": {"en": ["food waste"], "ru": ["пищевые отходы", "выбрасывание продуктов"]}, "pic": ""},
+    {"id": "das_trinkwasser", "w": "das Trinkwasser", "r": "", "k": "", "g": "n", "t": {"en": ["drinking water"], "ru": ["питьевая вода"]}, "pic": "water"},
+    {"id": "die_ausbeutung", "w": "die Ausbeutung", "r": "", "k": "", "g": "f", "t": {"en": ["exploitation"], "ru": ["эксплуатация"]}, "pic": ""},
+    {"id": "ausbeuten", "w": "ausbeuten", "r": "", "k": "", "g": "", "t": {"en": ["to exploit"], "ru": ["эксплуатировать"]}, "pic": ""},
+    {"id": "die_kinderarbeit", "w": "die Kinderarbeit", "r": "", "k": "", "g": "f", "t": {"en": ["child labour", "child labor"], "ru": ["детский труд"]}, "pic": ""},
+    {"id": "die_lieferkette", "w": "die Lieferkette", "r": "", "k": "", "g": "f", "t": {"en": ["supply chain"], "ru": ["цепочка поставок"]}, "pic": ""},
+    {"id": "der_fachkraeftemangel", "w": "der Fachkräftemangel", "r": "", "k": "", "g": "m", "t": {"en": ["shortage of skilled workers"], "ru": ["нехватка квалифицированных кадров"]}, "pic": ""},
+    {"id": "die_einbuergerung", "w": "die Einbürgerung", "r": "", "k": "", "g": "f", "t": {"en": ["naturalisation", "naturalization"], "ru": ["получение гражданства", "натурализация"]}, "pic": ""},
+    {"id": "die_duldung", "w": "die Duldung", "r": "", "k": "", "g": "f", "t": {"en": ["temporary suspension of deportation", "tolerated stay"], "ru": ["отсрочка депортации"]}, "pic": ""},
+    {"id": "das_fluechtlingslager", "w": "das Flüchtlingslager", "r": "", "k": "", "g": "n", "t": {"en": ["refugee camp"], "ru": ["лагерь беженцев"]}, "pic": ""},
+    {"id": "der_integrationskurs", "w": "der Integrationskurs", "r": "", "k": "", "g": "m", "t": {"en": ["integration course"], "ru": ["интеграционный курс"]}, "pic": ""},
+    {"id": "die_anerkennung", "w": "die Anerkennung", "r": "", "k": "", "g": "f", "t": {"en": ["recognition"], "ru": ["признание"]}, "pic": ""},
+    {"id": "die_fremdenfeindlichkeit", "w": "die Fremdenfeindlichkeit", "r": "", "k": "", "g": "f", "t": {"en": ["xenophobia"], "ru": ["ксенофобия"]}, "pic": ""},
+    {"id": "der_populismus", "w": "der Populismus", "r": "", "k": "", "g": "m", "t": {"en": ["populism"], "ru": ["популизм"]}, "pic": ""},
+    {"id": "die_polarisierung", "w": "die Polarisierung", "r": "", "k": "", "g": "f", "t": {"en": ["polarisation", "polarization"], "ru": ["поляризация", "раскол общества"]}, "pic": ""},
+    {"id": "humanitaer", "w": "humanitär", "r": "", "k": "", "g": "", "t": {"en": ["humanitarian"], "ru": ["гуманитарный"]}, "pic": ""},
+    {"id": "die_krisenregion", "w": "die Krisenregion", "r": "", "k": "", "g": "f", "t": {"en": ["crisis region"], "ru": ["кризисный регион", "горячая точка"]}, "pic": ""},
+    {"id": "der_asylbewerber", "w": "der Asylbewerber", "r": "", "k": "", "g": "m", "t": {"en": ["asylum seeker"], "ru": ["соискатель убежища"]}, "pic": ""},
+    {"id": "das_bleiberecht", "w": "das Bleiberecht", "r": "", "k": "", "g": "n", "t": {"en": ["right to remain"], "ru": ["право на пребывание"]}, "pic": ""},
+    {"id": "gefaehrden", "w": "gefährden", "r": "", "k": "", "g": "", "t": {"en": ["to endanger", "to jeopardise"], "ru": ["ставить под угрозу"]}, "pic": ""},
+    {"id": "eindaemmen", "w": "eindämmen", "r": "", "k": "", "g": "", "t": {"en": ["to curb", "to contain"], "ru": ["сдерживать", "ограничивать"]}, "pic": ""},
+    {"id": "ausstossen", "w": "ausstoßen", "r": "", "k": "", "g": "", "t": {"en": ["to emit"], "ru": ["выбрасывать", "выделять"]}, "pic": ""},
+    {"id": "kompensieren", "w": "kompensieren", "r": "", "k": "", "g": "", "t": {"en": ["to offset", "to compensate"], "ru": ["компенсировать"]}, "pic": ""},
+    {"id": "verzichten_auf", "w": "verzichten auf", "r": "", "k": "", "g": "", "t": {"en": ["to do without", "to give up"], "ru": ["отказываться от"]}, "pic": ""},
+    {"id": "die_ungerechtigkeit", "w": "die Ungerechtigkeit", "r": "", "k": "", "g": "f", "t": {"en": ["injustice"], "ru": ["несправедливость"]}, "pic": ""},
+    {"id": "grenzueberschreitend", "w": "grenzüberschreitend", "r": "", "k": "", "g": "", "t": {"en": ["cross-border"], "ru": ["трансграничный"]}, "pic": ""},
+    {"id": "unausweichlich", "w": "unausweichlich", "r": "", "k": "", "g": "", "t": {"en": ["inevitable", "unavoidable"], "ru": ["неизбежный"]}, "pic": ""},
+    {"id": "der_norden", "w": "der Norden", "r": "", "k": "", "g": "", "t": {"en": ["north"], "ru": ["север"]}, "pic": "", "f": ["norden"]},
+    {"id": "gelingen", "w": "gelingen", "r": "", "k": "", "g": "", "t": {"en": ["succeed, work out"], "ru": ["удаваться"]}, "pic": "", "f": ["gelang", "gelingt"]},
+    {"id": "losen", "w": "lösen", "r": "", "k": "", "g": "", "t": {"en": ["solve"], "ru": ["решать"]}, "pic": "", "f": ["löst"]},
+    {"id": "aufeinander", "w": "aufeinander", "r": "", "k": "", "g": "", "t": {"en": ["towards each other, on each other"], "ru": ["друг к другу, друг на друга"]}, "pic": ""},
+    {"id": "gezielt", "w": "gezielt", "r": "", "k": "", "g": "", "t": {"en": ["targeted, specifically"], "ru": ["целенаправленно"]}, "pic": ""},
+    {"id": "das_gesprach", "w": "das Gespräch", "r": "", "k": "", "g": "", "t": {"en": ["conversation"], "ru": ["разговор, беседа"]}, "pic": "", "f": ["gespräch", "gespräche"]},
+    {"id": "die_million", "w": "die Million", "r": "", "k": "", "g": "", "t": {"en": ["million"], "ru": ["миллион"]}, "pic": "", "f": ["millionen"]},
+    {"id": "spuren", "w": "spüren", "r": "", "k": "", "g": "", "t": {"en": ["feel"], "ru": ["чувствовать, ощущать"]}, "pic": ""},
+    {"id": "der_lastwagen", "w": "der Lastwagen", "r": "", "k": "", "g": "", "t": {"en": ["lorry, truck"], "ru": ["грузовик"]}, "pic": "", "f": ["lastwagen"]},
+    {"id": "kilometerlang", "w": "kilometerlang", "r": "", "k": "", "g": "", "t": {"en": ["kilometres long"], "ru": ["длиной в несколько километров"]}, "pic": ""},
+    {"id": "verschwinden", "w": "verschwinden", "r": "", "k": "", "g": "", "t": {"en": ["disappear"], "ru": ["исчезать"]}, "pic": ""},
+    {"id": "der_gletscher", "w": "der Gletscher", "r": "", "k": "", "g": "", "t": {"en": ["glacier"], "ru": ["ледник"]}, "pic": "", "f": ["gletscher"]},
+    {"id": "der_lebensraum", "w": "der Lebensraum", "r": "", "k": "", "g": "", "t": {"en": ["habitat"], "ru": ["среда обитания"]}, "pic": "", "f": ["lebensraum"]},
+    {"id": "der_staat", "w": "der Staat", "r": "", "k": "", "g": "", "t": {"en": ["state"], "ru": ["государство"]}, "pic": "", "f": ["staaten"]},
+    {"id": "das_getreide", "w": "das Getreide", "r": "", "k": "", "g": "", "t": {"en": ["grain"], "ru": ["зерно"]}, "pic": "", "f": ["getreide"]},
+    {"id": "haufig", "w": "häufig", "r": "", "k": "", "g": "", "t": {"en": ["frequent"], "ru": ["частый"]}, "pic": "", "f": ["häufigsten"]},
+    {"id": "zugehen", "w": "zugehen", "r": "", "k": "", "g": "", "t": {"en": ["approach, go towards"], "ru": ["подходить, идти навстречу"]}, "pic": ""},
+    {"id": "die_arbeitskraft", "w": "die Arbeitskraft", "r": "", "k": "", "g": "", "t": {"en": ["worker", "workforce"], "ru": ["работник", "рабочая сила"]}, "pic": "", "f": ["arbeitskräfte"]},
+    {"id": "das_produkt", "w": "das Produkt", "r": "", "k": "", "g": "", "t": {"en": ["product"], "ru": ["продукт, товар"]}, "pic": "", "f": ["produkt", "produkten"]},
+    {"id": "fossil", "w": "fossil", "r": "", "k": "", "g": "", "t": {"en": ["fossil"], "ru": ["ископаемый"]}, "pic": "", "f": ["fossile"]},
+    {"id": "schadigen", "w": "schädigen", "r": "", "k": "", "g": "", "t": {"en": ["damage"], "ru": ["вредить, наносить ущерб"]}, "pic": ""},
+    {"id": "liefern", "w": "liefern", "r": "", "k": "", "g": "", "t": {"en": ["supply, deliver"], "ru": ["поставлять"]}, "pic": "", "f": ["liefern", "liefert"]},
+    {"id": "polarisiert", "w": "polarisiert", "r": "", "k": "", "g": "", "t": {"en": ["polarized"], "ru": ["поляризованный"]}, "pic": "", "f": ["polarisierten"]},
+    {"id": "hierherkommen", "w": "hierherkommen", "r": "", "k": "", "g": "", "t": {"en": ["come here"], "ru": ["приезжать сюда"]}, "pic": "", "f": ["hierhergekommen"]},
+    {"id": "der_akzent", "w": "der Akzent", "r": "", "k": "", "g": "m", "t": {"en": ["accent"], "ru": ["акцент"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "sodass_folglich",
+      "title": {
+        "en": "Consequences: sodass, so … dass, folglich",
+        "ru": "Следствие: sodass, so … dass, folglich"
+      },
+      "note": {
+        "en": "To say what follows from something, use sodass (= so that, with the result that) with the verb at the end: Es regnete tagelang, sodass der Fluss über die Ufer trat. To stress how strong something is, split it: so + adjective … dass: Es war so heiß, dass die Ernte vertrocknete. In writing, folglich, infolgedessen and deshalb are adverbs: they take position 1 and the verb comes straight after: Folglich steigen die Preise.",
+        "ru": "Чтобы сказать, что из чего-то вытекает, бери sodass («так что, в результате чего») с глаголом в конце: Es regnete tagelang, sodass der Fluss über die Ufer trat. Чтобы подчеркнуть силу признака, разбивай: so + прилагательное … dass: Es war so heiß, dass die Ernte vertrocknete. На письме folglich, infolgedessen и deshalb – наречия: они занимают первое место, и сразу за ними идёт глагол: Folglich steigen die Preise."
+      },
+      "table": [
+        [
+          "sodass",
+          "…, sodass die Ernte ausfiel."
+        ],
+        [
+          "so … dass",
+          "so trocken, dass …"
+        ],
+        [
+          "folglich / infolgedessen",
+          "Folglich steigen die Preise."
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Es hat monatelang nicht geregnet, sodass viele Bauern ihre Ernte verloren.",
+          "t": {
+            "en": "It didn't rain for months, so many farmers lost their harvest.",
+            "ru": "Несколько месяцев не было дождей, и многие фермеры остались без урожая."
+          }
+        },
+        {
+          "s": "Der Sturm war so stark, dass alle Züge ausfielen.",
+          "t": {
+            "en": "The storm was so strong that all trains were cancelled.",
+            "ru": "Буря была такой сильной, что отменили все поезда."
+          }
+        },
+        {
+          "s": "Der Meeresspiegel steigt. Folglich sind viele Küstenstädte bedroht.",
+          "t": {
+            "en": "Sea level is rising. Consequently many coastal cities are threatened.",
+            "ru": "Уровень моря растёт. Следовательно, многим прибрежным городам грозит опасность."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Die Strecke ist überschwemmt, ___ der Zug nicht weiterfahren kann.",
+          "a": "sodass",
+          "opts": [
+            "sodass",
+            "folglich",
+            "deshalb"
+          ],
+          "t": {
+            "en": "The line is flooded, so the train can't continue.",
+            "ru": "Путь затоплен, так что поезд не может ехать дальше."
+          },
+          "why": {
+            "en": "verb at the end → sodass",
+            "ru": "глагол в конце → sodass"
+          }
+        },
+        {
+          "s": "Es war ___ heiß, dass niemand draußen arbeiten konnte.",
+          "a": "so",
+          "opts": [
+            "so",
+            "sodass",
+            "zu"
+          ],
+          "t": {
+            "en": "It was so hot that nobody could work outside.",
+            "ru": "Было так жарко, что никто не мог работать на улице."
+          },
+          "why": {
+            "en": "so + adjective … dass",
+            "ru": "so + прилагательное … dass"
+          }
+        },
+        {
+          "s": "Die Ernte war schlecht. Folglich ___ die Preise.",
+          "a": "stiegen",
+          "opts": [
+            "stiegen",
+            "die Preise stiegen",
+            "gestiegen"
+          ],
+          "t": {
+            "en": "The harvest was bad. Consequently prices rose.",
+            "ru": "Урожай был плохим. Следовательно, цены выросли."
+          },
+          "why": {
+            "en": "Folglich in position 1 → verb next",
+            "ru": "Folglich на первом месте → сразу глагол"
+          }
+        },
+        {
+          "s": "Viele Menschen verlieren ihre Arbeit, sodass sie ihre Heimat verlassen ___.",
+          "a": "müssen",
+          "opts": [
+            "müssen",
+            "musst",
+            "gemusst"
+          ],
+          "t": {
+            "en": "Many people lose their work, so they have to leave their home country.",
+            "ru": "Многие теряют работу, и им приходится покидать родину."
+          },
+          "why": {
+            "en": "sodass: modal at the end",
+            "ru": "sodass: модальный в конце"
+          }
+        },
+        {
+          "s": "Der Zug hatte so viel Verspätung, ___ wir den Anschluss verpasst haben.",
+          "a": "dass",
+          "opts": [
+            "dass",
+            "sodass",
+            "als"
+          ],
+          "t": {
+            "en": "The train was so late that we missed our connection.",
+            "ru": "Поезд так опоздал, что мы пропустили пересадку."
+          },
+          "why": {
+            "en": "so viel … dass",
+            "ru": "so viel … dass"
+          }
+        },
+        {
+          "s": "Die Dürre dauerte Jahre. ___ zogen viele Familien in die Städte.",
+          "a": "Infolgedessen",
+          "opts": [
+            "Infolgedessen",
+            "Sodass",
+            "Dass"
+          ],
+          "t": {
+            "en": "The drought lasted years. As a result many families moved to the cities.",
+            "ru": "Засуха длилась годами. В результате многие семьи перебрались в города."
+          },
+          "why": {
+            "en": "adverb + verb next → Infolgedessen",
+            "ru": "наречие + сразу глагол → Infolgedessen"
+          }
+        },
+        {
+          "s": "Der Fluss trat über die Ufer, sodass das Dorf evakuiert werden ___.",
+          "a": "musste",
+          "opts": [
+            "musste",
+            "muss werden",
+            "hat"
+          ],
+          "t": {
+            "en": "The river burst its banks, so the village had to be evacuated.",
+            "ru": "Река вышла из берегов, и деревню пришлось эвакуировать."
+          },
+          "why": {
+            "en": "passive with modal, past → musste",
+            "ru": "пассив с модальным, прошлое → musste"
+          }
+        }
+      ]
+    },
+    {
+      "id": "waehrend_wohingegen",
+      "title": {
+        "en": "Contrast: während, wohingegen, im Gegensatz zu",
+        "ru": "Противопоставление: während, wohingegen, im Gegensatz zu"
+      },
+      "note": {
+        "en": "To set two facts against each other, use während or wohingegen (= while, whereas) with the verb at the end: Während der Norden reicher wird, bleibt der Süden arm. Careful: während can also mean 'while' in time – the context tells you which. As adverbs, dagegen and hingegen (= on the other hand) can stand in position 1 or after the verb: Im Norden regnet es zu viel, im Süden dagegen zu wenig. im Gegensatz zu + dative = in contrast to.",
+        "ru": "Чтобы противопоставить два факта, бери während или wohingegen («тогда как, в то время как») с глаголом в конце: Während der Norden reicher wird, bleibt der Süden arm. Осторожно: während может значить и «пока» во времени – что именно, видно по смыслу. Наречия dagegen и hingegen («зато, напротив») стоят на первом месте или после глагола: Im Norden regnet es zu viel, im Süden dagegen zu wenig. im Gegensatz zu + дательный – «в отличие от»."
+      },
+      "table": [
+        [
+          "während / wohingegen",
+          "verb at the end"
+        ],
+        [
+          "dagegen / hingegen",
+          "adverb"
+        ],
+        [
+          "im Gegensatz zu",
+          "+ dative"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Während reiche Länder viel CO₂ ausstoßen, leiden arme Länder am meisten unter den Folgen.",
+          "t": {
+            "en": "While rich countries emit a lot of CO₂, poor countries suffer most from the consequences.",
+            "ru": "Богатые страны выбрасывают много CO₂, а больше всего от последствий страдают бедные."
+          }
+        },
+        {
+          "s": "Im Gegensatz zu ihren Eltern will sie nicht auswandern.",
+          "t": {
+            "en": "Unlike her parents, she doesn't want to emigrate.",
+            "ru": "В отличие от родителей, она не хочет уезжать из страны."
+          }
+        },
+        {
+          "s": "Der Süden leidet unter Dürre, im Norden hingegen gibt es Überschwemmungen.",
+          "t": {
+            "en": "The south suffers from drought, whereas in the north there are floods.",
+            "ru": "На юге засуха, а на севере, наоборот, наводнения."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "___ die Städte wachsen, werden die Dörfer immer leerer.",
+          "a": "Während",
+          "opts": [
+            "Während",
+            "Dagegen",
+            "Im Gegensatz"
+          ],
+          "t": {
+            "en": "While the cities grow, the villages are getting emptier.",
+            "ru": "Города растут, а деревни пустеют."
+          },
+          "why": {
+            "en": "contrast + verb at the end → Während",
+            "ru": "противопоставление + глагол в конце → Während"
+          }
+        },
+        {
+          "s": "Ich fahre gern Zug, mein Mann ___ fliegt lieber.",
+          "a": "dagegen",
+          "opts": [
+            "dagegen",
+            "während",
+            "wohingegen"
+          ],
+          "t": {
+            "en": "I like going by train, whereas my husband prefers flying.",
+            "ru": "Я люблю ездить поездом, а муж предпочитает летать."
+          },
+          "why": {
+            "en": "adverb after the subject → dagegen",
+            "ru": "наречие после подлежащего → dagegen"
+          }
+        },
+        {
+          "s": "Im Gegensatz ___ letzten Jahr war der Sommer kühl.",
+          "a": "zum",
+          "opts": [
+            "zum",
+            "zu den",
+            "das"
+          ],
+          "t": {
+            "en": "In contrast to last year, the summer was cool.",
+            "ru": "В отличие от прошлого года, лето было прохладным."
+          },
+          "why": {
+            "en": "im Gegensatz zu + dative → zum Jahr",
+            "ru": "im Gegensatz zu + дательный → zum"
+          }
+        },
+        {
+          "s": "Sie spricht vier Sprachen, ___ ihr Bruder nur Deutsch kann.",
+          "a": "wohingegen",
+          "opts": [
+            "wohingegen",
+            "hingegen",
+            "dagegen"
+          ],
+          "t": {
+            "en": "She speaks four languages, whereas her brother only knows German.",
+            "ru": "Она говорит на четырёх языках, тогда как брат знает только немецкий."
+          },
+          "why": {
+            "en": "verb at the end → wohingegen",
+            "ru": "глагол в конце → wohingegen"
+          }
+        },
+        {
+          "s": "Die Älteren sind skeptisch. Die Jüngeren ___ wollen schnelle Veränderungen.",
+          "a": "hingegen",
+          "opts": [
+            "hingegen",
+            "wohingegen",
+            "während"
+          ],
+          "t": {
+            "en": "Older people are sceptical. Younger people, on the other hand, want quick change.",
+            "ru": "Старшие настроены скептически. Молодёжь же хочет быстрых перемен."
+          },
+          "why": {
+            "en": "verb second → adverb hingegen",
+            "ru": "глагол на втором месте → наречие hingegen"
+          }
+        },
+        {
+          "s": "Während wir auf den Zug ___, haben wir uns unterhalten.",
+          "a": "warteten",
+          "opts": [
+            "warteten",
+            "wartet",
+            "gewartet"
+          ],
+          "t": {
+            "en": "While we were waiting for the train, we chatted.",
+            "ru": "Пока мы ждали поезда, мы болтали."
+          },
+          "why": {
+            "en": "während in time, verb at the end",
+            "ru": "während во времени, глагол в конце"
+          }
+        },
+        {
+          "s": "Der Zug ist teuer. ___ dagegen kostet fast nichts.",
+          "a": "Der Bus",
+          "opts": [
+            "Der Bus",
+            "Während der Bus",
+            "Wohingegen der Bus"
+          ],
+          "t": {
+            "en": "The train is expensive. The bus, on the other hand, costs almost nothing.",
+            "ru": "Поезд дорогой. А вот автобус почти ничего не стоит."
+          },
+          "why": {
+            "en": "subject + dagegen + verb",
+            "ru": "подлежащее + dagegen + глагол"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Der Klimawandel ist längst keine Theorie mehr, man sieht ihn überall.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Climate change has long stopped being a theory, you can see it everywhere."
+        ],
+        "ru": [
+          "Изменение климата давно уже не теория – его видно повсюду."
+        ]
+      }
+    },
+    {
+      "s": "Nach der Überschwemmung mussten Hunderte Familien ihre Häuser verlassen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "After the flood hundreds of families had to leave their homes."
+        ],
+        "ru": [
+          "После наводнения сотням семей пришлось покинуть свои дома."
+        ]
+      }
+    },
+    {
+      "s": "Wegen der Dürre ist der Fluss so niedrig, dass keine Schiffe mehr fahren.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Because of the drought the river is so low that ships can no longer sail."
+        ],
+        "ru": [
+          "Из-за засухи река так обмелела, что суда больше не ходят."
+        ]
+      }
+    },
+    {
+      "s": "Wenn der Meeresspiegel weiter steigt, sind ganze Inseln bedroht.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "If sea level keeps rising, whole islands are threatened."
+        ],
+        "ru": [
+          "Если уровень моря продолжит расти, под угрозой окажутся целые острова."
+        ]
+      }
+    },
+    {
+      "s": "Der Verkehr verursacht etwa ein Fünftel des CO₂-Ausstoßes in Deutschland.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Transport causes about a fifth of CO₂ emissions in Germany."
+        ],
+        "ru": [
+          "На транспорт приходится около пятой части выбросов CO₂ в Германии."
+        ]
+      }
+    },
+    {
+      "s": "Bis 2040 soll der ganze Strom aus erneuerbaren Energien kommen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "By 2040 all electricity is supposed to come from renewable energy."
+        ],
+        "ru": [
+          "К 2040 году всё электричество должно поступать из возобновляемых источников."
+        ]
+      }
+    },
+    {
+      "s": "Mein Großvater ist in den Sechzigern aus Italien eingewandert und hier geblieben.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "My grandfather immigrated from Italy in the sixties and stayed here."
+        ],
+        "ru": [
+          "Мой дед приехал из Италии в шестидесятые и остался здесь."
+        ]
+      }
+    },
+    {
+      "s": "Immer mehr junge Ärzte wandern aus, weil sie im Ausland besser verdienen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "More and more young doctors are emigrating because they earn more abroad."
+        ],
+        "ru": [
+          "Всё больше молодых врачей уезжают, потому что за границей больше платят."
+        ]
+      }
+    },
+    {
+      "s": "Niemand verlässt freiwillig seine Heimat, wenn es dort Frieden und Arbeit gibt.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Nobody leaves their home country voluntarily if there's peace and work there."
+        ],
+        "ru": [
+          "Никто не покидает родину добровольно, если там есть мир и работа."
+        ]
+      }
+    },
+    {
+      "s": "Viele Flüchtlinge warten monatelang auf eine Entscheidung über ihren Asylantrag.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Many refugees wait for months for a decision on their asylum application."
+        ],
+        "ru": [
+          "Многие беженцы месяцами ждут решения по своему прошению об убежище."
+        ]
+      }
+    },
+    {
+      "s": "Integration gelingt am besten, wenn man die Sprache lernt und Arbeit findet.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Integration works best when you learn the language and find work."
+        ],
+        "ru": [
+          "Интеграция удаётся лучше всего, когда учишь язык и находишь работу."
+        ]
+      }
+    },
+    {
+      "s": "Die Ungleichheit zwischen armen und reichen Ländern wird eher größer als kleiner.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The inequality between poor and rich countries is growing rather than shrinking."
+        ],
+        "ru": [
+          "Неравенство между бедными и богатыми странами скорее растёт, чем сокращается."
+        ]
+      }
+    },
+    {
+      "s": "Weltweit leiden noch immer Millionen Menschen an Hunger.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Millions of people worldwide still suffer from hunger."
+        ],
+        "ru": [
+          "Миллионы людей в мире по-прежнему голодают."
+        ]
+      }
+    },
+    {
+      "s": "Solche Katastrophen kann kein Land allein lösen, da müssen alle an einem Strang ziehen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "No country can deal with disasters like these alone, everyone has to pull together."
+        ],
+        "ru": [
+          "С такими бедствиями ни одна страна не справится в одиночку – тут нужно действовать сообща."
+        ]
+      }
+    },
+    {
+      "s": "Die Folgen des Klimawandels spüren wir schon heute, nicht erst in fünfzig Jahren.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "We're feeling the consequences of climate change today, not only in fifty years."
+        ],
+        "ru": [
+          "Последствия изменения климата мы ощущаем уже сегодня, а не через пятьдесят лет."
+        ]
+      }
+    },
+    {
+      "s": "Nachhaltig zu leben heißt nicht, auf alles zu verzichten.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Living sustainably doesn't mean giving up everything."
+        ],
+        "ru": [
+          "Жить экологично – не значит отказываться от всего."
+        ]
+      }
+    },
+    {
+      "s": "An der Grenze standen die Lastwagen kilometerlang im Stau.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "At the border the lorries were stuck in a traffic jam for kilometres."
+        ],
+        "ru": [
+          "На границе грузовики стояли в пробке на много километров."
+        ]
+      }
+    },
+    {"s": "Wenn der Meeresspiegel weiter ansteigt, werden ganze Inseln verschwinden.", "tok": [], "r": "", "alt": [], "t": {"en": ["If the sea level keeps rising, entire islands will disappear."], "ru": ["Если уровень моря продолжит расти, целые острова исчезнут."]}},
+    {"s": "Die Gletscher schmelzen so schnell, dass Forscher von einem unumkehrbaren Prozess sprechen.", "tok": [], "r": "", "alt": [], "t": {"en": ["The glaciers are melting so fast that researchers speak of an irreversible process."], "ru": ["Ледники тают так быстро, что учёные говорят о необратимом процессе."]}},
+    {"s": "Während die Industrienationen den meisten CO₂-Ausstoß verursachen, leiden die Entwicklungsländer am stärksten unter den Folgen.", "tok": [], "r": "", "alt": [], "t": {"en": ["While the industrialised nations cause most of the CO₂ emissions, the developing countries suffer most from the consequences."], "ru": ["Основную часть выбросов CO₂ дают промышленно развитые страны, а сильнее всего от последствий страдают развивающиеся."]}},
+    {"s": "Die Abholzung des Regenwaldes bedroht die Artenvielfalt der ganzen Region.", "tok": [], "r": "", "alt": [], "t": {"en": ["The deforestation of the rainforest threatens the biodiversity of the entire region."], "ru": ["Вырубка тропических лесов угрожает биоразнообразию всего региона."]}},
+    {"s": "Viele Arten sind vom Aussterben bedroht, weil ihr Lebensraum zerstört wird.", "tok": [], "r": "", "alt": [], "t": {"en": ["Many species are threatened with extinction because their habitat is being destroyed."], "ru": ["Многим видам грозит вымирание, потому что их среда обитания разрушается."]}},
+    {"s": "Auf dem Klimagipfel haben sich fast alle Staaten auf neue Klimaziele geeinigt.", "tok": [], "r": "", "alt": [], "t": {"en": ["At the climate summit almost all countries agreed on new climate targets."], "ru": ["На климатическом саммите почти все государства согласовали новые цели."]}},
+    {"s": "Kritiker sagen, das Abkommen sei nur ein Tropfen auf den heißen Stein.", "tok": [], "r": "", "alt": [], "t": {"en": ["Critics say the agreement is just a drop in the ocean."], "ru": ["Критики называют соглашение каплей в море."]}},
+    {"s": "Wir können nicht länger die Augen vor der Klimakrise verschließen.", "tok": [], "r": "", "alt": [], "t": {"en": ["We can no longer turn a blind eye to the climate crisis."], "ru": ["Мы больше не можем закрывать глаза на климатический кризис."]}},
+    {"s": "Wegen der Dürre ist die Ernte ausgefallen, folglich steigen die Preise für Getreide.", "tok": [], "r": "", "alt": [], "t": {"en": ["Because of the drought the harvest failed, consequently grain prices are rising."], "ru": ["Из-за засухи урожай погиб, а значит, цены на зерно растут."]}},
+    {"s": "Nach dem Unwetter waren Tausende Menschen ohne Strom und Trinkwasser.", "tok": [], "r": "", "alt": [], "t": {"en": ["After the storm thousands of people were without electricity and drinking water."], "ru": ["После непогоды тысячи людей остались без света и питьевой воды."]}},
+    {"s": "Bürgerkrieg, Verfolgung und Armut sind die häufigsten Fluchtursachen.", "tok": [], "r": "", "alt": [], "t": {"en": ["Civil war, persecution and poverty are the most common reasons for fleeing."], "ru": ["Гражданская война, преследования и бедность – самые частые причины бегства."]}},
+    {"s": "Die Familie floh über das Mittelmeer und verlor dabei alles.", "tok": [], "r": "", "alt": [], "t": {"en": ["The family fled across the Mediterranean and lost everything on the way."], "ru": ["Семья бежала через Средиземное море и потеряла по дороге всё."]}},
+    {"s": "Ihr Asylantrag wurde abgelehnt, aber sie hat eine Duldung bekommen.", "tok": [], "r": "", "alt": [], "t": {"en": ["Her asylum application was rejected, but she was granted a temporary stay."], "ru": ["Ей отказали в убежище, но дали отсрочку депортации."]}},
+    {"s": "Ohne Aufenthaltserlaubnis darf man in Deutschland nicht arbeiten.", "tok": [], "r": "", "alt": [], "t": {"en": ["Without a residence permit you are not allowed to work in Germany."], "ru": ["Без вида на жительство в Германии работать нельзя."]}},
+    {"s": "Nach acht Jahren hat er die deutsche Staatsangehörigkeit beantragt.", "tok": [], "r": "", "alt": [], "t": {"en": ["After eight years he applied for German citizenship."], "ru": ["Через восемь лет он подал на немецкое гражданство."]}},
+    {"s": "Integration gelingt nur, wenn beide Seiten aufeinander zugehen.", "tok": [], "r": "", "alt": [], "t": {"en": ["Integration only works if both sides make an effort to meet each other."], "ru": ["Интеграция удаётся, только если обе стороны идут навстречу друг другу."]}},
+    {"s": "Im Gegensatz zu ihren Eltern fühlen sich die Kinder hier längst zu Hause.", "tok": [], "r": "", "alt": [], "t": {"en": ["Unlike their parents, the children have long felt at home here."], "ru": ["В отличие от родителей, дети давно чувствуют себя здесь как дома."]}},
+    {"s": "Viele Migranten vermissen ihre Heimat, obwohl sie sich hier ein neues Leben aufgebaut haben.", "tok": [], "r": "", "alt": [], "t": {"en": ["Many migrants miss their homeland, although they have built a new life here."], "ru": ["Многие мигранты скучают по родине, хотя построили здесь новую жизнь."]}},
+    {"s": "Wegen des Fachkräftemangels sucht das Land gezielt Arbeitskräfte im Ausland.", "tok": [], "r": "", "alt": [], "t": {"en": ["Because of the shortage of skilled workers, the country is actively recruiting workers abroad."], "ru": ["Из-за нехватки кадров страна целенаправленно ищет работников за рубежом."]}},
+    {"s": "Fremdenfeindlichkeit und Rassismus gefährden den Zusammenhalt der Gesellschaft.", "tok": [], "r": "", "alt": [], "t": {"en": ["Xenophobia and racism endanger the cohesion of society."], "ru": ["Ксенофобия и расизм угрожают сплочённости общества."]}},
+    {"s": "Hilfsorganisationen warnen vor einer Hungersnot in der Krisenregion.", "tok": [], "r": "", "alt": [], "t": {"en": ["Aid organisations are warning of a famine in the crisis region."], "ru": ["Гуманитарные организации предупреждают о голоде в кризисном регионе."]}},
+    {"s": "Die Kluft zwischen Arm und Reich wird weltweit immer größer.", "tok": [], "r": "", "alt": [], "t": {"en": ["The gap between rich and poor is growing wider and wider worldwide."], "ru": ["Разрыв между бедными и богатыми во всём мире продолжает расти."]}},
+    {"s": "Hinter vielen billigen Produkten stecken Ausbeutung und Kinderarbeit.", "tok": [], "r": "", "alt": [], "t": {"en": ["Behind many cheap products lie exploitation and child labour."], "ru": ["За многими дешёвыми товарами стоят эксплуатация и детский труд."]}},
+    {"s": "Wenn jeder ein bisschen auf Fleisch verzichtet, verringert sich der Ausstoß deutlich.", "tok": [], "r": "", "alt": [], "t": {"en": ["If everyone gives up a bit of meat, emissions fall significantly."], "ru": ["Если каждый понемногу откажется от мяса, выбросы заметно сократятся."]}},
+    {"s": "Kohle, Erdöl und Erdgas sind fossile Brennstoffe, die unser Klima schädigen.", "tok": [], "r": "", "alt": [], "t": {"en": ["Coal, oil and natural gas are fossil fuels that damage our climate."], "ru": ["Уголь, нефть и газ – ископаемое топливо, которое вредит климату."]}},
+    {"s": "Die Windkraft liefert im Norden inzwischen mehr Strom als die Kohle.", "tok": [], "r": "", "alt": [], "t": {"en": ["Wind power now supplies more electricity in the north than coal."], "ru": ["На севере ветер теперь даёт больше электричества, чем уголь."]}},
+    {"s": "Die Regierung hat Maßnahmen beschlossen, um die Emissionen bis 2030 zu halbieren.", "tok": [], "r": "", "alt": [], "t": {"en": ["The government has decided on measures to halve emissions by 2030."], "ru": ["Правительство приняло меры, чтобы к 2030 году вдвое сократить выбросы."]}},
+    {"s": "Die Klimakrise ist ein globales Problem, deshalb müssen alle Länder an einem Strang ziehen.", "tok": [], "r": "", "alt": [], "t": {"en": ["The climate crisis is a global problem, so all countries must pull together."], "ru": ["Климатический кризис – проблема глобальная, поэтому всем странам нужно действовать сообща."]}},
+    {"s": "Es ist fünf vor zwölf: Wenn wir jetzt nicht handeln, wird es zu spät sein.", "tok": [], "r": "", "alt": [], "t": {"en": ["It's the eleventh hour: if we don't act now, it will be too late."], "ru": ["Время на исходе: если не действовать сейчас, будет поздно."]}},
+    {"s": "Auch die reichen Länder müssen Verantwortung übernehmen und die Folgen mittragen.", "tok": [], "r": "", "alt": [], "t": {"en": ["The rich countries must also take responsibility and share the burden of the consequences."], "ru": ["Богатые страны тоже должны взять на себя ответственность и разделить бремя последствий."]}},
+    {"s": "Die Debatte über Migration ist so polarisiert, dass sachliche Gespräche kaum noch möglich sind.", "tok": [], "r": "", "alt": [], "t": {"en": ["The debate on migration is so polarised that factual discussions are hardly possible any more."], "ru": ["Споры о миграции настолько поляризованы, что спокойный разговор почти невозможен."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Delayed by the storm",
+      "ru": "Задержка из-за бури"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "Entschuldigung, wissen Sie, warum unser Zug immer noch nicht fährt?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Excuse me, do you know why our train still isn't moving?",
+          "ru": "Простите, вы не знаете, почему наш поезд всё никак не тронется?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Ich habe gerade die Durchsage gehört. Nach dem Unwetter liegen Bäume auf den Gleisen.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I just heard the announcement. After the storm there are trees on the tracks.",
+          "ru": "Я только что слышала объявление. После непогоды на путях лежат деревья."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Schon wieder? Letzten Monat war die Strecke wegen Hochwasser gesperrt.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Again? Last month the line was closed because of flooding.",
+          "ru": "Опять? В прошлом месяце линию закрывали из-за паводка."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Ja, solche Stürme gibt es inzwischen so oft, dass man sich fast daran gewöhnt.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Yes, storms like this happen so often now that you almost get used to them.",
+          "ru": "Да, такие бури теперь бывают так часто, что к ним почти привыкаешь."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Woher kommen Sie, wenn ich fragen darf? Sie haben einen leichten Akzent.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Where are you from, if I may ask? You have a slight accent.",
+          "ru": "Откуда вы, если не секрет? У вас лёгкий акцент."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Aus Syrien. Ich bin vor neun Jahren hierhergekommen, als Flüchtling.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "From Syria. I came here nine years ago, as a refugee.",
+          "ru": "Из Сирии. Я приехала сюда девять лет назад, беженкой."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Und Ihr Deutsch ist so gut! War das am Anfang schwer?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "And your German is so good! Was it hard at the beginning?",
+          "ru": "А как хорошо вы говорите по-немецки! Поначалу было тяжело?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Sehr. Während meine Kinder die Sprache in einem Jahr gelernt haben, habe ich drei gebraucht.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Very. While my children learned the language in a year, I needed three.",
+          "ru": "Очень. Дети выучили язык за год, а мне понадобилось три."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Und heute? Fühlen Sie sich hier zu Hause?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "And today? Do you feel at home here?",
+          "ru": "А сейчас? Вы чувствуете себя здесь как дома?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Meistens ja. Ich arbeite als Krankenschwester, meine Tochter studiert. Aber die Heimat vermisst man immer.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Mostly yes. I work as a nurse, my daughter is at university. But you always miss your homeland.",
+          "ru": "Чаще всего да. Я работаю медсестрой, дочь учится в университете. Но по родине всё равно скучаешь."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Das kann ich gut verstehen. Oh, hören Sie – es geht los!",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I can understand that. Oh, listen – we're off!",
+          "ru": "Это мне понятно. О, слышите – поехали!"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Endlich. Mit nur vierzig Minuten Verspätung – heute ist ein guter Tag.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "At last. Only forty minutes late – today's a good day.",
+          "ru": "Наконец-то. Всего сорок минут опоздания – сегодня удачный день."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Why isn't the train moving?",
+          "ru": "Почему поезд стоит?"
+        },
+        "opts": {
+          "en": [
+            "there are trees on the tracks",
+            "there's a strike",
+            "the driver is ill"
+          ],
+          "ru": [
+            "на путях лежат деревья",
+            "забастовка",
+            "машинист заболел"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "How long did the woman need to learn German?",
+          "ru": "Сколько времени женщине понадобилось, чтобы выучить немецкий?"
+        },
+        "opts": {
+          "en": [
+            "three years",
+            "one year",
+            "nine years"
+          ],
+          "ru": [
+            "три года",
+            "один год",
+            "девять лет"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What does she work as?",
+          "ru": "Кем она работает?"
+        },
+        "opts": {
+          "en": [
+            "a nurse",
+            "a teacher",
+            "a train driver"
+          ],
+          "ru": [
+            "медсестрой",
+            "учительницей",
+            "машинистом"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Water", "ru": "Вода"},
+    "names": ["Amadou"],
+    "lines": [
+      {"who": "text", "s": "Amadou kommt aus einem Dorf, in dem es seit Jahren kaum regnet.", "tok": [], "r": "", "t": {"en": "Amadou comes from a village where it has hardly rained for years.", "ru": "Амаду родом из деревни, где уже много лет почти нет дождей."}},
+      {"who": "text", "s": "Durch die Dürre gab es keine Ernte mehr, und viele Familien hatten Hunger.", "tok": [], "r": "", "t": {"en": "Because of the drought there was no harvest any more, and many families went hungry.", "ru": "Из-за засухи урожая больше не было, и многие семьи голодали."}},
+      {"who": "text", "s": "Mit 19 Jahren floh er und kam nach einer langen Flucht nach Deutschland.", "tok": [], "r": "", "t": {"en": "At 19 he fled and, after a long escape, reached Germany.", "ru": "В 19 лет он бежал и после долгого пути добрался до Германии."}},
+      {"who": "text", "s": "Hier wartete er lange auf eine Aufenthaltserlaubnis und besuchte einen Integrationskurs.", "tok": [], "r": "", "t": {"en": "Here he waited a long time for a residence permit and attended an integration course.", "ru": "Здесь он долго ждал вида на жительство и ходил на интеграционные курсы."}},
+      {"who": "text", "s": "Heute arbeitet er auf einem Bauernhof in Süddeutschland.", "tok": [], "r": "", "t": {"en": "Today he works on a farm in southern Germany.", "ru": "Сегодня он работает на ферме на юге Германии."}},
+      {"who": "text", "s": "Auch hier spürt man den Klimawandel: Die Sommer werden heißer und trockener.", "tok": [], "r": "", "t": {"en": "Climate change can be felt here too: the summers are getting hotter and drier.", "ru": "Изменение климата заметно и здесь: лето становится всё жарче и суше."}},
+      {"who": "text", "s": "Im letzten Sommer war der Bauer verzweifelt, denn seine Felder brauchten zu viel Wasser.", "tok": [], "r": "", "t": {"en": "Last summer the farmer was desperate, because his fields needed too much water.", "ru": "Прошлым летом фермер был в отчаянии: его полям нужно было слишком много воды."}},
+      {"who": "text", "s": "Amadou zeigte ihm, wie seine Familie früher mit wenig Wasser lebte.", "tok": [], "r": "", "t": {"en": "Amadou showed him how his family used to live with little water.", "ru": "Амаду показал ему, как его семья раньше обходилась малым количеством воды."}},
+      {"who": "text", "s": "Jetzt brauchen die Felder nur die Hälfte des Wassers – und die Ernte ist gut.", "tok": [], "r": "", "t": {"en": "Now the fields need only half the water – and the harvest is good.", "ru": "Теперь полям нужна только половина воды – а урожай хороший."}},
+      {"who": "text", "s": "„Ich habe ihm viel gezeigt“, sagt der Bauer, „aber von Amadou habe ich noch mehr gelernt.“", "tok": [], "r": "", "t": {"en": "\"I showed him a lot,\" says the farmer, \"but I've learned even more from Amadou.\"", "ru": "«Я ему многое показал, – говорит фермер, – но у Амаду я научился ещё большему»."}}
+    ],
+    "questions": [
+      {"q": {"en": "Why did Amadou leave his village?", "ru": "Почему Амаду уехал из деревни?"}, "opts": {"en": ["Because of the drought and hunger", "To study", "Because of a flood"], "ru": ["Из-за засухи и голода", "Чтобы учиться", "Из-за наводнения"]}, "a": 0},
+      {"q": {"en": "How did Amadou help the farmer?", "ru": "Как Амаду помог фермеру?"}, "opts": {"en": ["He bought new machines", "He showed him how to use less water", "He sold the harvest"], "ru": ["Купил новые машины", "Показал, как тратить меньше воды", "Продал урожай"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u39s1", "words": ["die_klimakrise", "die_emission", "der_co2_ausstoss", "ausstossen", "der_emissionshandel", "kompensieren", "der_meeresspiegel", "ansteigen", "der_anstieg", "die_gletscherschmelze", "schmelzen", "der_permafrost", "unumkehrbar", "die_duerre", "das_unwetter", "die_naturkatastrophe", "die_katastrophe", "verheerend", "die_wuestenbildung", "der_hochwasserschutz", "der_deich", "das_artensterben", "die_artenvielfalt", "das_oekosystem", "die_abholzung", "gefaehrden", "verursachen", "es_ist_fuenf_vor_zwoelf", "der_lebensraum", "der_akzent"], "grammar": ["sodass_folglich"]},
+    {"key": "u39s2", "words": ["der_brennstoff", "die_kohle", "das_erdoel", "das_erdgas", "die_windkraft", "die_waermepumpe", "die_kernenergie", "das_atomkraftwerk", "der_ausstieg", "der_kohleausstieg", "die_erneuerung", "die_wasserknappheit", "das_trinkwasser", "die_ernte", "der_hunger", "die_lebensmittelverschwendung", "die_verschwendung", "die_ueberfischung", "die_massentierhaltung", "das_pestizid", "die_lebensgrundlage", "verzichten_auf"], "grammar": []},
+    {"key": "u39s3", "words": ["die_migration", "der_migrant", "die_flucht", "fliehen", "die_fluchtursache", "der_fluechtling", "der_klimafluechtling", "das_fluechtlingslager", "der_schlepper", "das_asyl", "der_asylantrag", "der_asylbewerber", "die_duldung", "das_bleiberecht", "die_abschiebung", "abschieben", "grenzueberschreitend", "die_auswanderung", "einwandern", "die_einwanderung", "die_zuwanderung", "das_aufnahmeland", "die_integration", "integrieren", "der_integrationskurs", "die_aufenthaltserlaubnis", "die_staatsangehoerigkeit", "die_einbuergerung", "die_willkommenskultur", "multikulturell", "die_parallelgesellschaft", "der_fachkraeftemangel", "aufeinander", "zugehen"], "grammar": []},
+    {"key": "u39s4", "words": ["die_ungleichheit", "die_ungerechtigkeit", "gerecht", "ungerecht", "das_entwicklungsland", "die_industrienation", "das_bevoelkerungswachstum", "der_buergerkrieg", "die_krisenregion", "die_ausbeutung", "ausbeuten", "die_kinderarbeit", "die_lieferkette", "die_hilfsorganisation", "die_entwicklungshilfe", "humanitaer", "das_menschenrecht", "der_rassismus", "die_fremdenfeindlichkeit", "das_produkt"], "grammar": ["waehrend_wohingegen"]},
+    {"key": "u39s5", "words": ["der_klimaschutz", "das_klimaziel", "der_klimagipfel", "der_gipfel", "das_abkommen", "die_vereinten_nationen", "die_massnahme", "das_verbot", "verringern", "verhindern", "bekaempfen", "eindaemmen", "sich_anpassen_an", "warnen_vor", "der_aktivist", "die_zivilgesellschaft", "an_einem_strang_ziehen", "verantwortung_uebernehmen", "die_augen_verschliessen_vor", "ein_tropfen_auf_den_heissen_stein", "nachhaltig", "weltweit", "global", "akut", "unausweichlich", "die_anerkennung", "der_populismus", "die_polarisierung", "der_norden", "gelingen", "losen", "gezielt", "das_gesprach", "die_million", "spuren", "der_lastwagen", "kilometerlang", "verschwinden", "der_gletscher", "der_staat", "das_getreide", "haufig", "die_arbeitskraft", "fossil", "schadigen", "liefern", "polarisiert", "hierherkommen"], "grammar": []}
+  ]
+}

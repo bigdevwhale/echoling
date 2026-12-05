@@ -1,0 +1,635 @@
+{
+  "id": "u47",
+  "level": "C1",
+  "place": "museum",
+  "title": {"en": "The power of the press", "ru": "Сила печатного слова"},
+  "words": [
+    {"id": "meiti", "w": "媒体", "r": "méitǐ", "k": "", "g": "", "t": {"en": ["media"], "ru": ["СМИ", "медиа"]}, "pic": ""},
+    {"id": "baodao", "w": "报道", "r": "bàodào", "k": "", "g": "", "t": {"en": ["report", "to report (news)"], "ru": ["репортаж", "сообщение", "сообщать"]}, "pic": ""},
+    {"id": "caifang", "w": "采访", "r": "cǎifǎng", "k": "", "g": "", "t": {"en": ["to interview", "interview"], "ru": ["брать интервью", "интервью"]}, "pic": "job_interview"},
+    {"id": "biaoti", "w": "标题", "r": "biāotí", "k": "", "g": "", "t": {"en": ["headline", "title"], "ru": ["заголовок"]}, "pic": ""},
+    {"id": "toutiao", "w": "头条", "r": "tóutiáo", "k": "", "g": "", "t": {"en": ["top story", "front page"], "ru": ["главная новость", "первая полоса"]}, "pic": ""},
+    {"id": "zhenxiang", "w": "真相", "r": "zhēnxiàng", "k": "", "g": "", "t": {"en": ["the truth", "the real facts"], "ru": ["правда", "истинное положение дел"]}, "pic": ""},
+    {"id": "yaoyan", "w": "谣言", "r": "yáoyán", "k": "", "g": "", "t": {"en": ["rumour"], "ru": ["слух", "сплетня"]}, "pic": ""},
+    {"id": "laiyuan", "w": "来源", "r": "láiyuán", "k": "", "g": "", "t": {"en": ["source"], "ru": ["источник"]}, "pic": ""},
+    {"id": "pinglun", "w": "评论", "r": "pínglùn", "k": "", "g": "", "t": {"en": ["commentary", "comment", "to comment"], "ru": ["комментарий", "отзыв", "комментировать"]}, "pic": ""},
+    {"id": "xuanchuan", "w": "宣传", "r": "xuānchuán", "k": "", "g": "", "t": {"en": ["propaganda", "to promote", "publicity"], "ru": ["пропаганда", "реклама", "продвигать"]}, "pic": ""},
+    {"id": "pianjian", "w": "偏见", "r": "piānjiàn", "k": "", "g": "", "t": {"en": ["prejudice", "bias"], "ru": ["предубеждение", "предвзятость"]}, "pic": ""},
+    {"id": "kuada", "w": "夸大", "r": "kuādà", "k": "", "g": "", "t": {"en": ["to exaggerate", "to overstate"], "ru": ["преувеличивать", "раздувать"]}, "pic": ""},
+    {"id": "yindao", "w": "引导", "r": "yǐndǎo", "k": "", "g": "", "t": {"en": ["to guide", "to steer"], "ru": ["направлять", "подталкивать"]}, "pic": ""},
+    {"id": "ju_according", "w": "据", "r": "jù", "k": "", "g": "", "t": {"en": ["according to"], "ru": ["по (данным, сообщению)", "согласно"]}, "pic": ""},
+    {"id": "juxi", "w": "据悉", "r": "jùxī", "k": "", "g": "", "t": {"en": ["it is reported that", "according to sources"], "ru": ["как стало известно", "по имеющимся данным"]}, "pic": ""},
+    {"id": "jushuo", "w": "据说", "r": "jùshuō", "k": "", "g": "", "t": {"en": ["it is said", "reportedly"], "ru": ["говорят", "по слухам"]}, "pic": ""},
+    {"id": "jielu", "w": "揭露", "r": "jiēlù", "k": "", "g": "", "t": {"en": ["to expose", "to reveal"], "ru": ["разоблачать", "раскрывать"]}, "pic": ""},
+    {"id": "heshi_verify", "w": "核实", "r": "héshí", "k": "", "g": "", "t": {"en": ["to verify", "to check"], "ru": ["проверять", "подтверждать"]}, "pic": ""},
+    {"id": "duzhe", "w": "读者", "r": "dúzhě", "k": "", "g": "", "t": {"en": ["reader"], "ru": ["читатель"]}, "pic": ""},
+    {"id": "shuofuli", "w": "说服力", "r": "shuōfúlì", "k": "", "g": "", "t": {"en": ["persuasiveness", "convincing power"], "ru": ["убедительность"]}, "pic": ""},
+    {"id": "song_ren_ting_wen", "w": "耸人听闻", "r": "sǒng rén tīng wén", "k": "", "g": "", "t": {"en": ["sensational", "shocking"], "ru": ["сенсационный", "кричащий"]}, "pic": ""},
+    {"id": "duan_zhang_qu_yi", "w": "断章取义", "r": "duàn zhāng qǔ yì", "k": "", "g": "", "t": {"en": ["to quote out of context"], "ru": ["вырывать из контекста"]}, "pic": ""},
+    {"id": "dao_ting_tu_shuo", "w": "道听途说", "r": "dào tīng tú shuō", "k": "", "g": "", "t": {"en": ["hearsay", "rumour picked up on the street"], "ru": ["слухи", "сарафанное радио", "одна бабка сказала"]}, "pic": ""},
+    {"id": "xinwenye", "w": "新闻业", "r": "xīnwényè", "k": "", "g": "", "t": {"en": ["journalism", "the news industry"], "ru": ["журналистика"]}, "pic": ""},
+    {"id": "zhubian", "w": "主编", "r": "zhǔbiān", "k": "", "g": "", "t": {"en": ["editor-in-chief"], "ru": ["главный редактор"]}, "pic": ""},
+    {"id": "tongxunshe", "w": "通讯社", "r": "tōngxùnshè", "k": "", "g": "", "t": {"en": ["news agency"], "ru": ["информационное агентство"]}, "pic": ""},
+    {"id": "baoshe", "w": "报社", "r": "bàoshè", "k": "", "g": "", "t": {"en": ["newspaper office"], "ru": ["редакция газеты"]}, "pic": ""},
+    {"id": "shelun", "w": "社论", "r": "shèlùn", "k": "", "g": "", "t": {"en": ["editorial"], "ru": ["редакционная статья"]}, "pic": ""},
+    {"id": "zhuanlan", "w": "专栏", "r": "zhuānlán", "k": "", "g": "", "t": {"en": ["column"], "ru": ["колонка", "рубрика"]}, "pic": ""},
+    {"id": "zhuanlan_zuojia", "w": "专栏作家", "r": "zhuānlán zuòjiā", "k": "", "g": "", "t": {"en": ["columnist"], "ru": ["колумнист", "обозреватель"]}, "pic": ""},
+    {"id": "pinglunyuan", "w": "评论员", "r": "pínglùnyuán", "k": "", "g": "", "t": {"en": ["commentator"], "ru": ["комментатор", "обозреватель"]}, "pic": ""},
+    {"id": "zhuwai_jizhe", "w": "驻外记者", "r": "zhùwài jìzhě", "k": "", "g": "", "t": {"en": ["foreign correspondent"], "ru": ["зарубежный корреспондент"]}, "pic": ""},
+    {"id": "dujia_baodao", "w": "独家报道", "r": "dújiā bàodào", "k": "", "g": "", "t": {"en": ["exclusive report"], "ru": ["эксклюзивный материал"]}, "pic": ""},
+    {"id": "baoliao", "w": "爆料", "r": "bàoliào", "k": "", "g": "", "t": {"en": ["to leak", "to dish the dirt"], "ru": ["слить информацию", "разоблачение"]}, "pic": ""},
+    {"id": "neimu", "w": "内幕", "r": "nèimù", "k": "", "g": "", "t": {"en": ["inside story"], "ru": ["подоплёка", "закулисье"]}, "pic": ""},
+    {"id": "chouwen", "w": "丑闻", "r": "chǒuwén", "k": "", "g": "", "t": {"en": ["scandal"], "ru": ["скандал"]}, "pic": ""},
+    {"id": "baoguang", "w": "曝光", "r": "bàoguāng", "k": "", "g": "", "t": {"en": ["to expose", "to bring to light"], "ru": ["предать огласке", "разоблачить"]}, "pic": ""},
+    {"id": "pilu", "w": "披露", "r": "pīlù", "k": "", "g": "", "t": {"en": ["to disclose", "to reveal"], "ru": ["обнародовать", "раскрыть"]}, "pic": ""},
+    {"id": "fabuhui", "w": "发布会", "r": "fābùhuì", "k": "", "g": "", "t": {"en": ["press conference", "launch event"], "ru": ["пресс-конференция", "презентация"]}, "pic": ""},
+    {"id": "xinwengao", "w": "新闻稿", "r": "xīnwéngǎo", "k": "", "g": "", "t": {"en": ["press release"], "ru": ["пресс-релиз"]}, "pic": ""},
+    {"id": "fayanren", "w": "发言人", "r": "fāyánrén", "k": "", "g": "", "t": {"en": ["spokesperson"], "ru": ["пресс-секретарь", "официальный представитель"]}, "pic": ""},
+    {"id": "shoufangzhe", "w": "受访者", "r": "shòufǎngzhě", "k": "", "g": "", "t": {"en": ["interviewee", "respondent"], "ru": ["собеседник", "респондент"]}, "pic": ""},
+    {"id": "niming", "w": "匿名", "r": "nìmíng", "k": "", "g": "", "t": {"en": ["anonymous", "anonymously"], "ru": ["анонимный", "анонимно"]}, "pic": ""},
+    {"id": "zhiqing_renshi", "w": "知情人士", "r": "zhīqíng rénshì", "k": "", "g": "", "t": {"en": ["informed source", "insider"], "ru": ["осведомлённый источник"]}, "pic": ""},
+    {"id": "xianren", "w": "线人", "r": "xiànrén", "k": "", "g": "", "t": {"en": ["informant"], "ru": ["информатор"]}, "pic": ""},
+    {"id": "kexindu", "w": "可信度", "r": "kěxìndù", "k": "", "g": "", "t": {"en": ["credibility"], "ru": ["достоверность", "доверие"]}, "pic": ""},
+    {"id": "quanwei", "w": "权威", "r": "quánwēi", "k": "", "g": "", "t": {"en": ["authority", "authoritative"], "ru": ["авторитет", "авторитетный"]}, "pic": ""},
+    {"id": "shishi_untrue", "w": "失实", "r": "shīshí", "k": "", "g": "", "t": {"en": ["inaccurate", "untrue"], "ru": ["недостоверный", "искажающий факты"]}, "pic": ""},
+    {"id": "xujia", "w": "虚假", "r": "xūjiǎ", "k": "", "g": "", "t": {"en": ["false", "fake"], "ru": ["ложный", "фальшивый"]}, "pic": ""},
+    {"id": "piyao", "w": "辟谣", "r": "pìyáo", "k": "", "g": "", "t": {"en": ["to refute a rumour", "to debunk"], "ru": ["опровергнуть слухи"]}, "pic": ""},
+    {"id": "chengqing", "w": "澄清", "r": "chéngqīng", "k": "", "g": "", "t": {"en": ["to clarify", "to set the record straight"], "ru": ["прояснить", "внести ясность"]}, "pic": ""},
+    {"id": "gengzheng", "w": "更正", "r": "gēngzhèng", "k": "", "g": "", "t": {"en": ["correction", "to correct"], "ru": ["поправка", "исправить"]}, "pic": ""},
+    {"id": "shishi_hecha", "w": "事实核查", "r": "shìshí héchá", "k": "", "g": "", "t": {"en": ["fact-checking"], "ru": ["проверка фактов", "фактчекинг"]}, "pic": ""},
+    {"id": "biaotidang", "w": "标题党", "r": "biāotídǎng", "k": "", "g": "", "t": {"en": ["clickbait"], "ru": ["кликбейт"]}, "pic": ""},
+    {"id": "chaozuo", "w": "炒作", "r": "chǎozuò", "k": "", "g": "", "t": {"en": ["hype", "to hype up"], "ru": ["раскрутка", "раздувать шумиху"]}, "pic": ""},
+    {"id": "yuqing", "w": "舆情", "r": "yúqíng", "k": "", "g": "", "t": {"en": ["public sentiment"], "ru": ["настроения в обществе"]}, "pic": ""},
+    {"id": "mindiao", "w": "民调", "r": "míndiào", "k": "", "g": "", "t": {"en": ["opinion poll"], "ru": ["опрос общественного мнения"]}, "pic": ""},
+    {"id": "xinwen_ziyou", "w": "新闻自由", "r": "xīnwén zìyóu", "k": "", "g": "", "t": {"en": ["freedom of the press"], "ru": ["свобода прессы"]}, "pic": ""},
+    {"id": "shencha", "w": "审查", "r": "shěnchá", "k": "", "g": "", "t": {"en": ["censorship", "to review"], "ru": ["цензура", "проверка"]}, "pic": ""},
+    {"id": "shantie", "w": "删帖", "r": "shāntiě", "k": "", "g": "", "t": {"en": ["to delete posts"], "ru": ["удалять посты"]}, "pic": ""},
+    {"id": "fengsha", "w": "封杀", "r": "fēngshā", "k": "", "g": "", "t": {"en": ["to ban", "to blacklist"], "ru": ["запретить", "занести в чёрный список"]}, "pic": ""},
+    {"id": "yanlun_ziyou", "w": "言论自由", "r": "yánlùn zìyóu", "k": "", "g": "", "t": {"en": ["freedom of speech"], "ru": ["свобода слова"]}, "pic": ""},
+    {"id": "zimeiti", "w": "自媒体", "r": "zìméitǐ", "k": "", "g": "", "t": {"en": ["independent online media", "bloggers"], "ru": ["блогеры", "независимые медиа"]}, "pic": ""},
+    {"id": "shishi_affairs", "w": "时事", "r": "shíshì", "k": "", "g": "", "t": {"en": ["current affairs"], "ru": ["текущие события", "злоба дня"]}, "pic": ""},
+    {"id": "shendu_baodao", "w": "深度报道", "r": "shēndù bàodào", "k": "", "g": "", "t": {"en": ["in-depth report"], "ru": ["аналитический материал"]}, "pic": ""},
+    {"id": "diaocha_jizhe", "w": "调查记者", "r": "diàochá jìzhě", "k": "", "g": "", "t": {"en": ["investigative journalist"], "ru": ["журналист-расследователь"]}, "pic": ""},
+    {"id": "genzong_baodao", "w": "跟踪报道", "r": "gēnzōng bàodào", "k": "", "g": "", "t": {"en": ["follow-up coverage"], "ru": ["продолжение темы", "следить за развитием событий"]}, "pic": ""},
+    {"id": "xianchang_zhibo", "w": "现场直播", "r": "xiànchǎng zhíbō", "k": "", "g": "", "t": {"en": ["live broadcast"], "ru": ["прямой эфир", "прямая трансляция"]}, "pic": ""},
+    {"id": "texie", "w": "特写", "r": "tèxiě", "k": "", "g": "", "t": {"en": ["feature story", "close-up"], "ru": ["очерк", "крупный план"]}, "pic": ""},
+    {"id": "daoyu", "w": "导语", "r": "dǎoyǔ", "k": "", "g": "", "t": {"en": ["lead (of an article)"], "ru": ["лид", "вводный абзац"]}, "pic": ""},
+    {"id": "fubiaoti", "w": "副标题", "r": "fùbiāotí", "k": "", "g": "", "t": {"en": ["subheading", "subtitle"], "ru": ["подзаголовок"]}, "pic": ""},
+    {"id": "banmian", "w": "版面", "r": "bǎnmiàn", "k": "", "g": "", "t": {"en": ["page", "layout"], "ru": ["полоса", "вёрстка"]}, "pic": ""},
+    {"id": "faxingliang", "w": "发行量", "r": "fāxíngliàng", "k": "", "g": "", "t": {"en": ["circulation"], "ru": ["тираж"]}, "pic": ""},
+    {"id": "zhuangao", "w": "撰稿", "r": "zhuàngǎo", "k": "", "g": "", "t": {"en": ["to write articles"], "ru": ["писать статьи"]}, "pic": ""},
+    {"id": "zhuanxie", "w": "撰写", "r": "zhuànxiě", "k": "", "g": "", "t": {"en": ["to write", "to compose"], "ru": ["составлять", "писать"]}, "pic": "to_write"},
+    {"id": "shuming", "w": "署名", "r": "shǔmíng", "k": "", "g": "", "t": {"en": ["byline", "to sign"], "ru": ["подпись", "подписать"]}, "pic": "sign_document"},
+    {"id": "zhuanzai", "w": "转载", "r": "zhuǎnzǎi", "k": "", "g": "", "t": {"en": ["to reprint", "to repost"], "ru": ["перепечатать", "репост"]}, "pic": ""},
+    {"id": "shengcheng", "w": "声称", "r": "shēngchēng", "k": "", "g": "", "t": {"en": ["to claim", "to assert"], "ru": ["утверждать", "заявлять"]}, "pic": ""},
+    {"id": "xuancheng", "w": "宣称", "r": "xuānchēng", "k": "", "g": "", "t": {"en": ["to declare", "to proclaim"], "ru": ["объявлять", "провозглашать"]}, "pic": ""},
+    {"id": "huiying", "w": "回应", "r": "huíyìng", "k": "", "g": "", "t": {"en": ["to respond", "response"], "ru": ["ответить", "отреагировать"]}, "pic": ""},
+    {"id": "biaotai", "w": "表态", "r": "biǎotài", "k": "", "g": "", "t": {"en": ["to state one's position"], "ru": ["высказать позицию"]}, "pic": ""},
+    {"id": "toulu", "w": "透露", "r": "tòulù", "k": "", "g": "", "t": {"en": ["to reveal", "to let slip"], "ru": ["раскрыть", "проговориться"]}, "pic": ""},
+    {"id": "yingshe", "w": "影射", "r": "yǐngshè", "k": "", "g": "", "t": {"en": ["to insinuate", "to allude to"], "ru": ["намекать (на кого-то)", "делать выпады"]}, "pic": ""},
+    {"id": "xuanran", "w": "渲染", "r": "xuànrǎn", "k": "", "g": "", "t": {"en": ["to play up", "to dramatise"], "ru": ["раздувать", "нагнетать"]}, "pic": ""},
+    {"id": "waiqu", "w": "歪曲", "r": "wāiqū", "k": "", "g": "", "t": {"en": ["to distort", "to twist"], "ru": ["искажать", "передёргивать"]}, "pic": ""},
+    {"id": "niezao", "w": "捏造", "r": "niēzào", "k": "", "g": "", "t": {"en": ["to fabricate", "to make up"], "ru": ["выдумать", "сфабриковать"]}, "pic": ""},
+    {"id": "shandong", "w": "煽动", "r": "shāndòng", "k": "", "g": "", "t": {"en": ["to incite", "to stir up"], "ru": ["подстрекать", "разжигать"]}, "pic": ""},
+    {"id": "wudao", "w": "误导", "r": "wùdǎo", "k": "", "g": "", "t": {"en": ["to mislead"], "ru": ["вводить в заблуждение"]}, "pic": ""},
+    {"id": "caozong", "w": "操纵", "r": "cāozòng", "k": "", "g": "", "t": {"en": ["to manipulate"], "ru": ["манипулировать"]}, "pic": ""},
+    {"id": "xinao", "w": "洗脑", "r": "xǐnǎo", "k": "", "g": "", "t": {"en": ["to brainwash"], "ru": ["промывать мозги"]}, "pic": ""},
+    {"id": "guanshu", "w": "灌输", "r": "guànshū", "k": "", "g": "", "t": {"en": ["to instil", "to indoctrinate"], "ru": ["внушать", "вдалбливать"]}, "pic": ""},
+    {"id": "quanshuo", "w": "劝说", "r": "quànshuō", "k": "", "g": "", "t": {"en": ["to persuade", "to talk into"], "ru": ["уговаривать", "убеждать"]}, "pic": ""},
+    {"id": "ganranli", "w": "感染力", "r": "gǎnrǎnlì", "k": "", "g": "", "t": {"en": ["emotional appeal", "power to move"], "ru": ["сила воздействия", "заразительность"]}, "pic": ""},
+    {"id": "haozhao", "w": "号召", "r": "hàozhào", "k": "", "g": "", "t": {"en": ["to call on", "a call"], "ru": ["призывать", "призыв"]}, "pic": ""},
+    {"id": "changdao", "w": "倡导", "r": "chàngdǎo", "k": "", "g": "", "t": {"en": ["to advocate", "to promote"], "ru": ["выступать за", "пропагандировать"]}, "pic": ""},
+    {"id": "guchui", "w": "鼓吹", "r": "gǔchuī", "k": "", "g": "", "t": {"en": ["to trumpet", "to tout"], "ru": ["раздувать", "расхваливать"]}, "pic": ""},
+    {"id": "lizheng", "w": "例证", "r": "lìzhèng", "k": "", "g": "", "t": {"en": ["illustrative example"], "ru": ["пример-доказательство"]}, "pic": ""},
+    {"id": "shanqing", "w": "煽情", "r": "shānqíng", "k": "", "g": "", "t": {"en": ["sentimental", "tear-jerking"], "ru": ["слезливый", "давящий на жалость"]}, "pic": ""},
+    {"id": "cuoci", "w": "措辞", "r": "cuòcí", "k": "", "g": "", "t": {"en": ["wording", "choice of words"], "ru": ["формулировка", "подбор слов"]}, "pic": ""},
+    {"id": "kouhao", "w": "口号", "r": "kǒuhào", "k": "", "g": "", "t": {"en": ["slogan"], "ru": ["лозунг"]}, "pic": ""},
+    {"id": "ruanwen", "w": "软文", "r": "ruǎnwén", "k": "", "g": "", "t": {"en": ["advertorial", "sponsored content"], "ru": ["скрытая реклама", "заказная статья"]}, "pic": ""},
+    {"id": "gongguan", "w": "公关", "r": "gōngguān", "k": "", "g": "", "t": {"en": ["public relations", "PR"], "ru": ["связи с общественностью", "пиар"]}, "pic": ""},
+    {"id": "weiji_gongguan", "w": "危机公关", "r": "wēijī gōngguān", "k": "", "g": "", "t": {"en": ["crisis PR"], "ru": ["антикризисный пиар"]}, "pic": ""},
+    {"id": "shouzhong", "w": "受众", "r": "shòuzhòng", "k": "", "g": "", "t": {"en": ["audience"], "ru": ["аудитория"]}, "pic": ""},
+    {"id": "xinxi_jianfang", "w": "信息茧房", "r": "xìnxī jiǎnfáng", "k": "", "g": "", "t": {"en": ["filter bubble", "echo chamber"], "ru": ["информационный пузырь"]}, "pic": ""},
+    {"id": "tuisong", "w": "推送", "r": "tuīsòng", "k": "", "g": "", "t": {"en": ["to push (content)", "notification"], "ru": ["рассылать", "уведомление"]}, "pic": ""},
+    {"id": "dianjilv", "w": "点击率", "r": "diǎnjīlǜ", "k": "", "g": "", "t": {"en": ["click-through rate", "clicks"], "ru": ["кликабельность", "число кликов"]}, "pic": ""},
+    {"id": "jiaodian", "w": "焦点", "r": "jiāodiǎn", "k": "", "g": "", "t": {"en": ["focus", "centre of attention"], "ru": ["центр внимания", "фокус"]}, "pic": ""},
+    {"id": "redian", "w": "热点", "r": "rèdiǎn", "k": "", "g": "", "t": {"en": ["hot topic"], "ru": ["горячая тема"]}, "pic": ""},
+    {"id": "yi_mian_zhi_ci", "w": "一面之词", "r": "yí miàn zhī cí", "k": "", "g": "", "t": {"en": ["one side of the story"], "ru": ["слова только одной стороны"]}, "pic": ""},
+    {"id": "tian_you_jia_cu", "w": "添油加醋", "r": "tiān yóu jiā cù", "k": "", "g": "", "t": {"en": ["to embellish", "to embroider a story"], "ru": ["приукрасить", "присочинить"]}, "pic": ""},
+    {"id": "hunxiao_shiting", "w": "混淆视听", "r": "hùnxiáo shìtīng", "k": "", "g": "", "t": {"en": ["to confuse the public", "to muddy the waters"], "ru": ["сбивать с толку", "мутить воду"]}, "pic": ""},
+    {"id": "yi_e_chuan_e", "w": "以讹传讹", "r": "yǐ é chuán é", "k": "", "g": "", "t": {"en": ["to spread a falsehood further"], "ru": ["передавать ложь из уст в уста"]}, "pic": ""},
+    {"id": "yan_guo_qi_shi", "w": "言过其实", "r": "yán guò qí shí", "k": "", "g": "", "t": {"en": ["to overstate", "exaggerated"], "ru": ["преувеличивать", "слишком громко сказано"]}, "pic": ""},
+    {"id": "bu_jing_er_zou", "w": "不胫而走", "r": "bú jìng ér zǒu", "k": "", "g": "", "t": {"en": ["to spread like wildfire"], "ru": ["разлететься мгновенно"]}, "pic": ""},
+    {"id": "pu_tian_gai_di", "w": "铺天盖地", "r": "pū tiān gài dì", "k": "", "g": "", "t": {"en": ["overwhelming", "everywhere"], "ru": ["повсюду", "лавиной"]}, "pic": ""},
+    {"id": "zhen_jia_nan_bian", "w": "真假难辨", "r": "zhēn jiǎ nán biàn", "k": "", "g": "", "t": {"en": ["hard to tell true from false"], "ru": ["не отличить правду от лжи"]}, "pic": ""},
+    {"id": "ju_baodao", "w": "据报道", "r": "jù bàodào", "k": "", "g": "", "t": {"en": ["according to reports", "reportedly"], "ru": ["по сообщениям", "как сообщается"]}, "pic": ""},
+    {"id": "ju_tongji", "w": "据统计", "r": "jù tǒngjì", "k": "", "g": "", "t": {"en": ["according to statistics"], "ru": ["по статистике"]}, "pic": ""},
+    {"id": "youguan_bumen", "w": "有关部门", "r": "yǒuguān bùmén", "k": "", "g": "", "t": {"en": ["the relevant authorities"], "ru": ["соответствующие органы"]}, "pic": ""},
+    {"id": "mujizhe", "w": "目击者", "r": "mùjīzhě", "k": "", "g": "", "t": {"en": ["eyewitness"], "ru": ["очевидец"]}, "pic": ""},
+    {"id": "dangshiren", "w": "当事人", "r": "dāngshìrén", "k": "", "g": "", "t": {"en": ["person involved", "party concerned"], "ru": ["участник событий", "заинтересованная сторона"]}, "pic": ""},
+    {"id": "tongbao", "w": "通报", "r": "tōngbào", "k": "", "g": "", "t": {"en": ["official notice", "to notify"], "ru": ["официальное сообщение", "уведомить"]}, "pic": ""},
+    {"id": "baokan", "w": "报刊", "r": "bàokān", "k": "", "g": "", "t": {"en": ["newspapers and magazines", "the press"], "ru": ["периодика", "пресса"]}, "pic": ""},
+    {"id": "zhimei", "w": "纸媒", "r": "zhǐméi", "k": "", "g": "", "t": {"en": ["print media"], "ru": ["печатные СМИ"]}, "pic": ""},
+    {"id": "xinmeiti", "w": "新媒体", "r": "xīnméitǐ", "k": "", "g": "", "t": {"en": ["new media"], "ru": ["новые медиа"]}, "pic": ""},
+    {"id": "chuantong_meiti", "w": "传统媒体", "r": "chuántǒng méitǐ", "k": "", "g": "", "t": {"en": ["traditional media"], "ru": ["традиционные СМИ"]}, "pic": ""},
+    {"id": "zhuliu_meiti", "w": "主流媒体", "r": "zhǔliú méitǐ", "k": "", "g": "", "t": {"en": ["mainstream media"], "ru": ["ведущие СМИ"]}, "pic": ""},
+    {"id": "xiaobao", "w": "小报", "r": "xiǎobào", "k": "", "g": "", "t": {"en": ["tabloid"], "ru": ["бульварная газета", "таблоид"]}, "pic": ""},
+    {"id": "gouzaidui", "w": "狗仔队", "r": "gǒuzǎiduì", "k": "", "g": "", "t": {"en": ["paparazzi"], "ru": ["папарацци"]}, "pic": ""},
+    {"id": "qinquan", "w": "侵权", "r": "qīnquán", "k": "", "g": "", "t": {"en": ["infringement", "to infringe rights"], "ru": ["нарушение прав"]}, "pic": ""},
+    {"id": "feibang", "w": "诽谤", "r": "fěibàng", "k": "", "g": "", "t": {"en": ["slander", "libel"], "ru": ["клевета"]}, "pic": ""},
+    {"id": "mingyu", "w": "名誉", "r": "míngyù", "k": "", "g": "", "t": {"en": ["reputation", "good name"], "ru": ["репутация", "доброе имя"]}, "pic": ""},
+    {"id": "gongxinli", "w": "公信力", "r": "gōngxìnlì", "k": "", "g": "", "t": {"en": ["public credibility", "trust"], "ru": ["доверие общества", "авторитет"]}, "pic": ""},
+    {"id": "zhiye_daode", "w": "职业道德", "r": "zhíyè dàodé", "k": "", "g": "", "t": {"en": ["professional ethics"], "ru": ["профессиональная этика"]}, "pic": ""},
+    {"id": "baguan", "w": "把关", "r": "bǎguān", "k": "", "g": "", "t": {"en": ["to vet", "to act as gatekeeper"], "ru": ["проверять", "стоять на страже"]}, "pic": ""},
+    {"id": "shixiaoxing", "w": "时效性", "r": "shíxiàoxìng", "k": "", "g": "", "t": {"en": ["timeliness"], "ru": ["актуальность", "оперативность"]}, "pic": ""},
+    {"id": "zhenshixing", "w": "真实性", "r": "zhēnshíxìng", "k": "", "g": "", "t": {"en": ["authenticity", "truthfulness"], "ru": ["достоверность", "подлинность"]}, "pic": ""},
+    {"id": "yulun_daoxiang", "w": "舆论导向", "r": "yúlùn dǎoxiàng", "k": "", "g": "", "t": {"en": ["steering of public opinion"], "ru": ["формирование общественного мнения"]}, "pic": ""},
+    {"id": "bochi", "w": "驳斥", "r": "bóchì", "k": "", "g": "", "t": {"en": ["to rebut", "to refute"], "ru": ["опровергать", "давать отпор"]}, "pic": ""},
+    {"id": "wu_xie_ke_ji", "w": "无懈可击", "r": "wú xiè kě jī", "k": "", "g": "", "t": {"en": ["airtight", "unassailable"], "ru": ["безупречный", "не к чему придраться"]}, "pic": ""},
+    {"id": "qiang_ci_duo_li", "w": "强词夺理", "r": "qiǎng cí duó lǐ", "k": "", "g": "", "t": {"en": ["to argue black is white"], "ru": ["упрямо спорить вопреки логике"]}, "pic": ""},
+    {"id": "yi_pian_gai_quan", "w": "以偏概全", "r": "yǐ piān gài quán", "k": "", "g": "", "t": {"en": ["to overgeneralise"], "ru": ["судить по частному о целом"]}, "pic": ""},
+    {"id": "wei_yan_song_ting", "w": "危言耸听", "r": "wēi yán sǒng tīng", "k": "", "g": "", "t": {"en": ["alarmist talk", "scaremongering"], "ru": ["запугивание", "нагнетание страха"]}, "pic": ""},
+    {"id": "xinwen_xiezuo", "w": "新闻写作", "r": "xīnwén xiězuò", "k": "", "g": "", "t": {"en": ["news writing"], "ru": ["написание новостей"]}, "pic": ""},
+    {"id": "meiti_suyang", "w": "媒体素养", "r": "méitǐ sùyǎng", "k": "", "g": "", "t": {"en": ["media literacy"], "ru": ["медиаграмотность"]}, "pic": ""},
+    {"id": "chuanmei", "w": "传媒", "r": "chuánméi", "k": "", "g": "", "t": {"en": ["media", "mass media"], "ru": ["медиа", "средства массовой информации"]}, "pic": ""},
+    {"id": "yaoyan_zhizao", "w": "造谣", "r": "zàoyáo", "k": "", "g": "", "t": {"en": ["to start a rumour"], "ru": ["распускать слухи"]}, "pic": ""},
+    {"id": "qianming_wenzhang", "w": "署名文章", "r": "shǔmíng wénzhāng", "k": "", "g": "", "t": {"en": ["signed article", "op-ed"], "ru": ["авторская статья"]}, "pic": ""},
+    {"id": "zhuanfang", "w": "专访", "r": "zhuānfǎng", "k": "", "g": "", "t": {"en": ["exclusive interview"], "ru": ["эксклюзивное интервью"]}, "pic": ""},
+    {"id": "tonggao", "w": "通稿", "r": "tōnggǎo", "k": "", "g": "", "t": {"en": ["wire copy", "press release sent to all outlets"], "ru": ["типовой пресс-релиз", "общая рассылка"]}, "pic": ""},
+    {"id": "chuanyan", "w": "传言", "r": "chuányán", "k": "", "g": "", "t": {"en": ["rumour", "hearsay"], "ru": ["слух", "молва"]}, "pic": ""},
+    {"id": "sheying_jizhe", "w": "摄影记者", "r": "shèyǐng jìzhě", "k": "", "g": "", "t": {"en": ["photojournalist"], "ru": ["фотокорреспондент"]}, "pic": ""},
+    {"id": "yiti", "w": "议题", "r": "yìtí", "k": "", "g": "", "t": {"en": ["issue", "topic for discussion"], "ru": ["тема обсуждения", "вопрос повестки"]}, "pic": ""},
+    {"id": "yingxiangli", "w": "影响力", "r": "yǐngxiǎnglì", "k": "", "g": "", "t": {"en": ["influence", "clout"], "ru": ["влияние", "влиятельность"]}, "pic": ""},
+    {"id": "qingxuhua", "w": "情绪化", "r": "qíngxùhuà", "k": "", "g": "", "t": {"en": ["emotional", "emotive"], "ru": ["эмоциональный", "на эмоциях"]}, "pic": ""},
+    {"id": "zhenxiang_da_bai", "w": "真相大白", "r": "zhēnxiàng dà bái", "k": "", "g": "", "t": {"en": ["the truth comes out"], "ru": ["правда вышла наружу"]}, "pic": ""},
+    {"id": "yan_zhi_zao_zao", "w": "言之凿凿", "r": "yán zhī záo záo", "k": "", "g": "", "t": {"en": ["to say with total certainty"], "ru": ["утверждать с полной уверенностью"]}, "pic": ""},
+    {"id": "diandao_hei_bai", "w": "颠倒黑白", "r": "diāndǎo hēi bái", "k": "", "g": "", "t": {"en": ["to turn the truth upside down"], "ru": ["выдавать чёрное за белое"]}, "pic": ""},
+    {"id": "tou_huan_gainian", "w": "偷换概念", "r": "tōu huàn gàiniàn", "k": "", "g": "", "t": {"en": ["to switch concepts", "to shift the meaning"], "ru": ["подменять понятия"]}, "pic": ""},
+    {"id": "pumie", "w": "扑灭", "r": "pūmiè", "k": "", "g": "", "t": {"en": ["put out (a fire)"], "ru": ["потушить"]}, "pic": ""},
+    {"id": "yidan_jiu", "w": "一旦……就……", "r": "yídàn… jiù…", "k": "", "g": "", "t": {"en": ["once…, then…"], "ru": ["как только… / если уж…"]}, "pic": ""},
+    {"id": "yuanwang_2", "w": "冤枉", "r": "yuānwang", "k": "", "g": "", "t": {"en": ["wrong (someone)", "accuse unjustly"], "ru": ["оклеветать", "несправедливо обвинить"]}, "pic": "", "f": ["枉"]},
+    {"id": "taoqian", "w": "掏钱", "r": "tāoqián", "k": "", "g": "", "t": {"en": ["pay up", "fork out"], "ru": ["раскошелиться"]}, "pic": ""},
+    {"id": "fajiao", "w": "发酵", "r": "fājiào", "k": "", "g": "", "t": {"en": ["ferment", "(fig.) simmer"], "ru": ["бродить", "(перен.) разгораться"]}, "pic": ""},
+    {"id": "zhenhan", "w": "震撼", "r": "zhènhàn", "k": "", "g": "", "t": {"en": ["stunning", "shocking"], "ru": ["потрясающий"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "ju_baodao",
+      "title": {
+        "en": "According to: 据…报道, 据悉, 据说",
+        "ru": "По сообщению: 据…报道, 据悉, 据说"
+      },
+      "note": {
+        "en": "News language rarely states facts on its own authority – it names a source with 据: 据 + source + 报道 / 介绍 / 统计 – \"according to a report / statement / statistics from…\". 据警方介绍 – \"according to the police\". 据悉 (\"it is learned that\") opens a news item when the source isn't named. 据说 (\"they say\") is the everyday word for hearsay – fine in conversation, too loose for a serious report.",
+        "ru": "Язык новостей редко утверждает что-то от себя – он ссылается на источник с помощью 据: 据 + источник + 报道 / 介绍 / 统计 – «по сообщению / по словам / по данным…». 据警方介绍 – «как сообщили в полиции». 据悉 («как стало известно») открывает новость, когда источник не называют. 据说 («говорят») – бытовое слово для слухов: в разговоре годится, для серьёзного репортажа слишком расплывчато."
+      },
+      "table": [
+        [
+          "据 + source + 报道 / 介绍 / 统计",
+          "по сообщению / по словам / по данным …"
+        ],
+        [
+          "据悉，…",
+          "как стало известно, …"
+        ],
+        [
+          "据说 …",
+          "говорят, …"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "据本报记者报道，大火已经被扑灭了。",
+          "t": {
+            "en": "According to our correspondent, the fire has been put out.",
+            "ru": "Как сообщает наш корреспондент, пожар потушен."
+          }
+        },
+        {
+          "s": "据警方介绍，事故原因还在调查中。",
+          "t": {
+            "en": "According to the police, the cause of the accident is still under investigation.",
+            "ru": "По словам полиции, причины аварии ещё выясняются."
+          }
+        },
+        {
+          "s": "据悉，新机场将于明年开放。",
+          "t": {
+            "en": "It is reported that the new airport will open next year.",
+            "ru": "Как стало известно, новый аэропорт откроется в следующем году."
+          }
+        },
+        {
+          "s": "据说这家饭馆的老板以前是演员。",
+          "t": {
+            "en": "They say the owner of this restaurant used to be an actor.",
+            "ru": "Говорят, хозяин этого ресторана раньше был актёром."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "___本报记者报道，大火已经被扑灭了。",
+          "a": "据",
+          "opts": [
+            "据",
+            "被",
+            "把"
+          ],
+          "t": {
+            "en": "According to our correspondent, the fire is out.",
+            "ru": "Как сообщает наш корреспондент, пожар потушен."
+          },
+          "why": {
+            "en": "according to → 据",
+            "ru": "по сообщению → 据"
+          }
+        },
+        {
+          "s": "据警方___，事故原因还在调查中。",
+          "a": "介绍",
+          "opts": [
+            "介绍",
+            "采访",
+            "揭露"
+          ],
+          "t": {
+            "en": "According to the police, the cause is being investigated.",
+            "ru": "По словам полиции, причины ещё выясняются."
+          },
+          "why": {
+            "en": "according to someone's statement → 据…介绍",
+            "ru": "по словам → 据…介绍"
+          }
+        },
+        {
+          "s": "___，新机场将于明年开放。",
+          "a": "据悉",
+          "opts": [
+            "据悉",
+            "因此",
+            "何必"
+          ],
+          "t": {
+            "en": "It is reported that the new airport opens next year.",
+            "ru": "Как стало известно, аэропорт откроется в следующем году."
+          },
+          "why": {
+            "en": "news, source not named → 据悉",
+            "ru": "новость без названного источника → 据悉"
+          }
+        },
+        {
+          "s": "据官方___，今年游客增加了两成。",
+          "a": "统计",
+          "opts": [
+            "统计",
+            "偏见",
+            "头条"
+          ],
+          "t": {
+            "en": "According to official statistics, tourists increased by 20% this year.",
+            "ru": "По официальным данным, туристов в этом году стало на 20% больше."
+          },
+          "why": {
+            "en": "according to statistics → 据…统计",
+            "ru": "по данным → 据…统计"
+          }
+        },
+        {
+          "s": "___这家饭馆的老板以前是演员。",
+          "a": "据说",
+          "opts": [
+            "据说",
+            "听到",
+            "说明"
+          ],
+          "t": {
+            "en": "They say the restaurant owner used to be an actor.",
+            "ru": "Говорят, хозяин ресторана раньше был актёром."
+          },
+          "why": {
+            "en": "everyday hearsay → 据说",
+            "ru": "бытовой слух → 据说"
+          }
+        },
+        {
+          "s": "据___报道，有三名游客受伤。",
+          "a": "媒体",
+          "opts": [
+            "媒体",
+            "真相",
+            "偏见"
+          ],
+          "t": {
+            "en": "According to media reports, three tourists were injured.",
+            "ru": "По сообщениям СМИ, пострадали трое туристов."
+          },
+          "why": {
+            "en": "according to the media → 据媒体报道",
+            "ru": "по сообщениям СМИ → 据媒体报道"
+          }
+        },
+        {
+          "s": "消息来源不清楚的话，最好先___再发。",
+          "a": "核实",
+          "opts": [
+            "核实",
+            "夸大",
+            "宣传"
+          ],
+          "t": {
+            "en": "If the source is unclear, better verify before publishing.",
+            "ru": "Если источник неясен, лучше сначала проверить, а потом публиковать."
+          },
+          "why": {
+            "en": "verify → 核实",
+            "ru": "проверить → 核实"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wei_suo",
+      "title": {
+        "en": "Formal passive: 为…所…",
+        "ru": "Книжный пассив: 为…所…"
+      },
+      "note": {
+        "en": "Besides 被, written Chinese has a bookish passive: 为 + agent + 所 + verb. 这件事的真相至今不为人所知 – \"the truth of this matter is still unknown\". Here 为 is read wéi. You can also add 所 to an ordinary 被 sentence to make it sound more formal: 很多读者被这篇报道所感动. The verb is usually two syllables, except in fixed phrases like 为人所知 \"known to people\".",
+        "ru": "Кроме 被, в письменном языке есть книжный пассив: 为 + деятель + 所 + глагол. 这件事的真相至今不为人所知 – «правда об этом до сих пор никому не известна». 为 здесь читается wéi. Можно и в обычное предложение с 被 добавить 所, чтобы звучало торжественнее: 很多读者被这篇报道所感动. Глагол обычно двусложный – кроме готовых оборотов вроде 为人所知 «известный людям»."
+      },
+      "table": [
+        [
+          "为 + agent + 所 + verb",
+          "книжный пассив"
+        ],
+        [
+          "被 + agent + 所 + verb",
+          "пассив с 被, торжественнее"
+        ],
+        [
+          "为人所知",
+          "известный (людям)"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "这件事的真相至今不为人所知。",
+          "t": {
+            "en": "The truth of the matter is still unknown.",
+            "ru": "Правда об этом до сих пор никому не известна."
+          }
+        },
+        {
+          "s": "很多读者被这篇报道所感动。",
+          "t": {
+            "en": "Many readers were moved by the report.",
+            "ru": "Этот репортаж тронул многих читателей."
+          }
+        },
+        {
+          "s": "这种说法早已为大多数人所接受。",
+          "t": {
+            "en": "This view has long been accepted by most people.",
+            "ru": "Эта точка зрения давно принята большинством."
+          }
+        },
+        {
+          "s": "我们不应该为谣言所左右。",
+          "t": {
+            "en": "We shouldn't let rumours sway us.",
+            "ru": "Нельзя позволять слухам управлять нами."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "这件事的真相至今不___人所知。",
+          "a": "为",
+          "opts": [
+            "为",
+            "把",
+            "对"
+          ],
+          "t": {
+            "en": "The truth is still unknown.",
+            "ru": "Правда до сих пор неизвестна."
+          },
+          "why": {
+            "en": "bookish passive → 为…所…",
+            "ru": "книжный пассив → 为…所…"
+          }
+        },
+        {
+          "s": "这件事的真相至今不为人___知。",
+          "a": "所",
+          "opts": [
+            "所",
+            "的",
+            "被"
+          ],
+          "t": {
+            "en": "The truth is still unknown.",
+            "ru": "Правда до сих пор неизвестна."
+          },
+          "why": {
+            "en": "为 … 所 + verb",
+            "ru": "为 … 所 + глагол"
+          }
+        },
+        {
+          "s": "很多读者___这篇报道所感动。",
+          "a": "被",
+          "opts": [
+            "被",
+            "把",
+            "对"
+          ],
+          "t": {
+            "en": "Many readers were moved by the report.",
+            "ru": "Репортаж тронул многих читателей."
+          },
+          "why": {
+            "en": "被 … 所 + verb",
+            "ru": "被 … 所 + глагол"
+          }
+        },
+        {
+          "s": "这种说法早已为大多数人所___。",
+          "a": "接受",
+          "opts": [
+            "接受",
+            "揭露",
+            "采访"
+          ],
+          "t": {
+            "en": "This view has long been accepted by most people.",
+            "ru": "Эта точка зрения давно принята большинством."
+          },
+          "why": {
+            "en": "accepted → 所接受",
+            "ru": "принята → 所接受"
+          }
+        },
+        {
+          "s": "我们不应该为谣言所___。",
+          "a": "左右",
+          "opts": [
+            "左右",
+            "宣传",
+            "核实"
+          ],
+          "t": {
+            "en": "We shouldn't be swayed by rumours.",
+            "ru": "Нельзя поддаваться слухам."
+          },
+          "why": {
+            "en": "be swayed → 为…所左右",
+            "ru": "поддаться влиянию → 为…所左右"
+          }
+        },
+        {
+          "s": "他的作品在国外也渐渐为人所___。",
+          "a": "知",
+          "opts": [
+            "知",
+            "知道",
+            "认识"
+          ],
+          "t": {
+            "en": "His work is gradually becoming known abroad too.",
+            "ru": "Его работы постепенно узнают и за границей."
+          },
+          "why": {
+            "en": "fixed phrase → 为人所知",
+            "ru": "готовый оборот → 为人所知"
+          }
+        },
+        {
+          "s": "记者不能被自己的偏见所___。",
+          "a": "影响",
+          "opts": [
+            "影响",
+            "发现",
+            "采访"
+          ],
+          "t": {
+            "en": "A journalist mustn't be influenced by his own prejudices.",
+            "ru": "Журналист не должен поддаваться собственной предвзятости."
+          },
+          "why": {
+            "en": "be influenced → 被…所影响",
+            "ru": "поддаться влиянию → 被…所影响"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {"s": "现在很多人不看报纸，主要通过社交媒体了解新闻。", "tok": ["现在", "很多", "人", "不", "看", "报纸，", "主要", "通过", "社交", "媒体", "了解", "新闻。"], "r": "Xiànzài hěn duō rén bú kàn bàozhǐ, zhǔyào tōngguò shèjiāo méitǐ liǎojiě xīnwén.", "alt": [], "t": {"en": ["Many people don't read newspapers now – they mostly get their news from social media."], "ru": ["Сейчас многие не читают газет и узнают новости в основном из соцсетей."]}},
+    {"s": "据本报记者报道，大火已经被扑灭，没有人受伤。", "tok": ["据", "本报", "记者", "报道，", "大火", "已经", "被", "扑灭，", "没有", "人", "受伤。"], "r": "Jù běnbào jìzhě bàodào, dàhuǒ yǐjīng bèi pūmiè, méiyǒu rén shòushāng.", "alt": [], "t": {"en": ["According to our correspondent, the fire has been put out and no one was hurt."], "ru": ["Как сообщает наш корреспондент, пожар потушен, никто не пострадал."]}},
+    {"s": "据悉，新机场将于明年年底开放。", "tok": ["据悉，", "新", "机场", "将", "于", "明年", "年底", "开放。"], "r": "Jùxī, xīn jīchǎng jiāng yú míngnián niándǐ kāifàng.", "alt": [], "t": {"en": ["It is reported that the new airport will open at the end of next year."], "ru": ["Как стало известно, новый аэропорт откроется в конце следующего года."]}},
+    {"s": "这个标题太夸大了，文章的内容根本不是这样。", "tok": ["这", "个", "标题", "太", "夸大", "了，", "文章", "的", "内容", "根本", "不", "是", "这样。"], "r": "Zhè ge biāotí tài kuādà le, wénzhāng de nèiróng gēnběn bú shì zhèyàng.", "alt": [], "t": {"en": ["That headline is wildly exaggerated – the article says nothing of the sort."], "ru": ["Заголовок сильно преувеличивает – в статье совсем не то."]}},
+    {"s": "有些媒体为了点击率，专门写耸人听闻的标题。", "tok": ["有些", "媒体", "为了", "点击率，", "专门", "写", "耸人听闻", "的", "标题。"], "r": "Yǒuxiē méitǐ wèile diǎnjīlǜ, zhuānmén xiě sǒng rén tīng wén de biāotí.", "alt": [], "t": {"en": ["Some media write sensational headlines just to get clicks."], "ru": ["Некоторые СМИ ради кликов нарочно пишут кричащие заголовки."]}},
+    {"s": "记者发新闻以前，一定要核实消息的来源。", "tok": ["记者", "发", "新闻", "以前，", "一定", "要", "核实", "消息", "的", "来源。"], "r": "Jìzhě fā xīnwén yǐqián, yídìng yào héshí xiāoxi de láiyuán.", "alt": [], "t": {"en": ["Before publishing a story, a journalist must verify the source."], "ru": ["Прежде чем публиковать новость, журналист обязан проверить источник."]}},
+    {"s": "网上的谣言往往传得比真相快得多。", "tok": ["网上", "的", "谣言", "往往", "传", "得", "比", "真相", "快", "得", "多。"], "r": "Wǎngshang de yáoyán wǎngwǎng chuán de bǐ zhēnxiàng kuài de duō.", "alt": [], "t": {"en": ["Online, rumours often spread much faster than the truth."], "ru": ["В интернете слухи часто расходятся куда быстрее правды."]}},
+    {"s": "他只引用了我的半句话，完全是断章取义。", "tok": ["他", "只", "引用", "了", "我", "的", "半", "句", "话，", "完全", "是", "断章取义。"], "r": "Tā zhǐ yǐnyòng le wǒ de bàn jù huà, wánquán shì duàn zhāng qǔ yì.", "alt": [], "t": {"en": ["He quoted only half of what I said – that's taking it completely out of context."], "ru": ["Он процитировал только половину фразы – это чистой воды вырывание из контекста."]}},
+    {"s": "这篇报道揭露了一些工厂偷偷污染河水的真相。", "tok": ["这", "篇", "报道", "揭露", "了", "一些", "工厂", "偷偷", "污染", "河水", "的", "真相。"], "r": "Zhè piān bàodào jiēlù le yìxiē gōngchǎng tōutōu wūrǎn héshuǐ de zhēnxiàng.", "alt": [], "t": {"en": ["The report exposed the truth about factories secretly polluting the river."], "ru": ["Репортаж раскрыл правду о том, как заводы тайком загрязняют реку."]}},
+    {"s": "这件事的真相至今不为人所知。", "tok": ["这", "件", "事", "的", "真相", "至今", "不", "为", "人", "所", "知。"], "r": "Zhè jiàn shì de zhēnxiàng zhìjīn bù wéi rén suǒ zhī.", "alt": [], "t": {"en": ["The truth of the matter is still unknown."], "ru": ["Правда об этом до сих пор никому не известна."]}},
+    {"s": "别相信道听途说的消息，要看有没有可靠的来源。", "tok": ["别", "相信", "道听途说", "的", "消息，", "要", "看", "有", "没有", "可靠", "的", "来源。"], "r": "Bié xiāngxìn dào tīng tú shuō de xiāoxi, yào kàn yǒu méiyǒu kěkào de láiyuán.", "alt": [], "t": {"en": ["Don't believe hearsay – check whether there's a reliable source."], "ru": ["Не верь слухам – смотри, есть ли надёжный источник."]}},
+    {"s": "好的评论不只表达观点，还要有说服力。", "tok": ["好", "的", "评论", "不", "只", "表达", "观点，", "还", "要", "有", "说服力。"], "r": "Hǎo de pínglùn bù zhǐ biǎodá guāndiǎn, hái yào yǒu shuōfúlì.", "alt": [], "t": {"en": ["A good commentary doesn't just express a view – it has to be persuasive too."], "ru": ["Хороший комментарий не просто высказывает мнение – он должен убеждать."]}},
+    {"s": "广告和宣传常常利用人们的情绪来引导消费。", "tok": ["广告", "和", "宣传", "常常", "利用", "人们", "的", "情绪", "来", "引导", "消费。"], "r": "Guǎnggào hé xuānchuán chángcháng lìyòng rénmen de qíngxù lái yǐndǎo xiāofèi.", "alt": [], "t": {"en": ["Advertising and promotion often play on people's emotions to steer their spending."], "ru": ["Реклама часто играет на эмоциях, чтобы подтолкнуть людей к покупкам."]}},
+    {"s": "每个人都有偏见，记者也不例外。", "tok": ["每", "个", "人", "都", "有", "偏见，", "记者", "也", "不", "例外。"], "r": "Měi ge rén dōu yǒu piānjiàn, jìzhě yě bú lìwài.", "alt": [], "t": {"en": ["Everyone has prejudices, and journalists are no exception."], "ru": ["Предубеждения есть у всех, и журналисты не исключение."]}},
+    {"s": "很多读者被这篇采访所感动，纷纷在网上留言。", "tok": ["很多", "读者", "被", "这", "篇", "采访", "所", "感动，", "纷纷", "在", "网上", "留言。"], "r": "Hěn duō dúzhě bèi zhè piān cǎifǎng suǒ gǎndòng, fēnfēn zài wǎngshang liúyán.", "alt": [], "t": {"en": ["Many readers were moved by the interview and left comments online."], "ru": ["Это интервью тронуло многих читателей, и они наперебой оставляли комментарии."]}},
+    {"s": "据说那位记者为了调查这件事，在工厂打了半年工。", "tok": ["据说", "那", "位", "记者", "为了", "调查", "这", "件", "事，", "在", "工厂", "打", "了", "半年", "工。"], "r": "Jùshuō nà wèi jìzhě wèile diàochá zhè jiàn shì, zài gōngchǎng dǎ le bànnián gōng.", "alt": [], "t": {"en": ["They say the journalist worked at the factory for six months to investigate the story."], "ru": ["Говорят, ради этого расследования журналист полгода проработал на заводе."]}},
+    {"s": "今天各大网站的头条都是这场比赛。", "tok": ["今天", "各", "大", "网站", "的", "头条", "都", "是", "这", "场", "比赛。"], "r": "Jīntiān gè dà wǎngzhàn de tóutiáo dōu shì zhè chǎng bǐsài.", "alt": [], "t": {"en": ["Today this match is the top story on every major website."], "ru": ["Сегодня этот матч – главная новость на всех крупных сайтах."]}},
+    {"s": "这家报社的社论一向立场鲜明，很少保持中立。", "tok": ["这家", "报社", "的", "社论", "一向", "立场", "鲜明", "，", "很少", "保持", "中立", "。"], "r": "Zhè jiā bàoshè de shèlùn yíxiàng lìchǎng xiānmíng, hěn shǎo bǎochí zhōnglì.", "alt": [], "t": {"en": ["This paper's editorials have always taken a clear stand and rarely stay neutral."], "ru": ["Редакционные статьи этой газеты всегда занимают чёткую позицию и редко бывают нейтральными."]}},
+    {"s": "据知情人士透露，双方已经秘密谈了好几个月。", "tok": ["据", "知情人士", "透露", "，", "双方", "已经", "秘密", "谈", "了", "好几", "个", "月", "。"], "r": "Jù zhīqíng rénshì tòulù, shuāngfāng yǐjīng mìmì tán le hǎojǐ ge yuè.", "alt": [], "t": {"en": ["According to an informed source, the two sides have been talking secretly for months."], "ru": ["По словам осведомлённого источника, стороны уже несколько месяцев ведут тайные переговоры."]}},
+    {"s": "发言人拒绝回应记者关于丑闻的提问。", "tok": ["发言人", "拒绝", "回应", "记者", "关于", "丑闻", "的", "提问", "。"], "r": "Fāyánrén jùjué huíyìng jìzhě guānyú chǒuwén de tíwèn.", "alt": [], "t": {"en": ["The spokesperson refused to answer reporters' questions about the scandal."], "ru": ["Пресс-секретарь отказался отвечать на вопросы журналистов о скандале."]}},
+    {"s": "这条消息是假的，警方已经出面辟谣了。", "tok": ["这", "条", "消息", "是", "假", "的", "，", "警方", "已经", "出面", "辟谣", "了", "。"], "r": "Zhè tiáo xiāoxi shì jiǎ de, jǐngfāng yǐjīng chūmiàn pìyáo le.", "alt": [], "t": {"en": ["This news is fake – the police have already stepped in to deny it."], "ru": ["Эта новость – фейк, полиция уже официально её опровергла."]}},
+    {"s": "有些网站为了流量，故意用夸张的标题吸引点击。", "tok": ["有些", "网站", "为了", "流量", "，", "故意", "用", "夸张", "的", "标题", "吸引", "点击", "。"], "r": "Yǒuxiē wǎngzhàn wèile liúliàng, gùyì yòng kuāzhāng de biāotí xīyǐn diǎnjī.", "alt": [], "t": {"en": ["Some websites use exaggerated headlines on purpose to attract clicks for traffic."], "ru": ["Некоторые сайты ради трафика нарочно ставят кричащие заголовки, чтобы собрать клики."]}},
+    {"s": "这篇报道只听了一面之词，显然不够客观。", "tok": ["这", "篇", "报道", "只", "听", "了", "一面之词", "，", "显然", "不够", "客观", "。"], "r": "Zhè piān bàodào zhǐ tīng le yí miàn zhī cí, xiǎnrán bú gòu kèguān.", "alt": [], "t": {"en": ["This report only heard one side of the story, so it's clearly not objective enough."], "ru": ["В материале выслушали только одну сторону, так что объективным его не назовёшь."]}},
+    {"s": "消息一出，就不胫而走，几个小时内上了热搜。", "tok": ["消息", "一", "出", "，", "就", "不胫而走", "，", "几", "个", "小时", "内", "上", "了", "热搜", "。"], "r": "Xiāoxi yì chū, jiù bú jìng ér zǒu, jǐ ge xiǎoshí nèi shàng le rèsōu.", "alt": [], "t": {"en": ["As soon as the news broke it spread like wildfire and was trending within hours."], "ru": ["Новость мгновенно разлетелась и за несколько часов попала в тренды."]}},
+    {"s": "截至目前，官方还没有公布具体的伤亡人数。", "tok": ["截至", "目前", "，", "官方", "还", "没有", "公布", "具体", "的", "伤亡", "人数", "。"], "r": "Jiézhì mùqián, guānfāng hái méiyǒu gōngbù jùtǐ de shāngwáng rénshù.", "alt": [], "t": {"en": ["As of now, the authorities have not released exact casualty figures."], "ru": ["На данный момент власти ещё не сообщили точное число пострадавших."]}},
+    {"s": "他把一件小事添油加醋地讲成了惊天大案。", "tok": ["他", "把", "一", "件", "小事", "添油加醋", "地", "讲", "成", "了", "惊天", "大", "案", "。"], "r": "Tā bǎ yí jiàn xiǎoshì tiān yóu jiā cù de jiǎng chéng le jīngtiān dà àn.", "alt": [], "t": {"en": ["He embellished a trivial matter into a sensational case."], "ru": ["Он так приукрасил мелочь, что получилось громкое дело."]}},
+    {"s": "这段视频被人断章取义，严重歪曲了他的原意。", "tok": ["这", "段", "视频", "被", "人", "断章取义", "，", "严重", "歪曲", "了", "他", "的", "原意", "。"], "r": "Zhè duàn shìpín bèi rén duàn zhāng qǔ yì, yánzhòng wāiqū le tā de yuányì.", "alt": [], "t": {"en": ["The video was taken out of context, badly distorting what he meant."], "ru": ["Видео вырвали из контекста и сильно исказили его слова."]}},
+    {"s": "记者的职业道德要求他们保护消息来源。", "tok": ["记者", "的", "职业", "道德", "要求", "他们", "保护", "消息", "来源", "。"], "r": "Jìzhě de zhíyè dàodé yāoqiú tāmen bǎohù xiāoxi láiyuán.", "alt": [], "t": {"en": ["Journalists' professional ethics require them to protect their sources."], "ru": ["Профессиональная этика требует от журналистов защищать свои источники."]}},
+    {"s": "一旦媒体失去公信力，再想赢回读者的信任就难了。", "tok": ["一", "旦", "媒体", "失去", "公信力", "，", "再", "想", "赢回", "读者", "的", "信任", "就", "难", "了", "。"], "r": "Yí dàn méitǐ shīqù gōngxìnlì, zài xiǎng yínghuí dúzhě de xìnrèn jiù nán le.", "alt": [], "t": {"en": ["Once a media outlet loses its credibility, winning back readers' trust is hard."], "ru": ["Если СМИ потеряли доверие, вернуть его будет очень трудно."]}},
+    {"s": "算法只给我们推送喜欢看的内容，很容易让人陷入信息茧房。", "tok": ["算法", "只", "给", "我们", "推送", "喜欢", "看", "的", "内容", "，", "很", "容易", "让", "人", "陷入", "信息茧房", "。"], "r": "Suànfǎ zhǐ gěi wǒmen tuīsòng xǐhuan kàn de nèiróng, hěn róngyì ràng rén xiànrù xìnxī jiǎnfáng.", "alt": [], "t": {"en": ["Algorithms only push us content we like, so it's easy to end up in a filter bubble."], "ru": ["Алгоритмы подсовывают нам только то, что нам нравится, и легко оказаться в информационном пузыре."]}},
+    {"s": "这篇文章看起来像新闻，其实是一篇软文。", "tok": ["这", "篇", "文章", "看起来", "像", "新闻", "，", "其实", "是", "一", "篇", "软文", "。"], "r": "Zhè piān wénzhāng kàn qilai xiàng xīnwén, qíshí shì yì piān ruǎnwén.", "alt": [], "t": {"en": ["This article looks like news but is actually an advertorial."], "ru": ["Статья выглядит как новость, а на деле это скрытая реклама."]}},
+    {"s": "他的演讲很有感染力，不少观众都被打动了。", "tok": ["他", "的", "演讲", "很", "有", "感染力", "，", "不少", "观众", "都", "被", "打动", "了", "。"], "r": "Tā de yǎnjiǎng hěn yǒu gǎnrǎnlì, bù shǎo guānzhòng dōu bèi dǎdòng le.", "alt": [], "t": {"en": ["His speech was very moving, and many in the audience were touched."], "ru": ["Его речь была очень проникновенной, многих слушателей она тронула."]}},
+    {"s": "光有煽情的故事不够，还需要有力的论据。", "tok": ["光", "有", "煽情", "的", "故事", "不够", "，", "还", "需要", "有力", "的", "论据", "。"], "r": "Guāng yǒu shānqíng de gùshi bú gòu, hái xūyào yǒulì de lùnjù.", "alt": [], "t": {"en": ["A tear-jerking story alone isn't enough – you also need strong arguments."], "ru": ["Одной трогательной истории мало, нужны ещё весомые доводы."]}},
+    {"s": "公司第一时间发布声明，这次危机公关做得不错。", "tok": ["公司", "第一", "时间", "发布", "声明", "，", "这", "次", "危机", "公关", "做", "得", "不错", "。"], "r": "Gōngsī dì yī shíjiān fābù shēngmíng, zhè cì wēijī gōngguān zuò de búcuò.", "alt": [], "t": {"en": ["The company issued a statement right away – its crisis PR was handled well."], "ru": ["Компания сразу выпустила заявление – антикризисный пиар сработал неплохо."]}},
+    {"s": "他声称自己是被冤枉的，但没有拿出任何证据。", "tok": ["他", "声称", "自己", "是", "被", "冤枉", "的", "，", "但", "没有", "拿出", "任何", "证据", "。"], "r": "Tā shēngchēng zìjǐ shì bèi yuānwang de, dàn méiyǒu náchū rènhé zhèngjù.", "alt": [], "t": {"en": ["He claims he was wrongly accused but hasn't produced any evidence."], "ru": ["Он утверждает, что его оклеветали, но никаких доказательств не привёл."]}},
+    {"s": "这条新闻的真实性还有待证实，大家先别急着转发。", "tok": ["这", "条", "新闻", "的", "真实性", "还", "有待", "证实", "，", "大家", "先", "别", "急着", "转发", "。"], "r": "Zhè tiáo xīnwén de zhēnshíxìng hái yǒudài zhèngshí, dàjiā xiān bié jízhe zhuǎnfā.", "alt": [], "t": {"en": ["The truth of this story has yet to be confirmed, so don't rush to share it."], "ru": ["Достоверность этой новости ещё не подтверждена, не спешите её пересылать."]}},
+    {"s": "狗仔队天天守在她家门口，严重侵犯了她的隐私。", "tok": ["狗仔队", "天天", "守", "在", "她", "家", "门口", "，", "严重", "侵犯", "了", "她", "的", "隐私", "。"], "r": "Gǒuzǎiduì tiāntiān shǒu zài tā jiā ménkǒu, yánzhòng qīnfàn le tā de yǐnsī.", "alt": [], "t": {"en": ["Paparazzi camp outside her door every day, a serious invasion of her privacy."], "ru": ["Папарацци каждый день дежурят у её дома – это грубое вторжение в личную жизнь."]}},
+    {"s": "那家小报捏造事实，被法院判诽谤罪。", "tok": ["那", "家", "小报", "捏造", "事实", "，", "被", "法院", "判", "诽谤", "罪", "。"], "r": "Nà jiā xiǎobào niēzào shìshí, bèi fǎyuàn pàn fěibàng zuì.", "alt": [], "t": {"en": ["That tabloid fabricated facts and was found guilty of libel by the court."], "ru": ["Тот таблоид выдумывал факты, и суд признал его виновным в клевете."]}},
+    {"s": "关于这件事的起因，网上众说纷纭。", "tok": ["关于", "这", "件", "事", "的", "起因", "，", "网上", "众说纷纭", "。"], "r": "Guānyú zhè jiàn shì de qǐyīn, wǎngshang zhòng shuō fēn yún.", "alt": [], "t": {"en": ["Opinions online vary widely on what caused this."], "ru": ["О причинах случившегося в сети мнения расходятся."]}},
+    {"s": "专家认为这种说法危言耸听，根本没有科学依据。", "tok": ["专家", "认为", "这种", "说法", "危言耸听", "，", "根本", "没有", "科学", "依据", "。"], "r": "Zhuānjiā rènwéi zhè zhǒng shuōfǎ wēi yán sǒng tīng, gēnběn méiyǒu kēxué yījù.", "alt": [], "t": {"en": ["Experts consider this claim scaremongering with no scientific basis whatsoever."], "ru": ["Специалисты считают это заявление запугиванием без всякой научной основы."]}},
+    {"s": "只采访了三个人就下结论，未免以偏概全。", "tok": ["只", "采访", "了", "三", "个", "人", "就", "下", "结论", "，", "未免", "以偏概全", "。"], "r": "Zhǐ cǎifǎng le sān ge rén jiù xià jiélùn, wèimiǎn yǐ piān gài quán.", "alt": [], "t": {"en": ["Drawing conclusions after interviewing just three people is rather overgeneralising."], "ru": ["Делать выводы, опросив всего троих, – это всё-таки слишком смелое обобщение."]}},
+    {"s": "他的解释前后矛盾，根本无法自圆其说。", "tok": ["他", "的", "解释", "前后", "矛盾", "，", "根本", "无法", "自圆其说", "。"], "r": "Tā de jiěshì qiánhòu máodùn, gēnběn wúfǎ zì yuán qí shuō.", "alt": [], "t": {"en": ["His explanation contradicts itself – he simply can't make his story hold together."], "ru": ["Его объяснения противоречат друг другу, концы с концами никак не сходятся."]}},
+    {"s": "明明是他错了，还在那里强词夺理。", "tok": ["明明", "是", "他", "错", "了", "，", "还", "在", "那里", "强词夺理", "。"], "r": "Míngmíng shì tā cuò le, hái zài nàli qiǎng cí duó lǐ.", "alt": [], "t": {"en": ["He's clearly in the wrong, yet he keeps arguing black is white."], "ru": ["Он же явно неправ, а всё упирается и спорит."]}},
+    {"s": "据统计，年轻人获取新闻主要靠手机，纸媒的发行量逐年下降。", "tok": ["据", "统计", "，", "年轻人", "获取", "新闻", "主要", "靠", "手机", "，", "纸媒", "的", "发行量", "逐年", "下降", "。"], "r": "Jù tǒngjì, niánqīngrén huòqǔ xīnwén zhǔyào kào shǒujī, zhǐméi de fāxíngliàng zhúnián xiàjiàng.", "alt": [], "t": {"en": ["According to statistics, young people get news mainly from their phones, and print circulation falls every year."], "ru": ["По статистике, молодёжь узнаёт новости в основном из телефона, а тиражи печатных изданий падают с каждым годом."]}},
+    {"s": "编辑的工作就是把关，不让失实的内容发出去。", "tok": ["编辑", "的", "工作", "就", "是", "把关", "，", "不", "让", "失实", "的", "内容", "发", "出去", "。"], "r": "Biānjí de gōngzuò jiù shì bǎguān, bú ràng shīshí de nèiróng fā chuqu.", "alt": [], "t": {"en": ["An editor's job is to be the gatekeeper and not let inaccurate content go out."], "ru": ["Работа редактора – стоять на страже и не пропускать недостоверные материалы."]}},
+    {"s": "他在报纸上开了一个专栏，每周评论时事。", "tok": ["他", "在", "报纸", "上", "开", "了", "一", "个", "专栏", "，", "每周", "评论", "时事", "。"], "r": "Tā zài bàozhǐ shang kāi le yí ge zhuānlán, měi zhōu pínglùn shíshì.", "alt": [], "t": {"en": ["He started a column in the paper, commenting on current affairs every week."], "ru": ["Он завёл колонку в газете и каждую неделю пишет о текущих событиях."]}},
+    {"s": "这位调查记者花了两年时间，终于曝光了工厂偷偷排污的内幕。", "tok": ["这", "位", "调查", "记者", "花", "了", "两", "年", "时间", "，", "终于", "曝光", "了", "工厂", "偷偷", "排污", "的", "内幕", "。"], "r": "Zhè wèi diàochá jìzhě huā le liǎng nián shíjiān, zhōngyú bàoguāng le gōngchǎng tōutōu páiwū de nèimù.", "alt": [], "t": {"en": ["This investigative journalist spent two years and finally exposed the factory's secret dumping."], "ru": ["Этот журналист-расследователь потратил два года и наконец разоблачил тайные сбросы завода."]}},
+    {"s": "他们呼吁政府尽快采取措施，保障新闻自由。", "tok": ["他们", "呼吁", "政府", "尽快", "采取", "措施", "，", "保障", "新闻", "自由", "。"], "r": "Tāmen hūyù zhèngfǔ jǐnkuài cǎiqǔ cuòshī, bǎozhàng xīnwén zìyóu.", "alt": [], "t": {"en": ["They called on the government to act quickly to guarantee press freedom."], "ru": ["Они призвали правительство поскорее принять меры для защиты свободы прессы."]}},
+    {"s": "广告的目的不是告诉你事实，而是说服你掏钱。", "tok": ["广告", "的", "目的", "不是", "告诉", "你", "事实", "，", "而是", "说服", "你", "掏钱", "。"], "r": "Guǎnggào de mùdì bú shì gàosu nǐ shìshí, ér shì shuōfú nǐ tāo qián.", "alt": [], "t": {"en": ["The point of an ad is not to tell you facts but to persuade you to pay."], "ru": ["Цель рекламы – не сообщить факты, а убедить вас раскошелиться."]}},
+    {"s": "措辞稍微一变，读者的感受就完全不同了。", "tok": ["措辞", "稍微", "一", "变", "，", "读者", "的", "感受", "就", "完全", "不同", "了", "。"], "r": "Cuòcí shāowēi yí biàn, dúzhě de gǎnshòu jiù wánquán bùtóng le.", "alt": [], "t": {"en": ["Change the wording slightly and readers feel completely differently."], "ru": ["Чуть измени формулировку – и читатель воспримет всё совсем иначе."]}},
+    {"s": "这篇文章表面上很中立，实际上处处在暗示读者该站哪边。", "tok": ["这", "篇", "文章", "表面", "上", "很", "中立", "，", "实际上", "处处", "在", "暗示", "读者", "该", "站", "哪", "边", "。"], "r": "Zhè piān wénzhāng biǎomiàn shang hěn zhōnglì, shíjìshang chùchù zài ànshì dúzhě gāi zhàn nǎ biān.", "alt": [], "t": {"en": ["On the surface the article is neutral, but it keeps hinting which side readers should take."], "ru": ["Внешне статья нейтральна, но на каждом шагу намекает читателю, на чью сторону встать."]}},
+    {"s": "目击者说，事发时司机正在看手机。", "tok": ["目击者", "说", "，", "事发", "时", "司机", "正在", "看", "手机", "。"], "r": "Mùjīzhě shuō, shìfā shí sījī zhèngzài kàn shǒujī.", "alt": [], "t": {"en": ["Eyewitnesses say the driver was looking at his phone when it happened."], "ru": ["По словам очевидцев, в момент происшествия водитель смотрел в телефон."]}},
+    {"s": "培养媒体素养，就是学会分辨真假，不被人牵着鼻子走。", "tok": ["培养", "媒体", "素养", "，", "就", "是", "学会", "分辨", "真假", "，", "不", "被", "人", "牵着", "鼻子", "走", "。"], "r": "Péiyǎng méitǐ sùyǎng, jiù shì xuéhuì fēnbiàn zhēn jiǎ, bú bèi rén qiānzhe bízi zǒu.", "alt": [], "t": {"en": ["Building media literacy means learning to tell true from false and not be led by the nose."], "ru": ["Развивать медиаграмотность – значит учиться отличать правду от лжи и не давать водить себя за нос."]}},
+    {"s": "这场争议在舆论中发酵了一个多星期。", "tok": ["这", "场", "争议", "在", "舆论", "中", "发酵", "了", "一个", "多", "星期", "。"], "r": "Zhè chǎng zhēngyì zài yúlùn zhōng fājiào le yí ge duō xīngqī.", "alt": [], "t": {"en": ["The controversy kept fermenting in public opinion for over a week."], "ru": ["Споры в обществе не утихали больше недели."]}},
+    {"s": "她的论证逻辑严密，几乎无懈可击。", "tok": ["她", "的", "论证", "逻辑", "严密", "，", "几乎", "无懈可击", "。"], "r": "Tā de lùnzhèng luóji yánmì, jīhū wú xiè kě jī.", "alt": [], "t": {"en": ["Her argument is tightly reasoned and almost unassailable."], "ru": ["Её рассуждение логически стройное, придраться почти не к чему."]}}
+  ],
+  "dialog": {
+    "title": {"en": "At a press photo exhibition", "ru": "На выставке фоторепортажа"},
+    "lines": [
+      {"who": "pet", "s": "这张照片太震撼了！是在哪儿拍的？", "tok": ["这", "张", "照片", "太", "震撼", "了！", "是", "在", "哪儿", "拍", "的？"], "r": "Zhè zhāng zhàopiàn tài zhènhàn le! Shì zài nǎr pāi de?", "t": {"en": "This photo is stunning! Where was it taken?", "ru": "Какая потрясающая фотография! Где её сняли?"}},
+      {"who": "local", "s": "这是十年前那场洪水。据当时的报道，好几万人离开了家。", "tok": ["这", "是", "十", "年", "前", "那", "场", "洪水。", "据", "当时", "的", "报道，", "好几", "万", "人", "离开", "了", "家。"], "r": "Zhè shì shí nián qián nà chǎng hóngshuǐ. Jù dāngshí de bàodào, hǎojǐ wàn rén líkāi le jiā.", "t": {"en": "That's the flood ten years ago. According to reports at the time, tens of thousands of people left their homes.", "ru": "Это наводнение десятилетней давности. По тогдашним сообщениям, несколько десятков тысяч человек остались без крова."}},
+      {"who": "pet", "s": "你也是记者吧？你觉得一张照片比一篇文章更有说服力吗？", "tok": ["你", "也", "是", "记者", "吧？", "你", "觉得", "一", "张", "照片", "比", "一", "篇", "文章", "更", "有", "说服力", "吗？"], "r": "Nǐ yě shì jìzhě ba? Nǐ juéde yì zhāng zhàopiàn bǐ yì piān wénzhāng gèng yǒu shuōfúlì ma?", "t": {"en": "You're a journalist too, aren't you? Do you think a photo is more persuasive than an article?", "ru": "Вы ведь тоже журналист? Как думаете, фотография убедительнее статьи?"}},
+      {"who": "local", "s": "有时候是。不过照片也会骗人，角度不同，故事就不同。", "tok": ["有时候", "是。", "不过", "照片", "也", "会", "骗", "人，", "角度", "不同，", "故事", "就", "不同。"], "r": "Yǒu shíhou shì. Búguò zhàopiàn yě huì piàn rén, jiǎodù bùtóng, gùshi jiù bùtóng.", "t": {"en": "Sometimes. But photos can lie too – a different angle tells a different story.", "ru": "Иногда да. Но и фото может обманывать: другой ракурс – другая история."}},
+      {"who": "pet", "s": "是啊，网上很多图片都是断章取义，只拍了一半。", "tok": ["是", "啊，", "网上", "很多", "图片", "都", "是", "断章取义，", "只", "拍", "了", "一半。"], "r": "Shì a, wǎngshang hěn duō túpiàn dōu shì duàn zhāng qǔ yì, zhǐ pāi le yíbàn.", "t": {"en": "True – lots of pictures online are taken out of context and only show half the scene.", "ru": "Это да, в интернете куча снимков, вырванных из контекста, – видна только половина."}},
+      {"who": "local", "s": "所以我们发稿前，一定要核实来源。", "tok": ["所以", "我们", "发稿", "前，", "一定", "要", "核实", "来源。"], "r": "Suǒyǐ wǒmen fāgǎo qián, yídìng yào héshí láiyuán.", "t": {"en": "That's why we always verify the source before we publish.", "ru": "Поэтому перед публикацией мы обязательно проверяем источник."}},
+      {"who": "pet", "s": "可是现在消息传得那么快，等你核实完，谣言早就成了头条。", "tok": ["可是", "现在", "消息", "传", "得", "那么", "快，", "等", "你", "核实", "完，", "谣言", "早", "就", "成", "了", "头条。"], "r": "Kěshì xiànzài xiāoxi chuán de nàme kuài, děng nǐ héshí wán, yáoyán zǎo jiù chéng le tóutiáo.", "t": {"en": "But news spreads so fast now – by the time you've verified it, the rumour is already the top story.", "ru": "Но сейчас всё так быстро разлетается: пока проверите, слух уже на первой полосе."}},
+      {"who": "local", "s": "这就是最难的地方。快固然重要，但真相更重要。", "tok": ["这", "就是", "最", "难", "的", "地方。", "快", "固然", "重要，", "但", "真相", "更", "重要。"], "r": "Zhè jiùshì zuì nán de dìfang. Kuài gùrán zhòngyào, dàn zhēnxiàng gèng zhòngyào.", "t": {"en": "That's the hardest part. Speed matters, of course, but the truth matters more.", "ru": "В этом вся сложность. Скорость, конечно, важна, но правда важнее."}},
+      {"who": "pet", "s": "读者未必这么想。很多人只看标题，根本不看内容。", "tok": ["读者", "未必", "这么", "想。", "很多", "人", "只", "看", "标题，", "根本", "不", "看", "内容。"], "r": "Dúzhě wèibì zhème xiǎng. Hěn duō rén zhǐ kàn biāotí, gēnběn bú kàn nèiróng.", "t": {"en": "Readers don't necessarily think so. Lots of people only read the headline and never the article.", "ru": "Читатели так не всегда думают. Многие читают только заголовок, а саму статью – нет."}},
+      {"who": "local", "s": "没错，所以有些媒体专门写耸人听闻的标题。", "tok": ["没错，", "所以", "有些", "媒体", "专门", "写", "耸人听闻", "的", "标题。"], "r": "Méicuò, suǒyǐ yǒuxiē méitǐ zhuānmén xiě sǒng rén tīng wén de biāotí.", "t": {"en": "Exactly – which is why some media write sensational headlines on purpose.", "ru": "Верно, поэтому некоторые СМИ нарочно пишут кричащие заголовки."}},
+      {"who": "pet", "s": "那你们怎么吸引读者？", "tok": ["那", "你们", "怎么", "吸引", "读者？"], "r": "Nà nǐmen zěnme xīyǐn dúzhě?", "t": {"en": "So how do you attract readers?", "ru": "А как вы привлекаете читателей?"}},
+      {"who": "local", "s": "靠好故事。一个真实、感人的故事，最后总会为人所记住。", "tok": ["靠", "好", "故事。", "一", "个", "真实、", "感人", "的", "故事，", "最后", "总", "会", "为", "人", "所", "记住。"], "r": "Kào hǎo gùshi. Yí ge zhēnshí, gǎnrén de gùshi, zuìhòu zǒng huì wéi rén suǒ jìzhù.", "t": {"en": "With good stories. A true, moving story is always remembered in the end.", "ru": "Хорошими историями. Правдивая и трогательная история в конце концов всегда запоминается."}},
+      {"who": "pet", "s": "希望如此。这张洪水的照片，我想我也会一直记得。", "tok": ["希望", "如此。", "这", "张", "洪水", "的", "照片，", "我", "想", "我", "也", "会", "一直", "记得。"], "r": "Xīwàng rúcǐ. Zhè zhāng hóngshuǐ de zhàopiàn, wǒ xiǎng wǒ yě huì yìzhí jìde.", "t": {"en": "I hope so. I think I'll remember this flood photo for a long time too.", "ru": "Хочется верить. Эту фотографию с наводнением я, наверное, тоже не забуду."}}
+    ],
+    "questions": [
+      {"q": {"en": "What does the photo show?", "ru": "Что на фотографии?"}, "opts": {"en": ["a flood ten years ago", "a big fire", "a football match"], "ru": ["наводнение десятилетней давности", "большой пожар", "футбольный матч"]}, "a": 0},
+      {"q": {"en": "According to the journalist, what matters more than speed?", "ru": "Что, по словам журналиста, важнее скорости?"}, "opts": {"en": ["the headline", "the truth", "the number of readers"], "ru": ["заголовок", "правда", "число читателей"]}, "a": 1}
+    ]
+  },
+  "reading": {
+    "title": {"en": "A bear in the park", "ru": "Медведь в парке"},
+    "lines": [
+      {"who": "text", "s": "星期一早上，网上出现了一条消息：“城东公园发现一只熊！”", "tok": ["星期一", "早上，", "网上", "出现", "了", "一", "条", "消息：", "“城东", "公园", "发现", "一", "只", "熊！”"], "r": "Xīngqīyī zǎoshang, wǎng shang chūxiàn le yì tiáo xiāoxi: \"Chéng dōng gōngyuán fāxiàn yì zhī xióng!\"", "t": {"en": "On Monday morning a post appeared online: \"Bear spotted in East City Park!\"", "ru": "В понедельник утром в интернете появилось сообщение: «В парке в восточной части города заметили медведя!»"}},
+      {"who": "text", "s": "消息里还有一张照片，一只棕色的大动物站在树下。", "tok": ["消息", "里", "还", "有", "一", "张", "照片，", "一", "只", "棕色", "的", "大", "动物", "站", "在", "树", "下。"], "r": "Xiāoxi li hái yǒu yì zhāng zhàopiàn, yì zhī zōngsè de dà dòngwù zhàn zài shù xià.", "t": {"en": "The post included a photo of a big brown animal standing under a tree.", "ru": "К нему прилагалась фотография: большое бурое животное стоит под деревом."}},
+      {"who": "text", "s": "不到一个小时，几家网站都用它做了头条。", "tok": ["不", "到", "一个", "小时，", "几", "家", "网站", "都", "用", "它", "做了", "头条。"], "r": "Bú dào yí ge xiǎoshí, jǐ jiā wǎngzhàn dōu yòng tā zuòle tóutiáo.", "t": {"en": "In under an hour several websites had made it their top story.", "ru": "Не прошло и часа, как несколько сайтов вынесли новость в заголовки."}},
+      {"who": "text", "s": "据说有孩子被吓哭了，学校也不让学生去公园了。", "tok": ["据说", "有", "孩子", "被", "吓哭", "了，", "学校", "也", "不", "让", "学生", "去", "公园", "了。"], "r": "Jùshuō yǒu háizi bèi xiàkū le, xuéxiào yě bú ràng xuésheng qù gōngyuán le.", "t": {"en": "Reportedly some children were scared to tears, and schools stopped letting pupils go to the park.", "ru": "Говорили, что какие-то дети расплакались от страха, а школы запретили ученикам ходить в парк."}},
+      {"who": "text", "s": "报社的年轻记者小方没有马上写报道，而是先去核实来源。", "tok": ["报社", "的", "年轻", "记者", "小", "方", "没有", "马上", "写", "报道，", "而是", "先", "去", "核实", "来源。"], "r": "Bàoshè de niánqīng jìzhě Xiǎo Fāng méiyǒu mǎshàng xiě bàodào, ér shì xiān qù héshí láiyuán.", "t": {"en": "Xiao Fang, a young reporter at the newspaper, didn't write a report straight away, but first went to check the source.", "ru": "Молодая журналистка газеты Сяо Фан не стала сразу писать заметку, а сначала решила проверить источник."}},
+      {"who": "text", "s": "她找到了拍照片的人，又在公园里等了一个下午。", "tok": ["她", "找到", "了", "拍", "照片", "的", "人，", "又", "在", "公园", "里", "等了", "一", "个", "下午。"], "r": "Tā zhǎodào le pāi zhàopiàn de rén, yòu zài gōngyuán li děngle yí ge xiàwǔ.", "t": {"en": "She found the person who took the photo and then waited in the park for a whole afternoon.", "ru": "Она разыскала автора снимка, а потом целый день прождала в парке."}},
+      {"who": "text", "s": "傍晚，“熊”终于出现了，后面还跟着一位遛狗的老奶奶。", "tok": ["傍晚，", "“熊”", "终于", "出现", "了，", "后面", "还", "跟着", "一位", "遛狗", "的", "老奶奶。"], "r": "Bàngwǎn, \"xióng\" zhōngyú chūxiàn le, hòumian hái gēnzhe yí wèi liùgǒu de lǎo nǎinai.", "t": {"en": "Towards evening the \"bear\" finally appeared, followed by an old lady walking her dog.", "ru": "Ближе к вечеру «медведь» наконец появился, а за ним шла бабушка, выгуливавшая собаку."}},
+      {"who": "text", "s": "原来那是一只很大的棕色的狗，名字就叫“大熊”。", "tok": ["原来", "那", "是", "一", "只", "很", "大", "的", "棕色", "的", "狗，", "名字", "就", "叫", "“大熊”。"], "r": "Yuánlái nà shì yì zhī hěn dà de zōngsè de gǒu, míngzi jiù jiào \"Dàxióng\".", "t": {"en": "It turned out to be a very big brown dog, actually named \"Big Bear\".", "ru": "Оказалось, что это огромный бурый пёс по кличке Мишка."}},
+      {"who": "text", "s": "第二天，小方的文章上了报纸，标题是：“公园里的熊，只吃狗粮”。", "tok": ["第二", "天，", "小", "方", "的", "文章", "上了", "报纸，", "标题", "是：", "“公园", "里", "的", "熊，", "只", "吃", "狗粮”。"], "r": "Dì'èr tiān, Xiǎo Fāng de wénzhāng shàngle bàozhǐ, biāotí shì: \"Gōngyuán li de xióng, zhǐ chī gǒuliáng\".", "t": {"en": "The next day Xiao Fang's article appeared in the paper under the headline: \"The bear in the park eats only dog food\".", "ru": "На следующий день статья Сяо Фан вышла в газете под заголовком: «Медведь из парка ест только собачий корм»."}},
+      {"who": "text", "s": "那些网站后来也改了头条，可是看的人少多了。", "tok": ["那些", "网站", "后来", "也", "改了", "头条，", "可是", "看", "的", "人", "少", "多了。"], "r": "Nàxiē wǎngzhàn hòulái yě gǎile tóutiáo, kěshì kàn de rén shǎo duō le.", "t": {"en": "Those websites later changed their headlines too, but far fewer people read them.", "ru": "Сайты потом тоже поменяли заголовки, только читали их уже куда меньше."}},
+      {"who": "text", "s": "真相总是走得比谣言慢一点儿。", "tok": ["真相", "总是", "走", "得", "比", "谣言", "慢", "一点儿。"], "r": "Zhēnxiàng zǒngshì zǒu de bǐ yáoyán màn yìdiǎnr.", "t": {"en": "The truth always travels a little slower than rumour.", "ru": "Правда всегда движется чуть медленнее слухов."}}
+    ],
+    "questions": [
+      {"q": {"en": "What did Xiao Fang do first?", "ru": "Что Сяо Фан сделала в первую очередь?"}, "opts": {"en": ["Wrote the headline", "Checked the source", "Called the police"], "ru": ["Придумала заголовок", "Проверила источник", "Позвонила в полицию"]}, "a": 1},
+      {"q": {"en": "What was the \"bear\" really?", "ru": "Кем на самом деле был «медведь»?"}, "opts": {"en": ["A fox", "A wild dog from the forest", "A big brown dog called \"Big Bear\""], "ru": ["Лисой", "Бродячей собакой из леса", "Большим бурым псом по кличке Мишка"]}, "a": 2}
+    ]
+  },
+  "sections": [
+    {"key": "u47s1", "words": ["meiti", "chuanmei", "xinwenye", "baoshe", "tongxunshe", "baokan", "zhubian", "zhuwai_jizhe", "diaocha_jizhe", "sheying_jizhe", "caifang", "zhuanfang", "shoufangzhe", "mujizhe", "dangshiren", "laiyuan", "baodao", "dujia_baodao", "shendu_baodao", "genzong_baodao", "xianchang_zhibo", "toutiao", "biaoti", "fubiaoti", "daoyu", "banmian", "zhuangao", "zhuanxie", "shuming", "qianming_wenzhang", "xinwen_xiezuo", "duzhe", "pumie", "yidan_jiu", "yuanwang_2", "taoqian", "fajiao", "zhenhan"], "grammar": []},
+    {"key": "u47s2", "words": ["zhenxiang", "zhenxiang_da_bai", "heshi_verify", "shishi_hecha", "kexindu", "quanwei", "zhenshixing", "shixiaoxing", "shishi_untrue", "xujia", "yaoyan", "yaoyan_zhizao", "chuanyan", "piyao", "chengqing", "gengzheng", "bochi", "dao_ting_tu_shuo", "yi_e_chuan_e", "zhen_jia_nan_bian", "bu_jing_er_zou", "ju_according", "juxi", "jushuo", "ju_baodao", "ju_tongji", "youguan_bumen", "tongbao"], "grammar": ["ju_baodao"]},
+    {"key": "u47s3", "words": ["shuofuli", "quanshuo", "ganranli", "haozhao", "changdao", "guchui", "lizheng", "cuoci", "shanqing", "qingxuhua", "yindao", "caozong", "xinao", "guanshu", "shandong", "wudao", "xuanran", "kuada", "yan_guo_qi_shi", "tian_you_jia_cu", "wei_yan_song_ting", "qiang_ci_duo_li", "wu_xie_ke_ji", "yan_zhi_zao_zao", "tou_huan_gainian"], "grammar": []},
+    {"key": "u47s4", "words": ["xuanchuan", "kouhao", "ruanwen", "gongguan", "weiji_gongguan", "fabuhui", "xinwengao", "tonggao", "fayanren", "shengcheng", "xuancheng", "biaotai", "huiying", "chaozuo", "biaotidang", "song_ren_ting_wen", "pu_tian_gai_di", "tuisong", "dianjilv", "zhuanzai", "texie", "faxingliang", "yingxiangli", "yulun_daoxiang"], "grammar": []},
+    {"key": "u47s5", "words": ["shencha", "shantie", "fengsha", "xinwen_ziyou", "yanlun_ziyou", "baoliao", "neimu", "chouwen", "baoguang", "pilu", "jielu", "toulu", "zhiqing_renshi", "xianren", "niming", "gouzaidui", "xiaobao", "qinquan", "feibang", "mingyu", "zhiye_daode", "baguan", "gongxinli"], "grammar": []},
+    {"key": "u47s6", "words": ["pianjian", "yingshe", "waiqu", "niezao", "duan_zhang_qu_yi", "yi_mian_zhi_ci", "yi_pian_gai_quan", "hunxiao_shiting", "diandao_hei_bai", "xinxi_jianfang", "shouzhong", "jiaodian", "redian", "yiti", "shishi_affairs", "yuqing", "mindiao", "pinglun", "shelun", "zhuanlan", "zhuanlan_zuojia", "pinglunyuan", "meiti_suyang", "zimeiti", "xinmeiti", "chuantong_meiti", "zhuliu_meiti", "zhimei"], "grammar": ["wei_suo"]}
+  ]
+}

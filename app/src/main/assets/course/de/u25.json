@@ -1,0 +1,983 @@
+{
+  "id": "u25",
+  "level": "B1",
+  "place": "museum",
+  "title": {
+    "en": "Media and the internet",
+    "ru": "СМИ и интернет"
+  },
+  "words": [
+    {"id": "die_nachrichten", "w": "die Nachrichten", "r": "", "k": "", "g": "pl", "t": {"en": ["the news"], "ru": ["новости"]}, "pic": ""},
+    {"id": "die_zeitung", "w": "die Zeitung", "r": "", "k": "", "g": "f", "t": {"en": ["newspaper"], "ru": ["газета"]}, "pic": "newspaper"},
+    {"id": "die_zeitschrift", "w": "die Zeitschrift", "r": "", "k": "", "g": "f", "t": {"en": ["magazine"], "ru": ["журнал"]}, "pic": ""},
+    {"id": "der_artikel", "w": "der Artikel", "r": "", "k": "", "g": "m", "t": {"en": ["article"], "ru": ["статья"]}, "pic": ""},
+    {"id": "die_sendung", "w": "die Sendung", "r": "", "k": "", "g": "f", "t": {"en": ["programme", "show (TV, radio)"], "ru": ["передача", "программа"]}, "pic": ""},
+    {"id": "das_internet", "w": "das Internet", "r": "", "k": "", "g": "n", "t": {"en": ["the internet"], "ru": ["интернет"]}, "pic": ""},
+    {"id": "die_webseite", "w": "die Webseite", "r": "", "k": "", "g": "f", "t": {"en": ["website", "web page"], "ru": ["сайт", "веб-страница"]}, "pic": ""},
+    {"id": "das_handy", "w": "das Handy", "r": "", "k": "", "g": "n", "t": {"en": ["mobile phone", "cell phone"], "ru": ["мобильный телефон", "мобильник"]}, "pic": "phone"},
+    {"id": "der_computer", "w": "der Computer", "r": "", "k": "", "g": "m", "t": {"en": ["computer"], "ru": ["компьютер"]}, "pic": "computer"},
+    {"id": "das_video", "w": "das Video", "r": "", "k": "", "g": "n", "t": {"en": ["video"], "ru": ["видео", "ролик"]}, "pic": ""},
+    {"id": "die_werbung", "w": "die Werbung", "r": "", "k": "", "g": "f", "t": {"en": ["advertising", "adverts"], "ru": ["реклама"]}, "pic": ""},
+    {"id": "der_journalist", "w": "der Journalist", "r": "", "k": "", "g": "m", "t": {"en": ["journalist"], "ru": ["журналист"]}, "pic": ""},
+    {"id": "die_meinung", "w": "die Meinung", "r": "", "k": "", "g": "f", "t": {"en": ["opinion"], "ru": ["мнение"]}, "pic": ""},
+    {"id": "berichten", "w": "berichten (über)", "r": "", "k": "", "g": "", "t": {"en": ["to report (on)"], "ru": ["сообщать (о)", "рассказывать (о)"]}, "pic": ""},
+    {"id": "veroeffentlichen", "w": "veröffentlichen", "r": "", "k": "", "g": "", "t": {"en": ["to publish"], "ru": ["публиковать"]}, "pic": ""},
+    {"id": "herunterladen", "w": "herunterladen", "r": "", "k": "", "g": "", "t": {"en": ["to download"], "ru": ["скачивать"]}, "pic": "", "f": ["herunterlädt", "herunterzuladen"]},
+    {"id": "teilen", "w": "teilen", "r": "", "k": "", "g": "", "t": {"en": ["to share"], "ru": ["делиться", "репостить"]}, "pic": ""},
+    {"id": "loeschen", "w": "löschen", "r": "", "k": "", "g": "", "t": {"en": ["to delete"], "ru": ["удалять"]}, "pic": "", "f": ["gelöscht"]},
+    {"id": "online", "w": "online", "r": "", "k": "", "g": "", "t": {"en": ["online"], "ru": ["онлайн", "в интернете"]}, "pic": ""},
+    {"id": "aktuell", "w": "aktuell", "r": "", "k": "", "g": "", "t": {"en": ["current", "up to date"], "ru": ["актуальный", "свежий"]}, "pic": ""},
+    {"id": "die_medien", "w": "die Medien", "r": "", "k": "", "g": "pl", "t": {"en": ["media"], "ru": ["СМИ", "медиа"]}, "pic": ""},
+    {"id": "die_sozialen_medien", "w": "die sozialen Medien", "r": "", "k": "", "g": "pl", "t": {"en": ["social media"], "ru": ["соцсети", "социальные сети"]}, "pic": ""},
+    {"id": "das_soziale_netzwerk", "w": "das soziale Netzwerk", "r": "", "k": "", "g": "n", "t": {"en": ["social network"], "ru": ["социальная сеть"]}, "pic": ""},
+    {"id": "der_beitrag", "w": "der Beitrag", "r": "", "k": "", "g": "m", "t": {"en": ["post", "contribution", "report"], "ru": ["пост", "публикация", "репортаж"]}, "pic": ""},
+    {"id": "der_kommentar", "w": "der Kommentar", "r": "", "k": "", "g": "m", "t": {"en": ["comment"], "ru": ["комментарий"]}, "pic": ""},
+    {"id": "die_ueberschrift", "w": "die Überschrift", "r": "", "k": "", "g": "f", "t": {"en": ["heading", "title"], "ru": ["заголовок"]}, "pic": ""},
+    {"id": "die_titelseite", "w": "die Titelseite", "r": "", "k": "", "g": "f", "t": {"en": ["front page"], "ru": ["первая полоса"]}, "pic": ""},
+    {"id": "der_bericht", "w": "der Bericht", "r": "", "k": "", "g": "m", "t": {"en": ["report"], "ru": ["репортаж", "отчёт"]}, "pic": ""},
+    {"id": "die_reportage", "w": "die Reportage", "r": "", "k": "", "g": "f", "t": {"en": ["feature", "documentary report"], "ru": ["репортаж"]}, "pic": ""},
+    {"id": "das_interview", "w": "das Interview", "r": "", "k": "", "g": "n", "t": {"en": ["interview"], "ru": ["интервью"]}, "pic": "job_interview"},
+    {"id": "die_fake_news", "w": "die Fake News", "r": "", "k": "", "g": "pl", "t": {"en": ["fake news"], "ru": ["фейковые новости"]}, "pic": ""},
+    {"id": "die_presse", "w": "die Presse", "r": "", "k": "", "g": "f", "t": {"en": ["the press"], "ru": ["пресса"]}, "pic": ""},
+    {"id": "der_sender", "w": "der Sender", "r": "", "k": "", "g": "m", "t": {"en": ["channel", "broadcaster"], "ru": ["канал", "телерадиокомпания"]}, "pic": ""},
+    {"id": "die_talkshow", "w": "die Talkshow", "r": "", "k": "", "g": "f", "t": {"en": ["talk show"], "ru": ["ток-шоу"]}, "pic": ""},
+    {"id": "die_dokumentation", "w": "die Dokumentation", "r": "", "k": "", "g": "f", "t": {"en": ["documentary"], "ru": ["документальный фильм"]}, "pic": "documentary"},
+    {"id": "der_podcast", "w": "der Podcast", "r": "", "k": "", "g": "m", "t": {"en": ["podcast"], "ru": ["подкаст"]}, "pic": "podcast"},
+    {"id": "der_rundfunk", "w": "der Rundfunk", "r": "", "k": "", "g": "m", "t": {"en": ["broadcasting", "radio"], "ru": ["радиовещание"]}, "pic": "radio"},
+    {"id": "der_zuschauer", "w": "der Zuschauer", "r": "", "k": "", "g": "m", "t": {"en": ["viewer"], "ru": ["зритель"]}, "pic": ""},
+    {"id": "der_leser", "w": "der Leser", "r": "", "k": "", "g": "m", "t": {"en": ["reader"], "ru": ["читатель"]}, "pic": ""},
+    {"id": "der_hoerer", "w": "der Hörer", "r": "", "k": "", "g": "m", "t": {"en": ["listener"], "ru": ["слушатель"]}, "pic": ""},
+    {"id": "der_nutzer", "w": "der Nutzer", "r": "", "k": "", "g": "m", "t": {"en": ["user"], "ru": ["пользователь"]}, "pic": ""},
+    {"id": "das_profil", "w": "das Profil", "r": "", "k": "", "g": "n", "t": {"en": ["profile"], "ru": ["профиль"]}, "pic": ""},
+    {"id": "der_link", "w": "der Link", "r": "", "k": "", "g": "m", "t": {"en": ["link"], "ru": ["ссылка"]}, "pic": ""},
+    {"id": "die_suchmaschine", "w": "die Suchmaschine", "r": "", "k": "", "g": "f", "t": {"en": ["search engine"], "ru": ["поисковик", "поисковая система"]}, "pic": "search_engine"},
+    {"id": "der_bildschirm", "w": "der Bildschirm", "r": "", "k": "", "g": "m", "t": {"en": ["screen"], "ru": ["экран"]}, "pic": "monitor_screen"},
+    {"id": "das_netz", "w": "das Netz", "r": "", "k": "", "g": "n", "t": {"en": ["the net", "network"], "ru": ["сеть", "интернет"]}, "pic": ""},
+    {"id": "der_datenschutz", "w": "der Datenschutz", "r": "", "k": "", "g": "m", "t": {"en": ["data protection", "privacy"], "ru": ["защита данных"]}, "pic": ""},
+    {"id": "die_privatsphaere", "w": "die Privatsphäre", "r": "", "k": "", "g": "f", "t": {"en": ["privacy"], "ru": ["частная жизнь", "приватность"]}, "pic": ""},
+    {"id": "der_follower", "w": "der Follower", "r": "", "k": "", "g": "m", "t": {"en": ["follower"], "ru": ["подписчик"]}, "pic": ""},
+    {"id": "der_influencer", "w": "der Influencer", "r": "", "k": "", "g": "m", "t": {"en": ["influencer"], "ru": ["инфлюенсер", "блогер"]}, "pic": "influencer"},
+    {"id": "der_blog", "w": "der Blog", "r": "", "k": "", "g": "m", "t": {"en": ["blog"], "ru": ["блог"]}, "pic": ""},
+    {"id": "das_abonnement", "w": "das Abonnement", "r": "", "k": "", "g": "n", "t": {"en": ["subscription"], "ru": ["подписка"]}, "pic": ""},
+    {"id": "die_umfrage", "w": "die Umfrage", "r": "", "k": "", "g": "f", "t": {"en": ["survey", "poll"], "ru": ["опрос"]}, "pic": ""},
+    {"id": "die_wirkung", "w": "die Wirkung", "r": "", "k": "", "g": "f", "t": {"en": ["effect", "impact"], "ru": ["влияние", "воздействие"]}, "pic": ""},
+    {"id": "der_einfluss", "w": "der Einfluss", "r": "", "k": "", "g": "m", "t": {"en": ["influence"], "ru": ["влияние"]}, "pic": ""},
+    {"id": "die_sucht", "w": "die Sucht", "r": "", "k": "", "g": "f", "t": {"en": ["addiction"], "ru": ["зависимость"]}, "pic": ""},
+    {"id": "die_bildschirmzeit", "w": "die Bildschirmzeit", "r": "", "k": "", "g": "f", "t": {"en": ["screen time"], "ru": ["экранное время"]}, "pic": ""},
+    {"id": "googeln", "w": "googeln", "r": "", "k": "", "g": "", "t": {"en": ["to google"], "ru": ["гуглить"]}, "pic": "", "f": ["google"]},
+    {"id": "posten", "w": "posten", "r": "", "k": "", "g": "", "t": {"en": ["to post"], "ru": ["выкладывать", "постить"]}, "pic": "", "f": ["gepostet"]},
+    {"id": "liken", "w": "liken", "r": "", "k": "", "g": "", "t": {"en": ["to like (online)"], "ru": ["лайкать", "ставить лайк"]}, "pic": ""},
+    {"id": "abonnieren", "w": "abonnieren", "r": "", "k": "", "g": "", "t": {"en": ["to subscribe to"], "ru": ["подписаться (на)"]}, "pic": ""},
+    {"id": "streamen", "w": "streamen", "r": "", "k": "", "g": "", "t": {"en": ["to stream"], "ru": ["смотреть онлайн", "стримить"]}, "pic": ""},
+    {"id": "hochladen", "w": "hochladen", "r": "", "k": "", "g": "", "t": {"en": ["to upload"], "ru": ["загружать (в сеть)"]}, "pic": ""},
+    {"id": "sich_einloggen", "w": "sich einloggen", "r": "", "k": "", "g": "", "t": {"en": ["to log in"], "ru": ["войти (в аккаунт)"]}, "pic": ""},
+    {"id": "sich_ausloggen", "w": "sich ausloggen", "r": "", "k": "", "g": "", "t": {"en": ["to log out"], "ru": ["выйти (из аккаунта)"]}, "pic": ""},
+    {"id": "informieren", "w": "informieren (über)", "r": "", "k": "", "g": "", "t": {"en": ["to inform (about)"], "ru": ["информировать", "сообщать (о)"]}, "pic": ""},
+    {"id": "sich_informieren", "w": "sich informieren (über)", "r": "", "k": "", "g": "", "t": {"en": ["to find out (about)", "to inform oneself"], "ru": ["узнавать", "получать информацию (о)"]}, "pic": ""},
+    {"id": "ueberpruefen", "w": "überprüfen", "r": "", "k": "", "g": "", "t": {"en": ["to check", "to verify"], "ru": ["проверять"]}, "pic": ""},
+    {"id": "verbreiten", "w": "verbreiten", "r": "", "k": "", "g": "", "t": {"en": ["to spread"], "ru": ["распространять"]}, "pic": ""},
+    {"id": "beeinflussen", "w": "beeinflussen", "r": "", "k": "", "g": "", "t": {"en": ["to influence"], "ru": ["влиять (на)"]}, "pic": ""},
+    {"id": "uebertragen", "w": "übertragen", "r": "", "k": "", "g": "", "t": {"en": ["to broadcast"], "ru": ["транслировать"]}, "pic": ""},
+    {"id": "ausstrahlen", "w": "ausstrahlen", "r": "", "k": "", "g": "", "t": {"en": ["to broadcast", "to air"], "ru": ["показывать", "передавать в эфир"]}, "pic": ""},
+    {"id": "kommentieren", "w": "kommentieren", "r": "", "k": "", "g": "", "t": {"en": ["to comment on"], "ru": ["комментировать"]}, "pic": ""},
+    {"id": "kritisieren", "w": "kritisieren", "r": "", "k": "", "g": "", "t": {"en": ["to criticise"], "ru": ["критиковать"]}, "pic": ""},
+    {"id": "zugeben", "w": "zugeben", "r": "", "k": "", "g": "", "t": {"en": ["to admit"], "ru": ["признавать"]}, "pic": "", "f": ["zugaben", "zugegeben", "zugibt"]},
+    {"id": "serioes", "w": "seriös", "r": "", "k": "", "g": "", "t": {"en": ["reputable", "serious"], "ru": ["серьёзный", "солидный"]}, "pic": ""},
+    {"id": "zuverlaessig_informiert", "w": "zuverlässig informiert", "r": "", "k": "", "g": "", "t": {"en": ["reliably informed"], "ru": ["хорошо информированный"]}, "pic": ""},
+    {"id": "objektiv", "w": "objektiv", "r": "", "k": "", "g": "", "t": {"en": ["objective"], "ru": ["объективный"]}, "pic": ""},
+    {"id": "oeffentlich", "w": "öffentlich", "r": "", "k": "", "g": "", "t": {"en": ["public"], "ru": ["общественный", "публичный"]}, "pic": ""},
+    {"id": "anonym", "w": "anonym", "r": "", "k": "", "g": "", "t": {"en": ["anonymous"], "ru": ["анонимный"]}, "pic": ""},
+    {"id": "live", "w": "live", "r": "", "k": "", "g": "", "t": {"en": ["live"], "ru": ["в прямом эфире"]}, "pic": ""},
+    {"id": "suechtig", "w": "süchtig", "r": "", "k": "", "g": "", "t": {"en": ["addicted"], "ru": ["зависимый"]}, "pic": ""},
+    {"id": "im_internet_surfen", "w": "im Internet surfen", "r": "", "k": "", "g": "", "t": {"en": ["to surf the internet"], "ru": ["сидеть в интернете"]}, "pic": ""},
+    {"id": "in_den_nachrichten_kommen", "w": "in den Nachrichten kommen", "r": "", "k": "", "g": "", "t": {"en": ["to be on the news"], "ru": ["показывать в новостях"]}, "pic": ""},
+    {"id": "auf_dem_laufenden_bleiben", "w": "auf dem Laufenden bleiben", "r": "", "k": "", "g": "", "t": {"en": ["to stay up to date"], "ru": ["быть в курсе"]}, "pic": ""},
+    {"id": "die_nachrichtenseite", "w": "die Nachrichtenseite", "r": "", "k": "", "g": "f", "t": {"en": ["news website"], "ru": ["новостной сайт"]}, "pic": ""},
+    {"id": "die_tageszeitung", "w": "die Tageszeitung", "r": "", "k": "", "g": "f", "t": {"en": ["daily newspaper"], "ru": ["ежедневная газета"]}, "pic": "newspaper"},
+    {"id": "die_wochenzeitung", "w": "die Wochenzeitung", "r": "", "k": "", "g": "f", "t": {"en": ["weekly newspaper"], "ru": ["еженедельная газета"]}, "pic": "newspaper"},
+    {"id": "die_pressekonferenz", "w": "die Pressekonferenz", "r": "", "k": "", "g": "f", "t": {"en": ["press conference"], "ru": ["пресс-конференция"]}, "pic": ""},
+    {"id": "die_werbepause", "w": "die Werbepause", "r": "", "k": "", "g": "f", "t": {"en": ["commercial break"], "ru": ["рекламная пауза"]}, "pic": ""},
+    {"id": "die_fernbedienung", "w": "die Fernbedienung", "r": "", "k": "", "g": "f", "t": {"en": ["remote control"], "ru": ["пульт"]}, "pic": "remote_control"},
+    {"id": "die_meldung", "w": "die Meldung", "r": "", "k": "", "g": "f", "t": {"en": ["news item", "report"], "ru": ["сообщение", "новость"]}, "pic": ""},
+    {"id": "die_eilmeldung", "w": "die Eilmeldung", "r": "", "k": "", "g": "f", "t": {"en": ["breaking news"], "ru": ["срочное сообщение", "экстренная новость"]}, "pic": ""},
+    {"id": "der_moderator", "w": "der Moderator", "r": "", "k": "", "g": "m", "t": {"en": ["presenter", "host"], "ru": ["ведущий"]}, "pic": "tv_presenter"},
+    {"id": "die_redaktion", "w": "die Redaktion", "r": "", "k": "", "g": "f", "t": {"en": ["editorial office", "editorial team"], "ru": ["редакция"]}, "pic": ""},
+    {"id": "der_redakteur", "w": "der Redakteur", "r": "", "k": "", "g": "m", "t": {"en": ["editor"], "ru": ["редактор"]}, "pic": ""},
+    {"id": "die_mediathek", "w": "die Mediathek", "r": "", "k": "", "g": "f", "t": {"en": ["media library", "catch-up TV"], "ru": ["медиатека", "архив передач онлайн"]}, "pic": ""},
+    {"id": "die_oeffentlichkeit", "w": "die Öffentlichkeit", "r": "", "k": "", "g": "f", "t": {"en": ["the public"], "ru": ["общественность"]}, "pic": ""},
+    {"id": "die_meinungsfreiheit", "w": "die Meinungsfreiheit", "r": "", "k": "", "g": "f", "t": {"en": ["freedom of speech"], "ru": ["свобода слова"]}, "pic": ""},
+    {"id": "der_hasskommentar", "w": "der Hasskommentar", "r": "", "k": "", "g": "m", "t": {"en": ["hate comment"], "ru": ["оскорбительный комментарий", "хейт"]}, "pic": ""},
+    {"id": "das_cybermobbing", "w": "das Cybermobbing", "r": "", "k": "", "g": "n", "t": {"en": ["cyberbullying"], "ru": ["кибербуллинг", "травля в интернете"]}, "pic": ""},
+    {"id": "das_geruecht", "w": "das Gerücht", "r": "", "k": "", "g": "n", "t": {"en": ["rumour"], "ru": ["слух"]}, "pic": ""},
+    {"id": "die_unterhaltung", "w": "die Unterhaltung", "r": "", "k": "", "g": "f", "t": {"en": ["entertainment"], "ru": ["развлечение"]}, "pic": ""},
+    {"id": "der_newsletter", "w": "der Newsletter", "r": "", "k": "", "g": "m", "t": {"en": ["newsletter"], "ru": ["рассылка"]}, "pic": ""},
+    {"id": "sich_abmelden", "w": "sich abmelden", "r": "", "k": "", "g": "", "t": {"en": ["to unsubscribe", "to sign out"], "ru": ["отписаться", "выйти"]}, "pic": ""},
+    {"id": "die_benachrichtigung", "w": "die Benachrichtigung", "r": "", "k": "", "g": "f", "t": {"en": ["notification"], "ru": ["уведомление"]}, "pic": ""},
+    {"id": "aktualisieren", "w": "aktualisieren", "r": "", "k": "", "g": "", "t": {"en": ["to update"], "ru": ["обновить"]}, "pic": ""},
+    {"id": "der_trend", "w": "der Trend", "r": "", "k": "", "g": "m", "t": {"en": ["trend"], "ru": ["тренд", "тенденция"]}, "pic": ""},
+    {"id": "viral_gehen", "w": "viral gehen", "r": "", "k": "", "g": "", "t": {"en": ["to go viral"], "ru": ["разлететься по сети", "стать вирусным"]}, "pic": ""},
+    {"id": "bevor", "w": "bevor", "r": "", "k": "", "g": "", "t": {"en": ["before"], "ru": ["прежде чем, перед тем как"]}, "pic": ""},
+    {"id": "fast", "w": "fast", "r": "", "k": "", "g": "", "t": {"en": ["almost"], "ru": ["почти"]}, "pic": ""},
+    {"id": "denken", "w": "denken", "r": "", "k": "", "g": "", "t": {"en": ["think"], "ru": ["думать"]}, "pic": "", "f": ["denk", "gedacht"]},
+    {"id": "der_minister", "w": "der Minister", "r": "", "k": "", "g": "", "t": {"en": ["minister"], "ru": ["министр"]}, "pic": "", "f": ["minister"]},
+    {"id": "die_app", "w": "die App", "r": "", "k": "", "g": "", "t": {"en": ["app"], "ru": ["приложение"]}, "pic": "", "f": ["app"]},
+    {"id": "wahr", "w": "wahr", "r": "", "k": "", "g": "", "t": {"en": ["true"], "ru": ["правдивый, верный"]}, "pic": "", "f": ["wahre"]},
+    {"id": "der_jugendliche", "w": "der Jugendliche", "r": "", "k": "", "g": "", "t": {"en": ["teenager, young person"], "ru": ["подросток"]}, "pic": "", "f": ["jugendliche", "jugendlichen"]},
+    {"id": "das_thema", "w": "das Thema", "r": "", "k": "", "g": "", "t": {"en": ["topic"], "ru": ["тема"]}, "pic": "", "f": ["thema"]},
+    {"id": "das_smartphone", "w": "das Smartphone", "r": "", "k": "", "g": "", "t": {"en": ["smartphone"], "ru": ["смартфон"]}, "pic": "", "f": ["smartphone", "smartphones"]},
+    {"id": "aufpassen", "w": "aufpassen", "r": "", "k": "", "g": "", "t": {"en": ["watch out, take care (of)"], "ru": ["следить, быть внимательным"]}, "pic": ""},
+    {"id": "der_unfall", "w": "der Unfall", "r": "", "k": "", "g": "", "t": {"en": ["accident"], "ru": ["авария, несчастный случай"]}, "pic": "", "f": ["unfall"]},
+    {"id": "dreihundert", "w": "dreihundert", "r": "", "k": "", "g": "", "t": {"en": ["three hundred"], "ru": ["триста"]}, "pic": ""},
+    {"id": "die_druckmaschine", "w": "die Druckmaschine", "r": "", "k": "", "g": "", "t": {"en": ["printing press"], "ru": ["печатный станок"]}, "pic": "", "f": ["druckmaschine"]},
+    {"id": "drucken", "w": "drucken", "r": "", "k": "", "g": "", "t": {"en": ["print"], "ru": ["печатать"]}, "pic": "", "f": ["gedruckt", "gedruckten"]},
+    {"id": "das_tier", "w": "das Tier", "r": "", "k": "", "g": "n", "t": {"en": ["animal"], "ru": ["животное", "зверь"]}, "pic": "", "f": ["tiere"]},
+    {"id": "die_ausstellung", "w": "die Ausstellung", "r": "", "k": "", "g": "f", "t": {"en": ["exhibition"], "ru": ["выставка"]}, "pic": ""},
+    {"id": "die_quelle", "w": "die Quelle", "r": "", "k": "", "g": "f", "t": {"en": ["source"], "ru": ["источник"]}, "pic": ""},
+    {"id": "die_falschmeldung", "w": "die Falschmeldung", "r": "", "k": "", "g": "f", "t": {"en": ["false report", "fake news"], "ru": ["ложное сообщение", "фейк"]}, "pic": ""},
+    {"id": "zuruecktreten", "w": "zurücktreten", "r": "", "k": "", "g": "", "t": {"en": ["to resign", "to step down"], "ru": ["уйти в отставку"]}, "pic": "", "f": ["zurücktritt"]}
+  ],
+  "grammar": [
+    {
+      "id": "passiv_praesens",
+      "title": {
+        "en": "The passive: Hier wird Deutsch gesprochen",
+        "ru": "Пассив: Hier wird Deutsch gesprochen"
+      },
+      "note": {
+        "en": "Use the passive when what happens matters more than who does it – very common in news. Form: werden (in second place) + Partizip II at the end: Die Zeitung wird jeden Morgen gebracht. If you want to say who does it, add von + dative: von vielen Menschen. With no subject at all, es disappears or wird stands alone: Hier wird viel gelesen.",
+        "ru": "Пассив нужен, когда важнее само действие, а не тот, кто его совершает, – в новостях он на каждом шагу. Строится так: werden (на втором месте) + Partizip II в конце: Die Zeitung wird jeden Morgen gebracht – «Газету приносят каждое утро». Если нужно назвать, кто действует, добавляют von + дательный: von vielen Menschen. Бывает и пассив без подлежащего: Hier wird viel gelesen – «Здесь много читают»."
+      },
+      "table": [
+        [
+          "ich",
+          "werde",
+          "gefragt"
+        ],
+        [
+          "du",
+          "wirst",
+          "gefragt"
+        ],
+        [
+          "er / sie / es",
+          "wird",
+          "gefragt"
+        ],
+        [
+          "wir",
+          "werden",
+          "gefragt"
+        ],
+        [
+          "ihr",
+          "werdet",
+          "gefragt"
+        ],
+        [
+          "sie / Sie",
+          "werden",
+          "gefragt"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Die Nachrichten werden jeden Abend um acht gesendet.",
+          "t": {
+            "en": "The news is broadcast every evening at eight.",
+            "ru": "Новости выходят каждый вечер в восемь."
+          }
+        },
+        {
+          "s": "Das Video wird von Millionen Menschen gesehen.",
+          "t": {
+            "en": "The video is being watched by millions of people.",
+            "ru": "Это видео смотрят миллионы людей."
+          }
+        },
+        {
+          "s": "In unserer Familie wird viel gelesen.",
+          "t": {
+            "en": "People read a lot in our family.",
+            "ru": "В нашей семье много читают."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Die Zeitung ___ jeden Morgen gebracht.",
+          "a": "wird",
+          "opts": [
+            "wird",
+            "werden",
+            "ist"
+          ],
+          "t": {
+            "en": "The newspaper is delivered every morning.",
+            "ru": "Газету приносят каждое утро."
+          },
+          "why": {
+            "en": "die Zeitung (singular) → wird",
+            "ru": "die Zeitung (ед. ч.) → wird"
+          }
+        },
+        {
+          "s": "Viele Videos ___ jeden Tag gelöscht.",
+          "a": "werden",
+          "opts": [
+            "werden",
+            "wird",
+            "werdet"
+          ],
+          "t": {
+            "en": "Many videos are deleted every day.",
+            "ru": "Каждый день удаляют много видео."
+          },
+          "why": {
+            "en": "plural → werden",
+            "ru": "мн. ч. → werden"
+          }
+        },
+        {
+          "s": "Der Artikel wird morgen ___.",
+          "a": "veröffentlicht",
+          "opts": [
+            "veröffentlicht",
+            "veröffentlichen",
+            "veröffentlichte"
+          ],
+          "t": {
+            "en": "The article will be published tomorrow.",
+            "ru": "Статью опубликуют завтра."
+          },
+          "why": {
+            "en": "passive: werden + Partizip II",
+            "ru": "пассив: werden + Partizip II"
+          }
+        },
+        {
+          "s": "In diesem Land ___ viel Zeitung gelesen.",
+          "a": "wird",
+          "opts": [
+            "wird",
+            "werden",
+            "ist"
+          ],
+          "t": {
+            "en": "People in this country read newspapers a lot.",
+            "ru": "В этой стране много читают газеты."
+          },
+          "why": {
+            "en": "no subject → wird",
+            "ru": "нет подлежащего → wird"
+          }
+        },
+        {
+          "s": "Die Sendung wird ___ vielen Kindern gesehen.",
+          "a": "von",
+          "opts": [
+            "von",
+            "mit",
+            "bei"
+          ],
+          "t": {
+            "en": "The programme is watched by many children.",
+            "ru": "Эту передачу смотрят многие дети."
+          },
+          "why": {
+            "en": "who does it → von + Dat",
+            "ru": "кто действует → von + Dat"
+          }
+        },
+        {
+          "s": "Das Foto ___ tausendmal geteilt.",
+          "a": "wird",
+          "opts": [
+            "wird",
+            "werdet",
+            "wirst"
+          ],
+          "t": {
+            "en": "The photo is shared thousands of times.",
+            "ru": "Этим фото делятся тысячи раз."
+          },
+          "why": {
+            "en": "das Foto → wird",
+            "ru": "das Foto → wird"
+          }
+        },
+        {
+          "s": "Hier ___ Deutsch gesprochen.",
+          "a": "wird",
+          "opts": [
+            "wird",
+            "werden",
+            "hat"
+          ],
+          "t": {
+            "en": "German is spoken here.",
+            "ru": "Здесь говорят по-немецки."
+          },
+          "why": {
+            "en": "impersonal passive → wird",
+            "ru": "безличный пассив → wird"
+          }
+        }
+      ]
+    },
+    {
+      "id": "praeteritum_irregular",
+      "title": {
+        "en": "Strong verbs in the past: kam, ging, sah",
+        "ru": "Präteritum сильных глаголов: kam, ging, sah"
+      },
+      "note": {
+        "en": "News reports, stories and books use the Präteritum. Strong (irregular) verbs don't add -te; they change their vowel instead: kommen → kam, sehen → sah, schreiben → schrieb. ich and er/sie/es have no ending: ich kam, sie kam. The other persons add the usual endings: du kamst, wir kamen, ihr kamt. Learn each verb in three forms: kommen – kam – ist gekommen.",
+        "ru": "В новостях, рассказах и книгах используют Präteritum. Сильные (неправильные) глаголы не получают -te, а меняют гласную: kommen → kam, sehen → sah, schreiben → schrieb. У ich и er/sie/es окончания нет: ich kam, sie kam. Остальные лица получают обычные окончания: du kamst, wir kamen, ihr kamt. Учи такие глаголы сразу в трёх формах: kommen – kam – ist gekommen."
+      },
+      "table": [
+        [
+          "kommen",
+          "kam",
+          "ist gekommen"
+        ],
+        [
+          "gehen",
+          "ging",
+          "ist gegangen"
+        ],
+        [
+          "sehen",
+          "sah",
+          "hat gesehen"
+        ],
+        [
+          "finden",
+          "fand",
+          "hat gefunden"
+        ],
+        [
+          "geben",
+          "gab",
+          "hat gegeben"
+        ],
+        [
+          "schreiben",
+          "schrieb",
+          "hat geschrieben"
+        ],
+        [
+          "lesen",
+          "las",
+          "hat gelesen"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Gestern kam im Fernsehen ein toller Film.",
+          "t": {
+            "en": "There was a great film on TV yesterday.",
+            "ru": "Вчера по телевизору показывали отличный фильм."
+          }
+        },
+        {
+          "s": "Die Journalistin schrieb einen Artikel über die Stadt.",
+          "t": {
+            "en": "The journalist wrote an article about the city.",
+            "ru": "Журналистка написала статью о городе."
+          }
+        },
+        {
+          "s": "Ein Mann fand den Hund im Wald.",
+          "t": {
+            "en": "A man found the dog in the woods.",
+            "ru": "Какой-то мужчина нашёл собаку в лесу."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Gestern ___ ich einen interessanten Artikel.",
+          "a": "las",
+          "opts": [
+            "las",
+            "lest",
+            "lasen"
+          ],
+          "t": {
+            "en": "Yesterday I read an interesting article.",
+            "ru": "Вчера я прочитал интересную статью."
+          },
+          "why": {
+            "en": "lesen → ich las",
+            "ru": "lesen → ich las"
+          }
+        },
+        {
+          "s": "Plötzlich ___ die Nachricht im Internet.",
+          "a": "kam",
+          "opts": [
+            "kam",
+            "kommte",
+            "kamen"
+          ],
+          "t": {
+            "en": "Suddenly the news appeared online.",
+            "ru": "Вдруг эта новость появилась в интернете."
+          },
+          "why": {
+            "en": "kommen → kam (no -te)",
+            "ru": "kommen → kam (без -te)"
+          }
+        },
+        {
+          "s": "Wir ___ die Sendung zusammen.",
+          "a": "sahen",
+          "opts": [
+            "sahen",
+            "sah",
+            "sehten"
+          ],
+          "t": {
+            "en": "We watched the programme together.",
+            "ru": "Мы смотрели передачу вместе."
+          },
+          "why": {
+            "en": "wir → sahen",
+            "ru": "wir → sahen"
+          }
+        },
+        {
+          "s": "Ein Kind ___ das Handy im Park.",
+          "a": "fand",
+          "opts": [
+            "fand",
+            "findete",
+            "fanden"
+          ],
+          "t": {
+            "en": "A child found the mobile phone in the park.",
+            "ru": "Ребёнок нашёл телефон в парке."
+          },
+          "why": {
+            "en": "finden → fand",
+            "ru": "finden → fand"
+          }
+        },
+        {
+          "s": "Es ___ keine neuen Informationen.",
+          "a": "gab",
+          "opts": [
+            "gab",
+            "gebte",
+            "gaben"
+          ],
+          "t": {
+            "en": "There was no new information.",
+            "ru": "Новых сведений не было."
+          },
+          "why": {
+            "en": "es gibt → es gab",
+            "ru": "es gibt → es gab"
+          }
+        },
+        {
+          "s": "Die Journalistin ___ einen langen Artikel.",
+          "a": "schrieb",
+          "opts": [
+            "schrieb",
+            "schreibte",
+            "schrieben"
+          ],
+          "t": {
+            "en": "The journalist wrote a long article.",
+            "ru": "Журналистка написала длинную статью."
+          },
+          "why": {
+            "en": "schreiben → schrieb",
+            "ru": "schreiben → schrieb"
+          }
+        },
+        {
+          "s": "Danach ___ alle nach Hause.",
+          "a": "gingen",
+          "opts": [
+            "gingen",
+            "ging",
+            "gehten"
+          ],
+          "t": {
+            "en": "After that everyone went home.",
+            "ru": "После этого все разошлись по домам."
+          },
+          "why": {
+            "en": "alle (plural) → gingen",
+            "ru": "alle (мн. ч.) → gingen"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Ich lese die Nachrichten jeden Morgen auf dem Handy.",
+      "tok": [],
+      "r": "",
+      "alt": [
+        "Jeden Morgen lese ich die Nachrichten auf dem Handy."
+      ],
+      "t": {
+        "en": [
+          "I read the news on my phone every morning."
+        ],
+        "ru": [
+          "Я каждое утро читаю новости в телефоне."
+        ]
+      }
+    },
+    {
+      "s": "Meine Eltern kaufen noch jeden Tag eine Zeitung.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "My parents still buy a newspaper every day."
+        ],
+        "ru": [
+          "Мои родители до сих пор каждый день покупают газету."
+        ]
+      }
+    },
+    {
+      "s": "Hast du den Artikel über die neue Brücke gelesen?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Have you read the article about the new bridge?"
+        ],
+        "ru": [
+          "Ты читал статью про новый мост?"
+        ]
+      }
+    },
+    {
+      "s": "Diese Sendung wird jeden Sonntag um acht gezeigt.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "This programme is shown every Sunday at eight."
+        ],
+        "ru": [
+          "Эту передачу показывают каждое воскресенье в восемь."
+        ]
+      }
+    },
+    {
+      "s": "Fotos von Kindern sollte man nicht im Internet teilen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "You shouldn't share photos of children online."
+        ],
+        "ru": [
+          "Фотографии детей лучше не выкладывать в интернет."
+        ]
+      }
+    },
+    {
+      "s": "Ohne Internet kann ich heute nicht arbeiten.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I can't work without the internet today."
+        ],
+        "ru": [
+          "Без интернета я сегодня работать не могу."
+        ]
+      }
+    },
+    {
+      "s": "Ich habe die App gelöscht, weil sie zu viel Werbung hat.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I deleted the app because it has too many ads."
+        ],
+        "ru": [
+          "Я удалил приложение – в нём слишком много рекламы."
+        ]
+      }
+    },
+    {
+      "s": "Was ist deine Meinung zu diesem Thema?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "What's your opinion on this topic?"
+        ],
+        "ru": [
+          "Что ты думаешь об этом?",
+          "Какое у тебя мнение на этот счёт?"
+        ]
+      }
+    },
+    {
+      "s": "Die Zeitung berichtet heute über das Wetter in Europa.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Today the paper is reporting on the weather in Europe."
+        ],
+        "ru": [
+          "Сегодня газета пишет о погоде в Европе."
+        ]
+      }
+    },
+    {
+      "s": "Auf dieser Webseite findest du aktuelle Nachrichten.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "You'll find the latest news on this website."
+        ],
+        "ru": [
+          "На этом сайте можно найти свежие новости."
+        ]
+      }
+    },
+    {
+      "s": "Der Journalist veröffentlicht jede Woche einen neuen Artikel.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The journalist publishes a new article every week."
+        ],
+        "ru": [
+          "Журналист каждую неделю публикует новую статью."
+        ]
+      }
+    },
+    {
+      "s": "Den Film kann man kostenlos herunterladen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "You can download the film for free."
+        ],
+        "ru": [
+          "Этот фильм можно скачать бесплатно."
+        ]
+      }
+    },
+    {
+      "s": "Nicht alles, was im Internet steht, ist wahr.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Not everything you read online is true."
+        ],
+        "ru": [
+          "Не всё, что пишут в интернете, правда."
+        ]
+      }
+    },
+    {
+      "s": "Abends sitze ich oft zu lange vor dem Computer.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "In the evenings I often sit at the computer for too long."
+        ],
+        "ru": [
+          "По вечерам я часто слишком долго сижу за компьютером."
+        ]
+      }
+    },
+    {
+      "s": "Gestern kam im Fernsehen eine interessante Sendung über Tiere.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Yesterday there was an interesting programme about animals on TV."
+        ],
+        "ru": [
+          "Вчера по телевизору была интересная передача о животных."
+        ]
+      }
+    },
+    {
+      "s": "In unserem Büro wird nur Englisch gesprochen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Only English is spoken in our office."
+        ],
+        "ru": [
+          "У нас в офисе говорят только по-английски."
+        ]
+      }
+    },
+    {
+      "s": "Welche Zeitschrift liest du am liebsten?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Which magazine do you like reading best?"
+        ],
+        "ru": [
+          "Какой журнал ты больше всего любишь читать?"
+        ]
+      }
+    },
+    {"s": "Ich lese die Nachrichten meistens morgens auf dem Handy.", "tok": [], "r": "", "alt": [], "t": {"en": ["I usually read the news on my phone in the morning."], "ru": ["Новости я обычно читаю утром на телефоне."]}},
+    {"s": "Man sollte nicht alles glauben, was im Internet steht.", "tok": [], "r": "", "alt": [], "t": {"en": ["You shouldn't believe everything you read on the internet."], "ru": ["Не стоит верить всему, что пишут в интернете."]}},
+    {"s": "Bevor ich etwas teile, überprüfe ich die Quelle.", "tok": [], "r": "", "alt": [], "t": {"en": ["Before I share something, I check the source."], "ru": ["Прежде чем чем-то поделиться, я проверяю источник."]}},
+    {"s": "Diese Falschmeldung hat sich sehr schnell verbreitet.", "tok": [], "r": "", "alt": [], "t": {"en": ["This fake news spread very quickly."], "ru": ["Это фейковое сообщение распространилось очень быстро."]}},
+    {"s": "Laut einer Umfrage nutzen fast alle Jugendlichen soziale Medien.", "tok": [], "r": "", "alt": [], "t": {"en": ["According to a survey, almost all teenagers use social media."], "ru": ["Согласно опросу, почти все подростки пользуются соцсетями."]}},
+    {"s": "Hast du schon das neue Video gesehen, das sie gepostet hat?", "tok": [], "r": "", "alt": [], "t": {"en": ["Have you seen the new video she posted?"], "ru": ["Ты уже видел новое видео, которое она выложила?"]}},
+    {"s": "Ich habe mein Passwort vergessen und kann mich nicht einloggen.", "tok": [], "r": "", "alt": [], "t": {"en": ["I forgot my password and can't log in."], "ru": ["Я забыл пароль и не могу войти."]}},
+    {"s": "Das Spiel wird heute Abend live im Fernsehen übertragen.", "tok": [], "r": "", "alt": [], "t": {"en": ["The match is being broadcast live on TV tonight."], "ru": ["Матч сегодня вечером покажут в прямом эфире."]}},
+    {"s": "Viele Leute sind süchtig nach ihrem Smartphone.", "tok": [], "r": "", "alt": [], "t": {"en": ["Many people are addicted to their smartphone."], "ru": ["Многие люди зависимы от своего смартфона."]}},
+    {"s": "Der Bericht war leider sehr einseitig.", "tok": [], "r": "", "alt": [], "t": {"en": ["Unfortunately the report was very one-sided."], "ru": ["К сожалению, репортаж был очень однобоким."]}},
+    {"s": "Auf welchem Sender kommt die Serie?", "tok": [], "r": "", "alt": [], "t": {"en": ["Which channel is the series on?"], "ru": ["На каком канале идёт этот сериал?"]}},
+    {"s": "Ich habe den Podcast abonniert und höre ihn jede Woche.", "tok": [], "r": "", "alt": [], "t": {"en": ["I've subscribed to the podcast and listen to it every week."], "ru": ["Я подписался на этот подкаст и слушаю его каждую неделю."]}},
+    {"s": "Er informiert sich lieber in der Zeitung als im Fernsehen.", "tok": [], "r": "", "alt": [], "t": {"en": ["He prefers to get his news from the paper rather than from TV."], "ru": ["Он предпочитает узнавать новости из газеты, а не из телевизора."]}},
+    {"s": "Angeblich will der Minister zurücktreten.", "tok": [], "r": "", "alt": [], "t": {"en": ["The minister supposedly wants to resign."], "ru": ["Министр якобы хочет уйти в отставку."]}},
+    {"s": "Mit dieser App kann man kostenlos Filme streamen.", "tok": [], "r": "", "alt": [], "t": {"en": ["With this app you can stream films for free."], "ru": ["В этом приложении можно бесплатно смотреть фильмы онлайн."]}},
+    {"s": "Wer viel online ist, sollte auf seine Daten aufpassen.", "tok": [], "r": "", "alt": [], "t": {"en": ["Anyone who is online a lot should be careful with their data."], "ru": ["Тем, кто много сидит в интернете, стоит беречь свои данные."]}},
+    {"s": "Die Zeitung hat einen kritischen Kommentar über die Regierung veröffentlicht.", "tok": [], "r": "", "alt": [], "t": {"en": ["The newspaper published a critical commentary on the government."], "ru": ["Газета опубликовала критическую статью о правительстве."]}},
+    {"s": "Kannst du mir den Link schicken?", "tok": [], "r": "", "alt": [], "t": {"en": ["Can you send me the link?"], "ru": ["Можешь прислать мне ссылку?"]}},
+    {"s": "Ich lade die Fotos später hoch.", "tok": [], "r": "", "alt": [], "t": {"en": ["I'll upload the photos later."], "ru": ["Фотографии я загружу позже."]}},
+    {"s": "Wenn ich etwas nicht weiß, google ich es einfach.", "tok": [], "r": "", "alt": [], "t": {"en": ["If I don't know something, I just google it."], "ru": ["Если я чего-то не знаю, я просто гуглю."]}},
+    {"s": "Werbung beeinflusst uns mehr, als wir denken.", "tok": [], "r": "", "alt": [], "t": {"en": ["Advertising influences us more than we think."], "ru": ["Реклама влияет на нас сильнее, чем мы думаем."]}},
+    {"s": "Über den Unfall wurde gestern in den Nachrichten berichtet.", "tok": [], "r": "", "alt": [], "t": {"en": ["The accident was reported on the news yesterday."], "ru": ["Об аварии вчера рассказали в новостях."]}},
+    {"s": "Durch Podcasts bleibe ich auch unterwegs auf dem Laufenden.", "tok": [], "r": "", "alt": [], "t": {"en": ["Thanks to podcasts I stay up to date even on the go."], "ru": ["Благодаря подкастам я в курсе событий даже в дороге."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "At the newspaper exhibition",
+      "ru": "На выставке о газетах"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Willkommen in unserer Ausstellung über die Geschichte der Zeitung!",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Welcome to our exhibition on the history of the newspaper!",
+          "ru": "Добро пожаловать на нашу выставку об истории газет!"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Wie alt ist diese Zeitung hier?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "How old is this newspaper here?",
+          "ru": "А сколько лет вот этой газете?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Sie ist über dreihundert Jahre alt. Damals lasen nur wenige Menschen Zeitung.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "It's over three hundred years old. Back then only a few people read newspapers.",
+          "ru": "Ей больше трёхсот лет. Тогда газеты читали немногие."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Warum?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Why?",
+          "ru": "Почему?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Viele Menschen konnten nicht lesen, und Zeitungen waren sehr teuer.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Many people couldn't read, and newspapers were very expensive.",
+          "ru": "Многие не умели читать, да и газеты стоили очень дорого."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Heute lese ich die Nachrichten nur noch online.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "These days I only read the news online.",
+          "ru": "А я сейчас читаю новости только в интернете."
+        }
+      },
+      {
+        "who": "local",
+        "s": "So machen es viele. Aber hier wird noch alles mit der Hand gemacht – schauen Sie!",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Lots of people do. But here everything is still done by hand – look!",
+          "ru": "Как и многие. А здесь всё до сих пор делают вручную – посмотрите!"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Oh, eine alte Druckmaschine! Funktioniert sie noch?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Oh, an old printing press! Does it still work?",
+          "ru": "О, старый печатный станок! Он ещё работает?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Ja! Jeden Samstag wird hier eine kleine Zeitung gedruckt.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Yes! Every Saturday a small newspaper is printed here.",
+          "ru": "Да! Каждую субботу здесь печатают небольшую газету."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Kann man sie kaufen?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Can you buy it?",
+          "ru": "А её можно купить?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Nein, sie ist kostenlos. Sie können gern eine mitnehmen.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "No, it's free. You're welcome to take one.",
+          "ru": "Нет, она бесплатная. Можете взять одну."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Toll, die schicke ich meiner Oma – sie liebt Zeitungen!",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Great, I'll send it to my grandma – she loves newspapers!",
+          "ru": "Здорово, отправлю бабушке – она обожает газеты!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "How old is the newspaper in the exhibition?",
+          "ru": "Сколько лет газете на выставке?"
+        },
+        "opts": {
+          "en": [
+            "over 300 years",
+            "about 100 years",
+            "50 years"
+          ],
+          "ru": [
+            "больше трёхсот лет",
+            "около ста лет",
+            "пятьдесят лет"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What happens every Saturday?",
+          "ru": "Что происходит каждую субботу?"
+        },
+        "opts": {
+          "en": [
+            "a small newspaper is printed",
+            "a film is shown",
+            "the museum is closed"
+          ],
+          "ru": [
+            "печатают небольшую газету",
+            "показывают фильм",
+            "музей закрыт"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "The monster in the river", "ru": "Чудище в реке"},
+    "names": ["Ben"],
+    "lines": [
+      {"who": "text", "s": "Am Sonntag sieht der Jugendliche Ben im Fluss ein großes grünes Tier mit langen Zähnen.", "tok": [], "r": "", "t": {"en": "On Sunday a teenager called Ben sees a big green animal with long teeth in the river.", "ru": "В воскресенье подросток Бен видит в реке большое зелёное животное с длинными зубами."}},
+      {"who": "text", "s": "Er macht schnell ein Video mit dem Handy und postet es online.", "tok": [], "r": "", "t": {"en": "He quickly makes a video on his phone and posts it online.", "ru": "Он быстро снимает видео на телефон и выкладывает его в сеть."}},
+      {"who": "text", "s": "Nach einer Stunde hat der Beitrag dreihundert Kommentare, und das Video geht viral.", "tok": [], "r": "", "t": {"en": "After an hour the post has three hundred comments, and the video goes viral.", "ru": "Через час под постом триста комментариев, и видео разлетается по сети."}},
+      {"who": "text", "s": "Alle teilen den Link, und bald verbreitet sich ein Gerücht: Im Fluss lebt ein gefährliches Tier!", "tok": [], "r": "", "t": {"en": "Everyone shares the link, and soon a rumour spreads: a dangerous animal lives in the river!", "ru": "Все делятся ссылкой, и вскоре ползёт слух: в реке живёт опасный зверь!"}},
+      {"who": "text", "s": "Am Abend kommt eine Eilmeldung in den Nachrichten, und am Montag ist das Tier auf der Titelseite der Zeitung.", "tok": [], "r": "", "t": {"en": "In the evening there's breaking news on TV, and on Monday the animal is on the front page of the newspaper.", "ru": "Вечером в новостях выходит срочное сообщение, а в понедельник зверь уже на первой полосе газеты."}},
+      {"who": "text", "s": "Ein Journalist will die Quelle überprüfen, bevor er seinen Artikel veröffentlicht.", "tok": [], "r": "", "t": {"en": "One journalist wants to check the source before he publishes his article.", "ru": "Один журналист хочет проверить источник, прежде чем публиковать статью."}},
+      {"who": "text", "s": "Er fragt im Museum nach – und dort lacht die Direktorin.", "tok": [], "r": "", "t": {"en": "He asks at the museum – and the director there laughs.", "ru": "Он наводит справки в музее – а там директор смеётся."}},
+      {"who": "text", "s": "„Das ist unser Tier! Es ist für die neue Ausstellung über den Fluss, und gestern ist es aus dem Auto gefallen.“", "tok": [], "r": "", "t": {"en": "“That's our animal! It's for the new exhibition about the river, and yesterday it fell out of the van.”", "ru": "«Это наш зверь! Он для новой выставки о реке, а вчера выпал из машины»."}},
+      {"who": "text", "s": "Das gefährliche Tier ist nur ein Modell für Kinder.", "tok": [], "r": "", "t": {"en": "The dangerous animal is just a model for children.", "ru": "Опасный зверь – всего лишь макет для детей."}},
+      {"who": "text", "s": "Die Falschmeldung wird gelöscht, aber die Ausstellung ist jetzt sehr beliebt.", "tok": [], "r": "", "t": {"en": "The false report is deleted, but the exhibition is now very popular.", "ru": "Фейковую новость удаляют, зато выставка теперь пользуется огромным успехом."}},
+      {"who": "text", "s": "Und Ben? Er hat jetzt fast dreihundert neue Follower – und ein Foto mit dem Tier.", "tok": [], "r": "", "t": {"en": "And Ben? He now has almost three hundred new followers – and a photo with the animal.", "ru": "А Бен? У него теперь почти триста новых подписчиков – и фото со зверем."}}
+    ],
+    "questions": [
+      {"q": {"en": "What does Ben do with his video?", "ru": "Что Бен делает со своим видео?"}, "opts": {"en": ["Deletes it", "Posts it online", "Sends it to the police"], "ru": ["Удаляет его", "Выкладывает в сеть", "Отправляет в полицию"]}, "a": 1},
+      {"q": {"en": "What does the journalist do?", "ru": "Что делает журналист?"}, "opts": {"en": ["Checks the source", "Films the river", "Writes a comment"], "ru": ["Проверяет источник", "Снимает реку", "Пишет комментарий"]}, "a": 0},
+      {"q": {"en": "What is the \"animal\" really?", "ru": "Что на самом деле за «зверь»?"}, "opts": {"en": ["A big fish", "A museum model", "A dog"], "ru": ["Большая рыба", "Музейный макет", "Собака"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u25s1", "words": ["die_nachrichten", "die_zeitung", "die_tageszeitung", "die_wochenzeitung", "die_zeitschrift", "die_presse", "der_artikel", "die_ueberschrift", "die_titelseite", "der_bericht", "die_reportage", "das_interview", "die_meldung", "die_eilmeldung", "die_pressekonferenz", "der_journalist", "die_redaktion", "der_redakteur", "der_leser", "berichten", "veroeffentlichen", "aktuell", "in_den_nachrichten_kommen", "auf_dem_laufenden_bleiben", "der_unfall", "dreihundert", "die_druckmaschine", "drucken"], "grammar": ["praeteritum_irregular"]},
+    {"key": "u25s2", "words": ["die_sendung", "der_sender", "die_talkshow", "die_dokumentation", "der_podcast", "der_rundfunk", "der_zuschauer", "der_hoerer", "der_moderator", "die_werbepause", "die_fernbedienung", "die_mediathek", "die_unterhaltung", "uebertragen", "ausstrahlen", "live", "streamen", "das_video"], "grammar": []},
+    {"key": "u25s3", "words": ["das_internet", "das_netz", "im_internet_surfen", "die_webseite", "die_nachrichtenseite", "die_suchmaschine", "googeln", "der_link", "der_computer", "das_handy", "der_bildschirm", "herunterladen", "hochladen", "loeschen", "online", "sich_einloggen", "sich_ausloggen", "sich_abmelden", "aktualisieren", "der_newsletter", "das_abonnement", "abonnieren", "der_nutzer", "der_datenschutz", "die_privatsphaere", "wahr", "aufpassen", "das_tier"], "grammar": []},
+    {"key": "u25s4", "words": ["die_medien", "die_sozialen_medien", "das_soziale_netzwerk", "das_profil", "der_beitrag", "posten", "teilen", "liken", "der_kommentar", "kommentieren", "der_follower", "der_influencer", "der_blog", "die_benachrichtigung", "der_trend", "viral_gehen", "die_bildschirmzeit", "die_sucht", "suechtig", "das_smartphone"], "grammar": []},
+    {"key": "u25s5", "words": ["die_meinung", "die_fake_news", "das_geruecht", "verbreiten", "ueberpruefen", "serioes", "zuverlaessig_informiert", "objektiv", "informieren", "sich_informieren", "die_werbung", "der_einfluss", "beeinflussen", "die_wirkung", "die_meinungsfreiheit", "die_oeffentlichkeit", "oeffentlich", "anonym", "der_hasskommentar", "das_cybermobbing", "kritisieren", "zugeben", "die_umfrage", "bevor", "fast", "denken", "der_minister", "die_app", "der_jugendliche", "das_thema", "die_ausstellung", "die_quelle", "die_falschmeldung", "zuruecktreten"], "grammar": ["passiv_praesens"]}
+  ]
+}

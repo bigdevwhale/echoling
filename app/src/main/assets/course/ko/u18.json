@@ -1,0 +1,868 @@
+{
+  "id": "u18",
+  "level": "A2",
+  "place": "park",
+  "title": {
+    "en": "Weather and seasons",
+    "ru": "Погода и времена года"
+  },
+  "words": [
+    {"id": "bom", "w": "봄", "r": "bom", "k": "", "g": "", "t": {"en": ["spring"], "ru": ["весна"]}, "pic": ""},
+    {"id": "gaeul", "w": "가을", "r": "gaeul", "k": "", "g": "", "t": {"en": ["autumn", "fall"], "ru": ["осень"]}, "pic": ""},
+    {"id": "gyeoul", "w": "겨울", "r": "gyeoul", "k": "", "g": "", "t": {"en": ["winter"], "ru": ["зима"]}, "pic": ""},
+    {"id": "gyejeol", "w": "계절", "r": "gyejeol", "k": "", "g": "", "t": {"en": ["season"], "ru": ["время года", "сезон"]}, "pic": ""},
+    {"id": "ttatteuthada", "w": "따뜻하다", "r": "ttatteutada", "k": "", "g": "", "t": {"en": ["to be warm", "warm"], "ru": ["тёплый", "тепло"]}, "pic": "", "f": ["따뜻한", "따뜻합니더"]},
+    {"id": "siwonhada", "w": "시원하다", "r": "siwonhada", "k": "", "g": "", "t": {"en": ["to be cool", "refreshing"], "ru": ["прохладный", "свежо"]}, "pic": ""},
+    {"id": "makda", "w": "맑다", "r": "makda", "k": "", "g": "", "t": {"en": ["to be clear", "sunny", "clean"], "ru": ["ясный", "солнечный", "чистый"]}, "pic": ""},
+    {"id": "heurida", "w": "흐리다", "r": "heurida", "k": "", "g": "", "t": {"en": ["to be cloudy", "overcast"], "ru": ["пасмурный", "облачный"]}, "pic": "", "f": ["흐려서"]},
+    {"id": "baram", "w": "바람", "r": "baram", "k": "", "g": "", "t": {"en": ["wind"], "ru": ["ветер"]}, "pic": ""},
+    {"id": "bulda", "w": "불다", "r": "bulda", "k": "", "g": "", "t": {"en": ["to blow"], "ru": ["дуть"]}, "pic": ""},
+    {"id": "gureum", "w": "구름", "r": "gureum", "k": "", "g": "", "t": {"en": ["cloud"], "ru": ["облако", "туча"]}, "pic": "cloud"},
+    {"id": "haneul", "w": "하늘", "r": "haneul", "k": "", "g": "", "t": {"en": ["sky"], "ru": ["небо"]}, "pic": ""},
+    {"id": "kkot", "w": "꽃", "r": "kkot", "k": "", "g": "", "t": {"en": ["flower"], "ru": ["цветок"]}, "pic": "flower"},
+    {"id": "namu", "w": "나무", "r": "namu", "k": "", "g": "", "t": {"en": ["tree"], "ru": ["дерево"]}, "pic": "tree"},
+    {"id": "danpung", "w": "단풍", "r": "danpung", "k": "", "g": "", "t": {"en": ["autumn leaves", "fall colours"], "ru": ["осенняя листва", "багряные листья"]}, "pic": "leaf"},
+    {"id": "pida", "w": "피다", "r": "pida", "k": "", "g": "", "t": {"en": ["to bloom", "to blossom"], "ru": ["цвести", "распускаться"]}, "pic": ""},
+    {"id": "usan", "w": "우산", "r": "usan", "k": "", "g": "", "t": {"en": ["umbrella"], "ru": ["зонт", "зонтик"]}, "pic": "umbrella"},
+    {"id": "ilgiyebo", "w": "일기예보", "r": "ilgiyebo", "k": "", "g": "", "t": {"en": ["weather forecast"], "ru": ["прогноз погоды"]}, "pic": ""},
+    {"id": "gang", "w": "강", "r": "gang", "k": "", "g": "", "t": {"en": ["river"], "ru": ["река"]}, "pic": ""},
+    {"id": "hae", "w": "해", "r": "hae", "k": "", "g": "", "t": {"en": ["sun"], "ru": ["солнце"]}, "pic": "sun"},
+    {"id": "dal", "w": "달", "r": "dal", "k": "", "g": "", "t": {"en": ["moon"], "ru": ["луна"]}, "pic": "moon"},
+    {"id": "byeol", "w": "별", "r": "byeol", "k": "", "g": "", "t": {"en": ["star"], "ru": ["звезда"]}, "pic": "star"},
+    {"id": "gion", "w": "기온", "r": "gion", "k": "", "g": "", "t": {"en": ["temperature (air)"], "ru": ["температура (воздуха)"]}, "pic": ""},
+    {"id": "yeongha", "w": "영하", "r": "yeongha", "k": "", "g": "", "t": {"en": ["below zero"], "ru": ["ниже нуля", "мороз"]}, "pic": ""},
+    {"id": "seupada", "w": "습하다", "r": "seupada", "k": "", "g": "", "t": {"en": ["to be humid"], "ru": ["влажный"]}, "pic": ""},
+    {"id": "geonjohada", "w": "건조하다", "r": "geonjohada", "k": "", "g": "", "t": {"en": ["to be dry"], "ru": ["сухой"]}, "pic": ""},
+    {"id": "ssalssalhada", "w": "쌀쌀하다", "r": "ssalssalhada", "k": "", "g": "", "t": {"en": ["to be chilly"], "ru": ["прохладный", "зябко"]}, "pic": ""},
+    {"id": "seonseonhada", "w": "선선하다", "r": "seonseonhada", "k": "", "g": "", "t": {"en": ["to be pleasantly cool"], "ru": ["свежий", "прохладный (приятно)"]}, "pic": ""},
+    {"id": "mudeopda", "w": "무덥다", "r": "mudeopda", "k": "", "g": "", "t": {"en": ["to be hot and humid", "muggy"], "ru": ["душный", "знойный"]}, "pic": ""},
+    {"id": "hwachanghada", "w": "화창하다", "r": "hwachanghada", "k": "", "g": "", "t": {"en": ["to be sunny and bright"], "ru": ["солнечный", "ясный"]}, "pic": ""},
+    {"id": "biga_oda", "w": "비가 오다", "r": "biga oda", "k": "", "g": "", "t": {"en": ["to rain"], "ru": ["идёт дождь"]}, "pic": "rain"},
+    {"id": "nuni_oda", "w": "눈이 오다", "r": "nuni oda", "k": "", "g": "", "t": {"en": ["to snow"], "ru": ["идёт снег"]}, "pic": "snow"},
+    {"id": "geuchida", "w": "그치다", "r": "geuchida", "k": "", "g": "", "t": {"en": ["to stop (rain, snow)"], "ru": ["прекращаться (о дожде, снеге)"]}, "pic": "stop"},
+    {"id": "jangma", "w": "장마", "r": "jangma", "k": "", "g": "", "t": {"en": ["rainy season", "monsoon"], "ru": ["сезон дождей"]}, "pic": ""},
+    {"id": "taepung", "w": "태풍", "r": "taepung", "k": "", "g": "", "t": {"en": ["typhoon"], "ru": ["тайфун"]}, "pic": "hurricane"},
+    {"id": "cheondung", "w": "천둥", "r": "cheondung", "k": "", "g": "", "t": {"en": ["thunder"], "ru": ["гром"]}, "pic": "lightning"},
+    {"id": "beongae", "w": "번개", "r": "beongae", "k": "", "g": "", "t": {"en": ["lightning"], "ru": ["молния"]}, "pic": "lightning"},
+    {"id": "angae", "w": "안개", "r": "angae", "k": "", "g": "", "t": {"en": ["fog", "mist"], "ru": ["туман"]}, "pic": "fog"},
+    {"id": "sonagi", "w": "소나기", "r": "sonagi", "k": "", "g": "", "t": {"en": ["shower", "sudden rain"], "ru": ["ливень"]}, "pic": "shower"},
+    {"id": "mujigae", "w": "무지개", "r": "mujigae", "k": "", "g": "", "t": {"en": ["rainbow"], "ru": ["радуга"]}, "pic": "rainbow"},
+    {"id": "nunsaram", "w": "눈사람", "r": "nunsaram", "k": "", "g": "", "t": {"en": ["snowman"], "ru": ["снеговик"]}, "pic": "snowman"},
+    {"id": "eoreum", "w": "얼음", "r": "eoreum", "k": "", "g": "", "t": {"en": ["ice"], "ru": ["лёд"]}, "pic": "ice"},
+    {"id": "eolda", "w": "얼다", "r": "eolda", "k": "", "g": "", "t": {"en": ["to freeze"], "ru": ["замерзать"]}, "pic": "freeze"},
+    {"id": "nokda", "w": "녹다", "r": "nokda", "k": "", "g": "", "t": {"en": ["to melt"], "ru": ["таять"]}, "pic": "to_melt"},
+    {"id": "jeotda", "w": "젖다", "r": "jeotda", "k": "", "g": "", "t": {"en": ["to get wet"], "ru": ["промокать"]}, "pic": "get_wet"},
+    {"id": "namunnip", "w": "나뭇잎", "r": "namunnip", "k": "", "g": "", "t": {"en": ["leaf"], "ru": ["лист (дерева)"]}, "pic": "leaf"},
+    {"id": "pul", "w": "풀", "r": "pul", "k": "", "g": "", "t": {"en": ["grass"], "ru": ["трава"]}, "pic": "grass"},
+    {"id": "sup", "w": "숲", "r": "sup", "k": "", "g": "", "t": {"en": ["forest", "woods"], "ru": ["лес"]}, "pic": "forest"},
+    {"id": "beolle", "w": "벌레", "r": "beolle", "k": "", "g": "", "t": {"en": ["insect", "bug"], "ru": ["насекомое", "жук"]}, "pic": "insect"},
+    {"id": "nabi", "w": "나비", "r": "nabi", "k": "", "g": "", "t": {"en": ["butterfly"], "ru": ["бабочка"]}, "pic": "butterfly"},
+    {"id": "dongmul", "w": "동물", "r": "dongmul", "k": "", "g": "", "t": {"en": ["animal"], "ru": ["животное"]}, "pic": ""},
+    {"id": "dol", "w": "돌", "r": "dol", "k": "", "g": "", "t": {"en": ["stone"], "ru": ["камень"]}, "pic": "stone"},
+    {"id": "heuk", "w": "흙", "r": "heuk", "k": "", "g": "", "t": {"en": ["soil", "earth"], "ru": ["земля", "почва"]}, "pic": "soil"},
+    {"id": "ttang", "w": "땅", "r": "ttang", "k": "", "g": "", "t": {"en": ["ground", "land"], "ru": ["земля"]}, "pic": ""},
+    {"id": "eondeok", "w": "언덕", "r": "eondeok", "k": "", "g": "", "t": {"en": ["hill"], "ru": ["холм"]}, "pic": "hill"},
+    {"id": "gyegok", "w": "계곡", "r": "gyegok", "k": "", "g": "", "t": {"en": ["valley", "mountain stream"], "ru": ["долина", "горный ручей"]}, "pic": "valley"},
+    {"id": "pokpo", "w": "폭포", "r": "pokpo", "k": "", "g": "", "t": {"en": ["waterfall"], "ru": ["водопад"]}, "pic": "waterfall"},
+    {"id": "beotkkot", "w": "벚꽃", "r": "beotkkot", "k": "", "g": "", "t": {"en": ["cherry blossom"], "ru": ["цветы сакуры", "сакура"]}, "pic": "cherry_blossom"},
+    {"id": "jangmi", "w": "장미", "r": "jangmi", "k": "", "g": "", "t": {"en": ["rose"], "ru": ["роза"]}, "pic": "rose"},
+    {"id": "nagyeop", "w": "낙엽", "r": "nagyeop", "k": "", "g": "", "t": {"en": ["fallen leaves"], "ru": ["опавшие листья"]}, "pic": "fallen_leaves"},
+    {"id": "tteoreojida", "w": "떨어지다", "r": "tteoreojida", "k": "", "g": "", "t": {"en": ["to fall", "to drop"], "ru": ["падать"]}, "pic": "fall_down", "f": ["떨어져요", "떨어졌다", "떨어졌어요", "떨어진다고"]},
+    {"id": "haetbit", "w": "햇빛", "r": "haetbit", "k": "", "g": "", "t": {"en": ["sunlight", "sunshine"], "ru": ["солнечный свет"]}, "pic": "sun"},
+    {"id": "geuneul", "w": "그늘", "r": "geuneul", "k": "", "g": "", "t": {"en": ["shade"], "ru": ["тень"]}, "pic": ""},
+    {"id": "seonkeurim", "w": "선크림", "r": "seonkeurim", "k": "", "g": "", "t": {"en": ["sunscreen"], "ru": ["солнцезащитный крем"]}, "pic": "sunscreen"},
+    {"id": "biot", "w": "비옷", "r": "biot", "k": "", "g": "", "t": {"en": ["raincoat"], "ru": ["дождевик"]}, "pic": "coat"},
+    {"id": "sagyejeol", "w": "사계절", "r": "sagyejeol", "k": "", "g": "", "t": {"en": ["four seasons", "all year round"], "ru": ["четыре времени года", "круглый год"]}, "pic": "four_seasons"},
+    {"id": "kkotgugyeong", "w": "꽃구경", "r": "kkotgugyeong", "k": "", "g": "", "t": {"en": ["going to see the flowers"], "ru": ["любование цветами"]}, "pic": ""},
+    {"id": "sopung", "w": "소풍", "r": "sopung", "k": "", "g": "", "t": {"en": ["picnic", "outing"], "ru": ["пикник", "вылазка на природу"]}, "pic": "picnic"},
+    {"id": "bawi", "w": "바위", "r": "bawi", "k": "", "g": "", "t": {"en": ["rock"], "ru": ["скала", "валун"]}, "pic": "stone"},
+    {"id": "yeonmot", "w": "연못", "r": "yeonmot", "k": "", "g": "", "t": {"en": ["pond"], "ru": ["пруд"]}, "pic": "pond"},
+    {"id": "saessak", "w": "새싹", "r": "saessak", "k": "", "g": "", "t": {"en": ["sprout", "new shoot"], "ru": ["росток", "побег"]}, "pic": "sprout"},
+    {"id": "ttaemune", "w": "때문에", "r": "ttaemune", "k": "", "g": "", "t": {"en": ["because of"], "ru": ["из-за"]}, "pic": "", "f": ["때문이다"]},
+    {"id": "geot", "w": "것", "r": "geot", "k": "", "g": "", "t": {"en": ["thing", "(nominalizer)"], "ru": ["вещь", "то, что"]}, "pic": "", "f": ["거군요", "거라고", "거라는", "거요", "거죠", "건", "걸", "걸로", "것과", "것까지", "것도", "것만으로도", "것만은", "것보다", "것보다는", "것에", "것으로", "것은", "것을", "것이", "것이다", "것이라서", "것입니다", "것처럼", "것하고", "게"]},
+    {"id": "gatda", "w": "같다", "r": "gatda", "k": "", "g": "", "t": {"en": ["to seem", "to be like (-(으)ㄴ/ㄹ 것 같다)"], "ru": ["кажется", "похоже (-(으)ㄴ/ㄹ 것 같다)"]}, "pic": "", "f": ["같다", "같습니다", "같아", "같아도", "같아서요", "같아요", "같았어요", "같은"]},
+    {"id": "byeonhada", "w": "변하다", "r": "byeonhada", "k": "", "g": "", "t": {"en": ["to change"], "ru": ["меняться", "изменяться"]}, "pic": "", "f": ["변한다", "변한다고", "변할수록", "변해요", "변했어요"]},
+    {"id": "tteuda", "w": "뜨다", "r": "tteuda", "k": "", "g": "", "t": {"en": ["to rise", "to appear (sun, rainbow)"], "ru": ["подниматься", "появляться (о солнце, радуге)"]}, "pic": "", "f": ["떴어요"]}
+  ],
+  "grammar": [
+    {
+      "id": "jiman",
+      "title": {
+        "en": "But: -지만",
+        "ru": "Но: -지만"
+      },
+      "note": {
+        "en": "To say \"…, but …\", add 지만 to the first verb's stem: 춥다 → 춥지만, 좋아하다 → 좋아하지만. The past can go before 지만: 왔지만 – \"it came, but…\". 겨울은 춥지만 눈이 예뻐요 means \"Winter is cold, but the snow is beautiful.\"",
+        "ru": "Чтобы сказать «…, но …», добавьте 지만 к основе первого глагола: 춥다 → 춥지만, 좋아하다 → 좋아하지만. Прошедшее время перед 지만 ставить можно: 왔지만 – «пришёл, но…». 겨울은 춥지만 눈이 예뻐요 – «Зимой холодно, но снег красивый»."
+      },
+      "table": [
+        [
+          "춥다",
+          "춥지만"
+        ],
+        [
+          "덥다",
+          "덥지만"
+        ],
+        [
+          "맑다",
+          "맑지만"
+        ],
+        [
+          "좋아하다",
+          "좋아하지만"
+        ],
+        [
+          "왔다 (past)",
+          "왔지만"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "겨울은 춥지만 눈이 예뻐요.",
+          "t": {
+            "en": "Winter is cold, but the snow is beautiful.",
+            "ru": "Зимой холодно, зато снег красивый."
+          }
+        },
+        {
+          "s": "오늘은 맑지만 바람이 많이 불어요.",
+          "t": {
+            "en": "It's sunny today, but it's very windy.",
+            "ru": "Сегодня ясно, но сильный ветер."
+          }
+        },
+        {
+          "s": "어제는 비가 왔지만 오늘은 따뜻해요.",
+          "t": {
+            "en": "It rained yesterday, but today it's warm.",
+            "ru": "Вчера был дождь, а сегодня тепло."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "날씨가 ___ 바람이 불어요. (맑다)",
+          "a": "맑지만",
+          "opts": [
+            "맑지만",
+            "맑아지만",
+            "맑고만"
+          ],
+          "t": {
+            "en": "It's sunny, but windy.",
+            "ru": "Погода ясная, но дует ветер."
+          },
+          "why": {
+            "en": "stem 맑 + 지만",
+            "ru": "основа 맑 + 지만"
+          }
+        },
+        {
+          "s": "여름은 ___ 바다가 좋아요. (덥다)",
+          "a": "덥지만",
+          "opts": [
+            "덥지만",
+            "더워지만",
+            "덥만"
+          ],
+          "t": {
+            "en": "Summer is hot, but the sea is lovely.",
+            "ru": "Летом жарко, но море чудесное."
+          },
+          "why": {
+            "en": "지만 goes on the stem: 덥지만",
+            "ru": "지만 крепится к основе: 덥지만"
+          }
+        },
+        {
+          "s": "저는 봄을 좋아___ 동생은 가을을 좋아해요.",
+          "a": "하지만",
+          "opts": [
+            "하지만",
+            "해지만",
+            "하고만"
+          ],
+          "t": {
+            "en": "I like spring, but my brother likes autumn.",
+            "ru": "Я люблю весну, а брат – осень."
+          },
+          "why": {
+            "en": "좋아하 + 지만",
+            "ru": "좋아하 + 지만"
+          }
+        },
+        {
+          "s": "어제는 비가 ___ 오늘은 맑아요. (오다, past)",
+          "a": "왔지만",
+          "opts": [
+            "왔지만",
+            "와지만",
+            "오았지만"
+          ],
+          "t": {
+            "en": "It rained yesterday, but today it's clear.",
+            "ru": "Вчера шёл дождь, а сегодня ясно."
+          },
+          "why": {
+            "en": "past 왔 + 지만",
+            "ru": "прошедшее 왔 + 지만"
+          }
+        },
+        {
+          "s": "겨울은 ___ 눈이 예뻐요. (춥다)",
+          "a": "춥지만",
+          "opts": [
+            "춥지만",
+            "추워지만",
+            "춥고만"
+          ],
+          "t": {
+            "en": "Winter is cold, but the snow is beautiful.",
+            "ru": "Зимой холодно, зато снег красивый."
+          },
+          "why": {
+            "en": "stem 춥 + 지만",
+            "ru": "основа 춥 + 지만"
+          }
+        },
+        {
+          "s": "꽃은 ___ 비싸요. (예쁘다)",
+          "a": "예쁘지만",
+          "opts": [
+            "예쁘지만",
+            "예뻐지만",
+            "예쁘만"
+          ],
+          "t": {
+            "en": "The flowers are pretty, but expensive.",
+            "ru": "Цветы красивые, но дорогие."
+          },
+          "why": {
+            "en": "stem 예쁘 + 지만",
+            "ru": "основа 예쁘 + 지만"
+          }
+        },
+        {
+          "s": "공원이 ___ 자주 가요. (멀다)",
+          "a": "멀지만",
+          "opts": [
+            "멀지만",
+            "머지만",
+            "멀어지만"
+          ],
+          "t": {
+            "en": "The park is far, but I go often.",
+            "ru": "Парк далеко, но я часто туда хожу."
+          },
+          "why": {
+            "en": "ㄹ stays before 지: 멀지만",
+            "ru": "перед 지 ㄹ остаётся: 멀지만"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eul_geot_gatayo",
+      "title": {
+        "en": "I think, it looks like: -(으)ㄹ 것 같아요",
+        "ru": "Кажется, похоже: -(으)ㄹ 것 같아요"
+      },
+      "note": {
+        "en": "To make a guess, add ㄹ 것 같아요 after a vowel or ㄹ and 을 것 같아요 after a consonant: 비가 올 것 같아요 – \"It looks like it's going to rain.\" Watch the ㅂ verbs: 춥다 → 추울 것 같아요, 덥다 → 더울 것 같아요. Koreans also use it to sound less blunt when giving an opinion.",
+        "ru": "Чтобы сделать предположение, добавьте ㄹ 것 같아요 после гласной или ㄹ и 을 것 같아요 после согласной: 비가 올 것 같아요 – «Похоже, будет дождь». Внимание на глаголы на ㅂ: 춥다 → 추울 것 같아요, 덥다 → 더울 것 같아요. Корейцы часто так смягчают и своё мнение."
+      },
+      "table": [
+        [
+          "오다",
+          "올 것 같아요"
+        ],
+        [
+          "춥다",
+          "추울 것 같아요"
+        ],
+        [
+          "좋다",
+          "좋을 것 같아요"
+        ],
+        [
+          "불다",
+          "불 것 같아요"
+        ],
+        [
+          "피다",
+          "필 것 같아요"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "하늘이 흐려요. 비가 올 것 같아요.",
+          "t": {
+            "en": "The sky is grey. It looks like rain.",
+            "ru": "Небо хмурое. Похоже, будет дождь."
+          }
+        },
+        {
+          "s": "내일은 추울 것 같아요.",
+          "t": {
+            "en": "I think it'll be cold tomorrow.",
+            "ru": "Кажется, завтра будет холодно."
+          }
+        },
+        {
+          "s": "주말에는 날씨가 좋을 것 같아요.",
+          "t": {
+            "en": "I think the weather will be nice at the weekend.",
+            "ru": "Похоже, на выходных будет хорошая погода."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "구름이 많아요. 비가 ___ 것 같아요. (오다)",
+          "a": "올",
+          "opts": [
+            "올",
+            "오을",
+            "온"
+          ],
+          "t": {
+            "en": "It's very cloudy. It looks like rain.",
+            "ru": "Много туч. Похоже, будет дождь."
+          },
+          "why": {
+            "en": "vowel stem: 오 + ㄹ → 올",
+            "ru": "основа на гласную: 오 + ㄹ → 올"
+          }
+        },
+        {
+          "s": "내일은 ___ 것 같아요. (춥다)",
+          "a": "추울",
+          "opts": [
+            "추울",
+            "춥을",
+            "추운"
+          ],
+          "t": {
+            "en": "I think it'll be cold tomorrow.",
+            "ru": "Кажется, завтра будет холодно."
+          },
+          "why": {
+            "en": "ㅂ → 우: 춥다 → 추울",
+            "ru": "ㅂ → 우: 춥다 → 추울"
+          }
+        },
+        {
+          "s": "주말에는 날씨가 ___ 것 같아요. (좋다)",
+          "a": "좋을",
+          "opts": [
+            "좋을",
+            "좋는",
+            "좋일"
+          ],
+          "t": {
+            "en": "I think the weather will be nice at the weekend.",
+            "ru": "Похоже, на выходных будет хорошая погода."
+          },
+          "why": {
+            "en": "consonant stem: 좋 + 을",
+            "ru": "основа на согласную: 좋 + 을"
+          }
+        },
+        {
+          "s": "밤에 바람이 많이 ___ 것 같아요. (불다)",
+          "a": "불",
+          "opts": [
+            "불",
+            "불을",
+            "부을"
+          ],
+          "t": {
+            "en": "I think it'll be very windy tonight.",
+            "ru": "Кажется, ночью будет сильный ветер."
+          },
+          "why": {
+            "en": "ㄹ stem: just 불 것 같아요",
+            "ru": "основа на ㄹ: просто 불 것 같아요"
+          }
+        },
+        {
+          "s": "다음 주에 꽃이 ___ 것 같아요. (피다)",
+          "a": "필",
+          "opts": [
+            "필",
+            "피을",
+            "핀"
+          ],
+          "t": {
+            "en": "I think the flowers will bloom next week.",
+            "ru": "Похоже, цветы распустятся на следующей неделе."
+          },
+          "why": {
+            "en": "vowel stem: 피 + ㄹ → 필",
+            "ru": "основа на гласную: 피 + ㄹ → 필"
+          }
+        },
+        {
+          "s": "올해 여름은 많이 ___ 것 같아요. (덥다)",
+          "a": "더울",
+          "opts": [
+            "더울",
+            "덥을",
+            "더운"
+          ],
+          "t": {
+            "en": "I think this summer will be very hot.",
+            "ru": "Похоже, этим летом будет очень жарко."
+          },
+          "why": {
+            "en": "ㅂ → 우: 덥다 → 더울",
+            "ru": "ㅂ → 우: 덥다 → 더울"
+          }
+        },
+        {
+          "s": "그 공원은 좀 ___ 것 같아요. (멀다)",
+          "a": "멀",
+          "opts": [
+            "멀",
+            "멀을",
+            "먼"
+          ],
+          "t": {
+            "en": "I think that park is a bit far.",
+            "ru": "По-моему, этот парк далековато."
+          },
+          "why": {
+            "en": "ㄹ stem: just 멀 것 같아요",
+            "ru": "основа на ㄹ: просто 멀 것 같아요"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "한국에는 사계절이 있어요.",
+      "tok": [],
+      "r": "Hangugeneun sagyejeori isseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Korea has four seasons."
+        ],
+        "ru": [
+          "В Корее четыре времени года."
+        ]
+      }
+    },
+    {
+      "s": "봄에는 꽃이 많이 피어요.",
+      "tok": [],
+      "r": "Bomeneun kkochi mani pieoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Lots of flowers bloom in spring."
+        ],
+        "ru": [
+          "Весной распускается много цветов."
+        ]
+      }
+    },
+    {
+      "s": "여름은 덥지만 저는 여름이 좋아요.",
+      "tok": [],
+      "r": "Yeoreumeun deopjiman jeoneun yeoreumi joayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Summer is hot, but I like summer."
+        ],
+        "ru": [
+          "Летом жарко, но я люблю лето."
+        ]
+      }
+    },
+    {
+      "s": "가을에는 단풍이 정말 예뻐요.",
+      "tok": [],
+      "r": "Gaeureneun danpungi jeongmal yeppeoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The autumn leaves are really beautiful."
+        ],
+        "ru": [
+          "Осенью листья очень красивые."
+        ]
+      }
+    },
+    {
+      "s": "겨울에는 눈이 많이 와요.",
+      "tok": [],
+      "r": "Gyeoureneun nuni mani wayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "It snows a lot in winter."
+        ],
+        "ru": [
+          "Зимой идёт много снега."
+        ]
+      }
+    },
+    {
+      "s": "어느 계절을 제일 좋아해요?",
+      "tok": [],
+      "r": "Eoneu gyejeoreul jeil joahaeyo?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Which season do you like best?"
+        ],
+        "ru": [
+          "Какое время года вам нравится больше всего?"
+        ]
+      }
+    },
+    {
+      "s": "오늘은 날씨가 맑고 따뜻해요.",
+      "tok": [],
+      "r": "Oneureun nalssiga malgo ttatteutaeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The weather is clear and warm today."
+        ],
+        "ru": [
+          "Сегодня ясно и тепло."
+        ]
+      }
+    },
+    {
+      "s": "하늘에 구름이 많아요.",
+      "tok": [],
+      "r": "Haneure gureumi manayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "There are a lot of clouds in the sky."
+        ],
+        "ru": [
+          "На небе много облаков."
+        ]
+      }
+    },
+    {
+      "s": "바람이 불어서 시원해요.",
+      "tok": [],
+      "r": "Barami bureoseo siwonhaeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "There's a breeze, so it's cool."
+        ],
+        "ru": [
+          "Дует ветерок, поэтому прохладно."
+        ]
+      }
+    },
+    {
+      "s": "일기예보를 봤어요. 내일 비가 올 거예요.",
+      "tok": [],
+      "r": "Ilgiyeboreul bwasseoyo. Naeil biga ol geoyeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I checked the forecast. It'll rain tomorrow."
+        ],
+        "ru": [
+          "Я посмотрел прогноз. Завтра будет дождь."
+        ]
+      }
+    },
+    {
+      "s": "비가 올 것 같아요. 우산 있어요?",
+      "tok": [],
+      "r": "Biga ol geot gatayo. Usan isseoyo?",
+      "alt": [],
+      "t": {
+        "en": [
+          "It looks like rain. Do you have an umbrella?"
+        ],
+        "ru": [
+          "Похоже, будет дождь. У тебя есть зонт?"
+        ]
+      }
+    },
+    {
+      "s": "오늘은 흐리지만 안 추워요.",
+      "tok": [],
+      "r": "Oneureun heurijiman an chuwoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "It's cloudy today, but not cold."
+        ],
+        "ru": [
+          "Сегодня пасмурно, но не холодно."
+        ]
+      }
+    },
+    {
+      "s": "강 옆에서 산책했어요.",
+      "tok": [],
+      "r": "Gang yeopeseo sanchaekhaesseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I went for a walk by the river."
+        ],
+        "ru": [
+          "Я гулял у реки.",
+          "Я гуляла у реки."
+        ]
+      }
+    },
+    {
+      "s": "나무 아래에서 좀 쉬어요.",
+      "tok": [],
+      "r": "Namu araeeseo jom swieoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Let's rest under the tree for a bit."
+        ],
+        "ru": [
+          "Давай немного отдохнём под деревом."
+        ]
+      }
+    },
+    {
+      "s": "내일은 더 추울 것 같아요.",
+      "tok": [],
+      "r": "Naeireun deo chuul geot gatayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I think it'll be even colder tomorrow."
+        ],
+        "ru": [
+          "Кажется, завтра будет ещё холоднее."
+        ]
+      }
+    },
+    {
+      "s": "가을 하늘이 정말 맑아요.",
+      "tok": [],
+      "r": "Gaeul haneuri jeongmal malgayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The autumn sky is really clear."
+        ],
+        "ru": [
+          "Осеннее небо такое ясное."
+        ]
+      }
+    },
+    {
+      "s": "봄이 오면 같이 공원에 가요.",
+      "tok": [],
+      "r": "Bomi omyeon gachi gongwone gayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "When spring comes, let's go to the park together."
+        ],
+        "ru": [
+          "Когда придёт весна, пойдём вместе в парк."
+        ]
+      }
+    },
+    {"s": "오늘은 맑지만 바람이 많이 불어요.", "tok": [], "r": "Oneureun malkjiman barami mani bureoyo.", "alt": [], "t": {"en": ["It's clear today, but very windy."], "ru": ["Сегодня ясно, но сильный ветер."]}},
+    {"s": "하늘이 흐려서 비가 올 것 같아요.", "tok": [], "r": "Haneuri heuryeoseo biga ol geot gatayo.", "alt": [], "t": {"en": ["The sky is cloudy, so it looks like rain."], "ru": ["Небо затянуло, похоже, будет дождь."]}},
+    {"s": "일기예보에서 내일 눈이 온다고 했어요.", "tok": [], "r": "Ilgiyeboeseo naeil nuni ondago haesseoyo.", "alt": [], "t": {"en": ["The forecast said it will snow tomorrow."], "ru": ["По прогнозу завтра будет снег."]}},
+    {"s": "아침에는 쌀쌀하지만 낮에는 따뜻해요.", "tok": [], "r": "Achimeneun ssalssalhajiman najeneun ttatteuthaeyo.", "alt": [], "t": {"en": ["It's chilly in the morning, but warm during the day."], "ru": ["Утром прохладно, а днём тепло."]}},
+    {"s": "한국의 여름은 덥고 습해요.", "tok": [], "r": "Hangugui yeoreumeun deopgo seupaeyo.", "alt": [], "t": {"en": ["Summer in Korea is hot and humid."], "ru": ["Лето в Корее жаркое и влажное."]}},
+    {"s": "장마 때는 비가 매일 와요.", "tok": [], "r": "Jangma ttaeneun biga maeil wayo.", "alt": [], "t": {"en": ["During the rainy season it rains every day."], "ru": ["В сезон дождей дождь идёт каждый день."]}},
+    {"s": "우산이 없어서 옷이 다 젖었어요.", "tok": [], "r": "Usani eopseoseo osi da jeojeosseoyo.", "alt": [], "t": {"en": ["I had no umbrella, so my clothes got soaked."], "ru": ["У меня не было зонта, и я весь промок."]}},
+    {"s": "비가 그치면 산책하러 나갈까요?", "tok": [], "r": "Biga geuchimyeon sanchaekareo nagalkkayo?", "alt": [], "t": {"en": ["Shall we go for a walk when the rain stops?"], "ru": ["Может, пойдём погуляем, когда кончится дождь?"]}},
+    {"s": "봄에는 벚꽃 구경을 하러 공원에 가요.", "tok": [], "r": "Bomeneun beotkkot gugyeongeul hareo gongwone gayo.", "alt": [], "t": {"en": ["In spring we go to the park to see the cherry blossoms."], "ru": ["Весной мы ходим в парк смотреть на сакуру."]}},
+    {"s": "가을에는 나뭇잎이 빨갛게 변해요.", "tok": [], "r": "Gaeureneun namunnipi ppalgake byeonhaeyo.", "alt": [], "t": {"en": ["In autumn the leaves turn red."], "ru": ["Осенью листья становятся красными."]}},
+    {"s": "오늘 아침 기온은 영하 오 도예요.", "tok": [], "r": "Oneul achim gioneun yeongha o doyeyo.", "alt": [], "t": {"en": ["This morning's temperature is minus five."], "ru": ["Сегодня утром минус пять градусов."]}},
+    {"s": "강물이 얼어서 아이들이 스케이트를 타요.", "tok": [], "r": "Gangmuri eoreoseo aideuri seukeiteureul tayo.", "alt": [], "t": {"en": ["The river is frozen, so the children are skating."], "ru": ["Река замёрзла, и дети катаются на коньках."]}},
+    {"s": "눈이 많이 와서 눈사람을 만들었어요.", "tok": [], "r": "Nuni mani waseo nunsarameul mandeureosseoyo.", "alt": [], "t": {"en": ["It snowed a lot, so we made a snowman."], "ru": ["Выпало много снега, и мы слепили снеговика."]}},
+    {"s": "비가 온 후에 무지개가 떴어요.", "tok": [], "r": "Biga on hue mujigaega tteosseoyo.", "alt": [], "t": {"en": ["After the rain a rainbow appeared."], "ru": ["После дождя появилась радуга."]}},
+    {"s": "더우니까 나무 그늘에서 쉬어요.", "tok": [], "r": "Deounikka namu geuneureseo swieoyo.", "alt": [], "t": {"en": ["It's hot, so let's rest in the shade of the tree."], "ru": ["Жарко, давай отдохнём в тени дерева."]}},
+    {"s": "밤하늘에 별이 정말 많아요.", "tok": [], "r": "Bamhaneure byeori jeongmal manayo.", "alt": [], "t": {"en": ["There are so many stars in the night sky."], "ru": ["На ночном небе так много звёзд."]}},
+    {"s": "내일은 태풍 때문에 비가 많이 올 것 같아요.", "tok": [], "r": "Naeireun taepung ttaemune biga mani ol geot gatayo.", "alt": [], "t": {"en": ["Tomorrow it will probably rain a lot because of the typhoon."], "ru": ["Завтра из-за тайфуна, наверное, будет сильный дождь."]}},
+    {"s": "숲에서 예쁜 나비를 봤어요.", "tok": [], "r": "Supeseo yeppeun nabireul bwasseoyo.", "alt": [], "t": {"en": ["I saw a pretty butterfly in the forest."], "ru": ["В лесу я видел красивую бабочку."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Clouds over the park",
+      "ru": "Тучи над парком"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "오늘 날씨 정말 좋네요!",
+        "tok": [],
+        "r": "Oneul nalssi jeongmal jonneyo!",
+        "t": {
+          "en": "The weather's really lovely today!",
+          "ru": "Какая сегодня чудесная погода!"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "네, 하늘이 맑고 시원해요.",
+        "tok": [],
+        "r": "Ne, haneuri malgo siwonhaeyo.",
+        "t": {
+          "en": "Yes, the sky is clear and it's nice and cool.",
+          "ru": "Да, небо ясное и свежо."
+        }
+      },
+      {
+        "who": "local",
+        "s": "저는 가을을 제일 좋아해요. 단풍이 예뻐서요.",
+        "tok": [],
+        "r": "Jeoneun gaeureul jeil joahaeyo. Danpungi yeppeoseoyo.",
+        "t": {
+          "en": "I like autumn best. Because the leaves are so pretty.",
+          "ru": "Я больше всего люблю осень – листья такие красивые."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "저는 봄이 더 좋아요. 그런데 봄에는 바람이 많이 불어요.",
+        "tok": [],
+        "r": "Jeoneun bomi deo joayo. Geureonde bomeneun barami mani bureoyo.",
+        "t": {
+          "en": "I prefer spring. But it's very windy in spring.",
+          "ru": "А мне больше нравится весна. Правда, весной сильные ветры."
+        }
+      },
+      {
+        "who": "local",
+        "s": "맞아요. 어, 저기 구름 보세요!",
+        "tok": [],
+        "r": "Majayo. Eo, jeogi gureum boseyo!",
+        "t": {
+          "en": "That's true. Oh, look at those clouds over there!",
+          "ru": "Это точно. Ой, посмотри на те тучи!"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "와, 구름이 많네요. 비가 올 것 같아요.",
+        "tok": [],
+        "r": "Wa, gureumi manneyo. Biga ol geot gatayo.",
+        "t": {
+          "en": "Wow, lots of clouds. It looks like rain.",
+          "ru": "Ого, сколько туч. Похоже, будет дождь."
+        }
+      },
+      {
+        "who": "local",
+        "s": "아, 일기예보에서 봤어요. 오후에 비가 올 거예요.",
+        "tok": [],
+        "r": "A, ilgiyeboeseo bwasseoyo. Ohue biga ol geoyeyo.",
+        "t": {
+          "en": "Oh, I saw it in the forecast. It'll rain in the afternoon.",
+          "ru": "А, я видела в прогнозе: днём будет дождь."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "우산 있어요?",
+        "tok": [],
+        "r": "Usan isseoyo?",
+        "t": {
+          "en": "Do you have an umbrella?",
+          "ru": "У тебя есть зонт?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "아니요… 그럼 빨리 집에 가요!",
+        "tok": [],
+        "r": "Aniyo… geureom ppalli jibe gayo!",
+        "t": {
+          "en": "No… Then let's hurry home!",
+          "ru": "Нет… Тогда скорее домой!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Which season does the friend like best?",
+          "ru": "Какое время года больше всего любит подруга?"
+        },
+        "opts": {
+          "en": [
+            "autumn",
+            "spring",
+            "winter"
+          ],
+          "ru": [
+            "осень",
+            "весну",
+            "зиму"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "Why do they hurry home?",
+          "ru": "Почему они спешат домой?"
+        },
+        "opts": {
+          "en": [
+            "it's going to rain",
+            "it's getting cold",
+            "they're tired"
+          ],
+          "ru": [
+            "скоро пойдёт дождь",
+            "становится холодно",
+            "они устали"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "A clever knee", "ru": "Умное колено"},
+    "names": ["민수", "민수와", "지은", "지은은"],
+    "lines": [
+      {"who": "text", "s": "봄이에요. 공원에 벚꽃이 많이 피었어요.", "tok": [], "r": "Bomieyo. Gongwone beotkkochi mani pieosseoyo.", "t": {"en": "It's spring. The cherry trees in the park are in full bloom.", "ru": "Весна. В парке вовсю цветёт сакура."}},
+      {"who": "text", "s": "일기예보: “오늘은 하루 종일 맑아요.”", "tok": [], "r": "Ilgiyebo: “Oneureun haru jongil malgayo.”", "t": {"en": "The forecast: “Clear skies all day today.”", "ru": "Прогноз погоды: «Сегодня весь день ясно»."}},
+      {"who": "text", "s": "민수와 지은은 꽃구경을 가요. 소풍이에요!", "tok": [], "r": "Minsuwa Jieuneun kkotgugyeongeul gayo. Sopungieyo!", "t": {"en": "Minsu and Jieun go to see the blossoms. A picnic!", "ru": "Минсу и Джиын идут любоваться цветами. Пикник!"}},
+      {"who": "text", "s": "하늘은 맑지만 민수 손에는 큰 우산이 있어요.", "tok": [], "r": "Haneureun makjiman Minsu soneneun keun usani isseoyo.", "t": {"en": "The sky is clear, but Minsu is holding a big umbrella.", "ru": "Небо ясное, а у Минсу в руке большой зонт."}},
+      {"who": "text", "s": "지은: “하늘이 아주 맑아요! 왜 우산이 있어요?”", "tok": [], "r": "Jieun: “Haneuri aju malgayo! Wae usani isseoyo?”", "t": {"en": "Jieun: “The sky is perfectly clear! Why the umbrella?”", "ru": "Джиын: «Небо же чистое! Зачем тебе зонт?»"}},
+      {"who": "text", "s": "민수: “비가 올 것 같아요. 제 무릎이 아파요.”", "tok": [], "r": "Minsu: “Biga ol geot gatayo. Je mureupi apayo.”", "t": {"en": "Minsu: “I think it's going to rain. My knee hurts.”", "ru": "Минсу: «Кажется, будет дождь. Колено ноет»."}},
+      {"who": "text", "s": "오후에 바람이 불고 구름이 많아졌어요.", "tok": [], "r": "Ohue barami bulgo gureumi manajyeosseoyo.", "t": {"en": "In the afternoon the wind picked up and clouds rolled in.", "ru": "Днём поднялся ветер, набежали тучи."}},
+      {"who": "text", "s": "그리고 소나기가 왔어요! 공원 사람들은 다 젖었어요.", "tok": [], "r": "Geurigo sonagiga wasseoyo! Gongwon saramdeureun da jeojeosseoyo.", "t": {"en": "And then came a downpour! Everyone in the park got soaked.", "ru": "И тут хлынул ливень! Все в парке промокли."}},
+      {"who": "text", "s": "하지만 민수와 지은은 우산 밑에서 김밥을 먹었어요.", "tok": [], "r": "Hajiman Minsuwa Jieuneun usan miteseo gimbabeul meogeosseoyo.", "t": {"en": "But Minsu and Jieun ate their gimbap under the umbrella.", "ru": "А Минсу и Джиын ели кимпап под зонтом."}},
+      {"who": "text", "s": "비가 그치고 하늘에 무지개가 떴어요.", "tok": [], "r": "Biga geuchigo haneure mujigaega tteosseoyo.", "t": {"en": "The rain stopped and a rainbow appeared in the sky.", "ru": "Дождь кончился, и на небе появилась радуга."}},
+      {"who": "text", "s": "지은: “민수 씨 무릎은 일기예보보다 더 똑똑해요!”", "tok": [], "r": "Jieun: “Minsu ssi mureupeun ilgiyeboboda deo ttokttokaeyo!”", "t": {"en": "Jieun: “Your knee is smarter than the forecast!”", "ru": "Джиын: «Твоё колено умнее прогноза погоды!»"}}
+    ],
+    "questions": [
+      {"q": {"en": "What did the forecast say?", "ru": "Что обещал прогноз?"}, "opts": {"en": ["Clear all day", "Rain in the afternoon", "Snow"], "ru": ["Весь день ясно", "Дождь днём", "Снег"]}, "a": 0},
+      {"q": {"en": "Why did Minsu bring an umbrella?", "ru": "Почему Минсу взял зонт?"}, "opts": {"en": ["He saw clouds", "His knee hurt", "Jieun asked him to"], "ru": ["Он видел тучи", "У него болело колено", "Его попросила Джиын"]}, "a": 1},
+      {"q": {"en": "What did they do during the rain?", "ru": "Что они делали во время дождя?"}, "opts": {"en": ["Ran home", "Hid under a tree", "Ate gimbap under the umbrella"], "ru": ["Побежали домой", "Спрятались под деревом", "Ели кимпап под зонтом"]}, "a": 2}
+    ]
+  },
+  "sections": [
+    {"key": "u18s1", "words": ["gyejeol", "sagyejeol", "bom", "gaeul", "gyeoul", "ttatteuthada", "siwonhada", "seonseonhada", "ssalssalhada", "jangma", "kkotgugyeong", "sopung", "nunsaram", "eoreum", "eolda", "nokda", "byeonhada"], "grammar": ["jiman"]},
+    {"key": "u18s2", "words": ["haneul", "hae", "dal", "byeol", "haetbit", "geuneul", "seonkeurim", "gang", "sup", "eondeok", "gyegok", "pokpo", "yeonmot", "bawi", "dol", "heuk", "ttang", "angae", "mujigae"], "grammar": []},
+    {"key": "u18s3", "words": ["dongmul", "beolle", "nabi", "kkot", "jangmi", "beotkkot", "pida", "namu", "namunnip", "pul", "saessak", "danpung", "nagyeop", "tteoreojida"], "grammar": []},
+    {"key": "u18s4", "words": ["ilgiyebo", "gion", "yeongha", "makda", "heurida", "hwachanghada", "gureum", "baram", "bulda", "biga_oda", "nuni_oda", "geuchida", "sonagi", "taepung", "cheondung", "beongae", "seupada", "geonjohada", "mudeopda", "usan", "biot", "jeotda", "ttaemune", "geot", "gatda", "tteuda"], "grammar": ["eul_geot_gatayo"]}
+  ]
+}

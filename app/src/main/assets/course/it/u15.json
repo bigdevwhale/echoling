@@ -1,0 +1,194 @@
+{
+  "id": "u15",
+  "level": "A2",
+  "place": "post",
+  "title": {"en": "Around town", "ru": "По городу"},
+  "words": [
+    {"id": "via", "w": "la via", "r": "", "k": "", "g": "f", "t": {"en": ["street (in addresses)"], "ru": ["улица"]}, "pic": "street", "f": ["vie"]},
+    {"id": "strada", "w": "la strada", "r": "", "k": "", "g": "f", "t": {"en": ["road", "street", "way"], "ru": ["дорога", "улица"]}, "pic": "road"},
+    {"id": "incrocio", "w": "l'incrocio", "r": "", "k": "", "g": "m", "t": {"en": ["crossroads", "junction"], "ru": ["перекрёсток"]}, "pic": "crossroads", "f": ["all'incrocio"]},
+    {"id": "semaforo", "w": "il semaforo", "r": "", "k": "", "g": "m", "t": {"en": ["traffic lights"], "ru": ["светофор"]}, "pic": "traffic_lights"},
+    {"id": "angolo", "w": "l'angolo", "r": "", "k": "", "g": "m", "t": {"en": ["corner"], "ru": ["угол"]}, "pic": "", "f": ["all'angolo"]},
+    {"id": "ponte", "w": "il ponte", "r": "", "k": "", "g": "m", "t": {"en": ["bridge"], "ru": ["мост"]}, "pic": "bridge"},
+    {"id": "ospedale", "w": "l'ospedale", "r": "", "k": "", "g": "m", "t": {"en": ["hospital"], "ru": ["больница"]}, "pic": "hospital"},
+    {"id": "museo", "w": "il museo", "r": "", "k": "", "g": "m", "t": {"en": ["museum"], "ru": ["музей"]}, "pic": "museum"},
+    {"id": "biblioteca", "w": "la biblioteca", "r": "", "k": "", "g": "f", "t": {"en": ["library"], "ru": ["библиотека"]}, "pic": "library"},
+    {"id": "supermercato", "w": "il supermercato", "r": "", "k": "", "g": "m", "t": {"en": ["supermarket"], "ru": ["супермаркет"]}, "pic": "supermarket"},
+    {"id": "pacco", "w": "il pacco", "r": "", "k": "", "g": "m", "t": {"en": ["parcel", "package"], "ru": ["посылка"]}, "pic": "box"},
+    {"id": "spedire", "w": "spedire", "r": "", "k": "", "g": "", "t": {"en": ["to send", "to post"], "ru": ["отправлять", "посылать"]}, "pic": "to_send"},
+    {"id": "dritto", "w": "dritto", "r": "", "k": "", "g": "", "t": {"en": ["straight on", "straight"], "ru": ["прямо"]}, "pic": ""},
+    {"id": "girare", "w": "girare", "r": "", "k": "", "g": "", "t": {"en": ["to turn"], "ru": ["поворачивать", "сворачивать"]}, "pic": ""},
+    {"id": "attraversare", "w": "attraversare", "r": "", "k": "", "g": "", "t": {"en": ["to cross"], "ru": ["переходить", "пересекать"]}, "pic": "to_cross"},
+    {"id": "seguire", "w": "seguire", "r": "", "k": "", "g": "", "t": {"en": ["to follow"], "ru": ["идти по", "следовать"]}, "pic": ""},
+    {"id": "accanto", "w": "accanto a", "r": "", "k": "", "g": "", "t": {"en": ["next to", "beside"], "ru": ["рядом с"]}, "pic": ""},
+    {"id": "municipio", "w": "il municipio", "r": "", "k": "", "g": "m", "t": {"en": ["town hall"], "ru": ["мэрия", "ратуша"]}, "pic": "town_hall"},
+    {"id": "stadio", "w": "lo stadio", "r": "", "k": "", "g": "m", "t": {"en": ["stadium"], "ru": ["стадион"]}, "pic": "stadium"},
+    {"id": "polizia", "w": "la polizia", "r": "", "k": "", "g": "f", "t": {"en": ["police", "police station"], "ru": ["полиция"]}, "pic": "police_officer"},
+    {"id": "edicola", "w": "l'edicola", "r": "", "k": "", "g": "f", "t": {"en": ["newsstand", "kiosk"], "ru": ["газетный киоск"]}, "pic": "kiosk", "f": ["all'edicola"]},
+    {"id": "pasticceria", "w": "la pasticceria", "r": "", "k": "", "g": "f", "t": {"en": ["pastry shop", "cake shop"], "ru": ["кондитерская"]}, "pic": "bakery"},
+    {"id": "gelateria", "w": "la gelateria", "r": "", "k": "", "g": "f", "t": {"en": ["ice-cream shop"], "ru": ["кафе-мороженое"]}, "pic": "ice_cream_shop"},
+    {"id": "bar", "w": "il bar", "r": "", "k": "", "g": "m", "t": {"en": ["café", "bar"], "ru": ["бар", "кафе"]}, "pic": "bar"},
+    {"id": "tabaccheria", "w": "la tabaccheria", "r": "", "k": "", "g": "f", "t": {"en": ["tobacconist's"], "ru": ["табачная лавка"]}, "pic": "tobacconist_kiosk"},
+    {"id": "marciapiede", "w": "il marciapiede", "r": "", "k": "", "g": "m", "t": {"en": ["pavement", "sidewalk"], "ru": ["тротуар"]}, "pic": "pavement"},
+    {"id": "strisce_pedonali", "w": "le strisce pedonali", "r": "", "k": "", "g": "pl", "t": {"en": ["zebra crossing", "crosswalk"], "ru": ["пешеходный переход", "зебра"]}, "pic": "pedestrian_crossing"},
+    {"id": "rotonda", "w": "la rotonda", "r": "", "k": "", "g": "f", "t": {"en": ["roundabout"], "ru": ["круговой перекрёсток", "кольцо"]}, "pic": "roundabout"},
+    {"id": "distributore", "w": "il distributore di benzina", "r": "", "k": "", "g": "m", "t": {"en": ["petrol station", "gas station"], "ru": ["заправка", "АЗС"]}, "pic": "petrol_station"},
+    {"id": "viale", "w": "il viale", "r": "", "k": "", "g": "m", "t": {"en": ["avenue", "boulevard"], "ru": ["проспект", "бульвар"]}, "pic": "street"},
+    {"id": "vicolo", "w": "il vicolo", "r": "", "k": "", "g": "m", "t": {"en": ["alley", "lane"], "ru": ["переулок"]}, "pic": "alley"},
+    {"id": "periferia", "w": "la periferia", "r": "", "k": "", "g": "f", "t": {"en": ["outskirts", "suburbs"], "ru": ["окраина"]}, "pic": ""},
+    {"id": "zona", "w": "la zona", "r": "", "k": "", "g": "f", "t": {"en": ["area", "district"], "ru": ["район", "зона"]}, "pic": ""},
+    {"id": "palazzo", "w": "il palazzo", "r": "", "k": "", "g": "m", "t": {"en": ["building", "block of flats", "palace"], "ru": ["здание", "многоэтажный дом", "дворец"]}, "pic": "office_building"},
+    {"id": "edificio", "w": "l'edificio", "r": "", "k": "", "g": "m", "t": {"en": ["building"], "ru": ["здание"]}, "pic": "office_building"},
+    {"id": "torre", "w": "la torre", "r": "", "k": "", "g": "f", "t": {"en": ["tower"], "ru": ["башня"]}, "pic": "tower"},
+    {"id": "fontana", "w": "la fontana", "r": "", "k": "", "g": "f", "t": {"en": ["fountain"], "ru": ["фонтан"]}, "pic": "fountain"},
+    {"id": "statua", "w": "la statua", "r": "", "k": "", "g": "f", "t": {"en": ["statue"], "ru": ["статуя", "памятник"]}, "pic": "statue"},
+    {"id": "cartello", "w": "il cartello", "r": "", "k": "", "g": "m", "t": {"en": ["sign", "road sign"], "ru": ["указатель", "табличка"]}, "pic": "signpost"},
+    {"id": "ufficio_postale", "w": "l'ufficio postale", "r": "", "k": "", "g": "m", "t": {"en": ["post office"], "ru": ["почтовое отделение", "почта"]}, "pic": "post_office", "f": ["all'ufficio"]},
+    {"id": "cap", "w": "il CAP", "r": "", "k": "", "g": "m", "t": {"en": ["postcode", "zip code"], "ru": ["почтовый индекс"]}, "pic": ""},
+    {"id": "mittente", "w": "il mittente", "r": "", "k": "", "g": "m", "t": {"en": ["sender"], "ru": ["отправитель"]}, "pic": ""},
+    {"id": "destinatario", "w": "il destinatario", "r": "", "k": "", "g": "m", "t": {"en": ["addressee", "recipient"], "ru": ["получатель", "адресат"]}, "pic": ""},
+    {"id": "raccomandata", "w": "la raccomandata", "r": "", "k": "", "g": "f", "t": {"en": ["registered letter"], "ru": ["заказное письмо"]}, "pic": ""},
+    {"id": "cassetta_delle_lettere", "w": "la cassetta delle lettere", "r": "", "k": "", "g": "f", "t": {"en": ["letterbox", "mailbox"], "ru": ["почтовый ящик"]}, "pic": "letterbox"},
+    {"id": "sotto", "w": "sotto", "r": "", "k": "", "g": "", "t": {"en": ["under", "below"], "ru": ["под", "внизу"]}, "pic": ""},
+    {"id": "sopra", "w": "sopra", "r": "", "k": "", "g": "", "t": {"en": ["on", "above", "over"], "ru": ["на", "над", "наверху"]}, "pic": ""},
+    {"id": "in_fondo_a", "w": "in fondo a", "r": "", "k": "", "g": "", "t": {"en": ["at the end of", "at the bottom of"], "ru": ["в конце", "в глубине"]}, "pic": ""},
+    {"id": "fino_a", "w": "fino a", "r": "", "k": "", "g": "", "t": {"en": ["as far as", "until"], "ru": ["до"]}, "pic": ""},
+    {"id": "verso", "w": "verso", "r": "", "k": "", "g": "", "t": {"en": ["towards"], "ru": ["к", "по направлению к"]}, "pic": ""},
+    {"id": "indicare", "w": "indicare", "r": "", "k": "", "g": "", "t": {"en": ["to show", "to point out"], "ru": ["показывать", "указывать"]}, "pic": ""},
+    {"id": "ritirare", "w": "ritirare", "r": "", "k": "", "g": "", "t": {"en": ["to collect", "to pick up"], "ru": ["забирать", "получать"]}, "pic": ""},
+    {"id": "pesare", "w": "pesare", "r": "", "k": "", "g": "", "t": {"en": ["to weigh"], "ru": ["взвешивать", "весить"]}, "pic": "scales"},
+    {"id": "mi_sa_dire", "w": "mi sa dire…?", "r": "", "k": "", "g": "", "t": {"en": ["can you tell me…?"], "ru": ["не подскажете…?", "вы не скажете…?"]}, "pic": ""},
+    {"id": "giornale", "w": "il giornale", "r": "", "k": "", "g": "m", "t": {"en": ["newspaper"], "ru": ["газета"]}, "pic": "newspaper"},
+    {"id": "il_corridoio", "w": "il corridoio", "r": "", "k": "", "g": "", "t": {"en": ["corridor"], "ru": ["коридор"]}, "pic": "", "f": ["corridoio"]}
+  ],
+  "grammar": [
+    {
+      "id": "imperativo_tu",
+      "title": {"en": "Do it! The imperative with tu", "ru": "Повелительное наклонение: на «ты»"},
+      "note": {
+        "en": "To tell a friend what to do, use the tu imperative. -are verbs end in -a: gira! (turn), attraversa! (cross). -ere and -ire verbs end in -i: prendi! (take), segui! (follow), senti! (listen). Some are short: va' (or vai), fa' (or fai). In the negative, use non + infinitive: \"Non girare!\" – Don't turn!",
+        "ru": "Чтобы сказать другу, что делать, берут повелительную форму на «ты». У глаголов на -are окончание -a: gira! – «поверни!», attraversa! – «перейди!». У глаголов на -ere и -ire – -i: prendi! – «возьми!», segui! – «иди по…», senti! – «послушай!». Некоторые формы короткие: va' (или vai), fa' (или fai). Запрет строится иначе: non + неопределённая форма – Non girare! «Не поворачивай!»"
+      },
+      "table": [["girare", "gira!"], ["prendere", "prendi!"], ["seguire", "segui!"], ["andare", "va' / vai!"], ["fare", "fa' / fai!"], ["non girare", "non girare!"]],
+      "examples": [
+        {"s": "Gira a destra al semaforo.", "t": {"en": "Turn right at the traffic lights.", "ru": "На светофоре поверни направо."}},
+        {"s": "Prendi l'autobus numero tre.", "t": {"en": "Take the number three bus.", "ru": "Садись на третий автобус."}},
+        {"s": "Va' sempre dritto fino al ponte.", "t": {"en": "Go straight on as far as the bridge.", "ru": "Иди прямо до самого моста."}},
+        {"s": "Non attraversare qui, è pericoloso!", "t": {"en": "Don't cross here, it's dangerous!", "ru": "Не переходи здесь, опасно!"}}
+      ],
+      "drills": [
+        {"s": "___ a sinistra all'incrocio.", "a": "Gira", "opts": ["Gira", "Giri", "Girare"], "t": {"en": "Turn left at the crossroads.", "ru": "На перекрёстке поверни налево."}, "why": {"en": "girare → gira (tu)", "ru": "girare → gira (ты)"}},
+        {"s": "___ la strada al semaforo.", "a": "Attraversa", "opts": ["Attraversa", "Attraversi", "Attraversare"], "t": {"en": "Cross the road at the lights.", "ru": "Переходи дорогу на светофоре."}, "why": {"en": "attraversare → attraversa", "ru": "attraversare → attraversa"}},
+        {"s": "___ l'autobus davanti alla stazione.", "a": "Prendi", "opts": ["Prendi", "Prenda", "Prende"], "t": {"en": "Take the bus in front of the station.", "ru": "Садись на автобус перед вокзалом."}, "why": {"en": "prendere → prendi", "ru": "prendere → prendi"}},
+        {"s": "___ questa via fino alla piazza.", "a": "Segui", "opts": ["Segui", "Segua", "Segue"], "t": {"en": "Follow this street to the square.", "ru": "Иди по этой улице до площади."}, "why": {"en": "seguire → segui", "ru": "seguire → segui"}},
+        {"s": "Non ___ a destra, è sbagliato!", "a": "girare", "opts": ["girare", "gira", "giri"], "t": {"en": "Don't turn right, it's wrong!", "ru": "Не поворачивай направо, это не туда!"}, "why": {"en": "non + infinitive", "ru": "non + неопределённая форма"}},
+        {"s": "___ sempre dritto.", "a": "Va'", "opts": ["Va'", "Vada", "Andare"], "t": {"en": "Go straight on.", "ru": "Иди всё время прямо."}, "why": {"en": "andare → va' / vai", "ru": "andare → va' / vai"}},
+        {"s": "Marco, ___ attenzione alle macchine!", "a": "fa'", "opts": ["fa'", "faccia", "fare"], "t": {"en": "Marco, watch out for the cars!", "ru": "Марко, осторожно, машины!"}, "why": {"en": "fare → fa' / fai", "ru": "fare → fa' / fai"}}
+      ]
+    },
+    {
+      "id": "imperativo_lei",
+      "title": {"en": "Polite imperative: giri, prenda", "ru": "Вежливое повелительное: giri, prenda"},
+      "note": {
+        "en": "With a stranger (Lei) the endings swap: -are verbs take -i (giri, attraversi), -ere and -ire verbs take -a (prenda, segua, senta). Common irregular ones: vada (go), faccia (do), scusi (excuse me). \"Scusi, per la posta?\" – \"Vada dritto e giri a destra.\"",
+        "ru": "С незнакомым человеком (на «вы», Lei) окончания меняются местами: у глаголов на -are будет -i (giri, attraversi), у глаголов на -ere и -ire – -a (prenda, segua, senta). Частые неправильные формы: vada – «идите», faccia – «сделайте», scusi – «простите». Scusi, per la posta? – Vada dritto e giri a destra. «Простите, как пройти к почте? – Идите прямо, потом направо»."
+      },
+      "table": [["girare", "giri"], ["attraversare", "attraversi"], ["prendere", "prenda"], ["seguire", "segua"], ["andare", "vada"], ["fare", "faccia"]],
+      "examples": [
+        {"s": "Scusi, per il museo? – Vada dritto e giri a sinistra.", "t": {"en": "Excuse me, which way to the museum? – Go straight and turn left.", "ru": "Простите, как пройти к музею? – Идите прямо, потом налево."}},
+        {"s": "Prenda la seconda strada a destra.", "t": {"en": "Take the second street on the right.", "ru": "Сверните на вторую улицу направо."}},
+        {"s": "Attraversi il ponte e segua la via principale.", "t": {"en": "Cross the bridge and follow the main street.", "ru": "Перейдите мост и идите по главной улице."}},
+        {"s": "Senta, dov'è la fermata dell'autobus?", "t": {"en": "Excuse me, where's the bus stop?", "ru": "Скажите, пожалуйста, где автобусная остановка?"}}
+      ],
+      "drills": [
+        {"s": "Signora, ___ a destra dopo la chiesa.", "a": "giri", "opts": ["giri", "gira", "girare"], "t": {"en": "Turn right after the church, madam.", "ru": "Поверните направо после церкви."}, "why": {"en": "Lei: girare → giri", "ru": "Lei: girare → giri"}},
+        {"s": "___ l'autobus numero cinque.", "a": "Prenda", "opts": ["Prenda", "Prendi", "Prende"], "t": {"en": "Take the number five bus.", "ru": "Садитесь на пятый автобус."}, "why": {"en": "Lei: prendere → prenda", "ru": "Lei: prendere → prenda"}},
+        {"s": "___ sempre dritto fino al semaforo.", "a": "Vada", "opts": ["Vada", "Va'", "Andare"], "t": {"en": "Go straight on to the traffic lights.", "ru": "Идите прямо до светофора."}, "why": {"en": "Lei: andare → vada", "ru": "Lei: andare → vada"}},
+        {"s": "___ la piazza e la posta è lì.", "a": "Attraversi", "opts": ["Attraversi", "Attraversa", "Attraversare"], "t": {"en": "Cross the square and the post office is there.", "ru": "Перейдите площадь – почта там."}, "why": {"en": "Lei: attraversare → attraversi", "ru": "Lei: attraversare → attraversi"}},
+        {"s": "___ questa strada fino all'ospedale.", "a": "Segua", "opts": ["Segua", "Segui", "Segue"], "t": {"en": "Follow this road to the hospital.", "ru": "Идите по этой дороге до больницы."}, "why": {"en": "Lei: seguire → segua", "ru": "Lei: seguire → segua"}},
+        {"s": "___, dov'è la biblioteca?", "a": "Scusi", "opts": ["Scusi", "Scusa", "Scusare"], "t": {"en": "Excuse me, where's the library?", "ru": "Простите, где библиотека?"}, "why": {"en": "Lei → scusi", "ru": "Lei → scusi"}},
+        {"s": "Per spedire il pacco, ___ la fila qui.", "a": "faccia", "opts": ["faccia", "fa'", "fare"], "t": {"en": "To send the parcel, queue here.", "ru": "Чтобы отправить посылку, встаньте в очередь здесь."}, "why": {"en": "Lei: fare → faccia", "ru": "Lei: fare → faccia"}}
+      ]
+    }
+  ],
+  "sentences": [
+    {"s": "Scusi, dov'è la fermata dell'autobus?", "tok": [], "r": "", "alt": [], "t": {"en": ["Excuse me, where's the bus stop?"], "ru": ["Простите, где автобусная остановка?"]}},
+    {"s": "Vada sempre dritto fino all'incrocio.", "tok": [], "r": "", "alt": [], "t": {"en": ["Go straight on to the crossroads."], "ru": ["Идите прямо до перекрёстка."]}},
+    {"s": "Al semaforo giri a sinistra.", "tok": [], "r": "", "alt": [], "t": {"en": ["Turn left at the traffic lights."], "ru": ["На светофоре поверните налево."]}},
+    {"s": "Il museo è davanti alla chiesa.", "tok": [], "r": "", "alt": [], "t": {"en": ["The museum is opposite the church.", "The museum is in front of the church."], "ru": ["Музей напротив церкви."]}},
+    {"s": "La biblioteca è accanto alla posta.", "tok": [], "r": "", "alt": [], "t": {"en": ["The library is next to the post office."], "ru": ["Библиотека рядом с почтой."]}},
+    {"s": "Attraversa il ponte e prendi la prima via.", "tok": [], "r": "", "alt": [], "t": {"en": ["Cross the bridge and take the first street."], "ru": ["Перейди мост и сверни на первую улицу."]}},
+    {"s": "C'è un supermercato all'angolo della via.", "tok": [], "r": "", "alt": [], "t": {"en": ["There's a supermarket on the corner of the street."], "ru": ["На углу улицы есть супермаркет."]}},
+    {"s": "Vorrei spedire questo pacco in Russia.", "tok": [], "r": "", "alt": [], "t": {"en": ["I'd like to send this parcel to Russia."], "ru": ["Я хочу отправить эту посылку в Россию."]}},
+    {"s": "Quanto costa spedire una lettera all'estero?", "tok": [], "r": "", "alt": [], "t": {"en": ["How much does it cost to send a letter abroad?"], "ru": ["Сколько стоит отправить письмо за границу?"]}},
+    {"s": "L'ospedale è lontano, prenda un taxi.", "tok": [], "r": "", "alt": [], "t": {"en": ["The hospital is far, take a taxi."], "ru": ["Больница далеко, возьмите такси."]}},
+    {"s": "La mia città è piccola ma bella.", "tok": [], "r": "", "alt": [], "t": {"en": ["My town is small but pretty."], "ru": ["Мой город маленький, но красивый."]}},
+    {"s": "Abito in via Roma, vicino al ponte.", "tok": [], "r": "", "alt": [], "t": {"en": ["I live on Via Roma, near the bridge."], "ru": ["Я живу на улице Рома, у моста."]}},
+    {"s": "Segui questa strada e arrivi alla piazza.", "tok": [], "r": "", "alt": [], "t": {"en": ["Follow this road and you'll get to the square."], "ru": ["Иди по этой дороге – и выйдешь к площади."]}},
+    {"s": "Non attraversare, il semaforo è rosso!", "tok": [], "r": "", "alt": [], "t": {"en": ["Don't cross, the light is red!"], "ru": ["Не переходи, красный свет!"]}},
+    {"s": "Il museo apre alle nove e mezza.", "tok": [], "r": "", "alt": [], "t": {"en": ["The museum opens at half past nine."], "ru": ["Музей открывается в половине десятого."]}},
+    {"s": "Scusi, è lontano il supermercato?", "tok": [], "r": "", "alt": [], "t": {"en": ["Excuse me, is the supermarket far?"], "ru": ["Простите, супермаркет далеко?"]}},
+    {"s": "La fermata è dopo il secondo semaforo.", "tok": [], "r": "", "alt": [], "t": {"en": ["The stop is after the second set of lights."], "ru": ["Остановка за вторым светофором."]}},
+    {"s": "Mi sa dire dov'è il municipio?", "tok": [], "r": "", "alt": [], "t": {"en": ["Can you tell me where the town hall is?"], "ru": ["Не подскажете, где мэрия?"]}},
+    {"s": "Vada sempre dritto fino al semaforo.", "tok": [], "r": "", "alt": [], "t": {"en": ["Go straight on as far as the traffic lights."], "ru": ["Идите прямо до светофора."]}},
+    {"s": "La farmacia è di fronte alla chiesa.", "tok": [], "r": "", "alt": [], "t": {"en": ["The chemist's is opposite the church."], "ru": ["Аптека напротив церкви."]}},
+    {"s": "Attraversi sulle strisce pedonali!", "tok": [], "r": "", "alt": [], "t": {"en": ["Cross at the zebra crossing!"], "ru": ["Переходите по пешеходному переходу!"]}},
+    {"s": "Alla rotonda prenda la seconda uscita.", "tok": [], "r": "", "alt": [], "t": {"en": ["At the roundabout take the second exit."], "ru": ["На кольце сверните на второй съезд."]}},
+    {"s": "È lontano? No, sono dieci minuti a piedi.", "tok": [], "r": "", "alt": [], "t": {"en": ["Is it far? No, it's ten minutes on foot."], "ru": ["Это далеко? Нет, десять минут пешком."]}},
+    {"s": "Scenda alla terza fermata e giri a destra.", "tok": [], "r": "", "alt": [], "t": {"en": ["Get off at the third stop and turn right."], "ru": ["Выйдите на третьей остановке и поверните направо."]}},
+    {"s": "Il bagno è in fondo al corridoio.", "tok": [], "r": "", "alt": [], "t": {"en": ["The toilet is at the end of the corridor."], "ru": ["Туалет в конце коридора."]}},
+    {"s": "Devo ritirare un pacco all'ufficio postale.", "tok": [], "r": "", "alt": [], "t": {"en": ["I have to collect a parcel at the post office."], "ru": ["Мне нужно забрать посылку на почте."]}},
+    {"s": "Scriva l'indirizzo e il CAP sulla busta.", "tok": [], "r": "", "alt": [], "t": {"en": ["Write the address and postcode on the envelope."], "ru": ["Напишите адрес и индекс на конверте."]}},
+    {"s": "Vorrei spedire una raccomandata in Russia.", "tok": [], "r": "", "alt": [], "t": {"en": ["I'd like to send a registered letter to Russia."], "ru": ["Я хотел бы отправить заказное письмо в Россию."]}},
+    {"s": "Può pesare questo pacco, per favore?", "tok": [], "r": "", "alt": [], "t": {"en": ["Can you weigh this parcel, please?"], "ru": ["Взвесьте, пожалуйста, эту посылку."]}},
+    {"s": "Il parcheggio è dietro il supermercato.", "tok": [], "r": "", "alt": [], "t": {"en": ["The car park is behind the supermarket."], "ru": ["Парковка за супермаркетом."]}},
+    {"s": "La metropolitana è tra la banca e il teatro.", "tok": [], "r": "", "alt": [], "t": {"en": ["The metro is between the bank and the theatre."], "ru": ["Метро между банком и театром."]}},
+    {"s": "Abito in periferia, non in centro.", "tok": [], "r": "", "alt": [], "t": {"en": ["I live in the suburbs, not in the centre."], "ru": ["Я живу на окраине, а не в центре."]}},
+    {"s": "Ci vediamo davanti alla fontana.", "tok": [], "r": "", "alt": [], "t": {"en": ["Let's meet in front of the fountain."], "ru": ["Встретимся у фонтана."]}},
+    {"s": "Mi può indicare la strada per lo stadio?", "tok": [], "r": "", "alt": [], "t": {"en": ["Can you show me the way to the stadium?"], "ru": ["Не покажете дорогу к стадиону?"]}},
+    {"s": "Il giornale lo compro all'edicola sotto casa.", "tok": [], "r": "", "alt": [], "t": {"en": ["I buy the paper at the newsstand downstairs."], "ru": ["Газету я покупаю в киоске у дома."]}}
+  ],
+  "dialog": {
+    "title": {"en": "Lost on the way to the post office", "ru": "Как пройти на почту"},
+    "lines": [
+      {"who": "pet", "s": "Scusi, signora, dov'è la posta?", "tok": [], "r": "", "t": {"en": "Excuse me, madam, where is the post office?", "ru": "Простите, где здесь почта?"}},
+      {"who": "local", "s": "La posta? Non è lontano. Vada dritto fino al semaforo.", "tok": [], "r": "", "t": {"en": "The post office? It's not far. Go straight on to the traffic lights.", "ru": "Почта? Это недалеко. Идите прямо до светофора."}},
+      {"who": "pet", "s": "Fino al semaforo, va bene. E poi?", "tok": [], "r": "", "t": {"en": "To the lights, okay. And then?", "ru": "До светофора, понятно. А потом?"}},
+      {"who": "local", "s": "Poi giri a destra e attraversi il ponte.", "tok": [], "r": "", "t": {"en": "Then turn right and cross the bridge.", "ru": "Потом поверните направо и перейдите мост."}},
+      {"who": "pet", "s": "Dopo il ponte?", "tok": [], "r": "", "t": {"en": "After the bridge?", "ru": "А после моста?"}},
+      {"who": "local", "s": "La posta è all'angolo, accanto al supermercato.", "tok": [], "r": "", "t": {"en": "The post office is on the corner, next to the supermarket.", "ru": "Почта на углу, рядом с супермаркетом."}},
+      {"who": "pet", "s": "Grazie! Devo spedire un pacco a mia sorella.", "tok": [], "r": "", "t": {"en": "Thank you! I have to send a parcel to my sister.", "ru": "Спасибо! Мне нужно отправить посылку сестре."}},
+      {"who": "local", "s": "Allora vada subito: oggi chiude alle sei.", "tok": [], "r": "", "t": {"en": "Then go now: it closes at six today.", "ru": "Тогда поторопитесь: сегодня она закрывается в шесть."}},
+      {"who": "pet", "s": "Grazie mille, arrivederci!", "tok": [], "r": "", "t": {"en": "Thanks a lot, goodbye!", "ru": "Большое спасибо, до свидания!"}}
+    ],
+    "questions": [
+      {"q": {"en": "Where is the post office?", "ru": "Где находится почта?"}, "opts": {"en": ["on the corner, next to the supermarket", "in front of the church", "next to the hospital"], "ru": ["на углу, рядом с супермаркетом", "напротив церкви", "рядом с больницей"]}, "a": 0},
+      {"q": {"en": "What time does the post office close today?", "ru": "Во сколько сегодня закрывается почта?"}, "opts": {"en": ["at six", "at nine", "at half past nine"], "ru": ["в шесть", "в девять", "в половине десятого"]}, "a": 0}
+    ]
+  },
+  "reading": {
+    "title": {"en": "The long way to the museum", "ru": "Длинная дорога в музей"},
+    "lines": [
+      {"who": "text", "s": "Una turista chiede a un signore in piazza: «Scusi, dove si trova il museo?»", "tok": [], "r": "", "t": {"en": "A tourist asks a man in the square: \"Excuse me, where is the museum?\"", "ru": "Туристка спрашивает пожилого мужчину на площади: «Простите, где тут музей?»"}},
+      {"who": "text", "s": "«Il museo? Facile! Vada dritto fino al semaforo.»", "tok": [], "r": "", "t": {"en": "\"The museum? Easy! Go straight on to the traffic lights.\"", "ru": "«Музей? Это просто! Идите прямо до светофора»."}},
+      {"who": "text", "s": "«Poi giri a destra e attraversi il ponte.»", "tok": [], "r": "", "t": {"en": "\"Then turn right and cross the bridge.\"", "ru": "«Потом поверните направо и перейдите мост»."}},
+      {"who": "text", "s": "«Dopo la fontana segua la strada verso la torre.»", "tok": [], "r": "", "t": {"en": "\"After the fountain, follow the road towards the tower.\"", "ru": "«За фонтаном идите по дороге к башне»."}},
+      {"who": "text", "s": "«All'angolo, accanto alla pasticceria, giri a sinistra.»", "tok": [], "r": "", "t": {"en": "\"At the corner, next to the cake shop, turn left.\"", "ru": "«На углу, у кондитерской, поверните налево»."}},
+      {"who": "text", "s": "La turista cammina mezz'ora: semaforo, ponte, fontana, torre, pasticceria.", "tok": [], "r": "", "t": {"en": "The tourist walks for half an hour: traffic lights, bridge, fountain, tower, cake shop.", "ru": "Туристка идёт полчаса: светофор, мост, фонтан, башня, кондитерская."}},
+      {"who": "text", "s": "Alla fine arriva in una piazza con una statua.", "tok": [], "r": "", "t": {"en": "In the end she reaches a square with a statue.", "ru": "Наконец она выходит на площадь со статуей."}},
+      {"who": "text", "s": "Ma questa piazza... è la piazza di prima!", "tok": [], "r": "", "t": {"en": "But this square... it's the same square as before!", "ru": "Но это же... та самая площадь!"}},
+      {"who": "text", "s": "Ecco il signore, sempre lì.", "tok": [], "r": "", "t": {"en": "There's the man, still in the same spot.", "ru": "И тот мужчина всё ещё там."}},
+      {"who": "text", "s": "«Il museo è qui, dietro di lei. Ma la nostra città è bella, no?»", "tok": [], "r": "", "t": {"en": "\"The museum is here, right behind you. But our town is lovely, isn't it?\"", "ru": "«Музей вот он, у вас за спиной. Зато город у нас красивый, правда?»"}}
+    ],
+    "questions": [
+      {"q": {"en": "What is the tourist looking for?", "ru": "Что ищет туристка?"}, "opts": {"en": ["The post office", "The museum", "A cake shop"], "ru": ["Почту", "Музей", "Кондитерскую"]}, "a": 1},
+      {"q": {"en": "Where is the museum really?", "ru": "Где на самом деле музей?"}, "opts": {"en": ["Behind her, in the first square", "Across the bridge", "Next to the tower"], "ru": ["У неё за спиной, на той же площади", "За мостом", "Рядом с башней"]}, "a": 0}
+    ]
+  },
+  "sections": [
+    {"key": "u15s1", "words": ["via", "strada", "viale", "vicolo", "palazzo", "edificio", "torre", "fontana", "statua", "ponte", "museo", "biblioteca", "ospedale", "municipio", "stadio"], "grammar": []},
+    {"key": "u15s2", "words": ["mi_sa_dire", "indicare", "dritto", "girare", "attraversare", "seguire", "angolo", "incrocio", "semaforo", "rotonda", "strisce_pedonali", "marciapiede", "cartello", "accanto", "sotto", "sopra", "in_fondo_a", "fino_a", "verso"], "grammar": ["imperativo_lei"]},
+    {"key": "u15s3", "words": ["polizia", "ufficio_postale", "pacco", "spedire", "raccomandata", "mittente", "destinatario", "cap", "cassetta_delle_lettere", "pesare", "ritirare", "distributore"], "grammar": ["imperativo_tu"]},
+    {"key": "u15s4", "words": ["zona", "periferia", "supermercato", "bar", "pasticceria", "gelateria", "edicola", "giornale", "tabaccheria", "il_corridoio"], "grammar": []}
+  ]
+}

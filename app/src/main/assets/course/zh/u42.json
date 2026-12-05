@@ -1,0 +1,640 @@
+{
+  "id": "u42",
+  "level": "C1",
+  "place": "hotel",
+  "title": {"en": "Mind your manners", "ru": "Вежливость и тон"},
+  "words": [
+    {"id": "limao", "w": "礼貌", "r": "lǐmào", "k": "", "g": "", "t": {"en": ["politeness", "polite", "manners"], "ru": ["вежливость", "вежливый", "манеры"]}, "pic": ""},
+    {"id": "zhengshi", "w": "正式", "r": "zhèngshì", "k": "", "g": "", "t": {"en": ["formal", "official"], "ru": ["официальный", "формальный"]}, "pic": ""},
+    {"id": "suibian", "w": "随便", "r": "suíbiàn", "k": "", "g": "", "t": {"en": ["casual", "as you like", "careless"], "ru": ["непринуждённый", "как угодно", "небрежный"]}, "pic": ""},
+    {"id": "keqi", "w": "客气", "r": "kèqi", "k": "", "g": "", "t": {"en": ["polite", "courteous", "to stand on ceremony"], "ru": ["вежливый", "церемониться"]}, "pic": ""},
+    {"id": "zunzhong", "w": "尊重", "r": "zūnzhòng", "k": "", "g": "", "t": {"en": ["to respect", "respect"], "ru": ["уважать", "уважение"]}, "pic": ""},
+    {"id": "chenghu", "w": "称呼", "r": "chēnghu", "k": "", "g": "", "t": {"en": ["to address (someone)", "form of address"], "ru": ["обращаться (к кому-то)", "обращение"]}, "pic": ""},
+    {"id": "yuqi_tone", "w": "语气", "r": "yǔqì", "k": "", "g": "", "t": {"en": ["tone (of voice)"], "ru": ["тон", "интонация"]}, "pic": ""},
+    {"id": "changhe", "w": "场合", "r": "chǎnghé", "k": "", "g": "", "t": {"en": ["occasion", "situation", "setting"], "ru": ["обстановка", "случай", "ситуация"]}, "pic": ""},
+    {"id": "weiwan", "w": "委婉", "r": "wěiwǎn", "k": "", "g": "", "t": {"en": ["tactful", "indirect", "gentle"], "ru": ["деликатный", "мягкий", "тактичный"]}, "pic": ""},
+    {"id": "guanglin", "w": "光临", "r": "guānglín", "k": "", "g": "", "t": {"en": ["to honour with one's presence", "to visit (polite)"], "ru": ["почтить присутствием", "посетить (вежл.)"]}, "pic": "to_visit"},
+    {"id": "gui_gongsi", "w": "贵公司", "r": "guì gōngsī", "k": "", "g": "", "t": {"en": ["your company (polite)"], "ru": ["ваша компания (вежл.)"]}, "pic": ""},
+    {"id": "shifou", "w": "是否", "r": "shìfǒu", "k": "", "g": "", "t": {"en": ["whether", "whether or not"], "ru": ["ли", "или нет"]}, "pic": ""},
+    {"id": "nengfou", "w": "能否", "r": "néngfǒu", "k": "", "g": "", "t": {"en": ["whether one can", "could you"], "ru": ["можно ли", "не могли бы"]}, "pic": ""},
+    {"id": "kefou", "w": "可否", "r": "kěfǒu", "k": "", "g": "", "t": {"en": ["may one", "is it possible to"], "ru": ["можно ли", "позволительно ли"]}, "pic": ""},
+    {"id": "qingjiao", "w": "请教", "r": "qǐngjiào", "k": "", "g": "", "t": {"en": ["to ask for advice", "to consult"], "ru": ["спросить совета", "посоветоваться"]}, "pic": ""},
+    {"id": "zhijiao", "w": "指教", "r": "zhǐjiào", "k": "", "g": "", "t": {"en": ["to give advice", "guidance (polite)"], "ru": ["наставлять", "советы (вежл.)"]}, "pic": ""},
+    {"id": "darao", "w": "打扰", "r": "dǎrǎo", "k": "", "g": "", "t": {"en": ["to disturb", "to bother"], "ru": ["беспокоить", "мешать"]}, "pic": ""},
+    {"id": "laojia_please", "w": "劳驾", "r": "láojià", "k": "", "g": "", "t": {"en": ["excuse me", "would you mind"], "ru": ["будьте добры", "извините"]}, "pic": ""},
+    {"id": "jiuyang", "w": "久仰", "r": "jiǔyǎng", "k": "", "g": "", "t": {"en": ["I've long heard of you", "pleased to meet you (formal)"], "ru": ["много о вас слышал", "рад знакомству (офиц.)"]}, "pic": ""},
+    {"id": "hanshe", "w": "寒舍", "r": "hánshè", "k": "", "g": "", "t": {"en": ["my humble home"], "ru": ["моё скромное жилище"]}, "pic": ""},
+    {"id": "baituo", "w": "拜托", "r": "bàituō", "k": "", "g": "", "t": {"en": ["to ask a favour", "please (I'm counting on you)"], "ru": ["просить об одолжении", "очень прошу"]}, "pic": ""},
+    {"id": "bu_gandang", "w": "不敢当", "r": "bù gǎndāng", "k": "", "g": "", "t": {"en": ["you flatter me", "I don't deserve it"], "ru": ["что вы, это слишком", "не заслуживаю такой похвалы"]}, "pic": ""},
+    {"id": "bin_zhi_ru_gui", "w": "宾至如归", "r": "bīn zhì rú guī", "k": "", "g": "", "t": {"en": ["guests feel at home"], "ru": ["гости чувствуют себя как дома"]}, "pic": ""},
+    {"id": "gongjing_buru_congming", "w": "恭敬不如从命", "r": "gōngjìng bùrú cóngmìng", "k": "", "g": "", "t": {"en": ["I'll gladly accept", "it would be rude to refuse"], "ru": ["отказываться было бы невежливо", "с удовольствием приму"]}, "pic": ""},
+    {"id": "jingyu", "w": "敬语", "r": "jìngyǔ", "k": "", "g": "", "t": {"en": ["honorific", "polite language"], "ru": ["вежливая речь", "почтительные формы"]}, "pic": ""},
+    {"id": "qianci", "w": "谦辞", "r": "qiāncí", "k": "", "g": "", "t": {"en": ["humble expression"], "ru": ["самоуничижительная (скромная) формула"]}, "pic": ""},
+    {"id": "shumianyu", "w": "书面语", "r": "shūmiànyǔ", "k": "", "g": "", "t": {"en": ["written language", "formal register"], "ru": ["письменная речь", "книжный язык"]}, "pic": ""},
+    {"id": "deti", "w": "得体", "r": "détǐ", "k": "", "g": "", "t": {"en": ["appropriate", "tactful"], "ru": ["уместный", "тактичный"]}, "pic": ""},
+    {"id": "shili_2", "w": "失礼", "r": "shīlǐ", "k": "", "g": "", "t": {"en": ["to be impolite", "a breach of etiquette"], "ru": ["невежливо", "нарушение этикета"]}, "pic": ""},
+    {"id": "maomei", "w": "冒昧", "r": "màomèi", "k": "", "g": "", "t": {"en": ["to presume", "to take the liberty"], "ru": ["позволить себе", "осмелиться"]}, "pic": ""},
+    {"id": "maofan", "w": "冒犯", "r": "màofàn", "k": "", "g": "", "t": {"en": ["to offend"], "ru": ["обидеть", "задеть"]}, "pic": ""},
+    {"id": "jianliang", "w": "见谅", "r": "jiànliàng", "k": "", "g": "", "t": {"en": ["please forgive (formal)"], "ru": ["прошу простить"]}, "pic": ""},
+    {"id": "baohan", "w": "包涵", "r": "bāohan", "k": "", "g": "", "t": {"en": ["to excuse", "to bear with"], "ru": ["отнестись снисходительно", "простить"]}, "pic": ""},
+    {"id": "jingqing", "w": "敬请", "r": "jìngqǐng", "k": "", "g": "", "t": {"en": ["we kindly ask", "please (formal)"], "ru": ["просим", "убедительно просим"]}, "pic": ""},
+    {"id": "lilin", "w": "莅临", "r": "lìlín", "k": "", "g": "", "t": {"en": ["to grace with one's presence"], "ru": ["почтить своим присутствием"]}, "pic": ""},
+    {"id": "huigu_2", "w": "惠顾", "r": "huìgù", "k": "", "g": "", "t": {"en": ["patronage (of a customer)"], "ru": ["посещение (клиента)", "ваш визит"]}, "pic": ""},
+    {"id": "zunxing_daming", "w": "尊姓大名", "r": "zūnxìng dàmíng", "k": "", "g": "", "t": {"en": ["your honourable name"], "ru": ["ваше уважаемое имя"]}, "pic": ""},
+    {"id": "lingzun", "w": "令尊", "r": "lìngzūn", "k": "", "g": "", "t": {"en": ["your father (honorific)"], "ru": ["ваш отец (почтительно)"]}, "pic": ""},
+    {"id": "lingtang", "w": "令堂", "r": "lìngtáng", "k": "", "g": "", "t": {"en": ["your mother (honorific)"], "ru": ["ваша матушка (почтительно)"]}, "pic": ""},
+    {"id": "fushang", "w": "府上", "r": "fǔshàng", "k": "", "g": "", "t": {"en": ["your home (honorific)"], "ru": ["ваш дом (почтительно)"]}, "pic": ""},
+    {"id": "biren", "w": "鄙人", "r": "bǐrén", "k": "", "g": "", "t": {"en": ["I (humble)", "your humble servant"], "ru": ["я (скромно)", "ваш покорный слуга"]}, "pic": ""},
+    {"id": "zhuozuo", "w": "拙作", "r": "zhuōzuò", "k": "", "g": "", "t": {"en": ["my humble work"], "ru": ["мой скромный труд"]}, "pic": ""},
+    {"id": "gaojian", "w": "高见", "r": "gāojiàn", "k": "", "g": "", "t": {"en": ["your valued opinion"], "ru": ["ваше мудрое мнение"]}, "pic": ""},
+    {"id": "cijiao", "w": "赐教", "r": "cìjiào", "k": "", "g": "", "t": {"en": ["to kindly give advice"], "ru": ["соблаговолите наставить"]}, "pic": ""},
+    {"id": "chengmeng", "w": "承蒙", "r": "chéngméng", "k": "", "g": "", "t": {"en": ["to be indebted to (your kindness)"], "ru": ["благодаря (вашей любезности)"]}, "pic": ""},
+    {"id": "qing_duo_guanzhao", "w": "请多关照", "r": "qǐng duō guānzhào", "k": "", "g": "", "t": {"en": ["I look forward to working with you"], "ru": ["прошу любить и жаловать"]}, "pic": ""},
+    {"id": "shipei", "w": "失陪", "r": "shīpéi", "k": "", "g": "", "t": {"en": ["excuse me for leaving"], "ru": ["прошу прощения, вынужден вас покинуть"]}, "pic": ""},
+    {"id": "liubu", "w": "留步", "r": "liúbù", "k": "", "g": "", "t": {"en": ["please don't see me out"], "ru": ["не провожайте"]}, "pic": ""},
+    {"id": "gaoci", "w": "告辞", "r": "gàocí", "k": "", "g": "", "t": {"en": ["to take one's leave"], "ru": ["откланяться", "попрощаться"]}, "pic": ""},
+    {"id": "gonghou", "w": "恭候", "r": "gōnghòu", "k": "", "g": "", "t": {"en": ["to await respectfully"], "ru": ["почтительно ожидать"]}, "pic": ""},
+    {"id": "xinghui", "w": "幸会", "r": "xìnghuì", "k": "", "g": "", "t": {"en": ["pleased to meet you (formal)"], "ru": ["рад знакомству"]}, "pic": ""},
+    {"id": "kuandai", "w": "款待", "r": "kuǎndài", "k": "", "g": "", "t": {"en": ["to treat cordially", "hospitality"], "ru": ["радушно принимать", "угощение"]}, "pic": ""},
+    {"id": "daiman", "w": "怠慢", "r": "dàimàn", "k": "", "g": "", "t": {"en": ["to neglect (a guest)"], "ru": ["быть невнимательным (к гостю)"]}, "pic": ""},
+    {"id": "qianxun", "w": "谦逊", "r": "qiānxùn", "k": "", "g": "", "t": {"en": ["modest", "unassuming"], "ru": ["скромный"]}, "pic": ""},
+    {"id": "aoman", "w": "傲慢", "r": "àomàn", "k": "", "g": "", "t": {"en": ["arrogant"], "ru": ["высокомерный"]}, "pic": ""},
+    {"id": "wuli_2", "w": "无礼", "r": "wúlǐ", "k": "", "g": "", "t": {"en": ["rude", "impolite"], "ru": ["невежливый", "бестактный"]}, "pic": ""},
+    {"id": "qinqie", "w": "亲切", "r": "qīnqiè", "k": "", "g": "", "t": {"en": ["warm", "cordial"], "ru": ["сердечный", "приветливый"]}, "pic": "warm_mug"},
+    {"id": "jushu", "w": "拘束", "r": "jūshù", "k": "", "g": "", "t": {"en": ["ill at ease", "stiff"], "ru": ["скованный", "стеснённый"]}, "pic": ""},
+    {"id": "jujin", "w": "拘谨", "r": "jūjǐn", "k": "", "g": "", "t": {"en": ["reserved", "overcautious"], "ru": ["сдержанный", "зажатый"]}, "pic": ""},
+    {"id": "bu_ju_xiaojie", "w": "不拘小节", "r": "bù jū xiǎojié", "k": "", "g": "", "t": {"en": ["not fussy about formalities"], "ru": ["не обращать внимания на мелочи этикета"]}, "pic": ""},
+    {"id": "suiyi", "w": "随意", "r": "suíyì", "k": "", "g": "", "t": {"en": ["as you like", "casual"], "ru": ["по желанию", "непринуждённо"]}, "pic": ""},
+    {"id": "zibian", "w": "自便", "r": "zìbiàn", "k": "", "g": "", "t": {"en": ["make yourself at home", "as you please"], "ru": ["располагайтесь", "как вам удобно"]}, "pic": ""},
+    {"id": "qingbian", "w": "请便", "r": "qǐngbiàn", "k": "", "g": "", "t": {"en": ["please go ahead", "suit yourself"], "ru": ["пожалуйста, как вам угодно"]}, "pic": ""},
+    {"id": "jianwai", "w": "见外", "r": "jiànwài", "k": "", "g": "", "t": {"en": ["to treat someone like a stranger"], "ru": ["держаться как с чужим", "церемониться"]}, "pic": ""},
+    {"id": "taohua", "w": "套话", "r": "tàohuà", "k": "", "g": "", "t": {"en": ["stock phrases", "platitudes"], "ru": ["дежурные фразы", "штампы"]}, "pic": ""},
+    {"id": "ketao", "w": "客套", "r": "kètào", "k": "", "g": "", "t": {"en": ["polite formalities"], "ru": ["церемонии", "формальная вежливость"]}, "pic": ""},
+    {"id": "hanxuan", "w": "寒暄", "r": "hánxuān", "k": "", "g": "", "t": {"en": ["to exchange pleasantries"], "ru": ["обмениваться любезностями"]}, "pic": ""},
+    {"id": "da_guanqiang", "w": "打官腔", "r": "dǎ guānqiāng", "k": "", "g": "", "t": {"en": ["to speak in officialese"], "ru": ["говорить казённым языком"]}, "pic": ""},
+    {"id": "jingqi_zhe", "w": "敬启者", "r": "jìngqǐ zhě", "k": "", "g": "", "t": {"en": ["Dear Sir or Madam"], "ru": ["Уважаемые господа"]}, "pic": ""},
+    {"id": "cizhi_jingli", "w": "此致敬礼", "r": "cǐzhì jìnglǐ", "k": "", "g": "", "t": {"en": ["yours faithfully", "with respect"], "ru": ["с уважением"]}, "pic": ""},
+    {"id": "laihan", "w": "来函", "r": "láihán", "k": "", "g": "", "t": {"en": ["your letter (formal)"], "ru": ["ваше письмо"]}, "pic": ""},
+    {"id": "jin", "w": "谨", "r": "jǐn", "k": "", "g": "", "t": {"en": ["respectfully", "sincerely"], "ru": ["почтительно", "искренне"]}, "pic": ""},
+    {"id": "teci", "w": "特此", "r": "tècǐ", "k": "", "g": "", "t": {"en": ["hereby"], "ru": ["настоящим"]}, "pic": ""},
+    {"id": "jinggao_2", "w": "敬告", "r": "jìnggào", "k": "", "g": "", "t": {"en": ["to respectfully inform"], "ru": ["доводим до вашего сведения"]}, "pic": ""},
+    {"id": "xiejue", "w": "谢绝", "r": "xièjué", "k": "", "g": "", "t": {"en": ["to politely decline", "not permitted"], "ru": ["вежливо отказаться", "не допускается"]}, "pic": ""},
+    {"id": "wanju_2", "w": "婉拒", "r": "wǎnjù", "k": "", "g": "", "t": {"en": ["to decline tactfully"], "ru": ["деликатно отказать"]}, "pic": ""},
+    {"id": "shu_wo_zhi_yan", "w": "恕我直言", "r": "shù wǒ zhí yán", "k": "", "g": "", "t": {"en": ["forgive me for being blunt"], "ru": ["простите за прямоту"]}, "pic": ""},
+    {"id": "jingqing_liangjie", "w": "敬请谅解", "r": "jìngqǐng liàngjiě", "k": "", "g": "", "t": {"en": ["we apologize for any inconvenience"], "ru": ["просим отнестись с пониманием"]}, "pic": ""},
+    {"id": "gei_nin_tian_mafan_le", "w": "给您添麻烦了", "r": "gěi nín tiān máfan le", "k": "", "g": "", "t": {"en": ["sorry for the trouble"], "ru": ["простите за беспокойство"]}, "pic": ""},
+    {"id": "nali_nali", "w": "哪里哪里", "r": "nǎli nǎli", "k": "", "g": "", "t": {"en": ["oh, not at all (reply to praise)"], "ru": ["что вы, что вы"]}, "pic": ""},
+    {"id": "guojiang_le", "w": "过奖了", "r": "guòjiǎng le", "k": "", "g": "", "t": {"en": ["you flatter me"], "ru": ["вы мне льстите"]}, "pic": ""},
+    {"id": "youlao", "w": "有劳", "r": "yǒuláo", "k": "", "g": "", "t": {"en": ["thank you for your trouble"], "ru": ["благодарю за труды"]}, "pic": ""},
+    {"id": "xinku_le", "w": "辛苦了", "r": "xīnkǔ le", "k": "", "g": "", "t": {"en": ["thanks for your hard work"], "ru": ["спасибо за труды"]}, "pic": ""},
+    {"id": "jieguang", "w": "借光", "r": "jièguāng", "k": "", "g": "", "t": {"en": ["excuse me, may I get through"], "ru": ["разрешите пройти"]}, "pic": ""},
+    {"id": "gemenr", "w": "哥们儿", "r": "gēmenr", "k": "", "g": "", "t": {"en": ["buddy", "mate"], "ru": ["братан", "кореш"]}, "pic": ""},
+    {"id": "laotie", "w": "老铁", "r": "lǎotiě", "k": "", "g": "", "t": {"en": ["bro", "close friend (slang)"], "ru": ["братан", "дружище"]}, "pic": ""},
+    {"id": "qin", "w": "亲", "r": "qīn", "k": "", "g": "", "t": {"en": ["dear (online shop talk)"], "ru": ["дорогой (обращение в интернет-магазинах)"]}, "pic": ""},
+    {"id": "shuaige", "w": "帅哥", "r": "shuàigē", "k": "", "g": "", "t": {"en": ["handsome (casual address to a young man)"], "ru": ["молодой человек (обращение)"]}, "pic": ""},
+    {"id": "shifu", "w": "师傅", "r": "shīfu", "k": "", "g": "", "t": {"en": ["master (address to a driver or worker)"], "ru": ["шеф", "мастер (обращение к водителю, рабочему)"]}, "pic": ""},
+    {"id": "gexia", "w": "阁下", "r": "géxià", "k": "", "g": "", "t": {"en": ["Your Excellency"], "ru": ["ваше превосходительство"]}, "pic": ""},
+    {"id": "jiabin", "w": "嘉宾", "r": "jiābīn", "k": "", "g": "", "t": {"en": ["distinguished guest"], "ru": ["почётный гость"]}, "pic": ""},
+    {"id": "guibin", "w": "贵宾", "r": "guìbīn", "k": "", "g": "", "t": {"en": ["VIP", "honoured guest"], "ru": ["VIP-гость", "почётный гость"]}, "pic": ""},
+    {"id": "beifen_2", "w": "辈分", "r": "bèifen", "k": "", "g": "", "t": {"en": ["seniority in the family"], "ru": ["старшинство в роду", "поколение"]}, "pic": ""},
+    {"id": "dengji_3", "w": "等级", "r": "děngjí", "k": "", "g": "", "t": {"en": ["rank", "hierarchy"], "ru": ["ранг", "иерархия"]}, "pic": ""},
+    {"id": "mianzi", "w": "面子", "r": "miànzi", "k": "", "g": "", "t": {"en": ["face", "prestige"], "ru": ["лицо", "репутация"]}, "pic": "face"},
+    {"id": "gei_mianzi", "w": "给面子", "r": "gěi miànzi", "k": "", "g": "", "t": {"en": ["to show respect", "to save someone's face"], "ru": ["уважить", "сохранить кому-то лицо"]}, "pic": ""},
+    {"id": "diu_mianzi", "w": "丢面子", "r": "diū miànzi", "k": "", "g": "", "t": {"en": ["to lose face"], "ru": ["потерять лицо"]}, "pic": ""},
+    {"id": "liyi", "w": "礼仪", "r": "lǐyí", "k": "", "g": "", "t": {"en": ["etiquette", "manners"], "ru": ["этикет", "манеры"]}, "pic": ""},
+    {"id": "li_shang_wang_lai", "w": "礼尚往来", "r": "lǐ shàng wǎng lái", "k": "", "g": "", "t": {"en": ["courtesy calls for courtesy in return"], "ru": ["долг платежом красен"]}, "pic": ""},
+    {"id": "binbin_you_li", "w": "彬彬有礼", "r": "bīnbīn yǒu lǐ", "k": "", "g": "", "t": {"en": ["refined and courteous"], "ru": ["изысканно вежливый"]}, "pic": ""},
+    {"id": "chu_yan_bu_xun", "w": "出言不逊", "r": "chū yán bú xùn", "k": "", "g": "", "t": {"en": ["to speak rudely"], "ru": ["говорить дерзости"]}, "pic": ""},
+    {"id": "kou_wu_zhelan", "w": "口无遮拦", "r": "kǒu wú zhēlán", "k": "", "g": "", "t": {"en": ["to have no filter"], "ru": ["болтать что попало", "без тормозов"]}, "pic": ""},
+    {"id": "zhijie_liaodang", "w": "直截了当", "r": "zhíjié liǎodàng", "k": "", "g": "", "t": {"en": ["straightforward", "point-blank"], "ru": ["прямо", "без обиняков"]}, "pic": ""},
+    {"id": "guai_wan_mo_jiao", "w": "拐弯抹角", "r": "guǎi wān mò jiǎo", "k": "", "g": "", "t": {"en": ["to talk in a roundabout way"], "ru": ["говорить обиняками"]}, "pic": ""},
+    {"id": "cha_yan_guan_se", "w": "察言观色", "r": "chá yán guān sè", "k": "", "g": "", "t": {"en": ["to read people's faces"], "ru": ["угадывать настроение по лицу"]}, "pic": ""},
+    {"id": "fencun", "w": "分寸", "r": "fēncun", "k": "", "g": "", "t": {"en": ["sense of propriety", "where to draw the line"], "ru": ["чувство меры", "такт"]}, "pic": ""},
+    {"id": "yuejie", "w": "越界", "r": "yuèjiè", "k": "", "g": "", "t": {"en": ["to overstep the line"], "ru": ["переходить границы"]}, "pic": ""},
+    {"id": "tangtu", "w": "唐突", "r": "tángtū", "k": "", "g": "", "t": {"en": ["abrupt", "brusque"], "ru": ["бесцеремонный", "резкий"]}, "pic": ""},
+    {"id": "dezui", "w": "得罪", "r": "dézuì", "k": "", "g": "", "t": {"en": ["to offend", "to upset"], "ru": ["обидеть", "навлечь недовольство"]}, "pic": ""},
+    {"id": "pei_bushi", "w": "赔不是", "r": "péi búshi", "k": "", "g": "", "t": {"en": ["to apologize"], "ru": ["извиниться", "просить прощения"]}, "pic": "apologize"},
+    {"id": "zhiqian", "w": "致歉", "r": "zhìqiàn", "k": "", "g": "", "t": {"en": ["to apologize (formal)"], "ru": ["приносить извинения"]}, "pic": "apologize"},
+    {"id": "zhixie", "w": "致谢", "r": "zhìxiè", "k": "", "g": "", "t": {"en": ["to express thanks (formal)"], "ru": ["выражать благодарность"]}, "pic": ""},
+    {"id": "zhici", "w": "致辞", "r": "zhìcí", "k": "", "g": "", "t": {"en": ["to make a speech"], "ru": ["выступить с речью"]}, "pic": ""},
+    {"id": "jingjiu", "w": "敬酒", "r": "jìngjiǔ", "k": "", "g": "", "t": {"en": ["to propose a toast"], "ru": ["поднять тост"]}, "pic": ""},
+    {"id": "gongqing_2", "w": "恭请", "r": "gōngqǐng", "k": "", "g": "", "t": {"en": ["to respectfully invite"], "ru": ["почтительно приглашать"]}, "pic": ""},
+    {"id": "yaoqinghan", "w": "邀请函", "r": "yāoqǐnghán", "k": "", "g": "", "t": {"en": ["letter of invitation"], "ru": ["пригласительное письмо"]}, "pic": ""},
+    {"id": "chengyao", "w": "诚邀", "r": "chéngyāo", "k": "", "g": "", "t": {"en": ["to cordially invite"], "ru": ["сердечно приглашаем"]}, "pic": ""},
+    {"id": "jieshi_2", "w": "届时", "r": "jièshí", "k": "", "g": "", "t": {"en": ["at the appointed time"], "ru": ["в назначенное время", "к тому времени"]}, "pic": ""},
+    {"id": "fanqing", "w": "烦请", "r": "fánqǐng", "k": "", "g": "", "t": {"en": ["would you kindly"], "ru": ["просим вас", "будьте добры"]}, "pic": ""},
+    {"id": "jingshang", "w": "敬上", "r": "jìngshàng", "k": "", "g": "", "t": {"en": ["respectfully yours"], "ru": ["с уважением (в подписи)"]}, "pic": ""},
+    {"id": "shangwei", "w": "尚未", "r": "shàngwèi", "k": "", "g": "", "t": {"en": ["not yet (formal)"], "ru": ["ещё не"]}, "pic": ""},
+    {"id": "jike", "w": "即可", "r": "jíkě", "k": "", "g": "", "t": {"en": ["will suffice", "can then"], "ru": ["достаточно", "можно сразу"]}, "pic": ""},
+    {"id": "yuyi_2", "w": "予以", "r": "yǔyǐ", "k": "", "g": "", "t": {"en": ["to give", "to grant (formal)"], "ru": ["предоставить", "оказать"]}, "pic": ""},
+    {"id": "you_shi_shenfen", "w": "有失身份", "r": "yǒu shī shēnfen", "k": "", "g": "", "t": {"en": ["beneath one's dignity"], "ru": ["ниже своего достоинства"]}, "pic": ""},
+    {"id": "ke_sui_zhu_bian", "w": "客随主便", "r": "kè suí zhǔ biàn", "k": "", "g": "", "t": {"en": ["the guest follows the host's lead"], "ru": ["как хозяин скажет"]}, "pic": ""},
+    {"id": "kan_dashan", "w": "侃大山", "r": "kǎn dàshān", "k": "", "g": "", "t": {"en": ["to shoot the breeze"], "ru": ["трепаться", "болтать о том о сём"]}, "pic": ""},
+    {"id": "laoke", "w": "唠嗑", "r": "làokē", "k": "", "g": "", "t": {"en": ["to chat (northern colloquial)"], "ru": ["болтать", "поболтать"]}, "pic": "chat_friends"},
+    {"id": "koutouchan", "w": "口头禅", "r": "kǒutóuchán", "k": "", "g": "", "t": {"en": ["pet phrase"], "ru": ["любимое словечко", "присказка"]}, "pic": ""},
+    {"id": "zhengjing", "w": "正经", "r": "zhèngjing", "k": "", "g": "", "t": {"en": ["serious", "proper"], "ru": ["серьёзный", "приличный"]}, "pic": ""},
+    {"id": "mei_da_mei_xiao", "w": "没大没小", "r": "méi dà méi xiǎo", "k": "", "g": "", "t": {"en": ["disrespectful to elders"], "ru": ["не уважать старших", "фамильярничать"]}, "pic": ""},
+    {"id": "gongwei", "w": "恭维", "r": "gōngwei", "k": "", "g": "", "t": {"en": ["to flatter", "compliment"], "ru": ["льстить", "комплимент"]}, "pic": ""},
+    {"id": "fengcheng", "w": "奉承", "r": "fèngcheng", "k": "", "g": "", "t": {"en": ["to fawn on"], "ru": ["угодничать", "льстить"]}, "pic": ""},
+    {"id": "fuyan", "w": "敷衍", "r": "fūyǎn", "k": "", "g": "", "t": {"en": ["to do perfunctorily", "to fob off"], "ru": ["отделываться", "делать для галочки"]}, "pic": ""},
+    {"id": "keke_qiqi", "w": "客客气气", "r": "kèkè-qìqì", "k": "", "g": "", "t": {"en": ["very politely"], "ru": ["очень вежливо", "учтиво"]}, "pic": ""},
+    {"id": "dadalielie", "w": "大大咧咧", "r": "dàdàliēliē", "k": "", "g": "", "t": {"en": ["careless", "easy-going"], "ru": ["беспечный", "бесцеремонный"]}, "pic": ""},
+    {"id": "li_duo_ren_bu_guai", "w": "礼多人不怪", "r": "lǐ duō rén bú guài", "k": "", "g": "", "t": {"en": ["you can't be too polite"], "ru": ["вежливость лишней не бывает"]}, "pic": ""},
+    {"id": "gongjing", "w": "恭敬", "r": "gōngjìng", "k": "", "g": "", "t": {"en": ["respectful"], "ru": ["почтительный"]}, "pic": ""},
+    {"id": "wanzhuan", "w": "婉转", "r": "wǎnzhuǎn", "k": "", "g": "", "t": {"en": ["tactful", "mild"], "ru": ["мягкий", "деликатный"]}, "pic": ""},
+    {"id": "shengying", "w": "生硬", "r": "shēngyìng", "k": "", "g": "", "t": {"en": ["stiff", "blunt"], "ru": ["резкий", "натянутый"]}, "pic": ""},
+    {"id": "huicun", "w": "惠存", "r": "huìcún", "k": "", "g": "", "t": {"en": ["please keep (inscription on a gift)"], "ru": ["на добрую память (надпись на подарке)"]}, "pic": ""},
+    {"id": "jingcheng", "w": "敬称", "r": "jìngchēng", "k": "", "g": "", "t": {"en": ["honorific title"], "ru": ["почтительное обращение"]}, "pic": ""},
+    {"id": "zuncheng", "w": "尊称", "r": "zūnchēng", "k": "", "g": "", "t": {"en": ["respectful form of address"], "ru": ["уважительное обращение"]}, "pic": ""},
+    {"id": "zhi_hu_qi_ming", "w": "直呼其名", "r": "zhí hū qí míng", "k": "", "g": "", "t": {"en": ["to call someone by name without a title"], "ru": ["называть просто по имени"]}, "pic": ""},
+    {"id": "chengwei_2", "w": "称谓", "r": "chēngwèi", "k": "", "g": "", "t": {"en": ["form of address"], "ru": ["обращение", "именование"]}, "pic": ""},
+    {"id": "laorenjia", "w": "老人家", "r": "lǎorenjia", "k": "", "g": "", "t": {"en": ["respected elder"], "ru": ["почтенный (о пожилом человеке)"]}, "pic": ""},
+    {"id": "tongzhi_2", "w": "同志", "r": "tóngzhì", "k": "", "g": "", "t": {"en": ["comrade"], "ru": ["товарищ"]}, "pic": ""},
+    {"id": "daye", "w": "大爷", "r": "dàye", "k": "", "g": "", "t": {"en": ["uncle (to an older man)"], "ru": ["дедушка", "дядя (обращение к пожилому мужчине)"]}, "pic": ""},
+    {"id": "xiaohuozi", "w": "小伙子", "r": "xiǎohuǒzi", "k": "", "g": "", "t": {"en": ["young man", "lad"], "ru": ["парень", "молодой человек"]}, "pic": "man"},
+    {"id": "chengrang", "w": "承让", "r": "chéngràng", "k": "", "g": "", "t": {"en": ["you let me win (humble)"], "ru": ["вы мне уступили (скромно)"]}, "pic": ""},
+    {"id": "xianchou", "w": "献丑", "r": "xiànchǒu", "k": "", "g": "", "t": {"en": ["to show one's poor skill (humble)"], "ru": ["не судите строго (скромно о своём выступлении)"]}, "pic": ""},
+    {"id": "pao_zhuan_yin_yu", "w": "抛砖引玉", "r": "pāo zhuān yǐn yù", "k": "", "g": "", "t": {"en": ["to say a few words to get the ball rolling"], "ru": ["скажу пару слов для затравки"]}, "pic": ""},
+    {"id": "bu_lin_cijiao", "w": "不吝赐教", "r": "bú lìn cìjiào", "k": "", "g": "", "t": {"en": ["please don't hesitate to advise me"], "ru": ["не откажите в совете"]}, "pic": ""},
+    {"id": "huanying_zhizheng", "w": "欢迎指正", "r": "huānyíng zhǐzhèng", "k": "", "g": "", "t": {"en": ["corrections are welcome"], "ru": ["буду рад замечаниям"]}, "pic": ""},
+    {"id": "chi_le_ma", "w": "吃了吗", "r": "chī le ma", "k": "", "g": "", "t": {"en": ["have you eaten? (greeting)"], "ru": ["поел? (приветствие)"]}, "pic": ""},
+    {"id": "hou_hui_you_qi", "w": "后会有期", "r": "hòu huì yǒu qī", "k": "", "g": "", "t": {"en": ["we'll meet again"], "ru": ["ещё увидимся"]}, "pic": ""},
+    {"id": "zhaodai_bu_zhou", "w": "招待不周", "r": "zhāodài bù zhōu", "k": "", "g": "", "t": {"en": ["forgive our poor hospitality"], "ru": ["простите за скромный приём"]}, "pic": ""},
+    {"id": "cu_cha_dan_fan", "w": "粗茶淡饭", "r": "cū chá dàn fàn", "k": "", "g": "", "t": {"en": ["simple fare"], "ru": ["скромное угощение", "чем богаты, тем и рады"]}, "pic": ""},
+    {"id": "guigeng", "w": "贵庚", "r": "guìgēng", "k": "", "g": "", "t": {"en": ["your age (honorific)"], "ru": ["сколько вам лет (почтительно)"]}, "pic": ""},
+    {"id": "gaoshou", "w": "高寿", "r": "gāoshòu", "k": "", "g": "", "t": {"en": ["your age (to an elderly person)"], "ru": ["сколько вам лет (почтительно к пожилому)"]}, "pic": ""},
+    {"id": "fangming", "w": "芳名", "r": "fāngmíng", "k": "", "g": "", "t": {"en": ["your name (to a young woman, flowery)"], "ru": ["ваше имя (галантно к девушке)"]}, "pic": ""},
+    {"id": "luchuan", "w": "撸串", "r": "lūchuàn", "k": "", "g": "", "t": {"en": ["eat kebabs (slang)"], "ru": ["есть шашлычки (сленг)"]}, "pic": "", "f": ["撸"]},
+    {"id": "o", "w": "哦", "r": "o", "k": "", "g": "", "t": {"en": ["(particle: friendly emphasis)"], "ru": ["(частица: дружеское напоминание)"]}, "pic": ""},
+    {"id": "dun", "w": "顿", "r": "dùn", "k": "", "g": "", "t": {"en": ["(measure word for meals)"], "ru": ["(счётное слово для трапез)"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "jingci_qianci",
+      "title": {
+        "en": "Honorific and humble words",
+        "ru": "Слова почтения и скромности"
+      },
+      "note": {
+        "en": "Formal Chinese lifts the other person and lowers yourself. Their things get honorific words: 贵公司 \"your company\", 光临 \"to honour with a visit\", 指教 \"your guidance\". Your own things get humble ones: 寒舍 \"my humble home\", 请教 \"may I ask you\". When praised, the polite answer is not \"thanks\" but 不敢当 or 哪里哪里. Use these with guests, clients and older people; with friends they sound stiff or even ironic.",
+        "ru": "Вежливый китайский возвышает собеседника и принижает себя. Всё, что относится к нему, называют почтительно: 贵公司 «ваша уважаемая компания», 光临 «почтить визитом», 指教 «ваши наставления». Своё – скромно: 寒舍 «моё скромное жилище», 请教 «позвольте спросить». На похвалу вежливо ответить не «спасибо», а 不敢当 или 哪里哪里. Это язык для гостей, клиентов и старших; с друзьями такие слова звучат натянуто, а то и с иронией."
+      },
+      "table": [
+        [
+          "贵公司 / 贵姓",
+          "ваша компания / ваша фамилия"
+        ],
+        [
+          "光临 · 指教",
+          "почтить визитом · наставить"
+        ],
+        [
+          "寒舍 · 请教",
+          "моё скромное жилище · позвольте спросить"
+        ],
+        [
+          "不敢当 / 哪里哪里",
+          "ответ на похвалу"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "欢迎光临！",
+          "t": {
+            "en": "Welcome!",
+            "ru": "Добро пожаловать!"
+          }
+        },
+        {
+          "s": "我刚来，还请您多多指教。",
+          "t": {
+            "en": "I'm new here, so I'd be grateful for your guidance.",
+            "ru": "Я здесь недавно, так что очень рассчитываю на ваши советы."
+          }
+        },
+        {
+          "s": "欢迎您有空来寒舍坐坐。",
+          "t": {
+            "en": "Do drop in at our humble home when you have time.",
+            "ru": "Заходите к нам, когда будет время."
+          }
+        },
+        {
+          "s": "您过奖了，我真不敢当。",
+          "t": {
+            "en": "You're too kind – I really don't deserve that.",
+            "ru": "Вы меня перехваливаете, право, не стоит."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "请问___公司在哪个城市？",
+          "a": "贵",
+          "opts": [
+            "贵",
+            "寒",
+            "拙"
+          ],
+          "t": {
+            "en": "May I ask which city your company is in?",
+            "ru": "Позвольте узнать, в каком городе ваша компания?"
+          },
+          "why": {
+            "en": "their company → 贵公司",
+            "ru": "их компания → 贵公司"
+          }
+        },
+        {
+          "s": "欢迎___！请进。",
+          "a": "光临",
+          "opts": [
+            "光临",
+            "指教",
+            "打扰"
+          ],
+          "t": {
+            "en": "Welcome! Please come in.",
+            "ru": "Добро пожаловать! Проходите."
+          },
+          "why": {
+            "en": "welcoming a guest → 欢迎光临",
+            "ru": "встречаешь гостя → 欢迎光临"
+          }
+        },
+        {
+          "s": "我是新来的，还请大家多多___。",
+          "a": "指教",
+          "opts": [
+            "指教",
+            "光临",
+            "久仰"
+          ],
+          "t": {
+            "en": "I'm new, so please give me your guidance.",
+            "ru": "Я здесь новичок, так что прошу всех помогать советами."
+          },
+          "why": {
+            "en": "asking for guidance → 多多指教",
+            "ru": "просишь советов → 多多指教"
+          }
+        },
+        {
+          "s": "欢迎您有空来___坐坐。",
+          "a": "寒舍",
+          "opts": [
+            "寒舍",
+            "贵公司",
+            "场合"
+          ],
+          "t": {
+            "en": "Do drop in at my humble home when you're free.",
+            "ru": "Заходите в гости, когда будет время."
+          },
+          "why": {
+            "en": "your own home, humbly → 寒舍",
+            "ru": "свой дом скромно → 寒舍"
+          }
+        },
+        {
+          "s": "___大名，今天终于见到您了。",
+          "a": "久仰",
+          "opts": [
+            "久仰",
+            "光临",
+            "拜托"
+          ],
+          "t": {
+            "en": "I've heard so much about you – at last we meet.",
+            "ru": "Давно мечтаю с вами познакомиться – и вот наконец!"
+          },
+          "why": {
+            "en": "meeting someone famous → 久仰",
+            "ru": "знакомство с известным человеком → 久仰"
+          }
+        },
+        {
+          "s": "您过奖了，我真___。",
+          "a": "不敢当",
+          "opts": [
+            "不敢当",
+            "不客气",
+            "没关系"
+          ],
+          "t": {
+            "en": "You're too kind – I don't deserve it.",
+            "ru": "Вы меня перехваливаете, право, не стоит."
+          },
+          "why": {
+            "en": "answer to praise → 不敢当",
+            "ru": "ответ на похвалу → 不敢当"
+          }
+        },
+        {
+          "s": "这件事就___您了。",
+          "a": "拜托",
+          "opts": [
+            "拜托",
+            "请教",
+            "光临"
+          ],
+          "t": {
+            "en": "I'm counting on you with this.",
+            "ru": "Очень на вас рассчитываю."
+          },
+          "why": {
+            "en": "entrusting a favour → 拜托",
+            "ru": "просишь об одолжении → 拜托"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shifou_nengfou",
+      "title": {
+        "en": "Formal questions: 是否, 能否, 可否",
+        "ru": "Официальный вопрос: 是否, 能否, 可否"
+      },
+      "note": {
+        "en": "In formal speech and writing, 是不是, 能不能 and 可不可以 become 是否, 能否 and 可否. They stand right before the verb, and since they already make the question, there's no 吗 at the end: 请问您是否需要帮助？ They also introduce indirect questions, \"whether\": 我们还不确定他是否同意. A very polite request often starts with 不知: 不知您能否… – \"I wonder if you could…\".",
+        "ru": "В официальной речи и на письме 是不是, 能不能 и 可不可以 превращаются в 是否, 能否 и 可否. Они стоят прямо перед глаголом и уже сами делают вопрос, поэтому 吗 в конце не нужен: 请问您是否需要帮助？ Они же вводят косвенный вопрос «ли»: 我们还不确定他是否同意. Очень вежливая просьба часто начинается с 不知: 不知您能否… – «не могли бы вы…»."
+      },
+      "table": [
+        [
+          "是不是 → 是否",
+          "ли, или нет"
+        ],
+        [
+          "能不能 → 能否",
+          "можно ли, сможете ли"
+        ],
+        [
+          "可不可以 → 可否",
+          "можно ли"
+        ],
+        [
+          "不知 + 您能否…",
+          "не могли бы вы…"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "请问您是否已经订了房间？",
+          "t": {
+            "en": "May I ask whether you have already booked a room?",
+            "ru": "Скажите, пожалуйста, вы уже бронировали номер?"
+          }
+        },
+        {
+          "s": "贵公司能否在周五以前回复？",
+          "t": {
+            "en": "Would your company be able to reply before Friday?",
+            "ru": "Не могла бы ваша компания ответить до пятницы?"
+          }
+        },
+        {
+          "s": "请问可否把早饭送到房间里？",
+          "t": {
+            "en": "Would it be possible to have breakfast brought to the room?",
+            "ru": "Можно ли заказать завтрак в номер?"
+          }
+        },
+        {
+          "s": "我们还不确定他是否同意。",
+          "t": {
+            "en": "We're not yet sure whether he agrees.",
+            "ru": "Мы пока не знаем, согласен ли он."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "请问您___需要叫醒服务？",
+          "a": "是否",
+          "opts": [
+            "是否",
+            "否则",
+            "不得"
+          ],
+          "t": {
+            "en": "Would you like a wake-up call?",
+            "ru": "Вам нужен звонок-будильник?"
+          },
+          "why": {
+            "en": "formal 是不是 → 是否",
+            "ru": "официальное 是不是 → 是否"
+          }
+        },
+        {
+          "s": "不知您___帮我们这个忙？",
+          "a": "能否",
+          "opts": [
+            "能否",
+            "否则",
+            "不得不"
+          ],
+          "t": {
+            "en": "I wonder if you could do us this favour?",
+            "ru": "Не могли бы вы нам помочь?"
+          },
+          "why": {
+            "en": "formal 能不能 → 能否",
+            "ru": "официальное 能不能 → 能否"
+          }
+        },
+        {
+          "s": "我们还不确定他___同意。",
+          "a": "是否",
+          "opts": [
+            "是否",
+            "不得",
+            "否则"
+          ],
+          "t": {
+            "en": "We're not sure whether he agrees.",
+            "ru": "Мы не знаем, согласен ли он."
+          },
+          "why": {
+            "en": "whether → 是否",
+            "ru": "«ли» → 是否"
+          }
+        },
+        {
+          "s": "请问___把早饭送到房间里？",
+          "a": "可否",
+          "opts": [
+            "可否",
+            "可是",
+            "可能"
+          ],
+          "t": {
+            "en": "Would it be possible to have breakfast in the room?",
+            "ru": "Можно ли заказать завтрак в номер?"
+          },
+          "why": {
+            "en": "formal 可不可以 → 可否",
+            "ru": "официальное 可不可以 → 可否"
+          }
+        },
+        {
+          "s": "贵公司能否在周五以前___？",
+          "a": "回复",
+          "opts": [
+            "回复",
+            "回复吗",
+            "回复呢"
+          ],
+          "t": {
+            "en": "Could your company reply before Friday?",
+            "ru": "Не могла бы ваша компания ответить до пятницы?"
+          },
+          "why": {
+            "en": "能否 already asks – no 吗",
+            "ru": "能否 уже задаёт вопрос – 吗 не нужен"
+          }
+        },
+        {
+          "s": "不知贵方___提前到达？",
+          "a": "能否",
+          "opts": [
+            "能否",
+            "可是",
+            "否则"
+          ],
+          "t": {
+            "en": "Would you be able to arrive early?",
+            "ru": "Не могли бы вы приехать пораньше?"
+          },
+          "why": {
+            "en": "can you → 能否",
+            "ru": "сможете ли → 能否"
+          }
+        },
+        {
+          "s": "会议___按时开始，还要看经理。",
+          "a": "是否",
+          "opts": [
+            "是否",
+            "而且",
+            "所以"
+          ],
+          "t": {
+            "en": "Whether the meeting starts on time depends on the manager.",
+            "ru": "Начнётся ли совещание вовремя – зависит от начальника."
+          },
+          "why": {
+            "en": "whether → 是否",
+            "ru": "«ли» → 是否"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {"s": "在正式场合跟长辈说话，最好用您，不要太随便。", "tok": ["在", "正式", "场合", "跟", "长辈", "说话，", "最好", "用", "您，", "不要", "太", "随便。"], "r": "Zài zhèngshì chǎnghé gēn zhǎngbèi shuōhuà, zuìhǎo yòng nín, búyào tài suíbiàn.", "alt": [], "t": {"en": ["In formal settings, when you talk to older people, it's best to use 您 and not be too casual."], "ru": ["В официальной обстановке со старшими лучше говорить 您 и не держаться слишком вольно."]}},
+    {"s": "欢迎光临！请问您是否已经订了房间？", "tok": ["欢迎", "光临！", "请问", "您", "是否", "已经", "订", "了", "房间？"], "r": "Huānyíng guānglín! Qǐngwèn nín shìfǒu yǐjīng dìng le fángjiān?", "alt": [], "t": {"en": ["Welcome! May I ask whether you've booked a room?"], "ru": ["Добро пожаловать! Скажите, вы уже бронировали номер?"]}},
+    {"s": "请问贵公司能否在周五以前把报价发给我们？", "tok": ["请问", "贵公司", "能否", "在", "周五", "以前", "把", "报价", "发", "给", "我们？"], "r": "Qǐngwèn guì gōngsī néngfǒu zài zhōuwǔ yǐqián bǎ bàojià fā gěi wǒmen?", "alt": [], "t": {"en": ["Would your company be able to send us the quote before Friday?"], "ru": ["Не могла бы ваша компания прислать нам цены до пятницы?"]}},
+    {"s": "打扰一下，请问可否把早饭送到房间里？", "tok": ["打扰", "一下，", "请问", "可否", "把", "早饭", "送到", "房间", "里？"], "r": "Dǎrǎo yíxià, qǐngwèn kěfǒu bǎ zǎofàn sòngdào fángjiān li?", "alt": [], "t": {"en": ["Sorry to bother you – would it be possible to have breakfast brought to the room?"], "ru": ["Извините за беспокойство, можно ли заказать завтрак в номер?"]}},
+    {"s": "别人夸你的时候，说一句不敢当，显得很有礼貌。", "tok": ["别人", "夸", "你", "的", "时候，", "说", "一", "句", "不敢当，", "显得", "很", "有", "礼貌。"], "r": "Biérén kuā nǐ de shíhou, shuō yí jù bù gǎndāng, xiǎnde hěn yǒu lǐmào.", "alt": [], "t": {"en": ["When someone praises you, saying \"you flatter me\" comes across as very polite."], "ru": ["Когда тебя хвалят, ответить «право, не стоит» – это очень вежливо."]}},
+    {"s": "久仰大名，今天终于见到您本人了。", "tok": ["久仰", "大名，", "今天", "终于", "见到", "您", "本人", "了。"], "r": "Jiǔyǎng dàmíng, jīntiān zhōngyú jiàndào nín běnrén le.", "alt": [], "t": {"en": ["I've heard so much about you – at last I get to meet you in person."], "ru": ["Давно мечтаю с вами познакомиться – и вот наконец встретились лично."]}},
+    {"s": "欢迎您有空来寒舍坐坐，喝杯茶。", "tok": ["欢迎", "您", "有空", "来", "寒舍", "坐坐，", "喝", "杯", "茶。"], "r": "Huānyíng nín yǒu kòng lái hánshè zuòzuo, hē bēi chá.", "alt": [], "t": {"en": ["Do drop in at our humble home for a cup of tea when you have time."], "ru": ["Заходите к нам на чашку чая, когда будет время."]}},
+    {"s": "我刚开始做这行，还请您多多指教。", "tok": ["我", "刚", "开始", "做", "这", "行，", "还", "请", "您", "多多", "指教。"], "r": "Wǒ gāng kāishǐ zuò zhè háng, hái qǐng nín duōduō zhǐjiào.", "alt": [], "t": {"en": ["I've only just started in this line of work, so I'd be grateful for your guidance."], "ru": ["Я в этом деле новичок, так что очень рассчитываю на ваши советы."]}},
+    {"s": "有个问题想向您请教，不知道您现在方便吗？", "tok": ["有", "个", "问题", "想", "向", "您", "请教，", "不知道", "您", "现在", "方便", "吗？"], "r": "Yǒu ge wèntí xiǎng xiàng nín qǐngjiào, bù zhīdào nín xiànzài fāngbiàn ma?", "alt": [], "t": {"en": ["There's something I'd like to ask your advice on – is now a good time?"], "ru": ["Хотелось бы с вами посоветоваться – вам сейчас удобно?"]}},
+    {"s": "拒绝别人的时候，语气要委婉一点儿，不然很失礼。", "tok": ["拒绝", "别人", "的", "时候，", "语气", "要", "委婉", "一点儿，", "不然", "很", "失礼。"], "r": "Jùjué biérén de shíhou, yǔqì yào wěiwǎn yìdiǎnr, bùrán hěn shīlǐ.", "alt": [], "t": {"en": ["When you turn someone down, keep your tone gentle, or it comes across as rude."], "ru": ["Когда отказываешь, говори помягче, иначе это невежливо."]}},
+    {"s": "跟朋友聊天可以随便一点儿，跟客户说话就得正式一些。", "tok": ["跟", "朋友", "聊天", "可以", "随便", "一点儿，", "跟", "客户", "说话", "就", "得", "正式", "一些。"], "r": "Gēn péngyou liáotiān kěyǐ suíbiàn yìdiǎnr, gēn kèhù shuōhuà jiù děi zhèngshì yìxiē.", "alt": [], "t": {"en": ["You can be casual chatting with friends, but with clients you have to be more formal."], "ru": ["С друзьями можно болтать запросто, а с клиентами надо говорить официальнее."]}},
+    {"s": "在中国，称呼别人常常用姓加上职位，比如王经理。", "tok": ["在", "中国，", "称呼", "别人", "常常", "用", "姓", "加上", "职位，", "比如", "王", "经理。"], "r": "Zài Zhōngguó, chēnghu biérén chángcháng yòng xìng jiāshàng zhíwèi, bǐrú Wáng jīnglǐ.", "alt": [], "t": {"en": ["In China people are often addressed by surname plus job title – Manager Wang, for example."], "ru": ["В Китае к человеку часто обращаются по фамилии и должности, например «менеджер Ван»."]}},
+    {"s": "尊重别人的习惯，是最基本的礼貌。", "tok": ["尊重", "别人", "的", "习惯，", "是", "最", "基本", "的", "礼貌。"], "r": "Zūnzhòng biérén de xíguàn, shì zuì jīběn de lǐmào.", "alt": [], "t": {"en": ["Respecting other people's habits is the most basic form of politeness."], "ru": ["Уважать чужие привычки – это самая элементарная вежливость."]}},
+    {"s": "这家酒店的服务特别周到，让人感觉宾至如归。", "tok": ["这", "家", "酒店", "的", "服务", "特别", "周到，", "让", "人", "感觉", "宾至如归。"], "r": "Zhè jiā jiǔdiàn de fúwù tèbié zhōudào, ràng rén gǎnjué bīn zhì rú guī.", "alt": [], "t": {"en": ["The service at this hotel is so attentive that you feel right at home."], "ru": ["Обслуживание в этом отеле такое внимательное, что чувствуешь себя как дома."]}},
+    {"s": "既然您这么客气，那我就恭敬不如从命了。", "tok": ["既然", "您", "这么", "客气，", "那", "我", "就", "恭敬不如从命", "了。"], "r": "Jìrán nín zhème kèqi, nà wǒ jiù gōngjìng bùrú cóngmìng le.", "alt": [], "t": {"en": ["Since you're being so kind, it would be rude to refuse."], "ru": ["Раз вы так любезны, отказываться было бы невежливо."]}},
+    {"s": "这件事就拜托你了，有消息马上告诉我。", "tok": ["这", "件", "事", "就", "拜托", "你", "了，", "有", "消息", "马上", "告诉", "我。"], "r": "Zhè jiàn shì jiù bàituō nǐ le, yǒu xiāoxi mǎshàng gàosu wǒ.", "alt": [], "t": {"en": ["I'm counting on you with this – let me know as soon as you hear anything."], "ru": ["Очень на тебя рассчитываю – как будут новости, сразу сообщи."]}},
+    {"s": "劳驾，能帮我把行李拿上去吗？", "tok": ["劳驾，", "能", "帮", "我", "把", "行李", "拿", "上去", "吗？"], "r": "Láojià, néng bāng wǒ bǎ xíngli ná shàngqu ma?", "alt": [], "t": {"en": ["Excuse me, could you help me take my luggage up?"], "ru": ["Будьте добры, не поможете поднять багаж?"]}},
+    {"s": "跟长辈说话要用敬语，不能直呼其名。", "tok": ["跟", "长辈", "说话", "要", "用", "敬语，", "不能", "直呼其名。"], "r": "Gēn zhǎngbèi shuōhuà yào yòng jìngyǔ, bù néng zhí hū qí míng.", "alt": [], "t": {"en": ["When talking to elders you should use polite forms, not just their first name."], "ru": ["Со старшими нужно говорить вежливо, а не называть их просто по имени."]}},
+    {"s": "这封信措辞很得体，既礼貌又不生硬。", "tok": ["这封", "信", "措辞", "很", "得体，", "既", "礼貌", "又", "不", "生硬。"], "r": "Zhè fēng xìn cuòcí hěn détǐ, jì lǐmào yòu bù shēngyìng.", "alt": [], "t": {"en": ["The wording of this letter is very appropriate – polite but not stiff."], "ru": ["Письмо сформулировано очень уместно: вежливо, но не натянуто."]}},
+    {"s": "冒昧打扰一下，请问您是王经理吗？", "tok": ["冒昧", "打扰", "一下，", "请问", "您", "是", "王", "经理", "吗？"], "r": "Màomèi dǎrǎo yíxià, qǐngwèn nín shì Wáng jīnglǐ ma?", "alt": [], "t": {"en": ["Sorry to bother you, but are you Mr Wang, the manager?"], "ru": ["Простите за беспокойство, вы не господин Ван, управляющий?"]}},
+    {"s": "如有冒犯之处，还请您多多包涵。", "tok": ["如有", "冒犯", "之处，", "还", "请", "您", "多多", "包涵。"], "r": "Rú yǒu màofàn zhī chù, hái qǐng nín duōduō bāohan.", "alt": [], "t": {"en": ["If I have offended you in any way, I hope you'll forgive me."], "ru": ["Если я вас чем-то задел, прошу меня простить."]}},
+    {"s": "热烈欢迎各位嘉宾莅临本酒店。", "tok": ["热烈", "欢迎", "各位", "嘉宾", "莅临", "本", "酒店。"], "r": "Rèliè huānyíng gèwèi jiābīn lìlín běn jiǔdiàn.", "alt": [], "t": {"en": ["A warm welcome to all our distinguished guests at this hotel."], "ru": ["Сердечно приветствуем всех почётных гостей в нашем отеле."]}},
+    {"s": "感谢您的惠顾，期待您再次光临。", "tok": ["感谢", "您", "的", "惠顾，", "期待", "您", "再次", "光临。"], "r": "Gǎnxiè nín de huìgù, qīdài nín zàicì guānglín.", "alt": [], "t": {"en": ["Thank you for your custom – we look forward to seeing you again."], "ru": ["Благодарим за ваш визит и будем рады видеть вас снова."]}},
+    {"s": "令尊令堂身体都好吧？", "tok": ["令尊", "令堂", "身体", "都", "好", "吧？"], "r": "Lìngzūn lìngtáng shēntǐ dōu hǎo ba?", "alt": [], "t": {"en": ["I trust your father and mother are both well?"], "ru": ["Надеюсь, ваши батюшка и матушка в добром здравии?"]}},
+    {"s": "这是鄙人的拙作，还请各位不吝赐教。", "tok": ["这", "是", "鄙人", "的", "拙作，", "还", "请", "各位", "不吝赐教。"], "r": "Zhè shì bǐrén de zhuōzuò, hái qǐng gèwèi bú lìn cìjiào.", "alt": [], "t": {"en": ["This is my humble work – please don't hesitate to give me your advice."], "ru": ["Это мой скромный труд, не откажите в советах."]}},
+    {"s": "关于这个问题，不知您有何高见？", "tok": ["关于", "这个", "问题，", "不知", "您", "有", "何", "高见？"], "r": "Guānyú zhège wèntí, bù zhī nín yǒu hé gāojiàn?", "alt": [], "t": {"en": ["What is your view on this question, if I may ask?"], "ru": ["Каково ваше мнение по этому вопросу?"]}},
+    {"s": "承蒙您多年关照，我一直心存感激。", "tok": ["承蒙", "您", "多年", "关照，", "我", "一直", "心存", "感激。"], "r": "Chéngméng nín duōnián guānzhào, wǒ yìzhí xīn cún gǎnjī.", "alt": [], "t": {"en": ["I've always been grateful for your many years of support."], "ru": ["Я всегда благодарен вам за многолетнюю поддержку."]}},
+    {"s": "我是新来的小李，以后请多关照。", "tok": ["我", "是", "新来", "的", "小李，", "以后", "请多关照。"], "r": "Wǒ shì xīn lái de Xiǎo Lǐ, yǐhòu qǐng duō guānzhào.", "alt": [], "t": {"en": ["I'm Xiao Li, the new one here – I look forward to working with you."], "ru": ["Я Сяо Ли, новенький, прошу любить и жаловать."]}},
+    {"s": "不好意思，我有个电话，先失陪一下。", "tok": ["不好意思，", "我", "有", "个", "电话，", "先", "失陪", "一下。"], "r": "Bù hǎoyìsi, wǒ yǒu gè diànhuà, xiān shīpéi yíxià.", "alt": [], "t": {"en": ["Sorry, I have a call – excuse me for a moment."], "ru": ["Простите, мне звонят, я ненадолго вас оставлю."]}},
+    {"s": "您请留步，不用送了。", "tok": ["您", "请", "留步，", "不用", "送", "了。"], "r": "Nín qǐng liúbù, búyòng sòng le.", "alt": [], "t": {"en": ["Please don't see me out, there's no need."], "ru": ["Не провожайте, не нужно."]}},
+    {"s": "时间不早了，我们就此告辞。", "tok": ["时间", "不早", "了，", "我们", "就此", "告辞。"], "r": "Shíjiān bù zǎo le, wǒmen jiùcǐ gàocí.", "alt": [], "t": {"en": ["It's getting late, so we'll take our leave now."], "ru": ["Уже поздно, позвольте откланяться."]}},
+    {"s": "幸会幸会，久仰您的大名。", "tok": ["幸会", "幸会，", "久仰", "您", "的", "大名。"], "r": "Xìnghuì xìnghuì, jiǔyǎng nín de dàmíng.", "alt": [], "t": {"en": ["A real pleasure to meet you – I've heard so much about you."], "ru": ["Очень рад знакомству, много о вас наслышан."]}},
+    {"s": "今天招待不周，怠慢了各位，请多见谅。", "tok": ["今天", "招待不周，", "怠慢", "了", "各位，", "请", "多", "见谅。"], "r": "Jīntiān zhāodài bù zhōu, dàimàn le gèwèi, qǐng duō jiànliàng.", "alt": [], "t": {"en": ["Please forgive our poor hospitality today if we neglected anyone."], "ru": ["Простите, если сегодня принимали вас не лучшим образом."]}},
+    {"s": "都是自家人，你就别见外了。", "tok": ["都", "是", "自家", "人，", "你", "就", "别", "见外", "了。"], "r": "Dōu shì zìjiā rén, nǐ jiù bié jiànwài le.", "alt": [], "t": {"en": ["We're all family here, so don't stand on ceremony."], "ru": ["Мы же все свои, не церемонься."]}},
+    {"s": "你们随意，我先干为敬。", "tok": ["你们", "随意，", "我", "先", "干", "为", "敬。"], "r": "Nǐmen suíyì, wǒ xiān gān wéi jìng.", "alt": [], "t": {"en": ["Drink as you like – I'll empty my glass first as a sign of respect."], "ru": ["Пейте сколько хотите, а я в знак уважения выпью до дна первым."]}},
+    {"s": "他一开会就打官腔，说的全是套话。", "tok": ["他", "一", "开会", "就", "打官腔，", "说", "的", "全是", "套话。"], "r": "Tā yì kāihuì jiù dǎ guānqiāng, shuō de quán shì tàohuà.", "alt": [], "t": {"en": ["In meetings he slips into officialese and speaks only in platitudes."], "ru": ["На совещаниях он сразу переходит на казённый язык и говорит одними штампами."]}},
+    {"s": "寒暄了几句之后，他们才谈到正事。", "tok": ["寒暄", "了", "几句", "之后，", "他们", "才", "谈到", "正事。"], "r": "Hánxuān le jǐ jù zhīhòu, tāmen cái tándào zhèngshì.", "alt": [], "t": {"en": ["After exchanging a few pleasantries, they finally got down to business."], "ru": ["Обменявшись парой любезностей, они наконец перешли к делу."]}},
+    {"s": "本店谢绝自带酒水，敬请谅解。", "tok": ["本店", "谢绝", "自带", "酒水，", "敬请", "谅解。"], "r": "Běn diàn xièjué zì dài jiǔshuǐ, jìngqǐng liàngjiě.", "alt": [], "t": {"en": ["Outside drinks are not permitted – thank you for your understanding."], "ru": ["Приносить свои напитки не разрешается, просим отнестись с пониманием."]}},
+    {"s": "她婉拒了邀请，理由说得很委婉。", "tok": ["她", "婉拒", "了", "邀请，", "理由", "说得", "很", "委婉。"], "r": "Tā wǎnjù le yāoqǐng, lǐyóu shuō de hěn wěiwǎn.", "alt": [], "t": {"en": ["She declined the invitation and gave her reason very tactfully."], "ru": ["Она отклонила приглашение и очень деликатно объяснила почему."]}},
+    {"s": "恕我直言，这个计划恐怕行不通。", "tok": ["恕我直言，", "这个", "计划", "恐怕", "行不通。"], "r": "Shù wǒ zhí yán, zhège jìhuà kǒngpà xíng bu tōng.", "alt": [], "t": {"en": ["Forgive me for being blunt, but I'm afraid this plan won't work."], "ru": ["Простите за прямоту, но боюсь, этот план не сработает."]}},
+    {"s": "这么晚还来找您，真是给您添麻烦了。", "tok": ["这么", "晚", "还", "来", "找", "您，", "真是", "给您添麻烦了。"], "r": "Zhème wǎn hái lái zhǎo nín, zhēn shì gěi nín tiān máfan le.", "alt": [], "t": {"en": ["I'm so sorry to trouble you this late."], "ru": ["Простите, что беспокою вас так поздно."]}},
+    {"s": "您的中文说得真好！哪里哪里，您过奖了。", "tok": ["您", "的", "中文", "说得", "真", "好！", "哪里哪里，", "您", "过奖了。"], "r": "Nín de Zhōngwén shuō de zhēn hǎo! Nǎli nǎli, nín guòjiǎng le.", "alt": [], "t": {"en": ["Your Chinese is really good! – Oh, not at all, you flatter me."], "ru": ["Вы прекрасно говорите по-китайски! – Что вы, что вы, вы мне льстите."]}},
+    {"s": "各位辛苦了，今晚我请客。", "tok": ["各位", "辛苦了，", "今晚", "我", "请客。"], "r": "Gèwèi xīnkǔ le, jīnwǎn wǒ qǐngkè.", "alt": [], "t": {"en": ["Thanks for all your hard work, everyone – dinner's on me tonight."], "ru": ["Спасибо всем за труды, сегодня вечером я угощаю."]}},
+    {"s": "师傅，麻烦您送我们到火车站。", "tok": ["师傅，", "麻烦", "您", "送", "我们", "到", "火车站。"], "r": "Shīfu, máfan nín sòng wǒmen dào huǒchēzhàn.", "alt": [], "t": {"en": ["Excuse me, driver, could you take us to the railway station?"], "ru": ["Шеф, отвезите нас, пожалуйста, на вокзал."]}},
+    {"s": "老铁，周末一起撸串不？", "tok": ["老铁，", "周末", "一起", "撸串", "不？"], "r": "Lǎotiě, zhōumò yìqǐ lū chuàn bù?", "alt": [], "t": {"en": ["Bro, fancy some kebabs this weekend?"], "ru": ["Братан, пойдём на выходных поедим шашлычков?"]}},
+    {"s": "亲，这款包今天下单明天就能到哦。", "tok": ["亲，", "这款", "包", "今天", "下单", "明天", "就", "能", "到", "哦。"], "r": "Qīn, zhè kuǎn bāo jīntiān xiàdān míngtiān jiù néng dào o.", "alt": [], "t": {"en": ["Dear customer, order this bag today and it'll arrive tomorrow!"], "ru": ["Дорогой покупатель, закажите эту сумку сегодня – завтра она уже будет у вас!"]}},
+    {"s": "在中国，面子有时候比道理还重要。", "tok": ["在", "中国，", "面子", "有时候", "比", "道理", "还", "重要。"], "r": "Zài Zhōngguó, miànzi yǒu shíhou bǐ dàolǐ hái zhòngyào.", "alt": [], "t": {"en": ["In China, face sometimes matters more than being right."], "ru": ["В Китае лицо порой важнее, чем правота."]}},
+    {"s": "你当众批评他，让他很丢面子。", "tok": ["你", "当众", "批评", "他，", "让", "他", "很", "丢面子。"], "r": "Nǐ dāngzhòng pīpíng tā, ràng tā hěn diū miànzi.", "alt": [], "t": {"en": ["You criticized him in public and made him lose face."], "ru": ["Ты раскритиковал его при всех, и он потерял лицо."]}},
+    {"s": "他送我一份礼，礼尚往来，我也得回一份。", "tok": ["他", "送", "我", "一份", "礼，", "礼尚往来，", "我", "也", "得", "回", "一份。"], "r": "Tā sòng wǒ yí fèn lǐ, lǐ shàng wǎng lái, wǒ yě děi huí yí fèn.", "alt": [], "t": {"en": ["He gave me a present, and one good turn deserves another, so I have to give him one too."], "ru": ["Он сделал мне подарок, а долг платежом красен – придётся отдариться."]}},
+    {"s": "那位服务员彬彬有礼，让人宾至如归。", "tok": ["那位", "服务员", "彬彬有礼，", "让", "人", "宾至如归。"], "r": "Nà wèi fúwùyuán bīnbīn yǒu lǐ, ràng rén bīn zhì rú guī.", "alt": [], "t": {"en": ["That waiter was so courteous that guests feel right at home."], "ru": ["Тот официант был изысканно вежлив, гости чувствуют себя как дома."]}},
+    {"s": "他说话口无遮拦，不知不觉就得罪了人。", "tok": ["他", "说话", "口无遮拦，", "不知不觉", "就", "得罪", "了", "人。"], "r": "Tā shuōhuà kǒu wú zhēlán, bù zhī bù jué jiù dézuì le rén.", "alt": [], "t": {"en": ["He has no filter and offends people without even noticing."], "ru": ["Он болтает что попало и сам не замечает, как обижает людей."]}},
+    {"s": "你有话就直截了当地说，别拐弯抹角。", "tok": ["你", "有话", "就", "直截了当", "地", "说，", "别", "拐弯抹角。"], "r": "Nǐ yǒu huà jiù zhíjié liǎodàng de shuō, bié guǎi wān mò jiǎo.", "alt": [], "t": {"en": ["If you have something to say, say it straight – don't talk in circles."], "ru": ["Если есть что сказать, говори прямо, без обиняков."]}},
+    {"s": "开玩笑要有分寸，别越界。", "tok": ["开", "玩笑", "要", "有", "分寸，", "别", "越界。"], "r": "Kāi wánxiào yào yǒu fēncun, bié yuèjiè.", "alt": [], "t": {"en": ["Know where to draw the line with jokes – don't overstep it."], "ru": ["В шутках нужно знать меру и не переходить границы."]}},
+    {"s": "会议将于下周举行，届时敬请各位准时出席。", "tok": ["会议", "将", "于", "下周", "举行，", "届时", "敬请", "各位", "准时", "出席。"], "r": "Huìyì jiāng yú xiàzhōu jǔxíng, jièshí jìngqǐng gèwèi zhǔnshí chūxí.", "alt": [], "t": {"en": ["The meeting will be held next week; we kindly ask everyone to attend on time."], "ru": ["Совещание состоится на следующей неделе, просим всех явиться вовремя."]}},
+    {"s": "跟孩子说话不必太客客气气，随便一点就行。", "tok": ["跟", "孩子", "说话", "不必", "太", "客客气气，", "随便", "一点", "就", "行。"], "r": "Gēn háizi shuōhuà búbì tài kèkè-qìqì, suíbiàn yìdiǎn jiù xíng.", "alt": [], "t": {"en": ["There's no need to be so formal with children – a bit more casual is fine."], "ru": ["С детьми не нужно так церемониться, можно и попроще."]}}
+  ],
+  "dialog": {
+    "title": {"en": "A guest in the lobby", "ru": "Гость в холле"},
+    "lines": [
+      {"who": "local", "s": "晚上好，欢迎光临！请问您是否有预订？", "tok": ["晚上", "好，", "欢迎", "光临！", "请问", "您", "是否", "有", "预订？"], "r": "Wǎnshang hǎo, huānyíng guānglín! Qǐngwèn nín shìfǒu yǒu yùdìng?", "t": {"en": "Good evening, welcome! May I ask whether you have a reservation?", "ru": "Добрый вечер, добро пожаловать! У вас есть бронь?"}},
+      {"who": "pet", "s": "有，我在网上订的，这是我的护照。", "tok": ["有，", "我", "在", "网上", "订", "的，", "这", "是", "我", "的", "护照。"], "r": "Yǒu, wǒ zài wǎngshang dìng de, zhè shì wǒ de hùzhào.", "t": {"en": "Yes, I booked online – here's my passport.", "ru": "Да, бронь через интернет, вот паспорт."}},
+      {"who": "local", "s": "好的，请稍等。您的房间在十二楼，这是钥匙。", "tok": ["好", "的，", "请", "稍", "等。", "您", "的", "房间", "在", "十二", "楼，", "这", "是", "钥匙。"], "r": "Hǎo de, qǐng shāo děng. Nín de fángjiān zài shí'èr lóu, zhè shì yàoshi.", "t": {"en": "Very good, one moment please. Your room is on the twelfth floor – here's the key.", "ru": "Хорошо, одну минуту. Ваш номер на двенадцатом этаже, вот ключ."}},
+      {"who": "pet", "s": "谢谢。对了，明天早上能否七点叫我起床？", "tok": ["谢谢。", "对了，", "明天", "早上", "能否", "七", "点", "叫", "我", "起床？"], "r": "Xièxie. Duì le, míngtiān zǎoshang néngfǒu qī diǎn jiào wǒ qǐchuáng?", "t": {"en": "Thank you. Oh, and could you give me a wake-up call at seven tomorrow?", "ru": "Спасибо. Да, и не могли бы вы разбудить меня завтра в семь?"}},
+      {"who": "local", "s": "没问题。另外，有一位周先生在大厅等您。", "tok": ["没问题。", "另外，", "有", "一", "位", "周", "先生", "在", "大厅", "等", "您。"], "r": "Méi wèntí. Lìngwài, yǒu yí wèi Zhōu xiānsheng zài dàtīng děng nín.", "t": {"en": "Certainly. Also, there's a Mr Zhou waiting for you in the lobby.", "ru": "Конечно. И ещё: вас в холле ждёт господин Чжоу."}},
+      {"who": "local", "s": "您好！久仰大名，我是周明，欢迎您来我们城市。", "tok": ["您好！", "久仰", "大名，", "我", "是", "周明，", "欢迎", "您", "来", "我们", "城市。"], "r": "Nín hǎo! Jiǔyǎng dàmíng, wǒ shì Zhōu Míng, huānyíng nín lái wǒmen chéngshì.", "t": {"en": "Hello! I've heard so much about you. I'm Zhou Ming – welcome to our city.", "ru": "Здравствуйте! Много о вас слышал. Я Чжоу Мин, добро пожаловать в наш город."}},
+      {"who": "pet", "s": "您太客气了，真不敢当。以后工作上还请您多多指教。", "tok": ["您", "太", "客气", "了，", "真", "不敢当。", "以后", "工作", "上", "还", "请", "您", "多多", "指教。"], "r": "Nín tài kèqi le, zhēn bù gǎndāng. Yǐhòu gōngzuò shàng hái qǐng nín duōduō zhǐjiào.", "t": {"en": "You're too kind, really. I hope you'll give me plenty of guidance in our work.", "ru": "Что вы, это слишком. Надеюсь на ваши советы в нашей работе."}},
+      {"who": "local", "s": "哪里哪里。明天的会安排在上午十点，不知您是否方便？", "tok": ["哪里", "哪里。", "明天", "的", "会", "安排", "在", "上午", "十", "点，", "不知", "您", "是否", "方便？"], "r": "Nǎli nǎli. Míngtiān de huì ānpái zài shàngwǔ shí diǎn, bùzhī nín shìfǒu fāngbiàn?", "t": {"en": "Not at all. Tomorrow's meeting is set for ten in the morning – would that suit you?", "ru": "Ну что вы. Встреча завтра назначена на десять утра – вам удобно?"}},
+      {"who": "pet", "s": "方便。我也正好有几个问题想向您请教。", "tok": ["方便。", "我", "也", "正好", "有", "几", "个", "问题", "想", "向", "您", "请教。"], "r": "Fāngbiàn. Wǒ yě zhènghǎo yǒu jǐ ge wèntí xiǎng xiàng nín qǐngjiào.", "t": {"en": "Yes, that's fine. I also have a few questions I'd like to ask you.", "ru": "Удобно. Как раз хотелось бы кое о чём с вами посоветоваться."}},
+      {"who": "local", "s": "好的。会后如果您有空，欢迎来寒舍吃顿便饭。", "tok": ["好", "的。", "会", "后", "如果", "您", "有空，", "欢迎", "来", "寒舍", "吃", "顿", "便饭。"], "r": "Hǎo de. Huì hòu rúguǒ nín yǒu kòng, huānyíng lái hánshè chī dùn biànfàn.", "t": {"en": "Good. After the meeting, if you're free, do come to my humble home for a simple meal.", "ru": "Отлично. После встречи, если будет время, приглашаю к себе на скромный ужин."}},
+      {"who": "pet", "s": "这怎么好意思呢？太麻烦您了。", "tok": ["这", "怎么", "好意思", "呢？", "太", "麻烦", "您", "了。"], "r": "Zhè zěnme hǎoyìsi ne? Tài máfan nín le.", "t": {"en": "Oh, I couldn't possibly – that's too much trouble for you.", "ru": "Ну что вы, неудобно, столько хлопот."}},
+      {"who": "local", "s": "一点儿也不麻烦。我爱人很会做饭，您一定要来。", "tok": ["一点儿", "也", "不", "麻烦。", "我", "爱人", "很", "会", "做饭，", "您", "一定", "要", "来。"], "r": "Yìdiǎnr yě bù máfan. Wǒ àiren hěn huì zuòfàn, nín yídìng yào lái.", "t": {"en": "No trouble at all. My wife is a wonderful cook – you must come.", "ru": "Никаких хлопот. Жена прекрасно готовит – обязательно приходите."}},
+      {"who": "pet", "s": "那我就恭敬不如从命了。谢谢您！", "tok": ["那", "我", "就", "恭敬不如从命", "了。", "谢谢", "您！"], "r": "Nà wǒ jiù gōngjìng bùrú cóngmìng le. Xièxie nín!", "t": {"en": "Then it would be rude to refuse. Thank you!", "ru": "Тогда отказываться было бы невежливо. Спасибо!"}}
+    ],
+    "questions": [
+      {"q": {"en": "What does the pet ask the receptionist for?", "ru": "О чём питомец просит администратора?"}, "opts": {"en": ["a wake-up call at seven", "breakfast in the room", "a room on a higher floor"], "ru": ["разбудить в семь", "завтрак в номер", "номер повыше"]}, "a": 0},
+      {"q": {"en": "When is the meeting?", "ru": "Когда встреча?"}, "opts": {"en": ["tonight", "tomorrow at ten in the morning", "tomorrow evening"], "ru": ["сегодня вечером", "завтра в десять утра", "завтра вечером"]}, "a": 1},
+      {"q": {"en": "Where does Mr Zhou invite the pet after the meeting?", "ru": "Куда господин Чжоу приглашает питомца после встречи?"}, "opts": {"en": ["to a restaurant", "to his home for a meal", "to the hotel bar"], "ru": ["в ресторан", "к себе домой на ужин", "в бар отеля"]}, "a": 1}
+    ]
+  },
+  "reading": {
+    "title": {"en": "A very polite receptionist", "ru": "Очень вежливая администраторша"},
+    "lines": [
+      {"who": "text", "s": "小周在一家大酒店工作，她是大家公认最有礼貌的前台。", "tok": ["小周", "在", "一", "家", "大", "酒店", "工作，", "她", "是", "大家", "公认", "最", "有", "礼貌", "的", "前台。"], "r": "Xiǎo Zhōu zài yì jiā dà jiǔdiàn gōngzuò, tā shì dàjiā gōngrèn zuì yǒu lǐmào de qiántái.", "t": {"en": "Xiao Zhou works at a big hotel; everyone agrees she is the most polite receptionist there.", "ru": "Сяо Чжоу работает в большой гостинице, и все считают её самой вежливой администраторшей."}},
+      {"who": "text", "s": "不管客人穿得怎么样，她都说：“欢迎光临，请问您是否有预订？”", "tok": ["不管", "客人", "穿", "得", "怎么样，", "她", "都", "说：", "“欢迎", "光临，", "请问", "您", "是否", "有", "预订？”"], "r": "Bùguǎn kèrén chuān de zěnmeyàng, tā dōu shuō: \"Huānyíng guānglín, qǐngwèn nín shìfǒu yǒu yùdìng?\"", "t": {"en": "No matter how the guests are dressed, she always says: \"Welcome. May I ask whether you have a reservation?\"", "ru": "Как бы ни были одеты гости, она всегда говорит: «Добро пожаловать! Позвольте узнать, у вас забронирован номер?»"}},
+      {"who": "text", "s": "经理常常说，尊重每一位客人，是酒店最重要的事。", "tok": ["经理", "常常", "说，", "尊重", "每", "一", "位", "客人，", "是", "酒店", "最", "重要", "的", "事。"], "r": "Jīnglǐ chángcháng shuō, zūnzhòng měi yí wèi kèrén, shì jiǔdiàn zuì zhòngyào de shì.", "t": {"en": "The manager often says that respecting every guest is the most important thing for a hotel.", "ru": "Управляющий часто повторяет, что уважение к каждому гостю – самое главное в гостинице."}},
+      {"who": "text", "s": "有一天晚上，一位老大爷背着一个大包走进来。", "tok": ["有", "一", "天", "晚上，", "一", "位", "老", "大爷", "背着", "一个", "大", "包", "走", "进来。"], "r": "Yǒu yì tiān wǎnshang, yí wèi lǎo dàye bēizhe yí ge dà bāo zǒu jìnlai.", "t": {"en": "One evening an old man walked in carrying a big bag on his back.", "ru": "Однажды вечером в холл вошёл старичок с большим мешком за спиной."}},
+      {"who": "text", "s": "他的鞋上都是土，别的客人都看着他。", "tok": ["他", "的", "鞋", "上", "都", "是", "土，", "别的", "客人", "都", "看着", "他。"], "r": "Tā de xié shang dōu shì tǔ, biéde kèrén dōu kànzhe tā.", "t": {"en": "His shoes were covered in dust, and the other guests all stared at him.", "ru": "Ботинки у него были в пыли, и остальные гости на него косились."}},
+      {"who": "text", "s": "小周马上站起来，很客气地说：“您好，请问您尊姓大名？”", "tok": ["小周", "马上", "站", "起来，", "很", "客气", "地", "说：", "“您好，", "请问", "您", "尊姓大名？”"], "r": "Xiǎo Zhōu mǎshàng zhàn qǐlai, hěn kèqi de shuō: \"Nín hǎo, qǐngwèn nín zūnxìng dàmíng?\"", "t": {"en": "Xiao Zhou stood up at once and said very courteously: \"Good evening, may I ask your honourable name?\"", "ru": "Сяо Чжоу тут же встала и очень учтиво спросила: «Добрый вечер, позвольте узнать, как вас величать?»"}},
+      {"who": "text", "s": "老大爷看了她半天，哈哈大笑：“我姓什么，你不知道吗？”", "tok": ["老", "大爷", "看了", "她", "半天，", "哈哈", "大笑：", "“我", "姓", "什么，", "你", "不", "知道", "吗？”"], "r": "Lǎo dàye kànle tā bàntiān, hāhā dàxiào: \"Wǒ xìng shénme, nǐ bù zhīdào ma?\"", "t": {"en": "The old man looked at her for a while, then roared with laughter: \"Don't you know my surname?\"", "ru": "Старичок долго смотрел на неё, а потом расхохотался: «А ты будто не знаешь, как моя фамилия?»"}},
+      {"who": "text", "s": "小周这才发现，原来是从乡下来看她的爷爷。", "tok": ["小周", "这", "才", "发现，", "原来", "是", "从", "乡下", "来", "看", "她", "的", "爷爷。"], "r": "Xiǎo Zhōu zhè cái fāxiàn, yuánlái shì cóng xiāngxia lái kàn tā de yéye.", "t": {"en": "Only then did Xiao Zhou realise it was her own grandpa, who had come from the countryside to see her.", "ru": "Только тут Сяо Чжоу поняла, что это её дедушка, приехавший из деревни её навестить."}},
+      {"who": "text", "s": "包里是奶奶给她做的包子，还热着呢。", "tok": ["包", "里", "是", "奶奶", "给", "她", "做", "的", "包子，", "还", "热", "着", "呢。"], "r": "Bāo li shì nǎinai gěi tā zuò de bāozi, hái rè zhe ne.", "t": {"en": "In the bag were steamed buns grandma had made for her, still warm.", "ru": "В мешке были пирожки, которые для неё напекла бабушка, ещё тёплые."}},
+      {"who": "text", "s": "爷爷对经理说：“你们这儿的服务真好，连自己家里人都不认识了。”", "tok": ["爷爷", "对", "经理", "说：", "“你们", "这儿", "的", "服务", "真", "好，", "连", "自己", "家里", "人", "都", "不", "认识", "了。”"], "r": "Yéye duì jīnglǐ shuō: \"Nǐmen zhèr de fúwù zhēn hǎo, lián zìjǐ jiāli rén dōu bú rènshi le.\"", "t": {"en": "Grandpa said to the manager: \"The service here is excellent; she doesn't even recognise her own family.\"", "ru": "Дедушка сказал управляющему: «Обслуживание у вас отличное – уже и родных не узнают»."}}
+    ],
+    "questions": [
+      {"q": {"en": "How does Xiao Zhou treat guests?", "ru": "Как Сяо Чжоу обращается с гостями?"}, "opts": {"en": ["Politely, no matter how they are dressed", "Better if they look rich", "She ignores them"], "ru": ["Вежливо, как бы они ни были одеты", "Лучше, если они выглядят богато", "Не обращает на них внимания"]}, "a": 0},
+      {"q": {"en": "Who was the old man?", "ru": "Кем оказался старичок?"}, "opts": {"en": ["The hotel manager", "A famous guest", "Xiao Zhou's grandpa"], "ru": ["Управляющим гостиницы", "Знаменитым гостем", "Дедушкой Сяо Чжоу"]}, "a": 2}
+    ]
+  },
+  "sections": [
+    {"key": "u42s1", "words": ["limao", "keqi", "jingyu", "qianci", "qingjiao", "zhijiao", "darao", "laojia_please", "jieguang", "baituo", "youlao", "xinku_le", "gei_nin_tian_mafan_le", "bu_gandang", "nali_nali", "guojiang_le", "chengrang", "xianchou", "pao_zhuan_yin_yu", "bu_lin_cijiao", "huanying_zhizheng", "cijiao", "gaojian", "zhuozuo", "biren", "maomei", "jianliang", "baohan", "shu_wo_zhi_yan", "pei_bushi", "keke_qiqi", "li_duo_ren_bu_guai", "dun"], "grammar": ["jingci_qianci"]},
+    {"key": "u42s2", "words": ["zhengshi", "shumianyu", "shifou", "nengfou", "kefou", "gui_gongsi", "jingqi_zhe", "laihan", "cizhi_jingli", "jingshang", "jin", "teci", "jinggao_2", "jingqing", "jingqing_liangjie", "fanqing", "chengmeng", "jieshi_2", "shangwei", "jike", "yuyi_2", "zhiqian", "zhixie", "zhici", "yaoqinghan", "chengyao", "gongqing_2", "da_guanqiang"], "grammar": ["shifou_nengfou"]},
+    {"key": "u42s3", "words": ["suibian", "suiyi", "zibian", "qingbian", "jianwai", "zhengjing", "bu_ju_xiaojie", "jushu", "jujin", "hanxuan", "ketao", "taohua", "zhijie_liaodang", "guai_wan_mo_jiao", "kou_wu_zhelan", "chu_yan_bu_xun", "tangtu", "shengying"], "grammar": []},
+    {"key": "u42s4", "words": ["gemenr", "laotie", "qin", "shuaige", "shifu", "daye", "xiaohuozi", "laorenjia", "tongzhi_2", "kan_dashan", "laoke", "koutouchan", "mei_da_mei_xiao", "dadalielie", "gongwei", "fengcheng", "fuyan", "luchuan", "o"], "grammar": []},
+    {"key": "u42s5", "words": ["liyi", "zunzhong", "chenghu", "chengwei_2", "zuncheng", "jingcheng", "zhi_hu_qi_ming", "yuqi_tone", "changhe", "weiwan", "wanzhuan", "deti", "fencun", "yuejie", "shili_2", "maofan", "dezui", "wuli_2", "aoman", "qianxun", "qinqie", "gongjing", "binbin_you_li", "cha_yan_guan_se", "mianzi", "gei_mianzi", "diu_mianzi", "you_shi_shenfen", "li_shang_wang_lai", "beifen_2", "dengji_3", "gexia", "lingzun", "lingtang", "zunxing_daming", "guigeng", "gaoshou", "fangming"], "grammar": []},
+    {"key": "u42s6", "words": ["guanglin", "huigu_2", "lilin", "gonghou", "jiabin", "guibin", "kuandai", "daiman", "zhaodai_bu_zhou", "cu_cha_dan_fan", "bin_zhi_ru_gui", "ke_sui_zhu_bian", "gongjing_buru_congming", "fushang", "hanshe", "jiuyang", "xinghui", "qing_duo_guanzhao", "chi_le_ma", "shipei", "liubu", "gaoci", "hou_hui_you_qi", "xiejue", "wanju_2", "huicun", "jingjiu"], "grammar": []}
+  ]
+}

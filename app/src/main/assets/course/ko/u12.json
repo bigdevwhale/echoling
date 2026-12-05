@@ -1,0 +1,900 @@
+{
+  "id": "u12",
+  "level": "A2",
+  "place": "market",
+  "title": {
+    "en": "Let's cook",
+    "ru": "Готовим вместе"
+  },
+  "words": [
+    {"id": "yori", "w": "요리", "r": "yori", "k": "", "g": "", "t": {"en": ["cooking", "dish"], "ru": ["готовка", "блюдо", "кухня"]}, "pic": ""},
+    {"id": "naembi", "w": "냄비", "r": "naembi", "k": "", "g": "", "t": {"en": ["pot", "saucepan"], "ru": ["кастрюля"]}, "pic": ""},
+    {"id": "kal", "w": "칼", "r": "kal", "k": "", "g": "", "t": {"en": ["knife"], "ru": ["нож"]}, "pic": "knife"},
+    {"id": "yangpa", "w": "양파", "r": "yangpa", "k": "", "g": "", "t": {"en": ["onion"], "ru": ["лук", "луковица"]}, "pic": "onion"},
+    {"id": "gamja", "w": "감자", "r": "gamja", "k": "", "g": "", "t": {"en": ["potato"], "ru": ["картошка", "картофель"]}, "pic": "potato"},
+    {"id": "danggeun", "w": "당근", "r": "danggeun", "k": "", "g": "", "t": {"en": ["carrot"], "ru": ["морковь", "морковка"]}, "pic": "carrot"},
+    {"id": "gogi", "w": "고기", "r": "gogi", "k": "", "g": "", "t": {"en": ["meat"], "ru": ["мясо"]}, "pic": "meat"},
+    {"id": "gyeran", "w": "계란", "r": "gyeran", "k": "", "g": "", "t": {"en": ["egg"], "ru": ["яйцо"]}, "pic": "egg"},
+    {"id": "sogeum", "w": "소금", "r": "sogeum", "k": "", "g": "", "t": {"en": ["salt"], "ru": ["соль"]}, "pic": "salt"},
+    {"id": "seoltang", "w": "설탕", "r": "seoltang", "k": "", "g": "", "t": {"en": ["sugar"], "ru": ["сахар"]}, "pic": "sugar"},
+    {"id": "bap", "w": "밥", "r": "bap", "k": "", "g": "", "t": {"en": ["rice (cooked)", "meal"], "ru": ["рис (варёный)", "еда"]}, "pic": "rice"},
+    {"id": "mandeulda", "w": "만들다", "r": "mandeulda", "k": "", "g": "", "t": {"en": ["to make", "to cook"], "ru": ["делать", "готовить"]}, "pic": ""},
+    {"id": "neota", "w": "넣다", "r": "neota", "k": "", "g": "", "t": {"en": ["to put in", "to add"], "ru": ["класть", "добавлять"]}, "pic": ""},
+    {"id": "sseolda", "w": "썰다", "r": "sseolda", "k": "", "g": "", "t": {"en": ["to cut", "to slice", "to chop"], "ru": ["резать", "нарезать"]}, "pic": "", "f": ["써세요"]},
+    {"id": "kkeurida", "w": "끓이다", "r": "kkeurida", "k": "", "g": "", "t": {"en": ["to boil", "to cook (soup)"], "ru": ["варить", "кипятить"]}, "pic": ""},
+    {"id": "gupda", "w": "굽다", "r": "gupda", "k": "", "g": "", "t": {"en": ["to bake", "to grill", "to roast"], "ru": ["печь", "жарить (на гриле)"]}, "pic": ""},
+    {"id": "ssitda", "w": "씻다", "r": "ssitda", "k": "", "g": "", "t": {"en": ["to wash"], "ru": ["мыть"]}, "pic": ""},
+    {"id": "maepda", "w": "맵다", "r": "maepda", "k": "", "g": "", "t": {"en": ["to be spicy", "spicy", "hot"], "ru": ["острый", "быть острым"]}, "pic": "", "f": ["매워요"]},
+    {"id": "jjada", "w": "짜다", "r": "jjada", "k": "", "g": "", "t": {"en": ["to be salty", "salty"], "ru": ["солёный", "быть солёным"]}, "pic": "", "f": ["짠"]},
+    {"id": "dwaejigogi", "w": "돼지고기", "r": "dwaejigogi", "k": "", "g": "", "t": {"en": ["pork"], "ru": ["свинина"]}, "pic": "meat"},
+    {"id": "sogogi", "w": "소고기", "r": "sogogi", "k": "", "g": "", "t": {"en": ["beef"], "ru": ["говядина"]}, "pic": "beef"},
+    {"id": "dakgogi", "w": "닭고기", "r": "dakgogi", "k": "", "g": "", "t": {"en": ["chicken (meat)"], "ru": ["курица", "курятина"]}, "pic": "chicken"},
+    {"id": "saengseon", "w": "생선", "r": "saengseon", "k": "", "g": "", "t": {"en": ["fish (as food)"], "ru": ["рыба"]}, "pic": "fish"},
+    {"id": "saeu", "w": "새우", "r": "saeu", "k": "", "g": "", "t": {"en": ["shrimp", "prawn"], "ru": ["креветка", "креветки"]}, "pic": "shrimp"},
+    {"id": "dubu", "w": "두부", "r": "dubu", "k": "", "g": "", "t": {"en": ["tofu"], "ru": ["тофу"]}, "pic": "tofu"},
+    {"id": "gimchi", "w": "김치", "r": "gimchi", "k": "", "g": "", "t": {"en": ["kimchi"], "ru": ["кимчи"]}, "pic": "kimchi"},
+    {"id": "guk", "w": "국", "r": "guk", "k": "", "g": "", "t": {"en": ["soup"], "ru": ["суп"]}, "pic": "soup"},
+    {"id": "jjigae", "w": "찌개", "r": "jjigae", "k": "", "g": "", "t": {"en": ["stew"], "ru": ["рагу", "густой суп"]}, "pic": "stew"},
+    {"id": "guksu", "w": "국수", "r": "guksu", "k": "", "g": "", "t": {"en": ["noodles"], "ru": ["лапша"]}, "pic": "noodles"},
+    {"id": "maneul", "w": "마늘", "r": "maneul", "k": "", "g": "", "t": {"en": ["garlic"], "ru": ["чеснок"]}, "pic": "garlic"},
+    {"id": "gochu", "w": "고추", "r": "gochu", "k": "", "g": "", "t": {"en": ["chilli pepper"], "ru": ["перец чили", "острый перец"]}, "pic": "chili_pepper"},
+    {"id": "pa", "w": "파", "r": "pa", "k": "", "g": "", "t": {"en": ["spring onion", "green onion"], "ru": ["зелёный лук"]}, "pic": "spring_onion"},
+    {"id": "beoseot", "w": "버섯", "r": "beoseot", "k": "", "g": "", "t": {"en": ["mushroom"], "ru": ["гриб", "грибы"]}, "pic": "mushroom"},
+    {"id": "oi", "w": "오이", "r": "oi", "k": "", "g": "", "t": {"en": ["cucumber"], "ru": ["огурец"]}, "pic": "cucumber"},
+    {"id": "baechu", "w": "배추", "r": "baechu", "k": "", "g": "", "t": {"en": ["napa cabbage", "Chinese cabbage"], "ru": ["пекинская капуста"]}, "pic": "cabbage"},
+    {"id": "ssal", "w": "쌀", "r": "ssal", "k": "", "g": "", "t": {"en": ["rice (uncooked)"], "ru": ["рис (крупа)"]}, "pic": "rice"},
+    {"id": "gireum", "w": "기름", "r": "gireum", "k": "", "g": "", "t": {"en": ["oil"], "ru": ["масло (растительное)"]}, "pic": "oil"},
+    {"id": "ganjang", "w": "간장", "r": "ganjang", "k": "", "g": "", "t": {"en": ["soy sauce"], "ru": ["соевый соус"]}, "pic": "soy_sauce"},
+    {"id": "huchu", "w": "후추", "r": "huchu", "k": "", "g": "", "t": {"en": ["black pepper", "pepper"], "ru": ["чёрный перец", "перец"]}, "pic": "pepper"},
+    {"id": "sikcho", "w": "식초", "r": "sikcho", "k": "", "g": "", "t": {"en": ["vinegar"], "ru": ["уксус"]}, "pic": "vinegar"},
+    {"id": "beoteo", "w": "버터", "r": "beoteo", "k": "", "g": "", "t": {"en": ["butter"], "ru": ["сливочное масло"]}, "pic": "butter"},
+    {"id": "milgaru", "w": "밀가루", "r": "milgaru", "k": "", "g": "", "t": {"en": ["flour"], "ru": ["мука"]}, "pic": "flour"},
+    {"id": "peuraipaen", "w": "프라이팬", "r": "peuraipaen", "k": "", "g": "", "t": {"en": ["frying pan"], "ru": ["сковорода", "сковородка"]}, "pic": "frying_pan"},
+    {"id": "jeopsi", "w": "접시", "r": "jeopsi", "k": "", "g": "", "t": {"en": ["plate"], "ru": ["тарелка"]}, "pic": "plate"},
+    {"id": "geureut", "w": "그릇", "r": "geureut", "k": "", "g": "", "t": {"en": ["bowl", "dish"], "ru": ["миска", "посуда"]}, "pic": "bowl"},
+    {"id": "sutgarak", "w": "숟가락", "r": "sutgarak", "k": "", "g": "", "t": {"en": ["spoon"], "ru": ["ложка"]}, "pic": "spoon"},
+    {"id": "jeotgarak", "w": "젓가락", "r": "jeotgarak", "k": "", "g": "", "t": {"en": ["chopsticks"], "ru": ["палочки (для еды)"]}, "pic": "chopsticks"},
+    {"id": "keop", "w": "컵", "r": "keop", "k": "", "g": "", "t": {"en": ["cup", "glass"], "ru": ["чашка", "стакан"]}, "pic": "cup"},
+    {"id": "naengjanggo", "w": "냉장고", "r": "naengjanggo", "k": "", "g": "", "t": {"en": ["fridge", "refrigerator"], "ru": ["холодильник"]}, "pic": "fridge"},
+    {"id": "bueok", "w": "부엌", "r": "bueok", "k": "", "g": "", "t": {"en": ["kitchen"], "ru": ["кухня"]}, "pic": "kitchen"},
+    {"id": "resipi", "w": "레시피", "r": "resipi", "k": "", "g": "", "t": {"en": ["recipe"], "ru": ["рецепт"]}, "pic": "recipe_book"},
+    {"id": "jaeryo", "w": "재료", "r": "jaeryo", "k": "", "g": "", "t": {"en": ["ingredients", "ingredient"], "ru": ["продукты", "ингредиенты"]}, "pic": ""},
+    {"id": "bokda", "w": "볶다", "r": "bokda", "k": "", "g": "", "t": {"en": ["to stir-fry", "to fry"], "ru": ["жарить", "обжаривать"]}, "pic": "wok"},
+    {"id": "seokda", "w": "섞다", "r": "seokda", "k": "", "g": "", "t": {"en": ["to mix"], "ru": ["смешивать", "перемешивать"]}, "pic": "mix"},
+    {"id": "deuda", "w": "데우다", "r": "deuda", "k": "", "g": "", "t": {"en": ["to heat up", "to warm up"], "ru": ["разогревать", "подогревать"]}, "pic": "", "f": ["데워서"]},
+    {"id": "jareuda", "w": "자르다", "r": "jareuda", "k": "", "g": "", "t": {"en": ["to cut"], "ru": ["резать", "отрезать"]}, "pic": "cut"},
+    {"id": "matboda", "w": "맛보다", "r": "matboda", "k": "", "g": "", "t": {"en": ["to taste", "to try (food)"], "ru": ["пробовать (на вкус)"]}, "pic": "taste"},
+    {"id": "sikida", "w": "시키다", "r": "sikida", "k": "", "g": "", "t": {"en": ["to order (food)"], "ru": ["заказывать (еду)"]}, "pic": ""},
+    {"id": "baedal", "w": "배달", "r": "baedal", "k": "", "g": "", "t": {"en": ["delivery"], "ru": ["доставка"]}, "pic": "delivery"},
+    {"id": "dalda", "w": "달다", "r": "dalda", "k": "", "g": "", "t": {"en": ["to be sweet"], "ru": ["сладкий"]}, "pic": ""},
+    {"id": "sida", "w": "시다", "r": "sida", "k": "", "g": "", "t": {"en": ["to be sour"], "ru": ["кислый"]}, "pic": ""},
+    {"id": "singgeopda", "w": "싱겁다", "r": "singgeopda", "k": "", "g": "", "t": {"en": ["to be bland", "not salty enough"], "ru": ["пресный", "недосоленный"]}, "pic": "", "f": ["싱거워요"]},
+    {"id": "tteugeopda", "w": "뜨겁다", "r": "tteugeopda", "k": "", "g": "", "t": {"en": ["to be hot (to the touch)"], "ru": ["горячий"]}, "pic": "feeling_hot", "f": ["뜨거우니까"]},
+    {"id": "chagapda", "w": "차갑다", "r": "chagapda", "k": "", "g": "", "t": {"en": ["to be cold (to the touch)"], "ru": ["холодный"]}, "pic": "feeling_cold"},
+    {"id": "sinseonhada", "w": "신선하다", "r": "sinseonhada", "k": "", "g": "", "t": {"en": ["to be fresh"], "ru": ["свежий"]}, "pic": ""},
+    {"id": "baebureuda", "w": "배부르다", "r": "baebureuda", "k": "", "g": "", "t": {"en": ["to be full (after eating)"], "ru": ["быть сытым", "наесться"]}, "pic": "", "f": ["배불러요"]},
+    {"id": "madeopda", "w": "맛없다", "r": "madeopda", "k": "", "g": "", "t": {"en": ["to taste bad", "not tasty"], "ru": ["невкусный"]}, "pic": ""},
+    {"id": "banchan", "w": "반찬", "r": "banchan", "k": "", "g": "", "t": {"en": ["side dishes", "side dish"], "ru": ["закуски к рису", "гарнир"]}, "pic": ""},
+    {"id": "jeomsim", "w": "점심", "r": "jeomsim", "k": "", "g": "", "t": {"en": ["lunch"], "ru": ["обед"]}, "pic": ""},
+    {"id": "gansik", "w": "간식", "r": "gansik", "k": "", "g": "", "t": {"en": ["snack"], "ru": ["перекус"]}, "pic": "snack"},
+    {"id": "deusida", "w": "드시다", "r": "deusida", "k": "", "g": "", "t": {"en": ["to eat", "to drink (honorific)"], "ru": ["есть", "пить (вежл.)"]}, "pic": "", "f": ["드세요", "드셔", "드시면"]},
+    {"id": "josimhada", "w": "조심하다", "r": "josimhada", "k": "", "g": "", "t": {"en": ["to be careful", "to watch out"], "ru": ["беречься", "быть осторожным"]}, "pic": "", "f": ["조심하세요", "조심했더라면", "조심히"]},
+    {"id": "geureom", "w": "그럼", "r": "geureom", "k": "", "g": "", "t": {"en": ["then", "in that case"], "ru": ["тогда", "в таком случае"]}, "pic": ""},
+    {"id": "dongan", "w": "동안", "r": "dongan", "k": "", "g": "", "t": {"en": ["during", "for (a period)"], "ru": ["в течение", "за (время)"]}, "pic": ""},
+    {"id": "da", "w": "다", "r": "da", "k": "", "g": "", "t": {"en": ["all", "everything"], "ru": ["всё", "все"]}, "pic": ""},
+    {"id": "chaeso", "w": "채소", "r": "chaeso", "k": "", "g": "", "t": {"en": ["vegetables", "vegetable"], "ru": ["овощи"]}, "pic": "", "f": ["채소를"]},
+    {"id": "meonjeo", "w": "먼저", "r": "meonjeo", "k": "", "g": "", "t": {"en": ["first", "before"], "ru": ["сначала", "сперва"]}, "pic": ""},
+    {"id": "son", "w": "손", "r": "son", "k": "", "g": "", "t": {"en": ["hand"], "ru": ["рука", "кисть руки"]}, "pic": "hand", "f": ["손을"]},
+    {"id": "namda", "w": "남다", "r": "namda", "k": "", "g": "", "t": {"en": ["to be left over", "to remain"], "ru": ["оставаться"]}, "pic": "", "f": ["남은"]},
+    {"id": "pigonhada", "w": "피곤하다", "r": "pigonhada", "k": "", "g": "", "t": {"en": ["to be tired", "tired"], "ru": ["устать", "уставший"]}, "pic": "", "f": ["피곤해서"]},
+    {"id": "gandanhada", "w": "간단하다", "r": "gandanhada", "k": "", "g": "", "t": {"en": ["to be simple"], "ru": ["быть простым", "простой"]}, "pic": "", "f": ["간단하게", "간단한", "간단해요", "간단히"]},
+    {"id": "kare", "w": "카레", "r": "kare", "k": "", "g": "", "t": {"en": ["curry"], "ru": ["карри"]}, "pic": "", "f": ["카레를"]},
+    {"id": "swipda", "w": "쉽다", "r": "swipda", "k": "", "g": "", "t": {"en": ["to be easy", "easy"], "ru": ["лёгкий", "простой"]}, "pic": "", "f": ["쉬워요"]}
+  ],
+  "grammar": [
+    {
+      "id": "aseo_then",
+      "title": {
+        "en": "First this, then: -아/어서",
+        "ru": "Сделать и потом: -아/어서"
+      },
+      "note": {
+        "en": "When the first action leads into the second (you go somewhere and do something there, or do something to a thing and then use it), join them with -아/어서. Build it like the present form: drop 요 and add 서 – 씻어요 → 씻어서, 가요 → 가서. 감자를 씻어서 썰어요 means \"I wash the potatoes and (then) cut them.\" The tense goes on the last verb only.",
+        "ru": "Когда первое действие ведёт ко второму (пришли куда-то и там что-то делаете, сделали что-то с предметом и потом используете его), их соединяют через -아/어서. Форма строится как настоящее время: убираем 요 и добавляем 서 – 씻어요 → 씻어서, 가요 → 가서. 감자를 씻어서 썰어요 – «Мою картошку и режу её». Время ставится только у последнего глагола."
+      },
+      "table": [
+        [
+          "씻다",
+          "씻어요",
+          "씻어서"
+        ],
+        [
+          "썰다",
+          "썰어요",
+          "썰어서"
+        ],
+        [
+          "가다",
+          "가요",
+          "가서"
+        ],
+        [
+          "사다",
+          "사요",
+          "사서"
+        ],
+        [
+          "굽다",
+          "구워요",
+          "구워서"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "감자를 씻어서 썰어요.",
+          "t": {
+            "en": "I wash the potatoes and cut them.",
+            "ru": "Я мою картошку и режу её."
+          }
+        },
+        {
+          "s": "시장에 가서 고기를 샀어요.",
+          "t": {
+            "en": "I went to the market and bought meat.",
+            "ru": "Я сходил на рынок и купил мясо."
+          }
+        },
+        {
+          "s": "빵을 사서 집에서 먹어요.",
+          "t": {
+            "en": "I buy bread and eat it at home.",
+            "ru": "Я покупаю хлеб и ем его дома."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "양파를 ___ 냄비에 넣어요. (썰다)",
+          "a": "썰어서",
+          "opts": [
+            "썰어서",
+            "썰아서",
+            "썰어요"
+          ],
+          "t": {
+            "en": "I cut the onion and put it in the pot.",
+            "ru": "Я режу лук и кладу его в кастрюлю."
+          },
+          "why": {
+            "en": "썰어요 → 썰어서",
+            "ru": "썰어요 → 썰어서"
+          }
+        },
+        {
+          "s": "시장에 ___ 감자를 사요. (가다)",
+          "a": "가서",
+          "opts": [
+            "가서",
+            "가아서",
+            "가요서"
+          ],
+          "t": {
+            "en": "I go to the market and buy potatoes.",
+            "ru": "Я иду на рынок и покупаю картошку."
+          },
+          "why": {
+            "en": "가요 → 가서",
+            "ru": "가요 → 가서"
+          }
+        },
+        {
+          "s": "당근을 ___ 썰어요. (씻다)",
+          "a": "씻어서",
+          "opts": [
+            "씻어서",
+            "씻아서",
+            "씻서"
+          ],
+          "t": {
+            "en": "I wash the carrots and cut them.",
+            "ru": "Я мою морковь и режу её."
+          },
+          "why": {
+            "en": "씻어요 → 씻어서",
+            "ru": "씻어요 → 씻어서"
+          }
+        },
+        {
+          "s": "계란을 ___ 케이크를 만들어요. (사다)",
+          "a": "사서",
+          "opts": [
+            "사서",
+            "사아서",
+            "사요서"
+          ],
+          "t": {
+            "en": "I buy eggs and make a cake.",
+            "ru": "Я покупаю яйца и пеку торт."
+          },
+          "why": {
+            "en": "사요 → 사서",
+            "ru": "사요 → 사서"
+          }
+        },
+        {
+          "s": "빵을 ___ 친구하고 먹어요. (만들다)",
+          "a": "만들어서",
+          "opts": [
+            "만들어서",
+            "만들아서",
+            "만드서"
+          ],
+          "t": {
+            "en": "I make bread and eat it with a friend.",
+            "ru": "Я пеку хлеб и ем его с другом."
+          },
+          "why": {
+            "en": "만들어요 → 만들어서",
+            "ru": "만들어요 → 만들어서"
+          }
+        },
+        {
+          "s": "학교에 ___ 공부해요. (가다)",
+          "a": "가서",
+          "opts": [
+            "가서",
+            "가세요",
+            "가어서"
+          ],
+          "t": {
+            "en": "I go to school and study there.",
+            "ru": "Я иду в школу и там занимаюсь."
+          },
+          "why": {
+            "en": "go somewhere and do something there → 가서",
+            "ru": "пришёл куда-то и что-то там делаешь → 가서"
+          }
+        },
+        {
+          "s": "고기를 ___ 먹어요. (굽다)",
+          "a": "구워서",
+          "opts": [
+            "구워서",
+            "굽어서",
+            "구어서"
+          ],
+          "t": {
+            "en": "I grill the meat and eat it.",
+            "ru": "Я жарю мясо и ем его."
+          },
+          "why": {
+            "en": "굽다 is irregular: 구워요 → 구워서",
+            "ru": "굽다 – неправильный: 구워요 → 구워서"
+          }
+        }
+      ]
+    },
+    {
+      "id": "euseyo",
+      "title": {
+        "en": "Polite instructions: -(으)세요",
+        "ru": "Вежливая просьба и инструкция: -(으)세요"
+      },
+      "note": {
+        "en": "Recipes, shop assistants and teachers tell you what to do with -(으)세요. After a vowel add 세요, after a consonant 으세요: 끓이다 → 끓이세요, 넣다 → 넣으세요. A stem ending in ㄹ loses it: 만들다 → 만드세요, 썰다 → 써세요. A few verbs have their own polite form, for example 먹다 → 드세요.",
+        "ru": "В рецептах, в магазине и на уроке говорят, что делать, с помощью -(으)세요. После гласной добавляем 세요, после согласной – 으세요: 끓이다 → 끓이세요, 넣다 → 넣으세요. Основа на ㄹ теряет её: 만들다 → 만드세요, 썰다 → 써세요. У некоторых глаголов особая вежливая форма, например 먹다 → 드세요."
+      },
+      "table": [
+        [
+          "끓이다",
+          "끓이세요"
+        ],
+        [
+          "넣다",
+          "넣으세요"
+        ],
+        [
+          "씻다",
+          "씻으세요"
+        ],
+        [
+          "만들다",
+          "만드세요"
+        ],
+        [
+          "먹다",
+          "드세요"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "물을 끓이세요.",
+          "t": {
+            "en": "Boil the water.",
+            "ru": "Вскипятите воду."
+          }
+        },
+        {
+          "s": "소금을 좀 넣으세요.",
+          "t": {
+            "en": "Add a little salt.",
+            "ru": "Добавьте немного соли."
+          }
+        },
+        {
+          "s": "맛있게 드세요!",
+          "t": {
+            "en": "Enjoy your meal!",
+            "ru": "Приятного аппетита!"
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "냄비에 물을 ___. (넣다)",
+          "a": "넣으세요",
+          "opts": [
+            "넣으세요",
+            "넣세요",
+            "넣어세요"
+          ],
+          "t": {
+            "en": "Put water in the pot.",
+            "ru": "Налейте воды в кастрюлю."
+          },
+          "why": {
+            "en": "consonant stem 넣 + 으세요",
+            "ru": "основа на согласную 넣 + 으세요"
+          }
+        },
+        {
+          "s": "물을 ___. (끓이다)",
+          "a": "끓이세요",
+          "opts": [
+            "끓이세요",
+            "끓으세요",
+            "끓이으세요"
+          ],
+          "t": {
+            "en": "Boil the water.",
+            "ru": "Вскипятите воду."
+          },
+          "why": {
+            "en": "vowel stem 끓이 + 세요",
+            "ru": "основа на гласную 끓이 + 세요"
+          }
+        },
+        {
+          "s": "감자를 ___. (씻다)",
+          "a": "씻으세요",
+          "opts": [
+            "씻으세요",
+            "씻세요",
+            "씻어세요"
+          ],
+          "t": {
+            "en": "Wash the potatoes.",
+            "ru": "Помойте картошку."
+          },
+          "why": {
+            "en": "consonant stem 씻 + 으세요",
+            "ru": "основа на согласную 씻 + 으세요"
+          }
+        },
+        {
+          "s": "케이크를 ___. (만들다)",
+          "a": "만드세요",
+          "opts": [
+            "만드세요",
+            "만들으세요",
+            "만들세요"
+          ],
+          "t": {
+            "en": "Make a cake.",
+            "ru": "Испеките торт."
+          },
+          "why": {
+            "en": "ㄹ drops: 만들 → 만드세요",
+            "ru": "ㄹ выпадает: 만들 → 만드세요"
+          }
+        },
+        {
+          "s": "많이 ___! (먹다)",
+          "a": "드세요",
+          "opts": [
+            "드세요",
+            "먹세요",
+            "먹어세요"
+          ],
+          "t": {
+            "en": "Eat as much as you like!",
+            "ru": "Ешьте на здоровье!"
+          },
+          "why": {
+            "en": "the polite form of 먹다 is 드세요",
+            "ru": "вежливая форма 먹다 – 드세요"
+          }
+        },
+        {
+          "s": "칼로 양파를 ___. (썰다)",
+          "a": "써세요",
+          "opts": [
+            "써세요",
+            "썰으세요",
+            "썰세요"
+          ],
+          "t": {
+            "en": "Cut the onion with a knife.",
+            "ru": "Нарежьте лук ножом."
+          },
+          "why": {
+            "en": "ㄹ drops: 썰 → 써세요",
+            "ru": "ㄹ выпадает: 썰 → 써세요"
+          }
+        },
+        {
+          "s": "여기 ___. (앉다)",
+          "a": "앉으세요",
+          "opts": [
+            "앉으세요",
+            "앉세요",
+            "앉아세요"
+          ],
+          "t": {
+            "en": "Please sit here.",
+            "ru": "Садитесь сюда."
+          },
+          "why": {
+            "en": "consonant stem 앉 + 으세요",
+            "ru": "основа на согласную 앉 + 으세요"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "오늘 저녁은 제가 요리해요.",
+      "tok": [],
+      "r": "Oneul jeonyeogeun jega yorihaeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm cooking dinner tonight."
+        ],
+        "ru": [
+          "Сегодня ужин готовлю я."
+        ]
+      }
+    },
+    {
+      "s": "시장에 가서 고기하고 양파를 샀어요.",
+      "tok": [],
+      "r": "Sijange gaseo gogihago yangpareul sasseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I went to the market and bought meat and onions."
+        ],
+        "ru": [
+          "Я сходил на рынок и купил мясо и лук.",
+          "Я сходила на рынок и купила мясо и лук."
+        ]
+      }
+    },
+    {
+      "s": "감자를 씻어서 냄비에 넣으세요.",
+      "tok": [],
+      "r": "Gamjareul ssiseoseo naembie neoeuseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Wash the potatoes and put them in the pot."
+        ],
+        "ru": [
+          "Помойте картошку и положите в кастрюлю."
+        ]
+      }
+    },
+    {
+      "s": "칼로 당근을 써세요.",
+      "tok": [],
+      "r": "Kallo danggeuneul sseoseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Cut the carrots with a knife."
+        ],
+        "ru": [
+          "Нарежьте морковь ножом."
+        ]
+      }
+    },
+    {
+      "s": "냄비에 물을 넣고 끓이세요.",
+      "tok": [],
+      "r": "Naembie mureul neoko kkeuriseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Put water in the pot and boil it."
+        ],
+        "ru": [
+          "Налейте в кастрюлю воды и вскипятите."
+        ]
+      }
+    },
+    {
+      "s": "물을 십 분 동안 끓이세요.",
+      "tok": [],
+      "r": "Mureul sip bun dongan kkeuriseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Boil the water for ten minutes."
+        ],
+        "ru": [
+          "Кипятите воду десять минут."
+        ]
+      }
+    },
+    {
+      "s": "소금을 너무 많이 넣었어요.",
+      "tok": [],
+      "r": "Sogeumeul neomu mani neoeosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I put in too much salt."
+        ],
+        "ru": [
+          "Я положил слишком много соли.",
+          "Я положила слишком много соли."
+        ]
+      }
+    },
+    {
+      "s": "이 라면은 너무 매워요.",
+      "tok": [],
+      "r": "I ramyeoneun neomu maewoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This ramyeon is too spicy."
+        ],
+        "ru": [
+          "Этот рамён слишком острый."
+        ]
+      }
+    },
+    {
+      "s": "설탕을 좀 넣으세요.",
+      "tok": [],
+      "r": "Seoltangeul jom neoeuseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Add a little sugar."
+        ],
+        "ru": [
+          "Добавьте немного сахара."
+        ]
+      }
+    },
+    {
+      "s": "고기를 구워서 밥하고 먹어요.",
+      "tok": [],
+      "r": "Gogireul guwoseo baphago meogeoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I grill the meat and eat it with rice."
+        ],
+        "ru": [
+          "Я жарю мясо и ем его с рисом."
+        ]
+      }
+    },
+    {
+      "s": "김치가 좀 매워요.",
+      "tok": [],
+      "r": "Gimchiga jom maewoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The kimchi is a bit spicy."
+        ],
+        "ru": [
+          "Кимчи немного острое."
+        ]
+      }
+    },
+    {
+      "s": "엄마하고 같이 빵을 만들었어요.",
+      "tok": [],
+      "r": "Eommahago gachi ppangeul mandeureosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I made bread together with my mum."
+        ],
+        "ru": [
+          "Мы с мамой испекли хлеб."
+        ]
+      }
+    },
+    {
+      "s": "계란을 사서 케이크를 만들어요.",
+      "tok": [],
+      "r": "Gyeraneul saseo keikeureul mandeureoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I buy eggs and make a cake."
+        ],
+        "ru": [
+          "Я покупаю яйца и пеку торт."
+        ]
+      }
+    },
+    {
+      "s": "이 요리 정말 맛있어요!",
+      "tok": [],
+      "r": "I yori jeongmal masisseoyo!",
+      "alt": [],
+      "t": {
+        "en": [
+          "This dish is really tasty!"
+        ],
+        "ru": [
+          "Это блюдо очень вкусное!"
+        ]
+      }
+    },
+    {
+      "s": "이 수프는 좀 짜요.",
+      "tok": [],
+      "r": "I supeuneun jom jjayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This soup is a bit salty."
+        ],
+        "ru": [
+          "Этот суп немного солёный."
+        ]
+      }
+    },
+    {
+      "s": "배고파요. 밥 먹어요!",
+      "tok": [],
+      "r": "Baegopayo. Bap meogeoyo!",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm hungry. Let's eat!"
+        ],
+        "ru": [
+          "Я голодный. Давай поедим!",
+          "Я проголодался. Давайте есть!"
+        ]
+      }
+    },
+    {
+      "s": "다 됐어요. 맛있게 드세요!",
+      "tok": [],
+      "r": "Da dwaesseoyo. Masitge deuseyo!",
+      "alt": [],
+      "t": {
+        "en": [
+          "It's ready. Enjoy your meal!"
+        ],
+        "ru": [
+          "Всё готово. Приятного аппетита!"
+        ]
+      }
+    },
+    {"s": "양파를 썰어서 기름에 볶으세요.", "tok": [], "r": "Yangpareul sseoreoseo gireume bokkeuseyo.", "alt": [], "t": {"en": ["Chop the onion and fry it in oil."], "ru": ["Нарежьте лук и обжарьте его на масле."]}},
+    {"s": "먼저 손을 씻으세요.", "tok": [], "r": "Meonjeo soneul ssiseuseyo.", "alt": [], "t": {"en": ["Wash your hands first."], "ru": ["Сначала вымойте руки."]}},
+    {"s": "감자를 깎아서 냄비에 넣으세요.", "tok": [], "r": "Gamjareul kkakkaseo naembie neoeuseyo.", "alt": [], "t": {"en": ["Peel the potatoes and put them in the pot."], "ru": ["Почистите картошку и положите её в кастрюлю."]}},
+    {"s": "소금을 조금만 넣으세요.", "tok": [], "r": "Sogeumeul jogeumman neoeuseyo.", "alt": [], "t": {"en": ["Add just a little salt."], "ru": ["Посолите совсем чуть-чуть.", "Добавьте совсем немного соли."]}},
+    {"s": "찌개가 좀 싱거워요.", "tok": [], "r": "Jjigaega jom singgeowoyo.", "alt": [], "t": {"en": ["The stew is a bit bland."], "ru": ["Рагу немного пресное.", "В супе не хватает соли."]}},
+    {"s": "이 김치는 너무 시어요.", "tok": [], "r": "I gimchineun neomu sieoyo.", "alt": [], "t": {"en": ["This kimchi is too sour."], "ru": ["Эта кимчи слишком кислая."]}},
+    {"s": "국이 뜨거우니까 조심하세요.", "tok": [], "r": "Gugi tteugeounikka josimhaseyo.", "alt": [], "t": {"en": ["The soup is hot, so be careful."], "ru": ["Суп горячий, осторожно."]}},
+    {"s": "냉장고에 계란하고 두부가 있어요.", "tok": [], "r": "Naengjanggoe gyeranhago dubuga isseoyo.", "alt": [], "t": {"en": ["There are eggs and tofu in the fridge."], "ru": ["В холодильнике есть яйца и тофу."]}},
+    {"s": "밀가루하고 설탕을 섞으세요.", "tok": [], "r": "Milgaruhago seoltangeul seokkeuseyo.", "alt": [], "t": {"en": ["Mix the flour and the sugar."], "ru": ["Смешайте муку с сахаром."]}},
+    {"s": "어제 남은 밥을 데워서 먹었어요.", "tok": [], "r": "Eoje nameun babeul dewoseo meogeosseoyo.", "alt": [], "t": {"en": ["I heated up yesterday's leftover rice and ate it."], "ru": ["Я разогрел вчерашний рис и поел."]}},
+    {"s": "맛 좀 보세요. 어때요?", "tok": [], "r": "Mat jom boseyo. Eottaeyo?", "alt": [], "t": {"en": ["Have a taste. How is it?"], "ru": ["Попробуйте. Ну как?"]}},
+    {"s": "생선이 아주 신선해요.", "tok": [], "r": "Saengseoni aju sinseonhaeyo.", "alt": [], "t": {"en": ["The fish is very fresh."], "ru": ["Рыба очень свежая."]}},
+    {"s": "오늘 점심은 국수를 먹을까요?", "tok": [], "r": "Oneul jeomsimeun guksureul meogeulkkayo?", "alt": [], "t": {"en": ["Shall we have noodles for lunch today?"], "ru": ["Может, съедим сегодня на обед лапшу?"]}},
+    {"s": "피곤해서 치킨을 배달 시켰어요.", "tok": [], "r": "Pigonhaeseo chikineul baedal sikyeosseoyo.", "alt": [], "t": {"en": ["I was tired, so I ordered chicken for delivery."], "ru": ["Я устал, поэтому заказал курицу с доставкой."]}},
+    {"s": "접시하고 젓가락 좀 주세요.", "tok": [], "r": "Jeopsihago jeotgarak jom juseyo.", "alt": [], "t": {"en": ["Please pass me a plate and chopsticks."], "ru": ["Дайте, пожалуйста, тарелку и палочки."]}},
+    {"s": "너무 많이 먹어서 배불러요.", "tok": [], "r": "Neomu mani meogeoseo baebulleoyo.", "alt": [], "t": {"en": ["I ate too much, so I'm full."], "ru": ["Я слишком много съел, я сыт.", "Я объелся."]}},
+    {"s": "이 레시피는 재료가 간단해요.", "tok": [], "r": "I resipineun jaeryoga gandanhaeyo.", "alt": [], "t": {"en": ["This recipe has simple ingredients."], "ru": ["В этом рецепте простые продукты."]}},
+    {"s": "고추를 넣어서 좀 매워요.", "tok": [], "r": "Gochureul neoeoseo jom maewoyo.", "alt": [], "t": {"en": ["I added chilli, so it's a bit spicy."], "ru": ["Я добавил перец, поэтому немного остро."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "A recipe from the market",
+      "ru": "Рецепт с рынка"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "어서 오세요! 오늘 뭐 만들어요?",
+        "tok": [],
+        "r": "Eoseo oseyo! Oneul mwo mandeureoyo?",
+        "t": {
+          "en": "Hello! What are you making today?",
+          "ru": "Здравствуйте! Что сегодня готовите?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "저녁에 카레를 만들고 싶어요.",
+        "tok": [],
+        "r": "Jeonyeoge karereul mandeulgo sipeoyo.",
+        "t": {
+          "en": "I want to make curry for dinner.",
+          "ru": "Хочу приготовить на ужин карри."
+        }
+      },
+      {
+        "who": "local",
+        "s": "그럼 감자하고 당근하고 양파가 필요해요.",
+        "tok": [],
+        "r": "Geureom gamjahago danggeunhago yangpaga piryohaeyo.",
+        "t": {
+          "en": "Then you need potatoes, carrots and onions.",
+          "ru": "Тогда вам нужны картошка, морковь и лук."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "고기도 넣어요?",
+        "tok": [],
+        "r": "Gogido neoeoyo?",
+        "t": {
+          "en": "Do I put meat in too?",
+          "ru": "Мясо тоже кладут?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "네, 고기도 넣으세요. 이 고기가 좋아요.",
+        "tok": [],
+        "r": "Ne, gogido neoeuseyo. I gogiga joayo.",
+        "t": {
+          "en": "Yes, add meat too. This meat is good.",
+          "ru": "Да, положите и мясо. Вот это мясо хорошее."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "어떻게 만들어요?",
+        "tok": [],
+        "r": "Eotteoke mandeureoyo?",
+        "t": {
+          "en": "How do I make it?",
+          "ru": "А как готовить?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "채소를 썰어서 냄비에 넣으세요. 그리고 물을 넣고 삼십 분 끓이세요.",
+        "tok": [],
+        "r": "Chaesoreul sseoreoseo naembie neoeuseyo. Geurigo mureul neoko samsip bun kkeuriseyo.",
+        "t": {
+          "en": "Chop the vegetables and put them in the pot. Then add water and boil for thirty minutes.",
+          "ru": "Нарежьте овощи и положите в кастрюлю. Потом налейте воды и варите полчаса."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "쉬워요! 감자 세 개, 당근 두 개 주세요.",
+        "tok": [],
+        "r": "Swiwoyo! Gamja se gae, danggeun du gae juseyo.",
+        "t": {
+          "en": "That's easy! Three potatoes and two carrots, please.",
+          "ru": "Это просто! Дайте три картошки и две морковки."
+        }
+      },
+      {
+        "who": "local",
+        "s": "여기 있어요. 맛있게 드세요!",
+        "tok": [],
+        "r": "Yeogi isseoyo. Masitge deuseyo!",
+        "t": {
+          "en": "Here you are. Enjoy your meal!",
+          "ru": "Вот, пожалуйста. Приятного аппетита!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What does the pet want to cook?",
+          "ru": "Что питомец хочет приготовить?"
+        },
+        "opts": {
+          "en": [
+            "curry",
+            "soup",
+            "a cake"
+          ],
+          "ru": [
+            "карри",
+            "суп",
+            "торт"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "How long should it boil?",
+          "ru": "Сколько нужно варить?"
+        },
+        "opts": {
+          "en": [
+            "thirty minutes",
+            "ten minutes",
+            "an hour"
+          ],
+          "ru": [
+            "полчаса",
+            "десять минут",
+            "час"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "How many potatoes does the pet buy?",
+          "ru": "Сколько картофелин покупает питомец?"
+        },
+        "opts": {
+          "en": [
+            "three",
+            "two",
+            "five"
+          ],
+          "ru": [
+            "три",
+            "две",
+            "пять"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Stew or soup?", "ru": "Рагу или суп?"},
+    "names": ["민수", "민수는", "지은은", "지은이"],
+    "lines": [
+      {"who": "text", "s": "오늘 민수는 김치찌개를 만들어요. 친구 지은이 와요.", "tok": [], "r": "Oneul Minsuneun gimchijjigaereul mandeureoyo. Chingu Jieuni wayo.", "t": {"en": "Today Minsu is making kimchi stew. His friend Jieun is coming over.", "ru": "Сегодня Минсу варит кимчхи-чиге. К нему придёт подруга Джиын."}},
+      {"who": "text", "s": "레시피는 간단해요. “먼저 고기와 양파를 썰어서 냄비에 넣으세요.”", "tok": [], "r": "Resipineun gandanhaeyo. “Meonjeo gogiwa yangpareul sseoreoseo naembie neoeuseyo.”", "t": {"en": "The recipe is simple. “First cut the meat and onion and put them in a pot.”", "ru": "Рецепт простой: «Сначала нарежьте мясо и лук и положите в кастрюлю»."}},
+      {"who": "text", "s": "“김치와 물을 넣고 끓이세요.”", "tok": [], "r": "“Gimchiwa mureul neoko kkeuriseyo.”", "t": {"en": "“Add kimchi and water and bring to the boil.”", "ru": "«Добавьте кимчхи и воду и доведите до кипения»."}},
+      {"who": "text", "s": "민수는 찌개를 맛봤어요. “싱거워요!” 소금을 넣었어요.", "tok": [], "r": "Minsuneun jjigaereul matbwasseoyo. “Singgeowoyo!” Sogeumeul neoeosseoyo.", "t": {"en": "Minsu tasted the stew. “Bland!” He added salt.", "ru": "Минсу попробовал. «Пресно!» Добавил соли."}},
+      {"who": "text", "s": "또 맛봤어요. “너무 짜요!” 물을 넣었어요.", "tok": [], "r": "Tto matbwasseoyo. “Neomu jjayo!” Mureul neoeosseoyo.", "t": {"en": "He tasted it again. “Too salty!” He added water.", "ru": "Попробовал снова. «Пересолил!» Долил воды."}},
+      {"who": "text", "s": "“또 싱거워요…” 고추를 넣었어요. “아, 너무 매워요!”", "tok": [], "r": "“Tto singgeowoyo…” gochureul neoeosseoyo. “A, neomu maewoyo!”", "t": {"en": "“Bland again…” He added chilli. “Ah, too spicy!”", "ru": "«Опять пресно…» Положил перца. «Ой, слишком остро!»"}},
+      {"who": "text", "s": "물을 또 넣었어요. 냄비에 찌개가 너무 많아요.", "tok": [], "r": "Mureul tto neoeosseoyo. Naembie jjigaega neomu manayo.", "t": {"en": "He added more water. Now the pot is far too full.", "ru": "Снова долил воды. Теперь кастрюля полна до краёв."}},
+      {"who": "text", "s": "지은이 왔어요. 지은은 찌개를 맛보고 말해요.", "tok": [], "r": "Jieuni wasseoyo. Jieuneun jjigaereul matbogo malhaeyo.", "t": {"en": "Jieun arrived. She tasted the stew and said:", "ru": "Пришла Джиын. Попробовала и говорит:"}},
+      {"who": "text", "s": "“음, 맛있어요! 이거 찌개예요? 국이에요?”", "tok": [], "r": "“Eum, masisseoyo! Igeo jjigaeyeyo? Gugieyo?”", "t": {"en": "“Mm, tasty! Is this a stew or a soup?”", "ru": "«М-м, вкусно! А это рагу или суп?»"}},
+      {"who": "text", "s": "민수: “그럼… 김치 국이에요! 밥하고 같이 드세요.”", "tok": [], "r": "Minsu: “Geureom… gimchi gugieyo! Bapago gachi deuseyo.”", "t": {"en": "Minsu: “Well then… it's kimchi soup! Have it with rice.”", "ru": "Минсу: «Ну… значит, это суп из кимчхи! Ешь с рисом»."}}
+    ],
+    "questions": [
+      {"q": {"en": "What is Minsu trying to make?", "ru": "Что пытается приготовить Минсу?"}, "opts": {"en": ["Kimchi stew", "Curry", "Noodles"], "ru": ["Кимчхи-чиге", "Карри", "Лапшу"]}, "a": 0},
+      {"q": {"en": "What does he add after the stew gets too salty?", "ru": "Что он добавляет, когда пересолил?"}, "opts": {"en": ["Sugar", "Water", "Chilli"], "ru": ["Сахар", "Воду", "Перец"]}, "a": 1},
+      {"q": {"en": "What has the stew turned into?", "ru": "Во что превратилось рагу?"}, "opts": {"en": ["A salad", "A side dish", "A soup"], "ru": ["В салат", "В закуску", "В суп"]}, "a": 2}
+    ]
+  },
+  "sections": [
+    {"key": "u12s1", "words": ["jaeryo", "gogi", "dwaejigogi", "sogogi", "dakgogi", "saengseon", "saeu", "gyeran", "dubu", "yangpa", "gamja", "danggeun", "maneul", "gochu", "pa", "beoseot", "oi", "baechu", "ssal", "milgaru", "sinseonhada", "deusida", "josimhada", "geureom", "dongan", "da", "chaeso", "meonjeo", "son", "namda", "gandanhada", "kare", "swipda"], "grammar": []},
+    {"key": "u12s2", "words": ["bueok", "naengjanggo", "naembi", "peuraipaen", "kal", "jeopsi", "geureut", "sutgarak", "jeotgarak", "keop", "tteugeopda", "chagapda"], "grammar": []},
+    {"key": "u12s3", "words": ["yori", "mandeulda", "ssitda", "sseolda", "jareuda", "neota", "seokda", "kkeurida", "bokda", "gupda", "deuda", "bap", "guk", "jjigae", "guksu", "gimchi", "banchan"], "grammar": ["euseyo"]},
+    {"key": "u12s4", "words": ["resipi", "sogeum", "seoltang", "gireum", "ganjang", "huchu", "sikcho", "beoteo", "matboda", "maepda", "jjada", "dalda", "sida", "singgeopda", "madeopda", "baebureuda", "jeomsim", "gansik", "sikida", "baedal", "pigonhada"], "grammar": ["aseo_then"]}
+  ]
+}

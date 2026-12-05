@@ -1,0 +1,991 @@
+{
+  "id": "u25",
+  "level": "B1",
+  "place": "museum",
+  "title": {
+    "en": "News and the internet",
+    "ru": "Новости и интернет"
+  },
+  "words": [
+    {"id": "nyuseu", "w": "뉴스", "r": "nyuseu", "k": "", "g": "", "t": {"en": ["news", "the news"], "ru": ["новости"]}, "pic": ""},
+    {"id": "gisa", "w": "기사", "r": "gisa", "k": "", "g": "", "t": {"en": ["article", "news story"], "ru": ["статья", "заметка"]}, "pic": ""},
+    {"id": "sinmun", "w": "신문", "r": "sinmun", "k": "", "g": "", "t": {"en": ["newspaper"], "ru": ["газета"]}, "pic": "newspaper"},
+    {"id": "geomsaekhada", "w": "검색하다", "r": "geomsaekhada", "k": "", "g": "", "t": {"en": ["to search", "to look up online"], "ru": ["искать в интернете", "гуглить"]}, "pic": "search"},
+    {"id": "daetgeul", "w": "댓글", "r": "daetgeul", "k": "", "g": "", "t": {"en": ["comment"], "ru": ["комментарий"]}, "pic": ""},
+    {"id": "dongyeongsang", "w": "동영상", "r": "dongyeongsang", "k": "", "g": "", "t": {"en": ["video", "clip"], "ru": ["видео", "ролик"]}, "pic": ""},
+    {"id": "bangsong", "w": "방송", "r": "bangsong", "k": "", "g": "", "t": {"en": ["broadcast", "programme"], "ru": ["передача", "эфир"]}, "pic": ""},
+    {"id": "gwanggo", "w": "광고", "r": "gwanggo", "k": "", "g": "", "t": {"en": ["advertisement", "ad"], "ru": ["реклама"]}, "pic": ""},
+    {"id": "jeongbo", "w": "정보", "r": "jeongbo", "k": "", "g": "", "t": {"en": ["information"], "ru": ["информация", "сведения"]}, "pic": ""},
+    {"id": "sosik", "w": "소식", "r": "sosik", "k": "", "g": "", "t": {"en": ["news", "word from someone"], "ru": ["новость", "весточка"]}, "pic": ""},
+    {"id": "sasil", "w": "사실", "r": "sasil", "k": "", "g": "", "t": {"en": ["fact", "truth"], "ru": ["факт", "правда"]}, "pic": ""},
+    {"id": "gajja", "w": "가짜", "r": "gajja", "k": "", "g": "", "t": {"en": ["fake"], "ru": ["фейк", "подделка"]}, "pic": ""},
+    {"id": "ollida", "w": "올리다", "r": "ollida", "k": "", "g": "", "t": {"en": ["to post", "to upload"], "ru": ["выкладывать", "публиковать"]}, "pic": "", "f": ["올렸는데", "올렸어요"]},
+    {"id": "gudokhada", "w": "구독하다", "r": "gudokhada", "k": "", "g": "", "t": {"en": ["to subscribe"], "ru": ["подписываться"]}, "pic": ""},
+    {"id": "yumyeonghada", "w": "유명하다", "r": "yumyeonghada", "k": "", "g": "", "t": {"en": ["to be famous", "famous"], "ru": ["знаменитый", "известный"]}, "pic": "", "f": ["유명한"]},
+    {"id": "allida", "w": "알리다", "r": "allida", "k": "", "g": "", "t": {"en": ["to let know", "to announce"], "ru": ["сообщать", "оповещать"]}, "pic": ""},
+    {"id": "hwamyeon", "w": "화면", "r": "hwamyeon", "k": "", "g": "", "t": {"en": ["screen"], "ru": ["экран"]}, "pic": "monitor_screen"},
+    {"id": "mureoboda", "w": "물어보다", "r": "mureoboda", "k": "", "g": "", "t": {"en": ["to ask"], "ru": ["спрашивать"]}, "pic": "ask_question", "f": ["물어봐야겠어요"]},
+    {"id": "daejung_maeche", "w": "대중 매체", "r": "daejung maeche", "k": "", "g": "", "t": {"en": ["mass media"], "ru": ["средства массовой информации"]}, "pic": ""},
+    {"id": "bodo", "w": "보도", "r": "bodo", "k": "", "g": "", "t": {"en": ["news report"], "ru": ["репортаж", "сообщение"]}, "pic": ""},
+    {"id": "sokbo", "w": "속보", "r": "sokbo", "k": "", "g": "", "t": {"en": ["breaking news"], "ru": ["срочные новости"]}, "pic": ""},
+    {"id": "hedeurain", "w": "헤드라인", "r": "hedeurain", "k": "", "g": "", "t": {"en": ["headline"], "ru": ["заголовок"]}, "pic": ""},
+    {"id": "sinmunsa", "w": "신문사", "r": "sinmunsa", "k": "", "g": "", "t": {"en": ["newspaper company"], "ru": ["редакция газеты"]}, "pic": ""},
+    {"id": "bangsongguk", "w": "방송국", "r": "bangsongguk", "k": "", "g": "", "t": {"en": ["broadcasting station"], "ru": ["телеканал", "радиостанция"]}, "pic": ""},
+    {"id": "saengbangsong", "w": "생방송", "r": "saengbangsong", "k": "", "g": "", "t": {"en": ["live broadcast"], "ru": ["прямой эфир"]}, "pic": ""},
+    {"id": "sicheonghada", "w": "시청하다", "r": "sicheonghada", "k": "", "g": "", "t": {"en": ["to watch (TV)"], "ru": ["смотреть (телевизор)"]}, "pic": ""},
+    {"id": "chaeneol", "w": "채널", "r": "chaeneol", "k": "", "g": "", "t": {"en": ["channel"], "ru": ["канал"]}, "pic": ""},
+    {"id": "jinhaengja", "w": "진행자", "r": "jinhaengja", "k": "", "g": "", "t": {"en": ["host", "presenter"], "ru": ["ведущий"]}, "pic": "tv_presenter"},
+    {"id": "bipan", "w": "비판", "r": "bipan", "k": "", "g": "", "t": {"en": ["criticism"], "ru": ["критика"]}, "pic": ""},
+    {"id": "gwansimeul_kkeulda", "w": "관심을 끌다", "r": "gwansimeul kkeulda", "k": "", "g": "", "t": {"en": ["to attract attention"], "ru": ["привлекать внимание"]}, "pic": ""},
+    {"id": "hwaje", "w": "화제", "r": "hwaje", "k": "", "g": "", "t": {"en": ["topic of conversation", "talk of the town"], "ru": ["тема", "горячая тема"]}, "pic": ""},
+    {"id": "hwajega_doeda", "w": "화제가 되다", "r": "hwajega doeda", "k": "", "g": "", "t": {"en": ["to become a hot topic"], "ru": ["стать темой обсуждений"]}, "pic": ""},
+    {"id": "peojida", "w": "퍼지다", "r": "peojida", "k": "", "g": "", "t": {"en": ["to spread"], "ru": ["распространяться"]}, "pic": "", "f": ["퍼졌어요", "퍼진다는"]},
+    {"id": "gajja_nyuseu", "w": "가짜 뉴스", "r": "gajja nyuseu", "k": "", "g": "", "t": {"en": ["fake news"], "ru": ["фейковые новости"]}, "pic": ""},
+    {"id": "hwagindoeda", "w": "확인되다", "r": "hwagindoeda", "k": "", "g": "", "t": {"en": ["to be confirmed"], "ru": ["подтверждаться"]}, "pic": ""},
+    {"id": "sasirida", "w": "사실이다", "r": "sasirida", "k": "", "g": "", "t": {"en": ["to be true"], "ru": ["быть правдой"]}, "pic": ""},
+    {"id": "somun", "w": "소문", "r": "somun", "k": "", "g": "", "t": {"en": ["rumour"], "ru": ["слух"]}, "pic": ""},
+    {"id": "johoesu", "w": "조회수", "r": "johoesu", "k": "", "g": "", "t": {"en": ["view count"], "ru": ["число просмотров"]}, "pic": ""},
+    {"id": "yuhaenghada", "w": "유행하다", "r": "yuhaenghada", "k": "", "g": "", "t": {"en": ["to be in fashion", "to be trending"], "ru": ["быть в моде", "быть популярным"]}, "pic": ""},
+    {"id": "nurikkun", "w": "누리꾼", "r": "nurikkun", "k": "", "g": "", "t": {"en": ["netizen"], "ru": ["пользователь интернета"]}, "pic": ""},
+    {"id": "eseueneseu", "w": "에스엔에스", "r": "eseueneseu", "k": "", "g": "", "t": {"en": ["social media (SNS)"], "ru": ["соцсети"]}, "pic": ""},
+    {"id": "gesimul", "w": "게시물", "r": "gesimul", "k": "", "g": "", "t": {"en": ["post"], "ru": ["пост", "публикация"]}, "pic": ""},
+    {"id": "gesipan", "w": "게시판", "r": "gesipan", "k": "", "g": "", "t": {"en": ["bulletin board", "forum"], "ru": ["доска объявлений", "форум"]}, "pic": ""},
+    {"id": "gongyuhada", "w": "공유하다", "r": "gongyuhada", "k": "", "g": "", "t": {"en": ["to share"], "ru": ["делиться"]}, "pic": ""},
+    {"id": "joayoreul_nureuda", "w": "좋아요를 누르다", "r": "joayoreul nureuda", "k": "", "g": "", "t": {"en": ["to like (a post)"], "ru": ["ставить лайк"]}, "pic": ""},
+    {"id": "pallouhada", "w": "팔로우하다", "r": "pallouhada", "k": "", "g": "", "t": {"en": ["to follow"], "ru": ["подписаться"]}, "pic": ""},
+    {"id": "akpeul", "w": "악플", "r": "akpeul", "k": "", "g": "", "t": {"en": ["hateful comment"], "ru": ["злой комментарий", "хейт"]}, "pic": ""},
+    {"id": "sasaenghwal", "w": "사생활", "r": "sasaenghwal", "k": "", "g": "", "t": {"en": ["private life", "privacy"], "ru": ["личная жизнь"]}, "pic": ""},
+    {"id": "gaein_jeongbo", "w": "개인 정보", "r": "gaein jeongbo", "k": "", "g": "", "t": {"en": ["personal information"], "ru": ["личные данные"]}, "pic": ""},
+    {"id": "gyejeong", "w": "계정", "r": "gyejeong", "k": "", "g": "", "t": {"en": ["account"], "ru": ["аккаунт", "учётная запись"]}, "pic": ""},
+    {"id": "rogeuinhada", "w": "로그인하다", "r": "rogeuinhada", "k": "", "g": "", "t": {"en": ["to log in"], "ru": ["войти в аккаунт"]}, "pic": ""},
+    {"id": "gaipada", "w": "가입하다", "r": "gaipada", "k": "", "g": "", "t": {"en": ["to sign up", "to join"], "ru": ["зарегистрироваться", "вступить"]}, "pic": ""},
+    {"id": "taltoehada", "w": "탈퇴하다", "r": "taltoehada", "k": "", "g": "", "t": {"en": ["to leave", "to delete one's account"], "ru": ["выйти", "удалить аккаунт"]}, "pic": ""},
+    {"id": "daunrodeuhada", "w": "다운로드하다", "r": "daunrodeuhada", "k": "", "g": "", "t": {"en": ["to download"], "ru": ["скачивать"]}, "pic": ""},
+    {"id": "eoprodeuhada", "w": "업로드하다", "r": "eoprodeuhada", "k": "", "g": "", "t": {"en": ["to upload"], "ru": ["загружать"]}, "pic": ""},
+    {"id": "jeopsokada", "w": "접속하다", "r": "jeopsokada", "k": "", "g": "", "t": {"en": ["to connect", "to access"], "ru": ["подключаться", "заходить (на сайт)"]}, "pic": ""},
+    {"id": "seumateupon_jungdok", "w": "스마트폰 중독", "r": "seumateupon jungdok", "k": "", "g": "", "t": {"en": ["smartphone addiction"], "ru": ["зависимость от смартфона"]}, "pic": ""},
+    {"id": "allim", "w": "알림", "r": "allim", "k": "", "g": "", "t": {"en": ["notification"], "ru": ["уведомление"]}, "pic": ""},
+    {"id": "ollain", "w": "온라인", "r": "ollain", "k": "", "g": "", "t": {"en": ["online"], "ru": ["онлайн"]}, "pic": ""},
+    {"id": "opeurain", "w": "오프라인", "r": "opeurain", "k": "", "g": "", "t": {"en": ["offline"], "ru": ["офлайн"]}, "pic": ""},
+    {"id": "yutyubeo", "w": "유튜버", "r": "yutyubeo", "k": "", "g": "", "t": {"en": ["YouTuber", "video creator"], "ru": ["ютубер", "блогер"]}, "pic": "youtuber"},
+    {"id": "inpeullueonseo", "w": "인플루언서", "r": "inpeullueonseo", "k": "", "g": "", "t": {"en": ["influencer"], "ru": ["блогер", "инфлюэнсер"]}, "pic": "influencer"},
+    {"id": "chaeneoreul_unyeonghada", "w": "채널을 운영하다", "r": "chaeneoreul unyeonghada", "k": "", "g": "", "t": {"en": ["to run a channel"], "ru": ["вести канал"]}, "pic": ""},
+    {"id": "yeongsangeul_jjikda", "w": "영상을 찍다", "r": "yeongsangeul jjikda", "k": "", "g": "", "t": {"en": ["to film a video"], "ru": ["снимать видео"]}, "pic": ""},
+    {"id": "silsigan", "w": "실시간", "r": "silsigan", "k": "", "g": "", "t": {"en": ["real time"], "ru": ["в реальном времени"]}, "pic": ""},
+    {"id": "geomsaegeo", "w": "검색어", "r": "geomsaegeo", "k": "", "g": "", "t": {"en": ["search term"], "ru": ["поисковый запрос"]}, "pic": ""},
+    {"id": "choesin", "w": "최신", "r": "choesin", "k": "", "g": "", "t": {"en": ["the latest"], "ru": ["новейший", "последний"]}, "pic": ""},
+    {"id": "yeonyein", "w": "연예인", "r": "yeonyein", "k": "", "g": "", "t": {"en": ["celebrity"], "ru": ["звезда шоу-бизнеса"]}, "pic": ""},
+    {"id": "seukaendeul", "w": "스캔들", "r": "seukaendeul", "k": "", "g": "", "t": {"en": ["scandal"], "ru": ["скандал"]}, "pic": ""},
+    {"id": "gwanggoreul_boda", "w": "광고를 보다", "r": "gwanggoreul boda", "k": "", "g": "", "t": {"en": ["to watch adverts"], "ru": ["смотреть рекламу"]}, "pic": ""},
+    {"id": "hongbohada", "w": "홍보하다", "r": "hongbohada", "k": "", "g": "", "t": {"en": ["to promote"], "ru": ["продвигать", "рекламировать"]}, "pic": ""},
+    {"id": "yeonghyangeul_juda", "w": "영향을 주다", "r": "yeonghyangeul juda", "k": "", "g": "", "t": {"en": ["to influence"], "ru": ["влиять"]}, "pic": ""},
+    {"id": "yeonghyangeul_batda", "w": "영향을 받다", "r": "yeonghyangeul batda", "k": "", "g": "", "t": {"en": ["to be influenced"], "ru": ["находиться под влиянием"]}, "pic": ""},
+    {"id": "jeongboreul_eotda", "w": "정보를 얻다", "r": "jeongboreul eotda", "k": "", "g": "", "t": {"en": ["to get information"], "ru": ["получать информацию"]}, "pic": ""},
+    {"id": "jeonhada", "w": "전하다", "r": "jeonhada", "k": "", "g": "", "t": {"en": ["to convey", "to pass on"], "ru": ["передавать"]}, "pic": ""},
+    {"id": "peotteurida", "w": "퍼뜨리다", "r": "peotteurida", "k": "", "g": "", "t": {"en": ["to spread (rumours)"], "ru": ["распространять"]}, "pic": ""},
+    {"id": "uisimseureopda", "w": "의심스럽다", "r": "uisimseureopda", "k": "", "g": "", "t": {"en": ["to be doubtful"], "ru": ["вызывать сомнения"]}, "pic": ""},
+    {"id": "mideul_manhada", "w": "믿을 만하다", "r": "mideul manhada", "k": "", "g": "", "t": {"en": ["to be trustworthy"], "ru": ["заслуживать доверия"]}, "pic": ""},
+    {"id": "gaekgwanjeok", "w": "객관적", "r": "gaekgwanjeok", "k": "", "g": "", "t": {"en": ["objective"], "ru": ["объективный"]}, "pic": ""},
+    {"id": "jugwanjeok", "w": "주관적", "r": "jugwanjeok", "k": "", "g": "", "t": {"en": ["subjective"], "ru": ["субъективный"]}, "pic": ""},
+    {"id": "kalleom", "w": "칼럼", "r": "kalleom", "k": "", "g": "", "t": {"en": ["column (in a newspaper)"], "ru": ["колонка", "авторская статья"]}, "pic": ""},
+    {"id": "gudokja", "w": "구독자", "r": "gudokja", "k": "", "g": "", "t": {"en": ["subscriber"], "ru": ["подписчик"]}, "pic": ""},
+    {"id": "sicheongnyul", "w": "시청률", "r": "sicheongnyul", "k": "", "g": "", "t": {"en": ["ratings (TV)"], "ru": ["рейтинг (передачи)"]}, "pic": ""},
+    {"id": "yeneung", "w": "예능", "r": "yeneung", "k": "", "g": "", "t": {"en": ["variety show", "entertainment"], "ru": ["развлекательная передача"]}, "pic": ""},
+    {"id": "dakyumenteori", "w": "다큐멘터리", "r": "dakyumenteori", "k": "", "g": "", "t": {"en": ["documentary"], "ru": ["документальный фильм"]}, "pic": "documentary"},
+    {"id": "cheongchwija", "w": "청취자", "r": "cheongchwija", "k": "", "g": "", "t": {"en": ["listener"], "ru": ["слушатель"]}, "pic": ""},
+    {"id": "maeche", "w": "매체", "r": "maeche", "k": "", "g": "", "t": {"en": ["medium (of communication)"], "ru": ["СМИ", "средство информации"]}, "pic": ""},
+    {"id": "haeking", "w": "해킹", "r": "haeking", "k": "", "g": "", "t": {"en": ["hacking"], "ru": ["взлом"]}, "pic": ""},
+    {"id": "seupaem", "w": "스팸", "r": "seupaem", "k": "", "g": "", "t": {"en": ["spam"], "ru": ["спам"]}, "pic": ""},
+    {"id": "cheombu_pail", "w": "첨부 파일", "r": "cheombu pail", "k": "", "g": "", "t": {"en": ["attachment"], "ru": ["вложение", "прикреплённый файл"]}, "pic": ""},
+    {"id": "jeojanghada", "w": "저장하다", "r": "jeojanghada", "k": "", "g": "", "t": {"en": ["to save"], "ru": ["сохранять"]}, "pic": ""},
+    {"id": "sakjehada", "w": "삭제하다", "r": "sakjehada", "k": "", "g": "", "t": {"en": ["to delete"], "ru": ["удалять"]}, "pic": ""},
+    {"id": "kaepcheohada", "w": "캡처하다", "r": "kaepcheohada", "k": "", "g": "", "t": {"en": ["to take a screenshot"], "ru": ["сделать скриншот"]}, "pic": ""},
+    {"id": "ringkeu", "w": "링크", "r": "ringkeu", "k": "", "g": "", "t": {"en": ["link"], "ru": ["ссылка"]}, "pic": ""},
+    {"id": "haesitaegeu", "w": "해시태그", "r": "haesitaegeu", "k": "", "g": "", "t": {"en": ["hashtag"], "ru": ["хештег"]}, "pic": ""},
+    {"id": "geomsaek_gyeolgwa", "w": "검색 결과", "r": "geomsaek gyeolgwa", "k": "", "g": "", "t": {"en": ["search results"], "ru": ["результаты поиска"]}, "pic": ""},
+    {"id": "akseong_daetgeul", "w": "악성 댓글", "r": "akseong daetgeul", "k": "", "g": "", "t": {"en": ["malicious comment"], "ru": ["злобный комментарий"]}, "pic": ""},
+    {"id": "dijiteol", "w": "디지털", "r": "dijiteol", "k": "", "g": "", "t": {"en": ["digital"], "ru": ["цифровой"]}, "pic": ""},
+    {"id": "patkaeseuteu", "w": "팟캐스트", "r": "patkaeseuteu", "k": "", "g": "", "t": {"en": ["podcast"], "ru": ["подкаст"]}, "pic": "podcast"},
+    {"id": "aengkeo", "w": "앵커", "r": "aengkeo", "k": "", "g": "", "t": {"en": ["news anchor"], "ru": ["ведущий новостей"]}, "pic": "news_anchor"},
+    {"id": "hyeonjang", "w": "현장", "r": "hyeonjang", "k": "", "g": "", "t": {"en": ["the scene", "on site"], "ru": ["место событий"]}, "pic": ""},
+    {"id": "mokgyeokja", "w": "목격자", "r": "mokgyeokja", "k": "", "g": "", "t": {"en": ["witness"], "ru": ["свидетель"]}, "pic": ""},
+    {"id": "balpyodoeda", "w": "발표되다", "r": "balpyodoeda", "k": "", "g": "", "t": {"en": ["to be announced"], "ru": ["быть объявленным"]}, "pic": ""},
+    {"id": "gongsik", "w": "공식", "r": "gongsik", "k": "", "g": "", "t": {"en": ["official"], "ru": ["официальный"]}, "pic": ""},
+    {"id": "jeongbohwa_sidae", "w": "정보화 시대", "r": "jeongbohwa sidae", "k": "", "g": "", "t": {"en": ["the information age"], "ru": ["информационная эпоха"]}, "pic": ""},
+    {"id": "nopda", "w": "높다", "r": "nopda", "k": "", "g": "", "t": {"en": ["to be high", "tall"], "ru": ["высокий", "быть высоким"]}, "pic": "", "f": ["높아서", "높아요", "높아졌어요", "높아질", "높을수록"]},
+    {"id": "neomda", "w": "넘다", "r": "neomda", "k": "", "g": "", "t": {"en": ["to exceed", "to go over"], "ru": ["превышать", "переваливать за"]}, "pic": "", "f": ["넘게", "넘었어요"]},
+    {"id": "gija", "w": "기자", "r": "gija", "k": "", "g": "", "t": {"en": ["journalist", "reporter"], "ru": ["журналист", "корреспондент"]}, "pic": "", "f": ["기자", "기자가"]},
+    {"id": "geulssi", "w": "글씨", "r": "geulssi", "k": "", "g": "", "t": {"en": ["handwriting", "letters (text)"], "ru": ["почерк", "буквы (текст)"]}, "pic": "", "f": ["글씨가"]},
+    {"id": "ttareuda", "w": "따르다", "r": "ttareuda", "k": "", "g": "", "t": {"en": ["to follow (-에 따르면 – according to)"], "ru": ["следовать (-에 따르면 – по словам, согласно)"]}, "pic": "", "f": ["따라", "따르면"]},
+    {"id": "chulcheo", "w": "출처", "r": "chulcheo", "k": "", "g": "", "t": {"en": ["source"], "ru": ["источник"]}, "pic": "", "f": ["출처가"]},
+    {"id": "sunsikgane", "w": "순식간에", "r": "sunsikgane", "k": "", "g": "", "t": {"en": ["in an instant"], "ru": ["в мгновение ока", "мгновенно"]}, "pic": ""},
+    {"id": "yuchuldoeda", "w": "유출되다", "r": "yuchuldoeda", "k": "", "g": "", "t": {"en": ["to leak (data)"], "ru": ["утекать (о данных)"]}, "pic": "", "f": ["유출되지"]},
+    {"id": "chulgeungil", "w": "출근길", "r": "chulgeungil", "k": "", "g": "", "t": {"en": ["way to work"], "ru": ["дорога на работу"]}, "pic": "", "f": ["출근길에"]},
+    {"id": "inteobyuhada", "w": "인터뷰하다", "r": "inteobyuhada", "k": "", "g": "", "t": {"en": ["to interview"], "ru": ["брать интервью"]}, "pic": "", "f": ["인터뷰를", "인터뷰했어요"]},
+    {"id": "hwaginhada", "w": "확인하다", "r": "hwaginhada", "k": "", "g": "", "t": {"en": ["to check", "to confirm"], "ru": ["проверять", "уточнять"]}, "pic": "", "f": ["확인해"]},
+    {"id": "aep", "w": "앱", "r": "aep", "k": "", "g": "", "t": {"en": ["app"], "ru": ["приложение"]}, "pic": "", "f": ["앱에", "앱은"]},
+    {"id": "radio", "w": "라디오", "r": "radio", "k": "", "g": "", "t": {"en": ["radio"], "ru": ["радио"]}, "pic": "", "f": ["라디오가"]}
+  ],
+  "grammar": [
+    {
+      "id": "dago_hada",
+      "title": {
+        "en": "They say…: -다고 하다",
+        "ru": "Говорят, что…: -다고 하다"
+      },
+      "note": {
+        "en": "To pass on what someone said, put -다고 before 하다: 비가 온다고 했어요 – \"They said it would rain\". Verbs take -ㄴ다고 after a vowel (간다고) and -는다고 after a consonant (먹는다고); adjectives and 있다/없다 take just -다고 (춥다고, 있다고); the past is -았/었다고 (갔다고), and nouns take -(이)라고 (의사라고, 학생이라고). In speech it is often shortened: 간대요 – \"I hear he's going\".",
+        "ru": "Чтобы передать чужие слова, перед 하다 ставят -다고: 비가 온다고 했어요 – «Сказали, что будет дождь». Глаголы берут -ㄴ다고 после гласной (간다고) и -는다고 после согласной (먹는다고); прилагательные и 있다/없다 – просто -다고 (춥다고, 있다고); в прошедшем – -았/었다고 (갔다고), а существительные – -(이)라고 (의사라고, 학생이라고). В разговоре это часто сокращают: 간대요 – «Говорит, что пойдёт»."
+      },
+      "table": [
+        [
+          "가다",
+          "간다고 해요"
+        ],
+        [
+          "먹다",
+          "먹는다고 해요"
+        ],
+        [
+          "춥다",
+          "춥다고 해요"
+        ],
+        [
+          "갔다",
+          "갔다고 해요"
+        ],
+        [
+          "학생",
+          "학생이라고 해요"
+        ],
+        [
+          "의사",
+          "의사라고 해요"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "뉴스에서 내일 비가 온다고 했어요.",
+          "t": {
+            "en": "The news said it would rain tomorrow.",
+            "ru": "В новостях сказали, что завтра будет дождь."
+          }
+        },
+        {
+          "s": "민준 씨가 오늘 바쁘다고 해요.",
+          "t": {
+            "en": "Minjun says he's busy today.",
+            "ru": "Минджун говорит, что сегодня занят."
+          }
+        },
+        {
+          "s": "친구가 그 영화가 정말 재미있었다고 했어요.",
+          "t": {
+            "en": "My friend said the film was really good.",
+            "ru": "Друг сказал, что фильм был очень интересный."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "뉴스에서 내일 비가 ___ 했어요. (오다)",
+          "a": "온다고",
+          "opts": [
+            "온다고",
+            "오는다고",
+            "오다고"
+          ],
+          "t": {
+            "en": "The news said it would rain tomorrow.",
+            "ru": "В новостях сказали, что завтра будет дождь."
+          },
+          "why": {
+            "en": "verb, vowel stem: 오 + ㄴ다고",
+            "ru": "глагол на гласную: 오 + ㄴ다고"
+          }
+        },
+        {
+          "s": "동생이 지금 밥을 ___ 해요. (먹다)",
+          "a": "먹는다고",
+          "opts": [
+            "먹는다고",
+            "먹다고",
+            "먹은다고"
+          ],
+          "t": {
+            "en": "My brother says he's eating now.",
+            "ru": "Брат говорит, что сейчас ест."
+          },
+          "why": {
+            "en": "verb, consonant stem: 먹 + 는다고",
+            "ru": "глагол на согласную: 먹 + 는다고"
+          }
+        },
+        {
+          "s": "일기예보에서 오늘 ___ 했어요. (춥다)",
+          "a": "춥다고",
+          "opts": [
+            "춥다고",
+            "춥는다고",
+            "추운다고"
+          ],
+          "t": {
+            "en": "The forecast said it would be cold today.",
+            "ru": "По прогнозу сегодня холодно."
+          },
+          "why": {
+            "en": "adjective: stem + 다고",
+            "ru": "прилагательное: основа + 다고"
+          }
+        },
+        {
+          "s": "서연 씨가 어제 부산에 ___ 했어요. (가다, past)",
+          "a": "갔다고",
+          "opts": [
+            "갔다고",
+            "갔는다고",
+            "간다고"
+          ],
+          "t": {
+            "en": "Seoyeon said she went to Busan yesterday.",
+            "ru": "Сонён сказала, что вчера ездила в Пусан."
+          },
+          "why": {
+            "en": "past: 갔 + 다고",
+            "ru": "прошедшее: 갔 + 다고"
+          }
+        },
+        {
+          "s": "그 사람이 의사___ 했어요.",
+          "a": "라고",
+          "opts": [
+            "라고",
+            "이라고",
+            "다고"
+          ],
+          "t": {
+            "en": "That person said he was a doctor.",
+            "ru": "Тот человек сказал, что он врач."
+          },
+          "why": {
+            "en": "noun ending in a vowel + 라고",
+            "ru": "существительное на гласную + 라고"
+          }
+        },
+        {
+          "s": "인터넷에서 그 식당이 ___ 해요. (유명하다)",
+          "a": "유명하다고",
+          "opts": [
+            "유명하다고",
+            "유명한다고",
+            "유명하는다고"
+          ],
+          "t": {
+            "en": "People online say that restaurant is famous.",
+            "ru": "В интернете пишут, что это известный ресторан."
+          },
+          "why": {
+            "en": "adjective: stem + 다고",
+            "ru": "прилагательное: основа + 다고"
+          }
+        },
+        {
+          "s": "친구가 다음 주에 ___ 했어요. (이사하다)",
+          "a": "이사한다고",
+          "opts": [
+            "이사한다고",
+            "이사하다고",
+            "이사하는다고"
+          ],
+          "t": {
+            "en": "My friend said she's moving next week.",
+            "ru": "Подруга сказала, что на следующей неделе переезжает."
+          },
+          "why": {
+            "en": "verb, vowel stem: 이사하 + ㄴ다고",
+            "ru": "глагол на гласную: 이사하 + ㄴ다고"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nyago_jago_rago",
+      "title": {
+        "en": "Asked, suggested, told: -냐고, -자고, -(으)라고",
+        "ru": "Спросил, предложил, велел: -냐고, -자고, -(으)라고"
+      },
+      "note": {
+        "en": "Reported questions, suggestions and orders have their own endings. A question takes -냐고 (가냐고, 갔냐고), usually with 물어보다 – \"to ask\". \"Let's…\" becomes -자고 (가자고 했어요 – \"suggested going\"). An order or request becomes -(으)라고: 가라고, 먹으라고; \"don't\" becomes -지 말라고.",
+        "ru": "Для пересказа вопросов, предложений и просьб есть свои окончания. Вопрос – -냐고 (가냐고, 갔냐고), обычно с глаголом 물어보다 – «спрашивать». «Давай…» превращается в -자고 (가자고 했어요 – «предложил пойти»). Приказ или просьба – -(으)라고: 가라고, 먹으라고; а «не делай» – -지 말라고."
+      },
+      "table": [
+        [
+          "가요?",
+          "가냐고 물어봤어요"
+        ],
+        [
+          "같이 가요!",
+          "가자고 했어요"
+        ],
+        [
+          "가세요.",
+          "가라고 했어요"
+        ],
+        [
+          "먹으세요.",
+          "먹으라고 했어요"
+        ],
+        [
+          "하지 마세요.",
+          "하지 말라고 했어요"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "친구가 주말에 같이 영화를 보자고 했어요.",
+          "t": {
+            "en": "My friend suggested seeing a film together at the weekend.",
+            "ru": "Друг предложил сходить на выходных в кино."
+          }
+        },
+        {
+          "s": "엄마가 일찍 자라고 했어요.",
+          "t": {
+            "en": "Mum told me to go to bed early.",
+            "ru": "Мама велела ложиться пораньше."
+          }
+        },
+        {
+          "s": "선생님이 숙제를 했냐고 물어봤어요.",
+          "t": {
+            "en": "The teacher asked whether I'd done my homework.",
+            "ru": "Учитель спросил, сделана ли домашка."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "친구가 같이 점심을 ___ 했어요. (먹다, let's)",
+          "a": "먹자고",
+          "opts": [
+            "먹자고",
+            "먹으라고",
+            "먹냐고"
+          ],
+          "t": {
+            "en": "My friend suggested having lunch together.",
+            "ru": "Друг предложил пообедать вместе."
+          },
+          "why": {
+            "en": "\"let's\" → -자고",
+            "ru": "«давай» → -자고"
+          }
+        },
+        {
+          "s": "의사가 물을 많이 ___ 했어요. (마시다, order)",
+          "a": "마시라고",
+          "opts": [
+            "마시라고",
+            "마시자고",
+            "마시냐고"
+          ],
+          "t": {
+            "en": "The doctor told me to drink lots of water.",
+            "ru": "Врач велел пить много воды."
+          },
+          "why": {
+            "en": "order, vowel stem → 라고",
+            "ru": "приказ, основа на гласную → 라고"
+          }
+        },
+        {
+          "s": "엄마가 손을 ___ 했어요. (씻다, order)",
+          "a": "씻으라고",
+          "opts": [
+            "씻으라고",
+            "씻라고",
+            "씻자고"
+          ],
+          "t": {
+            "en": "Mum told me to wash my hands.",
+            "ru": "Мама велела помыть руки."
+          },
+          "why": {
+            "en": "order, consonant stem: 씻 + 으라고",
+            "ru": "приказ, основа на согласную: 씻 + 으라고"
+          }
+        },
+        {
+          "s": "친구가 어디에 ___ 물어봤어요. (가다, question)",
+          "a": "가냐고",
+          "opts": [
+            "가냐고",
+            "가자고",
+            "가라고"
+          ],
+          "t": {
+            "en": "My friend asked where I was going.",
+            "ru": "Друг спросил, куда я иду."
+          },
+          "why": {
+            "en": "question → -냐고",
+            "ru": "вопрос → -냐고"
+          }
+        },
+        {
+          "s": "동료가 점심을 ___ 물어봤어요. (먹었다, question)",
+          "a": "먹었냐고",
+          "opts": [
+            "먹었냐고",
+            "먹었자고",
+            "먹었으라고"
+          ],
+          "t": {
+            "en": "A colleague asked if I'd had lunch.",
+            "ru": "Коллега спросил, обедал ли я."
+          },
+          "why": {
+            "en": "past question: 먹었 + 냐고",
+            "ru": "вопрос в прошедшем: 먹었 + 냐고"
+          }
+        },
+        {
+          "s": "선생님이 수업에 늦지 ___ 했어요.",
+          "a": "말라고",
+          "opts": [
+            "말라고",
+            "마라고",
+            "말자고"
+          ],
+          "t": {
+            "en": "The teacher told us not to be late for class.",
+            "ru": "Учитель сказал не опаздывать на урок."
+          },
+          "why": {
+            "en": "\"don't\" → -지 말라고",
+            "ru": "«не делай» → -지 말라고"
+          }
+        },
+        {
+          "s": "친구가 주말에 같이 ___ 했어요. (등산하다, let's)",
+          "a": "등산하자고",
+          "opts": [
+            "등산하자고",
+            "등산하라고",
+            "등산하냐고"
+          ],
+          "t": {
+            "en": "My friend suggested going hiking together at the weekend.",
+            "ru": "Друг предложил сходить на выходных в горы."
+          },
+          "why": {
+            "en": "\"let's\" → -자고",
+            "ru": "«давай» → -자고"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "저는 아침마다 휴대폰으로 뉴스를 봐요.",
+      "tok": [],
+      "r": "Jeoneun achimmada hyudaeponeuro nyuseureul bwayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Every morning I check the news on my phone."
+        ],
+        "ru": [
+          "Каждое утро я читаю новости в телефоне."
+        ]
+      }
+    },
+    {
+      "s": "요즘은 신문을 읽는 사람이 많지 않아요.",
+      "tok": [],
+      "r": "Yojeumeun sinmuneul ingneun sarami manchi anayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "These days not many people read newspapers."
+        ],
+        "ru": [
+          "Сейчас мало кто читает газеты."
+        ]
+      }
+    },
+    {
+      "s": "모르는 것이 있으면 인터넷에서 검색해 보세요.",
+      "tok": [],
+      "r": "Moreuneun geosi isseumyeon inteoneseseo geomsaekhae boseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "If there's something you don't know, try looking it up online."
+        ],
+        "ru": [
+          "Если чего-то не знаешь, поищи в интернете."
+        ]
+      }
+    },
+    {
+      "s": "이 기사에는 댓글이 정말 많아요.",
+      "tok": [],
+      "r": "I gisaeneun daetgeuri jeongmal manayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This article has loads of comments."
+        ],
+        "ru": [
+          "Под этой статьёй куча комментариев."
+        ]
+      }
+    },
+    {
+      "s": "뉴스에서 내일은 날씨가 춥다고 했어요.",
+      "tok": [],
+      "r": "Nyuseueseo naeireun nalssiga chupdago haesseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The news said it'll be cold tomorrow."
+        ],
+        "ru": [
+          "В новостях сказали, что завтра будет холодно."
+        ]
+      }
+    },
+    {
+      "s": "동생이 요리하는 동영상을 인터넷에 올렸어요.",
+      "tok": [],
+      "r": "Dongsaengi yorihaneun dongyeongsangeul inteonese ollyeosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My sister posted a video of herself cooking online."
+        ],
+        "ru": [
+          "Сестра выложила в интернет видео, где она готовит."
+        ]
+      }
+    },
+    {
+      "s": "이 채널을 구독하면 새 동영상 소식을 받을 수 있어요.",
+      "tok": [],
+      "r": "I chaeneoreul gudokhamyeon sae dongyeongsang sosigeul badeul su isseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "If you subscribe to this channel, you'll hear about new videos."
+        ],
+        "ru": [
+          "Подпишешься на этот канал – будешь узнавать о новых видео."
+        ]
+      }
+    },
+    {
+      "s": "인터넷에는 가짜 뉴스도 많으니까 다 믿지 마세요.",
+      "tok": [],
+      "r": "Inteoneseneun gajja nyuseudo maneunikka da mitji maseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "There's a lot of fake news online, so don't believe everything."
+        ],
+        "ru": [
+          "В интернете полно фейков, так что не верь всему подряд."
+        ]
+      }
+    },
+    {
+      "s": "그 소식이 사실이에요? 믿을 수 없어요.",
+      "tok": [],
+      "r": "Geu sosigi sasirieyo? Mideul su eopseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Is that news true? I can't believe it."
+        ],
+        "ru": [
+          "Это правда? Не могу поверить."
+        ]
+      }
+    },
+    {
+      "s": "광고가 너무 많아서 이 방송은 안 봐요.",
+      "tok": [],
+      "r": "Gwanggoga neomu manaseo i bangsongeun an bwayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "There are too many ads, so I don't watch this programme."
+        ],
+        "ru": [
+          "Там слишком много рекламы, поэтому эту передачу я не смотрю."
+        ]
+      }
+    },
+    {
+      "s": "이 가수는 요즘 한국에서 정말 유명하다고 해요.",
+      "tok": [],
+      "r": "I gasuneun yojeum hangugeseo jeongmal yumyeonghadago haeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "They say this singer is really famous in Korea these days."
+        ],
+        "ru": [
+          "Говорят, этот певец сейчас очень популярен в Корее."
+        ]
+      }
+    },
+    {
+      "s": "휴대폰 화면이 너무 작아서 글씨가 안 보여요.",
+      "tok": [],
+      "r": "Hyudaepon hwamyeoni neomu jagaseo geulssiga an boyeoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My phone screen is so small that I can't read the text."
+        ],
+        "ru": [
+          "Экран телефона такой маленький, что буквы не разглядеть."
+        ]
+      }
+    },
+    {
+      "s": "친구가 다음 달에 결혼한다고 알렸어요.",
+      "tok": [],
+      "r": "Chinguga daeum dare gyeolhonhandago allyeosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My friend let everyone know she's getting married next month."
+        ],
+        "ru": [
+          "Подруга сообщила, что в следующем месяце выходит замуж."
+        ]
+      }
+    },
+    {
+      "s": "그 정보는 어디에서 찾았어요?",
+      "tok": [],
+      "r": "Geu jeongboneun eodieseo chajasseoyo?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Where did you find that information?"
+        ],
+        "ru": [
+          "Откуда эта информация?"
+        ]
+      }
+    },
+    {
+      "s": "엄마가 밤에 휴대폰을 너무 오래 보지 말라고 했어요.",
+      "tok": [],
+      "r": "Eommaga bame hyudaeponeul neomu orae boji mallago haesseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Mum told me not to stare at my phone too long at night."
+        ],
+        "ru": [
+          "Мама велела не сидеть ночью подолгу в телефоне."
+        ]
+      }
+    },
+    {
+      "s": "친구가 주말에 같이 박물관에 가자고 했어요.",
+      "tok": [],
+      "r": "Chinguga jumare gachi bangmulgwane gajago haesseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "A friend suggested going to the museum together at the weekend."
+        ],
+        "ru": [
+          "Друг предложил сходить на выходных в музей."
+        ]
+      }
+    },
+    {
+      "s": "그 방송은 매주 금요일 저녁에 해요.",
+      "tok": [],
+      "r": "Geu bangsongeun maeju geumyoil jeonyeoge haeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "That programme is on every Friday evening."
+        ],
+        "ru": [
+          "Эта передача идёт каждую пятницу вечером."
+        ]
+      }
+    },
+    {
+      "s": "기자가 사람들한테 요즘 뭘 제일 많이 사냐고 물어봤어요.",
+      "tok": [],
+      "r": "Gijaga saramdeulhante yojeum mwol jeil mani sanyago mureobwasseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "A reporter asked people what they buy most these days."
+        ],
+        "ru": [
+          "Журналист спрашивал людей, что они сейчас покупают чаще всего."
+        ]
+      }
+    },
+    {"s": "속보에 따르면 시내에서 큰 사고가 났다고 해요.", "tok": [], "r": "Sokboe ttareumyeon sinaeeseo keun sagoga natdago haeyo.", "alt": [], "t": {"en": ["According to breaking news, there's been a big accident downtown."], "ru": ["По срочным новостям, в центре города произошла крупная авария."]}},
+    {"s": "그 뉴스는 출처가 확인되지 않아서 믿을 수 없어요.", "tok": [], "r": "Geu nyuseuneun chulcheoga hwagindoeji anaseo mideul su eopseoyo.", "alt": [], "t": {"en": ["The source of that news hasn't been confirmed, so I can't trust it."], "ru": ["Источник этой новости не подтверждён, так что ей нельзя верить."]}},
+    {"s": "가짜 뉴스가 에스엔에스에서 순식간에 퍼졌어요.", "tok": [], "r": "Gajja nyuseuga eseueneseueseo sunsikgane peojyeosseoyo.", "alt": [], "t": {"en": ["The fake news spread on social media in an instant."], "ru": ["Фейковая новость мгновенно разлетелась по соцсетям."]}},
+    {"s": "그 영상은 하루 만에 조회수가 백만을 넘었어요.", "tok": [], "r": "Geu yeongsangeun haru mane johoesuga baengmaneul neomeosseoyo.", "alt": [], "t": {"en": ["That video passed a million views in a single day."], "ru": ["Это видео за один день набрало больше миллиона просмотров."]}},
+    {"s": "연예인의 사생활을 너무 자세히 보도하면 안 된다고 생각해요.", "tok": [], "r": "Yeonyeinui sasaenghwareul neomu jasehi bodohamyeon an doendago saenggakaeyo.", "alt": [], "t": {"en": ["I think the media shouldn't report on celebrities' private lives in such detail."], "ru": ["Я считаю, что не стоит так подробно освещать личную жизнь знаменитостей."]}},
+    {"s": "악성 댓글 때문에 상처를 받는 사람이 많아요.", "tok": [], "r": "Akseong daetgeul ttaemune sangcheoreul banneun sarami manayo.", "alt": [], "t": {"en": ["Many people get hurt by malicious comments."], "ru": ["Многие страдают от злобных комментариев."]}},
+    {"s": "친구가 그 기사를 공유해 달라고 했어요.", "tok": [], "r": "Chinguga geu gisareul gongyuhae dallago haesseoyo.", "alt": [], "t": {"en": ["My friend asked me to share that article."], "ru": ["Друг попросил меня поделиться этой статьёй."]}},
+    {"s": "요즘 이 노래가 젊은 사람들 사이에서 유행하고 있어요.", "tok": [], "r": "Yojeum i noraega jeolmeun saramdeul saieseo yuhaenghago isseoyo.", "alt": [], "t": {"en": ["This song is trending among young people these days."], "ru": ["Сейчас эта песня очень популярна у молодёжи."]}},
+    {"s": "개인 정보가 유출되지 않게 비밀번호를 자주 바꾸세요.", "tok": [], "r": "Gaein jeongboga yuchuldoeji anke bimilbeonhoreul jaju bakkuseyo.", "alt": [], "t": {"en": ["Change your password often so your personal information doesn't leak."], "ru": ["Почаще меняйте пароль, чтобы личные данные не утекли."]}},
+    {"s": "저는 요리 채널을 운영하는 유튜버예요.", "tok": [], "r": "Jeoneun yori chaeneoreul unyeonghaneun yutyubeoyeyo.", "alt": [], "t": {"en": ["I'm a YouTuber who runs a cooking channel."], "ru": ["Я блогер и веду кулинарный канал."]}},
+    {"s": "매일 아침 출근길에 팟캐스트로 뉴스를 들어요.", "tok": [], "r": "Maeil achim chulgeungire patkaeseuteuro nyuseureul deureoyo.", "alt": [], "t": {"en": ["Every morning on my way to work I listen to the news on a podcast."], "ru": ["Каждое утро по дороге на работу я слушаю новости в подкасте."]}},
+    {"s": "그 드라마는 시청률이 높아서 화제가 되었어요.", "tok": [], "r": "Geu deuramaneun sicheongnyuri nopaseo hwajega doeeosseoyo.", "alt": [], "t": {"en": ["That drama had high ratings and became the talk of the town."], "ru": ["У этого сериала был высокий рейтинг, и о нём все заговорили."]}},
+    {"s": "앵커가 오늘 오후에 결과가 발표된다고 전했어요.", "tok": [], "r": "Aengkeoga oneul ohue gyeolgwaga balpyodoendago jeonhaesseoyo.", "alt": [], "t": {"en": ["The anchor said the results would be announced this afternoon."], "ru": ["Ведущий сообщил, что результаты объявят сегодня днём."]}},
+    {"s": "기자가 사고 현장에서 목격자를 인터뷰했어요.", "tok": [], "r": "Gijaga sago hyeonjangeseo mokgyeokjareul inteobyuhaesseoyo.", "alt": [], "t": {"en": ["The reporter interviewed a witness at the scene of the accident."], "ru": ["Журналист взял интервью у свидетеля на месте аварии."]}},
+    {"s": "스마트폰 알림 때문에 일에 집중할 수가 없어요.", "tok": [], "r": "Seumateupon allim ttaemune ire jipjunghal suga eopseoyo.", "alt": [], "t": {"en": ["I can't concentrate on work because of smartphone notifications."], "ru": ["Из-за уведомлений на смартфоне я не могу сосредоточиться на работе."]}},
+    {"s": "소문을 퍼뜨리기 전에 사실인지 먼저 확인해 보세요.", "tok": [], "r": "Somuneul peotteurigi jeone sasirinji meonjeo hwaginhae boseyo.", "alt": [], "t": {"en": ["Before spreading a rumour, check first whether it's true."], "ru": ["Прежде чем распространять слух, сначала проверьте, правда ли это."]}},
+    {"s": "동생이 저한테 그 앱에 가입했냐고 물어봤어요.", "tok": [], "r": "Dongsaengi jeohante geu aebe gaipaennyago mureobwasseoyo.", "alt": [], "t": {"en": ["My younger sibling asked me if I'd signed up for that app."], "ru": ["Младший брат спросил, зарегистрировался ли я в этом приложении."]}},
+    {"s": "인플루언서들은 젊은 사람들에게 큰 영향을 줘요.", "tok": [], "r": "Inpeullueonseodeureun jeolmeun saramdeurege keun yeonghyangeul jwoyo.", "alt": [], "t": {"en": ["Influencers have a big influence on young people."], "ru": ["Блогеры сильно влияют на молодёжь."]}},
+    {"s": "검색 결과가 너무 많아서 믿을 만한 정보를 찾기 어려워요.", "tok": [], "r": "Geomsaek gyeolgwaga neomu manaseo mideul manhan jeongboreul chatgi eoryeowoyo.", "alt": [], "t": {"en": ["There are so many search results that it's hard to find reliable information."], "ru": ["Результатов поиска так много, что трудно найти надёжную информацию."]}},
+    {"s": "첨부 파일을 저장하지 않고 실수로 삭제해 버렸어요.", "tok": [], "r": "Cheombu paireul jeojanghaji anko silsuro sakjehae beoryeosseoyo.", "alt": [], "t": {"en": ["I accidentally deleted the attachment without saving it."], "ru": ["Я случайно удалил вложение, не сохранив его."]}},
+    {"s": "같은 사건이라도 신문마다 보도가 조금씩 달라요.", "tok": [], "r": "Gateun sageonirado sinmunmada bodoga jogeumssik dallayo.", "alt": [], "t": {"en": ["Even about the same event, each newspaper's report is a little different."], "ru": ["Даже об одном и том же событии каждая газета пишет немного по-своему."]}},
+    {"s": "정보화 시대에는 정보를 객관적으로 보는 능력이 중요해요.", "tok": [], "r": "Jeongbohwa sidaeeneun jeongboreul gaekgwanjeogeuro boneun neungnyeogi jungyohaeyo.", "alt": [], "t": {"en": ["In the information age, the ability to look at information objectively matters."], "ru": ["В информационную эпоху важно уметь смотреть на информацию объективно."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "At the museum of broadcasting",
+      "ru": "В музее телевидения"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "이 박물관에는 옛날 텔레비전하고 라디오가 많아요.",
+        "tok": [],
+        "r": "I bangmulgwaneneun yennal tellebijeonhago radioga manayo.",
+        "t": {
+          "en": "This museum has lots of old TVs and radios.",
+          "ru": "В этом музее много старых телевизоров и радиоприёмников."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "와, 화면이 정말 작아요! 옛날에는 이걸로 뉴스를 봤어요?",
+        "tok": [],
+        "r": "Wa, hwamyeoni jeongmal jagayo! Yennareneun igeollo nyuseureul bwasseoyo?",
+        "t": {
+          "en": "Wow, the screen is tiny! Did people watch the news on this?",
+          "ru": "Ого, какой маленький экран! На этом раньше смотрели новости?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "네, 할아버지가 그때는 가족이 다 같이 봤다고 했어요.",
+        "tok": [],
+        "r": "Ne, harabeojiga geuttaeneun gajogi da gachi bwatdago haesseoyo.",
+        "t": {
+          "en": "Yes. My grandfather said the whole family used to watch together back then.",
+          "ru": "Да. Дедушка рассказывал, что тогда смотрели всей семьёй."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "요즘은 다 휴대폰으로 혼자 봐요.",
+        "tok": [],
+        "r": "Yojeumeun da hyudaeponeuro honja bwayo.",
+        "t": {
+          "en": "Nowadays everyone watches alone on their phone.",
+          "ru": "А сейчас все смотрят поодиночке в телефоне."
+        }
+      },
+      {
+        "who": "local",
+        "s": "맞아요. 그런데 인터넷 뉴스는 가끔 믿을 수 없어요.",
+        "tok": [],
+        "r": "Majayo. Geureonde inteonet nyuseuneun gakkeum mideul su eopseoyo.",
+        "t": {
+          "en": "True. But you can't always trust news online.",
+          "ru": "Это точно. Только интернет-новостям не всегда можно верить."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "왜요?",
+        "tok": [],
+        "r": "Waeyo?",
+        "t": {
+          "en": "Why's that?",
+          "ru": "Почему?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "어제 어떤 기사에서 그 가수가 결혼한다고 했어요. 그런데 가짜 뉴스였어요.",
+        "tok": [],
+        "r": "Eoje eotteon gisaeseo geu gasuga gyeolhonhandago haesseoyo. Geureonde gajja nyuseuyeosseoyo.",
+        "t": {
+          "en": "Yesterday an article said that singer was getting married. But it was fake news.",
+          "ru": "Вчера в одной статье написали, что тот певец женится. А это оказался фейк."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "정말요? 댓글도 많았어요?",
+        "tok": [],
+        "r": "Jeongmallyo? Daetgeuldo manasseoyo?",
+        "t": {
+          "en": "Really? Were there lots of comments?",
+          "ru": "Серьёзно? И комментариев много было?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "네, 천 개도 넘었어요.",
+        "tok": [],
+        "r": "Ne, cheon gaedo neomeosseoyo.",
+        "t": {
+          "en": "Yes, more than a thousand.",
+          "ru": "Да, больше тысячи."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "그럼 어떤 뉴스를 믿어야 해요?",
+        "tok": [],
+        "r": "Geureom eotteon nyuseureul mideoya haeyo?",
+        "t": {
+          "en": "So which news should you trust?",
+          "ru": "А каким новостям тогда верить?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "우리 선생님이 기사 하나만 믿지 말라고 했어요.",
+        "tok": [],
+        "r": "Uri seonsaengnimi gisa hanaman mitji mallago haesseoyo.",
+        "t": {
+          "en": "Our teacher told us never to trust just one article.",
+          "ru": "Наш учитель говорил: не верь одной-единственной статье."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "좋은 방법이에요. 아, 저기 옛날 광고 동영상이 있어요! 같이 볼까요?",
+        "tok": [],
+        "r": "Joeun bangbeobieyo. A, jeogi yennal gwanggo dongyeongsangi isseoyo! Gachi bolkkayo?",
+        "t": {
+          "en": "Good advice. Oh, there's an old advert video over there! Shall we watch it?",
+          "ru": "Хороший совет. О, вон там старая реклама! Посмотрим?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "좋아요. 재미있을 것 같아요.",
+        "tok": [],
+        "r": "Joayo. Jaemiisseul geot gatayo.",
+        "t": {
+          "en": "Sure. It looks like fun.",
+          "ru": "Давай. Похоже, будет забавно."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What did the grandfather say?",
+          "ru": "Что рассказывал дедушка?"
+        },
+        "opts": {
+          "en": [
+            "the whole family watched TV together",
+            "he never watched the news",
+            "TVs were very expensive"
+          ],
+          "ru": [
+            "смотрели телевизор всей семьёй",
+            "он никогда не смотрел новости",
+            "телевизоры стоили очень дорого"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What was the fake news about?",
+          "ru": "О чём был фейк?"
+        },
+        "opts": {
+          "en": [
+            "a singer getting married",
+            "the weather",
+            "a new phone"
+          ],
+          "ru": [
+            "певец женится",
+            "погода",
+            "новый телефон"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What did the teacher advise?",
+          "ru": "Что советовал учитель?"
+        },
+        "opts": {
+          "en": [
+            "not to trust just one article",
+            "not to read comments",
+            "to read only newspapers"
+          ],
+          "ru": [
+            "не верить одной статье",
+            "не читать комментарии",
+            "читать только газеты"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "The beast of the park", "ru": "Чудище из парка"},
+    "names": ["모모는", "모모를", "모모예요", "민수가", "민수는", "민수의"],
+    "lines": [
+      {"who": "text", "s": "어느 날 아침, 누가 동네 게시판에 동영상을 하나 올렸어요.", "tok": [], "r": "Eoneu nal achim, nuga dongne gesipane dongyeongsangeul hana ollyeosseoyo.", "t": {"en": "One morning someone posted a video on the neighbourhood board.", "ru": "Однажды утром кто-то выложил на районном форуме видео."}},
+      {"who": "text", "s": "밤에 공원에서 아주 큰 동물을 봤다고 했어요.", "tok": [], "r": "Bame gongwoneseo aju keun dongmureul bwatdago haesseoyo.", "t": {"en": "They said they had seen a huge animal in the park at night.", "ru": "Автор писал, что ночью видел в парке огромного зверя."}},
+      {"who": "text", "s": "밤이라서 화면이 잘 안 보였어요. 그런데 화면 가운데에 큰 눈 두 개가 있었어요.", "tok": [], "r": "Bamiraseo hwamyeoni jal an boyeosseoyo. Geureonde hwamyeon gaundee keun nun du gaega isseosseoyo.", "t": {"en": "It was night, so the picture was hard to see. But in the middle of the screen were two big eyes.", "ru": "Дело было ночью, и почти ничего не разглядеть, но посередине светились два больших глаза."}},
+      {"who": "text", "s": "동영상은 순식간에 화제가 되었어요. 조회수는 하루 만에 십만을 넘었어요.", "tok": [], "r": "Dongyeongsangeun sunsikgane hwajega doeeosseoyo. Johoesuneun haru mane simmaneul neomeosseoyo.", "t": {"en": "The video became a hot topic in no time. The view count passed a hundred thousand in a day.", "ru": "Видео мгновенно стало главной темой района. За сутки – больше ста тысяч просмотров."}},
+      {"who": "text", "s": "누리꾼들은 진짜냐고 물어봤어요. 어떤 사람은 가짜 뉴스라고 했어요.", "tok": [], "r": "Nurikkundeureun jinjjanyago mureobwasseoyo. Eotteon sarameun gajja nyuseurago haesseoyo.", "t": {"en": "People online asked if it was real. Some said it was fake news.", "ru": "Пользователи спрашивали, правда ли это. Кто-то писал, что это фейк."}},
+      {"who": "text", "s": "방송국 기자도 현장에 와서 목격자들을 인터뷰했어요.", "tok": [], "r": "Bangsongguk gijado hyeonjange waseo mokgyeokjadeureul inteobyuhaesseoyo.", "t": {"en": "A TV journalist came to the scene and interviewed witnesses.", "ru": "Даже журналист с телевидения приехал на место и опросил свидетелей."}},
+      {"who": "text", "s": "그날 저녁 뉴스를 본 민수가 말했어요. “이거 우리 모모예요!”", "tok": [], "r": "Geunal jeonyeok nyuseureul bon Minsuga malhaesseoyo. “Igeo uri Momoyeyo!”", "t": {"en": "That evening Minsu watched the news and said: “That's our Momo!”", "ru": "Вечером Минсу посмотрел новости и ахнул: «Да это же наша Момо!»"}},
+      {"who": "text", "s": "모모는 민수의 고양이예요. 그날 밤 모모는 카메라 앞에 있었어요. 그래서 화면에서는 아주 큰 동물 같았어요.", "tok": [], "r": "Momoneun Minsuui goyangiyeyo. Geunal bam Momoneun kamera ape isseosseoyo. Geuraeseo hwamyeoneseoneun aju keun dongmul gatasseoyo.", "t": {"en": "Momo is Minsu's cat. That night she was right in front of the camera, so on screen she looked like a huge animal.", "ru": "Момо – кошка Минсу. В ту ночь она сидела прямо перед камерой, вот и казалась на экране огромным зверем."}},
+      {"who": "text", "s": "민수는 사실을 알리려고 게시물을 올렸어요. “큰 동물이 아니라 우리 고양이예요!”", "tok": [], "r": "Minsuneun sasireul alliryeogo gesimureul ollyeosseoyo. “Keun dongmuri anira uri goyangiyeyo!”", "t": {"en": "Minsu posted to tell everyone the truth: “It's not a big animal, it's our cat!”", "ru": "Минсу выложил пост, чтобы все узнали правду: «Это не зверь, а наша кошка!»"}},
+      {"who": "text", "s": "다음 날 헤드라인: “공원의 큰 동물, 사실은 고양이!”", "tok": [], "r": "Daeum nal hedeurain: “Gongwonui keun dongmul, sasireun goyangi!”", "t": {"en": "The next day's headline: “Beast of the park is actually a cat!”", "ru": "Заголовок на следующий день: «Чудище из парка оказалось кошкой!»"}},
+      {"who": "text", "s": "기자는 모모를 인터뷰하자고 했어요. 하지만 모모는 소파에서 계속 잤어요.", "tok": [], "r": "Gijaneun Momoreul inteobyuhajago haesseoyo. Hajiman Momoneun sopaeseo gyesok jasseoyo.", "t": {"en": "The journalist suggested interviewing Momo. But Momo just kept sleeping on the sofa.", "ru": "Журналист предложил взять интервью у Момо. Но Момо так и проспала всё на диване."}}
+    ],
+    "questions": [
+      {"q": {"en": "What was in the video?", "ru": "Что было на видео?"}, "opts": {"en": ["A dog on a bench", "Two big eyes in the dark", "A journalist"], "ru": ["Собака на скамейке", "Два больших глаза в темноте", "Журналист"]}, "a": 1},
+      {"q": {"en": "Why did Momo look so big?", "ru": "Почему Момо казалась такой большой?"}, "opts": {"en": ["She is a very big cat", "The video was fake", "She was right in front of the camera"], "ru": ["Она очень крупная кошка", "Видео было поддельным", "Она сидела прямо перед камерой"]}, "a": 2},
+      {"q": {"en": "What did Momo do when the journalist wanted an interview?", "ru": "Что делала Момо, когда журналист хотел взять у неё интервью?"}, "opts": {"en": ["Slept on the sofa", "Ran to the park", "Looked at the camera"], "ru": ["Спала на диване", "Убежала в парк", "Смотрела в камеру"]}, "a": 0}
+    ]
+  },
+  "sections": [
+    {"key": "u25s1", "words": ["nyuseu", "sosik", "gisa", "sinmun", "sinmunsa", "kalleom", "hedeurain", "bodo", "sokbo", "aengkeo", "hyeonjang", "mokgyeokja", "allida", "jeonhada", "balpyodoeda", "gongsik", "sasil", "sasirida", "hwagindoeda", "bipan", "hwaje", "hwajega_doeda", "nopda", "neomda", "gija", "geulssi", "ttareuda", "chulgeungil", "inteobyuhada", "hwaginhada", "aep", "radio"], "grammar": ["dago_hada"]},
+    {"key": "u25s2", "words": ["bangsong", "bangsongguk", "saengbangsong", "sicheonghada", "hwamyeon", "chaeneol", "jinhaengja", "sicheongnyul", "yeneung", "dakyumenteori", "cheongchwija", "patkaeseuteu", "yeonyein", "yumyeonghada", "seukaendeul"], "grammar": []},
+    {"key": "u25s3", "words": ["ollain", "opeurain", "dijiteol", "jeopsokada", "geomsaekhada", "geomsaegeo", "geomsaek_gyeolgwa", "silsigan", "choesin", "jeongbo", "jeongboreul_eotda", "ringkeu", "daunrodeuhada", "eoprodeuhada", "jeojanghada", "sakjehada", "kaepcheohada", "cheombu_pail", "gyejeong", "rogeuinhada", "gaipada", "taltoehada", "jeongbohwa_sidae"], "grammar": []},
+    {"key": "u25s4", "words": ["eseueneseu", "ollida", "gesimul", "gesipan", "daetgeul", "akpeul", "akseong_daetgeul", "joayoreul_nureuda", "gongyuhada", "pallouhada", "gudokhada", "gudokja", "haesitaegeu", "allim", "dongyeongsang", "yeongsangeul_jjikda", "yutyubeo", "chaeneoreul_unyeonghada", "inpeullueonseo", "johoesu", "nurikkun", "yuhaenghada", "sasaenghwal", "seumateupon_jungdok"], "grammar": ["nyago_jago_rago"]},
+    {"key": "u25s5", "words": ["daejung_maeche", "maeche", "gajja", "gajja_nyuseu", "somun", "peojida", "peotteurida", "mideul_manhada", "uisimseureopda", "mureoboda", "gaekgwanjeok", "jugwanjeok", "gwanggo", "gwanggoreul_boda", "hongbohada", "gwansimeul_kkeulda", "yeonghyangeul_juda", "yeonghyangeul_batda", "gaein_jeongbo", "haeking", "seupaem", "chulcheo", "sunsikgane", "yuchuldoeda"], "grammar": []}
+  ]
+}

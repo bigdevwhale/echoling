@@ -1,0 +1,813 @@
+{
+  "id": "u13",
+  "level": "A2",
+  "place": "pharmacy",
+  "title": {
+    "en": "At the doctor's"
+  },
+  "words": [
+    {"id": "golova", "w": "голова", "r": "golova", "k": "", "g": "f", "t": {"en": ["head"]}, "pic": "head"},
+    {"id": "gorlo", "w": "горло", "r": "gorlo", "k": "", "g": "n", "t": {"en": ["throat"]}, "pic": "throat"},
+    {"id": "zhivot", "w": "живот", "r": "zhivot", "k": "", "g": "m", "t": {"en": ["stomach", "belly", "tummy"]}, "pic": "stomach"},
+    {"id": "spina", "w": "спина", "r": "spina", "k": "", "g": "f", "t": {"en": ["back"]}, "pic": "back"},
+    {"id": "ruka", "w": "рука", "r": "ruka", "k": "", "g": "f", "t": {"en": ["hand", "arm"]}, "pic": "hand"},
+    {"id": "noga", "w": "нога", "r": "noga", "k": "", "g": "f", "t": {"en": ["leg", "foot"]}, "pic": "leg"},
+    {"id": "zub", "w": "зуб", "r": "zub", "k": "", "g": "m", "t": {"en": ["tooth"]}, "pic": "tooth"},
+    {"id": "glaz", "w": "глаз", "r": "glaz", "k": "", "g": "m", "t": {"en": ["eye"]}, "pic": "eye"},
+    {"id": "bolet", "w": "болеть", "r": "bolet", "k": "", "g": "", "t": {"en": ["to hurt", "to ache", "to be ill"]}, "pic": "to_hurt"},
+    {"id": "vrach", "w": "врач", "r": "vrach", "k": "", "g": "m", "t": {"en": ["doctor"]}, "pic": "doctor"},
+    {"id": "lekarstvo", "w": "лекарство", "r": "lekarstvo", "k": "", "g": "n", "t": {"en": ["medicine", "medication"]}, "pic": "medicine"},
+    {"id": "tabletka", "w": "таблетка", "r": "tabletka", "k": "", "g": "f", "t": {"en": ["pill", "tablet"]}, "pic": "medicine"},
+    {"id": "temperatura", "w": "температура", "r": "temperatura", "k": "", "g": "f", "t": {"en": ["temperature", "fever"]}, "pic": "thermometer"},
+    {"id": "nado", "w": "надо", "r": "nado", "k": "", "g": "", "t": {"en": ["have to", "must", "need to"]}, "pic": ""},
+    {"id": "nelzya", "w": "нельзя", "r": "nelzya", "k": "", "g": "", "t": {"en": ["mustn't", "not allowed", "can't"]}, "pic": ""},
+    {"id": "plokho", "w": "плохо", "r": "plokho", "k": "", "g": "", "t": {"en": ["badly", "bad", "unwell"]}, "pic": ""},
+    {"id": "luchshe", "w": "лучше", "r": "luchshe", "k": "", "g": "", "t": {"en": ["better"]}, "pic": ""},
+    {"id": "den", "w": "день", "r": "den", "k": "", "g": "m", "t": {"en": ["day"]}, "pic": "", "f": ["дней", "дни", "дня"]},
+    {"id": "ukho", "w": "ухо", "r": "ukho", "k": "", "g": "n", "t": {"en": ["ear"]}, "pic": "ear"},
+    {"id": "nos", "w": "нос", "r": "nos", "k": "", "g": "m", "t": {"en": ["nose"]}, "pic": "nose", "f": ["носа"]},
+    {"id": "serdtse", "w": "сердце", "r": "serdtse", "k": "", "g": "n", "t": {"en": ["heart"]}, "pic": "heart"},
+    {"id": "plecho", "w": "плечо", "r": "plecho", "k": "", "g": "n", "t": {"en": ["shoulder"]}, "pic": "shoulder"},
+    {"id": "koleno", "w": "колено", "r": "koleno", "k": "", "g": "n", "t": {"en": ["knee"]}, "pic": "knee"},
+    {"id": "palets", "w": "палец", "r": "palets", "k": "", "g": "m", "t": {"en": ["finger", "toe"]}, "pic": "finger"},
+    {"id": "kozha", "w": "кожа", "r": "kozha", "k": "", "g": "f", "t": {"en": ["skin", "leather"]}, "pic": "skin"},
+    {"id": "litso", "w": "лицо", "r": "litso", "k": "", "g": "n", "t": {"en": ["face"]}, "pic": "face"},
+    {"id": "sheya", "w": "шея", "r": "sheya", "k": "", "g": "f", "t": {"en": ["neck"]}, "pic": "neck"},
+    {"id": "grud", "w": "грудь", "r": "grud", "k": "", "g": "f", "t": {"en": ["chest", "breast"]}, "pic": "chest"},
+    {"id": "rot", "w": "рот", "r": "rot", "k": "", "g": "m", "t": {"en": ["mouth"]}, "pic": "mouth"},
+    {"id": "volosy", "w": "волосы", "r": "volosy", "k": "", "g": "pl", "t": {"en": ["hair"]}, "pic": "hair"},
+    {"id": "kashel", "w": "кашель", "r": "kashel", "k": "", "g": "m", "t": {"en": ["cough"]}, "pic": "to_cough"},
+    {"id": "nasmork", "w": "насморк", "r": "nasmork", "k": "", "g": "m", "t": {"en": ["runny nose"]}, "pic": "runny_nose"},
+    {"id": "prostuda", "w": "простуда", "r": "prostuda", "k": "", "g": "f", "t": {"en": ["cold"]}, "pic": "cold_person"},
+    {"id": "gripp", "w": "грипп", "r": "gripp", "k": "", "g": "m", "t": {"en": ["flu"]}, "pic": "flu_sick"},
+    {"id": "allergiya", "w": "аллергия", "r": "allergiya", "k": "", "g": "f", "t": {"en": ["allergy"]}, "pic": ""},
+    {"id": "bol", "w": "боль", "r": "bol", "k": "", "g": "f", "t": {"en": ["pain", "ache"]}, "pic": ""},
+    {"id": "davlenie", "w": "давление", "r": "davlenie", "k": "", "g": "n", "t": {"en": ["blood pressure", "pressure"]}, "pic": "blood_pressure"},
+    {"id": "ukol", "w": "укол", "r": "ukol", "k": "", "g": "m", "t": {"en": ["injection", "jab"]}, "pic": "injection"},
+    {"id": "analiz", "w": "анализ", "r": "analiz", "k": "", "g": "m", "t": {"en": ["test", "analysis"]}, "pic": ""},
+    {"id": "poliklinika", "w": "поликлиника", "r": "poliklinika", "k": "", "g": "f", "t": {"en": ["clinic", "outpatient clinic"]}, "pic": "hospital"},
+    {"id": "bolnoy", "w": "больной", "r": "bolnoy", "k": "", "g": "", "t": {"en": ["ill", "sick", "sore"]}, "pic": "ill"},
+    {"id": "patsient", "w": "пациент", "r": "patsient", "k": "", "g": "m", "t": {"en": ["patient"]}, "pic": "patient"},
+    {"id": "zdorov", "w": "здоров", "r": "zdorov", "k": "", "g": "", "t": {"en": ["healthy", "well"]}, "pic": ""},
+    {"id": "priyom", "w": "приём", "r": "priyom", "k": "", "g": "m", "t": {"en": ["appointment", "reception"]}, "pic": ""},
+    {"id": "zapisatsya", "w": "записаться", "r": "zapisatsya", "k": "", "g": "", "t": {"en": ["to make an appointment", "to sign up"]}, "pic": ""},
+    {"id": "bolezn", "w": "болезнь", "r": "bolezn", "k": "", "g": "f", "t": {"en": ["illness", "disease"]}, "pic": ""},
+    {"id": "zabolet", "w": "заболеть", "r": "zabolet", "k": "", "g": "", "t": {"en": ["to fall ill", "to get sick"]}, "pic": ""},
+    {"id": "kashlyat", "w": "кашлять", "r": "kashlyat", "k": "", "g": "", "t": {"en": ["to cough"]}, "pic": "to_cough"},
+    {"id": "chikhat", "w": "чихать", "r": "chikhat", "k": "", "g": "", "t": {"en": ["to sneeze"]}, "pic": "to_sneeze"},
+    {"id": "lechit", "w": "лечить", "r": "lechit", "k": "", "g": "", "t": {"en": ["to treat"]}, "pic": ""},
+    {"id": "vyzdorovet", "w": "выздороветь", "r": "vyzdorovet", "k": "", "g": "", "t": {"en": ["to recover", "to get better"]}, "pic": ""},
+    {"id": "prinimat", "w": "принимать", "r": "prinimat", "k": "", "g": "", "t": {"en": ["to take (medicine)", "to receive"]}, "pic": ""},
+    {"id": "izmerit", "w": "измерить", "r": "izmerit", "k": "", "g": "", "t": {"en": ["to measure", "to take (temperature)"]}, "pic": "measure_tape"},
+    {"id": "slomat", "w": "сломать", "r": "slomat", "k": "", "g": "", "t": {"en": ["to break"]}, "pic": ""},
+    {"id": "upast", "w": "упасть", "r": "upast", "k": "", "g": "", "t": {"en": ["to fall"]}, "pic": "fall_down", "f": ["упал", "упала"]},
+    {"id": "bolnichnyy", "w": "больничный", "r": "bolnichnyy", "k": "", "g": "m", "t": {"en": ["sick leave", "sick note"]}, "pic": ""},
+    {"id": "kapli", "w": "капли", "r": "kapli", "k": "", "g": "pl", "t": {"en": ["drops"]}, "pic": "eye_drops"},
+    {"id": "maz", "w": "мазь", "r": "maz", "k": "", "g": "f", "t": {"en": ["ointment", "cream"]}, "pic": "ointment"},
+    {"id": "sirop", "w": "сироп", "r": "sirop", "k": "", "g": "m", "t": {"en": ["syrup"]}, "pic": "syrup_bottle"},
+    {"id": "plastyr", "w": "пластырь", "r": "plastyr", "k": "", "g": "m", "t": {"en": ["plaster", "band-aid"]}, "pic": "plaster"},
+    {"id": "gradusnik", "w": "градусник", "r": "gradusnik", "k": "", "g": "m", "t": {"en": ["thermometer"]}, "pic": "thermometer"},
+    {"id": "skoraya_pomoshch", "w": "скорая помощь", "r": "skoraya pomoshch", "k": "", "g": "f", "t": {"en": ["ambulance"]}, "pic": "ambulance"},
+    {"id": "krov", "w": "кровь", "r": "krov", "k": "", "g": "f", "t": {"en": ["blood"]}, "pic": "blood"},
+    {"id": "slabost", "w": "слабость", "r": "slabost", "k": "", "g": "f", "t": {"en": ["weakness"]}, "pic": ""},
+    {"id": "toshnit", "w": "тошнить", "r": "toshnit", "k": "", "g": "", "t": {"en": ["to feel sick", "to feel nauseous"]}, "pic": ""},
+    {"id": "seryoznyy", "w": "серьёзный", "r": "seryoznyy", "k": "", "g": "", "t": {"en": ["serious"]}, "pic": ""},
+    {"id": "chto_s_vami", "w": "что с вами?", "r": "chto s vami?", "k": "", "g": "", "t": {"en": ["what's wrong?", "what's the matter with you?"]}, "pic": ""},
+    {"id": "nichego", "w": "ничего", "r": "nichego", "k": "", "g": "", "t": {"en": ["nothing", "anything (after не)"]}, "pic": ""},
+    {"id": "rebyonok", "w": "ребёнок", "r": "rebyonok", "k": "", "g": "m", "t": {"en": ["child", "kid"]}, "pic": "baby", "f": ["ребёнку"]},
+    {"id": "analiz_krovi", "w": "анализ крови", "r": "analiz krovi", "k": "", "g": "m", "t": {"en": ["blood test"]}, "pic": "blood_test"},
+    {"id": "kazhetsya", "w": "кажется", "r": "kazhetsya", "k": "", "g": "", "t": {"en": ["it seems", "I think"]}, "pic": "", "f": ["кажутся"]},
+    {"id": "raz", "w": "раз", "r": "raz", "k": "", "g": "m", "t": {"en": ["time (once, twice…)", "once"]}, "pic": "", "f": ["раза"]},
+    {"id": "ot", "w": "от", "r": "ot", "k": "", "g": "", "t": {"en": ["from", "for (medicine against)"]}, "pic": ""},
+    {"id": "khodit", "w": "ходить", "r": "khodit", "k": "", "g": "", "t": {"en": ["to go (on foot, regularly)", "to walk"]}, "pic": "to_walk", "f": ["хожу"]},
+    {"id": "volnovatsya", "w": "волноваться", "r": "volnovatsya", "k": "", "g": "", "t": {"en": ["to worry", "to be nervous"]}, "pic": "", "f": ["волнуйся", "волнуйтесь", "волнуюсь"]},
+    {"id": "uzhe", "w": "уже", "r": "uzhe", "k": "", "g": "", "t": {"en": ["already", "yet (in questions)"]}, "pic": ""},
+    {"id": "doktor", "w": "доктор", "r": "doktor", "k": "", "g": "", "t": {"en": ["doctor"]}, "pic": ""},
+    {"id": "medsestra", "w": "медсестра", "r": "medsestra", "k": "", "g": "f", "t": {"en": ["nurse"]}, "pic": "nurse"},
+    {"id": "nedelya", "w": "неделя", "r": "nedelya", "k": "", "g": "f", "t": {"en": ["week"]}, "pic": "", "f": ["неделю"]},
+    {"id": "sdat", "w": "сдать", "r": "sdat", "k": "", "g": "", "t": {"en": ["to pass (an exam)", "to hand in"]}, "pic": ""},
+    {"id": "vyzdoravlivat", "w": "выздоравливать", "r": "vyzdoravlivat", "k": "", "g": "", "t": {"en": ["to recover", "to get well"]}, "pic": "", "f": ["выздоравливай"]},
+    {"id": "kogda", "w": "когда", "r": "kogda", "k": "", "g": "", "t": {"en": ["when"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "bolit",
+      "title": {
+        "en": "It hurts: у меня болит…"
+      },
+      "note": {
+        "en": "Russians don't say \"I have a headache\". They say \"by me the head hurts\": «У меня болит голова». The part that hurts is the subject, so the verb agrees with it: one thing – «болит», several things – «болят» (болят ноги, болят глаза). The doctor will ask «Что у вас болит?» – What's the trouble? / Where does it hurt?"
+      },
+      "table": [
+        [
+          "голова",
+          "у меня болит голова"
+        ],
+        [
+          "горло",
+          "у меня болит горло"
+        ],
+        [
+          "зуб",
+          "у меня болит зуб"
+        ],
+        [
+          "ноги",
+          "у меня болят ноги"
+        ],
+        [
+          "глаза",
+          "у меня болят глаза"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "У меня болит голова.",
+          "t": {
+            "en": "I have a headache."
+          }
+        },
+        {
+          "s": "Что у вас болит?",
+          "t": {
+            "en": "Where does it hurt?"
+          }
+        },
+        {
+          "s": "У него болят глаза.",
+          "t": {
+            "en": "His eyes hurt."
+          }
+        },
+        {
+          "s": "У тебя болит горло?",
+          "t": {
+            "en": "Do you have a sore throat?"
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "У меня ___ голова.",
+          "a": "болит",
+          "opts": [
+            "болит",
+            "болят",
+            "болеть"
+          ],
+          "t": {
+            "en": "I have a headache."
+          },
+          "why": {
+            "en": "голова is one thing → болит"
+          }
+        },
+        {
+          "s": "У меня ___ ноги.",
+          "a": "болят",
+          "opts": [
+            "болит",
+            "болят",
+            "болеть"
+          ],
+          "t": {
+            "en": "My legs hurt."
+          },
+          "why": {
+            "en": "ноги is plural → болят"
+          }
+        },
+        {
+          "s": "У ___ болит живот?",
+          "a": "вас",
+          "opts": [
+            "вас",
+            "вы",
+            "ваш"
+          ],
+          "t": {
+            "en": "Do you have a stomach ache?"
+          },
+          "why": {
+            "en": "у + вас"
+          }
+        },
+        {
+          "s": "У него болят ___.",
+          "a": "глаза",
+          "opts": [
+            "глаз",
+            "глаза",
+            "глазом"
+          ],
+          "t": {
+            "en": "His eyes hurt."
+          },
+          "why": {
+            "en": "болят → a plural subject: глаза"
+          }
+        },
+        {
+          "s": "___ у вас болит?",
+          "a": "Что",
+          "opts": [
+            "Что",
+            "Кто",
+            "Какой"
+          ],
+          "t": {
+            "en": "What's hurting?"
+          },
+          "why": {
+            "en": "what → что"
+          }
+        },
+        {
+          "s": "У неё болит ___.",
+          "a": "спина",
+          "opts": [
+            "спина",
+            "спину",
+            "спины"
+          ],
+          "t": {
+            "en": "Her back hurts."
+          },
+          "why": {
+            "en": "the part that hurts is the subject: спина"
+          }
+        },
+        {
+          "s": "У меня болит ___.",
+          "a": "горло",
+          "opts": [
+            "горло",
+            "горла",
+            "горлу"
+          ],
+          "t": {
+            "en": "I have a sore throat."
+          },
+          "why": {
+            "en": "the subject stays as it is: горло"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mne_nuzhen",
+      "title": {
+        "en": "I need: мне нужен, мне надо"
+      },
+      "note": {
+        "en": "\"I need a doctor\" is \"to me is needed a doctor\": «Мне нужен врач». The person goes into the dative case: мне, тебе, ему, ей, нам, вам, им. «Нужен» matches the thing needed: нужен врач, нужна таблетка, нужно лекарство, нужны таблетки. With a verb, use «надо» or «нужно»: «Вам надо пить воду». «Нельзя» means you mustn't: «Вам нельзя кофе». The dative also says how you feel: «Мне плохо» – I feel ill, «Мне лучше» – I feel better."
+      },
+      "table": [
+        [
+          "я",
+          "мне"
+        ],
+        [
+          "ты",
+          "тебе"
+        ],
+        [
+          "он",
+          "ему"
+        ],
+        [
+          "она",
+          "ей"
+        ],
+        [
+          "мы",
+          "нам"
+        ],
+        [
+          "вы",
+          "вам"
+        ],
+        [
+          "они",
+          "им"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Мне нужен врач.",
+          "t": {
+            "en": "I need a doctor."
+          }
+        },
+        {
+          "s": "Вам нужно это лекарство.",
+          "t": {
+            "en": "You need this medicine."
+          }
+        },
+        {
+          "s": "Ему надо пить много воды.",
+          "t": {
+            "en": "He needs to drink lots of water."
+          }
+        },
+        {
+          "s": "Тебе нельзя кофе.",
+          "t": {
+            "en": "You can't have coffee."
+          }
+        },
+        {
+          "s": "Мне уже лучше.",
+          "t": {
+            "en": "I'm already feeling better."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Мне ___ врач.",
+          "a": "нужен",
+          "opts": [
+            "нужен",
+            "нужна",
+            "нужно"
+          ],
+          "t": {
+            "en": "I need a doctor."
+          },
+          "why": {
+            "en": "врач is masculine → нужен"
+          }
+        },
+        {
+          "s": "Вам ___ таблетка?",
+          "a": "нужна",
+          "opts": [
+            "нужен",
+            "нужна",
+            "нужны"
+          ],
+          "t": {
+            "en": "Do you need a pill?"
+          },
+          "why": {
+            "en": "таблетка is feminine → нужна"
+          }
+        },
+        {
+          "s": "Мне ___ лекарство.",
+          "a": "нужно",
+          "opts": [
+            "нужен",
+            "нужно",
+            "нужны"
+          ],
+          "t": {
+            "en": "I need some medicine."
+          },
+          "why": {
+            "en": "лекарство is neuter → нужно"
+          }
+        },
+        {
+          "s": "Нам ___ таблетки.",
+          "a": "нужны",
+          "opts": [
+            "нужна",
+            "нужно",
+            "нужны"
+          ],
+          "t": {
+            "en": "We need pills."
+          },
+          "why": {
+            "en": "таблетки is plural → нужны"
+          }
+        },
+        {
+          "s": "___ надо пить много воды.",
+          "a": "Вам",
+          "opts": [
+            "Вам",
+            "Вы",
+            "Вас"
+          ],
+          "t": {
+            "en": "You need to drink lots of water."
+          },
+          "why": {
+            "en": "надо takes the dative: вам"
+          }
+        },
+        {
+          "s": "Ему ___ пить кофе.",
+          "a": "нельзя",
+          "opts": [
+            "нельзя",
+            "нужен",
+            "лучше"
+          ],
+          "t": {
+            "en": "He mustn't drink coffee."
+          },
+          "why": {
+            "en": "mustn't → нельзя"
+          }
+        },
+        {
+          "s": "___ плохо, у меня температура.",
+          "a": "Мне",
+          "opts": [
+            "Мне",
+            "Я",
+            "Меня"
+          ],
+          "t": {
+            "en": "I feel awful, I've got a temperature."
+          },
+          "why": {
+            "en": "how you feel: мне плохо"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Что у вас болит?",
+      "tok": [],
+      "r": "Chto u vas bolit?",
+      "alt": [],
+      "t": {
+        "en": [
+          "What's the trouble?",
+          "Where does it hurt?"
+        ]
+      }
+    },
+    {
+      "s": "У меня очень болит голова.",
+      "tok": [],
+      "r": "U menya ochen bolit golova.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I have a bad headache.",
+          "My head really hurts."
+        ]
+      }
+    },
+    {
+      "s": "У сестры болит живот.",
+      "tok": [],
+      "r": "U sestry bolit zhivot.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My sister has a stomach ache."
+        ]
+      }
+    },
+    {
+      "s": "У меня температура, мне плохо.",
+      "tok": [],
+      "r": "U menya temperatura, mne plokho.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I've got a temperature and I feel awful.",
+          "I have a fever and feel ill."
+        ]
+      }
+    },
+    {
+      "s": "Мне нужен хороший врач.",
+      "tok": [],
+      "r": "Mne nuzhen khoroshiy vrach.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I need a good doctor."
+        ]
+      }
+    },
+    {
+      "s": "Вам нужно это лекарство.",
+      "tok": [],
+      "r": "Vam nuzhno eto lekarstvo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "You need this medicine."
+        ]
+      }
+    },
+    {
+      "s": "Пейте эту таблетку два раза в день.",
+      "tok": [],
+      "r": "Peyte etu tabletku dva raza v den.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Take this pill twice a day."
+        ]
+      }
+    },
+    {
+      "s": "Вам надо пить много воды.",
+      "tok": [],
+      "r": "Vam nado pit mnogo vody.",
+      "alt": [],
+      "t": {
+        "en": [
+          "You need to drink lots of water.",
+          "You should drink plenty of water."
+        ]
+      }
+    },
+    {
+      "s": "Тебе нельзя кофе, у тебя болит живот.",
+      "tok": [],
+      "r": "Tebe nelzya kofe, u tebya bolit zhivot.",
+      "alt": [],
+      "t": {
+        "en": [
+          "You can't have coffee – you've got a stomach ache."
+        ]
+      }
+    },
+    {
+      "s": "У него болят ноги и спина.",
+      "tok": [],
+      "r": "U nego bolyat nogi i spina.",
+      "alt": [],
+      "t": {
+        "en": [
+          "His legs and back hurt.",
+          "He has pain in his legs and back."
+        ]
+      }
+    },
+    {
+      "s": "Можно мне таблетки от головы?",
+      "tok": [],
+      "r": "Mozhno mne tabletki ot golovy?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Can I have something for a headache?",
+          "Could I have some headache pills?"
+        ]
+      }
+    },
+    {
+      "s": "Сегодня мне уже лучше, спасибо.",
+      "tok": [],
+      "r": "Segodnya mne uzhe luchshe, spasibo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm already feeling better today, thanks."
+        ]
+      }
+    },
+    {
+      "s": "Где здесь аптека? Мне нужно лекарство.",
+      "tok": [],
+      "r": "Gde zdes apteka? Mne nuzhno lekarstvo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Where's a pharmacy around here? I need some medicine."
+        ]
+      }
+    },
+    {
+      "s": "Врач говорит, что мне нельзя кофе.",
+      "tok": [],
+      "r": "Vrach govorit, chto mne nelzya kofe.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The doctor says I can't have coffee."
+        ]
+      }
+    },
+    {
+      "s": "Вам надо три дня лежать дома.",
+      "tok": [],
+      "r": "Vam nado tri dnya lezhat doma.",
+      "alt": [],
+      "t": {
+        "en": [
+          "You need to stay in bed at home for three days."
+        ]
+      }
+    },
+    {
+      "s": "У тебя болят глаза? Не читай вечером.",
+      "tok": [],
+      "r": "U tebya bolyat glaza? Ne chitay vecherom.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Do your eyes hurt? Don't read in the evening."
+        ]
+      }
+    },
+    {
+      "s": "Какая у вас температура?",
+      "tok": [],
+      "r": "Kakaya u vas temperatura?",
+      "alt": [],
+      "t": {
+        "en": [
+          "What's your temperature?"
+        ]
+      }
+    },
+    {"s": "Что с вами? – У меня болит горло.", "tok": [], "r": "Chto s vami? – U menya bolit gorlo.", "alt": [], "t": {"en": ["What's wrong? – I have a sore throat.", "What's the matter? – My throat hurts."]}},
+    {"s": "Кажется, я простудился.", "tok": [], "r": "Kazhetsya, ya prostudilsya.", "alt": [], "t": {"en": ["I think I've caught a cold.", "I seem to have caught a cold."]}},
+    {"s": "У меня кашель и насморк.", "tok": [], "r": "U menya kashel i nasmork.", "alt": [], "t": {"en": ["I have a cough and a runny nose."]}},
+    {"s": "Принимайте эти таблетки три раза в день.", "tok": [], "r": "Prinimayte eti tabletki tri raza v den.", "alt": [], "t": {"en": ["Take these pills three times a day.", "Take these tablets three times a day."]}},
+    {"s": "Я хочу записаться к врачу на завтра.", "tok": [], "r": "Ya khochu zapisatsya k vrachu na zavtra.", "alt": [], "t": {"en": ["I'd like to make an appointment with the doctor for tomorrow.", "I want to book a doctor's appointment for tomorrow."]}},
+    {"s": "Вам нужно лежать и много пить.", "tok": [], "r": "Vam nuzhno lezhat i mnogo pit.", "alt": [], "t": {"en": ["You need to stay in bed and drink a lot."]}},
+    {"s": "Медсестра измерила давление.", "tok": [], "r": "Medsestra izmerila davlenie.", "alt": [], "t": {"en": ["The nurse took my blood pressure.", "The nurse measured my blood pressure."]}},
+    {"s": "Брат упал и сломал руку.", "tok": [], "r": "Brat upal i slomal ruku.", "alt": [], "t": {"en": ["My brother fell and broke his arm."]}},
+    {"s": "У меня аллергия на кошек.", "tok": [], "r": "U menya allergiya na koshek.", "alt": [], "t": {"en": ["I'm allergic to cats.", "I have an allergy to cats."]}},
+    {"s": "Врач дал мне больничный на неделю.", "tok": [], "r": "Vrach dal mne bolnichnyy na nedelyu.", "alt": [], "t": {"en": ["The doctor gave me a week's sick leave.", "The doctor signed me off sick for a week."]}},
+    {"s": "Капли для носа есть в аптеке.", "tok": [], "r": "Kapli dlya nosa est v apteke.", "alt": [], "t": {"en": ["You can get nose drops at the pharmacy.", "The pharmacy has nose drops."]}},
+    {"s": "Ребёнок заболел, у него высокая температура.", "tok": [], "r": "Rebyonok zabolel, u nego vysokaya temperatura.", "alt": [], "t": {"en": ["The child is ill, he has a high temperature.", "The child has fallen ill and has a fever."]}},
+    {"s": "Где здесь поликлиника?", "tok": [], "r": "Gde zdes poliklinika?", "alt": [], "t": {"en": ["Where's the clinic here?", "Where is the clinic?"]}},
+    {"s": "Не волнуйтесь, ничего серьёзного.", "tok": [], "r": "Ne volnuytes, nichego seryoznogo.", "alt": [], "t": {"en": ["Don't worry, it's nothing serious."]}},
+    {"s": "Надо сдать анализ крови.", "tok": [], "r": "Nado sdat analiz krovi.", "alt": [], "t": {"en": ["You need to have a blood test.", "You have to do a blood test."]}},
+    {"s": "Вызовите скорую помощь!", "tok": [], "r": "Vyzovite skoruyu pomoshch!", "alt": [], "t": {"en": ["Call an ambulance!"]}},
+    {"s": "Выздоравливай скорее!", "tok": [], "r": "Vyzdoravlivay skoree!", "alt": [], "t": {"en": ["Get well soon!"]}},
+    {"s": "У меня болит колено, когда я хожу.", "tok": [], "r": "U menya bolit koleno, kogda ya khozhu.", "alt": [], "t": {"en": ["My knee hurts when I walk."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "At the doctor's"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Здравствуйте! Что у вас болит?",
+        "tok": [],
+        "r": "Zdravstvuyte! Chto u vas bolit?",
+        "t": {
+          "en": "Hello! What's the trouble?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Здравствуйте, доктор. У меня болит горло. И голова тоже.",
+        "tok": [],
+        "r": "Zdravstvuyte, doktor. U menya bolit gorlo. I golova tozhe.",
+        "t": {
+          "en": "Hello, doctor. I have a sore throat. And a headache too."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Температура есть?",
+        "tok": [],
+        "r": "Temperatura est?",
+        "t": {
+          "en": "Do you have a temperature?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Да, и мне очень плохо.",
+        "tok": [],
+        "r": "Da, i mne ochen plokho.",
+        "t": {
+          "en": "Yes, and I feel really ill."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Вам нужно лекарство. Вот рецепт.",
+        "tok": [],
+        "r": "Vam nuzhno lekarstvo. Vot retsept.",
+        "t": {
+          "en": "You need some medicine. Here's a prescription."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Спасибо. А аптека рядом?",
+        "tok": [],
+        "r": "Spasibo. A apteka ryadom?",
+        "t": {
+          "en": "Thank you. Is there a pharmacy nearby?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Да, на этой улице. Пейте таблетку три раза в день.",
+        "tok": [],
+        "r": "Da, na etoy ulitse. Peyte tabletku tri raza v den.",
+        "t": {
+          "en": "Yes, on this street. Take a pill three times a day."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "А кофе можно?",
+        "tok": [],
+        "r": "A kofe mozhno?",
+        "t": {
+          "en": "And can I have coffee?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Нет, вам нельзя кофе. Пейте много воды и чая.",
+        "tok": [],
+        "r": "Net, vam nelzya kofe. Peyte mnogo vody i chaya.",
+        "t": {
+          "en": "No, you mustn't have coffee. Drink lots of water and tea."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Хорошо, спасибо, доктор!",
+        "tok": [],
+        "r": "Khorosho, spasibo, doktor!",
+        "t": {
+          "en": "All right, thank you, doctor!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What hurts?"
+        },
+        "opts": {
+          "en": [
+            "the throat and the head",
+            "the stomach",
+            "the back and the legs"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "How often should the pet take the pill?"
+        },
+        "opts": {
+          "en": [
+            "once a day",
+            "three times a day",
+            "twice a day"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "What mustn't the pet drink?"
+        },
+        "opts": {
+          "en": [
+            "tea",
+            "water",
+            "coffee"
+          ]
+        },
+        "a": 2
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Vanya is ill"},
+    "lines": [
+      {"who": "text", "s": "Понедельник, утро. Сегодня в школе контрольная.", "tok": [], "r": "Ponedelnik, utro. Segodnya v shkole kontrolnaya.", "t": {"en": "Monday morning. There's a test at school today."}},
+      {"who": "text", "s": "– Мама, мне плохо. У меня болит живот, – говорит Ваня.", "tok": [], "r": "– Mama, mne plokho. U menya bolit zhivot, – govorit Vanya.", "t": {"en": "\"Mum, I feel bad. My stomach hurts,\" says Vanya."}},
+      {"who": "text", "s": "– И голова тоже болит. И горло.", "tok": [], "r": "– I golova tozhe bolit. I gorlo.", "t": {"en": "\"And my head hurts too. And my throat.\""}},
+      {"who": "text", "s": "Мама звонит врачу.", "tok": [], "r": "Mama zvonit vrachu.", "t": {"en": "Mum calls the doctor."}},
+      {"who": "text", "s": "Доктор смотрит горло и живот.", "tok": [], "r": "Doktor smotrit gorlo i zhivot.", "t": {"en": "The doctor looks at his throat and his stomach."}},
+      {"who": "text", "s": "Температуры нет, горло здоровое.", "tok": [], "r": "Temperatury net, gorlo zdorovoe.", "t": {"en": "No temperature, his throat is healthy."}},
+      {"who": "text", "s": "– Кажется, это серьёзно, – говорит доктор. – Неделю нельзя ходить в школу.", "tok": [], "r": "– Kazhetsya, eto seryozno, – govorit doktor. – Nedelyu nelzya khodit v shkolu.", "t": {"en": "\"It looks serious,\" says the doctor. \"No school for a week.\""}},
+      {"who": "text", "s": "– И неделю нельзя играть в футбол, гулять и смотреть фильмы.", "tok": [], "r": "– I nedelyu nelzya igrat v futbol, gulyat i smotret filmy.", "t": {"en": "\"And no football, no going out and no films for a week.\""}},
+      {"who": "text", "s": "– Неделю? А в субботу я играю в футбол!", "tok": [], "r": "– Nedelyu? A v subbotu ya igrayu v futbol!", "t": {"en": "\"A week? But on Saturday I'm playing football!\""}},
+      {"who": "text", "s": "Ваня быстро говорит: – Мама, мне уже лучше! Живот не болит!", "tok": [], "r": "Vanya bystro govorit: – Mama, mne uzhe luchshe! Zhivot ne bolit!", "t": {"en": "Vanya quickly says, \"Mum, I'm better already! My stomach doesn't hurt!\""}},
+      {"who": "text", "s": "– Отлично. Вот и лекарство: школа и контрольная! – говорит доктор.", "tok": [], "r": "– Otlichno. Vot i lekarstvo: shkola i kontrolnaya! – govorit doktor.", "t": {"en": "\"Excellent. Here's your medicine: school and the test!\" says the doctor."}}
+    ],
+    "questions": [
+      {"q": {"en": "Why does Vanya say he's ill?"}, "opts": {"en": ["He has a temperature", "There's a test at school", "He wants to see the doctor"]}, "a": 1},
+      {"q": {"en": "What makes Vanya \"better\"?"}, "opts": {"en": ["A tablet", "No football for a week", "Hot tea"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u13s1", "words": ["golova", "litso", "glaz", "ukho", "nos", "rot", "zub", "volosy", "sheya", "gorlo", "plecho", "grud", "spina", "zhivot", "ruka", "palets", "noga", "koleno", "serdtse", "kozha", "krov", "kazhetsya", "ot", "khodit", "doktor", "vyzdoravlivat", "kogda"], "grammar": []},
+    {"key": "u13s2", "words": ["bolet", "bol", "plokho", "temperatura", "kashel", "kashlyat", "nasmork", "chikhat", "prostuda", "gripp", "allergiya", "toshnit", "slabost", "bolnoy", "zabolet", "bolezn", "slomat", "upast"], "grammar": ["bolit"]},
+    {"key": "u13s3", "words": ["vrach", "poliklinika", "priyom", "zapisatsya", "patsient", "rebyonok", "chto_s_vami", "nichego", "izmerit", "gradusnik", "davlenie", "analiz", "analiz_krovi", "ukol", "seryoznyy", "skoraya_pomoshch", "bolnichnyy", "volnovatsya", "medsestra", "nedelya"], "grammar": []},
+    {"key": "u13s4", "words": ["lekarstvo", "tabletka", "kapli", "maz", "sirop", "plastyr", "prinimat", "nado", "nelzya", "lechit", "den", "luchshe", "vyzdorovet", "zdorov", "raz", "uzhe", "sdat"], "grammar": ["mne_nuzhen"]}
+  ]
+}

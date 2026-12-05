@@ -1,0 +1,738 @@
+{
+  "id": "u1",
+  "level": "A1",
+  "place": "cafe",
+  "title": {
+    "en": "Hello!"
+  },
+  "words": [
+    {"id": "privet", "w": "привет", "r": "privet", "k": "", "g": "", "t": {"en": ["hi", "hello"]}, "pic": ""},
+    {"id": "zdravstvuyte", "w": "здравствуйте", "r": "zdravstvuyte", "k": "", "g": "", "t": {"en": ["hello", "good day"]}, "pic": ""},
+    {"id": "poka", "w": "пока", "r": "poka", "k": "", "g": "", "t": {"en": ["bye", "see you"]}, "pic": ""},
+    {"id": "do_svidaniya", "w": "до свидания", "r": "do svidaniya", "k": "", "g": "", "t": {"en": ["goodbye"]}, "pic": ""},
+    {"id": "spasibo", "w": "спасибо", "r": "spasibo", "k": "", "g": "", "t": {"en": ["thank you", "thanks"]}, "pic": ""},
+    {"id": "pozhaluysta", "w": "пожалуйста", "r": "pozhaluysta", "k": "", "g": "", "t": {"en": ["please", "you're welcome"]}, "pic": ""},
+    {"id": "da", "w": "да", "r": "da", "k": "", "g": "", "t": {"en": ["yes"]}, "pic": ""},
+    {"id": "net", "w": "нет", "r": "net", "k": "", "g": "", "t": {"en": ["no"]}, "pic": ""},
+    {"id": "ya", "w": "я", "r": "ya", "k": "", "g": "", "t": {"en": ["I"]}, "pic": "", "f": ["мной"]},
+    {"id": "ty", "w": "ты", "r": "ty", "k": "", "g": "", "t": {"en": ["you (friend)", "you"]}, "pic": "", "f": ["тобой"]},
+    {"id": "vy", "w": "вы", "r": "vy", "k": "", "g": "", "t": {"en": ["you (polite)", "you"]}, "pic": "", "f": ["вам"]},
+    {"id": "a", "w": "а", "r": "a", "k": "", "g": "", "t": {"en": ["and", "but"]}, "pic": ""},
+    {"id": "kak", "w": "как", "r": "kak", "k": "", "g": "", "t": {"en": ["how"]}, "pic": ""},
+    {"id": "kak_dela", "w": "как дела?", "r": "kak dela?", "k": "", "g": "", "t": {"en": ["how are you?", "how are things?"]}, "pic": ""},
+    {"id": "khorosho", "w": "хорошо", "r": "khorosho", "k": "", "g": "", "t": {"en": ["good", "fine", "well", "OK"]}, "pic": ""},
+    {"id": "menya_zovut", "w": "меня зовут", "r": "menya zovut", "k": "", "g": "", "t": {"en": ["my name is"]}, "pic": ""},
+    {"id": "kofe", "w": "кофе", "r": "kofe", "k": "", "g": "m", "t": {"en": ["coffee"]}, "pic": "coffee"},
+    {"id": "chay", "w": "чай", "r": "chay", "k": "", "g": "m", "t": {"en": ["tea"]}, "pic": "tea", "f": ["чаю", "чая"]},
+    {"id": "dobroe_utro", "w": "доброе утро", "r": "dobroe utro", "k": "", "g": "", "t": {"en": ["good morning"]}, "pic": ""},
+    {"id": "dobryy_den", "w": "добрый день", "r": "dobryy den", "k": "", "g": "", "t": {"en": ["good afternoon", "good day", "hello"]}, "pic": ""},
+    {"id": "dobryy_vecher", "w": "добрый вечер", "r": "dobryy vecher", "k": "", "g": "", "t": {"en": ["good evening"]}, "pic": ""},
+    {"id": "spokoynoy_nochi", "w": "спокойной ночи", "r": "spokoynoy nochi", "k": "", "g": "", "t": {"en": ["good night"]}, "pic": ""},
+    {"id": "zdravstvuy", "w": "здравствуй", "r": "zdravstvuy", "k": "", "g": "", "t": {"en": ["hello (to a friend)", "hello", "hi"]}, "pic": "", "f": ["здрасьте"]},
+    {"id": "do_zavtra", "w": "до завтра", "r": "do zavtra", "k": "", "g": "", "t": {"en": ["see you tomorrow", "until tomorrow"]}, "pic": ""},
+    {"id": "prostite", "w": "простите", "r": "prostite", "k": "", "g": "", "t": {"en": ["sorry", "excuse me", "pardon"]}, "pic": ""},
+    {"id": "spasibo_bolshoe", "w": "спасибо большое", "r": "spasibo bolshoe", "k": "", "g": "", "t": {"en": ["thank you very much", "thanks a lot"]}, "pic": ""},
+    {"id": "ne_za_chto", "w": "не за что", "r": "ne za chto", "k": "", "g": "", "t": {"en": ["you're welcome", "not at all", "don't mention it"]}, "pic": ""},
+    {"id": "ochen_priyatno", "w": "очень приятно", "r": "ochen priyatno", "k": "", "g": "", "t": {"en": ["nice to meet you", "pleased to meet you"]}, "pic": ""},
+    {"id": "priyatno_poznakomitsya", "w": "приятно познакомиться", "r": "priyatno poznakomitsya", "k": "", "g": "", "t": {"en": ["nice to meet you", "pleased to meet you"]}, "pic": ""},
+    {"id": "imya", "w": "имя", "r": "imya", "k": "", "g": "n", "t": {"en": ["name", "first name"]}, "pic": ""},
+    {"id": "familiya", "w": "фамилия", "r": "familiya", "k": "", "g": "f", "t": {"en": ["surname", "last name", "family name"]}, "pic": ""},
+    {"id": "kak_vas_zovut", "w": "как вас зовут?", "r": "kak vas zovut?", "k": "", "g": "", "t": {"en": ["what's your name? (polite)", "what is your name?"]}, "pic": ""},
+    {"id": "kak_tebya_zovut", "w": "как тебя зовут?", "r": "kak tebya zovut?", "k": "", "g": "", "t": {"en": ["what's your name? (to a friend)", "what is your name?"]}, "pic": ""},
+    {"id": "normalno", "w": "нормально", "r": "normalno", "k": "", "g": "", "t": {"en": ["OK", "all right", "fine"]}, "pic": ""},
+    {"id": "neplokho", "w": "неплохо", "r": "neplokho", "k": "", "g": "", "t": {"en": ["not bad", "pretty good"]}, "pic": ""},
+    {"id": "my", "w": "мы", "r": "my", "k": "", "g": "", "t": {"en": ["we"]}, "pic": "", "f": ["нам", "нами", "нас"]},
+    {"id": "oni", "w": "они", "r": "oni", "k": "", "g": "", "t": {"en": ["they"]}, "pic": "", "f": ["им", "ними", "них"]},
+    {"id": "otkuda", "w": "откуда", "r": "otkuda", "k": "", "g": "", "t": {"en": ["where from", "where ... from"]}, "pic": ""},
+    {"id": "iz", "w": "из", "r": "iz", "k": "", "g": "", "t": {"en": ["from", "out of"]}, "pic": ""},
+    {"id": "rossiya", "w": "Россия", "r": "Rossiya", "k": "", "g": "f", "t": {"en": ["Russia"]}, "pic": ""},
+    {"id": "angliya", "w": "Англия", "r": "Angliya", "k": "", "g": "f", "t": {"en": ["England"]}, "pic": ""},
+    {"id": "amerika", "w": "Америка", "r": "Amerika", "k": "", "g": "f", "t": {"en": ["America"]}, "pic": ""},
+    {"id": "po_angliyski", "w": "по-английски", "r": "po-angliyski", "k": "", "g": "", "t": {"en": ["in English", "English"]}, "pic": ""},
+    {"id": "ya_ne_ponimayu", "w": "я не понимаю", "r": "ya ne ponimayu", "k": "", "g": "", "t": {"en": ["I don't understand"]}, "pic": ""},
+    {"id": "povtorite_pozhaluysta", "w": "повторите, пожалуйста", "r": "povtorite, pozhaluysta", "k": "", "g": "", "t": {"en": ["please repeat", "say it again, please"]}, "pic": ""},
+    {"id": "znat", "w": "знать", "r": "znat", "k": "", "g": "", "t": {"en": ["to know"]}, "pic": ""},
+    {"id": "menyu", "w": "меню", "r": "menyu", "k": "", "g": "n", "t": {"en": ["menu"]}, "pic": ""},
+    {"id": "chashka", "w": "чашка", "r": "chashka", "k": "", "g": "f", "t": {"en": ["cup"]}, "pic": "cup"},
+    {"id": "mne", "w": "мне", "r": "mne", "k": "", "g": "", "t": {"en": ["me", "to me", "for me"]}, "pic": ""},
+    {"id": "s", "w": "с", "r": "s", "k": "", "g": "", "t": {"en": ["with"]}, "pic": ""},
+    {"id": "bez", "w": "без", "r": "bez", "k": "", "g": "", "t": {"en": ["without"]}, "pic": ""},
+    {"id": "vkusno", "w": "вкусно", "r": "vkusno", "k": "", "g": "", "t": {"en": ["tasty", "delicious", "it's tasty"]}, "pic": "delicious_food"},
+    {"id": "vsego_dobrogo", "w": "всего доброго", "r": "vsego dobrogo", "k": "", "g": "", "t": {"en": ["all the best", "goodbye", "take care"]}, "pic": ""},
+    {"id": "schastlivo", "w": "счастливо", "r": "schastlivo", "k": "", "g": "", "t": {"en": ["bye", "good luck", "all the best"]}, "pic": ""},
+    {"id": "dobro_pozhalovat", "w": "добро пожаловать", "r": "dobro pozhalovat", "k": "", "g": "", "t": {"en": ["welcome"]}, "pic": ""},
+    {"id": "kak_zhizn", "w": "как жизнь?", "r": "kak zhizn?", "k": "", "g": "", "t": {"en": ["how's life?", "how are you doing?"]}, "pic": ""},
+    {"id": "izvini", "w": "извини", "r": "izvini", "k": "", "g": "", "t": {"en": ["sorry (to a friend)", "sorry", "excuse me"]}, "pic": ""},
+    {"id": "kakao", "w": "какао", "r": "kakao", "k": "", "g": "n", "t": {"en": ["cocoa", "hot chocolate"]}, "pic": "chocolate"},
+    {"id": "slivki", "w": "сливки", "r": "slivki", "k": "", "g": "pl", "t": {"en": ["cream"]}, "pic": "cream"},
+    {"id": "stolik", "w": "столик", "r": "stolik", "k": "", "g": "m", "t": {"en": ["table (in a café)", "table"]}, "pic": "table"},
+    {"id": "vecher", "w": "вечер", "r": "vecher", "k": "", "g": "m", "t": {"en": ["evening"]}, "pic": ""},
+    {"id": "utro", "w": "утро", "r": "utro", "k": "", "g": "n", "t": {"en": ["morning"]}, "pic": ""},
+    {"id": "moya", "w": "моя", "r": "moya", "k": "", "g": "f", "t": {"en": ["my"]}, "pic": ""},
+    {"id": "govorit", "w": "говорить", "r": "govorit", "k": "", "g": "", "t": {"en": ["to speak", "to talk", "to say"]}, "pic": "", "f": ["говорите", "говорю", "говоря", "говорят"]},
+    {"id": "moloko", "w": "молоко", "r": "moloko", "k": "", "g": "n", "t": {"en": ["milk"]}, "pic": "milk", "f": ["молоком"]},
+    {"id": "limon", "w": "лимон", "r": "limon", "k": "", "g": "m", "t": {"en": ["lemon"]}, "pic": "lemon", "f": ["лимоном"]},
+    {"id": "sakhar", "w": "сахар", "r": "sakhar", "k": "", "g": "m", "t": {"en": ["sugar"]}, "pic": "sugar", "f": ["сахара"]}
+  ],
+  "grammar": [
+    {
+      "id": "no_to_be",
+      "title": {
+        "en": "I, you – and no \"am\""
+      },
+      "note": {
+        "en": "Good news: in the present tense Russian simply leaves out \"am\", \"is\" and \"are\". \"I'm Anna\" is just «Я Анна» – literally \"I Anna\". There are two words for \"you\": «ты» for a friend, a child or family, and «вы» for a stranger, someone older, or several people. A question sounds like a statement – only your voice goes up."
+      },
+      "table": [
+        [
+          "я",
+          "I"
+        ],
+        [
+          "ты",
+          "you (friend)"
+        ],
+        [
+          "вы",
+          "you (polite, or many)"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Я Анна.",
+          "t": {
+            "en": "I'm Anna."
+          }
+        },
+        {
+          "s": "Ты Иван?",
+          "t": {
+            "en": "Are you Ivan?"
+          }
+        },
+        {
+          "s": "Вы Олег?",
+          "t": {
+            "en": "Are you Oleg?"
+          }
+        },
+        {
+          "s": "Да, я Олег.",
+          "t": {
+            "en": "Yes, I'm Oleg."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "___ Анна.",
+          "a": "Я",
+          "opts": [
+            "Я",
+            "Ты",
+            "Вы"
+          ],
+          "t": {
+            "en": "I'm Anna."
+          },
+          "why": {
+            "en": "I = я"
+          }
+        },
+        {
+          "s": "___ Иван?",
+          "a": "Ты",
+          "opts": [
+            "Я",
+            "Ты",
+            "Вы"
+          ],
+          "t": {
+            "en": "Are you Ivan? (to a friend)"
+          },
+          "why": {
+            "en": "a friend → ты"
+          }
+        },
+        {
+          "s": "___ Олег?",
+          "a": "Вы",
+          "opts": [
+            "Я",
+            "Ты",
+            "Вы"
+          ],
+          "t": {
+            "en": "Are you Oleg? (to a stranger)"
+          },
+          "why": {
+            "en": "a stranger → вы"
+          }
+        },
+        {
+          "s": "Да, ___ Иван.",
+          "a": "я",
+          "opts": [
+            "я",
+            "ты",
+            "вы"
+          ],
+          "t": {
+            "en": "Yes, I'm Ivan."
+          },
+          "why": {
+            "en": "I = я"
+          }
+        },
+        {
+          "s": "Хорошо, а ___?",
+          "a": "ты",
+          "opts": [
+            "я",
+            "ты",
+            "вы"
+          ],
+          "t": {
+            "en": "Fine, and you? (to a friend)"
+          },
+          "why": {
+            "en": "a friend → ты"
+          }
+        },
+        {
+          "s": "Спасибо, хорошо. А ___?",
+          "a": "вы",
+          "opts": [
+            "я",
+            "ты",
+            "вы"
+          ],
+          "t": {
+            "en": "Fine, thank you. And you? (to a stranger)"
+          },
+          "why": {
+            "en": "a stranger → вы"
+          }
+        }
+      ]
+    },
+    {
+      "id": "polite_words",
+      "title": {
+        "en": "Hi or hello? Polite words"
+      },
+      "note": {
+        "en": "«Привет» and «пока» are for friends – the «ты» people. «Здравствуйте» and «до свидания» are for everyone else – the «вы» people. «Пожалуйста» means \"please\", and it is also the answer to «спасибо»: \"you're welcome\"."
+      },
+      "table": [
+        [
+          "привет",
+          "здравствуйте"
+        ],
+        [
+          "пока",
+          "до свидания"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Привет, Анна!",
+          "t": {
+            "en": "Hi, Anna!"
+          }
+        },
+        {
+          "s": "Здравствуйте! Меня зовут Иван.",
+          "t": {
+            "en": "Hello! My name is Ivan."
+          }
+        },
+        {
+          "s": "Кофе, пожалуйста.",
+          "t": {
+            "en": "A coffee, please."
+          }
+        },
+        {
+          "s": "Спасибо! – Пожалуйста!",
+          "t": {
+            "en": "Thank you! – You're welcome!"
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "___, Анна!",
+          "a": "Привет",
+          "opts": [
+            "Привет",
+            "Здравствуйте",
+            "Спасибо"
+          ],
+          "t": {
+            "en": "Hi, Anna! (to a friend)"
+          },
+          "why": {
+            "en": "a friend → привет"
+          }
+        },
+        {
+          "s": "___! Меня зовут Олег.",
+          "a": "Здравствуйте",
+          "opts": [
+            "Привет",
+            "Здравствуйте",
+            "Пока"
+          ],
+          "t": {
+            "en": "Hello! My name is Oleg. (to a stranger)"
+          },
+          "why": {
+            "en": "a stranger → здравствуйте"
+          }
+        },
+        {
+          "s": "Кофе, ___.",
+          "a": "пожалуйста",
+          "opts": [
+            "пожалуйста",
+            "спасибо",
+            "привет"
+          ],
+          "t": {
+            "en": "A coffee, please."
+          },
+          "why": {
+            "en": "please = пожалуйста"
+          }
+        },
+        {
+          "s": "Хорошо, ___.",
+          "a": "спасибо",
+          "opts": [
+            "пожалуйста",
+            "спасибо",
+            "пока"
+          ],
+          "t": {
+            "en": "Fine, thanks."
+          },
+          "why": {
+            "en": "thanks = спасибо"
+          }
+        },
+        {
+          "s": "___, Иван!",
+          "a": "Пока",
+          "opts": [
+            "Пока",
+            "До свидания",
+            "Здравствуйте"
+          ],
+          "t": {
+            "en": "Bye, Ivan! (to a friend)"
+          },
+          "why": {
+            "en": "a friend → пока"
+          }
+        },
+        {
+          "s": "___!",
+          "a": "До свидания",
+          "opts": [
+            "Пока",
+            "До свидания",
+            "Привет"
+          ],
+          "t": {
+            "en": "Goodbye! (to a waiter)"
+          },
+          "why": {
+            "en": "a stranger → до свидания"
+          }
+        },
+        {
+          "s": "Нет, ___.",
+          "a": "спасибо",
+          "opts": [
+            "спасибо",
+            "привет",
+            "пока"
+          ],
+          "t": {
+            "en": "No, thank you."
+          },
+          "why": {
+            "en": "no, thank you = нет, спасибо"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Привет! Я Анна.",
+      "tok": [],
+      "r": "Privet! Ya Anna.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Hi! I'm Anna.",
+          "Hello! I'm Anna.",
+          "Hi! I am Anna."
+        ]
+      }
+    },
+    {
+      "s": "Здравствуйте! Меня зовут Иван.",
+      "tok": [],
+      "r": "Zdravstvuyte! Menya zovut Ivan.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Hello! My name is Ivan.",
+          "Hello! I'm Ivan."
+        ]
+      }
+    },
+    {
+      "s": "Как дела?",
+      "tok": [],
+      "r": "Kak dela?",
+      "alt": [],
+      "t": {
+        "en": [
+          "How are you?",
+          "How are things?",
+          "How's it going?"
+        ]
+      }
+    },
+    {
+      "s": "Хорошо, спасибо.",
+      "tok": [],
+      "r": "Khorosho, spasibo.",
+      "alt": [
+        "Спасибо, хорошо."
+      ],
+      "t": {
+        "en": [
+          "Fine, thanks.",
+          "Good, thank you.",
+          "I'm fine, thanks."
+        ]
+      }
+    },
+    {
+      "s": "Хорошо, а ты?",
+      "tok": [],
+      "r": "Khorosho, a ty?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Fine, and you?",
+          "Good, and you?",
+          "I'm fine, and you?"
+        ]
+      }
+    },
+    {
+      "s": "Спасибо, хорошо. А вы?",
+      "tok": [],
+      "r": "Spasibo, khorosho. A vy?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Fine, thank you. And you?",
+          "I'm well, thanks. And you?"
+        ]
+      }
+    },
+    {
+      "s": "Кофе, пожалуйста.",
+      "tok": [],
+      "r": "Kofe, pozhaluysta.",
+      "alt": [],
+      "t": {
+        "en": [
+          "A coffee, please.",
+          "Coffee, please."
+        ]
+      }
+    },
+    {
+      "s": "Чай, пожалуйста.",
+      "tok": [],
+      "r": "Chay, pozhaluysta.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Tea, please.",
+          "A tea, please."
+        ]
+      }
+    },
+    {
+      "s": "Да, спасибо.",
+      "tok": [],
+      "r": "Da, spasibo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Yes, thank you.",
+          "Yes, please.",
+          "Yes, thanks."
+        ]
+      }
+    },
+    {
+      "s": "Нет, спасибо.",
+      "tok": [],
+      "r": "Net, spasibo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "No, thank you.",
+          "No, thanks."
+        ]
+      }
+    },
+    {
+      "s": "Как тебя зовут?",
+      "tok": [],
+      "r": "Kak tebya zovut?",
+      "alt": [],
+      "t": {
+        "en": [
+          "What's your name?",
+          "What is your name?"
+        ]
+      }
+    },
+    {
+      "s": "Как вас зовут?",
+      "tok": [],
+      "r": "Kak vas zovut?",
+      "alt": [],
+      "t": {
+        "en": [
+          "What's your name?",
+          "What is your name?"
+        ]
+      }
+    },
+    {
+      "s": "Меня зовут Олег.",
+      "tok": [],
+      "r": "Menya zovut Oleg.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My name is Oleg.",
+          "I'm Oleg."
+        ]
+      }
+    },
+    {
+      "s": "Ты Иван?",
+      "tok": [],
+      "r": "Ty Ivan?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Are you Ivan?"
+        ]
+      }
+    },
+    {
+      "s": "Да, я Иван.",
+      "tok": [],
+      "r": "Da, ya Ivan.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Yes, I'm Ivan.",
+          "Yes, I am Ivan."
+        ]
+      }
+    },
+    {
+      "s": "Вы Анна?",
+      "tok": [],
+      "r": "Vy Anna?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Are you Anna?"
+        ]
+      }
+    },
+    {
+      "s": "Пока, Анна!",
+      "tok": [],
+      "r": "Poka, Anna!",
+      "alt": [],
+      "t": {
+        "en": [
+          "Bye, Anna!",
+          "See you, Anna!"
+        ]
+      }
+    },
+    {
+      "s": "Спасибо! До свидания!",
+      "tok": [],
+      "r": "Spasibo! Do svidaniya!",
+      "alt": [],
+      "t": {
+        "en": [
+          "Thank you! Goodbye!",
+          "Thanks! Goodbye!"
+        ]
+      }
+    },
+    {"s": "Доброе утро! Как дела?", "tok": [], "r": "Dobroe utro! Kak dela?", "alt": [], "t": {"en": ["Good morning! How are you?", "Good morning! How are things?"]}},
+    {"s": "Добрый вечер, Анна!", "tok": [], "r": "Dobryy vecher, Anna!", "alt": [], "t": {"en": ["Good evening, Anna!"]}},
+    {"s": "Простите, как вас зовут?", "tok": [], "r": "Prostite, kak vas zovut?", "alt": [], "t": {"en": ["Excuse me, what's your name?", "Sorry, what is your name?"]}},
+    {"s": "Моя фамилия Петрова.", "tok": [], "r": "Moya familiya Petrova.", "alt": [], "t": {"en": ["My surname is Petrova.", "My last name is Petrova."]}},
+    {"s": "Очень приятно, Иван.", "tok": [], "r": "Ochen priyatno, Ivan.", "alt": [], "t": {"en": ["Nice to meet you, Ivan.", "Pleased to meet you, Ivan."]}},
+    {"s": "Вы откуда?", "tok": [], "r": "Vy otkuda?", "alt": ["Откуда вы?"], "t": {"en": ["Where are you from?"]}},
+    {"s": "Я из России.", "tok": [], "r": "Ya iz Rossii.", "alt": [], "t": {"en": ["I'm from Russia.", "I am from Russia."]}},
+    {"s": "Мы из Англии.", "tok": [], "r": "My iz Anglii.", "alt": [], "t": {"en": ["We're from England.", "We are from England."]}},
+    {"s": "Вы говорите по-английски?", "tok": [], "r": "Vy govorite po-angliyski?", "alt": [], "t": {"en": ["Do you speak English?"]}},
+    {"s": "Простите, я не понимаю.", "tok": [], "r": "Prostite, ya ne ponimayu.", "alt": [], "t": {"en": ["Sorry, I don't understand.", "Excuse me, I don't understand."]}},
+    {"s": "Мне кофе с молоком, пожалуйста.", "tok": [], "r": "Mne kofe s molokom, pozhaluysta.", "alt": [], "t": {"en": ["A coffee with milk for me, please.", "I'll have coffee with milk, please."]}},
+    {"s": "Чай с лимоном, без сахара.", "tok": [], "r": "Chay s limonom, bez sakhara.", "alt": [], "t": {"en": ["Tea with lemon, no sugar.", "Tea with lemon and without sugar."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Meeting at the café"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Привет! Я Анна. А ты?",
+        "tok": [],
+        "r": "Privet! Ya Anna. A ty?",
+        "t": {
+          "en": "Hi! I'm Anna. And you?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Привет! Меня зовут Миша.",
+        "tok": [],
+        "r": "Privet! Menya zovut Misha.",
+        "t": {
+          "en": "Hi! My name is Misha."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Как дела, Миша?",
+        "tok": [],
+        "r": "Kak dela, Misha?",
+        "t": {
+          "en": "How are you, Misha?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Хорошо, спасибо. А ты?",
+        "tok": [],
+        "r": "Khorosho, spasibo. A ty?",
+        "t": {
+          "en": "Fine, thanks. And you?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Хорошо! Кофе?",
+        "tok": [],
+        "r": "Khorosho! Kofe?",
+        "t": {
+          "en": "Good! Coffee?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Нет, спасибо. Чай, пожалуйста.",
+        "tok": [],
+        "r": "Net, spasibo. Chay, pozhaluysta.",
+        "t": {
+          "en": "No, thank you. Tea, please."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Хорошо. Пока, Миша!",
+        "tok": [],
+        "r": "Khorosho. Poka, Misha!",
+        "t": {
+          "en": "OK. Bye, Misha!"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Пока, Анна!",
+        "tok": [],
+        "r": "Poka, Anna!",
+        "t": {
+          "en": "Bye, Anna!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What is the pet's name here?"
+        },
+        "opts": {
+          "en": [
+            "Misha",
+            "Anna",
+            "Ivan"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What does Misha want?"
+        },
+        "opts": {
+          "en": [
+            "coffee",
+            "tea",
+            "nothing"
+          ]
+        },
+        "a": 1
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Tom's coffee"},
+    "lines": [
+      {"who": "text", "s": "Доброе утро! Меня зовут Том.", "tok": [], "r": "Dobroe utro! Menya zovut Tom.", "t": {"en": "Good morning! My name is Tom."}},
+      {"who": "text", "s": "Я из Англии.", "tok": [], "r": "Ya iz Anglii.", "t": {"en": "I'm from England."}},
+      {"who": "text", "s": "Я не понимаю меню.", "tok": [], "r": "Ya ne ponimayu menyu.", "t": {"en": "I don't understand the menu."}},
+      {"who": "text", "s": "– Здравствуйте! Кофе? Чай?", "tok": [], "r": "– Zdravstvuyte! Kofe? Chay?", "t": {"en": "\"Hello! Coffee? Tea?\""}},
+      {"who": "text", "s": "– Кофе, пожалуйста. С молоком, без сахара.", "tok": [], "r": "– Kofe, pozhaluysta. S molokom, bez sakhara.", "t": {"en": "\"Coffee, please. With milk, no sugar.\""}},
+      {"who": "text", "s": "– Хорошо!", "tok": [], "r": "– Khorosho!", "t": {"en": "\"OK!\""}},
+      {"who": "text", "s": "Ой! Чашка чая с лимоном. С сахаром!", "tok": [], "r": "Oy! Chashka chaya s limonom. S sakharom!", "t": {"en": "Oh! A cup of tea with lemon. With sugar!"}},
+      {"who": "text", "s": "Я не понимаю. А как вкусно!", "tok": [], "r": "Ya ne ponimayu. A kak vkusno!", "t": {"en": "I don't understand. But it's so tasty!"}},
+      {"who": "text", "s": "Спасибо большое!", "tok": [], "r": "Spasibo bolshoe!", "t": {"en": "Thank you very much!"}}
+    ],
+    "questions": [
+      {"q": {"en": "Where is Tom from?"}, "opts": {"en": ["From Russia", "From England", "From America"]}, "a": 1},
+      {"q": {"en": "What does Tom get?"}, "opts": {"en": ["Coffee with milk", "Tea with lemon and sugar", "Cocoa"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u1s1", "words": ["privet", "zdravstvuyte", "zdravstvuy", "dobroe_utro", "dobryy_den", "dobryy_vecher", "spokoynoy_nochi", "utro", "vecher", "poka", "do_svidaniya", "do_zavtra", "vsego_dobrogo", "schastlivo", "dobro_pozhalovat"], "grammar": []},
+    {"key": "u1s2", "words": ["spasibo", "spasibo_bolshoe", "pozhaluysta", "ne_za_chto", "da", "net", "prostite", "izvini", "mne", "kofe", "chay", "kakao", "chashka", "slivki", "s", "bez", "vkusno", "menyu", "stolik", "limon", "sakhar"], "grammar": ["polite_words"]},
+    {"key": "u1s3", "words": ["ya", "ty", "vy", "kak", "kak_dela", "khorosho", "normalno", "neplokho", "kak_zhizn", "menya_zovut", "kak_vas_zovut", "kak_tebya_zovut", "imya", "familiya", "ochen_priyatno", "priyatno_poznakomitsya", "moya"], "grammar": ["no_to_be"]},
+    {"key": "u1s4", "words": ["otkuda", "iz", "rossiya", "angliya", "amerika", "a", "my", "oni", "po_angliyski", "znat", "ya_ne_ponimayu", "povtorite_pozhaluysta", "govorit", "moloko"], "grammar": []}
+  ]
+}

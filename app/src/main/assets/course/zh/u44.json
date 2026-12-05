@@ -1,0 +1,632 @@
+{
+  "id": "u44",
+  "level": "C1",
+  "place": "post",
+  "title": {"en": "Public life", "ru": "Общественная жизнь"},
+  "words": [
+    {"id": "zhengzhi", "w": "政治", "r": "zhèngzhì", "k": "", "g": "", "t": {"en": ["politics", "political"], "ru": ["политика", "политический"]}, "pic": ""},
+    {"id": "zhengce", "w": "政策", "r": "zhèngcè", "k": "", "g": "", "t": {"en": ["policy"], "ru": ["политика (курс)", "меры"]}, "pic": ""},
+    {"id": "xuanju", "w": "选举", "r": "xuǎnjǔ", "k": "", "g": "", "t": {"en": ["election", "to elect"], "ru": ["выборы", "избирать"]}, "pic": ""},
+    {"id": "toupiao", "w": "投票", "r": "tóupiào", "k": "", "g": "", "t": {"en": ["to vote", "vote"], "ru": ["голосовать", "голосование"]}, "pic": "vote"},
+    {"id": "minzhu", "w": "民主", "r": "mínzhǔ", "k": "", "g": "", "t": {"en": ["democracy", "democratic"], "ru": ["демократия", "демократический"]}, "pic": ""},
+    {"id": "gongmin", "w": "公民", "r": "gōngmín", "k": "", "g": "", "t": {"en": ["citizen"], "ru": ["гражданин"]}, "pic": ""},
+    {"id": "daibiao", "w": "代表", "r": "dàibiǎo", "k": "", "g": "", "t": {"en": ["representative", "to represent"], "ru": ["представитель", "депутат", "представлять"]}, "pic": ""},
+    {"id": "shizhang", "w": "市长", "r": "shìzhǎng", "k": "", "g": "", "t": {"en": ["mayor"], "ru": ["мэр"]}, "pic": "mayor"},
+    {"id": "guanyuan", "w": "官员", "r": "guānyuán", "k": "", "g": "", "t": {"en": ["official", "civil servant"], "ru": ["чиновник", "должностное лицо"]}, "pic": ""},
+    {"id": "gaige", "w": "改革", "r": "gǎigé", "k": "", "g": "", "t": {"en": ["reform", "to reform"], "ru": ["реформа", "реформировать"]}, "pic": ""},
+    {"id": "gongkai", "w": "公开", "r": "gōngkāi", "k": "", "g": "", "t": {"en": ["public", "open", "to make public"], "ru": ["открытый", "публичный", "обнародовать"]}, "pic": ""},
+    {"id": "touming", "w": "透明", "r": "tòumíng", "k": "", "g": "", "t": {"en": ["transparent"], "ru": ["прозрачный"]}, "pic": ""},
+    {"id": "fubai", "w": "腐败", "r": "fǔbài", "k": "", "g": "", "t": {"en": ["corruption", "corrupt"], "ru": ["коррупция", "продажный"]}, "pic": ""},
+    {"id": "yulun", "w": "舆论", "r": "yúlùn", "k": "", "g": "", "t": {"en": ["public opinion"], "ru": ["общественное мнение"]}, "pic": ""},
+    {"id": "kangyi", "w": "抗议", "r": "kàngyì", "k": "", "g": "", "t": {"en": ["to protest", "protest"], "ru": ["протестовать", "протест"]}, "pic": "protest"},
+    {"id": "minyi", "w": "民意", "r": "mínyì", "k": "", "g": "", "t": {"en": ["will of the people", "public opinion"], "ru": ["воля народа", "мнение людей"]}, "pic": ""},
+    {"id": "chengnuo", "w": "承诺", "r": "chéngnuò", "k": "", "g": "", "t": {"en": ["to promise", "commitment"], "ru": ["обещать", "обязательство"]}, "pic": ""},
+    {"id": "shishi", "w": "实施", "r": "shíshī", "k": "", "g": "", "t": {"en": ["to implement", "to put into effect"], "ru": ["осуществлять", "проводить в жизнь"]}, "pic": ""},
+    {"id": "eryan", "w": "而言", "r": "éryán", "k": "", "g": "", "t": {"en": ["as far as … is concerned (in 就…而言)"], "ru": ["что касается (в 就…而言)"]}, "pic": ""},
+    {"id": "yibian_sothat", "w": "以便", "r": "yǐbiàn", "k": "", "g": "", "t": {"en": ["so that", "in order to"], "ru": ["чтобы", "с тем чтобы"]}, "pic": ""},
+    {"id": "yimian", "w": "以免", "r": "yǐmiǎn", "k": "", "g": "", "t": {"en": ["so as not to", "lest"], "ru": ["чтобы не", "во избежание"]}, "pic": ""},
+    {"id": "yan_xing_yi_zhi", "w": "言行一致", "r": "yán xíng yí zhì", "k": "", "g": "", "t": {"en": ["to practise what one preaches"], "ru": ["слово не расходится с делом"]}, "pic": ""},
+    {"id": "yi_shen_zuo_ze", "w": "以身作则", "r": "yǐ shēn zuò zé", "k": "", "g": "", "t": {"en": ["to lead by example"], "ru": ["подавать пример"]}, "pic": ""},
+    {"id": "zhong_wang_suo_gui", "w": "众望所归", "r": "zhòng wàng suǒ guī", "k": "", "g": "", "t": {"en": ["to enjoy everyone's support", "the people's choice"], "ru": ["всеобщий выбор", "пользоваться всеобщим доверием"]}, "pic": ""},
+    {"id": "zhengdang", "w": "政党", "r": "zhèngdǎng", "k": "", "g": "", "t": {"en": ["political party"], "ru": ["политическая партия"]}, "pic": ""},
+    {"id": "zhizhengdang", "w": "执政党", "r": "zhízhèngdǎng", "k": "", "g": "", "t": {"en": ["ruling party"], "ru": ["правящая партия"]}, "pic": ""},
+    {"id": "fanduidang", "w": "反对党", "r": "fǎnduìdǎng", "k": "", "g": "", "t": {"en": ["opposition party"], "ru": ["оппозиционная партия"]}, "pic": ""},
+    {"id": "dangpai", "w": "党派", "r": "dǎngpài", "k": "", "g": "", "t": {"en": ["party", "faction"], "ru": ["партия", "фракция"]}, "pic": "party"},
+    {"id": "yihui", "w": "议会", "r": "yìhuì", "k": "", "g": "", "t": {"en": ["parliament"], "ru": ["парламент"]}, "pic": "parliament_building"},
+    {"id": "guohui", "w": "国会", "r": "guóhuì", "k": "", "g": "", "t": {"en": ["congress", "parliament"], "ru": ["конгресс", "парламент"]}, "pic": "parliament_building"},
+    {"id": "yiyuan_2", "w": "议员", "r": "yìyuán", "k": "", "g": "", "t": {"en": ["member of parliament"], "ru": ["депутат", "член парламента"]}, "pic": ""},
+    {"id": "zongtong", "w": "总统", "r": "zǒngtǒng", "k": "", "g": "", "t": {"en": ["president"], "ru": ["президент"]}, "pic": ""},
+    {"id": "zongli", "w": "总理", "r": "zǒnglǐ", "k": "", "g": "", "t": {"en": ["premier", "prime minister"], "ru": ["премьер-министр"]}, "pic": ""},
+    {"id": "shouxiang", "w": "首相", "r": "shǒuxiàng", "k": "", "g": "", "t": {"en": ["prime minister (UK, Japan)"], "ru": ["премьер-министр (Великобритании, Японии)"]}, "pic": ""},
+    {"id": "buzhang", "w": "部长", "r": "bùzhǎng", "k": "", "g": "", "t": {"en": ["minister"], "ru": ["министр"]}, "pic": ""},
+    {"id": "neige", "w": "内阁", "r": "nèigé", "k": "", "g": "", "t": {"en": ["cabinet"], "ru": ["кабинет министров"]}, "pic": ""},
+    {"id": "zhengquan", "w": "政权", "r": "zhèngquán", "k": "", "g": "", "t": {"en": ["political power", "regime"], "ru": ["власть", "режим"]}, "pic": ""},
+    {"id": "zhizheng", "w": "执政", "r": "zhízhèng", "k": "", "g": "", "t": {"en": ["to be in power", "to govern"], "ru": ["быть у власти", "править"]}, "pic": ""},
+    {"id": "shangtai", "w": "上台", "r": "shàngtái", "k": "", "g": "", "t": {"en": ["to come to power"], "ru": ["прийти к власти"]}, "pic": ""},
+    {"id": "xiatai", "w": "下台", "r": "xiàtái", "k": "", "g": "", "t": {"en": ["to step down", "to fall from power"], "ru": ["уйти в отставку", "лишиться власти"]}, "pic": ""},
+    {"id": "renqi", "w": "任期", "r": "rènqī", "k": "", "g": "", "t": {"en": ["term of office"], "ru": ["срок полномочий"]}, "pic": ""},
+    {"id": "lianren", "w": "连任", "r": "liánrèn", "k": "", "g": "", "t": {"en": ["to be re-elected", "to serve another term"], "ru": ["переизбраться", "остаться на второй срок"]}, "pic": ""},
+    {"id": "jingxuan", "w": "竞选", "r": "jìngxuǎn", "k": "", "g": "", "t": {"en": ["to run for office", "election campaign"], "ru": ["баллотироваться", "предвыборная кампания"]}, "pic": ""},
+    {"id": "houxuanren", "w": "候选人", "r": "hòuxuǎnrén", "k": "", "g": "", "t": {"en": ["candidate"], "ru": ["кандидат"]}, "pic": ""},
+    {"id": "xuanmin", "w": "选民", "r": "xuǎnmín", "k": "", "g": "", "t": {"en": ["voter", "electorate"], "ru": ["избиратель"]}, "pic": ""},
+    {"id": "xuanpiao", "w": "选票", "r": "xuǎnpiào", "k": "", "g": "", "t": {"en": ["ballot", "vote"], "ru": ["избирательный бюллетень", "голос"]}, "pic": "vote"},
+    {"id": "dangxuan", "w": "当选", "r": "dāngxuǎn", "k": "", "g": "", "t": {"en": ["to be elected"], "ru": ["быть избранным"]}, "pic": ""},
+    {"id": "luoxuan", "w": "落选", "r": "luòxuǎn", "k": "", "g": "", "t": {"en": ["to lose an election"], "ru": ["проиграть выборы"]}, "pic": ""},
+    {"id": "lapiao", "w": "拉票", "r": "lāpiào", "k": "", "g": "", "t": {"en": ["to canvass for votes"], "ru": ["агитировать за себя"]}, "pic": ""},
+    {"id": "zhichilu", "w": "支持率", "r": "zhīchílǜ", "k": "", "g": "", "t": {"en": ["approval rating"], "ru": ["рейтинг поддержки"]}, "pic": ""},
+    {"id": "duoshu", "w": "多数", "r": "duōshù", "k": "", "g": "", "t": {"en": ["majority"], "ru": ["большинство"]}, "pic": ""},
+    {"id": "qiquan", "w": "弃权", "r": "qìquán", "k": "", "g": "", "t": {"en": ["to abstain"], "ru": ["воздержаться"]}, "pic": ""},
+    {"id": "quanmin_gongjue", "w": "全民公决", "r": "quánmín gōngjué", "k": "", "g": "", "t": {"en": ["referendum"], "ru": ["референдум"]}, "pic": ""},
+    {"id": "xianfa", "w": "宪法", "r": "xiànfǎ", "k": "", "g": "", "t": {"en": ["constitution"], "ru": ["конституция"]}, "pic": ""},
+    {"id": "lifa", "w": "立法", "r": "lìfǎ", "k": "", "g": "", "t": {"en": ["to legislate", "legislation"], "ru": ["законодательство", "принимать законы"]}, "pic": ""},
+    {"id": "sifa", "w": "司法", "r": "sīfǎ", "k": "", "g": "", "t": {"en": ["judiciary", "justice"], "ru": ["судебная власть", "правосудие"]}, "pic": ""},
+    {"id": "xingzheng", "w": "行政", "r": "xíngzhèng", "k": "", "g": "", "t": {"en": ["administration", "executive"], "ru": ["администрация", "исполнительная власть"]}, "pic": ""},
+    {"id": "san_quan_fen_li", "w": "三权分立", "r": "sān quán fēn lì", "k": "", "g": "", "t": {"en": ["separation of powers"], "ru": ["разделение властей"]}, "pic": ""},
+    {"id": "difang_zhengfu", "w": "地方政府", "r": "dìfāng zhèngfǔ", "k": "", "g": "", "t": {"en": ["local government"], "ru": ["местные власти"]}, "pic": ""},
+    {"id": "zhongyang", "w": "中央", "r": "zhōngyāng", "k": "", "g": "", "t": {"en": ["central (government)"], "ru": ["центральный", "центр"]}, "pic": ""},
+    {"id": "yi_an", "w": "议案", "r": "yì'àn", "k": "", "g": "", "t": {"en": ["bill", "motion"], "ru": ["законопроект", "предложение"]}, "pic": "restaurant_bill"},
+    {"id": "ti_an", "w": "提案", "r": "tí'àn", "k": "", "g": "", "t": {"en": ["proposal", "motion"], "ru": ["предложение", "инициатива"]}, "pic": ""},
+    {"id": "foujue", "w": "否决", "r": "fǒujué", "k": "", "g": "", "t": {"en": ["to veto", "to vote down"], "ru": ["наложить вето", "отклонить"]}, "pic": ""},
+    {"id": "banbu", "w": "颁布", "r": "bānbù", "k": "", "g": "", "t": {"en": ["to promulgate"], "ru": ["обнародовать", "издать (закон)"]}, "pic": ""},
+    {"id": "chutai", "w": "出台", "r": "chūtái", "k": "", "g": "", "t": {"en": ["to introduce (a policy)"], "ru": ["вводить (политику, меры)"]}, "pic": ""},
+    {"id": "feichu", "w": "废除", "r": "fèichú", "k": "", "g": "", "t": {"en": ["to abolish"], "ru": ["отменить", "упразднить"]}, "pic": ""},
+    {"id": "tuixing", "w": "推行", "r": "tuīxíng", "k": "", "g": "", "t": {"en": ["to carry out", "to push through"], "ru": ["проводить", "внедрять"]}, "pic": ""},
+    {"id": "shizheng_2", "w": "施政", "r": "shīzhèng", "k": "", "g": "", "t": {"en": ["governance", "administration"], "ru": ["управление", "государственная политика"]}, "pic": ""},
+    {"id": "zhengji", "w": "政绩", "r": "zhèngjì", "k": "", "g": "", "t": {"en": ["track record in office"], "ru": ["достижения на посту"]}, "pic": ""},
+    {"id": "minsheng", "w": "民生", "r": "mínshēng", "k": "", "g": "", "t": {"en": ["people's livelihood"], "ru": ["благосостояние народа"]}, "pic": ""},
+    {"id": "caizheng", "w": "财政", "r": "cáizhèng", "k": "", "g": "", "t": {"en": ["public finance"], "ru": ["государственные финансы"]}, "pic": ""},
+    {"id": "shuishou", "w": "税收", "r": "shuìshōu", "k": "", "g": "", "t": {"en": ["tax revenue"], "ru": ["налоговые поступления"]}, "pic": ""},
+    {"id": "gonggong_fuwu", "w": "公共服务", "r": "gōnggòng fúwù", "k": "", "g": "", "t": {"en": ["public services"], "ru": ["общественные услуги"]}, "pic": ""},
+    {"id": "jichu_sheshi", "w": "基础设施", "r": "jīchǔ shèshī", "k": "", "g": "", "t": {"en": ["infrastructure"], "ru": ["инфраструктура"]}, "pic": ""},
+    {"id": "neizheng", "w": "内政", "r": "nèizhèng", "k": "", "g": "", "t": {"en": ["internal affairs"], "ru": ["внутренняя политика"]}, "pic": ""},
+    {"id": "guojia_liyi", "w": "国家利益", "r": "guójiā lìyì", "k": "", "g": "", "t": {"en": ["national interest"], "ru": ["национальные интересы"]}, "pic": ""},
+    {"id": "quanli_2", "w": "权力", "r": "quánlì", "k": "", "g": "", "t": {"en": ["power", "authority"], "ru": ["власть", "полномочия"]}, "pic": ""},
+    {"id": "jiandu", "w": "监督", "r": "jiāndū", "k": "", "g": "", "t": {"en": ["to supervise", "oversight"], "ru": ["контролировать", "надзор"]}, "pic": ""},
+    {"id": "wenze", "w": "问责", "r": "wènzé", "k": "", "g": "", "t": {"en": ["accountability", "to hold accountable"], "ru": ["ответственность", "привлекать к ответу"]}, "pic": ""},
+    {"id": "shouhui", "w": "受贿", "r": "shòuhuì", "k": "", "g": "", "t": {"en": ["to take bribes"], "ru": ["брать взятки"]}, "pic": ""},
+    {"id": "lanyong_zhiquan", "w": "滥用职权", "r": "lànyòng zhíquán", "k": "", "g": "", "t": {"en": ["abuse of power"], "ru": ["злоупотребление властью"]}, "pic": ""},
+    {"id": "guanliao", "w": "官僚", "r": "guānliáo", "k": "", "g": "", "t": {"en": ["bureaucrat", "bureaucracy"], "ru": ["бюрократ", "бюрократия"]}, "pic": ""},
+    {"id": "xingshi_zhuyi", "w": "形式主义", "r": "xíngshì zhǔyì", "k": "", "g": "", "t": {"en": ["formalism", "box-ticking"], "ru": ["формализм"]}, "pic": ""},
+    {"id": "tequan", "w": "特权", "r": "tèquán", "k": "", "g": "", "t": {"en": ["privilege"], "ru": ["привилегия"]}, "pic": ""},
+    {"id": "qinglian", "w": "清廉", "r": "qīnglián", "k": "", "g": "", "t": {"en": ["honest and clean (official)"], "ru": ["неподкупный", "честный"]}, "pic": ""},
+    {"id": "shiwei", "w": "示威", "r": "shìwēi", "k": "", "g": "", "t": {"en": ["to demonstrate", "demonstration"], "ru": ["демонстрация", "проводить демонстрацию"]}, "pic": "protest"},
+    {"id": "qingyuan", "w": "请愿", "r": "qǐngyuàn", "k": "", "g": "", "t": {"en": ["to petition"], "ru": ["подавать петицию"]}, "pic": ""},
+    {"id": "bagong", "w": "罢工", "r": "bàgōng", "k": "", "g": "", "t": {"en": ["strike", "to go on strike"], "ru": ["забастовка", "бастовать"]}, "pic": "strike_picket"},
+    {"id": "suqiu", "w": "诉求", "r": "sùqiú", "k": "", "g": "", "t": {"en": ["demand", "appeal"], "ru": ["требование", "запрос"]}, "pic": ""},
+    {"id": "shehui_yundong", "w": "社会运动", "r": "shèhuì yùndòng", "k": "", "g": "", "t": {"en": ["social movement"], "ru": ["общественное движение"]}, "pic": ""},
+    {"id": "fei_zhengfu_zuzhi", "w": "非政府组织", "r": "fēi zhèngfǔ zǔzhī", "k": "", "g": "", "t": {"en": ["non-governmental organization"], "ru": ["неправительственная организация"]}, "pic": ""},
+    {"id": "juweihui", "w": "居委会", "r": "jūwěihuì", "k": "", "g": "", "t": {"en": ["residents' committee"], "ru": ["комитет жильцов"]}, "pic": ""},
+    {"id": "tingzhenghui", "w": "听证会", "r": "tīngzhènghuì", "k": "", "g": "", "t": {"en": ["public hearing"], "ru": ["общественные слушания"]}, "pic": ""},
+    {"id": "xinwen_fabuhui", "w": "新闻发布会", "r": "xīnwén fābùhuì", "k": "", "g": "", "t": {"en": ["press conference"], "ru": ["пресс-конференция"]}, "pic": ""},
+    {"id": "shengming", "w": "声明", "r": "shēngmíng", "k": "", "g": "", "t": {"en": ["statement", "to declare"], "ru": ["заявление", "заявлять"]}, "pic": ""},
+    {"id": "shiya", "w": "施压", "r": "shīyā", "k": "", "g": "", "t": {"en": ["to put pressure on"], "ru": ["оказывать давление"]}, "pic": ""},
+    {"id": "paixi", "w": "派系", "r": "pàixì", "k": "", "g": "", "t": {"en": ["faction"], "ru": ["группировка", "фракция"]}, "pic": ""},
+    {"id": "zuopai", "w": "左派", "r": "zuǒpài", "k": "", "g": "", "t": {"en": ["the left", "leftist"], "ru": ["левые"]}, "pic": ""},
+    {"id": "youpai", "w": "右派", "r": "yòupài", "k": "", "g": "", "t": {"en": ["the right", "rightist"], "ru": ["правые"]}, "pic": ""},
+    {"id": "jijin_2", "w": "激进", "r": "jījìn", "k": "", "g": "", "t": {"en": ["radical"], "ru": ["радикальный"]}, "pic": ""},
+    {"id": "wenhe", "w": "温和", "r": "wēnhé", "k": "", "g": "", "t": {"en": ["moderate"], "ru": ["умеренный"]}, "pic": ""},
+    {"id": "min_cui_zhuyi", "w": "民粹主义", "r": "mín cuì zhǔyì", "k": "", "g": "", "t": {"en": ["populism"], "ru": ["популизм"]}, "pic": ""},
+    {"id": "yishi_xingtai", "w": "意识形态", "r": "yìshí xíngtài", "k": "", "g": "", "t": {"en": ["ideology"], "ru": ["идеология"]}, "pic": ""},
+    {"id": "zhengjian_2", "w": "政见", "r": "zhèngjiàn", "k": "", "g": "", "t": {"en": ["political views"], "ru": ["политические взгляды"]}, "pic": ""},
+    {"id": "yanshuo", "w": "演说", "r": "yǎnshuō", "k": "", "g": "", "t": {"en": ["speech", "address"], "ru": ["речь", "выступление"]}, "pic": ""},
+    {"id": "shizheng_gangling", "w": "施政纲领", "r": "shīzhèng gānglǐng", "k": "", "g": "", "t": {"en": ["political programme"], "ru": ["программа правительства"]}, "pic": ""},
+    {"id": "minxin", "w": "民心", "r": "mínxīn", "k": "", "g": "", "t": {"en": ["popular support"], "ru": ["расположение народа"]}, "pic": ""},
+    {"id": "daxuan", "w": "大选", "r": "dàxuǎn", "k": "", "g": "", "t": {"en": ["general election"], "ru": ["всеобщие выборы"]}, "pic": ""},
+    {"id": "gongwuyuan", "w": "公务员", "r": "gōngwùyuán", "k": "", "g": "", "t": {"en": ["civil servant"], "ru": ["госслужащий"]}, "pic": ""},
+    {"id": "nashuiren", "w": "纳税人", "r": "nàshuìrén", "k": "", "g": "", "t": {"en": ["taxpayer"], "ru": ["налогоплательщик"]}, "pic": ""},
+    {"id": "canzheng", "w": "参政", "r": "cānzhèng", "k": "", "g": "", "t": {"en": ["to participate in politics"], "ru": ["участвовать в политике"]}, "pic": ""},
+    {"id": "zhengzhijia", "w": "政治家", "r": "zhèngzhìjiā", "k": "", "g": "", "t": {"en": ["statesman", "politician"], "ru": ["государственный деятель"]}, "pic": ""},
+    {"id": "zhengke", "w": "政客", "r": "zhèngkè", "k": "", "g": "", "t": {"en": ["politician (derogatory)"], "ru": ["политикан"]}, "pic": ""},
+    {"id": "kou_hui_er_shi_bu_zhi", "w": "口惠而实不至", "r": "kǒu huì ér shí bú zhì", "k": "", "g": "", "t": {"en": ["all talk and no action"], "ru": ["обещать и не выполнять"]}, "pic": ""},
+    {"id": "de_minxin_zhe_de_tianxia", "w": "得民心者得天下", "r": "dé mínxīn zhě dé tiānxià", "k": "", "g": "", "t": {"en": ["whoever wins the people wins the country"], "ru": ["кто завоевал сердца народа, тот и правит"]}, "pic": ""},
+    {"id": "dang_wu_zhi_ji", "w": "当务之急", "r": "dāng wù zhī jí", "k": "", "g": "", "t": {"en": ["top priority"], "ru": ["первоочередная задача"]}, "pic": ""},
+    {"id": "shizheng_baogao", "w": "施政报告", "r": "shīzhèng bàogào", "k": "", "g": "", "t": {"en": ["government work report"], "ru": ["отчёт о работе правительства"]}, "pic": ""},
+    {"id": "lianghui", "w": "两会", "r": "liǎnghuì", "k": "", "g": "", "t": {"en": ["the Two Sessions (annual parliamentary meetings)"], "ru": ["«две сессии» (ежегодные сессии ВСНП и НПКСК)"]}, "pic": ""},
+    {"id": "jiceng", "w": "基层", "r": "jīcéng", "k": "", "g": "", "t": {"en": ["grassroots", "local level"], "ru": ["низовой уровень", "на местах"]}, "pic": ""},
+    {"id": "ganbu", "w": "干部", "r": "gànbù", "k": "", "g": "", "t": {"en": ["cadre", "official"], "ru": ["кадровый работник", "чиновник"]}, "pic": ""},
+    {"id": "shangfang", "w": "上访", "r": "shàngfǎng", "k": "", "g": "", "t": {"en": ["to petition the higher authorities"], "ru": ["жаловаться в вышестоящие органы"]}, "pic": ""},
+    {"id": "fanfu", "w": "反腐", "r": "fǎnfǔ", "k": "", "g": "", "t": {"en": ["anti-corruption"], "ru": ["борьба с коррупцией"]}, "pic": ""},
+    {"id": "lianzheng", "w": "廉政", "r": "liánzhèng", "k": "", "g": "", "t": {"en": ["clean government"], "ru": ["честное управление", "неподкупность власти"]}, "pic": ""},
+    {"id": "quan_qian_jiaoyi", "w": "权钱交易", "r": "quán qián jiāoyì", "k": "", "g": "", "t": {"en": ["trading power for money"], "ru": ["сделки власти и денег"]}, "pic": ""},
+    {"id": "qundai_guanxi", "w": "裙带关系", "r": "qúndài guānxi", "k": "", "g": "", "t": {"en": ["nepotism"], "ru": ["кумовство"]}, "pic": ""},
+    {"id": "anxiang_caozuo", "w": "暗箱操作", "r": "ànxiāng cāozuò", "k": "", "g": "", "t": {"en": ["backroom dealing"], "ru": ["закулисные махинации"]}, "pic": ""},
+    {"id": "zou_guochang", "w": "走过场", "r": "zǒu guòchǎng", "k": "", "g": "", "t": {"en": ["to go through the motions"], "ru": ["делать для галочки"]}, "pic": ""},
+    {"id": "leisheng_da_yudian_xiao", "w": "雷声大，雨点小", "r": "léishēng dà, yǔdiǎn xiǎo", "k": "", "g": "", "t": {"en": ["all talk and little action"], "ru": ["много шума, мало дела"]}, "pic": ""},
+    {"id": "toupiaolu", "w": "投票率", "r": "tóupiàolǜ", "k": "", "g": "", "t": {"en": ["turnout"], "ru": ["явка избирателей"]}, "pic": ""},
+    {"id": "xuanqu", "w": "选区", "r": "xuǎnqū", "k": "", "g": "", "t": {"en": ["constituency"], "ru": ["избирательный округ"]}, "pic": ""},
+    {"id": "jipiao_2", "w": "计票", "r": "jìpiào", "k": "", "g": "", "t": {"en": ["to count the votes"], "ru": ["подсчёт голосов"]}, "pic": ""},
+    {"id": "wubi_2", "w": "舞弊", "r": "wǔbì", "k": "", "g": "", "t": {"en": ["fraud", "malpractice"], "ru": ["фальсификации", "мошенничество"]}, "pic": ""},
+    {"id": "hefaxing", "w": "合法性", "r": "héfǎxìng", "k": "", "g": "", "t": {"en": ["legitimacy"], "ru": ["легитимность"]}, "pic": ""},
+    {"id": "zhengbian_2", "w": "政变", "r": "zhèngbiàn", "k": "", "g": "", "t": {"en": ["coup"], "ru": ["государственный переворот"]}, "pic": ""},
+    {"id": "ducai", "w": "独裁", "r": "dúcái", "k": "", "g": "", "t": {"en": ["dictatorship"], "ru": ["диктатура"]}, "pic": ""},
+    {"id": "zhuanzhi", "w": "专制", "r": "zhuānzhì", "k": "", "g": "", "t": {"en": ["autocracy"], "ru": ["самодержавие", "деспотия"]}, "pic": ""},
+    {"id": "gongheguo", "w": "共和国", "r": "gònghéguó", "k": "", "g": "", "t": {"en": ["republic"], "ru": ["республика"]}, "pic": ""},
+    {"id": "junzhu", "w": "君主", "r": "jūnzhǔ", "k": "", "g": "", "t": {"en": ["monarch"], "ru": ["монарх"]}, "pic": "king"},
+    {"id": "lianbang", "w": "联邦", "r": "liánbāng", "k": "", "g": "", "t": {"en": ["federation", "federal"], "ru": ["федерация", "федеральный"]}, "pic": ""},
+    {"id": "zizhi", "w": "自治", "r": "zìzhì", "k": "", "g": "", "t": {"en": ["autonomy", "self-government"], "ru": ["автономия", "самоуправление"]}, "pic": ""},
+    {"id": "diyuan_zhengzhi", "w": "地缘政治", "r": "dìyuán zhèngzhì", "k": "", "g": "", "t": {"en": ["geopolitics"], "ru": ["геополитика"]}, "pic": ""},
+    {"id": "dashi", "w": "大使", "r": "dàshǐ", "k": "", "g": "", "t": {"en": ["ambassador"], "ru": ["посол"]}, "pic": ""},
+    {"id": "yuanshou", "w": "元首", "r": "yuánshǒu", "k": "", "g": "", "t": {"en": ["head of state"], "ru": ["глава государства"]}, "pic": ""},
+    {"id": "gonggong_shiwu", "w": "公共事务", "r": "gōnggòng shìwù", "k": "", "g": "", "t": {"en": ["public affairs"], "ru": ["общественные дела"]}, "pic": ""},
+    {"id": "gongzhong_renwu", "w": "公众人物", "r": "gōngzhòng rénwù", "k": "", "g": "", "t": {"en": ["public figure"], "ru": ["публичная фигура"]}, "pic": ""},
+    {"id": "zhimingdu", "w": "知名度", "r": "zhīmíngdù", "k": "", "g": "", "t": {"en": ["name recognition", "profile"], "ru": ["известность", "узнаваемость"]}, "pic": ""},
+    {"id": "mingan_huati", "w": "敏感话题", "r": "mǐngǎn huàtí", "k": "", "g": "", "t": {"en": ["sensitive topic"], "ru": ["деликатная тема"]}, "pic": ""},
+    {"id": "biaojue", "w": "表决", "r": "biǎojué", "k": "", "g": "", "t": {"en": ["to vote (on a motion)"], "ru": ["голосовать (по вопросу)"]}, "pic": "vote"},
+    {"id": "yizhi_tongguo", "w": "一致通过", "r": "yízhì tōngguò", "k": "", "g": "", "t": {"en": ["to pass unanimously"], "ru": ["принять единогласно"]}, "pic": ""},
+    {"id": "fanduipiao", "w": "反对票", "r": "fǎnduìpiào", "k": "", "g": "", "t": {"en": ["vote against"], "ru": ["голос против"]}, "pic": ""},
+    {"id": "zanchengpiao", "w": "赞成票", "r": "zànchéngpiào", "k": "", "g": "", "t": {"en": ["vote in favour"], "ru": ["голос за"]}, "pic": ""},
+    {"id": "renming", "w": "任命", "r": "rènmìng", "k": "", "g": "", "t": {"en": ["to appoint"], "ru": ["назначать"]}, "pic": ""},
+    {"id": "bamian", "w": "罢免", "r": "bàmiǎn", "k": "", "g": "", "t": {"en": ["to remove from office", "to recall"], "ru": ["отзывать", "смещать с должности"]}, "pic": ""},
+    {"id": "tanhe", "w": "弹劾", "r": "tánhé", "k": "", "g": "", "t": {"en": ["to impeach"], "ru": ["объявить импичмент"]}, "pic": ""},
+    {"id": "jiuzhi", "w": "就职", "r": "jiùzhí", "k": "", "g": "", "t": {"en": ["to take office"], "ru": ["вступить в должность"]}, "pic": ""},
+    {"id": "xieren", "w": "卸任", "r": "xièrèn", "k": "", "g": "", "t": {"en": ["to leave office"], "ru": ["покинуть пост"]}, "pic": ""},
+    {"id": "jiebanren", "w": "接班人", "r": "jiēbānrén", "k": "", "g": "", "t": {"en": ["successor"], "ru": ["преемник"]}, "pic": ""},
+    {"id": "redian_wenti", "w": "热点问题", "r": "rèdiǎn wèntí", "k": "", "g": "", "t": {"en": ["hot issue"], "ru": ["злободневный вопрос"]}, "pic": ""},
+    {"id": "guoqing", "w": "国情", "r": "guóqíng", "k": "", "g": "", "t": {"en": ["national conditions", "situation in a country"], "ru": ["положение в стране", "особенности страны"]}, "pic": ""},
+    {"id": "zhengzhi_tizhi", "w": "政治体制", "r": "zhèngzhì tǐzhì", "k": "", "g": "", "t": {"en": ["political system"], "ru": ["политическое устройство"]}, "pic": ""},
+    {"id": "zhaokai", "w": "召开", "r": "zhàokāi", "k": "", "g": "", "t": {"en": ["convene", "hold (a meeting)"], "ru": ["созывать", "проводить"]}, "pic": ""},
+    {"id": "duixian", "w": "兑现", "r": "duìxiàn", "k": "", "g": "", "t": {"en": ["fulfil (a promise)"], "ru": ["выполнить (обещание)"]}, "pic": ""},
+    {"id": "zanmen", "w": "咱们", "r": "zánmen", "k": "", "g": "", "t": {"en": ["we (including you)"], "ru": ["мы (с тобой)", "наш"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "jiu_eryan",
+      "title": {
+        "en": "As far as … is concerned: 就…而言",
+        "ru": "Что касается…: 就…而言"
+      },
+      "note": {
+        "en": "就 + topic + 而言 limits what you say to one aspect: 就经济而言，这项改革是成功的 – \"economically speaking, the reform was a success\". It's the formal twin of 就…来说. With a person, 对…而言 means \"for someone\" – a bookish version of 对…来说, which you already know. Fixed phrases: 一般而言 \"generally speaking\", 总的来说 \"all in all\". These frames sound natural in reports, speeches and the news.",
+        "ru": "就 + тема + 而言 ограничивает сказанное одной стороной дела: 就经济而言，这项改革是成功的 – «с экономической точки зрения реформа удалась». Это книжный вариант 就…来说. С человеком 对…而言 значит «для кого-то» – книжная пара к уже знакомому 对…来说. Готовые обороты: 一般而言 «как правило», 总的来说 «в целом». Такие рамки естественно звучат в докладах, речах и новостях."
+      },
+      "table": [
+        [
+          "就 + topic + 而言 / 来说",
+          "что касается…, с точки зрения…"
+        ],
+        [
+          "对 + person + 而言",
+          "для кого-то (= 对…来说)"
+        ],
+        [
+          "一般而言",
+          "как правило"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "就经济而言，这项改革是成功的。",
+          "t": {
+            "en": "Economically speaking, the reform was a success.",
+            "ru": "С экономической точки зрения реформа удалась."
+          }
+        },
+        {
+          "s": "对普通公民而言，最重要的是生活稳定。",
+          "t": {
+            "en": "For ordinary citizens, what matters most is a stable life.",
+            "ru": "Для простых граждан главное – стабильная жизнь."
+          }
+        },
+        {
+          "s": "就目前的情况来说，我们还不能下结论。",
+          "t": {
+            "en": "Given the current situation, we can't draw conclusions yet.",
+            "ru": "При нынешнем положении дел выводы делать рано."
+          }
+        },
+        {
+          "s": "一般而言，年轻人投票的比例比较低。",
+          "t": {
+            "en": "Generally speaking, turnout among young people is fairly low.",
+            "ru": "Как правило, молодёжь голосует довольно мало."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "___经济而言，这项改革是成功的。",
+          "a": "就",
+          "opts": [
+            "就",
+            "在",
+            "于"
+          ],
+          "t": {
+            "en": "Economically speaking, the reform was a success.",
+            "ru": "С экономической точки зрения реформа удалась."
+          },
+          "why": {
+            "en": "就 … 而言",
+            "ru": "就 … 而言"
+          }
+        },
+        {
+          "s": "就经济___，这项改革是成功的。",
+          "a": "而言",
+          "opts": [
+            "而言",
+            "以来",
+            "之一"
+          ],
+          "t": {
+            "en": "Economically speaking, the reform was a success.",
+            "ru": "С экономической точки зрения реформа удалась."
+          },
+          "why": {
+            "en": "就 … closes with 而言",
+            "ru": "就 … закрывается словом 而言"
+          }
+        },
+        {
+          "s": "对普通公民___，最重要的是生活稳定。",
+          "a": "而言",
+          "opts": [
+            "而言",
+            "以便",
+            "以免"
+          ],
+          "t": {
+            "en": "For ordinary citizens, stability matters most.",
+            "ru": "Для простых граждан главное – стабильность."
+          },
+          "why": {
+            "en": "for someone → 对…而言",
+            "ru": "для кого-то → 对…而言"
+          }
+        },
+        {
+          "s": "___目前的情况来说，还不能下结论。",
+          "a": "就",
+          "opts": [
+            "就",
+            "以",
+            "于"
+          ],
+          "t": {
+            "en": "Given the current situation, it's too early to conclude.",
+            "ru": "При нынешнем положении выводы делать рано."
+          },
+          "why": {
+            "en": "就 … 来说",
+            "ru": "就 … 来说"
+          }
+        },
+        {
+          "s": "一般___，年轻人投票的比例比较低。",
+          "a": "而言",
+          "opts": [
+            "而言",
+            "而且",
+            "然而"
+          ],
+          "t": {
+            "en": "Generally speaking, young people's turnout is low.",
+            "ru": "Как правило, молодёжь голосует мало."
+          },
+          "why": {
+            "en": "generally speaking → 一般而言",
+            "ru": "как правило → 一般而言"
+          }
+        },
+        {
+          "s": "就环境保护而言，这个城市做___很好。",
+          "a": "得",
+          "opts": [
+            "得",
+            "的",
+            "地"
+          ],
+          "t": {
+            "en": "When it comes to protecting the environment, this city does very well.",
+            "ru": "Что касается охраны природы, этот город справляется отлично."
+          },
+          "why": {
+            "en": "verb + 得 + how well",
+            "ru": "глагол + 得 + оценка"
+          }
+        },
+        {
+          "s": "___老人而言，网上投票并不方便。",
+          "a": "对",
+          "opts": [
+            "对",
+            "给",
+            "跟"
+          ],
+          "t": {
+            "en": "For old people, voting online isn't at all convenient.",
+            "ru": "Пожилым голосовать онлайн совсем не удобно."
+          },
+          "why": {
+            "en": "for someone → 对…而言",
+            "ru": "для кого-то → 对…而言"
+          }
+        }
+      ]
+    },
+    {
+      "id": "yibian_yimian",
+      "title": {
+        "en": "So that, so as not to: 以便, 以免",
+        "ru": "Чтобы и чтобы не: 以便, 以免"
+      },
+      "note": {
+        "en": "Formal Chinese often puts the purpose after the action, in a second clause: 以便 \"so that, to make it possible\" and 以免 \"so as not to, to avoid\". 请提前到达，以便按时开始 – \"please arrive early so that we can start on time\"; 请带好证件，以免耽误投票 – \"bring your ID so you don't hold up the vote\". 以免 is the written form of 免得. Compare 为了: it comes first and states the goal, while 以便/以免 follow the action.",
+        "ru": "В книжном языке цель часто ставят после действия, во второй части: 以便 «чтобы, с тем чтобы» и 以免 «чтобы не, во избежание». 请提前到达，以便按时开始 – «приходите заранее, чтобы начать вовремя»; 请带好证件，以免耽误投票 – «возьмите документы, чтобы не задерживать голосование». 以免 – письменный вариант 免得. Сравни с 为了: оно стоит в начале и называет цель, а 以便/以免 идут после действия."
+      },
+      "table": [
+        [
+          "action，以便 + goal",
+          "…, чтобы…"
+        ],
+        [
+          "action，以免 + what to avoid",
+          "…, чтобы не…"
+        ],
+        [
+          "为了 + goal，action",
+          "чтобы…, … (цель впереди)"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "请大家提前到达，以便按时开始。",
+          "t": {
+            "en": "Please arrive early so that we can start on time.",
+            "ru": "Просим прийти заранее, чтобы начать вовремя."
+          }
+        },
+        {
+          "s": "政府应该公开预算，以便公民监督。",
+          "t": {
+            "en": "The government should publish its budget so that citizens can keep an eye on it.",
+            "ru": "Правительство должно публиковать бюджет, чтобы граждане могли его контролировать."
+          }
+        },
+        {
+          "s": "出门前请带好证件，以免耽误投票。",
+          "t": {
+            "en": "Remember your ID when you leave home, so you don't hold up the vote.",
+            "ru": "Не забудьте документы, чтобы не задерживать голосование."
+          }
+        },
+        {
+          "s": "说话要小心，以免引起误会。",
+          "t": {
+            "en": "Choose your words carefully to avoid misunderstandings.",
+            "ru": "Говорить надо осторожно, чтобы не вызвать недоразумений."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "请大家提前到达，___按时开始。",
+          "a": "以便",
+          "opts": [
+            "以便",
+            "以免",
+            "以为"
+          ],
+          "t": {
+            "en": "Please arrive early so we can start on time.",
+            "ru": "Приходите заранее, чтобы начать вовремя."
+          },
+          "why": {
+            "en": "so that → 以便",
+            "ru": "чтобы → 以便"
+          }
+        },
+        {
+          "s": "出门前请带好证件，___耽误投票。",
+          "a": "以免",
+          "opts": [
+            "以免",
+            "以便",
+            "以为"
+          ],
+          "t": {
+            "en": "Bring your ID so you don't hold up the vote.",
+            "ru": "Возьмите документы, чтобы не задерживать голосование."
+          },
+          "why": {
+            "en": "so as not to → 以免",
+            "ru": "чтобы не → 以免"
+          }
+        },
+        {
+          "s": "政府应该公开信息，___公民监督。",
+          "a": "以便",
+          "opts": [
+            "以便",
+            "以免",
+            "否则"
+          ],
+          "t": {
+            "en": "The government should make information public so citizens can monitor it.",
+            "ru": "Власти должны открывать информацию, чтобы граждане могли следить."
+          },
+          "why": {
+            "en": "making it possible → 以便",
+            "ru": "чтобы стало возможно → 以便"
+          }
+        },
+        {
+          "s": "说话要小心，___引起误会。",
+          "a": "以免",
+          "opts": [
+            "以免",
+            "以便",
+            "因此"
+          ],
+          "t": {
+            "en": "Be careful what you say to avoid misunderstandings.",
+            "ru": "Говори осторожно, чтобы не вышло недоразумений."
+          },
+          "why": {
+            "en": "to avoid → 以免",
+            "ru": "во избежание → 以免"
+          }
+        },
+        {
+          "s": "请保存好收据，___以后查询。",
+          "a": "以便",
+          "opts": [
+            "以便",
+            "以免",
+            "于是"
+          ],
+          "t": {
+            "en": "Please keep the receipt so you can check later.",
+            "ru": "Сохраните чек, чтобы потом можно было проверить."
+          },
+          "why": {
+            "en": "so that later you can → 以便",
+            "ru": "чтобы потом можно было → 以便"
+          }
+        },
+        {
+          "s": "___按时开会，请大家早点儿到。",
+          "a": "为了",
+          "opts": [
+            "为了",
+            "以便",
+            "以免"
+          ],
+          "t": {
+            "en": "To start the meeting on time, please come a little early.",
+            "ru": "Чтобы начать собрание вовремя, приходите пораньше."
+          },
+          "why": {
+            "en": "goal first → 为了",
+            "ru": "цель в начале → 为了"
+          }
+        },
+        {
+          "s": "开车别看手机，___出事故。",
+          "a": "以免",
+          "opts": [
+            "以免",
+            "以便",
+            "以为"
+          ],
+          "t": {
+            "en": "Don't look at your phone while driving, or you might have an accident.",
+            "ru": "За рулём не смотри в телефон, чтобы не попасть в аварию."
+          },
+          "why": {
+            "en": "to avoid an accident → 以免",
+            "ru": "чтобы не случилось аварии → 以免"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {"s": "很多年轻人对政治不感兴趣，觉得跟自己没有关系。", "tok": ["很多", "年轻人", "对", "政治", "不", "感兴趣，", "觉得", "跟", "自己", "没有", "关系。"], "r": "Hěn duō niánqīngrén duì zhèngzhì bù gǎn xìngqù, juéde gēn zìjǐ méiyǒu guānxi.", "alt": [], "t": {"en": ["Many young people aren't interested in politics – they feel it has nothing to do with them."], "ru": ["Многим молодым политика неинтересна: им кажется, что их это не касается."]}},
+    {"s": "下个月就要选举了，你打算投票给谁？", "tok": ["下", "个", "月", "就", "要", "选举", "了，", "你", "打算", "投票", "给", "谁？"], "r": "Xià ge yuè jiù yào xuǎnjǔ le, nǐ dǎsuàn tóupiào gěi shéi?", "alt": [], "t": {"en": ["The election is next month – who are you going to vote for?"], "ru": ["Через месяц выборы – за кого собираешься голосовать?"]}},
+    {"s": "民主不只是投票，更重要的是公民每天的参与。", "tok": ["民主", "不", "只是", "投票，", "更", "重要", "的", "是", "公民", "每天", "的", "参与。"], "r": "Mínzhǔ bù zhǐshì tóupiào, gèng zhòngyào de shì gōngmín měitiān de cānyù.", "alt": [], "t": {"en": ["Democracy isn't just voting – what matters more is citizens taking part every day."], "ru": ["Демократия – это не только голосование, важнее повседневное участие граждан."]}},
+    {"s": "新市长承诺一年之内解决堵车问题。", "tok": ["新", "市长", "承诺", "一", "年", "之内", "解决", "堵车", "问题。"], "r": "Xīn shìzhǎng chéngnuò yì nián zhīnèi jiějué dǔchē wèntí.", "alt": [], "t": {"en": ["The new mayor has promised to solve the traffic jams within a year."], "ru": ["Новый мэр пообещал за год решить проблему пробок."]}},
+    {"s": "就经济而言，这项改革是成功的，但也带来了新的问题。", "tok": ["就", "经济", "而言，", "这", "项", "改革", "是", "成功", "的，", "但", "也", "带来", "了", "新", "的", "问题。"], "r": "Jiù jīngjì éryán, zhè xiàng gǎigé shì chénggōng de, dàn yě dàilái le xīn de wèntí.", "alt": [], "t": {"en": ["Economically speaking, the reform was a success, but it also brought new problems."], "ru": ["С экономической точки зрения реформа удалась, но и новых проблем принесла немало."]}},
+    {"s": "政府的预算必须公开透明，以便大家监督。", "tok": ["政府", "的", "预算", "必须", "公开", "透明，", "以便", "大家", "监督。"], "r": "Zhèngfǔ de yùsuàn bìxū gōngkāi tòumíng, yǐbiàn dàjiā jiāndū.", "alt": [], "t": {"en": ["The government's budget must be open and transparent so that everyone can keep an eye on it."], "ru": ["Бюджет должен быть открытым и прозрачным, чтобы все могли его контролировать."]}},
+    {"s": "这位官员因为腐败被调查，舆论反应很强烈。", "tok": ["这", "位", "官员", "因为", "腐败", "被", "调查，", "舆论", "反应", "很", "强烈。"], "r": "Zhè wèi guānyuán yīnwèi fǔbài bèi diàochá, yúlùn fǎnyìng hěn qiángliè.", "alt": [], "t": {"en": ["The official is under investigation for corruption, and public opinion has reacted strongly."], "ru": ["Этого чиновника проверяют на коррупцию, и общество отреагировало очень бурно."]}},
+    {"s": "几千名市民在市政府门口抗议，反对新的交通政策。", "tok": ["几", "千", "名", "市民", "在", "市政府", "门口", "抗议，", "反对", "新", "的", "交通", "政策。"], "r": "Jǐ qiān míng shìmín zài shìzhèngfǔ ménkǒu kàngyì, fǎnduì xīn de jiāotōng zhèngcè.", "alt": [], "t": {"en": ["Several thousand residents protested outside city hall against the new transport policy."], "ru": ["Несколько тысяч горожан вышли к мэрии протестовать против новой транспортной политики."]}},
+    {"s": "政策再好，如果不认真实施，也没有用。", "tok": ["政策", "再", "好，", "如果", "不", "认真", "实施，", "也", "没有", "用。"], "r": "Zhèngcè zài hǎo, rúguǒ bú rènzhēn shíshī, yě méiyǒu yòng.", "alt": [], "t": {"en": ["However good a policy is, it's useless if it isn't properly implemented."], "ru": ["Какой бы хорошей ни была политика, без толкового исполнения от неё никакого толку."]}},
+    {"s": "选民希望代表们言行一致，而不是只在选举前说好听的。", "tok": ["选民", "希望", "代表们", "言行一致，", "而", "不是", "只", "在", "选举", "前", "说", "好听", "的。"], "r": "Xuǎnmín xīwàng dàibiǎomen yán xíng yí zhì, ér búshì zhǐ zài xuǎnjǔ qián shuō hǎotīng de.", "alt": [], "t": {"en": ["Voters want their representatives to practise what they preach, not just say nice things before the election."], "ru": ["Избиратели хотят, чтобы у депутатов слово не расходилось с делом, а не только красивых речей перед выборами."]}},
+    {"s": "领导要求别人节约，自己首先要以身作则。", "tok": ["领导", "要求", "别人", "节约，", "自己", "首先", "要", "以身作则。"], "r": "Lǐngdǎo yāoqiú biérén jiéyuē, zìjǐ shǒuxiān yào yǐ shēn zuò zé.", "alt": [], "t": {"en": ["If leaders ask others to save, they must lead by example first."], "ru": ["Если руководитель требует от других экономить, сначала он сам должен подать пример."]}},
+    {"s": "她在选举中得到了大多数人的支持，可以说是众望所归。", "tok": ["她", "在", "选举", "中", "得到", "了", "大多数", "人", "的", "支持，", "可以", "说", "是", "众望所归。"], "r": "Tā zài xuǎnjǔ zhōng dédào le dàduōshù rén de zhīchí, kěyǐ shuō shì zhòng wàng suǒ guī.", "alt": [], "t": {"en": ["She won the support of the vast majority in the election – truly the people's choice."], "ru": ["На выборах её поддержало подавляющее большинство – можно сказать, всеобщий выбор."]}},
+    {"s": "做重要决定以前，政府应该多听听民意。", "tok": ["做", "重要", "决定", "以前，", "政府", "应该", "多", "听听", "民意。"], "r": "Zuò zhòngyào juédìng yǐqián, zhèngfǔ yīnggāi duō tīngting mínyì.", "alt": [], "t": {"en": ["Before making important decisions, the government should listen more to what people want."], "ru": ["Прежде чем принимать важные решения, властям стоит прислушаться к людям."]}},
+    {"s": "对普通公民而言，最关心的还是工作和房价。", "tok": ["对", "普通", "公民", "而言，", "最", "关心", "的", "还是", "工作", "和", "房价。"], "r": "Duì pǔtōng gōngmín éryán, zuì guānxīn de háishi gōngzuò hé fángjià.", "alt": [], "t": {"en": ["For ordinary citizens, the biggest concerns are still jobs and housing prices."], "ru": ["Простых граждан больше всего волнуют работа и цены на жильё."]}},
+    {"s": "这次投票的结果将在明天上午公布。", "tok": ["这", "次", "投票", "的", "结果", "将", "在", "明天", "上午", "公布。"], "r": "Zhè cì tóupiào de jiéguǒ jiāng zài míngtiān shàngwǔ gōngbù.", "alt": [], "t": {"en": ["The results of the vote will be announced tomorrow morning."], "ru": ["Итоги голосования объявят завтра утром."]}},
+    {"s": "公开发言的时候要注意用词，以免引起误会。", "tok": ["公开", "发言", "的", "时候", "要", "注意", "用词，", "以免", "引起", "误会。"], "r": "Gōngkāi fāyán de shíhou yào zhùyì yòngcí, yǐmiǎn yǐnqǐ wùhuì.", "alt": [], "t": {"en": ["When you speak in public, choose your words carefully to avoid misunderstandings."], "ru": ["Выступая публично, следи за словами, чтобы не вызвать недоразумений."]}},
+    {"s": "有人认为网上投票更方便，也有人担心安全问题。", "tok": ["有人", "认为", "网上", "投票", "更", "方便，", "也", "有人", "担心", "安全", "问题。"], "r": "Yǒurén rènwéi wǎngshang tóupiào gèng fāngbiàn, yě yǒurén dānxīn ānquán wèntí.", "alt": [], "t": {"en": ["Some people think online voting is more convenient, while others worry about security."], "ru": ["Одни считают, что голосовать онлайн удобнее, другие опасаются за безопасность."]}},
+    {"s": "执政党在议会中失去了多数席位。", "tok": ["执政党", "在", "议会", "中", "失去", "了", "多数", "席位。"], "r": "Zhízhèngdǎng zài yìhuì zhōng shīqù le duōshù xíwèi.", "alt": [], "t": {"en": ["The ruling party lost its majority in parliament."], "ru": ["Правящая партия потеряла большинство в парламенте."]}},
+    {"s": "反对党批评政府的新政策只照顾富人。", "tok": ["反对党", "批评", "政府", "的", "新", "政策", "只", "照顾", "富人。"], "r": "Fǎnduìdǎng pīpíng zhèngfǔ de xīn zhèngcè zhǐ zhàogù fùrén.", "alt": [], "t": {"en": ["The opposition criticizes the government's new policy for only looking after the rich."], "ru": ["Оппозиция критикует новую политику правительства за то, что она выгодна только богатым."]}},
+    {"s": "总理在新闻发布会上回答了记者的提问。", "tok": ["总理", "在", "新闻发布会", "上", "回答", "了", "记者", "的", "提问。"], "r": "Zǒnglǐ zài xīnwén fābùhuì shàng huídá le jìzhě de tíwèn.", "alt": [], "t": {"en": ["The premier answered reporters' questions at the press conference."], "ru": ["На пресс-конференции премьер ответил на вопросы журналистов."]}},
+    {"s": "这位部长因为丑闻被迫下台。", "tok": ["这位", "部长", "因为", "丑闻", "被迫", "下台。"], "r": "Zhè wèi bùzhǎng yīnwèi chǒuwén bèipò xiàtái.", "alt": [], "t": {"en": ["The minister was forced to step down over the scandal."], "ru": ["Министр был вынужден уйти в отставку из-за скандала."]}},
+    {"s": "总统的任期是四年，可以连任一次。", "tok": ["总统", "的", "任期", "是", "四年，", "可以", "连任", "一次。"], "r": "Zǒngtǒng de rènqī shì sì nián, kěyǐ liánrèn yí cì.", "alt": [], "t": {"en": ["The president's term is four years and can be renewed once."], "ru": ["Срок полномочий президента – четыре года, можно переизбраться один раз."]}},
+    {"s": "她决定竞选市长，下个月开始拉票。", "tok": ["她", "决定", "竞选", "市长，", "下个月", "开始", "拉票。"], "r": "Tā juédìng jìngxuǎn shìzhǎng, xià gè yuè kāishǐ lāpiào.", "alt": [], "t": {"en": ["She's decided to run for mayor and will start canvassing next month."], "ru": ["Она решила баллотироваться в мэры и со следующего месяца начнёт агитацию."]}},
+    {"s": "两位候选人的支持率几乎不相上下。", "tok": ["两位", "候选人", "的", "支持率", "几乎", "不相上下。"], "r": "Liǎng wèi hòuxuǎnrén de zhīchílǜ jīhū bù xiāng shàngxià.", "alt": [], "t": {"en": ["The two candidates' approval ratings are almost neck and neck."], "ru": ["Рейтинги двух кандидатов почти равны."]}},
+    {"s": "这次大选的投票率创了历史新高。", "tok": ["这次", "大选", "的", "投票率", "创", "了", "历史", "新高。"], "r": "Zhè cì dàxuǎn de tóupiàolǜ chuàng le lìshǐ xīn gāo.", "alt": [], "t": {"en": ["Turnout in this general election hit a record high."], "ru": ["Явка на этих всеобщих выборах стала рекордной."]}},
+    {"s": "他以微弱优势当选，对手不服结果。", "tok": ["他", "以", "微弱", "优势", "当选，", "对手", "不服", "结果。"], "r": "Tā yǐ wēiruò yōushì dāngxuǎn, duìshǒu bù fú jiéguǒ.", "alt": [], "t": {"en": ["He was elected by a narrow margin, and his rival won't accept the result."], "ru": ["Он победил с небольшим перевесом, а соперник не признаёт итоги."]}},
+    {"s": "有三名议员投了反对票，两名弃权。", "tok": ["有", "三名", "议员", "投", "了", "反对票，", "两名", "弃权。"], "r": "Yǒu sān míng yìyuán tóu le fǎnduìpiào, liǎng míng qìquán.", "alt": [], "t": {"en": ["Three MPs voted against and two abstained."], "ru": ["Трое депутатов проголосовали против, двое воздержались."]}},
+    {"s": "议案最终以多数票通过。", "tok": ["议案", "最终", "以", "多数", "票", "通过。"], "r": "Yì'àn zuìzhōng yǐ duōshù piào tōngguò.", "alt": [], "t": {"en": ["The bill was finally passed by a majority."], "ru": ["В итоге законопроект был принят большинством голосов."]}},
+    {"s": "总统否决了国会通过的法案。", "tok": ["总统", "否决", "了", "国会", "通过", "的", "法案。"], "r": "Zǒngtǒng fǒujué le guóhuì tōngguò de fǎ'àn.", "alt": [], "t": {"en": ["The president vetoed the bill passed by Congress."], "ru": ["Президент наложил вето на закон, принятый конгрессом."]}},
+    {"s": "宪法规定了三权分立的原则。", "tok": ["宪法", "规定", "了", "三权分立", "的", "原则。"], "r": "Xiànfǎ guīdìng le sān quán fēn lì de yuánzé.", "alt": [], "t": {"en": ["The constitution lays down the principle of the separation of powers."], "ru": ["Конституция закрепляет принцип разделения властей."]}},
+    {"s": "政府出台了一系列措施来改善民生。", "tok": ["政府", "出台", "了", "一系列", "措施", "来", "改善", "民生。"], "r": "Zhèngfǔ chūtái le yí xìliè cuòshī lái gǎishàn mínshēng.", "alt": [], "t": {"en": ["The government introduced a series of measures to improve people's livelihoods."], "ru": ["Правительство приняло ряд мер для повышения благосостояния людей."]}},
+    {"s": "这项政策推行得很慢，基层落实不到位。", "tok": ["这项", "政策", "推行", "得", "很", "慢，", "基层", "落实", "不", "到位。"], "r": "Zhè xiàng zhèngcè tuīxíng de hěn màn, jīcéng luòshí bú dàowèi.", "alt": [], "t": {"en": ["This policy is being rolled out slowly and isn't properly implemented locally."], "ru": ["Эта политика внедряется медленно, на местах её толком не выполняют."]}},
+    {"s": "政府的施政重点是就业和基础设施。", "tok": ["政府", "的", "施政", "重点", "是", "就业", "和", "基础设施。"], "r": "Zhèngfǔ de shīzhèng zhòngdiǎn shì jiùyè hé jīchǔ shèshī.", "alt": [], "t": {"en": ["The government's priorities are jobs and infrastructure."], "ru": ["Главные направления политики правительства – занятость и инфраструктура."]}},
+    {"s": "纳税人有权知道税收是怎么花的。", "tok": ["纳税人", "有", "权", "知道", "税收", "是", "怎么", "花", "的。"], "r": "Nàshuìrén yǒu quán zhīdào shuìshōu shì zěnme huā de.", "alt": [], "t": {"en": ["Taxpayers have the right to know how tax revenue is spent."], "ru": ["Налогоплательщики имеют право знать, как тратятся налоги."]}},
+    {"s": "权力必须受到监督，官员必须被问责。", "tok": ["权力", "必须", "受到", "监督，", "官员", "必须", "被", "问责。"], "r": "Quánlì bìxū shòudào jiāndū, guānyuán bìxū bèi wènzé.", "alt": [], "t": {"en": ["Power must be subject to oversight, and officials must be held accountable."], "ru": ["Власть должна быть под контролем, а чиновники – нести ответственность."]}},
+    {"s": "那位官员因受贿和滥用职权被调查。", "tok": ["那位", "官员", "因", "受贿", "和", "滥用职权", "被", "调查。"], "r": "Nà wèi guānyuán yīn shòuhuì hé lànyòng zhíquán bèi diàochá.", "alt": [], "t": {"en": ["That official is under investigation for taking bribes and abusing his power."], "ru": ["Этого чиновника проверяют по подозрению во взяточничестве и злоупотреблении властью."]}},
+    {"s": "反腐不能只是走过场，要动真格的。", "tok": ["反腐", "不能", "只是", "走过场，", "要", "动", "真格的。"], "r": "Fǎnfǔ bù néng zhǐshì zǒu guòchǎng, yào dòng zhēngéde.", "alt": [], "t": {"en": ["The fight against corruption can't just go through the motions – it has to be for real."], "ru": ["Борьба с коррупцией не должна быть для галочки, нужно действовать всерьёз."]}},
+    {"s": "他靠裙带关系当上了局长，大家都不服气。", "tok": ["他", "靠", "裙带关系", "当上", "了", "局长，", "大家", "都", "不", "服气。"], "r": "Tā kào qúndài guānxi dāngshàng le júzhǎng, dàjiā dōu bù fúqì.", "alt": [], "t": {"en": ["He became bureau chief through nepotism, and nobody accepts it."], "ru": ["Он стал начальником управления по блату, и все этим возмущены."]}},
+    {"s": "很多人抱怨这个部门官僚作风严重。", "tok": ["很多", "人", "抱怨", "这个", "部门", "官僚", "作风", "严重。"], "r": "Hěn duō rén bàoyuàn zhège bùmén guānliáo zuòfēng yánzhòng.", "alt": [], "t": {"en": ["Many people complain about how bureaucratic this department is."], "ru": ["Многие жалуются, что в этом ведомстве процветает бюрократизм."]}},
+    {"s": "市民在市政府门前示威，要求停建工厂。", "tok": ["市民", "在", "市政府", "门前", "示威，", "要求", "停建", "工厂。"], "r": "Shìmín zài shì zhèngfǔ ménqián shìwēi, yāoqiú tíng jiàn gōngchǎng.", "alt": [], "t": {"en": ["Residents demonstrated outside city hall, demanding a halt to the factory's construction."], "ru": ["Горожане вышли к мэрии с требованием остановить строительство завода."]}},
+    {"s": "司机们罢工三天，诉求是提高工资。", "tok": ["司机们", "罢工", "三天，", "诉求", "是", "提高", "工资。"], "r": "Sījīmen bàgōng sān tiān, sùqiú shì tígāo gōngzī.", "alt": [], "t": {"en": ["The drivers went on strike for three days, demanding higher wages."], "ru": ["Водители бастовали три дня, требуя повышения зарплаты."]}},
+    {"s": "已经有五万人在网上签名请愿。", "tok": ["已经", "有", "五万", "人", "在", "网上", "签名", "请愿。"], "r": "Yǐjīng yǒu wǔ wàn rén zài wǎngshàng qiānmíng qǐngyuàn.", "alt": [], "t": {"en": ["Fifty thousand people have already signed the online petition."], "ru": ["Онлайн-петицию подписали уже пятьдесят тысяч человек."]}},
+    {"s": "修路之前，政府召开了听证会听取居民意见。", "tok": ["修路", "之前，", "政府", "召开", "了", "听证会", "听取", "居民", "意见。"], "r": "Xiū lù zhīqián, zhèngfǔ zhàokāi le tīngzhènghuì tīngqǔ jūmín yìjiàn.", "alt": [], "t": {"en": ["Before building the road, the authorities held a public hearing to hear residents' views."], "ru": ["Перед строительством дороги власти провели общественные слушания, чтобы выслушать жителей."]}},
+    {"s": "外交部发表声明，对此事表示关切。", "tok": ["外交部", "发表", "声明，", "对", "此事", "表示", "关切。"], "r": "Wàijiāobù fābiǎo shēngmíng, duì cǐ shì biǎoshì guānqiè.", "alt": [], "t": {"en": ["The foreign ministry issued a statement expressing concern about the matter."], "ru": ["МИД выступил с заявлением, выразив обеспокоенность ситуацией."]}},
+    {"s": "左派主张增加福利，右派主张减税。", "tok": ["左派", "主张", "增加", "福利，", "右派", "主张", "减税。"], "r": "Zuǒpài zhǔzhāng zēngjiā fúlì, yòupài zhǔzhāng jiǎn shuì.", "alt": [], "t": {"en": ["The left wants more welfare, the right wants tax cuts."], "ru": ["Левые выступают за рост социальных выплат, правые – за снижение налогов."]}},
+    {"s": "他的政见比较温和，不像对手那么激进。", "tok": ["他", "的", "政见", "比较", "温和，", "不像", "对手", "那么", "激进。"], "r": "Tā de zhèngjiàn bǐjiào wēnhé, bú xiàng duìshǒu nàme jījìn.", "alt": [], "t": {"en": ["His political views are fairly moderate, not as radical as his opponent's."], "ru": ["Его взгляды довольно умеренные, не такие радикальные, как у соперника."]}},
+    {"s": "民粹主义在经济危机时往往更有市场。", "tok": ["民粹主义", "在", "经济", "危机", "时", "往往", "更", "有", "市场。"], "r": "Mín cuì zhǔyì zài jīngjì wēijī shí wǎngwǎng gèng yǒu shìchǎng.", "alt": [], "t": {"en": ["Populism tends to gain ground in times of economic crisis."], "ru": ["Во время экономических кризисов популизм обычно находит больше сторонников."]}},
+    {"s": "竞选时许下的承诺，上台以后很少兑现。", "tok": ["竞选", "时", "许", "下", "的", "承诺，", "上台", "以后", "很少", "兑现。"], "r": "Jìngxuǎn shí xǔ xià de chéngnuò, shàngtái yǐhòu hěn shǎo duìxiàn.", "alt": [], "t": {"en": ["Promises made during the campaign are rarely kept once they're in power."], "ru": ["Обещания, данные во время кампании, после прихода к власти выполняются редко."]}},
+    {"s": "这个改革雷声大，雨点小，老百姓没感到什么变化。", "tok": ["这个", "改革", "雷声大，雨点小，", "老百姓", "没", "感到", "什么", "变化。"], "r": "Zhège gǎigé léishēng dà, yǔdiǎn xiǎo, lǎobǎixìng méi gǎndào shénme biànhuà.", "alt": [], "t": {"en": ["This reform was all talk and little action – ordinary people haven't felt any change."], "ru": ["Шума вокруг реформы было много, а простые люди никаких перемен не почувствовали."]}},
+    {"s": "作为公众人物，他的一言一行都受到关注。", "tok": ["作为", "公众人物，", "他", "的", "一言一行", "都", "受到", "关注。"], "r": "Zuòwéi gōngzhòng rénwù, tā de yì yán yì xíng dōu shòudào guānzhù.", "alt": [], "t": {"en": ["As a public figure, his every word and deed is watched."], "ru": ["Как у публичной фигуры, каждое его слово и действие на виду."]}},
+    {"s": "新市长就职后，当务之急是解决交通问题。", "tok": ["新", "市长", "就职", "后，", "当务之急", "是", "解决", "交通", "问题。"], "r": "Xīn shìzhǎng jiùzhí hòu, dāng wù zhī jí shì jiějué jiāotōng wèntí.", "alt": [], "t": {"en": ["Once the new mayor takes office, the top priority is solving the traffic problem."], "ru": ["После вступления нового мэра в должность первоочередная задача – решить транспортную проблему."]}},
+    {"s": "老主席卸任前就已经选好了接班人。", "tok": ["老", "主席", "卸任", "前", "就", "已经", "选好", "了", "接班人。"], "r": "Lǎo zhǔxí xièrèn qián jiù yǐjīng xuǎnhǎo le jiēbānrén.", "alt": [], "t": {"en": ["The old chairman had chosen his successor before leaving office."], "ru": ["Старый председатель выбрал преемника ещё до ухода с поста."]}},
+    {"s": "那个国家发生政变后，局势一直不稳定。", "tok": ["那个", "国家", "发生", "政变", "后，", "局势", "一直", "不", "稳定。"], "r": "Nàge guójiā fāshēng zhèngbiàn hòu, júshì yìzhí bù wěndìng.", "alt": [], "t": {"en": ["Since the coup in that country, the situation has remained unstable."], "ru": ["После переворота обстановка в той стране так и не стабилизировалась."]}},
+    {"s": "每个国家国情不同，政治体制也不一样。", "tok": ["每个", "国家", "国情", "不同，", "政治体制", "也", "不", "一样。"], "r": "Měi gè guójiā guóqíng bùtóng, zhèngzhì tǐzhì yě bù yíyàng.", "alt": [], "t": {"en": ["Every country's situation is different, and so are their political systems."], "ru": ["У каждой страны свои особенности, и политическое устройство тоже разное."]}},
+    {"s": "年轻人的公民意识越来越强，也更愿意参与公共事务。", "tok": ["年轻人", "的", "公民意识", "越来越", "强，", "也", "更", "愿意", "参与", "公共事务。"], "r": "Niánqīngrén de gōngmín yìshí yuèláiyuè qiáng, yě gèng yuànyì cānyù gōnggòng shìwù.", "alt": [], "t": {"en": ["Young people's civic awareness is growing, and they're more willing to take part in public affairs."], "ru": ["Гражданское сознание молодёжи растёт, и она охотнее участвует в общественных делах."]}}
+  ],
+  "dialog": {
+    "title": {"en": "A letter to city hall", "ru": "Письмо в мэрию"},
+    "lines": [
+      {"who": "pet", "s": "王阿姨，您也来寄信？", "tok": ["王", "阿姨，", "您", "也", "来", "寄", "信？"], "r": "Wáng āyí, nín yě lái jì xìn?", "t": {"en": "Auntie Wang, are you sending a letter too?", "ru": "Тётя Ван, вы тоже письмо отправляете?"}},
+      {"who": "local", "s": "是啊，寄给市政府的。听说了吗？他们打算把咱们这个邮局关了。", "tok": ["是", "啊，", "寄", "给", "市政府", "的。", "听说", "了", "吗？", "他们", "打算", "把", "咱们", "这", "个", "邮局", "关", "了。"], "r": "Shì a, jì gěi shìzhèngfǔ de. Tīngshuō le ma? Tāmen dǎsuàn bǎ zánmen zhè ge yóujú guān le.", "t": {"en": "Yes, to city hall. Have you heard? They're planning to close our post office.", "ru": "Да, в мэрию. Ты в курсе? Они собираются закрыть наше почтовое отделение."}},
+      {"who": "pet", "s": "真的？那附近的老人寄东西就不方便了。", "tok": ["真的？", "那", "附近", "的", "老人", "寄", "东西", "就", "不", "方便", "了。"], "r": "Zhēn de? Nà fùjìn de lǎorén jì dōngxi jiù bù fāngbiàn le.", "t": {"en": "Really? Then it'll be hard for the old people round here to send anything.", "ru": "Правда? Тогда пожилым тут будет неудобно что-то отправлять."}},
+      {"who": "local", "s": "就是嘛。就我们这一片而言，老人至少占一半。", "tok": ["就是", "嘛。", "就", "我们", "这", "一", "片", "而言，", "老人", "至少", "占", "一半。"], "r": "Jiùshì ma. Jiù wǒmen zhè yí piàn éryán, lǎorén zhìshǎo zhàn yíbàn.", "t": {"en": "Exactly. In our neighbourhood, at least half the people are elderly.", "ru": "Вот именно. В нашем районе пожилых как минимум половина."}},
+      {"who": "pet", "s": "信里写了些什么？", "tok": ["信", "里", "写", "了", "些", "什么？"], "r": "Xìn li xiě le xiē shénme?", "t": {"en": "What did you write in the letter?", "ru": "А что вы написали в письме?"}},
+      {"who": "local", "s": "我们收集了三百多个签名，要求政府公开讨论这件事。", "tok": ["我们", "收集", "了", "三百", "多", "个", "签名，", "要求", "政府", "公开", "讨论", "这", "件", "事。"], "r": "Wǒmen shōují le sānbǎi duō ge qiānmíng, yāoqiú zhèngfǔ gōngkāi tǎolùn zhè jiàn shì.", "t": {"en": "We collected over three hundred signatures demanding a public discussion of the matter.", "ru": "Мы собрали больше трёхсот подписей и требуем обсудить это открыто."}},
+      {"who": "pet", "s": "好主意。我也签个名吧，现在还来得及吗？", "tok": ["好", "主意。", "我", "也", "签", "个", "名", "吧，", "现在", "还", "来得及", "吗？"], "r": "Hǎo zhǔyi. Wǒ yě qiān ge míng ba, xiànzài hái láidejí ma?", "t": {"en": "Good idea. Can I sign too – is it still possible?", "ru": "Хорошая мысль. Можно и мне подписаться – ещё не поздно?"}},
+      {"who": "local", "s": "来得及！名单在这儿。写清楚一点儿，以免他们看不清。", "tok": ["来得及！", "名单", "在", "这儿。", "写", "清楚", "一点儿，", "以免", "他们", "看", "不", "清。"], "r": "Láidejí! Míngdān zài zhèr. Xiě qīngchu yìdiǎnr, yǐmiǎn tāmen kàn bu qīng.", "t": {"en": "Not too late! Here's the list. Write clearly so they can read it.", "ru": "Не поздно! Вот список. Пиши разборчиво, чтобы потом всё прочитали."}},
+      {"who": "pet", "s": "下个月就选举了，候选人们怎么说？", "tok": ["下", "个", "月", "就", "选举", "了，", "候选人们", "怎么", "说？"], "r": "Xià ge yuè jiù xuǎnjǔ le, hòuxuǎnrénmen zěnme shuō?", "t": {"en": "The election's next month – what do the candidates say?", "ru": "Через месяц выборы – что говорят кандидаты?"}},
+      {"who": "local", "s": "李先生承诺保留邮局，不过谁知道他是不是言行一致。", "tok": ["李", "先生", "承诺", "保留", "邮局，", "不过", "谁", "知道", "他", "是不是", "言行一致。"], "r": "Lǐ xiānsheng chéngnuò bǎoliú yóujú, búguò shéi zhīdào tā shì bu shì yán xíng yí zhì.", "t": {"en": "Mr Li has promised to keep the post office, but who knows whether he'll keep his word.", "ru": "Господин Ли обещает сохранить почту, но кто знает, не разойдутся ли у него слова с делом."}},
+      {"who": "pet", "s": "那就看他选上以后怎么做了。", "tok": ["那", "就", "看", "他", "选上", "以后", "怎么", "做", "了。"], "r": "Nà jiù kàn tā xuǎnshàng yǐhòu zěnme zuò le.", "t": {"en": "Then we'll see what he does once he's elected.", "ru": "Значит, посмотрим, что он будет делать, когда его выберут."}},
+      {"who": "local", "s": "对。所以大家都要去投票，以便让政府听到我们的声音。", "tok": ["对。", "所以", "大家", "都", "要", "去", "投票，", "以便", "让", "政府", "听到", "我们", "的", "声音。"], "r": "Duì. Suǒyǐ dàjiā dōu yào qù tóupiào, yǐbiàn ràng zhèngfǔ tīngdào wǒmen de shēngyīn.", "t": {"en": "Right. That's why everyone has to vote – so the government hears our voice.", "ru": "Да. Поэтому всем надо идти голосовать, чтобы власти нас услышали."}},
+      {"who": "pet", "s": "没错，民意才是最重要的。", "tok": ["没错，", "民意", "才", "是", "最", "重要", "的。"], "r": "Méicuò, mínyì cái shì zuì zhòngyào de.", "t": {"en": "Absolutely – what people want is what matters most.", "ru": "Точно, мнение людей – вот что главное."}}
+    ],
+    "questions": [
+      {"q": {"en": "Why is Auntie Wang writing to city hall?", "ru": "Почему тётя Ван пишет в мэрию?"}, "opts": {"en": ["the city wants to close the post office", "the rent has gone up", "the bus stop is moving"], "ru": ["город хочет закрыть почту", "подняли квартплату", "переносят автобусную остановку"]}, "a": 0},
+      {"q": {"en": "How many signatures have they collected?", "ru": "Сколько подписей уже собрано?"}, "opts": {"en": ["about thirty", "over three hundred", "three thousand"], "ru": ["около тридцати", "больше трёхсот", "три тысячи"]}, "a": 1},
+      {"q": {"en": "What has Mr Li promised?", "ru": "Что пообещал господин Ли?"}, "opts": {"en": ["to keep the post office", "to build a new road", "to lower taxes"], "ru": ["сохранить почту", "построить новую дорогу", "снизить налоги"]}, "a": 0}
+    ]
+  },
+  "reading": {
+    "title": {"en": "The mayor on the bus", "ru": "Мэр в автобусе"},
+    "lines": [
+      {"who": "text", "s": "我们城市的新市长上台的时候，承诺要改善公共交通。", "tok": ["我们", "城市", "的", "新", "市长", "上台", "的", "时候，", "承诺", "要", "改善", "公共交通。"], "r": "Wǒmen chéngshì de xīn shìzhǎng shàngtái de shíhou, chéngnuò yào gǎishàn gōnggòng jiāotōng.", "t": {"en": "When our city's new mayor took office, he promised to improve public transport.", "ru": "Новый мэр нашего города, вступая в должность, пообещал наладить общественный транспорт."}},
+      {"who": "text", "s": "大家都不太相信，因为以前的官员也这么说过。", "tok": ["大家", "都", "不", "太", "相信，", "因为", "以前", "的", "官员", "也", "这么", "说过。"], "r": "Dàjiā dōu bú tài xiāngxìn, yīnwèi yǐqián de guānyuán yě zhème shuōguo.", "t": {"en": "Nobody really believed it, because the officials before him had said the same.", "ru": "Ему мало кто поверил: прежние чиновники тоже такое обещали."}},
+      {"who": "text", "s": "可是第二天早上，有人在十二路公共汽车上看到了他。", "tok": ["可是", "第二", "天", "早上，", "有", "人", "在", "十二", "路", "公共汽车", "上", "看到", "了", "他。"], "r": "Kěshì dì'èr tiān zǎoshang, yǒu rén zài shí'èr lù gōnggòng qìchē shang kàndào le tā.", "t": {"en": "But the next morning someone saw him on the number 12 bus.", "ru": "Но на следующее утро кто-то увидел его в автобусе двенадцатого маршрута."}},
+      {"who": "text", "s": "他没有坐私家车，而是跟市民一起挤公共汽车去上班。", "tok": ["他", "没有", "坐", "私家车，", "而是", "跟", "市民", "一起", "挤", "公共汽车", "去", "上班。"], "r": "Tā méiyǒu zuò sījiāchē, ér shì gēn shìmín yìqǐ jǐ gōnggòng qìchē qù shàngbān.", "t": {"en": "He didn't go by car, but squeezed onto the bus to work along with everyone else.", "ru": "Он ехал на работу не на служебной машине, а в давке вместе с горожанами."}},
+      {"who": "text", "s": "车上的人很多，他站了四十分钟，还堵了两次车。", "tok": ["车上", "的", "人", "很", "多，", "他", "站了", "四十", "分钟，", "还", "堵了", "两", "次", "车。"], "r": "Chē shang de rén hěn duō, tā zhànle sìshí fēnzhōng, hái dǔle liǎng cì chē.", "t": {"en": "The bus was packed; he stood for forty minutes and got stuck in traffic twice.", "ru": "Народу было битком, он простоял сорок минут и дважды попал в пробку."}},
+      {"who": "text", "s": "一个月里，他每天都换一条路线，听乘客们的意见。", "tok": ["一个", "月", "里，", "他", "每天", "都", "换", "一", "条", "路线，", "听", "乘客", "们", "的", "意见。"], "r": "Yí ge yuè li, tā měi tiān dōu huàn yì tiáo lùxiàn, tīng chéngkèmen de yìjiàn.", "t": {"en": "For a month he took a different route every day and listened to the passengers' opinions.", "ru": "Целый месяц он каждый день ездил новым маршрутом и слушал, что говорят пассажиры."}},
+      {"who": "text", "s": "然后他公开了一个改革方案，还在网上让市民投票。", "tok": ["然后", "他", "公开", "了", "一个", "改革", "方案，", "还", "在", "网上", "让", "市民", "投票。"], "r": "Ránhòu tā gōngkāi le yí ge gǎigé fāng'àn, hái zài wǎng shang ràng shìmín tóupiào.", "t": {"en": "Then he published a reform plan and let residents vote on it online.", "ru": "Потом он обнародовал план реформы и устроил голосование для горожан в интернете."}},
+      {"who": "text", "s": "半年以后，十二路车每五分钟就有一辆，也不那么挤了。", "tok": ["半年", "以后，", "十二", "路", "车", "每", "五", "分钟", "就", "有", "一", "辆，", "也", "不", "那么", "挤", "了。"], "r": "Bànnián yǐhòu, shí'èr lù chē měi wǔ fēnzhōng jiù yǒu yí liàng, yě bú nàme jǐ le.", "t": {"en": "Six months later, the number 12 came every five minutes and wasn't so crowded.", "ru": "Через полгода двенадцатый автобус ходил каждые пять минут, и давки стало меньше."}},
+      {"who": "text", "s": "记者问他为什么坐公共汽车，他说：“就改革而言，最好的办公室是车上。”", "tok": ["记者", "问", "他", "为什么", "坐", "公共汽车，", "他", "说：", "“就", "改革", "而言，", "最好", "的", "办公室", "是", "车", "上。”"], "r": "Jìzhě wèn tā wèishénme zuò gōnggòng qìchē, tā shuō: \"Jiù gǎigé ér yán, zuì hǎo de bàngōngshì shì chē shang.\"", "t": {"en": "When a reporter asked him why he took the bus, he said: \"When it comes to reform, the best office is on the bus.\"", "ru": "Журналист спросил, зачем он ездит на автобусе, и мэр ответил: «Для реформ лучший кабинет – это салон автобуса»."}},
+      {"who": "text", "s": "不过现在他有一个新问题：车上的人都认识他，每天都有人给他让座。", "tok": ["不过", "现在", "他", "有", "一个", "新", "问题：", "车上", "的", "人", "都", "认识", "他，", "每天", "都", "有", "人", "给", "他", "让", "座。"], "r": "Búguò xiànzài tā yǒu yí ge xīn wèntí: chē shang de rén dōu rènshi tā, měi tiān dōu yǒu rén gěi tā ràng zuò.", "t": {"en": "But now he has a new problem: everyone on the bus knows him, and every day someone gives up their seat for him.", "ru": "Правда, теперь у него новая беда: в автобусе его все узнают, и каждый день кто-нибудь уступает ему место."}}
+    ],
+    "questions": [
+      {"q": {"en": "How did the mayor get to work?", "ru": "Как мэр добирался до работы?"}, "opts": {"en": ["By private car", "On foot", "By bus"], "ru": ["На личной машине", "Пешком", "На автобусе"]}, "a": 2},
+      {"q": {"en": "What is the mayor's new problem?", "ru": "Какая у мэра новая проблема?"}, "opts": {"en": ["People recognise him and give him their seats", "The buses are always late", "Nobody voted for his plan"], "ru": ["Его узнают и уступают ему место", "Автобусы всё время опаздывают", "За его план никто не проголосовал"]}, "a": 0}
+    ]
+  },
+  "sections": [
+    {"key": "u44s1", "words": ["zhengzhi", "zhengquan", "zhizheng", "quanli_2", "yihui", "guohui", "yiyuan_2", "zongtong", "zongli", "shouxiang", "buzhang", "neige", "guanyuan", "gongwuyuan", "zhongyang", "xingzheng", "lifa", "sifa", "san_quan_fen_li", "xianfa", "yuanshou", "dashi", "diyuan_zhengzhi", "neizheng", "guojia_liyi", "guoqing", "renming", "jiuzhi", "xieren", "lianghui", "zhaokai", "duixian", "zanmen"], "grammar": []},
+    {"key": "u44s2", "words": ["xuanju", "toupiao", "xuanmin", "xuanpiao", "houxuanren", "jingxuan", "lapiao", "dangxuan", "luoxuan", "lianren", "renqi", "daxuan", "toupiaolu", "xuanqu", "jipiao_2", "wubi_2", "zhichilu", "minyi", "minxin", "yanshuo", "shizheng_gangling", "chengnuo", "zhong_wang_suo_gui", "de_minxin_zhe_de_tianxia", "shangtai", "xiatai", "jiebanren"], "grammar": []},
+    {"key": "u44s3", "words": ["zhengce", "gaige", "yi_an", "ti_an", "biaojue", "yizhi_tongguo", "zanchengpiao", "fanduipiao", "qiquan", "duoshu", "foujue", "banbu", "chutai", "feichu", "tuixing", "shishi", "quanmin_gongjue", "tingzhenghui", "caizheng", "shuishou", "nashuiren", "shizheng_2", "shizheng_baogao", "yibian_sothat", "yimian", "dang_wu_zhi_ji"], "grammar": ["yibian_yimian"]},
+    {"key": "u44s4", "words": ["zhengdang", "zhizhengdang", "fanduidang", "dangpai", "paixi", "zuopai", "youpai", "jijin_2", "wenhe", "min_cui_zhuyi", "yishi_xingtai", "zhengjian_2", "minzhu", "gongmin", "daibiao", "canzheng", "zhengzhijia", "zhengke", "zhengzhi_tizhi", "gongheguo", "junzhu", "lianbang", "zizhi", "ducai", "zhuanzhi", "hefaxing", "zhengbian_2", "eryan"], "grammar": ["jiu_eryan"]},
+    {"key": "u44s5", "words": ["fubai", "shouhui", "lanyong_zhiquan", "quan_qian_jiaoyi", "qundai_guanxi", "anxiang_caozuo", "tequan", "guanliao", "xingshi_zhuyi", "zou_guochang", "kou_hui_er_shi_bu_zhi", "leisheng_da_yudian_xiao", "fanfu", "lianzheng", "qinglian", "wenze", "jiandu", "touming", "gongkai", "bamian", "tanhe", "yan_xing_yi_zhi", "yi_shen_zuo_ze", "zhengji", "gongzhong_renwu", "zhimingdu", "mingan_huati", "shengming", "xinwen_fabuhui"], "grammar": []},
+    {"key": "u44s6", "words": ["kangyi", "shiwei", "qingyuan", "bagong", "suqiu", "shehui_yundong", "fei_zhengfu_zuzhi", "yulun", "shiya", "jiceng", "difang_zhengfu", "shizhang", "ganbu", "juweihui", "shangfang", "minsheng", "gonggong_fuwu", "jichu_sheshi", "gonggong_shiwu", "redian_wenti"], "grammar": []}
+  ]
+}

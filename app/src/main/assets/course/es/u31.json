@@ -1,0 +1,977 @@
+{
+  "id": "u31",
+  "level": "B2",
+  "place": "cafe",
+  "title": {
+    "en": "What do you think?",
+    "ru": "А ты как думаешь?"
+  },
+  "words": [
+    {"id": "opinar", "w": "opinar", "r": "", "k": "", "g": "", "t": {"en": ["to think", "to be of the opinion"], "ru": ["считать", "думать", "высказывать мнение"]}, "pic": ""},
+    {"id": "la_opinion", "w": "la opinión", "r": "", "k": "", "g": "f", "t": {"en": ["opinion", "view"], "ru": ["мнение"]}, "pic": ""},
+    {"id": "el_punto_de_vista", "w": "el punto de vista", "r": "", "k": "", "g": "m", "t": {"en": ["point of view", "standpoint"], "ru": ["точка зрения"]}, "pic": ""},
+    {"id": "estar_de_acuerdo", "w": "estar de acuerdo (con)", "r": "", "k": "", "g": "", "t": {"en": ["to agree (with)"], "ru": ["соглашаться (с)", "быть согласным"]}, "pic": ""},
+    {"id": "el_debate", "w": "el debate", "r": "", "k": "", "g": "m", "t": {"en": ["debate", "discussion"], "ru": ["дебаты", "дискуссия"]}, "pic": ""},
+    {"id": "el_argumento", "w": "el argumento", "r": "", "k": "", "g": "m", "t": {"en": ["argument", "point"], "ru": ["довод", "аргумент"]}, "pic": ""},
+    {"id": "defender", "w": "defender", "r": "", "k": "", "g": "", "t": {"en": ["to defend", "to argue for"], "ru": ["защищать", "отстаивать"]}, "pic": "", "f": ["defiende"]},
+    {"id": "convencer", "w": "convencer", "r": "", "k": "", "g": "", "t": {"en": ["to convince", "to persuade"], "ru": ["убеждать", "убедить"]}, "pic": ""},
+    {"id": "el_inconveniente", "w": "el inconveniente", "r": "", "k": "", "g": "m", "t": {"en": ["drawback", "disadvantage"], "ru": ["недостаток", "минус"]}, "pic": ""},
+    {"id": "la_postura", "w": "la postura", "r": "", "k": "", "g": "f", "t": {"en": ["position", "stance"], "ru": ["позиция"]}, "pic": ""},
+    {"id": "evidente", "w": "evidente", "r": "", "k": "", "g": "", "t": {"en": ["obvious", "evident"], "ru": ["очевидный"]}, "pic": ""},
+    {"id": "logico", "w": "lógico", "r": "", "k": "", "g": "", "t": {"en": ["logical", "natural", "understandable"], "ru": ["логичный", "естественный"]}, "pic": ""},
+    {"id": "dudar", "w": "dudar", "r": "", "k": "", "g": "", "t": {"en": ["to doubt"], "ru": ["сомневаться"]}, "pic": ""},
+    {"id": "suponer", "w": "suponer", "r": "", "k": "", "g": "", "t": {"en": ["to suppose", "to assume"], "ru": ["предполагать", "полагать"]}, "pic": ""},
+    {"id": "a_mi_juicio", "w": "a mi juicio", "r": "", "k": "", "g": "", "t": {"en": ["in my view", "in my opinion"], "ru": ["на мой взгляд", "по-моему"]}, "pic": ""},
+    {"id": "en_cambio", "w": "en cambio", "r": "", "k": "", "g": "", "t": {"en": ["on the other hand", "whereas"], "ru": ["зато", "а вот", "напротив"]}, "pic": ""},
+    {"id": "por_un_lado", "w": "por un lado… por otro", "r": "", "k": "", "g": "", "t": {"en": ["on the one hand… on the other"], "ru": ["с одной стороны… с другой"]}, "pic": ""},
+    {"id": "sin_duda", "w": "sin duda", "r": "", "k": "", "g": "", "t": {"en": ["without a doubt", "certainly"], "ru": ["без сомнения", "несомненно"]}, "pic": ""},
+    {"id": "ni_de_broma", "w": "ni de broma", "r": "", "k": "", "g": "", "t": {"en": ["no way", "not a chance"], "ru": ["ни за что", "даже не думай"]}, "pic": ""},
+    {"id": "discutible", "w": "discutible", "r": "", "k": "", "g": "", "t": {"en": ["debatable", "questionable"], "ru": ["спорный"]}, "pic": ""},
+    {"id": "rebatir", "w": "rebatir", "r": "", "k": "", "g": "", "t": {"en": ["to refute", "to rebut"], "ru": ["опровергать", "возражать"]}, "pic": ""},
+    {"id": "senalar", "w": "señalar", "r": "", "k": "", "g": "", "t": {"en": ["to point out"], "ru": ["указывать", "отмечать"]}, "pic": ""},
+    {"id": "subrayar", "w": "subrayar", "r": "", "k": "", "g": "", "t": {"en": ["to stress", "to underline"], "ru": ["подчёркивать"]}, "pic": ""},
+    {"id": "destacar", "w": "destacar", "r": "", "k": "", "g": "", "t": {"en": ["to highlight", "to stand out"], "ru": ["выделять", "подчёркивать"]}, "pic": ""},
+    {"id": "insistir_en", "w": "insistir en", "r": "", "k": "", "g": "", "t": {"en": ["to insist on"], "ru": ["настаивать на"]}, "pic": ""},
+    {"id": "admitir", "w": "admitir", "r": "", "k": "", "g": "", "t": {"en": ["to admit"], "ru": ["признавать", "допускать"]}, "pic": ""},
+    {"id": "oponerse_a", "w": "oponerse a", "r": "", "k": "", "g": "", "t": {"en": ["to oppose", "to be against"], "ru": ["возражать против", "выступать против"]}, "pic": ""},
+    {"id": "estar_a_favor_de", "w": "estar a favor de", "r": "", "k": "", "g": "", "t": {"en": ["to be in favour of"], "ru": ["быть за"]}, "pic": ""},
+    {"id": "estar_en_contra_de", "w": "estar en contra de", "r": "", "k": "", "g": "", "t": {"en": ["to be against"], "ru": ["быть против"]}, "pic": ""},
+    {"id": "justificar", "w": "justificar", "r": "", "k": "", "g": "", "t": {"en": ["to justify"], "ru": ["оправдывать", "обосновывать"]}, "pic": ""},
+    {"id": "interrumpir", "w": "interrumpir", "r": "", "k": "", "g": "", "t": {"en": ["to interrupt"], "ru": ["перебивать", "прерывать"]}, "pic": "interrupt"},
+    {"id": "contradecir", "w": "contradecir", "r": "", "k": "", "g": "", "t": {"en": ["to contradict"], "ru": ["противоречить"]}, "pic": ""},
+    {"id": "exagerar", "w": "exagerar", "r": "", "k": "", "g": "", "t": {"en": ["to exaggerate"], "ru": ["преувеличивать"]}, "pic": ""},
+    {"id": "generalizar", "w": "generalizar", "r": "", "k": "", "g": "", "t": {"en": ["to generalise"], "ru": ["обобщать"]}, "pic": ""},
+    {"id": "discrepar", "w": "discrepar", "r": "", "k": "", "g": "", "t": {"en": ["to disagree"], "ru": ["не соглашаться", "расходиться во мнениях"]}, "pic": ""},
+    {"id": "coincidir_con", "w": "coincidir con", "r": "", "k": "", "g": "", "t": {"en": ["to agree with", "to coincide with"], "ru": ["соглашаться с", "совпадать с"]}, "pic": ""},
+    {"id": "valorar", "w": "valorar", "r": "", "k": "", "g": "", "t": {"en": ["to value", "to assess"], "ru": ["ценить", "оценивать"]}, "pic": ""},
+    {"id": "concluir", "w": "concluir", "r": "", "k": "", "g": "", "t": {"en": ["to conclude"], "ru": ["заключать", "делать вывод"]}, "pic": ""},
+    {"id": "intervenir", "w": "intervenir", "r": "", "k": "", "g": "", "t": {"en": ["to speak (in a debate)", "to intervene"], "ru": ["выступать", "вмешиваться"]}, "pic": ""},
+    {"id": "replicar", "w": "replicar", "r": "", "k": "", "g": "", "t": {"en": ["to reply", "to retort"], "ru": ["возражать", "отвечать"]}, "pic": ""},
+    {"id": "tomar_partido", "w": "tomar partido", "r": "", "k": "", "g": "", "t": {"en": ["to take sides"], "ru": ["занимать чью-либо сторону"]}, "pic": ""},
+    {"id": "dar_la_razon_a_alguien", "w": "dar la razón a alguien", "r": "", "k": "", "g": "", "t": {"en": ["to agree that someone is right"], "ru": ["признать чью-то правоту", "согласиться с кем-то"]}, "pic": ""},
+    {"id": "llevar_la_contraria", "w": "llevar la contraria", "r": "", "k": "", "g": "", "t": {"en": ["to contradict for the sake of it", "to always disagree"], "ru": ["вечно спорить", "во всём противоречить"]}, "pic": ""},
+    {"id": "ponerse_de_acuerdo", "w": "ponerse de acuerdo", "r": "", "k": "", "g": "", "t": {"en": ["to come to an agreement", "to agree"], "ru": ["договориться"]}, "pic": ""},
+    {"id": "cambiar_de_opinion", "w": "cambiar de opinión", "r": "", "k": "", "g": "", "t": {"en": ["to change one's mind"], "ru": ["передумать", "изменить мнение"]}, "pic": ""},
+    {"id": "poner_sobre_la_mesa", "w": "poner sobre la mesa", "r": "", "k": "", "g": "", "t": {"en": ["to put on the table", "to raise"], "ru": ["вынести на обсуждение"]}, "pic": ""},
+    {"id": "la_creencia", "w": "la creencia", "r": "", "k": "", "g": "f", "t": {"en": ["belief"], "ru": ["убеждение", "верование"]}, "pic": ""},
+    {"id": "el_criterio", "w": "el criterio", "r": "", "k": "", "g": "m", "t": {"en": ["criterion", "judgement"], "ru": ["критерий", "мнение"]}, "pic": ""},
+    {"id": "la_conviccion", "w": "la convicción", "r": "", "k": "", "g": "f", "t": {"en": ["conviction", "firm belief"], "ru": ["убеждённость", "убеждение"]}, "pic": ""},
+    {"id": "la_controversia", "w": "la controversia", "r": "", "k": "", "g": "f", "t": {"en": ["controversy"], "ru": ["разногласия", "спор"]}, "pic": ""},
+    {"id": "el_desacuerdo", "w": "el desacuerdo", "r": "", "k": "", "g": "m", "t": {"en": ["disagreement"], "ru": ["несогласие", "разногласие"]}, "pic": ""},
+    {"id": "la_objecion", "w": "la objeción", "r": "", "k": "", "g": "f", "t": {"en": ["objection"], "ru": ["возражение"]}, "pic": ""},
+    {"id": "el_matiz", "w": "el matiz", "r": "", "k": "", "g": "m", "t": {"en": ["nuance", "shade"], "ru": ["нюанс", "оттенок"]}, "pic": ""},
+    {"id": "el_razonamiento", "w": "el razonamiento", "r": "", "k": "", "g": "m", "t": {"en": ["reasoning"], "ru": ["рассуждение", "ход мысли"]}, "pic": ""},
+    {"id": "la_excepcion", "w": "la excepción", "r": "", "k": "", "g": "f", "t": {"en": ["exception"], "ru": ["исключение"]}, "pic": ""},
+    {"id": "los_pros_y_los_contras", "w": "los pros y los contras", "r": "", "k": "", "g": "pl", "t": {"en": ["the pros and cons"], "ru": ["все за и против", "плюсы и минусы"]}, "pic": ""},
+    {"id": "la_perspectiva", "w": "la perspectiva", "r": "", "k": "", "g": "f", "t": {"en": ["perspective"], "ru": ["точка зрения", "перспектива"]}, "pic": ""},
+    {"id": "la_actitud", "w": "la actitud", "r": "", "k": "", "g": "f", "t": {"en": ["attitude"], "ru": ["отношение", "позиция"]}, "pic": ""},
+    {"id": "el_moderador_la_moderadora", "w": "el moderador, la moderadora", "r": "", "k": "", "g": "m", "t": {"en": ["moderator", "presenter"], "ru": ["ведущий", "ведущая", "модератор"]}, "pic": "tv_presenter"},
+    {"id": "el_interlocutor_la_interlocutora", "w": "el interlocutor, la interlocutora", "r": "", "k": "", "g": "m", "t": {"en": ["interlocutor", "the person you are talking to"], "ru": ["собеседник", "собеседница"]}, "pic": ""},
+    {"id": "el_turno_de_palabra", "w": "el turno de palabra", "r": "", "k": "", "g": "m", "t": {"en": ["turn to speak", "the floor"], "ru": ["право голоса", "очередь говорить"]}, "pic": ""},
+    {"id": "el_consenso", "w": "el consenso", "r": "", "k": "", "g": "m", "t": {"en": ["consensus"], "ru": ["консенсус", "общее согласие"]}, "pic": ""},
+    {"id": "la_mayoria", "w": "la mayoría", "r": "", "k": "", "g": "f", "t": {"en": ["majority"], "ru": ["большинство"]}, "pic": ""},
+    {"id": "la_minoria", "w": "la minoría", "r": "", "k": "", "g": "f", "t": {"en": ["minority"], "ru": ["меньшинство"]}, "pic": ""},
+    {"id": "la_afirmacion", "w": "la afirmación", "r": "", "k": "", "g": "f", "t": {"en": ["statement", "assertion"], "ru": ["утверждение"]}, "pic": ""},
+    {"id": "la_certeza", "w": "la certeza", "r": "", "k": "", "g": "f", "t": {"en": ["certainty"], "ru": ["уверенность", "определённость"]}, "pic": ""},
+    {"id": "convincente", "w": "convincente", "r": "", "k": "", "g": "", "t": {"en": ["convincing"], "ru": ["убедительный"]}, "pic": ""},
+    {"id": "razonable", "w": "razonable", "r": "", "k": "", "g": "", "t": {"en": ["reasonable"], "ru": ["разумный"]}, "pic": ""},
+    {"id": "absurdo", "w": "absurdo", "r": "", "k": "", "g": "", "t": {"en": ["absurd"], "ru": ["абсурдный", "нелепый"]}, "pic": ""},
+    {"id": "subjetivo", "w": "subjetivo", "r": "", "k": "", "g": "", "t": {"en": ["subjective"], "ru": ["субъективный"]}, "pic": ""},
+    {"id": "contundente", "w": "contundente", "r": "", "k": "", "g": "", "t": {"en": ["forceful", "compelling"], "ru": ["убедительный", "весомый"]}, "pic": ""},
+    {"id": "valido", "w": "válido", "r": "", "k": "", "g": "", "t": {"en": ["valid"], "ru": ["обоснованный", "действительный"]}, "pic": ""},
+    {"id": "coherente", "w": "coherente", "r": "", "k": "", "g": "", "t": {"en": ["consistent", "coherent"], "ru": ["последовательный", "логичный"]}, "pic": ""},
+    {"id": "indiscutible", "w": "indiscutible", "r": "", "k": "", "g": "", "t": {"en": ["indisputable"], "ru": ["бесспорный"]}, "pic": ""},
+    {"id": "innegable", "w": "innegable", "r": "", "k": "", "g": "", "t": {"en": ["undeniable"], "ru": ["неоспоримый"]}, "pic": ""},
+    {"id": "dudoso", "w": "dudoso", "r": "", "k": "", "g": "", "t": {"en": ["doubtful", "dubious"], "ru": ["сомнительный"]}, "pic": ""},
+    {"id": "tolerante", "w": "tolerante", "r": "", "k": "", "g": "", "t": {"en": ["tolerant"], "ru": ["терпимый"]}, "pic": ""},
+    {"id": "testarudo", "w": "testarudo", "r": "", "k": "", "g": "", "t": {"en": ["stubborn"], "ru": ["упрямый"]}, "pic": ""},
+    {"id": "sensato", "w": "sensato", "r": "", "k": "", "g": "", "t": {"en": ["sensible"], "ru": ["здравомыслящий", "благоразумный"]}, "pic": ""},
+    {"id": "ingenuo", "w": "ingenuo", "r": "", "k": "", "g": "", "t": {"en": ["naive"], "ru": ["наивный"]}, "pic": ""},
+    {"id": "acertado", "w": "acertado", "r": "", "k": "", "g": "", "t": {"en": ["right", "apt", "well-judged"], "ru": ["верный", "удачный"]}, "pic": ""},
+    {"id": "tajante", "w": "tajante", "r": "", "k": "", "g": "", "t": {"en": ["categorical", "blunt"], "ru": ["категоричный", "резкий"]}, "pic": ""},
+    {"id": "es_mas", "w": "es más", "r": "", "k": "", "g": "", "t": {"en": ["what's more"], "ru": ["более того"]}, "pic": ""},
+    {"id": "de_hecho", "w": "de hecho", "r": "", "k": "", "g": "", "t": {"en": ["in fact", "actually"], "ru": ["на самом деле", "фактически"]}, "pic": ""},
+    {"id": "al_fin_y_al_cabo", "w": "al fin y al cabo", "r": "", "k": "", "g": "", "t": {"en": ["after all"], "ru": ["в конце концов"]}, "pic": ""},
+    {"id": "en_definitiva", "w": "en definitiva", "r": "", "k": "", "g": "", "t": {"en": ["in short", "ultimately"], "ru": ["в общем", "в итоге"]}, "pic": ""},
+    {"id": "a_mi_modo_de_ver", "w": "a mi modo de ver", "r": "", "k": "", "g": "", "t": {"en": ["the way I see it"], "ru": ["на мой взгляд"]}, "pic": ""},
+    {"id": "desde_luego", "w": "desde luego", "r": "", "k": "", "g": "", "t": {"en": ["of course", "certainly"], "ru": ["конечно", "безусловно"]}, "pic": ""},
+    {"id": "ni_mucho_menos", "w": "ni mucho menos", "r": "", "k": "", "g": "", "t": {"en": ["far from it", "not at all"], "ru": ["вовсе нет", "отнюдь"]}, "pic": ""},
+    {"id": "en_absoluto", "w": "en absoluto", "r": "", "k": "", "g": "", "t": {"en": ["not at all", "absolutely not"], "ru": ["вовсе нет", "ни в коем случае"]}, "pic": ""},
+    {"id": "ahora_bien", "w": "ahora bien", "r": "", "k": "", "g": "", "t": {"en": ["however", "that said"], "ru": ["однако", "впрочем"]}, "pic": ""},
+    {"id": "aun_asi", "w": "aun así", "r": "", "k": "", "g": "", "t": {"en": ["even so"], "ru": ["и всё же", "тем не менее"]}, "pic": ""},
+    {"id": "dicho_esto", "w": "dicho esto", "r": "", "k": "", "g": "", "t": {"en": ["that said"], "ru": ["при этом", "с учётом сказанного"]}, "pic": ""},
+    {"id": "francamente", "w": "francamente", "r": "", "k": "", "g": "", "t": {"en": ["frankly"], "ru": ["честно говоря", "откровенно"]}, "pic": ""},
+    {"id": "hasta_cierto_punto", "w": "hasta cierto punto", "r": "", "k": "", "g": "", "t": {"en": ["to some extent"], "ru": ["до некоторой степени"]}, "pic": ""},
+    {"id": "de_ninguna_manera", "w": "de ninguna manera", "r": "", "k": "", "g": "", "t": {"en": ["no way", "by no means"], "ru": ["ни в коем случае", "никоим образом"]}, "pic": ""},
+    {"id": "yo_no_lo_veo_asi", "w": "yo no lo veo así", "r": "", "k": "", "g": "", "t": {"en": ["I don't see it that way"], "ru": ["я так не считаю", "я смотрю на это иначе"]}, "pic": ""},
+    {"id": "no_es_para_tanto", "w": "no es para tanto", "r": "", "k": "", "g": "", "t": {"en": ["it's not that big a deal"], "ru": ["не так уж всё и страшно", "ничего особенного"]}, "pic": ""},
+    {"id": "no_me_cabe_duda", "w": "no me cabe duda", "r": "", "k": "", "g": "", "t": {"en": ["I have no doubt"], "ru": ["у меня нет сомнений"]}, "pic": ""},
+    {"id": "me_da_la_impresion_de_que", "w": "me da la impresión de que", "r": "", "k": "", "g": "", "t": {"en": ["I get the impression that"], "ru": ["у меня такое впечатление, что"]}, "pic": ""},
+    {"id": "estar_convencido_de", "w": "estar convencido de", "r": "", "k": "", "g": "", "t": {"en": ["to be convinced of"], "ru": ["быть уверенным в", "быть убеждённым в"]}, "pic": ""},
+    {"id": "poner_en_duda", "w": "poner en duda", "r": "", "k": "", "g": "", "t": {"en": ["to call into question", "to doubt"], "ru": ["ставить под сомнение"]}, "pic": ""},
+    {"id": "en_resumidas_cuentas", "w": "en resumidas cuentas", "r": "", "k": "", "g": "", "t": {"en": ["in a nutshell", "to sum up"], "ru": ["короче говоря", "в двух словах"]}, "pic": ""},
+    {"id": "en_cualquier_caso", "w": "en cualquier caso", "r": "", "k": "", "g": "", "t": {"en": ["in any case"], "ru": ["в любом случае"]}, "pic": ""},
+    {"id": "en_todo_caso", "w": "en todo caso", "r": "", "k": "", "g": "", "t": {"en": ["at any rate", "if anything"], "ru": ["во всяком случае"]}, "pic": ""},
+    {"id": "sin_lugar_a_dudas", "w": "sin lugar a dudas", "r": "", "k": "", "g": "", "t": {"en": ["without a doubt"], "ru": ["без всякого сомнения"]}, "pic": ""},
+    {"id": "que_va", "w": "¡qué va!", "r": "", "k": "", "g": "", "t": {"en": ["no way!", "not at all!"], "ru": ["да ну!", "ничего подобного!"]}, "pic": ""},
+    {"id": "ni_hablar", "w": "ni hablar", "r": "", "k": "", "g": "", "t": {"en": ["no way", "out of the question"], "ru": ["и речи быть не может", "ни за что"]}, "pic": ""},
+    {"id": "eso_depende", "w": "eso depende", "r": "", "k": "", "g": "", "t": {"en": ["that depends"], "ru": ["смотря как", "это зависит от обстоятельств"]}, "pic": ""},
+    {"id": "tienes_toda_la_razon", "w": "tienes toda la razón", "r": "", "k": "", "g": "", "t": {"en": ["you're absolutely right"], "ru": ["ты совершенно прав", "ты абсолютно права"]}, "pic": ""},
+    {"id": "lo_que_pasa_es_que", "w": "lo que pasa es que", "r": "", "k": "", "g": "", "t": {"en": ["the thing is that"], "ru": ["дело в том, что"]}, "pic": ""},
+    {"id": "dicho_de_otro_modo", "w": "dicho de otro modo", "r": "", "k": "", "g": "", "t": {"en": ["in other words", "put another way"], "ru": ["иначе говоря"]}, "pic": ""},
+    {"id": "la_cuestion_es_que", "w": "la cuestión es que", "r": "", "k": "", "g": "f", "t": {"en": ["the point is that"], "ru": ["вопрос в том, что", "суть в том, что"]}, "pic": ""},
+    {"id": "partiendo_de_la_base_de_que", "w": "partiendo de la base de que", "r": "", "k": "", "g": "", "t": {"en": ["on the basis that", "assuming that"], "ru": ["исходя из того, что"]}, "pic": ""},
+    {"id": "salirse_del_tema", "w": "salirse del tema", "r": "", "k": "", "g": "", "t": {"en": ["to go off topic"], "ru": ["отклоняться от темы"]}, "pic": ""},
+    {"id": "darle_vueltas_a_algo", "w": "darle vueltas a algo", "r": "", "k": "", "g": "", "t": {"en": ["to mull something over"], "ru": ["ломать голову над чем-то", "обдумывать что-то"]}, "pic": ""},
+    {"id": "el_sentido_comun", "w": "el sentido común", "r": "", "k": "", "g": "m", "t": {"en": ["common sense"], "ru": ["здравый смысл"]}, "pic": ""},
+    {"id": "el_fundamento", "w": "el fundamento", "r": "", "k": "", "g": "m", "t": {"en": ["basis", "grounds"], "ru": ["основание", "основа"]}, "pic": ""},
+    {"id": "el_argumento_de_peso", "w": "el argumento de peso", "r": "", "k": "", "g": "m", "t": {"en": ["strong argument", "weighty argument"], "ru": ["веский довод", "весомый аргумент"]}, "pic": ""},
+    {"id": "la_opinion_publica", "w": "la opinión pública", "r": "", "k": "", "g": "f", "t": {"en": ["public opinion"], "ru": ["общественное мнение"]}, "pic": ""},
+    {"id": "ser_partidario_de", "w": "ser partidario de", "r": "", "k": "", "g": "", "t": {"en": ["to be in favour of", "to be a supporter of"], "ru": ["быть сторонником"]}, "pic": ""},
+    {"id": "el_detractor_la_detractora", "w": "el detractor, la detractora", "r": "", "k": "", "g": "m", "t": {"en": ["critic", "opponent"], "ru": ["противник", "противница", "критик"]}, "pic": ""},
+    {"id": "esceptico", "w": "escéptico", "r": "", "k": "", "g": "", "t": {"en": ["sceptical"], "ru": ["скептичный", "скептически настроенный"]}, "pic": ""},
+    {"id": "rotundamente", "w": "rotundamente", "r": "", "k": "", "g": "", "t": {"en": ["flatly", "categorically"], "ru": ["категорически", "наотрез"]}, "pic": ""},
+    {"id": "debatir", "w": "debatir", "r": "", "k": "", "g": "", "t": {"en": ["to debate"], "ru": ["обсуждать", "дебатировать"]}, "pic": ""},
+    {"id": "deducir", "w": "deducir", "r": "", "k": "", "g": "", "t": {"en": ["to deduce", "to infer"], "ru": ["делать вывод", "выводить"]}, "pic": ""},
+    {"id": "insinuar", "w": "insinuar", "r": "", "k": "", "g": "", "t": {"en": ["to hint", "to insinuate"], "ru": ["намекать"]}, "pic": "", "f": ["insinúa"]},
+    {"id": "malinterpretar", "w": "malinterpretar", "r": "", "k": "", "g": "", "t": {"en": ["to misinterpret"], "ru": ["неправильно понять", "истолковать неверно"]}, "pic": ""},
+    {"id": "reconsiderar", "w": "reconsiderar", "r": "", "k": "", "g": "", "t": {"en": ["to reconsider"], "ru": ["пересмотреть", "передумать"]}, "pic": ""},
+    {"id": "estar_dispuesto_a", "w": "estar dispuesto a", "r": "", "k": "", "g": "", "t": {"en": ["to be willing to"], "ru": ["быть готовым к", "быть готовым"]}, "pic": ""},
+    {"id": "alegar", "w": "alegar", "r": "", "k": "", "g": "", "t": {"en": ["to claim", "to plead"], "ru": ["ссылаться на", "заявлять"]}, "pic": ""},
+    {"id": "la_tolerancia", "w": "la tolerancia", "r": "", "k": "", "g": "f", "t": {"en": ["tolerance"], "ru": ["терпимость"]}, "pic": ""},
+    {"id": "a_grandes_rasgos", "w": "a grandes rasgos", "r": "", "k": "", "g": "", "t": {"en": ["broadly speaking", "in broad terms"], "ru": ["в общих чертах"]}, "pic": ""},
+    {"id": "en_el_fondo", "w": "en el fondo", "r": "", "k": "", "g": "", "t": {"en": ["deep down", "at heart"], "ru": ["в глубине души", "по сути"]}, "pic": ""},
+    {"id": "considerar", "w": "considerar", "r": "", "k": "", "g": "", "t": {"en": ["to consider", "to regard"], "ru": ["считать", "рассматривать"]}, "pic": ""},
+    {"id": "demas", "w": "demás", "r": "", "k": "", "g": "", "t": {"en": ["the rest, the others (lo demás, los demás)"], "ru": ["остальное, остальные (lo demás, los demás)"]}, "pic": ""},
+    {"id": "ninguno", "w": "ninguno", "r": "", "k": "", "g": "", "t": {"en": ["no, not any", "none"], "ru": ["никакой, ни один"]}, "pic": "", "f": ["ningún"]},
+    {"id": "simplemente", "w": "simplemente", "r": "", "k": "", "g": "", "t": {"en": ["simply, just"], "ru": ["просто"]}, "pic": ""},
+    {"id": "necesario", "w": "necesario", "r": "", "k": "", "g": "", "t": {"en": ["necessary"], "ru": ["необходимый, нужный"]}, "pic": ""},
+    {"id": "esencial", "w": "esencial", "r": "", "k": "", "g": "", "t": {"en": ["essential", "lo esencial – the main thing"], "ru": ["основной", "lo esencial – главное"]}, "pic": ""},
+    {"id": "intentar", "w": "intentar", "r": "", "k": "", "g": "", "t": {"en": ["to try"], "ru": ["пытаться, стараться"]}, "pic": "", "f": ["intenta", "intentan", "intentando", "intentara", "intentaré", "intento", "intentó"]},
+    {"id": "el_detalle", "w": "el detalle", "r": "", "k": "", "g": "m", "t": {"en": ["detail"], "ru": ["подробность, деталь"]}, "pic": "", "f": ["detalles"]},
+    {"id": "generar", "w": "generar", "r": "", "k": "", "g": "", "t": {"en": ["to generate", "to produce"], "ru": ["создавать", "порождать"]}, "pic": "", "f": ["generado"]},
+    {"id": "justo", "w": "justo", "r": "", "k": "", "g": "", "t": {"en": ["fair", "exactly, just"], "ru": ["справедливый", "как раз, именно"]}, "pic": ""},
+    {"id": "ceder", "w": "ceder", "r": "", "k": "", "g": "", "t": {"en": ["to give way", "to give in", "to concede"], "ru": ["уступать"]}, "pic": "", "f": ["cedemos", "ceder"]},
+    {"id": "la_propuesta", "w": "la propuesta", "r": "", "k": "", "g": "f", "t": {"en": ["proposal", "offer"], "ru": ["предложение"]}, "pic": ""},
+    {"id": "concreto", "w": "concreto", "r": "", "k": "", "g": "", "t": {"en": ["concrete", "specific"], "ru": ["конкретный"]}, "pic": "", "f": ["concreto", "concretos"]},
+    {"id": "oponerse_a_2", "w": "oponerse (a)", "r": "", "k": "", "g": "", "t": {"en": ["to oppose, to object (to)"], "ru": ["возражать (против), выступать против"]}, "pic": "", "f": ["opongo"]},
+    {"id": "limitar", "w": "limitar", "r": "", "k": "", "g": "", "t": {"en": ["to limit, to restrict"], "ru": ["ограничивать"]}, "pic": "", "f": ["limita"]},
+    {"id": "proponer", "w": "proponer", "r": "", "k": "", "g": "", "t": {"en": ["to propose", "to suggest"], "ru": ["предлагать"]}, "pic": "", "f": ["propones", "propuso"]}
+  ],
+  "grammar": [
+    {
+      "id": "opinion_subjuntivo",
+      "title": {
+        "en": "I think so / I don't think so: opinion + indicative or subjunctive",
+        "ru": "Creo que… / No creo que…: мнение и наклонение"
+      },
+      "note": {
+        "en": "Verbs of opinion (creer, pensar, opinar, parecer, estar seguro de) take the indicative when they are affirmative: Creo que tienes razón. When they are negative, they take the subjunctive: No creo que tengas razón. Verbs of doubt and denial (dudar, negar) always take the subjunctive: Dudo que venga.",
+        "ru": "Глаголы мнения (creer, pensar, opinar, parecer, estar seguro de) в утверждении требуют индикатива: Creo que tienes razón – «Думаю, ты прав». С отрицанием они переходят в субхунтив: No creo que tengas razón – «Не думаю, что ты прав». После глаголов сомнения и отрицания (dudar, negar) всегда идёт субхунтив: Dudo que venga – «Сомневаюсь, что он придёт»."
+      },
+      "table": [
+        [
+          "creo / pienso / me parece que…",
+          "es, tiene, va (indicativo)"
+        ],
+        [
+          "no creo / no pienso que…",
+          "sea, tenga, vaya (subjuntivo)"
+        ],
+        [
+          "dudo / niego que…",
+          "sea, tenga, vaya (subjuntivo)"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Creo que el teletrabajo tiene más ventajas que inconvenientes.",
+          "t": {
+            "en": "I think working from home has more advantages than drawbacks.",
+            "ru": "Я считаю, что у удалённой работы больше плюсов, чем минусов."
+          }
+        },
+        {
+          "s": "No pienso que sea tan fácil cambiar de opinión.",
+          "t": {
+            "en": "I don't think it's that easy to change your mind.",
+            "ru": "Не думаю, что так уж просто поменять мнение."
+          }
+        },
+        {
+          "s": "Dudo que nos convenzan con esos argumentos.",
+          "t": {
+            "en": "I doubt they'll convince us with those arguments.",
+            "ru": "Сомневаюсь, что такими доводами нас убедят."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "No creo que Marta ___ razón.",
+          "a": "tenga",
+          "opts": [
+            "tenga",
+            "tiene",
+            "tener"
+          ],
+          "t": {
+            "en": "I don't think Marta is right.",
+            "ru": "Не думаю, что Марта права."
+          },
+          "why": {
+            "en": "no creo que → subjunctive",
+            "ru": "no creo que → субхунтив"
+          }
+        },
+        {
+          "s": "Pienso que este tema ___ muy importante.",
+          "a": "es",
+          "opts": [
+            "es",
+            "sea",
+            "ser"
+          ],
+          "t": {
+            "en": "I think this issue is very important.",
+            "ru": "Я думаю, что это очень важная тема."
+          },
+          "why": {
+            "en": "affirmative opinion → indicative",
+            "ru": "мнение в утверждении → индикатив"
+          }
+        },
+        {
+          "s": "Dudo que ellos ___ de acuerdo con nosotros.",
+          "a": "estén",
+          "opts": [
+            "estén",
+            "están",
+            "estar"
+          ],
+          "t": {
+            "en": "I doubt they agree with us.",
+            "ru": "Сомневаюсь, что они с нами согласны."
+          },
+          "why": {
+            "en": "dudar que → subjunctive",
+            "ru": "dudar que → субхунтив"
+          }
+        },
+        {
+          "s": "Me parece que el debate ___ demasiado largo.",
+          "a": "fue",
+          "opts": [
+            "fue",
+            "haya sido",
+            "sea"
+          ],
+          "t": {
+            "en": "I think the debate was too long.",
+            "ru": "По-моему, дебаты слишком затянулись."
+          },
+          "why": {
+            "en": "me parece que (affirmative) → indicative",
+            "ru": "me parece que без отрицания → индикатив"
+          }
+        },
+        {
+          "s": "Ella niega que su empresa ___ el río.",
+          "a": "contamine",
+          "opts": [
+            "contamine",
+            "contamina",
+            "contaminar"
+          ],
+          "t": {
+            "en": "She denies that her company pollutes the river.",
+            "ru": "Она отрицает, что её компания загрязняет реку."
+          },
+          "why": {
+            "en": "negar que → subjunctive",
+            "ru": "negar que → субхунтив"
+          }
+        },
+        {
+          "s": "No estoy seguro de que ___ una buena idea.",
+          "a": "sea",
+          "opts": [
+            "sea",
+            "es",
+            "será"
+          ],
+          "t": {
+            "en": "I'm not sure it's a good idea.",
+            "ru": "Я не уверен, что это хорошая идея."
+          },
+          "why": {
+            "en": "no estar seguro de que → subjunctive",
+            "ru": "no estar seguro de que → субхунтив"
+          }
+        },
+        {
+          "s": "Estoy seguro de que nos ___ a convencer.",
+          "a": "vas",
+          "opts": [
+            "vas",
+            "vayas",
+            "ir"
+          ],
+          "t": {
+            "en": "I'm sure you're going to convince us.",
+            "ru": "Я уверен, что ты нас убедишь."
+          },
+          "why": {
+            "en": "estar seguro de que → indicative",
+            "ru": "estar seguro de que → индикатив"
+          }
+        }
+      ]
+    },
+    {
+      "id": "valoracion_subjuntivo",
+      "title": {
+        "en": "It's natural that… / It's obvious that…: judging and stating",
+        "ru": "Es lógico que… / Es evidente que…: оценка и факт"
+      },
+      "note": {
+        "en": "Impersonal expressions that judge something (es lógico, es normal, es necesario, es mejor, es una pena) take the subjunctive when a new subject follows: Es lógico que la gente proteste. Expressions that present something as true (es evidente, es verdad, es cierto, está claro) take the indicative: Es evidente que tienes razón. When these are negated, they switch to the subjunctive: No es verdad que sea tan caro. With no subject at all, use the infinitive: Es necesario escuchar.",
+        "ru": "Безличные выражения-оценки (es lógico, es normal, es necesario, es mejor, es una pena) требуют субхунтива, если дальше идёт новое подлежащее: Es lógico que la gente proteste – «Понятно, что люди протестуют». Выражения, которые подают что-то как факт (es evidente, es verdad, es cierto, está claro), требуют индикатива: Es evidente que tienes razón. С отрицанием они переходят в субхунтив: No es verdad que sea tan caro. Если подлежащего нет, ставь инфинитив: Es necesario escuchar – «Нужно слушать»."
+      },
+      "table": [
+        [
+          "es lógico / normal / mejor / una pena que…",
+          "+ subjuntivo"
+        ],
+        [
+          "es evidente / verdad / cierto, está claro que…",
+          "+ indicativo"
+        ],
+        [
+          "no es verdad / no está claro que…",
+          "+ subjuntivo"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Es normal que la gente tenga miedo a los cambios.",
+          "t": {
+            "en": "It's natural for people to be afraid of change.",
+            "ru": "Вполне естественно, что люди боятся перемен."
+          }
+        },
+        {
+          "s": "Está claro que este debate no tiene fin.",
+          "t": {
+            "en": "Clearly this debate has no end.",
+            "ru": "Ясно, что этому спору не будет конца."
+          }
+        },
+        {
+          "s": "No es cierto que todos los jóvenes piensen igual.",
+          "t": {
+            "en": "It's not true that all young people think alike.",
+            "ru": "Неправда, что вся молодёжь думает одинаково."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Es lógico que los vecinos ___ del ruido.",
+          "a": "se quejen",
+          "opts": [
+            "se quejen",
+            "se quejan",
+            "quejarse"
+          ],
+          "t": {
+            "en": "It's understandable that the neighbours complain about the noise.",
+            "ru": "Понятно, что соседи жалуются на шум."
+          },
+          "why": {
+            "en": "es lógico que → subjunctive",
+            "ru": "es lógico que → субхунтив"
+          }
+        },
+        {
+          "s": "Es evidente que el plan ___ inconvenientes.",
+          "a": "tiene",
+          "opts": [
+            "tiene",
+            "tenga",
+            "tener"
+          ],
+          "t": {
+            "en": "Obviously the plan has drawbacks.",
+            "ru": "Очевидно, что у плана есть недостатки."
+          },
+          "why": {
+            "en": "es evidente que → indicative",
+            "ru": "es evidente que → индикатив"
+          }
+        },
+        {
+          "s": "Es una pena que no ___ venir al debate.",
+          "a": "puedas",
+          "opts": [
+            "puedas",
+            "puedes",
+            "poder"
+          ],
+          "t": {
+            "en": "It's a shame you can't come to the debate.",
+            "ru": "Жаль, что ты не сможешь прийти на дебаты."
+          },
+          "why": {
+            "en": "es una pena que → subjunctive",
+            "ru": "es una pena que → субхунтив"
+          }
+        },
+        {
+          "s": "No es verdad que los políticos nunca ___ la verdad.",
+          "a": "digan",
+          "opts": [
+            "digan",
+            "dicen",
+            "decir"
+          ],
+          "t": {
+            "en": "It's not true that politicians never tell the truth.",
+            "ru": "Неправда, что политики никогда не говорят правду."
+          },
+          "why": {
+            "en": "no es verdad que → subjunctive",
+            "ru": "no es verdad que → субхунтив"
+          }
+        },
+        {
+          "s": "Es necesario ___ a todos antes de decidir.",
+          "a": "escuchar",
+          "opts": [
+            "escuchar",
+            "escuchemos",
+            "escuchamos"
+          ],
+          "t": {
+            "en": "You need to listen to everyone before deciding.",
+            "ru": "Прежде чем решать, нужно выслушать всех."
+          },
+          "why": {
+            "en": "no new subject → infinitive",
+            "ru": "нет нового подлежащего → инфинитив"
+          }
+        },
+        {
+          "s": "Está claro que nadie ___ cambiar de opinión.",
+          "a": "quiere",
+          "opts": [
+            "quiere",
+            "quiera",
+            "querer"
+          ],
+          "t": {
+            "en": "Clearly nobody wants to change their mind.",
+            "ru": "Ясно, что никто не хочет менять мнение."
+          },
+          "why": {
+            "en": "está claro que → indicative",
+            "ru": "está claro que → индикатив"
+          }
+        },
+        {
+          "s": "Es mejor que lo ___ con calma mañana.",
+          "a": "hablemos",
+          "opts": [
+            "hablemos",
+            "hablamos",
+            "hablar"
+          ],
+          "t": {
+            "en": "It's better if we talk it over calmly tomorrow.",
+            "ru": "Лучше обсудим это спокойно завтра."
+          },
+          "why": {
+            "en": "es mejor que + new subject → subjunctive",
+            "ru": "es mejor que + новое подлежащее → субхунтив"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "A mi juicio, el teletrabajo tiene más ventajas que inconvenientes.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "In my view, working from home has more advantages than drawbacks.",
+          "In my opinion, remote work has more pros than cons."
+        ],
+        "ru": [
+          "На мой взгляд, у удалённой работы больше плюсов, чем минусов."
+        ]
+      }
+    },
+    {
+      "s": "No creo que tengas razón, pero respeto tu punto de vista.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I don't think you're right, but I respect your point of view."
+        ],
+        "ru": [
+          "Не думаю, что ты прав, но уважаю твою точку зрения."
+        ]
+      }
+    },
+    {
+      "s": "Por un lado entiendo tu postura; por otro, me parece poco realista.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "On the one hand I understand your position; on the other, it seems unrealistic to me."
+        ],
+        "ru": [
+          "С одной стороны, я понимаю твою позицию, с другой – она кажется мне не слишком реалистичной."
+        ]
+      }
+    },
+    {
+      "s": "Dudo que un solo argumento baste para convencer a todo el mundo.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I doubt one argument is enough to convince everyone."
+        ],
+        "ru": [
+          "Сомневаюсь, что одного довода хватит, чтобы убедить всех."
+        ]
+      }
+    },
+    {
+      "s": "Es lógico que los jóvenes opinen de otra manera que sus abuelos.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "It makes sense that young people think differently from their grandparents."
+        ],
+        "ru": [
+          "Неудивительно, что молодые смотрят на всё иначе, чем их бабушки и дедушки."
+        ]
+      }
+    },
+    {
+      "s": "Estoy de acuerdo contigo en lo esencial, pero no en los detalles.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I agree with you on the essentials, but not on the details."
+        ],
+        "ru": [
+          "В главном я с тобой согласен, но не в деталях."
+        ]
+      }
+    },
+    {
+      "s": "Es evidente que el tema es discutible; por eso hay tanto debate.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Clearly the issue is debatable; that's why there's so much debate."
+        ],
+        "ru": [
+          "Очевидно, что тема спорная, поэтому о ней столько спорят."
+        ]
+      }
+    },
+    {
+      "s": "Mi hermano defiende que el coche es necesario; yo, en cambio, uso la bici.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "My brother argues that a car is necessary; I, on the other hand, use my bike."
+        ],
+        "ru": [
+          "Брат доказывает, что без машины никак, а я вот езжу на велосипеде."
+        ]
+      }
+    },
+    {
+      "s": "Supongo que todos queremos lo mismo, aunque cada uno lo dice a su manera.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I suppose we all want the same thing, though each of us says it in our own way."
+        ],
+        "ru": [
+          "Наверное, мы все хотим одного и того же, просто каждый говорит об этом по-своему."
+        ]
+      }
+    },
+    {
+      "s": "¿Ir a la reunión sin preparar nada? ¡Ni de broma!",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Go to the meeting without preparing anything? No way!"
+        ],
+        "ru": [
+          "Пойти на совещание, ничего не подготовив? Ни за что!"
+        ]
+      }
+    },
+    {
+      "s": "No es verdad que la gente no lea; simplemente lee de otra manera.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "It's not true that people don't read; they just read differently."
+        ],
+        "ru": [
+          "Неправда, что люди не читают: просто они читают иначе."
+        ]
+      }
+    },
+    {
+      "s": "El alcalde niega que haya problemas de tráfico en el centro.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The mayor denies there are traffic problems in the centre."
+        ],
+        "ru": [
+          "Мэр отрицает, что в центре есть проблемы с пробками."
+        ]
+      }
+    },
+    {
+      "s": "Sin duda, es el debate más interesante que hemos tenido este año.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Without a doubt, it's the most interesting debate we've had this year."
+        ],
+        "ru": [
+          "Без сомнения, это самая интересная дискуссия за этот год."
+        ]
+      }
+    },
+    {
+      "s": "Es una pena que la gente discuta tanto y escuche tan poco.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "It's a pity people argue so much and listen so little."
+        ],
+        "ru": [
+          "Жаль, что люди так много спорят и так мало слушают."
+        ]
+      }
+    },
+    {
+      "s": "No estoy seguro de que sea buena idea prohibir los coches en el centro.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm not sure banning cars in the centre is a good idea."
+        ],
+        "ru": [
+          "Не уверен, что запрещать машины в центре – хорошая идея."
+        ]
+      }
+    },
+    {
+      "s": "Para convencer a alguien, primero hay que escuchar sus argumentos.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "To convince someone, you first have to listen to their arguments."
+        ],
+        "ru": [
+          "Чтобы кого-то убедить, сначала нужно выслушать его доводы."
+        ]
+      }
+    },
+    {
+      "s": "Opino lo mismo que tú: es mejor que lo decidamos entre todos.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I think the same as you: it's better that we decide it together."
+        ],
+        "ru": [
+          "Я того же мнения: лучше решить это всем вместе."
+        ]
+      }
+    },
+    {"s": "No es que no te dé la razón, pero yo no lo veo así.", "tok": [], "r": "", "alt": [], "t": {"en": ["It's not that I don't think you're right, but I don't see it that way."], "ru": ["Не то чтобы ты был неправ, но я смотрю на это иначе."]}},
+    {"s": "Si me dejas terminar, te explico mi punto de vista sin interrumpirte.", "tok": [], "r": "", "alt": [], "t": {"en": ["If you let me finish, I'll explain my point of view without interrupting you."], "ru": ["Если дашь мне договорить, я объясню свою точку зрения и не буду тебя перебивать."]}},
+    {"s": "Lo que pasa es que tu argumento no es tan convincente como crees.", "tok": [], "r": "", "alt": [], "t": {"en": ["The thing is that your argument isn't as convincing as you think."], "ru": ["Дело в том, что твой довод не такой убедительный, как тебе кажется."]}},
+    {"s": "Hasta cierto punto estoy de acuerdo contigo, pero hay excepciones.", "tok": [], "r": "", "alt": [], "t": {"en": ["To some extent I agree with you, but there are exceptions."], "ru": ["До некоторой степени я с тобой согласна, но есть исключения."]}},
+    {"s": "Mi hermano siempre lleva la contraria, aunque en el fondo piense lo mismo.", "tok": [], "r": "", "alt": [], "t": {"en": ["My brother always disagrees, even though deep down he thinks the same."], "ru": ["Мой брат вечно спорит, хотя в глубине души думает так же."]}},
+    {"s": "Antes de tomar partido, prefiero escuchar los pros y los contras.", "tok": [], "r": "", "alt": [], "t": {"en": ["Before taking sides, I'd rather hear the pros and cons."], "ru": ["Прежде чем занять чью-то сторону, я хочу выслушать все за и против."]}},
+    {"s": "Me da la impresión de que estás exagerando un poco.", "tok": [], "r": "", "alt": [], "t": {"en": ["I get the impression that you're exaggerating a bit."], "ru": ["У меня такое впечатление, что ты немного преувеличиваешь."]}},
+    {"s": "No es para tanto: solo ha sido un malentendido entre amigos.", "tok": [], "r": "", "alt": [], "t": {"en": ["It's not that big a deal: it was just a misunderstanding between friends."], "ru": ["Не так уж всё и страшно: это просто недоразумение между друзьями."]}},
+    {"s": "La moderadora le dio el turno de palabra al público.", "tok": [], "r": "", "alt": [], "t": {"en": ["The moderator gave the floor to the audience."], "ru": ["Ведущая дала слово зрителям."]}},
+    {"s": "Es innegable que el tema ha generado mucha controversia en las redes.", "tok": [], "r": "", "alt": [], "t": {"en": ["It's undeniable that the topic has caused a lot of controversy online."], "ru": ["Неоспоримо, что эта тема вызвала в соцсетях много споров."]}},
+    {"s": "A mi modo de ver, generalizar así no es justo ni razonable.", "tok": [], "r": "", "alt": [], "t": {"en": ["The way I see it, generalising like that is neither fair nor reasonable."], "ru": ["На мой взгляд, так обобщать и несправедливо, и неразумно."]}},
+    {"s": "Al final cambié de opinión, porque sus argumentos eran de peso.", "tok": [], "r": "", "alt": [], "t": {"en": ["In the end I changed my mind, because her arguments were strong."], "ru": ["В итоге я передумал, потому что её доводы были весомыми."]}},
+    {"s": "No me cabe duda de que llegaremos a un consenso si cedemos un poco.", "tok": [], "r": "", "alt": [], "t": {"en": ["I have no doubt we'll reach a consensus if we each give a little."], "ru": ["Не сомневаюсь, что мы придём к согласию, если немного уступим друг другу."]}},
+    {"s": "Francamente, me parece absurdo discutir por algo tan pequeño.", "tok": [], "r": "", "alt": [], "t": {"en": ["Frankly, I think it's absurd to argue about something so small."], "ru": ["Честно говоря, по-моему, нелепо спорить из-за такой мелочи."]}},
+    {"s": "Si no te importa, me gustaría matizar lo que acabas de decir.", "tok": [], "r": "", "alt": [], "t": {"en": ["If you don't mind, I'd like to qualify what you just said."], "ru": ["Если ты не против, я бы хотел кое-что уточнить в том, что ты сейчас сказал."]}},
+    {"s": "Por más que lo intento, no consigo convencerla de que se equivoca.", "tok": [], "r": "", "alt": [], "t": {"en": ["However hard I try, I can't convince her she's wrong."], "ru": ["Как я ни стараюсь, не могу убедить её, что она ошибается."]}},
+    {"s": "Ni hablar, no pienso ceder en algo tan importante.", "tok": [], "r": "", "alt": [], "t": {"en": ["No way, I'm not going to give in on something so important."], "ru": ["И речи быть не может, в таком важном вопросе я не уступлю."]}},
+    {"s": "Sus críticas eran duras, pero hay que reconocer que eran acertadas.", "tok": [], "r": "", "alt": [], "t": {"en": ["Her criticism was harsh, but you have to admit it was spot on."], "ru": ["Её критика была резкой, но надо признать, что по делу."]}},
+    {"s": "Dicho esto, también hay que valorar el esfuerzo que han hecho.", "tok": [], "r": "", "alt": [], "t": {"en": ["That said, we also have to value the effort they've made."], "ru": ["При этом надо ценить и то, сколько сил они вложили."]}},
+    {"s": "Discrepo de ti en la conclusión, aunque coincido contigo en lo demás.", "tok": [], "r": "", "alt": [], "t": {"en": ["I disagree with you on the conclusion, though I agree with you on the rest."], "ru": ["С выводом я не согласен, хотя в остальном мы совпадаем."]}},
+    {"s": "Es muy testarudo: nunca admite que se ha equivocado.", "tok": [], "r": "", "alt": [], "t": {"en": ["He's very stubborn: he never admits he was wrong."], "ru": ["Он очень упрямый: никогда не признаёт, что ошибся."]}},
+    {"s": "En resumidas cuentas, la propuesta tiene más ventajas que inconvenientes.", "tok": [], "r": "", "alt": [], "t": {"en": ["In a nutshell, the proposal has more advantages than drawbacks."], "ru": ["Короче говоря, у этого предложения больше плюсов, чем минусов."]}},
+    {"s": "Estamos saliéndonos del tema; volvamos a la cuestión principal.", "tok": [], "r": "", "alt": [], "t": {"en": ["We're going off topic; let's get back to the main question."], "ru": ["Мы отклоняемся от темы, давайте вернёмся к главному вопросу."]}},
+    {"s": "Aun así, sigo pensando que tu postura no es del todo coherente.", "tok": [], "r": "", "alt": [], "t": {"en": ["Even so, I still think your position isn't entirely consistent."], "ru": ["И всё же я по-прежнему считаю, что твоя позиция не совсем последовательна."]}},
+    {"s": "La opinión pública suele estar dividida en temas tan polémicos.", "tok": [], "r": "", "alt": [], "t": {"en": ["Public opinion is usually divided on such controversial issues."], "ru": ["В таких спорных вопросах общественное мнение обычно разделяется."]}},
+    {"s": "¿Estás dispuesto a reconsiderar tu postura si te doy datos concretos?", "tok": [], "r": "", "alt": [], "t": {"en": ["Are you willing to reconsider your position if I give you hard facts?"], "ru": ["Ты готов пересмотреть свою позицию, если я приведу конкретные данные?"]}},
+    {"s": "Me opongo rotundamente a que se tome la decisión sin consultarnos.", "tok": [], "r": "", "alt": [], "t": {"en": ["I'm flatly opposed to the decision being made without consulting us."], "ru": ["Я категорически против того, чтобы решение принимали, не посоветовавшись с нами."]}},
+    {"s": "Creo que me has malinterpretado: no quería insinuar nada.", "tok": [], "r": "", "alt": [], "t": {"en": ["I think you've misunderstood me: I didn't mean to hint at anything."], "ru": ["По-моему, ты меня неправильно понял: я ни на что не намекал."]}},
+    {"s": "Sus detractores alegan que la medida no tiene ningún fundamento.", "tok": [], "r": "", "alt": [], "t": {"en": ["Her critics claim the measure has no basis at all."], "ru": ["Её противники заявляют, что у этой меры нет никаких оснований."]}},
+    {"s": "Llevo días dándole vueltas y todavía no estoy convencido de nada.", "tok": [], "r": "", "alt": [], "t": {"en": ["I've been mulling it over for days and I'm still not convinced of anything."], "ru": ["Я уже несколько дней ломаю над этим голову и всё ещё ни в чём не уверен."]}},
+    {"s": "A grandes rasgos, la mayoría está a favor y una minoría en contra.", "tok": [], "r": "", "alt": [], "t": {"en": ["Broadly speaking, the majority is in favour and a minority against."], "ru": ["В общих чертах: большинство за, а меньшинство против."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "A debate over coffee",
+      "ru": "Спор за чашкой кофе"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "¿Has visto que el ayuntamiento quiere limitar los pisos turísticos?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Have you seen that the council wants to limit holiday flats?",
+          "ru": "Ты в курсе, что мэрия хочет ограничить квартиры для туристов?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Sí, y me parece lógico. Los alquileres en el centro están por las nubes.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Yes, and it makes sense to me. Rents in the centre are sky-high.",
+          "ru": "Да, и по-моему, это логично. Аренда в центре просто заоблачная."
+        }
+      },
+      {
+        "who": "local",
+        "s": "No sé… No creo que el problema sean solo los turistas.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I don't know… I don't think tourists are the only problem.",
+          "ru": "Не знаю… Не думаю, что всё дело только в туристах."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Bueno, sin duda son una parte importante.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Well, they're certainly a big part of it.",
+          "ru": "Ну, они точно немалая часть проблемы."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Por un lado, sí; por otro, mucha gente vive de ese dinero.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "On the one hand, yes; on the other, a lot of people live off that money.",
+          "ru": "С одной стороны, да, с другой – многие живут на эти деньги."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Es normal que quieran ganar dinero, pero los vecinos también tienen derecho a vivir aquí.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "It's natural that they want to make money, but residents have the right to live here too.",
+          "ru": "Понятно, что все хотят заработать, но у местных жителей тоже есть право здесь жить."
+        }
+      },
+      {
+        "who": "local",
+        "s": "En eso tienes razón. Mi prima tuvo que mudarse a las afueras.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "You're right about that. My cousin had to move out to the suburbs.",
+          "ru": "Тут ты прав. Моей двоюродной сестре пришлось переехать на окраину."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "¿Lo ves? Es evidente que hay que hacer algo.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "See? Obviously something has to be done.",
+          "ru": "Вот видишь? Ясно же, что надо что-то делать."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Estoy de acuerdo, pero dudo que prohibir sea la solución.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I agree, but I doubt banning things is the answer.",
+          "ru": "Согласна, но сомневаюсь, что запреты – это выход."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "¿Y qué propones tú?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "So what do you suggest?",
+          "ru": "А ты что предлагаешь?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Construir más vivienda pública. Es mejor que haya más pisos que menos turistas.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Build more public housing. Better more flats than fewer tourists.",
+          "ru": "Строить больше муниципального жилья. Лучше пусть будет больше квартир, чем меньше туристов."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "No me has convencido del todo, pero el argumento no está mal.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "You haven't fully convinced me, but it's not a bad argument.",
+          "ru": "Ты меня не до конца убедила, но довод неплохой."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Pues pide otro café, que el debate sigue.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Then order another coffee, because the debate isn't over.",
+          "ru": "Тогда закажи ещё кофе – спор продолжается."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What does the woman doubt?",
+          "ru": "В чём сомневается собеседница?"
+        },
+        "opts": {
+          "en": [
+            "that banning is the answer",
+            "that tourists spend money",
+            "that rents are high"
+          ],
+          "ru": [
+            "что запреты помогут",
+            "что туристы тратят деньги",
+            "что аренда высокая"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What does she suggest?",
+          "ru": "Что она предлагает?"
+        },
+        "opts": {
+          "en": [
+            "building more public housing",
+            "banning all tourists",
+            "moving to the suburbs"
+          ],
+          "ru": [
+            "строить больше муниципального жилья",
+            "запретить всех туристов",
+            "переехать на окраину"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Phones at the table?", "ru": "Телефоны за столом?"},
+    "lines": [
+      {"who": "text", "s": "El jueves organizamos en el café un debate sobre una propuesta concreta: prohibir los móviles en las cenas familiares.", "tok": [], "r": "", "t": {"en": "On Thursday we held a debate at the café about a specific proposal: banning phones at family dinners.", "ru": "В четверг мы устроили в кафе дебаты по конкретному предложению: запретить телефоны за семейным ужином."}},
+      {"who": "text", "s": "Elena, la moderadora, pidió a cada uno su punto de vista.", "tok": [], "r": "", "t": {"en": "Elena, the moderator, asked everyone for their point of view.", "ru": "Ведущая Елена попросила каждого высказать свою точку зрения."}},
+      {"who": "text", "s": "Javier estaba a favor: a su juicio, el móvil estropea cualquier cena.", "tok": [], "r": "", "t": {"en": "Javier was in favour: in his opinion, the phone spoils any dinner.", "ru": "Хавьер был за: по его мнению, телефон портит любой ужин."}},
+      {"who": "text", "s": "Carmen estaba en contra y dijo que no era para tanto.", "tok": [], "r": "", "t": {"en": "Carmen was against it and said it wasn't such a big deal.", "ru": "Кармен была против и сказала, что проблему раздувают."}},
+      {"who": "text", "s": "Según ella, a veces el móvil es necesario: sirve para hablar con los abuelos que viven lejos.", "tok": [], "r": "", "t": {"en": "According to her, the phone is sometimes necessary: it's how you talk to grandparents who live far away.", "ru": "По её словам, иногда телефон необходим: по нему можно поговорить с бабушкой и дедушкой, которые живут далеко."}},
+      {"who": "text", "s": "Javier no dejaba de interrumpir, y Carmen le dijo que estaba generalizando.", "tok": [], "r": "", "t": {"en": "Javier kept interrupting, and Carmen told him he was generalising.", "ru": "Хавьер всё время перебивал, и Кармен сказала ему, что он обобщает."}},
+      {"who": "text", "s": "Durante una hora nadie cambió de opinión.", "tok": [], "r": "", "t": {"en": "For an hour nobody changed their mind.", "ru": "Целый час никто не менял своего мнения."}},
+      {"who": "text", "s": "Al final, Elena propuso un consenso: móviles sí, pero solo para llamadas y nunca durante el postre.", "tok": [], "r": "", "t": {"en": "In the end Elena proposed a compromise: phones yes, but only for calls and never during dessert.", "ru": "В конце концов Елена предложила компромисс: телефоны можно, но только для звонков и никогда за десертом."}},
+      {"who": "text", "s": "Todos estuvieron de acuerdo, aunque cada uno con sus matices.", "tok": [], "r": "", "t": {"en": "Everyone agreed, although each with their own reservations.", "ru": "Все согласились, хотя и с оговорками."}},
+      {"who": "text", "s": "Lo curioso es que, mientras debatíamos, muchos de los presentes miraban el móvil.", "tok": [], "r": "", "t": {"en": "The funny thing is that, while we were debating, many of those present were looking at their phones.", "ru": "Забавно, что, пока мы спорили, многие из присутствующих сидели в телефоне."}}
+    ],
+    "questions": [
+      {"q": {"en": "What did Elena propose?", "ru": "Что предложила Елена?"}, "opts": {"en": ["A total ban", "Phones only for calls", "No rules at all"], "ru": ["Полный запрет", "Телефоны только для звонков", "Никаких правил"]}, "a": 1},
+      {"q": {"en": "What was funny about the debate?", "ru": "Что было забавного в этих дебатах?"}, "opts": {"en": ["Many people were looking at their phones", "Javier changed his mind", "Nobody came"], "ru": ["Многие сидели в телефоне", "Хавьер передумал", "Никто не пришёл"]}, "a": 0}
+    ]
+  },
+  "sections": [
+    {"key": "u31s1", "words": ["opinar", "la_opinion", "el_punto_de_vista", "a_mi_juicio", "a_mi_modo_de_ver", "considerar", "suponer", "me_da_la_impresion_de_que", "estar_convencido_de", "la_creencia", "la_conviccion", "la_postura", "estar_de_acuerdo", "coincidir_con", "ponerse_de_acuerdo", "discrepar", "el_desacuerdo", "tienes_toda_la_razon", "dar_la_razon_a_alguien", "estar_a_favor_de", "estar_en_contra_de", "ser_partidario_de", "oponerse_a", "cambiar_de_opinion", "yo_no_lo_veo_asi", "que_va", "ni_hablar", "ni_de_broma", "de_ninguna_manera", "en_absoluto"], "grammar": ["opinion_subjuntivo"]},
+    {"key": "u31s2", "words": ["el_debate", "debatir", "el_argumento", "defender", "convencer", "rebatir", "replicar", "intervenir", "interrumpir", "el_turno_de_palabra", "el_moderador_la_moderadora", "el_interlocutor_la_interlocutora", "contradecir", "llevar_la_contraria", "tomar_partido", "la_controversia", "el_detractor_la_detractora", "la_objecion", "salirse_del_tema", "poner_sobre_la_mesa", "insistir_en", "la_mayoria", "la_minoria", "la_opinion_publica", "testarudo", "tolerante", "la_tolerancia", "tajante"], "grammar": []},
+    {"key": "u31s3", "words": ["el_fundamento", "el_argumento_de_peso", "el_razonamiento", "el_criterio", "el_sentido_comun", "deducir", "justificar", "alegar", "senalar", "subrayar", "destacar", "de_hecho", "es_mas", "la_afirmacion", "la_certeza", "evidente", "logico", "indiscutible", "innegable", "convincente", "contundente", "valido", "coherente", "sin_duda", "sin_lugar_a_dudas", "no_me_cabe_duda", "desde_luego", "partiendo_de_la_base_de_que"], "grammar": ["valoracion_subjuntivo"]},
+    {"key": "u31s4", "words": ["por_un_lado", "en_cambio", "ahora_bien", "aun_asi", "dicho_esto", "hasta_cierto_punto", "eso_depende", "lo_que_pasa_es_que", "la_cuestion_es_que", "dicho_de_otro_modo", "el_matiz", "la_excepcion", "admitir", "dudar", "poner_en_duda", "discutible", "dudoso", "esceptico", "subjetivo", "exagerar", "generalizar", "malinterpretar", "insinuar", "ni_mucho_menos", "no_es_para_tanto", "francamente", "en_el_fondo", "intentar"], "grammar": []},
+    {"key": "u31s5", "words": ["concluir", "en_definitiva", "en_resumidas_cuentas", "al_fin_y_al_cabo", "en_cualquier_caso", "en_todo_caso", "a_grandes_rasgos", "los_pros_y_los_contras", "el_inconveniente", "valorar", "reconsiderar", "darle_vueltas_a_algo", "el_consenso", "estar_dispuesto_a", "la_perspectiva", "la_actitud", "razonable", "sensato", "acertado", "absurdo", "ingenuo", "rotundamente", "demas", "ninguno", "simplemente", "necesario", "esencial", "el_detalle", "generar", "justo", "ceder", "la_propuesta", "concreto", "oponerse_a_2", "limitar", "proponer"], "grammar": []}
+  ]
+}

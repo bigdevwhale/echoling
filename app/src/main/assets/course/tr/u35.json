@@ -1,0 +1,993 @@
+{
+  "id": "u35",
+  "level": "B2",
+  "place": "post",
+  "title": {
+    "en": "Know your rights",
+    "ru": "Знай свои права"
+  },
+  "words": [
+    {"id": "hukuk", "w": "hukuk", "r": "", "k": "", "g": "", "t": {"en": ["law (the system)", "legal studies"], "ru": ["право", "юриспруденция"]}, "pic": ""},
+    {"id": "insan_haklari", "w": "insan hakları", "r": "", "k": "", "g": "", "t": {"en": ["human rights"], "ru": ["права человека"]}, "pic": ""},
+    {"id": "yonetmelik", "w": "yönetmelik", "r": "", "k": "", "g": "", "t": {"en": ["regulation(s)", "rules"], "ru": ["положение", "правила"]}, "pic": ""},
+    {"id": "yasal", "w": "yasal", "r": "", "k": "", "g": "", "t": {"en": ["legal", "lawful"], "ru": ["законный", "правовой"]}, "pic": ""},
+    {"id": "kanun_disi", "w": "kanun dışı", "r": "", "k": "", "g": "", "t": {"en": ["illegal", "unlawful"], "ru": ["незаконный"]}, "pic": ""},
+    {"id": "noter", "w": "noter", "r": "", "k": "", "g": "", "t": {"en": ["notary"], "ru": ["нотариус"]}, "pic": ""},
+    {"id": "vekalet", "w": "vekâlet", "r": "", "k": "", "g": "", "t": {"en": ["power of attorney", "proxy"], "ru": ["доверенность"]}, "pic": ""},
+    {"id": "mahkeme", "w": "mahkeme", "r": "", "k": "", "g": "", "t": {"en": ["court"], "ru": ["суд"]}, "pic": ""},
+    {"id": "dava_acmak", "w": "dava açmak", "r": "", "k": "", "g": "", "t": {"en": ["to sue", "to take to court"], "ru": ["подать в суд", "подать иск"]}, "pic": ""},
+    {"id": "tanik", "w": "tanık", "r": "", "k": "", "g": "", "t": {"en": ["witness"], "ru": ["свидетель"]}, "pic": ""},
+    {"id": "yargic", "w": "yargıç", "r": "", "k": "", "g": "", "t": {"en": ["judge"], "ru": ["судья"]}, "pic": ""},
+    {"id": "sanik", "w": "sanık", "r": "", "k": "", "g": "", "t": {"en": ["defendant", "the accused"], "ru": ["подсудимый", "обвиняемый"]}, "pic": ""},
+    {"id": "para_cezasi", "w": "para cezası", "r": "", "k": "", "g": "", "t": {"en": ["fine"], "ru": ["штраф"]}, "pic": ""},
+    {"id": "suc_islemek", "w": "suç işlemek", "r": "", "k": "", "g": "", "t": {"en": ["to commit a crime"], "ru": ["совершить преступление"]}, "pic": "", "f": ["işlemediğini"]},
+    {"id": "yururluge_girmek", "w": "yürürlüğe girmek", "r": "", "k": "", "g": "", "t": {"en": ["to come into force"], "ru": ["вступать в силу"]}, "pic": ""},
+    {"id": "yargilamak", "w": "yargılamak", "r": "", "k": "", "g": "", "t": {"en": ["to try (in court)", "to judge"], "ru": ["судить"]}, "pic": ""},
+    {"id": "ihlal_etmek", "w": "ihlal etmek", "r": "", "k": "", "g": "", "t": {"en": ["to violate", "to breach"], "ru": ["нарушать"]}, "pic": ""},
+    {"id": "ikamet_izni", "w": "ikamet izni", "r": "", "k": "", "g": "", "t": {"en": ["residence permit"], "ru": ["вид на жительство"]}, "pic": ""},
+    {"id": "tebligat", "w": "tebligat", "r": "", "k": "", "g": "", "t": {"en": ["official notice", "summons"], "ru": ["официальное уведомление", "повестка"]}, "pic": ""},
+    {"id": "kanun_onunde_esitlik", "w": "kanun önünde eşitlik", "r": "", "k": "", "g": "", "t": {"en": ["equality before the law"], "ru": ["равенство перед законом"]}, "pic": ""},
+    {"id": "hakkini_aramak", "w": "hakkını aramak", "r": "", "k": "", "g": "", "t": {"en": ["to stand up for your rights"], "ru": ["отстаивать свои права"]}, "pic": ""},
+    {"id": "usulune_uygun", "w": "usulüne uygun", "r": "", "k": "", "g": "", "t": {"en": ["properly", "in due form"], "ru": ["по всем правилам", "как положено"]}, "pic": ""},
+    {"id": "temel_haklar", "w": "temel haklar", "r": "", "k": "", "g": "", "t": {"en": ["fundamental rights"], "ru": ["основные права"]}, "pic": ""},
+    {"id": "hak_ve_ozgurlukler", "w": "hak ve özgürlükler", "r": "", "k": "", "g": "", "t": {"en": ["rights and freedoms"], "ru": ["права и свободы"]}, "pic": "", "f": ["özgürlüklerimizi"]},
+    {"id": "anayasa", "w": "anayasa", "r": "", "k": "", "g": "", "t": {"en": ["constitution"], "ru": ["конституция"]}, "pic": ""},
+    {"id": "anayasal", "w": "anayasal", "r": "", "k": "", "g": "", "t": {"en": ["constitutional"], "ru": ["конституционный"]}, "pic": ""},
+    {"id": "kanun_cikarmak", "w": "kanun çıkarmak", "r": "", "k": "", "g": "", "t": {"en": ["to pass a law"], "ru": ["принять закон"]}, "pic": ""},
+    {"id": "yasak", "w": "yasak", "r": "", "k": "", "g": "", "t": {"en": ["ban", "prohibited"], "ru": ["запрет", "запрещённый"]}, "pic": ""},
+    {"id": "yukumlu_olmak", "w": "yükümlü olmak", "r": "", "k": "", "g": "", "t": {"en": ["to be obliged"], "ru": ["быть обязанным"]}, "pic": ""},
+    {"id": "sorumluluk_tasimak", "w": "sorumluluk taşımak", "r": "", "k": "", "g": "", "t": {"en": ["to bear responsibility"], "ru": ["нести ответственность"]}, "pic": ""},
+    {"id": "haktan_yararlanmak", "w": "haktan yararlanmak", "r": "", "k": "", "g": "", "t": {"en": ["to exercise a right", "to benefit from a right"], "ru": ["пользоваться правом"]}, "pic": ""},
+    {"id": "hakkindan_feragat_etmek", "w": "hakkından feragat etmek", "r": "", "k": "", "g": "", "t": {"en": ["to waive one's right"], "ru": ["отказаться от своего права"]}, "pic": ""},
+    {"id": "hak_kazanmak", "w": "hak kazanmak", "r": "", "k": "", "g": "", "t": {"en": ["to become entitled"], "ru": ["получить право"]}, "pic": ""},
+    {"id": "hak_ihlali", "w": "hak ihlali", "r": "", "k": "", "g": "", "t": {"en": ["violation of rights"], "ru": ["нарушение прав"]}, "pic": ""},
+    {"id": "haksizliga_ugramak", "w": "haksızlığa uğramak", "r": "", "k": "", "g": "", "t": {"en": ["to be treated unjustly"], "ru": ["стать жертвой несправедливости"]}, "pic": ""},
+    {"id": "avukat_tutmak", "w": "avukat tutmak", "r": "", "k": "", "g": "", "t": {"en": ["to hire a lawyer"], "ru": ["нанять адвоката"]}, "pic": ""},
+    {"id": "hukuki_destek", "w": "hukuki destek", "r": "", "k": "", "g": "", "t": {"en": ["legal aid", "legal support"], "ru": ["юридическая помощь"]}, "pic": ""},
+    {"id": "adli_yardim", "w": "adli yardım", "r": "", "k": "", "g": "", "t": {"en": ["legal aid (free)"], "ru": ["бесплатная юридическая помощь"]}, "pic": ""},
+    {"id": "basvuru_yapmak", "w": "başvuru yapmak", "r": "", "k": "", "g": "", "t": {"en": ["to apply"], "ru": ["подать заявку", "обратиться"]}, "pic": ""},
+    {"id": "resmi_belge", "w": "resmi belge", "r": "", "k": "", "g": "", "t": {"en": ["official document"], "ru": ["официальный документ"]}, "pic": ""},
+    {"id": "onayli_kopya", "w": "onaylı kopya", "r": "", "k": "", "g": "", "t": {"en": ["certified copy"], "ru": ["заверенная копия"]}, "pic": ""},
+    {"id": "noter_onayi", "w": "noter onayı", "r": "", "k": "", "g": "", "t": {"en": ["notarization"], "ru": ["нотариальное заверение"]}, "pic": ""},
+    {"id": "imza_atmak", "w": "imza atmak", "r": "", "k": "", "g": "", "t": {"en": ["to sign"], "ru": ["поставить подпись", "подписать"]}, "pic": "sign_document"},
+    {"id": "islak_imza", "w": "ıslak imza", "r": "", "k": "", "g": "", "t": {"en": ["handwritten signature"], "ru": ["собственноручная подпись"]}, "pic": ""},
+    {"id": "e_devlet", "w": "e-devlet", "r": "", "k": "", "g": "", "t": {"en": ["e-government"], "ru": ["госуслуги онлайн", "электронное правительство"]}, "pic": ""},
+    {"id": "nufus_mudurlugu", "w": "nüfus müdürlüğü", "r": "", "k": "", "g": "", "t": {"en": ["civil registry office"], "ru": ["отдел ЗАГС и регистрации", "паспортный стол"]}, "pic": ""},
+    {"id": "kimlik_karti", "w": "kimlik kartı", "r": "", "k": "", "g": "", "t": {"en": ["identity card"], "ru": ["удостоверение личности"]}, "pic": "id_card"},
+    {"id": "pasaport_basvurusu", "w": "pasaport başvurusu", "r": "", "k": "", "g": "", "t": {"en": ["passport application"], "ru": ["заявление на паспорт"]}, "pic": ""},
+    {"id": "oturma_izni", "w": "oturma izni", "r": "", "k": "", "g": "", "t": {"en": ["residence permit"], "ru": ["вид на жительство"]}, "pic": ""},
+    {"id": "calisma_izni", "w": "çalışma izni", "r": "", "k": "", "g": "", "t": {"en": ["work permit"], "ru": ["разрешение на работу"]}, "pic": ""},
+    {"id": "vize_basvurusu", "w": "vize başvurusu", "r": "", "k": "", "g": "", "t": {"en": ["visa application"], "ru": ["заявление на визу"]}, "pic": ""},
+    {"id": "vatandaslik", "w": "vatandaşlık", "r": "", "k": "", "g": "", "t": {"en": ["citizenship"], "ru": ["гражданство"]}, "pic": ""},
+    {"id": "yabanci_uyruklu", "w": "yabancı uyruklu", "r": "", "k": "", "g": "", "t": {"en": ["foreign national"], "ru": ["иностранный гражданин"]}, "pic": ""},
+    {"id": "tercuman", "w": "tercüman", "r": "", "k": "", "g": "", "t": {"en": ["interpreter"], "ru": ["переводчик"]}, "pic": ""},
+    {"id": "yeminli_tercuman", "w": "yeminli tercüman", "r": "", "k": "", "g": "", "t": {"en": ["sworn translator"], "ru": ["присяжный переводчик"]}, "pic": ""},
+    {"id": "apostil", "w": "apostil", "r": "", "k": "", "g": "", "t": {"en": ["apostille"], "ru": ["апостиль"]}, "pic": ""},
+    {"id": "son_basvuru_tarihi", "w": "son başvuru tarihi", "r": "", "k": "", "g": "", "t": {"en": ["deadline for applications"], "ru": ["крайний срок подачи"]}, "pic": ""},
+    {"id": "sure_uzatimi", "w": "süre uzatımı", "r": "", "k": "", "g": "", "t": {"en": ["extension"], "ru": ["продление срока"]}, "pic": ""},
+    {"id": "is_sozlesmesi", "w": "iş sözleşmesi", "r": "", "k": "", "g": "", "t": {"en": ["employment contract"], "ru": ["трудовой договор"]}, "pic": ""},
+    {"id": "kira_sozlesmesi", "w": "kira sözleşmesi", "r": "", "k": "", "g": "", "t": {"en": ["rental agreement", "lease"], "ru": ["договор аренды"]}, "pic": ""},
+    {"id": "depozito", "w": "depozito", "r": "", "k": "", "g": "", "t": {"en": ["deposit"], "ru": ["залог", "депозит"]}, "pic": ""},
+    {"id": "ev_sahibi_ile_kiraci", "w": "ev sahibi ile kiracı", "r": "", "k": "", "g": "", "t": {"en": ["landlord and tenant"], "ru": ["арендодатель и арендатор"]}, "pic": ""},
+    {"id": "ihtarname", "w": "ihtarname", "r": "", "k": "", "g": "", "t": {"en": ["formal notice", "warning letter"], "ru": ["официальное предупреждение"]}, "pic": ""},
+    {"id": "tazminat_talep_etmek", "w": "tazminat talep etmek", "r": "", "k": "", "g": "", "t": {"en": ["to claim compensation"], "ru": ["требовать компенсацию"]}, "pic": ""},
+    {"id": "isten_cikarilmak", "w": "işten çıkarılmak", "r": "", "k": "", "g": "", "t": {"en": ["to be dismissed"], "ru": ["быть уволенным"]}, "pic": ""},
+    {"id": "haksiz_fesih", "w": "haksız fesih", "r": "", "k": "", "g": "", "t": {"en": ["unfair dismissal"], "ru": ["незаконное увольнение"]}, "pic": ""},
+    {"id": "is_mahkemesi", "w": "iş mahkemesi", "r": "", "k": "", "g": "", "t": {"en": ["labour court"], "ru": ["суд по трудовым спорам"]}, "pic": ""},
+    {"id": "fazla_mesai_ucreti", "w": "fazla mesai ücreti", "r": "", "k": "", "g": "", "t": {"en": ["overtime pay"], "ru": ["оплата сверхурочных"]}, "pic": ""},
+    {"id": "yillik_izin_hakki", "w": "yıllık izin hakkı", "r": "", "k": "", "g": "", "t": {"en": ["right to annual leave"], "ru": ["право на ежегодный отпуск"]}, "pic": ""},
+    {"id": "sendika", "w": "sendika", "r": "", "k": "", "g": "", "t": {"en": ["trade union"], "ru": ["профсоюз"]}, "pic": ""},
+    {"id": "kisisel_veriler", "w": "kişisel veriler", "r": "", "k": "", "g": "", "t": {"en": ["personal data"], "ru": ["персональные данные"]}, "pic": ""},
+    {"id": "acik_riza", "w": "açık rıza", "r": "", "k": "", "g": "", "t": {"en": ["explicit consent"], "ru": ["явное согласие"]}, "pic": ""},
+    {"id": "riza_gostermek", "w": "rıza göstermek", "r": "", "k": "", "g": "", "t": {"en": ["to consent"], "ru": ["дать согласие"]}, "pic": ""},
+    {"id": "izinsiz", "w": "izinsiz", "r": "", "k": "", "g": "", "t": {"en": ["without permission"], "ru": ["без разрешения"]}, "pic": ""},
+    {"id": "sikayet_dilekcesi", "w": "şikâyet dilekçesi", "r": "", "k": "", "g": "", "t": {"en": ["written complaint"], "ru": ["письменная жалоба"]}, "pic": ""},
+    {"id": "savcilik", "w": "savcılık", "r": "", "k": "", "g": "", "t": {"en": ["public prosecutor's office"], "ru": ["прокуратура"]}, "pic": ""},
+    {"id": "savci", "w": "savcı", "r": "", "k": "", "g": "", "t": {"en": ["prosecutor"], "ru": ["прокурор"]}, "pic": ""},
+    {"id": "suc_duyurusu", "w": "suç duyurusu", "r": "", "k": "", "g": "", "t": {"en": ["criminal complaint"], "ru": ["заявление о преступлении"]}, "pic": ""},
+    {"id": "ifade_vermek", "w": "ifade vermek", "r": "", "k": "", "g": "", "t": {"en": ["to give a statement"], "ru": ["давать показания"]}, "pic": ""},
+    {"id": "tutuklamak", "w": "tutuklamak", "r": "", "k": "", "g": "", "t": {"en": ["to arrest"], "ru": ["арестовать"]}, "pic": "arrest"},
+    {"id": "serbest_birakilmak", "w": "serbest bırakılmak", "r": "", "k": "", "g": "", "t": {"en": ["to be released"], "ru": ["быть отпущенным на свободу"]}, "pic": ""},
+    {"id": "masumiyet_karinesi", "w": "masumiyet karinesi", "r": "", "k": "", "g": "", "t": {"en": ["presumption of innocence"], "ru": ["презумпция невиновности"]}, "pic": ""},
+    {"id": "sucsuz", "w": "suçsuz", "r": "", "k": "", "g": "", "t": {"en": ["innocent", "not guilty"], "ru": ["невиновный"]}, "pic": ""},
+    {"id": "suclu_bulunmak", "w": "suçlu bulunmak", "r": "", "k": "", "g": "", "t": {"en": ["to be found guilty"], "ru": ["быть признанным виновным"]}, "pic": ""},
+    {"id": "beraat_etmek", "w": "beraat etmek", "r": "", "k": "", "g": "", "t": {"en": ["to be acquitted"], "ru": ["быть оправданным"]}, "pic": ""},
+    {"id": "hapis_cezasi", "w": "hapis cezası", "r": "", "k": "", "g": "", "t": {"en": ["prison sentence"], "ru": ["тюремный срок"]}, "pic": ""},
+    {"id": "itiraz_hakki", "w": "itiraz hakkı", "r": "", "k": "", "g": "", "t": {"en": ["right of appeal"], "ru": ["право на обжалование"]}, "pic": ""},
+    {"id": "karari_temyiz_etmek", "w": "kararı temyiz etmek", "r": "", "k": "", "g": "", "t": {"en": ["to appeal against a decision"], "ru": ["обжаловать решение"]}, "pic": ""},
+    {"id": "durusma", "w": "duruşma", "r": "", "k": "", "g": "", "t": {"en": ["court hearing"], "ru": ["судебное заседание"]}, "pic": ""},
+    {"id": "hukum", "w": "hüküm", "r": "", "k": "", "g": "", "t": {"en": ["verdict", "ruling"], "ru": ["приговор", "решение"]}, "pic": ""},
+    {"id": "dava_kazanmak", "w": "dava kazanmak", "r": "", "k": "", "g": "", "t": {"en": ["to win a case"], "ru": ["выиграть дело"]}, "pic": ""},
+    {"id": "dava_kaybetmek", "w": "dava kaybetmek", "r": "", "k": "", "g": "", "t": {"en": ["to lose a case"], "ru": ["проиграть дело"]}, "pic": ""},
+    {"id": "uzlasmaya_varmak", "w": "uzlaşmaya varmak", "r": "", "k": "", "g": "", "t": {"en": ["to settle"], "ru": ["прийти к мировому соглашению"]}, "pic": ""},
+    {"id": "hukuk_devleti", "w": "hukuk devleti", "r": "", "k": "", "g": "", "t": {"en": ["rule of law", "constitutional state"], "ru": ["правовое государство"]}, "pic": ""},
+    {"id": "adalet", "w": "adalet", "r": "", "k": "", "g": "", "t": {"en": ["justice"], "ru": ["справедливость", "правосудие"]}, "pic": ""},
+    {"id": "kanunen", "w": "kanunen", "r": "", "k": "", "g": "", "t": {"en": ["legally", "by law"], "ru": ["по закону"]}, "pic": ""},
+    {"id": "yasal_sure", "w": "yasal süre", "r": "", "k": "", "g": "", "t": {"en": ["statutory period", "legal time limit"], "ru": ["установленный законом срок"]}, "pic": ""},
+    {"id": "zaman_asimi", "w": "zaman aşımı", "r": "", "k": "", "g": "", "t": {"en": ["statute of limitations"], "ru": ["срок давности"]}, "pic": ""},
+    {"id": "gecersiz_sayilmak", "w": "geçersiz sayılmak", "r": "", "k": "", "g": "", "t": {"en": ["to be deemed invalid"], "ru": ["считаться недействительным"]}, "pic": ""},
+    {"id": "burokrasi", "w": "bürokrasi", "r": "", "k": "", "g": "", "t": {"en": ["bureaucracy"], "ru": ["бюрократия"]}, "pic": ""},
+    {"id": "kirtasiyecilik", "w": "kırtasiyecilik", "r": "", "k": "", "g": "", "t": {"en": ["red tape"], "ru": ["волокита", "бумажная волокита"]}, "pic": ""},
+    {"id": "evrak_isleri", "w": "evrak işleri", "r": "", "k": "", "g": "", "t": {"en": ["paperwork"], "ru": ["бумажная работа", "документы"]}, "pic": ""},
+    {"id": "eksik_evrak", "w": "eksik evrak", "r": "", "k": "", "g": "", "t": {"en": ["missing documents"], "ru": ["недостающие документы"]}, "pic": ""},
+    {"id": "sira_numarasi", "w": "sıra numarası", "r": "", "k": "", "g": "", "t": {"en": ["queue number"], "ru": ["номер в очереди", "талон"]}, "pic": ""},
+    {"id": "randevu_almak", "w": "randevu almak", "r": "", "k": "", "g": "", "t": {"en": ["to make an appointment"], "ru": ["записаться на приём"]}, "pic": ""},
+    {"id": "yetkisiz", "w": "yetkisiz", "r": "", "k": "", "g": "", "t": {"en": ["unauthorized"], "ru": ["неуполномоченный", "посторонний"]}, "pic": ""},
+    {"id": "taahhutlu_mektup", "w": "taahhütlü mektup", "r": "", "k": "", "g": "", "t": {"en": ["registered letter"], "ru": ["заказное письмо"]}, "pic": ""},
+    {"id": "iadeli_taahhutlu", "w": "iadeli taahhütlü", "r": "", "k": "", "g": "", "t": {"en": ["registered with acknowledgement of receipt"], "ru": ["заказное с уведомлением о вручении"]}, "pic": ""},
+    {"id": "teblig_edilmek", "w": "tebliğ edilmek", "r": "", "k": "", "g": "", "t": {"en": ["to be served (a notice)"], "ru": ["быть официально уведомлённым"]}, "pic": ""},
+    {"id": "posta_yoluyla", "w": "posta yoluyla", "r": "", "k": "", "g": "", "t": {"en": ["by post"], "ru": ["по почте"]}, "pic": ""},
+    {"id": "ombudsman", "w": "ombudsman", "r": "", "k": "", "g": "", "t": {"en": ["ombudsman"], "ru": ["омбудсмен", "уполномоченный по правам человека"]}, "pic": ""},
+    {"id": "hukuki_surec", "w": "hukuki süreç", "r": "", "k": "", "g": "", "t": {"en": ["legal process"], "ru": ["судебный процесс", "юридическая процедура"]}, "pic": ""},
+    {"id": "yasal_haklar", "w": "yasal haklar", "r": "", "k": "", "g": "", "t": {"en": ["legal rights"], "ru": ["законные права"]}, "pic": ""},
+    {"id": "haklarini_savunmak", "w": "haklarını savunmak", "r": "", "k": "", "g": "", "t": {"en": ["to stand up for one's rights"], "ru": ["отстаивать свои права"]}, "pic": ""},
+    {"id": "yasal_yollara_basvurmak", "w": "yasal yollara başvurmak", "r": "", "k": "", "g": "", "t": {"en": ["to take legal action"], "ru": ["обратиться в суд", "действовать законным путём"]}, "pic": ""},
+    {"id": "hukuka_aykiri", "w": "hukuka aykırı", "r": "", "k": "", "g": "", "t": {"en": ["unlawful"], "ru": ["противоправный", "незаконный"]}, "pic": ""},
+    {"id": "yasaya_uygun", "w": "yasaya uygun", "r": "", "k": "", "g": "", "t": {"en": ["lawful", "in accordance with the law"], "ru": ["законный", "соответствующий закону"]}, "pic": ""},
+    {"id": "mevzuat", "w": "mevzuat", "r": "", "k": "", "g": "", "t": {"en": ["legislation"], "ru": ["законодательство"]}, "pic": ""},
+    {"id": "yonetmelik_degisikligi", "w": "yönetmelik değişikliği", "r": "", "k": "", "g": "", "t": {"en": ["amendment to regulations"], "ru": ["изменение в положении"]}, "pic": ""},
+    {"id": "kanun_teklifi", "w": "kanun teklifi", "r": "", "k": "", "g": "", "t": {"en": ["bill (proposed law)"], "ru": ["законопроект"]}, "pic": "restaurant_bill"},
+    {"id": "yururlukten_kaldirmak", "w": "yürürlükten kaldırmak", "r": "", "k": "", "g": "", "t": {"en": ["to repeal"], "ru": ["отменить (закон)"]}, "pic": ""},
+    {"id": "cezai_sorumluluk", "w": "cezai sorumluluk", "r": "", "k": "", "g": "", "t": {"en": ["criminal liability"], "ru": ["уголовная ответственность"]}, "pic": ""},
+    {"id": "hukuki_sorumluluk", "w": "hukuki sorumluluk", "r": "", "k": "", "g": "", "t": {"en": ["civil liability"], "ru": ["гражданская ответственность"]}, "pic": ""},
+    {"id": "delil", "w": "delil", "r": "", "k": "", "g": "", "t": {"en": ["evidence"], "ru": ["улика", "доказательство"]}, "pic": ""},
+    {"id": "delil_yetersizligi", "w": "delil yetersizliği", "r": "", "k": "", "g": "", "t": {"en": ["lack of evidence"], "ru": ["недостаток улик"]}, "pic": ""},
+    {"id": "iddianame", "w": "iddianame", "r": "", "k": "", "g": "", "t": {"en": ["indictment"], "ru": ["обвинительное заключение"]}, "pic": ""},
+    {"id": "savunma_avukati", "w": "savunma avukatı", "r": "", "k": "", "g": "", "t": {"en": ["defence lawyer"], "ru": ["адвокат защиты"]}, "pic": ""},
+    {"id": "muvekkil", "w": "müvekkil", "r": "", "k": "", "g": "", "t": {"en": ["client (of a lawyer)"], "ru": ["клиент", "доверитель"]}, "pic": ""},
+    {"id": "vekalet_vermek", "w": "vekâlet vermek", "r": "", "k": "", "g": "", "t": {"en": ["to grant power of attorney"], "ru": ["выдать доверенность"]}, "pic": ""},
+    {"id": "baro", "w": "baro", "r": "", "k": "", "g": "", "t": {"en": ["bar association"], "ru": ["коллегия адвокатов"]}, "pic": ""},
+    {"id": "yargi", "w": "yargı", "r": "", "k": "", "g": "", "t": {"en": ["judiciary"], "ru": ["судебная власть"]}, "pic": ""},
+    {"id": "yargi_bagimsizligi", "w": "yargı bağımsızlığı", "r": "", "k": "", "g": "", "t": {"en": ["judicial independence"], "ru": ["независимость суда"]}, "pic": ""},
+    {"id": "hakim_karsisina_cikmak", "w": "hâkim karşısına çıkmak", "r": "", "k": "", "g": "", "t": {"en": ["to appear before a judge"], "ru": ["предстать перед судом"]}, "pic": ""},
+    {"id": "ceza_indirimi", "w": "ceza indirimi", "r": "", "k": "", "g": "", "t": {"en": ["sentence reduction"], "ru": ["смягчение наказания"]}, "pic": ""},
+    {"id": "sartli_tahliye", "w": "şartlı tahliye", "r": "", "k": "", "g": "", "t": {"en": ["parole"], "ru": ["условно-досрочное освобождение"]}, "pic": ""},
+    {"id": "ev_hapsi", "w": "ev hapsi", "r": "", "k": "", "g": "", "t": {"en": ["house arrest"], "ru": ["домашний арест"]}, "pic": ""},
+    {"id": "uzaklastirma_karari", "w": "uzaklaştırma kararı", "r": "", "k": "", "g": "", "t": {"en": ["restraining order"], "ru": ["запретительный судебный приказ"]}, "pic": ""},
+    {"id": "nafaka", "w": "nafaka", "r": "", "k": "", "g": "", "t": {"en": ["alimony", "maintenance"], "ru": ["алименты"]}, "pic": ""},
+    {"id": "velayet", "w": "velayet", "r": "", "k": "", "g": "", "t": {"en": ["custody"], "ru": ["опека над ребёнком"]}, "pic": ""},
+    {"id": "yalan_beyan", "w": "yalan beyan", "r": "", "k": "", "g": "", "t": {"en": ["false statement"], "ru": ["ложные показания"]}, "pic": ""},
+    {"id": "belgelendirmek", "w": "belgelendirmek", "r": "", "k": "", "g": "", "t": {"en": ["to document", "to certify"], "ru": ["документально подтверждать"]}, "pic": ""},
+    {"id": "kayit_altina_almak", "w": "kayıt altına almak", "r": "", "k": "", "g": "", "t": {"en": ["to put on record"], "ru": ["зафиксировать", "зарегистрировать"]}, "pic": ""},
+    {"id": "ihbar_etmek", "w": "ihbar etmek", "r": "", "k": "", "g": "", "t": {"en": ["to report (to authorities)"], "ru": ["сообщить властям", "донести"]}, "pic": ""},
+    {"id": "arac_l_g_yla", "w": "aracılığıyla", "r": "", "k": "", "g": "", "t": {"en": ["through", "via"], "ru": ["через", "при посредничестве"]}, "pic": ""},
+    {"id": "k_s_tlamak", "w": "kısıtlamak", "r": "", "k": "", "g": "", "t": {"en": ["to restrict"], "ru": ["ограничивать"]}, "pic": "", "f": ["kısıtlayan"]},
+    {"id": "aybas", "w": "aybaşı", "r": "", "k": "", "g": "", "t": {"en": ["beginning of the month"], "ru": ["начало месяца"]}, "pic": "", "f": ["aybaşında"]},
+    {"id": "ilke", "w": "ilke", "r": "", "k": "", "g": "", "t": {"en": ["principle"], "ru": ["принцип"]}, "pic": "", "f": ["ilkelerinden"]},
+    {"id": "goz_yummak", "w": "göz yummak", "r": "", "k": "", "g": "", "t": {"en": ["to turn a blind eye"], "ru": ["закрывать глаза (на что-то)", "смотреть сквозь пальцы"]}, "pic": "", "f": ["yummamalı"]},
+    {"id": "ormek", "w": "örmek", "r": "", "k": "", "g": "", "t": {"en": ["to knit", "to build (a wall)"], "ru": ["вязать", "класть (стену)"]}, "pic": "", "f": ["ördüğümüz"]},
+    {"id": "yabanc", "w": "yabancı", "r": "", "k": "", "g": "", "t": {"en": ["foreigner", "foreign"], "ru": ["иностранец", "иностранный"]}, "pic": "", "f": ["yabancıların"]},
+    {"id": "yuklu", "w": "yüklü", "r": "", "k": "", "g": "", "t": {"en": ["hefty (sum)", "loaded"], "ru": ["солидный", "нагруженный"]}, "pic": ""},
+    {"id": "evcil", "w": "evcil", "r": "", "k": "", "g": "", "t": {"en": ["domestic (of animals)"], "ru": ["домашний (о животном)"]}, "pic": ""},
+    {"id": "beslemek", "w": "beslemek", "r": "", "k": "", "g": "", "t": {"en": ["to feed", "to keep (a pet)"], "ru": ["кормить", "держать (животное)"]}, "pic": ""},
+    {"id": "belge", "w": "belge", "r": "", "k": "", "g": "", "t": {"en": ["document"], "ru": ["документ"]}, "pic": "", "f": ["belgeleriniz"]},
+    {"id": "surucu", "w": "sürücü", "r": "", "k": "", "g": "", "t": {"en": ["driver"], "ru": ["водитель"]}, "pic": "", "f": ["sürücülere"]},
+    {"id": "ard_ndan", "w": "ardından", "r": "", "k": "", "g": "", "t": {"en": ["after"], "ru": ["после", "вслед за"]}, "pic": ""},
+    {"id": "baska", "w": "başka", "r": "", "k": "", "g": "", "t": {"en": ["other", "another"], "ru": ["другой"]}, "pic": "", "f": ["başkalarının"]},
+    {"id": "sozlesmeyi_feshetmek", "w": "sözleşmeyi feshetmek", "r": "", "k": "", "g": "", "t": {"en": ["to terminate a contract"], "ru": ["расторгнуть договор"]}, "pic": "", "f": ["feshederseniz"]}
+  ],
+  "grammar": [
+    {
+      "id": "digi_takdirde_halinde",
+      "title": {
+        "en": "In the event that: -DIğI takdirde, -mAsI halinde",
+        "ru": "«В случае если»: -DIğI takdirde, -mAsI halinde"
+      },
+      "note": {
+        "en": "Official texts, contracts and notices express conditions with -DIğI takdirde (in the event that) or -mAsI halinde (in case of) instead of the everyday -sA: Ödeme yapılmadığı takdirde sözleşme iptal edilir – If payment is not made, the contract will be cancelled. After a noun just add halinde: yangın halinde – in case of fire. -DIğI takdirde takes the person ending (uymadığınız takdirde). In conversation you'd simply say ödemezseniz.",
+        "ru": "В официальных текстах, договорах и объявлениях условие выражают через -DIğI takdirde («в случае если») или -mAsI halinde («в случае»), а не через разговорное -sA: Ödeme yapılmadığı takdirde sözleşme iptal edilir – «В случае неуплаты договор будет расторгнут». После существительного достаточно halinde: yangın halinde – «при пожаре». -DIğI takdirde принимает аффикс лица (uymadığınız takdirde). В разговоре сказали бы просто ödemezseniz."
+      },
+      "table": [
+        [
+          "ödersen",
+          "ödediğiniz takdirde"
+        ],
+        [
+          "ödemezsen",
+          "ödemediğiniz takdirde"
+        ],
+        [
+          "gecikirse",
+          "gecikmesi halinde"
+        ],
+        [
+          "yangın olursa",
+          "yangın halinde"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Kurallara uyulmadığı takdirde para cezası uygulanacaktır.",
+          "t": {
+            "en": "Should the rules not be followed, a fine will be imposed.",
+            "ru": "В случае несоблюдения правил будет наложен штраф."
+          }
+        },
+        {
+          "s": "Belgelerin eksik olması halinde başvurunuz kabul edilmez.",
+          "t": {
+            "en": "If any documents are missing, your application will not be accepted.",
+            "ru": "При неполном пакете документов заявление не принимается."
+          }
+        },
+        {
+          "s": "Tanık olarak çağrıldığınız takdirde mahkemeye gitmek zorundasınız.",
+          "t": {
+            "en": "If you are summoned as a witness, you are obliged to go to court.",
+            "ru": "Если вас вызовут свидетелем, вы обязаны явиться в суд."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Kira zamanında ___ takdirde sözleşme feshedilir.",
+          "a": "ödenmediği",
+          "opts": [
+            "ödenmediği",
+            "ödenmezse",
+            "ödenmemesi"
+          ],
+          "t": {
+            "en": "If the rent is not paid on time, the contract will be terminated.",
+            "ru": "Если арендная плата не будет внесена вовремя, договор будет расторгнут."
+          },
+          "why": {
+            "en": "-DIğI takdirde (passive: ödenmediği)",
+            "ru": "-DIğI takdirde (пассив: ödenmediği)"
+          }
+        },
+        {
+          "s": "Yangın ___ asansörü kullanmayınız.",
+          "a": "halinde",
+          "opts": [
+            "halinde",
+            "takdirde",
+            "olduğu"
+          ],
+          "t": {
+            "en": "In case of fire, do not use the lift.",
+            "ru": "При пожаре не пользуйтесь лифтом."
+          },
+          "why": {
+            "en": "noun + halinde",
+            "ru": "существительное + halinde"
+          }
+        },
+        {
+          "s": "Kurallara ___ takdirde ceza alırsınız.",
+          "a": "uymadığınız",
+          "opts": [
+            "uymadığınız",
+            "uymazsanız",
+            "uymamanız"
+          ],
+          "t": {
+            "en": "If you don't follow the rules, you'll be fined.",
+            "ru": "В случае нарушения правил вы будете оштрафованы."
+          },
+          "why": {
+            "en": "siz → -DIğInIz takdirde",
+            "ru": "siz → -DIğInIz takdirde"
+          }
+        },
+        {
+          "s": "Belgenin kaybolması ___ hemen polise başvurun.",
+          "a": "halinde",
+          "opts": [
+            "halinde",
+            "takdirde",
+            "için"
+          ],
+          "t": {
+            "en": "If the document is lost, contact the police immediately.",
+            "ru": "В случае утери документа немедленно обратитесь в полицию."
+          },
+          "why": {
+            "en": "-mAsI + halinde",
+            "ru": "-mAsI + halinde"
+          }
+        },
+        {
+          "s": "Teslimatın ___ halinde ücret iade edilir.",
+          "a": "gecikmesi",
+          "opts": [
+            "gecikmesi",
+            "geciktiği",
+            "gecikirse"
+          ],
+          "t": {
+            "en": "If delivery is delayed, the fee will be refunded.",
+            "ru": "В случае задержки доставки оплата возвращается."
+          },
+          "why": {
+            "en": "-mAsI halinde",
+            "ru": "-mAsI halinde"
+          }
+        },
+        {
+          "s": "Yetkiliye ___ takdirde sorununuz çözülecektir.",
+          "a": "başvurduğunuz",
+          "opts": [
+            "başvurduğunuz",
+            "başvurmanız",
+            "başvurursanız"
+          ],
+          "t": {
+            "en": "If you apply to the official in charge, your problem will be solved.",
+            "ru": "Если вы обратитесь к ответственному лицу, ваш вопрос решат."
+          },
+          "why": {
+            "en": "-DIğInIz takdirde",
+            "ru": "-DIğInIz takdirde"
+          }
+        },
+        {
+          "s": "İzinsiz park ___ takdirde aracınız çekilecektir.",
+          "a": "ettiğiniz",
+          "opts": [
+            "ettiğiniz",
+            "etmeniz",
+            "ederseniz"
+          ],
+          "t": {
+            "en": "If you park without permission, your vehicle will be towed.",
+            "ru": "При парковке без разрешения автомобиль будет эвакуирован."
+          },
+          "why": {
+            "en": "et- → ettiğiniz takdirde",
+            "ru": "et- → ettiğiniz takdirde"
+          }
+        }
+      ]
+    },
+    {
+      "id": "causative_passive",
+      "title": {
+        "en": "Was made to do: the causative-passive",
+        "ru": "«Заставили сделать»: понудительно-страдательная форма"
+      },
+      "note": {
+        "en": "Put the passive after a causative and you get 'was made to do' or 'was had done (on someone's order)': yap- → yaptır- → yaptırıl-, doldur- → doldurt- → doldurtul-. Tüm yolculara form doldurtuldu – All passengers were made to fill in a form. Bina yıktırıldı – The building was demolished (on someone's order). The person made to act stays in the dative. It's common in news and official language, when it matters who ordered the action, not who did it.",
+        "ru": "Если после понудительного залога поставить страдательный, получится «заставили сделать» или «было сделано по чьему-то распоряжению»: yap- → yaptır- → yaptırıl-, doldur- → doldurt- → doldurtul-. Tüm yolculara form doldurtuldu – «Всех пассажиров заставили заполнить анкету». Bina yıktırıldı – «Здание снесли (по распоряжению)». Тот, кого заставили, остаётся в дательном падеже. Эта форма часто встречается в новостях и официальном языке, когда важно, кто распорядился, а не кто исполнил."
+      },
+      "table": [
+        [
+          "doldurmak",
+          "doldurtmak",
+          "doldurtulmak"
+        ],
+        [
+          "yapmak",
+          "yaptırmak",
+          "yaptırılmak"
+        ],
+        [
+          "imzalamak",
+          "imzalatmak",
+          "imzalatılmak"
+        ],
+        [
+          "yıkmak",
+          "yıktırmak",
+          "yıktırılmak"
+        ],
+        [
+          "beklemek",
+          "bekletmek",
+          "bekletilmek"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Bütün çalışanlara yeni yönetmelik imzalatıldı.",
+          "t": {
+            "en": "All employees were made to sign the new regulations.",
+            "ru": "Всех сотрудников заставили подписать новое положение."
+          }
+        },
+        {
+          "s": "Kaçak yapı belediye tarafından yıktırıldı.",
+          "t": {
+            "en": "The illegal building was demolished on the council's orders.",
+            "ru": "Самовольную постройку снесли по распоряжению мэрии."
+          }
+        },
+        {
+          "s": "Postanede bir saat bekletildik.",
+          "t": {
+            "en": "We were kept waiting for an hour at the post office.",
+            "ru": "На почте нас продержали целый час."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Sınırda bütün yolculara form ___.",
+          "a": "doldurtuldu",
+          "opts": [
+            "doldurtuldu",
+            "dolduruldu",
+            "doldurttu"
+          ],
+          "t": {
+            "en": "At the border all passengers were made to fill in a form.",
+            "ru": "На границе всех пассажиров заставили заполнить анкету."
+          },
+          "why": {
+            "en": "made to do + passive → doldurt-ul-",
+            "ru": "заставили + пассив → doldurt-ul-"
+          }
+        },
+        {
+          "s": "Tanığa ifadesi ___.",
+          "a": "imzalatıldı",
+          "opts": [
+            "imzalatıldı",
+            "imzalandı",
+            "imzalattı"
+          ],
+          "t": {
+            "en": "The witness was made to sign his statement.",
+            "ru": "Свидетеля заставили подписать показания."
+          },
+          "why": {
+            "en": "imzala-t-ıl-",
+            "ru": "imzala-t-ıl-"
+          }
+        },
+        {
+          "s": "Hastanede saatlerce ___.",
+          "a": "bekletildik",
+          "opts": [
+            "bekletildik",
+            "beklendik",
+            "beklettik"
+          ],
+          "t": {
+            "en": "We were kept waiting for hours at the hospital.",
+            "ru": "В больнице нас заставили ждать несколько часов."
+          },
+          "why": {
+            "en": "beklet- + il + dik",
+            "ru": "beklet- + il + dik"
+          }
+        },
+        {
+          "s": "Öğrencilere ceza olarak bütün sınıf ___.",
+          "a": "temizletildi",
+          "opts": [
+            "temizletildi",
+            "temizlendi",
+            "temizletti"
+          ],
+          "t": {
+            "en": "As a punishment, the pupils were made to clean the whole classroom.",
+            "ru": "В наказание ученикам велели убрать весь класс."
+          },
+          "why": {
+            "en": "dative causee → causative-passive",
+            "ru": "дательный падеж исполнителя → понудительно-страдательная форма"
+          }
+        },
+        {
+          "s": "Araç polis tarafından ___.",
+          "a": "durduruldu",
+          "opts": [
+            "durduruldu",
+            "duruldu",
+            "durdurdu"
+          ],
+          "t": {
+            "en": "The car was stopped by the police.",
+            "ru": "Машину остановила полиция."
+          },
+          "why": {
+            "en": "dur- → durdur- → durdurul-",
+            "ru": "dur- → durdur- → durdurul-"
+          }
+        },
+        {
+          "s": "Bize aynı dilekçe üç kez ___.",
+          "a": "yazdırıldı",
+          "opts": [
+            "yazdırıldı",
+            "yazıldı",
+            "yazdırdı"
+          ],
+          "t": {
+            "en": "We were made to write the same petition three times.",
+            "ru": "Нас трижды заставили переписывать одно и то же заявление."
+          },
+          "why": {
+            "en": "yaz-dır-ıl-",
+            "ru": "yaz-dır-ıl-"
+          }
+        },
+        {
+          "s": "Kurala uymayan şirkete ağır bir para cezası ___.",
+          "a": "ödetildi",
+          "opts": [
+            "ödetildi",
+            "ödendi",
+            "ödetti"
+          ],
+          "t": {
+            "en": "The company that broke the rule was made to pay a heavy fine.",
+            "ru": "Компанию, нарушившую правило, обязали заплатить крупный штраф."
+          },
+          "why": {
+            "en": "öde-t-il-",
+            "ru": "öde-t-il-"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Sigara içmeyi kısıtlayan yeni yasa önümüzdeki aybaşında yürürlüğe girecek.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The new law restricting smoking comes into force at the start of next month."
+        ],
+        "ru": [
+          "Новый закон, ограничивающий курение, вступит в силу с начала следующего месяца."
+        ]
+      }
+    },
+    {
+      "s": "Kanun önünde eşitlik, demokrasinin en temel ilkelerinden biridir.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Equality before the law is one of the most basic principles of democracy."
+        ],
+        "ru": [
+          "Равенство перед законом – один из основополагающих принципов демократии."
+        ]
+      }
+    },
+    {
+      "s": "Hiç kimse insan haklarının ihlal edilmesine göz yummamalı.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "No one should turn a blind eye to human rights being violated."
+        ],
+        "ru": [
+          "Никто не должен закрывать глаза на нарушения прав человека."
+        ]
+      }
+    },
+    {
+      "s": "Komşumuz, bahçeye duvar ördüğümüz için bize dava açtı.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Our neighbour sued us because we built a wall in the garden."
+        ],
+        "ru": [
+          "Сосед подал на нас в суд за то, что мы поставили стену в саду."
+        ]
+      }
+    },
+    {
+      "s": "Tek tanık, mahkemede o gece gördüklerini ayrıntılı bir şekilde anlattı.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The only witness described in detail in court what he had seen that night."
+        ],
+        "ru": [
+          "Единственный свидетель подробно рассказал в суде, что видел той ночью."
+        ]
+      }
+    },
+    {
+      "s": "Sanığı yargılayan yargıç, onun daha önce hiç suç işlemediğini dikkate aldı.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The judge trying the case took into account that the defendant had never committed a crime before."
+        ],
+        "ru": [
+          "Судья, который вёл дело, учёл, что подсудимый раньше никогда не совершал преступлений."
+        ]
+      }
+    },
+    {
+      "s": "Dilekçenizi usulüne uygun doldurup ikinci kattaki yetkiliye verin.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Fill in your petition properly and hand it to the official on the second floor."
+        ],
+        "ru": [
+          "Заполните заявление по всем правилам и отдайте ответственному лицу на втором этаже."
+        ]
+      }
+    },
+    {
+      "s": "Postanede, mahkemeden gelen bir tebligatı imza karşılığında teslim aldım.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "At the post office I signed for an official notice from the court."
+        ],
+        "ru": [
+          "На почте я под подпись получил официальное уведомление из суда."
+        ]
+      }
+    },
+    {
+      "s": "Evin satışı için notere gidip anneme vekâlet verdim.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I went to the notary and gave my mother power of attorney for the sale of the house."
+        ],
+        "ru": [
+          "Я сходил к нотариусу и оформил на маму доверенность на продажу дома."
+        ]
+      }
+    },
+    {
+      "s": "Bu ülkede yabancıların ikamet izni her yıl yenilenmek zorunda.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "In this country foreigners' residence permits have to be renewed every year."
+        ],
+        "ru": [
+          "В этой стране иностранцам нужно каждый год продлевать вид на жительство."
+        ]
+      }
+    },
+    {
+      "s": "Bu ilaç bazı ülkelerde yasal, bazılarında ise tamamen kanun dışı.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "This drug is legal in some countries and completely illegal in others."
+        ],
+        "ru": [
+          "В одних странах это лекарство разрешено, а в других полностью запрещено законом."
+        ]
+      }
+    },
+    {
+      "s": "Hız sınırını aştığım için yüklü bir para cezası ödemek zorunda kaldım.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I had to pay a hefty fine because I broke the speed limit."
+        ],
+        "ru": [
+          "Пришлось заплатить солидный штраф за превышение скорости."
+        ]
+      }
+    },
+    {
+      "s": "Haksızlığa uğradığını düşünüyorsan sessiz kalma, sonuna kadar hakkını ara.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "If you think you've been treated unfairly, don't keep quiet – stand up for your rights to the end."
+        ],
+        "ru": [
+          "Если считаешь, что с тобой поступили несправедливо, не молчи – отстаивай свои права до конца."
+        ]
+      }
+    },
+    {
+      "s": "Hukuk fakültesini bitirdikten sonra insan hakları alanında çalışmak istiyorum.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "After I graduate from law school, I want to work in human rights."
+        ],
+        "ru": [
+          "После юрфака я хочу работать в сфере прав человека."
+        ]
+      }
+    },
+    {
+      "s": "Yönetmeliğe göre bu binada evcil hayvan beslemek yasak değil.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "According to the regulations, keeping pets in this building isn't forbidden."
+        ],
+        "ru": [
+          "По правилам в этом доме держать домашних животных не запрещено."
+        ]
+      }
+    },
+    {
+      "s": "Belgeleriniz eksik olduğu takdirde başvurunuz hiçbir şekilde değerlendirmeye alınmayacaktır.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Should any of your documents be missing, your application will not be considered under any circumstances."
+        ],
+        "ru": [
+          "При неполном пакете документов ваше заявление ни при каких условиях рассматриваться не будет."
+        ]
+      }
+    },
+    {
+      "s": "Kuralı ihlal eden sürücülere bir de eğitim kursu aldırılıyor.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Drivers who break the rule are also made to take a training course."
+        ],
+        "ru": [
+          "Водителей, нарушивших правило, ещё и обязывают пройти обучающий курс."
+        ]
+      }
+    },
+    {"s": "Kira sözleşmesinin her maddesini okumadan sakın imza atma.", "tok": [], "r": "", "alt": [], "t": {"en": ["Don't sign the rental agreement without reading every clause."], "ru": ["Ни в коем случае не подписывай договор аренды, не прочитав каждый пункт."]}},
+    {"s": "Ev sahibi depozitoyu iade etmeyince ona noter aracılığıyla ihtarname gönderdim.", "tok": [], "r": "", "alt": [], "t": {"en": ["When the landlord didn't return the deposit, I sent him a formal notice through a notary."], "ru": ["Когда хозяин не вернул залог, я отправил ему официальное предупреждение через нотариуса."]}},
+    {"s": "Haksız fesih nedeniyle iş mahkemesine başvurdu ve kıdem tazminatını aldı.", "tok": [], "r": "", "alt": [], "t": {"en": ["He went to the labour court over unfair dismissal and received his severance pay."], "ru": ["Он обратился в суд по трудовым спорам из-за незаконного увольнения и получил выходное пособие."]}},
+    {"s": "Oturma izni için başvuru yaparken eksik evrak yüzünden iki kez geri çevrildim.", "tok": [], "r": "", "alt": [], "t": {"en": ["When applying for a residence permit, I was turned away twice because of missing documents."], "ru": ["Подавая документы на вид на жительство, я дважды получал отказ из-за недостающих бумаг."]}},
+    {"s": "Diplomamın onaylı kopyasını yeminli bir tercümana çevirtip apostil yaptırmam gerekiyor.", "tok": [], "r": "", "alt": [], "t": {"en": ["I need to have a certified copy of my diploma translated by a sworn translator and apostilled."], "ru": ["Мне нужно заказать перевод заверенной копии диплома у присяжного переводчика и поставить апостиль."]}},
+    {"s": "Bu tür bürokrasi ve kırtasiyecilik insanı haklarını aramaktan bile soğutuyor.", "tok": [], "r": "", "alt": [], "t": {"en": ["This kind of bureaucracy and red tape puts people off even standing up for their rights."], "ru": ["Такая бюрократия и волокита отбивает охоту даже добиваться своих прав."]}},
+    {"s": "Artık birçok resmi belgeyi e-devlet üzerinden birkaç dakikada alabiliyorsunuz.", "tok": [], "r": "", "alt": [], "t": {"en": ["Now you can get many official documents online through e-government in a few minutes."], "ru": ["Сейчас многие официальные документы можно получить через госуслуги за пару минут."]}},
+    {"s": "Herkes, suçluluğu kanıtlanana kadar suçsuz sayılır; buna masumiyet karinesi denir.", "tok": [], "r": "", "alt": [], "t": {"en": ["Everyone is considered innocent until proven guilty", "this is called the presumption of innocence."], "ru": ["Каждый считается невиновным, пока его вина не доказана, – это называется презумпцией невиновности."]}},
+    {"s": "Şirket kişisel verilerimi açık rızam olmadan üçüncü kişilerle paylaşmış.", "tok": [], "r": "", "alt": [], "t": {"en": ["The company shared my personal data with third parties without my explicit consent."], "ru": ["Компания передала мои персональные данные третьим лицам без моего явного согласия."]}},
+    {"s": "Fazla mesai ücretleri ödenmeyince işçiler sendika aracılığıyla greve gitti.", "tok": [], "r": "", "alt": [], "t": {"en": ["When their overtime pay wasn't paid, the workers went on strike through their union."], "ru": ["Когда им не заплатили за сверхурочные, рабочие через профсоюз объявили забастовку."]}},
+    {"s": "Yabancı uyruklu sanıklara duruşma sırasında ücretsiz tercüman sağlanmak zorundadır.", "tok": [], "r": "", "alt": [], "t": {"en": ["Foreign defendants must be provided with a free interpreter during the hearing."], "ru": ["Иностранным подсудимым во время заседания обязаны бесплатно предоставить переводчика."]}},
+    {"s": "Avukat tutacak parası olmayanlar baroya başvurup adli yardım alabilir.", "tok": [], "r": "", "alt": [], "t": {"en": ["Those who can't afford to hire a lawyer can apply to the bar association and get legal aid."], "ru": ["Те, у кого нет денег на адвоката, могут обратиться в коллегию и получить бесплатную помощь."]}},
+    {"s": "Tanık karakolda ifade verdikten sonra serbest bırakıldı.", "tok": [], "r": "", "alt": [], "t": {"en": ["The witness was released after giving a statement at the police station."], "ru": ["Свидетеля отпустили после того, как он дал показания в участке."]}},
+    {"s": "Mahkeme kararından memnun değilseniz yasal süre içinde temyiz edebilirsiniz.", "tok": [], "r": "", "alt": [], "t": {"en": ["If you're not satisfied with the court's decision, you can appeal within the statutory period."], "ru": ["Если решение суда вас не устраивает, его можно обжаловать в установленный законом срок."]}},
+    {"s": "Zaman aşımı dolduğu için dava açma hakkını kaybetti.", "tok": [], "r": "", "alt": [], "t": {"en": ["Because the statute of limitations had expired, he lost the right to bring a case."], "ru": ["Из-за истечения срока давности он утратил право подать иск."]}},
+    {"s": "Taraflar uzun bir duruşmanın ardından bir arabulucu sayesinde uzlaşmaya vardı.", "tok": [], "r": "", "alt": [], "t": {"en": ["After a long hearing, the parties reached a settlement thanks to a mediator."], "ru": ["После долгого заседания стороны пришли к мировому соглашению при помощи медиатора."]}},
+    {"s": "İfade özgürlüğü anayasal bir haktır, ama başkalarının haklarını ihlal etmemelidir.", "tok": [], "r": "", "alt": [], "t": {"en": ["Freedom of expression is a constitutional right, but it must not violate the rights of others."], "ru": ["Свобода слова – конституционное право, но она не должна нарушать права других."]}},
+    {"s": "Hak ve özgürlüklerimizi bilmek, yükümlülüklerimizi bilmek kadar önemlidir.", "tok": [], "r": "", "alt": [], "t": {"en": ["Knowing our rights and freedoms is as important as knowing our obligations."], "ru": ["Знать свои права и свободы так же важно, как знать свои обязанности."]}},
+    {"s": "Sözleşmeyi süresinden önce feshederseniz cezai şart uygulanacak.", "tok": [], "r": "", "alt": [], "t": {"en": ["If you terminate the contract early, the penalty clause will apply."], "ru": ["При досрочном расторжении договора будет взыскана неустойка."]}},
+    {"s": "Bir yıl çalışan herkes kanunen yıllık izin hakkı kazanır.", "tok": [], "r": "", "alt": [], "t": {"en": ["Everyone who has worked for a year becomes entitled to annual leave by law."], "ru": ["Каждый, кто проработал год, по закону получает право на ежегодный отпуск."]}},
+    {"s": "Dolandırıcılık mağduru olduğunu anlayınca hemen savcılığa suç duyurusunda bulundu.", "tok": [], "r": "", "alt": [], "t": {"en": ["When she realized she was a victim of fraud, she immediately filed a criminal complaint with the prosecutor's office."], "ru": ["Поняв, что стала жертвой мошенников, она сразу подала заявление в прокуратуру."]}},
+    {"s": "Tebligatı iadeli taahhütlü mektupla gönderin ki ulaştığını kanıtlayabilesiniz.", "tok": [], "r": "", "alt": [], "t": {"en": ["Send the notice by registered letter with acknowledgement of receipt so that you can prove it arrived."], "ru": ["Отправьте уведомление заказным письмом с уведомлением о вручении, чтобы можно было доказать получение."]}},
+    {"s": "Son başvuru tarihini kaçırdım, ama haklı bir gerekçe sunarak süre uzatımı istedim.", "tok": [], "r": "", "alt": [], "t": {"en": ["I missed the application deadline, but I asked for an extension by giving a good reason."], "ru": ["Я пропустил крайний срок, но попросил продления, приведя уважительную причину."]}},
+    {"s": "Uzun süre haksızlığa uğradığını düşünen kiracı sonunda ombudsmana şikâyet dilekçesi yazdı.", "tok": [], "r": "", "alt": [], "t": {"en": ["The tenant, who felt he had been treated unjustly for a long time, finally wrote a complaint to the ombudsman."], "ru": ["Арендатор, долго считавший, что с ним поступают несправедливо, в конце концов написал жалобу омбудсмену."]}},
+    {"s": "Hukuk devletinde hiç kimse yasaların üstünde değildir.", "tok": [], "r": "", "alt": [], "t": {"en": ["In a state governed by the rule of law, no one is above the law."], "ru": ["В правовом государстве никто не стоит выше закона."]}},
+    {"s": "Ev sahibi kiracıyı mahkeme kararı olmadan tahliye edemez.", "tok": [], "r": "", "alt": [], "t": {"en": ["A landlord cannot evict a tenant without a court order."], "ru": ["Хозяин не может выселить арендатора без решения суда."]}},
+    {"s": "Yetkisiz kişilerin bu belgelere erişmesi kesinlikle yasaktır.", "tok": [], "r": "", "alt": [], "t": {"en": ["Access to these documents by unauthorized persons is strictly prohibited."], "ru": ["Посторонним доступ к этим документам строго запрещён."]}},
+    {"s": "Pasaport başvurusu için önce internetten randevu almanız, sonra sıra numarası beklemeniz gerekiyor.", "tok": [], "r": "", "alt": [], "t": {"en": ["For a passport application you first need to make an appointment online and then wait for your queue number."], "ru": ["Чтобы подать на паспорт, нужно сначала записаться онлайн, а потом дождаться своего номера в очереди."]}},
+    {"s": "Islak imza istenen belgeleri posta yoluyla göndermeniz yeterli olacaktır.", "tok": [], "r": "", "alt": [], "t": {"en": ["It will be enough to send the documents requiring a handwritten signature by post."], "ru": ["Документы с собственноручной подписью достаточно будет отправить по почте."]}},
+    {"s": "Sanık delil yetersizliğinden beraat etti, ama mağdurun ailesi karara itiraz etti.", "tok": [], "r": "", "alt": [], "t": {"en": ["The defendant was acquitted for lack of evidence, but the victim's family appealed the decision."], "ru": ["Подсудимого оправдали за недостатком улик, но семья потерпевшего обжаловала решение."]}},
+    {"s": "Kimse bilmediği bir hakkı arayamaz, o yüzden önce hukuki destek almak gerekir.", "tok": [], "r": "", "alt": [], "t": {"en": ["No one can claim a right they don't know about, so first you need to get legal support."], "ru": ["Нельзя отстаивать право, о котором не знаешь, поэтому сначала стоит получить юридическую консультацию."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "A letter from the court",
+      "ru": "Письмо из суда"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Sıradaki! Buyurun, nasıl yardımcı olabilirim?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Next, please! How can I help you?",
+          "ru": "Следующий! Слушаю вас, чем могу помочь?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Kapıma bir not bırakılmış. Adıma bir tebligat gelmiş galiba.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Someone left a note on my door. I think there's an official notice for me.",
+          "ru": "Мне в дверь оставили извещение. Кажется, на моё имя пришло официальное уведомление."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Kimliğinizi alabilir miyim? Evet, mahkemeden gelmiş. Burayı imzalamanız gerekiyor.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "May I have your ID? Yes, it's from the court. You need to sign here.",
+          "ru": "Можно ваше удостоверение? Да, из суда. Распишитесь вот здесь."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Mahkemeden mi? Ama ben hiçbir suç işlemedim ki!",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "From the court? But I haven't committed any crime!",
+          "ru": "Из суда? Но я же ничего не совершал!"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Sakin olun, her tebligat dava demek değil. Belki tanık olarak çağrılıyorsunuz.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Calm down, not every notice means a lawsuit. Maybe you're being called as a witness.",
+          "ru": "Не волнуйтесь, не каждое уведомление – это иск. Может, вас вызывают свидетелем."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Haklısınız! Geçen ay gördüğüm bir trafik kazası için tanıklık etmem isteniyor.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "You're right! I'm being asked to testify about a traffic accident I saw last month.",
+          "ru": "Вы правы! Меня просят дать показания о ДТП, которое я видел в прошлом месяце."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Gördünüz mü? Korkulacak bir şey yok.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "You see? Nothing to be afraid of.",
+          "ru": "Вот видите? Бояться нечего."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Peki gitmezsem ne olur? O gün işim var.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "And what happens if I don't go? I'm working that day.",
+          "ru": "А что будет, если я не пойду? У меня в тот день работа."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Geçerli bir mazeretiniz olmadan gitmediğiniz takdirde para cezası alabilirsiniz.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "If you don't go without a valid excuse, you may be fined.",
+          "ru": "Если не явитесь без уважительной причины, вам могут выписать штраф."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Anladım. İşyerime bu belgeyi göstermem yeterli olur mu?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I see. Will it be enough to show this document at work?",
+          "ru": "Понятно. А на работе будет достаточно показать этот документ?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Evet, işvereniniz o gün size izin vermek zorunda. Bu sizin yasal hakkınız.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Yes, your employer is obliged to give you that day off. It's your legal right.",
+          "ru": "Да, работодатель обязан отпустить вас в этот день. Это ваше законное право."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "İyi ki sormuşum. Çok teşekkür ederim, gerçekten rahatladım.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I'm glad I asked. Thank you very much, that's a real relief.",
+          "ru": "Хорошо, что спросил. Большое спасибо, прямо от сердца отлегло."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Why is the man called to court?",
+          "ru": "Зачем этого человека вызывают в суд?"
+        },
+        "opts": {
+          "en": [
+            "he committed a crime",
+            "to testify about an accident",
+            "to sign a contract"
+          ],
+          "ru": [
+            "он совершил преступление",
+            "дать показания о ДТП",
+            "подписать договор"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "What can happen if he doesn't go without an excuse?",
+          "ru": "Что может случиться, если он не явится без уважительной причины?"
+        },
+        "opts": {
+          "en": [
+            "he may be fined",
+            "nothing",
+            "he'll lose his job"
+          ],
+          "ru": [
+            "ему могут выписать штраф",
+            "ничего",
+            "он потеряет работу"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "The deposit", "ru": "Залог"},
+    "lines": [
+      {"who": "text", "s": "Geçen ay eski evimden taşındım ve ev sahibinden depozitomu istedim.", "tok": [], "r": "", "t": {"en": "Last month I moved out of my old flat and asked the landlord for my deposit.", "ru": "В прошлом месяце я съехал со старой квартиры и попросил у хозяина вернуть залог."}},
+      {"who": "text", "s": "Ev sahibi parayı vermek istemedi: \"Duvarlar kirli, boya masrafı sizin.\"", "tok": [], "r": "", "t": {"en": "The landlord didn't want to give the money back: \"The walls are dirty, the painting is on you.\"", "ru": "Хозяин не хотел отдавать деньги: «Стены грязные, покраска за ваш счёт»."}},
+      {"who": "text", "s": "Oysa duvarlar taşındığım gün de aynıydı.", "tok": [], "r": "", "t": {"en": "Yet the walls were exactly the same on the day I moved in.", "ru": "Хотя стены были точно такими же в день, когда я въехал."}},
+      {"who": "text", "s": "Şans eseri ilk gün evin fotoğrafını çekmiştim ve hepsini kayıt altına almıştım.", "tok": [], "r": "", "t": {"en": "Luckily I had photographed the flat on the first day and had everything on record.", "ru": "К счастью, в первый же день я всё сфотографировал и задокументировал."}},
+      {"who": "text", "s": "Kira sözleşmesinde de depozitonun kuralları açıkça yazıyordu.", "tok": [], "r": "", "t": {"en": "The rules for the deposit were also clearly written in the tenancy agreement.", "ru": "К тому же в договоре аренды были чётко прописаны правила возврата залога."}},
+      {"who": "text", "s": "Bir avukata danıştım; bana haklarımı ve yasal süreyi anlattı.", "tok": [], "r": "", "t": {"en": "I consulted a lawyer; she explained my rights and the legal deadline to me.", "ru": "Я посоветовался с юристом, и мне объяснили мои права и законные сроки."}},
+      {"who": "text", "s": "Sonra noter aracılığıyla ev sahibine bir ihtarname gönderdim.", "tok": [], "r": "", "t": {"en": "Then I sent the landlord a formal notice through a notary.", "ru": "Потом я через нотариуса отправил хозяину официальное предупреждение."}},
+      {"who": "text", "s": "İhtarnamede, para iade edilmezse dava açacağımı yazdım.", "tok": [], "r": "", "t": {"en": "In the notice I wrote that I would sue if the money wasn't returned.", "ru": "В нём я написал, что подам в суд, если деньги не вернут."}},
+      {"who": "text", "s": "Bir hafta sonra telefonum çaldı.", "tok": [], "r": "", "t": {"en": "A week later my phone rang.", "ru": "Через неделю зазвонил телефон."}},
+      {"who": "text", "s": "Arayan ev sahibiydi; çok kibar bir şekilde bütün parayı hemen geri vereceğini söyledi.", "tok": [], "r": "", "t": {"en": "It was the landlord; very politely he said he would return all the money at once.", "ru": "Звонил хозяин – и очень вежливо пообещал немедленно вернуть все деньги."}},
+      {"who": "text", "s": "Mahkemeye gerek kalmadı, ama o fotoğrafları hâlâ saklıyorum.", "tok": [], "r": "", "t": {"en": "There was no need for court, but I still keep those photos.", "ru": "До суда дело не дошло, но те фотографии я до сих пор храню."}}
+    ],
+    "questions": [
+      {"q": {"en": "Why didn't the landlord want to return the deposit?", "ru": "Почему хозяин не хотел возвращать залог?"}, "opts": {"en": ["He said the walls were dirty", "The rent was unpaid", "The narrator lost the contract"], "ru": ["Сказал, что стены грязные", "Аренда не была оплачена", "Рассказчик потерял договор"]}, "a": 0},
+      {"q": {"en": "What helped the narrator most?", "ru": "Что больше всего помогло рассказчику?"}, "opts": {"en": ["A neighbour's testimony", "Photos taken on the first day", "A letter from the council"], "ru": ["Показания соседа", "Фотографии, сделанные в первый день", "Письмо из мэрии"]}, "a": 1},
+      {"q": {"en": "How did the story end?", "ru": "Чем всё закончилось?"}, "opts": {"en": ["The court decided in the narrator's favour", "The narrator gave up", "The landlord agreed to pay without a court case"], "ru": ["Суд решил дело в пользу рассказчика", "Рассказчик сдался", "Хозяин согласился заплатить без суда"]}, "a": 2}
+    ]
+  },
+  "sections": [
+    {"key": "u35s1", "words": ["kanun_cikarmak", "kanun_teklifi", "yururluge_girmek", "yururlukten_kaldirmak", "mevzuat", "yonetmelik", "yonetmelik_degisikligi", "anayasa", "anayasal", "hukuk", "hukuk_devleti", "kanunen", "yasal", "yasaya_uygun", "kanun_disi", "hukuka_aykiri", "yasak", "izinsiz", "yetkisiz", "yukumlu_olmak", "sorumluluk_tasimak", "cezai_sorumluluk", "hukuki_sorumluluk", "yasal_sure", "zaman_asimi", "gecersiz_sayilmak", "usulune_uygun", "ihlal_etmek", "k_s_tlamak", "aybas", "evcil", "beslemek", "surucu", "sozlesmeyi_feshetmek"], "grammar": ["digi_takdirde_halinde"]},
+    {"key": "u35s2", "words": ["mahkeme", "durusma", "yargi", "yargic", "hakim_karsisina_cikmak", "yargilamak", "tanik", "avukat_tutmak", "savunma_avukati", "muvekkil", "baro", "vekalet", "vekalet_vermek", "dava_acmak", "dava_kazanmak", "dava_kaybetmek", "uzlasmaya_varmak", "hukum", "beraat_etmek", "suclu_bulunmak", "sucsuz", "itiraz_hakki", "karari_temyiz_etmek", "is_mahkemesi", "nafaka", "velayet", "ormek", "ard_ndan"], "grammar": []},
+    {"key": "u35s3", "words": ["suc_islemek", "ihbar_etmek", "suc_duyurusu", "savcilik", "savci", "ifade_vermek", "yalan_beyan", "delil", "delil_yetersizligi", "tutuklamak", "serbest_birakilmak", "sanik", "masumiyet_karinesi", "iddianame", "para_cezasi", "hapis_cezasi", "ceza_indirimi", "sartli_tahliye", "ev_hapsi", "uzaklastirma_karari", "yuklu"], "grammar": ["causative_passive"]},
+    {"key": "u35s4", "words": ["insan_haklari", "temel_haklar", "hak_ve_ozgurlukler", "yasal_haklar", "kanun_onunde_esitlik", "adalet", "yargi_bagimsizligi", "hak_ihlali", "haksizliga_ugramak", "hakkini_aramak", "haklarini_savunmak", "yasal_yollara_basvurmak", "hukuki_surec", "haktan_yararlanmak", "hak_kazanmak", "hakkindan_feragat_etmek", "hukuki_destek", "adli_yardim", "ombudsman", "kisisel_veriler", "acik_riza", "riza_gostermek", "vatandaslik", "yabanci_uyruklu", "oturma_izni", "ikamet_izni", "calisma_izni", "sendika", "yillik_izin_hakki", "fazla_mesai_ucreti", "haksiz_fesih", "isten_cikarilmak", "tazminat_talep_etmek", "sikayet_dilekcesi", "ilke", "goz_yummak", "yabanc", "baska"], "grammar": []},
+    {"key": "u35s5", "words": ["is_sozlesmesi", "kira_sozlesmesi", "depozito", "ev_sahibi_ile_kiraci", "ihtarname", "tebligat", "teblig_edilmek", "taahhutlu_mektup", "iadeli_taahhutlu", "posta_yoluyla", "noter", "noter_onayi", "onayli_kopya", "imza_atmak", "islak_imza", "resmi_belge", "belgelendirmek", "kayit_altina_almak", "evrak_isleri", "eksik_evrak", "burokrasi", "kirtasiyecilik", "e_devlet", "nufus_mudurlugu", "kimlik_karti", "pasaport_basvurusu", "vize_basvurusu", "tercuman", "yeminli_tercuman", "apostil", "basvuru_yapmak", "son_basvuru_tarihi", "sure_uzatimi", "sira_numarasi", "randevu_almak", "arac_l_g_yla", "belge"], "grammar": []}
+  ]
+}

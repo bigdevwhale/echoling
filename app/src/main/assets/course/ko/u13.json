@@ -1,0 +1,884 @@
+{
+  "id": "u13",
+  "level": "A2",
+  "place": "pharmacy",
+  "title": {
+    "en": "At the doctor's",
+    "ru": "У врача"
+  },
+  "words": [
+    {"id": "meori", "w": "머리", "r": "meori", "k": "", "g": "", "t": {"en": ["head", "hair"], "ru": ["голова", "волосы"]}, "pic": ""},
+    {"id": "bae_belly", "w": "배", "r": "bae", "k": "", "g": "", "t": {"en": ["stomach", "belly"], "ru": ["живот"]}, "pic": ""},
+    {"id": "mok", "w": "목", "r": "mok", "k": "", "g": "", "t": {"en": ["throat", "neck"], "ru": ["горло", "шея"]}, "pic": ""},
+    {"id": "dari", "w": "다리", "r": "dari", "k": "", "g": "", "t": {"en": ["leg"], "ru": ["нога"]}, "pic": ""},
+    {"id": "pal", "w": "팔", "r": "pal", "k": "", "g": "", "t": {"en": ["arm"], "ru": ["рука (от плеча до кисти)", "рука"]}, "pic": ""},
+    {"id": "nun_eye", "w": "눈", "r": "nun", "k": "", "g": "", "t": {"en": ["eye"], "ru": ["глаз"]}, "pic": "eye"},
+    {"id": "gamgi", "w": "감기", "r": "gamgi", "k": "", "g": "", "t": {"en": ["cold (illness)", "a cold"], "ru": ["простуда"]}, "pic": ""},
+    {"id": "yeol", "w": "열", "r": "yeol", "k": "", "g": "", "t": {"en": ["fever", "temperature"], "ru": ["температура", "жар"]}, "pic": ""},
+    {"id": "gichim", "w": "기침", "r": "gichim", "k": "", "g": "", "t": {"en": ["cough"], "ru": ["кашель"]}, "pic": ""},
+    {"id": "yak", "w": "약", "r": "yak", "k": "", "g": "", "t": {"en": ["medicine", "pill"], "ru": ["лекарство", "таблетка"]}, "pic": ""},
+    {"id": "yakguk", "w": "약국", "r": "yakguk", "k": "", "g": "", "t": {"en": ["pharmacy", "chemist's"], "ru": ["аптека"]}, "pic": ""},
+    {"id": "uisa", "w": "의사", "r": "uisa", "k": "", "g": "", "t": {"en": ["doctor"], "ru": ["врач", "доктор"]}, "pic": ""},
+    {"id": "geollida", "w": "걸리다", "r": "geollida", "k": "", "g": "", "t": {"en": ["to catch (a cold)", "to come down with"], "ru": ["заболеть (простудой)", "подхватить"]}, "pic": "", "f": ["걸려서", "걸려요", "걸렸어요", "걸릴"]},
+    {"id": "swida", "w": "쉬다", "r": "swida", "k": "", "g": "", "t": {"en": ["to rest"], "ru": ["отдыхать"]}, "pic": ""},
+    {"id": "natda", "w": "낫다", "r": "natda", "k": "", "g": "", "t": {"en": ["to get better", "to recover"], "ru": ["выздоравливать", "поправляться"]}, "pic": ""},
+    {"id": "haru", "w": "하루", "r": "haru", "k": "", "g": "", "t": {"en": ["a day", "one day"], "ru": ["день", "сутки"]}, "pic": ""},
+    {"id": "eolgul", "w": "얼굴", "r": "eolgul", "k": "", "g": "", "t": {"en": ["face"], "ru": ["лицо"]}, "pic": "face"},
+    {"id": "ko", "w": "코", "r": "ko", "k": "", "g": "", "t": {"en": ["nose"], "ru": ["нос"]}, "pic": "nose"},
+    {"id": "ip", "w": "입", "r": "ip", "k": "", "g": "", "t": {"en": ["mouth"], "ru": ["рот"]}, "pic": "mouth"},
+    {"id": "gwi", "w": "귀", "r": "gwi", "k": "", "g": "", "t": {"en": ["ear"], "ru": ["ухо"]}, "pic": "ear"},
+    {"id": "chia", "w": "치아", "r": "chia", "k": "", "g": "", "t": {"en": ["teeth", "tooth"], "ru": ["зубы", "зуб"]}, "pic": "tooth"},
+    {"id": "eokkae", "w": "어깨", "r": "eokkae", "k": "", "g": "", "t": {"en": ["shoulder"], "ru": ["плечо"]}, "pic": "shoulder"},
+    {"id": "heori", "w": "허리", "r": "heori", "k": "", "g": "", "t": {"en": ["lower back", "waist"], "ru": ["поясница", "талия"]}, "pic": "back"},
+    {"id": "mureup", "w": "무릎", "r": "mureup", "k": "", "g": "", "t": {"en": ["knee"], "ru": ["колено"]}, "pic": "knee"},
+    {"id": "songarak", "w": "손가락", "r": "songarak", "k": "", "g": "", "t": {"en": ["finger"], "ru": ["палец"]}, "pic": "finger"},
+    {"id": "deung", "w": "등", "r": "deung", "k": "", "g": "", "t": {"en": ["back"], "ru": ["спина"]}, "pic": "back"},
+    {"id": "gaseum", "w": "가슴", "r": "gaseum", "k": "", "g": "", "t": {"en": ["chest"], "ru": ["грудь"]}, "pic": "chest"},
+    {"id": "pibu", "w": "피부", "r": "pibu", "k": "", "g": "", "t": {"en": ["skin"], "ru": ["кожа"]}, "pic": "skin"},
+    {"id": "konmul", "w": "콧물", "r": "konmul", "k": "", "g": "", "t": {"en": ["runny nose"], "ru": ["насморк", "сопли"]}, "pic": "runny_nose"},
+    {"id": "dutong", "w": "두통", "r": "dutong", "k": "", "g": "", "t": {"en": ["headache"], "ru": ["головная боль"]}, "pic": "headache"},
+    {"id": "dokgam", "w": "독감", "r": "dokgam", "k": "", "g": "", "t": {"en": ["flu"], "ru": ["грипп"]}, "pic": "flu_sick"},
+    {"id": "baetal", "w": "배탈", "r": "baetal", "k": "", "g": "", "t": {"en": ["upset stomach"], "ru": ["расстройство желудка"]}, "pic": ""},
+    {"id": "allereugi", "w": "알레르기", "r": "allereugi", "k": "", "g": "", "t": {"en": ["allergy"], "ru": ["аллергия"]}, "pic": ""},
+    {"id": "sangcheo", "w": "상처", "r": "sangcheo", "k": "", "g": "", "t": {"en": ["wound", "cut"], "ru": ["рана", "царапина"]}, "pic": "wound"},
+    {"id": "pi", "w": "피", "r": "pi", "k": "", "g": "", "t": {"en": ["blood"], "ru": ["кровь"]}, "pic": "blood"},
+    {"id": "jusa", "w": "주사", "r": "jusa", "k": "", "g": "", "t": {"en": ["injection", "shot"], "ru": ["укол"]}, "pic": "injection"},
+    {"id": "jinchal", "w": "진찰", "r": "jinchal", "k": "", "g": "", "t": {"en": ["medical examination", "check-up"], "ru": ["осмотр (у врача)"]}, "pic": ""},
+    {"id": "hwanja", "w": "환자", "r": "hwanja", "k": "", "g": "", "t": {"en": ["patient"], "ru": ["пациент", "больной"]}, "pic": "patient"},
+    {"id": "chigwa", "w": "치과", "r": "chigwa", "k": "", "g": "", "t": {"en": ["dentist's", "dental clinic"], "ru": ["стоматология", "зубной врач"]}, "pic": "dentist"},
+    {"id": "eunggeupsil", "w": "응급실", "r": "eunggeupsil", "k": "", "g": "", "t": {"en": ["emergency room", "A&E"], "ru": ["приёмный покой", "скорая помощь (в больнице)"]}, "pic": ""},
+    {"id": "gugeupcha", "w": "구급차", "r": "gugeupcha", "k": "", "g": "", "t": {"en": ["ambulance"], "ru": ["скорая", "машина скорой помощи"]}, "pic": "ambulance"},
+    {"id": "jintongje", "w": "진통제", "r": "jintongje", "k": "", "g": "", "t": {"en": ["painkiller"], "ru": ["обезболивающее"]}, "pic": "medicine"},
+    {"id": "sohwaje", "w": "소화제", "r": "sohwaje", "k": "", "g": "", "t": {"en": ["digestive medicine"], "ru": ["средство для пищеварения"]}, "pic": "medicine"},
+    {"id": "gamgiyak", "w": "감기약", "r": "gamgiyak", "k": "", "g": "", "t": {"en": ["cold medicine"], "ru": ["лекарство от простуды"]}, "pic": "medicine"},
+    {"id": "banchanggo", "w": "반창고", "r": "banchanggo", "k": "", "g": "", "t": {"en": ["plaster", "band-aid"], "ru": ["пластырь"]}, "pic": "plaster"},
+    {"id": "allyak", "w": "알약", "r": "allyak", "k": "", "g": "", "t": {"en": ["pill", "tablet"], "ru": ["таблетка"]}, "pic": "medicine"},
+    {"id": "che_on", "w": "체온", "r": "cheon", "k": "", "g": "", "t": {"en": ["body temperature"], "ru": ["температура тела"]}, "pic": "thermometer"},
+    {"id": "dachida", "w": "다치다", "r": "dachida", "k": "", "g": "", "t": {"en": ["to get hurt", "to be injured"], "ru": ["пораниться", "ушибиться"]}, "pic": "", "f": ["다쳤어요"]},
+    {"id": "bureojida", "w": "부러지다", "r": "bureojida", "k": "", "g": "", "t": {"en": ["to break (a bone)"], "ru": ["сломаться"]}, "pic": "", "f": ["부러져서"]},
+    {"id": "butda", "w": "붓다", "r": "butda", "k": "", "g": "", "t": {"en": ["to swell"], "ru": ["опухать"]}, "pic": ""},
+    {"id": "tohada", "w": "토하다", "r": "tohada", "k": "", "g": "", "t": {"en": ["to throw up", "to vomit"], "ru": ["тошнить", "рвать"]}, "pic": ""},
+    {"id": "eojireopda", "w": "어지럽다", "r": "eojireopda", "k": "", "g": "", "t": {"en": ["to be dizzy"], "ru": ["кружится голова"]}, "pic": "dizzy", "f": ["어지러워요"]},
+    {"id": "garyeopda", "w": "가렵다", "r": "garyeopda", "k": "", "g": "", "t": {"en": ["to be itchy"], "ru": ["чесаться", "зудеть"]}, "pic": "itchy"},
+    {"id": "yageul_meokda", "w": "약을 먹다", "r": "yageul meokda", "k": "", "g": "", "t": {"en": ["to take medicine"], "ru": ["принимать лекарство", "пить таблетки"]}, "pic": "medicine"},
+    {"id": "yeori_nada", "w": "열이 나다", "r": "yeori nada", "k": "", "g": "", "t": {"en": ["to have a fever", "to run a temperature"], "ru": ["температурить", "поднимается температура"]}, "pic": "thermometer"},
+    {"id": "geomsa", "w": "검사", "r": "geomsa", "k": "", "g": "", "t": {"en": ["test", "examination"], "ru": ["анализ", "обследование"]}, "pic": ""},
+    {"id": "ibwonhada", "w": "입원하다", "r": "ibwonhada", "k": "", "g": "", "t": {"en": ["to be hospitalised"], "ru": ["лечь в больницу"]}, "pic": ""},
+    {"id": "toewonhada", "w": "퇴원하다", "r": "toewonhada", "k": "", "g": "", "t": {"en": ["to leave hospital", "to be discharged"], "ru": ["выписаться из больницы"]}, "pic": ""},
+    {"id": "susul", "w": "수술", "r": "susul", "k": "", "g": "", "t": {"en": ["operation", "surgery"], "ru": ["операция"]}, "pic": "operation"},
+    {"id": "gabyeopda", "w": "가볍다", "r": "gabyeopda", "k": "", "g": "", "t": {"en": ["to be light", "mild"], "ru": ["лёгкий"]}, "pic": "", "f": ["가벼워졌어요"]},
+    {"id": "mugeopda", "w": "무겁다", "r": "mugeopda", "k": "", "g": "", "t": {"en": ["to be heavy"], "ru": ["тяжёлый"]}, "pic": "", "f": ["무거운", "무거워요", "무거웠어요"]},
+    {"id": "sikhu", "w": "식후", "r": "sikhu", "k": "", "g": "", "t": {"en": ["after meals"], "ru": ["после еды"]}, "pic": ""},
+    {"id": "maseukeu", "w": "마스크", "r": "maseukeu", "k": "", "g": "", "t": {"en": ["face mask", "mask"], "ru": ["маска"]}, "pic": "mask"},
+    {"id": "momsal", "w": "몸살", "r": "momsal", "k": "", "g": "", "t": {"en": ["body aches", "aching all over"], "ru": ["ломота в теле"]}, "pic": ""},
+    {"id": "ppalli", "w": "빨리", "r": "ppalli", "k": "", "g": "", "t": {"en": ["quickly", "fast", "soon"], "ru": ["быстро", "скорее"]}, "pic": ""},
+    {"id": "boheom", "w": "보험", "r": "boheom", "k": "", "g": "", "t": {"en": ["insurance"], "ru": ["страховка"]}, "pic": "insurance_umbrella"},
+    {"id": "amugeotdo", "w": "아무것도", "r": "amugeotdo", "k": "", "g": "", "t": {"en": ["nothing (with a negative)", "anything"], "ru": ["ничего (при отрицании)"]}, "pic": ""},
+    {"id": "geuncheo", "w": "근처", "r": "geuncheo", "k": "", "g": "", "t": {"en": ["nearby", "neighbourhood"], "ru": ["поблизости", "рядом", "окрестности"]}, "pic": "", "f": ["근처에"]},
+    {"id": "neomeojida", "w": "넘어지다", "r": "neomeojida", "k": "", "g": "", "t": {"en": ["to fall over"], "ru": ["падать", "упасть"]}, "pic": "fall_over", "f": ["넘어져서"]},
+    {"id": "ttangkong", "w": "땅콩", "r": "ttangkong", "k": "", "g": "", "t": {"en": ["peanut"], "ru": ["арахис"]}, "pic": ""},
+    {"id": "buchida_2", "w": "붙이다", "r": "buchida", "k": "", "g": "", "t": {"en": ["to stick", "to attach"], "ru": ["клеить", "прикреплять"]}, "pic": "", "f": ["붙이세요"]},
+    {"id": "eonje", "w": "언제", "r": "eonje", "k": "", "g": "", "t": {"en": ["when"], "ru": ["когда"]}, "pic": "", "f": ["언제부터"]},
+    {"id": "puk", "w": "푹", "r": "puk", "k": "", "g": "", "t": {"en": ["soundly", "properly"], "ru": ["крепко", "как следует"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "aseo_because",
+      "title": {
+        "en": "Because: -아/어서",
+        "ru": "Причина: -아/어서"
+      },
+      "note": {
+        "en": "The same -아/어서 you met for \"and then\" also gives a reason: 머리가 아파서 약을 먹었어요 – \"I had a headache, so I took medicine.\" The reason comes first. Never put the past tense before 서: say 아파서, not 아팠어서; the tense goes at the end of the sentence. Don't use it before a request or \"let's\".",
+        "ru": "То же -아/어서, что и «сделать и потом», передаёт причину: 머리가 아파서 약을 먹었어요 – «У меня болела голова, поэтому я выпил лекарство». Причина стоит первой. Прошедшее время перед 서 не ставят: 아파서, а не 아팠어서 – время показывает конец предложения. Перед просьбой или «давайте» эту форму не используют."
+      },
+      "table": [
+        [
+          "아프다",
+          "아파서"
+        ],
+        [
+          "피곤하다",
+          "피곤해서"
+        ],
+        [
+          "춥다",
+          "추워서"
+        ],
+        [
+          "걸리다",
+          "걸려서"
+        ],
+        [
+          "있다",
+          "있어서"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "머리가 아파서 약을 먹었어요.",
+          "t": {
+            "en": "I had a headache, so I took some medicine.",
+            "ru": "У меня болела голова, и я выпил таблетку."
+          }
+        },
+        {
+          "s": "감기에 걸려서 학교에 안 갔어요.",
+          "t": {
+            "en": "I caught a cold, so I didn't go to school.",
+            "ru": "Я простудился и не пошёл в школу."
+          }
+        },
+        {
+          "s": "피곤해서 집에서 쉬었어요.",
+          "t": {
+            "en": "I was tired, so I rested at home.",
+            "ru": "Я устал и отдыхал дома."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "배가 ___ 병원에 갔어요. (아프다)",
+          "a": "아파서",
+          "opts": [
+            "아파서",
+            "아프서",
+            "아팠어서"
+          ],
+          "t": {
+            "en": "My stomach hurt, so I went to the hospital.",
+            "ru": "У меня болел живот, и я пошёл в больницу."
+          },
+          "why": {
+            "en": "no past before 서: 아파서",
+            "ru": "перед 서 прошедшего нет: 아파서"
+          }
+        },
+        {
+          "s": "___ 집에서 쉬어요. (피곤하다)",
+          "a": "피곤해서",
+          "opts": [
+            "피곤해서",
+            "피곤하서",
+            "피곤했어서"
+          ],
+          "t": {
+            "en": "I'm tired, so I'm resting at home.",
+            "ru": "Я устал, поэтому отдыхаю дома."
+          },
+          "why": {
+            "en": "하다 → 해서",
+            "ru": "하다 → 해서"
+          }
+        },
+        {
+          "s": "날씨가 ___ 감기에 걸렸어요. (춥다)",
+          "a": "추워서",
+          "opts": [
+            "추워서",
+            "춥어서",
+            "추웠어서"
+          ],
+          "t": {
+            "en": "It was cold, so I caught a cold.",
+            "ru": "Было холодно, и я простудился."
+          },
+          "why": {
+            "en": "춥다 → 추워요 → 추워서",
+            "ru": "춥다 → 추워요 → 추워서"
+          }
+        },
+        {
+          "s": "김치가 ___ 물을 마셔요. (맵다)",
+          "a": "매워서",
+          "opts": [
+            "매워서",
+            "맵어서",
+            "매웠서"
+          ],
+          "t": {
+            "en": "The kimchi is spicy, so I'm drinking water.",
+            "ru": "Кимчи острое, поэтому я пью воду."
+          },
+          "why": {
+            "en": "맵다 → 매워요 → 매워서",
+            "ru": "맵다 → 매워요 → 매워서"
+          }
+        },
+        {
+          "s": "열이 ___ 학교에 안 가요. (있다)",
+          "a": "있어서",
+          "opts": [
+            "있어서",
+            "있서",
+            "있었어서"
+          ],
+          "t": {
+            "en": "I have a fever, so I'm not going to school.",
+            "ru": "У меня температура, поэтому я не иду в школу."
+          },
+          "why": {
+            "en": "있어요 → 있어서",
+            "ru": "있어요 → 있어서"
+          }
+        },
+        {
+          "s": "감기에 ___ 약을 샀어요. (걸리다)",
+          "a": "걸려서",
+          "opts": [
+            "걸려서",
+            "걸리서",
+            "걸렸어서"
+          ],
+          "t": {
+            "en": "I caught a cold, so I bought medicine.",
+            "ru": "Я простудился и купил лекарство."
+          },
+          "why": {
+            "en": "걸리 + 어서 → 걸려서",
+            "ru": "걸리 + 어서 → 걸려서"
+          }
+        }
+      ]
+    },
+    {
+      "id": "aya_haeyo",
+      "title": {
+        "en": "Must: -아/어야 해요",
+        "ru": "Нужно, надо: -아/어야 해요"
+      },
+      "note": {
+        "en": "To say what you have to do, take the -아/어 form (as in -아/어서) and add 야 해요: 먹어야 해요 – \"I have to eat\", 쉬어야 해요 – \"I need to rest\". 하다 becomes 해야 해요. For the past say 해야 했어요. In speech you will also hear 야 돼요 with the same meaning.",
+        "ru": "Чтобы сказать, что нужно что-то сделать, берём форму на -아/어 (как в -아/어서) и добавляем 야 해요: 먹어야 해요 – «надо поесть», 쉬어야 해요 – «нужно отдохнуть». 하다 → 해야 해요. В прошедшем – 해야 했어요. В разговоре часто говорят 야 돼요 – смысл тот же."
+      },
+      "table": [
+        [
+          "먹다",
+          "먹어야 해요"
+        ],
+        [
+          "쉬다",
+          "쉬어야 해요"
+        ],
+        [
+          "가다",
+          "가야 해요"
+        ],
+        [
+          "하다",
+          "해야 해요"
+        ],
+        [
+          "마시다",
+          "마셔야 해요"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "하루에 세 번 약을 먹어야 해요.",
+          "t": {
+            "en": "You have to take the medicine three times a day.",
+            "ru": "Лекарство нужно принимать три раза в день."
+          }
+        },
+        {
+          "s": "오늘은 집에서 쉬어야 해요.",
+          "t": {
+            "en": "Today I need to rest at home.",
+            "ru": "Сегодня мне надо отдохнуть дома."
+          }
+        },
+        {
+          "s": "열이 있어요. 병원에 가야 해요.",
+          "t": {
+            "en": "I have a fever. I have to go to the hospital.",
+            "ru": "У меня температура. Надо идти в больницу."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "약을 ___ 해요. (먹다)",
+          "a": "먹어야",
+          "opts": [
+            "먹어야",
+            "먹아야",
+            "먹고야"
+          ],
+          "t": {
+            "en": "I have to take the medicine.",
+            "ru": "Мне надо выпить лекарство."
+          },
+          "why": {
+            "en": "먹어 + 야 해요",
+            "ru": "먹어 + 야 해요"
+          }
+        },
+        {
+          "s": "오늘은 집에서 ___ 해요. (쉬다)",
+          "a": "쉬어야",
+          "opts": [
+            "쉬어야",
+            "쉬아야",
+            "쉬야"
+          ],
+          "t": {
+            "en": "Today I have to rest at home.",
+            "ru": "Сегодня мне нужно отдохнуть дома."
+          },
+          "why": {
+            "en": "쉬어 + 야 해요",
+            "ru": "쉬어 + 야 해요"
+          }
+        },
+        {
+          "s": "병원에 ___ 해요. (가다)",
+          "a": "가야",
+          "opts": [
+            "가야",
+            "가어야",
+            "가아야"
+          ],
+          "t": {
+            "en": "I have to go to the hospital.",
+            "ru": "Мне надо в больницу."
+          },
+          "why": {
+            "en": "가요 → 가야 해요",
+            "ru": "가요 → 가야 해요"
+          }
+        },
+        {
+          "s": "내일 일찍 ___ 해요. (일어나다)",
+          "a": "일어나야",
+          "opts": [
+            "일어나야",
+            "일어너야",
+            "일어나서"
+          ],
+          "t": {
+            "en": "I have to get up early tomorrow.",
+            "ru": "Завтра мне надо рано встать."
+          },
+          "why": {
+            "en": "일어나요 → 일어나야 해요",
+            "ru": "일어나요 → 일어나야 해요"
+          }
+        },
+        {
+          "s": "매일 운동을 ___ 해요. (하다)",
+          "a": "해야",
+          "opts": [
+            "해야",
+            "하야",
+            "하어야"
+          ],
+          "t": {
+            "en": "You have to exercise every day.",
+            "ru": "Нужно заниматься спортом каждый день."
+          },
+          "why": {
+            "en": "하다 → 해야 해요",
+            "ru": "하다 → 해야 해요"
+          }
+        },
+        {
+          "s": "물을 많이 ___ 해요. (마시다)",
+          "a": "마셔야",
+          "opts": [
+            "마셔야",
+            "마시야",
+            "마사야"
+          ],
+          "t": {
+            "en": "You have to drink a lot of water.",
+            "ru": "Нужно пить много воды."
+          },
+          "why": {
+            "en": "마시 + 어야 → 마셔야",
+            "ru": "마시 + 어야 → 마셔야"
+          }
+        },
+        {
+          "s": "어제 늦게까지 일을 ___ 했어요. (하다)",
+          "a": "해야",
+          "opts": [
+            "해야",
+            "했어야",
+            "하야"
+          ],
+          "t": {
+            "en": "Yesterday I had to work late.",
+            "ru": "Вчера мне пришлось работать допоздна."
+          },
+          "why": {
+            "en": "the past goes at the end: 해야 했어요",
+            "ru": "прошедшее – в конце: 해야 했어요"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "오늘은 어디가 아프세요?",
+      "tok": [],
+      "r": "Oneureun eodiga apeuseyo?",
+      "alt": [],
+      "t": {
+        "en": [
+          "What seems to be the problem today?",
+          "Where does it hurt today?"
+        ],
+        "ru": [
+          "Что вас сегодня беспокоит?",
+          "Что у вас сегодня болит?"
+        ]
+      }
+    },
+    {
+      "s": "머리가 너무 아파요.",
+      "tok": [],
+      "r": "Meoriga neomu apayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I have a bad headache.",
+          "My head really hurts."
+        ],
+        "ru": [
+          "У меня сильно болит голова."
+        ]
+      }
+    },
+    {
+      "s": "어제부터 열이 있어요.",
+      "tok": [],
+      "r": "Eojebuteo yeori isseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I've had a fever since yesterday."
+        ],
+        "ru": [
+          "У меня температура со вчерашнего дня."
+        ]
+      }
+    },
+    {
+      "s": "감기에 걸려서 기침을 해요.",
+      "tok": [],
+      "r": "Gamgie geollyeoseo gichimeul haeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I've caught a cold and I'm coughing."
+        ],
+        "ru": [
+          "Я простудился и кашляю.",
+          "Я простудилась и кашляю."
+        ]
+      }
+    },
+    {
+      "s": "목이 아파서 차를 마셔요.",
+      "tok": [],
+      "r": "Mogi apaseo chareul masyeoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My throat hurts, so I'm drinking tea."
+        ],
+        "ru": [
+          "У меня болит горло, поэтому я пью чай."
+        ]
+      }
+    },
+    {
+      "s": "이 근처에 약국이 있어요?",
+      "tok": [],
+      "r": "I geuncheoe yakgugi isseoyo?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Is there a pharmacy near here?"
+        ],
+        "ru": [
+          "Здесь поблизости есть аптека?"
+        ]
+      }
+    },
+    {
+      "s": "이 약국에 감기약 있어요?",
+      "tok": [],
+      "r": "I yakguge gamgiyak isseoyo?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Do you have any cold medicine here?"
+        ],
+        "ru": [
+          "У вас в аптеке есть что-нибудь от простуды?"
+        ]
+      }
+    },
+    {
+      "s": "이 약은 하루에 세 번 드세요.",
+      "tok": [],
+      "r": "I yageun harue se beon deuseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Take this medicine three times a day."
+        ],
+        "ru": [
+          "Принимайте это лекарство три раза в день."
+        ]
+      }
+    },
+    {
+      "s": "밥을 먹고 약을 드세요.",
+      "tok": [],
+      "r": "Babeul meokgo yageul deuseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Take the medicine after you eat."
+        ],
+        "ru": [
+          "Принимайте лекарство после еды."
+        ]
+      }
+    },
+    {
+      "s": "다리가 아파서 택시를 탔어요.",
+      "tok": [],
+      "r": "Dariga apaseo taeksireul tasseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My leg hurt, so I took a taxi."
+        ],
+        "ru": [
+          "У меня болела нога, и я поехал на такси.",
+          "У меня болела нога, и я поехала на такси."
+        ]
+      }
+    },
+    {
+      "s": "오늘은 집에서 쉬어야 해요.",
+      "tok": [],
+      "r": "Oneureun jibeseo swieoya haeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Today I have to rest at home."
+        ],
+        "ru": [
+          "Сегодня мне надо отдохнуть дома."
+        ]
+      }
+    },
+    {
+      "s": "손을 자주 씻어야 해요.",
+      "tok": [],
+      "r": "Soneul jaju ssiseoya haeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "You have to wash your hands often."
+        ],
+        "ru": [
+          "Руки надо мыть почаще."
+        ]
+      }
+    },
+    {
+      "s": "너무 피곤해서 일찍 잤어요.",
+      "tok": [],
+      "r": "Neomu pigonhaeseo iljjik jasseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I was so tired that I went to bed early."
+        ],
+        "ru": [
+          "Я так устал, что рано лёг спать.",
+          "Я так устала, что рано легла спать."
+        ]
+      }
+    },
+    {
+      "s": "배가 아파서 밥을 안 먹었어요.",
+      "tok": [],
+      "r": "Baega apaseo babeul an meogeosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My stomach hurt, so I didn't eat."
+        ],
+        "ru": [
+          "У меня болел живот, и я не ел.",
+          "У меня болел живот, и я не ела."
+        ]
+      }
+    },
+    {
+      "s": "어제 축구를 해서 다리가 아파요.",
+      "tok": [],
+      "r": "Eoje chukgureul haeseo dariga apayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I played football yesterday, so my legs hurt."
+        ],
+        "ru": [
+          "Вчера я играл в футбол, и теперь болят ноги."
+        ]
+      }
+    },
+    {
+      "s": "눈이 아파서 의사를 만났어요.",
+      "tok": [],
+      "r": "Nuni apaseo uisareul mannasseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My eyes hurt, so I saw a doctor."
+        ],
+        "ru": [
+          "У меня болели глаза, и я сходил к врачу."
+        ]
+      }
+    },
+    {
+      "s": "감기가 다 나았어요.",
+      "tok": [],
+      "r": "Gamgiga da naasseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My cold is completely gone.",
+          "I've got over my cold."
+        ],
+        "ru": [
+          "Простуда совсем прошла.",
+          "Я уже выздоровел."
+        ]
+      }
+    },
+    {"s": "어제부터 열이 나고 기침을 해요.", "tok": [], "r": "Eojebuteo yeori nago gichimeul haeyo.", "alt": [], "t": {"en": ["I've had a fever and a cough since yesterday."], "ru": ["Со вчерашнего дня у меня температура и кашель."]}},
+    {"s": "넘어져서 무릎을 다쳤어요.", "tok": [], "r": "Neomeojyeoseo mureupeul dachyeosseoyo.", "alt": [], "t": {"en": ["I fell over and hurt my knee."], "ru": ["Я упал и ушиб колено."]}},
+    {"s": "두통이 심해서 진통제를 먹었어요.", "tok": [], "r": "Dutongi simhaeseo jintongjereul meogeosseoyo.", "alt": [], "t": {"en": ["My headache was bad, so I took a painkiller."], "ru": ["Голова сильно болела, и я выпил обезболивающее."]}},
+    {"s": "이 약은 식후에 드세요.", "tok": [], "r": "I yageun sikhue deuseyo.", "alt": [], "t": {"en": ["Take this medicine after meals."], "ru": ["Принимайте это лекарство после еды."]}},
+    {"s": "하루에 세 번 약을 먹어야 해요.", "tok": [], "r": "Harue se beon yageul meogeoya haeyo.", "alt": [], "t": {"en": ["You have to take the medicine three times a day."], "ru": ["Лекарство нужно пить три раза в день."]}},
+    {"s": "배탈이 나서 아무것도 못 먹어요.", "tok": [], "r": "Baetari naseo amugeotdo mot meogeoyo.", "alt": [], "t": {"en": ["I have an upset stomach, so I can't eat anything."], "ru": ["У меня расстройство желудка, я ничего не могу есть."]}},
+    {"s": "감기약 좀 주세요.", "tok": [], "r": "Gamgiyak jom juseyo.", "alt": [], "t": {"en": ["Some cold medicine, please."], "ru": ["Дайте, пожалуйста, что-нибудь от простуды."]}},
+    {"s": "콧물이 나고 목이 아파요.", "tok": [], "r": "Konmuri nago mogi apayo.", "alt": [], "t": {"en": ["I have a runny nose and a sore throat."], "ru": ["У меня насморк и болит горло."]}},
+    {"s": "아침부터 머리가 어지러워요.", "tok": [], "r": "Achimbuteo meoriga eojireowoyo.", "alt": [], "t": {"en": ["I've felt dizzy since this morning."], "ru": ["С утра у меня кружится голова."]}},
+    {"s": "팔이 부러져서 병원에 갔어요.", "tok": [], "r": "Pari bureojyeoseo byeongwone gasseoyo.", "alt": [], "t": {"en": ["I broke my arm, so I went to hospital."], "ru": ["Я сломал руку и поехал в больницу."]}},
+    {"s": "이가 아파서 치과에 가야 해요.", "tok": [], "r": "Iga apaseo chigwae gaya haeyo.", "alt": [], "t": {"en": ["I have toothache, so I need to go to the dentist."], "ru": ["У меня болит зуб, надо идти к стоматологу."]}},
+    {"s": "저는 땅콩 알레르기가 있어요.", "tok": [], "r": "Jeoneun ttangkong allereugiga isseoyo.", "alt": [], "t": {"en": ["I'm allergic to peanuts."], "ru": ["У меня аллергия на арахис."]}},
+    {"s": "손가락에 반창고를 붙이세요.", "tok": [], "r": "Songarage banchanggoreul buchiseyo.", "alt": [], "t": {"en": ["Put a plaster on your finger."], "ru": ["Наклейте на палец пластырь."]}},
+    {"s": "빨리 구급차를 불러 주세요!", "tok": [], "r": "Ppalli gugeupchareul bulleo juseyo!", "alt": [], "t": {"en": ["Call an ambulance, quick!"], "ru": ["Скорее вызовите скорую!"]}},
+    {"s": "독감에 걸려서 일주일 동안 쉬었어요.", "tok": [], "r": "Dokgame geollyeoseo iljuil dongan swieosseoyo.", "alt": [], "t": {"en": ["I had the flu, so I rested for a week."], "ru": ["Я заболел гриппом и неделю отдыхал."]}},
+    {"s": "무거운 상자를 들어서 허리가 아파요.", "tok": [], "r": "Mugeoun sangjareul deureoseo heoriga apayo.", "alt": [], "t": {"en": ["I lifted a heavy box, so my back hurts."], "ru": ["Я поднял тяжёлый ящик, и теперь болит поясница."]}},
+    {"s": "빨리 나으세요.", "tok": [], "r": "Ppalli naeuseyo.", "alt": [], "t": {"en": ["Get well soon."], "ru": ["Скорее поправляйтесь.", "Выздоравливай скорее."]}},
+    {"s": "피부가 빨갛고 가려워요.", "tok": [], "r": "Pibuga ppalgako garyeowoyo.", "alt": [], "t": {"en": ["My skin is red and itchy."], "ru": ["Кожа покраснела и чешется."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "At the pharmacy",
+      "ru": "В аптеке"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "어서 오세요. 어디가 아프세요?",
+        "tok": [],
+        "r": "Eoseo oseyo. Eodiga apeuseyo?",
+        "t": {
+          "en": "Hello. What seems to be the problem?",
+          "ru": "Здравствуйте. Что вас беспокоит?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "머리가 아프고 열이 있어요.",
+        "tok": [],
+        "r": "Meoriga apeugo yeori isseoyo.",
+        "t": {
+          "en": "I have a headache and a fever.",
+          "ru": "У меня болит голова и температура."
+        }
+      },
+      {
+        "who": "local",
+        "s": "언제부터 아팠어요?",
+        "tok": [],
+        "r": "Eonjebuteo apasseoyo?",
+        "t": {
+          "en": "Since when have you been ill?",
+          "ru": "С какого времени болеете?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "어제부터요. 기침도 해요.",
+        "tok": [],
+        "r": "Eojebuteoyo. Gichimdo haeyo.",
+        "t": {
+          "en": "Since yesterday. I'm coughing too.",
+          "ru": "Со вчерашнего дня. Ещё кашляю."
+        }
+      },
+      {
+        "who": "local",
+        "s": "감기예요. 이 약을 하루에 세 번 드세요.",
+        "tok": [],
+        "r": "Gamgiyeyo. I yageul harue se beon deuseyo.",
+        "t": {
+          "en": "It's a cold. Take this medicine three times a day.",
+          "ru": "Это простуда. Принимайте это лекарство три раза в день."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "밥을 먹고 먹어야 해요?",
+        "tok": [],
+        "r": "Babeul meokgo meogeoya haeyo?",
+        "t": {
+          "en": "Do I have to take it after meals?",
+          "ru": "Его надо пить после еды?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "네, 밥을 먹고 드세요. 그리고 집에서 푹 쉬어야 해요.",
+        "tok": [],
+        "r": "Ne, babeul meokgo deuseyo. Geurigo jibeseo puk swieoya haeyo.",
+        "t": {
+          "en": "Yes, take it after meals. And you need to get a good rest at home.",
+          "ru": "Да, после еды. И вам нужно хорошенько отдохнуть дома."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "내일 학교에 가도 돼요?",
+        "tok": [],
+        "r": "Naeil hakgyoe gado dwaeyo?",
+        "t": {
+          "en": "Can I go to school tomorrow?",
+          "ru": "А завтра можно в школу?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "아니요, 내일도 쉬세요. 물을 많이 드세요.",
+        "tok": [],
+        "r": "Aniyo, naeildo swiseyo. Mureul mani deuseyo.",
+        "t": {
+          "en": "No, rest tomorrow too. Drink plenty of water.",
+          "ru": "Нет, завтра тоже отдыхайте. И пейте побольше воды."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "네, 감사합니다.",
+        "tok": [],
+        "r": "Ne, gamsahamnida.",
+        "t": {
+          "en": "OK, thank you.",
+          "ru": "Хорошо, спасибо."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Since when has the pet been ill?",
+          "ru": "С какого времени болеет питомец?"
+        },
+        "opts": {
+          "en": [
+            "since yesterday",
+            "since this morning",
+            "for a week"
+          ],
+          "ru": [
+            "со вчерашнего дня",
+            "с утра",
+            "уже неделю"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "How often should the pet take the medicine?",
+          "ru": "Как часто питомцу пить лекарство?"
+        },
+        "opts": {
+          "en": [
+            "three times a day",
+            "twice a day",
+            "once a day"
+          ],
+          "ru": [
+            "три раза в день",
+            "два раза в день",
+            "раз в день"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What should the pet do tomorrow?",
+          "ru": "Что питомцу делать завтра?"
+        },
+        "opts": {
+          "en": [
+            "rest at home",
+            "go to school",
+            "see a doctor"
+          ],
+          "ru": [
+            "отдыхать дома",
+            "идти в школу",
+            "пойти к врачу"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Not a cold", "ru": "Это не простуда"},
+    "names": ["민수", "민수는"],
+    "lines": [
+      {"who": "text", "s": "민수는 아침부터 콧물이 나고 기침을 해요.", "tok": [], "r": "Minsuneun achimbuteo konmuri nago gichimeul haeyo.", "t": {"en": "Since the morning Minsu has had a runny nose and a cough.", "ru": "С утра у Минсу насморк и кашель."}},
+      {"who": "text", "s": "눈도 가렵고 머리도 아파요.", "tok": [], "r": "Nundo garyeopgo meorido apayo.", "t": {"en": "His eyes itch and his head hurts too.", "ru": "Ещё чешутся глаза и болит голова."}},
+      {"who": "text", "s": "“감기에 걸렸어요.” 민수는 병원에 갔어요.", "tok": [], "r": "“Gamgie geollyeosseoyo.” Minsuneun byeongwone gasseoyo.", "t": {"en": "“I've caught a cold.” Minsu went to the hospital.", "ru": "«Простудился», – решил Минсу и пошёл к врачу."}},
+      {"who": "text", "s": "의사: “열이 나요?” “아니요, 열은 없어요.”", "tok": [], "r": "Uisa: “Yeori nayo?” “Aniyo, yeoreun eopseoyo.”", "t": {"en": "The doctor: “Do you have a fever?” “No, no fever.”", "ru": "Врач: «Температура есть?» «Нет, температуры нет»."}},
+      {"who": "text", "s": "“언제부터 아팠어요?” “어제 저녁부터요.”", "tok": [], "r": "“Eonjebuteo apasseoyo?” “Eoje jeonyeokbuteoyo.”", "t": {"en": "“Since when have you been ill?” “Since yesterday evening.”", "ru": "«С какого времени болеете?» «Со вчерашнего вечера»."}},
+      {"who": "text", "s": "“어제 뭐 했어요?” “친구 집에 갔어요. 친구 집에는 고양이가 아주 많아요.”", "tok": [], "r": "“Eoje mwo haesseoyo?” “Chingu jibe gasseoyo. Chingu jibeneun goyangiga aju manayo.”", "t": {"en": "“What did you do yesterday?” “I went to a friend's. My friend has lots of cats.”", "ru": "«А что вы вчера делали?» «Был у друга. У него куча кошек»."}},
+      {"who": "text", "s": "의사: “감기가 아니에요. 고양이 알레르기예요!”", "tok": [], "r": "Uisa: “Gamgiga anieyo. Goyangi allereugiyeyo!”", "t": {"en": "The doctor: “It's not a cold. It's a cat allergy!”", "ru": "Врач: «Это не простуда. Это аллергия на кошек!»"}},
+      {"who": "text", "s": "“이 약을 하루에 세 번, 식후에 먹어야 해요.”", "tok": [], "r": "“I yageul harue se beon, sikue meogeoya haeyo.”", "t": {"en": "“You must take this medicine three times a day, after meals.”", "ru": "«Принимайте это лекарство три раза в день после еды»."}},
+      {"who": "text", "s": "“그리고 고양이를 조심해야 해요.”", "tok": [], "r": "“Geurigo goyangireul josimhaeya haeyo.”", "t": {"en": "“And you must be careful with cats.”", "ru": "«И с кошками надо поосторожнее»."}},
+      {"who": "text", "s": "민수: “선생님… 어제부터 우리 집에도 고양이가 있어요!”", "tok": [], "r": "Minsu: “Seonsaengnim… eojebuteo uri jibedo goyangiga isseoyo!”", "t": {"en": "Minsu: “Doctor… since yesterday we have a cat at home too!”", "ru": "Минсу: «Доктор… а у меня со вчерашнего дня тоже живёт кошка!»"}}
+    ],
+    "questions": [
+      {"q": {"en": "What does Minsu think he has?", "ru": "Что, по мнению Минсу, с ним?"}, "opts": {"en": ["An upset stomach", "A cold", "A broken leg"], "ru": ["Расстройство желудка", "Простуда", "Перелом ноги"]}, "a": 1},
+      {"q": {"en": "What does he really have?", "ru": "Что с ним на самом деле?"}, "opts": {"en": ["The flu", "A fever", "A cat allergy"], "ru": ["Грипп", "Температура", "Аллергия на кошек"]}, "a": 2},
+      {"q": {"en": "Why is the ending a problem?", "ru": "Почему в конце возникает проблема?"}, "opts": {"en": ["Minsu has a cat at home now", "The medicine is expensive", "The doctor has a cat"], "ru": ["У Минсу теперь дома кошка", "Лекарство дорогое", "У врача есть кошка"]}, "a": 0}
+    ]
+  },
+  "sections": [
+    {"key": "u13s1", "words": ["meori", "eolgul", "nun_eye", "ko", "ip", "gwi", "chia", "mok", "eokkae", "pal", "songarak", "gaseum", "bae_belly", "deung", "heori", "dari", "mureup", "pibu", "amugeotdo", "geuncheo", "neomeojida", "ttangkong", "buchida_2", "eonje", "puk"], "grammar": []},
+    {"key": "u13s2", "words": ["gamgi", "geollida", "yeol", "yeori_nada", "che_on", "gichim", "konmul", "dutong", "dokgam", "momsal", "baetal", "allereugi", "eojireopda", "garyeopda", "tohada", "butda"], "grammar": ["aseo_because"]},
+    {"key": "u13s3", "words": ["uisa", "hwanja", "jinchal", "geomsa", "chigwa", "eunggeupsil", "gugeupcha", "dachida", "sangcheo", "pi", "bureojida", "gabyeopda", "mugeopda", "jusa", "susul", "ibwonhada", "toewonhada", "boheom"], "grammar": ["aya_haeyo"]},
+    {"key": "u13s4", "words": ["yakguk", "yak", "yageul_meokda", "allyak", "gamgiyak", "jintongje", "sohwaje", "banchanggo", "maseukeu", "sikhu", "haru", "swida", "natda", "ppalli"], "grammar": []}
+  ]
+}

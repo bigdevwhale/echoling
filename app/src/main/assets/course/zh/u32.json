@@ -1,0 +1,562 @@
+{
+  "id": "u32",
+  "level": "B2",
+  "place": "school",
+  "title": {"en": "A changing society", "ru": "Общество меняется"},
+  "words": [
+    {"id": "shehui", "w": "社会", "r": "shèhuì", "k": "", "g": "", "t": {"en": ["society"], "ru": ["общество"]}, "pic": ""},
+    {"id": "fazhan", "w": "发展", "r": "fāzhǎn", "k": "", "g": "", "t": {"en": ["to develop", "development"], "ru": ["развиваться", "развитие"]}, "pic": ""},
+    {"id": "gaibian", "w": "改变", "r": "gǎibiàn", "k": "", "g": "", "t": {"en": ["to change", "change"], "ru": ["менять", "меняться", "перемена"]}, "pic": "coins_change"},
+    {"id": "suizhe", "w": "随着", "r": "suízhe", "k": "", "g": "", "t": {"en": ["along with", "as (something changes)"], "ru": ["по мере", "вместе с", "с (ростом, развитием…)"]}, "pic": ""},
+    {"id": "jishi", "w": "即使", "r": "jíshǐ", "k": "", "g": "", "t": {"en": ["even if", "even though"], "ru": ["даже если"]}, "pic": ""},
+    {"id": "xianxiang", "w": "现象", "r": "xiànxiàng", "k": "", "g": "", "t": {"en": ["phenomenon", "trend"], "ru": ["явление"]}, "pic": ""},
+    {"id": "laonianren", "w": "老年人", "r": "lǎoniánrén", "k": "", "g": "", "t": {"en": ["the elderly", "old people"], "ru": ["пожилые люди", "старики"]}, "pic": ""},
+    {"id": "renkou", "w": "人口", "r": "rénkǒu", "k": "", "g": "", "t": {"en": ["population"], "ru": ["население"]}, "pic": ""},
+    {"id": "pingdeng", "w": "平等", "r": "píngděng", "k": "", "g": "", "t": {"en": ["equal", "equality"], "ru": ["равный", "равенство"]}, "pic": ""},
+    {"id": "guannian", "w": "观念", "r": "guānniàn", "k": "", "g": "", "t": {"en": ["ideas", "mindset", "attitudes"], "ru": ["взгляды", "представления"]}, "pic": ""},
+    {"id": "jingzheng", "w": "竞争", "r": "jìngzhēng", "k": "", "g": "", "t": {"en": ["competition", "to compete"], "ru": ["конкуренция", "соперничать"]}, "pic": ""},
+    {"id": "pubian", "w": "普遍", "r": "pǔbiàn", "k": "", "g": "", "t": {"en": ["widespread", "common"], "ru": ["распространённый", "повсеместный"]}, "pic": ""},
+    {"id": "jianshao", "w": "减少", "r": "jiǎnshǎo", "k": "", "g": "", "t": {"en": ["to decrease", "to reduce"], "ru": ["уменьшаться", "сокращать"]}, "pic": ""},
+    {"id": "zengjia", "w": "增加", "r": "zēngjiā", "k": "", "g": "", "t": {"en": ["to increase", "to grow"], "ru": ["увеличиваться", "расти"]}, "pic": ""},
+    {"id": "zhujian", "w": "逐渐", "r": "zhújiàn", "k": "", "g": "", "t": {"en": ["gradually"], "ru": ["постепенно"]}, "pic": ""},
+    {"id": "guoqu", "w": "过去", "r": "guòqù", "k": "", "g": "", "t": {"en": ["the past", "in the past"], "ru": ["прошлое", "раньше", "в прошлом"]}, "pic": ""},
+    {"id": "rujin", "w": "如今", "r": "rújīn", "k": "", "g": "", "t": {"en": ["nowadays", "these days"], "ru": ["ныне", "сегодня", "в наши дни"]}, "pic": ""},
+    {"id": "duli", "w": "独立", "r": "dúlì", "k": "", "g": "", "t": {"en": ["independent", "to be independent"], "ru": ["самостоятельный", "независимый"]}, "pic": ""},
+    {"id": "yingxiang", "w": "影响", "r": "yǐngxiǎng", "k": "", "g": "", "t": {"en": ["influence", "to affect"], "ru": ["влияние", "влиять"]}, "pic": ""},
+    {"id": "jiaoyu", "w": "教育", "r": "jiàoyù", "k": "", "g": "", "t": {"en": ["education", "to educate"], "ru": ["образование", "воспитание", "воспитывать"]}, "pic": ""},
+    {"id": "tuixiu", "w": "退休", "r": "tuìxiū", "k": "", "g": "", "t": {"en": ["to retire"], "ru": ["выйти на пенсию"]}, "pic": ""},
+    {"id": "nongcun", "w": "农村", "r": "nóngcūn", "k": "", "g": "", "t": {"en": ["countryside", "rural area"], "ru": ["деревня", "сельская местность"]}, "pic": "countryside"},
+    {"id": "yu_shi_ju_jin", "w": "与时俱进", "r": "yǔ shí jù jìn", "k": "", "g": "", "t": {"en": ["to keep up with the times"], "ru": ["идти в ногу со временем"]}, "pic": ""},
+    {"id": "ri_xin_yue_yi", "w": "日新月异", "r": "rì xīn yuè yì", "k": "", "g": "", "t": {"en": ["to change by the day", "rapidly changing"], "ru": ["меняться на глазах", "стремительно меняться"]}, "pic": ""},
+    {"id": "chengshihua", "w": "城市化", "r": "chéngshìhuà", "k": "", "g": "", "t": {"en": ["urbanization"], "ru": ["урбанизация"]}, "pic": ""},
+    {"id": "chengzhen", "w": "城镇", "r": "chéngzhèn", "k": "", "g": "", "t": {"en": ["towns"], "ru": ["города и посёлки"]}, "pic": ""},
+    {"id": "xiangcun", "w": "乡村", "r": "xiāngcūn", "k": "", "g": "", "t": {"en": ["village", "rural area"], "ru": ["деревня", "сельская местность"]}, "pic": "village"},
+    {"id": "daigou", "w": "代沟", "r": "dàigōu", "k": "", "g": "", "t": {"en": ["generation gap"], "ru": ["разрыв поколений"]}, "pic": ""},
+    {"id": "yi_dai_ren", "w": "一代人", "r": "yí dài rén", "k": "", "g": "", "t": {"en": ["a generation"], "ru": ["поколение"]}, "pic": ""},
+    {"id": "shang_yi_dai", "w": "上一代", "r": "shàng yí dài", "k": "", "g": "", "t": {"en": ["the previous generation"], "ru": ["предыдущее поколение"]}, "pic": ""},
+    {"id": "fubei", "w": "父辈", "r": "fùbèi", "k": "", "g": "", "t": {"en": ["parents' generation"], "ru": ["поколение отцов"]}, "pic": ""},
+    {"id": "laolinghua", "w": "老龄化", "r": "lǎolínghuà", "k": "", "g": "", "t": {"en": ["ageing (of a population)"], "ru": ["старение (населения)"]}, "pic": ""},
+    {"id": "chushenglu", "w": "出生率", "r": "chūshēnglǜ", "k": "", "g": "", "t": {"en": ["birth rate"], "ru": ["рождаемость"]}, "pic": ""},
+    {"id": "dusheng_zinu", "w": "独生子女", "r": "dúshēng zǐnǚ", "k": "", "g": "", "t": {"en": ["only child"], "ru": ["единственный ребёнок"]}, "pic": ""},
+    {"id": "shengyu", "w": "生育", "r": "shēngyù", "k": "", "g": "", "t": {"en": ["to have children", "childbearing"], "ru": ["рожать детей", "деторождение"]}, "pic": ""},
+    {"id": "yanglao", "w": "养老", "r": "yǎnglǎo", "k": "", "g": "", "t": {"en": ["to provide for the elderly", "old age"], "ru": ["обеспечивать старость", "старость"]}, "pic": ""},
+    {"id": "yanglaoyuan", "w": "养老院", "r": "yǎnglǎoyuàn", "k": "", "g": "", "t": {"en": ["nursing home"], "ru": ["дом престарелых"]}, "pic": ""},
+    {"id": "yanglaojin", "w": "养老金", "r": "yǎnglǎojīn", "k": "", "g": "", "t": {"en": ["pension"], "ru": ["пенсия"]}, "pic": ""},
+    {"id": "fuyang", "w": "抚养", "r": "fǔyǎng", "k": "", "g": "", "t": {"en": ["to raise (a child)"], "ru": ["растить", "воспитывать"]}, "pic": ""},
+    {"id": "shanyang", "w": "赡养", "r": "shànyǎng", "k": "", "g": "", "t": {"en": ["to support (one's parents)"], "ru": ["содержать (родителей)"]}, "pic": ""},
+    {"id": "xingbie", "w": "性别", "r": "xìngbié", "k": "", "g": "", "t": {"en": ["gender", "sex"], "ru": ["пол"]}, "pic": ""},
+    {"id": "nuxing", "w": "女性", "r": "nǚxìng", "k": "", "g": "", "t": {"en": ["women", "female"], "ru": ["женщины", "женский"]}, "pic": ""},
+    {"id": "nanxing", "w": "男性", "r": "nánxìng", "k": "", "g": "", "t": {"en": ["men", "male"], "ru": ["мужчины", "мужской"]}, "pic": ""},
+    {"id": "diwei", "w": "地位", "r": "dìwèi", "k": "", "g": "", "t": {"en": ["status", "position"], "ru": ["положение", "статус"]}, "pic": ""},
+    {"id": "qishi_2", "w": "歧视", "r": "qíshì", "k": "", "g": "", "t": {"en": ["discrimination", "to discriminate"], "ru": ["дискриминация", "дискриминировать"]}, "pic": ""},
+    {"id": "jieceng", "w": "阶层", "r": "jiēcéng", "k": "", "g": "", "t": {"en": ["social class", "stratum"], "ru": ["слой (общества)", "класс"]}, "pic": ""},
+    {"id": "chaju", "w": "差距", "r": "chājù", "k": "", "g": "", "t": {"en": ["gap", "disparity"], "ru": ["разрыв", "разница"]}, "pic": ""},
+    {"id": "pin_fu_chaju", "w": "贫富差距", "r": "pín fù chājù", "k": "", "g": "", "t": {"en": ["gap between rich and poor"], "ru": ["разрыв между богатыми и бедными"]}, "pic": ""},
+    {"id": "fuyu", "w": "富裕", "r": "fùyù", "k": "", "g": "", "t": {"en": ["prosperous", "well-off"], "ru": ["зажиточный", "обеспеченный"]}, "pic": ""},
+    {"id": "zhongchan_jieji", "w": "中产阶级", "r": "zhōngchǎn jiējí", "k": "", "g": "", "t": {"en": ["middle class"], "ru": ["средний класс"]}, "pic": ""},
+    {"id": "shenghuo_shuiping", "w": "生活水平", "r": "shēnghuó shuǐpíng", "k": "", "g": "", "t": {"en": ["standard of living"], "ru": ["уровень жизни"]}, "pic": ""},
+    {"id": "wuzhi", "w": "物质", "r": "wùzhì", "k": "", "g": "", "t": {"en": ["material", "matter"], "ru": ["материальный", "вещество"]}, "pic": ""},
+    {"id": "jingshen", "w": "精神", "r": "jīngshén", "k": "", "g": "", "t": {"en": ["spirit", "mental"], "ru": ["дух", "духовный"]}, "pic": ""},
+    {"id": "xiandaihua", "w": "现代化", "r": "xiàndàihuà", "k": "", "g": "", "t": {"en": ["modernization"], "ru": ["модернизация"]}, "pic": ""},
+    {"id": "chaoliu", "w": "潮流", "r": "cháoliú", "k": "", "g": "", "t": {"en": ["trend", "current"], "ru": ["течение", "веяние"]}, "pic": ""},
+    {"id": "qushi_2", "w": "趋势", "r": "qūshì", "k": "", "g": "", "t": {"en": ["trend", "tendency"], "ru": ["тенденция"]}, "pic": ""},
+    {"id": "shishang", "w": "时尚", "r": "shíshàng", "k": "", "g": "", "t": {"en": ["fashion", "fashionable"], "ru": ["мода", "модный"]}, "pic": ""},
+    {"id": "luowu", "w": "落伍", "r": "luòwǔ", "k": "", "g": "", "t": {"en": ["to fall behind", "outdated"], "ru": ["отстать от жизни", "устаревший"]}, "pic": ""},
+    {"id": "guoshi", "w": "过时", "r": "guòshí", "k": "", "g": "", "t": {"en": ["outdated", "old-fashioned"], "ru": ["устаревший", "вышедший из моды"]}, "pic": ""},
+    {"id": "kaifang", "w": "开放", "r": "kāifàng", "k": "", "g": "", "t": {"en": ["open", "to open up"], "ru": ["открытый", "открываться"]}, "pic": ""},
+    {"id": "baoshou", "w": "保守", "r": "bǎoshǒu", "k": "", "g": "", "t": {"en": ["conservative"], "ru": ["консервативный"]}, "pic": ""},
+    {"id": "daotui", "w": "倒退", "r": "dàotuì", "k": "", "g": "", "t": {"en": ["to go backwards"], "ru": ["идти назад", "регрессировать"]}, "pic": ""},
+    {"id": "zhuanbian", "w": "转变", "r": "zhuǎnbiàn", "k": "", "g": "", "t": {"en": ["change", "to transform"], "ru": ["перемена", "превращаться"]}, "pic": "coins_change"},
+    {"id": "xingcheng_2", "w": "形成", "r": "xíngchéng", "k": "", "g": "", "t": {"en": ["to form", "to take shape"], "ru": ["формироваться", "складываться"]}, "pic": ""},
+    {"id": "chansheng", "w": "产生", "r": "chǎnshēng", "k": "", "g": "", "t": {"en": ["to produce", "to arise"], "ru": ["порождать", "возникать"]}, "pic": ""},
+    {"id": "chuxian", "w": "出现", "r": "chūxiàn", "k": "", "g": "", "t": {"en": ["to appear", "to emerge"], "ru": ["появляться", "возникать"]}, "pic": ""},
+    {"id": "daozhi", "w": "导致", "r": "dǎozhì", "k": "", "g": "", "t": {"en": ["to lead to", "to cause"], "ru": ["приводить к", "вызывать"]}, "pic": ""},
+    {"id": "zaocheng", "w": "造成", "r": "zàochéng", "k": "", "g": "", "t": {"en": ["to cause (harm)"], "ru": ["вызывать", "приводить к"]}, "pic": ""},
+    {"id": "cujin", "w": "促进", "r": "cùjìn", "k": "", "g": "", "t": {"en": ["to promote", "to boost"], "ru": ["способствовать", "стимулировать"]}, "pic": ""},
+    {"id": "tuidong", "w": "推动", "r": "tuīdòng", "k": "", "g": "", "t": {"en": ["to drive", "to push forward"], "ru": ["продвигать", "двигать вперёд"]}, "pic": "to_drive"},
+    {"id": "zuai", "w": "阻碍", "r": "zǔ'ài", "k": "", "g": "", "t": {"en": ["to hinder", "obstacle"], "ru": ["мешать", "препятствие"]}, "pic": ""},
+    {"id": "tichang", "w": "提倡", "r": "tíchàng", "k": "", "g": "", "t": {"en": ["to advocate", "to promote"], "ru": ["пропагандировать", "поощрять"]}, "pic": ""},
+    {"id": "zhubu", "w": "逐步", "r": "zhúbù", "k": "", "g": "", "t": {"en": ["step by step"], "ru": ["постепенно", "шаг за шагом"]}, "pic": ""},
+    {"id": "buduan", "w": "不断", "r": "búduàn", "k": "", "g": "", "t": {"en": ["constantly", "continuously"], "ru": ["постоянно", "непрерывно"]}, "pic": ""},
+    {"id": "riyi", "w": "日益", "r": "rìyì", "k": "", "g": "", "t": {"en": ["increasingly", "day by day"], "ru": ["с каждым днём", "всё более"]}, "pic": ""},
+    {"id": "xunsu", "w": "迅速", "r": "xùnsù", "k": "", "g": "", "t": {"en": ["rapid", "swift"], "ru": ["быстрый", "стремительный"]}, "pic": ""},
+    {"id": "daliang", "w": "大量", "r": "dàliàng", "k": "", "g": "", "t": {"en": ["a large amount", "massive"], "ru": ["большое количество", "массово"]}, "pic": ""},
+    {"id": "xiangdui", "w": "相对", "r": "xiāngduì", "k": "", "g": "", "t": {"en": ["relatively", "relative"], "ru": ["относительно", "относительный"]}, "pic": ""},
+    {"id": "zongti", "w": "总体", "r": "zǒngtǐ", "k": "", "g": "", "t": {"en": ["overall", "total"], "ru": ["в целом", "общий"]}, "pic": ""},
+    {"id": "zhengge", "w": "整个", "r": "zhěnggè", "k": "", "g": "", "t": {"en": ["whole", "entire"], "ru": ["весь", "целый"]}, "pic": ""},
+    {"id": "daduoshu", "w": "大多数", "r": "dàduōshù", "k": "", "g": "", "t": {"en": ["the majority"], "ru": ["большинство"]}, "pic": ""},
+    {"id": "shaoshu", "w": "少数", "r": "shǎoshù", "k": "", "g": "", "t": {"en": ["minority", "a few"], "ru": ["меньшинство", "немногие"]}, "pic": ""},
+    {"id": "yi_bufen", "w": "一部分", "r": "yí bùfen", "k": "", "g": "", "t": {"en": ["a part", "some"], "ru": ["часть"]}, "pic": ""},
+    {"id": "bili", "w": "比例", "r": "bǐlì", "k": "", "g": "", "t": {"en": ["proportion", "ratio"], "ru": ["доля", "соотношение"]}, "pic": ""},
+    {"id": "tongji", "w": "统计", "r": "tǒngjì", "k": "", "g": "", "t": {"en": ["statistics", "to count"], "ru": ["статистика", "подсчитывать"]}, "pic": "count_on_fingers"},
+    {"id": "diaocha", "w": "调查", "r": "diàochá", "k": "", "g": "", "t": {"en": ["survey", "to investigate"], "ru": ["опрос", "исследование"]}, "pic": ""},
+    {"id": "bai_fen_zhi", "w": "百分之", "r": "bǎi fēn zhī", "k": "", "g": "", "t": {"en": ["percent"], "ru": ["процент"]}, "pic": ""},
+    {"id": "jiuye", "w": "就业", "r": "jiùyè", "k": "", "g": "", "t": {"en": ["employment"], "ru": ["трудоустройство", "занятость"]}, "pic": ""},
+    {"id": "chengxiang", "w": "城乡", "r": "chéngxiāng", "k": "", "g": "", "t": {"en": ["town and country"], "ru": ["город и деревня"]}, "pic": ""},
+    {"id": "jincheng", "w": "进城", "r": "jìnchéng", "k": "", "g": "", "t": {"en": ["to go to the city"], "ru": ["переезжать в город"]}, "pic": ""},
+    {"id": "dapin", "w": "打拼", "r": "dǎpīn", "k": "", "g": "", "t": {"en": ["to strive", "to work hard for a living"], "ru": ["пробиваться", "вкалывать"]}, "pic": ""},
+    {"id": "waidi", "w": "外地", "r": "wàidì", "k": "", "g": "", "t": {"en": ["other parts of the country"], "ru": ["другие края", "приезжий"]}, "pic": ""},
+    {"id": "bendi", "w": "本地", "r": "běndì", "k": "", "g": "", "t": {"en": ["local"], "ru": ["местный"]}, "pic": ""},
+    {"id": "fangjia_2", "w": "房价", "r": "fángjià", "k": "", "g": "", "t": {"en": ["housing prices"], "ru": ["цены на жильё"]}, "pic": ""},
+    {"id": "zufang", "w": "租房", "r": "zūfáng", "k": "", "g": "", "t": {"en": ["to rent a flat"], "ru": ["снимать жильё"]}, "pic": ""},
+    {"id": "maifang", "w": "买房", "r": "mǎifáng", "k": "", "g": "", "t": {"en": ["to buy a flat"], "ru": ["покупать квартиру"]}, "pic": ""},
+    {"id": "shenghuo_fangshi", "w": "生活方式", "r": "shēnghuó fāngshì", "k": "", "g": "", "t": {"en": ["lifestyle", "way of life"], "ru": ["образ жизни"]}, "pic": ""},
+    {"id": "wanhun", "w": "晚婚", "r": "wǎnhūn", "k": "", "g": "", "t": {"en": ["to marry late"], "ru": ["поздно вступать в брак", "поздний брак"]}, "pic": ""},
+    {"id": "daijia", "w": "代价", "r": "dàijià", "k": "", "g": "", "t": {"en": ["price", "cost"], "ru": ["цена", "расплата"]}, "pic": ""},
+    {"id": "jiyu", "w": "机遇", "r": "jīyù", "k": "", "g": "", "t": {"en": ["opportunity"], "ru": ["возможность", "шанс"]}, "pic": ""},
+    {"id": "tiaozhan", "w": "挑战", "r": "tiǎozhàn", "k": "", "g": "", "t": {"en": ["challenge", "to challenge"], "ru": ["вызов", "бросать вызов"]}, "pic": ""},
+    {"id": "geren", "w": "个人", "r": "gèrén", "k": "", "g": "", "t": {"en": ["individual", "personal"], "ru": ["личный", "отдельный человек"]}, "pic": ""},
+    {"id": "jiti", "w": "集体", "r": "jítǐ", "k": "", "g": "", "t": {"en": ["collective"], "ru": ["коллектив", "коллективный"]}, "pic": ""},
+    {"id": "qunti", "w": "群体", "r": "qúntǐ", "k": "", "g": "", "t": {"en": ["group (of people)"], "ru": ["группа (людей)"]}, "pic": ""},
+    {"id": "ruoshi_qunti", "w": "弱势群体", "r": "ruòshì qúntǐ", "k": "", "g": "", "t": {"en": ["vulnerable groups"], "ru": ["уязвимые слои населения"]}, "pic": ""},
+    {"id": "canjiren", "w": "残疾人", "r": "cánjírén", "k": "", "g": "", "t": {"en": ["disabled person"], "ru": ["человек с инвалидностью"]}, "pic": ""},
+    {"id": "cishan", "w": "慈善", "r": "císhàn", "k": "", "g": "", "t": {"en": ["charity", "charitable"], "ru": ["благотворительность"]}, "pic": ""},
+    {"id": "juan", "w": "捐", "r": "juān", "k": "", "g": "", "t": {"en": ["to donate"], "ru": ["жертвовать"]}, "pic": ""},
+    {"id": "gongyi", "w": "公益", "r": "gōngyì", "k": "", "g": "", "t": {"en": ["public good", "non-profit"], "ru": ["общественное благо", "благотворительный"]}, "pic": ""},
+    {"id": "puji", "w": "普及", "r": "pǔjí", "k": "", "g": "", "t": {"en": ["to spread", "to popularize"], "ru": ["распространяться", "делать общедоступным"]}, "pic": ""},
+    {"id": "yiwu_jiaoyu", "w": "义务教育", "r": "yìwù jiàoyù", "k": "", "g": "", "t": {"en": ["compulsory education"], "ru": ["обязательное образование"]}, "pic": ""},
+    {"id": "wenmang", "w": "文盲", "r": "wénmáng", "k": "", "g": "", "t": {"en": ["illiterate person"], "ru": ["неграмотный"]}, "pic": ""},
+    {"id": "pingjun", "w": "平均", "r": "píngjūn", "k": "", "g": "", "t": {"en": ["average"], "ru": ["средний", "в среднем"]}, "pic": ""},
+    {"id": "shouming", "w": "寿命", "r": "shòumìng", "k": "", "g": "", "t": {"en": ["lifespan"], "ru": ["продолжительность жизни"]}, "pic": ""},
+    {"id": "yiliao", "w": "医疗", "r": "yīliáo", "k": "", "g": "", "t": {"en": ["medical care"], "ru": ["медицина", "здравоохранение"]}, "pic": ""},
+    {"id": "ehua", "w": "恶化", "r": "èhuà", "k": "", "g": "", "t": {"en": ["to worsen"], "ru": ["ухудшаться"]}, "pic": ""},
+    {"id": "nianqinghua", "w": "年轻化", "r": "niánqīnghuà", "k": "", "g": "", "t": {"en": ["getting younger"], "ru": ["омоложение"]}, "pic": ""},
+    {"id": "duoyuanhua", "w": "多元化", "r": "duōyuánhuà", "k": "", "g": "", "t": {"en": ["diversification", "diverse"], "ru": ["многообразие", "разнообразный"]}, "pic": ""},
+    {"id": "quanqiuhua", "w": "全球化", "r": "quánqiúhuà", "k": "", "g": "", "t": {"en": ["globalization"], "ru": ["глобализация"]}, "pic": ""},
+    {"id": "kaiming", "w": "开明", "r": "kāimíng", "k": "", "g": "", "t": {"en": ["open-minded", "enlightened"], "ru": ["широких взглядов", "просвещённый"]}, "pic": ""},
+    {"id": "kuanrong", "w": "宽容", "r": "kuānróng", "k": "", "g": "", "t": {"en": ["tolerant"], "ru": ["терпимый"]}, "pic": ""},
+    {"id": "baorong", "w": "包容", "r": "bāoróng", "k": "", "g": "", "t": {"en": ["inclusive", "to tolerate"], "ru": ["терпимый", "принимать"]}, "pic": ""},
+    {"id": "jin_fei_xi_bi", "w": "今非昔比", "r": "jīn fēi xī bǐ", "k": "", "g": "", "t": {"en": ["things aren't what they used to be"], "ru": ["всё уже не то, что раньше"]}, "pic": ""},
+    {"id": "fan_tian_fu_di", "w": "翻天覆地", "r": "fān tiān fù dì", "k": "", "g": "", "t": {"en": ["earth-shaking", "beyond recognition"], "ru": ["коренной", "до неузнаваемости"]}, "pic": ""},
+    {"id": "yi_dai_bu_ru_yi_dai", "w": "一代不如一代", "r": "yí dài bù rú yí dài", "k": "", "g": "", "t": {"en": ["each generation is worse than the last"], "ru": ["каждое поколение хуже предыдущего"]}, "pic": ""},
+    {"id": "da_shi_suo_qu", "w": "大势所趋", "r": "dà shì suǒ qū", "k": "", "g": "", "t": {"en": ["the general trend"], "ru": ["общая тенденция", "веление времени"]}, "pic": ""},
+    {"id": "you_sheng_lie_tai", "w": "优胜劣汰", "r": "yōu shèng liè tài", "k": "", "g": "", "t": {"en": ["survival of the fittest"], "ru": ["выживает сильнейший"]}, "pic": ""},
+    {"id": "renjun", "w": "人均", "r": "rénjūn", "k": "", "g": "", "t": {"en": ["per capita"], "ru": ["на душу населения"]}, "pic": ""},
+    {"id": "pinkun", "w": "贫困", "r": "pínkùn", "k": "", "g": "", "t": {"en": ["poverty", "poor"], "ru": ["бедность", "бедный"]}, "pic": ""},
+    {"id": "tuopin", "w": "脱贫", "r": "tuōpín", "k": "", "g": "", "t": {"en": ["to escape poverty"], "ru": ["выбраться из бедности"]}, "pic": ""},
+    {"id": "laodongli", "w": "劳动力", "r": "láodònglì", "k": "", "g": "", "t": {"en": ["workforce", "labour"], "ru": ["рабочая сила"]}, "pic": ""},
+    {"id": "nongmingong", "w": "农民工", "r": "nóngmíngōng", "k": "", "g": "", "t": {"en": ["migrant worker (from the countryside)"], "ru": ["рабочий-мигрант из деревни"]}, "pic": ""},
+    {"id": "wanyu", "w": "晚育", "r": "wǎnyù", "k": "", "g": "", "t": {"en": ["to have children late"], "ru": ["поздно заводить детей"]}, "pic": ""},
+    {"id": "danqin", "w": "单亲", "r": "dānqīn", "k": "", "g": "", "t": {"en": ["single-parent"], "ru": ["неполная семья", "родитель-одиночка"]}, "pic": ""},
+    {"id": "jiating_zhufu", "w": "家庭主妇", "r": "jiātíng zhǔfù", "k": "", "g": "", "t": {"en": ["housewife"], "ru": ["домохозяйка"]}, "pic": ""},
+    {"id": "zhiye_nuxing", "w": "职业女性", "r": "zhíyè nǚxìng", "k": "", "g": "", "t": {"en": ["working woman"], "ru": ["работающая женщина"]}, "pic": ""},
+    {"id": "zhong_nan_qing_nu", "w": "重男轻女", "r": "zhòng nán qīng nǚ", "k": "", "g": "", "t": {"en": ["to favour sons over daughters"], "ru": ["ценить сыновей больше дочерей"]}, "pic": ""},
+    {"id": "chuan_zong_jie_dai", "w": "传宗接代", "r": "chuán zōng jiē dài", "k": "", "g": "", "t": {"en": ["to carry on the family line"], "ru": ["продолжать род"]}, "pic": ""},
+    {"id": "shenyuan", "w": "深远", "r": "shēnyuǎn", "k": "", "g": "", "t": {"en": ["far-reaching"], "ru": ["далеко идущий", "глубокий"]}, "pic": ""},
+    {"id": "xianzhu", "w": "显著", "r": "xiǎnzhù", "k": "", "g": "", "t": {"en": ["marked", "notable"], "ru": ["заметный", "значительный"]}, "pic": ""},
+    {"id": "gongxian", "w": "贡献", "r": "gòngxiàn", "k": "", "g": "", "t": {"en": ["contribution", "to contribute"], "ru": ["вклад", "вносить вклад"]}, "pic": ""},
+    {"id": "jing", "w": "井", "r": "jǐng", "k": "", "g": "", "t": {"en": ["well (for water)"], "ru": ["колодец"]}, "pic": ""},
+    {"id": "chuantong_meide", "w": "传统美德", "r": "chuántǒng měidé", "k": "", "g": "", "t": {"en": ["traditional virtue"], "ru": ["традиционная добродетель"]}, "pic": ""},
+    {"id": "suoxiao", "w": "缩小", "r": "suōxiǎo", "k": "", "g": "", "t": {"en": ["narrow", "shrink"], "ru": ["сокращаться", "уменьшаться"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "suizhe",
+      "title": {
+        "en": "Along with: 随着…",
+        "ru": "По мере того как: 随着…"
+      },
+      "note": {
+        "en": "随着 + a noun phrase about some change opens the sentence; the main clause says what changes with it: 随着社会的发展，人们的观念也在改变 – \"as society develops, people's attitudes change too\". The phrase after 随着 is usually built with 的: 社会的发展, 人口的增加, 年龄的增加. The main clause often has 也, 逐渐 or 越来越. It's a bookish word, typical of news, essays and speeches.",
+        "ru": "随着 + словосочетание о каком-то изменении стоит в начале фразы, а главная часть говорит, что меняется вместе с ним: 随着社会的发展，人们的观念也在改变 – «по мере развития общества меняются и взгляды людей». После 随着 обычно идёт сочетание с 的: 社会的发展, 人口的增加, 年龄的增加. В главной части часто стоят 也, 逐渐 или 越来越. Слово книжное – оно типично для новостей, сочинений, выступлений."
+      },
+      "table": [
+        [
+          "随着 + X 的发展/增加/变化，…",
+          "с развитием / ростом / переменой X…"
+        ],
+        [
+          "…，Y 也/逐渐/越来越 …",
+          "…и Y тоже меняется"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "随着社会的发展，人们的观念也在改变。",
+          "t": {
+            "en": "As society develops, people's attitudes are changing too.",
+            "ru": "С развитием общества меняются и взгляды людей."
+          }
+        },
+        {
+          "s": "随着城市的发展，农村的年轻人越来越少了。",
+          "t": {
+            "en": "As cities grow, there are fewer and fewer young people in the countryside.",
+            "ru": "Города растут, а молодёжи в деревне всё меньше."
+          }
+        },
+        {
+          "s": "随着手机越来越普遍，人们写信越来越少了。",
+          "t": {
+            "en": "As phones have become common, people write fewer and fewer letters.",
+            "ru": "Чем больше распространялись телефоны, тем реже люди писали письма."
+          }
+        },
+        {
+          "s": "随着教育水平的提高，人们的观念也逐渐改变了。",
+          "t": {
+            "en": "As education levels rose, people's attitudes gradually changed.",
+            "ru": "С ростом образования взгляды людей постепенно изменились."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "___社会的发展，人们的观念也在改变。",
+          "a": "随着",
+          "opts": [
+            "随着",
+            "虽然",
+            "即使"
+          ],
+          "t": {
+            "en": "As society develops, attitudes change too.",
+            "ru": "С развитием общества меняются и взгляды."
+          },
+          "why": {
+            "en": "as X develops → 随着 X 的发展",
+            "ru": "«с развитием X» → 随着 X 的发展"
+          }
+        },
+        {
+          "s": "随着城市的___，农村的年轻人越来越少了。",
+          "a": "发展",
+          "opts": [
+            "发展",
+            "平等",
+            "独立"
+          ],
+          "t": {
+            "en": "As cities grow, there are fewer young people in the countryside.",
+            "ru": "Города растут, а молодёжи в деревне всё меньше."
+          },
+          "why": {
+            "en": "城市的发展 – growth of cities",
+            "ru": "城市的发展 – развитие городов"
+          }
+        },
+        {
+          "s": "随着手机越来越普遍，人们写信___少了。",
+          "a": "越来越",
+          "opts": [
+            "越来越",
+            "一点儿",
+            "有点儿"
+          ],
+          "t": {
+            "en": "As phones became common, people wrote fewer and fewer letters.",
+            "ru": "С распространением телефонов люди всё реже пишут письма."
+          },
+          "why": {
+            "en": "a growing change → 越来越",
+            "ru": "нарастающее изменение → 越来越"
+          }
+        },
+        {
+          "s": "随着教育水平的提高，人们的观念也逐渐___了。",
+          "a": "改变",
+          "opts": [
+            "改变",
+            "退休",
+            "竞争"
+          ],
+          "t": {
+            "en": "As education levels rose, attitudes gradually changed.",
+            "ru": "С ростом образования взгляды постепенно изменились."
+          },
+          "why": {
+            "en": "attitudes change → 观念改变",
+            "ru": "взгляды меняются → 观念改变"
+          }
+        },
+        {
+          "s": "随着人口的___，城市里的车也越来越多了。",
+          "a": "增加",
+          "opts": [
+            "增加",
+            "减少",
+            "独立"
+          ],
+          "t": {
+            "en": "As the population grows, there are more and more cars in the city.",
+            "ru": "С ростом населения машин в городе становится всё больше."
+          },
+          "why": {
+            "en": "more people → more cars: 增加",
+            "ru": "людей больше → и машин больше: 增加"
+          }
+        },
+        {
+          "s": "随着___的发展，我们的生活也越来越方便了。",
+          "a": "社会",
+          "opts": [
+            "社会",
+            "观念",
+            "现象"
+          ],
+          "t": {
+            "en": "As society develops, our lives get more and more convenient.",
+            "ru": "С развитием общества жизнь становится всё удобнее."
+          },
+          "why": {
+            "en": "社会的发展 – development of society",
+            "ru": "社会的发展 – развитие общества"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jishi_ye",
+      "title": {
+        "en": "Even if: 即使…也…",
+        "ru": "Даже если: 即使…也…"
+      },
+      "note": {
+        "en": "即使 introduces a supposition – often an extreme one – and 也 in the main clause says the result doesn't change: 即使大家都反对，我也要试试 – \"even if everyone's against it, I'll still try\". Compare 虽然…但是… for real facts: 虽然下雨了，他还是去跑步了 – \"although it was raining, he went running\". 即使 is a little formal; in speech people also say 就是…也… or 哪怕…也…. The 也 must come after the subject in the main clause.",
+        "ru": "即使 вводит допущение – часто крайний случай, – а 也 в главной части говорит, что итог от этого не меняется: 即使大家都反对，我也要试试 – «даже если все будут против, я всё равно попробую». Для реальных фактов есть 虽然…但是…: 虽然下雨了，他还是去跑步了 – «хотя шёл дождь, он всё-таки пошёл на пробежку». 即使 звучит немного книжно; в разговоре говорят и 就是…也…, и 哪怕…也…. 也 ставится в главной части после подлежащего."
+      },
+      "table": [
+        [
+          "即使 + supposition，(subject) 也 …",
+          "даже если…, всё равно…"
+        ],
+        [
+          "虽然 + fact，但是/还是 …",
+          "хотя (на самом деле)…, но…"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "即使工作很忙，他也每个星期给父母打电话。",
+          "t": {
+            "en": "Even when he's busy with work, he calls his parents every week.",
+            "ru": "Даже когда много работы, он каждую неделю звонит родителям."
+          }
+        },
+        {
+          "s": "即使退休了，我爷爷也每天学习新东西。",
+          "t": {
+            "en": "Even though he's retired, my grandpa learns something new every day.",
+            "ru": "Дедушка хоть и на пенсии, а каждый день узнаёт что-то новое."
+          }
+        },
+        {
+          "s": "即使大家都反对，我也要试试。",
+          "t": {
+            "en": "Even if everyone's against it, I'm going to try.",
+            "ru": "Даже если все будут против, я всё равно попробую."
+          }
+        },
+        {
+          "s": "即使明天下雨，比赛也不会取消。",
+          "t": {
+            "en": "Even if it rains tomorrow, the match won't be cancelled.",
+            "ru": "Даже если завтра будет дождь, матч не отменят."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "___工作很忙，他也每个星期给父母打电话。",
+          "a": "即使",
+          "opts": [
+            "即使",
+            "随着",
+            "因为"
+          ],
+          "t": {
+            "en": "Even when he's busy, he calls his parents every week.",
+            "ru": "Даже когда много работы, он каждую неделю звонит родителям."
+          },
+          "why": {
+            "en": "even if → 即使…也…",
+            "ru": "«даже если» → 即使…也…"
+          }
+        },
+        {
+          "s": "即使退休了，我爷爷___每天学习新东西。",
+          "a": "也",
+          "opts": [
+            "也",
+            "就",
+            "才"
+          ],
+          "t": {
+            "en": "Even though he's retired, grandpa learns something new every day.",
+            "ru": "Хоть дедушка и на пенсии, он каждый день узнаёт новое."
+          },
+          "why": {
+            "en": "即使 pairs with 也",
+            "ru": "即使 – в паре с 也"
+          }
+        },
+        {
+          "s": "即使你不同意，___要听听别人的看法。",
+          "a": "也",
+          "opts": [
+            "也",
+            "才",
+            "就"
+          ],
+          "t": {
+            "en": "Even if you disagree, you should hear other people out.",
+            "ru": "Даже если ты не согласен, выслушай других."
+          },
+          "why": {
+            "en": "即使…也…",
+            "ru": "即使…也…"
+          }
+        },
+        {
+          "s": "___明天下雨，比赛也不会取消。",
+          "a": "即使",
+          "opts": [
+            "即使",
+            "虽然",
+            "所以"
+          ],
+          "t": {
+            "en": "Even if it rains tomorrow, the match won't be cancelled.",
+            "ru": "Даже если завтра будет дождь, матч не отменят."
+          },
+          "why": {
+            "en": "tomorrow's rain is only a supposition → 即使",
+            "ru": "завтрашний дождь – только допущение → 即使"
+          }
+        },
+        {
+          "s": "___外面下着雨，他还是去跑步了。",
+          "a": "虽然",
+          "opts": [
+            "虽然",
+            "即使",
+            "随着"
+          ],
+          "t": {
+            "en": "Although it was raining, he still went running.",
+            "ru": "Хотя шёл дождь, он всё-таки пошёл на пробежку."
+          },
+          "why": {
+            "en": "it really was raining – a fact → 虽然",
+            "ru": "дождь действительно шёл – факт → 虽然"
+          }
+        },
+        {
+          "s": "即使是在农村，现在的年轻人___都用手机。",
+          "a": "也",
+          "opts": [
+            "也",
+            "就",
+            "才"
+          ],
+          "t": {
+            "en": "Even in the countryside, young people all use phones now.",
+            "ru": "Даже в деревне сейчас у всей молодёжи телефоны."
+          },
+          "why": {
+            "en": "即使…也都…",
+            "ru": "即使…也都…"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {"s": "随着社会的发展，人们的观念也在逐渐改变。", "tok": ["随着", "社会", "的", "发展，", "人们", "的", "观念", "也", "在", "逐渐", "改变。"], "r": "Suízhe shèhuì de fāzhǎn, rénmen de guānniàn yě zài zhújiàn gǎibiàn.", "alt": [], "t": {"en": ["As society develops, people's attitudes are gradually changing too."], "ru": ["С развитием общества постепенно меняются и взгляды людей."]}},
+    {"s": "过去很多人一直住在老家，如今年轻人常常去大城市工作。", "tok": ["过去", "很", "多", "人", "一直", "住", "在", "老家，", "如今", "年轻人", "常常", "去", "大", "城市", "工作。"], "r": "Guòqù hěn duō rén yìzhí zhù zài lǎojiā, rújīn niánqīngrén chángcháng qù dà chéngshì gōngzuò.", "alt": [], "t": {"en": ["In the past many people stayed in their home town all their lives; nowadays young people often go to work in big cities."], "ru": ["Раньше многие всю жизнь жили в родных местах, а сейчас молодёжь часто уезжает работать в большие города."]}},
+    {"s": "我奶奶那个时代，女孩子很少有机会上大学。", "tok": ["我", "奶奶", "那", "个", "时代，", "女孩子", "很", "少", "有", "机会", "上", "大学。"], "r": "Wǒ nǎinai nà ge shídài, nǚháizi hěn shǎo yǒu jīhuì shàng dàxué.", "alt": [], "t": {"en": ["In my grandmother's day, girls rarely had the chance to go to university."], "ru": ["Во времена моей бабушки у девушек редко была возможность поступить в университет."]}},
+    {"s": "现在男女越来越平等，很多爸爸也在家做饭带孩子。", "tok": ["现在", "男女", "越来越", "平等，", "很", "多", "爸爸", "也", "在", "家", "做饭", "带", "孩子。"], "r": "Xiànzài nánnǚ yuèláiyuè píngděng, hěn duō bàba yě zài jiā zuòfàn dài háizi.", "alt": [], "t": {"en": ["Men and women are more and more equal now – lots of dads cook and look after the kids at home."], "ru": ["Мужчины и женщины всё больше на равных, многие папы тоже готовят и сидят с детьми."]}},
+    {"s": "现在找工作的竞争很大，年轻人的压力也很大。", "tok": ["现在", "找", "工作", "的", "竞争", "很", "大，", "年轻人", "的", "压力", "也", "很", "大。"], "r": "Xiànzài zhǎo gōngzuò de jìngzhēng hěn dà, niánqīngrén de yālì yě hěn dà.", "alt": [], "t": {"en": ["Competition for jobs is fierce now, and young people are under a lot of pressure."], "ru": ["Сейчас за работу большая конкуренция, и на молодёжь сильно давит."]}},
+    {"s": "随着老年人越来越多，这个问题也越来越重要了。", "tok": ["随着", "老年人", "越来越", "多，", "这个", "问题", "也", "越来越", "重要", "了。"], "r": "Suízhe lǎoniánrén yuèláiyuè duō, zhège wèntí yě yuèláiyuè zhòngyào le.", "alt": [], "t": {"en": ["As the number of elderly people grows, this issue is becoming more and more important."], "ru": ["Пожилых людей становится всё больше, и этот вопрос всё важнее."]}},
+    {"s": "即使退休了，我爷爷也每天学习新东西。", "tok": ["即使", "退休", "了，", "我", "爷爷", "也", "每天", "学习", "新", "东西。"], "r": "Jíshǐ tuìxiū le, wǒ yéye yě měitiān xuéxí xīn dōngxi.", "alt": [], "t": {"en": ["Even though he's retired, my grandpa learns something new every day."], "ru": ["Дедушка хоть и на пенсии, а каждый день узнаёт что-то новое."]}},
+    {"s": "这个国家的人口在减少，因为很多年轻人不想要孩子。", "tok": ["这个", "国家", "的", "人口", "在", "减少，", "因为", "很", "多", "年轻人", "不", "想", "要", "孩子。"], "r": "Zhège guójiā de rénkǒu zài jiǎnshǎo, yīnwèi hěn duō niánqīngrén bù xiǎng yào háizi.", "alt": [], "t": {"en": ["This country's population is shrinking because many young people don't want children."], "ru": ["Население этой страны сокращается: многие молодые не хотят детей."]}},
+    {"s": "这十年，城市人口增加了很多，农村人口减少了。", "tok": ["这", "十", "年，", "城市", "人口", "增加", "了", "很", "多，", "农村", "人口", "减少", "了。"], "r": "Zhè shí nián, chéngshì rénkǒu zēngjiā le hěn duō, nóngcūn rénkǒu jiǎnshǎo le.", "alt": [], "t": {"en": ["Over the last ten years the urban population has grown a lot and the rural population has fallen."], "ru": ["За эти десять лет городское население сильно выросло, а сельское сократилось."]}},
+    {"s": "如今孩子们受网上视频的影响很大。", "tok": ["如今", "孩子们", "受", "网上", "视频", "的", "影响", "很", "大。"], "r": "Rújīn háizimen shòu wǎngshang shìpín de yǐngxiǎng hěn dà.", "alt": [], "t": {"en": ["Nowadays children are heavily influenced by online videos."], "ru": ["Сегодня на детей сильно влияют видео из интернета."]}},
+    {"s": "父母应该让孩子早一点儿学会独立。", "tok": ["父母", "应该", "让", "孩子", "早", "一点儿", "学会", "独立。"], "r": "Fùmǔ yīnggāi ràng háizi zǎo yìdiǎnr xuéhuì dúlì.", "alt": [], "t": {"en": ["Parents should let their children learn to be independent a bit earlier."], "ru": ["Родителям стоит пораньше приучать детей к самостоятельности."]}},
+    {"s": "教育不是只为了考试，而是为了让孩子学会思考。", "tok": ["教育", "不", "是", "只", "为了", "考试，", "而", "是", "为了", "让", "孩子", "学会", "思考。"], "r": "Jiàoyù bú shì zhǐ wèile kǎoshì, ér shì wèile ràng háizi xuéhuì sīkǎo.", "alt": [], "t": {"en": ["Education isn't just about exams – it's about teaching children to think."], "ru": ["Образование нужно не ради экзаменов, а для того, чтобы дети научились думать."]}},
+    {"s": "这种现象在大城市很普遍，在农村还不太多。", "tok": ["这", "种", "现象", "在", "大", "城市", "很", "普遍，", "在", "农村", "还", "不", "太", "多。"], "r": "Zhè zhǒng xiànxiàng zài dà chéngshì hěn pǔbiàn, zài nóngcūn hái bú tài duō.", "alt": [], "t": {"en": ["This is very common in big cities, but still not so much in the countryside."], "ru": ["В больших городах это обычное явление, а в деревне пока встречается нечасто."]}},
+    {"s": "我们的城市日新月异，十年前这里还是农村。", "tok": ["我们", "的", "城市", "日新月异，", "十", "年", "前", "这里", "还是", "农村。"], "r": "Wǒmen de chéngshì rì xīn yuè yì, shí nián qián zhèlǐ háishi nóngcūn.", "alt": [], "t": {"en": ["Our city changes by the day – ten years ago this was still countryside."], "ru": ["Наш город меняется на глазах: десять лет назад здесь была деревня."]}},
+    {"s": "学校也应该与时俱进，不能只用老办法教学生。", "tok": ["学校", "也", "应该", "与时俱进，", "不", "能", "只", "用", "老", "办法", "教", "学生。"], "r": "Xuéxiào yě yīnggāi yǔ shí jù jìn, bù néng zhǐ yòng lǎo bànfǎ jiāo xuésheng.", "alt": [], "t": {"en": ["Schools should keep up with the times too and not just teach the old way."], "ru": ["Школам тоже надо идти в ногу со временем, а не учить только по старинке."]}},
+    {"s": "即使是在农村，现在的年轻人也都用手机。", "tok": ["即使", "是", "在", "农村，", "现在", "的", "年轻人", "也", "都", "用", "手机。"], "r": "Jíshǐ shì zài nóngcūn, xiànzài de niánqīngrén yě dōu yòng shǒujī.", "alt": [], "t": {"en": ["Even in the countryside, young people all use phones now."], "ru": ["Даже в деревне сейчас у всей молодёжи телефоны."]}},
+    {"s": "我认为传统观念不一定都是坏的。", "tok": ["我", "认为", "传统", "观念", "不", "一定", "都", "是", "坏", "的。"], "r": "Wǒ rènwéi chuántǒng guānniàn bù yídìng dōu shì huài de.", "alt": [], "t": {"en": ["I don't think traditional ideas are necessarily all bad."], "ru": ["Я считаю, что традиционные взгляды не обязательно плохие."]}},
+    {"s": "随着城市化的发展，越来越多的年轻人进城打拼。", "tok": ["随着", "城市化", "的", "发展，", "越来越", "多", "的", "年轻人", "进城", "打拼。"], "r": "Suízhe chéngshìhuà de fāzhǎn, yuèláiyuè duō de niánqīngrén jìnchéng dǎpīn.", "alt": [], "t": {"en": ["As cities grow, more and more young people move there to make a living."], "ru": ["С урбанизацией всё больше молодых людей уезжают в города на заработки."]}},
+    {"s": "人口老龄化已经成为一个普遍的社会问题。", "tok": ["人口", "老龄化", "已经", "成为", "一个", "普遍", "的", "社会", "问题。"], "r": "Rénkǒu lǎolínghuà yǐjīng chéngwéi yí ge pǔbiàn de shèhuì wèntí.", "alt": [], "t": {"en": ["Population ageing has become a widespread social problem."], "ru": ["Старение населения стало распространённой социальной проблемой."]}},
+    {"s": "近几年，出生率一直在下降。", "tok": ["近", "几", "年，", "出生率", "一直", "在", "下降。"], "r": "Jìn jǐ nián, chūshēnglǜ yìzhí zài xiàjiàng.", "alt": [], "t": {"en": ["In recent years the birth rate has kept falling."], "ru": ["В последние годы рождаемость постоянно падает."]}},
+    {"s": "我和父母之间有很深的代沟。", "tok": ["我", "和", "父母", "之间", "有", "很", "深", "的", "代沟。"], "r": "Wǒ hé fùmǔ zhījiān yǒu hěn shēn de dàigōu.", "alt": [], "t": {"en": ["There's a deep generation gap between me and my parents."], "ru": ["Между мной и родителями – глубокая пропасть поколений."]}},
+    {"s": "在中国，孝顺父母是一种传统美德。", "tok": ["在", "中国，", "孝顺", "父母", "是", "一种", "传统", "美德。"], "r": "Zài Zhōngguó, xiàoshùn fùmǔ shì yì zhǒng chuántǒng měidé.", "alt": [], "t": {"en": ["In China, devotion to your parents is a traditional virtue."], "ru": ["В Китае почтение к родителям – традиционная добродетель."]}},
+    {"s": "女性的社会地位比过去提高了很多。", "tok": ["女性", "的", "社会", "地位", "比", "过去", "提高", "了", "很多。"], "r": "Nǚxìng de shèhuì dìwèi bǐ guòqù tígāo le hěn duō.", "alt": [], "t": {"en": ["Women's social status is much higher than it used to be."], "ru": ["Положение женщин в обществе стало гораздо выше, чем раньше."]}},
+    {"s": "找工作的时候不应该有性别歧视。", "tok": ["找", "工作", "的", "时候", "不", "应该", "有", "性别", "歧视。"], "r": "Zhǎo gōngzuò de shíhou bù yīnggāi yǒu xìngbié qíshì.", "alt": [], "t": {"en": ["There shouldn't be gender discrimination when people look for jobs."], "ru": ["При приёме на работу не должно быть дискриминации по полу."]}},
+    {"s": "城乡之间的差距正在逐步缩小。", "tok": ["城乡", "之间", "的", "差距", "正在", "逐步", "缩小。"], "r": "Chéngxiāng zhījiān de chājù zhèngzài zhúbù suōxiǎo.", "alt": [], "t": {"en": ["The gap between town and country is gradually narrowing."], "ru": ["Разрыв между городом и деревней постепенно сокращается."]}},
+    {"s": "生活水平提高了，人们开始重视精神生活。", "tok": ["生活", "水平", "提高", "了，", "人们", "开始", "重视", "精神", "生活。"], "r": "Shēnghuó shuǐpíng tígāo le, rénmen kāishǐ zhòngshì jīngshén shēnghuó.", "alt": [], "t": {"en": ["As living standards rise, people start to value their inner life."], "ru": ["Уровень жизни вырос, и люди стали больше ценить духовную сторону жизни."]}},
+    {"s": "城市生活节奏太快，很多人感到压力很大。", "tok": ["城市", "生活", "节奏", "太", "快，", "很多", "人", "感到", "压力", "很", "大。"], "r": "Chéngshì shēnghuó jiézòu tài kuài, hěn duō rén gǎndào yālì hěn dà.", "alt": [], "t": {"en": ["City life moves too fast, and many people feel a lot of pressure."], "ru": ["Городская жизнь слишком стремительна, многие живут в постоянном напряжении."]}},
+    {"s": "房价越来越高，年轻人很难买房。", "tok": ["房价", "越来越", "高，", "年轻人", "很", "难", "买房。"], "r": "Fángjià yuèláiyuè gāo, niánqīngrén hěn nán mǎifáng.", "alt": [], "t": {"en": ["Housing prices keep rising, and it's hard for young people to buy a flat."], "ru": ["Цены на жильё всё растут, молодым трудно купить квартиру."]}},
+    {"s": "很多农村的孩子成了留守儿童。", "tok": ["很多", "农村", "的", "孩子", "成", "了", "留守儿童。"], "r": "Hěn duō nóngcūn de háizi chéng le liúshǒu értóng.", "alt": [], "t": {"en": ["Many rural children have been left behind while their parents work in cities."], "ru": ["Многие деревенские дети растут без родителей, уехавших на заработки."]}},
+    {"s": "科技的进步改变了我们的生活方式。", "tok": ["科技", "的", "进步", "改变", "了", "我们", "的", "生活方式。"], "r": "Kējì de jìnbù gǎibiàn le wǒmen de shēnghuó fāngshì.", "alt": [], "t": {"en": ["Technological progress has changed our way of life."], "ru": ["Технический прогресс изменил наш образ жизни."]}},
+    {"s": "这种想法早就过时了。", "tok": ["这种", "想法", "早就", "过时", "了。"], "r": "Zhè zhǒng xiǎngfǎ zǎojiù guòshí le.", "alt": [], "t": {"en": ["That way of thinking is long out of date."], "ru": ["Такой взгляд давно устарел."]}},
+    {"s": "我奶奶很开明，一点儿也不保守。", "tok": ["我", "奶奶", "很", "开明，", "一点儿", "也", "不", "保守。"], "r": "Wǒ nǎinai hěn kāimíng, yìdiǎnr yě bù bǎoshǒu.", "alt": [], "t": {"en": ["My grandma is very open-minded, not conservative at all."], "ru": ["Моя бабушка очень широких взглядов, совсем не консервативная."]}},
+    {"s": "根据调查，百分之六十的年轻人愿意晚婚。", "tok": ["根据", "调查，", "百分之", "六十", "的", "年轻人", "愿意", "晚婚。"], "r": "Gēnjù diàochá, bǎi fēn zhī liùshí de niánqīngrén yuànyì wǎnhūn.", "alt": [], "t": {"en": ["According to a survey, sixty percent of young people don't mind marrying late."], "ru": ["Согласно опросу, шестьдесят процентов молодых людей не против поздно вступить в брак."]}},
+    {"s": "经济的发展也带来了不少新的问题。", "tok": ["经济", "的", "发展", "也", "带来", "了", "不少", "新", "的", "问题。"], "r": "Jīngjì de fāzhǎn yě dàilái le bù shǎo xīn de wèntí.", "alt": [], "t": {"en": ["Economic growth has also brought quite a few new problems."], "ru": ["Экономический рост принёс и немало новых проблем."]}},
+    {"s": "人们的平均寿命比五十年前长多了。", "tok": ["人们", "的", "平均", "寿命", "比", "五十", "年", "前", "长", "多", "了。"], "r": "Rénmen de píngjūn shòumìng bǐ wǔshí nián qián cháng duō le.", "alt": [], "t": {"en": ["People live much longer on average than fifty years ago."], "ru": ["Средняя продолжительность жизни намного выше, чем пятьдесят лет назад."]}},
+    {"s": "他周末常常去养老院当志愿者。", "tok": ["他", "周末", "常常", "去", "养老院", "当", "志愿者。"], "r": "Tā zhōumò chángcháng qù yǎnglǎoyuàn dāng zhìyuànzhě.", "alt": [], "t": {"en": ["He often volunteers at a nursing home at weekends."], "ru": ["По выходным он часто помогает волонтёром в доме престарелых."]}},
+    {"s": "社会应该多关心弱势群体。", "tok": ["社会", "应该", "多", "关心", "弱势", "群体。"], "r": "Shèhuì yīnggāi duō guānxīn ruòshì qúntǐ.", "alt": [], "t": {"en": ["Society should care more about vulnerable groups."], "ru": ["Обществу следует больше заботиться об уязвимых слоях населения."]}},
+    {"s": "和以前相比，现在的社会更加包容了。", "tok": ["和", "以前", "相比，", "现在", "的", "社会", "更加", "包容", "了。"], "r": "Hé yǐqián xiāngbǐ, xiànzài de shèhuì gèngjiā bāoróng le.", "alt": [], "t": {"en": ["Compared with the past, society today is more tolerant."], "ru": ["По сравнению с прошлым нынешнее общество стало терпимее."]}},
+    {"s": "这座城市的变化真是翻天覆地。", "tok": ["这", "座", "城市", "的", "变化", "真", "是", "翻天覆地。"], "r": "Zhè zuò chéngshì de biànhuà zhēn shì fān tiān fù dì.", "alt": [], "t": {"en": ["This city has changed beyond recognition."], "ru": ["Этот город изменился до неузнаваемости."]}},
+    {"s": "老人常说一代不如一代，其实不一定。", "tok": ["老人", "常", "说", "一代不如一代，", "其实", "不", "一定。"], "r": "Lǎorén cháng shuō yí dài bù rú yí dài, qíshí bù yídìng.", "alt": [], "t": {"en": ["Old people often say each generation is worse than the last, but that's not necessarily true."], "ru": ["Старики часто говорят, что каждое поколение хуже предыдущего, но это не обязательно так."]}},
+    {"s": "全球化给我们带来了机遇，也带来了挑战。", "tok": ["全球化", "给", "我们", "带来", "了", "机遇，", "也", "带来", "了", "挑战。"], "r": "Quánqiúhuà gěi wǒmen dàilái le jīyù, yě dàilái le tiǎozhàn.", "alt": [], "t": {"en": ["Globalization has brought us both opportunities and challenges."], "ru": ["Глобализация принесла нам и новые возможности, и новые трудности."]}},
+    {"s": "手机支付已经普及到农村了。", "tok": ["手机", "支付", "已经", "普及", "到", "农村", "了。"], "r": "Shǒujī zhīfù yǐjīng pǔjí dào nóngcūn le.", "alt": [], "t": {"en": ["Mobile payment has spread even to the countryside."], "ru": ["Оплата телефоном дошла уже и до деревень."]}},
+    {"s": "这个现象反映了社会观念的转变。", "tok": ["这个", "现象", "反映", "了", "社会", "观念", "的", "转变。"], "r": "Zhège xiànxiàng fǎnyìng le shèhuì guānniàn de zhuǎnbiàn.", "alt": [], "t": {"en": ["This phenomenon reflects a shift in social attitudes."], "ru": ["Это явление отражает перемены в общественных взглядах."]}},
+    {"s": "很多人背井离乡，到大城市找工作。", "tok": ["很多", "人", "背井离乡，", "到", "大", "城市", "找", "工作。"], "r": "Hěn duō rén bèi jǐng lí xiāng, dào dà chéngshì zhǎo gōngzuò.", "alt": [], "t": {"en": ["Many people leave their home towns to look for work in big cities."], "ru": ["Многие покидают родные места и едут искать работу в большие города."]}},
+    {"s": "我是独生子女，将来要赡养父母。", "tok": ["我", "是", "独生子女，", "将来", "要", "赡养", "父母。"], "r": "Wǒ shì dúshēng zǐnǚ, jiānglái yào shànyǎng fùmǔ.", "alt": [], "t": {"en": ["I'm an only child, so one day I'll have to support my parents."], "ru": ["Я единственный ребёнок, и в будущем мне придётся содержать родителей."]}},
+    {"s": "竞争这么激烈，不进步就会落伍。", "tok": ["竞争", "这么", "激烈，", "不", "进步", "就", "会", "落伍。"], "r": "Jìngzhēng zhème jīliè, bú jìnbù jiù huì luòwǔ.", "alt": [], "t": {"en": ["With competition this fierce, if you don't keep improving you fall behind."], "ru": ["При такой жёсткой конкуренции, если не развиваться, отстанешь."]}},
+    {"s": "现在的年轻人和父辈的想法很不一样。", "tok": ["现在", "的", "年轻人", "和", "父辈", "的", "想法", "很", "不", "一样。"], "r": "Xiànzài de niánqīngrén hé fùbèi de xiǎngfǎ hěn bù yíyàng.", "alt": [], "t": {"en": ["Young people today think very differently from their parents' generation."], "ru": ["Нынешняя молодёжь думает совсем не так, как поколение родителей."]}},
+    {"s": "新的工厂促进了当地的就业。", "tok": ["新", "的", "工厂", "促进", "了", "当地", "的", "就业。"], "r": "Xīn de gōngchǎng cùjìn le dāngdì de jiùyè.", "alt": [], "t": {"en": ["The new factory has boosted local employment."], "ru": ["Новый завод дал работу местным жителям."]}},
+    {"s": "今非昔比，我的老家现在也有了高铁。", "tok": ["今非昔比，", "我", "的", "老家", "现在", "也", "有", "了", "高铁。"], "r": "Jīn fēi xī bǐ, wǒ de lǎojiā xiànzài yě yǒu le gāotiě.", "alt": [], "t": {"en": ["Things aren't what they used to be – even my home town has high-speed rail now."], "ru": ["Всё уже не так, как раньше: даже у меня на родине теперь ходят скоростные поезда."]}}
+  ],
+  "dialog": {
+    "title": {"en": "Back at the old school", "ru": "Снова в нашей школе"},
+    "lines": [
+      {"who": "local", "s": "二十年没回来了，学校的变化真大！", "tok": ["二十", "年", "没", "回来", "了，", "学校", "的", "变化", "真", "大！"], "r": "Èrshí nián méi huílai le, xuéxiào de biànhuà zhēn dà!", "t": {"en": "Twenty years since I was last here – the school has changed so much!", "ru": "Двадцать лет здесь не была – как школа изменилась!"}},
+      {"who": "pet", "s": "是啊，我们那时候哪有电脑，连电话都很少。", "tok": ["是", "啊，", "我们", "那", "时候", "哪", "有", "电脑，", "连", "电话", "都", "很", "少。"], "r": "Shì a, wǒmen nà shíhou nǎ yǒu diànnǎo, lián diànhuà dōu hěn shǎo.", "t": {"en": "It has! In our day there were no computers – there were hardly even phones.", "ru": "Да уж, в наше время какие компьютеры – даже телефоны были редкостью."}},
+      {"who": "local", "s": "现在每个教室都有电脑，学生上课也可以上网。", "tok": ["现在", "每", "个", "教室", "都", "有", "电脑，", "学生", "上课", "也", "可以", "上网。"], "r": "Xiànzài měi ge jiàoshì dōu yǒu diànnǎo, xuésheng shàngkè yě kěyǐ shàngwǎng.", "t": {"en": "Now every classroom has a computer, and pupils can go online in class.", "ru": "А теперь в каждом классе компьютер, и на уроках можно выходить в интернет."}},
+      {"who": "pet", "s": "随着社会的发展，学校也在与时俱进。", "tok": ["随着", "社会", "的", "发展，", "学校", "也", "在", "与时俱进。"], "r": "Suízhe shèhuì de fāzhǎn, xuéxiào yě zài yǔ shí jù jìn.", "t": {"en": "As society develops, schools keep up with the times too.", "ru": "Общество развивается, вот и школа идёт в ногу со временем."}},
+      {"who": "local", "s": "不过我听说，现在的学生压力比我们那时候大多了。", "tok": ["不过", "我", "听说，", "现在", "的", "学生", "压力", "比", "我们", "那", "时候", "大", "多", "了。"], "r": "Búguò wǒ tīngshuō, xiànzài de xuésheng yālì bǐ wǒmen nà shíhou dà duō le.", "t": {"en": "But I've heard pupils today are under much more pressure than we were.", "ru": "Только я слышала, что у нынешних школьников нагрузка куда больше нашей."}},
+      {"who": "pet", "s": "确实。竞争越来越大，很多孩子周末也要上课。", "tok": ["确实。", "竞争", "越来越", "大，", "很", "多", "孩子", "周末", "也", "要", "上课。"], "r": "Quèshí. Jìngzhēng yuèláiyuè dà, hěn duō háizi zhōumò yě yào shàngkè.", "t": {"en": "That's true. Competition keeps growing – lots of kids have classes at the weekend too.", "ru": "Это правда. Конкуренция всё жёстче, многие дети и по выходным учатся."}},
+      {"who": "local", "s": "我们那时候周末就是玩，在河边一玩就是一天。", "tok": ["我们", "那", "时候", "周末", "就是", "玩，", "在", "河边", "一", "玩", "就是", "一", "天。"], "r": "Wǒmen nà shíhou zhōumò jiùshì wán, zài hébiān yì wán jiùshì yì tiān.", "t": {"en": "At the weekend we just played – we'd spend the whole day by the river.", "ru": "А мы по выходным только гуляли – целыми днями пропадали на реке."}},
+      {"who": "pet", "s": "对了，你还记得刘老师吗？她还在这儿工作吗？", "tok": ["对了，", "你", "还", "记得", "刘", "老师", "吗？", "她", "还", "在", "这儿", "工作", "吗？"], "r": "Duì le, nǐ hái jìde Liú lǎoshī ma? Tā hái zài zhèr gōngzuò ma?", "t": {"en": "By the way, do you remember Ms Liu? Does she still work here?", "ru": "Кстати, помнишь учительницу Лю? Она ещё здесь работает?"}},
+      {"who": "local", "s": "她去年退休了。即使退休了，她也常常回来给孩子们讲故事。", "tok": ["她", "去年", "退休", "了。", "即使", "退休", "了，", "她", "也", "常常", "回来", "给", "孩子们", "讲", "故事。"], "r": "Tā qùnián tuìxiū le. Jíshǐ tuìxiū le, tā yě chángcháng huílai gěi háizimen jiǎng gùshi.", "t": {"en": "She retired last year. But even retired, she often comes back to tell the children stories.", "ru": "В прошлом году вышла на пенсию. Но и на пенсии часто приходит рассказывать детям истории."}},
+      {"who": "pet", "s": "太好了！我们去看看她吧。", "tok": ["太", "好", "了！", "我们", "去", "看看", "她", "吧。"], "r": "Tài hǎo le! Wǒmen qù kànkan tā ba.", "t": {"en": "That's great! Let's go and see her.", "ru": "Здорово! Давай к ней зайдём."}},
+      {"who": "local", "s": "好啊！不过她可能已经不认识我们了。", "tok": ["好", "啊！", "不过", "她", "可能", "已经", "不", "认识", "我们", "了。"], "r": "Hǎo a! Búguò tā kěnéng yǐjīng bú rènshi wǒmen le.", "t": {"en": "Sure! Though she might not recognise us any more.", "ru": "Давай! Только она нас, наверное, уже не узнает."}},
+      {"who": "pet", "s": "即使不认识，她也一定会很高兴。", "tok": ["即使", "不", "认识，", "她", "也", "一定", "会", "很", "高兴。"], "r": "Jíshǐ bú rènshi, tā yě yídìng huì hěn gāoxìng.", "t": {"en": "Even if she doesn't, I'm sure she'll be happy to see us.", "ru": "Даже если не узнает, всё равно обрадуется."}}
+    ],
+    "questions": [
+      {"q": {"en": "How long has it been since they were at this school?", "ru": "Сколько лет они не были в этой школе?"}, "opts": {"en": ["ten years", "twenty years", "thirty years"], "ru": ["десять лет", "двадцать лет", "тридцать лет"]}, "a": 1},
+      {"q": {"en": "What does Ms Liu do now?", "ru": "Чем сейчас занимается учительница Лю?"}, "opts": {"en": ["she's retired but comes to tell the children stories", "she still teaches every day", "she has moved to another city"], "ru": ["она на пенсии, но приходит рассказывать детям истории", "она по-прежнему каждый день ведёт уроки", "она переехала в другой город"]}, "a": 0}
+    ]
+  },
+  "reading": {
+    "title": {"en": "The last class?", "ru": "Последний класс?"},
+    "lines": [
+      {"who": "text", "s": "刘老师在村里的小学教了三十年书。", "tok": ["刘", "老师", "在", "村", "里", "的", "小学", "教了", "三十", "年", "书。"], "r": "Liú lǎoshī zài cūn li de xiǎoxué jiāole sānshí nián shū.", "t": {"en": "Teacher Liu taught at the village primary school for thirty years.", "ru": "Учительница Лю тридцать лет проработала в деревенской начальной школе."}},
+      {"who": "text", "s": "过去，学校里有两百多个学生，每天都很热闹。", "tok": ["过去，", "学校", "里", "有", "两百", "多", "个", "学生，", "每天", "都", "很", "热闹。"], "r": "Guòqù, xuéxiào li yǒu liǎngbǎi duō ge xuésheng, měi tiān dōu hěn rènao.", "t": {"en": "In the past there were over two hundred pupils and it was lively every day.", "ru": "Когда-то в школе было больше двухсот учеников, и каждый день там стоял шум и гам."}},
+      {"who": "text", "s": "随着城市化的发展，年轻人一个一个去了城市，孩子也跟着走了。", "tok": ["随着", "城市化", "的", "发展，", "年轻人", "一个", "一个", "去了", "城市，", "孩子", "也", "跟着", "走", "了。"], "r": "Suízhe chéngshìhuà de fāzhǎn, niánqīngrén yí ge yí ge qùle chéngshì, háizi yě gēnzhe zǒu le.", "t": {"en": "As cities grew, young people left for them one after another, and their children went with them.", "ru": "С ростом городов молодёжь одна за другой уезжала в город, а с ней и дети."}},
+      {"who": "text", "s": "如今村里主要是老年人，学校只剩下十二个学生。", "tok": ["如今", "村", "里", "主要", "是", "老年人，", "学校", "只", "剩下", "十二", "个", "学生。"], "r": "Rújīn cūn li zhǔyào shì lǎoniánrén, xuéxiào zhǐ shèngxià shí'èr ge xuésheng.", "t": {"en": "Now the village is mostly old people, and the school has only twelve pupils left.", "ru": "Теперь в деревне в основном старики, а в школе осталось всего двенадцать учеников."}},
+      {"who": "text", "s": "今年夏天刘老师就要退休了。", "tok": ["今年", "夏天", "刘", "老师", "就", "要", "退休", "了。"], "r": "Jīnnián xiàtiān Liú lǎoshī jiù yào tuìxiū le.", "t": {"en": "This summer Teacher Liu is going to retire.", "ru": "Этим летом учительница Лю уходит на пенсию."}},
+      {"who": "text", "s": "大家都说，她一走，学校可能就要关门了。", "tok": ["大家", "都", "说，", "她", "一", "走，", "学校", "可能", "就", "要", "关门", "了。"], "r": "Dàjiā dōu shuō, tā yì zǒu, xuéxiào kěnéng jiù yào guānmén le.", "t": {"en": "Everyone said that once she left, the school would probably close.", "ru": "Все говорили, что как только она уйдёт, школу, наверное, закроют."}},
+      {"who": "text", "s": "可是九月一号，学校门口来了一个年轻的女人，还带着两个孩子。", "tok": ["可是", "九月", "一号，", "学校", "门口", "来了", "一个", "年轻", "的", "女人，", "还", "带着", "两", "个", "孩子。"], "r": "Kěshì jiǔyuè yī hào, xuéxiào ménkǒu láile yí ge niánqīng de nǚrén, hái dàizhe liǎng ge háizi.", "t": {"en": "But on the first of September a young woman came to the school gate with two children.", "ru": "Но первого сентября к школьным воротам подошла молодая женщина с двумя детьми."}},
+      {"who": "text", "s": "她说她在城市工作了十年，压力太大，决定回老家生活。", "tok": ["她", "说", "她", "在", "城市", "工作", "了", "十", "年，", "压力", "太", "大，", "决定", "回", "老家", "生活。"], "r": "Tā shuō tā zài chéngshì gōngzuò le shí nián, yālì tài dà, juédìng huí lǎojiā shēnghuó.", "t": {"en": "She said she had worked in the city for ten years, the pressure was too much, and she had decided to come back home to live.", "ru": "Она рассказала, что десять лет работала в городе, устала от напряжения и решила вернуться в родные места."}},
+      {"who": "text", "s": "“刘老师，您还记得我吗？二十年前我就坐在这个教室里。”", "tok": ["“刘", "老师，", "您", "还", "记得", "我", "吗？", "二十", "年", "前", "我", "就", "坐", "在", "这个", "教室", "里。”"], "r": "\"Liú lǎoshī, nín hái jìde wǒ ma? Èrshí nián qián wǒ jiù zuò zài zhège jiàoshì li.\"", "t": {"en": "\"Teacher Liu, do you remember me? Twenty years ago I sat in this very classroom.\"", "ru": "«Учительница Лю, вы меня помните? Двадцать лет назад я сидела вот в этом классе»."}},
+      {"who": "text", "s": "那一年，刘老师没有退休。", "tok": ["那", "一", "年，", "刘", "老师", "没有", "退休。"], "r": "Nà yì nián, Liú lǎoshī méiyǒu tuìxiū.", "t": {"en": "That year Teacher Liu didn't retire.", "ru": "В тот год учительница Лю так и не ушла на пенсию."}}
+    ],
+    "questions": [
+      {"q": {"en": "Why did the school have so few pupils?", "ru": "Почему в школе осталось так мало учеников?"}, "opts": {"en": ["Young families moved to the city", "The school was too old", "Teacher Liu was strict"], "ru": ["Молодые семьи уехали в город", "Школа была слишком старой", "Учительница Лю была строгой"]}, "a": 0},
+      {"q": {"en": "Who was the young woman?", "ru": "Кем оказалась молодая женщина?"}, "opts": {"en": ["A new teacher", "Teacher Liu's daughter", "A former pupil of Teacher Liu"], "ru": ["Новой учительницей", "Дочерью учительницы Лю", "Бывшей ученицей учительницы Лю"]}, "a": 2}
+    ]
+  },
+  "sections": [
+    {"key": "u32s1", "words": ["yi_dai_ren", "shang_yi_dai", "fubei", "daigou", "laonianren", "tuixiu", "laolinghua", "yanglao", "yanglaoyuan", "yanglaojin", "shanyang", "pingjun", "shouming", "yiliao", "guannian", "guoqu", "rujin", "jin_fei_xi_bi", "yi_dai_bu_ru_yi_dai", "kaiming", "kaifang", "baoshou", "kuanrong", "baorong", "luowu", "guoshi", "nianqinghua", "jing", "chuantong_meide", "suoxiao"], "grammar": []},
+    {"key": "u32s2", "words": ["shehui", "geren", "jiti", "qunti", "jieceng", "chaju", "pin_fu_chaju", "fuyu", "zhongchan_jieji", "shenghuo_shuiping", "pinkun", "tuopin", "renjun", "ruoshi_qunti", "canjiren", "cishan", "juan", "gongyi", "gongxian", "pingdeng", "qishi_2", "diwei", "jiaoyu", "yiwu_jiaoyu", "wenmang", "puji", "jingzheng", "you_sheng_lie_tai", "wuzhi", "jingshen", "yi_bufen", "zongti", "zhengge"], "grammar": []},
+    {"key": "u32s3", "words": ["fazhan", "gaibian", "suizhe", "xianxiang", "zhujian", "zhubu", "buduan", "riyi", "xunsu", "xiandaihua", "chaoliu", "qushi_2", "shishang", "zhuanbian", "xingcheng_2", "chansheng", "chuxian", "daozhi", "zaocheng", "cujin", "tuidong", "zuai", "tichang", "daotui", "ehua", "yingxiang", "duoyuanhua", "quanqiuhua", "yu_shi_ju_jin", "ri_xin_yue_yi", "fan_tian_fu_di", "da_shi_suo_qu", "shenyuan", "xianzhu"], "grammar": ["suizhe"]},
+    {"key": "u32s4", "words": ["duli", "shenghuo_fangshi", "dusheng_zinu", "shengyu", "chushenglu", "fuyang", "wanhun", "wanyu", "danqin", "xingbie", "nuxing", "nanxing", "jiating_zhufu", "zhiye_nuxing", "zhong_nan_qing_nu", "chuan_zong_jie_dai", "jishi", "daduoshu", "shaoshu", "bili", "bai_fen_zhi", "tongji", "diaocha"], "grammar": ["jishi_ye"]},
+    {"key": "u32s5", "words": ["nongcun", "xiangcun", "chengzhen", "chengshihua", "chengxiang", "jincheng", "dapin", "waidi", "bendi", "renkou", "zengjia", "jianshao", "daliang", "pubian", "xiangdui", "jiuye", "laodongli", "nongmingong", "fangjia_2", "zufang", "maifang", "jiyu", "tiaozhan", "daijia"], "grammar": []}
+  ]
+}

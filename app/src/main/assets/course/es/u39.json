@@ -1,0 +1,992 @@
+{
+  "id": "u39",
+  "level": "B2",
+  "place": "station",
+  "title": {
+    "en": "Global challenges",
+    "ru": "Глобальные проблемы"
+  },
+  "words": [
+    {"id": "el_cambio_climatico", "w": "el cambio climático", "r": "", "k": "", "g": "m", "t": {"en": ["climate change"], "ru": ["изменение климата"]}, "pic": ""},
+    {"id": "el_calentamiento_global", "w": "el calentamiento global", "r": "", "k": "", "g": "m", "t": {"en": ["global warming"], "ru": ["глобальное потепление"]}, "pic": ""},
+    {"id": "la_inundacion", "w": "la inundación", "r": "", "k": "", "g": "f", "t": {"en": ["flood"], "ru": ["наводнение"]}, "pic": ""},
+    {"id": "el_incendio", "w": "el incendio", "r": "", "k": "", "g": "m", "t": {"en": ["fire", "blaze"], "ru": ["пожар"]}, "pic": "fire"},
+    {"id": "las_emisiones", "w": "las emisiones", "r": "", "k": "", "g": "pl", "t": {"en": ["emissions"], "ru": ["выбросы"]}, "pic": ""},
+    {"id": "los_recursos", "w": "los recursos", "r": "", "k": "", "g": "pl", "t": {"en": ["resources"], "ru": ["ресурсы"]}, "pic": ""},
+    {"id": "la_escasez", "w": "la escasez", "r": "", "k": "", "g": "f", "t": {"en": ["shortage", "scarcity"], "ru": ["нехватка", "дефицит"]}, "pic": ""},
+    {"id": "la_amenaza", "w": "la amenaza", "r": "", "k": "", "g": "f", "t": {"en": ["threat"], "ru": ["угроза"]}, "pic": ""},
+    {"id": "sostenible", "w": "sostenible", "r": "", "k": "", "g": "", "t": {"en": ["sustainable"], "ru": ["устойчивый", "экологичный"]}, "pic": ""},
+    {"id": "renovable", "w": "renovable", "r": "", "k": "", "g": "", "t": {"en": ["renewable"], "ru": ["возобновляемый"]}, "pic": ""},
+    {"id": "la_migracion", "w": "la migración", "r": "", "k": "", "g": "f", "t": {"en": ["migration"], "ru": ["миграция"]}, "pic": ""},
+    {"id": "el_inmigrante", "w": "el inmigrante, la inmigrante", "r": "", "k": "", "g": "", "t": {"en": ["immigrant"], "ru": ["иммигрант", "иммигрантка"]}, "pic": ""},
+    {"id": "el_refugiado", "w": "el refugiado, la refugiada", "r": "", "k": "", "g": "", "t": {"en": ["refugee"], "ru": ["беженец", "беженка"]}, "pic": ""},
+    {"id": "la_frontera", "w": "la frontera", "r": "", "k": "", "g": "f", "t": {"en": ["border", "frontier"], "ru": ["граница"]}, "pic": ""},
+    {"id": "huir", "w": "huir (de)", "r": "", "k": "", "g": "", "t": {"en": ["to flee", "to escape"], "ru": ["бежать (от)", "спасаться"]}, "pic": "", "f": ["huyen", "huyeron"]},
+    {"id": "acoger", "w": "acoger", "r": "", "k": "", "g": "", "t": {"en": ["to take in", "to welcome", "to host"], "ru": ["принимать", "давать приют"]}, "pic": ""},
+    {"id": "integrarse", "w": "integrarse", "r": "", "k": "", "g": "", "t": {"en": ["to integrate", "to fit in"], "ru": ["интегрироваться", "освоиться", "стать своим"]}, "pic": ""},
+    {"id": "el_hambre", "w": "el hambre", "r": "", "k": "", "g": "f", "t": {"en": ["hunger", "famine"], "ru": ["голод"]}, "pic": ""},
+    {"id": "el_desarrollo", "w": "el desarrollo", "r": "", "k": "", "g": "m", "t": {"en": ["development"], "ru": ["развитие"]}, "pic": ""},
+    {"id": "tomar_medidas", "w": "tomar medidas", "r": "", "k": "", "g": "", "t": {"en": ["to take action", "to take measures"], "ru": ["принимать меры"]}, "pic": ""},
+    {"id": "a_escala_mundial", "w": "a escala mundial", "r": "", "k": "", "g": "", "t": {"en": ["on a global scale", "worldwide"], "ru": ["в мировом масштабе"]}, "pic": ""},
+    {"id": "quedarse_de_brazos_cruzados", "w": "quedarse de brazos cruzados", "r": "", "k": "", "g": "", "t": {"en": ["to sit back and do nothing"], "ru": ["сидеть сложа руки"]}, "pic": ""},
+    {"id": "la_crisis_climatica", "w": "la crisis climática", "r": "", "k": "", "g": "f", "t": {"en": ["climate crisis"], "ru": ["климатический кризис"]}, "pic": ""},
+    {"id": "los_gases_de_efecto_invernadero", "w": "los gases de efecto invernadero", "r": "", "k": "", "g": "pl", "t": {"en": ["greenhouse gases"], "ru": ["парниковые газы"]}, "pic": ""},
+    {"id": "los_combustibles_fosiles", "w": "los combustibles fósiles", "r": "", "k": "", "g": "pl", "t": {"en": ["fossil fuels"], "ru": ["ископаемое топливо"]}, "pic": ""},
+    {"id": "la_transicion_energetica", "w": "la transición energética", "r": "", "k": "", "g": "f", "t": {"en": ["energy transition"], "ru": ["энергетический переход"]}, "pic": ""},
+    {"id": "la_desertificacion", "w": "la desertificación", "r": "", "k": "", "g": "f", "t": {"en": ["desertification"], "ru": ["опустынивание"]}, "pic": ""},
+    {"id": "la_extincion", "w": "la extinción", "r": "", "k": "", "g": "f", "t": {"en": ["extinction"], "ru": ["вымирание"]}, "pic": ""},
+    {"id": "la_catastrofe_natural", "w": "la catástrofe natural", "r": "", "k": "", "g": "f", "t": {"en": ["natural disaster"], "ru": ["стихийное бедствие"]}, "pic": ""},
+    {"id": "el_huracan", "w": "el huracán", "r": "", "k": "", "g": "m", "t": {"en": ["hurricane"], "ru": ["ураган"]}, "pic": "hurricane"},
+    {"id": "el_terremoto", "w": "el terremoto", "r": "", "k": "", "g": "m", "t": {"en": ["earthquake"], "ru": ["землетрясение"]}, "pic": "earthquake"},
+    {"id": "la_erosion", "w": "la erosión", "r": "", "k": "", "g": "f", "t": {"en": ["erosion"], "ru": ["эрозия"]}, "pic": ""},
+    {"id": "el_ecologista_la_ecologista", "w": "el ecologista, la ecologista", "r": "", "k": "", "g": "", "t": {"en": ["environmentalist"], "ru": ["эколог", "защитник природы"]}, "pic": ""},
+    {"id": "la_concienciacion", "w": "la concienciación", "r": "", "k": "", "g": "f", "t": {"en": ["awareness-raising"], "ru": ["повышение осведомлённости"]}, "pic": ""},
+    {"id": "la_cumbre", "w": "la cumbre", "r": "", "k": "", "g": "f", "t": {"en": ["summit"], "ru": ["саммит", "встреча на высшем уровне"]}, "pic": ""},
+    {"id": "la_ong", "w": "la ONG", "r": "", "k": "", "g": "f", "t": {"en": ["NGO"], "ru": ["НКО", "некоммерческая организация"]}, "pic": ""},
+    {"id": "la_ayuda_humanitaria", "w": "la ayuda humanitaria", "r": "", "k": "", "g": "f", "t": {"en": ["humanitarian aid"], "ru": ["гуманитарная помощь"]}, "pic": ""},
+    {"id": "la_cooperacion", "w": "la cooperación", "r": "", "k": "", "g": "f", "t": {"en": ["cooperation"], "ru": ["сотрудничество"]}, "pic": ""},
+    {"id": "el_pais_en_vias_de_desarrollo", "w": "el país en vías de desarrollo", "r": "", "k": "", "g": "m", "t": {"en": ["developing country"], "ru": ["развивающаяся страна"]}, "pic": ""},
+    {"id": "la_deuda_externa", "w": "la deuda externa", "r": "", "k": "", "g": "f", "t": {"en": ["foreign debt"], "ru": ["внешний долг"]}, "pic": ""},
+    {"id": "la_globalizacion", "w": "la globalización", "r": "", "k": "", "g": "f", "t": {"en": ["globalisation"], "ru": ["глобализация"]}, "pic": ""},
+    {"id": "la_superpoblacion", "w": "la superpoblación", "r": "", "k": "", "g": "f", "t": {"en": ["overpopulation"], "ru": ["перенаселение"]}, "pic": ""},
+    {"id": "la_pandemia", "w": "la pandemia", "r": "", "k": "", "g": "f", "t": {"en": ["pandemic"], "ru": ["пандемия"]}, "pic": ""},
+    {"id": "el_agua_potable", "w": "el agua potable", "r": "", "k": "", "g": "f", "t": {"en": ["drinking water"], "ru": ["питьевая вода"]}, "pic": "water"},
+    {"id": "la_desnutricion", "w": "la desnutrición", "r": "", "k": "", "g": "f", "t": {"en": ["malnutrition"], "ru": ["недоедание"]}, "pic": ""},
+    {"id": "la_hambruna", "w": "la hambruna", "r": "", "k": "", "g": "f", "t": {"en": ["famine"], "ru": ["голод (массовый)"]}, "pic": "hunger"},
+    {"id": "la_crisis_humanitaria", "w": "la crisis humanitaria", "r": "", "k": "", "g": "f", "t": {"en": ["humanitarian crisis"], "ru": ["гуманитарный кризис"]}, "pic": ""},
+    {"id": "el_terrorismo", "w": "el terrorismo", "r": "", "k": "", "g": "m", "t": {"en": ["terrorism"], "ru": ["терроризм"]}, "pic": ""},
+    {"id": "la_seguridad_alimentaria", "w": "la seguridad alimentaria", "r": "", "k": "", "g": "f", "t": {"en": ["food security"], "ru": ["продовольственная безопасность"]}, "pic": ""},
+    {"id": "la_emigracion", "w": "la emigración", "r": "", "k": "", "g": "f", "t": {"en": ["emigration"], "ru": ["эмиграция"]}, "pic": ""},
+    {"id": "la_inmigracion", "w": "la inmigración", "r": "", "k": "", "g": "f", "t": {"en": ["immigration"], "ru": ["иммиграция"]}, "pic": ""},
+    {"id": "el_asilo", "w": "el asilo", "r": "", "k": "", "g": "m", "t": {"en": ["asylum"], "ru": ["убежище"]}, "pic": ""},
+    {"id": "el_solicitante_de_asilo_la_solicitante_de_asilo", "w": "el solicitante de asilo, la solicitante de asilo", "r": "", "k": "", "g": "", "t": {"en": ["asylum seeker"], "ru": ["соискатель убежища"]}, "pic": ""},
+    {"id": "pedir_asilo", "w": "pedir asilo", "r": "", "k": "", "g": "", "t": {"en": ["to seek asylum"], "ru": ["просить убежища"]}, "pic": ""},
+    {"id": "el_campo_de_refugiados", "w": "el campo de refugiados", "r": "", "k": "", "g": "m", "t": {"en": ["refugee camp"], "ru": ["лагерь беженцев"]}, "pic": ""},
+    {"id": "el_desplazado_la_desplazada", "w": "el desplazado, la desplazada", "r": "", "k": "", "g": "", "t": {"en": ["displaced person"], "ru": ["вынужденный переселенец"]}, "pic": ""},
+    {"id": "el_exodo", "w": "el éxodo", "r": "", "k": "", "g": "m", "t": {"en": ["exodus"], "ru": ["исход", "массовый отъезд"]}, "pic": ""},
+    {"id": "la_patera", "w": "la patera", "r": "", "k": "", "g": "f", "t": {"en": ["small boat (used by migrants)"], "ru": ["лодка (с мигрантами)"]}, "pic": ""},
+    {"id": "el_trafico_de_personas", "w": "el tráfico de personas", "r": "", "k": "", "g": "m", "t": {"en": ["human trafficking"], "ru": ["торговля людьми"]}, "pic": ""},
+    {"id": "el_permiso_de_residencia", "w": "el permiso de residencia", "r": "", "k": "", "g": "m", "t": {"en": ["residence permit"], "ru": ["вид на жительство"]}, "pic": ""},
+    {"id": "sin_papeles", "w": "sin papeles", "r": "", "k": "", "g": "", "t": {"en": ["undocumented"], "ru": ["без документов", "нелегальный"]}, "pic": ""},
+    {"id": "la_regularizacion", "w": "la regularización", "r": "", "k": "", "g": "f", "t": {"en": ["legalisation (of status)"], "ru": ["легализация"]}, "pic": ""},
+    {"id": "la_xenofobia", "w": "la xenofobia", "r": "", "k": "", "g": "f", "t": {"en": ["xenophobia"], "ru": ["ксенофобия"]}, "pic": ""},
+    {"id": "la_acogida", "w": "la acogida", "r": "", "k": "", "g": "f", "t": {"en": ["welcome", "reception"], "ru": ["приём", "размещение"]}, "pic": ""},
+    {"id": "el_pais_de_origen", "w": "el país de origen", "r": "", "k": "", "g": "m", "t": {"en": ["country of origin"], "ru": ["страна происхождения"]}, "pic": ""},
+    {"id": "el_pais_de_acogida", "w": "el país de acogida", "r": "", "k": "", "g": "m", "t": {"en": ["host country"], "ru": ["принимающая страна"]}, "pic": ""},
+    {"id": "la_remesa", "w": "la remesa", "r": "", "k": "", "g": "f", "t": {"en": ["remittance"], "ru": ["денежный перевод (на родину)"]}, "pic": ""},
+    {"id": "la_fuga_de_cerebros", "w": "la fuga de cerebros", "r": "", "k": "", "g": "f", "t": {"en": ["brain drain"], "ru": ["утечка мозгов"]}, "pic": ""},
+    {"id": "la_mano_de_obra", "w": "la mano de obra", "r": "", "k": "", "g": "f", "t": {"en": ["labour", "workforce"], "ru": ["рабочая сила"]}, "pic": ""},
+    {"id": "el_consumo_responsable", "w": "el consumo responsable", "r": "", "k": "", "g": "m", "t": {"en": ["responsible consumption"], "ru": ["ответственное потребление"]}, "pic": ""},
+    {"id": "el_desperdicio_alimentario", "w": "el desperdicio alimentario", "r": "", "k": "", "g": "m", "t": {"en": ["food waste"], "ru": ["пищевые отходы", "выбрасывание еды"]}, "pic": ""},
+    {"id": "el_plastico_de_un_solo_uso", "w": "el plástico de un solo uso", "r": "", "k": "", "g": "m", "t": {"en": ["single-use plastic"], "ru": ["одноразовый пластик"]}, "pic": ""},
+    {"id": "el_vertido", "w": "el vertido", "r": "", "k": "", "g": "m", "t": {"en": ["spill", "dumping"], "ru": ["сброс", "разлив"]}, "pic": ""},
+    {"id": "las_energias_limpias", "w": "las energías limpias", "r": "", "k": "", "g": "pl", "t": {"en": ["clean energy"], "ru": ["чистая энергия"]}, "pic": ""},
+    {"id": "el_impacto_ambiental", "w": "el impacto ambiental", "r": "", "k": "", "g": "m", "t": {"en": ["environmental impact"], "ru": ["воздействие на окружающую среду"]}, "pic": ""},
+    {"id": "frenar", "w": "frenar", "r": "", "k": "", "g": "", "t": {"en": ["to curb", "to slow down"], "ru": ["сдерживать", "тормозить"]}, "pic": ""},
+    {"id": "mitigar", "w": "mitigar", "r": "", "k": "", "g": "", "t": {"en": ["to mitigate"], "ru": ["смягчать", "уменьшать"]}, "pic": ""},
+    {"id": "paliar", "w": "paliar", "r": "", "k": "", "g": "", "t": {"en": ["to alleviate"], "ru": ["облегчать", "смягчать"]}, "pic": ""},
+    {"id": "agravar", "w": "agravar", "r": "", "k": "", "g": "", "t": {"en": ["to make worse", "to aggravate"], "ru": ["усугублять"]}, "pic": ""},
+    {"id": "combatir", "w": "combatir", "r": "", "k": "", "g": "", "t": {"en": ["to fight", "to combat"], "ru": ["бороться (с)"]}, "pic": "fight"},
+    {"id": "preservar", "w": "preservar", "r": "", "k": "", "g": "", "t": {"en": ["to preserve"], "ru": ["сохранять", "оберегать"]}, "pic": ""},
+    {"id": "amenazar", "w": "amenazar", "r": "", "k": "", "g": "", "t": {"en": ["to threaten"], "ru": ["угрожать"]}, "pic": ""},
+    {"id": "desplazar", "w": "desplazar", "r": "", "k": "", "g": "", "t": {"en": ["to displace"], "ru": ["вытеснять", "перемещать"]}, "pic": ""},
+    {"id": "deportar", "w": "deportar", "r": "", "k": "", "g": "", "t": {"en": ["to deport"], "ru": ["депортировать"]}, "pic": ""},
+    {"id": "salvar_vidas", "w": "salvar vidas", "r": "", "k": "", "g": "", "t": {"en": ["to save lives"], "ru": ["спасать жизни"]}, "pic": ""},
+    {"id": "irreversible", "w": "irreversible", "r": "", "k": "", "g": "", "t": {"en": ["irreversible"], "ru": ["необратимый"]}, "pic": ""},
+    {"id": "alarmante", "w": "alarmante", "r": "", "k": "", "g": "", "t": {"en": ["alarming"], "ru": ["тревожный", "вызывающий тревогу"]}, "pic": ""},
+    {"id": "humanitario", "w": "humanitario", "r": "", "k": "", "g": "", "t": {"en": ["humanitarian"], "ru": ["гуманитарный"]}, "pic": ""},
+    {"id": "hoy_por_hoy", "w": "hoy por hoy", "r": "", "k": "", "g": "", "t": {"en": ["at present", "as things stand"], "ru": ["на сегодняшний день"]}, "pic": ""},
+    {"id": "poner_en_peligro", "w": "poner en peligro", "r": "", "k": "", "g": "", "t": {"en": ["to endanger"], "ru": ["ставить под угрозу"]}, "pic": ""},
+    {"id": "estar_en_juego", "w": "estar en juego", "r": "", "k": "", "g": "", "t": {"en": ["to be at stake"], "ru": ["быть поставленным на карту"]}, "pic": ""},
+    {"id": "el_punto_de_no_retorno", "w": "el punto de no retorno", "r": "", "k": "", "g": "m", "t": {"en": ["point of no return"], "ru": ["точка невозврата"]}, "pic": ""},
+    {"id": "de_forma_drastica", "w": "de forma drástica", "r": "", "k": "", "g": "", "t": {"en": ["drastically"], "ru": ["резко", "радикально"]}, "pic": ""},
+    {"id": "la_reforestacion", "w": "la reforestación", "r": "", "k": "", "g": "f", "t": {"en": ["reforestation"], "ru": ["восстановление лесов"]}, "pic": ""},
+    {"id": "el_clima_extremo", "w": "el clima extremo", "r": "", "k": "", "g": "m", "t": {"en": ["extreme weather"], "ru": ["экстремальная погода"]}, "pic": ""},
+    {"id": "el_temporal", "w": "el temporal", "r": "", "k": "", "g": "m", "t": {"en": ["storm"], "ru": ["непогода", "шторм"]}, "pic": "storm"},
+    {"id": "la_ola_migratoria", "w": "la ola migratoria", "r": "", "k": "", "g": "f", "t": {"en": ["wave of migration"], "ru": ["миграционная волна"]}, "pic": ""},
+    {"id": "el_muro", "w": "el muro", "r": "", "k": "", "g": "m", "t": {"en": ["wall"], "ru": ["стена"]}, "pic": "wall"},
+    {"id": "el_rescate", "w": "el rescate", "r": "", "k": "", "g": "m", "t": {"en": ["rescue"], "ru": ["спасение", "спасательная операция"]}, "pic": ""},
+    {"id": "el_naufragio", "w": "el naufragio", "r": "", "k": "", "g": "m", "t": {"en": ["shipwreck"], "ru": ["кораблекрушение"]}, "pic": ""},
+    {"id": "el_glaciar", "w": "el glaciar", "r": "", "k": "", "g": "m", "t": {"en": ["glacier"], "ru": ["ледник"]}, "pic": "glacier"},
+    {"id": "la_contaminacion_atmosferica", "w": "la contaminación atmosférica", "r": "", "k": "", "g": "f", "t": {"en": ["air pollution"], "ru": ["загрязнение воздуха"]}, "pic": ""},
+    {"id": "la_calidad_del_aire", "w": "la calidad del aire", "r": "", "k": "", "g": "f", "t": {"en": ["air quality"], "ru": ["качество воздуха"]}, "pic": ""},
+    {"id": "la_lluvia_acida", "w": "la lluvia ácida", "r": "", "k": "", "g": "f", "t": {"en": ["acid rain"], "ru": ["кислотный дождь"]}, "pic": ""},
+    {"id": "la_especie_invasora", "w": "la especie invasora", "r": "", "k": "", "g": "f", "t": {"en": ["invasive species"], "ru": ["инвазивный вид"]}, "pic": ""},
+    {"id": "la_sobrepesca", "w": "la sobrepesca", "r": "", "k": "", "g": "f", "t": {"en": ["overfishing"], "ru": ["чрезмерный вылов рыбы"]}, "pic": ""},
+    {"id": "la_agricultura_intensiva", "w": "la agricultura intensiva", "r": "", "k": "", "g": "f", "t": {"en": ["intensive farming"], "ru": ["интенсивное сельское хозяйство"]}, "pic": ""},
+    {"id": "los_pesticidas", "w": "los pesticidas", "r": "", "k": "", "g": "pl", "t": {"en": ["pesticides"], "ru": ["пестициды"]}, "pic": ""},
+    {"id": "el_embalse", "w": "el embalse", "r": "", "k": "", "g": "m", "t": {"en": ["reservoir"], "ru": ["водохранилище"]}, "pic": ""},
+    {"id": "el_racionamiento", "w": "el racionamiento", "r": "", "k": "", "g": "m", "t": {"en": ["rationing"], "ru": ["нормирование", "распределение по нормам"]}, "pic": ""},
+    {"id": "el_damnificado_la_damnificada", "w": "el damnificado, la damnificada", "r": "", "k": "", "g": "", "t": {"en": ["disaster victim"], "ru": ["пострадавший", "пострадавшая"]}, "pic": ""},
+    {"id": "la_evacuacion", "w": "la evacuación", "r": "", "k": "", "g": "f", "t": {"en": ["evacuation"], "ru": ["эвакуация"]}, "pic": ""},
+    {"id": "evacuar", "w": "evacuar", "r": "", "k": "", "g": "", "t": {"en": ["to evacuate"], "ru": ["эвакуировать"]}, "pic": ""},
+    {"id": "la_crisis_migratoria", "w": "la crisis migratoria", "r": "", "k": "", "g": "f", "t": {"en": ["migration crisis"], "ru": ["миграционный кризис"]}, "pic": ""},
+    {"id": "el_flujo_migratorio", "w": "el flujo migratorio", "r": "", "k": "", "g": "m", "t": {"en": ["migratory flow"], "ru": ["миграционный поток"]}, "pic": ""},
+    {"id": "el_estatuto_de_refugiado", "w": "el estatuto de refugiado", "r": "", "k": "", "g": "m", "t": {"en": ["refugee status"], "ru": ["статус беженца"]}, "pic": ""},
+    {"id": "el_traficante_la_traficante", "w": "el traficante, la traficante", "r": "", "k": "", "g": "", "t": {"en": ["trafficker", "smuggler"], "ru": ["торговец людьми", "контрабандист"]}, "pic": ""},
+    {"id": "la_expulsion", "w": "la expulsión", "r": "", "k": "", "g": "f", "t": {"en": ["expulsion"], "ru": ["высылка", "выдворение"]}, "pic": ""},
+    {"id": "el_choque_cultural", "w": "el choque cultural", "r": "", "k": "", "g": "m", "t": {"en": ["culture shock"], "ru": ["культурный шок"]}, "pic": ""},
+    {"id": "el_arraigo", "w": "el arraigo", "r": "", "k": "", "g": "m", "t": {"en": ["roots", "sense of belonging"], "ru": ["укоренённость", "привязанность к месту"]}, "pic": ""},
+    {"id": "echar_raices", "w": "echar raíces", "r": "", "k": "", "g": "", "t": {"en": ["to put down roots"], "ru": ["пускать корни"]}, "pic": ""},
+    {"id": "el_desarraigo", "w": "el desarraigo", "r": "", "k": "", "g": "m", "t": {"en": ["uprooting", "rootlessness"], "ru": ["оторванность от корней"]}, "pic": ""},
+    {"id": "la_segunda_generacion", "w": "la segunda generación", "r": "", "k": "", "g": "f", "t": {"en": ["second generation"], "ru": ["второе поколение"]}, "pic": ""},
+    {"id": "la_doble_nacionalidad", "w": "la doble nacionalidad", "r": "", "k": "", "g": "f", "t": {"en": ["dual nationality"], "ru": ["двойное гражданство"]}, "pic": ""},
+    {"id": "el_discurso_de_odio", "w": "el discurso de odio", "r": "", "k": "", "g": "m", "t": {"en": ["hate speech"], "ru": ["язык вражды", "разжигание ненависти"]}, "pic": ""},
+    {"id": "la_ayuda_al_desarrollo", "w": "la ayuda al desarrollo", "r": "", "k": "", "g": "f", "t": {"en": ["development aid"], "ru": ["помощь развитию"]}, "pic": ""},
+    {"id": "el_microcredito", "w": "el microcrédito", "r": "", "k": "", "g": "m", "t": {"en": ["microloan"], "ru": ["микрокредит"]}, "pic": ""},
+    {"id": "la_escolarizacion", "w": "la escolarización", "r": "", "k": "", "g": "f", "t": {"en": ["schooling", "school enrolment"], "ru": ["охват школьным образованием"]}, "pic": ""},
+    {"id": "el_analfabetismo", "w": "el analfabetismo", "r": "", "k": "", "g": "m", "t": {"en": ["illiteracy"], "ru": ["неграмотность"]}, "pic": ""},
+    {"id": "la_mortalidad_infantil", "w": "la mortalidad infantil", "r": "", "k": "", "g": "f", "t": {"en": ["infant mortality"], "ru": ["детская смертность"]}, "pic": ""},
+    {"id": "el_acceso_a", "w": "el acceso (a)", "r": "", "k": "", "g": "m", "t": {"en": ["access (to)"], "ru": ["доступ (к)"]}, "pic": ""},
+    {"id": "el_trabajo_infantil", "w": "el trabajo infantil", "r": "", "k": "", "g": "m", "t": {"en": ["child labour"], "ru": ["детский труд"]}, "pic": ""},
+    {"id": "la_explotacion", "w": "la explotación", "r": "", "k": "", "g": "f", "t": {"en": ["exploitation"], "ru": ["эксплуатация"]}, "pic": ""},
+    {"id": "el_ahorro_energetico", "w": "el ahorro energético", "r": "", "k": "", "g": "m", "t": {"en": ["energy saving"], "ru": ["энергосбережение"]}, "pic": ""},
+    {"id": "la_eficiencia_energetica", "w": "la eficiencia energética", "r": "", "k": "", "g": "f", "t": {"en": ["energy efficiency"], "ru": ["энергоэффективность"]}, "pic": ""},
+    {"id": "el_negacionista_la_negacionista", "w": "el negacionista, la negacionista", "r": "", "k": "", "g": "", "t": {"en": ["denier"], "ru": ["отрицатель (изменения климата и т. п.)"]}, "pic": ""},
+    {"id": "alertar_de", "w": "alertar (de)", "r": "", "k": "", "g": "", "t": {"en": ["to warn (of)"], "ru": ["предупреждать (о)"]}, "pic": ""},
+    {"id": "a_este_ritmo", "w": "a este ritmo", "r": "", "k": "", "g": "", "t": {"en": ["at this rate"], "ru": ["такими темпами"]}, "pic": ""},
+    {"id": "la_subida_de_las_temperaturas", "w": "la subida de las temperaturas", "r": "", "k": "", "g": "f", "t": {"en": ["rise in temperatures"], "ru": ["повышение температуры"]}, "pic": ""},
+    {"id": "el_mestizaje", "w": "el mestizaje", "r": "", "k": "", "g": "m", "t": {"en": ["mixing of cultures", "mixed heritage"], "ru": ["смешение культур", "метисация"]}, "pic": ""},
+    {"id": "la_sobreexplotacion", "w": "la sobreexplotación", "r": "", "k": "", "g": "f", "t": {"en": ["overexploitation"], "ru": ["чрезмерная эксплуатация"]}, "pic": ""},
+    {"id": "la_emergencia_climatica", "w": "la emergencia climática", "r": "", "k": "", "g": "f", "t": {"en": ["climate emergency"], "ru": ["климатическая чрезвычайная ситуация"]}, "pic": ""},
+    {"id": "el_colapso", "w": "el colapso", "r": "", "k": "", "g": "m", "t": {"en": ["collapse"], "ru": ["крах", "коллапс"]}, "pic": ""},
+    {"id": "la_frontera_exterior", "w": "la frontera exterior", "r": "", "k": "", "g": "f", "t": {"en": ["external border"], "ru": ["внешняя граница"]}, "pic": ""},
+    {"id": "el_tercio", "w": "el tercio", "r": "", "k": "", "g": "m", "t": {"en": ["third (⅓)"], "ru": ["треть"]}, "pic": "", "f": ["tercio"]},
+    {"id": "el_adulto", "w": "el adulto", "r": "", "k": "", "g": "m", "t": {"en": ["adult"], "ru": ["взрослый"]}, "pic": "", "f": ["adultas", "adultos"]},
+    {"id": "frecuente", "w": "frecuente", "r": "", "k": "", "g": "", "t": {"en": ["frequent"], "ru": ["частый"]}, "pic": "", "f": ["frecuentes"]},
+    {"id": "producir", "w": "producir", "r": "", "k": "", "g": "", "t": {"en": ["to produce"], "ru": ["производить"]}, "pic": "", "f": ["produce", "producen", "producimos"]},
+    {"id": "la_electricidad", "w": "la electricidad", "r": "", "k": "", "g": "f", "t": {"en": ["electricity"], "ru": ["электричество"]}, "pic": "", "f": ["electricidad"]},
+    {"id": "calcular", "w": "calcular", "r": "", "k": "", "g": "", "t": {"en": ["to calculate, to work out"], "ru": ["подсчитывать, рассчитывать"]}, "pic": "", "f": ["calcula"]},
+    {"id": "suficiente", "w": "suficiente", "r": "", "k": "", "g": "", "t": {"en": ["enough, sufficient"], "ru": ["достаточный"]}, "pic": "", "f": ["suficientes"]},
+    {"id": "vital", "w": "vital", "r": "", "k": "", "g": "", "t": {"en": ["vital"], "ru": ["жизненно важный"]}, "pic": "", "f": ["vitales"]},
+    {"id": "sufrir", "w": "sufrir", "r": "", "k": "", "g": "", "t": {"en": ["to suffer"], "ru": ["страдать"]}, "pic": "", "f": ["sufre", "sufren", "sufriendo", "sufrir"]}
+  ],
+  "grammar": [
+    {
+      "id": "temporales_subjuntivo",
+      "title": {
+        "en": "Before it's too late: time clauses with the subjunctive",
+        "ru": "Пока не поздно: придаточные времени с субхунтивом"
+      },
+      "note": {
+        "en": "You already know cuando + subjunctive for the future. Other time conjunctions follow the same rule: hasta que, en cuanto, tan pronto como, después de que, mientras. About the future → subjunctive; about a habit or the past → indicative: En cuanto llegue, te llamo / En cuanto llegaba, me llamaba. Antes de que always takes the subjunctive, even in the past: Salimos antes de que empezara a llover. With the same subject, use antes de, después de or hasta + infinitive.",
+        "ru": "Ты уже знаешь, что cuando о будущем требует субхунтива. Так же ведут себя и другие союзы времени: hasta que, en cuanto, tan pronto como, después de que, mientras. О будущем – субхунтив, о привычном или прошлом – индикатив: En cuanto llegue, te llamo – «Как только приеду, позвоню» / En cuanto llegaba, me llamaba – «Как только он приезжал, звонил мне». После antes de que всегда субхунтив, даже в прошлом: Salimos antes de que empezara a llover – «Мы вышли до того, как пошёл дождь». Если подлежащее одно и то же, ставь antes de, después de или hasta + инфинитив."
+      },
+      "table": [
+        [
+          "en cuanto / hasta que / mientras + future",
+          "subjuntivo: llegue"
+        ],
+        [
+          "en cuanto / hasta que + habit or past",
+          "indicativo: llega, llegó"
+        ],
+        [
+          "antes de que",
+          "always subjuntivo: llegue, llegara"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Tenemos que actuar antes de que sea demasiado tarde.",
+          "t": {
+            "en": "We have to act before it's too late.",
+            "ru": "Нужно действовать, пока не стало слишком поздно."
+          }
+        },
+        {
+          "s": "No pararemos hasta que el gobierno tome medidas.",
+          "t": {
+            "en": "We won't stop until the government takes action.",
+            "ru": "Мы не остановимся, пока правительство не примет меры."
+          }
+        },
+        {
+          "s": "En cuanto llegue el tren, buscamos a tu prima en el andén.",
+          "t": {
+            "en": "As soon as the train comes in, we'll look for your cousin on the platform.",
+            "ru": "Как только придёт поезд, поищем твою двоюродную сестру на перроне."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Llámame en cuanto ___ a la estación.",
+          "a": "llegues",
+          "opts": [
+            "llegues",
+            "llegas",
+            "llegar"
+          ],
+          "t": {
+            "en": "Call me as soon as you get to the station.",
+            "ru": "Позвони мне, как только доберёшься до вокзала."
+          },
+          "why": {
+            "en": "future → subjunctive",
+            "ru": "о будущем → субхунтив"
+          }
+        },
+        {
+          "s": "Siempre me llama en cuanto ___ a casa.",
+          "a": "llega",
+          "opts": [
+            "llega",
+            "llegue",
+            "llegara"
+          ],
+          "t": {
+            "en": "She always calls me as soon as she gets home.",
+            "ru": "Она всегда звонит мне, как только приходит домой."
+          },
+          "why": {
+            "en": "habit → indicative",
+            "ru": "привычное действие → индикатив"
+          }
+        },
+        {
+          "s": "Salimos antes de que ___ la tormenta.",
+          "a": "empezara",
+          "opts": [
+            "empezara",
+            "empezó",
+            "empieza"
+          ],
+          "t": {
+            "en": "We left before the storm started.",
+            "ru": "Мы ушли до того, как началась гроза."
+          },
+          "why": {
+            "en": "antes de que → always subjunctive",
+            "ru": "antes de que → всегда субхунтив"
+          }
+        },
+        {
+          "s": "Esperaremos aquí hasta que ___ el próximo tren.",
+          "a": "salga",
+          "opts": [
+            "salga",
+            "sale",
+            "saldrá"
+          ],
+          "t": {
+            "en": "We'll wait here until the next train leaves.",
+            "ru": "Подождём здесь, пока не уйдёт следующий поезд."
+          },
+          "why": {
+            "en": "future → subjunctive",
+            "ru": "о будущем → субхунтив"
+          }
+        },
+        {
+          "s": "Mientras no ___ energías renovables, las emisiones seguirán subiendo.",
+          "a": "usemos",
+          "opts": [
+            "usemos",
+            "usamos",
+            "usar"
+          ],
+          "t": {
+            "en": "As long as we don't use renewable energy, emissions will keep rising.",
+            "ru": "Пока мы не перейдём на возобновляемую энергию, выбросы будут расти."
+          },
+          "why": {
+            "en": "mientras + future → subjunctive",
+            "ru": "mientras о будущем → субхунтив"
+          }
+        },
+        {
+          "s": "Lávate las manos antes de ___.",
+          "a": "comer",
+          "opts": [
+            "comer",
+            "comas",
+            "comieras"
+          ],
+          "t": {
+            "en": "Wash your hands before eating.",
+            "ru": "Помой руки перед едой."
+          },
+          "why": {
+            "en": "same subject → antes de + infinitive",
+            "ru": "то же подлежащее → antes de + инфинитив"
+          }
+        },
+        {
+          "s": "De pequeño, no me dormía hasta que mi madre ___ la luz.",
+          "a": "apagaba",
+          "opts": [
+            "apagaba",
+            "apague",
+            "apagará"
+          ],
+          "t": {
+            "en": "As a child, I wouldn't fall asleep until my mother turned off the light.",
+            "ru": "В детстве я не засыпал, пока мама не выключала свет."
+          },
+          "why": {
+            "en": "habit in the past → indicative",
+            "ru": "привычное в прошлом → индикатив"
+          }
+        }
+      ]
+    },
+    {
+      "id": "concesivas_aunque",
+      "title": {
+        "en": "Even if it rains: aunque + indicative or subjunctive",
+        "ru": "Хотя и даже если: aunque с индикативом и субхунтивом"
+      },
+      "note": {
+        "en": "Aunque + indicative presents a fact: Aunque llueve, salimos (it is raining). Aunque + subjunctive presents something uncertain or irrelevant to the result: Aunque llueva, saldremos (whether it rains or not). Aunque + imperfect subjunctive is purely hypothetical: Aunque tuviera dinero, no viajaría en avión. Por mucho que (however much) takes the subjunctive: Por mucho que lo intentes, no lo conseguirás.",
+        "ru": "Aunque + индикатив сообщает факт: Aunque llueve, salimos – «Хотя идёт дождь, мы выходим» (дождь действительно идёт). Aunque + субхунтив – что-то неизвестное или неважное для результата: Aunque llueva, saldremos – «Даже если пойдёт дождь, мы выйдем». Aunque + imperfecto de subjuntivo – чистая гипотеза: Aunque tuviera dinero, no viajaría en avión – «Даже будь у меня деньги, я бы не летал самолётом». Por mucho que («сколько ни…») требует субхунтива: Por mucho que lo intentes, no lo conseguirás."
+      },
+      "table": [
+        [
+          "Aunque llueve, …",
+          "fact → indicativo"
+        ],
+        [
+          "Aunque llueva, …",
+          "maybe, it doesn't matter → subjuntivo"
+        ],
+        [
+          "Aunque lloviera, …",
+          "hypothetical → imperfecto de subjuntivo"
+        ],
+        [
+          "Por mucho que…",
+          "+ subjuntivo"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Aunque el tren es más lento, contamina mucho menos que el avión.",
+          "t": {
+            "en": "Although the train is slower, it pollutes much less than the plane.",
+            "ru": "Хотя поезд и медленнее, он загрязняет воздух гораздо меньше, чем самолёт."
+          }
+        },
+        {
+          "s": "Aunque me paguen el billete, no pienso ir en avión.",
+          "t": {
+            "en": "Even if they pay for my ticket, I'm not going by plane.",
+            "ru": "Даже если мне оплатят билет, самолётом я не полечу."
+          }
+        },
+        {
+          "s": "Por mucho que reciclemos, no basta si no consumimos menos.",
+          "t": {
+            "en": "However much we recycle, it's not enough unless we consume less.",
+            "ru": "Сколько ни сортируй мусор, этого мало, если не потреблять меньше."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Aunque ___ cansado, fui a la manifestación.",
+          "a": "estaba",
+          "opts": [
+            "estaba",
+            "estuviera",
+            "esté"
+          ],
+          "t": {
+            "en": "Although I was tired, I went to the demonstration.",
+            "ru": "Хотя я устал, я пошёл на демонстрацию."
+          },
+          "why": {
+            "en": "a real fact → indicative",
+            "ru": "реальный факт → индикатив"
+          }
+        },
+        {
+          "s": "Aunque mañana ___, saldremos a plantar árboles.",
+          "a": "llueva",
+          "opts": [
+            "llueva",
+            "lloverá",
+            "lloviera"
+          ],
+          "t": {
+            "en": "Even if it rains tomorrow, we'll go out and plant trees.",
+            "ru": "Даже если завтра пойдёт дождь, мы пойдём сажать деревья."
+          },
+          "why": {
+            "en": "whether or not → subjunctive",
+            "ru": "неизвестно, будет ли → субхунтив"
+          }
+        },
+        {
+          "s": "Aunque ___ mucho dinero, no me compraría un coche.",
+          "a": "tuviera",
+          "opts": [
+            "tuviera",
+            "tengo",
+            "tenga"
+          ],
+          "t": {
+            "en": "Even if I had a lot of money, I wouldn't buy a car.",
+            "ru": "Даже будь у меня куча денег, я бы не купил машину."
+          },
+          "why": {
+            "en": "hypothetical → imperfect subjunctive",
+            "ru": "гипотеза → imperfecto de subjuntivo"
+          }
+        },
+        {
+          "s": "Por mucho que ___ mañana, no llegarás a tiempo.",
+          "a": "corras",
+          "opts": [
+            "corras",
+            "corres",
+            "correr"
+          ],
+          "t": {
+            "en": "However fast you run tomorrow, you won't make it on time.",
+            "ru": "Как ни беги завтра, всё равно не успеешь."
+          },
+          "why": {
+            "en": "por mucho que → subjunctive",
+            "ru": "por mucho que → субхунтив"
+          }
+        },
+        {
+          "s": "Aunque mi abuela ___ en otro país, se siente de aquí.",
+          "a": "nació",
+          "opts": [
+            "nació",
+            "naciera",
+            "nazca"
+          ],
+          "t": {
+            "en": "Although my grandmother was born in another country, she feels she belongs here.",
+            "ru": "Хотя бабушка родилась в другой стране, она чувствует себя здесь своей."
+          },
+          "why": {
+            "en": "a known fact → indicative",
+            "ru": "известный факт → индикатив"
+          }
+        },
+        {
+          "s": "No cambiaré de opinión aunque me lo ___ mil veces.",
+          "a": "digas",
+          "opts": [
+            "digas",
+            "dices",
+            "dirás"
+          ],
+          "t": {
+            "en": "I won't change my mind even if you tell me a thousand times.",
+            "ru": "Я не передумаю, даже если ты скажешь мне это тысячу раз."
+          },
+          "why": {
+            "en": "even if (it doesn't matter) → subjunctive",
+            "ru": "даже если (неважно) → субхунтив"
+          }
+        },
+        {
+          "s": "Aunque ___ más barato, no volaría para un viaje tan corto.",
+          "a": "fuera",
+          "opts": [
+            "fuera",
+            "es",
+            "será"
+          ],
+          "t": {
+            "en": "Even if it were cheaper, I wouldn't fly for such a short trip.",
+            "ru": "Даже если бы это было дешевле, я бы не стал летать на такое короткое расстояние."
+          },
+          "why": {
+            "en": "hypothetical + conditional → imperfect subjunctive",
+            "ru": "гипотеза + кондиционал → imperfecto de subjuntivo"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "El cambio climático es la mayor amenaza a la que se enfrenta nuestra generación.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Climate change is the biggest threat our generation faces."
+        ],
+        "ru": [
+          "Изменение климата – главная угроза, с которой сталкивается наше поколение."
+        ]
+      }
+    },
+    {
+      "s": "Este verano hubo una sequía terrible y luego, en otoño, inundaciones.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "This summer there was a terrible drought, and then floods in autumn."
+        ],
+        "ru": [
+          "Этим летом была страшная засуха, а осенью – наводнения."
+        ]
+      }
+    },
+    {
+      "s": "Los incendios forestales son cada vez más frecuentes por el calentamiento global.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Forest fires are becoming more and more common because of global warming."
+        ],
+        "ru": [
+          "Из-за глобального потепления лесные пожары случаются всё чаще."
+        ]
+      }
+    },
+    {
+      "s": "Si no reducimos las emisiones, los veranos serán cada vez más duros.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "If we don't cut emissions, summers will get harder and harder."
+        ],
+        "ru": [
+          "Если не сократить выбросы, лето будет становиться всё тяжелее."
+        ]
+      }
+    },
+    {
+      "s": "Millones de personas huyen cada año de la guerra y del hambre.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Millions of people flee war and hunger every year."
+        ],
+        "ru": [
+          "Каждый год миллионы людей бегут от войны и голода."
+        ]
+      }
+    },
+    {
+      "s": "Este pueblo acogió a cincuenta refugiados y ahora la escuela tiene más alumnos.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "This village took in fifty refugees and now the school has more pupils."
+        ],
+        "ru": [
+          "Эта деревня приняла пятьдесят беженцев, и теперь в школе стало больше учеников."
+        ]
+      }
+    },
+    {
+      "s": "Aunque llevo diez años aquí, todavía me cuesta integrarme del todo.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Although I've been here ten years, I still find it hard to fit in completely."
+        ],
+        "ru": [
+          "Хотя я живу здесь уже десять лет, мне до сих пор непросто стать своим."
+        ]
+      }
+    },
+    {
+      "s": "La escasez de agua es ya un problema a escala mundial.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Water shortage is already a global problem."
+        ],
+        "ru": [
+          "Нехватка воды – уже проблема мирового масштаба."
+        ]
+      }
+    },
+    {
+      "s": "No podemos quedarnos de brazos cruzados mientras el planeta se calienta.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "We can't just sit back and do nothing while the planet heats up."
+        ],
+        "ru": [
+          "Нельзя сидеть сложа руки, пока планета нагревается."
+        ]
+      }
+    },
+    {
+      "s": "Los gobiernos prometen tomar medidas, pero luego no cambia casi nada.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Governments promise to take action, but then almost nothing changes."
+        ],
+        "ru": [
+          "Правительства обещают принять меры, но потом почти ничего не меняется."
+        ]
+      }
+    },
+    {
+      "s": "Las energías renovables ya producen la mitad de la electricidad del país.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Renewables already produce half the country's electricity."
+        ],
+        "ru": [
+          "Возобновляемые источники уже дают половину электроэнергии в стране."
+        ]
+      }
+    },
+    {
+      "s": "Muchos inmigrantes llegan a esta estación sin saber ni una palabra del idioma.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Many immigrants arrive at this station without knowing a single word of the language."
+        ],
+        "ru": [
+          "Многие иммигранты приезжают на этот вокзал, не зная ни слова на местном языке."
+        ]
+      }
+    },
+    {
+      "s": "El desarrollo sostenible significa no gastar hoy los recursos de mañana.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Sustainable development means not using up tomorrow's resources today."
+        ],
+        "ru": [
+          "Устойчивое развитие – это когда сегодня не тратят ресурсы завтрашнего дня."
+        ]
+      }
+    },
+    {
+      "s": "Cerraron la frontera en cuanto empezó la crisis.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "They closed the border as soon as the crisis began."
+        ],
+        "ru": [
+          "Границу закрыли, как только начался кризис."
+        ]
+      }
+    },
+    {
+      "s": "Aunque el viaje en tren dure más, prefiero no coger el avión.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Even if the train journey takes longer, I'd rather not fly."
+        ],
+        "ru": [
+          "Пусть на поезде и дольше, я всё равно предпочитаю не летать."
+        ]
+      }
+    },
+    {
+      "s": "La migración no es un fenómeno nuevo: la humanidad siempre se ha movido.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Migration isn't a new phenomenon: humanity has always been on the move."
+        ],
+        "ru": [
+          "Миграция – не новое явление: люди всегда переселялись с места на место."
+        ]
+      }
+    },
+    {
+      "s": "Hasta que no cambiemos nuestra forma de consumir, nada cambiará de verdad.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Until we change the way we consume, nothing will really change."
+        ],
+        "ru": [
+          "Пока мы не изменим то, как потребляем, по-настоящему ничего не изменится."
+        ]
+      }
+    },
+    {"s": "Si no frenamos las emisiones ahora, el calentamiento global será irreversible.", "tok": [], "r": "", "alt": [], "t": {"en": ["If we don't curb emissions now, global warming will be irreversible."], "ru": ["Если не сократить выбросы сейчас, глобальное потепление станет необратимым."]}},
+    {"s": "Tenemos que dejar los combustibles fósiles antes de que sea demasiado tarde.", "tok": [], "r": "", "alt": [], "t": {"en": ["We have to give up fossil fuels before it's too late."], "ru": ["Нужно отказаться от ископаемого топлива, пока не стало слишком поздно."]}},
+    {"s": "Aunque reciclemos todo, no basta si seguimos comprando tanto plástico de un solo uso.", "tok": [], "r": "", "alt": [], "t": {"en": ["Even if we recycle everything, it's not enough if we keep buying so much single-use plastic."], "ru": ["Даже если перерабатывать всё, этого мало, пока мы покупаем столько одноразового пластика."]}},
+    {"s": "Cada vez hay más olas de calor, y los veranos se han vuelto insoportables.", "tok": [], "r": "", "alt": [], "t": {"en": ["There are more and more heatwaves, and summers have become unbearable."], "ru": ["Волн жары всё больше, и лето стало невыносимым."]}},
+    {"s": "El deshielo de los polos hace subir el nivel del mar y amenaza las ciudades de la costa.", "tok": [], "r": "", "alt": [], "t": {"en": ["Melting at the poles raises sea levels and threatens coastal cities."], "ru": ["Таяние полярных льдов поднимает уровень моря и угрожает прибрежным городам."]}},
+    {"s": "La deforestación pone en peligro a miles de especies y agrava la sequía.", "tok": [], "r": "", "alt": [], "t": {"en": ["Deforestation endangers thousands of species and makes drought worse."], "ru": ["Вырубка лесов ставит под угрозу тысячи видов и усугубляет засуху."]}},
+    {"s": "Calcula tu huella de carbono: te sorprenderá cuánto contaminan los vuelos.", "tok": [], "r": "", "alt": [], "t": {"en": ["Calculate your carbon footprint: you'll be surprised how much flights pollute."], "ru": ["Посчитай свой углеродный след – удивишься, сколько загрязнения дают перелёты."]}},
+    {"s": "En la cumbre los países se comprometieron a reducir sus emisiones de forma drástica.", "tok": [], "r": "", "alt": [], "t": {"en": ["At the summit the countries pledged to cut their emissions drastically."], "ru": ["На саммите страны обязались резко сократить выбросы."]}},
+    {"s": "Hoy por hoy, la energía solar ya es más barata que el carbón en muchos países.", "tok": [], "r": "", "alt": [], "t": {"en": ["As things stand, solar power is already cheaper than coal in many countries."], "ru": ["На сегодняшний день солнечная энергия во многих странах уже дешевле угля."]}},
+    {"s": "Los jóvenes activistas reivindican que los gobiernos dejen de hablar y tomen medidas.", "tok": [], "r": "", "alt": [], "t": {"en": ["Young activists demand that governments stop talking and take action."], "ru": ["Молодые активисты требуют, чтобы правительства перестали говорить и начали действовать."]}},
+    {"s": "Muchos tuvieron que huir de su país después de que estallara la guerra.", "tok": [], "r": "", "alt": [], "t": {"en": ["Many had to flee their country after the war broke out."], "ru": ["Многим пришлось бежать из страны после того, как разразилась война."]}},
+    {"s": "Pidió asilo en cuanto llegó, pero tardaron dos años en darle una respuesta.", "tok": [], "r": "", "alt": [], "t": {"en": ["He applied for asylum as soon as he arrived, but it took them two years to give him an answer."], "ru": ["Он попросил убежища сразу по приезде, но ответа ждал два года."]}},
+    {"s": "En el campo de refugiados viven más de cien mil personas sin agua potable suficiente.", "tok": [], "r": "", "alt": [], "t": {"en": ["More than a hundred thousand people live in the refugee camp without enough drinking water."], "ru": ["В лагере беженцев живут больше ста тысяч человек, и питьевой воды на всех не хватает."]}},
+    {"s": "Cada año miles de personas arriesgan su vida cruzando el mar en pateras.", "tok": [], "r": "", "alt": [], "t": {"en": ["Every year thousands of people risk their lives crossing the sea in small boats."], "ru": ["Каждый год тысячи людей рискуют жизнью, переплывая море на утлых лодках."]}},
+    {"s": "El barco de rescate consiguió salvar vidas tras el naufragio, pero no todas.", "tok": [], "r": "", "alt": [], "t": {"en": ["The rescue ship managed to save lives after the shipwreck, but not all of them."], "ru": ["После кораблекрушения спасательному судну удалось спасти людей, но не всех."]}},
+    {"s": "Sin permiso de residencia no puede trabajar legalmente ni alquilar un piso.", "tok": [], "r": "", "alt": [], "t": {"en": ["Without a residence permit he can't work legally or rent a flat."], "ru": ["Без вида на жительство он не может ни легально работать, ни снять квартиру."]}},
+    {"s": "La integración es más fácil cuando el país de acogida ofrece clases de idioma gratuitas.", "tok": [], "r": "", "alt": [], "t": {"en": ["Integration is easier when the host country offers free language classes."], "ru": ["Интеграция проходит легче, когда принимающая страна предлагает бесплатные языковые курсы."]}},
+    {"s": "Las remesas que envían los emigrantes son vitales para la economía de su país de origen.", "tok": [], "r": "", "alt": [], "t": {"en": ["The remittances that emigrants send are vital for the economy of their home country."], "ru": ["Деньги, которые эмигранты отправляют домой, жизненно важны для экономики их родной страны."]}},
+    {"s": "La fuga de cerebros deja al país sin médicos ni ingenieros.", "tok": [], "r": "", "alt": [], "t": {"en": ["The brain drain leaves the country without doctors or engineers."], "ru": ["Из-за утечки мозгов страна остаётся без врачей и инженеров."]}},
+    {"s": "La xenofobia crece cuando la gente tiene miedo de perder su trabajo.", "tok": [], "r": "", "alt": [], "t": {"en": ["Xenophobia grows when people are afraid of losing their jobs."], "ru": ["Ксенофобия растёт, когда люди боятся потерять работу."]}},
+    {"s": "Con el envejecimiento de la población, el país necesitará más mano de obra extranjera.", "tok": [], "r": "", "alt": [], "t": {"en": ["With the ageing population, the country will need more foreign labour."], "ru": ["Население стареет, и стране понадобится больше иностранной рабочей силы."]}},
+    {"s": "La natalidad ha caído tanto que en algunos pueblos ya no quedan niños.", "tok": [], "r": "", "alt": [], "t": {"en": ["The birth rate has fallen so much that in some villages there are no children left."], "ru": ["Рождаемость упала так сильно, что в некоторых деревнях детей уже не осталось."]}},
+    {"s": "Las ONG intentan paliar la hambruna, pero la ayuda humanitaria no llega a todas partes.", "tok": [], "r": "", "alt": [], "t": {"en": ["NGOs try to alleviate the famine, but humanitarian aid doesn't reach everywhere."], "ru": ["НКО пытаются облегчить голод, но гуманитарная помощь доходит не везде."]}},
+    {"s": "Erradicar la pobreza es imposible mientras la desigualdad siga creciendo.", "tok": [], "r": "", "alt": [], "t": {"en": ["Eradicating poverty is impossible as long as inequality keeps growing."], "ru": ["Искоренить бедность невозможно, пока неравенство продолжает расти."]}},
+    {"s": "Tiramos un tercio de la comida que producimos; el desperdicio alimentario es un escándalo.", "tok": [], "r": "", "alt": [], "t": {"en": ["We throw away a third of the food we produce", "food waste is a scandal."], "ru": ["Мы выбрасываем треть производимой еды – это просто возмутительно."]}},
+    {"s": "Las comunidades más vulnerables son las que más sufren el impacto de las catástrofes naturales.", "tok": [], "r": "", "alt": [], "t": {"en": ["The most vulnerable communities are the ones that suffer most from natural disasters."], "ru": ["Сильнее всего от стихийных бедствий страдают самые уязвимые сообщества."]}},
+    {"s": "Dicen los científicos que estamos muy cerca del punto de no retorno.", "tok": [], "r": "", "alt": [], "t": {"en": ["Scientists say we are very close to the point of no return."], "ru": ["Учёные говорят, что мы очень близки к точке невозврата."]}},
+    {"s": "Está en juego el futuro de nuestros hijos, no podemos quedarnos de brazos cruzados.", "tok": [], "r": "", "alt": [], "t": {"en": ["Our children's future is at stake", "we can't just sit back and do nothing."], "ru": ["На карту поставлено будущее наших детей – сидеть сложа руки нельзя."]}},
+    {"s": "La globalización ha creado riqueza, pero también trabajos cada vez más precarios.", "tok": [], "r": "", "alt": [], "t": {"en": ["Globalisation has created wealth, but also increasingly precarious jobs."], "ru": ["Глобализация принесла богатство, но и всё более ненадёжную работу."]}},
+    {"s": "Mi barrio es muy multicultural: en mi edificio se hablan siete idiomas.", "tok": [], "r": "", "alt": [], "t": {"en": ["My neighbourhood is very multicultural: seven languages are spoken in my building."], "ru": ["Мой район очень многонациональный: в нашем доме говорят на семи языках."]}},
+    {"s": "Para hacer frente a la crisis climática hace falta cooperación a escala mundial.", "tok": [], "r": "", "alt": [], "t": {"en": ["Tackling the climate crisis requires cooperation on a global scale."], "ru": ["Чтобы справиться с климатическим кризисом, нужно сотрудничество в мировом масштабе."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Waiting for the six o'clock train",
+      "ru": "В ожидании шестичасового поезда"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "Perdone, ¿es usted de la organización que ayuda a los refugiados?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Excuse me, are you from the organisation that helps refugees?",
+          "ru": "Простите, вы из организации, которая помогает беженцам?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Sí, soy voluntaria. Esperamos a una familia que llega en el tren de las seis.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Yes, I'm a volunteer. We're waiting for a family arriving on the six o'clock train.",
+          "ru": "Да, я волонтёр. Мы встречаем семью, которая приезжает шестичасовым поездом."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "¿De dónde vienen?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Where are they coming from?",
+          "ru": "Откуда они?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Huyeron de su país por la sequía. Allí ya no se puede cultivar nada.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "They fled their country because of the drought. Nothing can be grown there any more.",
+          "ru": "Бежали из своей страны из-за засухи. Там больше ничего не растёт."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Qué duro. Se habla mucho de refugiados climáticos, pero nunca había conocido a ninguno.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "How hard. People talk a lot about climate refugees, but I'd never met one.",
+          "ru": "Как тяжело. О климатических беженцах много говорят, но я никогда их не встречал."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Pues cada vez hay más. En cuanto lleguen, los llevaremos a un piso de acogida.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Well, there are more and more. As soon as they arrive, we'll take them to a temporary flat.",
+          "ru": "А их всё больше. Как только приедут, отвезём их во временное жильё."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "¿Y cuánto tiempo pueden quedarse allí?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "And how long can they stay there?",
+          "ru": "А сколько они смогут там жить?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Hasta que encuentren trabajo. Los niños empezarán el colegio la semana que viene.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Until they find work. The children will start school next week.",
+          "ru": "Пока не найдут работу. Дети пойдут в школу уже на следующей неделе."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "¿No les costará integrarse sin hablar el idioma?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Won't they find it hard to fit in without speaking the language?",
+          "ru": "Им ведь будет трудно освоиться без языка?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Al principio sí, aunque los niños aprenden rapidísimo. Por mucho que nos esforcemos los adultos, ellos siempre nos ganan.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "At first, yes, though children learn incredibly fast. However hard we adults try, they always beat us.",
+          "ru": "Поначалу да, хотя дети учатся очень быстро. Как бы мы, взрослые, ни старались, они всегда нас обгоняют."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "¿Puedo ayudar en algo? Los fines de semana tengo tiempo libre.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Can I help in any way? I have free time at weekends.",
+          "ru": "Могу я чем-нибудь помочь? По выходным я свободен."
+        }
+      },
+      {
+        "who": "local",
+        "s": "¡Claro! Necesitamos gente que dé clases de español. Toma mi tarjeta y llámame antes de que se te olvide.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Of course! We need people to teach Spanish. Take my card and call me before you forget.",
+          "ru": "Конечно! Нам нужны люди, которые будут вести уроки испанского. Вот моя визитка – позвони, пока не забыл."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Why did the family leave their country?",
+          "ru": "Почему семья уехала из своей страны?"
+        },
+        "opts": {
+          "en": [
+            "because of a war",
+            "because of the drought",
+            "to find work"
+          ],
+          "ru": [
+            "из-за войны",
+            "из-за засухи",
+            "чтобы найти работу"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "How long can they stay in the flat?",
+          "ru": "Сколько они смогут жить в той квартире?"
+        },
+        "opts": {
+          "en": [
+            "one week",
+            "until the children start school",
+            "until they find work"
+          ],
+          "ru": [
+            "неделю",
+            "пока дети не пойдут в школу",
+            "пока не найдут работу"
+          ]
+        },
+        "a": 2
+      },
+      {
+        "q": {
+          "en": "What kind of help does the volunteer need?",
+          "ru": "Какая помощь нужна волонтёрам?"
+        },
+        "opts": {
+          "en": [
+            "people to teach Spanish",
+            "drivers",
+            "money"
+          ],
+          "ru": [
+            "люди, которые будут учить испанскому",
+            "водители",
+            "деньги"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Amira's bakery", "ru": "Пекарня Амиры"},
+    "lines": [
+      {"who": "text", "s": "Amira llegó a España hace diez años, huyendo de la guerra en su país de origen.", "tok": [], "r": "", "t": {"en": "Amira came to Spain ten years ago, fleeing the war in her home country.", "ru": "Амира приехала в Испанию десять лет назад, спасаясь от войны на родине."}},
+      {"who": "text", "s": "Cruzó varias fronteras y pasó un año en un campo de refugiados.", "tok": [], "r": "", "t": {"en": "She crossed several borders and spent a year in a refugee camp.", "ru": "Она пересекла несколько границ и год провела в лагере беженцев."}},
+      {"who": "text", "s": "Cuando por fin consiguió el asilo, no hablaba ni una palabra de español.", "tok": [], "r": "", "t": {"en": "When she finally got asylum, she didn't speak a word of Spanish.", "ru": "Когда она наконец получила убежище, то не знала ни слова по-испански."}},
+      {"who": "text", "s": "Una ONG la acogió y la ayudó a encontrar trabajo en una panadería.", "tok": [], "r": "", "t": {"en": "An NGO took her in and helped her find work in a bakery.", "ru": "Её приютила одна общественная организация и помогла найти работу в пекарне."}},
+      {"who": "text", "s": "Al principio sufría el choque cultural y echaba de menos a su familia.", "tok": [], "r": "", "t": {"en": "At first she suffered from culture shock and missed her family.", "ru": "Поначалу ей было тяжело привыкнуть к чужой культуре, и она скучала по семье."}},
+      {"who": "text", "s": "Pero poco a poco empezó a echar raíces: aprendió el idioma, hizo amigos y abrió su propia panadería.", "tok": [], "r": "", "t": {"en": "But little by little she began to put down roots: she learnt the language, made friends and opened her own bakery.", "ru": "Но постепенно она пустила корни: выучила язык, завела друзей и открыла собственную пекарню."}},
+      {"who": "text", "s": "Hoy su panadería da trabajo a cinco personas, tres de ellas también refugiadas.", "tok": [], "r": "", "t": {"en": "Today her bakery employs five people, three of them refugees too.", "ru": "Сегодня в её пекарне работают пять человек, трое из них тоже беженцы."}},
+      {"who": "text", "s": "Cada viernes, Amira regala pan a las familias del barrio que pasan hambre.", "tok": [], "r": "", "t": {"en": "Every Friday Amira gives bread to families in the neighbourhood who go hungry.", "ru": "Каждую пятницу Амира бесплатно раздаёт хлеб голодающим семьям района."}},
+      {"who": "text", "s": "«Yo recibí ayuda cuando la necesitaba», explica. «Ahora me toca a mí».", "tok": [], "r": "", "t": {"en": "“I got help when I needed it,” she explains. “Now it's my turn.”", "ru": "«Мне помогли, когда мне это было нужно, – объясняет она. – Теперь моя очередь»."}},
+      {"who": "text", "s": "Su historia muestra que la migración no es solo una crisis, sino también una oportunidad.", "tok": [], "r": "", "t": {"en": "Her story shows that migration is not only a crisis but also an opportunity.", "ru": "Её история показывает, что миграция – это не только кризис, но и возможность."}}
+    ],
+    "questions": [
+      {"q": {"en": "Where did Amira first work?", "ru": "Где Амира работала сначала?"}, "opts": {"en": ["In an NGO", "In a bakery", "In a school"], "ru": ["В общественной организации", "В пекарне", "В школе"]}, "a": 1},
+      {"q": {"en": "What does Amira do every Friday?", "ru": "Что Амира делает каждую пятницу?"}, "opts": {"en": ["She gives away bread", "She studies Spanish", "She visits the camp"], "ru": ["Раздаёт хлеб", "Учит испанский", "Навещает лагерь"]}, "a": 0}
+    ]
+  },
+  "sections": [
+    {"key": "u39s1", "words": ["el_cambio_climatico", "el_calentamiento_global", "la_crisis_climatica", "la_emergencia_climatica", "la_subida_de_las_temperaturas", "las_emisiones", "los_gases_de_efecto_invernadero", "los_combustibles_fosiles", "la_contaminacion_atmosferica", "la_calidad_del_aire", "la_lluvia_acida", "el_clima_extremo", "el_temporal", "el_huracan", "la_inundacion", "el_incendio", "el_terremoto", "la_catastrofe_natural", "el_glaciar", "la_desertificacion", "la_erosion", "la_extincion", "la_especie_invasora", "el_damnificado_la_damnificada", "la_evacuacion", "evacuar", "irreversible", "alarmante", "a_este_ritmo", "el_punto_de_no_retorno", "el_negacionista_la_negacionista", "alertar_de"], "grammar": ["temporales_subjuntivo"]},
+    {"key": "u39s2", "words": ["los_recursos", "la_escasez", "el_agua_potable", "el_embalse", "el_racionamiento", "la_seguridad_alimentaria", "el_hambre", "la_hambruna", "la_desnutricion", "el_desperdicio_alimentario", "la_sobrepesca", "la_agricultura_intensiva", "los_pesticidas", "la_sobreexplotacion", "la_superpoblacion", "el_consumo_responsable", "el_plastico_de_un_solo_uso", "el_vertido", "el_impacto_ambiental", "la_transicion_energetica", "las_energias_limpias", "renovable", "sostenible", "el_ahorro_energetico", "la_eficiencia_energetica", "preservar"], "grammar": []},
+    {"key": "u39s3", "words": ["la_migracion", "la_emigracion", "la_inmigracion", "el_inmigrante", "el_refugiado", "la_ola_migratoria", "el_flujo_migratorio", "la_crisis_migratoria", "huir", "el_exodo", "el_desplazado_la_desplazada", "desplazar", "la_patera", "el_trafico_de_personas", "el_traficante_la_traficante", "la_frontera", "la_frontera_exterior", "el_muro", "el_asilo", "pedir_asilo", "el_solicitante_de_asilo_la_solicitante_de_asilo", "el_estatuto_de_refugiado", "el_campo_de_refugiados", "deportar", "la_expulsion", "sin_papeles", "el_pais_de_origen", "el_pais_de_acogida", "el_choque_cultural", "el_arraigo", "echar_raices", "el_desarraigo", "la_segunda_generacion", "la_doble_nacionalidad", "el_mestizaje"], "grammar": []},
+    {"key": "u39s4", "words": ["el_desarrollo", "el_pais_en_vias_de_desarrollo", "la_deuda_externa", "la_globalizacion", "la_explotacion", "el_trabajo_infantil", "el_analfabetismo", "la_escolarizacion", "la_mortalidad_infantil", "el_acceso_a", "la_crisis_humanitaria", "la_pandemia", "el_terrorismo", "la_amenaza", "amenazar", "agravar", "poner_en_peligro", "estar_en_juego", "el_colapso", "la_remesa", "la_fuga_de_cerebros", "la_mano_de_obra", "la_xenofobia", "el_discurso_de_odio"], "grammar": []},
+    {"key": "u39s5", "words": ["tomar_medidas", "a_escala_mundial", "quedarse_de_brazos_cruzados", "hoy_por_hoy", "de_forma_drastica", "la_cumbre", "la_cooperacion", "la_ong", "la_ayuda_humanitaria", "humanitario", "la_ayuda_al_desarrollo", "el_microcredito", "la_concienciacion", "el_ecologista_la_ecologista", "la_reforestacion", "frenar", "mitigar", "paliar", "combatir", "el_rescate", "salvar_vidas", "el_naufragio", "acoger", "la_acogida", "integrarse", "el_permiso_de_residencia", "la_regularizacion", "el_tercio", "el_adulto", "frecuente", "producir", "la_electricidad", "calcular", "suficiente", "vital", "sufrir"], "grammar": ["concesivas_aunque"]}
+  ]
+}

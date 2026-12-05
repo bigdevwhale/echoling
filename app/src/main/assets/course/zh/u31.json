@@ -1,0 +1,564 @@
+{
+  "id": "u31",
+  "level": "B2",
+  "place": "cafe",
+  "title": {"en": "In my view", "ru": "На мой взгляд"},
+  "words": [
+    {"id": "kanfa", "w": "看法", "r": "kànfǎ", "k": "", "g": "", "t": {"en": ["view", "opinion"], "ru": ["мнение", "взгляд"]}, "pic": ""},
+    {"id": "guandian", "w": "观点", "r": "guāndiǎn", "k": "", "g": "", "t": {"en": ["point of view", "standpoint"], "ru": ["точка зрения", "позиция"]}, "pic": ""},
+    {"id": "renwei", "w": "认为", "r": "rènwéi", "k": "", "g": "", "t": {"en": ["to think", "to believe", "to consider"], "ru": ["считать", "полагать"]}, "pic": ""},
+    {"id": "tongyi", "w": "同意", "r": "tóngyì", "k": "", "g": "", "t": {"en": ["to agree"], "ru": ["соглашаться", "быть согласным"]}, "pic": ""},
+    {"id": "fandui", "w": "反对", "r": "fǎnduì", "k": "", "g": "", "t": {"en": ["to oppose", "to be against"], "ru": ["быть против", "возражать"]}, "pic": ""},
+    {"id": "zhichi", "w": "支持", "r": "zhīchí", "k": "", "g": "", "t": {"en": ["to support", "to back"], "ru": ["поддерживать"]}, "pic": ""},
+    {"id": "zancheng", "w": "赞成", "r": "zànchéng", "k": "", "g": "", "t": {"en": ["to be in favour of", "to approve of"], "ru": ["быть за", "одобрять"]}, "pic": ""},
+    {"id": "liyou", "w": "理由", "r": "lǐyóu", "k": "", "g": "", "t": {"en": ["reason", "grounds"], "ru": ["причина", "довод", "основание"]}, "pic": ""},
+    {"id": "taolun", "w": "讨论", "r": "tǎolùn", "k": "", "g": "", "t": {"en": ["to discuss", "discussion"], "ru": ["обсуждать", "обсуждение"]}, "pic": ""},
+    {"id": "zhenglun", "w": "争论", "r": "zhēnglùn", "k": "", "g": "", "t": {"en": ["to argue", "to debate", "dispute"], "ru": ["спорить", "спор"]}, "pic": "argue"},
+    {"id": "shuofu", "w": "说服", "r": "shuōfú", "k": "", "g": "", "t": {"en": ["to persuade", "to convince"], "ru": ["убедить", "переубедить"]}, "pic": ""},
+    {"id": "qishi", "w": "其实", "r": "qíshí", "k": "", "g": "", "t": {"en": ["actually", "in fact"], "ru": ["на самом деле", "вообще-то"]}, "pic": ""},
+    {"id": "queshi", "w": "确实", "r": "quèshí", "k": "", "g": "", "t": {"en": ["indeed", "really", "true"], "ru": ["действительно", "в самом деле"]}, "pic": ""},
+    {"id": "zhishao", "w": "至少", "r": "zhìshǎo", "k": "", "g": "", "t": {"en": ["at least"], "ru": ["по крайней мере", "хотя бы", "как минимум"]}, "pic": ""},
+    {"id": "keguan", "w": "客观", "r": "kèguān", "k": "", "g": "", "t": {"en": ["objective"], "ru": ["объективный"]}, "pic": ""},
+    {"id": "zhuguan", "w": "主观", "r": "zhǔguān", "k": "", "g": "", "t": {"en": ["subjective"], "ru": ["субъективный"]}, "pic": ""},
+    {"id": "daoli", "w": "道理", "r": "dàoli", "k": "", "g": "", "t": {"en": ["sense", "reason", "principle"], "ru": ["смысл", "резон", "правота"]}, "pic": ""},
+    {"id": "kanlai", "w": "看来", "r": "kànlái", "k": "", "g": "", "t": {"en": ["it seems", "in … view"], "ru": ["похоже", "по-видимому", "на … взгляд"]}, "pic": ""},
+    {"id": "er_conj", "w": "而", "r": "ér", "k": "", "g": "", "t": {"en": ["but", "whereas", "and yet"], "ru": ["а", "но", "тогда как"]}, "pic": ""},
+    {"id": "ge_each", "w": "各", "r": "gè", "k": "", "g": "", "t": {"en": ["each", "every"], "ru": ["каждый", "всякий"]}, "pic": ""},
+    {"id": "shuangfang", "w": "双方", "r": "shuāngfāng", "k": "", "g": "", "t": {"en": ["both sides", "the two parties"], "ru": ["обе стороны"]}, "pic": ""},
+    {"id": "ge_you_qianqiu", "w": "各有千秋", "r": "gè yǒu qiānqiū", "k": "", "g": "", "t": {"en": ["each has its own merits"], "ru": ["у каждого свои достоинства", "каждый хорош по-своему"]}, "pic": ""},
+    {"id": "zhongshuo_fenyun", "w": "众说纷纭", "r": "zhòngshuō fēnyún", "k": "", "g": "", "t": {"en": ["opinions differ widely", "everyone says something different"], "ru": ["мнения расходятся", "кто во что горазд"]}, "pic": ""},
+    {"id": "lichang", "w": "立场", "r": "lìchǎng", "k": "", "g": "", "t": {"en": ["position", "standpoint"], "ru": ["позиция"]}, "pic": ""},
+    {"id": "taidu", "w": "态度", "r": "tàidu", "k": "", "g": "", "t": {"en": ["attitude"], "ru": ["отношение", "позиция"]}, "pic": ""},
+    {"id": "jiaodu", "w": "角度", "r": "jiǎodù", "k": "", "g": "", "t": {"en": ["angle", "perspective"], "ru": ["угол зрения", "ракурс"]}, "pic": ""},
+    {"id": "jianjie", "w": "见解", "r": "jiànjiě", "k": "", "g": "", "t": {"en": ["insight", "view"], "ru": ["взгляд", "суждение"]}, "pic": ""},
+    {"id": "sikao", "w": "思考", "r": "sīkǎo", "k": "", "g": "", "t": {"en": ["to think over", "to reflect"], "ru": ["обдумывать", "размышлять"]}, "pic": ""},
+    {"id": "panduan", "w": "判断", "r": "pànduàn", "k": "", "g": "", "t": {"en": ["to judge", "judgement"], "ru": ["судить", "суждение"]}, "pic": ""},
+    {"id": "kandai", "w": "看待", "r": "kàndài", "k": "", "g": "", "t": {"en": ["to regard", "to look upon"], "ru": ["относиться к", "смотреть на"]}, "pic": ""},
+    {"id": "duidai", "w": "对待", "r": "duìdài", "k": "", "g": "", "t": {"en": ["to treat", "to deal with"], "ru": ["относиться к", "обращаться с"]}, "pic": ""},
+    {"id": "zhuzhang", "w": "主张", "r": "zhǔzhāng", "k": "", "g": "", "t": {"en": ["to advocate", "position"], "ru": ["выступать за", "позиция"]}, "pic": ""},
+    {"id": "tichu", "w": "提出", "r": "tíchū", "k": "", "g": "", "t": {"en": ["to put forward", "to raise"], "ru": ["выдвигать", "поднимать (вопрос)"]}, "pic": ""},
+    {"id": "qiangdiao", "w": "强调", "r": "qiángdiào", "k": "", "g": "", "t": {"en": ["to emphasize", "to stress"], "ru": ["подчёркивать"]}, "pic": ""},
+    {"id": "zhichu", "w": "指出", "r": "zhǐchū", "k": "", "g": "", "t": {"en": ["to point out"], "ru": ["указывать", "отмечать"]}, "pic": ""},
+    {"id": "biaoshi", "w": "表示", "r": "biǎoshì", "k": "", "g": "", "t": {"en": ["to express", "to state"], "ru": ["выражать", "заявлять"]}, "pic": ""},
+    {"id": "jianyi", "w": "建议", "r": "jiànyì", "k": "", "g": "", "t": {"en": ["to suggest", "suggestion"], "ru": ["предлагать", "предложение"]}, "pic": ""},
+    {"id": "huaiyi", "w": "怀疑", "r": "huáiyí", "k": "", "g": "", "t": {"en": ["to doubt", "to suspect"], "ru": ["сомневаться", "подозревать"]}, "pic": ""},
+    {"id": "fouren", "w": "否认", "r": "fǒurèn", "k": "", "g": "", "t": {"en": ["to deny"], "ru": ["отрицать"]}, "pic": ""},
+    {"id": "fouding", "w": "否定", "r": "fǒudìng", "k": "", "g": "", "t": {"en": ["to reject", "to negate"], "ru": ["отвергать", "отрицать"]}, "pic": ""},
+    {"id": "rentong", "w": "认同", "r": "rèntóng", "k": "", "g": "", "t": {"en": ["to accept", "to identify with"], "ru": ["разделять (взгляды)", "принимать"]}, "pic": ""},
+    {"id": "zantong", "w": "赞同", "r": "zàntóng", "k": "", "g": "", "t": {"en": ["to approve of", "to endorse"], "ru": ["одобрять", "соглашаться"]}, "pic": ""},
+    {"id": "piping", "w": "批评", "r": "pīpíng", "k": "", "g": "", "t": {"en": ["to criticize", "criticism"], "ru": ["критиковать", "критика"]}, "pic": ""},
+    {"id": "tuoxie_2", "w": "妥协", "r": "tuǒxié", "k": "", "g": "", "t": {"en": ["to compromise"], "ru": ["идти на компромисс"]}, "pic": ""},
+    {"id": "youyu_2", "w": "犹豫", "r": "yóuyù", "k": "", "g": "", "t": {"en": ["to hesitate"], "ru": ["колебаться", "сомневаться"]}, "pic": ""},
+    {"id": "dongyao", "w": "动摇", "r": "dòngyáo", "k": "", "g": "", "t": {"en": ["to waver", "to shake"], "ru": ["колебаться", "поколебать"]}, "pic": ""},
+    {"id": "jianxin", "w": "坚信", "r": "jiānxìn", "k": "", "g": "", "t": {"en": ["to firmly believe"], "ru": ["твёрдо верить"]}, "pic": ""},
+    {"id": "caice", "w": "猜测", "r": "cāicè", "k": "", "g": "", "t": {"en": ["to guess", "to speculate"], "ru": ["гадать", "предполагать"]}, "pic": ""},
+    {"id": "tuice", "w": "推测", "r": "tuīcè", "k": "", "g": "", "t": {"en": ["to infer", "to conjecture"], "ru": ["предполагать", "делать вывод"]}, "pic": ""},
+    {"id": "daduan", "w": "打断", "r": "dǎduàn", "k": "", "g": "", "t": {"en": ["to interrupt"], "ru": ["перебивать"]}, "pic": "interrupt"},
+    {"id": "chazui", "w": "插嘴", "r": "chāzuǐ", "k": "", "g": "", "t": {"en": ["to butt in"], "ru": ["встревать в разговор", "перебивать"]}, "pic": ""},
+    {"id": "bianlun", "w": "辩论", "r": "biànlùn", "k": "", "g": "", "t": {"en": ["debate", "to debate"], "ru": ["дебаты", "спорить"]}, "pic": ""},
+    {"id": "fenqi", "w": "分歧", "r": "fēnqí", "k": "", "g": "", "t": {"en": ["disagreement", "difference"], "ru": ["разногласие", "расхождение"]}, "pic": ""},
+    {"id": "yizhi_2", "w": "一致", "r": "yízhì", "k": "", "g": "", "t": {"en": ["unanimous", "in agreement"], "ru": ["единодушный", "единый"]}, "pic": ""},
+    {"id": "xiangfan", "w": "相反", "r": "xiāngfǎn", "k": "", "g": "", "t": {"en": ["opposite", "on the contrary"], "ru": ["противоположный", "наоборот"]}, "pic": ""},
+    {"id": "faner", "w": "反而", "r": "fǎn'ér", "k": "", "g": "", "t": {"en": ["instead", "on the contrary"], "ru": ["наоборот", "напротив"]}, "pic": ""},
+    {"id": "raner", "w": "然而", "r": "rán'ér", "k": "", "g": "", "t": {"en": ["however"], "ru": ["однако"]}, "pic": ""},
+    {"id": "buguo", "w": "不过", "r": "búguò", "k": "", "g": "", "t": {"en": ["but", "however"], "ru": ["но", "впрочем"]}, "pic": ""},
+    {"id": "bijing", "w": "毕竟", "r": "bìjìng", "k": "", "g": "", "t": {"en": ["after all"], "ru": ["всё-таки", "в конце концов"]}, "pic": ""},
+    {"id": "kuangqie", "w": "况且", "r": "kuàngqiě", "k": "", "g": "", "t": {"en": ["moreover", "besides"], "ru": ["к тому же", "притом"]}, "pic": ""},
+    {"id": "hekuang", "w": "何况", "r": "hékuàng", "k": "", "g": "", "t": {"en": ["let alone", "much less"], "ru": ["тем более", "не говоря уже о"]}, "pic": ""},
+    {"id": "weibi", "w": "未必", "r": "wèibì", "k": "", "g": "", "t": {"en": ["not necessarily"], "ru": ["не обязательно", "вряд ли"]}, "pic": ""},
+    {"id": "bu_jiande", "w": "不见得", "r": "bú jiàndé", "k": "", "g": "", "t": {"en": ["not necessarily"], "ru": ["не факт", "вовсе не обязательно"]}, "pic": ""},
+    {"id": "xianran", "w": "显然", "r": "xiǎnrán", "k": "", "g": "", "t": {"en": ["obviously"], "ru": ["очевидно", "явно"]}, "pic": ""},
+    {"id": "mingxian", "w": "明显", "r": "míngxiǎn", "k": "", "g": "", "t": {"en": ["obvious", "clear"], "ru": ["явный", "заметный"]}, "pic": ""},
+    {"id": "sihu", "w": "似乎", "r": "sìhū", "k": "", "g": "", "t": {"en": ["seemingly", "it seems"], "ru": ["кажется", "похоже"]}, "pic": ""},
+    {"id": "kongpa", "w": "恐怕", "r": "kǒngpà", "k": "", "g": "", "t": {"en": ["I'm afraid", "probably"], "ru": ["боюсь, что", "пожалуй"]}, "pic": ""},
+    {"id": "dique", "w": "的确", "r": "díquè", "k": "", "g": "", "t": {"en": ["indeed", "really"], "ru": ["действительно", "в самом деле"]}, "pic": ""},
+    {"id": "shishi_2", "w": "事实", "r": "shìshí", "k": "", "g": "", "t": {"en": ["fact"], "ru": ["факт"]}, "pic": ""},
+    {"id": "shishi_shang", "w": "事实上", "r": "shìshí shang", "k": "", "g": "", "t": {"en": ["in fact"], "ru": ["на самом деле", "фактически"]}, "pic": ""},
+    {"id": "shiji_shang", "w": "实际上", "r": "shíjì shang", "k": "", "g": "", "t": {"en": ["actually", "in reality"], "ru": ["на деле", "в действительности"]}, "pic": ""},
+    {"id": "genben", "w": "根本", "r": "gēnběn", "k": "", "g": "", "t": {"en": ["at all", "fundamental"], "ru": ["совсем", "в корне"]}, "pic": ""},
+    {"id": "guanjian", "w": "关键", "r": "guānjiàn", "k": "", "g": "", "t": {"en": ["key", "crux"], "ru": ["ключевой", "суть"]}, "pic": "key"},
+    {"id": "zhongdian", "w": "重点", "r": "zhòngdiǎn", "k": "", "g": "", "t": {"en": ["main point", "focus"], "ru": ["главное", "основной упор"]}, "pic": ""},
+    {"id": "yuanze", "w": "原则", "r": "yuánzé", "k": "", "g": "", "t": {"en": ["principle"], "ru": ["принцип"]}, "pic": ""},
+    {"id": "libi", "w": "利弊", "r": "lìbì", "k": "", "g": "", "t": {"en": ["pros and cons"], "ru": ["плюсы и минусы", "за и против"]}, "pic": ""},
+    {"id": "haochu", "w": "好处", "r": "hǎochù", "k": "", "g": "", "t": {"en": ["advantage", "benefit"], "ru": ["польза", "плюс"]}, "pic": ""},
+    {"id": "huaichu", "w": "坏处", "r": "huàichù", "k": "", "g": "", "t": {"en": ["disadvantage", "harm"], "ru": ["вред", "минус"]}, "pic": ""},
+    {"id": "heli", "w": "合理", "r": "hélǐ", "k": "", "g": "", "t": {"en": ["reasonable"], "ru": ["разумный", "обоснованный"]}, "pic": ""},
+    {"id": "huangtang", "w": "荒唐", "r": "huāngtáng", "k": "", "g": "", "t": {"en": ["absurd", "ridiculous"], "ru": ["нелепый", "абсурдный"]}, "pic": ""},
+    {"id": "gongzheng", "w": "公正", "r": "gōngzhèng", "k": "", "g": "", "t": {"en": ["impartial", "just"], "ru": ["беспристрастный", "справедливый"]}, "pic": ""},
+    {"id": "zhongli", "w": "中立", "r": "zhōnglì", "k": "", "g": "", "t": {"en": ["neutral"], "ru": ["нейтральный"]}, "pic": ""},
+    {"id": "jiduan", "w": "极端", "r": "jíduān", "k": "", "g": "", "t": {"en": ["extreme"], "ru": ["крайний", "крайность"]}, "pic": ""},
+    {"id": "quanmian", "w": "全面", "r": "quánmiàn", "k": "", "g": "", "t": {"en": ["comprehensive", "all-round"], "ru": ["всесторонний", "полный"]}, "pic": ""},
+    {"id": "guzhi", "w": "固执", "r": "gùzhí", "k": "", "g": "", "t": {"en": ["stubborn"], "ru": ["упрямый"]}, "pic": ""},
+    {"id": "silu", "w": "思路", "r": "sīlù", "k": "", "g": "", "t": {"en": ["line of thought"], "ru": ["ход мысли"]}, "pic": ""},
+    {"id": "siwei", "w": "思维", "r": "sīwéi", "k": "", "g": "", "t": {"en": ["thinking"], "ru": ["мышление"]}, "pic": ""},
+    {"id": "sixiang", "w": "思想", "r": "sīxiǎng", "k": "", "g": "", "t": {"en": ["thought", "ideas"], "ru": ["мысль", "идеи"]}, "pic": ""},
+    {"id": "yiweizhe", "w": "意味着", "r": "yìwèizhe", "k": "", "g": "", "t": {"en": ["to mean", "to imply"], "ru": ["означать"]}, "pic": ""},
+    {"id": "shuoming", "w": "说明", "r": "shuōmíng", "k": "", "g": "", "t": {"en": ["to explain", "to show"], "ru": ["объяснять", "говорить о"]}, "pic": ""},
+    {"id": "biaoming", "w": "表明", "r": "biǎomíng", "k": "", "g": "", "t": {"en": ["to make clear", "to indicate"], "ru": ["показывать", "свидетельствовать"]}, "pic": ""},
+    {"id": "zhendui", "w": "针对", "r": "zhēnduì", "k": "", "g": "", "t": {"en": ["to be aimed at", "regarding"], "ru": ["быть направленным на", "в отношении"]}, "pic": ""},
+    {"id": "sheji", "w": "涉及", "r": "shèjí", "k": "", "g": "", "t": {"en": ["to involve", "to touch on"], "ru": ["касаться", "затрагивать"]}, "pic": ""},
+    {"id": "duiyu", "w": "对于", "r": "duìyú", "k": "", "g": "", "t": {"en": ["regarding", "as for"], "ru": ["что касается", "по отношению к"]}, "pic": ""},
+    {"id": "wujie", "w": "误解", "r": "wùjiě", "k": "", "g": "", "t": {"en": ["misunderstanding", "to misread"], "ru": ["неверное понимание", "понять неправильно"]}, "pic": ""},
+    {"id": "yishi_dao", "w": "意识到", "r": "yìshí dào", "k": "", "g": "", "t": {"en": ["to realize"], "ru": ["осознать", "понять"]}, "pic": ""},
+    {"id": "renshi_dao", "w": "认识到", "r": "rènshi dào", "k": "", "g": "", "t": {"en": ["to come to realize"], "ru": ["осознавать", "понимать"]}, "pic": ""},
+    {"id": "xiangtong", "w": "想通", "r": "xiǎngtōng", "k": "", "g": "", "t": {"en": ["to come round", "to think it through"], "ru": ["прийти к пониманию", "разобраться для себя"]}, "pic": ""},
+    {"id": "gaibian_zhuyi", "w": "改变主意", "r": "gǎibiàn zhǔyi", "k": "", "g": "", "t": {"en": ["to change one's mind"], "ru": ["передумать"]}, "pic": ""},
+    {"id": "shuo_shihua", "w": "说实话", "r": "shuō shíhuà", "k": "", "g": "", "t": {"en": ["to tell the truth"], "ru": ["честно говоря"]}, "pic": ""},
+    {"id": "laoshi_shuo", "w": "老实说", "r": "lǎoshi shuō", "k": "", "g": "", "t": {"en": ["frankly speaking"], "ru": ["откровенно говоря"]}, "pic": ""},
+    {"id": "huan_ju_hua_shuo", "w": "换句话说", "r": "huàn jù huà shuō", "k": "", "g": "", "t": {"en": ["in other words"], "ru": ["другими словами"]}, "pic": ""},
+    {"id": "yiban_lai_shuo", "w": "一般来说", "r": "yìbān lái shuō", "k": "", "g": "", "t": {"en": ["generally speaking"], "ru": ["как правило", "вообще говоря"]}, "pic": ""},
+    {"id": "zong_de_lai_shuo", "w": "总的来说", "r": "zǒng de lái shuō", "k": "", "g": "", "t": {"en": ["all in all", "on the whole"], "ru": ["в целом"]}, "pic": ""},
+    {"id": "yi_wo_kan", "w": "依我看", "r": "yī wǒ kàn", "k": "", "g": "", "t": {"en": ["in my opinion", "as I see it"], "ru": ["по-моему", "на мой взгляд"]}, "pic": ""},
+    {"id": "anli_shuo", "w": "按理说", "r": "ànlǐ shuō", "k": "", "g": "", "t": {"en": ["logically", "normally"], "ru": ["по идее", "по логике вещей"]}, "pic": ""},
+    {"id": "wulun_ruhe", "w": "无论如何", "r": "wúlùn rúhé", "k": "", "g": "", "t": {"en": ["in any case"], "ru": ["в любом случае"]}, "pic": ""},
+    {"id": "buke_fouren", "w": "不可否认", "r": "bùkě fǒurèn", "k": "", "g": "", "t": {"en": ["undeniably"], "ru": ["нельзя отрицать", "бесспорно"]}, "pic": ""},
+    {"id": "haowu_yiwen", "w": "毫无疑问", "r": "háowú yíwèn", "k": "", "g": "", "t": {"en": ["without a doubt"], "ru": ["без сомнения"]}, "pic": ""},
+    {"id": "guigen_jiedi", "w": "归根结底", "r": "guīgēn jiédǐ", "k": "", "g": "", "t": {"en": ["in the final analysis"], "ru": ["в конечном счёте"]}, "pic": ""},
+    {"id": "zong_er_yan_zhi", "w": "总而言之", "r": "zǒng ér yán zhī", "k": "", "g": "", "t": {"en": ["in short", "all in all"], "ru": ["короче говоря", "словом"]}, "pic": ""},
+    {"id": "mou", "w": "某", "r": "mǒu", "k": "", "g": "", "t": {"en": ["certain", "some"], "ru": ["некий", "какой-то"]}, "pic": ""},
+    {"id": "mouxie", "w": "某些", "r": "mǒuxiē", "k": "", "g": "", "t": {"en": ["certain", "some"], "ru": ["некоторые"]}, "pic": ""},
+    {"id": "cong_mou_zhong_yiyi_shang_shuo", "w": "从某种意义上说", "r": "cóng mǒu zhǒng yìyì shang shuō", "k": "", "g": "", "t": {"en": ["in a sense"], "ru": ["в каком-то смысле"]}, "pic": ""},
+    {"id": "lingwai", "w": "另外", "r": "lìngwài", "k": "", "g": "", "t": {"en": ["in addition", "besides"], "ru": ["кроме того"]}, "pic": ""},
+    {"id": "xiangbi_zhi_xia", "w": "相比之下", "r": "xiāngbǐ zhī xià", "k": "", "g": "", "t": {"en": ["by comparison"], "ru": ["по сравнению с этим"]}, "pic": ""},
+    {"id": "fan_guolai", "w": "反过来", "r": "fǎn guòlái", "k": "", "g": "", "t": {"en": ["conversely", "the other way round"], "ru": ["наоборот", "в свою очередь"]}, "pic": ""},
+    {"id": "qingxiang", "w": "倾向", "r": "qīngxiàng", "k": "", "g": "", "t": {"en": ["tendency", "to lean towards"], "ru": ["склонность", "склоняться"]}, "pic": ""},
+    {"id": "pianxiang", "w": "偏向", "r": "piānxiàng", "k": "", "g": "", "t": {"en": ["to side with", "to be partial to"], "ru": ["быть на стороне", "склоняться к"]}, "pic": ""},
+    {"id": "zhiyi", "w": "质疑", "r": "zhìyí", "k": "", "g": "", "t": {"en": ["to question", "to call into question"], "ru": ["ставить под сомнение"]}, "pic": ""},
+    {"id": "shuofa", "w": "说法", "r": "shuōfa", "k": "", "g": "", "t": {"en": ["version", "way of putting it"], "ru": ["версия", "формулировка"]}, "pic": ""},
+    {"id": "pingpan", "w": "评判", "r": "píngpàn", "k": "", "g": "", "t": {"en": ["to judge"], "ru": ["оценивать", "судить"]}, "pic": ""},
+    {"id": "hengliang", "w": "衡量", "r": "héngliáng", "k": "", "g": "", "t": {"en": ["to weigh up", "to measure"], "ru": ["взвешивать", "оценивать"]}, "pic": "measure_tape"},
+    {"id": "quanheng", "w": "权衡", "r": "quánhéng", "k": "", "g": "", "t": {"en": ["to weigh (pros and cons)"], "ru": ["взвешивать (за и против)"]}, "pic": "scales"},
+    {"id": "chufadian", "w": "出发点", "r": "chūfādiǎn", "k": "", "g": "", "t": {"en": ["starting point", "motive"], "ru": ["исходная точка", "побуждение"]}, "pic": ""},
+    {"id": "tonggan", "w": "同感", "r": "tónggǎn", "k": "", "g": "", "t": {"en": ["the same feeling"], "ru": ["то же чувство", "согласие"]}, "pic": ""},
+    {"id": "gongshi", "w": "共识", "r": "gòngshí", "k": "", "g": "", "t": {"en": ["consensus"], "ru": ["общее мнение", "консенсус"]}, "pic": ""},
+    {"id": "zanshang", "w": "赞赏", "r": "zànshǎng", "k": "", "g": "", "t": {"en": ["to appreciate", "to admire"], "ru": ["высоко ценить", "восхищаться"]}, "pic": ""},
+    {"id": "jian_ren_jian_zhi", "w": "见仁见智", "r": "jiàn rén jiàn zhì", "k": "", "g": "", "t": {"en": ["opinions differ", "it's a matter of taste"], "ru": ["у каждого своё мнение", "кто как смотрит"]}, "pic": ""},
+    {"id": "yi_zhen_jian_xie", "w": "一针见血", "r": "yì zhēn jiàn xiě", "k": "", "g": "", "t": {"en": ["to hit the nail on the head"], "ru": ["попасть в точку"]}, "pic": ""},
+    {"id": "xin_fu_kou_fu", "w": "心服口服", "r": "xīn fú kǒu fú", "k": "", "g": "", "t": {"en": ["to be fully convinced"], "ru": ["полностью признать правоту"]}, "pic": ""},
+    {"id": "ban_xin_ban_yi", "w": "半信半疑", "r": "bàn xìn bàn yí", "k": "", "g": "", "t": {"en": ["half-believing", "doubtful"], "ru": ["верить и не верить"]}, "pic": ""},
+    {"id": "bu_yi_wei_ran", "w": "不以为然", "r": "bù yǐ wéi rán", "k": "", "g": "", "t": {"en": ["to disagree", "to be dismissive"], "ru": ["не соглашаться", "относиться скептически"]}, "pic": ""},
+    {"id": "ge_shu_ji_jian", "w": "各抒己见", "r": "gè shū jǐ jiàn", "k": "", "g": "", "t": {"en": ["everyone airs their own views"], "ru": ["каждый высказывает своё мнение"]}, "pic": ""},
+    {"id": "ren_yun_yi_yun", "w": "人云亦云", "r": "rén yún yì yún", "k": "", "g": "", "t": {"en": ["to parrot others"], "ru": ["повторять за другими"]}, "pic": ""},
+    {"id": "yi_kou_tong_sheng", "w": "异口同声", "r": "yì kǒu tóng shēng", "k": "", "g": "", "t": {"en": ["with one voice"], "ru": ["в один голос"]}, "pic": ""},
+    {"id": "zhen_feng_xiang_dui", "w": "针锋相对", "r": "zhēn fēng xiāng duì", "k": "", "g": "", "t": {"en": ["to clash head-on"], "ru": ["резко возражать друг другу"]}, "pic": ""},
+    {"id": "qianhou_maodun", "w": "前后矛盾", "r": "qiánhòu máodùn", "k": "", "g": "", "t": {"en": ["self-contradictory"], "ru": ["противоречить самому себе"]}, "pic": ""},
+    {"id": "shensi_shulu", "w": "深思熟虑", "r": "shēnsī shúlǜ", "k": "", "g": "", "t": {"en": ["careful consideration"], "ru": ["тщательно всё обдумать"]}, "pic": ""},
+    {"id": "zhengbian", "w": "争辩", "r": "zhēngbiàn", "k": "", "g": "", "t": {"en": ["to argue", "to contend"], "ru": ["спорить", "отстаивать свою правоту"]}, "pic": "argue"},
+    {"id": "tanshuai", "w": "坦率", "r": "tǎnshuài", "k": "", "g": "", "t": {"en": ["frank", "candid"], "ru": ["откровенный", "прямой"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "zai_kanlai",
+      "title": {
+        "en": "In someone's view: 在…看来",
+        "ru": "На чей-то взгляд: 在…看来"
+      },
+      "note": {
+        "en": "在 + person + 看来 opens a sentence with whose opinion it is: 在我看来 – \"in my view\", 在很多人看来 – \"in many people's eyes\". Don't mix it up with 对…来说 from B1: 对我来说 says how something affects me or matters to me, while 在我看来 is how I judge it. 我认为 says the same as 在我看来, but more directly; 看来 alone at the start means \"it seems\".",
+        "ru": "在 + человек + 看来 в начале фразы говорит, чьё это мнение: 在我看来 – «на мой взгляд», 在很多人看来 – «по мнению многих». Не путай с 对…来说 из B1: 对我来说 – как что-то касается меня, важно ли мне, а 在我看来 – как я это оцениваю. 我认为 значит то же, что 在我看来, только прямее, а одно 看来 в начале фразы – «похоже, судя по всему»."
+      },
+      "table": [
+        [
+          "在 + 我/你/他 + 看来，…",
+          "в моих/твоих/его глазах"
+        ],
+        [
+          "在很多人看来，…",
+          "по мнению многих"
+        ],
+        [
+          "对我来说 ≠ 在我看来",
+          "для меня ≠ по-моему"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "在我看来，这个办法确实有道理。",
+          "t": {
+            "en": "In my view, this approach really does make sense.",
+            "ru": "На мой взгляд, в этом способе действительно есть смысл."
+          }
+        },
+        {
+          "s": "在很多年轻人看来，工资不是最重要的。",
+          "t": {
+            "en": "In the eyes of many young people, salary isn't what matters most.",
+            "ru": "Многие молодые считают, что зарплата – не главное."
+          }
+        },
+        {
+          "s": "在老师看来，他的观点太主观了。",
+          "t": {
+            "en": "As the teacher sees it, his point of view is too subjective.",
+            "ru": "По мнению учителя, его точка зрения слишком субъективна."
+          }
+        },
+        {
+          "s": "看来你们已经讨论过这个问题了。",
+          "t": {
+            "en": "It looks like you've already discussed this question.",
+            "ru": "Похоже, вы этот вопрос уже обсуждали."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "___我看来，这个办法确实有道理。",
+          "a": "在",
+          "opts": [
+            "在",
+            "对",
+            "从"
+          ],
+          "t": {
+            "en": "In my view, this approach makes sense.",
+            "ru": "На мой взгляд, в этом способе есть смысл."
+          },
+          "why": {
+            "en": "in my view → 在我看来",
+            "ru": "на мой взгляд → 在我看来"
+          }
+        },
+        {
+          "s": "在很多年轻人___，工资不是最重要的。",
+          "a": "看来",
+          "opts": [
+            "看来",
+            "来说",
+            "以外"
+          ],
+          "t": {
+            "en": "In many young people's eyes, salary isn't what matters most.",
+            "ru": "Многие молодые считают, что зарплата – не главное."
+          },
+          "why": {
+            "en": "在 … 看来 – whose opinion",
+            "ru": "在 … 看来 – чьё мнение"
+          }
+        },
+        {
+          "s": "对我___，这个问题不太重要。",
+          "a": "来说",
+          "opts": [
+            "来说",
+            "看来",
+            "以后"
+          ],
+          "t": {
+            "en": "For me, this question isn't very important.",
+            "ru": "Для меня этот вопрос не так уж важен."
+          },
+          "why": {
+            "en": "对 goes with 来说, 在 with 看来",
+            "ru": "对 – в паре с 来说, 在 – с 看来"
+          }
+        },
+        {
+          "s": "在你看来，哪个观点更___？",
+          "a": "客观",
+          "opts": [
+            "客观",
+            "讨论",
+            "支持"
+          ],
+          "t": {
+            "en": "In your view, which point of view is more objective?",
+            "ru": "Как по-твоему, какая точка зрения объективнее?"
+          },
+          "why": {
+            "en": "更 + adjective: 更客观",
+            "ru": "更 + прилагательное: 更客观"
+          }
+        },
+        {
+          "s": "在我看来，你们两个人说的都有___。",
+          "a": "道理",
+          "opts": [
+            "道理",
+            "理由",
+            "反对"
+          ],
+          "t": {
+            "en": "As I see it, you both have a point.",
+            "ru": "По-моему, вы оба по-своему правы."
+          },
+          "why": {
+            "en": "to have a point → 有道理",
+            "ru": "«в этом есть смысл» → 有道理"
+          }
+        },
+        {
+          "s": "___你们已经讨论过这个问题了。",
+          "a": "看来",
+          "opts": [
+            "看来",
+            "在",
+            "对"
+          ],
+          "t": {
+            "en": "It looks like you've already discussed this.",
+            "ru": "Похоже, вы это уже обсуждали."
+          },
+          "why": {
+            "en": "it seems → 看来 at the start",
+            "ru": "«похоже» → 看来 в начале фразы"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bushi_ershi",
+      "title": {
+        "en": "Not A but B: 不是…而是…",
+        "ru": "Не A, а B: 不是…而是…"
+      },
+      "note": {
+        "en": "不是 A，而是 B corrects a wrong idea and puts the right one in its place: 问题不是钱，而是时间 – \"the problem isn't money, it's time\". 而 is a formal \"but / whereas\"; it can also join two contrasting statements on its own: 我赞成，而我姐姐反对 – \"I'm for it, whereas my sister is against\". In speech people often say 不是…是… without 而, but in writing and in a debate 而是 sounds clearer.",
+        "ru": "不是 A，而是 B поправляет ошибочное представление и ставит на его место верное: 问题不是钱，而是时间 – «дело не в деньгах, а во времени». 而 – книжное «а, но, тогда как»; оно и само по себе соединяет противопоставленные части: 我赞成，而我姐姐反对 – «я за, а сестра против». В разговоре часто говорят просто 不是…是…, но в споре и на письме 而是 звучит чётче."
+      },
+      "table": [
+        [
+          "不是 A，而是 B",
+          "не A, а B"
+        ],
+        [
+          "A，而 B",
+          "A, тогда как B"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "问题不是钱，而是时间。",
+          "t": {
+            "en": "The problem isn't money, it's time.",
+            "ru": "Дело не в деньгах, а во времени."
+          }
+        },
+        {
+          "s": "我不是反对你，而是担心你。",
+          "t": {
+            "en": "I'm not against you – I'm worried about you.",
+            "ru": "Я не против тебя, я за тебя переживаю."
+          }
+        },
+        {
+          "s": "他不是不同意，而是还没想好。",
+          "t": {
+            "en": "It's not that he disagrees – he just hasn't made up his mind yet.",
+            "ru": "Он не то чтобы не согласен – просто ещё не решил."
+          }
+        },
+        {
+          "s": "我赞成这个计划，而我姐姐反对。",
+          "t": {
+            "en": "I'm in favour of the plan, whereas my sister is against it.",
+            "ru": "Я за этот план, а сестра против."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "问题___是钱，而是时间。",
+          "a": "不",
+          "opts": [
+            "不",
+            "没",
+            "也"
+          ],
+          "t": {
+            "en": "The problem isn't money, it's time.",
+            "ru": "Дело не в деньгах, а во времени."
+          },
+          "why": {
+            "en": "不是…而是…",
+            "ru": "不是…而是…"
+          }
+        },
+        {
+          "s": "问题不是钱，___是时间。",
+          "a": "而",
+          "opts": [
+            "而",
+            "就",
+            "才"
+          ],
+          "t": {
+            "en": "The problem isn't money, it's time.",
+            "ru": "Дело не в деньгах, а во времени."
+          },
+          "why": {
+            "en": "不是 A，而是 B",
+            "ru": "不是 A，而是 B"
+          }
+        },
+        {
+          "s": "我不是反对你，而是___你。",
+          "a": "担心",
+          "opts": [
+            "担心",
+            "争论",
+            "投诉"
+          ],
+          "t": {
+            "en": "I'm not against you – I'm worried about you.",
+            "ru": "Я не против тебя, я за тебя переживаю."
+          },
+          "why": {
+            "en": "be worried about → 担心",
+            "ru": "переживать за → 担心"
+          }
+        },
+        {
+          "s": "他不是不同意，___还没想好。",
+          "a": "而是",
+          "opts": [
+            "而是",
+            "但是",
+            "所以"
+          ],
+          "t": {
+            "en": "It's not that he disagrees – he hasn't decided yet.",
+            "ru": "Он не то чтобы против – просто ещё не решил."
+          },
+          "why": {
+            "en": "不是… pairs with 而是…",
+            "ru": "不是… – в паре с 而是…"
+          }
+        },
+        {
+          "s": "我赞成这个计划，___我姐姐反对。",
+          "a": "而",
+          "opts": [
+            "而",
+            "是",
+            "就"
+          ],
+          "t": {
+            "en": "I'm for the plan, whereas my sister is against it.",
+            "ru": "Я за этот план, а сестра против."
+          },
+          "why": {
+            "en": "whereas → 而",
+            "ru": "«а, тогда как» → 而"
+          }
+        },
+        {
+          "s": "这不是我一个人的观点，而是大家的___。",
+          "a": "看法",
+          "opts": [
+            "看法",
+            "理由",
+            "双方"
+          ],
+          "t": {
+            "en": "It's not just my point of view, it's everyone's opinion.",
+            "ru": "Это не только моя точка зрения, так думают все."
+          },
+          "why": {
+            "en": "everyone's opinion → 大家的看法",
+            "ru": "общее мнение → 大家的看法"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {"s": "对这个问题，你们有什么不同的看法？", "tok": ["对", "这个", "问题，", "你们", "有", "什么", "不同", "的", "看法？"], "r": "Duì zhège wèntí, nǐmen yǒu shénme bùtóng de kànfǎ?", "alt": [], "t": {"en": ["What different views do you have on this question?", "How do your opinions on this differ?"], "ru": ["Какие у вас мнения на этот счёт?", "В чём ваши взгляды на это расходятся?"]}},
+    {"s": "在我看来，这个办法确实有道理。", "tok": ["在", "我", "看来，", "这个", "办法", "确实", "有", "道理。"], "r": "Zài wǒ kànlái, zhège bànfǎ quèshí yǒu dàoli.", "alt": [], "t": {"en": ["In my view, this approach really does make sense."], "ru": ["На мой взгляд, в этом способе действительно есть смысл."]}},
+    {"s": "我同意你的观点，但是我的同事都反对。", "tok": ["我", "同意", "你", "的", "观点，", "但是", "我", "的", "同事", "都", "反对。"], "r": "Wǒ tóngyì nǐ de guāndiǎn, dànshì wǒ de tóngshì dōu fǎnduì.", "alt": [], "t": {"en": ["I agree with your point of view, but my colleagues are all against it."], "ru": ["Я согласен с твоей точкой зрения, но все мои коллеги против."]}},
+    {"s": "其实他不是反对你，而是担心这个计划太贵。", "tok": ["其实", "他", "不", "是", "反对", "你，", "而", "是", "担心", "这个", "计划", "太", "贵。"], "r": "Qíshí tā bú shì fǎnduì nǐ, ér shì dānxīn zhège jìhuà tài guì.", "alt": [], "t": {"en": ["Actually he's not against you – he's worried the plan is too expensive."], "ru": ["На самом деле он не против тебя, он просто боится, что план слишком дорогой."]}},
+    {"s": "我们不是在吵架，而是在讨论问题。", "tok": ["我们", "不", "是", "在", "吵架，", "而", "是", "在", "讨论", "问题。"], "r": "Wǒmen bú shì zài chǎojià, ér shì zài tǎolùn wèntí.", "alt": [], "t": {"en": ["We're not quarrelling, we're discussing a problem."], "ru": ["Мы не ругаемся, а обсуждаем вопрос."]}},
+    {"s": "你反对的理由是什么？能说说吗？", "tok": ["你", "反对", "的", "理由", "是", "什么？", "能", "说说", "吗？"], "r": "Nǐ fǎnduì de lǐyóu shì shénme? Néng shuōshuo ma?", "alt": [], "t": {"en": ["What are your reasons for being against it? Can you tell me?"], "ru": ["А почему ты против? Можешь объяснить?"]}},
+    {"s": "我们讨论了两个小时，最后还是没有结果。", "tok": ["我们", "讨论", "了", "两", "个", "小时，", "最后", "还是", "没有", "结果。"], "r": "Wǒmen tǎolùn le liǎng ge xiǎoshí, zuìhòu háishi méiyǒu jiéguǒ.", "alt": [], "t": {"en": ["We discussed it for two hours and still got nowhere in the end."], "ru": ["Мы два часа обсуждали, но так ни к чему и не пришли."]}},
+    {"s": "双方都有道理，很难说谁对谁错。", "tok": ["双方", "都", "有", "道理，", "很", "难", "说", "谁", "对", "谁", "错。"], "r": "Shuāngfāng dōu yǒu dàoli, hěn nán shuō shéi duì shéi cuò.", "alt": [], "t": {"en": ["Both sides have a point – it's hard to say who's right and who's wrong."], "ru": ["У обеих сторон есть резон, трудно сказать, кто прав, а кто нет."]}},
+    {"s": "他说服了我，我现在也支持这个计划了。", "tok": ["他", "说服", "了", "我，", "我", "现在", "也", "支持", "这个", "计划", "了。"], "r": "Tā shuōfú le wǒ, wǒ xiànzài yě zhīchí zhège jìhuà le.", "alt": [], "t": {"en": ["He convinced me – now I support the plan too."], "ru": ["Он меня убедил, теперь я тоже поддерживаю этот план."]}},
+    {"s": "别太主观，我们应该客观地看这个问题。", "tok": ["别", "太", "主观，", "我们", "应该", "客观", "地", "看", "这个", "问题。"], "r": "Bié tài zhǔguān, wǒmen yīnggāi kèguān de kàn zhège wèntí.", "alt": [], "t": {"en": ["Don't be so subjective – we should look at this objectively."], "ru": ["Не будь таким субъективным, давай посмотрим на это объективно."]}},
+    {"s": "至少我们应该先听听双方的看法。", "tok": ["至少", "我们", "应该", "先", "听听", "双方", "的", "看法。"], "r": "Zhìshǎo wǒmen yīnggāi xiān tīngting shuāngfāng de kànfǎ.", "alt": [], "t": {"en": ["At least we should hear both sides first."], "ru": ["Давайте хотя бы сначала выслушаем обе стороны."]}},
+    {"s": "我赞成在城市里少开车，多骑自行车。", "tok": ["我", "赞成", "在", "城市", "里", "少", "开车，", "多", "骑", "自行车。"], "r": "Wǒ zànchéng zài chéngshì li shǎo kāichē, duō qí zìxíngchē.", "alt": [], "t": {"en": ["I'm in favour of driving less in the city and cycling more."], "ru": ["Я за то, чтобы в городе меньше ездить на машине и больше на велосипеде."]}},
+    {"s": "这件事在网上众说纷纭，每个人的看法都不一样。", "tok": ["这", "件", "事", "在", "网上", "众说纷纭，", "每", "个", "人", "的", "看法", "都", "不", "一样。"], "r": "Zhè jiàn shì zài wǎngshang zhòngshuō fēnyún, měi ge rén de kànfǎ dōu bù yíyàng.", "alt": [], "t": {"en": ["Opinions on this differ widely online – everyone sees it differently."], "ru": ["В интернете об этом спорят кто во что горазд, у каждого своё мнение."]}},
+    {"s": "这两个城市各有千秋，我都很喜欢。", "tok": ["这", "两", "个", "城市", "各有千秋，", "我", "都", "很", "喜欢。"], "r": "Zhè liǎng ge chéngshì gè yǒu qiānqiū, wǒ dōu hěn xǐhuan.", "alt": [], "t": {"en": ["The two cities each have their own charm – I like them both."], "ru": ["Оба города хороши по-своему, мне нравятся оба."]}},
+    {"s": "在很多年轻人看来，工资不是最重要的。", "tok": ["在", "很", "多", "年轻人", "看来，", "工资", "不", "是", "最", "重要", "的。"], "r": "Zài hěn duō niánqīngrén kànlái, gōngzī bú shì zuì zhòngyào de.", "alt": [], "t": {"en": ["In many young people's eyes, salary isn't what matters most."], "ru": ["Многие молодые считают, что зарплата – не главное."]}},
+    {"s": "确实，你说得对，我刚才太主观了。", "tok": ["确实，", "你", "说", "得", "对，", "我", "刚才", "太", "主观", "了。"], "r": "Quèshí, nǐ shuō de duì, wǒ gāngcái tài zhǔguān le.", "alt": [], "t": {"en": ["True, you're right – I was being too subjective just now."], "ru": ["И правда, ты прав, я сейчас был слишком субъективен."]}},
+    {"s": "我们争论了很长时间，其实双方的观点差不多。", "tok": ["我们", "争论", "了", "很", "长", "时间，", "其实", "双方", "的", "观点", "差不多。"], "r": "Wǒmen zhēnglùn le hěn cháng shíjiān, qíshí shuāngfāng de guāndiǎn chàbuduō.", "alt": [], "t": {"en": ["We argued for ages, but actually both sides' views were much the same."], "ru": ["Мы долго спорили, а на самом деле точки зрения у нас почти одинаковые."]}},
+    {"s": "说实话，我对这个计划有点儿怀疑。", "tok": ["说实话，", "我", "对", "这个", "计划", "有点儿", "怀疑。"], "r": "Shuō shíhuà, wǒ duì zhège jìhuà yǒudiǎnr huáiyí.", "alt": [], "t": {"en": ["To be honest, I have some doubts about this plan."], "ru": ["Честно говоря, у меня есть сомнения насчёт этого плана."]}},
+    {"s": "他的立场很明确，一直反对这个决定。", "tok": ["他", "的", "立场", "很", "明确，", "一直", "反对", "这个", "决定。"], "r": "Tā de lìchǎng hěn míngquè, yìzhí fǎnduì zhège juédìng.", "alt": [], "t": {"en": ["His position is clear: he has always opposed this decision."], "ru": ["Его позиция ясна: он всегда был против этого решения."]}},
+    {"s": "我们应该从不同的角度看待这个问题。", "tok": ["我们", "应该", "从", "不同", "的", "角度", "看待", "这个", "问题。"], "r": "Wǒmen yīnggāi cóng bùtóng de jiǎodù kàndài zhège wèntí.", "alt": [], "t": {"en": ["We should look at this problem from different angles."], "ru": ["Нам стоит посмотреть на эту проблему с разных сторон."]}},
+    {"s": "毕竟他还年轻，别对他太严格了。", "tok": ["毕竟", "他", "还", "年轻，", "别", "对", "他", "太", "严格", "了。"], "r": "Bìjìng tā hái niánqīng, bié duì tā tài yángé le.", "alt": [], "t": {"en": ["After all, he's still young – don't be too hard on him."], "ru": ["Он всё-таки ещё молодой, не будь к нему слишком строг."]}},
+    {"s": "这件事有利也有弊，要全面考虑。", "tok": ["这", "件", "事", "有", "利", "也", "有", "弊，", "要", "全面", "考虑。"], "r": "Zhè jiàn shì yǒu lì yě yǒu bì, yào quánmiàn kǎolǜ.", "alt": [], "t": {"en": ["This has its pros and cons", "you need to look at it from all sides."], "ru": ["У этого есть и плюсы, и минусы, нужно всё взвесить."]}},
+    {"s": "他的话一针见血，大家都心服口服。", "tok": ["他", "的", "话", "一针见血，", "大家", "都", "心服口服。"], "r": "Tā de huà yì zhēn jiàn xiě, dàjiā dōu xīn fú kǒu fú.", "alt": [], "t": {"en": ["He hit the nail on the head, and everyone was fully convinced."], "ru": ["Он попал в самую точку, и все признали его правоту."]}},
+    {"s": "贵的东西未必就好。", "tok": ["贵", "的", "东西", "未必", "就", "好。"], "r": "Guì de dōngxi wèibì jiù hǎo.", "alt": [], "t": {"en": ["Expensive things aren't necessarily good.", "Expensive doesn't always mean good."], "ru": ["Дорогое не обязательно хорошее."]}},
+    {"s": "这个问题见仁见智，没有标准答案。", "tok": ["这个", "问题", "见仁见智，", "没有", "标准", "答案。"], "r": "Zhège wèntí jiàn rén jiàn zhì, méiyǒu biāozhǔn dá'àn.", "alt": [], "t": {"en": ["Opinions on this differ", "there's no single right answer."], "ru": ["Тут кто как смотрит, единственно верного ответа нет."]}},
+    {"s": "开会的时候，请不要打断别人的发言。", "tok": ["开会", "的", "时候，", "请", "不要", "打断", "别人", "的", "发言。"], "r": "Kāihuì de shíhou, qǐng búyào dǎduàn biérén de fāyán.", "alt": [], "t": {"en": ["Please don't interrupt others when they speak at the meeting."], "ru": ["На собрании, пожалуйста, не перебивайте выступающих."]}},
+    {"s": "大家各抒己见，讨论得很热烈。", "tok": ["大家", "各抒己见，", "讨论", "得", "很", "热烈。"], "r": "Dàjiā gè shū jǐ jiàn, tǎolùn de hěn rèliè.", "alt": [], "t": {"en": ["Everyone gave their own views, and the discussion was lively."], "ru": ["Каждый высказал своё мнение, обсуждение вышло жарким."]}},
+    {"s": "我原来不同意，后来想通了。", "tok": ["我", "原来", "不", "同意，", "后来", "想通", "了。"], "r": "Wǒ yuánlái bù tóngyì, hòulái xiǎngtōng le.", "alt": [], "t": {"en": ["At first I didn't agree, but later I came round."], "ru": ["Сначала я был не согласен, а потом всё обдумал и понял."]}},
+    {"s": "事实上，情况比我们想象的复杂得多。", "tok": ["事实上，", "情况", "比", "我们", "想象", "的", "复杂", "得", "多。"], "r": "Shìshí shang, qíngkuàng bǐ wǒmen xiǎngxiàng de fùzá de duō.", "alt": [], "t": {"en": ["In fact, the situation is far more complicated than we imagined."], "ru": ["На самом деле всё гораздо сложнее, чем мы думали."]}},
+    {"s": "他不但没生气，反而笑了。", "tok": ["他", "不但", "没", "生气，", "反而", "笑", "了。"], "r": "Tā búdàn méi shēngqì, fǎn'ér xiào le.", "alt": [], "t": {"en": ["Instead of getting angry, he laughed."], "ru": ["Он не только не рассердился, а, наоборот, рассмеялся."]}},
+    {"s": "这个价格很合理，我觉得值得买。", "tok": ["这个", "价格", "很", "合理，", "我", "觉得", "值得", "买。"], "r": "Zhège jiàgé hěn hélǐ, wǒ juéde zhíde mǎi.", "alt": [], "t": {"en": ["The price is reasonable", "I think it's worth buying."], "ru": ["Цена разумная, по-моему, стоит купить."]}},
+    {"s": "依我看，关键不在于钱，而在于时间。", "tok": ["依我看，", "关键", "不", "在于", "钱，", "而", "在于", "时间。"], "r": "Yī wǒ kàn, guānjiàn bú zàiyú qián, ér zàiyú shíjiān.", "alt": [], "t": {"en": ["As I see it, the key isn't money but time."], "ru": ["По-моему, дело не в деньгах, а во времени."]}},
+    {"s": "恐怕你误解了我的意思。", "tok": ["恐怕", "你", "误解", "了", "我", "的", "意思。"], "r": "Kǒngpà nǐ wùjiě le wǒ de yìsi.", "alt": [], "t": {"en": ["I'm afraid you've misunderstood what I meant."], "ru": ["Боюсь, ты меня неправильно понял."]}},
+    {"s": "在这个问题上，我们之间还有很大的分歧。", "tok": ["在", "这个", "问题", "上，", "我们", "之间", "还", "有", "很", "大", "的", "分歧。"], "r": "Zài zhège wèntí shang, wǒmen zhījiān hái yǒu hěn dà de fēnqí.", "alt": [], "t": {"en": ["We still disagree a lot on this issue."], "ru": ["По этому вопросу у нас по-прежнему большие разногласия."]}},
+    {"s": "经过讨论，大家的看法终于一致了。", "tok": ["经过", "讨论，", "大家", "的", "看法", "终于", "一致", "了。"], "r": "Jīngguò tǎolùn, dàjiā de kànfǎ zhōngyú yízhì le.", "alt": [], "t": {"en": ["After the discussion, everyone finally agreed."], "ru": ["После обсуждения все наконец сошлись во мнениях."]}},
+    {"s": "他说的话前后矛盾，很难让人相信。", "tok": ["他", "说", "的", "话", "前后矛盾，", "很", "难", "让", "人", "相信。"], "r": "Tā shuō de huà qiánhòu máodùn, hěn nán ràng rén xiāngxìn.", "alt": [], "t": {"en": ["What he says contradicts itself", "it's hard to believe him."], "ru": ["Он сам себе противоречит, ему трудно поверить."]}},
+    {"s": "你不能总是人云亦云，要有自己的想法。", "tok": ["你", "不能", "总是", "人云亦云，", "要", "有", "自己", "的", "想法。"], "r": "Nǐ bù néng zǒngshì rén yún yì yún, yào yǒu zìjǐ de xiǎngfǎ.", "alt": [], "t": {"en": ["You can't always repeat what others say", "you need ideas of your own."], "ru": ["Нельзя всё время повторять за другими, нужно иметь своё мнение."]}},
+    {"s": "我也有同感，这家咖啡馆的咖啡确实太贵了。", "tok": ["我", "也", "有", "同感，", "这", "家", "咖啡馆", "的", "咖啡", "确实", "太", "贵", "了。"], "r": "Wǒ yě yǒu tónggǎn, zhè jiā kāfēiguǎn de kāfēi quèshí tài guì le.", "alt": [], "t": {"en": ["I feel the same – the coffee in this café really is too expensive."], "ru": ["Согласен, кофе в этом кафе и правда слишком дорогой."]}},
+    {"s": "他对我的建议不以为然。", "tok": ["他", "对", "我", "的", "建议", "不以为然。"], "r": "Tā duì wǒ de jiànyì bù yǐ wéi rán.", "alt": [], "t": {"en": ["He was dismissive of my suggestion."], "ru": ["Он отнёсся к моему предложению скептически."]}},
+    {"s": "这说明我们的方法有问题。", "tok": ["这", "说明", "我们", "的", "方法", "有", "问题。"], "r": "Zhè shuōmíng wǒmen de fāngfǎ yǒu wèntí.", "alt": [], "t": {"en": ["This shows there's something wrong with our method."], "ru": ["Это говорит о том, что с нашим методом что-то не так."]}},
+    {"s": "无论如何，我们都应该听听别人的看法。", "tok": ["无论如何，", "我们", "都", "应该", "听听", "别人", "的", "看法。"], "r": "Wúlùn rúhé, wǒmen dōu yīnggāi tīngting biérén de kànfǎ.", "alt": [], "t": {"en": ["In any case, we should hear what others think."], "ru": ["В любом случае нужно выслушать мнение других."]}},
+    {"s": "老实说，我觉得他的想法有点儿极端。", "tok": ["老实说，", "我", "觉得", "他", "的", "想法", "有点儿", "极端。"], "r": "Lǎoshi shuō, wǒ juéde tā de xiǎngfǎ yǒudiǎnr jíduān.", "alt": [], "t": {"en": ["Frankly, I think his ideas are a bit extreme."], "ru": ["Откровенно говоря, по-моему, его взгляды немного радикальные."]}},
+    {"s": "一般来说，年轻人更容易接受新事物。", "tok": ["一般来说，", "年轻人", "更", "容易", "接受", "新", "事物。"], "r": "Yìbān lái shuō, niánqīngrén gèng róngyì jiēshòu xīn shìwù.", "alt": [], "t": {"en": ["Generally speaking, young people accept new things more easily."], "ru": ["Как правило, молодёжь легче принимает всё новое."]}},
+    {"s": "做决定以前，最好先权衡一下利弊。", "tok": ["做", "决定", "以前，", "最好", "先", "权衡", "一下", "利弊。"], "r": "Zuò juédìng yǐqián, zuìhǎo xiān quánhéng yíxià lìbì.", "alt": [], "t": {"en": ["Before you decide, it's best to weigh up the pros and cons."], "ru": ["Прежде чем решать, лучше взвесить все за и против."]}},
+    {"s": "他是个很固执的人，很少改变主意。", "tok": ["他", "是", "个", "很", "固执", "的", "人，", "很", "少", "改变", "主意。"], "r": "Tā shì ge hěn gùzhí de rén, hěn shǎo gǎibiàn zhǔyi.", "alt": [], "t": {"en": ["He's very stubborn and rarely changes his mind."], "ru": ["Он очень упрямый и редко меняет своё мнение."]}},
+    {"s": "我半信半疑地听完了他的解释。", "tok": ["我", "半信半疑", "地", "听", "完", "了", "他", "的", "解释。"], "r": "Wǒ bàn xìn bàn yí de tīng wán le tā de jiěshì.", "alt": [], "t": {"en": ["I listened to his explanation, only half believing it."], "ru": ["Я выслушал его объяснения, не зная, верить или нет."]}},
+    {"s": "这不意味着我完全同意你的观点。", "tok": ["这", "不", "意味着", "我", "完全", "同意", "你", "的", "观点。"], "r": "Zhè bú yìwèizhe wǒ wánquán tóngyì nǐ de guāndiǎn.", "alt": [], "t": {"en": ["That doesn't mean I fully agree with your point of view."], "ru": ["Это не значит, что я полностью согласен с твоей точкой зрения."]}},
+    {"s": "她显然对这个话题不感兴趣。", "tok": ["她", "显然", "对", "这个", "话题", "不", "感兴趣。"], "r": "Tā xiǎnrán duì zhège huàtí bù gǎn xìngqù.", "alt": [], "t": {"en": ["She's obviously not interested in this topic."], "ru": ["Ей явно неинтересна эта тема."]}},
+    {"s": "这个问题涉及很多方面，不能只看一点。", "tok": ["这个", "问题", "涉及", "很多", "方面，", "不能", "只", "看", "一", "点。"], "r": "Zhège wèntí shèjí hěn duō fāngmiàn, bù néng zhǐ kàn yì diǎn.", "alt": [], "t": {"en": ["This issue touches on many aspects", "you can't look at just one."], "ru": ["Этот вопрос затрагивает многое, нельзя смотреть только на что-то одно."]}}
+  ],
+  "dialog": {
+    "title": {"en": "Phones at school", "ru": "Телефоны в школе"},
+    "lines": [
+      {"who": "local", "s": "你看到了那个新闻吗？有的学校不让学生带手机。", "tok": ["你", "看到", "了", "那", "个", "新闻", "吗？", "有的", "学校", "不", "让", "学生", "带", "手机。"], "r": "Nǐ kàndào le nà ge xīnwén ma? Yǒude xuéxiào bú ràng xuésheng dài shǒujī.", "t": {"en": "Did you see that news story? Some schools won't let pupils bring phones.", "ru": "Слышал новость? Некоторые школы запрещают ученикам приносить телефоны."}},
+      {"who": "pet", "s": "看到了。在我看来，这个办法确实有道理。", "tok": ["看到", "了。", "在", "我", "看来，", "这个", "办法", "确实", "有", "道理。"], "r": "Kàndào le. Zài wǒ kànlái, zhège bànfǎ quèshí yǒu dàoli.", "t": {"en": "I saw it. In my view, the idea really makes sense.", "ru": "Видел. По-моему, в этом есть смысл."}},
+      {"who": "local", "s": "我不同意。问题不是手机，而是怎么用手机。", "tok": ["我", "不", "同意。", "问题", "不", "是", "手机，", "而", "是", "怎么", "用", "手机。"], "r": "Wǒ bù tóngyì. Wèntí bú shì shǒujī, ér shì zěnme yòng shǒujī.", "t": {"en": "I disagree. The problem isn't the phone, it's how it's used.", "ru": "Не согласна. Дело не в телефоне, а в том, как им пользоваться."}},
+      {"who": "pet", "s": "可是孩子上课的时候常常玩游戏，连老师说什么都不听。", "tok": ["可是", "孩子", "上课", "的", "时候", "常常", "玩", "游戏，", "连", "老师", "说", "什么", "都", "不", "听。"], "r": "Kěshì háizi shàngkè de shíhou chángcháng wán yóuxì, lián lǎoshī shuō shénme dōu bù tīng.", "t": {"en": "But kids often play games in class – they don't even listen to the teacher.", "ru": "Но дети на уроках постоянно играют, даже учителя не слушают."}},
+      {"who": "local", "s": "这一点我同意。但是手机也能帮孩子学习，比如查词典。", "tok": ["这", "一", "点", "我", "同意。", "但是", "手机", "也", "能", "帮", "孩子", "学习，", "比如", "查", "词典。"], "r": "Zhè yì diǎn wǒ tóngyì. Dànshì shǒujī yě néng bāng háizi xuéxí, bǐrú chá cídiǎn.", "t": {"en": "I agree with you on that. But phones can also help kids learn, like looking words up.", "ru": "Тут согласна. Но телефон помогает и учиться – например, слова в словаре посмотреть."}},
+      {"who": "pet", "s": "那至少上课的时候应该把手机关了吧？", "tok": ["那", "至少", "上课", "的", "时候", "应该", "把", "手机", "关", "了", "吧？"], "r": "Nà zhìshǎo shàngkè de shíhou yīnggāi bǎ shǒujī guān le ba?", "t": {"en": "Then at least phones should be off during lessons, right?", "ru": "Тогда хотя бы на уроках телефоны надо выключать, да?"}},
+      {"who": "local", "s": "这个我赞成。那下课以后呢？", "tok": ["这个", "我", "赞成。", "那", "下课", "以后", "呢？"], "r": "Zhège wǒ zànchéng. Nà xiàkè yǐhòu ne?", "t": {"en": "That I'm all for. And after class?", "ru": "С этим я согласна. А после уроков?"}},
+      {"who": "pet", "s": "下课以后可以用，可是别玩太长时间。", "tok": ["下课", "以后", "可以", "用，", "可是", "别", "玩", "太", "长", "时间。"], "r": "Xiàkè yǐhòu kěyǐ yòng, kěshì bié wán tài cháng shíjiān.", "t": {"en": "After class they can use them, just not for too long.", "ru": "После уроков можно, только не слишком долго."}},
+      {"who": "local", "s": "你说服我了。其实我们的看法差不多。", "tok": ["你", "说服", "我", "了。", "其实", "我们", "的", "看法", "差不多。"], "r": "Nǐ shuōfú wǒ le. Qíshí wǒmen de kànfǎ chàbuduō.", "t": {"en": "You've convinced me. Actually our views are pretty much the same.", "ru": "Ты меня убедил. Вообще-то мы думаем почти одинаково."}},
+      {"who": "pet", "s": "对啊，我们不是在争论，而是在讨论。", "tok": ["对", "啊，", "我们", "不", "是", "在", "争论，", "而", "是", "在", "讨论。"], "r": "Duì a, wǒmen bú shì zài zhēnglùn, ér shì zài tǎolùn.", "t": {"en": "Exactly – we weren't arguing, we were discussing.", "ru": "Вот именно, мы не спорили, а обсуждали."}},
+      {"who": "local", "s": "好吧，你赢了，这杯咖啡我请客。", "tok": ["好", "吧，", "你", "赢", "了，", "这", "杯", "咖啡", "我", "请客。"], "r": "Hǎo ba, nǐ yíng le, zhè bēi kāfēi wǒ qǐngkè.", "t": {"en": "All right, you win – the coffee's on me.", "ru": "Ладно, ты победил, кофе за мной."}},
+      {"who": "pet", "s": "那我还要一块蛋糕！", "tok": ["那", "我", "还", "要", "一", "块", "蛋糕！"], "r": "Nà wǒ hái yào yí kuài dàngāo!", "t": {"en": "Then I'll have a piece of cake too!", "ru": "Тогда я ещё и кусок торта возьму!"}}
+    ],
+    "questions": [
+      {"q": {"en": "According to the local, what is the real problem?", "ru": "В чём, по мнению собеседницы, настоящая проблема?"}, "opts": {"en": ["phones themselves", "how phones are used", "teachers who are too strict"], "ru": ["в самих телефонах", "в том, как ими пользуются", "в слишком строгих учителях"]}, "a": 1},
+      {"q": {"en": "What do they both agree on?", "ru": "В чём они оба согласны?"}, "opts": {"en": ["phones should be off in class", "phones should be banned at school", "children shouldn't have phones at all"], "ru": ["на уроках телефоны надо выключать", "телефоны в школе надо запретить", "детям вообще не нужны телефоны"]}, "a": 0},
+      {"q": {"en": "Who pays for the coffee?", "ru": "Кто платит за кофе?"}, "opts": {"en": ["the local", "the pet", "they split the bill"], "ru": ["собеседница", "питомец", "платят пополам"]}, "a": 0}
+    ]
+  },
+  "reading": {
+    "title": {"en": "No laptops after twelve", "ru": "После двенадцати без ноутбуков"},
+    "lines": [
+      {"who": "text", "s": "我们楼下的咖啡馆最近贴了一个通知：中午十二点以后不能用电脑。", "tok": ["我们", "楼", "下", "的", "咖啡馆", "最近", "贴了", "一个", "通知：", "中午", "十二点", "以后", "不能", "用", "电脑。"], "r": "Wǒmen lóu xià de kāfēiguǎn zuìjìn tiēle yí ge tōngzhī: zhōngwǔ shí'èr diǎn yǐhòu bù néng yòng diànnǎo.", "t": {"en": "The café downstairs recently put up a notice: no computers after twelve noon.", "ru": "Кафе у нас внизу недавно повесило объявление: после двенадцати дня компьютерами пользоваться нельзя."}},
+      {"who": "text", "s": "客人们的看法很不一样，大家讨论了好几天。", "tok": ["客人", "们", "的", "看法", "很", "不", "一样，", "大家", "讨论", "了", "好几", "天。"], "r": "Kèrénmen de kànfǎ hěn bù yíyàng, dàjiā tǎolùn le hǎojǐ tiān.", "t": {"en": "The customers had very different views and argued about it for days.", "ru": "Мнения посетителей разошлись, спорили несколько дней."}},
+      {"who": "text", "s": "反对的人认为，咖啡馆是大家工作的地方，这个规定不客观。", "tok": ["反对", "的", "人", "认为，", "咖啡馆", "是", "大家", "工作", "的", "地方，", "这个", "规定", "不", "客观。"], "r": "Fǎnduì de rén rènwéi, kāfēiguǎn shì dàjiā gōngzuò de dìfang, zhège guīdìng bú kèguān.", "t": {"en": "Those against it thought the café is a place where people work and the rule was unfair.", "ru": "Противники считали, что кафе – это место, где люди работают, и правило несправедливое."}},
+      {"who": "text", "s": "支持的人说，一个人买一杯咖啡坐一整天，老板确实很难。", "tok": ["支持", "的", "人", "说，", "一个", "人", "买", "一", "杯", "咖啡", "坐", "一", "整天，", "老板", "确实", "很", "难。"], "r": "Zhīchí de rén shuō, yí ge rén mǎi yì bēi kāfēi zuò yì zhěng tiān, lǎobǎn quèshí hěn nán.", "t": {"en": "Those in favour said that when one person buys one coffee and sits there all day, it really is hard on the owner.", "ru": "Сторонники говорили, что если человек берёт одну чашку кофе и сидит целый день, хозяину и правда тяжело."}},
+      {"who": "text", "s": "我也觉得双方都有道理。", "tok": ["我", "也", "觉得", "双方", "都", "有", "道理。"], "r": "Wǒ yě juéde shuāngfāng dōu yǒu dàoli.", "t": {"en": "I also felt both sides had a point.", "ru": "Мне тоже казалось, что правы и те, и другие."}},
+      {"who": "text", "s": "后来有人直接去问老板：“您到底为什么这样做？”", "tok": ["后来", "有", "人", "直接", "去", "问", "老板：", "“您", "到底", "为什么", "这样", "做？”"], "r": "Hòulái yǒu rén zhíjiē qù wèn lǎobǎn: \"Nín dàodǐ wèishénme zhèyàng zuò?\"", "t": {"en": "Later someone went straight to the owner and asked: \"Why exactly are you doing this?\"", "ru": "Потом кто-то прямо спросил хозяина: «Зачем вы это сделали?»"}},
+      {"who": "text", "s": "老板说，其实跟钱没有关系。", "tok": ["老板", "说，", "其实", "跟", "钱", "没有", "关系。"], "r": "Lǎobǎn shuō, qíshí gēn qián méiyǒu guānxi.", "t": {"en": "The owner said that actually it had nothing to do with money.", "ru": "Хозяин ответил, что деньги тут вообще ни при чём."}},
+      {"who": "text", "s": "“以前这里很安静，每个人都看着自己的电脑，连一句话都不说。”", "tok": ["“以前", "这里", "很", "安静，", "每个", "人", "都", "看着", "自己", "的", "电脑，", "连", "一", "句", "话", "都", "不", "说。”"], "r": "\"Yǐqián zhèli hěn ānjìng, měi ge rén dōu kànzhe zìjǐ de diànnǎo, lián yí jù huà dōu bù shuō.\"", "t": {"en": "\"It used to be very quiet here: everyone stared at their own computer and nobody said a word.\"", "ru": "«Раньше здесь было тихо: все сидели, уткнувшись в свои компьютеры, и не говорили ни слова»."}},
+      {"who": "text", "s": "“你们看，这几天你们不是一直在聊天吗？”", "tok": ["“你们", "看，", "这", "几", "天", "你们", "不是", "一直", "在", "聊天", "吗？”"], "r": "\"Nǐmen kàn, zhè jǐ tiān nǐmen bú shì yìzhí zài liáotiān ma?\"", "t": {"en": "\"But look, these past few days you've been talking the whole time, haven't you?\"", "ru": "«А посмотрите: последние дни вы же только и делаете, что разговариваете!»"}},
+      {"who": "text", "s": "大家你看看我，我看看你，都笑了。", "tok": ["大家", "你", "看看", "我，", "我", "看看", "你，", "都", "笑", "了。"], "r": "Dàjiā nǐ kànkan wǒ, wǒ kànkan nǐ, dōu xiào le.", "t": {"en": "Everyone looked at each other and laughed.", "ru": "Все переглянулись и рассмеялись."}}
+    ],
+    "questions": [
+      {"q": {"en": "What did the people against the rule think?", "ru": "Что думали противники правила?"}, "opts": {"en": ["Coffee was too expensive", "A café is a place to work", "The café was too noisy"], "ru": ["Что кофе слишком дорогой", "Что кафе – место для работы", "Что в кафе слишком шумно"]}, "a": 1},
+      {"q": {"en": "Why did the owner really make the rule?", "ru": "Зачем хозяин на самом деле ввёл правило?"}, "opts": {"en": ["To earn more money", "To save electricity", "To get people talking to each other"], "ru": ["Чтобы больше заработать", "Чтобы экономить электричество", "Чтобы люди разговаривали друг с другом"]}, "a": 2}
+    ]
+  },
+  "sections": [
+    {"key": "u31s1", "words": ["kanfa", "guandian", "renwei", "kanlai", "yi_wo_kan", "tongyi", "zancheng", "zantong", "rentong", "tonggan", "fandui", "zhichi", "taidu", "lichang", "jiaodu", "jianjie", "kandai", "duidai", "qingxiang", "pianxiang", "bu_yi_wei_ran", "jian_ren_jian_zhi", "shuo_shihua", "laoshi_shuo", "tanshuai", "zhuguan", "keguan", "zhongli", "gongzheng", "jiduan", "guzhi"], "grammar": ["zai_kanlai"]},
+    {"key": "u31s2", "words": ["taolun", "zhenglun", "zhengbian", "bianlun", "shuofu", "shuangfang", "fenqi", "yizhi_2", "gongshi", "tuoxie_2", "tichu", "zhuzhang", "zhichu", "qiangdiao", "biaoshi", "jianyi", "piping", "zhiyi", "huaiyi", "fouren", "fouding", "daduan", "chazui", "youyu_2", "ge_shu_ji_jian", "zhongshuo_fenyun", "ren_yun_yi_yun", "yi_kou_tong_sheng", "zhen_feng_xiang_dui", "ban_xin_ban_yi"], "grammar": []},
+    {"key": "u31s3", "words": ["liyou", "daoli", "shishi_2", "shishi_shang", "shiji_shang", "xianran", "mingxian", "shuoming", "biaoming", "yiweizhe", "genben", "guanjian", "zhongdian", "yuanze", "heli", "huangtang", "qianhou_maodun", "caice", "tuice", "silu", "siwei", "sixiang", "yi_zhen_jian_xie", "duiyu", "zhendui", "sheji"], "grammar": []},
+    {"key": "u31s4", "words": ["qishi", "queshi", "dique", "zhishao", "er_conj", "buguo", "raner", "faner", "xiangfan", "fan_guolai", "xiangbi_zhi_xia", "lingwai", "bijing", "kuangqie", "hekuang", "weibi", "bu_jiande", "sihu", "kongpa", "mou", "mouxie", "cong_mou_zhong_yiyi_shang_shuo", "huan_ju_hua_shuo", "anli_shuo", "yiban_lai_shuo", "ge_each", "ge_you_qianqiu", "wujie", "shuofa"], "grammar": ["bushi_ershi"]},
+    {"key": "u31s5", "words": ["zong_de_lai_shuo", "zong_er_yan_zhi", "guigen_jiedi", "wulun_ruhe", "haowu_yiwen", "buke_fouren", "libi", "haochu", "huaichu", "quanheng", "hengliang", "panduan", "pingpan", "chufadian", "quanmian", "sikao", "shensi_shulu", "yishi_dao", "renshi_dao", "xiangtong", "gaibian_zhuyi", "xin_fu_kou_fu", "jianxin", "dongyao", "zanshang"], "grammar": []}
+  ]
+}

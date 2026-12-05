@@ -1,0 +1,874 @@
+{
+  "id": "u15",
+  "level": "A2",
+  "place": "post",
+  "title": {
+    "en": "Around town",
+    "ru": "По городу"
+  },
+  "words": [
+    {"id": "gil", "w": "길", "r": "gil", "k": "", "g": "", "t": {"en": ["road", "street", "way"], "ru": ["дорога", "улица", "путь"]}, "pic": ""},
+    {"id": "sageori", "w": "사거리", "r": "sageori", "k": "", "g": "", "t": {"en": ["crossroads", "intersection"], "ru": ["перекрёсток"]}, "pic": ""},
+    {"id": "sinhodeung", "w": "신호등", "r": "sinhodeung", "k": "", "g": "", "t": {"en": ["traffic lights"], "ru": ["светофор"]}, "pic": ""},
+    {"id": "geonneoda", "w": "건너다", "r": "geonneoda", "k": "", "g": "", "t": {"en": ["to cross"], "ru": ["переходить"]}, "pic": "", "f": ["건널"]},
+    {"id": "jjuk", "w": "쭉", "r": "jjuk", "k": "", "g": "", "t": {"en": ["straight on", "all the way"], "ru": ["прямо", "всё время прямо"]}, "pic": ""},
+    {"id": "dolda", "w": "돌다", "r": "dolda", "k": "", "g": "", "t": {"en": ["to turn"], "ru": ["поворачивать", "сворачивать"]}, "pic": ""},
+    {"id": "geonneopyeon", "w": "건너편", "r": "geonneopyeon", "k": "", "g": "", "t": {"en": ["the opposite side", "across from"], "ru": ["напротив", "другая сторона"]}, "pic": ""},
+    {"id": "yeop", "w": "옆", "r": "yeop", "k": "", "g": "", "t": {"en": ["next to", "beside"], "ru": ["рядом", "возле"]}, "pic": ""},
+    {"id": "dwi", "w": "뒤", "r": "dwi", "k": "", "g": "", "t": {"en": ["behind", "back"], "ru": ["за", "позади", "сзади"]}, "pic": ""},
+    {"id": "doseogwan", "w": "도서관", "r": "doseogwan", "k": "", "g": "", "t": {"en": ["library"], "ru": ["библиотека"]}, "pic": ""},
+    {"id": "gyeongchalseo", "w": "경찰서", "r": "gyeongchalseo", "k": "", "g": "", "t": {"en": ["police station"], "ru": ["полицейский участок", "полиция"]}, "pic": ""},
+    {"id": "miyongsil", "w": "미용실", "r": "miyongsil", "k": "", "g": "", "t": {"en": ["hair salon", "hairdresser's"], "ru": ["парикмахерская"]}, "pic": ""},
+    {"id": "pyeonuijeom", "w": "편의점", "r": "pyeonuijeom", "k": "", "g": "", "t": {"en": ["convenience store"], "ru": ["круглосуточный магазин", "минимаркет"]}, "pic": ""},
+    {"id": "jeongnyujang", "w": "정류장", "r": "jeongnyujang", "k": "", "g": "", "t": {"en": ["bus stop", "stop"], "ru": ["остановка"]}, "pic": ""},
+    {"id": "sopo", "w": "소포", "r": "sopo", "k": "", "g": "", "t": {"en": ["parcel", "package"], "ru": ["посылка"]}, "pic": "box"},
+    {"id": "juso", "w": "주소", "r": "juso", "k": "", "g": "", "t": {"en": ["address"], "ru": ["адрес"]}, "pic": ""},
+    {"id": "jido", "w": "지도", "r": "jido", "k": "", "g": "", "t": {"en": ["map"], "ru": ["карта"]}, "pic": "map"},
+    {"id": "ireobeorida", "w": "잃어버리다", "r": "ireobeorida", "k": "", "g": "", "t": {"en": ["to lose"], "ru": ["терять", "потерять"]}, "pic": "", "f": ["잃어버렸는데", "잃어버렸어요"]},
+    {"id": "dongne", "w": "동네", "r": "dongne", "k": "", "g": "", "t": {"en": ["neighbourhood", "area"], "ru": ["район", "квартал"]}, "pic": ""},
+    {"id": "sinae", "w": "시내", "r": "sinae", "k": "", "g": "", "t": {"en": ["town centre", "downtown"], "ru": ["центр города"]}, "pic": ""},
+    {"id": "geonmul", "w": "건물", "r": "geonmul", "k": "", "g": "", "t": {"en": ["building"], "ru": ["здание"]}, "pic": "office_building"},
+    {"id": "apateu", "w": "아파트", "r": "apateu", "k": "", "g": "", "t": {"en": ["apartment block", "flat"], "ru": ["многоэтажка", "квартира"]}, "pic": "apartment_block"},
+    {"id": "golmok", "w": "골목", "r": "golmok", "k": "", "g": "", "t": {"en": ["alley", "side street"], "ru": ["переулок"]}, "pic": "alley"},
+    {"id": "hoengdanbodo", "w": "횡단보도", "r": "hoengdanbodo", "k": "", "g": "", "t": {"en": ["pedestrian crossing", "crosswalk"], "ru": ["пешеходный переход"]}, "pic": "pedestrian_crossing"},
+    {"id": "motungi", "w": "모퉁이", "r": "motungi", "k": "", "g": "", "t": {"en": ["corner"], "ru": ["угол"]}, "pic": ""},
+    {"id": "ipgu", "w": "입구", "r": "ipgu", "k": "", "g": "", "t": {"en": ["entrance"], "ru": ["вход"]}, "pic": "entrance"},
+    {"id": "chulgu", "w": "출구", "r": "chulgu", "k": "", "g": "", "t": {"en": ["exit"], "ru": ["выход"]}, "pic": "exit_door"},
+    {"id": "majeunpyeon", "w": "맞은편", "r": "majeunpyeon", "k": "", "g": "", "t": {"en": ["opposite", "across from"], "ru": ["напротив"]}, "pic": ""},
+    {"id": "wi", "w": "위", "r": "wi", "k": "", "g": "", "t": {"en": ["top", "above", "up"], "ru": ["верх", "над", "наверху"]}, "pic": ""},
+    {"id": "arae", "w": "아래", "r": "arae", "k": "", "g": "", "t": {"en": ["bottom", "below", "under"], "ru": ["низ", "под", "внизу"]}, "pic": ""},
+    {"id": "bak", "w": "밖", "r": "bak", "k": "", "g": "", "t": {"en": ["outside"], "ru": ["снаружи", "на улице"]}, "pic": ""},
+    {"id": "gaunde", "w": "가운데", "r": "gaunde", "k": "", "g": "", "t": {"en": ["middle", "centre"], "ru": ["середина", "посередине"]}, "pic": ""},
+    {"id": "banghyang", "w": "방향", "r": "banghyang", "k": "", "g": "", "t": {"en": ["direction"], "ru": ["направление"]}, "pic": ""},
+    {"id": "dongjjok", "w": "동쪽", "r": "dongjjok", "k": "", "g": "", "t": {"en": ["east"], "ru": ["восток"]}, "pic": ""},
+    {"id": "seojjok", "w": "서쪽", "r": "seojjok", "k": "", "g": "", "t": {"en": ["west"], "ru": ["запад"]}, "pic": ""},
+    {"id": "namjjok", "w": "남쪽", "r": "namjjok", "k": "", "g": "", "t": {"en": ["south"], "ru": ["юг"]}, "pic": ""},
+    {"id": "bukjjok", "w": "북쪽", "r": "bukjjok", "k": "", "g": "", "t": {"en": ["north"], "ru": ["север"]}, "pic": ""},
+    {"id": "miteo", "w": "미터", "r": "miteo", "k": "", "g": "", "t": {"en": ["metre", "meter"], "ru": ["метр"]}, "pic": ""},
+    {"id": "jeongdo", "w": "정도", "r": "jeongdo", "k": "", "g": "", "t": {"en": ["about", "around (amount)"], "ru": ["примерно", "около"]}, "pic": ""},
+    {"id": "beonjjae", "w": "번째", "r": "beonjjae", "k": "", "g": "", "t": {"en": ["-th (first, second…)"], "ru": ["по счёту", "-й (первый, второй…)"]}, "pic": ""},
+    {"id": "jinada", "w": "지나다", "r": "jinada", "k": "", "g": "", "t": {"en": ["to pass", "to go past"], "ru": ["проходить", "проезжать мимо"]}, "pic": ""},
+    {"id": "seuda", "w": "세우다", "r": "seuda", "k": "", "g": "", "t": {"en": ["to stop (a car)", "to park"], "ru": ["останавливать (машину)"]}, "pic": "stop"},
+    {"id": "gakkapda", "w": "가깝다", "r": "gakkapda", "k": "", "g": "", "t": {"en": ["to be near", "close"], "ru": ["близкий", "рядом"]}, "pic": ""},
+    {"id": "bokjapada", "w": "복잡하다", "r": "bokjapada", "k": "", "g": "", "t": {"en": ["to be crowded", "complicated"], "ru": ["людный", "сложный"]}, "pic": "crowded"},
+    {"id": "joyonghada", "w": "조용하다", "r": "joyonghada", "k": "", "g": "", "t": {"en": ["to be quiet"], "ru": ["тихий"]}, "pic": "", "f": ["조용히"]},
+    {"id": "juchajang", "w": "주차장", "r": "juchajang", "k": "", "g": "", "t": {"en": ["car park", "parking lot"], "ru": ["парковка", "стоянка"]}, "pic": "car_park"},
+    {"id": "juyuso", "w": "주유소", "r": "juyuso", "k": "", "g": "", "t": {"en": ["petrol station", "gas station"], "ru": ["заправка", "АЗС"]}, "pic": "petrol_station"},
+    {"id": "setakso", "w": "세탁소", "r": "setakso", "k": "", "g": "", "t": {"en": ["dry cleaner's"], "ru": ["химчистка"]}, "pic": "dry_cleaner"},
+    {"id": "kkotjip", "w": "꽃집", "r": "kkotjip", "k": "", "g": "", "t": {"en": ["flower shop", "florist"], "ru": ["цветочный магазин"]}, "pic": "florist"},
+    {"id": "seojeom", "w": "서점", "r": "seojeom", "k": "", "g": "", "t": {"en": ["bookshop", "bookstore"], "ru": ["книжный магазин"]}, "pic": "bookshop"},
+    {"id": "kape", "w": "카페", "r": "kape", "k": "", "g": "", "t": {"en": ["café"], "ru": ["кафе"]}, "pic": ""},
+    {"id": "sikdang", "w": "식당", "r": "sikdang", "k": "", "g": "", "t": {"en": ["restaurant"], "ru": ["ресторан", "столовая"]}, "pic": "restaurant"},
+    {"id": "helseujang", "w": "헬스장", "r": "helseujang", "k": "", "g": "", "t": {"en": ["gym"], "ru": ["спортзал", "фитнес-клуб"]}, "pic": "gym"},
+    {"id": "sobangseo", "w": "소방서", "r": "sobangseo", "k": "", "g": "", "t": {"en": ["fire station"], "ru": ["пожарная часть"]}, "pic": "fire_station"},
+    {"id": "gucheong", "w": "구청", "r": "gucheong", "k": "", "g": "", "t": {"en": ["district office"], "ru": ["районная администрация"]}, "pic": ""},
+    {"id": "taekbae", "w": "택배", "r": "taekbae", "k": "", "g": "", "t": {"en": ["parcel delivery", "courier"], "ru": ["доставка посылок", "курьерская доставка"]}, "pic": "parcel"},
+    {"id": "upyeonbeonho", "w": "우편번호", "r": "upyeonbeonho", "k": "", "g": "", "t": {"en": ["postcode", "zip code"], "ru": ["почтовый индекс"]}, "pic": ""},
+    {"id": "buchida", "w": "부치다", "r": "buchida", "k": "", "g": "", "t": {"en": ["to send (by post)"], "ru": ["отправлять (по почте)"]}, "pic": "to_send"},
+    {"id": "muge", "w": "무게", "r": "muge", "k": "", "g": "", "t": {"en": ["weight"], "ru": ["вес"]}, "pic": ""},
+    {"id": "doneul_chatda", "w": "돈을 찾다", "r": "doneul chatda", "k": "", "g": "", "t": {"en": ["to withdraw money"], "ru": ["снимать деньги"]}, "pic": "cash_machine"},
+    {"id": "hyeongeuminchulgi", "w": "현금인출기", "r": "hyeongeuminchulgi", "k": "", "g": "", "t": {"en": ["cash machine", "ATM"], "ru": ["банкомат"]}, "pic": "cash_machine"},
+    {"id": "gyejwa", "w": "계좌", "r": "gyejwa", "k": "", "g": "", "t": {"en": ["bank account"], "ru": ["счёт (в банке)"]}, "pic": ""},
+    {"id": "songgeumhada", "w": "송금하다", "r": "songgeumhada", "k": "", "g": "", "t": {"en": ["to transfer money", "to send money"], "ru": ["переводить деньги"]}, "pic": "", "f": ["송금할"]},
+    {"id": "surihada", "w": "수리하다", "r": "surihada", "k": "", "g": "", "t": {"en": ["to repair"], "ru": ["ремонтировать", "чинить"]}, "pic": "repair"},
+    {"id": "gireul_ilta", "w": "길을 잃다", "r": "gireul ilta", "k": "", "g": "", "t": {"en": ["to get lost"], "ru": ["заблудиться"]}, "pic": "get_lost"},
+    {"id": "allyeo_juda", "w": "알려 주다", "r": "allyeo juda", "k": "", "g": "", "t": {"en": ["to tell", "to let someone know"], "ru": ["подсказать", "сообщить"]}, "pic": ""},
+    {"id": "ttokbaro", "w": "똑바로", "r": "ttokbaro", "k": "", "g": "", "t": {"en": ["straight", "straight ahead"], "ru": ["прямо"]}, "pic": ""},
+    {"id": "dasi", "w": "다시", "r": "dasi", "k": "", "g": "", "t": {"en": ["again"], "ru": ["снова", "ещё раз"]}, "pic": ""},
+    {"id": "ijjok", "w": "이쪽", "r": "ijjok", "k": "", "g": "", "t": {"en": ["this way", "this side"], "ru": ["сюда", "в эту сторону"]}, "pic": ""},
+    {"id": "jeojjok", "w": "저쪽", "r": "jeojjok", "k": "", "g": "", "t": {"en": ["that way", "over there"], "ru": ["туда", "вон там"]}, "pic": ""},
+    {"id": "malda", "w": "말다", "r": "malda", "k": "", "g": "", "t": {"en": ["to stop", "don't (-지 마세요)"], "ru": ["не (делать: -지 마세요)"]}, "pic": "", "f": ["마세요", "말고", "말라고", "말았어요"]},
+    {"id": "hanbeon", "w": "한번", "r": "hanbeon", "k": "", "g": "", "t": {"en": ["once", "(one more) time"], "ru": ["разок", "ещё раз"]}, "pic": ""},
+    {"id": "joesonghada", "w": "죄송하다", "r": "joesonghada", "k": "", "g": "", "t": {"en": ["to be sorry (polite)"], "ru": ["извиняться (вежл.)", "простите"]}, "pic": "", "f": ["죄송하지만", "죄송한데", "죄송해요"]},
+    {"id": "moreuda", "w": "모르다", "r": "moreuda", "k": "", "g": "", "t": {"en": ["to not know"], "ru": ["не знать"]}, "pic": "", "f": ["모르면", "몰라도", "몰라서", "몰라요", "몰랐다", "몰랐어요", "몰랐을"]},
+    {"id": "ppalganbul", "w": "빨간불", "r": "ppalganbul", "k": "", "g": "", "t": {"en": ["red light (traffic)"], "ru": ["красный свет (светофора)"]}, "pic": "", "f": ["빨간불이에요"]},
+    {"id": "geokjeonghada", "w": "걱정하다", "r": "geokjeonghada", "k": "", "g": "", "t": {"en": ["to worry"], "ru": ["волноваться", "беспокоиться"]}, "pic": "", "f": ["걱정도", "걱정을", "걱정이", "걱정하지"]},
+    {"id": "sseuda", "w": "쓰다", "r": "sseuda", "k": "", "g": "", "t": {"en": ["to write"], "ru": ["писать"]}, "pic": "", "f": ["써", "써서", "써야", "썼어요", "쓰세요", "쓴"]},
+    {"id": "kkaekkeutada", "w": "깨끗하다", "r": "kkaekkeutada", "k": "", "g": "", "t": {"en": ["to be clean", "clean"], "ru": ["чистый"]}, "pic": "", "f": ["깨끗해요"]},
+    {"id": "hyudaepon", "w": "휴대폰", "r": "hyudaepon", "k": "", "g": "", "t": {"en": ["mobile phone", "phone"], "ru": ["мобильный", "телефон"]}, "pic": "phone", "f": ["휴대폰이"]},
+    {"id": "malsseumhada", "w": "말씀하다", "r": "malsseumhada", "k": "", "g": "", "t": {"en": ["to say", "to speak (honorific)"], "ru": ["говорить (вежл.)"]}, "pic": "", "f": ["말씀하세요", "말씀해"]},
+    {"id": "geureonde", "w": "그런데", "r": "geureonde", "k": "", "g": "", "t": {"en": ["but", "by the way"], "ru": ["но", "кстати"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "eumyeon",
+      "title": {
+        "en": "If, when: -(으)면",
+        "ru": "Если, когда: -(으)면"
+      },
+      "note": {
+        "en": "-(으)면 means \"if\" or \"when\". Add 면 to a stem ending in a vowel or ㄹ and 으면 to other consonant stems: 가다 → 가면, 돌다 → 돌면, 찾다 → 찾으면. The condition comes first: 쭉 가면 은행이 있어요 – \"If you go straight on, there's a bank.\" It is perfect for giving directions.",
+        "ru": "-(으)면 значит «если» или «когда». К основе на гласную или ㄹ добавляем 면, к остальным основам на согласную – 으면: 가다 → 가면, 돌다 → 돌면, 찾다 → 찾으면. Условие стоит первым: 쭉 가면 은행이 있어요 – «Если пройти прямо, там будет банк». Очень удобно, когда объясняешь дорогу."
+      },
+      "table": [
+        [
+          "가다",
+          "가면"
+        ],
+        [
+          "건너다",
+          "건너면"
+        ],
+        [
+          "돌다",
+          "돌면"
+        ],
+        [
+          "찾다",
+          "찾으면"
+        ],
+        [
+          "있다",
+          "있으면"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "쭉 가면 은행이 있어요.",
+          "t": {
+            "en": "If you go straight on, you'll find a bank.",
+            "ru": "Пройдёте прямо – там будет банк."
+          }
+        },
+        {
+          "s": "사거리에서 오른쪽으로 돌면 우체국이 있어요.",
+          "t": {
+            "en": "Turn right at the crossroads and there's the post office.",
+            "ru": "На перекрёстке поверните направо – там почта."
+          }
+        },
+        {
+          "s": "시간이 있으면 같이 가요.",
+          "t": {
+            "en": "If you have time, let's go together.",
+            "ru": "Если есть время, пойдём вместе."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "이 길로 쭉 ___ 역이 있어요. (가다)",
+          "a": "가면",
+          "opts": [
+            "가면",
+            "가으면",
+            "갔면"
+          ],
+          "t": {
+            "en": "Go straight down this road and there's the station.",
+            "ru": "Пройдёте прямо по этой улице – там вокзал."
+          },
+          "why": {
+            "en": "vowel stem: 가 + 면",
+            "ru": "основа на гласную: 가 + 면"
+          }
+        },
+        {
+          "s": "길을 ___ 은행이 있어요. (건너다)",
+          "a": "건너면",
+          "opts": [
+            "건너면",
+            "건너으면",
+            "건너서면"
+          ],
+          "t": {
+            "en": "Cross the road and there's a bank.",
+            "ru": "Перейдёте дорогу – там банк."
+          },
+          "why": {
+            "en": "vowel stem: 건너 + 면",
+            "ru": "основа на гласную: 건너 + 면"
+          }
+        },
+        {
+          "s": "왼쪽으로 ___ 도서관이 있어요. (돌다)",
+          "a": "돌면",
+          "opts": [
+            "돌면",
+            "돌으면",
+            "도면"
+          ],
+          "t": {
+            "en": "Turn left and you'll see the library.",
+            "ru": "Повернёте налево – там библиотека."
+          },
+          "why": {
+            "en": "ㄹ stem: 돌 + 면, no 으",
+            "ru": "основа на ㄹ: 돌 + 면, без 으"
+          }
+        },
+        {
+          "s": "지갑을 ___ 경찰서에 가세요. (잃어버리다)",
+          "a": "잃어버리면",
+          "opts": [
+            "잃어버리면",
+            "잃어버리으면",
+            "잃어버렸면"
+          ],
+          "t": {
+            "en": "If you lose your wallet, go to the police station.",
+            "ru": "Если потеряете кошелёк, идите в полицию."
+          },
+          "why": {
+            "en": "vowel stem: 잃어버리 + 면",
+            "ru": "основа на гласную: 잃어버리 + 면"
+          }
+        },
+        {
+          "s": "시간이 ___ 같이 가요. (있다)",
+          "a": "있으면",
+          "opts": [
+            "있으면",
+            "있면",
+            "있어면"
+          ],
+          "t": {
+            "en": "If you have time, let's go together.",
+            "ru": "Если есть время, пойдём вместе."
+          },
+          "why": {
+            "en": "consonant stem: 있 + 으면",
+            "ru": "основа на согласную: 있 + 으면"
+          }
+        },
+        {
+          "s": "주소를 ___ 전화하세요. (찾다)",
+          "a": "찾으면",
+          "opts": [
+            "찾으면",
+            "찾면",
+            "찾아면"
+          ],
+          "t": {
+            "en": "Call me when you find the address.",
+            "ru": "Найдёте адрес – позвоните."
+          },
+          "why": {
+            "en": "consonant stem: 찾 + 으면",
+            "ru": "основа на согласную: 찾 + 으면"
+          }
+        },
+        {
+          "s": "비가 ___ 버스를 타요. (오다)",
+          "a": "오면",
+          "opts": [
+            "오면",
+            "오으면",
+            "와면"
+          ],
+          "t": {
+            "en": "When it rains, I take the bus.",
+            "ru": "Когда идёт дождь, я езжу на автобусе."
+          },
+          "why": {
+            "en": "vowel stem: 오 + 면",
+            "ru": "основа на гласную: 오 + 면"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ji_maseyo",
+      "title": {
+        "en": "Don't: -지 마세요",
+        "ru": "Не делайте: -지 마세요"
+      },
+      "note": {
+        "en": "To ask someone politely not to do something, add 지 마세요 to the stem: 가다 → 가지 마세요, 건너다 → 건너지 마세요, 찍다 → 찍지 마세요. It is the \"don't\" partner of -(으)세요. 걱정하지 마세요 (\"Don't worry\") is one you'll hear every day.",
+        "ru": "Чтобы вежливо попросить чего-то не делать, добавьте к основе 지 마세요: 가다 → 가지 마세요, 건너다 → 건너지 마세요, 찍다 → 찍지 마세요. Это отрицательная пара к -(으)세요. 걱정하지 마세요 – «не волнуйтесь» – вы будете слышать каждый день."
+      },
+      "table": [
+        [
+          "가다",
+          "가지 마세요"
+        ],
+        [
+          "건너다",
+          "건너지 마세요"
+        ],
+        [
+          "찍다",
+          "찍지 마세요"
+        ],
+        [
+          "열다",
+          "열지 마세요"
+        ],
+        [
+          "걱정하다",
+          "걱정하지 마세요"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "지금 건너지 마세요. 빨간불이에요.",
+          "t": {
+            "en": "Don't cross now. The light is red.",
+            "ru": "Не переходите сейчас – горит красный."
+          }
+        },
+        {
+          "s": "여기에서 사진을 찍지 마세요.",
+          "t": {
+            "en": "Please don't take photos here.",
+            "ru": "Здесь не фотографируйте, пожалуйста."
+          }
+        },
+        {
+          "s": "걱정하지 마세요.",
+          "t": {
+            "en": "Don't worry.",
+            "ru": "Не волнуйтесь."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "여기에서 길을 ___. (건너다)",
+          "a": "건너지 마세요",
+          "opts": [
+            "건너지 마세요",
+            "건너 마세요",
+            "안 건너세요"
+          ],
+          "t": {
+            "en": "Don't cross the road here.",
+            "ru": "Здесь дорогу не переходите."
+          },
+          "why": {
+            "en": "stem + 지 마세요",
+            "ru": "основа + 지 마세요"
+          }
+        },
+        {
+          "s": "박물관에서 사진을 ___. (찍다)",
+          "a": "찍지 마세요",
+          "opts": [
+            "찍지 마세요",
+            "찍으지 마세요",
+            "찍어 마세요"
+          ],
+          "t": {
+            "en": "Don't take photos in the museum.",
+            "ru": "В музее не фотографируйте."
+          },
+          "why": {
+            "en": "찍 + 지 마세요, no 으",
+            "ru": "찍 + 지 마세요, без 으"
+          }
+        },
+        {
+          "s": "걱정___ 마세요.",
+          "a": "하지",
+          "opts": [
+            "하지",
+            "해지",
+            "하고"
+          ],
+          "t": {
+            "en": "Don't worry.",
+            "ru": "Не волнуйтесь."
+          },
+          "why": {
+            "en": "걱정하 + 지 마세요",
+            "ru": "걱정하 + 지 마세요"
+          }
+        },
+        {
+          "s": "그쪽으로 ___. 길이 없어요. (가다)",
+          "a": "가지 마세요",
+          "opts": [
+            "가지 마세요",
+            "가 마세요",
+            "갈지 마세요"
+          ],
+          "t": {
+            "en": "Don't go that way. There's no road.",
+            "ru": "Туда не ходите – там нет дороги."
+          },
+          "why": {
+            "en": "가 + 지 마세요",
+            "ru": "가 + 지 마세요"
+          }
+        },
+        {
+          "s": "창문을 ___. 추워요. (열다)",
+          "a": "열지 마세요",
+          "opts": [
+            "열지 마세요",
+            "여지 마세요",
+            "열으지 마세요"
+          ],
+          "t": {
+            "en": "Don't open the window. It's cold.",
+            "ru": "Не открывайте окно – холодно."
+          },
+          "why": {
+            "en": "ㄹ stays before 지: 열지",
+            "ru": "перед 지 ㄹ остаётся: 열지"
+          }
+        },
+        {
+          "s": "밤에 혼자 공원에 가지 ___.",
+          "a": "마세요",
+          "opts": [
+            "마세요",
+            "말세요",
+            "마요"
+          ],
+          "t": {
+            "en": "Don't go to the park alone at night.",
+            "ru": "Не ходите ночью в парк одни."
+          },
+          "why": {
+            "en": "don't → -지 마세요",
+            "ru": "не делайте → -지 마세요"
+          }
+        },
+        {
+          "s": "약을 너무 많이 ___. (먹다)",
+          "a": "먹지 마세요",
+          "opts": [
+            "먹지 마세요",
+            "먹으지 마세요",
+            "먹어지 마세요"
+          ],
+          "t": {
+            "en": "Don't take too much medicine.",
+            "ru": "Не пейте слишком много лекарств."
+          },
+          "why": {
+            "en": "먹 + 지 마세요",
+            "ru": "먹 + 지 마세요"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "실례합니다. 우체국이 어디에 있어요?",
+      "tok": [],
+      "r": "Sillyehamnida. Uchegugi eodie isseoyo?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Excuse me. Where is the post office?"
+        ],
+        "ru": [
+          "Извините, где почта?"
+        ]
+      }
+    },
+    {
+      "s": "이 길로 쭉 가세요.",
+      "tok": [],
+      "r": "I gillo jjuk gaseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Go straight down this road."
+        ],
+        "ru": [
+          "Идите прямо по этой улице."
+        ]
+      }
+    },
+    {
+      "s": "사거리에서 오른쪽으로 도세요.",
+      "tok": [],
+      "r": "Sageorieseo oreunjjogeuro doseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Turn right at the crossroads."
+        ],
+        "ru": [
+          "На перекрёстке поверните направо."
+        ]
+      }
+    },
+    {
+      "s": "신호등에서 길을 건너세요.",
+      "tok": [],
+      "r": "Sinhodeungeseo gireul geonneoseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Cross the road at the traffic lights."
+        ],
+        "ru": [
+          "Переходите дорогу на светофоре."
+        ]
+      }
+    },
+    {
+      "s": "은행 건너편에 약국이 있어요.",
+      "tok": [],
+      "r": "Eunhaeng geonneopyeone yakgugi isseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "There's a pharmacy across from the bank."
+        ],
+        "ru": [
+          "Напротив банка есть аптека."
+        ]
+      }
+    },
+    {
+      "s": "도서관은 학교 옆에 있어요.",
+      "tok": [],
+      "r": "Doseogwaneun hakgyo yeope isseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The library is next to the school."
+        ],
+        "ru": [
+          "Библиотека рядом со школой."
+        ]
+      }
+    },
+    {
+      "s": "편의점은 역 뒤에 있어요.",
+      "tok": [],
+      "r": "Pyeonuijeomeun yeok dwie isseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The convenience store is behind the station."
+        ],
+        "ru": [
+          "Минимаркет за вокзалом."
+        ]
+      }
+    },
+    {
+      "s": "쭉 가면 버스 정류장이 있어요.",
+      "tok": [],
+      "r": "Jjuk gamyeon beoseu jeongnyujangi isseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "If you go straight on, there's a bus stop."
+        ],
+        "ru": [
+          "Пройдёте прямо – там будет автобусная остановка."
+        ]
+      }
+    },
+    {
+      "s": "왼쪽으로 돌면 경찰서가 있어요.",
+      "tok": [],
+      "r": "Oenjjogeuro dolmyeon gyeongchalseoga isseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Turn left and there's the police station."
+        ],
+        "ru": [
+          "Повернёте налево – там полицейский участок."
+        ]
+      }
+    },
+    {
+      "s": "죄송해요, 길을 잃어버렸어요.",
+      "tok": [],
+      "r": "Joesonghaeyo, gireul ireobeoryeosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Sorry, I'm lost.",
+          "Excuse me, I've lost my way."
+        ],
+        "ru": [
+          "Извините, я заблудился.",
+          "Извините, я заблудилась."
+        ]
+      }
+    },
+    {
+      "s": "이 주소로 소포를 보내고 싶어요.",
+      "tok": [],
+      "r": "I jusoro soporeul bonaego sipeoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'd like to send a parcel to this address."
+        ],
+        "ru": [
+          "Я хочу отправить посылку по этому адресу."
+        ]
+      }
+    },
+    {
+      "s": "소포는 금요일에 도착할 거예요.",
+      "tok": [],
+      "r": "Soponeun geumyoire dochakhal geoyeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The parcel will arrive on Friday."
+        ],
+        "ru": [
+          "Посылка придёт в пятницу."
+        ]
+      }
+    },
+    {
+      "s": "길을 모르면 지도를 보세요.",
+      "tok": [],
+      "r": "Gireul moreumyeon jidoreul boseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "If you don't know the way, look at the map."
+        ],
+        "ru": [
+          "Если не знаете дорогу, посмотрите на карту."
+        ]
+      }
+    },
+    {
+      "s": "여기에서 사진을 찍지 마세요.",
+      "tok": [],
+      "r": "Yeogieseo sajineul jjikji maseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Please don't take photos here."
+        ],
+        "ru": [
+          "Здесь не фотографируйте, пожалуйста."
+        ]
+      }
+    },
+    {
+      "s": "지금 건너지 마세요. 빨간불이에요.",
+      "tok": [],
+      "r": "Jigeum geonneoji maseyo. Ppalganburieyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Don't cross now. The light is red."
+        ],
+        "ru": [
+          "Не переходите сейчас – горит красный."
+        ]
+      }
+    },
+    {
+      "s": "이 근처에 미용실이 있어요?",
+      "tok": [],
+      "r": "I geuncheoe miyongsiri isseoyo?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Is there a hair salon near here?"
+        ],
+        "ru": [
+          "Здесь поблизости есть парикмахерская?"
+        ]
+      }
+    },
+    {
+      "s": "걱정하지 마세요. 안 멀어요.",
+      "tok": [],
+      "r": "Geokjeonghaji maseyo. An meoreoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Don't worry. It's not far."
+        ],
+        "ru": [
+          "Не волнуйтесь, это недалеко."
+        ]
+      }
+    },
+    {"s": "이 근처에 약국이 있어요?", "tok": [], "r": "I geuncheoe yakgugi isseoyo?", "alt": [], "t": {"en": ["Is there a pharmacy near here?"], "ru": ["Здесь рядом есть аптека?"]}},
+    {"s": "쭉 가서 두 번째 골목에서 오른쪽으로 도세요.", "tok": [], "r": "Jjuk gaseo du beonjjae golmogeseo oreunjjogeuro doseyo.", "alt": [], "t": {"en": ["Go straight on and turn right at the second alley."], "ru": ["Идите прямо и на втором переулке поверните направо."]}},
+    {"s": "횡단보도를 건너면 은행이 보여요.", "tok": [], "r": "Hoengdanbodoreul geonneomyeon eunhaengi boyeoyo.", "alt": [], "t": {"en": ["If you cross at the crossing, you'll see the bank."], "ru": ["Перейдёте по переходу – и увидите банк."]}},
+    {"s": "우체국은 서점 맞은편에 있어요.", "tok": [], "r": "Uchegugeun seojeom majeunpyeone isseoyo.", "alt": [], "t": {"en": ["The post office is opposite the bookshop."], "ru": ["Почта напротив книжного магазина."]}},
+    {"s": "여기에서 걸어서 오 분 정도 걸려요.", "tok": [], "r": "Yeogieseo georeoseo o bun jeongdo geollyeoyo.", "alt": [], "t": {"en": ["It's about five minutes on foot from here."], "ru": ["Отсюда минут пять пешком."]}},
+    {"s": "길을 잃었어요. 좀 알려 주세요.", "tok": [], "r": "Gireul ireosseoyo. Jom allyeo juseyo.", "alt": [], "t": {"en": ["I'm lost. Could you help me with directions?"], "ru": ["Я заблудился. Подскажите, пожалуйста."]}},
+    {"s": "신호등이 빨간색이면 건너지 마세요.", "tok": [], "r": "Sinhodeungi ppalgansaegimyeon geonneoji maseyo.", "alt": [], "t": {"en": ["Don't cross when the light is red."], "ru": ["Не переходите на красный свет."]}},
+    {"s": "저 모퉁이에서 세워 주세요.", "tok": [], "r": "Jeo motungieseo sewo juseyo.", "alt": [], "t": {"en": ["Please stop at that corner."], "ru": ["Остановите, пожалуйста, на том углу."]}},
+    {"s": "이 소포를 미국으로 부치고 싶어요.", "tok": [], "r": "I soporeul migugeuro buchigo sipeoyo.", "alt": [], "t": {"en": ["I'd like to send this parcel to America."], "ru": ["Я хочу отправить эту посылку в Америку."]}},
+    {"s": "우편번호를 여기에 쓰세요.", "tok": [], "r": "Upyeonbeonhoreul yeogie sseuseyo.", "alt": [], "t": {"en": ["Write the postcode here."], "ru": ["Напишите здесь индекс."]}},
+    {"s": "현금인출기에서 돈을 찾을 거예요.", "tok": [], "r": "Hyeongeuminchulgieseo doneul chajeul geoyeyo.", "alt": [], "t": {"en": ["I'm going to take money out at the cash machine."], "ru": ["Я сниму деньги в банкомате."]}},
+    {"s": "우리 동네는 조용하고 깨끗해요.", "tok": [], "r": "Uri dongneneun joyonghago kkaekkeuthaeyo.", "alt": [], "t": {"en": ["My neighbourhood is quiet and clean."], "ru": ["У нас тихий и чистый район."]}},
+    {"s": "시내는 주말에 너무 복잡해요.", "tok": [], "r": "Sinaeneun jumare neomu bokjapaeyo.", "alt": [], "t": {"en": ["The town centre is too crowded at weekends."], "ru": ["В выходные в центре слишком много народу."]}},
+    {"s": "지하철역 출구가 어디예요?", "tok": [], "r": "Jihacheollyeok chulguga eodiyeyo?", "alt": [], "t": {"en": ["Where's the exit of the underground station?"], "ru": ["Где выход из метро?"]}},
+    {"s": "이 건물 뒤에 주차장이 있어요.", "tok": [], "r": "I geonmul dwie juchajangi isseoyo.", "alt": [], "t": {"en": ["There's a car park behind this building."], "ru": ["За этим зданием есть парковка."]}},
+    {"s": "휴대폰이 고장 나서 수리하러 가요.", "tok": [], "r": "Hyudaeponi gojang naseo surihareo gayo.", "alt": [], "t": {"en": ["My phone broke, so I'm taking it to be repaired."], "ru": ["Телефон сломался, я несу его в ремонт."]}},
+    {"s": "저쪽으로 가면 꽃집이 있어요.", "tok": [], "r": "Jeojjogeuro gamyeon kkotjibi isseoyo.", "alt": [], "t": {"en": ["If you go that way, there's a flower shop."], "ru": ["Если пойдёте туда, там будет цветочный магазин."]}},
+    {"s": "다시 한번 말씀해 주세요.", "tok": [], "r": "Dasi hanbeon malsseumhae juseyo.", "alt": [], "t": {"en": ["Could you say that again, please?"], "ru": ["Повторите, пожалуйста, ещё раз."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "How do I get to the post office?",
+      "ru": "Как пройти на почту?"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "실례합니다. 이 근처에 우체국이 있어요?",
+        "tok": [],
+        "r": "Sillyehamnida. I geuncheoe uchegugi isseoyo?",
+        "t": {
+          "en": "Excuse me. Is there a post office near here?",
+          "ru": "Извините, здесь поблизости есть почта?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "네, 있어요. 이 길로 쭉 가세요.",
+        "tok": [],
+        "r": "Ne, isseoyo. I gillo jjuk gaseyo.",
+        "t": {
+          "en": "Yes, there is. Go straight down this road.",
+          "ru": "Да, есть. Идите прямо по этой улице."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "쭉 가면요?",
+        "tok": [],
+        "r": "Jjuk gamyeonyo?",
+        "t": {
+          "en": "And after I go straight?",
+          "ru": "А дальше?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "사거리가 나와요. 거기에서 왼쪽으로 도세요.",
+        "tok": [],
+        "r": "Sageoriga nawayo. Geogieseo oenjjogeuro doseyo.",
+        "t": {
+          "en": "You'll come to a crossroads. Turn left there.",
+          "ru": "Будет перекрёсток. Там поверните налево."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "왼쪽으로 돌면 바로 있어요?",
+        "tok": [],
+        "r": "Oenjjogeuro dolmyeon baro isseoyo?",
+        "t": {
+          "en": "Is it right there when I turn left?",
+          "ru": "Повернуть налево – и сразу она?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "아니요, 신호등에서 길을 건너세요. 우체국은 은행 건너편에 있어요.",
+        "tok": [],
+        "r": "Aniyo, sinhodeungeseo gireul geonneoseyo. Uchegugeun eunhaeng geonneopyeone isseoyo.",
+        "t": {
+          "en": "No, cross the road at the traffic lights. The post office is across from the bank.",
+          "ru": "Нет, перейдите дорогу на светофоре. Почта напротив банка."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "걸어서 가도 돼요?",
+        "tok": [],
+        "r": "Georeoseo gado dwaeyo?",
+        "t": {
+          "en": "Can I walk there?",
+          "ru": "Пешком дойду?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "네, 안 멀어요. 그런데 거기 차가 많아요. 조심하세요!",
+        "tok": [],
+        "r": "Ne, an meoreoyo. Geureonde geogi chaga manayo. Josimhaseyo!",
+        "t": {
+          "en": "Yes, it's not far. But there's a lot of traffic there. Be careful!",
+          "ru": "Да, это недалеко. Только там много машин. Осторожнее!"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "네, 감사합니다!",
+        "tok": [],
+        "r": "Ne, gamsahamnida!",
+        "t": {
+          "en": "OK, thank you!",
+          "ru": "Хорошо, спасибо!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Where should the pet turn left?",
+          "ru": "Где питомцу нужно повернуть налево?"
+        },
+        "opts": {
+          "en": [
+            "at the crossroads",
+            "at the bank",
+            "at the bus stop"
+          ],
+          "ru": [
+            "на перекрёстке",
+            "у банка",
+            "у остановки"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "Where is the post office?",
+          "ru": "Где находится почта?"
+        },
+        "opts": {
+          "en": [
+            "across from the bank",
+            "next to the library",
+            "behind the station"
+          ],
+          "ru": [
+            "напротив банка",
+            "рядом с библиотекой",
+            "за вокзалом"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Left, left and left again", "ru": "Налево, налево и ещё раз налево"},
+    "names": ["안나는"],
+    "lines": [
+      {"who": "text", "s": "안나는 새 동네에서 길을 잃었어요.", "tok": [], "r": "Annaneun sae dongneeseo gireul ireosseoyo.", "t": {"en": "Anna got lost in her new neighbourhood.", "ru": "Анна заблудилась в новом районе."}},
+      {"who": "text", "s": "휴대폰도 안 되고 지도도 없어요.", "tok": [], "r": "Hyudaepondo an doego jidodo eopseoyo.", "t": {"en": "Her phone isn't working and she has no map.", "ru": "Телефон не работает, карты нет."}},
+      {"who": "text", "s": "“실례합니다. 이 근처에 카페가 있어요?”", "tok": [], "r": "“Sillyehamnida. I geuncheoe kapega isseoyo?”", "t": {"en": "“Excuse me. Is there a café near here?”", "ru": "«Простите, здесь поблизости есть кафе?»"}},
+      {"who": "text", "s": "한 아저씨가 말했어요. “네, 가까워요. 이 길로 쭉 가면 사거리가 있어요.”", "tok": [], "r": "Han ajeossiga malhaesseoyo. “Ne, gakkawoyo. I gillo jjuk gamyeon sageoriga isseoyo.”", "t": {"en": "A man said: “Yes, it's close. Go straight along this road and there's a crossroads.”", "ru": "Какой-то мужчина отвечает: «Да, близко. Идите прямо по этой улице до перекрёстка»."}},
+      {"who": "text", "s": "“사거리에서 횡단보도를 건너서 왼쪽으로 도세요.”", "tok": [], "r": "“Sageorieseo hoengdanbodoreul geonneoseo oenjjogeuro doseyo.”", "t": {"en": "“At the crossroads, cross at the zebra crossing and turn left.”", "ru": "«На перекрёстке перейдите по переходу и поверните налево»."}},
+      {"who": "text", "s": "“꽃집을 지나서 모퉁이에서 또 왼쪽으로 가세요.”", "tok": [], "r": "“Kkotjibeul jinaseo motungieseo tto oenjjogeuro gaseyo.”", "t": {"en": "“Go past the flower shop and turn left again at the corner.”", "ru": "«Пройдите цветочный магазин и на углу опять налево»."}},
+      {"who": "text", "s": "“그리고 또 왼쪽, 또 왼쪽이에요. 걱정하지 마세요!”", "tok": [], "r": "“Geurigo tto oenjjok, tto oenjjogieyo. Geokjeonghaji maseyo!”", "t": {"en": "“Then left again, and left again. Don't worry!”", "ru": "«А потом снова налево и ещё раз налево. Не волнуйтесь!»"}},
+      {"who": "text", "s": "안나는 쭉 가고, 건너고, 돌고, 또 돌았어요.", "tok": [], "r": "Annaneun jjuk gago, geonneogo, dolgo, tto dorasseoyo.", "t": {"en": "Anna went straight, crossed, turned, and turned again.", "ru": "Анна шла прямо, переходила, сворачивала и снова сворачивала."}},
+      {"who": "text", "s": "십오 분 후, 안나는 다시 그 아저씨 앞에 있었어요!", "tok": [], "r": "Sibo bun hu, Annaneun dasi geu ajeossi ape isseosseoyo!", "t": {"en": "Fifteen minutes later Anna was standing in front of the same man again!", "ru": "Через пятнадцать минут Анна снова стояла перед тем же мужчиной!"}},
+      {"who": "text", "s": "“아저씨, 카페는 어디에 있어요?” “여기요. 제 뒤에 있어요!”", "tok": [], "r": "“Ajeossi, kapeneun eodie isseoyo?” “Yeogiyo. Je dwie isseoyo!”", "t": {"en": "“So where's the café?” “Right here. It's behind me!”", "ru": "«Так где же кафе?» «Да вот оно, у меня за спиной!»"}},
+      {"who": "text", "s": "안나는 피곤했어요. 그런데 커피는 정말 맛있었어요.", "tok": [], "r": "Annaneun pigonhaesseoyo. Geureonde keopineun jeongmal masisseosseoyo.", "t": {"en": "Anna was tired. But the coffee was really good.", "ru": "Анна устала. Зато кофе был очень вкусный."}}
+    ],
+    "questions": [
+      {"q": {"en": "Why can't Anna find the way herself?", "ru": "Почему Анна не может сама найти дорогу?"}, "opts": {"en": ["Her phone isn't working", "She doesn't speak Korean", "It's dark"], "ru": ["Не работает телефон", "Она не говорит по-корейски", "Уже темно"]}, "a": 0},
+      {"q": {"en": "Which way does the man tell her to turn every time?", "ru": "Куда мужчина каждый раз велит поворачивать?"}, "opts": {"en": ["Right", "Left", "Straight on"], "ru": ["Направо", "Налево", "Прямо"]}, "a": 1},
+      {"q": {"en": "Where was the café?", "ru": "Где было кафе?"}, "opts": {"en": ["Next to the flower shop", "Across the crossroads", "Right behind the man"], "ru": ["Рядом с цветочным", "За перекрёстком", "Прямо за спиной у мужчины"]}, "a": 2}
+    ]
+  },
+  "sections": [
+    {"key": "u15s1", "words": ["dongne", "sinae", "gil", "golmok", "geonmul", "apateu", "ipgu", "chulgu", "wi", "arae", "bak", "doseogwan", "pyeonuijeom", "seojeom", "kkotjip", "jeongnyujang", "juchajang", "juyuso", "malda", "ppalganbul", "geokjeonghada", "sseuda", "kkaekkeutada", "hyudaepon", "geureonde"], "grammar": []},
+    {"key": "u15s2", "words": ["jido", "banghyang", "jjuk", "ttokbaro", "dolda", "geonneoda", "jinada", "sageori", "sinhodeung", "hoengdanbodo", "motungi", "yeop", "dwi", "geonneopyeon", "majeunpyeon", "gaunde", "beonjjae", "gireul_ilta", "allyeo_juda", "dasi", "hanbeon", "joesonghada", "moreuda", "malsseumhada"], "grammar": ["eumyeon"]},
+    {"key": "u15s3", "words": ["gyeongchalseo", "sobangseo", "gucheong", "miyongsil", "setakso", "surihada", "sopo", "taekbae", "juso", "upyeonbeonho", "buchida", "muge", "hyeongeuminchulgi", "doneul_chatda", "gyejwa", "songgeumhada", "ireobeorida", "seuda"], "grammar": ["ji_maseyo"]},
+    {"key": "u15s4", "words": ["gakkapda", "miteo", "jeongdo", "ijjok", "jeojjok", "dongjjok", "seojjok", "namjjok", "bukjjok", "bokjapada", "joyonghada", "kape", "sikdang", "helseujang"], "grammar": []}
+  ]
+}

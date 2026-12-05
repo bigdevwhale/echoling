@@ -1,0 +1,971 @@
+{
+  "id": "u50",
+  "level": "C1",
+  "place": "market",
+  "title": {
+    "en": "The language itself: dialects, slang, history"
+  },
+  "words": [
+    {"id": "dialekt", "w": "диалект", "r": "dialekt", "k": "", "g": "m", "t": {"en": ["dialect"]}, "pic": ""},
+    {"id": "govor", "w": "говор", "r": "govor", "k": "", "g": "m", "t": {"en": ["local dialect", "way of speaking"]}, "pic": ""},
+    {"id": "udarenie", "w": "ударение", "r": "udarenie", "k": "", "g": "n", "t": {"en": ["stress (in a word)"]}, "pic": ""},
+    {"id": "okat", "w": "окать", "r": "okat", "k": "", "g": "", "t": {"en": ["to pronounce unstressed o as o (northern speech)"]}, "pic": ""},
+    {"id": "akat", "w": "акать", "r": "akat", "k": "", "g": "", "t": {"en": ["to pronounce unstressed o as a (standard speech)"]}, "pic": ""},
+    {"id": "zhargon", "w": "жаргон", "r": "zhargon", "k": "", "g": "m", "t": {"en": ["jargon"]}, "pic": ""},
+    {"id": "sleng", "w": "сленг", "r": "sleng", "k": "", "g": "m", "t": {"en": ["slang"]}, "pic": ""},
+    {"id": "prostorechie", "w": "просторечие", "r": "prostorechie", "k": "", "g": "n", "t": {"en": ["non-standard speech", "vernacular"]}, "pic": ""},
+    {"id": "razgovornaya_rech", "w": "разговорная речь", "r": "razgovornaya rech", "k": "", "g": "f", "t": {"en": ["colloquial speech", "spoken language"]}, "pic": ""},
+    {"id": "literaturnyy_yazyk", "w": "литературный язык", "r": "literaturnyy yazyk", "k": "", "g": "m", "t": {"en": ["standard language"]}, "pic": ""},
+    {"id": "nositel_yazyka", "w": "носитель языка", "r": "nositel yazyka", "k": "", "g": "m", "t": {"en": ["native speaker"]}, "pic": ""},
+    {"id": "zaimstvovanie", "w": "заимствование", "r": "zaimstvovanie", "k": "", "g": "n", "t": {"en": ["loanword", "borrowing"]}, "pic": ""},
+    {"id": "tserkovnoslavyanskiy", "w": "церковнославянский", "r": "tserkovnoslavyanskiy", "k": "", "g": "", "t": {"en": ["Church Slavonic"]}, "pic": ""},
+    {"id": "drevnerusskiy", "w": "древнерусский", "r": "drevnerusskiy", "k": "", "g": "", "t": {"en": ["Old Russian", "Old East Slavic"]}, "pic": ""},
+    {"id": "etimologiya", "w": "этимология", "r": "etimologiya", "k": "", "g": "f", "t": {"en": ["etymology"]}, "pic": ""},
+    {"id": "arkhaizm", "w": "архаизм", "r": "arkhaizm", "k": "", "g": "m", "t": {"en": ["archaism"]}, "pic": ""},
+    {"id": "neologizm", "w": "неологизм", "r": "neologizm", "k": "", "g": "m", "t": {"en": ["neologism"]}, "pic": ""},
+    {"id": "lingvist", "w": "лингвист", "r": "lingvist", "k": "", "g": "m", "t": {"en": ["linguist"]}, "pic": ""},
+    {"id": "slovarnyy_zapas", "w": "словарный запас", "r": "slovarnyy zapas", "k": "", "g": "m", "t": {"en": ["vocabulary (one's own)"]}, "pic": ""},
+    {"id": "rezhet_slukh", "w": "режет слух", "r": "rezhet slukh", "k": "", "g": "", "t": {"en": ["grates on the ear", "sounds wrong"]}, "pic": ""},
+    {"id": "yazykoznanie", "w": "языкознание", "r": "yazykoznanie", "k": "", "g": "n", "t": {"en": ["linguistics"]}, "pic": ""},
+    {"id": "lingvistika", "w": "лингвистика", "r": "lingvistika", "k": "", "g": "f", "t": {"en": ["linguistics"]}, "pic": ""},
+    {"id": "lingvisticheskiy", "w": "лингвистический", "r": "lingvisticheskiy", "k": "", "g": "", "t": {"en": ["linguistic"]}, "pic": ""},
+    {"id": "yazykoved", "w": "языковед", "r": "yazykoved", "k": "", "g": "m", "t": {"en": ["linguist (scholar)"]}, "pic": ""},
+    {"id": "filolog", "w": "филолог", "r": "filolog", "k": "", "g": "m", "t": {"en": ["philologist"]}, "pic": ""},
+    {"id": "filologiya", "w": "филология", "r": "filologiya", "k": "", "g": "f", "t": {"en": ["philology"]}, "pic": ""},
+    {"id": "fonetika", "w": "фонетика", "r": "fonetika", "k": "", "g": "f", "t": {"en": ["phonetics"]}, "pic": ""},
+    {"id": "foneticheskiy", "w": "фонетический", "r": "foneticheskiy", "k": "", "g": "", "t": {"en": ["phonetic"]}, "pic": ""},
+    {"id": "morfologiya", "w": "морфология", "r": "morfologiya", "k": "", "g": "f", "t": {"en": ["morphology"]}, "pic": ""},
+    {"id": "sintaksis", "w": "синтаксис", "r": "sintaksis", "k": "", "g": "m", "t": {"en": ["syntax"]}, "pic": ""},
+    {"id": "leksika", "w": "лексика", "r": "leksika", "k": "", "g": "f", "t": {"en": ["vocabulary", "lexis"]}, "pic": ""},
+    {"id": "leksicheskiy", "w": "лексический", "r": "leksicheskiy", "k": "", "g": "", "t": {"en": ["lexical"]}, "pic": ""},
+    {"id": "semantika", "w": "семантика", "r": "semantika", "k": "", "g": "f", "t": {"en": ["semantics"]}, "pic": ""},
+    {"id": "stilistika", "w": "стилистика", "r": "stilistika", "k": "", "g": "f", "t": {"en": ["stylistics"]}, "pic": ""},
+    {"id": "orfografiya", "w": "орфография", "r": "orfografiya", "k": "", "g": "f", "t": {"en": ["spelling", "orthography"]}, "pic": ""},
+    {"id": "orfograficheskiy", "w": "орфографический", "r": "orfograficheskiy", "k": "", "g": "", "t": {"en": ["orthographic", "spelling (adj.)"]}, "pic": ""},
+    {"id": "punktuatsiya", "w": "пунктуация", "r": "punktuatsiya", "k": "", "g": "f", "t": {"en": ["punctuation"]}, "pic": ""},
+    {"id": "orfoepiya", "w": "орфоэпия", "r": "orfoepiya", "k": "", "g": "f", "t": {"en": ["orthoepy", "standard pronunciation"]}, "pic": ""},
+    {"id": "yazykovaya_norma", "w": "языковая норма", "r": "yazykovaya norma", "k": "", "g": "f", "t": {"en": ["language norm"]}, "pic": ""},
+    {"id": "normativnyy", "w": "нормативный", "r": "normativnyy", "k": "", "g": "", "t": {"en": ["standard", "normative"]}, "pic": ""},
+    {"id": "nenormativnyy", "w": "ненормативный", "r": "nenormativnyy", "k": "", "g": "", "t": {"en": ["non-standard"]}, "pic": ""},
+    {"id": "nenormativnaya_leksika", "w": "ненормативная лексика", "r": "nenormativnaya leksika", "k": "", "g": "f", "t": {"en": ["obscene language", "swearing"]}, "pic": ""},
+    {"id": "materitsya", "w": "материться", "r": "materitsya", "k": "", "g": "", "t": {"en": ["to swear (obscenely)"]}, "pic": ""},
+    {"id": "rugatelstvo", "w": "ругательство", "r": "rugatelstvo", "k": "", "g": "n", "t": {"en": ["swear word"]}, "pic": ""},
+    {"id": "brannyy", "w": "бранный", "r": "brannyy", "k": "", "g": "", "t": {"en": ["abusive", "foul (of words)"]}, "pic": ""},
+    {"id": "vulgarizm", "w": "вульгаризм", "r": "vulgarizm", "k": "", "g": "m", "t": {"en": ["vulgarism"]}, "pic": ""},
+    {"id": "razgovornyy", "w": "разговорный", "r": "razgovornyy", "k": "", "g": "", "t": {"en": ["colloquial"]}, "pic": ""},
+    {"id": "vysokiy_stil", "w": "высокий стиль", "r": "vysokiy stil", "k": "", "g": "m", "t": {"en": ["high style"]}, "pic": ""},
+    {"id": "stilisticheski_okrashennyy", "w": "стилистически окрашенный", "r": "stilisticheski okrashennyy", "k": "", "g": "", "t": {"en": ["stylistically marked"]}, "pic": ""},
+    {"id": "kantselyarskiy", "w": "канцелярский", "r": "kantselyarskiy", "k": "", "g": "", "t": {"en": ["officialese (adj.)", "bureaucratic"]}, "pic": ""},
+    {"id": "molodyozhnyy_sleng", "w": "молодёжный сленг", "r": "molodyozhnyy sleng", "k": "", "g": "m", "t": {"en": ["youth slang"]}, "pic": ""},
+    {"id": "slengovyy", "w": "сленговый", "r": "slengovyy", "k": "", "g": "", "t": {"en": ["slang (adj.)"]}, "pic": ""},
+    {"id": "zhargonizm", "w": "жаргонизм", "r": "zhargonizm", "k": "", "g": "m", "t": {"en": ["jargon word"]}, "pic": ""},
+    {"id": "professionalnyy_zhargon", "w": "профессиональный жаргон", "r": "professionalnyy zhargon", "k": "", "g": "m", "t": {"en": ["professional jargon"]}, "pic": ""},
+    {"id": "argo", "w": "арго", "r": "argo", "k": "", "g": "n", "t": {"en": ["argot", "cant"]}, "pic": ""},
+    {"id": "blatnoy_zhargon", "w": "блатной жаргон", "r": "blatnoy zhargon", "k": "", "g": "m", "t": {"en": ["criminal slang"]}, "pic": ""},
+    {"id": "fenya", "w": "феня", "r": "fenya", "k": "", "g": "f", "t": {"en": ["thieves' cant (Russian)"]}, "pic": ""},
+    {"id": "internet_sleng", "w": "интернет-сленг", "r": "internet-sleng", "k": "", "g": "m", "t": {"en": ["internet slang"]}, "pic": ""},
+    {"id": "olbanskiy", "w": "олбанский", "r": "olbanskiy", "k": "", "g": "m", "t": {"en": ["«Albanian» – deliberately misspelled internet Russian"]}, "pic": ""},
+    {"id": "anglitsizm", "w": "англицизм", "r": "anglitsizm", "k": "", "g": "m", "t": {"en": ["anglicism"]}, "pic": ""},
+    {"id": "kalka", "w": "калька", "r": "kalka", "k": "", "g": "f", "t": {"en": ["calque", "loan translation"]}, "pic": ""},
+    {"id": "kalkirovat", "w": "калькировать", "r": "kalkirovat", "k": "", "g": "", "t": {"en": ["to calque"]}, "pic": ""},
+    {"id": "varvarizm", "w": "варваризм", "r": "varvarizm", "k": "", "g": "m", "t": {"en": ["barbarism (foreign word)"]}, "pic": ""},
+    {"id": "iskonnyy", "w": "исконный", "r": "iskonnyy", "k": "", "g": "", "t": {"en": ["native", "original"]}, "pic": ""},
+    {"id": "iskonno_russkiy", "w": "исконно русский", "r": "iskonno russkiy", "k": "", "g": "", "t": {"en": ["native Russian"]}, "pic": ""},
+    {"id": "zaimstvovat", "w": "заимствовать", "r": "zaimstvovat", "k": "", "g": "", "t": {"en": ["to borrow"]}, "pic": "borrow"},
+    {"id": "zaimstvovannyy", "w": "заимствованный", "r": "zaimstvovannyy", "k": "", "g": "", "t": {"en": ["borrowed"]}, "pic": ""},
+    {"id": "slovoobrazovanie", "w": "словообразование", "r": "slovoobrazovanie", "k": "", "g": "n", "t": {"en": ["word formation"]}, "pic": ""},
+    {"id": "pristavka", "w": "приставка", "r": "pristavka", "k": "", "g": "f", "t": {"en": ["prefix"]}, "pic": ""},
+    {"id": "suffiks", "w": "суффикс", "r": "suffiks", "k": "", "g": "m", "t": {"en": ["suffix"]}, "pic": ""},
+    {"id": "umenshitelnyy", "w": "уменьшительный", "r": "umenshitelnyy", "k": "", "g": "", "t": {"en": ["diminutive"]}, "pic": ""},
+    {"id": "umenshitelno_laskatelnyy", "w": "уменьшительно-ласкательный", "r": "umenshitelno-laskatelnyy", "k": "", "g": "", "t": {"en": ["affectionate diminutive"]}, "pic": ""},
+    {"id": "odnokorennoy", "w": "однокоренной", "r": "odnokorennoy", "k": "", "g": "", "t": {"en": ["cognate", "having the same root"]}, "pic": ""},
+    {"id": "proizvodnoe_slovo", "w": "производное слово", "r": "proizvodnoe slovo", "k": "", "g": "n", "t": {"en": ["derivative"]}, "pic": ""},
+    {"id": "mnogoznachnyy", "w": "многозначный", "r": "mnogoznachnyy", "k": "", "g": "", "t": {"en": ["polysemous", "ambiguous"]}, "pic": ""},
+    {"id": "mnogoznachnost", "w": "многозначность", "r": "mnogoznachnost", "k": "", "g": "f", "t": {"en": ["polysemy", "ambiguity"]}, "pic": ""},
+    {"id": "omonim", "w": "омоним", "r": "omonim", "k": "", "g": "m", "t": {"en": ["homonym"]}, "pic": ""},
+    {"id": "sinonim", "w": "синоним", "r": "sinonim", "k": "", "g": "m", "t": {"en": ["synonym"]}, "pic": ""},
+    {"id": "antonim", "w": "антоним", "r": "antonim", "k": "", "g": "m", "t": {"en": ["antonym"]}, "pic": ""},
+    {"id": "paronim", "w": "пароним", "r": "paronim", "k": "", "g": "m", "t": {"en": ["paronym"]}, "pic": ""},
+    {"id": "frazeologiya", "w": "фразеология", "r": "frazeologiya", "k": "", "g": "f", "t": {"en": ["phraseology", "idioms"]}, "pic": ""},
+    {"id": "istorizm", "w": "историзм", "r": "istorizm", "k": "", "g": "m", "t": {"en": ["historicism (word for an obsolete thing)"]}, "pic": ""},
+    {"id": "vyshedshiy_iz_upotrebleniya", "w": "вышедший из употребления", "r": "vyshedshiy iz upotrebleniya", "k": "", "g": "", "t": {"en": ["out of use"]}, "pic": ""},
+    {"id": "vkhodit_v_obikhod", "w": "входить в обиход", "r": "vkhodit v obikhod", "k": "", "g": "", "t": {"en": ["to come into everyday use"]}, "pic": ""},
+    {"id": "prizhitsya", "w": "прижиться", "r": "prizhitsya", "k": "", "g": "", "t": {"en": ["to catch on", "to take root"]}, "pic": ""},
+    {"id": "voshlo_v_yazyk", "w": "вошло в язык", "r": "voshlo v yazyk", "k": "", "g": "", "t": {"en": ["entered the language"]}, "pic": ""},
+    {"id": "tolkovyy_slovar", "w": "толковый словарь", "r": "tolkovyy slovar", "k": "", "g": "m", "t": {"en": ["explanatory dictionary"]}, "pic": "dictionary"},
+    {"id": "slovarnaya_statya", "w": "словарная статья", "r": "slovarnaya statya", "k": "", "g": "f", "t": {"en": ["dictionary entry"]}, "pic": ""},
+    {"id": "nositel_dialekta", "w": "носитель диалекта", "r": "nositel dialekta", "k": "", "g": "m", "t": {"en": ["dialect speaker"]}, "pic": ""},
+    {"id": "yuzhnorusskiy", "w": "южнорусский", "r": "yuzhnorusskiy", "k": "", "g": "", "t": {"en": ["southern Russian"]}, "pic": ""},
+    {"id": "severnorusskiy", "w": "севернорусский", "r": "severnorusskiy", "k": "", "g": "", "t": {"en": ["northern Russian"]}, "pic": ""},
+    {"id": "frikativnyy", "w": "фрикативный", "r": "frikativnyy", "k": "", "g": "", "t": {"en": ["fricative"]}, "pic": ""},
+    {"id": "myagkiy_znak", "w": "мягкий знак", "r": "myagkiy znak", "k": "", "g": "m", "t": {"en": ["soft sign (ь)"]}, "pic": ""},
+    {"id": "tvyordyy_znak", "w": "твёрдый знак", "r": "tvyordyy znak", "k": "", "g": "m", "t": {"en": ["hard sign (ъ)"]}, "pic": ""},
+    {"id": "bukva_yo", "w": "буква ё", "r": "bukva yo", "k": "", "g": "f", "t": {"en": ["the letter ё"]}, "pic": ""},
+    {"id": "kirillitsa", "w": "кириллица", "r": "kirillitsa", "k": "", "g": "f", "t": {"en": ["Cyrillic alphabet"]}, "pic": ""},
+    {"id": "latinitsa", "w": "латиница", "r": "latinitsa", "k": "", "g": "f", "t": {"en": ["Latin alphabet"]}, "pic": ""},
+    {"id": "glagolitsa", "w": "глаголица", "r": "glagolitsa", "k": "", "g": "f", "t": {"en": ["Glagolitic alphabet"]}, "pic": ""},
+    {"id": "azbuka", "w": "азбука", "r": "azbuka", "k": "", "g": "f", "t": {"en": ["alphabet", "ABC"]}, "pic": ""},
+    {"id": "pismennost", "w": "письменность", "r": "pismennost", "k": "", "g": "f", "t": {"en": ["writing system", "literacy"]}, "pic": ""},
+    {"id": "berestyanaya_gramota", "w": "берестяная грамота", "r": "berestyanaya gramota", "k": "", "g": "f", "t": {"en": ["birch-bark letter"]}, "pic": ""},
+    {"id": "staroslavyanskiy", "w": "старославянский", "r": "staroslavyanskiy", "k": "", "g": "", "t": {"en": ["Old Church Slavonic"]}, "pic": ""},
+    {"id": "praslavyanskiy", "w": "праславянский", "r": "praslavyanskiy", "k": "", "g": "", "t": {"en": ["Proto-Slavic"]}, "pic": ""},
+    {"id": "vostochnoslavyanskiy", "w": "восточнославянский", "r": "vostochnoslavyanskiy", "k": "", "g": "", "t": {"en": ["East Slavic"]}, "pic": ""},
+    {"id": "indoevropeyskiy", "w": "индоевропейский", "r": "indoevropeyskiy", "k": "", "g": "", "t": {"en": ["Indo-European"]}, "pic": ""},
+    {"id": "yazykovaya_semya", "w": "языковая семья", "r": "yazykovaya semya", "k": "", "g": "f", "t": {"en": ["language family"]}, "pic": ""},
+    {"id": "rodstvennye_yazyki", "w": "родственные языки", "r": "rodstvennye yazyki", "k": "", "g": "pl", "t": {"en": ["related languages"]}, "pic": ""},
+    {"id": "reforma_orfografii", "w": "реформа орфографии", "r": "reforma orfografii", "k": "", "g": "f", "t": {"en": ["spelling reform"]}, "pic": ""},
+    {"id": "dorevolyutsionnaya_orfografiya", "w": "дореволюционная орфография", "r": "dorevolyutsionnaya orfografiya", "k": "", "g": "f", "t": {"en": ["pre-revolutionary spelling"]}, "pic": ""},
+    {"id": "yat", "w": "ять", "r": "yat", "k": "", "g": "m", "t": {"en": ["yat (old Russian letter)"]}, "pic": ""},
+    {"id": "transliteratsiya", "w": "транслитерация", "r": "transliteratsiya", "k": "", "g": "f", "t": {"en": ["transliteration"]}, "pic": ""},
+    {"id": "pravopisanie", "w": "правописание", "r": "pravopisanie", "k": "", "g": "n", "t": {"en": ["spelling"]}, "pic": ""},
+    {"id": "bezgramotnyy", "w": "безграмотный", "r": "bezgramotnyy", "k": "", "g": "", "t": {"en": ["illiterate", "full of mistakes"]}, "pic": ""},
+    {"id": "bezgramotnost", "w": "безграмотность", "r": "bezgramotnost", "k": "", "g": "f", "t": {"en": ["illiteracy"]}, "pic": ""},
+    {"id": "oshibitsya_v_udarenii", "w": "ошибиться в ударении", "r": "oshibitsya v udarenii", "k": "", "g": "", "t": {"en": ["to stress a word wrongly"]}, "pic": ""},
+    {"id": "stavit_udarenie", "w": "ставить ударение", "r": "stavit udarenie", "k": "", "g": "", "t": {"en": ["to put the stress"]}, "pic": ""},
+    {"id": "padezh", "w": "падеж", "r": "padezh", "k": "", "g": "m", "t": {"en": ["case (grammar)"]}, "pic": ""},
+    {"id": "sklonenie", "w": "склонение", "r": "sklonenie", "k": "", "g": "n", "t": {"en": ["declension"]}, "pic": ""},
+    {"id": "spryazhenie", "w": "спряжение", "r": "spryazhenie", "k": "", "g": "n", "t": {"en": ["conjugation"]}, "pic": ""},
+    {"id": "vid_glagola", "w": "вид глагола", "r": "vid glagola", "k": "", "g": "m", "t": {"en": ["aspect of a verb"]}, "pic": ""},
+    {"id": "sovershennyy_vid", "w": "совершенный вид", "r": "sovershennyy vid", "k": "", "g": "m", "t": {"en": ["perfective aspect"]}, "pic": ""},
+    {"id": "nesovershennyy_vid", "w": "несовершенный вид", "r": "nesovershennyy vid", "k": "", "g": "m", "t": {"en": ["imperfective aspect"]}, "pic": ""},
+    {"id": "rod", "w": "род", "r": "rod", "k": "", "g": "m", "t": {"en": ["gender (grammar)"]}, "pic": "", "f": ["роде"]},
+    {"id": "odushevlyonnyy", "w": "одушевлённый", "r": "odushevlyonnyy", "k": "", "g": "", "t": {"en": ["animate"]}, "pic": ""},
+    {"id": "neodushevlyonnyy", "w": "неодушевлённый", "r": "neodushevlyonnyy", "k": "", "g": "", "t": {"en": ["inanimate"]}, "pic": ""},
+    {"id": "nesklonyaemyy", "w": "несклоняемый", "r": "nesklonyaemyy", "k": "", "g": "", "t": {"en": ["indeclinable"]}, "pic": ""},
+    {"id": "poryadok_slov", "w": "порядок слов", "r": "poryadok slov", "k": "", "g": "m", "t": {"en": ["word order"]}, "pic": ""},
+    {"id": "govorit_s_aktsentom", "w": "говорить с акцентом", "r": "govorit s aktsentom", "k": "", "g": "", "t": {"en": ["to speak with an accent"]}, "pic": ""},
+    {"id": "kartavit", "w": "картавить", "r": "kartavit", "k": "", "g": "", "t": {"en": ["to burr", "to mispronounce r"]}, "pic": ""},
+    {"id": "shepelyavit", "w": "шепелявить", "r": "shepelyavit", "k": "", "g": "", "t": {"en": ["to lisp"]}, "pic": ""},
+    {"id": "skorogovorka", "w": "скороговорка", "r": "skorogovorka", "k": "", "g": "f", "t": {"en": ["tongue twister"]}, "pic": ""},
+    {"id": "taratorit", "w": "тараторить", "r": "taratorit", "k": "", "g": "", "t": {"en": ["to rattle on", "to talk too fast"]}, "pic": ""},
+    {"id": "koverkat_slova", "w": "коверкать слова", "r": "koverkat slova", "k": "", "g": "", "t": {"en": ["to mangle words"]}, "pic": ""},
+    {"id": "yazykovoy_barer", "w": "языковой барьер", "r": "yazykovoy barer", "k": "", "g": "m", "t": {"en": ["language barrier"]}, "pic": ""},
+    {"id": "dvuyazychnyy", "w": "двуязычный", "r": "dvuyazychnyy", "k": "", "g": "", "t": {"en": ["bilingual"]}, "pic": ""},
+    {"id": "bilingv", "w": "билингв", "r": "bilingv", "k": "", "g": "m", "t": {"en": ["bilingual person"]}, "pic": ""},
+    {"id": "yazykovaya_sreda", "w": "языковая среда", "r": "yazykovaya sreda", "k": "", "g": "f", "t": {"en": ["language environment", "immersion"]}, "pic": ""},
+    {"id": "myortvyy_yazyk", "w": "мёртвый язык", "r": "myortvyy yazyk", "k": "", "g": "m", "t": {"en": ["dead language"]}, "pic": ""},
+    {"id": "zhivoy_yazyk", "w": "живой язык", "r": "zhivoy yazyk", "k": "", "g": "m", "t": {"en": ["living language"]}, "pic": ""},
+    {"id": "yazyk_menyaetsya", "w": "язык меняется", "r": "yazyk menyaetsya", "k": "", "g": "", "t": {"en": ["language changes"]}, "pic": ""},
+    {"id": "surzhik", "w": "суржик", "r": "surzhik", "k": "", "g": "m", "t": {"en": ["surzhyk (mixed Russian-Ukrainian speech)"]}, "pic": ""},
+    {"id": "oblastnoe_slovo", "w": "областное слово", "r": "oblastnoe slovo", "k": "", "g": "n", "t": {"en": ["regional word"]}, "pic": ""},
+    {"id": "mestechkovyy", "w": "местечковый", "r": "mestechkovyy", "k": "", "g": "", "t": {"en": ["provincial", "parochial"]}, "pic": ""},
+    {"id": "velikiy_i_moguchiy", "w": "великий и могучий", "r": "velikiy i moguchiy", "k": "", "g": "", "t": {"en": ["the great and mighty (Russian language)"]}, "pic": ""},
+    {"id": "za_slovom_v_karman_ne_lezet", "w": "за словом в карман не лезет", "r": "za slovom v karman ne lezet", "k": "", "g": "", "t": {"en": ["never at a loss for words"]}, "pic": ""},
+    {"id": "yazyk_bez_kostey", "w": "язык без костей", "r": "yazyk bez kostey", "k": "", "g": "", "t": {"en": ["a loose tongue", "talks too much"]}, "pic": ""},
+    {"id": "yazyk_do_kieva_dovedyot", "w": "язык до Киева доведёт", "r": "yazyk do Kieva dovedyot", "k": "", "g": "", "t": {"en": ["ask and you'll find your way"]}, "pic": ""},
+    {"id": "slovo_ne_vorobey", "w": "слово не воробей", "r": "slovo ne vorobey", "k": "", "g": "", "t": {"en": ["a word once spoken cannot be taken back"]}, "pic": ""},
+    {"id": "govorit_na_odnom_yazyke", "w": "говорить на одном языке", "r": "govorit na odnom yazyke", "k": "", "g": "", "t": {"en": ["to speak the same language"]}, "pic": ""},
+    {"id": "nazyvat_veshchi_svoimi_imenami", "w": "называть вещи своими именами", "r": "nazyvat veshchi svoimi imenami", "k": "", "g": "", "t": {"en": ["to call a spade a spade"]}, "pic": ""},
+    {"id": "mezhdometie", "w": "междометие", "r": "mezhdometie", "k": "", "g": "n", "t": {"en": ["interjection"]}, "pic": ""},
+    {"id": "deeprichastie", "w": "деепричастие", "r": "deeprichastie", "k": "", "g": "n", "t": {"en": ["adverbial participle", "gerund"]}, "pic": ""},
+    {"id": "prichastie", "w": "причастие", "r": "prichastie", "k": "", "g": "n", "t": {"en": ["participle"]}, "pic": ""},
+    {"id": "udarnyy_slog", "w": "ударный слог", "r": "udarnyy slog", "k": "", "g": "m", "t": {"en": ["stressed syllable"]}, "pic": ""},
+    {"id": "bezudarnyy", "w": "безударный", "r": "bezudarnyy", "k": "", "g": "", "t": {"en": ["unstressed"]}, "pic": ""},
+    {"id": "slovotvorchestvo", "w": "словотворчество", "r": "slovotvorchestvo", "k": "", "g": "n", "t": {"en": ["word coinage", "word-making"]}, "pic": ""},
+    {"id": "poyavlyatsya", "w": "появляться", "r": "poyavlyatsya", "k": "", "g": "", "t": {"en": ["to appear"]}, "pic": "", "f": ["появляются"]},
+    {"id": "vrode", "w": "вроде", "r": "vrode", "k": "", "g": "", "t": {"en": ["like", "such as", "sort of"]}, "pic": ""},
+    {"id": "ukrainskiy", "w": "украинский", "r": "ukrainskiy", "k": "", "g": "", "t": {"en": ["Ukrainian"]}, "pic": ""},
+    {"id": "burachok", "w": "бурачок", "r": "burachok", "k": "", "g": "", "t": {"en": ["beetroot (southern dialect)"]}, "pic": "", "f": ["бурачка"]},
+    {"id": "podvizhnyy", "w": "подвижный", "r": "podvizhnyy", "k": "", "g": "", "t": {"en": ["mobile", "movable"]}, "pic": "", "f": ["подвижное"]},
+    {"id": "nepravilnyy", "w": "неправильный", "r": "nepravilnyy", "k": "", "g": "", "t": {"en": ["wrong", "incorrect"]}, "pic": "", "f": ["неправильное"]},
+    {"id": "neposvyashchyonnyy", "w": "непосвящённый", "r": "neposvyashchyonnyy", "k": "", "g": "", "t": {"en": ["uninitiated", "outsider"]}, "pic": "", "f": ["непосвящённому"]},
+    {"id": "klast", "w": "класть", "r": "klast", "k": "", "g": "", "t": {"en": ["to put (lying down)"]}, "pic": ""},
+    {"id": "frantsuzskiy", "w": "французский", "r": "frantsuzskiy", "k": "", "g": "", "t": {"en": ["French"]}, "pic": "", "f": ["французского"]},
+    {"id": "nemetskiy", "w": "немецкий", "r": "nemetskiy", "k": "", "g": "", "t": {"en": ["German"]}, "pic": "", "f": ["немецкого"]},
+    {"id": "pravoslavnyy", "w": "православный", "r": "pravoslavnyy", "k": "", "g": "", "t": {"en": ["Orthodox"]}, "pic": "", "f": ["православных"]},
+    {"id": "beryosta", "w": "берёста", "r": "beryosta", "k": "", "g": "", "t": {"en": ["birch bark"]}, "pic": "", "f": ["бересте"]},
+    {"id": "povsednevnyy", "w": "повседневный", "r": "povsednevnyy", "k": "", "g": "", "t": {"en": ["everyday"]}, "pic": "", "f": ["повседневной"]},
+    {"id": "londonskiy", "w": "лондонский", "r": "londonskiy", "k": "", "g": "", "t": {"en": ["London (adj.)"]}, "pic": "", "f": ["лондонского"]},
+    {"id": "razvlechenie", "w": "развлечение", "r": "razvlechenie", "k": "", "g": "", "t": {"en": ["entertainment"]}, "pic": "", "f": ["развлечений"]},
+    {"id": "ochi", "w": "очи", "r": "ochi", "k": "", "g": "", "t": {"en": ["eyes (poetic, old)"]}, "pic": ""},
+    {"id": "edinitsa", "w": "единица", "r": "edinitsa", "k": "", "g": "", "t": {"en": ["unit", "one (единицы – only a few)"]}, "pic": "", "f": ["единицы"]},
+    {"id": "obogashchat", "w": "обогащать", "r": "obogashchat", "k": "", "g": "", "t": {"en": ["to enrich"]}, "pic": "", "f": ["обогащают"]},
+    {"id": "zvukovoy", "w": "звуковой", "r": "zvukovoy", "k": "", "g": "", "t": {"en": ["sound (adj.)"]}, "pic": "", "f": ["звуковую"]},
+    {"id": "mat_2", "w": "мат", "r": "mat", "k": "", "g": "", "t": {"en": ["swearing", "obscene language"]}, "pic": ""},
+    {"id": "plast", "w": "пласт", "r": "plast", "k": "", "g": "", "t": {"en": ["layer", "stratum"]}, "pic": ""},
+    {"id": "fidbek", "w": "фидбэк", "r": "fidbek", "k": "", "g": "", "t": {"en": ["feedback"]}, "pic": "", "f": ["фидбэка"]},
+    {"id": "chayok", "w": "чаёк", "r": "chayok", "k": "", "g": "", "t": {"en": ["a nice cup of tea (affectionate)"]}, "pic": ""},
+    {"id": "veche", "w": "вече", "r": "veche", "k": "", "g": "", "t": {"en": ["veche (medieval town assembly)"]}, "pic": ""},
+    {"id": "belorusskiy", "w": "белорусский", "r": "belorusskiy", "k": "", "g": "", "t": {"en": ["Belarusian"]}, "pic": ""},
+    {"id": "alfavit", "w": "алфавит", "r": "alfavit", "k": "", "g": "", "t": {"en": ["alphabet"]}, "pic": "", "f": ["алфавита"]},
+    {"id": "upryok", "w": "упрёк", "r": "upryok", "k": "", "g": "", "t": {"en": ["reproach"]}, "pic": ""},
+    {"id": "slegka", "w": "слегка", "r": "slegka", "k": "", "g": "", "t": {"en": ["slightly"]}, "pic": ""},
+    {"id": "pridavat", "w": "придавать", "r": "pridavat", "k": "", "g": "", "t": {"en": ["to give", "to add (charm, meaning)"]}, "pic": "", "f": ["придаёт"]},
+    {"id": "obayanie", "w": "обаяние", "r": "obayanie", "k": "", "g": "", "t": {"en": ["charm"]}, "pic": "", "f": ["обаяния"]},
+    {"id": "shosse", "w": "шоссе", "r": "shosse", "k": "", "g": "", "t": {"en": ["highway"]}, "pic": ""},
+    {"id": "sosat", "w": "сосать", "r": "sosat", "k": "", "g": "", "t": {"en": ["to suck"]}, "pic": "", "f": ["сосала"]},
+    {"id": "sushka", "w": "сушка", "r": "sushka", "k": "", "g": "", "t": {"en": ["sushka (small dry bread ring)"]}, "pic": "", "f": ["сушку"]},
+    {"id": "po_ispanski", "w": "по-испански", "r": "po-ispanski", "k": "", "g": "", "t": {"en": ["in Spanish"]}, "pic": ""},
+    {"id": "latyn", "w": "латынь", "r": "latyn", "k": "", "g": "", "t": {"en": ["Latin"]}, "pic": ""},
+    {"id": "peresporit", "w": "переспорить", "r": "peresporit", "k": "", "g": "", "t": {"en": ["to out-argue"]}, "pic": "", "f": ["переспорит"]},
+    {"id": "podryvat", "w": "подрывать", "r": "podryvat", "k": "", "g": "", "t": {"en": ["to undermine"]}, "pic": "", "f": ["подрывает"]},
+    {"id": "ogorod", "w": "огород", "r": "ogorod", "k": "", "g": "", "t": {"en": ["vegetable garden"]}, "pic": "", "f": ["огорода"]},
+    {"id": "burak", "w": "бурак", "r": "burak", "k": "", "g": "", "t": {"en": ["beetroot (dialect)"]}, "pic": "", "f": ["бураком"]},
+    {"id": "gutarit", "w": "гутарить", "r": "gutarit", "k": "", "g": "", "t": {"en": ["to talk (southern dialect)"]}, "pic": "", "f": ["гутарят"]},
+    {"id": "synok", "w": "сынок", "r": "synok", "k": "", "g": "", "t": {"en": ["son", "sonny"]}, "pic": ""},
+    {"id": "slyshno", "w": "слышно", "r": "slyshno", "k": "", "g": "", "t": {"en": ["can be heard", "audible"]}, "pic": ""},
+    {"id": "pyatyy", "w": "пятый", "r": "pyatyy", "k": "", "g": "", "t": {"en": ["fifth"]}, "pic": ""},
+    {"id": "beda", "w": "беда", "r": "beda", "k": "", "g": "", "t": {"en": ["trouble", "misfortune"]}, "pic": ""},
+    {"id": "po_nashemu", "w": "по-нашему", "r": "po-nashemu", "k": "", "g": "", "t": {"en": ["our way", "like we do"]}, "pic": ""},
+    {"id": "zelen", "w": "зелень", "r": "zelen", "k": "", "g": "", "t": {"en": ["greens", "herbs"]}, "pic": "", "f": ["зелени"]}
+  ],
+  "grammar": [
+    {
+      "id": "colloquial_speech",
+      "title": {
+        "en": "Маш, щас, чё: how Russian really sounds"
+      },
+      "note": {
+        "en": "Fast everyday Russian shortens a lot, and you need to recognise it even if you don't copy it. Names and family words lose their last vowel when you call someone: «Маш!», «Мам, ты где?», «Пап», «Серёж» – a modern vocative, warm and only for people you're close to. Common words shrink: «сейчас» → «щас», «что» → «чё» (very casual), «тысяча» → «тыща», «здравствуйте» → «здрасьте», «вообще» → «ваще», «говорит» → «грит». Spoken Russian also drops what's obvious: «Ты куда?» (where are you going?), «Мне кофе» (I'll have a coffee). In writing and with strangers, use the full forms."
+      },
+      "table": [
+        [
+          "Маша!",
+          "Маш!"
+        ],
+        [
+          "сейчас",
+          "щас"
+        ],
+        [
+          "что",
+          "чё"
+        ],
+        [
+          "тысяча",
+          "тыща"
+        ],
+        [
+          "здравствуйте",
+          "здрасьте"
+        ],
+        [
+          "вообще",
+          "ваще"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Мам, щас приду, только доиграю!",
+          "t": {
+            "en": "Mum, I'm coming in a sec, just let me finish the game!"
+          }
+        },
+        {
+          "s": "Здрасьте! Почём у вас помидоры?",
+          "t": {
+            "en": "Hi there! How much are your tomatoes?"
+          }
+        },
+        {
+          "s": "Серёж, ты куда? Подожди меня!",
+          "t": {
+            "en": "Seryozha, where are you off to? Wait for me!"
+          }
+        },
+        {
+          "s": "Он мне грит: «Ваще не понимаю, чё ты так переживаешь».",
+          "t": {
+            "en": "He goes to me, «I just don't get why you're so worked up»."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "___, иди ужинать!",
+          "a": "Маш",
+          "opts": [
+            "Маш",
+            "Маше",
+            "Машу"
+          ],
+          "t": {
+            "en": "Masha, come and have dinner!"
+          },
+          "why": {
+            "en": "calling a close person: Маш!"
+          }
+        },
+        {
+          "s": "Подожди, я ___ приду.",
+          "a": "щас",
+          "opts": [
+            "щас",
+            "чё",
+            "тыща"
+          ],
+          "t": {
+            "en": "Wait, I'll be there in a sec."
+          },
+          "why": {
+            "en": "сейчас → щас"
+          }
+        },
+        {
+          "s": "___? Не слышу!",
+          "a": "Чё",
+          "opts": [
+            "Чё",
+            "Щас",
+            "Здрасьте"
+          ],
+          "t": {
+            "en": "What? I can't hear you!"
+          },
+          "why": {
+            "en": "что → чё (very casual)"
+          }
+        },
+        {
+          "s": "Это стоит три ___ рублей.",
+          "a": "тыщи",
+          "opts": [
+            "тыщи",
+            "тыща",
+            "тыщ"
+          ],
+          "t": {
+            "en": "That costs three thousand roubles."
+          },
+          "why": {
+            "en": "три тысячи → три тыщи"
+          }
+        },
+        {
+          "s": "___! Можно у вас картошку купить?",
+          "a": "Здрасьте",
+          "opts": [
+            "Здрасьте",
+            "Щас",
+            "Ваще"
+          ],
+          "t": {
+            "en": "Hi! Can I buy some potatoes from you?"
+          },
+          "why": {
+            "en": "здравствуйте → здрасьте"
+          }
+        },
+        {
+          "s": "___, ты не видел мои ключи?",
+          "a": "Пап",
+          "opts": [
+            "Пап",
+            "Папу",
+            "Папе"
+          ],
+          "t": {
+            "en": "Dad, have you seen my keys?"
+          },
+          "why": {
+            "en": "папа → пап when calling"
+          }
+        },
+        {
+          "s": "Я ___ не понимаю, о чём ты.",
+          "a": "ваще",
+          "opts": [
+            "ваще",
+            "щас",
+            "тыща"
+          ],
+          "t": {
+            "en": "I've no idea at all what you're on about."
+          },
+          "why": {
+            "en": "вообще → ваще"
+          }
+        }
+      ]
+    },
+    {
+      "id": "slavonic_doublets",
+      "title": {
+        "en": "Город and град: Russian and Church Slavonic twins"
+      },
+      "note": {
+        "en": "Many Russian roots come in pairs: a native East Slavic form and a Church Slavonic one, borrowed with books and religion. Native forms have «оро, оло, ере» where the bookish ones have «ра, ла, ре»: город – град (in Волгоград, «гражданин»), голова – глава (chapter, head of state), молоко – млечный (Млечный Путь, the Milky Way), ворота – врата (gates of a church, or poetic). Native «ч» and «ж» match bookish «щ» and «жд»: горячий – горящий, одёжа – одежда. Usually the native word is everyday and concrete, the Slavonic one abstract, official or lofty: «голова болит», but «глава города»."
+      },
+      "table": [
+        [
+          "город",
+          "град, гражданин"
+        ],
+        [
+          "голова",
+          "глава"
+        ],
+        [
+          "молоко",
+          "млечный"
+        ],
+        [
+          "ворота",
+          "врата"
+        ],
+        [
+          "горячий",
+          "горящий"
+        ],
+        [
+          "одёжа (colloquial)",
+          "одежда"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "У меня болит голова, а глава администрации требует отчёт.",
+          "t": {
+            "en": "I've got a headache, and the head of the administration wants a report."
+          }
+        },
+        {
+          "s": "Ночью над деревней был хорошо виден Млечный Путь.",
+          "t": {
+            "en": "At night the Milky Way was clearly visible over the village."
+          }
+        },
+        {
+          "s": "Во дворе старые ворота, а в храме – золотые врата.",
+          "t": {
+            "en": "There's an old gate in the yard, and golden gates in the church."
+          }
+        },
+        {
+          "s": "Каждый гражданин имеет право на свободу слова.",
+          "t": {
+            "en": "Every citizen has the right to freedom of speech."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Он стал ___ города в тридцать лет.",
+          "a": "главой",
+          "opts": [
+            "главой",
+            "головой",
+            "голов"
+          ],
+          "t": {
+            "en": "He became the head of the city at thirty."
+          },
+          "why": {
+            "en": "official, abstract → глава"
+          }
+        },
+        {
+          "s": "После такой ночи у меня болит ___.",
+          "a": "голова",
+          "opts": [
+            "голова",
+            "глава",
+            "главы"
+          ],
+          "t": {
+            "en": "After a night like that I've got a headache."
+          },
+          "why": {
+            "en": "everyday, concrete → голова"
+          }
+        },
+        {
+          "s": "Ночью было видно ___ Путь.",
+          "a": "Млечный",
+          "opts": [
+            "Млечный",
+            "Молочный",
+            "Молоко"
+          ],
+          "t": {
+            "en": "At night you could see the Milky Way."
+          },
+          "why": {
+            "en": "bookish → Млечный Путь"
+          }
+        },
+        {
+          "s": "Осторожно, суп ___!",
+          "a": "горячий",
+          "opts": [
+            "горячий",
+            "горящий",
+            "горящая"
+          ],
+          "t": {
+            "en": "Careful, the soup is hot!"
+          },
+          "why": {
+            "en": "everyday → горячий"
+          }
+        },
+        {
+          "s": "Из ___ дома выбежали люди.",
+          "a": "горящего",
+          "opts": [
+            "горящего",
+            "горячего",
+            "горячий"
+          ],
+          "t": {
+            "en": "People ran out of the burning house."
+          },
+          "why": {
+            "en": "participle of гореть → горящий"
+          }
+        },
+        {
+          "s": "Открой ___, машина приехала.",
+          "a": "ворота",
+          "opts": [
+            "ворота",
+            "врата",
+            "вратами"
+          ],
+          "t": {
+            "en": "Open the gate – the car's here."
+          },
+          "why": {
+            "en": "everyday → ворота"
+          }
+        },
+        {
+          "s": "Новгород, Волгоград, Петроград – во всех этих названиях есть корень «___».",
+          "a": "город",
+          "opts": [
+            "город",
+            "горе",
+            "гора"
+          ],
+          "t": {
+            "en": "Novgorod, Volgograd, Petrograd – all these names share the root «gorod»."
+          },
+          "why": {
+            "en": "город / град – the same root"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "В России не так много диалектов, как в Германии, но говоры всё-таки есть.",
+      "tok": [],
+      "r": "V Rossii ne tak mnogo dialektov, kak v Germanii, no govory vsyo-taki est.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Russia doesn't have as many dialects as Germany, but there are local ways of speaking all the same."
+        ]
+      }
+    },
+    {
+      "s": "На севере ещё можно встретить стариков, которые окают, а в Москве все акают.",
+      "tok": [],
+      "r": "Na severe eshchyo mozhno vstretit starikov, kotorye okayut, a v Moskve vse akayut.",
+      "alt": [],
+      "t": {
+        "en": [
+          "In the north you can still meet old people who pronounce their o's fully, while in Moscow everyone says «a»."
+        ]
+      }
+    },
+    {
+      "s": "У неё едва заметный южный акцент: вместо твёрдого «г» она произносит мягкое, почти «х».",
+      "tok": [],
+      "r": "U neyo edva zametnyy yuzhnyy aktsent: vmesto tvyordogo «g» ona proiznosit myagkoe, pochti «kh».",
+      "alt": [],
+      "t": {
+        "en": [
+          "She has a barely noticeable southern accent: instead of a hard «g» she says a soft one, almost an «h»."
+        ]
+      }
+    },
+    {
+      "s": "Русское ударение подвижное, и его приходится запоминать в каждом слове отдельно.",
+      "tok": [],
+      "r": "Russkoe udarenie podvizhnoe, i ego prikhoditsya zapominat v kazhdom slove otdelno.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Russian stress moves around, and you have to memorise it for each word separately."
+        ]
+      }
+    },
+    {
+      "s": "Неправильное ударение в слове «звонит» многим носителям языка режет слух.",
+      "tok": [],
+      "r": "Nepravilnoe udarenie v slove «zvonit» mnogim nositelyam yazyka rezhet slukh.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The wrong stress in the word «звонит» grates on many native speakers' ears."
+        ]
+      }
+    },
+    {
+      "s": "Профессиональный жаргон врачей и программистов непосвящённому человеку почти не понять.",
+      "tok": [],
+      "r": "Professionalnyy zhargon vrachey i programmistov neposvyashchyonnomu cheloveku pochti ne ponyat.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The professional jargon of doctors and programmers is almost impossible for an outsider to understand."
+        ]
+      }
+    },
+    {
+      "s": "Молодёжный сленг меняется так быстро, что словари за ним не успевают.",
+      "tok": [],
+      "r": "Molodyozhnyy sleng menyaetsya tak bystro, chto slovari za nim ne uspevayut.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Youth slang changes so fast that dictionaries can't keep up."
+        ]
+      }
+    },
+    {
+      "s": "Слово «ложить» – это просторечие, в литературном языке говорят «класть».",
+      "tok": [],
+      "r": "Slovo «lozhit» – eto prostorechie, v literaturnom yazyke govoryat «klast».",
+      "alt": [],
+      "t": {
+        "en": [
+          "The word «ложить» is non-standard; in the standard language people say «класть»."
+        ]
+      }
+    },
+    {
+      "s": "Разговорная речь сильно отличается от письменной, и учебники редко это показывают.",
+      "tok": [],
+      "r": "Razgovornaya rech silno otlichaetsya ot pismennoy, i uchebniki redko eto pokazyvayut.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Spoken language is very different from written language, and textbooks rarely show it."
+        ]
+      }
+    },
+    {
+      "s": "Многие заимствования пришли в русский из французского, немецкого и голландского.",
+      "tok": [],
+      "r": "Mnogie zaimstvovaniya prishli v russkiy iz frantsuzskogo, nemetskogo i gollandskogo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Many loanwords came into Russian from French, German and Dutch."
+        ]
+      }
+    },
+    {
+      "s": "Церковнославянский язык до сих пор звучит в православных храмах.",
+      "tok": [],
+      "r": "Tserkovnoslavyanskiy yazyk do sikh por zvuchit v pravoslavnykh khramakh.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Church Slavonic can still be heard in Orthodox churches."
+        ]
+      }
+    },
+    {
+      "s": "Древнерусские тексты на бересте рассказывают о повседневной жизни средневекового Новгорода.",
+      "tok": [],
+      "r": "Drevnerusskie teksty na bereste rasskazyvayut o povsednevnoy zhizni srednevekovogo Novgoroda.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Old Russian texts on birch bark tell us about everyday life in medieval Novgorod."
+        ]
+      }
+    },
+    {
+      "s": "Этимология слова «вокзал» связана с названием лондонского парка развлечений.",
+      "tok": [],
+      "r": "Etimologiya slova «vokzal» svyazana s nazvaniem londonskogo parka razvlecheniy.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The etymology of the word «вокзал» goes back to the name of a London pleasure garden."
+        ]
+      }
+    },
+    {
+      "s": "Слова «очи» и «перст» сегодня встречаются только в поэзии как архаизмы.",
+      "tok": [],
+      "r": "Slova «ochi» i «perst» segodnya vstrechayutsya tolko v poezii kak arkhaizmy.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The words «очи» (eyes) and «перст» (finger) are found today only in poetry, as archaisms."
+        ]
+      }
+    },
+    {
+      "s": "Каждый год появляются сотни неологизмов, но в языке остаются единицы.",
+      "tok": [],
+      "r": "Kazhdyy god poyavlyayutsya sotni neologizmov, no v yazyke ostayutsya edinitsy.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Hundreds of neologisms appear every year, but only a handful stay in the language."
+        ]
+      }
+    },
+    {
+      "s": "Лингвисты спорят, вредят ли английские слова русскому языку или обогащают его.",
+      "tok": [],
+      "r": "Lingvisty sporyat, vredyat li angliyskie slova russkomu yazyku ili obogashchayut ego.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Linguists argue about whether English words harm Russian or enrich it."
+        ]
+      }
+    },
+    {
+      "s": "Грамотная речь по-прежнему ценится на собеседованиях больше, чем многие думают.",
+      "tok": [],
+      "r": "Gramotnaya rech po-prezhnemu tsenitsya na sobesedovaniyakh bolshe, chem mnogie dumayut.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Correct speech is still valued at job interviews more than many people think."
+        ]
+      }
+    },
+    {
+      "s": "Лучший способ расширить словарный запас – читать много и с удовольствием.",
+      "tok": [],
+      "r": "Luchshiy sposob rasshirit slovarnyy zapas – chitat mnogo i s udovolstviem.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The best way to expand your vocabulary is to read a lot and enjoy it."
+        ]
+      }
+    },
+    {"s": "Языкознание изучает язык целиком, а фонетика – только его звуковую сторону.", "tok": [], "r": "Yazykoznanie izuchaet yazyk tselikom, a fonetika – tolko ego zvukovuyu storonu.", "alt": [], "t": {"en": ["Linguistics studies language as a whole, and phonetics only its sound side."]}},
+    {"s": "В слове «звонит» многие ставят ударение на первый слог, хотя по норме оно падает на второй.", "tok": [], "r": "V slove «zvonit» mnogie stavyat udarenie na pervyy slog, khotya po norme ono padaet na vtoroy.", "alt": [], "t": {"en": ["Many people stress the first syllable of «звонит», although by the norm the stress falls on the second."]}},
+    {"s": "Ненормативная лексика в России официально запрещена в кино и на телевидении.", "tok": [], "r": "Nenormativnaya leksika v Rossii ofitsialno zapreshchena v kino i na televidenii.", "alt": [], "t": {"en": ["Obscene language is officially banned in film and on television in Russia."]}},
+    {"s": "Мат – целый пласт языка, о котором в учебниках обычно молчат.", "tok": [], "r": "Mat – tselyy plast yazyka, o kotorom v uchebnikakh obychno molchat.", "alt": [], "t": {"en": ["Russian swearing is a whole layer of the language that textbooks usually say nothing about."]}},
+    {"s": "Молодёжный сленг меняется так быстро, что родители перестают понимать своих детей.", "tok": [], "r": "Molodyozhnyy sleng menyaetsya tak bystro, chto roditeli perestayut ponimat svoikh detey.", "alt": [], "t": {"en": ["Youth slang changes so fast that parents stop understanding their children."]}},
+    {"s": "Многие слова из блатного жаргона прижились в обычной разговорной речи.", "tok": [], "r": "Mnogie slova iz blatnogo zhargona prizhilis v obychnoy razgovornoy rechi.", "alt": [], "t": {"en": ["Many words from criminal slang have taken root in ordinary colloquial speech."]}},
+    {"s": "Англицизмы вроде «дедлайна» и «фидбэка» вошли в язык вместе с офисной культурой.", "tok": [], "r": "Anglitsizmy vrode «dedlayna» i «fidbeka» voshli v yazyk vmeste s ofisnoy kulturoy.", "alt": [], "t": {"en": ["Anglicisms like «дедлайн» and «фидбэк» entered the language together with office culture."]}},
+    {"s": "«Небоскрёб» – это калька с английского, хотя звучит вполне по-русски.", "tok": [], "r": "«Neboskryob» – eto kalka s angliyskogo, khotya zvuchit vpolne po-russki.", "alt": [], "t": {"en": ["«Небоскрёб» is a calque from English, even though it sounds perfectly Russian."]}},
+    {"s": "Чтобы понять значение незнакомого слова, иногда достаточно найти однокоренное.", "tok": [], "r": "Chtoby ponyat znachenie neznakomogo slova, inogda dostatochno nayti odnokorennoe.", "alt": [], "t": {"en": ["To understand the meaning of an unfamiliar word, it is sometimes enough to find one with the same root."]}},
+    {"s": "Уменьшительно-ласкательные суффиксы делают речь теплее: «чаёк», «солнышко», «минуточку».", "tok": [], "r": "Umenshitelno-laskatelnye suffiksy delayut rech teplee: «chayok», «solnyshko», «minutochku».", "alt": [], "t": {"en": ["Affectionate diminutive suffixes make speech warmer: «чаёк», «солнышко», «минуточку»."]}},
+    {"s": "Русский язык богат фразеологизмами, и многие из них невозможно перевести дословно.", "tok": [], "r": "Russkiy yazyk bogat frazeologizmami, i mnogie iz nikh nevozmozhno perevesti doslovno.", "alt": [], "t": {"en": ["Russian is rich in idioms, and many of them cannot be translated literally."]}},
+    {"s": "Это крылатое выражение пришло из басни Крылова и давно живёт своей жизнью.", "tok": [], "r": "Eto krylatoe vyrazhenie prishlo iz basni Krylova i davno zhivyot svoey zhiznyu.", "alt": [], "t": {"en": ["This catchphrase came from one of Krylov's fables and has long lived a life of its own."]}},
+    {"s": "Слово «вече» – историзм: оно называет то, чего давно уже нет.", "tok": [], "r": "Slovo «veche» – istorizm: ono nazyvaet to, chego davno uzhe net.", "alt": [], "t": {"en": ["The word «вече» is a historicism: it names something that no longer exists."]}},
+    {"s": "Новые слова появляются постоянно, но входят в обиход далеко не все.", "tok": [], "r": "Novye slova poyavlyayutsya postoyanno, no vkhodyat v obikhod daleko ne vse.", "alt": [], "t": {"en": ["New words appear all the time, but by no means all of them come into everyday use."]}},
+    {"s": "В толковом словаре у этого слова пять значений, и одно противоречит другому.", "tok": [], "r": "V tolkovom slovare u etogo slova pyat znacheniy, i odno protivorechit drugomu.", "alt": [], "t": {"en": ["In the explanatory dictionary this word has five meanings, and one contradicts another."]}},
+    {"s": "На юге России до сих пор говорят с фрикативным «г», похожим на украинский.", "tok": [], "r": "Na yuge Rossii do sikh por govoryat s frikativnym «g», pokhozhim na ukrainskiy.", "alt": [], "t": {"en": ["In the south of Russia people still speak with a fricative «g», similar to the Ukrainian one."]}},
+    {"s": "Буква ё официально обязательна только в детских книгах и учебниках, поэтому её часто пропускают.", "tok": [], "r": "Bukva yo ofitsialno obyazatelna tolko v detskikh knigakh i uchebnikakh, poetomu eyo chasto propuskayut.", "alt": [], "t": {"en": ["The letter ё is officially obligatory only in children's books and textbooks, which is why it is often left out."]}},
+    {"s": "Кириллицу создали ученики Кирилла и Мефодия, а сами братья придумали глаголицу.", "tok": [], "r": "Kirillitsu sozdali ucheniki Kirilla i Mefodiya, a sami bratya pridumali glagolitsu.", "alt": [], "t": {"en": ["Cyrillic was created by the disciples of Cyril and Methodius, while the brothers themselves invented Glagolitic."]}},
+    {"s": "Берестяные грамоты из Новгорода показали, что в древней Руси писать умели не только монахи.", "tok": [], "r": "Berestyanye gramoty iz Novgoroda pokazali, chto v drevney Rusi pisat umeli ne tolko monakhi.", "alt": [], "t": {"en": ["The birch-bark letters from Novgorod showed that in ancient Rus not only monks could write."]}},
+    {"s": "Русский, украинский и белорусский – восточнославянские языки, родственные между собой.", "tok": [], "r": "Russkiy, ukrainskiy i belorusskiy – vostochnoslavyanskie yazyki, rodstvennye mezhdu soboy.", "alt": [], "t": {"en": ["Russian, Ukrainian and Belarusian are East Slavic languages related to one another."]}},
+    {"s": "После реформы орфографии тысяча девятьсот восемнадцатого года из алфавита исчезла буква ять.", "tok": [], "r": "Posle reformy orfografii tysyacha devyatsot vosemnadtsatogo goda iz alfavita ischezla bukva yat.", "alt": [], "t": {"en": ["After the spelling reform of 1918 the letter yat disappeared from the alphabet."]}},
+    {"s": "Вид глагола – главная головная боль для иностранцев, изучающих русский.", "tok": [], "r": "Vid glagola – glavnaya golovnaya bol dlya inostrantsev, izuchayushchikh russkiy.", "alt": [], "t": {"en": ["Verbal aspect is the main headache for foreigners learning Russian."]}},
+    {"s": "Несклоняемые слова вроде «кофе» и «метро» тоже могут вызывать споры о роде.", "tok": [], "r": "Nesklonyaemye slova vrode «kofe» i «metro» tozhe mogut vyzyvat spory o rode.", "alt": [], "t": {"en": ["Indeclinable words like «кофе» and «метро» can also cause arguments about gender."]}},
+    {"s": "В русском языке порядок слов свободный, но от него меняется смысловой акцент.", "tok": [], "r": "V russkom yazyke poryadok slov svobodnyy, no ot nego menyaetsya smyslovoy aktsent.", "alt": [], "t": {"en": ["Word order in Russian is free, but it changes the emphasis of the meaning."]}},
+    {"s": "Одна и та же фраза с разной интонацией может звучать как вопрос, упрёк или комплимент.", "tok": [], "r": "Odna i ta zhe fraza s raznoy intonatsiey mozhet zvuchat kak vopros, upryok ili kompliment.", "alt": [], "t": {"en": ["The same phrase with a different intonation can sound like a question, a reproach or a compliment."]}},
+    {"s": "Он слегка картавит, но это только придаёт ему обаяния.", "tok": [], "r": "On slegka kartavit, no eto tolko pridayot emu obayaniya.", "alt": [], "t": {"en": ["He has a slight burr, but it only adds to his charm."]}},
+    {"s": "Попробуйте быстро повторить скороговорку «Шла Саша по шоссе и сосала сушку».", "tok": [], "r": "Poprobuyte bystro povtorit skorogovorku «Shla Sasha po shosse i sosala sushku».", "alt": [], "t": {"en": ["Try quickly repeating the tongue twister «Шла Саша по шоссе и сосала сушку»."]}},
+    {"s": "Ребёнок вырос билингвом: с мамой говорит по-русски, с папой – по-испански.", "tok": [], "r": "Rebyonok vyros bilingvom: s mamoy govorit po-russki, s papoy – po-ispanski.", "alt": [], "t": {"en": ["The child grew up bilingual: he speaks Russian with his mother and Spanish with his father."]}},
+    {"s": "Языковой барьер исчез только после полугода в языковой среде.", "tok": [], "r": "Yazykovoy barer ischez tolko posle polugoda v yazykovoy srede.", "alt": [], "t": {"en": ["The language barrier only disappeared after six months of immersion."]}},
+    {"s": "Латынь считается мёртвым языком, но её корни живут в тысячах слов.", "tok": [], "r": "Latyn schitaetsya myortvym yazykom, no eyo korni zhivut v tysyachakh slov.", "alt": [], "t": {"en": ["Latin is considered a dead language, but its roots live on in thousands of words."]}},
+    {"s": "«Великий и могучий» – так Тургенев назвал русский язык, и с тех пор это выражение повторяют с гордостью и с иронией.", "tok": [], "r": "«Velikiy i moguchiy» – tak Turgenev nazval russkiy yazyk, i s tekh por eto vyrazhenie povtoryayut s gordostyu i s ironiey.", "alt": [], "t": {"en": ["«The great and mighty» – that is what Turgenev called the Russian language, and since then the phrase has been repeated with pride and with irony."]}},
+    {"s": "Моя бабушка за словом в карман не лезет – переспорит любого.", "tok": [], "r": "Moya babushka za slovom v karman ne lezet – peresporit lyubogo.", "alt": [], "t": {"en": ["My grandmother is never at a loss for words – she'll out-argue anyone."]}},
+    {"s": "Подумай, прежде чем сказать: слово не воробей, вылетит – не поймаешь.", "tok": [], "r": "Podumay, prezhde chem skazat: slovo ne vorobey, vyletit – ne poymaesh.", "alt": [], "t": {"en": ["Think before you speak: a word once spoken cannot be taken back."]}},
+    {"s": "Не стесняйся спрашивать дорогу: язык до Киева доведёт.", "tok": [], "r": "Ne stesnyaysya sprashivat dorogu: yazyk do Kieva dovedyot.", "alt": [], "t": {"en": ["Don't be shy about asking the way: ask and you'll get there."]}},
+    {"s": "Мы с ним говорим на одном языке, хотя он из Владивостока, а я из Калининграда.", "tok": [], "r": "My s nim govorim na odnom yazyke, khotya on iz Vladivostoka, a ya iz Kaliningrada.", "alt": [], "t": {"en": ["He and I speak the same language, even though he's from Vladivostok and I'm from Kaliningrad."]}},
+    {"s": "Давайте называть вещи своими именами: это не «оптимизация», а увольнение.", "tok": [], "r": "Davayte nazyvat veshchi svoimi imenami: eto ne «optimizatsiya», a uvolnenie.", "alt": [], "t": {"en": ["Let's call a spade a spade: this isn't «optimisation», it's a layoff."]}},
+    {"s": "Безграмотность в деловом письме сразу подрывает доверие к автору.", "tok": [], "r": "Bezgramotnost v delovom pisme srazu podryvaet doverie k avtoru.", "alt": [], "t": {"en": ["Poor spelling in a business letter immediately undermines trust in the writer."]}},
+    {"s": "Многие считают, что язык портится, но лингвисты отвечают: язык не портится, а меняется.", "tok": [], "r": "Mnogie schitayut, chto yazyk portitsya, no lingvisty otvechayut: yazyk ne portitsya, a menyaetsya.", "alt": [], "t": {"en": ["Many people think the language is deteriorating, but linguists reply: language doesn't deteriorate, it changes."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "At the farmers' market: a vendor from the south"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Здрасьте! Берите помидоры, свои, с огорода. И бурачок есть, молоденький.",
+        "tok": [],
+        "r": "Zdraste! Berite pomidory, svoi, s ogoroda. I burachok est, molodenkiy.",
+        "t": {
+          "en": "Hi there! Have some tomatoes – home-grown. And there's beetroot too, nice and young."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Здравствуйте. А что такое «бурачок»?",
+        "tok": [],
+        "r": "Zdravstvuyte. A chto takoe «burachok»?",
+        "t": {
+          "en": "Hello. What's «burachok»?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Ну свёкла! У нас на юге её бураком зовут.",
+        "tok": [],
+        "r": "Nu svyokla! U nas na yuge eyo burakom zovut.",
+        "t": {
+          "en": "Beetroot, of course! Down south we call it «burak»."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "А, понятно. Я заметил, вы и «г» как-то мягко говорите.",
+        "tok": [],
+        "r": "A, ponyatno. Ya zametil, vy i «g» kak-to myagko govorite.",
+        "t": {
+          "en": "Ah, I see. I noticed you say your «g» kind of softly, too."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Есть такое. Я с Кубани, у нас все так гутарят. В Москве сначала смеялись.",
+        "tok": [],
+        "r": "Est takoe. Ya s Kubani, u nas vse tak gutaryat. V Moskve snachala smeyalis.",
+        "t": {
+          "en": "That's right. I'm from the Kuban, everybody talks like that there. In Moscow they laughed at first."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "А мне нравится. Звучит тепло.",
+        "tok": [],
+        "r": "A mne nravitsya. Zvuchit teplo.",
+        "t": {
+          "en": "Well, I like it. It sounds warm."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Спасибо, сынок. А вы сами откуда? Акцент у вас лёгкий, но слышно, что не русский.",
+        "tok": [],
+        "r": "Spasibo, synok. A vy sami otkuda? Aktsent u vas lyogkiy, no slyshno, chto ne russkiy.",
+        "t": {
+          "en": "Thank you, son. And where are you from? Your accent is slight, but I can tell you're not Russian."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Учу русский уже пятый год. Литературный язык знаю, а вот с говорами беда.",
+        "tok": [],
+        "r": "Uchu russkiy uzhe pyatyy god. Literaturnyy yazyk znayu, a vot s govorami beda.",
+        "t": {
+          "en": "I've been learning Russian for over four years. I know the standard language, but dialects are a struggle."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Ничего, на рынке быстро научитесь. Тут со всей страны люди, каждый по-своему говорит.",
+        "tok": [],
+        "r": "Nichego, na rynke bystro nauchites. Tut so vsey strany lyudi, kazhdyy po-svoemu govorit.",
+        "t": {
+          "en": "Never mind, you'll pick it up quickly at the market. There are people from all over the country here, everyone talks their own way."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Это точно. Тогда мне килограмм помидоров и… бурачка.",
+        "tok": [],
+        "r": "Eto tochno. Togda mne kilogramm pomidorov i… burachka.",
+        "t": {
+          "en": "That's for sure. Then I'll have a kilo of tomatoes and… some burachok."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Вот это по-нашему! Держите, двести рублей. И зелени вам положу, за хорошее произношение.",
+        "tok": [],
+        "r": "Vot eto po-nashemu! Derzhite, dvesti rubley. I zeleni vam polozhu, za khoroshee proiznoshenie.",
+        "t": {
+          "en": "Now you're talking like one of us! Here you go, two hundred roubles. And I'll throw in some herbs for your good pronunciation."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Спасибо! Приду к вам ещё, за новыми словами.",
+        "tok": [],
+        "r": "Spasibo! Pridu k vam eshchyo, za novymi slovami.",
+        "t": {
+          "en": "Thank you! I'll come back for more new words."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What is «бурак» in standard Russian?"
+        },
+        "opts": {
+          "en": [
+            "potato",
+            "beetroot",
+            "carrot"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "Where is the vendor from?"
+        },
+        "opts": {
+          "en": [
+            "the north",
+            "Moscow",
+            "the Kuban in the south"
+          ]
+        },
+        "a": 2
+      },
+      {
+        "q": {
+          "en": "Why does she add some herbs for free?"
+        },
+        "opts": {
+          "en": [
+            "for his good pronunciation",
+            "because they're old",
+            "because he bought a lot"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Granny Nina's words"},
+    "lines": [
+      {"who": "text", "s": "Летом молодой лингвист поехал в северную деревню записывать местный говор.", "tok": [], "r": "Letom molodoy lingvist poekhal v severnuyu derevnyu zapisyvat mestnyy govor.", "t": {"en": "In summer a young linguist went to a northern village to record the local dialect."}},
+      {"who": "text", "s": "Он слышал, что там до сих пор окают и говорят «молоко» и «хорошо» с ясным «о».", "tok": [], "r": "On slyshal, chto tam do sikh por okayut i govoryat «moloko» i «khorosho» s yasnym «o».", "t": {"en": "He had heard that people there still pronounce their o's and say \"moloko\" and \"khorosho\" with a clear \"o\"."}},
+      {"who": "text", "s": "Первой ему встретилась бабушка Нина, которой было девяносто лет.", "tok": [], "r": "Pervoy emu vstretilas babushka Nina, kotoroy bylo devyanosto let.", "t": {"en": "The first person he met was Granny Nina, who was ninety."}},
+      {"who": "text", "s": "Она с удовольствием рассказывала о жизни, а он записывал каждое слово.", "tok": [], "r": "Ona s udovolstviem rasskazyvala o zhizni, a on zapisyval kazhdoe slovo.", "t": {"en": "She was happy to talk about her life, and he wrote down every word."}},
+      {"who": "text", "s": "Через неделю у него был целый словарь слов, которых нет ни в одном учебнике.", "tok": [], "r": "Cherez nedelyu u nego byl tselyy slovar slov, kotorykh net ni v odnom uchebnike.", "t": {"en": "A week later he had a whole dictionary of words that aren't in any textbook."}},
+      {"who": "text", "s": "В последний день бабушка Нина спросила, зачем он всё это записывает.", "tok": [], "r": "V posledniy den babushka Nina sprosila, zachem on vsyo eto zapisyvaet.", "t": {"en": "On the last day Granny Nina asked why he was writing all this down."}},
+      {"who": "text", "s": "«Чтобы ваш говор не исчез», – объяснил лингвист.", "tok": [], "r": "«Chtoby vash govor ne ischez», – obyasnil lingvist.", "t": {"en": "\"So that your dialect doesn't disappear,\" the linguist explained."}},
+      {"who": "text", "s": "Бабушка покачала головой: «А мой внук в городе говорит, что я разговариваю неправильно».", "tok": [], "r": "Babushka pokachala golovoy: «A moy vnuk v gorode govorit, chto ya razgovarivayu nepravilno».", "t": {"en": "Granny shook her head: \"But my grandson in the city says I speak incorrectly.\""}},
+      {"who": "text", "s": "Лингвист ответил, что это не ошибки и не нарушение языковой нормы, а живая история языка.", "tok": [], "r": "Lingvist otvetil, chto eto ne oshibki i ne narushenie yazykovoy normy, a zhivaya istoriya yazyka.", "t": {"en": "The linguist replied that these were not mistakes or violations of the language norm but the living history of the language."}},
+      {"who": "text", "s": "Теперь внук бабушки Нины изучает филологию в университете.", "tok": [], "r": "Teper vnuk babushki Niny izuchaet filologiyu v universitete.", "t": {"en": "Now Granny Nina's grandson studies philology at university."}}
+    ],
+    "questions": [
+      {"q": {"en": "Why did the linguist go to the village?"}, "opts": {"en": ["To teach at a school", "To record the local dialect", "To visit his grandmother"]}, "a": 1},
+      {"q": {"en": "What does Granny Nina's grandson do now?"}, "opts": {"en": ["Studies philology", "Works in the village", "Writes textbooks"]}, "a": 0}
+    ]
+  },
+  "sections": [
+    {"key": "u50s1", "words": ["yazykoznanie", "lingvistika", "lingvisticheskiy", "lingvist", "yazykoved", "filolog", "filologiya", "fonetika", "foneticheskiy", "morfologiya", "sintaksis", "leksika", "leksicheskiy", "semantika", "stilistika", "slovoobrazovanie", "pristavka", "suffiks", "odnokorennoy", "proizvodnoe_slovo", "umenshitelnyy", "umenshitelno_laskatelnyy", "slovotvorchestvo", "padezh", "sklonenie", "spryazhenie", "vid_glagola", "sovershennyy_vid", "nesovershennyy_vid", "rod", "odushevlyonnyy", "neodushevlyonnyy", "nesklonyaemyy", "poryadok_slov", "prichastie", "deeprichastie", "mezhdometie", "slegka", "pridavat", "obayanie"], "grammar": []},
+    {"key": "u50s2", "words": ["dialekt", "govor", "nositel_dialekta", "oblastnoe_slovo", "yuzhnorusskiy", "severnorusskiy", "okat", "akat", "frikativnyy", "govorit_s_aktsentom", "kartavit", "shepelyavit", "taratorit", "skorogovorka", "koverkat_slova", "surzhik", "mestechkovyy", "obogashchat", "po_ispanski"], "grammar": []},
+    {"key": "u50s3", "words": ["sleng", "slengovyy", "molodyozhnyy_sleng", "internet_sleng", "olbanskiy", "zhargon", "zhargonizm", "professionalnyy_zhargon", "argo", "blatnoy_zhargon", "fenya", "prostorechie", "razgovornaya_rech", "razgovornyy", "nenormativnaya_leksika", "nenormativnyy", "materitsya", "rugatelstvo", "brannyy", "vulgarizm", "chayok"], "grammar": ["colloquial_speech"]},
+    {"key": "u50s4", "words": ["etimologiya", "drevnerusskiy", "tserkovnoslavyanskiy", "staroslavyanskiy", "praslavyanskiy", "vostochnoslavyanskiy", "indoevropeyskiy", "yazykovaya_semya", "rodstvennye_yazyki", "kirillitsa", "glagolitsa", "latinitsa", "azbuka", "pismennost", "berestyanaya_gramota", "yat", "dorevolyutsionnaya_orfografiya", "reforma_orfografii", "arkhaizm", "istorizm", "vyshedshiy_iz_upotrebleniya", "zaimstvovanie", "zaimstvovat", "zaimstvovannyy", "anglitsizm", "kalka", "kalkirovat", "varvarizm", "iskonnyy", "iskonno_russkiy", "neologizm", "vkhodit_v_obikhod", "prizhitsya", "voshlo_v_yazyk", "londonskiy", "razvlechenie"], "grammar": ["slavonic_doublets"]},
+    {"key": "u50s5", "words": ["literaturnyy_yazyk", "yazykovaya_norma", "normativnyy", "orfoepiya", "orfografiya", "orfograficheskiy", "pravopisanie", "punktuatsiya", "myagkiy_znak", "tvyordyy_znak", "bukva_yo", "transliteratsiya", "bezgramotnyy", "bezgramotnost", "rezhet_slukh", "udarenie", "udarnyy_slog", "bezudarnyy", "stavit_udarenie", "oshibitsya_v_udarenii", "tolkovyy_slovar", "slovarnaya_statya", "mnogoznachnyy", "mnogoznachnost", "omonim", "sinonim", "antonim", "paronim", "frazeologiya", "alfavit"], "grammar": []},
+    {"key": "u50s6", "words": ["nositel_yazyka", "slovarnyy_zapas", "vysokiy_stil", "stilisticheski_okrashennyy", "kantselyarskiy", "yazykovoy_barer", "dvuyazychnyy", "bilingv", "yazykovaya_sreda", "zhivoy_yazyk", "myortvyy_yazyk", "yazyk_menyaetsya", "velikiy_i_moguchiy", "za_slovom_v_karman_ne_lezet", "yazyk_bez_kostey", "yazyk_do_kieva_dovedyot", "slovo_ne_vorobey", "govorit_na_odnom_yazyke", "nazyvat_veshchi_svoimi_imenami", "poyavlyatsya", "vrode", "ukrainskiy", "burachok", "podvizhnyy", "nepravilnyy", "neposvyashchyonnyy", "klast", "frantsuzskiy", "nemetskiy", "pravoslavnyy", "beryosta", "povsednevnyy", "ochi", "edinitsa", "zvukovoy", "mat_2", "plast", "fidbek", "veche", "belorusskiy", "upryok", "shosse", "sosat", "sushka", "latyn", "peresporit", "podryvat", "ogorod", "burak", "gutarit", "synok", "slyshno", "pyatyy", "beda", "po_nashemu", "zelen"], "grammar": []}
+  ]
+}

@@ -1,0 +1,569 @@
+{
+  "id": "u33",
+  "level": "B2",
+  "place": "museum",
+  "title": {"en": "Science and us", "ru": "Наука и мы"},
+  "words": [
+    {"id": "kexue", "w": "科学", "r": "kēxué", "k": "", "g": "", "t": {"en": ["science", "scientific"], "ru": ["наука", "научный"]}, "pic": ""},
+    {"id": "keji", "w": "科技", "r": "kējì", "k": "", "g": "", "t": {"en": ["science and technology", "tech"], "ru": ["наука и техника", "технологии"]}, "pic": ""},
+    {"id": "jishu", "w": "技术", "r": "jìshù", "k": "", "g": "", "t": {"en": ["technology", "technique", "skill"], "ru": ["техника", "технология", "мастерство"]}, "pic": ""},
+    {"id": "kexuejia", "w": "科学家", "r": "kēxuéjiā", "k": "", "g": "", "t": {"en": ["scientist"], "ru": ["учёный"]}, "pic": "scientist"},
+    {"id": "faming", "w": "发明", "r": "fāmíng", "k": "", "g": "", "t": {"en": ["to invent", "invention"], "ru": ["изобретать", "изобретение"]}, "pic": ""},
+    {"id": "faxian", "w": "发现", "r": "fāxiàn", "k": "", "g": "", "t": {"en": ["to discover", "to find out", "discovery"], "ru": ["открыть", "обнаружить", "открытие"]}, "pic": ""},
+    {"id": "yanjiu", "w": "研究", "r": "yánjiū", "k": "", "g": "", "t": {"en": ["to research", "to study", "research"], "ru": ["исследовать", "изучать", "исследование"]}, "pic": "to_study"},
+    {"id": "shiyan", "w": "实验", "r": "shíyàn", "k": "", "g": "", "t": {"en": ["experiment"], "ru": ["опыт", "эксперимент"]}, "pic": ""},
+    {"id": "shuju", "w": "数据", "r": "shùjù", "k": "", "g": "", "t": {"en": ["data"], "ru": ["данные"]}, "pic": ""},
+    {"id": "rengong_zhineng", "w": "人工智能", "r": "réngōng zhìnéng", "k": "", "g": "", "t": {"en": ["artificial intelligence", "AI"], "ru": ["искусственный интеллект", "ИИ"]}, "pic": ""},
+    {"id": "jiqiren", "w": "机器人", "r": "jīqìrén", "k": "", "g": "", "t": {"en": ["robot"], "ru": ["робот"]}, "pic": "robot"},
+    {"id": "tongguo", "w": "通过", "r": "tōngguò", "k": "", "g": "", "t": {"en": ["through", "by means of", "to pass (an exam)"], "ru": ["с помощью", "путём", "сдать (экзамен)"]}, "pic": ""},
+    {"id": "zhisuoyi", "w": "之所以", "r": "zhīsuǒyǐ", "k": "", "g": "", "t": {"en": ["the reason why"], "ru": ["(то,) почему", "причина того, что"]}, "pic": ""},
+    {"id": "zhengming", "w": "证明", "r": "zhèngmíng", "k": "", "g": "", "t": {"en": ["to prove", "proof"], "ru": ["доказать", "доказательство"]}, "pic": ""},
+    {"id": "liyong", "w": "利用", "r": "lìyòng", "k": "", "g": "", "t": {"en": ["to use", "to make use of"], "ru": ["использовать", "применять"]}, "pic": ""},
+    {"id": "xiaolv", "w": "效率", "r": "xiàolǜ", "k": "", "g": "", "t": {"en": ["efficiency"], "ru": ["эффективность", "производительность"]}, "pic": ""},
+    {"id": "fangfa", "w": "方法", "r": "fāngfǎ", "k": "", "g": "", "t": {"en": ["method", "way"], "ru": ["метод", "способ"]}, "pic": ""},
+    {"id": "weixian", "w": "危险", "r": "wēixiǎn", "k": "", "g": "", "t": {"en": ["dangerous", "danger"], "ru": ["опасный", "опасность"]}, "pic": ""},
+    {"id": "anquan", "w": "安全", "r": "ānquán", "k": "", "g": "", "t": {"en": ["safe", "safety"], "ru": ["безопасный", "безопасность"]}, "pic": "safe"},
+    {"id": "daiti", "w": "代替", "r": "dàitì", "k": "", "g": "", "t": {"en": ["to replace", "to take the place of"], "ru": ["заменить", "заменять"]}, "pic": ""},
+    {"id": "fuza", "w": "复杂", "r": "fùzá", "k": "", "g": "", "t": {"en": ["complicated", "complex"], "ru": ["сложный", "запутанный"]}, "pic": ""},
+    {"id": "zhong_suo_zhou_zhi", "w": "众所周知", "r": "zhòng suǒ zhōu zhī", "k": "", "g": "", "t": {"en": ["as everyone knows", "it is well known"], "ru": ["как известно", "всем известно"]}, "pic": ""},
+    {"id": "yi_ju_liang_de", "w": "一举两得", "r": "yì jǔ liǎng dé", "k": "", "g": "", "t": {"en": ["to kill two birds with one stone"], "ru": ["убить двух зайцев", "двойная польза"]}, "pic": ""},
+    {"id": "lilun", "w": "理论", "r": "lǐlùn", "k": "", "g": "", "t": {"en": ["theory"], "ru": ["теория"]}, "pic": ""},
+    {"id": "yuanli_2", "w": "原理", "r": "yuánlǐ", "k": "", "g": "", "t": {"en": ["principle (of how sth works)"], "ru": ["принцип (действия)"]}, "pic": ""},
+    {"id": "dinglu", "w": "定律", "r": "dìnglǜ", "k": "", "g": "", "t": {"en": ["law (of science)"], "ru": ["закон (природы, науки)"]}, "pic": ""},
+    {"id": "gongshi_2", "w": "公式", "r": "gōngshì", "k": "", "g": "", "t": {"en": ["formula"], "ru": ["формула"]}, "pic": ""},
+    {"id": "wuli", "w": "物理", "r": "wùlǐ", "k": "", "g": "", "t": {"en": ["physics"], "ru": ["физика"]}, "pic": ""},
+    {"id": "huaxue_2", "w": "化学", "r": "huàxué", "k": "", "g": "", "t": {"en": ["chemistry"], "ru": ["химия"]}, "pic": ""},
+    {"id": "shengwu", "w": "生物", "r": "shēngwù", "k": "", "g": "", "t": {"en": ["biology", "living things"], "ru": ["биология", "живые организмы"]}, "pic": ""},
+    {"id": "yixue", "w": "医学", "r": "yīxué", "k": "", "g": "", "t": {"en": ["medicine (as a science)"], "ru": ["медицина (наука)"]}, "pic": "medicine"},
+    {"id": "tianwenxue", "w": "天文学", "r": "tiānwénxué", "k": "", "g": "", "t": {"en": ["astronomy"], "ru": ["астрономия"]}, "pic": ""},
+    {"id": "gongcheng", "w": "工程", "r": "gōngchéng", "k": "", "g": "", "t": {"en": ["engineering", "project"], "ru": ["инженерия", "проект"]}, "pic": ""},
+    {"id": "xueke", "w": "学科", "r": "xuékē", "k": "", "g": "", "t": {"en": ["discipline", "field of study"], "ru": ["научная дисциплина"]}, "pic": ""},
+    {"id": "zhuanjia", "w": "专家", "r": "zhuānjiā", "k": "", "g": "", "t": {"en": ["expert"], "ru": ["специалист", "эксперт"]}, "pic": ""},
+    {"id": "xuezhe", "w": "学者", "r": "xuézhě", "k": "", "g": "", "t": {"en": ["scholar"], "ru": ["учёный", "исследователь"]}, "pic": ""},
+    {"id": "yanjiuyuan", "w": "研究员", "r": "yánjiūyuán", "k": "", "g": "", "t": {"en": ["researcher"], "ru": ["научный сотрудник"]}, "pic": ""},
+    {"id": "shiyanshi", "w": "实验室", "r": "shíyànshì", "k": "", "g": "", "t": {"en": ["laboratory"], "ru": ["лаборатория"]}, "pic": "laboratory"},
+    {"id": "yiqi_2", "w": "仪器", "r": "yíqì", "k": "", "g": "", "t": {"en": ["instrument", "apparatus"], "ru": ["прибор"]}, "pic": ""},
+    {"id": "shebei", "w": "设备", "r": "shèbèi", "k": "", "g": "", "t": {"en": ["equipment", "device"], "ru": ["оборудование"]}, "pic": ""},
+    {"id": "xianweijing", "w": "显微镜", "r": "xiǎnwēijìng", "k": "", "g": "", "t": {"en": ["microscope"], "ru": ["микроскоп"]}, "pic": "microscope"},
+    {"id": "wangyuanjing", "w": "望远镜", "r": "wàngyuǎnjìng", "k": "", "g": "", "t": {"en": ["telescope"], "ru": ["телескоп"]}, "pic": "telescope"},
+    {"id": "yangben", "w": "样本", "r": "yàngběn", "k": "", "g": "", "t": {"en": ["sample"], "ru": ["образец", "проба"]}, "pic": ""},
+    {"id": "jiegou", "w": "结构", "r": "jiégòu", "k": "", "g": "", "t": {"en": ["structure"], "ru": ["структура", "строение"]}, "pic": ""},
+    {"id": "chengfen", "w": "成分", "r": "chéngfèn", "k": "", "g": "", "t": {"en": ["component", "composition"], "ru": ["состав", "компонент"]}, "pic": ""},
+    {"id": "yuansu", "w": "元素", "r": "yuánsù", "k": "", "g": "", "t": {"en": ["element"], "ru": ["элемент"]}, "pic": ""},
+    {"id": "xibao", "w": "细胞", "r": "xìbāo", "k": "", "g": "", "t": {"en": ["cell"], "ru": ["клетка"]}, "pic": ""},
+    {"id": "jiyin", "w": "基因", "r": "jīyīn", "k": "", "g": "", "t": {"en": ["gene"], "ru": ["ген"]}, "pic": ""},
+    {"id": "xijun", "w": "细菌", "r": "xìjūn", "k": "", "g": "", "t": {"en": ["bacteria"], "ru": ["бактерии"]}, "pic": ""},
+    {"id": "yimiao", "w": "疫苗", "r": "yìmiáo", "k": "", "g": "", "t": {"en": ["vaccine"], "ru": ["вакцина"]}, "pic": "syringe"},
+    {"id": "fenzi", "w": "分子", "r": "fēnzǐ", "k": "", "g": "", "t": {"en": ["molecule"], "ru": ["молекула"]}, "pic": ""},
+    {"id": "yuanzi_2", "w": "原子", "r": "yuánzǐ", "k": "", "g": "", "t": {"en": ["atom"], "ru": ["атом"]}, "pic": "atom"},
+    {"id": "yuzhou", "w": "宇宙", "r": "yǔzhòu", "k": "", "g": "", "t": {"en": ["universe"], "ru": ["вселенная"]}, "pic": ""},
+    {"id": "taikong", "w": "太空", "r": "tàikōng", "k": "", "g": "", "t": {"en": ["outer space"], "ru": ["космос"]}, "pic": "outer_space"},
+    {"id": "xingxing_2", "w": "行星", "r": "xíngxīng", "k": "", "g": "", "t": {"en": ["planet"], "ru": ["планета"]}, "pic": "planet"},
+    {"id": "weixing", "w": "卫星", "r": "wèixīng", "k": "", "g": "", "t": {"en": ["satellite"], "ru": ["спутник"]}, "pic": "satellite"},
+    {"id": "huojian", "w": "火箭", "r": "huǒjiàn", "k": "", "g": "", "t": {"en": ["rocket"], "ru": ["ракета"]}, "pic": "rocket"},
+    {"id": "yuhangyuan", "w": "宇航员", "r": "yǔhángyuán", "k": "", "g": "", "t": {"en": ["astronaut"], "ru": ["космонавт", "астронавт"]}, "pic": "astronaut"},
+    {"id": "tansuo", "w": "探索", "r": "tànsuǒ", "k": "", "g": "", "t": {"en": ["to explore"], "ru": ["исследовать", "изучать"]}, "pic": ""},
+    {"id": "guancha", "w": "观察", "r": "guānchá", "k": "", "g": "", "t": {"en": ["to observe"], "ru": ["наблюдать"]}, "pic": ""},
+    {"id": "guance", "w": "观测", "r": "guāncè", "k": "", "g": "", "t": {"en": ["to observe (with instruments)"], "ru": ["вести наблюдения"]}, "pic": ""},
+    {"id": "celiang", "w": "测量", "r": "cèliáng", "k": "", "g": "", "t": {"en": ["to measure"], "ru": ["измерять"]}, "pic": "measure_tape"},
+    {"id": "jisuan", "w": "计算", "r": "jìsuàn", "k": "", "g": "", "t": {"en": ["to calculate"], "ru": ["вычислять", "рассчитывать"]}, "pic": ""},
+    {"id": "yuce", "w": "预测", "r": "yùcè", "k": "", "g": "", "t": {"en": ["to predict", "forecast"], "ru": ["прогнозировать", "прогноз"]}, "pic": ""},
+    {"id": "yanzheng", "w": "验证", "r": "yànzhèng", "k": "", "g": "", "t": {"en": ["to verify"], "ru": ["проверять", "подтверждать"]}, "pic": ""},
+    {"id": "wucha", "w": "误差", "r": "wùchā", "k": "", "g": "", "t": {"en": ["error (of measurement)"], "ru": ["погрешность"]}, "pic": ""},
+    {"id": "jingque", "w": "精确", "r": "jīngquè", "k": "", "g": "", "t": {"en": ["precise", "accurate"], "ru": ["точный"]}, "pic": ""},
+    {"id": "chengguo", "w": "成果", "r": "chéngguǒ", "k": "", "g": "", "t": {"en": ["result", "achievement"], "ru": ["результат", "достижение"]}, "pic": ""},
+    {"id": "tupo", "w": "突破", "r": "tūpò", "k": "", "g": "", "t": {"en": ["breakthrough", "to break through"], "ru": ["прорыв", "прорваться"]}, "pic": ""},
+    {"id": "chuangxin", "w": "创新", "r": "chuàngxīn", "k": "", "g": "", "t": {"en": ["innovation", "to innovate"], "ru": ["инновация", "новаторство"]}, "pic": ""},
+    {"id": "jinzhan_2", "w": "进展", "r": "jìnzhǎn", "k": "", "g": "", "t": {"en": ["progress"], "ru": ["продвижение", "успехи"]}, "pic": ""},
+    {"id": "lingxian", "w": "领先", "r": "lǐngxiān", "k": "", "g": "", "t": {"en": ["to lead", "leading"], "ru": ["лидировать", "передовой"]}, "pic": ""},
+    {"id": "xianjin_2", "w": "先进", "r": "xiānjìn", "k": "", "g": "", "t": {"en": ["advanced"], "ru": ["передовой", "современный"]}, "pic": ""},
+    {"id": "caozuo", "w": "操作", "r": "cāozuò", "k": "", "g": "", "t": {"en": ["to operate"], "ru": ["управлять", "обращаться с"]}, "pic": ""},
+    {"id": "zidong", "w": "自动", "r": "zìdòng", "k": "", "g": "", "t": {"en": ["automatic"], "ru": ["автоматический"]}, "pic": ""},
+    {"id": "zhineng", "w": "智能", "r": "zhìnéng", "k": "", "g": "", "t": {"en": ["smart", "intelligent"], "ru": ["умный", "интеллектуальный"]}, "pic": ""},
+    {"id": "chengxu", "w": "程序", "r": "chéngxù", "k": "", "g": "", "t": {"en": ["program", "procedure"], "ru": ["программа", "процедура"]}, "pic": ""},
+    {"id": "suanfa", "w": "算法", "r": "suànfǎ", "k": "", "g": "", "t": {"en": ["algorithm"], "ru": ["алгоритм"]}, "pic": ""},
+    {"id": "shuzihua", "w": "数字化", "r": "shùzìhuà", "k": "", "g": "", "t": {"en": ["digitalization", "digital"], "ru": ["цифровизация", "цифровой"]}, "pic": ""},
+    {"id": "xuni", "w": "虚拟", "r": "xūnǐ", "k": "", "g": "", "t": {"en": ["virtual"], "ru": ["виртуальный"]}, "pic": ""},
+    {"id": "xinpian", "w": "芯片", "r": "xīnpiàn", "k": "", "g": "", "t": {"en": ["chip"], "ru": ["микросхема", "чип"]}, "pic": ""},
+    {"id": "nengliang", "w": "能量", "r": "néngliàng", "k": "", "g": "", "t": {"en": ["energy"], "ru": ["энергия"]}, "pic": ""},
+    {"id": "dianzi", "w": "电子", "r": "diànzǐ", "k": "", "g": "", "t": {"en": ["electron", "electronic"], "ru": ["электрон", "электронный"]}, "pic": ""},
+    {"id": "lunli", "w": "伦理", "r": "lúnlǐ", "k": "", "g": "", "t": {"en": ["ethics"], "ru": ["этика"]}, "pic": ""},
+    {"id": "biduan", "w": "弊端", "r": "bìduān", "k": "", "g": "", "t": {"en": ["drawback", "flaw"], "ru": ["недостаток", "изъян"]}, "pic": ""},
+    {"id": "haoqixin", "w": "好奇心", "r": "hàoqíxīn", "k": "", "g": "", "t": {"en": ["curiosity"], "ru": ["любопытство"]}, "pic": ""},
+    {"id": "chuangzao", "w": "创造", "r": "chuàngzào", "k": "", "g": "", "t": {"en": ["to create"], "ru": ["создавать", "творить"]}, "pic": ""},
+    {"id": "chuangzaoli", "w": "创造力", "r": "chuàngzàolì", "k": "", "g": "", "t": {"en": ["creativity"], "ru": ["творческие способности"]}, "pic": ""},
+    {"id": "tantao", "w": "探讨", "r": "tàntǎo", "k": "", "g": "", "t": {"en": ["to explore (a question)"], "ru": ["обсуждать", "исследовать (вопрос)"]}, "pic": ""},
+    {"id": "jiekai", "w": "解开", "r": "jiěkāi", "k": "", "g": "", "t": {"en": ["to solve", "to untie"], "ru": ["разгадать", "развязать"]}, "pic": ""},
+    {"id": "mi", "w": "谜", "r": "mí", "k": "", "g": "", "t": {"en": ["mystery", "riddle"], "ru": ["загадка"]}, "pic": ""},
+    {"id": "aomi", "w": "奥秘", "r": "àomì", "k": "", "g": "", "t": {"en": ["mystery", "secret"], "ru": ["тайна"]}, "pic": ""},
+    {"id": "weizhi", "w": "未知", "r": "wèizhī", "k": "", "g": "", "t": {"en": ["unknown"], "ru": ["неизвестный"]}, "pic": ""},
+    {"id": "kenengxing", "w": "可能性", "r": "kěnéngxìng", "k": "", "g": "", "t": {"en": ["possibility"], "ru": ["возможность", "вероятность"]}, "pic": ""},
+    {"id": "gailu", "w": "概率", "r": "gàilǜ", "k": "", "g": "", "t": {"en": ["probability"], "ru": ["вероятность"]}, "pic": ""},
+    {"id": "jiaru", "w": "假如", "r": "jiǎrú", "k": "", "g": "", "t": {"en": ["if", "supposing"], "ru": ["если", "допустим"]}, "pic": ""},
+    {"id": "ouran", "w": "偶然", "r": "ǒurán", "k": "", "g": "", "t": {"en": ["accidental", "by chance"], "ru": ["случайный", "случайно"]}, "pic": ""},
+    {"id": "biran", "w": "必然", "r": "bìrán", "k": "", "g": "", "t": {"en": ["inevitable"], "ru": ["неизбежный", "закономерный"]}, "pic": ""},
+    {"id": "yinsu", "w": "因素", "r": "yīnsù", "k": "", "g": "", "t": {"en": ["factor"], "ru": ["фактор"]}, "pic": ""},
+    {"id": "zuoyong", "w": "作用", "r": "zuòyòng", "k": "", "g": "", "t": {"en": ["effect", "role"], "ru": ["действие", "роль"]}, "pic": ""},
+    {"id": "gongneng", "w": "功能", "r": "gōngnéng", "k": "", "g": "", "t": {"en": ["function"], "ru": ["функция"]}, "pic": ""},
+    {"id": "xingneng", "w": "性能", "r": "xìngnéng", "k": "", "g": "", "t": {"en": ["performance (of a device)"], "ru": ["характеристики", "производительность"]}, "pic": ""},
+    {"id": "taotai", "w": "淘汰", "r": "táotài", "k": "", "g": "", "t": {"en": ["to eliminate", "to become obsolete"], "ru": ["отсеивать", "устаревать"]}, "pic": ""},
+    {"id": "qudai", "w": "取代", "r": "qǔdài", "k": "", "g": "", "t": {"en": ["to replace"], "ru": ["заменять", "вытеснять"]}, "pic": ""},
+    {"id": "renlei", "w": "人类", "r": "rénlèi", "k": "", "g": "", "t": {"en": ["humankind"], "ru": ["человечество"]}, "pic": ""},
+    {"id": "danao", "w": "大脑", "r": "dànǎo", "k": "", "g": "", "t": {"en": ["brain"], "ru": ["мозг"]}, "pic": ""},
+    {"id": "jinhua", "w": "进化", "r": "jìnhuà", "k": "", "g": "", "t": {"en": ["evolution", "to evolve"], "ru": ["эволюция", "эволюционировать"]}, "pic": ""},
+    {"id": "kepu", "w": "科普", "r": "kēpǔ", "k": "", "g": "", "t": {"en": ["popular science"], "ru": ["научно-популярный"]}, "pic": ""},
+    {"id": "moxing", "w": "模型", "r": "móxíng", "k": "", "g": "", "t": {"en": ["model"], "ru": ["модель", "макет"]}, "pic": ""},
+    {"id": "biaoben", "w": "标本", "r": "biāoběn", "k": "", "g": "", "t": {"en": ["specimen"], "ru": ["образец", "чучело (экспонат)"]}, "pic": ""},
+    {"id": "jiangjie", "w": "讲解", "r": "jiǎngjiě", "k": "", "g": "", "t": {"en": ["to explain", "guided talk"], "ru": ["объяснять", "рассказ экскурсовода"]}, "pic": ""},
+    {"id": "hudong", "w": "互动", "r": "hùdòng", "k": "", "g": "", "t": {"en": ["interactive", "interaction"], "ru": ["интерактивный", "взаимодействие"]}, "pic": ""},
+    {"id": "tiyan", "w": "体验", "r": "tǐyàn", "k": "", "g": "", "t": {"en": ["to experience", "experience"], "ru": ["испытать на себе", "впечатление"]}, "pic": ""},
+    {"id": "bu_ke_si_yi", "w": "不可思议", "r": "bù kě sī yì", "k": "", "g": "", "t": {"en": ["incredible", "unimaginable"], "ru": ["невероятный", "непостижимый"]}, "pic": ""},
+    {"id": "ceng_chu_bu_qiong", "w": "层出不穷", "r": "céng chū bù qióng", "k": "", "g": "", "t": {"en": ["to keep emerging"], "ru": ["появляться одно за другим"]}, "pic": ""},
+    {"id": "yi_mu_liao_ran", "w": "一目了然", "r": "yí mù liǎo rán", "k": "", "g": "", "t": {"en": ["clear at a glance"], "ru": ["ясно с первого взгляда"]}, "pic": ""},
+    {"id": "wu_suo_bu_neng", "w": "无所不能", "r": "wú suǒ bù néng", "k": "", "g": "", "t": {"en": ["able to do anything"], "ru": ["всемогущий"]}, "pic": ""},
+    {"id": "yi_xiang_tian_kai", "w": "异想天开", "r": "yì xiǎng tiān kāi", "k": "", "g": "", "t": {"en": ["wild fancy"], "ru": ["несбыточная фантазия"]}, "pic": ""},
+    {"id": "qian_zhen_wan_que", "w": "千真万确", "r": "qiān zhēn wàn què", "k": "", "g": "", "t": {"en": ["absolutely true"], "ru": ["чистая правда"]}, "pic": ""},
+    {"id": "you_mu_gong_du", "w": "有目共睹", "r": "yǒu mù gòng dǔ", "k": "", "g": "", "t": {"en": ["plain for all to see"], "ru": ["очевидно для всех"]}, "pic": ""},
+    {"id": "yichuan", "w": "遗传", "r": "yíchuán", "k": "", "g": "", "t": {"en": ["heredity", "to be inherited"], "ru": ["наследственность", "передаваться по наследству"]}, "pic": ""},
+    {"id": "kelong", "w": "克隆", "r": "kèlóng", "k": "", "g": "", "t": {"en": ["to clone", "clone"], "ru": ["клонировать", "клон"]}, "pic": ""},
+    {"id": "qiguan", "w": "器官", "r": "qìguān", "k": "", "g": "", "t": {"en": ["organ (of the body)"], "ru": ["орган"]}, "pic": ""},
+    {"id": "yizhi_3", "w": "移植", "r": "yízhí", "k": "", "g": "", "t": {"en": ["to transplant"], "ru": ["пересаживать", "трансплантация"]}, "pic": ""},
+    {"id": "xiaobaishu", "w": "小白鼠", "r": "xiǎobáishǔ", "k": "", "g": "", "t": {"en": ["lab mouse", "guinea pig"], "ru": ["лабораторная мышь", "подопытный кролик"]}, "pic": "guinea_pig"},
+    {"id": "dongshou", "w": "动手", "r": "dòngshǒu", "k": "", "g": "", "t": {"en": ["to get hands-on", "to set to work"], "ru": ["делать своими руками", "браться за дело"]}, "pic": ""},
+    {"id": "zuzhuang", "w": "组装", "r": "zǔzhuāng", "k": "", "g": "", "t": {"en": ["to assemble"], "ru": ["собирать"]}, "pic": ""},
+    {"id": "lingjian", "w": "零件", "r": "língjiàn", "k": "", "g": "", "t": {"en": ["part", "component"], "ru": ["деталь"]}, "pic": ""},
+    {"id": "zhuangzhi", "w": "装置", "r": "zhuāngzhì", "k": "", "g": "", "t": {"en": ["device", "installation"], "ru": ["устройство", "установка"]}, "pic": ""},
+    {"id": "dianlu", "w": "电路", "r": "diànlù", "k": "", "g": "", "t": {"en": ["circuit"], "ru": ["электрическая цепь", "схема"]}, "pic": ""},
+    {"id": "chuanganqi", "w": "传感器", "r": "chuángǎnqì", "k": "", "g": "", "t": {"en": ["sensor"], "ru": ["датчик"]}, "pic": ""},
+    {"id": "wurenji", "w": "无人机", "r": "wúrénjī", "k": "", "g": "", "t": {"en": ["drone"], "ru": ["дрон", "беспилотник"]}, "pic": "drone"},
+    {"id": "wuren_jiashi", "w": "无人驾驶", "r": "wúrén jiàshǐ", "k": "", "g": "", "t": {"en": ["self-driving"], "ru": ["беспилотный"]}, "pic": ""},
+    {"id": "guangsu", "w": "光速", "r": "guāngsù", "k": "", "g": "", "t": {"en": ["speed of light"], "ru": ["скорость света"]}, "pic": ""},
+    {"id": "yinli", "w": "引力", "r": "yǐnlì", "k": "", "g": "", "t": {"en": ["gravity", "gravitation"], "ru": ["притяжение", "гравитация"]}, "pic": ""},
+    {"id": "zhenkong", "w": "真空", "r": "zhēnkōng", "k": "", "g": "", "t": {"en": ["vacuum"], "ru": ["вакуум"]}, "pic": "vacuum"},
+    {"id": "nami", "w": "纳米", "r": "nàmǐ", "k": "", "g": "", "t": {"en": ["nanometre", "nano-"], "ru": ["нанометр", "нано-"]}, "pic": ""},
+    {"id": "canshu", "w": "参数", "r": "cānshù", "k": "", "g": "", "t": {"en": ["parameter"], "ru": ["параметр"]}, "pic": ""},
+    {"id": "tubiao", "w": "图表", "r": "túbiǎo", "k": "", "g": "", "t": {"en": ["chart", "graph"], "ru": ["диаграмма", "график"]}, "pic": ""},
+    {"id": "tuiguang", "w": "推广", "r": "tuīguǎng", "k": "", "g": "", "t": {"en": ["to popularize", "to roll out"], "ru": ["распространять", "внедрять"]}, "pic": ""},
+    {"id": "shiyong_2", "w": "实用", "r": "shíyòng", "k": "", "g": "", "t": {"en": ["practical"], "ru": ["практичный", "полезный"]}, "pic": ""},
+    {"id": "yi_bei", "w": "一倍", "r": "yí bèi", "k": "", "g": "", "t": {"en": ["double (a 100% rise)"], "ru": ["вдвое"]}, "pic": ""},
+    {"id": "ke", "w": "颗", "r": "kē", "k": "", "g": "", "t": {"en": ["(measure word for small round things, satellites)"], "ru": ["(счётное слово для мелких круглых предметов, спутников)"]}, "pic": ""},
+    {"id": "weida", "w": "伟大", "r": "wěidà", "k": "", "g": "", "t": {"en": ["great"], "ru": ["великий"]}, "pic": ""},
+    {"id": "mo", "w": "摸", "r": "mō", "k": "", "g": "", "t": {"en": ["touch"], "ru": ["трогать"]}, "pic": ""},
+    {"id": "yi_3", "w": "亿", "r": "yì", "k": "", "g": "", "t": {"en": ["hundred million"], "ru": ["сто миллионов"]}, "pic": ""},
+    {"id": "anniu", "w": "按钮", "r": "ànniǔ", "k": "", "g": "", "t": {"en": ["button"], "ru": ["кнопка"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "tongguo",
+      "title": {
+        "en": "By means of: 通过",
+        "ru": "С помощью, путём: 通过"
+      },
+      "note": {
+        "en": "通过 + a method, a channel or a process says how a result was reached: 通过这个实验，科学家证明了他的观点 – \"through this experiment the scientist proved his point\". The 通过 phrase usually comes first, before the subject, or right after it. It sounds a bit more formal than 用. As a verb, 通过 also means \"to pass\": 他通过了考试 – \"he passed the exam\".",
+        "ru": "通过 + способ, канал или процесс говорит, как получен результат: 通过这个实验，科学家证明了他的观点 – «с помощью этого опыта учёный доказал свою точку зрения». Оборот с 通过 обычно стоит в самом начале, перед подлежащим, или сразу после него. Звучит чуть официальнее, чем 用. Как глагол 通过 значит ещё «пройти, сдать»: 他通过了考试 – «он сдал экзамен»."
+      },
+      "table": [
+        [
+          "通过 + method，subject + result",
+          "с помощью…, …"
+        ],
+        [
+          "subject + 通过 + method + verb",
+          "… путём …"
+        ],
+        [
+          "通过 + 考试",
+          "сдать экзамен"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "通过这个实验，科学家证明了他的观点。",
+          "t": {
+            "en": "Through this experiment, the scientist proved his point.",
+            "ru": "С помощью этого опыта учёный доказал свою правоту."
+          }
+        },
+        {
+          "s": "我是通过网上的视频学会做饭的。",
+          "t": {
+            "en": "I learnt to cook from videos online.",
+            "ru": "Готовить я научился по видео из интернета."
+          }
+        },
+        {
+          "s": "通过人工智能，医生可以更快地发现问题。",
+          "t": {
+            "en": "With the help of AI, doctors can spot problems faster.",
+            "ru": "С помощью ИИ врачи быстрее находят проблему."
+          }
+        },
+        {
+          "s": "他通过了考试，下个月就可以开始工作了。",
+          "t": {
+            "en": "He passed the exam, so he can start work next month.",
+            "ru": "Он сдал экзамен и со следующего месяца может выходить на работу."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "___这个实验，科学家证明了他的观点。",
+          "a": "通过",
+          "opts": [
+            "通过",
+            "随着",
+            "即使"
+          ],
+          "t": {
+            "en": "Through this experiment, the scientist proved his point.",
+            "ru": "С помощью этого опыта учёный доказал свою правоту."
+          },
+          "why": {
+            "en": "by means of → 通过",
+            "ru": "«с помощью, путём» → 通过"
+          }
+        },
+        {
+          "s": "我是通过网上的视频___做饭的。",
+          "a": "学会",
+          "opts": [
+            "学会",
+            "发明",
+            "代替"
+          ],
+          "t": {
+            "en": "I learnt to cook from videos online.",
+            "ru": "Готовить я научился по видео из интернета."
+          },
+          "why": {
+            "en": "learn to do → 学会",
+            "ru": "научиться → 学会"
+          }
+        },
+        {
+          "s": "通过人工智能，医生可以更快地___问题。",
+          "a": "发现",
+          "opts": [
+            "发现",
+            "发明",
+            "危险"
+          ],
+          "t": {
+            "en": "With AI, doctors can spot problems faster.",
+            "ru": "С помощью ИИ врачи быстрее находят проблему."
+          },
+          "why": {
+            "en": "find, spot → 发现",
+            "ru": "обнаружить → 发现"
+          }
+        },
+        {
+          "s": "通过这种新___，我们的工作效率提高了很多。",
+          "a": "方法",
+          "opts": [
+            "方法",
+            "数据",
+            "科学家"
+          ],
+          "t": {
+            "en": "With this new method our efficiency has gone up a lot.",
+            "ru": "Благодаря новому методу наша производительность сильно выросла."
+          },
+          "why": {
+            "en": "通过 + method",
+            "ru": "通过 + способ"
+          }
+        },
+        {
+          "s": "他___了考试，下个月就可以开始工作了。",
+          "a": "通过",
+          "opts": [
+            "通过",
+            "随着",
+            "发现"
+          ],
+          "t": {
+            "en": "He passed the exam and can start work next month.",
+            "ru": "Он сдал экзамен и со следующего месяца может работать."
+          },
+          "why": {
+            "en": "pass an exam → 通过考试",
+            "ru": "сдать экзамен → 通过考试"
+          }
+        },
+        {
+          "s": "通过研究这些___，他们发现了一个有意思的现象。",
+          "a": "数据",
+          "opts": [
+            "数据",
+            "安全",
+            "复杂"
+          ],
+          "t": {
+            "en": "By studying the data, they discovered an interesting trend.",
+            "ru": "Изучив эти данные, они обнаружили интересное явление."
+          },
+          "why": {
+            "en": "study the data → 研究数据",
+            "ru": "изучать данные → 研究数据"
+          }
+        }
+      ]
+    },
+    {
+      "id": "zhisuoyi",
+      "title": {
+        "en": "The reason why: 之所以…是因为…",
+        "ru": "Потому-то и…: 之所以…是因为…"
+      },
+      "note": {
+        "en": "之所以 turns the usual order round: first the result, then the cause, with the stress on the cause. Subject + 之所以 + result，是因为 + cause: 我之所以选这个专业，是因为我从小就喜欢科学 – \"the reason I chose this subject is that I've loved science since I was little\". 之所以 comes after the subject, never before it. With the cause first, use the ordinary 因为…所以…. It's formal and typical of explanations, essays and talks.",
+        "ru": "之所以 переворачивает привычный порядок: сначала следствие, потом причина, и ударение падает на причину. Подлежащее + 之所以 + следствие，是因为 + причина: 我之所以选这个专业，是因为我从小就喜欢科学 – «эту специальность я выбрал потому, что с детства люблю науку». 之所以 ставится после подлежащего, а не перед ним. Если причина идёт первой – обычное 因为…所以…. Оборот книжный, им пользуются в объяснениях, сочинениях, докладах."
+      },
+      "table": [
+        [
+          "subject + 之所以 + result，是因为 + cause",
+          "… потому, что …"
+        ],
+        [
+          "因为 + cause，所以 + result",
+          "так как…, поэтому…"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "我之所以选这个专业，是因为我从小就喜欢科学。",
+          "t": {
+            "en": "The reason I chose this subject is that I've loved science since I was a child.",
+            "ru": "Эту специальность я выбрал потому, что с детства люблю науку."
+          }
+        },
+        {
+          "s": "机器人之所以越来越普遍，是因为它们又便宜又安全。",
+          "t": {
+            "en": "Robots are becoming more common because they're cheap and safe.",
+            "ru": "Роботов всё больше потому, что они и дешёвые, и безопасные."
+          }
+        },
+        {
+          "s": "这个实验之所以失败，是因为数据有问题。",
+          "t": {
+            "en": "The experiment failed because there was something wrong with the data.",
+            "ru": "Опыт провалился из-за того, что с данными было не всё в порядке."
+          }
+        },
+        {
+          "s": "他之所以能发明这台机器，是因为他做了上千次实验。",
+          "t": {
+            "en": "He managed to invent this machine because he did over a thousand experiments.",
+            "ru": "Он сумел изобрести эту машину потому, что провёл больше тысячи опытов."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "我___选这个专业，是因为我从小就喜欢科学。",
+          "a": "之所以",
+          "opts": [
+            "之所以",
+            "所以",
+            "因为"
+          ],
+          "t": {
+            "en": "I chose this subject because I've loved science since childhood.",
+            "ru": "Эту специальность я выбрал потому, что с детства люблю науку."
+          },
+          "why": {
+            "en": "result first, cause second → 之所以…是因为…",
+            "ru": "сначала следствие, потом причина → 之所以…是因为…"
+          }
+        },
+        {
+          "s": "我之所以选这个专业，___我从小就喜欢科学。",
+          "a": "是因为",
+          "opts": [
+            "是因为",
+            "所以",
+            "而且"
+          ],
+          "t": {
+            "en": "I chose this subject because I've loved science since childhood.",
+            "ru": "Эту специальность я выбрал потому, что с детства люблю науку."
+          },
+          "why": {
+            "en": "之所以 pairs with 是因为",
+            "ru": "之所以 – в паре с 是因为"
+          }
+        },
+        {
+          "s": "因为数据有问题，___实验失败了。",
+          "a": "所以",
+          "opts": [
+            "所以",
+            "之所以",
+            "是因为"
+          ],
+          "t": {
+            "en": "There was a problem with the data, so the experiment failed.",
+            "ru": "С данными было не всё в порядке, поэтому опыт провалился."
+          },
+          "why": {
+            "en": "cause first → 因为…所以…",
+            "ru": "причина первой → 因为…所以…"
+          }
+        },
+        {
+          "s": "这个实验之所以失败，是因为___有问题。",
+          "a": "数据",
+          "opts": [
+            "数据",
+            "效率",
+            "科学家"
+          ],
+          "t": {
+            "en": "The experiment failed because the data was faulty.",
+            "ru": "Опыт провалился, потому что подвели данные."
+          },
+          "why": {
+            "en": "the data was faulty → 数据有问题",
+            "ru": "с данными что-то не так → 数据有问题"
+          }
+        },
+        {
+          "s": "机器人之所以越来越普遍，是因为它们又便宜又___。",
+          "a": "安全",
+          "opts": [
+            "安全",
+            "危险",
+            "复杂"
+          ],
+          "t": {
+            "en": "Robots are getting more common because they're cheap and safe.",
+            "ru": "Роботов всё больше, потому что они дешёвые и безопасные."
+          },
+          "why": {
+            "en": "又 + two good qualities: 便宜, 安全",
+            "ru": "又 + два плюса: 便宜, 安全"
+          }
+        },
+        {
+          "s": "他之所以能发明这台机器，___因为他做了上千次实验。",
+          "a": "是",
+          "opts": [
+            "是",
+            "就",
+            "都"
+          ],
+          "t": {
+            "en": "He could invent this machine because he did over a thousand experiments.",
+            "ru": "Он смог изобрести эту машину, потому что провёл больше тысячи опытов."
+          },
+          "why": {
+            "en": "之所以…，是因为…",
+            "ru": "之所以…，是因为…"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {"s": "众所周知，科学技术的发展改变了我们的生活。", "tok": ["众所周知，", "科学", "技术", "的", "发展", "改变", "了", "我们", "的", "生活。"], "r": "Zhòng suǒ zhōu zhī, kēxué jìshù de fāzhǎn gǎibiàn le wǒmen de shēnghuó.", "alt": [], "t": {"en": ["As everyone knows, scientific and technological progress has changed our lives."], "ru": ["Как известно, развитие науки и техники изменило нашу жизнь."]}},
+    {"s": "这个科技博物馆里有很多有意思的发明。", "tok": ["这个", "科技", "博物馆", "里", "有", "很", "多", "有意思", "的", "发明。"], "r": "Zhège kējì bówùguǎn li yǒu hěn duō yǒu yìsi de fāmíng.", "alt": [], "t": {"en": ["This science museum has lots of interesting inventions."], "ru": ["В этом музее науки и техники много интересных изобретений."]}},
+    {"s": "通过这个实验，科学家证明了他的观点是对的。", "tok": ["通过", "这个", "实验，", "科学家", "证明", "了", "他", "的", "观点", "是", "对", "的。"], "r": "Tōngguò zhège shíyàn, kēxuéjiā zhèngmíng le tā de guāndiǎn shì duì de.", "alt": [], "t": {"en": ["Through this experiment, the scientist proved that he was right."], "ru": ["Этим опытом учёный доказал свою правоту."]}},
+    {"s": "现在很多工作都可以用机器人来代替人。", "tok": ["现在", "很", "多", "工作", "都", "可以", "用", "机器人", "来", "代替", "人。"], "r": "Xiànzài hěn duō gōngzuò dōu kěyǐ yòng jīqìrén lái dàitì rén.", "alt": [], "t": {"en": ["Nowadays robots can replace people in many jobs."], "ru": ["Сейчас во многих профессиях людей могут заменить роботы."]}},
+    {"s": "人工智能发展得非常快，有的人觉得很危险。", "tok": ["人工智能", "发展", "得", "非常", "快，", "有的", "人", "觉得", "很", "危险。"], "r": "Réngōng zhìnéng fāzhǎn de fēicháng kuài, yǒude rén juéde hěn wēixiǎn.", "alt": [], "t": {"en": ["AI is developing very fast, and some people think it's dangerous."], "ru": ["Искусственный интеллект развивается очень быстро, и некоторым это кажется опасным."]}},
+    {"s": "科学家们研究了十年，终于发现了这种病的原因。", "tok": ["科学家们", "研究", "了", "十", "年，", "终于", "发现", "了", "这", "种", "病", "的", "原因。"], "r": "Kēxuéjiāmen yánjiū le shí nián, zhōngyú fāxiàn le zhè zhǒng bìng de yuányīn.", "alt": [], "t": {"en": ["After ten years of research, the scientists finally discovered the cause of this disease."], "ru": ["Учёные исследовали эту болезнь десять лет и наконец нашли её причину."]}},
+    {"s": "我之所以对科学感兴趣，是因为小时候常来这个博物馆。", "tok": ["我", "之所以", "对", "科学", "感兴趣，", "是", "因为", "小时候", "常", "来", "这个", "博物馆。"], "r": "Wǒ zhīsuǒyǐ duì kēxué gǎn xìngqù, shì yīnwèi xiǎoshíhou cháng lái zhège bówùguǎn.", "alt": [], "t": {"en": ["The reason I got interested in science is that I often came to this museum as a child."], "ru": ["Наукой я увлёкся потому, что в детстве часто ходил в этот музей."]}},
+    {"s": "这些数据太复杂了，我看了半天也没看懂。", "tok": ["这些", "数据", "太", "复杂", "了，", "我", "看", "了", "半天", "也", "没", "看", "懂。"], "r": "Zhèxiē shùjù tài fùzá le, wǒ kàn le bàntiān yě méi kàn dǒng.", "alt": [], "t": {"en": ["This data is too complicated – I looked at it for ages and still didn't get it."], "ru": ["Эти данные слишком сложные: я долго в них разбирался, но так и не понял."]}},
+    {"s": "利用这种新技术，工厂的效率提高了很多。", "tok": ["利用", "这", "种", "新", "技术，", "工厂", "的", "效率", "提高", "了", "很", "多。"], "r": "Lìyòng zhè zhǒng xīn jìshù, gōngchǎng de xiàolǜ tígāo le hěn duō.", "alt": [], "t": {"en": ["Using this new technology, the factory has become much more efficient."], "ru": ["Благодаря новой технологии производительность завода сильно выросла."]}},
+    {"s": "骑自行车上班可以锻炼身体，还能保护环境，真是一举两得。", "tok": ["骑", "自行车", "上班", "可以", "锻炼", "身体，", "还", "能", "保护", "环境，", "真", "是", "一举两得。"], "r": "Qí zìxíngchē shàngbān kěyǐ duànliàn shēntǐ, hái néng bǎohù huánjìng, zhēn shì yì jǔ liǎng dé.", "alt": [], "t": {"en": ["Cycling to work keeps you fit and protects the environment – two birds with one stone."], "ru": ["Ездить на работу на велосипеде – и для здоровья полезно, и для природы: двойная польза."]}},
+    {"s": "这个机器人不但会做饭，而且还会打扫房间。", "tok": ["这个", "机器人", "不但", "会", "做饭，", "而且", "还", "会", "打扫", "房间。"], "r": "Zhège jīqìrén búdàn huì zuòfàn, érqiě hái huì dǎsǎo fángjiān.", "alt": [], "t": {"en": ["This robot can not only cook but also clean the room."], "ru": ["Этот робот умеет не только готовить, но и убирать комнату."]}},
+    {"s": "用了新方法以后，我们的工作效率提高了一倍。", "tok": ["用", "了", "新", "方法", "以后，", "我们", "的", "工作", "效率", "提高", "了", "一倍。"], "r": "Yòng le xīn fāngfǎ yǐhòu, wǒmen de gōngzuò xiàolǜ tígāo le yí bèi.", "alt": [], "t": {"en": ["Since we started using the new method, our efficiency has doubled."], "ru": ["С новым методом наша производительность выросла вдвое."]}},
+    {"s": "网上的东西不一定都安全，你要小心一点儿。", "tok": ["网上", "的", "东西", "不", "一定", "都", "安全，", "你", "要", "小心", "一点儿。"], "r": "Wǎngshang de dōngxi bù yídìng dōu ānquán, nǐ yào xiǎoxīn yìdiǎnr.", "alt": [], "t": {"en": ["Things online aren't always safe – you need to be a bit careful."], "ru": ["В интернете не всё безопасно, будь поосторожнее."]}},
+    {"s": "我妈妈是通过网上的视频学会用电脑的。", "tok": ["我", "妈妈", "是", "通过", "网上", "的", "视频", "学会", "用", "电脑", "的。"], "r": "Wǒ māma shì tōngguò wǎngshang de shìpín xuéhuì yòng diànnǎo de.", "alt": [], "t": {"en": ["My mum learnt to use a computer from videos online."], "ru": ["Мама научилась пользоваться компьютером по видео из интернета."]}},
+    {"s": "技术没有好坏，问题是人们怎么利用它。", "tok": ["技术", "没有", "好坏，", "问题", "是", "人们", "怎么", "利用", "它。"], "r": "Jìshù méiyǒu hǎohuài, wèntí shì rénmen zěnme lìyòng tā.", "alt": [], "t": {"en": ["Technology isn't good or bad – what matters is how people use it."], "ru": ["Техника не бывает хорошей или плохой – всё дело в том, как люди её используют."]}},
+    {"s": "我觉得人工智能不能完全代替老师。", "tok": ["我", "觉得", "人工智能", "不", "能", "完全", "代替", "老师。"], "r": "Wǒ juéde réngōng zhìnéng bù néng wánquán dàitì lǎoshī.", "alt": [], "t": {"en": ["I don't think AI can completely replace teachers."], "ru": ["По-моему, искусственный интеллект не может полностью заменить учителя."]}},
+    {"s": "这个问题太复杂了，至少还要研究五年。", "tok": ["这个", "问题", "太", "复杂", "了，", "至少", "还", "要", "研究", "五", "年。"], "r": "Zhège wèntí tài fùzá le, zhìshǎo hái yào yánjiū wǔ nián.", "alt": [], "t": {"en": ["This problem is too complicated – it'll take at least five more years of research."], "ru": ["Вопрос слишком сложный, его придётся изучать ещё как минимум пять лет."]}},
+    {"s": "通过显微镜，我们可以看到细胞的结构。", "tok": ["通过", "显微镜，", "我们", "可以", "看到", "细胞", "的", "结构。"], "r": "Tōngguò xiǎnwēijìng, wǒmen kěyǐ kàndào xìbāo de jiégòu.", "alt": [], "t": {"en": ["With a microscope we can see the structure of cells."], "ru": ["В микроскоп можно рассмотреть строение клеток."]}},
+    {"s": "这个理论还需要更多的实验来验证。", "tok": ["这个", "理论", "还", "需要", "更", "多", "的", "实验", "来", "验证。"], "r": "Zhège lǐlùn hái xūyào gèng duō de shíyàn lái yànzhèng.", "alt": [], "t": {"en": ["This theory still needs more experiments to verify it."], "ru": ["Эту теорию ещё предстоит проверить новыми экспериментами."]}},
+    {"s": "科学家在这个领域取得了重大突破。", "tok": ["科学家", "在", "这个", "领域", "取得", "了", "重大", "突破。"], "r": "Kēxuéjiā zài zhège lǐngyù qǔdé le zhòngdà tūpò.", "alt": [], "t": {"en": ["Scientists have made a major breakthrough in this field."], "ru": ["Учёные совершили крупный прорыв в этой области."]}},
+    {"s": "疫苗的发明救了无数人的生命。", "tok": ["疫苗", "的", "发明", "救", "了", "无数", "人", "的", "生命。"], "r": "Yìmiáo de fāmíng jiù le wúshù rén de shēngmìng.", "alt": [], "t": {"en": ["The invention of vaccines has saved countless lives."], "ru": ["Изобретение вакцин спасло бесчисленное множество жизней."]}},
+    {"s": "人工智能会不会取代人类的工作？", "tok": ["人工智能", "会", "不", "会", "取代", "人类", "的", "工作？"], "r": "Réngōng zhìnéng huì bú huì qǔdài rénlèi de gōngzuò?", "alt": [], "t": {"en": ["Will artificial intelligence take over human jobs?"], "ru": ["Заменит ли искусственный интеллект людей на работе?"]}},
+    {"s": "宇宙中还有很多未知的奥秘。", "tok": ["宇宙", "中", "还", "有", "很多", "未知", "的", "奥秘。"], "r": "Yǔzhòu zhōng hái yǒu hěn duō wèizhī de àomì.", "alt": [], "t": {"en": ["The universe still holds many unknown mysteries."], "ru": ["Во вселенной ещё много неразгаданных тайн."]}},
+    {"s": "这颗卫星是去年用火箭送上太空的。", "tok": ["这", "颗", "卫星", "是", "去年", "用", "火箭", "送", "上", "太空", "的。"], "r": "Zhè kē wèixīng shì qùnián yòng huǒjiàn sòng shàng tàikōng de.", "alt": [], "t": {"en": ["This satellite was launched into space by rocket last year."], "ru": ["Этот спутник вывели в космос ракетой в прошлом году."]}},
+    {"s": "这种药有一些副作用，要小心使用。", "tok": ["这", "种", "药", "有", "一些", "副作用，", "要", "小心", "使用。"], "r": "Zhè zhǒng yào yǒu yìxiē fùzuòyòng, yào xiǎoxīn shǐyòng.", "alt": [], "t": {"en": ["This medicine has some side effects – use it with care."], "ru": ["У этого лекарства есть побочные эффекты, принимать его нужно осторожно."]}},
+    {"s": "新技术的应用大大提高了工作效率。", "tok": ["新", "技术", "的", "应用", "大大", "提高", "了", "工作", "效率。"], "r": "Xīn jìshù de yìngyòng dàdà tígāo le gōngzuò xiàolǜ.", "alt": [], "t": {"en": ["Applying new technology has greatly increased efficiency at work."], "ru": ["Новые технологии сильно повысили производительность труда."]}},
+    {"s": "科学研究需要好奇心和想象力。", "tok": ["科学", "研究", "需要", "好奇心", "和", "想象力。"], "r": "Kēxué yánjiū xūyào hàoqíxīn hé xiǎngxiànglì.", "alt": [], "t": {"en": ["Scientific research needs curiosity and imagination."], "ru": ["Научные исследования требуют любопытства и воображения."]}},
+    {"s": "测量的结果有一点儿误差。", "tok": ["测量", "的", "结果", "有", "一点儿", "误差。"], "r": "Cèliáng de jiéguǒ yǒu yìdiǎnr wùchā.", "alt": [], "t": {"en": ["The measurements have a small margin of error."], "ru": ["В результатах измерений есть небольшая погрешность."]}},
+    {"s": "很多伟大的发现其实是偶然的。", "tok": ["很多", "伟大", "的", "发现", "其实", "是", "偶然", "的。"], "r": "Hěn duō wěidà de fāxiàn qíshí shì ǒurán de.", "alt": [], "t": {"en": ["Many great discoveries actually happened by chance."], "ru": ["Многие великие открытия на самом деле были сделаны случайно."]}},
+    {"s": "这个博物馆的展品可以摸，还有很多互动体验。", "tok": ["这个", "博物馆", "的", "展品", "可以", "摸，", "还", "有", "很多", "互动", "体验。"], "r": "Zhège bówùguǎn de zhǎnpǐn kěyǐ mō, hái yǒu hěn duō hùdòng tǐyàn.", "alt": [], "t": {"en": ["You can touch the exhibits in this museum, and there's plenty to try out."], "ru": ["В этом музее экспонаты можно трогать, и много всего интерактивного."]}},
+    {"s": "讲解员给我们讲解了火箭的原理。", "tok": ["讲解员", "给", "我们", "讲解", "了", "火箭", "的", "原理。"], "r": "Jiǎngjiěyuán gěi wǒmen jiǎngjiě le huǒjiàn de yuánlǐ.", "alt": [], "t": {"en": ["The guide explained to us how a rocket works."], "ru": ["Экскурсовод объяснил нам, как устроена ракета."]}},
+    {"s": "这块化石已经有一亿年了。", "tok": ["这", "块", "化石", "已经", "有", "一", "亿", "年", "了。"], "r": "Zhè kuài huàshí yǐjīng yǒu yí yì nián le.", "alt": [], "t": {"en": ["This fossil is a hundred million years old."], "ru": ["Этой окаменелости уже сто миллионов лет."]}},
+    {"s": "科技发展得这么快，旧手机很快就被淘汰了。", "tok": ["科技", "发展", "得", "这么", "快，", "旧", "手机", "很", "快", "就", "被", "淘汰", "了。"], "r": "Kējì fāzhǎn de zhème kuài, jiù shǒujī hěn kuài jiù bèi táotài le.", "alt": [], "t": {"en": ["Technology moves so fast that old phones quickly become obsolete."], "ru": ["Технологии развиваются так быстро, что старые телефоны мгновенно устаревают."]}},
+    {"s": "我们在网上的隐私越来越难保护了。", "tok": ["我们", "在", "网上", "的", "隐私", "越来越", "难", "保护", "了。"], "r": "Wǒmen zài wǎngshàng de yǐnsī yuèláiyuè nán bǎohù le.", "alt": [], "t": {"en": ["It's getting harder and harder to protect our privacy online."], "ru": ["Защищать свою частную жизнь в интернете становится всё труднее."]}},
+    {"s": "天气预报是根据大量数据预测的。", "tok": ["天气预报", "是", "根据", "大量", "数据", "预测", "的。"], "r": "Tiānqì yùbào shì gēnjù dàliàng shùjù yùcè de.", "alt": [], "t": {"en": ["Weather forecasts are based on huge amounts of data."], "ru": ["Прогноз погоды строится на огромном количестве данных."]}},
+    {"s": "这个实验室的设备都很先进。", "tok": ["这个", "实验室", "的", "设备", "都", "很", "先进。"], "r": "Zhège shíyànshì de shèbèi dōu hěn xiānjìn.", "alt": [], "t": {"en": ["All the equipment in this lab is state-of-the-art."], "ru": ["Всё оборудование в этой лаборатории самое современное."]}},
+    {"s": "基因技术带来了很多伦理问题。", "tok": ["基因", "技术", "带来", "了", "很多", "伦理", "问题。"], "r": "Jīyīn jìshù dàilái le hěn duō lúnlǐ wèntí.", "alt": [], "t": {"en": ["Gene technology raises many ethical questions."], "ru": ["Генные технологии порождают немало этических вопросов."]}},
+    {"s": "他的想法太异想天开了，根本不可能实现。", "tok": ["他", "的", "想法", "太", "异想天开", "了，", "根本", "不", "可能", "实现。"], "r": "Tā de xiǎngfǎ tài yì xiǎng tiān kāi le, gēnběn bù kěnéng shíxiàn.", "alt": [], "t": {"en": ["His idea is pure fantasy – there's no way it can be done."], "ru": ["Его идея – чистая фантазия, осуществить её совершенно невозможно."]}},
+    {"s": "这些新发明真是层出不穷。", "tok": ["这些", "新", "发明", "真", "是", "层出不穷。"], "r": "Zhèxiē xīn fāmíng zhēn shì céng chū bù qióng.", "alt": [], "t": {"en": ["New inventions just keep on coming."], "ru": ["Новые изобретения появляются одно за другим."]}},
+    {"s": "看这个图，数据一目了然。", "tok": ["看", "这个", "图，", "数据", "一目了然。"], "r": "Kàn zhège tú, shùjù yí mù liǎo rán.", "alt": [], "t": {"en": ["Look at this chart – the data is clear at a glance."], "ru": ["Взгляните на график – по данным всё сразу видно."]}},
+    {"s": "机器人也不是无所不能的。", "tok": ["机器人", "也", "不", "是", "无所不能", "的。"], "r": "Jīqìrén yě bú shì wú suǒ bù néng de.", "alt": [], "t": {"en": ["Robots can't do everything either."], "ru": ["Роботы тоже не всемогущи."]}},
+    {"s": "人类的大脑比任何电脑都复杂。", "tok": ["人类", "的", "大脑", "比", "任何", "电脑", "都", "复杂。"], "r": "Rénlèi de dànǎo bǐ rènhé diànnǎo dōu fùzá.", "alt": [], "t": {"en": ["The human brain is more complex than any computer."], "ru": ["Человеческий мозг сложнее любого компьютера."]}},
+    {"s": "这家公司有一百多项专利。", "tok": ["这", "家", "公司", "有", "一百", "多", "项", "专利。"], "r": "Zhè jiā gōngsī yǒu yìbǎi duō xiàng zhuānlì.", "alt": [], "t": {"en": ["This company holds over a hundred patents."], "ru": ["У этой компании больше ста патентов."]}},
+    {"s": "看到这么小的芯片，我觉得不可思议。", "tok": ["看到", "这么", "小", "的", "芯片，", "我", "觉得", "不可思议。"], "r": "Kàndào zhème xiǎo de xīnpiàn, wǒ juéde bù kě sī yì.", "alt": [], "t": {"en": ["Seeing such a tiny chip, I find it incredible."], "ru": ["Когда видишь такой крошечный чип, просто не верится."]}},
+    {"s": "科学家们一直在探索生命的秘密。", "tok": ["科学家们", "一直", "在", "探索", "生命", "的", "秘密。"], "r": "Kēxuéjiāmen yìzhí zài tànsuǒ shēngmìng de mìmì.", "alt": [], "t": {"en": ["Scientists keep exploring the secrets of life."], "ru": ["Учёные не перестают разгадывать тайны жизни."]}},
+    {"s": "这种病毒是通过空气传播的。", "tok": ["这", "种", "病毒", "是", "通过", "空气", "传播", "的。"], "r": "Zhè zhǒng bìngdú shì tōngguò kōngqì chuánbō de.", "alt": [], "t": {"en": ["This virus spreads through the air."], "ru": ["Этот вирус передаётся по воздуху."]}},
+    {"s": "下雨的概率是百分之八十。", "tok": ["下雨", "的", "概率", "是", "百分之", "八十。"], "r": "Xiàyǔ de gàilǜ shì bǎi fēn zhī bāshí.", "alt": [], "t": {"en": ["There's an eighty percent chance of rain."], "ru": ["Вероятность дождя – восемьдесят процентов."]}},
+    {"s": "只要按一下按钮，机器就会自动工作。", "tok": ["只要", "按", "一下", "按钮，", "机器", "就", "会", "自动", "工作。"], "r": "Zhǐyào àn yíxià ànniǔ, jīqì jiù huì zìdòng gōngzuò.", "alt": [], "t": {"en": ["Just press the button and the machine runs by itself."], "ru": ["Достаточно нажать кнопку, и машина заработает сама."]}},
+    {"s": "科普书让孩子对科学产生了兴趣。", "tok": ["科普", "书", "让", "孩子", "对", "科学", "产生", "了", "兴趣。"], "r": "Kēpǔ shū ràng háizi duì kēxué chǎnshēng le xìngqù.", "alt": [], "t": {"en": ["Popular science books got the children interested in science."], "ru": ["Научно-популярные книги пробудили у детей интерес к науке."]}}
+  ],
+  "dialog": {
+    "title": {"en": "The robot hall", "ru": "В зале роботов"},
+    "lines": [
+      {"who": "local", "s": "欢迎来到科技博物馆！这边都是机器人。", "tok": ["欢迎", "来到", "科技", "博物馆！", "这边", "都", "是", "机器人。"], "r": "Huānyíng láidào kējì bówùguǎn! Zhèbiān dōu shì jīqìrén.", "t": {"en": "Welcome to the science museum! Everything over here is robots.", "ru": "Добро пожаловать в музей науки и техники! Здесь у нас роботы."}},
+      {"who": "pet", "s": "这个机器人真可爱！它会做什么？", "tok": ["这个", "机器人", "真", "可爱！", "它", "会", "做", "什么？"], "r": "Zhège jīqìrén zhēn kě'ài! Tā huì zuò shénme?", "t": {"en": "This robot is so cute! What can it do?", "ru": "Какой милый робот! А что он умеет?"}},
+      {"who": "local", "s": "它会说话，还会回答问题。你可以问问它。", "tok": ["它", "会", "说话，", "还", "会", "回答", "问题。", "你", "可以", "问问", "它。"], "r": "Tā huì shuōhuà, hái huì huídá wèntí. Nǐ kěyǐ wènwen tā.", "t": {"en": "It can talk and answer questions. You can ask it something.", "ru": "Он умеет говорить и отвечать на вопросы. Можешь его о чём-нибудь спросить."}},
+      {"who": "pet", "s": "它是谁发明的？", "tok": ["它", "是", "谁", "发明", "的？"], "r": "Tā shì shéi fāmíng de?", "t": {"en": "Who invented it?", "ru": "А кто его изобрёл?"}},
+      {"who": "local", "s": "它是附近一个大学的科学家们发明的。", "tok": ["它", "是", "附近", "一", "个", "大学", "的", "科学家们", "发明", "的。"], "r": "Tā shì fùjìn yí ge dàxué de kēxuéjiāmen fāmíng de.", "t": {"en": "It was invented by scientists at a university nearby.", "ru": "Его придумали учёные из соседнего университета."}},
+      {"who": "pet", "s": "真厉害！他们研究了多长时间？", "tok": ["真", "厉害！", "他们", "研究", "了", "多", "长", "时间？"], "r": "Zhēn lìhai! Tāmen yánjiū le duō cháng shíjiān?", "t": {"en": "Impressive! How long did they work on it?", "ru": "Здорово! И сколько они над ним работали?"}},
+      {"who": "local", "s": "差不多五年，做了上千次实验。", "tok": ["差不多", "五", "年，", "做", "了", "上", "千", "次", "实验。"], "r": "Chàbuduō wǔ nián, zuò le shàng qiān cì shíyàn.", "t": {"en": "About five years, with over a thousand experiments.", "ru": "Почти пять лет, провели больше тысячи опытов."}},
+      {"who": "pet", "s": "以后机器人会不会代替人工作呢？", "tok": ["以后", "机器人", "会", "不", "会", "代替", "人", "工作", "呢？"], "r": "Yǐhòu jīqìrén huì bu huì dàitì rén gōngzuò ne?", "t": {"en": "Will robots replace people at work one day?", "ru": "А роботы потом не заменят людей на работе?"}},
+      {"who": "local", "s": "有些工作可能会。不过在我看来，机器人代替不了老师和医生。", "tok": ["有些", "工作", "可能", "会。", "不过", "在", "我", "看来，", "机器人", "代替", "不", "了", "老师", "和", "医生。"], "r": "Yǒuxiē gōngzuò kěnéng huì. Búguò zài wǒ kànlái, jīqìrén dàitì bu liǎo lǎoshī hé yīshēng.", "t": {"en": "Some jobs, maybe. But in my view, robots can't replace teachers and doctors.", "ru": "Кое-где, может, и заменят. Но, по-моему, учителя и врача робот не заменит."}},
+      {"who": "pet", "s": "我同意。我们之所以喜欢好老师，是因为他们真的关心我们。", "tok": ["我", "同意。", "我们", "之所以", "喜欢", "好", "老师，", "是", "因为", "他们", "真", "的", "关心", "我们。"], "r": "Wǒ tóngyì. Wǒmen zhīsuǒyǐ xǐhuan hǎo lǎoshī, shì yīnwèi tāmen zhēn de guānxīn wǒmen.", "t": {"en": "I agree. The reason we love good teachers is that they really care about us.", "ru": "Согласен. Хороших учителей мы любим за то, что им на нас не всё равно."}},
+      {"who": "local", "s": "说得好！现在我们去那边看看人工智能吧。", "tok": ["说", "得", "好！", "现在", "我们", "去", "那边", "看看", "人工智能", "吧。"], "r": "Shuō de hǎo! Xiànzài wǒmen qù nàbiān kànkan réngōng zhìnéng ba.", "t": {"en": "Well said! Now let's go and look at the AI section over there.", "ru": "Хорошо сказано! А теперь пойдём посмотрим на искусственный интеллект."}},
+      {"who": "pet", "s": "好啊，快走吧！", "tok": ["好", "啊，", "快", "走", "吧！"], "r": "Hǎo a, kuài zǒu ba!", "t": {"en": "Great, let's go!", "ru": "Давай, пошли скорее!"}}
+    ],
+    "questions": [
+      {"q": {"en": "Who invented the robot?", "ru": "Кто изобрёл робота?"}, "opts": {"en": ["scientists from a nearby university", "a schoolboy", "the museum guide"], "ru": ["учёные из соседнего университета", "школьник", "экскурсовод музея"]}, "a": 0},
+      {"q": {"en": "How many experiments did the inventors do?", "ru": "Сколько опытов провели изобретатели?"}, "opts": {"en": ["about a hundred", "more than a thousand", "only ten"], "ru": ["около сотни", "больше тысячи", "всего десять"]}, "a": 1}
+    ]
+  },
+  "reading": {
+    "title": {"en": "Grandpa's robot", "ru": "Дедушкин робот"},
+    "lines": [
+      {"who": "text", "s": "我哥哥是一个科学家，在实验室里研究机器人。", "tok": ["我", "哥哥", "是", "一个", "科学家，", "在", "实验室", "里", "研究", "机器人。"], "r": "Wǒ gēge shì yí ge kēxuéjiā, zài shíyànshì li yánjiū jīqìrén.", "t": {"en": "My older brother is a scientist who works on robots in a lab.", "ru": "Мой старший брат – учёный, он в лаборатории занимается роботами."}},
+      {"who": "text", "s": "去年他送给爷爷一个小机器人，可以代替爷爷做家务。", "tok": ["去年", "他", "送给", "爷爷", "一个", "小", "机器人，", "可以", "代替", "爷爷", "做", "家务。"], "r": "Qùnián tā sònggěi yéye yí ge xiǎo jīqìrén, kěyǐ dàitì yéye zuò jiāwù.", "t": {"en": "Last year he gave grandpa a small robot that could do the housework for him.", "ru": "В прошлом году он подарил дедушке маленького робота, который мог делать за него работу по дому."}},
+      {"who": "text", "s": "它会扫地、洗碗，还会提醒爷爷按时吃药。", "tok": ["它", "会", "扫地、", "洗", "碗，", "还", "会", "提醒", "爷爷", "按时", "吃药。"], "r": "Tā huì sǎodì, xǐ wǎn, hái huì tíxǐng yéye ànshí chī yào.", "t": {"en": "It could sweep the floor and wash the dishes, and it reminded grandpa to take his medicine on time.", "ru": "Он умел подметать, мыть посуду и напоминал дедушке вовремя пить лекарства."}},
+      {"who": "text", "s": "哥哥说，这样爷爷的生活又安全又有效率。", "tok": ["哥哥", "说，", "这样", "爷爷", "的", "生活", "又", "安全", "又", "有", "效率。"], "r": "Gēge shuō, zhèyàng yéye de shēnghuó yòu ānquán yòu yǒu xiàolǜ.", "t": {"en": "My brother said this way grandpa's life would be both safe and efficient.", "ru": "Брат говорил, что так дедушкина жизнь станет и безопаснее, и удобнее."}},
+      {"who": "text", "s": "一个月以后，哥哥通过手机看了机器人的数据，觉得很奇怪。", "tok": ["一个", "月", "以后，", "哥哥", "通过", "手机", "看了", "机器人", "的", "数据，", "觉得", "很", "奇怪。"], "r": "Yí ge yuè yǐhòu, gēge tōngguò shǒujī kànle jīqìrén de shùjù, juéde hěn qíguài.", "t": {"en": "A month later my brother checked the robot's data on his phone and found it very strange.", "ru": "Через месяц брат посмотрел на телефоне данные робота и очень удивился."}},
+      {"who": "text", "s": "机器人几乎没有工作，可是每天晚上都“下”了三个小时的棋。", "tok": ["机器人", "几乎", "没有", "工作，", "可是", "每天", "晚上", "都", "“下”", "了", "三", "个", "小时", "的", "棋。"], "r": "Jīqìrén jīhū méiyǒu gōngzuò, kěshì měi tiān wǎnshang dōu \"xià\" le sān ge xiǎoshí de qí.", "t": {"en": "The robot had done almost no work, but every evening it had \"played\" chess for three hours.", "ru": "Робот почти не работал, зато каждый вечер по три часа «играл» в шахматы."}},
+      {"who": "text", "s": "原来爷爷利用它的电脑，教它下中国象棋。", "tok": ["原来", "爷爷", "利用", "它", "的", "电脑，", "教", "它", "下", "中国", "象棋。"], "r": "Yuánlái yéye lìyòng tā de diànnǎo, jiāo tā xià Zhōngguó xiàngqí.", "t": {"en": "It turned out grandpa had used its computer to teach it Chinese chess.", "ru": "Оказалось, дедушка воспользовался его компьютером и научил его играть в китайские шахматы."}},
+      {"who": "text", "s": "那家务谁做呢？爷爷自己做。", "tok": ["那", "家务", "谁", "做", "呢？", "爷爷", "自己", "做。"], "r": "Nà jiāwù shéi zuò ne? Yéye zìjǐ zuò.", "t": {"en": "So who did the housework? Grandpa did it himself.", "ru": "А кто же делал работу по дому? Сам дедушка."}},
+      {"who": "text", "s": "“它下棋已经很累了，我怎么好意思再让它洗碗？”", "tok": ["“它", "下棋", "已经", "很", "累", "了，", "我", "怎么", "好意思", "再", "让", "它", "洗", "碗？”"], "r": "\"Tā xiàqí yǐjīng hěn lèi le, wǒ zěnme hǎoyìsi zài ràng tā xǐ wǎn?\"", "t": {"en": "\"It's already tired from playing chess; how could I make it wash the dishes too?\"", "ru": "«Он и так устаёт за шахматами, как я могу заставлять его ещё и посуду мыть?»"}},
+      {"who": "text", "s": "哥哥没说什么，只是在他的研究记录里写了一句：机器人代替不了人，可是能陪人。", "tok": ["哥哥", "没", "说", "什么，", "只是", "在", "他", "的", "研究", "记录", "里", "写了", "一", "句：", "机器人", "代替", "不了", "人，", "可是", "能", "陪", "人。"], "r": "Gēge méi shuō shénme, zhǐshì zài tā de yánjiū jìlù li xiěle yí jù: jīqìrén dàitì bù liǎo rén, kěshì néng péi rén.", "t": {"en": "My brother said nothing; he just wrote one line in his research notes: robots can't replace people, but they can keep them company.", "ru": "Брат ничего не сказал, только записал в своём рабочем журнале: робот человека не заменит, но может составить ему компанию."}}
+    ],
+    "questions": [
+      {"q": {"en": "What was the robot supposed to do?", "ru": "Для чего был нужен робот?"}, "opts": {"en": ["Play chess with grandpa", "Do the housework", "Teach grandpa to use a phone"], "ru": ["Играть с дедушкой в шахматы", "Делать работу по дому", "Учить дедушку пользоваться телефоном"]}, "a": 1},
+      {"q": {"en": "Why did grandpa do the housework himself?", "ru": "Почему дедушка сам делал работу по дому?"}, "opts": {"en": ["He thought the robot was tired from chess", "The robot was broken", "His grandson told him to"], "ru": ["Решил, что робот устаёт от шахмат", "Робот сломался", "Так велел внук"]}, "a": 0}
+    ]
+  },
+  "sections": [
+    {"key": "u33s1", "words": ["kexue", "kexuejia", "yanjiu", "faxian", "xueke", "wuli", "huaxue_2", "shengwu", "yixue", "tianwenxue", "lilun", "yuanli_2", "dinglu", "gongshi_2", "zhuanjia", "xuezhe", "yanjiuyuan", "tansuo", "guangsu", "yinli", "zhenkong", "aomi", "mi", "jiekai", "weizhi", "yi_bei", "ke", "weida", "mo", "yi_3", "anniu"], "grammar": []},
+    {"key": "u33s2", "words": ["shiyan", "shiyanshi", "fangfa", "guancha", "guance", "celiang", "jisuan", "yuce", "yanzheng", "zhengming", "wucha", "jingque", "canshu", "yangben", "biaoben", "yiqi_2", "xianweijing", "wangyuanjing", "xiaobaishu", "jiaru", "kenengxing", "gailu", "ouran", "biran", "yinsu", "chengguo", "jiegou", "chengfen", "yuansu", "xibao", "fenzi", "yuanzi_2", "nami"], "grammar": []},
+    {"key": "u33s3", "words": ["jishu", "keji", "faming", "gongcheng", "shebei", "zhuangzhi", "lingjian", "zuzhuang", "dongshou", "dianlu", "nengliang", "gongneng", "xingneng", "moxing", "chuangxin", "tupo", "jinzhan_2", "xianjin_2", "lingxian", "fuza", "shiyong_2", "tuiguang", "tongguo", "liyong", "yuzhou", "taikong", "xingxing_2", "weixing", "huojian", "yuhangyuan"], "grammar": ["tongguo"]},
+    {"key": "u33s4", "words": ["rengong_zhineng", "zhineng", "jiqiren", "zidong", "caozuo", "dianzi", "xinpian", "chuanganqi", "chengxu", "suanfa", "shuju", "tubiao", "shuzihua", "xuni", "wurenji", "wuren_jiashi", "daiti", "qudai", "taotai", "xiaolv", "hudong", "tiyan", "kepu", "jiangjie", "ceng_chu_bu_qiong", "wu_suo_bu_neng", "yi_mu_liao_ran"], "grammar": []},
+    {"key": "u33s5", "words": ["renlei", "lunli", "biduan", "weixian", "anquan", "zuoyong", "danao", "jinhua", "jiyin", "yichuan", "kelong", "qiguan", "yizhi_3", "xijun", "yimiao", "haoqixin", "chuangzao", "chuangzaoli", "tantao", "zhisuoyi", "zhong_suo_zhou_zhi", "yi_ju_liang_de", "bu_ke_si_yi", "yi_xiang_tian_kai", "qian_zhen_wan_que", "you_mu_gong_du"], "grammar": ["zhisuoyi"]}
+  ]
+}

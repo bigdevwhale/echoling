@@ -1,0 +1,943 @@
+{
+  "id": "u41",
+  "level": "C1",
+  "place": "cafe",
+  "title": {
+    "en": "Idioms and figurative speech"
+  },
+  "words": [
+    {"id": "idioma", "w": "идиома", "r": "idioma", "k": "", "g": "f", "t": {"en": ["idiom"]}, "pic": ""},
+    {"id": "pogovorka", "w": "поговорка", "r": "pogovorka", "k": "", "g": "f", "t": {"en": ["saying"]}, "pic": ""},
+    {"id": "poslovitsa", "w": "пословица", "r": "poslovitsa", "k": "", "g": "f", "t": {"en": ["proverb"]}, "pic": ""},
+    {"id": "vyrazhenie", "w": "выражение", "r": "vyrazhenie", "k": "", "g": "n", "t": {"en": ["expression", "phrase"]}, "pic": ""},
+    {"id": "v_perenosnom_smysle", "w": "в переносном смысле", "r": "v perenosnom smysle", "k": "", "g": "", "t": {"en": ["figuratively", "in a figurative sense"]}, "pic": ""},
+    {"id": "bukvalno", "w": "буквально", "r": "bukvalno", "k": "", "g": "", "t": {"en": ["literally"]}, "pic": ""},
+    {"id": "veshat_lapshu_na_ushi", "w": "вешать лапшу на уши", "r": "veshat lapshu na ushi", "k": "", "g": "", "t": {"en": ["to feed someone a load of nonsense", "to pull someone's leg"]}, "pic": ""},
+    {"id": "vodit_za_nos", "w": "водить за нос", "r": "vodit za nos", "k": "", "g": "", "t": {"en": ["to lead someone up the garden path", "to string someone along"]}, "pic": ""},
+    {"id": "bit_baklushi", "w": "бить баклуши", "r": "bit baklushi", "k": "", "g": "", "t": {"en": ["to idle about", "to twiddle one's thumbs"]}, "pic": ""},
+    {"id": "sidet_slozha_ruki", "w": "сидеть сложа руки", "r": "sidet slozha ruki", "k": "", "g": "", "t": {"en": ["to sit idly by", "to sit on one's hands"]}, "pic": ""},
+    {"id": "kak_sneg_na_golovu", "w": "как снег на голову", "r": "kak sneg na golovu", "k": "", "g": "", "t": {"en": ["out of the blue", "out of nowhere"]}, "pic": ""},
+    {"id": "posle_dozhdichka_v_chetverg", "w": "после дождичка в четверг", "r": "posle dozhdichka v chetverg", "k": "", "g": "", "t": {"en": ["when pigs fly", "never"]}, "pic": ""},
+    {"id": "delat_iz_mukhi_slona", "w": "делать из мухи слона", "r": "delat iz mukhi slona", "k": "", "g": "", "t": {"en": ["to make a mountain out of a molehill"]}, "pic": ""},
+    {"id": "medvezhya_usluga", "w": "медвежья услуга", "r": "medvezhya usluga", "k": "", "g": "f", "t": {"en": ["a disservice", "a favour that does more harm than good"]}, "pic": ""},
+    {"id": "na_sedmom_nebe", "w": "на седьмом небе", "r": "na sedmom nebe", "k": "", "g": "", "t": {"en": ["on cloud nine", "over the moon"]}, "pic": ""},
+    {"id": "kot_naplakal", "w": "кот наплакал", "r": "kot naplakal", "k": "", "g": "", "t": {"en": ["next to nothing", "very little"]}, "pic": ""},
+    {"id": "ruki_ne_dokhodyat", "w": "руки не доходят", "r": "ruki ne dokhodyat", "k": "", "g": "", "t": {"en": ["I never get round to it", "I can't find the time"]}, "pic": ""},
+    {"id": "vstavlyat_palki_v_kolyosa", "w": "вставлять палки в колёса", "r": "vstavlyat palki v kolyosa", "k": "", "g": "", "t": {"en": ["to put a spoke in someone's wheel", "to throw a spanner in the works"]}, "pic": ""},
+    {"id": "lomat_golovu", "w": "ломать голову", "r": "lomat golovu", "k": "", "g": "", "t": {"en": ["to rack one's brains"]}, "pic": ""},
+    {"id": "dusha_v_dushu", "w": "душа в душу", "r": "dusha v dushu", "k": "", "g": "", "t": {"en": ["in perfect harmony", "happily (of living together)"]}, "pic": ""},
+    {"id": "ni_pukha_ni_pera", "w": "ни пуха ни пера", "r": "ni pukha ni pera", "k": "", "g": "", "t": {"en": ["good luck!", "break a leg!"]}, "pic": ""},
+    {"id": "zarubit_na_nosu", "w": "зарубить на носу", "r": "zarubit na nosu", "k": "", "g": "", "t": {"en": ["to get it into one's head", "to remember once and for all"]}, "pic": ""},
+    {"id": "s_glaz_doloy", "w": "с глаз долой – из сердца вон", "r": "s glaz doloy – iz serdtsa von", "k": "", "g": "", "t": {"en": ["out of sight, out of mind"]}, "pic": ""},
+    {"id": "frazeologizm", "w": "фразеологизм", "r": "frazeologizm", "k": "", "g": "m", "t": {"en": ["idiom", "set phrase"]}, "pic": ""},
+    {"id": "krylatoe_vyrazhenie", "w": "крылатое выражение", "r": "krylatoe vyrazhenie", "k": "", "g": "n", "t": {"en": ["catchphrase", "popular saying"]}, "pic": ""},
+    {"id": "ustoychivoe_vyrazhenie", "w": "устойчивое выражение", "r": "ustoychivoe vyrazhenie", "k": "", "g": "n", "t": {"en": ["set expression", "fixed phrase"]}, "pic": ""},
+    {"id": "obraznyy", "w": "образный", "r": "obraznyy", "k": "", "g": "", "t": {"en": ["figurative", "vivid"]}, "pic": ""},
+    {"id": "inoskazatelnyy", "w": "иносказательный", "r": "inoskazatelnyy", "k": "", "g": "", "t": {"en": ["allegorical", "roundabout"]}, "pic": "roundabout"},
+    {"id": "namyok", "w": "намёк", "r": "namyok", "k": "", "g": "m", "t": {"en": ["hint", "allusion"]}, "pic": ""},
+    {"id": "namekat", "w": "намекать", "r": "namekat", "k": "", "g": "", "t": {"en": ["to hint", "to allude"]}, "pic": ""},
+    {"id": "doslovno", "w": "дословно", "r": "doslovno", "k": "", "g": "", "t": {"en": ["word for word", "verbatim"]}, "pic": ""},
+    {"id": "doslovnyy_perevod", "w": "дословный перевод", "r": "doslovnyy perevod", "k": "", "g": "m", "t": {"en": ["literal translation"]}, "pic": ""},
+    {"id": "perenosnoe_znachenie", "w": "переносное значение", "r": "perenosnoe znachenie", "k": "", "g": "n", "t": {"en": ["figurative meaning"]}, "pic": ""},
+    {"id": "pryamoe_znachenie", "w": "прямое значение", "r": "pryamoe znachenie", "k": "", "g": "n", "t": {"en": ["literal meaning"]}, "pic": ""},
+    {"id": "olitsetvorenie", "w": "олицетворение", "r": "olitsetvorenie", "k": "", "g": "n", "t": {"en": ["personification"]}, "pic": ""},
+    {"id": "giperbola", "w": "гипербола", "r": "giperbola", "k": "", "g": "f", "t": {"en": ["hyperbole", "exaggeration"]}, "pic": ""},
+    {"id": "evfemizm", "w": "эвфемизм", "r": "evfemizm", "k": "", "g": "m", "t": {"en": ["euphemism"]}, "pic": ""},
+    {"id": "obrazno_govorya", "w": "образно говоря", "r": "obrazno govorya", "k": "", "g": "", "t": {"en": ["figuratively speaking"]}, "pic": ""},
+    {"id": "chto_nazyvaetsya", "w": "что называется", "r": "chto nazyvaetsya", "k": "", "g": "", "t": {"en": ["as they say", "so to speak"]}, "pic": ""},
+    {"id": "kak_govoritsya", "w": "как говорится", "r": "kak govoritsya", "k": "", "g": "", "t": {"en": ["as the saying goes"]}, "pic": ""},
+    {"id": "bit_klyuchom", "w": "бить ключом", "r": "bit klyuchom", "k": "", "g": "", "t": {"en": ["to be in full swing", "to be bursting with life"]}, "pic": ""},
+    {"id": "vodoy_ne_razolyosh", "w": "водой не разольёшь", "r": "vodoy ne razolyosh", "k": "", "g": "", "t": {"en": ["inseparable"]}, "pic": ""},
+    {"id": "kak_dve_kapli_vody", "w": "как две капли воды", "r": "kak dve kapli vody", "k": "", "g": "", "t": {"en": ["like two peas in a pod", "the spitting image"]}, "pic": ""},
+    {"id": "kak_ryba_v_vode", "w": "как рыба в воде", "r": "kak ryba v vode", "k": "", "g": "", "t": {"en": ["like a fish in water", "in one's element"]}, "pic": ""},
+    {"id": "kak_s_gusya_voda", "w": "как с гуся вода", "r": "kak s gusya voda", "k": "", "g": "", "t": {"en": ["like water off a duck's back"]}, "pic": ""},
+    {"id": "kak_koshka_s_sobakoy", "w": "как кошка с собакой", "r": "kak koshka s sobakoy", "k": "", "g": "", "t": {"en": ["like cat and dog"]}, "pic": ""},
+    {"id": "lyot_kak_iz_vedra", "w": "льёт как из ведра", "r": "lyot kak iz vedra", "k": "", "g": "", "t": {"en": ["it's pouring", "it's raining cats and dogs"]}, "pic": ""},
+    {"id": "yabloku_negde_upast", "w": "яблоку негде упасть", "r": "yabloku negde upast", "k": "", "g": "", "t": {"en": ["packed to the rafters", "jam-packed"]}, "pic": ""},
+    {"id": "rukoy_podat", "w": "рукой подать", "r": "rukoy podat", "k": "", "g": "", "t": {"en": ["a stone's throw away"]}, "pic": ""},
+    {"id": "u_chyorta_na_kulichkakh", "w": "у чёрта на куличках", "r": "u chyorta na kulichkakh", "k": "", "g": "", "t": {"en": ["in the middle of nowhere", "at the back of beyond"]}, "pic": ""},
+    {"id": "tyanut_kota_za_khvost", "w": "тянуть кота за хвост", "r": "tyanut kota za khvost", "k": "", "g": "", "t": {"en": ["to drag things out", "to beat about the bush"]}, "pic": ""},
+    {"id": "igrat_s_ognyom", "w": "играть с огнём", "r": "igrat s ognyom", "k": "", "g": "", "t": {"en": ["to play with fire"]}, "pic": ""},
+    {"id": "derzhat_yazyk_za_zubami", "w": "держать язык за зубами", "r": "derzhat yazyk za zubami", "k": "", "g": "", "t": {"en": ["to hold one's tongue", "to keep quiet"]}, "pic": ""},
+    {"id": "vertetsya_na_yazyke", "w": "вертеться на языке", "r": "vertetsya na yazyke", "k": "", "g": "", "t": {"en": ["to be on the tip of one's tongue"]}, "pic": ""},
+    {"id": "brosat_slova_na_veter", "w": "бросать слова на ветер", "r": "brosat slova na veter", "k": "", "g": "", "t": {"en": ["to make empty promises", "to talk idly"]}, "pic": ""},
+    {"id": "propuskat_mimo_ushey", "w": "пропускать мимо ушей", "r": "propuskat mimo ushey", "k": "", "g": "", "t": {"en": ["to turn a deaf ear to", "to ignore"]}, "pic": ""},
+    {"id": "po_ushi", "w": "по уши", "r": "po ushi", "k": "", "g": "", "t": {"en": ["up to one's ears", "head over heels"]}, "pic": ""},
+    {"id": "zakryvat_glaza_na", "w": "закрывать глаза на", "r": "zakryvat glaza na", "k": "", "g": "", "t": {"en": ["to turn a blind eye to"]}, "pic": ""},
+    {"id": "s_glazu_na_glaz", "w": "с глазу на глаз", "r": "s glazu na glaz", "k": "", "g": "", "t": {"en": ["in private", "one-to-one"]}, "pic": ""},
+    {"id": "glaza_razbegayutsya", "w": "глаза разбегаются", "r": "glaza razbegayutsya", "k": "", "g": "", "t": {"en": ["to be spoilt for choice"]}, "pic": ""},
+    {"id": "polozha_ruku_na_serdtse", "w": "положа руку на сердце", "r": "polozha ruku na serdtse", "k": "", "g": "", "t": {"en": ["hand on heart", "to be honest"]}, "pic": ""},
+    {"id": "serdtse_ne_na_meste", "w": "сердце не на месте", "r": "serdtse ne na meste", "k": "", "g": "", "t": {"en": ["to feel uneasy", "to be worried sick"]}, "pic": ""},
+    {"id": "ot_vsey_dushi", "w": "от всей души", "r": "ot vsey dushi", "k": "", "g": "", "t": {"en": ["wholeheartedly", "from the bottom of one's heart"]}, "pic": ""},
+    {"id": "dusha_ushla_v_pyatki", "w": "душа ушла в пятки", "r": "dusha ushla v pyatki", "k": "", "g": "", "t": {"en": ["one's heart was in one's mouth"]}, "pic": ""},
+    {"id": "koshki_skrebut_na_dushe", "w": "кошки скребут на душе", "r": "koshki skrebut na dushe", "k": "", "g": "", "t": {"en": ["to feel miserable", "to have a heavy heart"]}, "pic": ""},
+    {"id": "ne_v_svoey_tarelke", "w": "не в своей тарелке", "r": "ne v svoey tarelke", "k": "", "g": "", "t": {"en": ["out of sorts", "ill at ease"]}, "pic": ""},
+    {"id": "iz_ruk_von_plokho", "w": "из рук вон плохо", "r": "iz ruk von plokho", "k": "", "g": "", "t": {"en": ["extremely badly", "abysmally"]}, "pic": ""},
+    {"id": "zolotye_ruki", "w": "золотые руки", "r": "zolotye ruki", "k": "", "g": "pl", "t": {"en": ["skilled hands", "good with one's hands"]}, "pic": ""},
+    {"id": "ruki_opuskayutsya", "w": "руки опускаются", "r": "ruki opuskayutsya", "k": "", "g": "", "t": {"en": ["to lose heart"]}, "pic": ""},
+    {"id": "makhnut_rukoy", "w": "махнуть рукой", "r": "makhnut rukoy", "k": "", "g": "", "t": {"en": ["to give up on", "to wave aside"]}, "pic": ""},
+    {"id": "s_pustymi_rukami", "w": "с пустыми руками", "r": "s pustymi rukami", "k": "", "g": "", "t": {"en": ["empty-handed"]}, "pic": ""},
+    {"id": "valyat_duraka", "w": "валять дурака", "r": "valyat duraka", "k": "", "g": "", "t": {"en": ["to play the fool", "to mess about"]}, "pic": ""},
+    {"id": "viset_na_voloske", "w": "висеть на волоске", "r": "viset na voloske", "k": "", "g": "", "t": {"en": ["to hang by a thread"]}, "pic": ""},
+    {"id": "vyyti_sukhim_iz_vody", "w": "выйти сухим из воды", "r": "vyyti sukhim iz vody", "k": "", "g": "", "t": {"en": ["to get away with it", "to come out unscathed"]}, "pic": ""},
+    {"id": "vyvesti_na_chistuyu_vodu", "w": "вывести на чистую воду", "r": "vyvesti na chistuyu vodu", "k": "", "g": "", "t": {"en": ["to expose", "to show someone up"]}, "pic": ""},
+    {"id": "kak_v_vodu_glyadel", "w": "как в воду глядел", "r": "kak v vodu glyadel", "k": "", "g": "", "t": {"en": ["as if he knew", "he saw it coming"]}, "pic": ""},
+    {"id": "vilami_po_vode_pisano", "w": "вилами по воде писано", "r": "vilami po vode pisano", "k": "", "g": "", "t": {"en": ["it remains to be seen", "it's far from certain"]}, "pic": ""},
+    {"id": "vody_v_rot_nabrat", "w": "воды в рот набрать", "r": "vody v rot nabrat", "k": "", "g": "", "t": {"en": ["to keep mum", "to say nothing"]}, "pic": ""},
+    {"id": "toloch_vodu_v_stupe", "w": "толочь воду в ступе", "r": "toloch vodu v stupe", "k": "", "g": "", "t": {"en": ["to go round in circles", "to waste time talking"]}, "pic": ""},
+    {"id": "tyomnaya_loshadka", "w": "тёмная лошадка", "r": "tyomnaya loshadka", "k": "", "g": "f", "t": {"en": ["dark horse"]}, "pic": ""},
+    {"id": "belaya_vorona", "w": "белая ворона", "r": "belaya vorona", "k": "", "g": "f", "t": {"en": ["the odd one out", "a black sheep"]}, "pic": ""},
+    {"id": "kozyol_otpushcheniya", "w": "козёл отпущения", "r": "kozyol otpushcheniya", "k": "", "g": "m", "t": {"en": ["scapegoat"]}, "pic": ""},
+    {"id": "pervyy_blin_komom", "w": "первый блин комом", "r": "pervyy blin komom", "k": "", "g": "", "t": {"en": ["practice makes perfect", "the first attempt always goes wrong"]}, "pic": ""},
+    {"id": "palka_o_dvukh_kontsakh", "w": "палка о двух концах", "r": "palka o dvukh kontsakh", "k": "", "g": "", "t": {"en": ["a double-edged sword"]}, "pic": ""},
+    {"id": "igra_ne_stoit_svech", "w": "игра не стоит свеч", "r": "igra ne stoit svech", "k": "", "g": "", "t": {"en": ["it's not worth it", "the game isn't worth the candle"]}, "pic": ""},
+    {"id": "kaplya_v_more", "w": "капля в море", "r": "kaplya v more", "k": "", "g": "", "t": {"en": ["a drop in the ocean"]}, "pic": ""},
+    {"id": "poslednyaya_kaplya", "w": "последняя капля", "r": "poslednyaya kaplya", "k": "", "g": "", "t": {"en": ["the last straw"]}, "pic": ""},
+    {"id": "cherez_pen_kolodu", "w": "через пень-колоду", "r": "cherez pen-kolodu", "k": "", "g": "", "t": {"en": ["in a slapdash way", "haphazardly"]}, "pic": ""},
+    {"id": "spustya_rukava", "w": "спустя рукава", "r": "spustya rukava", "k": "", "g": "", "t": {"en": ["carelessly", "half-heartedly"]}, "pic": ""},
+    {"id": "zasuchiv_rukava", "w": "засучив рукава", "r": "zasuchiv rukava", "k": "", "g": "", "t": {"en": ["rolling up one's sleeves", "in earnest"]}, "pic": ""},
+    {"id": "ne_pokladaya_ruk", "w": "не покладая рук", "r": "ne pokladaya ruk", "k": "", "g": "", "t": {"en": ["tirelessly", "without a break"]}, "pic": ""},
+    {"id": "gora_s_plech", "w": "гора с плеч", "r": "gora s plech", "k": "", "g": "", "t": {"en": ["a weight off one's mind"]}, "pic": ""},
+    {"id": "vstat_ne_s_toy_nogi", "w": "встать не с той ноги", "r": "vstat ne s toy nogi", "k": "", "g": "", "t": {"en": ["to get out of bed on the wrong side"]}, "pic": ""},
+    {"id": "sbitsya_s_nog", "w": "сбиться с ног", "r": "sbitsya s nog", "k": "", "g": "", "t": {"en": ["to be run off one's feet"]}, "pic": ""},
+    {"id": "vyletet_v_trubu", "w": "вылететь в трубу", "r": "vyletet v trubu", "k": "", "g": "", "t": {"en": ["to go bust", "to go broke"]}, "pic": ""},
+    {"id": "svodit_kontsy_s_kontsami", "w": "сводить концы с концами", "r": "svodit kontsy s kontsami", "k": "", "g": "", "t": {"en": ["to make ends meet"]}, "pic": ""},
+    {"id": "deneg_kury_ne_klyuyut", "w": "денег куры не клюют", "r": "deneg kury ne klyuyut", "k": "", "g": "", "t": {"en": ["to be rolling in money"]}, "pic": ""},
+    {"id": "kak_syr_v_masle", "w": "как сыр в масле", "r": "kak syr v masle", "k": "", "g": "", "t": {"en": ["in clover", "living the life of Riley"]}, "pic": ""},
+    {"id": "zavarit_kashu", "w": "заварить кашу", "r": "zavarit kashu", "k": "", "g": "", "t": {"en": ["to stir up trouble", "to start a mess"]}, "pic": ""},
+    {"id": "raskhlyobyvat_kashu", "w": "расхлёбывать кашу", "r": "raskhlyobyvat kashu", "k": "", "g": "", "t": {"en": ["to clean up the mess", "to face the music"]}, "pic": ""},
+    {"id": "na_blyudechke_s_goluboy_kayomochkoy", "w": "на блюдечке с голубой каёмочкой", "r": "na blyudechke s goluboy kayomochkoy", "k": "", "g": "", "t": {"en": ["on a silver platter"]}, "pic": ""},
+    {"id": "razzhevat_i_v_rot_polozhit", "w": "разжевать и в рот положить", "r": "razzhevat i v rot polozhit", "k": "", "g": "", "t": {"en": ["to spoon-feed", "to spell everything out"]}, "pic": ""},
+    {"id": "palchiki_oblizhesh", "w": "пальчики оближешь", "r": "palchiki oblizhesh", "k": "", "g": "", "t": {"en": ["finger-licking good", "delicious"]}, "pic": "delicious_food"},
+    {"id": "otkladyvat_v_dolgiy_yashchik", "w": "откладывать в долгий ящик", "r": "otkladyvat v dolgiy yashchik", "k": "", "g": "", "t": {"en": ["to put on the back burner", "to shelve"]}, "pic": ""},
+    {"id": "ni_ryba_ni_myaso", "w": "ни рыба ни мясо", "r": "ni ryba ni myaso", "k": "", "g": "", "t": {"en": ["neither fish nor fowl", "wishy-washy"]}, "pic": ""},
+    {"id": "lovit_rybu_v_mutnoy_vode", "w": "ловить рыбу в мутной воде", "r": "lovit rybu v mutnoy vode", "k": "", "g": "", "t": {"en": ["to fish in troubled waters"]}, "pic": ""},
+    {"id": "na_vsyakiy_pozharnyy", "w": "на всякий пожарный", "r": "na vsyakiy pozharnyy", "k": "", "g": "", "t": {"en": ["just in case"]}, "pic": ""},
+    {"id": "bez_suchka_bez_zadorinki", "w": "без сучка без задоринки", "r": "bez suchka bez zadorinki", "k": "", "g": "", "t": {"en": ["without a hitch"]}, "pic": ""},
+    {"id": "tishe_vody_nizhe_travy", "w": "тише воды, ниже травы", "r": "tishe vody, nizhe travy", "k": "", "g": "", "t": {"en": ["as meek as a lamb", "quiet as a mouse"]}, "pic": ""},
+    {"id": "krov_s_molokom", "w": "кровь с молоком", "r": "krov s molokom", "k": "", "g": "", "t": {"en": ["the picture of health"]}, "pic": ""},
+    {"id": "do_mozga_kostey", "w": "до мозга костей", "r": "do mozga kostey", "k": "", "g": "", "t": {"en": ["to the core", "through and through"]}, "pic": ""},
+    {"id": "khot_kol_na_golove_teshi", "w": "хоть кол на голове теши", "r": "khot kol na golove teshi", "k": "", "g": "", "t": {"en": ["stubborn as a mule", "impossible to get through to"]}, "pic": ""},
+    {"id": "sem_pyatnits_na_nedele", "w": "семь пятниц на неделе", "r": "sem pyatnits na nedele", "k": "", "g": "", "t": {"en": ["to keep changing one's mind"]}, "pic": ""},
+    {"id": "kogda_rak_na_gore_svistnet", "w": "когда рак на горе свистнет", "r": "kogda rak na gore svistnet", "k": "", "g": "", "t": {"en": ["when pigs fly", "never"]}, "pic": ""},
+    {"id": "nabit_ruku", "w": "набить руку", "r": "nabit ruku", "k": "", "g": "", "t": {"en": ["to get the hang of", "to become skilled"]}, "pic": ""},
+    {"id": "puskat_pyl_v_glaza", "w": "пускать пыль в глаза", "r": "puskat pyl v glaza", "k": "", "g": "", "t": {"en": ["to show off", "to put on airs"]}, "pic": ""},
+    {"id": "vtirat_ochki", "w": "втирать очки", "r": "vtirat ochki", "k": "", "g": "", "t": {"en": ["to pull the wool over someone's eyes"]}, "pic": ""},
+    {"id": "derzhat_v_ezhovykh_rukavitsakh", "w": "держать в ежовых рукавицах", "r": "derzhat v ezhovykh rukavitsakh", "k": "", "g": "", "t": {"en": ["to rule with a rod of iron"]}, "pic": ""},
+    {"id": "obvesti_vokrug_paltsa", "w": "обвести вокруг пальца", "r": "obvesti vokrug paltsa", "k": "", "g": "", "t": {"en": ["to dupe", "to twist round one's little finger"]}, "pic": ""},
+    {"id": "popast_paltsem_v_nebo", "w": "попасть пальцем в небо", "r": "popast paltsem v nebo", "k": "", "g": "", "t": {"en": ["to be wide of the mark"]}, "pic": ""},
+    {"id": "popast_v_tochku", "w": "попасть в точку", "r": "popast v tochku", "k": "", "g": "", "t": {"en": ["to hit the nail on the head"]}, "pic": ""},
+    {"id": "na_kazhdom_shagu", "w": "на каждом шагу", "r": "na kazhdom shagu", "k": "", "g": "", "t": {"en": ["at every turn", "everywhere"]}, "pic": ""},
+    {"id": "slomya_golovu", "w": "сломя голову", "r": "slomya golovu", "k": "", "g": "", "t": {"en": ["headlong", "at breakneck speed"]}, "pic": ""},
+    {"id": "vyletet_iz_golovy", "w": "вылететь из головы", "r": "vyletet iz golovy", "k": "", "g": "", "t": {"en": ["to slip one's mind"]}, "pic": ""},
+    {"id": "morochit_golovu", "w": "морочить голову", "r": "morochit golovu", "k": "", "g": "", "t": {"en": ["to mess with someone's head", "to confuse"]}, "pic": ""},
+    {"id": "golova_idyot_krugom", "w": "голова идёт кругом", "r": "golova idyot krugom", "k": "", "g": "", "t": {"en": ["one's head is spinning"]}, "pic": ""},
+    {"id": "s_golovoy_uyti_v", "w": "с головой уйти в", "r": "s golovoy uyti v", "k": "", "g": "", "t": {"en": ["to immerse oneself in", "to be absorbed in"]}, "pic": ""},
+    {"id": "vyshe_golovy_ne_prygnesh", "w": "выше головы не прыгнешь", "r": "vyshe golovy ne prygnesh", "k": "", "g": "", "t": {"en": ["you can only do so much"]}, "pic": ""},
+    {"id": "ezhu_ponyatno", "w": "ежу понятно", "r": "ezhu ponyatno", "k": "", "g": "", "t": {"en": ["it's obvious", "any fool can see"]}, "pic": ""},
+    {"id": "medvezhiy_ugol", "w": "медвежий угол", "r": "medvezhiy ugol", "k": "", "g": "m", "t": {"en": ["backwater", "godforsaken place"]}, "pic": ""},
+    {"id": "volchiy_appetit", "w": "волчий аппетит", "r": "volchiy appetit", "k": "", "g": "m", "t": {"en": ["ravenous appetite"]}, "pic": ""},
+    {"id": "krokodilovy_slyozy", "w": "крокодиловы слёзы", "r": "krokodilovy slyozy", "k": "", "g": "pl", "t": {"en": ["crocodile tears"]}, "pic": ""},
+    {"id": "martyshkin_trud", "w": "мартышкин труд", "r": "martyshkin trud", "k": "", "g": "m", "t": {"en": ["a fool's errand", "wasted effort"]}, "pic": ""},
+    {"id": "lvinaya_dolya", "w": "львиная доля", "r": "lvinaya dolya", "k": "", "g": "f", "t": {"en": ["the lion's share"]}, "pic": ""},
+    {"id": "gadkiy_utyonok", "w": "гадкий утёнок", "r": "gadkiy utyonok", "k": "", "g": "m", "t": {"en": ["ugly duckling"]}, "pic": ""},
+    {"id": "kak_kuritsa_lapoy", "w": "как курица лапой", "r": "kak kuritsa lapoy", "k": "", "g": "", "t": {"en": ["in an illegible scrawl"]}, "pic": ""},
+    {"id": "tsyplyat_po_oseni_schitayut", "w": "цыплят по осени считают", "r": "tsyplyat po oseni schitayut", "k": "", "g": "", "t": {"en": ["don't count your chickens before they hatch"]}, "pic": ""},
+    {"id": "ne_vsyo_kotu_maslenitsa", "w": "не всё коту масленица", "r": "ne vsyo kotu maslenitsa", "k": "", "g": "", "t": {"en": ["good times don't last forever"]}, "pic": ""},
+    {"id": "net_dyma_bez_ognya", "w": "нет дыма без огня", "r": "net dyma bez ognya", "k": "", "g": "", "t": {"en": ["there's no smoke without fire"]}, "pic": ""},
+    {"id": "bez_truda_ne_vylovish_i_rybku_iz_pruda", "w": "без труда не выловишь и рыбку из пруда", "r": "bez truda ne vylovish i rybku iz pruda", "k": "", "g": "", "t": {"en": ["no pain, no gain"]}, "pic": ""},
+    {"id": "na_vkus_i_tsvet_tovarishcha_net", "w": "на вкус и цвет товарища нет", "r": "na vkus i tsvet tovarishcha net", "k": "", "g": "", "t": {"en": ["tastes differ", "there's no accounting for taste"]}, "pic": ""},
+    {"id": "tishe_edesh_dalshe_budesh", "w": "тише едешь – дальше будешь", "r": "tishe edesh – dalshe budesh", "k": "", "g": "", "t": {"en": ["slow and steady wins the race"]}, "pic": ""},
+    {"id": "lyubopytnoy_varvare_na_bazare_nos_otorvali", "w": "любопытной Варваре на базаре нос оторвали", "r": "lyubopytnoy Varvare na bazare nos otorvali", "k": "", "g": "", "t": {"en": ["curiosity killed the cat"]}, "pic": ""},
+    {"id": "staryy_drug_luchshe_novykh_dvukh", "w": "старый друг лучше новых двух", "r": "staryy drug luchshe novykh dvukh", "k": "", "g": "", "t": {"en": ["old friends are best"]}, "pic": ""},
+    {"id": "yaytsa_kuritsu_ne_uchat", "w": "яйца курицу не учат", "r": "yaytsa kuritsu ne uchat", "k": "", "g": "", "t": {"en": ["don't teach your grandmother to suck eggs"]}, "pic": ""},
+    {"id": "v_tikhom_omute_cherti_vodyatsya", "w": "в тихом омуте черти водятся", "r": "v tikhom omute cherti vodyatsya", "k": "", "g": "", "t": {"en": ["still waters run deep"]}, "pic": ""},
+    {"id": "utro_vechera_mudrenee", "w": "утро вечера мудренее", "r": "utro vechera mudrenee", "k": "", "g": "", "t": {"en": ["sleep on it", "things look better in the morning"]}, "pic": ""},
+    {"id": "luchshe_sinitsa_v_rukakh_chem_zhuravl_v_nebe", "w": "лучше синица в руках, чем журавль в небе", "r": "luchshe sinitsa v rukakh, chem zhuravl v nebe", "k": "", "g": "", "t": {"en": ["a bird in the hand is worth two in the bush"]}, "pic": ""},
+    {"id": "za_dvumya_zaytsami_pogonishsya_ni_odnogo_ne_poymaesh", "w": "за двумя зайцами погонишься – ни одного не поймаешь", "r": "za dvumya zaytsami pogonishsya – ni odnogo ne poymaesh", "k": "", "g": "", "t": {"en": ["chase two hares and you'll catch neither"]}, "pic": ""},
+    {"id": "ne_plyuy_v_kolodets", "w": "не плюй в колодец", "r": "ne plyuy v kolodets", "k": "", "g": "", "t": {"en": ["don't burn your bridges"]}, "pic": ""},
+    {"id": "skazano_sdelano", "w": "сказано – сделано", "r": "skazano – sdelano", "k": "", "g": "", "t": {"en": ["no sooner said than done"]}, "pic": ""},
+    {"id": "shito_belymi_nitkami", "w": "шито белыми нитками", "r": "shito belymi nitkami", "k": "", "g": "", "t": {"en": ["transparent", "obvious (of a lie)"]}, "pic": ""},
+    {"id": "veshat_nos", "w": "вешать нос", "r": "veshat nos", "k": "", "g": "", "t": {"en": ["to lose heart", "to be down in the dumps"]}, "pic": ""},
+    {"id": "zadirat_nos", "w": "задирать нос", "r": "zadirat nos", "k": "", "g": "", "t": {"en": ["to turn up one's nose", "to put on airs"]}, "pic": ""},
+    {"id": "ostatsya_s_nosom", "w": "остаться с носом", "r": "ostatsya s nosom", "k": "", "g": "", "t": {"en": ["to be left empty-handed", "to be fooled"]}, "pic": ""},
+    {"id": "pod_nosom", "w": "под носом", "r": "pod nosom", "k": "", "g": "", "t": {"en": ["right under one's nose"]}, "pic": ""},
+    {"id": "ni_zgi_ne_vidno", "w": "ни зги не видно", "r": "ni zgi ne vidno", "k": "", "g": "", "t": {"en": ["pitch dark", "you can't see a thing"]}, "pic": ""},
+    {"id": "ostatsya_u_razbitogo_koryta", "w": "остаться у разбитого корыта", "r": "ostatsya u razbitogo koryta", "k": "", "g": "", "t": {"en": ["to be back to square one", "to be left with nothing"]}, "pic": ""},
+    {"id": "allegoriya", "w": "аллегория", "r": "allegoriya", "k": "", "g": "f", "t": {"en": ["allegory"]}, "pic": ""},
+    {"id": "sedmaya_voda_na_kisele", "w": "седьмая вода на киселе", "r": "sedmaya voda na kisele", "k": "", "g": "", "t": {"en": ["a distant relative", "a very remote connection"]}, "pic": ""},
+    {"id": "podryad", "w": "подряд", "r": "podryad", "k": "", "g": "", "t": {"en": ["in a row"]}, "pic": ""},
+    {"id": "zametit", "w": "заметить", "r": "zametit", "k": "", "g": "", "t": {"en": ["to notice"]}, "pic": "", "f": ["заметил", "заметила", "заметит"]},
+    {"id": "khvatit", "w": "хватит", "r": "khvatit", "k": "", "g": "", "t": {"en": ["enough!", "stop it"]}, "pic": ""},
+    {"id": "remont", "w": "ремонт", "r": "remont", "k": "", "g": "", "t": {"en": ["repairs", "renovation"]}, "pic": "", "f": ["ремонта", "ремонтом"]},
+    {"id": "pust", "w": "пусть", "r": "pust", "k": "", "g": "", "t": {"en": ["let (пусть он – let him)"]}, "pic": ""},
+    {"id": "zvuchat", "w": "звучать", "r": "zvuchat", "k": "", "g": "", "t": {"en": ["to sound"]}, "pic": "", "f": ["звучит"]},
+    {"id": "erunda", "w": "ерунда", "r": "erunda", "k": "", "g": "", "t": {"en": ["nonsense"]}, "pic": ""},
+    {"id": "bit", "w": "бить", "r": "bit", "k": "", "g": "", "t": {"en": ["to beat", "to hit"]}, "pic": "", "f": ["бил", "бьёт"]},
+    {"id": "vyrubat", "w": "вырубать", "r": "vyrubat", "k": "", "g": "", "t": {"en": ["to cut down"]}, "pic": "", "f": ["вырубают"]},
+    {"id": "zabor", "w": "забор", "r": "zabor", "k": "", "g": "", "t": {"en": ["fence"]}, "pic": ""},
+    {"id": "okazat", "w": "оказать", "r": "okazat", "k": "", "g": "", "t": {"en": ["to render", "to have (an effect)"]}, "pic": "", "f": ["оказал"]},
+    {"id": "ministerstvo", "w": "министерство", "r": "ministerstvo", "k": "", "g": "n", "t": {"en": ["ministry"]}, "pic": "", "f": ["министерстве"]},
+    {"id": "druzhit", "w": "дружить", "r": "druzhit", "k": "", "g": "", "t": {"en": ["to be friends"]}, "pic": "", "f": ["дружим"]},
+    {"id": "lopnut", "w": "лопнуть", "r": "lopnut", "k": "", "g": "", "t": {"en": ["to burst (лопнуло терпение – patience ran out)"]}, "pic": "", "f": ["лопнуло"]},
+    {"id": "investor", "w": "инвестор", "r": "investor", "k": "", "g": "m", "t": {"en": ["investor"]}, "pic": ""},
+    {"id": "vyvesti", "w": "вывести", "r": "vyvesti", "k": "", "g": "", "t": {"en": ["to derive", "to deduce"]}, "pic": "", "f": ["вывел", "вывели"]},
+    {"id": "kandidat", "w": "кандидат", "r": "kandidat", "k": "", "g": "m", "t": {"en": ["candidate"]}, "pic": ""},
+    {"id": "analitik", "w": "аналитик", "r": "analitik", "k": "", "g": "", "t": {"en": ["analyst"]}, "pic": "", "f": ["аналитика"]},
+    {"id": "kozyol", "w": "козёл", "r": "kozyol", "k": "", "g": "", "t": {"en": ["goat (козёл отпущения – scapegoat)"]}, "pic": "", "f": ["козла"]},
+    {"id": "rasstraivatsya", "w": "расстраиваться", "r": "rasstraivatsya", "k": "", "g": "", "t": {"en": ["to get upset"]}, "pic": "", "f": ["расстраивайся", "расстраивайтесь"]},
+    {"id": "protech", "w": "протечь", "r": "protech", "k": "", "g": "", "t": {"en": ["to leak"]}, "pic": "", "f": ["протекла"]},
+    {"id": "zagotovka", "w": "заготовка", "r": "zagotovka", "k": "", "g": "", "t": {"en": ["blank", "workpiece"]}, "pic": "", "f": ["заготовки"]},
+    {"id": "bezdelnichat", "w": "бездельничать", "r": "bezdelnichat", "k": "", "g": "", "t": {"en": ["to idle", "to do nothing"]}, "pic": ""},
+    {"id": "upotreblyat", "w": "употреблять", "r": "upotreblyat", "k": "", "g": "", "t": {"en": ["to use"]}, "pic": "", "f": ["употребляй"]},
+    {"id": "neestestvenno", "w": "неестественно", "r": "neestestvenno", "k": "", "g": "", "t": {"en": ["unnaturally"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "figurative_motion",
+      "title": {
+        "en": "Time flies: motion verbs used figuratively"
+      },
+      "note": {
+        "en": "Russian verbs of motion live a second life in idioms. Things that 'go' in one direction or simply run take the one-way verb идти, never ходить: «время идёт» (time goes by), «дождь идёт», «фильм идёт в кино», «часы идут», «речь идёт о…» (it's about…), «тебе идёт это платье» (it suits you). Prefixed verbs build fixed phrases: «мне пришла в голову мысль» (an idea occurred to me), «выйти из себя» (to lose one's temper), «войти в положение» (to put yourself in someone's shoes), «дело дошло до…» (it came to…), «пройти мимо» (to ignore). Learn them as whole phrases: the literal meaning only helps you remember."
+      },
+      "table": [
+        [
+          "время идёт / летит",
+          "time passes / flies"
+        ],
+        [
+          "речь идёт о…",
+          "it's about…"
+        ],
+        [
+          "тебе идёт",
+          "it suits you"
+        ],
+        [
+          "прийти в голову",
+          "to occur to someone"
+        ],
+        [
+          "выйти из себя",
+          "to lose one's temper"
+        ],
+        [
+          "войти в положение",
+          "to understand someone's situation"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Как быстро летит время: кажется, мы только вчера познакомились.",
+          "t": {
+            "en": "How time flies – it feels like we only met yesterday."
+          }
+        },
+        {
+          "s": "Речь идёт не о деньгах, а о доверии.",
+          "t": {
+            "en": "It's not about money, it's about trust."
+          }
+        },
+        {
+          "s": "Тебе очень идёт этот цвет, носи его чаще.",
+          "t": {
+            "en": "That colour really suits you – wear it more often."
+          }
+        },
+        {
+          "s": "Мне только сейчас пришло в голову, что мы забыли позвать Олега.",
+          "t": {
+            "en": "It's only just occurred to me that we forgot to invite Oleg."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Время ___, а ничего не меняется.",
+          "a": "идёт",
+          "opts": [
+            "идёт",
+            "ходит",
+            "едет"
+          ],
+          "t": {
+            "en": "Time goes by, and nothing changes."
+          },
+          "why": {
+            "en": "time moves one way → идти"
+          }
+        },
+        {
+          "s": "___ идёт о вашем будущем.",
+          "a": "Речь",
+          "opts": [
+            "Речь",
+            "Слово",
+            "Разговор"
+          ],
+          "t": {
+            "en": "It's your future we're talking about."
+          },
+          "why": {
+            "en": "fixed phrase: речь идёт о…"
+          }
+        },
+        {
+          "s": "Это платье тебе очень ___.",
+          "a": "идёт",
+          "opts": [
+            "идёт",
+            "ходит",
+            "подходит к"
+          ],
+          "t": {
+            "en": "That dress really suits you."
+          },
+          "why": {
+            "en": "тебе идёт – it suits you"
+          }
+        },
+        {
+          "s": "Мне в голову ___ отличная идея.",
+          "a": "пришла",
+          "opts": [
+            "пришла",
+            "вошла",
+            "дошла"
+          ],
+          "t": {
+            "en": "A great idea came to me."
+          },
+          "why": {
+            "en": "прийти в голову"
+          }
+        },
+        {
+          "s": "Он редко выходит из ___, но сегодня не выдержал.",
+          "a": "себя",
+          "opts": [
+            "себя",
+            "себе",
+            "собой"
+          ],
+          "t": {
+            "en": "He rarely loses his temper, but today he snapped."
+          },
+          "why": {
+            "en": "выйти из себя"
+          }
+        },
+        {
+          "s": "Начальник вошёл в моё ___ и дал мне выходной.",
+          "a": "положение",
+          "opts": [
+            "положение",
+            "место",
+            "состояние"
+          ],
+          "t": {
+            "en": "My boss understood my situation and gave me a day off."
+          },
+          "why": {
+            "en": "войти в положение"
+          }
+        },
+        {
+          "s": "Мы долго спорили, и дело ___ до крика.",
+          "a": "дошло",
+          "opts": [
+            "дошло",
+            "пришло",
+            "ушло"
+          ],
+          "t": {
+            "en": "We argued for ages, and it came to shouting."
+          },
+          "why": {
+            "en": "дело дошло до…"
+          }
+        }
+      ]
+    },
+    {
+      "id": "instr_comparison",
+      "title": {
+        "en": "Like an arrow: comparisons with the instrumental and как"
+      },
+      "note": {
+        "en": "Russian often compares without any word for «like»: the noun simply goes into the instrumental. «Время пролетело стрелой» – flew by like an arrow; «он вылетел пулей» – shot out like a bullet; «стоять столбом» – to stand rooted to the spot; «дождь льёт стеной» – it's pouring. Many other fixed similes use «как»: «голодный как волк», «нем как рыба» (silent as the grave), «здоров как бык», «сидеть как на иголках» (to be on tenterhooks), «льёт как из ведра». The animals are fixed, so learn the pairs: a Russian is hungry as a wolf, not as a horse."
+      },
+      "table": [
+        [
+          "стрелой",
+          "like an arrow"
+        ],
+        [
+          "пулей",
+          "like a bullet"
+        ],
+        [
+          "столбом",
+          "rooted to the spot"
+        ],
+        [
+          "голодный как волк",
+          "hungry as a wolf"
+        ],
+        [
+          "нем как рыба",
+          "silent as a fish"
+        ],
+        [
+          "как на иголках",
+          "on pins and needles"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Услышав звонок, сын пулей вылетел из комнаты.",
+          "t": {
+            "en": "Hearing the doorbell, my son shot out of the room like a bullet."
+          }
+        },
+        {
+          "s": "Не стой столбом, помоги мне с сумками!",
+          "t": {
+            "en": "Don't just stand there, help me with the bags!"
+          }
+        },
+        {
+          "s": "После тренировки я голодный как волк.",
+          "t": {
+            "en": "After training I'm as hungry as a wolf."
+          }
+        },
+        {
+          "s": "Весь вечер он сидел как на иголках и ждал звонка.",
+          "t": {
+            "en": "He spent the whole evening on tenterhooks, waiting for a call."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Отпуск пролетел ___.",
+          "a": "стрелой",
+          "opts": [
+            "стрелой",
+            "стрела",
+            "стрелу"
+          ],
+          "t": {
+            "en": "The holiday flew by."
+          },
+          "why": {
+            "en": "comparison → instrumental: стрелой"
+          }
+        },
+        {
+          "s": "Не волнуйся, я буду нем как ___.",
+          "a": "рыба",
+          "opts": [
+            "рыба",
+            "рыбой",
+            "кот"
+          ],
+          "t": {
+            "en": "Don't worry, my lips are sealed."
+          },
+          "why": {
+            "en": "нем как рыба"
+          }
+        },
+        {
+          "s": "Дождь льёт как из ___.",
+          "a": "ведра",
+          "opts": [
+            "ведра",
+            "ведро",
+            "неба"
+          ],
+          "t": {
+            "en": "It's pouring."
+          },
+          "why": {
+            "en": "льёт как из ведра"
+          }
+        },
+        {
+          "s": "Он вылетел из дома ___, даже не позавтракав.",
+          "a": "пулей",
+          "opts": [
+            "пулей",
+            "пуля",
+            "как пулей"
+          ],
+          "t": {
+            "en": "He shot out of the house without even having breakfast."
+          },
+          "why": {
+            "en": "instrumental without как: пулей"
+          }
+        },
+        {
+          "s": "Я с утра ничего не ел, голодный как ___.",
+          "a": "волк",
+          "opts": [
+            "волк",
+            "лошадь",
+            "медведь"
+          ],
+          "t": {
+            "en": "I haven't eaten since morning, I'm as hungry as a wolf."
+          },
+          "why": {
+            "en": "the Russian animal is the wolf"
+          }
+        },
+        {
+          "s": "Перед экзаменом я сидела как на ___.",
+          "a": "иголках",
+          "opts": [
+            "иголках",
+            "иголки",
+            "иголкой"
+          ],
+          "t": {
+            "en": "Before the exam I was on tenterhooks."
+          },
+          "why": {
+            "en": "как на иголках"
+          }
+        },
+        {
+          "s": "Что ты стоишь ___? Заходи!",
+          "a": "столбом",
+          "opts": [
+            "столбом",
+            "столб",
+            "столба"
+          ],
+          "t": {
+            "en": "Why are you just standing there? Come in!"
+          },
+          "why": {
+            "en": "стоять столбом"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Многие русские идиомы нельзя понимать буквально, иначе получится полная ерунда.",
+      "tok": [],
+      "r": "Mnogie russkie idiomy nelzya ponimat bukvalno, inache poluchitsya polnaya erunda.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Many Russian idioms mustn't be taken literally, or you'll end up with complete nonsense."
+        ]
+      }
+    },
+    {
+      "s": "Не вешай мне лапшу на уши, я знаю, что ты вчера был не на работе.",
+      "tok": [],
+      "r": "Ne veshay mne lapshu na ushi, ya znayu, chto ty vchera byl ne na rabote.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Don't feed me that nonsense – I know you weren't at work yesterday."
+        ]
+      }
+    },
+    {
+      "s": "Он полгода водил нас за нос, обещая вернуть долг.",
+      "tok": [],
+      "r": "On polgoda vodil nas za nos, obeshchaya vernut dolg.",
+      "alt": [],
+      "t": {
+        "en": [
+          "He strung us along for six months, promising to pay back the debt."
+        ]
+      }
+    },
+    {
+      "s": "Пока все работали, мой брат целое лето бил баклуши на даче.",
+      "tok": [],
+      "r": "Poka vse rabotali, moy brat tseloe leto bil baklushi na dache.",
+      "alt": [],
+      "t": {
+        "en": [
+          "While everyone else was working, my brother spent the whole summer idling about at the dacha."
+        ]
+      }
+    },
+    {
+      "s": "Мы не можем сидеть сложа руки, когда в нашем дворе вырубают деревья.",
+      "tok": [],
+      "r": "My ne mozhem sidet slozha ruki, kogda v nashem dvore vyrubayut derevya.",
+      "alt": [],
+      "t": {
+        "en": [
+          "We can't sit idly by while they cut down the trees in our courtyard."
+        ]
+      }
+    },
+    {
+      "s": "Гости приехали как снег на голову, а у нас в холодильнике кот наплакал.",
+      "tok": [],
+      "r": "Gosti priekhali kak sneg na golovu, a u nas v kholodilnike kot naplakal.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The guests turned up out of the blue, and we had next to nothing in the fridge."
+        ]
+      }
+    },
+    {
+      "s": "Он обещал починить кран после дождичка в четверг, то есть никогда.",
+      "tok": [],
+      "r": "On obeshchal pochinit kran posle dozhdichka v chetverg, to est nikogda.",
+      "alt": [],
+      "t": {
+        "en": [
+          "He promised to fix the tap when pigs fly, in other words, never."
+        ]
+      }
+    },
+    {
+      "s": "Не делай из мухи слона: опоздание на пять минут – это не трагедия.",
+      "tok": [],
+      "r": "Ne delay iz mukhi slona: opozdanie na pyat minut – eto ne tragediya.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Don't make a mountain out of a molehill – being five minutes late isn't a tragedy."
+        ]
+      }
+    },
+    {
+      "s": "Сосед хотел помочь и покрасил наш забор, но оказал нам медвежью услугу.",
+      "tok": [],
+      "r": "Sosed khotel pomoch i pokrasil nash zabor, no okazal nam medvezhyu uslugu.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Our neighbour wanted to help and painted our fence, but did us more harm than good."
+        ]
+      }
+    },
+    {
+      "s": "Когда её приняли в театральный институт, она была на седьмом небе.",
+      "tok": [],
+      "r": "Kogda eyo prinyali v teatralnyy institut, ona byla na sedmom nebe.",
+      "alt": [],
+      "t": {
+        "en": [
+          "When she got into drama school, she was on cloud nine."
+        ]
+      }
+    },
+    {
+      "s": "Я давно хочу разобрать старые фотографии, но всё руки не доходят.",
+      "tok": [],
+      "r": "Ya davno khochu razobrat starye fotografii, no vsyo ruki ne dokhodyat.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I've been meaning to sort through the old photos for ages, but I never get round to it."
+        ]
+      }
+    },
+    {
+      "s": "Кто-то в министерстве явно вставляет нам палки в колёса.",
+      "tok": [],
+      "r": "Kto-to v ministerstve yavno vstavlyaet nam palki v kolyosa.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Someone at the ministry is clearly putting a spoke in our wheel."
+        ]
+      }
+    },
+    {
+      "s": "Мы весь вечер ломали голову, что подарить бабушке на юбилей.",
+      "tok": [],
+      "r": "My ves vecher lomali golovu, chto podarit babushke na yubiley.",
+      "alt": [],
+      "t": {
+        "en": [
+          "We racked our brains all evening over what to give Grandma for her big birthday."
+        ]
+      }
+    },
+    {
+      "s": "Мои бабушка и дедушка прожили душа в душу пятьдесят лет.",
+      "tok": [],
+      "r": "Moi babushka i dedushka prozhili dusha v dushu pyatdesyat let.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My grandparents lived in perfect harmony for fifty years."
+        ]
+      }
+    },
+    {
+      "s": "Завтра у тебя экзамен? Ни пуха ни пера!",
+      "tok": [],
+      "r": "Zavtra u tebya ekzamen? Ni pukha ni pera!",
+      "alt": [],
+      "t": {
+        "en": [
+          "You've got an exam tomorrow? Good luck!"
+        ]
+      }
+    },
+    {
+      "s": "Зарубите себе на носу: в этом кафе по пятницам не бывает свободных столиков.",
+      "tok": [],
+      "r": "Zarubite sebe na nosu: v etom kafe po pyatnitsam ne byvaet svobodnykh stolikov.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Get it into your heads: there are never any free tables in this café on Fridays."
+        ]
+      }
+    },
+    {
+      "s": "Как говорится, с глаз долой – из сердца вон: после переезда мы почти не общаемся.",
+      "tok": [],
+      "r": "Kak govoritsya, s glaz doloy – iz serdtsa von: posle pereezda my pochti ne obshchaemsya.",
+      "alt": [],
+      "t": {
+        "en": [
+          "As they say, out of sight, out of mind – since the move we hardly talk."
+        ]
+      }
+    },
+    {
+      "s": "Эту пословицу нужно понимать в переносном смысле, а не буквально.",
+      "tok": [],
+      "r": "Etu poslovitsu nuzhno ponimat v perenosnom smysle, a ne bukvalno.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This proverb should be understood figuratively, not literally."
+        ]
+      }
+    },
+    {"s": "Фразеологизм нельзя переводить дословно: ищите в своём языке выражение с тем же переносным значением.", "tok": [], "r": "Frazeologizm nelzya perevodit doslovno: ishchite v svoyom yazyke vyrazhenie s tem zhe perenosnym znacheniem.", "alt": [], "t": {"en": ["You can't translate an idiom word for word: look for an expression in your own language with the same figurative meaning."]}},
+    {"s": "Образно говоря, после переезда я оказался у разбитого корыта, хотя никто этого не заметил.", "tok": [], "r": "Obrazno govorya, posle pereezda ya okazalsya u razbitogo koryta, khotya nikto etogo ne zametil.", "alt": [], "t": {"en": ["Figuratively speaking, after the move I was back to square one, though nobody noticed."]}},
+    {"s": "Он не сказал ничего прямо, но намёк был понятен всем, кто сидел за столом.", "tok": [], "r": "On ne skazal nichego pryamo, no namyok byl ponyaten vsem, kto sidel za stolom.", "alt": [], "t": {"en": ["He didn't say anything directly, but the hint was clear to everyone at the table."]}},
+    {"s": "Мы с Олей дружим со школы, нас, что называется, водой не разольёшь.", "tok": [], "r": "My s Oley druzhim so shkoly, nas, chto nazyvaetsya, vodoy ne razolyosh.", "alt": [], "t": {"en": ["Olya and I have been friends since school – we're inseparable, as they say."]}},
+    {"s": "На вокзале было столько людей, что яблоку негде упасть.", "tok": [], "r": "Na vokzale bylo stolko lyudey, chto yabloku negde upast.", "alt": [], "t": {"en": ["There were so many people at the station that it was jam-packed."]}},
+    {"s": "Его дача у чёрта на куличках, туда два часа ехать на электричке.", "tok": [], "r": "Ego dacha u chyorta na kulichkakh, tuda dva chasa ekhat na elektrichke.", "alt": [], "t": {"en": ["His dacha is in the middle of nowhere – it's two hours by train."]}},
+    {"s": "Хватит тянуть кота за хвост, говори прямо, что случилось.", "tok": [], "r": "Khvatit tyanut kota za khvost, govori pryamo, chto sluchilos.", "alt": [], "t": {"en": ["Stop beating about the bush and tell me straight what happened."]}},
+    {"s": "Слово уже вертелось на языке, но я так и не смог его вспомнить.", "tok": [], "r": "Slovo uzhe vertelos na yazyke, no ya tak i ne smog ego vspomnit.", "alt": [], "t": {"en": ["The word was on the tip of my tongue, but I just couldn't remember it."]}},
+    {"s": "Он часто бросает слова на ветер, так что я не жду, что он придёт.", "tok": [], "r": "On chasto brosaet slova na veter, tak chto ya ne zhdu, chto on pridyot.", "alt": [], "t": {"en": ["He often makes empty promises, so I'm not expecting him to come."]}},
+    {"s": "Я сто раз просил сына убрать комнату, но он пропускает мои слова мимо ушей.", "tok": [], "r": "Ya sto raz prosil syna ubrat komnatu, no on propuskaet moi slova mimo ushey.", "alt": [], "t": {"en": ["I've asked my son a hundred times to tidy his room, but he turns a deaf ear to me."]}},
+    {"s": "Начальник долго закрывал глаза на его опоздания, но теперь терпение лопнуло.", "tok": [], "r": "Nachalnik dolgo zakryval glaza na ego opozdaniya, no teper terpenie lopnulo.", "alt": [], "t": {"en": ["The boss turned a blind eye to his lateness for a long time, but now his patience has run out."]}},
+    {"s": "Нам надо поговорить с глазу на глаз, без свидетелей.", "tok": [], "r": "Nam nado pogovorit s glazu na glaz, bez svideteley.", "alt": [], "t": {"en": ["We need to talk in private, without witnesses."]}},
+    {"s": "В книжном магазине у меня глаза разбегаются, и я ухожу с тремя книгами вместо одной.", "tok": [], "r": "V knizhnom magazine u menya glaza razbegayutsya, i ya ukhozhu s tremya knigami vmesto odnoy.", "alt": [], "t": {"en": ["In a bookshop I'm spoilt for choice and leave with three books instead of one."]}},
+    {"s": "Положа руку на сердце, я и сам не знаю, правильно ли мы поступили.", "tok": [], "r": "Polozha ruku na serdtse, ya i sam ne znayu, pravilno li my postupili.", "alt": [], "t": {"en": ["Hand on heart, I don't know myself whether we did the right thing."]}},
+    {"s": "Пока дочь не позвонила из аэропорта, у меня сердце было не на месте.", "tok": [], "r": "Poka doch ne pozvonila iz aeroporta, u menya serdtse bylo ne na meste.", "alt": [], "t": {"en": ["Until my daughter called from the airport, I was worried sick."]}},
+    {"s": "На новой работе я первое время чувствовал себя не в своей тарелке.", "tok": [], "r": "Na novoy rabote ya pervoe vremya chuvstvoval sebya ne v svoey tarelke.", "alt": [], "t": {"en": ["At my new job I felt out of sorts at first."]}},
+    {"s": "У нашего соседа золотые руки: он сам построил дом и баню.", "tok": [], "r": "U nashego soseda zolotye ruki: on sam postroil dom i banyu.", "alt": [], "t": {"en": ["Our neighbour is very good with his hands: he built the house and the bathhouse himself."]}},
+    {"s": "Когда третий раз подряд всё пошло не так, у меня просто руки опустились.", "tok": [], "r": "Kogda tretiy raz podryad vsyo poshlo ne tak, u menya prosto ruki opustilis.", "alt": [], "t": {"en": ["When everything went wrong for the third time in a row, I simply lost heart."]}},
+    {"s": "Судьба проекта висела на волоске, пока не нашёлся новый инвестор.", "tok": [], "r": "Sudba proekta visela na voloske, poka ne nashyolsya novyy investor.", "alt": [], "t": {"en": ["The project's fate hung by a thread until a new investor turned up."]}},
+    {"s": "Все знали, что он виноват, но он снова вышел сухим из воды.", "tok": [], "r": "Vse znali, chto on vinovat, no on snova vyshel sukhim iz vody.", "alt": [], "t": {"en": ["Everyone knew he was guilty, but once again he got away with it."]}},
+    {"s": "Журналист вывел чиновника на чистую воду, опубликовав все документы.", "tok": [], "r": "Zhurnalist vyvel chinovnika na chistuyu vodu, opublikovav vse dokumenty.", "alt": [], "t": {"en": ["The journalist exposed the official by publishing all the documents."]}},
+    {"s": "Получим ли мы грант, пока вилами по воде писано.", "tok": [], "r": "Poluchim li my grant, poka vilami po vode pisano.", "alt": [], "t": {"en": ["Whether we'll get the grant remains to be seen."]}},
+    {"s": "Новый кандидат – тёмная лошадка, о нём почти ничего не известно.", "tok": [], "r": "Novyy kandidat – tyomnaya loshadka, o nyom pochti nichego ne izvestno.", "alt": [], "t": {"en": ["The new candidate is a dark horse – almost nothing is known about him."]}},
+    {"s": "Когда проект провалился, из младшего аналитика сделали козла отпущения.", "tok": [], "r": "Kogda proekt provalilsya, iz mladshego analitika sdelali kozla otpushcheniya.", "alt": [], "t": {"en": ["When the project failed, the junior analyst was made the scapegoat."]}},
+    {"s": "Не расстраивайся из-за первого торта – первый блин всегда комом.", "tok": [], "r": "Ne rasstraivaysya iz-za pervogo torta – pervyy blin vsegda komom.", "alt": [], "t": {"en": ["Don't be upset about your first cake – the first attempt always goes wrong."]}},
+    {"s": "Ехать через весь город ради скидки в сто рублей – игра не стоит свеч.", "tok": [], "r": "Ekhat cherez ves gorod radi skidki v sto rubley – igra ne stoit svech.", "alt": [], "t": {"en": ["Crossing the whole city for a hundred-rouble discount isn't worth it."]}},
+    {"s": "Эти деньги – капля в море по сравнению с тем, что нужно на ремонт школы.", "tok": [], "r": "Eti dengi – kaplya v more po sravneniyu s tem, chto nuzhno na remont shkoly.", "alt": [], "t": {"en": ["This money is a drop in the ocean compared with what the school repairs need."]}},
+    {"s": "Когда он опоздал и на свадьбу сестры, это стало последней каплей.", "tok": [], "r": "Kogda on opozdal i na svadbu sestry, eto stalo posledney kapley.", "alt": [], "t": {"en": ["When he was late even for his sister's wedding, that was the last straw."]}},
+    {"s": "Сдал отчёт – и гора с плеч, теперь можно спокойно уехать в отпуск.", "tok": [], "r": "Sdal otchyot – i gora s plech, teper mozhno spokoyno uekhat v otpusk.", "alt": [], "t": {"en": ["I've handed in the report – what a weight off my mind", "now I can go on holiday in peace."]}},
+    {"s": "Многие небольшие кафе вылетели в трубу за время кризиса.", "tok": [], "r": "Mnogie nebolshie kafe vyleteli v trubu za vremya krizisa.", "alt": [], "t": {"en": ["Many small cafés went bust during the crisis."]}},
+    {"s": "После развода ей приходилось работать на двух работах, чтобы сводить концы с концами.", "tok": [], "r": "Posle razvoda ey prikhodilos rabotat na dvukh rabotakh, chtoby svodit kontsy s kontsami.", "alt": [], "t": {"en": ["After the divorce she had to work two jobs to make ends meet."]}},
+    {"s": "Кто заварил эту кашу, тот пусть её и расхлёбывает.", "tok": [], "r": "Kto zavaril etu kashu, tot pust eyo i raskhlyobyvaet.", "alt": [], "t": {"en": ["Whoever stirred up this trouble can clean up the mess themselves."]}},
+    {"s": "Ремонт мы откладывали в долгий ящик, пока не протекла крыша.", "tok": [], "r": "Remont my otkladyvali v dolgiy yashchik, poka ne protekla krysha.", "alt": [], "t": {"en": ["We kept putting the repairs on the back burner until the roof started leaking."]}},
+    {"s": "Свадьба прошла без сучка без задоринки, хотя все очень волновались.", "tok": [], "r": "Svadba proshla bez suchka bez zadorinki, khotya vse ochen volnovalis.", "alt": [], "t": {"en": ["The wedding went off without a hitch, although everyone was very nervous."]}},
+    {"s": "Он тише воды, ниже травы, но в тихом омуте черти водятся.", "tok": [], "r": "On tishe vody, nizhe travy, no v tikhom omute cherti vodyatsya.", "alt": [], "t": {"en": ["He's as quiet as a mouse, but still waters run deep."]}},
+    {"s": "Не принимай решение сейчас, утро вечера мудренее.", "tok": [], "r": "Ne prinimay reshenie seychas, utro vechera mudrenee.", "alt": [], "t": {"en": ["Don't decide now – sleep on it."]}},
+    {"s": "Его оправдание было шито белыми нитками, и никто ему не поверил.", "tok": [], "r": "Ego opravdanie bylo shito belymi nitkami, i nikto emu ne poveril.", "alt": [], "t": {"en": ["His excuse was transparent, and nobody believed him."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Over coffee: a lesson in idioms"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "Можно странный вопрос? Коллега сказал мне «не вешай лапшу на уши». При чём тут лапша?",
+        "tok": [],
+        "r": "Mozhno strannyy vopros? Kollega skazal mne «ne veshay lapshu na ushi». Pri chyom tut lapsha?",
+        "t": {
+          "en": "Can I ask a strange question? A colleague told me «don't hang noodles on my ears». What have noodles got to do with it?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Ха! Лапша тут ни при чём. Это значит «не обманывай меня». Ты ему что-то обещал?",
+        "tok": [],
+        "r": "Kha! Lapsha tut ni pri chyom. Eto znachit «ne obmanyvay menya». Ty emu chto-to obeshchal?",
+        "t": {
+          "en": "Ha! Noodles have nothing to do with it. It means «don't lie to me». Did you promise him something?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Сказал, что отчёт будет готов к пятнице. А у меня пока кот наплакал.",
+        "tok": [],
+        "r": "Skazal, chto otchyot budet gotov k pyatnitse. A u menya poka kot naplakal.",
+        "t": {
+          "en": "I said the report would be ready by Friday. And so far I've done next to nothing."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Вот видишь, ты уже и сам говоришь идиомами!",
+        "tok": [],
+        "r": "Vot vidish, ty uzhe i sam govorish idiomami!",
+        "t": {
+          "en": "See, you're already talking in idioms yourself!"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Это я в сериале услышал. А ещё там говорили «бить баклуши». Что такое баклуши?",
+        "tok": [],
+        "r": "Eto ya v seriale uslyshal. A eshchyo tam govorili «bit baklushi». Chto takoe baklushi?",
+        "t": {
+          "en": "I heard that in a series. They also said «to beat baklushi». What are baklushi?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Раньше так называли деревянные заготовки для ложек. Работа была простая, вот и стало значить «бездельничать».",
+        "tok": [],
+        "r": "Ranshe tak nazyvali derevyannye zagotovki dlya lozhek. Rabota byla prostaya, vot i stalo znachit «bezdelnichat».",
+        "t": {
+          "en": "That's what wooden blanks for spoons used to be called. The work was easy, so it came to mean «to loaf about»."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Как интересно. А я думал, это что-то из футбола.",
+        "tok": [],
+        "r": "Kak interesno. A ya dumal, eto chto-to iz futbola.",
+        "t": {
+          "en": "How interesting. I thought it was something from football."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Нет. Только смотри, не употребляй все идиомы подряд, а то будет звучать неестественно.",
+        "tok": [],
+        "r": "Net. Tolko smotri, ne upotreblyay vse idiomy podryad, a to budet zvuchat neestestvenno.",
+        "t": {
+          "en": "No. Just be careful not to use every idiom you know in a row, or it'll sound unnatural."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Понял. Не буду делать из мухи слона.",
+        "tok": [],
+        "r": "Ponyal. Ne budu delat iz mukhi slona.",
+        "t": {
+          "en": "Got it. I won't make a mountain out of a molehill."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Вот это уже не совсем к месту, но мысль ясна. Давай ещё по кофе?",
+        "tok": [],
+        "r": "Vot eto uzhe ne sovsem k mestu, no mysl yasna. Davay eshchyo po kofe?",
+        "t": {
+          "en": "That one's not quite the right fit, but I get the point. Another coffee?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Давай. А потом я пойду писать отчёт, хватит сидеть сложа руки.",
+        "tok": [],
+        "r": "Davay. A potom ya poydu pisat otchyot, khvatit sidet slozha ruki.",
+        "t": {
+          "en": "Sure. And then I'll go and write the report – enough sitting on my hands."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What does «вешать лапшу на уши» mean?"
+        },
+        "opts": {
+          "en": [
+            "to lie to someone",
+            "to cook for someone",
+            "to tease someone"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "Where does «бить баклуши» come from?"
+        },
+        "opts": {
+          "en": [
+            "football",
+            "making wooden spoons",
+            "cooking noodles"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "What does the local warn him about?"
+        },
+        "opts": {
+          "en": [
+            "using idioms too literally",
+            "using too many idioms in a row",
+            "speaking too fast"
+          ]
+        },
+        "a": 1
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Literally"},
+    "lines": [
+      {"who": "text", "s": "Мой друг Том приехал из Лондона работать в Москве.", "tok": [], "r": "Moy drug Tom priekhal iz Londona rabotat v Moskve.", "t": {"en": "My friend Tom came from London to work in Moscow."}},
+      {"who": "text", "s": "В первый же день начальник сказал ему: «Зарубите себе на носу: опаздывать нельзя».", "tok": [], "r": "V pervyy zhe den nachalnik skazal emu: «Zarubite sebe na nosu: opazdyvat nelzya».", "t": {"en": "On his very first day his boss told him: \"Get this into your head: being late is not allowed.\""}},
+      {"who": "text", "s": "Том очень испугался и весь вечер искал в словаре, что значит «зарубить».", "tok": [], "r": "Tom ochen ispugalsya i ves vecher iskal v slovare, chto znachit «zarubit».", "t": {"en": "Tom got really scared and spent the whole evening looking up \"zarubit\" (to notch, to hack) in the dictionary."}},
+      {"who": "text", "s": "Через неделю коллега пожаловался, что у него руки не доходят до отчёта.", "tok": [], "r": "Cherez nedelyu kollega pozhalovalsya, chto u nego ruki ne dokhodyat do otchyota.", "t": {"en": "A week later a colleague complained that he couldn't get round to the report (literally: his hands don't reach it)."}},
+      {"who": "text", "s": "Том искренне посоветовал ему сходить к врачу.", "tok": [], "r": "Tom iskrenne posovetoval emu skhodit k vrachu.", "t": {"en": "Tom sincerely advised him to see a doctor."}},
+      {"who": "text", "s": "А когда соседка сказала, что денег у неё кот наплакал, он предложил помочь с котом.", "tok": [], "r": "A kogda sosedka skazala, chto deneg u neyo kot naplakal, on predlozhil pomoch s kotom.", "t": {"en": "And when his neighbour said she had hardly any money (literally: a cat cried it), he offered to help with the cat."}},
+      {"who": "text", "s": "Теперь Том ведёт тетрадь, куда записывает идиомы с прямым и переносным значением.", "tok": [], "r": "Teper Tom vedyot tetrad, kuda zapisyvaet idiomy s pryamym i perenosnym znacheniem.", "t": {"en": "Now Tom keeps a notebook where he writes down idioms with their literal and figurative meanings."}},
+      {"who": "text", "s": "Недавно на экзамене он сказал преподавателю: «Я чувствую себя как рыба в воде».", "tok": [], "r": "Nedavno na ekzamene on skazal prepodavatelyu: «Ya chuvstvuyu sebya kak ryba v vode».", "t": {"en": "Recently at an exam he told the teacher: \"I feel like a fish in water.\""}},
+      {"who": "text", "s": "Преподаватель был на седьмом небе и поставил ему «отлично».", "tok": [], "r": "Prepodavatel byl na sedmom nebe i postavil emu «otlichno».", "t": {"en": "The teacher was over the moon and gave him top marks."}}
+    ],
+    "questions": [
+      {"q": {"en": "What did Tom advise his colleague?"}, "opts": {"en": ["To take a holiday", "To see a doctor", "To write the report"]}, "a": 1},
+      {"q": {"en": "How did the teacher react at the exam?"}, "opts": {"en": ["Was delighted and gave top marks", "Corrected his mistake", "Did not understand"]}, "a": 0}
+    ]
+  },
+  "sections": [
+    {"key": "u41s1", "words": ["lomat_golovu", "sidet_slozha_ruki", "ruki_ne_dokhodyat", "zolotye_ruki", "nabit_ruku", "makhnut_rukoy", "ruki_opuskayutsya", "s_pustymi_rukami", "iz_ruk_von_plokho", "ne_pokladaya_ruk", "spustya_rukava", "zasuchiv_rukava", "vodit_za_nos", "zarubit_na_nosu", "veshat_nos", "zadirat_nos", "ostatsya_s_nosom", "pod_nosom", "veshat_lapshu_na_ushi", "propuskat_mimo_ushey", "po_ushi", "zakryvat_glaza_na", "s_glazu_na_glaz", "glaza_razbegayutsya", "derzhat_yazyk_za_zubami", "vertetsya_na_yazyke", "polozha_ruku_na_serdtse", "serdtse_ne_na_meste", "dusha_ushla_v_pyatki", "gora_s_plech", "vstat_ne_s_toy_nogi", "sbitsya_s_nog", "obvesti_vokrug_paltsa", "popast_paltsem_v_nebo", "slomya_golovu", "vyletet_iz_golovy", "morochit_golovu", "golova_idyot_krugom", "s_golovoy_uyti_v", "vyshe_golovy_ne_prygnesh", "khot_kol_na_golove_teshi", "krov_s_molokom", "do_mozga_kostey"], "grammar": []},
+    {"key": "u41s2", "words": ["medvezhya_usluga", "medvezhiy_ugol", "kot_naplakal", "tyanut_kota_za_khvost", "delat_iz_mukhi_slona", "tyomnaya_loshadka", "belaya_vorona", "kozyol_otpushcheniya", "gadkiy_utyonok", "volchiy_appetit", "lvinaya_dolya", "krokodilovy_slyozy", "martyshkin_trud", "ezhu_ponyatno", "deneg_kury_ne_klyuyut", "kogda_rak_na_gore_svistnet", "ni_ryba_ni_myaso", "lovit_rybu_v_mutnoy_vode", "derzhat_v_ezhovykh_rukavitsakh"], "grammar": []},
+    {"key": "u41s3", "words": ["poslovitsa", "pogovorka", "pervyy_blin_komom", "igra_ne_stoit_svech", "net_dyma_bez_ognya", "utro_vechera_mudrenee", "tishe_edesh_dalshe_budesh", "staryy_drug_luchshe_novykh_dvukh", "s_glaz_doloy", "tsyplyat_po_oseni_schitayut", "ne_vsyo_kotu_maslenitsa", "bez_truda_ne_vylovish_i_rybku_iz_pruda", "na_vkus_i_tsvet_tovarishcha_net", "lyubopytnoy_varvare_na_bazare_nos_otorvali", "yaytsa_kuritsu_ne_uchat", "v_tikhom_omute_cherti_vodyatsya", "luchshe_sinitsa_v_rukakh_chem_zhuravl_v_nebe", "za_dvumya_zaytsami_pogonishsya_ni_odnogo_ne_poymaesh", "ne_plyuy_v_kolodets", "skazano_sdelano"], "grammar": []},
+    {"key": "u41s4", "words": ["kak_ryba_v_vode", "kak_dve_kapli_vody", "kak_koshka_s_sobakoy", "kak_s_gusya_voda", "kak_sneg_na_golovu", "lyot_kak_iz_vedra", "kak_syr_v_masle", "kak_kuritsa_lapoy", "kak_v_vodu_glyadel", "tishe_vody_nizhe_travy", "vodoy_ne_razolyosh", "dusha_v_dushu", "yabloku_negde_upast", "rukoy_podat", "u_chyorta_na_kulichkakh"], "grammar": ["instr_comparison"]},
+    {"key": "u41s5", "words": ["vyrazhenie", "idioma", "frazeologizm", "ustoychivoe_vyrazhenie", "krylatoe_vyrazhenie", "bukvalno", "v_perenosnom_smysle", "pryamoe_znachenie", "perenosnoe_znachenie", "doslovno", "doslovnyy_perevod", "obraznyy", "obrazno_govorya", "inoskazatelnyy", "namyok", "namekat", "olitsetvorenie", "giperbola", "evfemizm", "allegoriya", "chto_nazyvaetsya", "kak_govoritsya", "shito_belymi_nitkami", "khvatit", "erunda"], "grammar": ["figurative_motion"]},
+    {"key": "u41s6", "words": ["ni_pukha_ni_pera", "na_vsyakiy_pozharnyy", "na_sedmom_nebe", "ot_vsey_dushi", "ne_v_svoey_tarelke", "koshki_skrebut_na_dushe", "bit_klyuchom", "bit_baklushi", "valyat_duraka", "posle_dozhdichka_v_chetverg", "sem_pyatnits_na_nedele", "igrat_s_ognyom", "brosat_slova_na_veter", "vstavlyat_palki_v_kolyosa", "viset_na_voloske", "vyyti_sukhim_iz_vody", "vyvesti_na_chistuyu_vodu", "vilami_po_vode_pisano", "vody_v_rot_nabrat", "toloch_vodu_v_stupe", "palka_o_dvukh_kontsakh", "kaplya_v_more", "poslednyaya_kaplya", "cherez_pen_kolodu", "vyletet_v_trubu", "svodit_kontsy_s_kontsami", "zavarit_kashu", "raskhlyobyvat_kashu", "na_blyudechke_s_goluboy_kayomochkoy", "razzhevat_i_v_rot_polozhit", "palchiki_oblizhesh", "otkladyvat_v_dolgiy_yashchik", "bez_suchka_bez_zadorinki", "puskat_pyl_v_glaza", "vtirat_ochki", "popast_v_tochku", "na_kazhdom_shagu", "ni_zgi_ne_vidno", "ostatsya_u_razbitogo_koryta", "sedmaya_voda_na_kisele", "podryad", "zametit", "remont", "pust", "zvuchat", "bit", "vyrubat", "zabor", "okazat", "ministerstvo", "druzhit", "lopnut", "investor", "vyvesti", "kandidat", "analitik", "kozyol", "rasstraivatsya", "protech", "zagotovka", "bezdelnichat", "upotreblyat", "neestestvenno"], "grammar": []}
+  ]
+}

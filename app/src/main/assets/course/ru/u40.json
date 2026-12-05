@@ -1,0 +1,898 @@
+{
+  "id": "u40",
+  "level": "B2",
+  "place": "pharmacy",
+  "title": {
+    "en": "Mind and wellbeing"
+  },
+  "words": [
+    {"id": "nastroenie", "w": "настроение", "r": "nastroenie", "k": "", "g": "n", "t": {"en": ["mood"]}, "pic": ""},
+    {"id": "dushevnyy", "w": "душевный", "r": "dushevnyy", "k": "", "g": "", "t": {"en": ["mental", "emotional", "heartfelt"]}, "pic": ""},
+    {"id": "psikholog", "w": "психолог", "r": "psikholog", "k": "", "g": "m", "t": {"en": ["psychologist", "therapist"]}, "pic": ""},
+    {"id": "trevoga", "w": "тревога", "r": "trevoga", "k": "", "g": "f", "t": {"en": ["anxiety", "alarm"]}, "pic": ""},
+    {"id": "depressiya", "w": "депрессия", "r": "depressiya", "k": "", "g": "f", "t": {"en": ["depression"]}, "pic": ""},
+    {"id": "samootsenka", "w": "самооценка", "r": "samootsenka", "k": "", "g": "f", "t": {"en": ["self-esteem"]}, "pic": ""},
+    {"id": "uverennost", "w": "уверенность", "r": "uverennost", "k": "", "g": "f", "t": {"en": ["confidence"]}, "pic": ""},
+    {"id": "spokoystvie", "w": "спокойствие", "r": "spokoystvie", "k": "", "g": "n", "t": {"en": ["calm", "peace of mind"]}, "pic": ""},
+    {"id": "mysl", "w": "мысль", "r": "mysl", "k": "", "g": "f", "t": {"en": ["thought", "idea"]}, "pic": ""},
+    {"id": "dykhanie", "w": "дыхание", "r": "dykhanie", "k": "", "g": "n", "t": {"en": ["breathing", "breath"]}, "pic": ""},
+    {"id": "uspokoitelnoe", "w": "успокоительное", "r": "uspokoitelnoe", "k": "", "g": "n", "t": {"en": ["sedative", "something to calm the nerves"]}, "pic": ""},
+    {"id": "spravlyatsya", "w": "справляться", "r": "spravlyatsya", "k": "", "g": "", "t": {"en": ["to cope", "to manage"]}, "pic": ""},
+    {"id": "razdrazhatsya", "w": "раздражаться", "r": "razdrazhatsya", "k": "", "g": "", "t": {"en": ["to get irritated", "to get annoyed"]}, "pic": ""},
+    {"id": "zabotitsya_o_sebe", "w": "заботиться о себе", "r": "zabotitsya o sebe", "k": "", "g": "", "t": {"en": ["to take care of oneself", "to look after yourself"]}, "pic": ""},
+    {"id": "sebya", "w": "себя", "r": "sebya", "k": "", "g": "", "t": {"en": ["oneself", "myself, yourself, himself…"]}, "pic": ""},
+    {"id": "v_lyubom_sluchae", "w": "в любом случае", "r": "v lyubom sluchae", "k": "", "g": "", "t": {"en": ["in any case", "anyway"]}, "pic": ""},
+    {"id": "psikhicheskoe_zdorove", "w": "психическое здоровье", "r": "psikhicheskoe zdorove", "k": "", "g": "n", "t": {"en": ["mental health"]}, "pic": ""},
+    {"id": "psikhoterapiya", "w": "психотерапия", "r": "psikhoterapiya", "k": "", "g": "f", "t": {"en": ["psychotherapy"]}, "pic": ""},
+    {"id": "terapiya", "w": "терапия", "r": "terapiya", "k": "", "g": "f", "t": {"en": ["therapy"]}, "pic": ""},
+    {"id": "stressovyy", "w": "стрессовый", "r": "stressovyy", "k": "", "g": "", "t": {"en": ["stressful"]}, "pic": ""},
+    {"id": "panika", "w": "паника", "r": "panika", "k": "", "g": "f", "t": {"en": ["panic"]}, "pic": ""},
+    {"id": "panicheskaya_ataka", "w": "паническая атака", "r": "panicheskaya ataka", "k": "", "g": "f", "t": {"en": ["panic attack"]}, "pic": ""},
+    {"id": "pristup", "w": "приступ", "r": "pristup", "k": "", "g": "m", "t": {"en": ["attack", "fit"]}, "pic": ""},
+    {"id": "fobiya", "w": "фобия", "r": "fobiya", "k": "", "g": "f", "t": {"en": ["phobia"]}, "pic": ""},
+    {"id": "navyazchivye_mysli", "w": "навязчивые мысли", "r": "navyazchivye mysli", "k": "", "g": "pl", "t": {"en": ["intrusive thoughts", "obsessive thoughts"]}, "pic": ""},
+    {"id": "trevozhnost", "w": "тревожность", "r": "trevozhnost", "k": "", "g": "f", "t": {"en": ["anxiety"]}, "pic": ""},
+    {"id": "trevozhitsya", "w": "тревожиться", "r": "trevozhitsya", "k": "", "g": "", "t": {"en": ["to worry", "to be anxious"]}, "pic": ""},
+    {"id": "bespokoystvo", "w": "беспокойство", "r": "bespokoystvo", "k": "", "g": "n", "t": {"en": ["worry", "anxiety"]}, "pic": ""},
+    {"id": "podavlennyy", "w": "подавленный", "r": "podavlennyy", "k": "", "g": "", "t": {"en": ["depressed", "low"]}, "pic": ""},
+    {"id": "apatiya", "w": "апатия", "r": "apatiya", "k": "", "g": "f", "t": {"en": ["apathy"]}, "pic": ""},
+    {"id": "unynie", "w": "уныние", "r": "unynie", "k": "", "g": "n", "t": {"en": ["despondency", "gloom"]}, "pic": ""},
+    {"id": "khandra", "w": "хандра", "r": "khandra", "k": "", "g": "f", "t": {"en": ["the blues", "low spirits"]}, "pic": ""},
+    {"id": "toska", "w": "тоска", "r": "toska", "k": "", "g": "f", "t": {"en": ["melancholy", "longing"]}, "pic": ""},
+    {"id": "opustoshyonnost", "w": "опустошённость", "r": "opustoshyonnost", "k": "", "g": "f", "t": {"en": ["emptiness", "feeling drained"]}, "pic": ""},
+    {"id": "istoshchenie", "w": "истощение", "r": "istoshchenie", "k": "", "g": "n", "t": {"en": ["exhaustion"]}, "pic": ""},
+    {"id": "pereutomlenie", "w": "переутомление", "r": "pereutomlenie", "k": "", "g": "n", "t": {"en": ["overwork", "overtiredness"]}, "pic": ""},
+    {"id": "razdrazhitelnyy", "w": "раздражительный", "r": "razdrazhitelnyy", "k": "", "g": "", "t": {"en": ["irritable"]}, "pic": ""},
+    {"id": "vspylchivyy", "w": "вспыльчивый", "r": "vspylchivyy", "k": "", "g": "", "t": {"en": ["hot-tempered", "quick-tempered"]}, "pic": ""},
+    {"id": "vyplakatsya", "w": "выплакаться", "r": "vyplakatsya", "k": "", "g": "", "t": {"en": ["to have a good cry"]}, "pic": "cry"},
+    {"id": "vygovoritsya", "w": "выговориться", "r": "vygovoritsya", "k": "", "g": "", "t": {"en": ["to get it off one's chest", "to talk it out"]}, "pic": ""},
+    {"id": "doveritsya", "w": "довериться", "r": "doveritsya", "k": "", "g": "", "t": {"en": ["to confide in", "to trust"]}, "pic": ""},
+    {"id": "uyazvimost", "w": "уязвимость", "r": "uyazvimost", "k": "", "g": "f", "t": {"en": ["vulnerability"]}, "pic": ""},
+    {"id": "prinyatie", "w": "принятие", "r": "prinyatie", "k": "", "g": "n", "t": {"en": ["acceptance"]}, "pic": ""},
+    {"id": "osoznannost", "w": "осознанность", "r": "osoznannost", "k": "", "g": "f", "t": {"en": ["mindfulness"]}, "pic": ""},
+    {"id": "osoznannyy", "w": "осознанный", "r": "osoznannyy", "k": "", "g": "", "t": {"en": ["conscious", "mindful"]}, "pic": ""},
+    {"id": "osoznat", "w": "осознать", "r": "osoznat", "k": "", "g": "", "t": {"en": ["to realize", "to become aware of"]}, "pic": ""},
+    {"id": "samoanaliz", "w": "самоанализ", "r": "samoanaliz", "k": "", "g": "m", "t": {"en": ["self-analysis", "introspection"]}, "pic": ""},
+    {"id": "pozitivnoe_myshlenie", "w": "позитивное мышление", "r": "pozitivnoe myshlenie", "k": "", "g": "n", "t": {"en": ["positive thinking"]}, "pic": ""},
+    {"id": "myshlenie", "w": "мышление", "r": "myshlenie", "k": "", "g": "n", "t": {"en": ["thinking", "mindset"]}, "pic": ""},
+    {"id": "ustanovka", "w": "установка", "r": "ustanovka", "k": "", "g": "f", "t": {"en": ["attitude", "mindset"]}, "pic": ""},
+    {"id": "rezhim_sna", "w": "режим сна", "r": "rezhim sna", "k": "", "g": "m", "t": {"en": ["sleep schedule"]}, "pic": ""},
+    {"id": "vosstanovitsya", "w": "восстановиться", "r": "vosstanovitsya", "k": "", "g": "", "t": {"en": ["to recover", "to recharge"]}, "pic": ""},
+    {"id": "vosstanovlenie", "w": "восстановление", "r": "vosstanovlenie", "k": "", "g": "n", "t": {"en": ["recovery"]}, "pic": ""},
+    {"id": "perezagruzka", "w": "перезагрузка", "r": "perezagruzka", "k": "", "g": "f", "t": {"en": ["reset", "reboot"]}, "pic": ""},
+    {"id": "peredyshka", "w": "передышка", "r": "peredyshka", "k": "", "g": "f", "t": {"en": ["breather", "break"]}, "pic": ""},
+    {"id": "balans", "w": "баланс", "r": "balans", "k": "", "g": "m", "t": {"en": ["balance"]}, "pic": ""},
+    {"id": "lichnye_granitsy", "w": "личные границы", "r": "lichnye granitsy", "k": "", "g": "pl", "t": {"en": ["personal boundaries"]}, "pic": ""},
+    {"id": "styd", "w": "стыд", "r": "styd", "k": "", "g": "m", "t": {"en": ["shame"]}, "pic": ""},
+    {"id": "zlost", "w": "злость", "r": "zlost", "k": "", "g": "f", "t": {"en": ["anger"]}, "pic": ""},
+    {"id": "gnev", "w": "гнев", "r": "gnev", "k": "", "g": "m", "t": {"en": ["anger", "rage"]}, "pic": ""},
+    {"id": "samokritika", "w": "самокритика", "r": "samokritika", "k": "", "g": "f", "t": {"en": ["self-criticism"]}, "pic": ""},
+    {"id": "perfektsionizm", "w": "перфекционизм", "r": "perfektsionizm", "k": "", "g": "m", "t": {"en": ["perfectionism"]}, "pic": ""},
+    {"id": "perfektsionist", "w": "перфекционист", "r": "perfektsionist", "k": "", "g": "m", "t": {"en": ["perfectionist"]}, "pic": ""},
+    {"id": "otkladyvat_na_potom", "w": "откладывать на потом", "r": "otkladyvat na potom", "k": "", "g": "", "t": {"en": ["to put off", "to procrastinate"]}, "pic": ""},
+    {"id": "samodistsiplina", "w": "самодисциплина", "r": "samodistsiplina", "k": "", "g": "f", "t": {"en": ["self-discipline"]}, "pic": ""},
+    {"id": "stoykost", "w": "стойкость", "r": "stoykost", "k": "", "g": "f", "t": {"en": ["resilience", "fortitude"]}, "pic": ""},
+    {"id": "gore", "w": "горе", "r": "gore", "k": "", "g": "n", "t": {"en": ["grief", "sorrow"]}, "pic": ""},
+    {"id": "utrata", "w": "утрата", "r": "utrata", "k": "", "g": "f", "t": {"en": ["loss", "bereavement"]}, "pic": ""},
+    {"id": "sochuvstvie", "w": "сочувствие", "r": "sochuvstvie", "k": "", "g": "n", "t": {"en": ["sympathy", "compassion"]}, "pic": ""},
+    {"id": "obratitsya_za_pomoshchyu", "w": "обратиться за помощью", "r": "obratitsya za pomoshchyu", "k": "", "g": "", "t": {"en": ["to seek help", "to ask for help"]}, "pic": ""},
+    {"id": "antidepressant", "w": "антидепрессант", "r": "antidepressant", "k": "", "g": "m", "t": {"en": ["antidepressant"]}, "pic": ""},
+    {"id": "pobochnyy_effekt", "w": "побочный эффект", "r": "pobochnyy effekt", "k": "", "g": "m", "t": {"en": ["side effect"]}, "pic": ""},
+    {"id": "tsifrovoy_detoks", "w": "цифровой детокс", "r": "tsifrovoy detoks", "k": "", "g": "m", "t": {"en": ["digital detox"]}, "pic": ""},
+    {"id": "ekrannoe_vremya", "w": "экранное время", "r": "ekrannoe vremya", "k": "", "g": "n", "t": {"en": ["screen time"]}, "pic": ""},
+    {"id": "dykhatelnye_uprazhneniya", "w": "дыхательные упражнения", "r": "dykhatelnye uprazhneniya", "k": "", "g": "pl", "t": {"en": ["breathing exercises"]}, "pic": ""},
+    {"id": "garmoniya", "w": "гармония", "r": "garmoniya", "k": "", "g": "f", "t": {"en": ["harmony"]}, "pic": ""},
+    {"id": "vnutrenniy", "w": "внутренний", "r": "vnutrenniy", "k": "", "g": "", "t": {"en": ["inner", "internal"]}, "pic": ""},
+    {"id": "vnutrenniy_golos", "w": "внутренний голос", "r": "vnutrenniy golos", "k": "", "g": "m", "t": {"en": ["inner voice"]}, "pic": ""},
+    {"id": "umirotvorenie", "w": "умиротворение", "r": "umirotvorenie", "k": "", "g": "n", "t": {"en": ["peace", "serenity"]}, "pic": ""},
+    {"id": "udovletvorenie", "w": "удовлетворение", "r": "udovletvorenie", "k": "", "g": "n", "t": {"en": ["satisfaction"]}, "pic": ""},
+    {"id": "ne_v_dukhe", "w": "не в духе", "r": "ne v dukhe", "k": "", "g": "", "t": {"en": ["in a bad mood", "out of sorts"]}, "pic": ""},
+    {"id": "ne_v_sebe", "w": "не в себе", "r": "ne v sebe", "k": "", "g": "", "t": {"en": ["not oneself", "out of one's mind"]}, "pic": ""},
+    {"id": "na_nervakh", "w": "на нервах", "r": "na nervakh", "k": "", "g": "", "t": {"en": ["on edge", "stressed out"]}, "pic": ""},
+    {"id": "derzhat_sebya_v_rukakh", "w": "держать себя в руках", "r": "derzhat sebya v rukakh", "k": "", "g": "", "t": {"en": ["to keep it together", "to keep one's cool"]}, "pic": ""},
+    {"id": "vzyat_sebya_v_ruki", "w": "взять себя в руки", "r": "vzyat sebya v ruki", "k": "", "g": "", "t": {"en": ["to pull oneself together"]}, "pic": ""},
+    {"id": "vybit_iz_kolei", "w": "выбить из колеи", "r": "vybit iz kolei", "k": "", "g": "", "t": {"en": ["to throw off balance", "to unsettle"]}, "pic": ""},
+    {"id": "opustit_ruki", "w": "опустить руки", "r": "opustit ruki", "k": "", "g": "", "t": {"en": ["to give up", "to lose heart"]}, "pic": ""},
+    {"id": "valitsya_s_nog", "w": "валиться с ног", "r": "valitsya s nog", "k": "", "g": "", "t": {"en": ["to be dead on one's feet"]}, "pic": ""},
+    {"id": "na_dushe_koshki_skrebut", "w": "на душе кошки скребут", "r": "na dushe koshki skrebut", "k": "", "g": "", "t": {"en": ["to feel miserable", "to have a heavy heart"]}, "pic": ""},
+    {"id": "kamen_s_dushi_svalilsya", "w": "камень с души свалился", "r": "kamen s dushi svalilsya", "k": "", "g": "", "t": {"en": ["a weight off one's mind"]}, "pic": ""},
+    {"id": "otvlechsya", "w": "отвлечься", "r": "otvlechsya", "k": "", "g": "", "t": {"en": ["to take one's mind off", "to get distracted"]}, "pic": ""},
+    {"id": "pereklyuchitsya", "w": "переключиться", "r": "pereklyuchitsya", "k": "", "g": "", "t": {"en": ["to switch off", "to switch over"]}, "pic": ""},
+    {"id": "nakruchivat_sebya", "w": "накручивать себя", "r": "nakruchivat sebya", "k": "", "g": "", "t": {"en": ["to work oneself up"]}, "pic": ""},
+    {"id": "zatsiklivatsya", "w": "зацикливаться", "r": "zatsiklivatsya", "k": "", "g": "", "t": {"en": ["to fixate", "to dwell on"]}, "pic": ""},
+    {"id": "kontsentratsiya", "w": "концентрация", "r": "kontsentratsiya", "k": "", "g": "f", "t": {"en": ["concentration"]}, "pic": ""},
+    {"id": "zabyvchivyy", "w": "забывчивый", "r": "zabyvchivyy", "k": "", "g": "", "t": {"en": ["forgetful"]}, "pic": ""},
+    {"id": "emotsionalnyy", "w": "эмоциональный", "r": "emotsionalnyy", "k": "", "g": "", "t": {"en": ["emotional"]}, "pic": ""},
+    {"id": "psikhologicheskiy", "w": "психологический", "r": "psikhologicheskiy", "k": "", "g": "", "t": {"en": ["psychological"]}, "pic": ""},
+    {"id": "samopomoshch", "w": "самопомощь", "r": "samopomoshch", "k": "", "g": "f", "t": {"en": ["self-help"]}, "pic": ""},
+    {"id": "resurs", "w": "ресурс", "r": "resurs", "k": "", "g": "m", "t": {"en": ["inner resources", "energy"]}, "pic": ""},
+    {"id": "zhizneradostnyy", "w": "жизнерадостный", "r": "zhizneradostnyy", "k": "", "g": "", "t": {"en": ["cheerful", "full of life"]}, "pic": ""},
+    {"id": "uravnoveshennyy", "w": "уравновешенный", "r": "uravnoveshennyy", "k": "", "g": "", "t": {"en": ["balanced", "even-tempered"]}, "pic": ""},
+    {"id": "vpechatlitelnyy", "w": "впечатлительный", "r": "vpechatlitelnyy", "k": "", "g": "", "t": {"en": ["impressionable", "sensitive"]}, "pic": ""},
+    {"id": "mnitelnyy", "w": "мнительный", "r": "mnitelnyy", "k": "", "g": "", "t": {"en": ["anxious", "prone to worry"]}, "pic": ""},
+    {"id": "mrachnye_mysli", "w": "мрачные мысли", "r": "mrachnye mysli", "k": "", "g": "pl", "t": {"en": ["dark thoughts", "gloomy thoughts"]}, "pic": ""},
+    {"id": "dushevnoe_ravnovesie", "w": "душевное равновесие", "r": "dushevnoe ravnovesie", "k": "", "g": "n", "t": {"en": ["peace of mind", "emotional balance"]}, "pic": ""},
+    {"id": "son_kak_rukoy_snyalo", "w": "сон как рукой сняло", "r": "son kak rukoy snyalo", "k": "", "g": "", "t": {"en": ["all sleepiness vanished"]}, "pic": ""},
+    {"id": "voyti_v_privychku", "w": "войти в привычку", "r": "voyti v privychku", "k": "", "g": "", "t": {"en": ["to become a habit"]}, "pic": ""},
+    {"id": "davat_sebe_otdykh", "w": "давать себе отдых", "r": "davat sebe otdykh", "k": "", "g": "", "t": {"en": ["to give oneself a rest"]}, "pic": ""},
+    {"id": "ezhednevnik", "w": "ежедневник", "r": "ezhednevnik", "k": "", "g": "m", "t": {"en": ["planner", "diary"]}, "pic": "planner"},
+    {"id": "progulka_na_svezhem_vozdukhe", "w": "прогулка на свежем воздухе", "r": "progulka na svezhem vozdukhe", "k": "", "g": "f", "t": {"en": ["walk in the fresh air"]}, "pic": "to_walk"},
+    {"id": "dushevnaya_bol", "w": "душевная боль", "r": "dushevnaya bol", "k": "", "g": "f", "t": {"en": ["emotional pain", "heartache"]}, "pic": ""},
+    {"id": "neuverennost", "w": "неуверенность", "r": "neuverennost", "k": "", "g": "f", "t": {"en": ["insecurity", "self-doubt"]}, "pic": ""},
+    {"id": "samouvazhenie", "w": "самоуважение", "r": "samouvazhenie", "k": "", "g": "n", "t": {"en": ["self-respect", "self-esteem"]}, "pic": ""},
+    {"id": "podnyat_nastroenie", "w": "поднять настроение", "r": "podnyat nastroenie", "k": "", "g": "", "t": {"en": ["to cheer up", "to lift one's mood"]}, "pic": ""},
+    {"id": "isportit_nastroenie", "w": "испортить настроение", "r": "isportit nastroenie", "k": "", "g": "", "t": {"en": ["to spoil one's mood"]}, "pic": ""},
+    {"id": "perepady_nastroeniya", "w": "перепады настроения", "r": "perepady nastroeniya", "k": "", "g": "pl", "t": {"en": ["mood swings"]}, "pic": ""},
+    {"id": "krizis_srednego_vozrasta", "w": "кризис среднего возраста", "r": "krizis srednego vozrasta", "k": "", "g": "m", "t": {"en": ["midlife crisis"]}, "pic": ""},
+    {"id": "psikhosomatika", "w": "психосоматика", "r": "psikhosomatika", "k": "", "g": "f", "t": {"en": ["psychosomatics", "psychosomatic illness"]}, "pic": ""},
+    {"id": "bodrost", "w": "бодрость", "r": "bodrost", "k": "", "g": "f", "t": {"en": ["energy", "vigour"]}, "pic": ""},
+    {"id": "sonlivost", "w": "сонливость", "r": "sonlivost", "k": "", "g": "f", "t": {"en": ["drowsiness", "sleepiness"]}, "pic": ""},
+    {"id": "upadok_sil", "w": "упадок сил", "r": "upadok sil", "k": "", "g": "m", "t": {"en": ["loss of energy", "exhaustion"]}, "pic": ""},
+    {"id": "radovatsya_melocham", "w": "радоваться мелочам", "r": "radovatsya melocham", "k": "", "g": "", "t": {"en": ["to enjoy the little things"]}, "pic": ""},
+    {"id": "zhit_nastoyashchim", "w": "жить настоящим", "r": "zhit nastoyashchim", "k": "", "g": "", "t": {"en": ["to live in the present"]}, "pic": ""},
+    {"id": "plyt_po_techeniyu", "w": "плыть по течению", "r": "plyt po techeniyu", "k": "", "g": "", "t": {"en": ["to go with the flow", "to drift"]}, "pic": ""},
+    {"id": "zona_komforta", "w": "зона комфорта", "r": "zona komforta", "k": "", "g": "f", "t": {"en": ["comfort zone"]}, "pic": ""},
+    {"id": "vyyti_iz_zony_komforta", "w": "выйти из зоны комфорта", "r": "vyyti iz zony komforta", "k": "", "g": "", "t": {"en": ["to step out of one's comfort zone"]}, "pic": ""},
+    {"id": "opora", "w": "опора", "r": "opora", "k": "", "g": "f", "t": {"en": ["support", "pillar"]}, "pic": ""},
+    {"id": "uedinenie", "w": "уединение", "r": "uedinenie", "k": "", "g": "n", "t": {"en": ["solitude", "seclusion"]}, "pic": ""},
+    {"id": "smiritsya", "w": "смириться", "r": "smiritsya", "k": "", "g": "", "t": {"en": ["to come to terms with", "to accept"]}, "pic": ""},
+    {"id": "otpustit", "w": "отпустить", "r": "otpustit", "k": "", "g": "", "t": {"en": ["to let go"]}, "pic": ""},
+    {"id": "emotsionalnoe_vygoranie", "w": "эмоциональное выгорание", "r": "emotsionalnoe vygoranie", "k": "", "g": "n", "t": {"en": ["emotional burnout"]}, "pic": ""},
+    {"id": "privodit", "w": "приводить", "r": "privodit", "k": "", "g": "", "t": {"en": ["to lead (to)", "to bring"]}, "pic": "", "f": ["приводит", "приводить", "приводят"]},
+    {"id": "uslyshat", "w": "услышать", "r": "uslyshat", "k": "", "g": "", "t": {"en": ["to hear"]}, "pic": "", "f": ["услышал"]},
+    {"id": "nezametno", "w": "незаметно", "r": "nezametno", "k": "", "g": "", "t": {"en": ["unnoticed", "imperceptibly"]}, "pic": ""},
+    {"id": "dostatochno", "w": "достаточно", "r": "dostatochno", "k": "", "g": "", "t": {"en": ["enough"]}, "pic": ""},
+    {"id": "kharakter", "w": "характер", "r": "kharakter", "k": "", "g": "", "t": {"en": ["character", "temper"]}, "pic": ""},
+    {"id": "zamechat", "w": "замечать", "r": "zamechat", "k": "", "g": "", "t": {"en": ["to notice"]}, "pic": "", "f": ["замечаем", "замечает"]},
+    {"id": "prokruchivat", "w": "прокручивать", "r": "prokruchivat", "k": "", "g": "", "t": {"en": ["to go over (in one's mind)", "to scroll"]}, "pic": "", "f": ["прокручиваю"]},
+    {"id": "vdokhnut", "w": "вдохнуть", "r": "vdokhnut", "k": "", "g": "", "t": {"en": ["to breathe in"]}, "pic": ""},
+    {"id": "povod", "w": "повод", "r": "povod", "k": "", "g": "", "t": {"en": ["reason", "occasion (по любому поводу – over anything)"]}, "pic": "", "f": ["поводу"]},
+    {"id": "zasluzhivat", "w": "заслуживать", "r": "zasluzhivat", "k": "", "g": "", "t": {"en": ["to deserve"]}, "pic": "", "f": ["заслуживают"]},
+    {"id": "egoizm", "w": "эгоизм", "r": "egoizm", "k": "", "g": "m", "t": {"en": ["selfishness", "egoism"]}, "pic": ""},
+    {"id": "vyklyuchit", "w": "выключить", "r": "vyklyuchit", "k": "", "g": "", "t": {"en": ["to switch off"]}, "pic": ""},
+    {"id": "valitsya", "w": "валиться", "r": "valitsya", "k": "", "g": "", "t": {"en": ["to fall (валюсь с ног – I'm dead on my feet)"]}, "pic": "", "f": ["валюсь"]},
+    {"id": "psikhoterapevt", "w": "психотерапевт", "r": "psikhoterapevt", "k": "", "g": "m", "t": {"en": ["psychotherapist"]}, "pic": ""},
+    {"id": "prokrastinatsiya", "w": "прокрастинация", "r": "prokrastinatsiya", "k": "", "g": "f", "t": {"en": ["procrastination"]}, "pic": "", "f": ["прокрастинации"]},
+    {"id": "uskorit", "w": "ускорить", "r": "uskorit", "k": "", "g": "", "t": {"en": ["to speed up"]}, "pic": ""},
+    {"id": "podeystvovat", "w": "подействовать", "r": "podeystvovat", "k": "", "g": "", "t": {"en": ["to take effect", "to work"]}, "pic": "", "f": ["подействовали"]},
+    {"id": "volya", "w": "воля", "r": "volya", "k": "", "g": "", "t": {"en": ["will"]}, "pic": "", "f": ["воли"]},
+    {"id": "prevrashchat", "w": "превращать", "r": "prevrashchat", "k": "", "g": "", "t": {"en": ["to turn (into)"]}, "pic": ""},
+    {"id": "perepolnyat", "w": "переполнять", "r": "perepolnyat", "k": "", "g": "", "t": {"en": ["to overwhelm", "to fill"]}, "pic": "", "f": ["переполняет"]},
+    {"id": "obida", "w": "обида", "r": "obida", "k": "", "g": "f", "t": {"en": ["resentment", "hurt"]}, "pic": "", "f": ["обиду"]},
+    {"id": "perestat", "w": "перестать", "r": "perestat", "k": "", "g": "", "t": {"en": ["to stop (doing)"]}, "pic": ""},
+    {"id": "perenosit", "w": "переносить", "r": "perenosit", "k": "", "g": "", "t": {"en": ["to bear", "to carry", "to postpone"]}, "pic": "", "f": ["переносит"]},
+    {"id": "neizbezhno", "w": "неизбежно", "r": "neizbezhno", "k": "", "g": "", "t": {"en": ["inevitably"]}, "pic": ""},
+    {"id": "podskazyvat", "w": "подсказывать", "r": "podskazyvat", "k": "", "g": "", "t": {"en": ["to prompt", "to suggest"]}, "pic": "", "f": ["подсказывает", "подсказывал"]},
+    {"id": "snotvornoe", "w": "снотворное", "r": "snotvornoe", "k": "", "g": "", "t": {"en": ["sleeping pill"]}, "pic": "", "f": ["снотворные"]},
+    {"id": "prodavatsya", "w": "продаваться", "r": "prodavatsya", "k": "", "g": "", "t": {"en": ["to be sold"]}, "pic": "", "f": ["продаются"]},
+    {"id": "pokhozhe", "w": "похоже", "r": "pokhozhe", "k": "", "g": "", "t": {"en": ["it seems", "looks like"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "sebya",
+      "title": {
+        "en": "Look after yourself: себя and сам"
+      },
+      "note": {
+        "en": "«Себя» means myself, yourself, himself – any person – and always points back to the subject. It has no nominative: себя (genitive and accusative), себе (dative and prepositional), собой (instrumental). «Береги себя» – take care of yourself; «Он думает только о себе». Many set phrases use it: «чувствовать себя» (to feel), «взять себя в руки» (to pull yourself together), «прийти в себя» (to come round, recover), «быть довольным собой». «Сам» is different: it stresses the person and agrees like an adjective – сам, сама, сами: «Я сама справлюсь» – I'll manage by myself."
+      },
+      "table": [
+        [
+          "себя",
+          "Береги себя."
+        ],
+        [
+          "себе",
+          "Купи себе что-нибудь."
+        ],
+        [
+          "собой",
+          "Он доволен собой."
+        ],
+        [
+          "о себе",
+          "Расскажи о себе."
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Как ты себя чувствуешь после отпуска?",
+          "t": {
+            "en": "How are you feeling after your holiday?"
+          }
+        },
+        {
+          "s": "Перестань ругать себя за каждую ошибку.",
+          "t": {
+            "en": "Stop beating yourself up over every mistake."
+          }
+        },
+        {
+          "s": "Иногда полезно побыть наедине с собой.",
+          "t": {
+            "en": "Sometimes it's good to spend some time alone with yourself."
+          }
+        },
+        {
+          "s": "Спасибо, я сама справлюсь.",
+          "t": {
+            "en": "Thanks, I'll manage on my own."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Как вы ___ чувствуете?",
+          "a": "себя",
+          "opts": [
+            "себя",
+            "себе",
+            "собой"
+          ],
+          "t": {
+            "en": "How are you feeling?"
+          },
+          "why": {
+            "en": "чувствовать себя – accusative"
+          }
+        },
+        {
+          "s": "Он думает только о ___.",
+          "a": "себе",
+          "opts": [
+            "себе",
+            "себя",
+            "собой"
+          ],
+          "t": {
+            "en": "He only thinks about himself."
+          },
+          "why": {
+            "en": "о + prepositional: о себе"
+          }
+        },
+        {
+          "s": "Она недовольна ___.",
+          "a": "собой",
+          "opts": [
+            "собой",
+            "себя",
+            "себе"
+          ],
+          "t": {
+            "en": "She's unhappy with herself."
+          },
+          "why": {
+            "en": "недоволен + instrumental: собой"
+          }
+        },
+        {
+          "s": "Купи ___ что-нибудь приятное.",
+          "a": "себе",
+          "opts": [
+            "себе",
+            "себя",
+            "собой"
+          ],
+          "t": {
+            "en": "Buy yourself something nice."
+          },
+          "why": {
+            "en": "купить кому? → dative: себе"
+          }
+        },
+        {
+          "s": "Возьми ___ в руки, всё будет хорошо.",
+          "a": "себя",
+          "opts": [
+            "себя",
+            "себе",
+            "сам"
+          ],
+          "t": {
+            "en": "Pull yourself together – everything will be fine."
+          },
+          "why": {
+            "en": "взять себя в руки"
+          }
+        },
+        {
+          "s": "Спасибо, я ___ справлюсь.",
+          "a": "сама",
+          "opts": [
+            "сама",
+            "себя",
+            "собой"
+          ],
+          "t": {
+            "en": "Thanks, I'll manage by myself."
+          },
+          "why": {
+            "en": "emphatic «by myself» → сама"
+          }
+        },
+        {
+          "s": "Дети ___ убрали свою комнату.",
+          "a": "сами",
+          "opts": [
+            "сами",
+            "сам",
+            "себя"
+          ],
+          "t": {
+            "en": "The children tidied their room themselves."
+          },
+          "why": {
+            "en": "дети → сами"
+          }
+        }
+      ]
+    },
+    {
+      "id": "concessive_ni",
+      "title": {
+        "en": "Whatever happens: что бы ни, как бы ни"
+      },
+      "note": {
+        "en": "A question word + «бы ни» + past tense means «-ever, no matter»: «что бы ни случилось» – whatever happens; «как бы ты ни старался» – however hard you try; «где бы я ни был» – wherever I am; «кто бы ни звонил» – whoever calls; «сколько бы ни…» – no matter how much. The verb is always in the past form, even about the present or future. Don't mix up «ни» with «не»: here it's always «ни», and the sentence stays positive in meaning."
+      },
+      "table": [
+        [
+          "что бы ни",
+          "whatever"
+        ],
+        [
+          "как бы ни",
+          "however, no matter how"
+        ],
+        [
+          "где бы ни",
+          "wherever"
+        ],
+        [
+          "кто бы ни",
+          "whoever"
+        ],
+        [
+          "сколько бы ни",
+          "no matter how much"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Что бы ни случилось, я всегда буду на твоей стороне.",
+          "t": {
+            "en": "Whatever happens, I'll always be on your side."
+          }
+        },
+        {
+          "s": "Как бы ты ни устал, постарайся ложиться спать в одно время.",
+          "t": {
+            "en": "However tired you are, try to go to bed at the same time."
+          }
+        },
+        {
+          "s": "Где бы я ни был, вечером я звоню маме.",
+          "t": {
+            "en": "Wherever I am, I call my mum in the evening."
+          }
+        },
+        {
+          "s": "Сколько бы он ни спал, он всё равно чувствует себя уставшим.",
+          "t": {
+            "en": "No matter how much he sleeps, he still feels tired."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Что бы ___ случилось, я рядом.",
+          "a": "ни",
+          "opts": [
+            "ни",
+            "не",
+            "ли"
+          ],
+          "t": {
+            "en": "Whatever happens, I'm here for you."
+          },
+          "why": {
+            "en": "что бы ни – always ни"
+          }
+        },
+        {
+          "s": "Как бы ты ни ___, отдыхать тоже нужно.",
+          "a": "старался",
+          "opts": [
+            "старался",
+            "стараешься",
+            "стараться"
+          ],
+          "t": {
+            "en": "However hard you try, you need to rest too."
+          },
+          "why": {
+            "en": "бы ни + past tense"
+          }
+        },
+        {
+          "s": "___ бы я ни был, вечером я звоню маме.",
+          "a": "Где",
+          "opts": [
+            "Где",
+            "Куда",
+            "Когда"
+          ],
+          "t": {
+            "en": "Wherever I am, I call my mum in the evening."
+          },
+          "why": {
+            "en": "wherever → где бы ни"
+          }
+        },
+        {
+          "s": "Сколько бы он ни ___, он всё равно устаёт.",
+          "a": "спал",
+          "opts": [
+            "спал",
+            "спит",
+            "спать"
+          ],
+          "t": {
+            "en": "No matter how much he sleeps, he still gets tired."
+          },
+          "why": {
+            "en": "бы ни + past tense"
+          }
+        },
+        {
+          "s": "___ бы ни звонил, скажи, что меня нет.",
+          "a": "Кто",
+          "opts": [
+            "Кто",
+            "Что",
+            "Как"
+          ],
+          "t": {
+            "en": "Whoever calls, say I'm not in."
+          },
+          "why": {
+            "en": "whoever → кто бы ни"
+          }
+        },
+        {
+          "s": "Что бы ты ни ___, я тебя поддержу.",
+          "a": "решил",
+          "opts": [
+            "решил",
+            "решишь",
+            "решать"
+          ],
+          "t": {
+            "en": "Whatever you decide, I'll support you."
+          },
+          "why": {
+            "en": "бы ни + past tense"
+          }
+        },
+        {
+          "s": "Как ___ ни было трудно, не сдавайся.",
+          "a": "бы",
+          "opts": [
+            "бы",
+            "ли",
+            "же"
+          ],
+          "t": {
+            "en": "However hard it is, don't give up."
+          },
+          "why": {
+            "en": "как бы ни"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "В последнее время у меня плохое настроение, и я не понимаю почему.",
+      "tok": [],
+      "r": "V poslednee vremya u menya plokhoe nastroenie, i ya ne ponimayu pochemu.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Lately I've been in a bad mood, and I don't know why."
+        ]
+      }
+    },
+    {
+      "s": "Душевное здоровье так же важно, как физическое, но о нём говорят гораздо реже.",
+      "tok": [],
+      "r": "Dushevnoe zdorove tak zhe vazhno, kak fizicheskoe, no o nyom govoryat gorazdo rezhe.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Mental health is just as important as physical health, but people talk about it much less."
+        ]
+      }
+    },
+    {
+      "s": "Если тревога мешает тебе жить, не стыдно обратиться к психологу.",
+      "tok": [],
+      "r": "Esli trevoga meshaet tebe zhit, ne stydno obratitsya k psikhologu.",
+      "alt": [],
+      "t": {
+        "en": [
+          "If anxiety is getting in the way of your life, there's no shame in seeing a therapist."
+        ]
+      }
+    },
+    {
+      "s": "Выгорание часто начинается незаметно: сначала усталость, потом равнодушие ко всему.",
+      "tok": [],
+      "r": "Vygoranie chasto nachinaetsya nezametno: snachala ustalost, potom ravnodushie ko vsemu.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Burnout often starts unnoticed: first tiredness, then indifference to everything."
+        ]
+      }
+    },
+    {
+      "s": "Из-за бессонницы я по ночам лежу и прокручиваю в голове одни и те же мысли.",
+      "tok": [],
+      "r": "Iz-za bessonnitsy ya po nocham lezhu i prokruchivayu v golove odni i te zhe mysli.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Because of insomnia, I lie awake at night going over the same thoughts again and again."
+        ]
+      }
+    },
+    {
+      "s": "Я начала заниматься медитацией, и теперь мне легче справляться со стрессом.",
+      "tok": [],
+      "r": "Ya nachala zanimatsya meditatsiey, i teper mne legche spravlyatsya so stressom.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I've taken up meditation, and now I find it easier to cope with stress."
+        ]
+      }
+    },
+    {
+      "s": "Когда нервничаешь, попробуй медленно вдохнуть и следить за своим дыханием.",
+      "tok": [],
+      "r": "Kogda nervnichaesh, poprobuy medlenno vdokhnut i sledit za svoim dykhaniem.",
+      "alt": [],
+      "t": {
+        "en": [
+          "When you're nervous, try breathing in slowly and paying attention to your breath."
+        ]
+      }
+    },
+    {
+      "s": "В аптеке мне посоветовали лёгкое успокоительное на травах.",
+      "tok": [],
+      "r": "V apteke mne posovetovali lyogkoe uspokoitelnoe na travakh.",
+      "alt": [],
+      "t": {
+        "en": [
+          "At the pharmacy they recommended a mild herbal sedative."
+        ]
+      }
+    },
+    {
+      "s": "Одиночество – не то же самое, что жизнь в одиночку.",
+      "tok": [],
+      "r": "Odinochestvo – ne to zhe samoe, chto zhizn v odinochku.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Loneliness isn't the same thing as living alone."
+        ]
+      }
+    },
+    {
+      "s": "Поддержка друзей помогла мне пережить самый трудный год в жизни.",
+      "tok": [],
+      "r": "Podderzhka druzey pomogla mne perezhit samyy trudnyy god v zhizni.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My friends' support helped me get through the hardest year of my life."
+        ]
+      }
+    },
+    {
+      "s": "Он стал раздражаться по любому поводу и понял, что пора в отпуск.",
+      "tok": [],
+      "r": "On stal razdrazhatsya po lyubomu povodu i ponyal, chto pora v otpusk.",
+      "alt": [],
+      "t": {
+        "en": [
+          "He started getting irritated at the slightest thing and realised it was time for a holiday."
+        ]
+      }
+    },
+    {
+      "s": "Низкая самооценка часто мешает людям просить то, чего они заслуживают.",
+      "tok": [],
+      "r": "Nizkaya samootsenka chasto meshaet lyudyam prosit to, chego oni zasluzhivayut.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Low self-esteem often stops people asking for what they deserve."
+        ]
+      }
+    },
+    {
+      "s": "Уверенность в себе приходит не сразу, а с опытом и маленькими победами.",
+      "tok": [],
+      "r": "Uverennost v sebe prikhodit ne srazu, a s opytom i malenkimi pobedami.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Self-confidence doesn't come all at once but with experience and small victories."
+        ]
+      }
+    },
+    {
+      "s": "Заботиться о себе – это не эгоизм, а необходимость.",
+      "tok": [],
+      "r": "Zabotitsya o sebe – eto ne egoizm, a neobkhodimost.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Taking care of yourself isn't selfishness – it's a necessity."
+        ]
+      }
+    },
+    {
+      "s": "Иногда, чтобы расслабиться, достаточно выключить телефон и погулять в парке.",
+      "tok": [],
+      "r": "Inogda, chtoby rasslabitsya, dostatochno vyklyuchit telefon i pogulyat v parke.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Sometimes, to relax, it's enough to switch off your phone and go for a walk in the park."
+        ]
+      }
+    },
+    {
+      "s": "В любом случае не принимай таблетки без совета врача.",
+      "tok": [],
+      "r": "V lyubom sluchae ne prinimay tabletki bez soveta vracha.",
+      "alt": [],
+      "t": {
+        "en": [
+          "In any case, don't take pills without a doctor's advice."
+        ]
+      }
+    },
+    {
+      "s": "Депрессия – это болезнь, а не плохой характер, и её нужно лечить.",
+      "tok": [],
+      "r": "Depressiya – eto bolezn, a ne plokhoy kharakter, i eyo nuzhno lechit.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Depression is an illness, not a bad character, and it needs treatment."
+        ]
+      }
+    },
+    {"s": "Последние месяцы я так много работал, что просто валюсь с ног.", "tok": [], "r": "Poslednie mesyatsy ya tak mnogo rabotal, chto prosto valyus s nog.", "alt": [], "t": {"en": ["I've worked so much these last months that I'm dead on my feet."]}},
+    {"s": "Психотерапевт посоветовал мне вести дневник благодарности.", "tok": [], "r": "Psikhoterapevt posovetoval mne vesti dnevnik blagodarnosti.", "alt": [], "t": {"en": ["My therapist advised me to keep a gratitude journal."]}},
+    {"s": "Когда у меня случилась первая паническая атака, я подумал, что это сердце.", "tok": [], "r": "Kogda u menya sluchilas pervaya panicheskaya ataka, ya podumal, chto eto serdtse.", "alt": [], "t": {"en": ["When I had my first panic attack, I thought it was my heart."]}},
+    {"s": "Не накручивай себя: скорее всего, начальник просто был не в духе.", "tok": [], "r": "Ne nakruchivay sebya: skoree vsego, nachalnik prosto byl ne v dukhe.", "alt": [], "t": {"en": ["Don't work yourself up: most likely your boss was just in a bad mood."]}},
+    {"s": "Перфекционизм часто приводит к прокрастинации: страшно начать, если не можешь сделать идеально.", "tok": [], "r": "Perfektsionizm chasto privodit k prokrastinatsii: strashno nachat, esli ne mozhesh sdelat idealno.", "alt": [], "t": {"en": ["Perfectionism often leads to procrastination: it's scary to start if you can't do it perfectly."]}},
+    {"s": "Иногда нужно просто выговориться, а не получить совет.", "tok": [], "r": "Inogda nuzhno prosto vygovoritsya, a ne poluchit sovet.", "alt": [], "t": {"en": ["Sometimes you just need to get it off your chest rather than get advice."]}},
+    {"s": "Спасибо, что выслушала меня – у меня прямо камень с души свалился.", "tok": [], "r": "Spasibo, chto vyslushala menya – u menya pryamo kamen s dushi svalilsya.", "alt": [], "t": {"en": ["Thanks for hearing me out – it's a real weight off my mind."]}},
+    {"s": "После развода её совсем выбило из колеи, но она не опустила руки.", "tok": [], "r": "Posle razvoda eyo sovsem vybilo iz kolei, no ona ne opustila ruki.", "alt": [], "t": {"en": ["The divorce really threw her off balance, but she didn't give up."]}},
+    {"s": "Научиться говорить «нет» и защищать личные границы – важная часть заботы о себе.", "tok": [], "r": "Nauchitsya govorit «net» i zashchishchat lichnye granitsy – vazhnaya chast zaboty o sebe.", "alt": [], "t": {"en": ["Learning to say no and protect your personal boundaries is an important part of self-care."]}},
+    {"s": "Цифровой детокс помог мне сократить экранное время почти вдвое.", "tok": [], "r": "Tsifrovoy detoks pomog mne sokratit ekrannoe vremya pochti vdvoe.", "alt": [], "t": {"en": ["A digital detox helped me cut my screen time almost in half."]}},
+    {"s": "Когда я на нервах, мне помогают дыхательные упражнения и прогулка на свежем воздухе.", "tok": [], "r": "Kogda ya na nervakh, mne pomogayut dykhatelnye uprazhneniya i progulka na svezhem vozdukhe.", "alt": [], "t": {"en": ["When I'm on edge, breathing exercises and a walk in the fresh air help me."]}},
+    {"s": "Не зацикливайся на ошибках – лучше подумай, что можно сделать по-другому.", "tok": [], "r": "Ne zatsiklivaysya na oshibkakh – luchshe podumay, chto mozhno sdelat po-drugomu.", "alt": [], "t": {"en": ["Don't dwell on your mistakes – think instead about what you can do differently."]}},
+    {"s": "Чувство вины и стыд мешают ему обратиться за помощью.", "tok": [], "r": "Chuvstvo viny i styd meshayut emu obratitsya za pomoshchyu.", "alt": [], "t": {"en": ["Guilt and shame keep him from seeking help."]}},
+    {"s": "Горе после утраты нельзя ускорить, его можно только пережить.", "tok": [], "r": "Gore posle utraty nelzya uskorit, ego mozhno tolko perezhit.", "alt": [], "t": {"en": ["Grief after a loss can't be hurried, it can only be lived through."]}},
+    {"s": "Как только я услышал эту новость, сон как рукой сняло.", "tok": [], "r": "Kak tolko ya uslyshal etu novost, son kak rukoy snyalo.", "alt": [], "t": {"en": ["As soon as I heard the news, all my sleepiness vanished."]}},
+    {"s": "На душе кошки скребут, а почему – сам не понимаю.", "tok": [], "r": "Na dushe koshki skrebut, a pochemu – sam ne ponimayu.", "alt": [], "t": {"en": ["I feel miserable, and I don't even know why."]}},
+    {"s": "Антидепрессанты подействовали не сразу, и сначала были побочные эффекты.", "tok": [], "r": "Antidepressanty podeystvovali ne srazu, i snachala byli pobochnye effekty.", "alt": [], "t": {"en": ["The antidepressants didn't work straight away, and at first there were side effects."]}},
+    {"s": "Сила воли не бесконечна, поэтому полезные дела лучше превращать в привычку.", "tok": [], "r": "Sila voli ne beskonechna, poetomu poleznye dela luchshe prevrashchat v privychku.", "alt": [], "t": {"en": ["Willpower isn't endless, so it's better to turn useful things into habits."]}},
+    {"s": "Он такой уравновешенный, что я ни разу не видел, чтобы он сорвался.", "tok": [], "r": "On takoy uravnoveshennyy, chto ya ni razu ne videl, chtoby on sorvalsya.", "alt": [], "t": {"en": ["He's so even-tempered that I've never once seen him lose it."]}},
+    {"s": "Из-за переутомления я стал рассеянным и забывчивым.", "tok": [], "r": "Iz-za pereutomleniya ya stal rasseyannym i zabyvchivym.", "alt": [], "t": {"en": ["Because of overwork I've become absent-minded and forgetful."]}},
+    {"s": "Когда тебя переполняет злость, попробуй сначала отвлечься, а потом уже отвечать.", "tok": [], "r": "Kogda tebya perepolnyaet zlost, poprobuy snachala otvlechsya, a potom uzhe otvechat.", "alt": [], "t": {"en": ["When you're full of anger, try to take your mind off it first and only then respond."]}},
+    {"s": "После отпуска я наконец восстановилась и снова чувствую мотивацию.", "tok": [], "r": "Posle otpuska ya nakonets vosstanovilas i snova chuvstvuyu motivatsiyu.", "alt": [], "t": {"en": ["After my holiday I've finally recharged and feel motivated again."]}},
+    {"s": "Простить обиду – не значит забыть, это значит перестать жить прошлым.", "tok": [], "r": "Prostit obidu – ne znachit zabyt, eto znachit perestat zhit proshlym.", "alt": [], "t": {"en": ["Forgiving a hurt doesn't mean forgetting it – it means you stop living in the past."]}},
+    {"s": "Самочувствие во многом зависит от режима сна и нагрузки на работе.", "tok": [], "r": "Samochuvstvie vo mnogom zavisit ot rezhima sna i nagruzki na rabote.", "alt": [], "t": {"en": ["How you feel depends a lot on your sleep schedule and your workload."]}},
+    {"s": "Медитация по десять минут в день вошла у меня в привычку.", "tok": [], "r": "Meditatsiya po desyat minut v den voshla u menya v privychku.", "alt": [], "t": {"en": ["Ten minutes of meditation a day has become a habit for me."]}},
+    {"s": "Возьми себя в руки, всё не так страшно, как кажется.", "tok": [], "r": "Vozmi sebya v ruki, vsyo ne tak strashno, kak kazhetsya.", "alt": [], "t": {"en": ["Pull yourself together – it's not as bad as it seems."]}},
+    {"s": "Осознанность – это умение замечать свои мысли и не верить каждой из них.", "tok": [], "r": "Osoznannost – eto umenie zamechat svoi mysli i ne verit kazhdoy iz nikh.", "alt": [], "t": {"en": ["Mindfulness is the ability to notice your thoughts without believing every one of them."]}},
+    {"s": "Она очень ранимая и впечатлительная, поэтому тяжело переносит критику.", "tok": [], "r": "Ona ochen ranimaya i vpechatlitelnaya, poetomu tyazhelo perenosit kritiku.", "alt": [], "t": {"en": ["She's very sensitive and impressionable, so she takes criticism hard."]}},
+    {"s": "Не забывай давать себе отдых, иначе выгорание неизбежно.", "tok": [], "r": "Ne zabyvay davat sebe otdykh, inache vygoranie neizbezhno.", "alt": [], "t": {"en": ["Don't forget to give yourself a rest, or burnout is inevitable."]}},
+    {"s": "Внутренний голос подсказывал мне, что пора что-то менять.", "tok": [], "r": "Vnutrenniy golos podskazyval mne, chto pora chto-to menyat.", "alt": [], "t": {"en": ["My inner voice was telling me it was time to change something."]}},
+    {"s": "Душевное равновесие для меня важнее, чем высокая зарплата.", "tok": [], "r": "Dushevnoe ravnovesie dlya menya vazhnee, chem vysokaya zarplata.", "alt": [], "t": {"en": ["Peace of mind matters more to me than a high salary."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "At the pharmacy late in the evening"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "Добрый вечер. У вас есть что-нибудь от бессонницы?",
+        "tok": [],
+        "r": "Dobryy vecher. U vas est chto-nibud ot bessonnitsy?",
+        "t": {
+          "en": "Good evening. Do you have anything for insomnia?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Есть. А давно вы плохо спите?",
+        "tok": [],
+        "r": "Est. A davno vy plokho spite?",
+        "t": {
+          "en": "Yes. Have you been sleeping badly for long?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Недели три. Ложусь, а в голове крутятся мысли о работе.",
+        "tok": [],
+        "r": "Nedeli tri. Lozhus, a v golove krutyatsya mysli o rabote.",
+        "t": {
+          "en": "About three weeks. I go to bed, and thoughts about work keep spinning in my head."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Понятно. Сильные снотворные продаются только по рецепту, но могу предложить лёгкое успокоительное на травах.",
+        "tok": [],
+        "r": "Ponyatno. Silnye snotvornye prodayutsya tolko po retseptu, no mogu predlozhit lyogkoe uspokoitelnoe na travakh.",
+        "t": {
+          "en": "I see. Strong sleeping pills are prescription only, but I can offer a mild herbal sedative."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Давайте. Только чтобы утром не было тяжёлой головы.",
+        "tok": [],
+        "r": "Davayte. Tolko chtoby utrom ne bylo tyazhyoloy golovy.",
+        "t": {
+          "en": "All right. Just so I don't wake up groggy."
+        }
+      },
+      {
+        "who": "local",
+        "s": "От этого не будет. Принимайте за час до сна. И ещё совет, если позволите.",
+        "tok": [],
+        "r": "Ot etogo ne budet. Prinimayte za chas do sna. I eshchyo sovet, esli pozvolite.",
+        "t": {
+          "en": "This won't do that. Take it an hour before bed. And one more piece of advice, if I may."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Конечно.",
+        "tok": [],
+        "r": "Konechno.",
+        "t": {
+          "en": "Of course."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Как бы вы ни устали, выключайте телефон хотя бы за час до сна.",
+        "tok": [],
+        "r": "Kak by vy ni ustali, vyklyuchayte telefon khotya by za chas do sna.",
+        "t": {
+          "en": "However tired you are, switch off your phone at least an hour before bed."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Это трудно. Я как раз перед сном отвечаю на письма.",
+        "tok": [],
+        "r": "Eto trudno. Ya kak raz pered snom otvechayu na pisma.",
+        "t": {
+          "en": "That's hard. That's exactly when I answer emails."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Вот поэтому мысли и крутятся. Работа подождёт до утра.",
+        "tok": [],
+        "r": "Vot poetomu mysli i krutyatsya. Rabota podozhdyot do utra.",
+        "t": {
+          "en": "That's why your thoughts keep spinning. Work can wait till morning."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Вы правы. Похоже, мне надо больше заботиться о себе.",
+        "tok": [],
+        "r": "Vy pravy. Pokhozhe, mne nado bolshe zabotitsya o sebe.",
+        "t": {
+          "en": "You're right. Looks like I need to take better care of myself."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Именно. А если через две недели лучше не станет, обязательно сходите к врачу.",
+        "tok": [],
+        "r": "Imenno. A esli cherez dve nedeli luchshe ne stanet, obyazatelno skhodite k vrachu.",
+        "t": {
+          "en": "Exactly. And if you don't feel better in two weeks, be sure to see a doctor."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Why can't the customer sleep?"
+        },
+        "opts": {
+          "en": [
+            "noisy neighbours",
+            "thoughts about work",
+            "too much coffee"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "What does the pharmacist sell him?"
+        },
+        "opts": {
+          "en": [
+            "strong sleeping pills",
+            "a mild herbal sedative",
+            "vitamins"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "What advice does she give?"
+        },
+        "opts": {
+          "en": [
+            "switch off the phone an hour before bed",
+            "work later in the evening",
+            "drink warm milk"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "One small entry"},
+    "lines": [
+      {"who": "text", "s": "Полгода назад у меня случилась первая паническая атака – прямо в метро.", "tok": [], "r": "Polgoda nazad u menya sluchilas pervaya panicheskaya ataka – pryamo v metro.", "t": {"en": "Six months ago I had my first panic attack – right on the metro."}},
+      {"who": "text", "s": "Мне было так страшно, что я думала: это конец.", "tok": [], "r": "Mne bylo tak strashno, chto ya dumala: eto konets.", "t": {"en": "I was so frightened I thought: this is the end."}},
+      {"who": "text", "s": "После этого я долго боялась выходить из дома и стыдилась своей тревоги.", "tok": [], "r": "Posle etogo ya dolgo boyalas vykhodit iz doma i stydilas svoey trevogi.", "t": {"en": "After that, for a long time I was afraid to leave the house and ashamed of my anxiety."}},
+      {"who": "text", "s": "Подруга убедила меня пойти к психологу.", "tok": [], "r": "Podruga ubedila menya poyti k psikhologu.", "t": {"en": "A friend talked me into going to a psychologist."}},
+      {"who": "text", "s": "На первой встрече я не могла сказать ни слова и просто выплакалась.", "tok": [], "r": "Na pervoy vstreche ya ne mogla skazat ni slova i prosto vyplakalas.", "t": {"en": "At the first session I couldn't say a word and just had a good cry."}},
+      {"who": "text", "s": "Психолог научила меня следить за дыханием и не бороться с мыслями, а наблюдать за ними.", "tok": [], "r": "Psikholog nauchila menya sledit za dykhaniem i ne borotsya s myslyami, a nablyudat za nimi.", "t": {"en": "The psychologist taught me to watch my breathing and not to fight my thoughts but to observe them."}},
+      {"who": "text", "s": "Ещё она попросила меня каждый вечер записывать одну вещь, которая получилась.", "tok": [], "r": "Eshchyo ona poprosila menya kazhdyy vecher zapisyvat odnu veshch, kotoraya poluchilas.", "t": {"en": "She also asked me to write down every evening one thing that had gone well."}},
+      {"who": "text", "s": "Сначала это были простые вещи: «приготовила ужин», «позвонила маме».", "tok": [], "r": "Snachala eto byli prostye veshchi: «prigotovila uzhin», «pozvonila mame».", "t": {"en": "At first these were little things: \"cooked dinner\", \"called Mum\"."}},
+      {"who": "text", "s": "Вчера я написала: «пять станций на метро – и без паники».", "tok": [], "r": "Vchera ya napisala: «pyat stantsiy na metro – i bez paniki».", "t": {"en": "Yesterday I wrote: \"five stops on the metro – and no panic\"."}},
+      {"who": "text", "s": "Это самые короткие слова в моём дневнике и самые важные.", "tok": [], "r": "Eto samye korotkie slova v moyom dnevnike i samye vazhnye.", "t": {"en": "They're the shortest words in my diary, and the most important ones."}}
+    ],
+    "questions": [
+      {"q": {"en": "Where did the first panic attack happen?"}, "opts": {"en": ["At work", "At home", "On the metro"]}, "a": 2},
+      {"q": {"en": "What did the psychologist ask her to do every evening?"}, "opts": {"en": ["Go for a run", "Write down one thing that went well", "Take a sedative"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u40s1", "words": ["nastroenie", "podnyat_nastroenie", "isportit_nastroenie", "perepady_nastroeniya", "ne_v_dukhe", "ne_v_sebe", "emotsionalnyy", "dushevnyy", "udovletvorenie", "zhizneradostnyy", "bodrost", "razdrazhatsya", "razdrazhitelnyy", "vspylchivyy", "zlost", "gnev", "styd", "toska", "khandra", "unynie", "podavlennyy", "apatiya", "opustoshyonnost", "dushevnaya_bol", "na_dushe_koshki_skrebut", "kamen_s_dushi_svalilsya", "vpechatlitelnyy", "uravnoveshennyy", "mnitelnyy", "psikhoterapevt", "podeystvovat", "perenosit"], "grammar": []},
+    {"key": "u40s2", "words": ["stressovyy", "trevoga", "trevozhnost", "trevozhitsya", "bespokoystvo", "panika", "panicheskaya_ataka", "pristup", "fobiya", "navyazchivye_mysli", "mrachnye_mysli", "nakruchivat_sebya", "zatsiklivatsya", "na_nervakh", "vybit_iz_kolei", "emotsionalnoe_vygoranie", "istoshchenie", "pereutomlenie", "upadok_sil", "valitsya_s_nog", "sonlivost", "son_kak_rukoy_snyalo", "depressiya", "krizis_srednego_vozrasta", "psikhosomatika", "kontsentratsiya", "zabyvchivyy", "uslyshat", "kharakter", "valitsya"], "grammar": []},
+    {"key": "u40s3", "words": ["zabotitsya_o_sebe", "sebya", "samopomoshch", "spokoystvie", "umirotvorenie", "garmoniya", "balans", "dushevnoe_ravnovesie", "dykhanie", "dykhatelnye_uprazhneniya", "osoznannost", "osoznannyy", "zhit_nastoyashchim", "radovatsya_melocham", "rezhim_sna", "vosstanovitsya", "vosstanovlenie", "perezagruzka", "peredyshka", "davat_sebe_otdykh", "progulka_na_svezhem_vozdukhe", "tsifrovoy_detoks", "ekrannoe_vremya", "otvlechsya", "pereklyuchitsya", "lichnye_granitsy", "uedinenie", "resurs", "egoizm", "obida", "perestat", "neizbezhno", "pokhozhe"], "grammar": ["sebya"]},
+    {"key": "u40s4", "words": ["mysl", "myshlenie", "pozitivnoe_myshlenie", "ustanovka", "vnutrenniy", "vnutrenniy_golos", "osoznat", "samoanaliz", "samootsenka", "samouvazhenie", "uverennost", "neuverennost", "samokritika", "perfektsionizm", "perfektsionist", "otkladyvat_na_potom", "samodistsiplina", "ezhednevnik", "voyti_v_privychku", "zona_komforta", "vyyti_iz_zony_komforta", "stoykost", "vzyat_sebya_v_ruki", "derzhat_sebya_v_rukakh", "opustit_ruki", "plyt_po_techeniyu", "v_lyubom_sluchae", "privodit", "nezametno", "dostatochno", "zamechat", "povod", "zasluzhivat", "vyklyuchit", "prokrastinatsiya", "volya", "prevrashchat", "perepolnyat", "podskazyvat"], "grammar": ["concessive_ni"]},
+    {"key": "u40s5", "words": ["opora", "psikholog", "psikhologicheskiy", "psikhicheskoe_zdorove", "psikhoterapiya", "terapiya", "obratitsya_za_pomoshchyu", "vygovoritsya", "vyplakatsya", "doveritsya", "uyazvimost", "gore", "utrata", "sochuvstvie", "prinyatie", "smiritsya", "otpustit", "spravlyatsya", "antidepressant", "uspokoitelnoe", "pobochnyy_effekt", "prokruchivat", "vdokhnut", "uskorit", "snotvornoe", "prodavatsya"], "grammar": []}
+  ]
+}

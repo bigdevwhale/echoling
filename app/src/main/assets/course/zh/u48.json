@@ -1,0 +1,610 @@
+{
+  "id": "u48",
+  "level": "C1",
+  "place": "hotel",
+  "title": {"en": "Closing the deal", "ru": "Сделка"},
+  "words": [
+    {"id": "qianyue", "w": "签约", "r": "qiānyuē", "k": "", "g": "", "t": {"en": ["to sign a contract"], "ru": ["подписать договор", "заключить контракт"]}, "pic": ""},
+    {"id": "tiaokuan", "w": "条款", "r": "tiáokuǎn", "k": "", "g": "", "t": {"en": ["clause", "terms"], "ru": ["пункт (договора)", "условия"]}, "pic": ""},
+    {"id": "lirun", "w": "利润", "r": "lìrùn", "k": "", "g": "", "t": {"en": ["profit"], "ru": ["прибыль"]}, "pic": ""},
+    {"id": "shichang", "w": "市场", "r": "shìchǎng", "k": "", "g": "", "t": {"en": ["market"], "ru": ["рынок"]}, "pic": "market"},
+    {"id": "fene", "w": "份额", "r": "fèn'é", "k": "", "g": "", "t": {"en": ["share", "market share"], "ru": ["доля", "доля рынка"]}, "pic": ""},
+    {"id": "touzi", "w": "投资", "r": "tóuzī", "k": "", "g": "", "t": {"en": ["to invest", "investment"], "ru": ["вкладывать", "инвестиции"]}, "pic": ""},
+    {"id": "hezuo_huoban", "w": "合作伙伴", "r": "hézuò huǒbàn", "k": "", "g": "", "t": {"en": ["partner", "business partner"], "ru": ["партнёр", "деловой партнёр"]}, "pic": ""},
+    {"id": "gongyingshang", "w": "供应商", "r": "gōngyìngshāng", "k": "", "g": "", "t": {"en": ["supplier"], "ru": ["поставщик"]}, "pic": ""},
+    {"id": "dingdan", "w": "订单", "r": "dìngdān", "k": "", "g": "", "t": {"en": ["order (purchase)"], "ru": ["заказ"]}, "pic": ""},
+    {"id": "zhekou", "w": "折扣", "r": "zhékòu", "k": "", "g": "", "t": {"en": ["discount"], "ru": ["скидка"]}, "pic": ""},
+    {"id": "dixian", "w": "底线", "r": "dǐxiàn", "k": "", "g": "", "t": {"en": ["bottom line", "limit"], "ru": ["нижний предел", "черта, за которую не заходят"]}, "pic": ""},
+    {"id": "fengxian", "w": "风险", "r": "fēngxiǎn", "k": "", "g": "", "t": {"en": ["risk"], "ru": ["риск"]}, "pic": ""},
+    {"id": "jiaohuo", "w": "交货", "r": "jiāohuò", "k": "", "g": "", "t": {"en": ["to deliver goods", "delivery"], "ru": ["поставить товар", "поставка"]}, "pic": "delivery"},
+    {"id": "jianyu", "w": "鉴于", "r": "jiànyú", "k": "", "g": "", "t": {"en": ["in view of", "given that"], "ru": ["учитывая", "ввиду"]}, "pic": ""},
+    {"id": "yidan", "w": "一旦", "r": "yídàn", "k": "", "g": "", "t": {"en": ["once", "if ever"], "ru": ["стоит только", "если вдруг", "как только"]}, "pic": ""},
+    {"id": "wubi", "w": "务必", "r": "wùbì", "k": "", "g": "", "t": {"en": ["must", "be sure to"], "ru": ["непременно", "обязательно"]}, "pic": ""},
+    {"id": "chengyi", "w": "诚意", "r": "chéngyì", "k": "", "g": "", "t": {"en": ["sincerity", "good faith"], "ru": ["искренность", "добрая воля"]}, "pic": ""},
+    {"id": "chouma", "w": "筹码", "r": "chóumǎ", "k": "", "g": "", "t": {"en": ["bargaining chip"], "ru": ["козырь", "аргумент в торге"]}, "pic": ""},
+    {"id": "changyuan", "w": "长远", "r": "chángyuǎn", "k": "", "g": "", "t": {"en": ["long-term"], "ru": ["долгосрочный", "дальний"]}, "pic": ""},
+    {"id": "tao_jia_huan_jia", "w": "讨价还价", "r": "tǎo jià huán jià", "k": "", "g": "", "t": {"en": ["to haggle", "to bargain"], "ru": ["торговаться"]}, "pic": "haggle"},
+    {"id": "hu_hui_hu_li", "w": "互惠互利", "r": "hù huì hù lì", "k": "", "g": "", "t": {"en": ["mutual benefit"], "ru": ["взаимная выгода"]}, "pic": ""},
+    {"id": "yi_yan_wei_ding", "w": "一言为定", "r": "yì yán wéi dìng", "k": "", "g": "", "t": {"en": ["it's a deal", "agreed"], "ru": ["договорились", "по рукам"]}, "pic": ""},
+    {"id": "huo_bi_san_jia", "w": "货比三家", "r": "huò bǐ sān jiā", "k": "", "g": "", "t": {"en": ["to shop around", "to compare offers"], "ru": ["сравнить предложения", "приценяться"]}, "pic": ""},
+    {"id": "yixiangshu", "w": "意向书", "r": "yìxiàngshū", "k": "", "g": "", "t": {"en": ["letter of intent"], "ru": ["протокол о намерениях"]}, "pic": ""},
+    {"id": "beiwanglu", "w": "备忘录", "r": "bèiwànglù", "k": "", "g": "", "t": {"en": ["memorandum"], "ru": ["меморандум"]}, "pic": ""},
+    {"id": "buchong_xieyi", "w": "补充协议", "r": "bǔchōng xiéyì", "k": "", "g": "", "t": {"en": ["supplementary agreement"], "ru": ["дополнительное соглашение"]}, "pic": ""},
+    {"id": "weiyuejin", "w": "违约金", "r": "wéiyuējīn", "k": "", "g": "", "t": {"en": ["penalty for breach", "liquidated damages"], "ru": ["неустойка"]}, "pic": ""},
+    {"id": "suopei", "w": "索赔", "r": "suǒpéi", "k": "", "g": "", "t": {"en": ["to claim damages"], "ru": ["требовать возмещения"]}, "pic": ""},
+    {"id": "zhongcai", "w": "仲裁", "r": "zhòngcái", "k": "", "g": "", "t": {"en": ["arbitration"], "ru": ["арбитраж"]}, "pic": ""},
+    {"id": "huanjia", "w": "还价", "r": "huánjià", "k": "", "g": "", "t": {"en": ["to make a counteroffer"], "ru": ["предложить свою цену", "торговаться"]}, "pic": ""},
+    {"id": "danjia", "w": "单价", "r": "dānjià", "k": "", "g": "", "t": {"en": ["unit price"], "ru": ["цена за единицу"]}, "pic": ""},
+    {"id": "zongjia", "w": "总价", "r": "zǒngjià", "k": "", "g": "", "t": {"en": ["total price"], "ru": ["общая стоимость"]}, "pic": ""},
+    {"id": "maoli", "w": "毛利", "r": "máolì", "k": "", "g": "", "t": {"en": ["gross profit"], "ru": ["валовая прибыль"]}, "pic": ""},
+    {"id": "jingli_profit", "w": "净利", "r": "jìnglì", "k": "", "g": "", "t": {"en": ["net profit"], "ru": ["чистая прибыль"]}, "pic": ""},
+    {"id": "yingshou", "w": "营收", "r": "yíngshōu", "k": "", "g": "", "t": {"en": ["revenue"], "ru": ["выручка"]}, "pic": ""},
+    {"id": "huibaolv", "w": "回报率", "r": "huíbàolǜ", "k": "", "g": "", "t": {"en": ["rate of return"], "ru": ["норма прибыли", "доходность"]}, "pic": ""},
+    {"id": "xianjinliu", "w": "现金流", "r": "xiànjīnliú", "k": "", "g": "", "t": {"en": ["cash flow"], "ru": ["денежный поток"]}, "pic": ""},
+    {"id": "yufukuan", "w": "预付款", "r": "yùfùkuǎn", "k": "", "g": "", "t": {"en": ["advance payment"], "ru": ["предоплата", "аванс"]}, "pic": ""},
+    {"id": "weikuan", "w": "尾款", "r": "wěikuǎn", "k": "", "g": "", "t": {"en": ["final payment", "balance"], "ru": ["окончательный расчёт", "остаток суммы"]}, "pic": ""},
+    {"id": "zhangqi", "w": "账期", "r": "zhàngqī", "k": "", "g": "", "t": {"en": ["payment term"], "ru": ["срок оплаты", "отсрочка платежа"]}, "pic": ""},
+    {"id": "shuidian", "w": "税点", "r": "shuìdiǎn", "k": "", "g": "", "t": {"en": ["tax rate (on an invoice)"], "ru": ["процент налога"]}, "pic": ""},
+    {"id": "jiaoqi", "w": "交期", "r": "jiāoqī", "k": "", "g": "", "t": {"en": ["delivery date", "lead time"], "ru": ["срок поставки"]}, "pic": ""},
+    {"id": "qidinglian", "w": "起订量", "r": "qǐdìngliàng", "k": "", "g": "", "t": {"en": ["minimum order quantity"], "ru": ["минимальная партия"]}, "pic": ""},
+    {"id": "baozhiqi", "w": "保质期", "r": "bǎozhìqī", "k": "", "g": "", "t": {"en": ["warranty period", "shelf life"], "ru": ["гарантийный срок", "срок годности"]}, "pic": ""},
+    {"id": "zhiliang_biaozhun", "w": "质量标准", "r": "zhìliàng biāozhǔn", "k": "", "g": "", "t": {"en": ["quality standard"], "ru": ["стандарт качества"]}, "pic": ""},
+    {"id": "dakehu", "w": "大客户", "r": "dàkèhù", "k": "", "g": "", "t": {"en": ["key account", "major client"], "ru": ["крупный клиент"]}, "pic": ""},
+    {"id": "jingzhengli", "w": "竞争力", "r": "jìngzhēnglì", "k": "", "g": "", "t": {"en": ["competitiveness"], "ru": ["конкурентоспособность"]}, "pic": ""},
+    {"id": "zhezhong", "w": "折中", "r": "zhézhōng", "k": "", "g": "", "t": {"en": ["compromise", "meet halfway"], "ru": ["компромиссный", "найти середину"]}, "pic": ""},
+    {"id": "jiangju", "w": "僵局", "r": "jiāngjú", "k": "", "g": "", "t": {"en": ["deadlock", "stalemate"], "ru": ["тупик"]}, "pic": ""},
+    {"id": "qianti_tiaojian", "w": "前提条件", "r": "qiántí tiáojiàn", "k": "", "g": "", "t": {"en": ["precondition"], "ru": ["предварительное условие"]}, "pic": ""},
+    {"id": "chengjiaoe", "w": "成交额", "r": "chéngjiāo'é", "k": "", "g": "", "t": {"en": ["turnover", "deal value"], "ru": ["оборот", "сумма сделок"]}, "pic": ""},
+    {"id": "shangtan", "w": "商谈", "r": "shāngtán", "k": "", "g": "", "t": {"en": ["to discuss", "to talk over"], "ru": ["обсуждать", "переговоры"]}, "pic": ""},
+    {"id": "gufen", "w": "股份", "r": "gǔfèn", "k": "", "g": "", "t": {"en": ["share", "stake"], "ru": ["доля", "акции"]}, "pic": ""},
+    {"id": "konggu", "w": "控股", "r": "kònggǔ", "k": "", "g": "", "t": {"en": ["controlling stake", "to hold a controlling interest"], "ru": ["контрольный пакет"]}, "pic": ""},
+    {"id": "binggou", "w": "并购", "r": "bìnggòu", "k": "", "g": "", "t": {"en": ["merger and acquisition"], "ru": ["слияние и поглощение"]}, "pic": ""},
+    {"id": "shougou", "w": "收购", "r": "shōugòu", "k": "", "g": "", "t": {"en": ["to acquire", "acquisition"], "ru": ["покупка", "поглощение"]}, "pic": ""},
+    {"id": "tourenzhe", "w": "投资人", "r": "tóuzīrén", "k": "", "g": "", "t": {"en": ["investor"], "ru": ["инвестор"]}, "pic": ""},
+    {"id": "hezi", "w": "合资", "r": "hézī", "k": "", "g": "", "t": {"en": ["joint venture"], "ru": ["совместное предприятие"]}, "pic": ""},
+    {"id": "dailishang", "w": "代理商", "r": "dàilǐshāng", "k": "", "g": "", "t": {"en": ["agent", "distributor"], "ru": ["агент", "дистрибьютор"]}, "pic": ""},
+    {"id": "jingxiaoshang", "w": "经销商", "r": "jīngxiāoshāng", "k": "", "g": "", "t": {"en": ["dealer", "distributor"], "ru": ["дилер"]}, "pic": ""},
+    {"id": "dujia_daili", "w": "独家代理", "r": "dújiā dàilǐ", "k": "", "g": "", "t": {"en": ["exclusive agency"], "ru": ["эксклюзивное представительство"]}, "pic": ""},
+    {"id": "waibao", "w": "外包", "r": "wàibāo", "k": "", "g": "", "t": {"en": ["to outsource"], "ru": ["отдавать на аутсорсинг"]}, "pic": ""},
+    {"id": "xuyue", "w": "续约", "r": "xùyuē", "k": "", "g": "", "t": {"en": ["to renew a contract"], "ru": ["продлить договор"]}, "pic": ""},
+    {"id": "baomi_xieyi", "w": "保密协议", "r": "bǎomì xiéyì", "k": "", "g": "", "t": {"en": ["non-disclosure agreement"], "ru": ["соглашение о неразглашении"]}, "pic": ""},
+    {"id": "shangye_jimi", "w": "商业机密", "r": "shāngyè jīmì", "k": "", "g": "", "t": {"en": ["trade secret"], "ru": ["коммерческая тайна"]}, "pic": ""},
+    {"id": "zhishi_chanquan", "w": "知识产权", "r": "zhīshi chǎnquán", "k": "", "g": "", "t": {"en": ["intellectual property"], "ru": ["интеллектуальная собственность"]}, "pic": ""},
+    {"id": "faren", "w": "法人", "r": "fǎrén", "k": "", "g": "", "t": {"en": ["legal entity", "legal representative"], "ru": ["юридическое лицо"]}, "pic": ""},
+    {"id": "zeren_huafen", "w": "责任划分", "r": "zérèn huàfēn", "k": "", "g": "", "t": {"en": ["division of responsibilities"], "ru": ["разграничение ответственности"]}, "pic": ""},
+    {"id": "bukekangli", "w": "不可抗力", "r": "bùkěkànglì", "k": "", "g": "", "t": {"en": ["force majeure"], "ru": ["форс-мажор"]}, "pic": ""},
+    {"id": "xuqiu", "w": "需求", "r": "xūqiú", "k": "", "g": "", "t": {"en": ["demand", "need"], "ru": ["спрос", "потребность"]}, "pic": ""},
+    {"id": "gongying", "w": "供应", "r": "gōngyìng", "k": "", "g": "", "t": {"en": ["supply", "to supply"], "ru": ["поставка", "снабжать"]}, "pic": ""},
+    {"id": "gongbuyingqiu", "w": "供不应求", "r": "gōng bú yìng qiú", "k": "", "g": "", "t": {"en": ["demand exceeds supply"], "ru": ["спрос превышает предложение"]}, "pic": ""},
+    {"id": "kuozhang", "w": "扩张", "r": "kuòzhāng", "k": "", "g": "", "t": {"en": ["expansion", "to expand"], "ru": ["расширение", "расширяться"]}, "pic": ""},
+    {"id": "guimo", "w": "规模", "r": "guīmó", "k": "", "g": "", "t": {"en": ["scale", "size"], "ru": ["масштаб"]}, "pic": ""},
+    {"id": "jixiao", "w": "绩效", "r": "jìxiào", "k": "", "g": "", "t": {"en": ["performance (at work)"], "ru": ["результативность", "KPI"]}, "pic": ""},
+    {"id": "ticheng", "w": "提成", "r": "tíchéng", "k": "", "g": "", "t": {"en": ["commission", "percentage"], "ru": ["комиссионные", "процент с продаж"]}, "pic": ""},
+    {"id": "yongjin", "w": "佣金", "r": "yòngjīn", "k": "", "g": "", "t": {"en": ["commission", "brokerage fee"], "ru": ["комиссия", "вознаграждение посредника"]}, "pic": ""},
+    {"id": "huikou", "w": "回扣", "r": "huíkòu", "k": "", "g": "", "t": {"en": ["kickback"], "ru": ["откат"]}, "pic": ""},
+    {"id": "huilu", "w": "贿赂", "r": "huìlù", "k": "", "g": "", "t": {"en": ["bribe", "bribery"], "ru": ["взятка", "подкуп"]}, "pic": ""},
+    {"id": "shangwu_yanqing", "w": "商务宴请", "r": "shāngwù yànqǐng", "k": "", "g": "", "t": {"en": ["business dinner"], "ru": ["деловой ужин"]}, "pic": ""},
+    {"id": "yingchou", "w": "应酬", "r": "yìngchou", "k": "", "g": "", "t": {"en": ["social engagements (for work)", "to entertain clients"], "ru": ["деловые застолья", "светские обязанности"]}, "pic": ""},
+    {"id": "renmai", "w": "人脉", "r": "rénmài", "k": "", "g": "", "t": {"en": ["connections", "network"], "ru": ["связи", "круг знакомств"]}, "pic": ""},
+    {"id": "guanxi_wang", "w": "关系网", "r": "guānxiwǎng", "k": "", "g": "", "t": {"en": ["network of connections"], "ru": ["сеть связей"]}, "pic": ""},
+    {"id": "duijie", "w": "对接", "r": "duìjiē", "k": "", "g": "", "t": {"en": ["to liaise", "to link up"], "ru": ["наладить взаимодействие", "состыковать"]}, "pic": ""},
+    {"id": "juecequan", "w": "决策权", "r": "juécèquán", "k": "", "g": "", "t": {"en": ["decision-making power"], "ru": ["право принимать решения"]}, "pic": ""},
+    {"id": "pai_ban", "w": "拍板", "r": "pāibǎn", "k": "", "g": "", "t": {"en": ["to make the final call"], "ru": ["дать добро", "принять окончательное решение"]}, "pic": ""},
+    {"id": "ding_xialai", "w": "定下来", "r": "dìng xialai", "k": "", "g": "", "t": {"en": ["to settle", "to finalise"], "ru": ["окончательно договориться"]}, "pic": ""},
+    {"id": "xianjian_xiaoren", "w": "先小人后君子", "r": "xiān xiǎorén hòu jūnzǐ", "k": "", "g": "", "t": {"en": ["settle the hard terms first, stay friends after"], "ru": ["сначала обговорить неприятное, потом дружить"]}, "pic": ""},
+    {"id": "he_qi_sheng_cai", "w": "和气生财", "r": "hé qì shēng cái", "k": "", "g": "", "t": {"en": ["friendliness brings wealth"], "ru": ["доброжелательность приносит доход"]}, "pic": ""},
+    {"id": "zhi_ji_zhi_bi", "w": "知己知彼", "r": "zhī jǐ zhī bǐ", "k": "", "g": "", "t": {"en": ["know yourself and your opponent"], "ru": ["знай себя и знай противника"]}, "pic": ""},
+    {"id": "yi_tui_wei_jin", "w": "以退为进", "r": "yǐ tuì wéi jìn", "k": "", "g": "", "t": {"en": ["to retreat in order to advance"], "ru": ["отступить, чтобы выиграть"]}, "pic": ""},
+    {"id": "dian_dao_wei_zhi", "w": "点到为止", "r": "diǎn dào wéi zhǐ", "k": "", "g": "", "t": {"en": ["to hint and leave it there"], "ru": ["намекнуть и не развивать"]}, "pic": ""},
+    {"id": "wan_wu_yi_shi", "w": "万无一失", "r": "wàn wú yì shī", "k": "", "g": "", "t": {"en": ["absolutely safe", "foolproof"], "ru": ["без сучка без задоринки", "наверняка"]}, "pic": ""},
+    {"id": "yi_chui_zi_maimai", "w": "一锤子买卖", "r": "yì chuízi mǎimai", "k": "", "g": "", "t": {"en": ["one-off deal"], "ru": ["разовая сделка"]}, "pic": ""},
+    {"id": "lai_ri_fang_chang", "w": "来日方长", "r": "lái rì fāng cháng", "k": "", "g": "", "t": {"en": ["there will be plenty of time"], "ru": ["ещё не вечер", "всё впереди"]}, "pic": ""},
+    {"id": "shangyu", "w": "商誉", "r": "shāngyù", "k": "", "g": "", "t": {"en": ["goodwill", "business reputation"], "ru": ["деловая репутация"]}, "pic": ""},
+    {"id": "pinpai_xiaoying", "w": "品牌效应", "r": "pǐnpái xiàoyìng", "k": "", "g": "", "t": {"en": ["brand effect"], "ru": ["эффект бренда"]}, "pic": ""},
+    {"id": "changxiao", "w": "畅销", "r": "chàngxiāo", "k": "", "g": "", "t": {"en": ["to sell well", "best-selling"], "ru": ["хорошо продаваться", "ходовой"]}, "pic": ""},
+    {"id": "zhixiao", "w": "滞销", "r": "zhìxiāo", "k": "", "g": "", "t": {"en": ["to sell poorly", "unsaleable"], "ru": ["плохо продаваться", "неходовой"]}, "pic": ""},
+    {"id": "duikou", "w": "对口", "r": "duìkǒu", "k": "", "g": "", "t": {"en": ["matching", "relevant"], "ru": ["подходящий по профилю", "соответствующий"]}, "pic": ""},
+    {"id": "luodi", "w": "落地", "r": "luòdì", "k": "", "g": "", "t": {"en": ["to be implemented", "to come into effect"], "ru": ["реализоваться", "воплотиться"]}, "pic": ""},
+    {"id": "fuyi", "w": "复议", "r": "fùyì", "k": "", "g": "", "t": {"en": ["to reconsider"], "ru": ["пересмотреть"]}, "pic": ""},
+    {"id": "xiaoshou_qudao", "w": "销售渠道", "r": "xiāoshòu qúdào", "k": "", "g": "", "t": {"en": ["sales channel"], "ru": ["канал сбыта"]}, "pic": ""},
+    {"id": "shichang_diaoyan", "w": "市场调研", "r": "shìchǎng diàoyán", "k": "", "g": "", "t": {"en": ["market research"], "ru": ["исследование рынка"]}, "pic": ""},
+    {"id": "dingwei", "w": "定位", "r": "dìngwèi", "k": "", "g": "", "t": {"en": ["positioning"], "ru": ["позиционирование"]}, "pic": ""},
+    {"id": "mubiao_kehu", "w": "目标客户", "r": "mùbiāo kèhù", "k": "", "g": "", "t": {"en": ["target customers"], "ru": ["целевая аудитория", "целевые клиенты"]}, "pic": ""},
+    {"id": "fencheng", "w": "分成", "r": "fēnchéng", "k": "", "g": "", "t": {"en": ["revenue share", "to split profits"], "ru": ["раздел прибыли", "доля"]}, "pic": ""},
+    {"id": "lirunlv", "w": "利润率", "r": "lìrùnlǜ", "k": "", "g": "", "t": {"en": ["profit margin"], "ru": ["рентабельность", "маржа"]}, "pic": ""},
+    {"id": "caiwu_baobiao", "w": "财务报表", "r": "cáiwù bàobiǎo", "k": "", "g": "", "t": {"en": ["financial statements"], "ru": ["финансовая отчётность"]}, "pic": ""},
+    {"id": "shenji", "w": "审计", "r": "shěnjì", "k": "", "g": "", "t": {"en": ["audit"], "ru": ["аудит"]}, "pic": ""},
+    {"id": "zichan", "w": "资产", "r": "zīchǎn", "k": "", "g": "", "t": {"en": ["assets"], "ru": ["активы"]}, "pic": ""},
+    {"id": "fuzhai", "w": "负债", "r": "fùzhài", "k": "", "g": "", "t": {"en": ["liabilities", "debt"], "ru": ["обязательства", "долги"]}, "pic": ""},
+    {"id": "zhaiwu", "w": "债务", "r": "zhàiwù", "k": "", "g": "", "t": {"en": ["debt"], "ru": ["задолженность", "долг"]}, "pic": ""},
+    {"id": "danbao", "w": "担保", "r": "dānbǎo", "k": "", "g": "", "t": {"en": ["guarantee", "to vouch for"], "ru": ["гарантия", "поручиться"]}, "pic": "warranty"},
+    {"id": "diya", "w": "抵押", "r": "dǐyā", "k": "", "g": "", "t": {"en": ["collateral", "to mortgage"], "ru": ["залог", "заложить"]}, "pic": ""},
+    {"id": "baoguan", "w": "报关", "r": "bàoguān", "k": "", "g": "", "t": {"en": ["customs declaration"], "ru": ["таможенное оформление"]}, "pic": ""},
+    {"id": "maoyi_bilei", "w": "贸易壁垒", "r": "màoyì bìlěi", "k": "", "g": "", "t": {"en": ["trade barrier"], "ru": ["торговый барьер"]}, "pic": ""},
+    {"id": "yunying", "w": "运营", "r": "yùnyíng", "k": "", "g": "", "t": {"en": ["operations", "to operate"], "ru": ["операционная деятельность", "управлять"]}, "pic": ""},
+    {"id": "dongshihui", "w": "董事会", "r": "dǒngshìhuì", "k": "", "g": "", "t": {"en": ["board of directors"], "ru": ["совет директоров"]}, "pic": ""},
+    {"id": "zongcai", "w": "总裁", "r": "zǒngcái", "k": "", "g": "", "t": {"en": ["president", "CEO"], "ru": ["президент компании", "генеральный директор"]}, "pic": ""},
+    {"id": "gaoguan", "w": "高管", "r": "gāoguǎn", "k": "", "g": "", "t": {"en": ["senior executive"], "ru": ["топ-менеджер"]}, "pic": ""},
+    {"id": "chuangshiren", "w": "创始人", "r": "chuàngshǐrén", "k": "", "g": "", "t": {"en": ["founder"], "ru": ["основатель"]}, "pic": ""},
+    {"id": "chuchuang_gongsi", "w": "初创公司", "r": "chūchuàng gōngsī", "k": "", "g": "", "t": {"en": ["startup"], "ru": ["стартап"]}, "pic": ""},
+    {"id": "shangye_moshi", "w": "商业模式", "r": "shāngyè móshì", "k": "", "g": "", "t": {"en": ["business model"], "ru": ["бизнес-модель"]}, "pic": ""},
+    {"id": "hexin_jingzhengli", "w": "核心竞争力", "r": "héxīn jìngzhēnglì", "k": "", "g": "", "t": {"en": ["core competence"], "ru": ["ключевое преимущество"]}, "pic": ""},
+    {"id": "chayihua", "w": "差异化", "r": "chāyìhuà", "k": "", "g": "", "t": {"en": ["differentiation"], "ru": ["дифференциация", "отличие от других"]}, "pic": ""},
+    {"id": "jiagezhan", "w": "价格战", "r": "jiàgézhàn", "k": "", "g": "", "t": {"en": ["price war"], "ru": ["ценовая война"]}, "pic": ""},
+    {"id": "lianshou", "w": "联手", "r": "liánshǒu", "k": "", "g": "", "t": {"en": ["to join forces"], "ru": ["объединить усилия"]}, "pic": ""},
+    {"id": "qiang_qiang_lianhe", "w": "强强联合", "r": "qiáng qiáng liánhé", "k": "", "g": "", "t": {"en": ["alliance of strong players"], "ru": ["союз сильных"]}, "pic": ""},
+    {"id": "tanpanzhuo", "w": "谈判桌", "r": "tánpànzhuō", "k": "", "g": "", "t": {"en": ["negotiating table"], "ru": ["стол переговоров"]}, "pic": ""},
+    {"id": "dijia", "w": "底价", "r": "dǐjià", "k": "", "g": "", "t": {"en": ["floor price", "lowest price"], "ru": ["минимальная цена"]}, "pic": ""},
+    {"id": "kaijia", "w": "开价", "r": "kāijià", "k": "", "g": "", "t": {"en": ["to name a price", "opening offer"], "ru": ["назвать цену", "первое предложение"]}, "pic": ""},
+    {"id": "yaojia", "w": "要价", "r": "yàojià", "k": "", "g": "", "t": {"en": ["asking price"], "ru": ["запрашиваемая цена"]}, "pic": ""},
+    {"id": "shajia", "w": "杀价", "r": "shājià", "k": "", "g": "", "t": {"en": ["to beat down the price"], "ru": ["сбить цену"]}, "pic": ""},
+    {"id": "yikoujia", "w": "一口价", "r": "yìkǒujià", "k": "", "g": "", "t": {"en": ["fixed price", "final offer"], "ru": ["окончательная цена", "без торга"]}, "pic": ""},
+    {"id": "zhuanrang", "w": "转让", "r": "zhuǎnràng", "k": "", "g": "", "t": {"en": ["to transfer", "to sell on"], "ru": ["передать", "уступить права"]}, "pic": ""},
+    {"id": "zulin", "w": "租赁", "r": "zūlìn", "k": "", "g": "", "t": {"en": ["lease", "leasing"], "ru": ["аренда", "лизинг"]}, "pic": ""},
+    {"id": "kuajing", "w": "跨境", "r": "kuàjìng", "k": "", "g": "", "t": {"en": ["cross-border"], "ru": ["трансграничный"]}, "pic": ""},
+    {"id": "zhangmu", "w": "账目", "r": "zhàngmù", "k": "", "g": "", "t": {"en": ["accounts"], "ru": ["счета", "бухгалтерия"]}, "pic": ""},
+    {"id": "duizhang", "w": "对账", "r": "duìzhàng", "k": "", "g": "", "t": {"en": ["to reconcile accounts"], "ru": ["сверить счета"]}, "pic": ""},
+    {"id": "beiyong_fangan", "w": "备用方案", "r": "bèiyòng fāng'àn", "k": "", "g": "", "t": {"en": ["fallback plan", "plan B"], "ru": ["запасной вариант"]}, "pic": ""},
+    {"id": "shi_zai_bi_de", "w": "势在必得", "r": "shì zài bì dé", "k": "", "g": "", "t": {"en": ["determined to win at all costs"], "ru": ["любой ценой добиться своего"]}, "pic": ""},
+    {"id": "ying_ren_er_jie", "w": "迎刃而解", "r": "yíng rèn ér jiě", "k": "", "g": "", "t": {"en": ["to be easily resolved"], "ru": ["решиться само собой", "легко разрешиться"]}, "pic": ""},
+    {"id": "you_li_ke_tu", "w": "有利可图", "r": "yǒu lì kě tú", "k": "", "g": "", "t": {"en": ["profitable", "worth it"], "ru": ["выгодный", "есть чем поживиться"]}, "pic": ""},
+    {"id": "yi_ben_wan_li", "w": "一本万利", "r": "yì běn wàn lì", "k": "", "g": "", "t": {"en": ["small outlay, huge profit"], "ru": ["малые вложения – огромная прибыль"]}, "pic": ""},
+    {"id": "jian_hao_jiu_shou", "w": "见好就收", "r": "jiàn hǎo jiù shōu", "k": "", "g": "", "t": {"en": ["to quit while one is ahead"], "ru": ["вовремя остановиться"]}, "pic": ""},
+    {"id": "cheng_ren_zhi_mei", "w": "成人之美", "r": "chéng rén zhī měi", "k": "", "g": "", "t": {"en": ["to help others get what they want"], "ru": ["помочь другому добиться желаемого"]}, "pic": ""},
+    {"id": "xianjin_jiesuan", "w": "结算", "r": "jiésuàn", "k": "", "g": "", "t": {"en": ["settlement (of accounts)", "to settle"], "ru": ["расчёт", "рассчитаться"]}, "pic": ""},
+    {"id": "zhongjianshang", "w": "中间商", "r": "zhōngjiānshāng", "k": "", "g": "", "t": {"en": ["middleman"], "ru": ["посредник"]}, "pic": ""},
+    {"id": "chajia", "w": "差价", "r": "chājià", "k": "", "g": "", "t": {"en": ["price difference", "margin"], "ru": ["разница в цене"]}, "pic": ""},
+    {"id": "lianmai", "w": "连锁", "r": "liánsuǒ", "k": "", "g": "", "t": {"en": ["chain (of shops)"], "ru": ["сеть (магазинов)"]}, "pic": "chain"},
+    {"id": "jiameng", "w": "加盟", "r": "jiāméng", "k": "", "g": "", "t": {"en": ["franchise", "to join"], "ru": ["франшиза", "присоединиться"]}, "pic": ""},
+    {"id": "shangbiao", "w": "商标", "r": "shāngbiāo", "k": "", "g": "", "t": {"en": ["trademark"], "ru": ["товарный знак"]}, "pic": ""},
+    {"id": "lianghao_xinyu", "w": "信誉", "r": "xìnyù", "k": "", "g": "", "t": {"en": ["reputation", "credit standing"], "ru": ["репутация", "надёжность"]}, "pic": ""},
+    {"id": "tanpan_jiqiao", "w": "谈判技巧", "r": "tánpàn jìqiǎo", "k": "", "g": "", "t": {"en": ["negotiation skills"], "ru": ["навыки переговоров"]}, "pic": ""},
+    {"id": "fengxian_kongzhi", "w": "风控", "r": "fēngkòng", "k": "", "g": "", "t": {"en": ["risk control"], "ru": ["управление рисками"]}, "pic": ""},
+    {"id": "baozhengjin", "w": "保证金", "r": "bǎozhèngjīn", "k": "", "g": "", "t": {"en": ["security deposit", "margin"], "ru": ["залог", "гарантийный взнос"]}, "pic": ""},
+    {"id": "rangli", "w": "让利", "r": "rànglì", "k": "", "g": "", "t": {"en": ["to give up part of the profit"], "ru": ["поделиться прибылью", "сделать скидку за свой счёт"]}, "pic": ""},
+    {"id": "bo_li_duo_xiao", "w": "薄利多销", "r": "bó lì duō xiāo", "k": "", "g": "", "t": {"en": ["small profits, quick turnover"], "ru": ["низкая наценка – большие продажи"]}, "pic": ""},
+    {"id": "waimao", "w": "外贸", "r": "wàimào", "k": "", "g": "", "t": {"en": ["foreign trade"], "ru": ["внешняя торговля"]}, "pic": ""},
+    {"id": "tanbulong", "w": "谈不拢", "r": "tánbulǒng", "k": "", "g": "", "t": {"en": ["fail to reach agreement"], "ru": ["не договориться"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "jianyu",
+      "title": {
+        "en": "In view of: 鉴于",
+        "ru": "Учитывая: 鉴于"
+      },
+      "note": {
+        "en": "鉴于 + a situation, then a decision: \"in view of, given that\". 鉴于原材料价格上涨，我们不得不调整报价 – \"given the rise in raw material prices, we have to adjust our quote\". It belongs to business emails, contracts and official notices. Compare 由于, which simply names a cause: 鉴于 implies someone has weighed the situation and decided, so the second clause usually has 我们决定, 建议 or a similar decision. 鉴于此 means \"in view of this\".",
+        "ru": "鉴于 + обстоятельство, а затем решение: «учитывая, ввиду». 鉴于原材料价格上涨，我们不得不调整报价 – «ввиду роста цен на сырьё мы вынуждены пересмотреть цены». Это язык деловых писем, договоров и официальных объявлений. Сравни с 由于, которое просто называет причину: 鉴于 подразумевает, что кто-то взвесил обстоятельства и принял решение, поэтому во второй части обычно 我们决定, 建议 и т. п. 鉴于此 – «ввиду этого»."
+      },
+      "table": [
+        [
+          "鉴于 + situation，decision",
+          "учитывая…, ввиду…"
+        ],
+        [
+          "鉴于此，…",
+          "ввиду этого…"
+        ],
+        [
+          "由于 …，result",
+          "из-за… (просто причина)"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "鉴于原材料价格上涨，我们不得不调整报价。",
+          "t": {
+            "en": "Given the rise in raw material prices, we have to adjust our quote.",
+            "ru": "Ввиду роста цен на сырьё мы вынуждены пересмотреть цены."
+          }
+        },
+        {
+          "s": "鉴于双方长期合作，我们可以给您百分之五的折扣。",
+          "t": {
+            "en": "In view of our long cooperation, we can offer you a five per cent discount.",
+            "ru": "Учитывая наше давнее сотрудничество, можем дать вам скидку пять процентов."
+          }
+        },
+        {
+          "s": "鉴于目前的市场情况，公司决定推迟投资。",
+          "t": {
+            "en": "Given the current market situation, the company has decided to postpone the investment.",
+            "ru": "С учётом нынешней ситуации на рынке компания решила отложить инвестиции."
+          }
+        },
+        {
+          "s": "鉴于此，我们建议重新讨论合同条款。",
+          "t": {
+            "en": "In view of this, we suggest revisiting the terms of the contract.",
+            "ru": "Ввиду этого предлагаем заново обсудить условия договора."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "___原材料价格上涨，我们不得不调整报价。",
+          "a": "鉴于",
+          "opts": [
+            "鉴于",
+            "以免",
+            "以便"
+          ],
+          "t": {
+            "en": "Given rising raw material prices, we have to adjust our quote.",
+            "ru": "Ввиду роста цен на сырьё приходится пересмотреть цены."
+          },
+          "why": {
+            "en": "given that … (decision follows) → 鉴于",
+            "ru": "учитывая… (дальше решение) → 鉴于"
+          }
+        },
+        {
+          "s": "鉴于双方长期合作，我们可以给您百分之五的___。",
+          "a": "折扣",
+          "opts": [
+            "折扣",
+            "风险",
+            "底线"
+          ],
+          "t": {
+            "en": "In view of our long cooperation, we can give you 5% off.",
+            "ru": "Учитывая давнее сотрудничество, дадим скидку 5%."
+          },
+          "why": {
+            "en": "discount → 折扣",
+            "ru": "скидка → 折扣"
+          }
+        },
+        {
+          "s": "___此，我们建议重新讨论合同条款。",
+          "a": "鉴于",
+          "opts": [
+            "鉴于",
+            "由于",
+            "对于"
+          ],
+          "t": {
+            "en": "In view of this, we suggest revisiting the terms.",
+            "ru": "Ввиду этого предлагаем заново обсудить условия."
+          },
+          "why": {
+            "en": "in view of this → 鉴于此",
+            "ru": "ввиду этого → 鉴于此"
+          }
+        },
+        {
+          "s": "鉴于目前的市场情况，公司决定___投资。",
+          "a": "推迟",
+          "opts": [
+            "推迟",
+            "签约",
+            "交货"
+          ],
+          "t": {
+            "en": "Given the market, the company decided to postpone the investment.",
+            "ru": "С учётом рынка компания решила отложить инвестиции."
+          },
+          "why": {
+            "en": "postpone → 推迟",
+            "ru": "отложить → 推迟"
+          }
+        },
+        {
+          "s": "鉴于贵公司的诚意，我们愿意做出一些___。",
+          "a": "让步",
+          "opts": [
+            "让步",
+            "利润",
+            "订单"
+          ],
+          "t": {
+            "en": "In view of your good faith, we're willing to make some concessions.",
+            "ru": "Учитывая вашу добрую волю, мы готовы пойти на уступки."
+          },
+          "why": {
+            "en": "concession → 让步",
+            "ru": "уступка → 让步"
+          }
+        },
+        {
+          "s": "鉴于风险太大，我们___不签这份合同。",
+          "a": "决定",
+          "opts": [
+            "决定",
+            "以为",
+            "据说"
+          ],
+          "t": {
+            "en": "Given the high risk, we've decided not to sign this contract.",
+            "ru": "Риск слишком велик, поэтому мы решили не подписывать договор."
+          },
+          "why": {
+            "en": "鉴于 … + a decision",
+            "ru": "鉴于 … + решение"
+          }
+        }
+      ]
+    },
+    {
+      "id": "yidan_jiu",
+      "title": {
+        "en": "Once…: 一旦…就…",
+        "ru": "Стоит только…: 一旦…就…"
+      },
+      "note": {
+        "en": "一旦 + an event, then 就 + the consequence: \"once (this happens), …\". 合同一旦签了，就不能随便改 – \"once the contract is signed, it can't be changed at will\". Unlike 如果, 一旦 stresses that the moment the event happens, the result follows – often something serious or irreversible, so it's common in warnings. 一旦 stands after the subject or at the start of the clause.",
+        "ru": "一旦 + событие, а затем 就 + последствие: «стоит только…, как…». 合同一旦签了，就不能随便改 – «раз договор подписан, менять его как вздумается нельзя». В отличие от 如果, 一旦 подчёркивает, что последствие наступает сразу, как только случится событие, – часто серьёзное или необратимое, поэтому так любят предупреждать. 一旦 ставят после подлежащего или в начале части."
+      },
+      "table": [
+        [
+          "(subject) 一旦 + event，就 + result",
+          "стоит только…, как…"
+        ],
+        [
+          "如果 …，就 …",
+          "если…, то… (просто условие)"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "合同一旦签了，就不能随便改。",
+          "t": {
+            "en": "Once the contract is signed, you can't just change it.",
+            "ru": "Раз договор подписан, менять его как вздумается уже нельзя."
+          }
+        },
+        {
+          "s": "一旦失去客户的信任，就很难再找回来。",
+          "t": {
+            "en": "Once you lose a client's trust, it's very hard to win it back.",
+            "ru": "Стоит потерять доверие клиента – вернуть его очень трудно."
+          }
+        },
+        {
+          "s": "一旦价格谈好，我们马上安排交货。",
+          "t": {
+            "en": "As soon as we agree on the price, we'll arrange delivery.",
+            "ru": "Как только договоримся о цене, сразу организуем поставку."
+          }
+        },
+        {
+          "s": "资金一旦出了问题，整个项目都会受影响。",
+          "t": {
+            "en": "If anything goes wrong with the funding, the whole project will suffer.",
+            "ru": "Если вдруг возникнут проблемы с деньгами, пострадает весь проект."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "合同___签了，就不能随便改。",
+          "a": "一旦",
+          "opts": [
+            "一旦",
+            "一直",
+            "一起"
+          ],
+          "t": {
+            "en": "Once the contract is signed, it can't be changed at will.",
+            "ru": "Раз договор подписан, менять его нельзя."
+          },
+          "why": {
+            "en": "once → 一旦",
+            "ru": "стоит только → 一旦"
+          }
+        },
+        {
+          "s": "合同一旦签了，___不能随便改。",
+          "a": "就",
+          "opts": [
+            "就",
+            "才",
+            "还"
+          ],
+          "t": {
+            "en": "Once the contract is signed, it can't be changed.",
+            "ru": "Раз договор подписан, менять его нельзя."
+          },
+          "why": {
+            "en": "一旦 … 就 …",
+            "ru": "一旦 … 就 …"
+          }
+        },
+        {
+          "s": "一旦失去客户的___，就很难再找回来。",
+          "a": "信任",
+          "opts": [
+            "信任",
+            "折扣",
+            "订单"
+          ],
+          "t": {
+            "en": "Once you lose a client's trust, it's hard to regain.",
+            "ru": "Потеряешь доверие клиента – вернуть трудно."
+          },
+          "why": {
+            "en": "trust → 信任",
+            "ru": "доверие → 信任"
+          }
+        },
+        {
+          "s": "___价格谈好，我们马上安排交货。",
+          "a": "一旦",
+          "opts": [
+            "一旦",
+            "以免",
+            "鉴于"
+          ],
+          "t": {
+            "en": "As soon as the price is agreed, we'll arrange delivery.",
+            "ru": "Как только договоримся о цене, организуем поставку."
+          },
+          "why": {
+            "en": "once → 一旦",
+            "ru": "как только → 一旦"
+          }
+        },
+        {
+          "s": "资金一旦出了问题，整个项目都___受影响。",
+          "a": "会",
+          "opts": [
+            "会",
+            "曾",
+            "刚"
+          ],
+          "t": {
+            "en": "If the funding has problems, the whole project will suffer.",
+            "ru": "Будут проблемы с деньгами – пострадает весь проект."
+          },
+          "why": {
+            "en": "future consequence → 会",
+            "ru": "будущее последствие → 会"
+          }
+        },
+        {
+          "s": "这个机会___错过，就不会再有了。",
+          "a": "一旦",
+          "opts": [
+            "一旦",
+            "一边",
+            "一共"
+          ],
+          "t": {
+            "en": "Once you miss this chance, it won't come again.",
+            "ru": "Упустишь этот шанс – другого не будет."
+          },
+          "why": {
+            "en": "once → 一旦",
+            "ru": "стоит только → 一旦"
+          }
+        },
+        {
+          "s": "双方一旦达成协议，___要严格遵守。",
+          "a": "就",
+          "opts": [
+            "就",
+            "才",
+            "再"
+          ],
+          "t": {
+            "en": "Once both sides reach an agreement, they must strictly keep to it.",
+            "ru": "Раз стороны договорились, надо строго соблюдать договорённость."
+          },
+          "why": {
+            "en": "一旦 … 就 …",
+            "ru": "一旦 … 就 …"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {"s": "这次谈判双方都很有诚意，很快就签约了。", "tok": ["这", "次", "谈判", "双方", "都", "很", "有", "诚意，", "很", "快", "就", "签约", "了。"], "r": "Zhè cì tánpàn shuāngfāng dōu hěn yǒu chéngyì, hěn kuài jiù qiānyuē le.", "alt": [], "t": {"en": ["Both sides negotiated in good faith this time, and the contract was signed quickly."], "ru": ["На этот раз обе стороны вели переговоры добросовестно, и договор подписали быстро."]}},
+    {"s": "合同的每一条条款都要看清楚，特别是付款方式。", "tok": ["合同", "的", "每", "一", "条", "条款", "都", "要", "看", "清楚，", "特别", "是", "付款", "方式。"], "r": "Hétong de měi yì tiáo tiáokuǎn dōu yào kàn qīngchu, tèbié shì fùkuǎn fāngshì.", "alt": [], "t": {"en": ["Read every clause of the contract carefully, especially the payment terms."], "ru": ["Каждый пункт договора надо читать внимательно, особенно про порядок оплаты."]}},
+    {"s": "鉴于原材料价格上涨，我们不得不把报价提高百分之五。", "tok": ["鉴于", "原材料", "价格", "上涨，", "我们", "不得不", "把", "报价", "提高", "百分之五。"], "r": "Jiànyú yuáncáiliào jiàgé shàngzhǎng, wǒmen bùdébù bǎ bàojià tígāo bǎi fēn zhī wǔ.", "alt": [], "t": {"en": ["Given rising raw material prices, we have to raise our quote by five per cent."], "ru": ["Ввиду роста цен на сырьё мы вынуждены поднять цену на пять процентов."]}},
+    {"s": "买大件东西以前最好货比三家，别急着下单。", "tok": ["买", "大件", "东西", "以前", "最好", "货比三家，", "别", "急着", "下单。"], "r": "Mǎi dàjiàn dōngxi yǐqián zuìhǎo huò bǐ sān jiā, bié jízhe xiàdān.", "alt": [], "t": {"en": ["Before buying something big, it's best to shop around – don't rush to order."], "ru": ["Перед крупной покупкой лучше сравнить несколько предложений и не спешить с заказом."]}},
+    {"s": "在中国市场上，我们的份额还不到百分之十。", "tok": ["在", "中国", "市场", "上，", "我们", "的", "份额", "还", "不到", "百分之十。"], "r": "Zài Zhōngguó shìchǎng shàng, wǒmen de fèn'é hái bú dào bǎi fēn zhī shí.", "alt": [], "t": {"en": ["Our share of the Chinese market is still under ten per cent."], "ru": ["На китайском рынке наша доля пока меньше десяти процентов."]}},
+    {"s": "他们跟我们讨价还价了一个下午，最后才同意这个价格。", "tok": ["他们", "跟", "我们", "讨价还价", "了", "一", "个", "下午，", "最后", "才", "同意", "这个", "价格。"], "r": "Tāmen gēn wǒmen tǎo jià huán jià le yí ge xiàwǔ, zuìhòu cái tóngyì zhège jiàgé.", "alt": [], "t": {"en": ["They haggled with us all afternoon before finally agreeing to the price."], "ru": ["Они торговались с нами целый день и только под конец согласились на эту цену."]}},
+    {"s": "这是我们的底线，再低我们就没有利润了。", "tok": ["这", "是", "我们", "的", "底线，", "再", "低", "我们", "就", "没有", "利润", "了。"], "r": "Zhè shì wǒmen de dǐxiàn, zài dī wǒmen jiù méiyǒu lìrùn le.", "alt": [], "t": {"en": ["This is our bottom line – any lower and we make no profit."], "ru": ["Это наш предел: если ниже, у нас не будет никакой прибыли."]}},
+    {"s": "投资有风险，千万不要把所有的钱都放在一个地方。", "tok": ["投资", "有", "风险，", "千万", "不", "要", "把", "所有", "的", "钱", "都", "放", "在", "一", "个", "地方。"], "r": "Tóuzī yǒu fēngxiǎn, qiānwàn bú yào bǎ suǒyǒu de qián dōu fàng zài yí ge dìfang.", "alt": [], "t": {"en": ["Investing carries risk – never put all your money in one place."], "ru": ["Инвестиции – это риск, ни в коем случае не держи все деньги в одном месте."]}},
+    {"s": "我们希望跟贵公司建立长期的合作关系，实现互惠互利。", "tok": ["我们", "希望", "跟", "贵公司", "建立", "长期", "的", "合作", "关系，", "实现", "互惠互利。"], "r": "Wǒmen xīwàng gēn guì gōngsī jiànlì chángqī de hézuò guānxi, shíxiàn hù huì hù lì.", "alt": [], "t": {"en": ["We hope to build a long-term partnership with your company for mutual benefit."], "ru": ["Мы надеемся на долгосрочное сотрудничество с вашей компанией к взаимной выгоде."]}},
+    {"s": "合同一旦签了，就不能随便修改。", "tok": ["合同", "一旦", "签", "了，", "就", "不", "能", "随便", "修改。"], "r": "Hétong yídàn qiān le, jiù bù néng suíbiàn xiūgǎi.", "alt": [], "t": {"en": ["Once the contract is signed, it can't be changed at will."], "ru": ["Раз договор подписан, менять его как вздумается нельзя."]}},
+    {"s": "供应商承诺下个月十五号以前交货。", "tok": ["供应商", "承诺", "下", "个", "月", "十五", "号", "以前", "交货。"], "r": "Gōngyìngshāng chéngnuò xià ge yuè shíwǔ hào yǐqián jiāohuò.", "alt": [], "t": {"en": ["The supplier has promised to deliver before the fifteenth of next month."], "ru": ["Поставщик обещал поставить товар до пятнадцатого числа следующего месяца."]}},
+    {"s": "这笔订单金额很大，请务必按时完成。", "tok": ["这", "笔", "订单", "金额", "很", "大，", "请", "务必", "按时", "完成。"], "r": "Zhè bǐ dìngdān jīn'é hěn dà, qǐng wùbì ànshí wánchéng.", "alt": [], "t": {"en": ["This is a very large order – be sure to complete it on time."], "ru": ["Это очень крупный заказ – выполните его обязательно в срок."]}},
+    {"s": "从长远来看，降价不一定是好办法。", "tok": ["从", "长远", "来", "看，", "降价", "不", "一定", "是", "好", "办法。"], "r": "Cóng chángyuǎn lái kàn, jiàngjià bù yídìng shì hǎo bànfǎ.", "alt": [], "t": {"en": ["In the long run, cutting prices isn't necessarily a good idea."], "ru": ["В долгосрочной перспективе снижать цены – не всегда хорошая идея."]}},
+    {"s": "他们手里的筹码不多，所以不得不让步。", "tok": ["他们", "手", "里", "的", "筹码", "不", "多，", "所以", "不得不", "让步。"], "r": "Tāmen shǒu li de chóumǎ bù duō, suǒyǐ bùdébù ràngbù.", "alt": [], "t": {"en": ["They didn't have many bargaining chips, so they had to give way."], "ru": ["Козырей у них было немного, так что пришлось уступить."]}},
+    {"s": "选合作伙伴不能只看价格，更要看信誉。", "tok": ["选", "合作伙伴", "不", "能", "只", "看", "价格，", "更", "要", "看", "信誉。"], "r": "Xuǎn hézuò huǒbàn bù néng zhǐ kàn jiàgé, gèng yào kàn xìnyù.", "alt": [], "t": {"en": ["When choosing a partner, you can't just look at the price – reputation matters more."], "ru": ["Выбирая партнёра, нельзя смотреть только на цену – репутация важнее."]}},
+    {"s": "好，那就按这个价格和交货时间，一言为定！", "tok": ["好，", "那", "就", "按", "这个", "价格", "和", "交货", "时间，", "一言为定！"], "r": "Hǎo, nà jiù àn zhège jiàgé hé jiāohuò shíjiān, yì yán wéi dìng!", "alt": [], "t": {"en": ["Fine, then this price and delivery date it is – it's a deal!"], "ru": ["Хорошо, значит, по этой цене и в эти сроки – договорились!"]}},
+    {"s": "鉴于双方已经合作了十年，我们可以再给您一些折扣。", "tok": ["鉴于", "双方", "已经", "合作", "了", "十", "年，", "我们", "可以", "再", "给", "您", "一些", "折扣。"], "r": "Jiànyú shuāngfāng yǐjīng hézuò le shí nián, wǒmen kěyǐ zài gěi nín yìxiē zhékòu.", "alt": [], "t": {"en": ["Since we've worked together for ten years, we can give you a further discount."], "ru": ["Учитывая, что мы сотрудничаем уже десять лет, можем дать вам дополнительную скидку."]}},
+    {"s": "双方在价格上存在分歧，谈判一度陷入僵局。", "tok": ["双方", "在", "价格", "上", "存在", "分歧", "，", "谈判", "一度", "陷入", "僵局", "。"], "r": "Shuāngfāng zài jiàgé shang cúnzài fēnqí, tánpàn yídù xiànrù jiāngjú.", "alt": [], "t": {"en": ["The two sides disagreed on price and talks reached a deadlock for a while."], "ru": ["Стороны разошлись в цене, и переговоры на какое-то время зашли в тупик."]}},
+    {"s": "如果你们能把起订量降低一半，我们可以接受这个单价。", "tok": ["如果", "你们", "能", "把", "起订量", "降低", "一半", "，", "我们", "可以", "接受", "这个", "单价", "。"], "r": "Rúguǒ nǐmen néng bǎ qǐdìngliàng jiàngdī yíbàn, wǒmen kěyǐ jiēshòu zhège dānjià.", "alt": [], "t": {"en": ["If you can halve the minimum order, we can accept this unit price."], "ru": ["Если вы снизите минимальную партию вдвое, мы согласимся на эту цену за единицу."]}},
+    {"s": "我们已经让步很多了，这是我们能给的最低报价。", "tok": ["我们", "已经", "让步", "很", "多", "了", "，", "这", "是", "我们", "能", "给", "的", "最低", "报价", "。"], "r": "Wǒmen yǐjīng ràngbù hěn duō le, zhè shì wǒmen néng gěi de zuì dī bàojià.", "alt": [], "t": {"en": ["We've already conceded a lot – this is the lowest quote we can offer."], "ru": ["Мы и так сильно уступили, это наша самая низкая цена."]}},
+    {"s": "经过三轮磋商，双方终于达成了共识。", "tok": ["经过", "三", "轮", "磋商", "，", "双方", "终于", "达成", "了", "共识", "。"], "r": "Jīngguò sān lún cuōshāng, shuāngfāng zhōngyú dáchéng le gòngshí.", "alt": [], "t": {"en": ["After three rounds of talks, the two sides finally reached a consensus."], "ru": ["После трёх раундов консультаций стороны наконец пришли к согласию."]}},
+    {"s": "这是一个双赢的方案，对两家公司都有好处。", "tok": ["这", "是", "一", "个", "双赢", "的", "方案", "，", "对", "两家", "公司", "都", "有", "好处", "。"], "r": "Zhè shì yí ge shuāngyíng de fāng'àn, duì liǎng jiā gōngsī dōu yǒu hǎochu.", "alt": [], "t": {"en": ["This is a win-win proposal that benefits both companies."], "ru": ["Это взаимовыгодное предложение, оно выгодно обеим компаниям."]}},
+    {"s": "合同签字盖章以后才正式生效。", "tok": ["合同", "签字", "盖章", "以后", "才", "正式", "生效", "。"], "r": "Hétong qiānzì gàizhāng yǐhòu cái zhèngshì shēngxiào.", "alt": [], "t": {"en": ["The contract only takes effect once it is signed and stamped."], "ru": ["Договор вступает в силу только после подписания и печати."]}},
+    {"s": "如果对方违约，我们有权要求赔偿。", "tok": ["如果", "对方", "违约", "，", "我们", "有权", "要求", "赔偿", "。"], "r": "Rúguǒ duìfāng wéiyuē, wǒmen yǒu quán yāoqiú péicháng.", "alt": [], "t": {"en": ["If the other party breaches the contract, we have the right to demand compensation."], "ru": ["Если другая сторона нарушит договор, мы вправе потребовать возмещения."]}},
+    {"s": "我们先小人后君子，把付款方式和交期都写清楚。", "tok": ["我们", "先", "小人", "后", "君子", "，", "把", "付款", "方式", "和", "交期", "都", "写", "清楚", "。"], "r": "Wǒmen xiān xiǎorén hòu jūnzǐ, bǎ fùkuǎn fāngshì hé jiāoqī dōu xiě qīngchu.", "alt": [], "t": {"en": ["Let's settle the hard terms first and spell out payment and delivery dates clearly."], "ru": ["Давайте сразу обговорим неприятное и чётко пропишем порядок оплаты и сроки поставки."]}},
+    {"s": "预付款是百分之三十，尾款在验货后一个月内付清。", "tok": ["预付款", "是", "百分之", "三十", "，", "尾款", "在", "验货", "后", "一", "个", "月", "内", "付清", "。"], "r": "Yùfùkuǎn shì bǎi fēn zhī sānshí, wěikuǎn zài yànhuò hòu yí ge yuè nèi fùqīng.", "alt": [], "t": {"en": ["The advance is thirty per cent, and the balance is paid within a month of inspection."], "ru": ["Предоплата – тридцать процентов, остаток выплачивается в течение месяца после приёмки."]}},
+    {"s": "由于不可抗力造成的延误，卖方不承担责任。", "tok": ["由于", "不可抗力", "造成", "的", "延误", "，", "卖方", "不", "承担", "责任", "。"], "r": "Yóuyú bùkěkànglì zàochéng de yánwù, màifāng bù chéngdān zérèn.", "alt": [], "t": {"en": ["The seller is not liable for delays caused by force majeure."], "ru": ["Продавец не несёт ответственности за задержки, вызванные форс-мажором."]}},
+    {"s": "这件事我做不了主，得等老板拍板。", "tok": ["这", "件", "事", "我", "做", "不", "了", "主", "，", "得", "等", "老板", "拍板", "。"], "r": "Zhè jiàn shì wǒ zuò bu liǎo zhǔ, děi děng lǎobǎn pāibǎn.", "alt": [], "t": {"en": ["I can't decide this – I have to wait for the boss to make the call."], "ru": ["Решать это не мне, нужно ждать, пока начальник даст добро."]}},
+    {"s": "去年公司亏损严重，今年才开始盈利。", "tok": ["去年", "公司", "亏损", "严重", "，", "今年", "才", "开始", "盈利", "。"], "r": "Qùnián gōngsī kuīsǔn yánzhòng, jīnnián cái kāishǐ yínglì.", "alt": [], "t": {"en": ["The company lost heavily last year and only started making a profit this year."], "ru": ["В прошлом году у компании были большие убытки, прибыль пошла только в этом году."]}},
+    {"s": "这个项目投资大，回本至少要五年。", "tok": ["这", "个", "项目", "投资", "大", "，", "回本", "至少", "要", "五", "年", "。"], "r": "Zhège xiàngmù tóuzī dà, huíběn zhìshǎo yào wǔ nián.", "alt": [], "t": {"en": ["This project requires heavy investment and will take at least five years to pay off."], "ru": ["Вложения в проект большие, окупится он не раньше чем через пять лет."]}},
+    {"s": "在签保密协议之前，我们不能透露技术细节。", "tok": ["在", "签", "保密", "协议", "之前", "，", "我们", "不能", "透露", "技术", "细节", "。"], "r": "Zài qiān bǎomì xiéyì zhīqián, wǒmen bù néng tòulù jìshù xìjié.", "alt": [], "t": {"en": ["We can't reveal technical details before signing a non-disclosure agreement."], "ru": ["До подписания соглашения о неразглашении мы не можем раскрывать технические подробности."]}},
+    {"s": "谈判前一定要知己知彼，了解对方的底线在哪里。", "tok": ["谈判", "前", "一定", "要", "知己知彼", "，", "了解", "对方", "的", "底线", "在", "哪里", "。"], "r": "Tánpàn qián yídìng yào zhī jǐ zhī bǐ, liǎojiě duìfāng de dǐxiàn zài nǎli.", "alt": [], "t": {"en": ["Before negotiating, know yourself and your opponent, and find out where their bottom line is."], "ru": ["Перед переговорами надо знать и себя, и противника – понять, где у той стороны предел."]}},
+    {"s": "有时候以退为进，先在小问题上让步，反而能争取到更多。", "tok": ["有时候", "以退为进", "，", "先", "在", "小", "问题", "上", "让步", "，", "反而", "能", "争取", "到", "更", "多", "。"], "r": "Yǒu shíhou yǐ tuì wéi jìn, xiān zài xiǎo wèntí shang ràngbù, fǎn'ér néng zhēngqǔ dào gèng duō.", "alt": [], "t": {"en": ["Sometimes retreating to advance – conceding small points first – actually wins you more."], "ru": ["Иногда стоит уступить в мелочах, чтобы в итоге выиграть больше."]}},
+    {"s": "这款产品供不应求，我们没有必要降价。", "tok": ["这", "款", "产品", "供不应求", "，", "我们", "没有", "必要", "降价", "。"], "r": "Zhè kuǎn chǎnpǐn gōng bú yìng qiú, wǒmen méiyǒu bìyào jiàngjià.", "alt": [], "t": {"en": ["Demand for this product exceeds supply, so there's no need for us to cut the price."], "ru": ["Спрос на этот товар превышает предложение, снижать цену нам незачем."]}},
+    {"s": "我们不想做一锤子买卖，希望能建立长期合作关系。", "tok": ["我们", "不", "想", "做", "一锤子", "买卖", "，", "希望", "能", "建立", "长期", "合作", "关系", "。"], "r": "Wǒmen bù xiǎng zuò yì chuízi mǎimai, xīwàng néng jiànlì chángqī hézuò guānxi.", "alt": [], "t": {"en": ["We don't want a one-off deal – we hope to build a long-term partnership."], "ru": ["Нам не нужна разовая сделка, мы рассчитываем на долгое сотрудничество."]}},
+    {"s": "这次谈不拢也没关系，来日方长嘛。", "tok": ["这", "次", "谈", "不", "拢", "也", "没", "关系", "，", "来日方长", "嘛", "。"], "r": "Zhè cì tán bu lǒng yě méi guānxi, lái rì fāng cháng ma.", "alt": [], "t": {"en": ["It's fine if we can't agree this time – there's plenty of time ahead."], "ru": ["Ничего страшного, если сейчас не договоримся, – всё ещё впереди."]}},
+    {"s": "公司打算通过收购一家竞争对手来扩大市场份额。", "tok": ["公司", "打算", "通过", "收购", "一家", "竞争", "对手", "来", "扩大", "市场", "份额", "。"], "r": "Gōngsī dǎsuàn tōngguò shōugòu yì jiā jìngzhēng duìshǒu lái kuòdà shìchǎng fèn'é.", "alt": [], "t": {"en": ["The company plans to grow its market share by acquiring a competitor."], "ru": ["Компания собирается увеличить долю рынка, купив одного из конкурентов."]}},
+    {"s": "这轮融资以后，公司的估值翻了一倍。", "tok": ["这", "轮", "融资", "以后", "，", "公司", "的", "估值", "翻", "了", "一", "倍", "。"], "r": "Zhè lún róngzī yǐhòu, gōngsī de gūzhí fān le yí bèi.", "alt": [], "t": {"en": ["After this funding round, the company's valuation doubled."], "ru": ["После этого раунда финансирования оценка компании выросла вдвое."]}},
+    {"s": "他手里有百分之五十一的股份，是公司的控股股东。", "tok": ["他", "手里", "有", "百分之", "五十一", "的", "股份", "，", "是", "公司", "的", "控股", "股东", "。"], "r": "Tā shǒu li yǒu bǎi fēn zhī wǔshíyī de gǔfèn, shì gōngsī de kònggǔ gǔdōng.", "alt": [], "t": {"en": ["He holds fifty-one per cent of the shares and is the company's controlling shareholder."], "ru": ["У него пятьдесят один процент акций, он контролирующий акционер компании."]}},
+    {"s": "我们参加了三次投标，这次终于中标了。", "tok": ["我们", "参加", "了", "三", "次", "投标", "，", "这", "次", "终于", "中标", "了", "。"], "r": "Wǒmen cānjiā le sān cì tóubiāo, zhè cì zhōngyú zhòngbiāo le.", "alt": [], "t": {"en": ["We bid three times and finally won the tender this time."], "ru": ["Мы участвовали в трёх тендерах и на этот раз наконец выиграли."]}},
+    {"s": "在中国做生意，应酬和人脉往往和产品一样重要。", "tok": ["在", "中国", "做", "生意", "，", "应酬", "和", "人脉", "往往", "和", "产品", "一样", "重要", "。"], "r": "Zài Zhōngguó zuò shēngyi, yìngchou hé rénmài wǎngwǎng hé chǎnpǐn yíyàng zhòngyào.", "alt": [], "t": {"en": ["In China, business dinners and connections often matter as much as the product."], "ru": ["В Китае деловые застолья и связи часто важны не меньше самого товара."]}},
+    {"s": "收回扣是违法的，一旦被发现就会被开除。", "tok": ["收", "回扣", "是", "违法", "的", "，", "一旦", "被", "发现", "就", "会", "被", "开除", "。"], "r": "Shōu huíkòu shì wéifǎ de, yídàn bèi fāxiàn jiù huì bèi kāichú.", "alt": [], "t": {"en": ["Taking kickbacks is illegal – if you're caught you'll be fired."], "ru": ["Брать откаты незаконно, если поймают – уволят."]}},
+    {"s": "请您下周把修改后的方案发给我们，我们会尽快跟进。", "tok": ["请", "您", "下周", "把", "修改", "后", "的", "方案", "发", "给", "我们", "，", "我们", "会", "尽快", "跟进", "。"], "r": "Qǐng nín xià zhōu bǎ xiūgǎi hòu de fāng'àn fā gěi wǒmen, wǒmen huì jǐnkuài gēnjìn.", "alt": [], "t": {"en": ["Please send us the revised proposal next week and we'll follow up as soon as possible."], "ru": ["Пришлите, пожалуйста, исправленное предложение на следующей неделе, мы оперативно займёмся."]}},
+    {"s": "我们可以各让一步，折中一下，价格定在中间怎么样？", "tok": ["我们", "可以", "各", "让", "一步", "，", "折中", "一下", "，", "价格", "定", "在", "中间", "怎么样", "？"], "r": "Wǒmen kěyǐ gè ràng yí bù, zhézhōng yíxià, jiàgé dìng zài zhōngjiān zěnmeyàng?", "alt": [], "t": {"en": ["We could each give a little and meet halfway – how about a price in the middle?"], "ru": ["Может, уступим друг другу и сойдёмся посередине?"]}},
+    {"s": "合同到期以后，双方同意再续约三年。", "tok": ["合同", "到期", "以后", "，", "双方", "同意", "再", "续约", "三", "年", "。"], "r": "Hétong dàoqī yǐhòu, shuāngfāng tóngyì zài xùyuē sān nián.", "alt": [], "t": {"en": ["When the contract expired, both parties agreed to renew it for three more years."], "ru": ["Когда срок договора истёк, стороны согласились продлить его ещё на три года."]}},
+    {"s": "这个计划听起来不错，但可行性还需要进一步论证。", "tok": ["这", "个", "计划", "听", "起来", "不错", "，", "但", "可行性", "还", "需要", "进一步", "论证", "。"], "r": "Zhège jìhuà tīng qilai búcuò, dàn kěxíngxìng hái xūyào jìnyíbù lùnzhèng.", "alt": [], "t": {"en": ["The plan sounds good, but its feasibility still needs further study."], "ru": ["План звучит неплохо, но его осуществимость ещё нужно проверить."]}},
+    {"s": "只有控制好成本，才能保证利润。", "tok": ["只有", "控制", "好", "成本", "，", "才", "能", "保证", "利润", "。"], "r": "Zhǐyǒu kòngzhì hǎo chéngběn, cái néng bǎozhèng lìrùn.", "alt": [], "t": {"en": ["Only by keeping costs under control can you guarantee a profit."], "ru": ["Прибыль можно обеспечить, только держа издержки под контролем."]}},
+    {"s": "他准备得很充分，连对方可能提出的问题都想到了，真是有备无患。", "tok": ["他", "准备", "得", "很", "充分", "，", "连", "对方", "可能", "提出", "的", "问题", "都", "想", "到", "了", "，", "真是", "有备无患", "。"], "r": "Tā zhǔnbèi de hěn chōngfèn, lián duìfāng kěnéng tíchū de wèntí dōu xiǎng dào le, zhēnshi yǒu bèi wú huàn.", "alt": [], "t": {"en": ["He prepared thoroughly, even anticipating the other side's questions – being prepared really pays."], "ru": ["Он основательно подготовился, продумал даже возможные вопросы другой стороны – кто готов, тому не страшно."]}},
+    {"s": "这批货有质量问题，我们正式向供应商提出索赔。", "tok": ["这", "批", "货", "有", "质量", "问题", "，", "我们", "正式", "向", "供应商", "提出", "索赔", "。"], "r": "Zhè pī huò yǒu zhìliàng wèntí, wǒmen zhèngshì xiàng gōngyìngshāng tíchū suǒpéi.", "alt": [], "t": {"en": ["This batch has quality problems, so we've formally filed a claim with the supplier."], "ru": ["В этой партии брак, и мы официально предъявили поставщику претензию."]}},
+    {"s": "如果协商解决不了，就只能提交仲裁了。", "tok": ["如果", "协商", "解决", "不", "了", "，", "就", "只能", "提交", "仲裁", "了", "。"], "r": "Rúguǒ xiéshāng jiějué bu liǎo, jiù zhǐ néng tíjiāo zhòngcái le.", "alt": [], "t": {"en": ["If we can't settle it by negotiation, we'll have to go to arbitration."], "ru": ["Если договориться не получится, придётся обращаться в арбитраж."]}},
+    {"s": "新产品很畅销，老款却开始滞销，库存越来越多。", "tok": ["新", "产品", "很", "畅销", "，", "老", "款", "却", "开始", "滞销", "，", "库存", "越来越", "多", "。"], "r": "Xīn chǎnpǐn hěn chàngxiāo, lǎo kuǎn què kāishǐ zhìxiāo, kùcún yuèlaiyuè duō.", "alt": [], "t": {"en": ["The new product sells well, but the old model has stopped selling and stock is piling up."], "ru": ["Новинка хорошо продаётся, а старая модель застряла, и запасы на складе растут."]}},
+    {"s": "我们的优势是质量和售后，劣势是价格偏高。", "tok": ["我们", "的", "优势", "是", "质量", "和", "售后", "，", "劣势", "是", "价格", "偏", "高", "。"], "r": "Wǒmen de yōushì shì zhìliàng hé shòuhòu, lièshì shì jiàgé piān gāo.", "alt": [], "t": {"en": ["Our strengths are quality and after-sales service, and our weakness is a somewhat high price."], "ru": ["Наши сильные стороны – качество и сервис, слабая – цена немного завышена."]}},
+    {"s": "我先把样品寄给您，您看满意了再下订单。", "tok": ["我", "先", "把", "样品", "寄", "给", "您", "，", "您", "看", "满意", "了", "再", "下", "订单", "。"], "r": "Wǒ xiān bǎ yàngpǐn jì gěi nín, nín kàn mǎnyì le zài xià dìngdān.", "alt": [], "t": {"en": ["I'll send you samples first, and you can place an order once you're satisfied."], "ru": ["Сначала я вышлю вам образцы, а заказ сделаете, если они вас устроят."]}},
+    {"s": "做生意讲究和气生财，没必要为了一点小钱闹翻。", "tok": ["做", "生意", "讲究", "和气", "生财", "，", "没", "必要", "为了", "一点", "小钱", "闹翻", "。"], "r": "Zuò shēngyi jiǎngjiu hé qì shēng cái, méi bìyào wèile yìdiǎn xiǎo qián nàofān.", "alt": [], "t": {"en": ["In business, friendliness brings profit – no need to fall out over small change."], "ru": ["В делах ценится доброжелательность, ссориться из-за мелочи ни к чему."]}},
+    {"s": "他们开价太高，我们杀价杀了半天，对方才降了一点。", "tok": ["他们", "开价", "太", "高", "，", "我们", "杀价", "杀", "了", "半天", "，", "对方", "才", "降", "了", "一点", "。"], "r": "Tāmen kāijià tài gāo, wǒmen shājià shā le bàntiān, duìfāng cái jiàng le yìdiǎn.", "alt": [], "t": {"en": ["Their opening price was too high – we haggled for ages before they came down a bit."], "ru": ["Они запросили слишком много, мы долго сбивали цену, и только тогда они немного уступили."]}}
+  ],
+  "dialog": {
+    "title": {"en": "Meeting room on the third floor", "ru": "Переговорная на третьем этаже"},
+    "lines": [
+      {"who": "local", "s": "欢迎各位。我们先看看报价吧，这是我们的方案。", "tok": ["欢迎", "各位。", "我们", "先", "看看", "报价", "吧，", "这", "是", "我们", "的", "方案。"], "r": "Huānyíng gèwèi. Wǒmen xiān kànkan bàojià ba, zhè shì wǒmen de fāng'àn.", "t": {"en": "Welcome, everyone. Let's start with the quote – here's our proposal.", "ru": "Добро пожаловать. Давайте начнём с цен – вот наше предложение."}},
+      {"who": "pet", "s": "谢谢。说实话，这个价格比我们预期的高不少。", "tok": ["谢谢。", "说实话，", "这个", "价格", "比", "我们", "预期", "的", "高", "不少。"], "r": "Xièxie. Shuō shíhuà, zhège jiàgé bǐ wǒmen yùqī de gāo bù shǎo.", "t": {"en": "Thank you. To be honest, the price is quite a bit higher than we expected.", "ru": "Спасибо. Честно говоря, цена заметно выше, чем мы рассчитывали."}},
+      {"who": "local", "s": "鉴于最近原材料价格上涨，这已经是我们能给的最好的价格了。", "tok": ["鉴于", "最近", "原材料", "价格", "上涨，", "这", "已经", "是", "我们", "能", "给", "的", "最", "好", "的", "价格", "了。"], "r": "Jiànyú zuìjìn yuáncáiliào jiàgé shàngzhǎng, zhè yǐjīng shì wǒmen néng gěi de zuì hǎo de jiàgé le.", "t": {"en": "Given the recent rise in raw material prices, this is already the best price we can offer.", "ru": "Учитывая недавний рост цен на сырьё, это уже лучшая цена, какую мы можем предложить."}},
+      {"who": "pet", "s": "我们理解。不过我们也货比三家了，另一家供应商便宜百分之八。", "tok": ["我们", "理解。", "不过", "我们", "也", "货比三家", "了，", "另", "一", "家", "供应商", "便宜", "百分之八。"], "r": "Wǒmen lǐjiě. Búguò wǒmen yě huò bǐ sān jiā le, lìng yì jiā gōngyìngshāng piányi bǎi fēn zhī bā.", "t": {"en": "We understand. But we've shopped around too, and another supplier is eight per cent cheaper.", "ru": "Мы понимаем. Но мы тоже сравнили предложения: другой поставщик дешевле на восемь процентов."}},
+      {"who": "local", "s": "价格便宜，质量未必好。一旦出了问题，损失可就大了。", "tok": ["价格", "便宜，", "质量", "未必", "好。", "一旦", "出", "了", "问题，", "损失", "可", "就", "大", "了。"], "r": "Jiàgé piányi, zhìliàng wèibì hǎo. Yídàn chū le wèntí, sǔnshī kě jiù dà le.", "t": {"en": "Cheaper doesn't necessarily mean good quality. If something goes wrong, the losses could be huge.", "ru": "Дешевле – не значит качественнее. Если что-то пойдёт не так, убытки будут немалые."}},
+      {"who": "pet", "s": "这点我们同意。那如果我们把订单增加一倍呢？", "tok": ["这", "点", "我们", "同意。", "那", "如果", "我们", "把", "订单", "增加", "一倍", "呢？"], "r": "Zhè diǎn wǒmen tóngyì. Nà rúguǒ wǒmen bǎ dìngdān zēngjiā yí bèi ne?", "t": {"en": "We agree on that. So what if we doubled the order?", "ru": "С этим мы согласны. А если мы удвоим заказ?"}},
+      {"who": "local", "s": "订单加倍的话，我们可以给百分之五的折扣。", "tok": ["订单", "加倍", "的话，", "我们", "可以", "给", "百分之五", "的", "折扣。"], "r": "Dìngdān jiābèi dehuà, wǒmen kěyǐ gěi bǎi fēn zhī wǔ de zhékòu.", "t": {"en": "If you double the order, we can give a five per cent discount.", "ru": "При двойном заказе можем дать скидку пять процентов."}},
+      {"who": "pet", "s": "百分之五还是不够。我们的底线是百分之七。", "tok": ["百分之五", "还是", "不", "够。", "我们", "的", "底线", "是", "百分之七。"], "r": "Bǎi fēn zhī wǔ háishi bú gòu. Wǒmen de dǐxiàn shì bǎi fēn zhī qī.", "t": {"en": "Five per cent still isn't enough. Our bottom line is seven.", "ru": "Пяти процентов мало. Наш предел – семь."}},
+      {"who": "local", "s": "这样吧，百分之六，但是付款时间要提前一个月。", "tok": ["这样", "吧，", "百分之六，", "但是", "付款", "时间", "要", "提前", "一", "个", "月。"], "r": "Zhèyàng ba, bǎi fēn zhī liù, dànshì fùkuǎn shíjiān yào tíqián yí ge yuè.", "t": {"en": "Let's do this: six per cent, but payment has to be a month earlier.", "ru": "Давайте так: шесть процентов, но оплата на месяц раньше."}},
+      {"who": "pet", "s": "可以考虑。交货时间呢？能保证吗？", "tok": ["可以", "考虑。", "交货", "时间", "呢？", "能", "保证", "吗？"], "r": "Kěyǐ kǎolǜ. Jiāohuò shíjiān ne? Néng bǎozhèng ma?", "t": {"en": "We can consider that. What about delivery? Can you guarantee it?", "ru": "Можно обдумать. А сроки поставки? Вы можете их гарантировать?"}},
+      {"who": "local", "s": "请放心，签约后四十五天之内一定交货。", "tok": ["请", "放心，", "签约", "后", "四十五", "天", "之内", "一定", "交货。"], "r": "Qǐng fàngxīn, qiānyuē hòu sìshíwǔ tiān zhīnèi yídìng jiāohuò.", "t": {"en": "Rest assured – delivery within forty-five days of signing.", "ru": "Не волнуйтесь, поставка в течение сорока пяти дней после подписания."}},
+      {"who": "pet", "s": "好。从长远来看，我们也希望互惠互利，长期合作。", "tok": ["好。", "从", "长远", "来", "看，", "我们", "也", "希望", "互惠互利，", "长期", "合作。"], "r": "Hǎo. Cóng chángyuǎn lái kàn, wǒmen yě xīwàng hù huì hù lì, chángqī hézuò.", "t": {"en": "Good. In the long run, we also want a mutually beneficial, long-term partnership.", "ru": "Хорошо. В перспективе мы тоже хотим взаимовыгодного долгосрочного сотрудничества."}},
+      {"who": "local", "s": "那就一言为定！合同我明天上午发到您的邮箱。", "tok": ["那", "就", "一言为定！", "合同", "我", "明天", "上午", "发", "到", "您", "的", "邮箱。"], "r": "Nà jiù yì yán wéi dìng! Hétong wǒ míngtiān shàngwǔ fā dào nín de yóuxiāng.", "t": {"en": "Then it's a deal! I'll email you the contract tomorrow morning.", "ru": "Тогда по рукам! Договор пришлю вам на почту завтра утром."}}
+    ],
+    "questions": [
+      {"q": {"en": "What discount do they agree on?", "ru": "О какой скидке договорились?"}, "opts": {"en": ["five per cent", "six per cent", "eight per cent"], "ru": ["пять процентов", "шесть процентов", "восемь процентов"]}, "a": 1},
+      {"q": {"en": "What condition does the supplier set?", "ru": "Какое условие ставит поставщик?"}, "opts": {"en": ["payment a month earlier", "a three-year contract", "the buyer pays for delivery"], "ru": ["оплата на месяц раньше", "договор на три года", "доставку оплачивает покупатель"]}, "a": 0},
+      {"q": {"en": "When will the goods be delivered?", "ru": "Когда будет поставка?"}, "opts": {"en": ["tomorrow", "within 45 days of signing", "next year"], "ru": ["завтра", "в течение 45 дней после подписания", "в следующем году"]}, "a": 1}
+    ]
+  },
+  "reading": {
+    "title": {"en": "The bottom line", "ru": "Последнее слово"},
+    "lines": [
+      {"who": "text", "s": "张经理和刘经理在酒店的会议室里谈了整整一天。", "tok": ["张", "经理", "和", "刘", "经理", "在", "酒店", "的", "会议室", "里", "谈", "了", "整整", "一", "天。"], "r": "Zhāng jīnglǐ hé Liú jīnglǐ zài jiǔdiàn de huìyìshì li tánle zhěngzhěng yì tiān.", "t": {"en": "Manager Zhang and Manager Liu negotiated in the hotel meeting room for a whole day.", "ru": "Менеджеры Чжан и Лю целый день вели переговоры в конференц-зале гостиницы."}},
+      {"who": "text", "s": "张经理是供应商，刘经理要下一个很大的订单。", "tok": ["张", "经理", "是", "供应商，", "刘", "经理", "要", "下", "一个", "很", "大", "的", "订单。"], "r": "Zhāng jīnglǐ shì gōngyìngshāng, Liú jīnglǐ yào xià yí ge hěn dà de dìngdān.", "t": {"en": "Zhang was the supplier, and Liu wanted to place a very large order.", "ru": "Чжан представлял поставщика, а Лю собирался сделать очень крупный заказ."}},
+      {"who": "text", "s": "出发前，两个人的老板都给了他们一个底线。", "tok": ["出发", "前，", "两", "个", "人", "的", "老板", "都", "给了", "他们", "一个", "底线。"], "r": "Chūfā qián, liǎng ge rén de lǎobǎn dōu gěile tāmen yí ge dǐxiàn.", "t": {"en": "Before they set out, both of their bosses had given them a bottom line.", "ru": "Перед поездкой начальство каждому назвало предел, ниже которого опускаться нельзя."}},
+      {"who": "text", "s": "他们讨价还价，从单价谈到交货时间，又从交货谈到付款。", "tok": ["他们", "讨价还价，", "从", "单价", "谈到", "交货", "时间，", "又", "从", "交货", "谈到", "付款。"], "r": "Tāmen tǎojià-huánjià, cóng dānjià tándào jiāohuò shíjiān, yòu cóng jiāohuò tándào fùkuǎn.", "t": {"en": "They haggled, from unit price to delivery time, and from delivery to payment.", "ru": "Они торговались: от цены за единицу к срокам поставки, от поставки – к оплате."}},
+      {"who": "text", "s": "每让步一点儿，两个人都好像很痛苦。", "tok": ["每", "让步", "一点儿，", "两", "个", "人", "都", "好像", "很", "痛苦。"], "r": "Měi ràngbù yìdiǎnr, liǎng ge rén dōu hǎoxiàng hěn tòngkǔ.", "t": {"en": "With every small concession, both of them looked pained.", "ru": "Каждая малейшая уступка давалась обоим будто с мукой."}},
+      {"who": "text", "s": "晚上九点，价格终于定了，两个人握手：“一言为定！”", "tok": ["晚上", "九点，", "价格", "终于", "定", "了，", "两", "个", "人", "握", "手：", "“一言为定！”"], "r": "Wǎnshang jiǔ diǎn, jiàgé zhōngyú dìng le, liǎng ge rén wòshǒu: \"Yì yán wéi dìng!\"", "t": {"en": "At nine in the evening the price was finally settled, and they shook hands: \"It's a deal!\"", "ru": "В девять вечера цену наконец согласовали, и они пожали руки: «По рукам!»"}},
+      {"who": "text", "s": "签约以后，他们一起去酒店的酒吧喝一杯。", "tok": ["签约", "以后，", "他们", "一起", "去", "酒店", "的", "酒吧", "喝", "一", "杯。"], "r": "Qiānyuē yǐhòu, tāmen yìqǐ qù jiǔdiàn de jiǔbā hē yì bēi.", "t": {"en": "After signing, they went to the hotel bar together for a drink.", "ru": "После подписания они вместе пошли в бар гостиницы выпить по бокалу."}},
+      {"who": "text", "s": "喝了两杯以后，刘经理笑着问：“现在可以说了，你的底线是多少？”", "tok": ["喝了", "两", "杯", "以后，", "刘", "经理", "笑着", "问：", "“现在", "可以", "说", "了，", "你", "的", "底线", "是", "多少？”"], "r": "Hēle liǎng bēi yǐhòu, Liú jīnglǐ xiàozhe wèn: \"Xiànzài kěyǐ shuō le, nǐ de dǐxiàn shì duōshao?\"", "t": {"en": "After two drinks Liu asked with a smile: \"Now you can tell me – what was your bottom line?\"", "ru": "После второго бокала Лю с улыбкой спросил: «Теперь-то можно сказать – какой у тебя был предел?»"}},
+      {"who": "text", "s": "张经理说了一个数字，刘经理听了，半天没说话。", "tok": ["张", "经理", "说了", "一个", "数字，", "刘", "经理", "听了，", "半天", "没", "说话。"], "r": "Zhāng jīnglǐ shuōle yí ge shùzì, Liú jīnglǐ tīngle, bàntiān méi shuōhuà.", "t": {"en": "Zhang named a figure, and Liu said nothing for a long while.", "ru": "Чжан назвал цифру, и Лю долго молчал."}},
+      {"who": "text", "s": "原来，他们两个人的底线一模一样，最后的价格也正好是这个数。", "tok": ["原来，", "他们", "两", "个", "人", "的", "底线", "一模一样，", "最后", "的", "价格", "也", "正好", "是", "这个", "数。"], "r": "Yuánlái, tāmen liǎng ge rén de dǐxiàn yìmú-yíyàng, zuìhòu de jiàgé yě zhènghǎo shì zhège shù.", "t": {"en": "It turned out their bottom lines were exactly the same, and the final price was exactly that figure.", "ru": "Оказалось, что пределы у них совпадали до юаня, и итоговая цена была ровно такой."}},
+      {"who": "text", "s": "“那我们这一天在谈什么？”“在互相证明我们很努力。”", "tok": ["“那", "我们", "这", "一", "天", "在", "谈", "什么？”", "“在", "互相", "证明", "我们", "很", "努力。”"], "r": "\"Nà wǒmen zhè yì tiān zài tán shénme?\" \"Zài hùxiāng zhèngmíng wǒmen hěn nǔlì.\"", "t": {"en": "\"So what were we negotiating about all day?\" \"Proving to each other that we were working hard.\"", "ru": "«Так о чём же мы весь день договаривались?» – «Доказывали друг другу, что очень стараемся»."}}
+    ],
+    "questions": [
+      {"q": {"en": "Where did the negotiations take place?", "ru": "Где проходили переговоры?"}, "opts": {"en": ["In a hotel meeting room", "At a factory", "In a restaurant"], "ru": ["В конференц-зале гостиницы", "На заводе", "В ресторане"]}, "a": 0},
+      {"q": {"en": "What did they find out in the bar?", "ru": "Что они узнали в баре?"}, "opts": {"en": ["The deal was cancelled", "One of them had lied", "Their bottom lines were the same"], "ru": ["Что сделку отменили", "Что один из них соврал", "Что их пределы совпадали"]}, "a": 2}
+    ]
+  },
+  "sections": [
+    {"key": "u48s1", "words": ["shangtan", "tanpanzhuo", "tanpan_jiqiao", "chengyi", "chouma", "dixian", "kaijia", "yaojia", "huanjia", "tao_jia_huan_jia", "shajia", "dijia", "yikoujia", "zhekou", "rangli", "zhezhong", "jiangju", "qianti_tiaojian", "huo_bi_san_jia", "zhi_ji_zhi_bi", "yi_tui_wei_jin", "dian_dao_wei_zhi", "xianjian_xiaoren", "he_qi_sheng_cai", "hu_hui_hu_li", "ying_ren_er_jie", "jian_hao_jiu_shou", "cheng_ren_zhi_mei", "shi_zai_bi_de", "yi_yan_wei_ding", "tanbulong"], "grammar": []},
+    {"key": "u48s2", "words": ["qianyue", "hezuo_huoban", "gongyingshang", "dakehu", "tiaokuan", "yixiangshu", "beiwanglu", "buchong_xieyi", "baomi_xieyi", "zeren_huafen", "faren", "xuyue", "dingdan", "danjia", "zongjia", "yufukuan", "weikuan", "zhangqi", "shuidian", "jiaohuo", "jiaoqi", "qidinglian", "baozhiqi", "zhiliang_biaozhun", "chengjiaoe", "zhuanrang", "zulin", "yi_chui_zi_maimai", "wubi", "jianyu"], "grammar": ["jianyu"]},
+    {"key": "u48s3", "words": ["lirun", "maoli", "jingli_profit", "lirunlv", "yingshou", "huibaolv", "xianjinliu", "touzi", "tourenzhe", "gufen", "konggu", "zichan", "fuzhai", "zhaiwu", "caiwu_baobiao", "shenji", "zhangmu", "duizhang", "xianjin_jiesuan", "fencheng", "ticheng", "yongjin", "you_li_ke_tu", "yi_ben_wan_li", "bo_li_duo_xiao"], "grammar": []},
+    {"key": "u48s4", "words": ["shichang", "fene", "xuqiu", "gongying", "gongbuyingqiu", "jingzhengli", "hexin_jingzhengli", "chayihua", "jiagezhan", "kuozhang", "guimo", "binggou", "shougou", "hezi", "lianshou", "qiang_qiang_lianhe", "dailishang", "jingxiaoshang", "dujia_daili", "zhongjianshang", "chajia", "lianmai", "jiameng", "shangbiao", "shangyu", "pinpai_xiaoying", "changxiao", "zhixiao", "xiaoshou_qudao", "shichang_diaoyan", "dingwei", "mubiao_kehu"], "grammar": []},
+    {"key": "u48s5", "words": ["fengxian", "fengxian_kongzhi", "yidan", "bukekangli", "weiyuejin", "suopei", "zhongcai", "danbao", "diya", "baozhengjin", "shangye_jimi", "zhishi_chanquan", "huikou", "huilu", "lianghao_xinyu", "kuajing", "waimao", "maoyi_bilei", "baoguan", "beiyong_fangan", "wan_wu_yi_shi"], "grammar": ["yidan_jiu"]},
+    {"key": "u48s6", "words": ["dongshihui", "zongcai", "gaoguan", "chuangshiren", "chuchuang_gongsi", "shangye_moshi", "yunying", "juecequan", "pai_ban", "ding_xialai", "jixiao", "waibao", "renmai", "guanxi_wang", "yingchou", "shangwu_yanqing", "duijie", "luodi", "fuyi", "duikou", "changyuan", "lai_ri_fang_chang"], "grammar": []}
+  ]
+}

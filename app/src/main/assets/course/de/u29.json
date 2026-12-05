@@ -1,0 +1,941 @@
+{
+  "id": "u29",
+  "level": "B1",
+  "place": "pharmacy",
+  "title": {
+    "en": "Health and lifestyle",
+    "ru": "Здоровье и образ жизни"
+  },
+  "words": [
+    {"id": "die_gesundheit", "w": "die Gesundheit", "r": "", "k": "", "g": "f", "t": {"en": ["health"], "ru": ["здоровье"]}, "pic": ""},
+    {"id": "die_ernaehrung", "w": "die Ernährung", "r": "", "k": "", "g": "f", "t": {"en": ["diet", "nutrition"], "ru": ["питание"]}, "pic": "diet"},
+    {"id": "das_gewicht", "w": "das Gewicht", "r": "", "k": "", "g": "n", "t": {"en": ["weight"], "ru": ["вес"]}, "pic": ""},
+    {"id": "das_vitamin", "w": "das Vitamin", "r": "", "k": "", "g": "n", "t": {"en": ["vitamin"], "ru": ["витамин"]}, "pic": ""},
+    {"id": "die_diaet", "w": "die Diät", "r": "", "k": "", "g": "f", "t": {"en": ["diet (to lose weight)"], "ru": ["диета"]}, "pic": "diet"},
+    {"id": "der_schlaf", "w": "der Schlaf", "r": "", "k": "", "g": "m", "t": {"en": ["sleep"], "ru": ["сон"]}, "pic": "to_sleep"},
+    {"id": "die_gewohnheit", "w": "die Gewohnheit", "r": "", "k": "", "g": "f", "t": {"en": ["habit"], "ru": ["привычка"]}, "pic": ""},
+    {"id": "der_alkohol", "w": "der Alkohol", "r": "", "k": "", "g": "m", "t": {"en": ["alcohol"], "ru": ["алкоголь", "спиртное"]}, "pic": "alcohol"},
+    {"id": "rauchen", "w": "rauchen", "r": "", "k": "", "g": "", "t": {"en": ["to smoke"], "ru": ["курить"]}, "pic": "cigarette"},
+    {"id": "abnehmen", "w": "abnehmen", "r": "", "k": "", "g": "", "t": {"en": ["to lose weight"], "ru": ["худеть"]}, "pic": "", "f": ["abgenommen"]},
+    {"id": "zunehmen", "w": "zunehmen", "r": "", "k": "", "g": "", "t": {"en": ["to put on weight"], "ru": ["поправляться", "набирать вес"]}, "pic": ""},
+    {"id": "sich_ernaehren", "w": "sich ernähren", "r": "", "k": "", "g": "", "t": {"en": ["to eat (in a certain way)", "to feed oneself"], "ru": ["питаться"]}, "pic": "to_eat"},
+    {"id": "achten", "w": "achten (auf)", "r": "", "k": "", "g": "", "t": {"en": ["to pay attention (to)", "to watch"], "ru": ["следить (за)", "обращать внимание (на)"]}, "pic": ""},
+    {"id": "vermeiden", "w": "vermeiden", "r": "", "k": "", "g": "", "t": {"en": ["to avoid"], "ru": ["избегать"]}, "pic": ""},
+    {"id": "regelmaessig", "w": "regelmäßig", "r": "", "k": "", "g": "", "t": {"en": ["regular", "regularly"], "ru": ["регулярный", "регулярно"]}, "pic": ""},
+    {"id": "ungesund", "w": "ungesund", "r": "", "k": "", "g": "", "t": {"en": ["unhealthy"], "ru": ["вредный", "нездоровый"]}, "pic": ""},
+    {"id": "gestresst", "w": "gestresst", "r": "", "k": "", "g": "", "t": {"en": ["stressed"], "ru": ["в стрессе", "задёрганный"]}, "pic": ""},
+    {"id": "ausreichend", "w": "ausreichend", "r": "", "k": "", "g": "", "t": {"en": ["enough", "sufficient"], "ru": ["достаточный", "достаточно"]}, "pic": ""},
+    {"id": "der_lebensstil", "w": "der Lebensstil", "r": "", "k": "", "g": "m", "t": {"en": ["lifestyle"], "ru": ["образ жизни"]}, "pic": ""},
+    {"id": "die_lebensweise", "w": "die Lebensweise", "r": "", "k": "", "g": "f", "t": {"en": ["way of life"], "ru": ["образ жизни"]}, "pic": ""},
+    {"id": "die_fitness", "w": "die Fitness", "r": "", "k": "", "g": "f", "t": {"en": ["fitness"], "ru": ["физическая форма", "фитнес"]}, "pic": "gym"},
+    {"id": "die_kondition", "w": "die Kondition", "r": "", "k": "", "g": "f", "t": {"en": ["stamina", "fitness"], "ru": ["выносливость", "физическая форма"]}, "pic": "gym"},
+    {"id": "die_ausdauer", "w": "die Ausdauer", "r": "", "k": "", "g": "f", "t": {"en": ["endurance"], "ru": ["выносливость"]}, "pic": ""},
+    {"id": "der_ausgleich", "w": "der Ausgleich", "r": "", "k": "", "g": "m", "t": {"en": ["balance", "counterbalance"], "ru": ["баланс", "отдушина"]}, "pic": ""},
+    {"id": "die_vorsorgeuntersuchung", "w": "die Vorsorgeuntersuchung", "r": "", "k": "", "g": "f", "t": {"en": ["medical check-up"], "ru": ["профилактический осмотр"]}, "pic": ""},
+    {"id": "die_untersuchung", "w": "die Untersuchung", "r": "", "k": "", "g": "f", "t": {"en": ["examination"], "ru": ["обследование", "осмотр"]}, "pic": ""},
+    {"id": "die_impfung", "w": "die Impfung", "r": "", "k": "", "g": "f", "t": {"en": ["vaccination"], "ru": ["прививка"]}, "pic": "syringe"},
+    {"id": "die_nebenwirkung", "w": "die Nebenwirkung", "r": "", "k": "", "g": "f", "t": {"en": ["side effect"], "ru": ["побочное действие"]}, "pic": ""},
+    {"id": "die_packungsbeilage", "w": "die Packungsbeilage", "r": "", "k": "", "g": "f", "t": {"en": ["package leaflet"], "ru": ["инструкция к лекарству"]}, "pic": ""},
+    {"id": "die_dosis", "w": "die Dosis", "r": "", "k": "", "g": "f", "t": {"en": ["dose"], "ru": ["доза"]}, "pic": "dose"},
+    {"id": "das_schmerzmittel", "w": "das Schmerzmittel", "r": "", "k": "", "g": "n", "t": {"en": ["painkiller"], "ru": ["обезболивающее"]}, "pic": "medicine"},
+    {"id": "die_infektion", "w": "die Infektion", "r": "", "k": "", "g": "f", "t": {"en": ["infection"], "ru": ["инфекция"]}, "pic": ""},
+    {"id": "das_immunsystem", "w": "das Immunsystem", "r": "", "k": "", "g": "n", "t": {"en": ["immune system"], "ru": ["иммунитет", "иммунная система"]}, "pic": ""},
+    {"id": "der_blutdruck", "w": "der Blutdruck", "r": "", "k": "", "g": "m", "t": {"en": ["blood pressure"], "ru": ["давление", "кровяное давление"]}, "pic": "blood_pressure"},
+    {"id": "der_kreislauf", "w": "der Kreislauf", "r": "", "k": "", "g": "m", "t": {"en": ["circulation"], "ru": ["кровообращение"]}, "pic": ""},
+    {"id": "das_herz_kreislauf_system", "w": "das Herz-Kreislauf-System", "r": "", "k": "", "g": "n", "t": {"en": ["cardiovascular system"], "ru": ["сердечно-сосудистая система"]}, "pic": ""},
+    {"id": "die_verletzung", "w": "die Verletzung", "r": "", "k": "", "g": "f", "t": {"en": ["injury"], "ru": ["травма"]}, "pic": "injury"},
+    {"id": "das_uebergewicht", "w": "das Übergewicht", "r": "", "k": "", "g": "n", "t": {"en": ["excess weight", "being overweight"], "ru": ["лишний вес"]}, "pic": ""},
+    {"id": "das_untergewicht", "w": "das Untergewicht", "r": "", "k": "", "g": "n", "t": {"en": ["being underweight"], "ru": ["недостаточный вес"]}, "pic": ""},
+    {"id": "die_kalorie", "w": "die Kalorie", "r": "", "k": "", "g": "f", "t": {"en": ["calorie"], "ru": ["калория"]}, "pic": ""},
+    {"id": "das_eiweiss", "w": "das Eiweiß", "r": "", "k": "", "g": "n", "t": {"en": ["protein"], "ru": ["белок"]}, "pic": ""},
+    {"id": "die_kohlenhydrate", "w": "die Kohlenhydrate", "r": "", "k": "", "g": "pl", "t": {"en": ["carbohydrates"], "ru": ["углеводы"]}, "pic": ""},
+    {"id": "das_fett", "w": "das Fett", "r": "", "k": "", "g": "n", "t": {"en": ["fat"], "ru": ["жир"]}, "pic": ""},
+    {"id": "die_vollkornprodukte", "w": "die Vollkornprodukte", "r": "", "k": "", "g": "pl", "t": {"en": ["wholegrain products"], "ru": ["цельнозерновые продукты"]}, "pic": ""},
+    {"id": "die_mahlzeit", "w": "die Mahlzeit", "r": "", "k": "", "g": "f", "t": {"en": ["meal"], "ru": ["приём пищи"]}, "pic": "food"},
+    {"id": "der_vegetarier", "w": "der Vegetarier", "r": "", "k": "", "g": "m", "t": {"en": ["vegetarian"], "ru": ["вегетарианец"]}, "pic": ""},
+    {"id": "der_veganer", "w": "der Veganer", "r": "", "k": "", "g": "m", "t": {"en": ["vegan"], "ru": ["веган"]}, "pic": ""},
+    {"id": "die_schlafstoerung", "w": "die Schlafstörung", "r": "", "k": "", "g": "f", "t": {"en": ["sleep disorder", "insomnia"], "ru": ["нарушение сна", "бессонница"]}, "pic": "insomnia"},
+    {"id": "die_muedigkeit", "w": "die Müdigkeit", "r": "", "k": "", "g": "f", "t": {"en": ["tiredness"], "ru": ["усталость"]}, "pic": ""},
+    {"id": "die_erschoepfung", "w": "die Erschöpfung", "r": "", "k": "", "g": "f", "t": {"en": ["exhaustion"], "ru": ["истощение", "изнеможение"]}, "pic": ""},
+    {"id": "das_burnout", "w": "das Burnout", "r": "", "k": "", "g": "n", "t": {"en": ["burnout"], "ru": ["выгорание"]}, "pic": ""},
+    {"id": "die_krankenversicherung", "w": "die Krankenversicherung", "r": "", "k": "", "g": "f", "t": {"en": ["health insurance"], "ru": ["медицинская страховка"]}, "pic": ""},
+    {"id": "die_krankenkasse", "w": "die Krankenkasse", "r": "", "k": "", "g": "f", "t": {"en": ["health insurance fund"], "ru": ["больничная касса"]}, "pic": ""},
+    {"id": "der_hausarzt", "w": "der Hausarzt", "r": "", "k": "", "g": "m", "t": {"en": ["GP", "family doctor"], "ru": ["семейный врач", "терапевт"]}, "pic": "doctor"},
+    {"id": "der_facharzt", "w": "der Facharzt", "r": "", "k": "", "g": "m", "t": {"en": ["specialist"], "ru": ["врач-специалист"]}, "pic": ""},
+    {"id": "behandeln", "w": "behandeln", "r": "", "k": "", "g": "", "t": {"en": ["to treat"], "ru": ["лечить"]}, "pic": "", "f": ["behandle"]},
+    {"id": "verschreiben", "w": "verschreiben", "r": "", "k": "", "g": "", "t": {"en": ["to prescribe"], "ru": ["выписать (лекарство)"]}, "pic": ""},
+    {"id": "verzichten", "w": "verzichten (auf)", "r": "", "k": "", "g": "", "t": {"en": ["to do without", "to give up"], "ru": ["отказаться (от)"]}, "pic": ""},
+    {"id": "sich_impfen_lassen", "w": "sich impfen lassen", "r": "", "k": "", "g": "", "t": {"en": ["to get vaccinated"], "ru": ["сделать прививку"]}, "pic": "syringe"},
+    {"id": "vorbeugen", "w": "vorbeugen", "r": "", "k": "", "g": "", "t": {"en": ["to prevent"], "ru": ["предупреждать", "предотвращать"]}, "pic": ""},
+    {"id": "leiden", "w": "leiden (an)", "r": "", "k": "", "g": "", "t": {"en": ["to suffer (from)"], "ru": ["страдать (от)"]}, "pic": ""},
+    {"id": "gesundheitsbewusst", "w": "gesundheitsbewusst", "r": "", "k": "", "g": "", "t": {"en": ["health-conscious"], "ru": ["заботящийся о здоровье"]}, "pic": ""},
+    {"id": "ausgewogen", "w": "ausgewogen", "r": "", "k": "", "g": "", "t": {"en": ["balanced"], "ru": ["сбалансированный"]}, "pic": ""},
+    {"id": "fettarm", "w": "fettarm", "r": "", "k": "", "g": "", "t": {"en": ["low-fat"], "ru": ["нежирный"]}, "pic": ""},
+    {"id": "zuckerfrei", "w": "zuckerfrei", "r": "", "k": "", "g": "", "t": {"en": ["sugar-free"], "ru": ["без сахара"]}, "pic": ""},
+    {"id": "vegan", "w": "vegan", "r": "", "k": "", "g": "", "t": {"en": ["vegan"], "ru": ["веганский"]}, "pic": ""},
+    {"id": "ansteckend", "w": "ansteckend", "r": "", "k": "", "g": "", "t": {"en": ["contagious"], "ru": ["заразный"]}, "pic": ""},
+    {"id": "chronisch", "w": "chronisch", "r": "", "k": "", "g": "", "t": {"en": ["chronic"], "ru": ["хронический"]}, "pic": ""},
+    {"id": "rezeptfrei", "w": "rezeptfrei", "r": "", "k": "", "g": "", "t": {"en": ["over-the-counter"], "ru": ["без рецепта"]}, "pic": ""},
+    {"id": "verschreibungspflichtig", "w": "verschreibungspflichtig", "r": "", "k": "", "g": "", "t": {"en": ["prescription-only"], "ru": ["рецептурный", "по рецепту"]}, "pic": ""},
+    {"id": "schaedlich", "w": "schädlich", "r": "", "k": "", "g": "", "t": {"en": ["harmful"], "ru": ["вредный"]}, "pic": ""},
+    {"id": "koerperlich", "w": "körperlich", "r": "", "k": "", "g": "", "t": {"en": ["physical"], "ru": ["физический"]}, "pic": ""},
+    {"id": "seelisch", "w": "seelisch", "r": "", "k": "", "g": "", "t": {"en": ["mental", "emotional"], "ru": ["душевный", "психический"]}, "pic": ""},
+    {"id": "in_form_bleiben", "w": "in Form bleiben", "r": "", "k": "", "g": "", "t": {"en": ["to keep fit"], "ru": ["держать себя в форме"]}, "pic": ""},
+    {"id": "auf_die_gesundheit_achten", "w": "auf die Gesundheit achten", "r": "", "k": "", "g": "", "t": {"en": ["to look after one's health"], "ru": ["следить за здоровьем"]}, "pic": ""},
+    {"id": "mit_dem_rauchen_aufhoeren", "w": "mit dem Rauchen aufhören", "r": "", "k": "", "g": "", "t": {"en": ["to give up smoking"], "ru": ["бросить курить"]}, "pic": ""},
+    {"id": "zu_viel_sitzen", "w": "zu viel sitzen", "r": "", "k": "", "g": "", "t": {"en": ["to sit too much"], "ru": ["слишком много сидеть"]}, "pic": ""},
+    {"id": "der_bluthochdruck", "w": "der Bluthochdruck", "r": "", "k": "", "g": "m", "t": {"en": ["high blood pressure"], "ru": ["гипертония", "повышенное давление"]}, "pic": "blood_pressure"},
+    {"id": "der_herzinfarkt", "w": "der Herzinfarkt", "r": "", "k": "", "g": "m", "t": {"en": ["heart attack"], "ru": ["инфаркт"]}, "pic": ""},
+    {"id": "der_diabetes", "w": "der Diabetes", "r": "", "k": "", "g": "m", "t": {"en": ["diabetes"], "ru": ["диабет"]}, "pic": ""},
+    {"id": "das_cholesterin", "w": "das Cholesterin", "r": "", "k": "", "g": "n", "t": {"en": ["cholesterol"], "ru": ["холестерин"]}, "pic": ""},
+    {"id": "die_koerperhaltung", "w": "die Körperhaltung", "r": "", "k": "", "g": "f", "t": {"en": ["posture"], "ru": ["осанка"]}, "pic": ""},
+    {"id": "die_physiotherapie", "w": "die Physiotherapie", "r": "", "k": "", "g": "f", "t": {"en": ["physiotherapy"], "ru": ["физиотерапия", "лечебная физкультура"]}, "pic": ""},
+    {"id": "die_massage", "w": "die Massage", "r": "", "k": "", "g": "f", "t": {"en": ["massage"], "ru": ["массаж"]}, "pic": "massage"},
+    {"id": "die_kur", "w": "die Kur", "r": "", "k": "", "g": "f", "t": {"en": ["health cure", "spa treatment"], "ru": ["курс лечения", "санаторное лечение"]}, "pic": ""},
+    {"id": "der_schrittzaehler", "w": "der Schrittzähler", "r": "", "k": "", "g": "m", "t": {"en": ["pedometer", "step counter"], "ru": ["шагомер"]}, "pic": "pedometer"},
+    {"id": "der_mittagsschlaf", "w": "der Mittagsschlaf", "r": "", "k": "", "g": "m", "t": {"en": ["afternoon nap"], "ru": ["дневной сон"]}, "pic": "nap"},
+    {"id": "durchschlafen", "w": "durchschlafen", "r": "", "k": "", "g": "", "t": {"en": ["to sleep through the night"], "ru": ["спать всю ночь не просыпаясь"]}, "pic": ""},
+    {"id": "der_heisshunger", "w": "der Heißhunger", "r": "", "k": "", "g": "m", "t": {"en": ["craving"], "ru": ["непреодолимый голод", "тяга к еде"]}, "pic": ""},
+    {"id": "naschen", "w": "naschen", "r": "", "k": "", "g": "", "t": {"en": ["to nibble sweets", "to snack"], "ru": ["есть сладкое", "перекусывать"]}, "pic": ""},
+    {"id": "das_fertiggericht", "w": "das Fertiggericht", "r": "", "k": "", "g": "n", "t": {"en": ["ready meal"], "ru": ["полуфабрикат", "готовое блюдо"]}, "pic": ""},
+    {"id": "die_portion", "w": "die Portion", "r": "", "k": "", "g": "f", "t": {"en": ["portion"], "ru": ["порция"]}, "pic": ""},
+    {"id": "der_naehrstoff", "w": "der Nährstoff", "r": "", "k": "", "g": "m", "t": {"en": ["nutrient"], "ru": ["питательное вещество"]}, "pic": ""},
+    {"id": "die_ballaststoffe", "w": "die Ballaststoffe", "r": "", "k": "", "g": "pl", "t": {"en": ["dietary fibre"], "ru": ["клетчатка"]}, "pic": ""},
+    {"id": "das_nahrungsergaenzungsmittel", "w": "das Nahrungsergänzungsmittel", "r": "", "k": "", "g": "n", "t": {"en": ["dietary supplement"], "ru": ["БАД", "пищевая добавка"]}, "pic": ""},
+    {"id": "der_nichtraucher", "w": "der Nichtraucher", "r": "", "k": "", "g": "m", "t": {"en": ["non-smoker"], "ru": ["некурящий"]}, "pic": ""},
+    {"id": "abhaengig", "w": "abhängig", "r": "", "k": "", "g": "", "t": {"en": ["addicted", "dependent"], "ru": ["зависимый"]}, "pic": ""},
+    {"id": "nuechtern", "w": "nüchtern", "r": "", "k": "", "g": "", "t": {"en": ["sober", "on an empty stomach"], "ru": ["трезвый", "натощак"]}, "pic": ""},
+    {"id": "der_kater", "w": "der Kater", "r": "", "k": "", "g": "m", "t": {"en": ["hangover"], "ru": ["похмелье"]}, "pic": "hangover"},
+    {"id": "der_muskelkater", "w": "der Muskelkater", "r": "", "k": "", "g": "m", "t": {"en": ["aching muscles"], "ru": ["боль в мышцах после нагрузки"]}, "pic": ""},
+    {"id": "sich_dehnen", "w": "sich dehnen", "r": "", "k": "", "g": "", "t": {"en": ["to stretch"], "ru": ["растягиваться", "делать растяжку"]}, "pic": "to_stretch"},
+    {"id": "die_wirbelsaeule", "w": "die Wirbelsäule", "r": "", "k": "", "g": "f", "t": {"en": ["spine"], "ru": ["позвоночник"]}, "pic": "spine"},
+    {"id": "die_gesundheitsvorsorge", "w": "die Gesundheitsvorsorge", "r": "", "k": "", "g": "f", "t": {"en": ["preventive healthcare"], "ru": ["охрана здоровья", "профилактика"]}, "pic": ""},
+    {"id": "die_krankschreibung", "w": "die Krankschreibung", "r": "", "k": "", "g": "f", "t": {"en": ["sick note", "doctor's certificate"], "ru": ["больничный лист"]}, "pic": ""},
+    {"id": "die_hausapotheke", "w": "die Hausapotheke", "r": "", "k": "", "g": "f", "t": {"en": ["medicine cabinet", "home first-aid kit"], "ru": ["домашняя аптечка"]}, "pic": "medicine_cabinet"},
+    {"id": "die_ueberweisung", "w": "die Überweisung", "r": "", "k": "", "g": "f", "t": {"en": ["referral (to a specialist)"], "ru": ["направление (к специалисту)"]}, "pic": ""},
+    {"id": "vollig", "w": "völlig", "r": "", "k": "", "g": "", "t": {"en": ["completely"], "ru": ["совершенно, полностью"]}, "pic": ""},
+    {"id": "je_desto", "w": "je … desto", "r": "", "k": "", "g": "", "t": {"en": ["the more … the more"], "ru": ["чем …, тем"]}, "pic": "", "f": ["desto", "je"]},
+    {"id": "die_einnahme", "w": "die Einnahme", "r": "", "k": "", "g": "", "t": {"en": ["taking (of medicine)"], "ru": ["приём (лекарства)"]}, "pic": "", "f": ["einnahme"]},
+    {"id": "der_zwanzigjahrige", "w": "der Zwanzigjährige", "r": "", "k": "", "g": "", "t": {"en": ["twenty-year-old"], "ru": ["двадцатилетний"]}, "pic": "", "f": ["zwanzigjährige"]},
+    {"id": "wahrscheinlich", "w": "wahrscheinlich", "r": "", "k": "", "g": "", "t": {"en": ["probably"], "ru": ["наверное, вероятно"]}, "pic": ""},
+    {"id": "am_besten", "w": "am besten", "r": "", "k": "", "g": "", "t": {"en": ["best (of all)"], "ru": ["лучше всего"]}, "pic": "", "f": ["besten"]},
+    {"id": "der_tipp", "w": "der Tipp", "r": "", "k": "", "g": "", "t": {"en": ["tip"], "ru": ["совет"]}, "pic": "", "f": ["tipp", "tipps"]},
+    {"id": "empfehlen", "w": "empfehlen", "r": "", "k": "", "g": "", "t": {"en": ["to recommend"], "ru": ["советовать", "рекомендовать"]}, "pic": ""},
+    {"id": "erschoepft", "w": "erschöpft", "r": "", "k": "", "g": "", "t": {"en": ["exhausted"], "ru": ["измотанный", "обессиленный"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "konjunktiv2_ratschlag",
+      "title": {
+        "en": "Giving advice: du solltest, an deiner Stelle würde ich",
+        "ru": "Советы: du solltest, an deiner Stelle würde ich"
+      },
+      "note": {
+        "en": "For friendly advice use sollte, the Konjunktiv II of sollen: Du solltest mehr schlafen (you should sleep more). It sounds softer than musst. Another common pattern is An deiner Stelle würde ich … (if I were you, I'd …). And for a polite suggestion: Es wäre besser, wenn … The second verb goes to the end as usual.",
+        "ru": "Для дружеского совета берут sollte – Konjunktiv II от sollen: Du solltest mehr schlafen – «Тебе стоило бы больше спать». Это звучит мягче, чем musst. Ещё одна частая конструкция – An deiner Stelle würde ich … («На твоём месте я бы …»). А для вежливого предложения – Es wäre besser, wenn … («Было бы лучше, если бы …»). Второй глагол, как обычно, уходит в конец."
+      },
+      "table": [
+        [
+          "ich / er / sie / es",
+          "sollte"
+        ],
+        [
+          "du",
+          "solltest"
+        ],
+        [
+          "wir / sie / Sie",
+          "sollten"
+        ],
+        [
+          "ihr",
+          "solltet"
+        ],
+        [
+          "an deiner Stelle",
+          "würde ich …"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Du solltest mehr Wasser trinken.",
+          "t": {
+            "en": "You should drink more water.",
+            "ru": "Тебе стоит пить больше воды."
+          }
+        },
+        {
+          "s": "An deiner Stelle würde ich weniger Kaffee trinken.",
+          "t": {
+            "en": "If I were you, I'd drink less coffee.",
+            "ru": "На твоём месте я бы пил меньше кофе."
+          }
+        },
+        {
+          "s": "Sie sollten zweimal am Tag eine Tablette nehmen.",
+          "t": {
+            "en": "You should take one tablet twice a day.",
+            "ru": "Вам нужно принимать по одной таблетке два раза в день."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Du ___ früher ins Bett gehen.",
+          "a": "solltest",
+          "opts": [
+            "solltest",
+            "sollte",
+            "sollten"
+          ],
+          "t": {
+            "en": "You should go to bed earlier.",
+            "ru": "Тебе стоит пораньше ложиться спать."
+          },
+          "why": {
+            "en": "du → solltest",
+            "ru": "du → solltest"
+          }
+        },
+        {
+          "s": "Sie ___ mit dem Rauchen aufhören.",
+          "a": "sollten",
+          "opts": [
+            "sollten",
+            "solltest",
+            "sollte"
+          ],
+          "t": {
+            "en": "You should stop smoking.",
+            "ru": "Вам стоит бросить курить."
+          },
+          "why": {
+            "en": "Sie → sollten",
+            "ru": "Sie → sollten"
+          }
+        },
+        {
+          "s": "An deiner Stelle ___ ich zum Arzt gehen.",
+          "a": "würde",
+          "opts": [
+            "würde",
+            "werde",
+            "wurde"
+          ],
+          "t": {
+            "en": "If I were you, I'd go to the doctor.",
+            "ru": "На твоём месте я бы сходил к врачу."
+          },
+          "why": {
+            "en": "an deiner Stelle → würde ich",
+            "ru": "an deiner Stelle → würde ich"
+          }
+        },
+        {
+          "s": "Ihr ___ mehr Obst essen.",
+          "a": "solltet",
+          "opts": [
+            "solltet",
+            "sollten",
+            "solltest"
+          ],
+          "t": {
+            "en": "You should eat more fruit.",
+            "ru": "Вам надо есть больше фруктов."
+          },
+          "why": {
+            "en": "ihr → solltet",
+            "ru": "ihr → solltet"
+          }
+        },
+        {
+          "s": "Wir ___ öfter zu Fuß gehen.",
+          "a": "sollten",
+          "opts": [
+            "sollten",
+            "solltet",
+            "sollte"
+          ],
+          "t": {
+            "en": "We should walk more often.",
+            "ru": "Нам стоит чаще ходить пешком."
+          },
+          "why": {
+            "en": "wir → sollten",
+            "ru": "wir → sollten"
+          }
+        },
+        {
+          "s": "Es ___ besser, wenn du weniger Zucker isst.",
+          "a": "wäre",
+          "opts": [
+            "wäre",
+            "würde",
+            "hätte"
+          ],
+          "t": {
+            "en": "It would be better if you ate less sugar.",
+            "ru": "Было бы лучше, если бы ты ел меньше сладкого."
+          },
+          "why": {
+            "en": "es wäre besser = it would be better",
+            "ru": "es wäre besser = «было бы лучше»"
+          }
+        },
+        {
+          "s": "Was ___ du an meiner Stelle machen?",
+          "a": "würdest",
+          "opts": [
+            "würdest",
+            "wirst",
+            "würde"
+          ],
+          "t": {
+            "en": "What would you do in my place?",
+            "ru": "Что бы ты сделал на моём месте?"
+          },
+          "why": {
+            "en": "du → würdest",
+            "ru": "du → würdest"
+          }
+        }
+      ]
+    },
+    {
+      "id": "je_desto",
+      "title": {
+        "en": "The more …, the better: je … desto",
+        "ru": "Чем больше …, тем лучше: je … desto"
+      },
+      "note": {
+        "en": "To link two things that grow together, use je + comparative in the first part and desto (or umso) + comparative in the second. The je-part is a subordinate clause, so its verb goes to the end. In the desto-part the verb comes straight after the comparative, then the subject: Je mehr ich schlafe, desto besser fühle ich mich.",
+        "ru": "Чтобы связать две вещи, которые меняются вместе, берут je + сравнительную степень в первой части и desto (или umso) + сравнительную степень во второй. Часть с je – придаточное, поэтому глагол в ней уходит в конец. В части с desto глагол стоит сразу после сравнительной степени, а за ним подлежащее: Je mehr ich schlafe, desto besser fühle ich mich – «Чем больше я сплю, тем лучше себя чувствую»."
+      },
+      "table": [
+        [
+          "je + Komparativ … Verb am Ende,",
+          "desto + Komparativ + Verb + Subjekt"
+        ],
+        [
+          "Je mehr Sport ich mache,",
+          "desto fitter bin ich."
+        ],
+        [
+          "Je später ich esse,",
+          "desto schlechter schlafe ich."
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Je mehr Gemüse du isst, desto gesünder bist du.",
+          "t": {
+            "en": "The more vegetables you eat, the healthier you are.",
+            "ru": "Чем больше овощей ты ешь, тем ты здоровее."
+          }
+        },
+        {
+          "s": "Je weniger Stress ich habe, desto besser schlafe ich.",
+          "t": {
+            "en": "The less stress I have, the better I sleep.",
+            "ru": "Чем меньше у меня стресса, тем лучше я сплю."
+          }
+        },
+        {
+          "s": "Je älter man wird, desto wichtiger wird die Gesundheit.",
+          "t": {
+            "en": "The older you get, the more important your health becomes.",
+            "ru": "Чем старше становишься, тем важнее здоровье."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Je mehr ich schlafe, ___ besser fühle ich mich.",
+          "a": "desto",
+          "opts": [
+            "desto",
+            "dann",
+            "als"
+          ],
+          "t": {
+            "en": "The more I sleep, the better I feel.",
+            "ru": "Чем больше я сплю, тем лучше себя чувствую."
+          },
+          "why": {
+            "en": "je … desto",
+            "ru": "je … desto"
+          }
+        },
+        {
+          "s": "___ früher du ins Bett gehst, desto fitter bist du.",
+          "a": "Je",
+          "opts": [
+            "Je",
+            "Wenn",
+            "Als"
+          ],
+          "t": {
+            "en": "The earlier you go to bed, the fitter you are.",
+            "ru": "Чем раньше ложишься спать, тем бодрее себя чувствуешь."
+          },
+          "why": {
+            "en": "je … desto",
+            "ru": "je … desto"
+          }
+        },
+        {
+          "s": "Je weniger Kaffee ich trinke, desto besser ___.",
+          "a": "schlafe ich",
+          "opts": [
+            "schlafe ich",
+            "ich schlafe",
+            "schlafen ich"
+          ],
+          "t": {
+            "en": "The less coffee I drink, the better I sleep.",
+            "ru": "Чем меньше я пью кофе, тем лучше сплю."
+          },
+          "why": {
+            "en": "after desto + comparative: verb, then subject",
+            "ru": "после desto + сравн. степени: глагол, потом подлежащее"
+          }
+        },
+        {
+          "s": "Je mehr Sport man macht, desto ___ ist man.",
+          "a": "gesünder",
+          "opts": [
+            "gesünder",
+            "gesund",
+            "am gesündesten"
+          ],
+          "t": {
+            "en": "The more sport you do, the healthier you are.",
+            "ru": "Чем больше занимаешься спортом, тем ты здоровее."
+          },
+          "why": {
+            "en": "desto + comparative",
+            "ru": "desto + сравнительная степень"
+          }
+        },
+        {
+          "s": "Je öfter ich Gemüse ___, desto mehr mag ich es.",
+          "a": "esse",
+          "opts": [
+            "esse",
+            "isst",
+            "essen"
+          ],
+          "t": {
+            "en": "The more often I eat vegetables, the more I like them.",
+            "ru": "Чем чаще я ем овощи, тем больше они мне нравятся."
+          },
+          "why": {
+            "en": "je-clause: ich … esse at the end",
+            "ru": "часть с je: ich … esse в конце"
+          }
+        },
+        {
+          "s": "Je später es ist, desto ___ werde ich.",
+          "a": "müder",
+          "opts": [
+            "müder",
+            "müde",
+            "am müdesten"
+          ],
+          "t": {
+            "en": "The later it gets, the more tired I become.",
+            "ru": "Чем позже, тем сильнее меня клонит в сон."
+          },
+          "why": {
+            "en": "desto + comparative",
+            "ru": "desto + сравнительная степень"
+          }
+        },
+        {
+          "s": "Je mehr Stress ich habe, ___ mehr esse ich.",
+          "a": "umso",
+          "opts": [
+            "umso",
+            "als",
+            "so"
+          ],
+          "t": {
+            "en": "The more stress I have, the more I eat.",
+            "ru": "Чем больше у меня стресса, тем больше я ем."
+          },
+          "why": {
+            "en": "umso = desto",
+            "ru": "umso = desto"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Meine Oma sagt immer: Gesundheit ist wichtiger als Geld.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "My grandma always says: health is more important than money."
+        ],
+        "ru": [
+          "Бабушка всегда говорит: здоровье дороже денег."
+        ]
+      }
+    },
+    {
+      "s": "Ich achte sehr auf meine Ernährung.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm very careful about what I eat."
+        ],
+        "ru": [
+          "Я очень слежу за своим питанием."
+        ]
+      }
+    },
+    {
+      "s": "Du solltest mehr Obst und Gemüse essen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "You should eat more fruit and vegetables."
+        ],
+        "ru": [
+          "Тебе стоит есть больше фруктов и овощей."
+        ]
+      }
+    },
+    {
+      "s": "Mein Vater hat letztes Jahr mit dem Rauchen aufgehört.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "My father gave up smoking last year."
+        ],
+        "ru": [
+          "Папа в прошлом году бросил курить."
+        ]
+      }
+    },
+    {
+      "s": "Seit ich jeden Tag laufe, habe ich fünf Kilo abgenommen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Since I started running every day, I've lost five kilos."
+        ],
+        "ru": [
+          "С тех пор как я бегаю каждый день, я похудел на пять килограммов."
+        ]
+      }
+    },
+    {
+      "s": "Im Winter nehme ich immer ein bisschen zu.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I always put on a bit of weight in winter."
+        ],
+        "ru": [
+          "Зимой я всегда немного поправляюсь."
+        ]
+      }
+    },
+    {
+      "s": "Bei Stress hilft mir ein langer Spaziergang.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "When I'm stressed, a long walk helps me."
+        ],
+        "ru": [
+          "Когда я на нервах, мне помогает долгая прогулка."
+        ]
+      }
+    },
+    {
+      "s": "Ich versuche, Zucker und Alkohol zu vermeiden.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I try to avoid sugar and alcohol."
+        ],
+        "ru": [
+          "Я стараюсь не есть сахар и не пить спиртное."
+        ]
+      }
+    },
+    {
+      "s": "Regelmäßiger Schlaf ist sehr wichtig für die Gesundheit.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Regular sleep is very important for your health."
+        ],
+        "ru": [
+          "Регулярный сон очень важен для здоровья."
+        ]
+      }
+    },
+    {
+      "s": "Pommes sind lecker, aber leider ungesund.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Chips are tasty but unfortunately unhealthy.",
+          "Fries are tasty but sadly unhealthy."
+        ],
+        "ru": [
+          "Картошка фри вкусная, но, увы, вредная."
+        ]
+      }
+    },
+    {
+      "s": "Haben Sie vielleicht etwas gegen Kopfschmerzen?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Do you have anything for a headache, by any chance?"
+        ],
+        "ru": [
+          "У вас не найдётся чего-нибудь от головной боли?"
+        ]
+      }
+    },
+    {
+      "s": "Nehmen Sie die Tabletten dreimal täglich nach dem Essen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Take the tablets three times a day after meals."
+        ],
+        "ru": [
+          "Принимайте таблетки три раза в день после еды."
+        ]
+      }
+    },
+    {
+      "s": "Im Moment bin ich sehr gestresst und schlafe schlecht.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "At the moment I'm very stressed and sleeping badly."
+        ],
+        "ru": [
+          "Сейчас у меня сплошной стресс, и я плохо сплю."
+        ]
+      }
+    },
+    {
+      "s": "Je mehr Wasser du trinkst, desto besser fühlst du dich.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The more water you drink, the better you feel."
+        ],
+        "ru": [
+          "Чем больше воды пьёшь, тем лучше себя чувствуешь."
+        ]
+      }
+    },
+    {
+      "s": "Eine Diät allein hilft nicht, man muss seine Gewohnheiten ändern.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "A diet alone doesn't help, you have to change your habits."
+        ],
+        "ru": [
+          "Одна диета не поможет – нужно менять привычки."
+        ]
+      }
+    },
+    {
+      "s": "An deiner Stelle würde ich weniger Kaffee trinken.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "If I were you, I'd drink less coffee."
+        ],
+        "ru": [
+          "На твоём месте я бы пил поменьше кофе."
+        ]
+      }
+    },
+    {
+      "s": "Achten Sie auf ausreichend Schlaf und viel Bewegung.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Make sure you get enough sleep and plenty of exercise."
+        ],
+        "ru": [
+          "Следите за тем, чтобы высыпаться и много двигаться."
+        ]
+      }
+    },
+    {"s": "Seit ich regelmäßig Sport mache, habe ich viel mehr Energie.", "tok": [], "r": "", "alt": [], "t": {"en": ["Since I started doing sport regularly, I've had much more energy."], "ru": ["С тех пор как я регулярно занимаюсь спортом, у меня гораздо больше сил."]}},
+    {"s": "Mein Arzt hat mir geraten, mit dem Rauchen aufzuhören.", "tok": [], "r": "", "alt": [], "t": {"en": ["My doctor advised me to give up smoking."], "ru": ["Врач посоветовал мне бросить курить."]}},
+    {"s": "Dieses Medikament ist verschreibungspflichtig, Sie brauchen ein Rezept.", "tok": [], "r": "", "alt": [], "t": {"en": ["This medicine is prescription-only, you need a prescription."], "ru": ["Это лекарство отпускается по рецепту, вам нужен рецепт."]}},
+    {"s": "Lesen Sie vor der Einnahme die Packungsbeilage.", "tok": [], "r": "", "alt": [], "t": {"en": ["Read the package leaflet before taking it."], "ru": ["Перед приёмом прочитайте инструкцию."]}},
+    {"s": "Haben Sie etwas gegen Kopfschmerzen, das rezeptfrei ist?", "tok": [], "r": "", "alt": [], "t": {"en": ["Do you have anything for a headache that doesn't need a prescription?"], "ru": ["У вас есть что-нибудь от головной боли без рецепта?"]}},
+    {"s": "Eine ausgewogene Ernährung ist wichtig für das Immunsystem.", "tok": [], "r": "", "alt": [], "t": {"en": ["A balanced diet is important for the immune system."], "ru": ["Сбалансированное питание важно для иммунитета."]}},
+    {"s": "Ich verzichte seit einem Monat auf Zucker.", "tok": [], "r": "", "alt": [], "t": {"en": ["I've been doing without sugar for a month."], "ru": ["Я уже месяц не ем сахар."]}},
+    {"s": "Wer zu viel sitzt, sollte sich in der Pause bewegen.", "tok": [], "r": "", "alt": [], "t": {"en": ["If you sit too much, you should move around during breaks."], "ru": ["Тем, кто много сидит, стоит двигаться в перерывах."]}},
+    {"s": "Nach der Grippe habe ich mich nur langsam erholt.", "tok": [], "r": "", "alt": [], "t": {"en": ["After the flu I recovered only slowly."], "ru": ["После гриппа я поправлялся очень медленно."]}},
+    {"s": "Bleib zu Hause, die Erkältung ist ansteckend.", "tok": [], "r": "", "alt": [], "t": {"en": ["Stay at home, the cold is contagious."], "ru": ["Сиди дома, простуда заразная."]}},
+    {"s": "Mein Vater leidet an hohem Blutdruck.", "tok": [], "r": "", "alt": [], "t": {"en": ["My father suffers from high blood pressure."], "ru": ["У моего отца повышенное давление."]}},
+    {"s": "Gegen Grippe kann man sich impfen lassen.", "tok": [], "r": "", "alt": [], "t": {"en": ["You can get vaccinated against flu."], "ru": ["От гриппа можно сделать прививку."]}},
+    {"s": "Ich gehe dreimal pro Woche ins Fitnessstudio.", "tok": [], "r": "", "alt": [], "t": {"en": ["I go to the gym three times a week."], "ru": ["Я хожу в спортзал три раза в неделю."]}},
+    {"s": "Yoga ist für mich ein guter Ausgleich zur Arbeit.", "tok": [], "r": "", "alt": [], "t": {"en": ["Yoga is a good way for me to balance out work."], "ru": ["Йога для меня – хорошая отдушина после работы."]}},
+    {"s": "Nach dem Umzug war ich völlig erschöpft.", "tok": [], "r": "", "alt": [], "t": {"en": ["After the move I was completely exhausted."], "ru": ["После переезда я был совершенно без сил."]}},
+    {"s": "Hat das Medikament Nebenwirkungen?", "tok": [], "r": "", "alt": [], "t": {"en": ["Does the medicine have side effects?"], "ru": ["У этого лекарства есть побочные действия?"]}},
+    {"s": "Ich bin seit zwei Jahren Vegetarierin und fühle mich sehr gut.", "tok": [], "r": "", "alt": [], "t": {"en": ["I've been a vegetarian for two years and feel very good."], "ru": ["Я уже два года вегетарианка и чувствую себя прекрасно."]}},
+    {"s": "Zu viel Alkohol schadet der Gesundheit.", "tok": [], "r": "", "alt": [], "t": {"en": ["Too much alcohol is bad for your health."], "ru": ["Слишком много алкоголя вредит здоровью."]}},
+    {"s": "Einmal im Jahr gehe ich zur Vorsorgeuntersuchung.", "tok": [], "r": "", "alt": [], "t": {"en": ["I go for a check-up once a year."], "ru": ["Раз в год я прохожу профилактический осмотр."]}},
+    {"s": "Vergessen Sie Ihre Versichertenkarte nicht.", "tok": [], "r": "", "alt": [], "t": {"en": ["Don't forget your health insurance card."], "ru": ["Не забудьте карточку медицинского страхования."]}},
+    {"s": "Ich schlafe schlecht und bin den ganzen Tag müde.", "tok": [], "r": "", "alt": [], "t": {"en": ["I sleep badly and I'm tired all day."], "ru": ["Я плохо сплю и весь день хожу уставший."]}},
+    {"s": "Mit fünfzig ist er fitter als viele Zwanzigjährige.", "tok": [], "r": "", "alt": [], "t": {"en": ["At fifty he's fitter than many twenty-year-olds."], "ru": ["В пятьдесят он в лучшей форме, чем многие двадцатилетние."]}},
+    {"s": "Der Hausarzt hat mir eine Überweisung zum Facharzt gegeben.", "tok": [], "r": "", "alt": [], "t": {"en": ["My GP gave me a referral to a specialist."], "ru": ["Терапевт дал мне направление к специалисту."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Advice at the pharmacy",
+      "ru": "Совет в аптеке"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "Guten Tag. Haben Sie etwas gegen Müdigkeit?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Hello. Do you have anything for tiredness?",
+          "ru": "Добрый день. У вас есть что-нибудь от усталости?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Guten Tag. Seit wann sind Sie denn so müde?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Hello. How long have you been feeling so tired?",
+          "ru": "Добрый день. И давно вы так устаёте?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Seit ein paar Wochen. Ich habe gerade viel Stress bei der Arbeit.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "For a few weeks. I'm under a lot of stress at work right now.",
+          "ru": "Уже несколько недель. Сейчас на работе сплошной стресс."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Wie viele Stunden schlafen Sie pro Nacht?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "How many hours a night do you sleep?",
+          "ru": "Сколько часов вы спите?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Nur fünf oder sechs. Abends trinke ich oft noch Kaffee.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Only five or six. I often drink coffee in the evening too.",
+          "ru": "Всего пять-шесть. И вечером я часто пью кофе."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Das sollten Sie ändern. Je später Sie Kaffee trinken, desto schlechter schlafen Sie.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "You should change that. The later you drink coffee, the worse you sleep.",
+          "ru": "Вот это стоит изменить. Чем позже пьёшь кофе, тем хуже спишь."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Das stimmt wahrscheinlich. Und was ist mit Vitaminen?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "That's probably true. And what about vitamins?",
+          "ru": "Наверное, вы правы. А как насчёт витаминов?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Ich kann Ihnen Vitamin D empfehlen – im Winter fehlt uns allen die Sonne.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I can recommend vitamin D – in winter we all lack sunshine.",
+          "ru": "Могу посоветовать витамин D – зимой всем нам не хватает солнца."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Gut, das nehme ich. Wie oft muss ich es nehmen?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "OK, I'll take that. How often do I need to take it?",
+          "ru": "Хорошо, возьму. Как часто его принимать?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Eine Tablette täglich, am besten zum Frühstück.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "One tablet a day, ideally with breakfast.",
+          "ru": "По одной таблетке в день, лучше всего за завтраком."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Haben Sie sonst noch einen Tipp?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Do you have any other tips?",
+          "ru": "А ещё что-нибудь посоветуете?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Gehen Sie regelmäßig spazieren. Und wenn es nicht besser wird, sollten Sie zum Arzt gehen.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Go for walks regularly. And if it doesn't get better, you should see a doctor.",
+          "ru": "Регулярно гуляйте. А если лучше не станет, сходите к врачу."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Danke, das mache ich!",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Thanks, I'll do that!",
+          "ru": "Спасибо, так и сделаю!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Why is the customer so tired?",
+          "ru": "Почему посетитель так устаёт?"
+        },
+        "opts": {
+          "en": [
+            "stress and coffee in the evening",
+            "a cold",
+            "too much sport"
+          ],
+          "ru": [
+            "стресс и вечерний кофе",
+            "простуда",
+            "слишком много спорта"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What does the pharmacist recommend?",
+          "ru": "Что советует фармацевт?"
+        },
+        "opts": {
+          "en": [
+            "vitamin D and walks",
+            "sleeping pills",
+            "more coffee"
+          ],
+          "ru": [
+            "витамин D и прогулки",
+            "снотворное",
+            "больше кофе"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Ten thousand steps", "ru": "Десять тысяч шагов"},
+    "lines": [
+      {"who": "text", "s": "Mein Hausarzt sagte im Januar: „Sie sitzen zu viel, und Ihr Blutdruck ist zu hoch.“", "tok": [], "r": "", "t": {"en": "In January my GP said: \"You sit too much, and your blood pressure is too high.\"", "ru": "В январе мой терапевт сказал: «Вы слишком много сидите, и давление у вас высокое»."}},
+      {"who": "text", "s": "Ich soll mich mehr bewegen, weniger naschen und regelmäßig schlafen.", "tok": [], "r": "", "t": {"en": "I'm supposed to move more, snack less and sleep regularly.", "ru": "Мне нужно больше двигаться, меньше есть сладкого и спать по режиму."}},
+      {"who": "text", "s": "Am nächsten Tag kaufte ich einen Schrittzähler.", "tok": [], "r": "", "t": {"en": "The next day I bought a step counter.", "ru": "На следующий день я купил шагомер."}},
+      {"who": "text", "s": "Jetzt gehe ich jeden Abend mit meinem Hund Bello eine Stunde spazieren.", "tok": [], "r": "", "t": {"en": "Now I go for an hour's walk with my dog Bello every evening.", "ru": "Теперь я каждый вечер час гуляю со своей собакой Белло."}},
+      {"who": "text", "s": "Statt Fertiggerichten koche ich mit frischem Gemüse, und auf Alkohol verzichte ich fast ganz.", "tok": [], "r": "", "t": {"en": "Instead of ready meals I cook with fresh vegetables, and I almost completely do without alcohol.", "ru": "Вместо полуфабрикатов я готовлю из свежих овощей, а от алкоголя почти совсем отказался."}},
+      {"who": "text", "s": "Zuerst hatte ich oft Heißhunger auf Schokolade.", "tok": [], "r": "", "t": {"en": "At first I often had cravings for chocolate.", "ru": "Сначала меня часто тянуло на шоколад."}},
+      {"who": "text", "s": "Nach drei Monaten habe ich fünf Kilo abgenommen, und mein Blutdruck ist normal.", "tok": [], "r": "", "t": {"en": "After three months I've lost five kilos, and my blood pressure is normal.", "ru": "За три месяца я сбросил пять килограммов, и давление пришло в норму."}},
+      {"who": "text", "s": "Mein Hausarzt ist zufrieden.", "tok": [], "r": "", "t": {"en": "My GP is pleased.", "ru": "Врач доволен."}},
+      {"who": "text", "s": "Aber Bello freut sich noch mehr: Er hat auch abgenommen und ist so fit wie nie.", "tok": [], "r": "", "t": {"en": "But Bello is even happier: he has lost weight too and is fitter than ever.", "ru": "Но больше всех радуется Белло: он тоже похудел и в отличной форме, как никогда."}}
+    ],
+    "questions": [
+      {"q": {"en": "What did the narrator buy?", "ru": "Что купил рассказчик?"}, "opts": {"en": ["A bike", "A step counter", "Vitamins"], "ru": ["Велосипед", "Шагомер", "Витамины"]}, "a": 1},
+      {"q": {"en": "Who else lost weight?", "ru": "Кто ещё похудел?"}, "opts": {"en": ["His wife", "His doctor", "His dog Bello"], "ru": ["Его жена", "Его врач", "Его собака Белло"]}, "a": 2}
+    ]
+  },
+  "sections": [
+    {"key": "u29s1", "words": ["die_gesundheit", "gesundheitsbewusst", "auf_die_gesundheit_achten", "achten", "der_lebensstil", "die_lebensweise", "die_fitness", "die_kondition", "die_ausdauer", "in_form_bleiben", "regelmaessig", "der_schrittzaehler", "sich_dehnen", "der_muskelkater", "die_koerperhaltung", "die_wirbelsaeule", "zu_viel_sitzen", "koerperlich", "seelisch", "vorbeugen", "die_gesundheitsvorsorge", "die_vorsorgeuntersuchung", "je_desto", "am_besten", "der_tipp"], "grammar": ["je_desto"]},
+    {"key": "u29s2", "words": ["die_ernaehrung", "sich_ernaehren", "ausgewogen", "die_vollkornprodukte", "das_vitamin", "der_naehrstoff", "das_eiweiss", "die_kohlenhydrate", "das_fett", "die_ballaststoffe", "die_kalorie", "das_nahrungsergaenzungsmittel", "die_mahlzeit", "die_portion", "das_fertiggericht", "fettarm", "zuckerfrei", "der_vegetarier", "der_veganer", "vegan", "die_diaet", "das_gewicht"], "grammar": []},
+    {"key": "u29s3", "words": ["der_schlaf", "durchschlafen", "der_mittagsschlaf", "die_schlafstoerung", "die_muedigkeit", "die_erschoepfung", "das_burnout", "gestresst", "der_ausgleich", "die_massage", "die_kur", "ausreichend"], "grammar": []},
+    {"key": "u29s4", "words": ["die_untersuchung", "der_hausarzt", "der_facharzt", "die_ueberweisung", "behandeln", "verschreiben", "verschreibungspflichtig", "rezeptfrei", "die_dosis", "die_nebenwirkung", "die_packungsbeilage", "das_schmerzmittel", "die_hausapotheke", "die_impfung", "sich_impfen_lassen", "die_infektion", "ansteckend", "das_immunsystem", "chronisch", "leiden", "der_blutdruck", "der_kreislauf", "das_herz_kreislauf_system", "die_verletzung", "die_physiotherapie", "die_krankenversicherung", "die_krankenkasse", "die_krankschreibung"], "grammar": []},
+    {"key": "u29s5", "words": ["die_gewohnheit", "rauchen", "mit_dem_rauchen_aufhoeren", "der_nichtraucher", "der_alkohol", "nuechtern", "der_kater", "abhaengig", "verzichten", "vermeiden", "ungesund", "schaedlich", "der_heisshunger", "naschen", "abnehmen", "zunehmen", "das_uebergewicht", "das_untergewicht", "der_bluthochdruck", "der_herzinfarkt", "der_diabetes", "das_cholesterin", "vollig", "die_einnahme", "der_zwanzigjahrige", "wahrscheinlich", "empfehlen", "erschoepft"], "grammar": ["konjunktiv2_ratschlag"]}
+  ]
+}

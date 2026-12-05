@@ -1,0 +1,996 @@
+{
+  "id": "u24",
+  "level": "B1",
+  "place": "post",
+  "title": {
+    "en": "A job interview",
+    "ru": "Собеседование"
+  },
+  "words": [
+    {"id": "colloquio", "w": "il colloquio", "r": "", "k": "", "g": "m", "t": {"en": ["job interview", "interview"], "ru": ["собеседование"]}, "pic": "job_interview"},
+    {"id": "curriculum", "w": "il curriculum", "r": "", "k": "", "g": "m", "t": {"en": ["CV", "résumé"], "ru": ["резюме"]}, "pic": ""},
+    {"id": "azienda", "w": "l'azienda", "r": "", "k": "", "g": "f", "t": {"en": ["company", "firm"], "ru": ["компания", "фирма"]}, "pic": ""},
+    {"id": "annuncio", "w": "l'annuncio", "r": "", "k": "", "g": "m", "t": {"en": ["advert", "job ad", "announcement"], "ru": ["объявление", "вакансия"]}, "pic": ""},
+    {"id": "candidato", "w": "il candidato", "r": "", "k": "", "g": "m", "t": {"en": ["candidate", "applicant"], "ru": ["кандидат", "соискатель"]}, "pic": ""},
+    {"id": "contratto", "w": "il contratto", "r": "", "k": "", "g": "m", "t": {"en": ["contract"], "ru": ["договор", "контракт"]}, "pic": ""},
+    {"id": "orario", "w": "l'orario", "r": "", "k": "", "g": "m", "t": {"en": ["hours", "timetable", "schedule"], "ru": ["график", "расписание"]}, "pic": ""},
+    {"id": "ferie", "w": "le ferie", "r": "", "k": "", "g": "pl", "t": {"en": ["holiday (from work)", "leave"], "ru": ["отпуск"]}, "pic": ""},
+    {"id": "pausa", "w": "la pausa", "r": "", "k": "", "g": "f", "t": {"en": ["break"], "ru": ["перерыв"]}, "pic": ""},
+    {"id": "dipendente", "w": "il / la dipendente", "r": "", "k": "", "g": "", "t": {"en": ["employee"], "ru": ["сотрудник", "работник"]}, "pic": ""},
+    {"id": "riunione", "w": "la riunione", "r": "", "k": "", "g": "f", "t": {"en": ["meeting"], "ru": ["совещание", "собрание"]}, "pic": "meeting_table"},
+    {"id": "assumere", "w": "assumere", "r": "", "k": "", "g": "", "t": {"en": ["to hire", "to take on"], "ru": ["нанимать", "брать на работу"]}, "pic": "", "f": ["assunto"]},
+    {"id": "licenziare", "w": "licenziare", "r": "", "k": "", "g": "", "t": {"en": ["to fire", "to dismiss"], "ru": ["увольнять"]}, "pic": ""},
+    {"id": "candidarsi", "w": "candidarsi", "r": "", "k": "", "g": "", "t": {"en": ["to apply (for a job)"], "ru": ["откликаться на вакансию", "подавать заявку"]}, "pic": ""},
+    {"id": "gestire", "w": "gestire", "r": "", "k": "", "g": "", "t": {"en": ["to manage", "to run"], "ru": ["управлять", "вести"]}, "pic": "to_run"},
+    {"id": "risolvere", "w": "risolvere", "r": "", "k": "", "g": "", "t": {"en": ["to solve"], "ru": ["решать"]}, "pic": ""},
+    {"id": "serio", "w": "serio", "r": "", "k": "", "g": "", "t": {"en": ["serious", "reliable"], "ru": ["серьёзный", "ответственный"]}, "pic": ""},
+    {"id": "disponibile", "w": "disponibile", "r": "", "k": "", "g": "", "t": {"en": ["available", "willing"], "ru": ["свободный", "готовый (помочь)"]}, "pic": ""},
+    {"id": "puntuale", "w": "puntuale", "r": "", "k": "", "g": "", "t": {"en": ["punctual", "on time"], "ru": ["пунктуальный"]}, "pic": ""},
+    {"id": "candidatura", "w": "la candidatura", "r": "", "k": "", "g": "f", "t": {"en": ["application"], "ru": ["заявка", "кандидатура"]}, "pic": ""},
+    {"id": "lettera_di_presentazione", "w": "la lettera di presentazione", "r": "", "k": "", "g": "f", "t": {"en": ["cover letter"], "ru": ["сопроводительное письмо"]}, "pic": "letter"},
+    {"id": "offerta_di_lavoro", "w": "l'offerta di lavoro", "r": "", "k": "", "g": "f", "t": {"en": ["job offer", "job vacancy"], "ru": ["предложение о работе", "вакансия"]}, "pic": ""},
+    {"id": "datore_di_lavoro", "w": "il datore di lavoro", "r": "", "k": "", "g": "m", "t": {"en": ["employer"], "ru": ["работодатель"]}, "pic": ""},
+    {"id": "risorse_umane", "w": "le risorse umane", "r": "", "k": "", "g": "pl", "t": {"en": ["human resources", "HR"], "ru": ["отдел кадров", "HR"]}, "pic": ""},
+    {"id": "selezionatore", "w": "il selezionatore", "r": "", "k": "", "g": "m", "t": {"en": ["recruiter"], "ru": ["рекрутер", "специалист по подбору персонала"]}, "pic": ""},
+    {"id": "selezione", "w": "la selezione", "r": "", "k": "", "g": "f", "t": {"en": ["selection", "recruitment"], "ru": ["отбор"]}, "pic": ""},
+    {"id": "requisito", "w": "il requisito", "r": "", "k": "", "g": "m", "t": {"en": ["requirement"], "ru": ["требование"]}, "pic": ""},
+    {"id": "esperienza_lavorativa", "w": "l'esperienza lavorativa", "r": "", "k": "", "g": "f", "t": {"en": ["work experience"], "ru": ["опыт работы"]}, "pic": ""},
+    {"id": "qualifica", "w": "la qualifica", "r": "", "k": "", "g": "f", "t": {"en": ["qualification"], "ru": ["квалификация"]}, "pic": ""},
+    {"id": "titolo_di_studio", "w": "il titolo di studio", "r": "", "k": "", "g": "m", "t": {"en": ["educational qualification"], "ru": ["образование", "диплом"]}, "pic": ""},
+    {"id": "mansione", "w": "la mansione", "r": "", "k": "", "g": "f", "t": {"en": ["task", "duty"], "ru": ["обязанность"]}, "pic": ""},
+    {"id": "ruolo", "w": "il ruolo", "r": "", "k": "", "g": "m", "t": {"en": ["role"], "ru": ["роль", "должность"]}, "pic": ""},
+    {"id": "settore", "w": "il settore", "r": "", "k": "", "g": "m", "t": {"en": ["sector", "industry"], "ru": ["отрасль", "сфера"]}, "pic": ""},
+    {"id": "tirocinio", "w": "il tirocinio", "r": "", "k": "", "g": "m", "t": {"en": ["internship", "traineeship"], "ru": ["стажировка", "практика"]}, "pic": ""},
+    {"id": "stage", "w": "lo stage", "r": "", "k": "", "g": "m", "t": {"en": ["internship"], "ru": ["стажировка"]}, "pic": ""},
+    {"id": "periodo_di_prova", "w": "il periodo di prova", "r": "", "k": "", "g": "m", "t": {"en": ["probation period"], "ru": ["испытательный срок"]}, "pic": ""},
+    {"id": "contratto_a_tempo_determinato", "w": "il contratto a tempo determinato", "r": "", "k": "", "g": "m", "t": {"en": ["fixed-term contract"], "ru": ["срочный договор"]}, "pic": ""},
+    {"id": "contratto_a_tempo_indeterminato", "w": "il contratto a tempo indeterminato", "r": "", "k": "", "g": "m", "t": {"en": ["permanent contract"], "ru": ["бессрочный договор"]}, "pic": ""},
+    {"id": "stipendio_netto", "w": "lo stipendio netto", "r": "", "k": "", "g": "m", "t": {"en": ["net salary", "take-home pay"], "ru": ["зарплата на руки"]}, "pic": ""},
+    {"id": "busta_paga", "w": "la busta paga", "r": "", "k": "", "g": "f", "t": {"en": ["payslip"], "ru": ["расчётный листок"]}, "pic": ""},
+    {"id": "tredicesima", "w": "la tredicesima", "r": "", "k": "", "g": "f", "t": {"en": ["thirteenth-month pay"], "ru": ["тринадцатая зарплата"]}, "pic": ""},
+    {"id": "contributi", "w": "i contributi", "r": "", "k": "", "g": "pl", "t": {"en": ["social security contributions"], "ru": ["отчисления", "взносы"]}, "pic": ""},
+    {"id": "sindacato", "w": "il sindacato", "r": "", "k": "", "g": "m", "t": {"en": ["trade union"], "ru": ["профсоюз"]}, "pic": ""},
+    {"id": "promozione", "w": "la promozione", "r": "", "k": "", "g": "f", "t": {"en": ["promotion"], "ru": ["повышение"]}, "pic": ""},
+    {"id": "aumento", "w": "l'aumento", "r": "", "k": "", "g": "m", "t": {"en": ["raise", "increase"], "ru": ["прибавка", "повышение"]}, "pic": ""},
+    {"id": "dimissioni", "w": "le dimissioni", "r": "", "k": "", "g": "pl", "t": {"en": ["resignation"], "ru": ["увольнение по собственному желанию", "отставка"]}, "pic": ""},
+    {"id": "licenziamento", "w": "il licenziamento", "r": "", "k": "", "g": "m", "t": {"en": ["dismissal"], "ru": ["увольнение"]}, "pic": ""},
+    {"id": "preavviso", "w": "il preavviso", "r": "", "k": "", "g": "m", "t": {"en": ["notice"], "ru": ["предупреждение", "срок уведомления"]}, "pic": ""},
+    {"id": "punto_debole", "w": "il punto debole", "r": "", "k": "", "g": "m", "t": {"en": ["weak point", "weakness"], "ru": ["слабое место", "слабая сторона"]}, "pic": ""},
+    {"id": "carico_di_lavoro", "w": "il carico di lavoro", "r": "", "k": "", "g": "m", "t": {"en": ["workload"], "ru": ["нагрузка"]}, "pic": ""},
+    {"id": "lavoro_di_squadra", "w": "il lavoro di squadra", "r": "", "k": "", "g": "m", "t": {"en": ["teamwork"], "ru": ["командная работа"]}, "pic": ""},
+    {"id": "collaboratore", "w": "il collaboratore", "r": "", "k": "", "g": "m", "t": {"en": ["collaborator", "co-worker"], "ru": ["сотрудник", "коллега"]}, "pic": ""},
+    {"id": "superiore", "w": "il superiore", "r": "", "k": "", "g": "m", "t": {"en": ["superior", "boss"], "ru": ["начальник", "руководитель"]}, "pic": ""},
+    {"id": "libero_professionista", "w": "il / la libero professionista", "r": "", "k": "", "g": "m", "t": {"en": ["freelancer", "self-employed professional"], "ru": ["фрилансер", "самозанятый"]}, "pic": ""},
+    {"id": "partita_iva", "w": "la partita IVA", "r": "", "k": "", "g": "f", "t": {"en": ["VAT number", "self-employed status"], "ru": ["ИНН предпринимателя", "статус ИП"]}, "pic": ""},
+    {"id": "titolare", "w": "il / la titolare", "r": "", "k": "", "g": "m", "t": {"en": ["owner", "holder"], "ru": ["владелец", "хозяин"]}, "pic": ""},
+    {"id": "filiale", "w": "la filiale", "r": "", "k": "", "g": "f", "t": {"en": ["branch"], "ru": ["филиал", "отделение"]}, "pic": "branch"},
+    {"id": "smart_working", "w": "lo smart working", "r": "", "k": "", "g": "m", "t": {"en": ["remote working"], "ru": ["удалённая работа"]}, "pic": ""},
+    {"id": "trasferta", "w": "la trasferta", "r": "", "k": "", "g": "f", "t": {"en": ["business trip"], "ru": ["командировка"]}, "pic": ""},
+    {"id": "pendolare", "w": "il / la pendolare", "r": "", "k": "", "g": "m", "t": {"en": ["commuter"], "ru": ["человек, который ездит на работу издалека"]}, "pic": ""},
+    {"id": "posto_fisso", "w": "il posto fisso", "r": "", "k": "", "g": "m", "t": {"en": ["permanent job", "steady job"], "ru": ["постоянная работа"]}, "pic": ""},
+    {"id": "precariato", "w": "il precariato", "r": "", "k": "", "g": "m", "t": {"en": ["job insecurity"], "ru": ["нестабильная занятость"]}, "pic": ""},
+    {"id": "nviare", "w": "inviare", "r": "", "k": "", "g": "", "t": {"en": ["to send"], "ru": ["отправлять"]}, "pic": "to_send"},
+    {"id": "selezionare", "w": "selezionare", "r": "", "k": "", "g": "", "t": {"en": ["to select", "to shortlist"], "ru": ["отбирать"]}, "pic": ""},
+    {"id": "presentarsi", "w": "presentarsi", "r": "", "k": "", "g": "", "t": {"en": ["to introduce oneself", "to turn up"], "ru": ["представиться", "явиться"]}, "pic": ""},
+    {"id": "licenziarsi", "w": "licenziarsi", "r": "", "k": "", "g": "", "t": {"en": ["to quit", "to resign"], "ru": ["уволиться"]}, "pic": ""},
+    {"id": "promuovere", "w": "promuovere", "r": "", "k": "", "g": "", "t": {"en": ["to promote"], "ru": ["повысить", "продвигать"]}, "pic": ""},
+    {"id": "collaborare", "w": "collaborare", "r": "", "k": "", "g": "", "t": {"en": ["to collaborate", "to work together"], "ru": ["сотрудничать"]}, "pic": ""},
+    {"id": "coordinare", "w": "coordinare", "r": "", "k": "", "g": "", "t": {"en": ["to coordinate"], "ru": ["координировать"]}, "pic": ""},
+    {"id": "rispettare_le_scadenze", "w": "rispettare le scadenze", "r": "", "k": "", "g": "", "t": {"en": ["to meet deadlines"], "ru": ["укладываться в сроки"]}, "pic": ""},
+    {"id": "vorare_in_squadra", "w": "lavorare in squadra", "r": "", "k": "", "g": "", "t": {"en": ["to work in a team"], "ru": ["работать в команде"]}, "pic": ""},
+    {"id": "fare_carriera", "w": "fare carriera", "r": "", "k": "", "g": "", "t": {"en": ["to have a career", "to get ahead"], "ru": ["делать карьеру"]}, "pic": ""},
+    {"id": "fare_domanda", "w": "fare domanda", "r": "", "k": "", "g": "", "t": {"en": ["to apply"], "ru": ["подать заявление"]}, "pic": ""},
+    {"id": "cercare_lavoro", "w": "cercare lavoro", "r": "", "k": "", "g": "", "t": {"en": ["to look for a job"], "ru": ["искать работу"]}, "pic": ""},
+    {"id": "mettersi_in_proprio", "w": "mettersi in proprio", "r": "", "k": "", "g": "", "t": {"en": ["to set up on one's own"], "ru": ["открыть своё дело"]}, "pic": ""},
+    {"id": "guadagnarsi_da_vivere", "w": "guadagnarsi da vivere", "r": "", "k": "", "g": "", "t": {"en": ["to make a living"], "ru": ["зарабатывать на жизнь"]}, "pic": ""},
+    {"id": "formare", "w": "formare", "r": "", "k": "", "g": "", "t": {"en": ["to train"], "ru": ["обучать", "готовить"]}, "pic": ""},
+    {"id": "aggiornarsi", "w": "aggiornarsi", "r": "", "k": "", "g": "", "t": {"en": ["to keep up to date"], "ru": ["повышать квалификацию", "быть в курсе"]}, "pic": ""},
+    {"id": "motivare", "w": "motivare", "r": "", "k": "", "g": "", "t": {"en": ["to motivate"], "ru": ["мотивировать"]}, "pic": ""},
+    {"id": "delegare", "w": "delegare", "r": "", "k": "", "g": "", "t": {"en": ["to delegate"], "ru": ["делегировать", "поручать"]}, "pic": ""},
+    {"id": "scadere", "w": "scadere", "r": "", "k": "", "g": "", "t": {"en": ["to expire"], "ru": ["истекать"]}, "pic": ""},
+    {"id": "vorare_in_nero", "w": "lavorare in nero", "r": "", "k": "", "g": "", "t": {"en": ["to work off the books"], "ru": ["работать неофициально", "работать без оформления"]}, "pic": ""},
+    {"id": "mettersi_in_gioco", "w": "mettersi in gioco", "r": "", "k": "", "g": "", "t": {"en": ["to put oneself on the line", "to take on a challenge"], "ru": ["рискнуть", "бросить себе вызов"]}, "pic": ""},
+    {"id": "motivato", "w": "motivato", "r": "", "k": "", "g": "", "t": {"en": ["motivated"], "ru": ["мотивированный"]}, "pic": ""},
+    {"id": "qualificato", "w": "qualificato", "r": "", "k": "", "g": "", "t": {"en": ["qualified"], "ru": ["квалифицированный"]}, "pic": ""},
+    {"id": "flessibile", "w": "flessibile", "r": "", "k": "", "g": "", "t": {"en": ["flexible"], "ru": ["гибкий"]}, "pic": ""},
+    {"id": "dinamico", "w": "dinamico", "r": "", "k": "", "g": "", "t": {"en": ["dynamic"], "ru": ["энергичный", "динамичный"]}, "pic": ""},
+    {"id": "preciso", "w": "preciso", "r": "", "k": "", "g": "", "t": {"en": ["precise", "meticulous"], "ru": ["точный", "аккуратный"]}, "pic": ""},
+    {"id": "organizzato", "w": "organizzato", "r": "", "k": "", "g": "", "t": {"en": ["organized"], "ru": ["организованный"]}, "pic": ""},
+    {"id": "ambizioso", "w": "ambizioso", "r": "", "k": "", "g": "", "t": {"en": ["ambitious"], "ru": ["амбициозный", "честолюбивый"]}, "pic": ""},
+    {"id": "creativo", "w": "creativo", "r": "", "k": "", "g": "", "t": {"en": ["creative"], "ru": ["творческий", "креативный"]}, "pic": ""},
+    {"id": "competente", "w": "competente", "r": "", "k": "", "g": "", "t": {"en": ["competent"], "ru": ["компетентный"]}, "pic": ""},
+    {"id": "ntraprendente", "w": "intraprendente", "r": "", "k": "", "g": "", "t": {"en": ["enterprising"], "ru": ["предприимчивый"]}, "pic": ""},
+    {"id": "precario", "w": "precario", "r": "", "k": "", "g": "", "t": {"en": ["precarious", "temporary"], "ru": ["нестабильный", "временный"]}, "pic": ""},
+    {"id": "retribuito", "w": "retribuito", "r": "", "k": "", "g": "", "t": {"en": ["paid"], "ru": ["оплачиваемый"]}, "pic": ""},
+    {"id": "autonomo", "w": "autonomo", "r": "", "k": "", "g": "", "t": {"en": ["self-employed", "independent"], "ru": ["самостоятельный", "независимый"]}, "pic": ""},
+    {"id": "produttivo", "w": "produttivo", "r": "", "k": "", "g": "", "t": {"en": ["productive"], "ru": ["продуктивный"]}, "pic": ""},
+    {"id": "efficiente", "w": "efficiente", "r": "", "k": "", "g": "", "t": {"en": ["efficient"], "ru": ["эффективный", "толковый"]}, "pic": ""},
+    {"id": "stimolante", "w": "stimolante", "r": "", "k": "", "g": "", "t": {"en": ["stimulating"], "ru": ["увлекательный", "вдохновляющий"]}, "pic": ""},
+    {"id": "gratificante", "w": "gratificante", "r": "", "k": "", "g": "", "t": {"en": ["rewarding"], "ru": ["приносящий удовлетворение"]}, "pic": ""},
+    {"id": "ripetitivo", "w": "ripetitivo", "r": "", "k": "", "g": "", "t": {"en": ["repetitive"], "ru": ["однообразный", "монотонный"]}, "pic": ""},
+    {"id": "mansione_principale", "w": "la mansione principale", "r": "", "k": "", "g": "f", "t": {"en": ["main duty"], "ru": ["основная обязанность"]}, "pic": ""},
+    {"id": "ambiente_di_lavoro", "w": "l'ambiente di lavoro", "r": "", "k": "", "g": "m", "t": {"en": ["working environment"], "ru": ["рабочая обстановка"]}, "pic": ""},
+    {"id": "colloquio_conoscitivo", "w": "il colloquio conoscitivo", "r": "", "k": "", "g": "m", "t": {"en": ["introductory interview"], "ru": ["первичное собеседование"]}, "pic": ""},
+    {"id": "referenza", "w": "la referenza", "r": "", "k": "", "g": "f", "t": {"en": ["reference"], "ru": ["рекомендация", "отзыв"]}, "pic": ""},
+    {"id": "candidato_ideale", "w": "il candidato ideale", "r": "", "k": "", "g": "m", "t": {"en": ["ideal candidate"], "ru": ["идеальный кандидат"]}, "pic": ""},
+    {"id": "retribuzione", "w": "la retribuzione", "r": "", "k": "", "g": "f", "t": {"en": ["pay", "remuneration"], "ru": ["оплата труда", "вознаграждение"]}, "pic": "money"},
+    {"id": "benefit", "w": "il benefit", "r": "", "k": "", "g": "m", "t": {"en": ["perk", "benefit"], "ru": ["бонус", "льгота"]}, "pic": ""},
+    {"id": "pausa_pranzo", "w": "la pausa pranzo", "r": "", "k": "", "g": "f", "t": {"en": ["lunch break"], "ru": ["обеденный перерыв"]}, "pic": ""},
+    {"id": "orario_flessibile", "w": "l'orario flessibile", "r": "", "k": "", "g": "m", "t": {"en": ["flexible hours"], "ru": ["гибкий график"]}, "pic": ""},
+    {"id": "accomodarsi", "w": "accomodarsi", "r": "", "k": "", "g": "", "t": {"en": ["to make oneself comfortable", "to take a seat", "to come in"], "ru": ["располагаться", "проходить", "садиться"]}, "pic": "", "f": ["accomodi"]},
+    {"id": "reagire", "w": "reagire", "r": "", "k": "", "g": "", "t": {"en": ["to react"], "ru": ["реагировать"]}, "pic": "", "f": ["reagisce"]},
+    {"id": "rinnovare", "w": "rinnovare", "r": "", "k": "", "g": "", "t": {"en": ["to renew"], "ru": ["продлевать", "обновлять"]}, "pic": "", "f": ["rinnoveranno"]},
+    {"id": "calma", "w": "la calma", "r": "", "k": "", "g": "f", "t": {"en": ["calm"], "ru": ["спокойствие"]}, "pic": ""},
+    {"id": "almeno", "w": "almeno", "r": "", "k": "", "g": "", "t": {"en": ["at least"], "ru": ["по крайней мере", "хотя бы"]}, "pic": ""},
+    {"id": "significare", "w": "significare", "r": "", "k": "", "g": "", "t": {"en": ["to mean"], "ru": ["значить", "означать"]}, "pic": "", "f": ["significa", "significava"]},
+    {"id": "sarebbe", "w": "sarebbe", "r": "", "k": "", "g": "", "t": {"en": ["would be (essere)"], "ru": ["был бы (essere)"]}, "pic": ""},
+    {"id": "dicembre", "w": "dicembre", "r": "", "k": "", "g": "", "t": {"en": ["December"], "ru": ["декабрь"]}, "pic": ""},
+    {"id": "ottimo", "w": "ottimo", "r": "", "k": "", "g": "", "t": {"en": ["excellent"], "ru": ["отличный"]}, "pic": "", "f": ["un'ottima"]},
+    {"id": "diverso", "w": "diverso", "r": "", "k": "", "g": "", "t": {"en": ["different", "various"], "ru": ["разный", "различный"]}, "pic": "", "f": ["diversa", "diverse", "diversi", "diverso"]},
+    {"id": "continuamente", "w": "continuamente", "r": "", "k": "", "g": "", "t": {"en": ["all the time", "constantly"], "ru": ["постоянно"]}, "pic": ""},
+    {"id": "la_forza", "w": "la forza", "r": "", "k": "", "g": "", "t": {"en": ["strength", "force"], "ru": ["сила"]}, "pic": "", "f": ["forza"]}
+  ],
+  "grammar": [
+    {
+      "id": "condizionale_presente",
+      "title": {
+        "en": "Would: the condizionale presente",
+        "ru": "Условное наклонение: condizionale presente"
+      },
+      "note": {
+        "en": "The condizionale presente uses the same stem as the future (lavorer-, sar-, avr-, andr-, vorr-, potr-, dovr-) with the endings -ei, -esti, -ebbe, -emmo, -este, -ebbero. Beyond polite requests, it expresses wishes (Mi piacerebbe lavorare all'estero), advice (Dovresti mandare il curriculum) and things that are possible but not certain (Potrei cominciare lunedì). Careful: potremmo (would be able to) has double m, potremo (will be able to) has one.",
+        "ru": "Condizionale presente строится от той же основы, что и будущее время (lavorer-, sar-, avr-, andr-, vorr-, potr-, dovr-), с окончаниями -ei, -esti, -ebbe, -emmo, -este, -ebbero. Кроме вежливых просьб, оно выражает желания (Mi piacerebbe lavorare all'estero – «Мне хотелось бы работать за границей»), советы (Dovresti mandare il curriculum – «Тебе стоит отправить резюме») и то, что возможно, но не точно (Potrei cominciare lunedì – «Я мог бы начать в понедельник»). Осторожно: potremmo («мы могли бы») – с двумя m, potremo («мы сможем») – с одной."
+      },
+      "table": [
+        [
+          "io",
+          "lavorerei / sarei"
+        ],
+        [
+          "tu",
+          "lavoreresti / saresti"
+        ],
+        [
+          "lui / lei",
+          "lavorerebbe / sarebbe"
+        ],
+        [
+          "noi",
+          "lavoreremmo / saremmo"
+        ],
+        [
+          "voi",
+          "lavorereste / sareste"
+        ],
+        [
+          "loro",
+          "lavorerebbero / sarebbero"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Mi piacerebbe lavorare in un'azienda più grande.",
+          "t": {
+            "en": "I'd like to work for a bigger company.",
+            "ru": "Я бы хотел работать в компании покрупнее."
+          }
+        },
+        {
+          "s": "Dovresti preparare bene il colloquio.",
+          "t": {
+            "en": "You should prepare well for the interview.",
+            "ru": "Тебе стоит хорошо подготовиться к собеседованию."
+          }
+        },
+        {
+          "s": "Sarebbe disponibile a lavorare il sabato?",
+          "t": {
+            "en": "Would you be available to work on Saturdays?",
+            "ru": "Вы могли бы работать по субботам?"
+          }
+        },
+        {
+          "s": "Al tuo posto, accetterei subito.",
+          "t": {
+            "en": "If I were you, I'd accept straight away.",
+            "ru": "На твоём месте я бы сразу согласился."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Mi ___ cambiare lavoro. (piacere)",
+          "a": "piacerebbe",
+          "opts": [
+            "piacerebbe",
+            "piace",
+            "piacerà"
+          ],
+          "t": {
+            "en": "I'd like to change jobs.",
+            "ru": "Мне хотелось бы сменить работу."
+          },
+          "why": {
+            "en": "a wish → condizionale",
+            "ru": "желание → condizionale"
+          }
+        },
+        {
+          "s": "Secondo me, tu ___ mandare il curriculum oggi. (dovere)",
+          "a": "dovresti",
+          "opts": [
+            "dovresti",
+            "dovrei",
+            "dovreste"
+          ],
+          "t": {
+            "en": "I think you should send your CV today.",
+            "ru": "По-моему, тебе стоит отправить резюме сегодня."
+          },
+          "why": {
+            "en": "advice to tu → dovresti",
+            "ru": "совет для tu → dovresti"
+          }
+        },
+        {
+          "s": "Noi ___ cominciare anche domani, se serve. (potere)",
+          "a": "potremmo",
+          "opts": [
+            "potremmo",
+            "potremo",
+            "potrebbero"
+          ],
+          "t": {
+            "en": "We could start tomorrow too, if needed.",
+            "ru": "Мы могли бы начать хоть завтра, если нужно."
+          },
+          "why": {
+            "en": "condizionale noi: -emmo, double m",
+            "ru": "condizionale для noi: -emmo, две m"
+          }
+        },
+        {
+          "s": "Lei ___ disponibile a viaggiare? (essere)",
+          "a": "sarebbe",
+          "opts": [
+            "sarebbe",
+            "sarei",
+            "saresti"
+          ],
+          "t": {
+            "en": "Would you be willing to travel?",
+            "ru": "Вы готовы ездить в командировки?"
+          },
+          "why": {
+            "en": "Lei → 3rd person: sarebbe",
+            "ru": "Lei → третье лицо: sarebbe"
+          }
+        },
+        {
+          "s": "Al tuo posto, io non ___ quel contratto. (firmare)",
+          "a": "firmerei",
+          "opts": [
+            "firmerei",
+            "firmarei",
+            "firmerò"
+          ],
+          "t": {
+            "en": "If I were you, I wouldn't sign that contract.",
+            "ru": "На твоём месте я бы не подписывал этот договор."
+          },
+          "why": {
+            "en": "-are → -er-: firmerei",
+            "ru": "-are → -er-: firmerei"
+          }
+        },
+        {
+          "s": "I miei colleghi ___ lavorare da casa. (preferire)",
+          "a": "preferirebbero",
+          "opts": [
+            "preferirebbero",
+            "preferirebbe",
+            "preferiremmo"
+          ],
+          "t": {
+            "en": "My colleagues would rather work from home.",
+            "ru": "Мои коллеги предпочли бы работать из дома."
+          },
+          "why": {
+            "en": "loro → -ebbero",
+            "ru": "loro → -ebbero"
+          }
+        },
+        {
+          "s": "Voi ___ un orario più flessibile? (volere)",
+          "a": "vorreste",
+          "opts": [
+            "vorreste",
+            "volereste",
+            "vorresti"
+          ],
+          "t": {
+            "en": "Would you like more flexible hours?",
+            "ru": "Вы хотели бы более гибкий график?"
+          },
+          "why": {
+            "en": "volere → vorr-, voi: vorreste",
+            "ru": "volere → vorr-, для voi: vorreste"
+          }
+        }
+      ]
+    },
+    {
+      "id": "congiunzioni_congiuntivo",
+      "title": {
+        "en": "Although, before, so that: conjunctions + subjunctive",
+        "ru": "Хотя, прежде чем, чтобы: союзы с congiuntivo"
+      },
+      "note": {
+        "en": "Some conjunctions are always followed by the subjunctive: benché and sebbene (although), prima che (before), perché and affinché meaning 'so that', a patto che and purché (as long as), senza che (without). If both parts have the same subject, use di + infinitive instead: prima di partire, senza dire niente. Perché meaning 'because' takes the normal indicative: Sono stanco perché ho lavorato.",
+        "ru": "Некоторые союзы всегда требуют congiuntivo: benché и sebbene («хотя»), prima che («прежде чем»), perché и affinché в значении «чтобы», a patto che и purché («при условии, что»), senza che («так, чтобы не…»). Если подлежащее в обеих частях одно, вместо этого берут предлог с инфинитивом: prima di partire – «перед отъездом», senza dire niente – «ничего не сказав». Perché в значении «потому что» требует обычного изъявительного наклонения: Sono stanco perché ho lavorato."
+      },
+      "table": [
+        [
+          "benché / sebbene",
+          "Benché sia tardi, lavoro ancora."
+        ],
+        [
+          "prima che",
+          "prima che tu parta"
+        ],
+        [
+          "perché / affinché (= so that)",
+          "perché tu possa capire"
+        ],
+        [
+          "a patto che / purché",
+          "purché tu sia puntuale"
+        ],
+        [
+          "senza che",
+          "senza che nessuno lo sappia"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Benché abbia poca esperienza, è molto preparato.",
+          "t": {
+            "en": "Although he has little experience, he's very well prepared.",
+            "ru": "Хотя опыта у него мало, подготовлен он отлично."
+          }
+        },
+        {
+          "s": "Ti mando l'annuncio perché tu possa candidarti.",
+          "t": {
+            "en": "I'm sending you the ad so you can apply.",
+            "ru": "Пересылаю тебе вакансию, чтобы ты мог откликнуться."
+          }
+        },
+        {
+          "s": "Vorrei finire il progetto prima che arrivi il capo.",
+          "t": {
+            "en": "I'd like to finish the project before the boss arrives.",
+            "ru": "Хочу закончить проект до прихода начальника."
+          }
+        },
+        {
+          "s": "Ti assumiamo a patto che tu sia puntuale.",
+          "t": {
+            "en": "We'll take you on as long as you're punctual.",
+            "ru": "Мы тебя возьмём при условии, что ты будешь приходить вовремя."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Benché ___ stanca, Laura va alla riunione.",
+          "a": "sia",
+          "opts": [
+            "sia",
+            "è",
+            "essere"
+          ],
+          "t": {
+            "en": "Although she's tired, Laura is going to the meeting.",
+            "ru": "Хотя Лаура устала, она идёт на совещание."
+          },
+          "why": {
+            "en": "benché + congiuntivo",
+            "ru": "benché + congiuntivo"
+          }
+        },
+        {
+          "s": "Ti spiego tutto prima che tu ___ il contratto. (firmare)",
+          "a": "firmi",
+          "opts": [
+            "firmi",
+            "firma",
+            "firmare"
+          ],
+          "t": {
+            "en": "I'll explain everything before you sign the contract.",
+            "ru": "Я всё тебе объясню, прежде чем ты подпишешь договор."
+          },
+          "why": {
+            "en": "prima che + congiuntivo",
+            "ru": "prima che + congiuntivo"
+          }
+        },
+        {
+          "s": "Lavoro molto perché i miei figli ___ studiare. (potere)",
+          "a": "possano",
+          "opts": [
+            "possano",
+            "possono",
+            "potranno"
+          ],
+          "t": {
+            "en": "I work hard so that my children can study.",
+            "ru": "Я много работаю, чтобы мои дети могли учиться."
+          },
+          "why": {
+            "en": "perché = so that → congiuntivo",
+            "ru": "perché в значении «чтобы» → congiuntivo"
+          }
+        },
+        {
+          "s": "Va bene, purché tu ___ puntuale.",
+          "a": "sia",
+          "opts": [
+            "sia",
+            "sei",
+            "sarai"
+          ],
+          "t": {
+            "en": "All right, as long as you're on time.",
+            "ru": "Хорошо, только приходи вовремя."
+          },
+          "why": {
+            "en": "purché + congiuntivo",
+            "ru": "purché + congiuntivo"
+          }
+        },
+        {
+          "s": "Prima di ___ il curriculum, rileggilo.",
+          "a": "mandare",
+          "opts": [
+            "mandare",
+            "mandi",
+            "che mandi"
+          ],
+          "t": {
+            "en": "Before sending your CV, read it through again.",
+            "ru": "Прежде чем отправить резюме, перечитай его."
+          },
+          "why": {
+            "en": "same subject → prima di + infinitive",
+            "ru": "подлежащее одно → prima di + инфинитив"
+          }
+        },
+        {
+          "s": "Esce sempre senza che nessuno lo ___. (vedere)",
+          "a": "veda",
+          "opts": [
+            "veda",
+            "vede",
+            "vedere"
+          ],
+          "t": {
+            "en": "He always leaves without anyone seeing him.",
+            "ru": "Он всегда уходит незаметно."
+          },
+          "why": {
+            "en": "senza che + congiuntivo",
+            "ru": "senza che + congiuntivo"
+          }
+        },
+        {
+          "s": "Sono stanco perché ___ lavorato tutto il giorno.",
+          "a": "ho",
+          "opts": [
+            "ho",
+            "abbia",
+            "avessi"
+          ],
+          "t": {
+            "en": "I'm tired because I've worked all day.",
+            "ru": "Я устал, потому что работал весь день."
+          },
+          "why": {
+            "en": "perché = because → indicative",
+            "ru": "perché в значении «потому что» → обычное время"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Ho letto un annuncio interessante e mi sono candidata.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I saw an interesting job ad and applied."
+        ],
+        "ru": [
+          "Я увидела интересную вакансию и откликнулась."
+        ]
+      }
+    },
+    {
+      "s": "Domani ho un colloquio in un'azienda di Milano.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Tomorrow I have an interview with a company in Milan."
+        ],
+        "ru": [
+          "Завтра у меня собеседование в одной миланской компании."
+        ]
+      }
+    },
+    {
+      "s": "Ho mandato il curriculum a dieci aziende diverse.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I've sent my CV to ten different companies."
+        ],
+        "ru": [
+          "Я разослал резюме в десять разных компаний."
+        ]
+      }
+    },
+    {
+      "s": "Quali sono, secondo lei, i suoi punti di forza?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "What would you say your strengths are?"
+        ],
+        "ru": [
+          "Какие, по-вашему, у вас сильные стороны?"
+        ]
+      }
+    },
+    {
+      "s": "Sono una persona seria e molto puntuale.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm a reliable and very punctual person."
+        ],
+        "ru": [
+          "Я ответственный и очень пунктуальный человек."
+        ]
+      }
+    },
+    {
+      "s": "Sarebbe disponibile a cominciare il mese prossimo?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Would you be available to start next month?"
+        ],
+        "ru": [
+          "Вы могли бы выйти на работу в следующем месяце?"
+        ]
+      }
+    },
+    {
+      "s": "Il contratto è di un anno, con trenta giorni di ferie.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The contract is for one year, with thirty days' holiday."
+        ],
+        "ru": [
+          "Договор на год, отпуск – тридцать дней."
+        ]
+      }
+    },
+    {
+      "s": "L'orario è dalle nove alle sei, con un'ora di pausa.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The hours are nine to six, with an hour's break."
+        ],
+        "ru": [
+          "Работаем с девяти до шести, перерыв – час."
+        ]
+      }
+    },
+    {
+      "s": "L'azienda ha assunto cinque nuovi dipendenti quest'anno.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The company has taken on five new employees this year."
+        ],
+        "ru": [
+          "В этом году компания наняла пятерых новых сотрудников."
+        ]
+      }
+    },
+    {
+      "s": "Hanno licenziato il mio collega senza spiegazioni.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "They fired my colleague without any explanation."
+        ],
+        "ru": [
+          "Моего коллегу уволили без объяснений."
+        ]
+      }
+    },
+    {
+      "s": "Nel mio lavoro devo gestire molti clienti ogni giorno.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "In my job I have to deal with lots of clients every day."
+        ],
+        "ru": [
+          "По работе мне каждый день приходится вести много клиентов."
+        ]
+      }
+    },
+    {
+      "s": "So risolvere i problemi con calma.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I can solve problems calmly."
+        ],
+        "ru": [
+          "Я умею спокойно решать проблемы."
+        ]
+      }
+    },
+    {
+      "s": "Abbiamo spostato la riunione a giovedì mattina.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "We've moved the meeting to Thursday morning."
+        ],
+        "ru": [
+          "Мы перенесли совещание на утро четверга."
+        ]
+      }
+    },
+    {
+      "s": "Dovresti chiedere uno stipendio un po' più alto.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "You should ask for a slightly higher salary."
+        ],
+        "ru": [
+          "Тебе стоит попросить зарплату чуть побольше."
+        ]
+      }
+    },
+    {
+      "s": "Mi piacerebbe lavorare in un'azienda più piccola.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'd like to work for a smaller company."
+        ],
+        "ru": [
+          "Мне хотелось бы работать в компании поменьше."
+        ]
+      }
+    },
+    {
+      "s": "Benché il lavoro sia difficile, mi piace molto.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Although the work is hard, I really like it."
+        ],
+        "ru": [
+          "Хоть работа и трудная, она мне очень нравится."
+        ]
+      }
+    },
+    {
+      "s": "Il colloquio è andato bene, sono proprio contento.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The interview went well, I'm really pleased."
+        ],
+        "ru": [
+          "Собеседование прошло хорошо, я очень доволен."
+        ]
+      }
+    },
+    {"s": "Ho inviato il curriculum con una lettera di presentazione.", "tok": [], "r": "", "alt": [], "t": {"en": ["I sent my CV with a cover letter."], "ru": ["Я отправил резюме с сопроводительным письмом."]}},
+    {"s": "Ho fatto domanda per tre offerte di lavoro, ma nessuno mi ha risposto.", "tok": [], "r": "", "alt": [], "t": {"en": ["I applied for three job offers, but nobody replied."], "ru": ["Я откликнулся на три вакансии, но мне никто не ответил."]}},
+    {"s": "Mi parli un po' di lei e della sua esperienza lavorativa.", "tok": [], "r": "", "alt": [], "t": {"en": ["Tell me a little about yourself and your work experience."], "ru": ["Расскажите немного о себе и своём опыте работы."]}},
+    {"s": "Qual è secondo lei il suo punto debole?", "tok": [], "r": "", "alt": [], "t": {"en": ["What do you think your weak point is?"], "ru": ["Что вы считаете своей слабой стороной?"]}},
+    {"s": "Il requisito principale è un'ottima conoscenza dell'inglese.", "tok": [], "r": "", "alt": [], "t": {"en": ["The main requirement is an excellent knowledge of English."], "ru": ["Главное требование – отличное знание английского."]}},
+    {"s": "Mi hanno offerto un contratto a tempo determinato di sei mesi.", "tok": [], "r": "", "alt": [], "t": {"en": ["They offered me a six-month fixed-term contract."], "ru": ["Мне предложили срочный договор на полгода."]}},
+    {"s": "Dopo il periodo di prova mi hanno assunto a tempo indeterminato.", "tok": [], "r": "", "alt": [], "t": {"en": ["After the probation period they hired me on a permanent contract."], "ru": ["После испытательного срока меня взяли на постоянную работу."]}},
+    {"s": "Lo stipendio netto è più basso di quanto pensassi.", "tok": [], "r": "", "alt": [], "t": {"en": ["The net salary is lower than I thought."], "ru": ["Зарплата на руки оказалась меньше, чем я думал."]}},
+    {"s": "Sono stanco di questo lavoro: domani do le dimissioni.", "tok": [], "r": "", "alt": [], "t": {"en": ["I'm tired of this job: tomorrow I'm handing in my resignation."], "ru": ["Я устал от этой работы: завтра пишу заявление об уходе."]}},
+    {"s": "Per licenziarti devi dare almeno un mese di preavviso.", "tok": [], "r": "", "alt": [], "t": {"en": ["To quit you have to give at least a month's notice."], "ru": ["Чтобы уволиться, нужно предупредить минимум за месяц."]}},
+    {"s": "Il carico di lavoro è aumentato, ma lo stipendio no.", "tok": [], "r": "", "alt": [], "t": {"en": ["The workload has increased, but the salary hasn't."], "ru": ["Нагрузка выросла, а зарплата – нет."]}},
+    {"s": "Cerchiamo una persona dinamica, flessibile e capace di lavorare in squadra.", "tok": [], "r": "", "alt": [], "t": {"en": ["We're looking for someone dynamic, flexible and able to work in a team."], "ru": ["Мы ищем энергичного, гибкого человека, умеющего работать в команде."]}},
+    {"s": "Dopo dieci anni in banca ha deciso di mettersi in proprio.", "tok": [], "r": "", "alt": [], "t": {"en": ["After ten years in a bank he decided to set up on his own."], "ru": ["Через десять лет в банке он решил открыть своё дело."]}},
+    {"s": "Due giorni a settimana lavoro in smart working.", "tok": [], "r": "", "alt": [], "t": {"en": ["Two days a week I work remotely."], "ru": ["Два дня в неделю я работаю удалённо."]}},
+    {"s": "Il mio capo va spesso in trasferta a Milano.", "tok": [], "r": "", "alt": [], "t": {"en": ["My boss often goes on business trips to Milan."], "ru": ["Мой начальник часто ездит в командировки в Милан."]}},
+    {"s": "Dopo anni di precariato ho finalmente trovato un posto fisso.", "tok": [], "r": "", "alt": [], "t": {"en": ["After years of job insecurity I finally found a steady job."], "ru": ["После многих лет нестабильной работы я наконец нашёл постоянное место."]}},
+    {"s": "Ho chiesto un aumento, ma il mio superiore ha detto di no.", "tok": [], "r": "", "alt": [], "t": {"en": ["I asked for a raise, but my boss said no."], "ru": ["Я попросил прибавку, но начальник отказал."]}},
+    {"s": "È un lavoro ripetitivo, però l'ambiente di lavoro è piacevole.", "tok": [], "r": "", "alt": [], "t": {"en": ["It's a repetitive job, but the working environment is pleasant."], "ru": ["Работа однообразная, зато обстановка приятная."]}},
+    {"s": "Lo stage non è retribuito, ma è un'ottima esperienza.", "tok": [], "r": "", "alt": [], "t": {"en": ["The internship is unpaid, but it's a great experience."], "ru": ["Стажировка не оплачивается, но это отличный опыт."]}},
+    {"s": "In questo settore bisogna aggiornarsi continuamente.", "tok": [], "r": "", "alt": [], "t": {"en": ["In this industry you have to keep up to date all the time."], "ru": ["В этой сфере нужно постоянно повышать квалификацию."]}},
+    {"s": "Essere un buon manager significa anche saper delegare.", "tok": [], "r": "", "alt": [], "t": {"en": ["Being a good manager also means knowing how to delegate."], "ru": ["Быть хорошим руководителем – значит ещё и уметь делегировать."]}},
+    {"s": "Con l'orario flessibile posso accompagnare i bambini a scuola.", "tok": [], "r": "", "alt": [], "t": {"en": ["With flexible hours I can take the kids to school."], "ru": ["Благодаря гибкому графику я могу отводить детей в школу."]}},
+    {"s": "Il mio contratto scade a dicembre e non so se lo rinnoveranno.", "tok": [], "r": "", "alt": [], "t": {"en": ["My contract expires in December and I don't know if they'll renew it."], "ru": ["Мой договор истекает в декабре, и я не знаю, продлят ли его."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Interview at the post office",
+      "ru": "Собеседование на почте"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Buongiorno, si accomodi. Lei è qui per il posto allo sportello?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Good morning, have a seat. You're here for the counter job?",
+          "ru": "Здравствуйте, присаживайтесь. Вы на место операциониста?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Sì, ho letto l'annuncio la settimana scorsa.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Yes, I saw the ad last week.",
+          "ru": "Да, я увидел объявление на прошлой неделе."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Ho visto il suo curriculum. Ha già lavorato con il pubblico?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I've looked at your CV. Have you worked with the public before?",
+          "ru": "Я посмотрела ваше резюме. Вы уже работали с клиентами?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Sì, per due anni alla reception di un albergo.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Yes, for two years on a hotel reception.",
+          "ru": "Да, два года на ресепшене в гостинице."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Bene. Come reagisce quando un cliente si arrabbia?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Good. How do you react when a customer gets angry?",
+          "ru": "Хорошо. Как вы поступаете, если клиент злится?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Lo ascolto con calma e cerco di risolvere il problema.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I listen calmly and try to solve the problem.",
+          "ru": "Спокойно выслушиваю и стараюсь решить проблему."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Ottimo. Sarebbe disponibile a lavorare anche il sabato mattina?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Excellent. Would you also be available on Saturday mornings?",
+          "ru": "Отлично. Вы могли бы работать и по субботам с утра?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Sì, nessun problema. Posso chiedere com'è l'orario?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Yes, no problem. May I ask what the hours are?",
+          "ru": "Да, без проблем. А можно узнать, какой график?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Dalle otto alle due, con mezz'ora di pausa.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Eight till two, with a half-hour break.",
+          "ru": "С восьми до двух, полчаса перерыв."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "E il contratto?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "And the contract?",
+          "ru": "А договор?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "All'inizio è di sei mesi, poi vedremo.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "It's six months to begin with, then we'll see.",
+          "ru": "Сначала на полгода, а там посмотрим."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Perfetto. Quando potrei avere una risposta?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Perfect. When might I hear back?",
+          "ru": "Отлично. Когда я смогу узнать ответ?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Le faremo sapere entro venerdì. Grazie e arrivederci!",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "We'll let you know by Friday. Thank you and goodbye!",
+          "ru": "Мы сообщим вам до пятницы. Спасибо, до свидания!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "How long is the contract at first?",
+          "ru": "На какой срок сначала заключают договор?"
+        },
+        "opts": {
+          "en": [
+            "six months",
+            "one year",
+            "two years"
+          ],
+          "ru": [
+            "на полгода",
+            "на год",
+            "на два года"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What experience does the candidate have?",
+          "ru": "Какой опыт у кандидата?"
+        },
+        "opts": {
+          "en": [
+            "two years on a hotel reception",
+            "work in a bank",
+            "none at all"
+          ],
+          "ru": [
+            "два года на ресепшене в гостинице",
+            "работа в банке",
+            "никакого"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "When will he get an answer?",
+          "ru": "Когда он получит ответ?"
+        },
+        "opts": {
+          "en": [
+            "by Friday",
+            "on Monday",
+            "straight away"
+          ],
+          "ru": [
+            "до пятницы",
+            "в понедельник",
+            "сразу"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "The man on the bus", "ru": "Попутчик"},
+    "names": ["Sofia"],
+    "lines": [
+      {"who": "text", "s": "Sofia aveva il colloquio alle nove in un'azienda del centro, e voleva essere puntuale.", "tok": [], "r": "", "t": {"en": "Sofia had her interview at nine at a company in the city centre, and she wanted to be on time.", "ru": "У Софии было собеседование в девять в одной компании в центре, и опаздывать она не хотела."}},
+      {"who": "text", "s": "Aveva letto l'annuncio dieci volte e conosceva a memoria tutti i requisiti.", "tok": [], "r": "", "t": {"en": "She had read the job ad ten times and knew all the requirements by heart.", "ru": "Она десять раз перечитала вакансию и знала все требования наизусть."}},
+      {"who": "text", "s": "Sull'autobus, però, un vecchio signore ha fatto cadere una borsa piena di carte.", "tok": [], "r": "", "t": {"en": "On the bus, though, an old man dropped a bag full of papers.", "ru": "Но в автобусе пожилой мужчина уронил сумку, полную бумаг."}},
+      {"who": "text", "s": "Le carte sono finite dappertutto, e nessuno lo aiutava.", "tok": [], "r": "", "t": {"en": "The papers went everywhere, and nobody was helping him.", "ru": "Бумаги разлетелись по всему салону, и никто ему не помогал."}},
+      {"who": "text", "s": "Sofia l'ha aiutato con calma, una carta dopo l'altra, e alla fine è scesa due fermate dopo.", "tok": [], "r": "", "t": {"en": "Sofia calmly helped him, one sheet after another, and got off two stops late.", "ru": "София спокойно помогла ему собрать всё, листок за листком, и проехала свою остановку на две."}},
+      {"who": "text", "s": "Così è arrivata al colloquio con venti minuti di ritardo e pensava che ormai fosse tutto finito.", "tok": [], "r": "", "t": {"en": "So she arrived at the interview twenty minutes late and thought it was all over.", "ru": "В итоге она опоздала на собеседование на двадцать минут и решила, что всё пропало."}},
+      {"who": "text", "s": "«Si accomodi» ha detto il direttore, senza alzare gli occhi dalle carte.", "tok": [], "r": "", "t": {"en": "\"Have a seat,\" said the director, without looking up from his papers.", "ru": "«Присаживайтесь», – сказал директор, не отрываясь от бумаг."}},
+      {"who": "text", "s": "Poi l'ha guardata: era il signore dell'autobus!", "tok": [], "r": "", "t": {"en": "Then he looked at her: it was the man from the bus!", "ru": "Потом он поднял глаза – это был тот самый мужчина из автобуса!"}},
+      {"who": "text", "s": "«Ho letto il suo curriculum, ma ho già visto qualcosa di più importante.»", "tok": [], "r": "", "t": {"en": "\"I've read your CV, but I've already seen something more important.\"", "ru": "«Ваше резюме я прочитал, но я уже видел кое-что поважнее»."}},
+      {"who": "text", "s": "«Ho visto come reagisce quando qualcuno ha bisogno di aiuto. Quando può cominciare?»", "tok": [], "r": "", "t": {"en": "\"I've seen how you react when someone needs help. When can you start?\"", "ru": "«Я видел, как вы ведёте себя, когда кому-то нужна помощь. Когда сможете выйти на работу?»"}},
+      {"who": "text", "s": "Sofia, che aveva preparato una risposta per ogni domanda, per la prima volta non sapeva cosa dire.", "tok": [], "r": "", "t": {"en": "Sofia, who had prepared an answer for every question, for the first time didn't know what to say.", "ru": "София, у которой был готов ответ на любой вопрос, впервые не знала, что сказать."}}
+    ],
+    "questions": [
+      {"q": {"en": "Why was Sofia late?", "ru": "Почему София опоздала?"}, "opts": {"en": ["She helped a man on the bus", "She overslept", "The bus broke down"], "ru": ["Помогла мужчине в автобусе", "Проспала", "Сломался автобус"]}, "a": 0},
+      {"q": {"en": "Who was the director?", "ru": "Кем оказался директор?"}, "opts": {"en": ["Her old teacher", "The man from the bus", "Her neighbour"], "ru": ["Её бывшим учителем", "Мужчиной из автобуса", "Её соседом"]}, "a": 1},
+      {"q": {"en": "Why does the director want to hire her?", "ru": "Почему директор хочет её взять?"}, "opts": {"en": ["Her CV is perfect", "She helped someone in need", "She was on time"], "ru": ["У неё идеальное резюме", "Она помогла человеку в беде", "Она пришла вовремя"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u24s1", "words": ["cercare_lavoro", "annuncio", "offerta_di_lavoro", "curriculum", "lettera_di_presentazione", "candidarsi", "candidatura", "fare_domanda", "nviare", "referenza", "requisito", "qualifica", "titolo_di_studio", "esperienza_lavorativa", "tirocinio", "stage", "settore", "candidato", "candidato_ideale", "disponibile", "reagire"], "grammar": []},
+    {"key": "u24s2", "words": ["colloquio", "colloquio_conoscitivo", "selezionatore", "selezione", "selezionare", "risorse_umane", "presentarsi", "punto_debole", "serio", "puntuale", "motivato", "qualificato", "flessibile", "dinamico", "preciso", "organizzato", "ambizioso", "creativo", "competente", "ntraprendente", "mettersi_in_gioco", "gestire", "risolvere"], "grammar": ["condizionale_presente"]},
+    {"key": "u24s3", "words": ["promozione", "promuovere", "aumento", "fare_carriera", "aggiornarsi", "formare", "ruolo", "mansione", "mansione_principale", "libero_professionista", "partita_iva", "mettersi_in_proprio", "titolare", "posto_fisso", "precariato", "precario", "autonomo"], "grammar": []},
+    {"key": "u24s4", "words": ["contratto", "contratto_a_tempo_determinato", "contratto_a_tempo_indeterminato", "periodo_di_prova", "orario", "orario_flessibile", "pausa", "pausa_pranzo", "ferie", "stipendio_netto", "busta_paga", "retribuzione", "retribuito", "tredicesima", "contributi", "benefit", "sindacato", "smart_working", "trasferta", "pendolare", "carico_di_lavoro", "assumere", "licenziare", "licenziamento", "licenziarsi", "dimissioni", "preavviso", "scadere", "vorare_in_nero", "guadagnarsi_da_vivere", "calma"], "grammar": ["congiunzioni_congiuntivo"]},
+    {"key": "u24s5", "words": ["azienda", "filiale", "datore_di_lavoro", "dipendente", "collaboratore", "superiore", "riunione", "lavoro_di_squadra", "vorare_in_squadra", "collaborare", "coordinare", "delegare", "motivare", "rispettare_le_scadenze", "ambiente_di_lavoro", "produttivo", "efficiente", "stimolante", "gratificante", "ripetitivo", "accomodarsi", "rinnovare", "almeno", "significare", "sarebbe", "dicembre", "ottimo", "diverso", "continuamente", "la_forza"], "grammar": []}
+  ]
+}

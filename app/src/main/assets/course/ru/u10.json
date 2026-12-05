@@ -1,0 +1,727 @@
+{
+  "id": "u10",
+  "level": "A1",
+  "place": "hotel",
+  "title": {
+    "en": "At the hotel"
+  },
+  "words": [
+    {"id": "gostinitsa", "w": "гостиница", "r": "gostinitsa", "k": "", "g": "f", "t": {"en": ["hotel"]}, "pic": ""},
+    {"id": "nomer", "w": "номер", "r": "nomer", "k": "", "g": "m", "t": {"en": ["room (in a hotel)", "room", "number"]}, "pic": ""},
+    {"id": "klyuch", "w": "ключ", "r": "klyuch", "k": "", "g": "m", "t": {"en": ["key"]}, "pic": "key"},
+    {"id": "est", "w": "есть", "r": "est", "k": "", "g": "", "t": {"en": ["there is", "have (у меня есть)"]}, "pic": ""},
+    {"id": "zavtrak", "w": "завтрак", "r": "zavtrak", "k": "", "g": "m", "t": {"en": ["breakfast"]}, "pic": ""},
+    {"id": "dush", "w": "душ", "r": "dush", "k": "", "g": "m", "t": {"en": ["shower"]}, "pic": "shower"},
+    {"id": "polotentse", "w": "полотенце", "r": "polotentse", "k": "", "g": "n", "t": {"en": ["towel"]}, "pic": "towel"},
+    {"id": "lift", "w": "лифт", "r": "lift", "k": "", "g": "m", "t": {"en": ["lift", "elevator"]}, "pic": ""},
+    {"id": "telefon", "w": "телефон", "r": "telefon", "k": "", "g": "m", "t": {"en": ["phone", "telephone"]}, "pic": "phone"},
+    {"id": "problema", "w": "проблема", "r": "problema", "k": "", "g": "f", "t": {"en": ["problem"]}, "pic": ""},
+    {"id": "pomoch", "w": "помочь", "r": "pomoch", "k": "", "g": "", "t": {"en": ["to help"]}, "pic": "", "f": ["помог", "помоги", "помогла", "помогли", "помогут"]},
+    {"id": "skazat", "w": "сказать", "r": "skazat", "k": "", "g": "", "t": {"en": ["to say", "to tell"]}, "pic": "", "f": ["скажет", "скажете", "скажи"]},
+    {"id": "dat", "w": "дать", "r": "dat", "k": "", "g": "", "t": {"en": ["to give"]}, "pic": "", "f": ["дай", "дал"]},
+    {"id": "pokazat", "w": "показать", "r": "pokazat", "k": "", "g": "", "t": {"en": ["to show"]}, "pic": ""},
+    {"id": "etazh", "w": "этаж", "r": "etazh", "k": "", "g": "m", "t": {"en": ["floor", "storey"]}, "pic": ""},
+    {"id": "vannaya", "w": "ванная", "r": "vannaya", "k": "", "g": "f", "t": {"en": ["bathroom"]}, "pic": "bathroom"},
+    {"id": "mylo", "w": "мыло", "r": "mylo", "k": "", "g": "n", "t": {"en": ["soap"]}, "pic": "soap"},
+    {"id": "zubnaya_shchyotka", "w": "зубная щётка", "r": "zubnaya shchyotka", "k": "", "g": "", "t": {"en": ["toothbrush"]}, "pic": "toothbrush"},
+    {"id": "podushka", "w": "подушка", "r": "podushka", "k": "", "g": "f", "t": {"en": ["pillow"]}, "pic": "pillow"},
+    {"id": "odeyalo", "w": "одеяло", "r": "odeyalo", "k": "", "g": "n", "t": {"en": ["blanket", "duvet"]}, "pic": "blanket"},
+    {"id": "konditsioner", "w": "кондиционер", "r": "konditsioner", "k": "", "g": "m", "t": {"en": ["air conditioning", "air conditioner"]}, "pic": "air_conditioner"},
+    {"id": "svet", "w": "свет", "r": "svet", "k": "", "g": "m", "t": {"en": ["light"]}, "pic": ""},
+    {"id": "balkon", "w": "балкон", "r": "balkon", "k": "", "g": "m", "t": {"en": ["balcony"]}, "pic": "balcony"},
+    {"id": "bron", "w": "бронь", "r": "bron", "k": "", "g": "f", "t": {"en": ["booking", "reservation"]}, "pic": ""},
+    {"id": "odnomestnyy", "w": "одноместный", "r": "odnomestnyy", "k": "", "g": "", "t": {"en": ["single (room)", "single"]}, "pic": ""},
+    {"id": "dvukhmestnyy", "w": "двухместный", "r": "dvukhmestnyy", "k": "", "g": "", "t": {"en": ["double (room)", "double", "twin"]}, "pic": "twins"},
+    {"id": "vklyucheno", "w": "включено", "r": "vklyucheno", "k": "", "g": "", "t": {"en": ["included"]}, "pic": "", "f": ["включён"]},
+    {"id": "shumno", "w": "шумно", "r": "shumno", "k": "", "g": "", "t": {"en": ["noisy", "it's noisy"]}, "pic": "noisy"},
+    {"id": "tikho", "w": "тихо", "r": "tikho", "k": "", "g": "", "t": {"en": ["quiet", "quietly", "it's quiet"]}, "pic": ""},
+    {"id": "pomogite", "w": "помогите", "r": "pomogite", "k": "", "g": "", "t": {"en": ["help!", "help me", "please help"]}, "pic": ""},
+    {"id": "podozhdite", "w": "подождите", "r": "podozhdite", "k": "", "g": "", "t": {"en": ["wait", "wait a moment", "hold on"]}, "pic": "wait"},
+    {"id": "skazhite_pozhaluysta", "w": "скажите, пожалуйста", "r": "skazhite, pozhaluysta", "k": "", "g": "", "t": {"en": ["tell me, please", "excuse me, could you tell me"]}, "pic": ""},
+    {"id": "prinesti", "w": "принести", "r": "prinesti", "k": "", "g": "", "t": {"en": ["to bring"]}, "pic": "", "f": ["принёс"]},
+    {"id": "zakazat", "w": "заказать", "r": "zakazat", "k": "", "g": "", "t": {"en": ["to order", "to book"]}, "pic": "", "f": ["закажете", "закажу"]},
+    {"id": "zvonit", "w": "звонить", "r": "zvonit", "k": "", "g": "", "t": {"en": ["to call", "to phone", "to ring"]}, "pic": ""},
+    {"id": "razbudit", "w": "разбудить", "r": "razbudit", "k": "", "g": "", "t": {"en": ["to wake (someone) up", "to wake"]}, "pic": "to_wake_up"},
+    {"id": "ostavit", "w": "оставить", "r": "ostavit", "k": "", "g": "", "t": {"en": ["to leave (something)", "to leave"]}, "pic": ""},
+    {"id": "nuzhno", "w": "нужно", "r": "nuzhno", "k": "", "g": "", "t": {"en": ["need", "it's necessary", "must"]}, "pic": ""},
+    {"id": "srochno", "w": "срочно", "r": "srochno", "k": "", "g": "", "t": {"en": ["urgently", "urgent"]}, "pic": ""},
+    {"id": "pomoshch", "w": "помощь", "r": "pomoshch", "k": "", "g": "f", "t": {"en": ["help", "assistance"]}, "pic": ""},
+    {"id": "skoraya", "w": "скорая", "r": "skoraya", "k": "", "g": "f", "t": {"en": ["ambulance"]}, "pic": "ambulance"},
+    {"id": "pozhar", "w": "пожар", "r": "pozhar", "k": "", "g": "m", "t": {"en": ["fire"]}, "pic": "fire"},
+    {"id": "vyezd", "w": "выезд", "r": "vyezd", "k": "", "g": "m", "t": {"en": ["check-out", "departure"]}, "pic": ""},
+    {"id": "zaselitsya", "w": "заселиться", "r": "zaselitsya", "k": "", "g": "", "t": {"en": ["to check in"]}, "pic": ""},
+    {"id": "bar", "w": "бар", "r": "bar", "k": "", "g": "m", "t": {"en": ["bar"]}, "pic": "bar"},
+    {"id": "seyf", "w": "сейф", "r": "seyf", "k": "", "g": "m", "t": {"en": ["safe"]}, "pic": "safe"},
+    {"id": "fen", "w": "фен", "r": "fen", "k": "", "g": "m", "t": {"en": ["hairdryer"]}, "pic": "hairdryer"},
+    {"id": "gornichnaya", "w": "горничная", "r": "gornichnaya", "k": "", "g": "f", "t": {"en": ["maid", "chambermaid"]}, "pic": "maid"},
+    {"id": "sloman", "w": "сломан", "r": "sloman", "k": "", "g": "", "t": {"en": ["broken"]}, "pic": "broken"},
+    {"id": "ne_rabotaet", "w": "не работает", "r": "ne rabotaet", "k": "", "g": "", "t": {"en": ["doesn't work", "is out of order"]}, "pic": ""},
+    {"id": "lestnitsa", "w": "лестница", "r": "lestnitsa", "k": "", "g": "f", "t": {"en": ["stairs", "staircase"]}, "pic": "stairs"},
+    {"id": "odnu_minutu", "w": "одну минуту", "r": "odnu minutu", "k": "", "g": "", "t": {"en": ["one moment", "just a minute"]}, "pic": ""},
+    {"id": "prostynya", "w": "простыня", "r": "prostynya", "k": "", "g": "f", "t": {"en": ["sheet", "bed sheet"]}, "pic": "sheet"},
+    {"id": "shkaf", "w": "шкаф", "r": "shkaf", "k": "", "g": "m", "t": {"en": ["wardrobe", "cupboard", "closet"]}, "pic": "wardrobe"},
+    {"id": "veshalka", "w": "вешалка", "r": "veshalka", "k": "", "g": "f", "t": {"en": ["hanger", "coat hanger"]}, "pic": "hanger"},
+    {"id": "pult", "w": "пульт", "r": "pult", "k": "", "g": "m", "t": {"en": ["remote control", "remote"]}, "pic": "remote_control"},
+    {"id": "rozetka", "w": "розетка", "r": "rozetka", "k": "", "g": "f", "t": {"en": ["socket", "power outlet"]}, "pic": "socket"}
+  ],
+  "grammar": [
+    {
+      "id": "u_menya_est",
+      "title": {
+        "en": "I have: у меня есть"
+      },
+      "note": {
+        "en": "Russian rarely uses a verb \"to have\". Instead it says \"by me there is\": «у меня есть» – I have. Change only the middle word: «у тебя есть» (you have, to a friend), «у вас есть» (you have, polite), «у нас есть» (we have). To ask, just raise your voice: «У вас есть номер?» The short answer is «Да, есть»."
+      },
+      "table": [
+        [
+          "я",
+          "у меня есть"
+        ],
+        [
+          "ты",
+          "у тебя есть"
+        ],
+        [
+          "он",
+          "у него есть"
+        ],
+        [
+          "она",
+          "у неё есть"
+        ],
+        [
+          "мы",
+          "у нас есть"
+        ],
+        [
+          "вы",
+          "у вас есть"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "У меня есть паспорт.",
+          "t": {
+            "en": "I have a passport."
+          }
+        },
+        {
+          "s": "У вас есть номер?",
+          "t": {
+            "en": "Do you have a room?"
+          }
+        },
+        {
+          "s": "Да, есть.",
+          "t": {
+            "en": "Yes, we do."
+          }
+        },
+        {
+          "s": "У тебя есть телефон?",
+          "t": {
+            "en": "Do you have a phone?"
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "У ___ есть ключ.",
+          "a": "меня",
+          "opts": [
+            "меня",
+            "тебя",
+            "вас"
+          ],
+          "t": {
+            "en": "I have a key."
+          },
+          "why": {
+            "en": "I have → у меня"
+          }
+        },
+        {
+          "s": "У ___ есть номер?",
+          "a": "вас",
+          "opts": [
+            "меня",
+            "тебя",
+            "вас"
+          ],
+          "t": {
+            "en": "Do you have a room? (to a receptionist)"
+          },
+          "why": {
+            "en": "polite you → у вас"
+          }
+        },
+        {
+          "s": "У ___ есть телефон?",
+          "a": "тебя",
+          "opts": [
+            "меня",
+            "тебя",
+            "вас"
+          ],
+          "t": {
+            "en": "Do you have a phone? (to a friend)"
+          },
+          "why": {
+            "en": "a friend → у тебя"
+          }
+        },
+        {
+          "s": "У меня ___ паспорт.",
+          "a": "есть",
+          "opts": [
+            "есть",
+            "это",
+            "где"
+          ],
+          "t": {
+            "en": "I have a passport."
+          },
+          "why": {
+            "en": "have → у меня есть"
+          }
+        },
+        {
+          "s": "Да, у ___ есть завтрак.",
+          "a": "нас",
+          "opts": [
+            "нас",
+            "вас",
+            "меня"
+          ],
+          "t": {
+            "en": "Yes, we have breakfast."
+          },
+          "why": {
+            "en": "we have → у нас"
+          }
+        },
+        {
+          "s": "___ вас есть полотенце?",
+          "a": "У",
+          "opts": [
+            "У",
+            "В",
+            "На"
+          ],
+          "t": {
+            "en": "Do you have a towel?"
+          },
+          "why": {
+            "en": "have → у + меня / вас"
+          }
+        }
+      ]
+    },
+    {
+      "id": "requests",
+      "title": {
+        "en": "Polite requests: скажите, пожалуйста"
+      },
+      "note": {
+        "en": "To ask someone to do something, use the polite command form, which ends in «-ите» or «-йте», and add «пожалуйста». «Скажите, пожалуйста…» (tell me, please…) is the usual way to start a question to a stranger. «Дайте» – give me, «покажите» – show me, «помогите» – help!"
+      },
+      "table": [
+        [
+          "сказать",
+          "скажите"
+        ],
+        [
+          "дать",
+          "дайте"
+        ],
+        [
+          "показать",
+          "покажите"
+        ],
+        [
+          "помочь",
+          "помогите"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Скажите, пожалуйста, где лифт?",
+          "t": {
+            "en": "Excuse me, where's the lift?"
+          }
+        },
+        {
+          "s": "Дайте, пожалуйста, полотенце.",
+          "t": {
+            "en": "Could I have a towel, please?"
+          }
+        },
+        {
+          "s": "Покажите, пожалуйста, номер.",
+          "t": {
+            "en": "Could you show me the room, please?"
+          }
+        },
+        {
+          "s": "Помогите, пожалуйста!",
+          "t": {
+            "en": "Please help me!"
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "___, пожалуйста, где лифт?",
+          "a": "Скажите",
+          "opts": [
+            "Скажите",
+            "Дайте",
+            "Помогите"
+          ],
+          "t": {
+            "en": "Excuse me, where's the lift?"
+          },
+          "why": {
+            "en": "tell me → скажите"
+          }
+        },
+        {
+          "s": "___, пожалуйста, полотенце.",
+          "a": "Дайте",
+          "opts": [
+            "Скажите",
+            "Дайте",
+            "Помогите"
+          ],
+          "t": {
+            "en": "Could I have a towel, please?"
+          },
+          "why": {
+            "en": "give me → дайте"
+          }
+        },
+        {
+          "s": "___, пожалуйста, номер.",
+          "a": "Покажите",
+          "opts": [
+            "Покажите",
+            "Скажите",
+            "Помогите"
+          ],
+          "t": {
+            "en": "Could you show me the room, please?"
+          },
+          "why": {
+            "en": "show me → покажите"
+          }
+        },
+        {
+          "s": "___! Здесь проблема!",
+          "a": "Помогите",
+          "opts": [
+            "Помогите",
+            "Дайте",
+            "Покажите"
+          ],
+          "t": {
+            "en": "Help! There's a problem here!"
+          },
+          "why": {
+            "en": "help → помогите"
+          }
+        },
+        {
+          "s": "Дайте, ___, ключ.",
+          "a": "пожалуйста",
+          "opts": [
+            "пожалуйста",
+            "спасибо",
+            "здравствуйте"
+          ],
+          "t": {
+            "en": "The key, please."
+          },
+          "why": {
+            "en": "please = пожалуйста"
+          }
+        },
+        {
+          "s": "___ мне, пожалуйста!",
+          "a": "Помогите",
+          "opts": [
+            "Помогите",
+            "Скажите",
+            "Покажите"
+          ],
+          "t": {
+            "en": "Please help me!"
+          },
+          "why": {
+            "en": "help → помогите"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "У вас есть номер?",
+      "tok": [],
+      "r": "U vas est nomer?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Do you have a room?",
+          "Have you got a room?"
+        ]
+      }
+    },
+    {
+      "s": "Да, у нас есть номер.",
+      "tok": [],
+      "r": "Da, u nas est nomer.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Yes, we have a room.",
+          "Yes, we've got a room."
+        ]
+      }
+    },
+    {
+      "s": "У меня есть паспорт.",
+      "tok": [],
+      "r": "U menya est pasport.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I have a passport.",
+          "I've got a passport."
+        ]
+      }
+    },
+    {
+      "s": "Вот ваш ключ.",
+      "tok": [],
+      "r": "Vot vash klyuch.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Here's your key.",
+          "Here is your key."
+        ]
+      }
+    },
+    {
+      "s": "Скажите, пожалуйста, где лифт?",
+      "tok": [],
+      "r": "Skazhite, pozhaluysta, gde lift?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Excuse me, where's the lift?",
+          "Could you tell me where the elevator is?"
+        ]
+      }
+    },
+    {
+      "s": "Лифт там.",
+      "tok": [],
+      "r": "Lift tam.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The lift is over there.",
+          "The elevator is there."
+        ]
+      }
+    },
+    {
+      "s": "Покажите, пожалуйста, номер.",
+      "tok": [],
+      "r": "Pokazhite, pozhaluysta, nomer.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Could you show me the room, please?",
+          "Please show me the room."
+        ]
+      }
+    },
+    {
+      "s": "Дайте, пожалуйста, полотенце.",
+      "tok": [],
+      "r": "Dayte, pozhaluysta, polotentse.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Could I have a towel, please?",
+          "A towel, please."
+        ]
+      }
+    },
+    {
+      "s": "Завтрак в восемь?",
+      "tok": [],
+      "r": "Zavtrak v vosem?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Is breakfast at eight?"
+        ]
+      }
+    },
+    {
+      "s": "Помогите, пожалуйста!",
+      "tok": [],
+      "r": "Pomogite, pozhaluysta!",
+      "alt": [],
+      "t": {
+        "en": [
+          "Please help me!",
+          "Help, please!"
+        ]
+      }
+    },
+    {
+      "s": "В номере не работает душ.",
+      "tok": [],
+      "r": "V nomere ne rabotaet dush.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The shower in my room doesn't work.",
+          "The shower in the room isn't working."
+        ]
+      }
+    },
+    {
+      "s": "У меня проблема.",
+      "tok": [],
+      "r": "U menya problema.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I have a problem.",
+          "I've got a problem."
+        ]
+      }
+    },
+    {
+      "s": "Конечно, сейчас!",
+      "tok": [],
+      "r": "Konechno, seychas!",
+      "alt": [],
+      "t": {
+        "en": [
+          "Of course, right away!",
+          "Sure, just a moment!"
+        ]
+      }
+    },
+    {
+      "s": "У тебя есть телефон?",
+      "tok": [],
+      "r": "U tebya est telefon?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Do you have a phone?",
+          "Have you got a phone?"
+        ]
+      }
+    },
+    {
+      "s": "Где мой ключ?",
+      "tok": [],
+      "r": "Gde moy klyuch?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Where's my key?",
+          "Where is my key?"
+        ]
+      }
+    },
+    {
+      "s": "Завтрак в кафе.",
+      "tok": [],
+      "r": "Zavtrak v kafe.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Breakfast is in the café.",
+          "Breakfast is served in the cafe."
+        ]
+      }
+    },
+    {
+      "s": "В гостинице есть кафе?",
+      "tok": [],
+      "r": "V gostinitse est kafe?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Is there a café in the hotel?",
+          "Does the hotel have a cafe?"
+        ]
+      }
+    },
+    {
+      "s": "Да, конечно, рядом.",
+      "tok": [],
+      "r": "Da, konechno, ryadom.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Yes, of course, close by.",
+          "Yes, sure, it's nearby."
+        ]
+      }
+    },
+    {"s": "У меня бронь.", "tok": [], "r": "U menya bron.", "alt": [], "t": {"en": ["I have a reservation.", "I have a booking."]}},
+    {"s": "Мне нужен двухместный номер.", "tok": [], "r": "Mne nuzhen dvukhmestnyy nomer.", "alt": [], "t": {"en": ["I need a double room."]}},
+    {"s": "Завтрак включён?", "tok": [], "r": "Zavtrak vklyuchyon?", "alt": [], "t": {"en": ["Is breakfast included?"]}},
+    {"s": "Ваш номер на третьем этаже.", "tok": [], "r": "Vash nomer na tretem etazhe.", "alt": [], "t": {"en": ["Your room is on the third floor."]}},
+    {"s": "Можно ещё одно полотенце?", "tok": [], "r": "Mozhno eshchyo odno polotentse?", "alt": [], "t": {"en": ["Can I have another towel?", "Could I have one more towel?"]}},
+    {"s": "Принесите, пожалуйста, подушку.", "tok": [], "r": "Prinesite, pozhaluysta, podushku.", "alt": [], "t": {"en": ["Please bring a pillow.", "Could you bring a pillow, please?"]}},
+    {"s": "Разбудите меня в семь, пожалуйста.", "tok": [], "r": "Razbudite menya v sem, pozhaluysta.", "alt": [], "t": {"en": ["Please wake me at seven.", "Wake me up at seven, please."]}},
+    {"s": "Подождите одну минуту.", "tok": [], "r": "Podozhdite odnu minutu.", "alt": [], "t": {"en": ["Wait a minute.", "Please wait one moment."]}},
+    {"s": "Можно оставить чемодан здесь?", "tok": [], "r": "Mozhno ostavit chemodan zdes?", "alt": [], "t": {"en": ["Can I leave my suitcase here?", "May I leave the suitcase here?"]}},
+    {"s": "Выезд в двенадцать.", "tok": [], "r": "Vyezd v dvenadtsat.", "alt": [], "t": {"en": ["Check-out is at twelve.", "Check-out is at noon."]}},
+    {"s": "В номере очень шумно.", "tok": [], "r": "V nomere ochen shumno.", "alt": [], "t": {"en": ["It's very noisy in the room.", "The room is very noisy."]}},
+    {"s": "Где здесь лестница?", "tok": [], "r": "Gde zdes lestnitsa?", "alt": [], "t": {"en": ["Where are the stairs?", "Where is the staircase here?"]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Checking in"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "Здравствуйте! У вас есть номер?",
+        "tok": [],
+        "r": "Zdravstvuyte! U vas est nomer?",
+        "t": {
+          "en": "Hello! Do you have a room?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Здравствуйте! Да, есть. У вас есть паспорт?",
+        "tok": [],
+        "r": "Zdravstvuyte! Da, est. U vas est pasport?",
+        "t": {
+          "en": "Hello! Yes, we do. Do you have a passport?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Да, вот мой паспорт.",
+        "tok": [],
+        "r": "Da, vot moy pasport.",
+        "t": {
+          "en": "Yes, here's my passport."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Спасибо. Вот ваш ключ. Завтрак в восемь, в кафе.",
+        "tok": [],
+        "r": "Spasibo. Vot vash klyuch. Zavtrak v vosem, v kafe.",
+        "t": {
+          "en": "Thank you. Here's your key. Breakfast is at eight, in the café."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Скажите, пожалуйста, где лифт?",
+        "tok": [],
+        "r": "Skazhite, pozhaluysta, gde lift?",
+        "t": {
+          "en": "Could you tell me where the lift is?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Лифт там, рядом.",
+        "tok": [],
+        "r": "Lift tam, ryadom.",
+        "t": {
+          "en": "The lift is over there, close by."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Спасибо! И дайте, пожалуйста, полотенце.",
+        "tok": [],
+        "r": "Spasibo! I dayte, pozhaluysta, polotentse.",
+        "t": {
+          "en": "Thank you! And could I have a towel, please?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Конечно, сейчас!",
+        "tok": [],
+        "r": "Konechno, seychas!",
+        "t": {
+          "en": "Of course, right away!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "When is breakfast?"
+        },
+        "opts": {
+          "en": [
+            "at seven",
+            "at eight",
+            "at ten"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "What does the pet ask for at the end?"
+        },
+        "opts": {
+          "en": [
+            "a towel",
+            "a key",
+            "a phone"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Room twenty-one"},
+    "lines": [
+      {"who": "text", "s": "Вечер. Я в гостинице, мой номер – двадцать один.", "tok": [], "r": "Vecher. Ya v gostinitse, moy nomer – dvadtsat odin.", "t": {"en": "Evening. I'm at a hotel, my room is number twenty-one."}},
+      {"who": "text", "s": "Я без очков. Вот дверь, она открыта. Отлично!", "tok": [], "r": "Ya bez ochkov. Vot dver, ona otkryta. Otlichno!", "t": {"en": "I don't have my glasses on. Here's the door, it's open. Great!"}},
+      {"who": "text", "s": "А в номере нет полотенца, и душ не работает.", "tok": [], "r": "A v nomere net polotentsa, i dush ne rabotaet.", "t": {"en": "But there's no towel in the room, and the shower doesn't work."}},
+      {"who": "text", "s": "Свет и кондиционер тоже не работают.", "tok": [], "r": "Svet i konditsioner tozhe ne rabotayut.", "t": {"en": "The light and the air conditioner don't work either."}},
+      {"who": "text", "s": "Нужно звонить: «Помогите, пожалуйста! Проблема!»", "tok": [], "r": "Nuzhno zvonit: «Pomogite, pozhaluysta! Problema!»", "t": {"en": "Time to call: \"Help, please! There's a problem!\""}},
+      {"who": "text", "s": "Через минуту здесь горничная.", "tok": [], "r": "Cherez minutu zdes gornichnaya.", "t": {"en": "A minute later the maid is here."}},
+      {"who": "text", "s": "Она смотрит на дверь и говорит:", "tok": [], "r": "Ona smotrit na dver i govorit:", "t": {"en": "She looks at the door and says:"}},
+      {"who": "text", "s": "– Это номер двенадцать, здесь всё сломано!", "tok": [], "r": "– Eto nomer dvenadtsat, zdes vsyo slomano!", "t": {"en": "\"This is room twelve – everything here is broken!\""}},
+      {"who": "text", "s": "– А где номер двадцать один? – Рядом, напротив лифта!", "tok": [], "r": "– A gde nomer dvadtsat odin? – Ryadom, naprotiv lifta!", "t": {"en": "\"Then where's room twenty-one?\" \"Next door, opposite the lift!\""}}
+    ],
+    "questions": [
+      {"q": {"en": "What doesn't the guest have with him?"}, "opts": {"en": ["His key", "His glasses", "His passport"]}, "a": 1},
+      {"q": {"en": "Where is room twenty-one?"}, "opts": {"en": ["On another floor", "Opposite the lift", "Next to the bar"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u10s1", "words": ["gostinitsa", "nomer", "bron", "zakazat", "odnomestnyy", "dvukhmestnyy", "est", "zavtrak", "vklyucheno", "vannaya", "dush", "balkon", "konditsioner"], "grammar": ["u_menya_est"]},
+    {"key": "u10s2", "words": ["zaselitsya", "vyezd", "klyuch", "etazh", "lift", "lestnitsa", "bar", "gornichnaya", "telefon", "zvonit", "razbudit", "odnu_minutu", "podozhdite"], "grammar": []},
+    {"key": "u10s3", "words": ["shkaf", "veshalka", "seyf", "podushka", "odeyalo", "prostynya", "polotentse", "mylo", "zubnaya_shchyotka", "fen", "svet", "rozetka", "pult"], "grammar": []},
+    {"key": "u10s4", "words": ["skazhite_pozhaluysta", "skazat", "dat", "pokazat", "prinesti", "ostavit", "pomoch", "pomogite", "pomoshch", "nuzhno", "problema", "ne_rabotaet", "sloman", "shumno", "tikho", "srochno", "skoraya", "pozhar"], "grammar": ["requests"]}
+  ]
+}

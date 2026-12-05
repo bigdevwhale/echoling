@@ -1,0 +1,198 @@
+{
+  "id": "u6",
+  "level": "A1",
+  "place": "station",
+  "title": {"en": "On the move", "ru": "В дорогу"},
+  "words": [
+    {"id": "o_comboio", "w": "o comboio", "r": "", "k": "", "g": "m", "t": {"en": ["train"], "ru": ["поезд"]}, "pic": "train"},
+    {"id": "o_autocarro", "w": "o autocarro", "r": "", "k": "", "g": "m", "t": {"en": ["bus"], "ru": ["автобус"]}, "pic": "bus"},
+    {"id": "o_taxi", "w": "o táxi", "r": "", "k": "", "g": "m", "t": {"en": ["taxi"], "ru": ["такси"]}, "pic": "taxi"},
+    {"id": "o_aviao", "w": "o avião", "r": "", "k": "", "g": "m", "t": {"en": ["plane", "airplane"], "ru": ["самолёт"]}, "pic": "plane"},
+    {"id": "a_estacao", "w": "a estação", "r": "", "k": "", "g": "f", "t": {"en": ["station"], "ru": ["вокзал", "станция"]}, "pic": "station"},
+    {"id": "o_aeroporto", "w": "o aeroporto", "r": "", "k": "", "g": "m", "t": {"en": ["airport"], "ru": ["аэропорт"]}, "pic": "airport"},
+    {"id": "o_bilhete", "w": "o bilhete", "r": "", "k": "", "g": "m", "t": {"en": ["ticket"], "ru": ["билет"]}, "pic": "ticket"},
+    {"id": "ida_e_volta", "w": "ida e volta", "r": "", "k": "", "g": "", "t": {"en": ["return", "round trip"], "ru": ["туда и обратно"]}, "pic": ""},
+    {"id": "a_linha", "w": "a linha", "r": "", "k": "", "g": "f", "t": {"en": ["platform", "line"], "ru": ["путь", "платформа", "линия"]}, "pic": "platform"},
+    {"id": "a_mala", "w": "a mala", "r": "", "k": "", "g": "f", "t": {"en": ["suitcase", "bag"], "ru": ["чемодан", "сумка"]}, "pic": "suitcase"},
+    {"id": "o_passaporte", "w": "o passaporte", "r": "", "k": "", "g": "m", "t": {"en": ["passport"], "ru": ["паспорт"]}, "pic": "passport"},
+    {"id": "ir", "w": "ir", "r": "", "k": "", "g": "", "t": {"en": ["to go"], "ru": ["идти", "ехать"]}, "pic": "", "f": ["foste", "fui", "ia", "ido", "vai", "vais", "vá", "vão"]},
+    {"id": "comprar", "w": "comprar", "r": "", "k": "", "g": "", "t": {"en": ["to buy"], "ru": ["покупать", "купить"]}, "pic": ""},
+    {"id": "para", "w": "para", "r": "", "k": "", "g": "", "t": {"en": ["to", "for"], "ru": ["в", "до", "для"]}, "pic": ""},
+    {"id": "a_pe", "w": "a pé", "r": "", "k": "", "g": "", "t": {"en": ["on foot"], "ru": ["пешком"]}, "pic": ""},
+    {"id": "amanha", "w": "amanhã", "r": "", "k": "", "g": "", "t": {"en": ["tomorrow"], "ru": ["завтра"]}, "pic": ""},
+    {"id": "o_eletrico", "w": "o elétrico", "r": "", "k": "", "g": "m", "t": {"en": ["tram"], "ru": ["трамвай"]}, "pic": "tram"},
+    {"id": "a_mota", "w": "a mota", "r": "", "k": "", "g": "f", "t": {"en": ["motorbike"], "ru": ["мотоцикл"]}, "pic": "motorbike"},
+    {"id": "o_passe", "w": "o passe", "r": "", "k": "", "g": "m", "t": {"en": ["travel pass"], "ru": ["проездной"]}, "pic": "ticket"},
+    {"id": "so_ida", "w": "só ida", "r": "", "k": "", "g": "", "t": {"en": ["one way (ticket)"], "ru": ["в одну сторону"]}, "pic": ""},
+    {"id": "a_saida", "w": "a saída", "r": "", "k": "", "g": "f", "t": {"en": ["exit", "way out"], "ru": ["выход"]}, "pic": "exit_door"},
+    {"id": "a_entrada", "w": "a entrada", "r": "", "k": "", "g": "f", "t": {"en": ["entrance", "way in"], "ru": ["вход"]}, "pic": "entrance"},
+    {"id": "o_corredor", "w": "o corredor", "r": "", "k": "", "g": "m", "t": {"en": ["aisle", "corridor"], "ru": ["проход", "коридор"]}, "pic": "aisle"},
+    {"id": "o_condutor", "w": "o condutor / a condutora", "r": "", "k": "", "g": "", "t": {"en": ["driver"], "ru": ["водитель"]}, "pic": "driver"},
+    {"id": "a_autoestrada", "w": "a autoestrada", "r": "", "k": "", "g": "f", "t": {"en": ["motorway", "highway"], "ru": ["автомагистраль", "трасса"]}, "pic": "motorway"},
+    {"id": "apanhar", "w": "apanhar", "r": "", "k": "", "g": "", "t": {"en": ["to catch", "to take (a bus, train)"], "ru": ["садиться на", "успевать на"]}, "pic": "catch"},
+    {"id": "demorar", "w": "demorar", "r": "", "k": "", "g": "", "t": {"en": ["to take (time)"], "ru": ["занимать (время)", "длиться"]}, "pic": ""},
+    {"id": "voar", "w": "voar", "r": "", "k": "", "g": "", "t": {"en": ["to fly"], "ru": ["летать", "лететь"]}, "pic": "to_fly"},
+    {"id": "a_ida", "w": "a ida", "r": "", "k": "", "g": "f", "t": {"en": ["outward journey", "way there"], "ru": ["дорога туда"]}, "pic": ""},
+    {"id": "a_volta", "w": "a volta", "r": "", "k": "", "g": "f", "t": {"en": ["return journey", "way back"], "ru": ["дорога обратно", "возвращение"]}, "pic": ""},
+    {"id": "direto", "w": "direto / direta", "r": "", "k": "", "g": "", "t": {"en": ["direct"], "ru": ["прямой", "без пересадок"]}, "pic": ""},
+    {"id": "agora", "w": "agora", "r": "", "k": "", "g": "", "t": {"en": ["now"], "ru": ["сейчас", "теперь"]}, "pic": ""},
+    {"id": "o_guiche", "w": "o guiché", "r": "", "k": "", "g": "m", "t": {"en": ["ticket window", "counter"], "ru": ["окошко", "касса"]}, "pic": ""},
+    {"id": "o_ultimo", "w": "o último / a última", "r": "", "k": "", "g": "", "t": {"en": ["last"], "ru": ["последний / последняя"]}, "pic": ""},
+    {"id": "quanto_tempo", "w": "quanto tempo", "r": "", "k": "", "g": "", "t": {"en": ["how long"], "ru": ["сколько времени", "как долго"]}, "pic": ""},
+    {"id": "a_maquina_de_bilhetes", "w": "a máquina de bilhetes", "r": "", "k": "", "g": "f", "t": {"en": ["ticket machine"], "ru": ["билетный автомат"]}, "pic": "ticket_machine"},
+    {"id": "validar", "w": "validar", "r": "", "k": "", "g": "", "t": {"en": ["to validate (a ticket)"], "ru": ["прокомпостировать", "приложить (билет к валидатору)"]}, "pic": ""},
+    {"id": "a_classe", "w": "a classe", "r": "", "k": "", "g": "f", "t": {"en": ["class"], "ru": ["класс"]}, "pic": ""},
+    {"id": "a_gasolina", "w": "a gasolina", "r": "", "k": "", "g": "f", "t": {"en": ["petrol", "gas"], "ru": ["бензин"]}, "pic": "petrol_station"},
+    {"id": "parar", "w": "parar", "r": "", "k": "", "g": "", "t": {"en": ["to stop"], "ru": ["останавливаться"]}, "pic": "stop"},
+    {"id": "o_passageiro", "w": "o passageiro / a passageira", "r": "", "k": "", "g": "", "t": {"en": ["passenger"], "ru": ["пассажир / пассажирка"]}, "pic": "passenger"},
+    {"id": "o_porto", "w": "o porto", "r": "", "k": "", "g": "m", "t": {"en": ["port", "harbour"], "ru": ["порт"]}, "pic": "port"},
+    {"id": "a_porta_de_embarque", "w": "a porta de embarque", "r": "", "k": "", "g": "f", "t": {"en": ["boarding gate"], "ru": ["выход на посадку"]}, "pic": ""},
+    {"id": "o_norte", "w": "o norte", "r": "", "k": "", "g": "m", "t": {"en": ["north"], "ru": ["север"]}, "pic": ""},
+    {"id": "o_sul", "w": "o sul", "r": "", "k": "", "g": "m", "t": {"en": ["south"], "ru": ["юг"]}, "pic": ""},
+    {"id": "a_camioneta", "w": "a camioneta", "r": "", "k": "", "g": "f", "t": {"en": ["coach", "intercity bus"], "ru": ["междугородный автобус"]}, "pic": "coach"},
+    {"id": "o_navio", "w": "o navio", "r": "", "k": "", "g": "m", "t": {"en": ["ship"], "ru": ["корабль", "судно"]}, "pic": "ship"},
+    {"id": "o_camiao", "w": "o camião", "r": "", "k": "", "g": "m", "t": {"en": ["lorry", "truck"], "ru": ["грузовик"]}, "pic": "lorry"},
+    {"id": "a_janela_lugar", "w": "à janela", "r": "", "k": "", "g": "", "t": {"en": ["window seat", "by the window"], "ru": ["у окна"]}, "pic": ""},
+    {"id": "o_assento", "w": "o assento", "r": "", "k": "", "g": "m", "t": {"en": ["seat"], "ru": ["сиденье", "кресло"]}, "pic": "seat"},
+    {"id": "o_cinto_de_seguranca", "w": "o cinto de segurança", "r": "", "k": "", "g": "m", "t": {"en": ["seat belt"], "ru": ["ремень безопасности"]}, "pic": "seat_belt"},
+    {"id": "o_terminal", "w": "o terminal", "r": "", "k": "", "g": "m", "t": {"en": ["terminal"], "ru": ["терминал"]}, "pic": ""},
+    {"id": "embarcar", "w": "embarcar", "r": "", "k": "", "g": "", "t": {"en": ["to board"], "ru": ["садиться (на самолёт, судно)", "проходить на посадку"]}, "pic": ""},
+    {"id": "depressa", "w": "depressa", "r": "", "k": "", "g": "", "t": {"en": ["quickly", "hurry"], "ru": ["быстро", "скорее"]}, "pic": "hurry"},
+    {"id": "a_horas", "w": "a horas", "r": "", "k": "", "g": "", "t": {"en": ["on time"], "ru": ["вовремя"]}, "pic": ""},
+    {"id": "a_bagagem_de_mao", "w": "a bagagem de mão", "r": "", "k": "", "g": "f", "t": {"en": ["hand luggage"], "ru": ["ручная кладь"]}, "pic": "suitcase"},
+    {"id": "a_praca_de_taxis", "w": "a praça de táxis", "r": "", "k": "", "g": "f", "t": {"en": ["taxi rank"], "ru": ["стоянка такси"]}, "pic": "taxi"},
+    {"id": "a_viagem", "w": "a viagem", "r": "", "k": "", "g": "f", "t": {"en": ["trip", "journey"], "ru": ["поездка", "путешествие"]}, "pic": "road_trip"},
+    {"id": "o_barco", "w": "o barco", "r": "", "k": "", "g": "m", "t": {"en": ["boat"], "ru": ["лодка", "катер"]}, "pic": "boat"},
+    {"id": "o_lugar", "w": "o lugar", "r": "", "k": "", "g": "m", "t": {"en": ["seat", "place"], "ru": ["место"]}, "pic": "seat"},
+    {"id": "o_bilhete_de_ida_e_volta", "w": "o bilhete de ida e volta", "r": "", "k": "", "g": "m", "t": {"en": ["return ticket"], "ru": ["билет туда и обратно"]}, "pic": "ticket"},
+    {"id": "vou", "w": "vou", "r": "", "k": "", "g": "", "t": {"en": ["I go, I'm going (ir)"], "ru": ["я иду, еду (ir)"]}, "pic": ""},
+    {"id": "vamos", "w": "vamos", "r": "", "k": "", "g": "", "t": {"en": ["we go", "let's (ir)"], "ru": ["мы идём, едем", "давай(те) (ir)"]}, "pic": ""},
+    {"id": "ao", "w": "ao", "r": "", "k": "", "g": "", "t": {"en": ["to the (a + o)"], "ru": ["в, к (a + o)"]}, "pic": "", "f": ["aos"]},
+    {"id": "cheio", "w": "cheio / cheia", "r": "", "k": "", "g": "", "t": {"en": ["full", "crowded"], "ru": ["полный", "переполненный"]}, "pic": "full_glass"},
+    {"id": "lento", "w": "lento / lenta", "r": "", "k": "", "g": "", "t": {"en": ["slow"], "ru": ["медленный"]}, "pic": ""},
+    {"id": "chegar", "w": "chegar", "r": "", "k": "", "g": "", "t": {"en": ["to arrive", "to get (somewhere)"], "ru": ["приходить", "приезжать", "прибывать"]}, "pic": "to_arrive", "f": ["chega"]}
+  ],
+  "grammar": [
+    {
+      "id": "ir_present",
+      "title": {"en": "To go: ir, ao, à, de comboio", "ru": "Глагол ir – «идти, ехать»"},
+      "note": {
+        "en": "Ir means 'to go' – on foot or by any transport. 'To' a place is a or para, and a joins the article: a + o = ao, a + a = à. So: Vou ao museu, Vou à estação. Transport takes de: de comboio, de autocarro, de táxi – but 'on foot' is a pé.",
+        "ru": "Ir значит и «идти», и «ехать», и «лететь» – как английское go. «Куда» выражается предлогом a или para, и a сливается с артиклем: a + o = ao, a + a = à. Отсюда Vou ao museu – «Я иду в музей», Vou à estação – «Я еду на вокзал». Транспорт – с предлогом de: de comboio – «на поезде», de autocarro – «на автобусе», но «пешком» – a pé."
+      },
+      "table": [["eu", "vou"], ["tu", "vais"], ["você, ele, ela", "vai"], ["nós", "vamos"], ["vocês, eles, elas", "vão"]],
+      "examples": [
+        {"s": "Vou a Lisboa de comboio.", "t": {"en": "I'm going to Lisbon by train.", "ru": "Я еду в Лиссабон на поезде."}},
+        {"s": "Vamos ao aeroporto de táxi.", "t": {"en": "We're going to the airport by taxi.", "ru": "Мы едем в аэропорт на такси."}},
+        {"s": "Ela vai à estação a pé.", "t": {"en": "She's walking to the station.", "ru": "Она идёт на вокзал пешком."}}
+      ],
+      "drills": [
+        {"s": "Eu ___ a Lisboa.", "a": "vou", "opts": ["vou", "vai", "vamos"], "t": {"en": "I'm going to Lisbon.", "ru": "Я еду в Лиссабон."}, "why": {"en": "eu → vou", "ru": "eu → vou"}},
+        {"s": "Tu ___ de autocarro?", "a": "vais", "opts": ["vou", "vais", "vão"], "t": {"en": "Are you going by bus?", "ru": "Ты едешь на автобусе?"}, "why": {"en": "tu → vais", "ru": "tu → vais"}},
+        {"s": "Nós ___ ao museu.", "a": "vamos", "opts": ["vai", "vamos", "vão"], "t": {"en": "We're going to the museum.", "ru": "Мы идём в музей."}, "why": {"en": "nós → vamos", "ru": "nós → vamos"}},
+        {"s": "Eles ___ de avião.", "a": "vão", "opts": ["vai", "vamos", "vão"], "t": {"en": "They're flying.", "ru": "Они летят на самолёте."}, "why": {"en": "eles → vão", "ru": "eles → vão"}},
+        {"s": "Vou ___ estação.", "a": "à", "opts": ["à", "ao", "na"], "t": {"en": "I'm going to the station.", "ru": "Я иду на вокзал."}, "why": {"en": "a + a estação → à", "ru": "a + a estação → à"}},
+        {"s": "Ela vai ___ aeroporto.", "a": "ao", "opts": ["à", "ao", "no"], "t": {"en": "She's going to the airport.", "ru": "Она едет в аэропорт."}, "why": {"en": "a + o aeroporto → ao", "ru": "a + o aeroporto → ao"}},
+        {"s": "Vamos ___ comboio.", "a": "de", "opts": ["de", "a", "para"], "t": {"en": "Let's go by train.", "ru": "Поедем на поезде."}, "why": {"en": "transport → de", "ru": "транспорт → de"}}
+      ]
+    },
+    {
+      "id": "poder_present",
+      "title": {"en": "Can: poder + verb", "ru": "Мочь: poder + глагол"},
+      "note": {
+        "en": "Poder means 'can' or 'may'. Put the second verb right after it, in the dictionary form: Posso comprar um bilhete? Pode…? is also how you politely ask a stranger to do something.",
+        "ru": "Poder значит «мочь», а в вопросе – «можно?». Второй глагол ставится сразу после него в начальной форме: Posso comprar um bilhete? – «Можно купить билет?» С вопроса Pode…? вежливо начинают просьбу к незнакомому человеку."
+      },
+      "table": [["eu", "posso"], ["tu", "podes"], ["você, ele, ela", "pode"], ["nós", "podemos"], ["vocês, eles, elas", "podem"]],
+      "examples": [
+        {"s": "Onde posso comprar um bilhete?", "t": {"en": "Where can I buy a ticket?", "ru": "Где можно купить билет?"}},
+        {"s": "Posso ir a pé?", "t": {"en": "Can I walk there?", "ru": "Можно дойти пешком?"}},
+        {"s": "Podemos ir de táxi.", "t": {"en": "We can go by taxi.", "ru": "Можем поехать на такси."}}
+      ],
+      "drills": [
+        {"s": "Onde ___ comprar um bilhete?", "a": "posso", "opts": ["posso", "pode", "podem"], "t": {"en": "Where can I buy a ticket?", "ru": "Где мне купить билет?"}, "why": {"en": "eu → posso", "ru": "eu → posso"}},
+        {"s": "Tu ___ ir de comboio.", "a": "podes", "opts": ["posso", "podes", "podemos"], "t": {"en": "You can go by train.", "ru": "Ты можешь поехать на поезде."}, "why": {"en": "tu → podes", "ru": "tu → podes"}},
+        {"s": "Nós ___ ir a pé.", "a": "podemos", "opts": ["pode", "podemos", "podem"], "t": {"en": "We can walk.", "ru": "Мы можем пойти пешком."}, "why": {"en": "nós → podemos", "ru": "nós → podemos"}},
+        {"s": "Eles não ___ ir hoje.", "a": "podem", "opts": ["pode", "podemos", "podem"], "t": {"en": "They can't go today.", "ru": "Они не могут поехать сегодня."}, "why": {"en": "eles → podem", "ru": "eles → podem"}},
+        {"s": "Ela ___ ir amanhã.", "a": "pode", "opts": ["posso", "pode", "podes"], "t": {"en": "She can go tomorrow.", "ru": "Она может поехать завтра."}, "why": {"en": "ela → pode", "ru": "ela → pode"}},
+        {"s": "Posso ___ um bilhete aqui?", "a": "comprar", "opts": ["comprar", "compro", "compra"], "t": {"en": "Can I buy a ticket here?", "ru": "Здесь можно купить билет?"}, "why": {"en": "after poder → dictionary form", "ru": "после poder → начальная форма"}}
+      ]
+    }
+  ],
+  "sentences": [
+    {"s": "Onde fica a estação?", "tok": [], "r": "", "alt": ["Onde é a estação?", "Onde está a estação?"], "t": {"en": ["Where is the station?", "Where's the station?"], "ru": ["Где вокзал?", "Где находится вокзал?"]}},
+    {"s": "Vou a Lisboa de comboio.", "tok": [], "r": "", "alt": ["Eu vou a Lisboa de comboio.", "Vou para Lisboa de comboio.", "Vou a Lisboa de trem."], "t": {"en": ["I'm going to Lisbon by train.", "I go to Lisbon by train."], "ru": ["Я еду в Лиссабон на поезде."]}},
+    {"s": "Queria um bilhete para o Porto, por favor.", "tok": [], "r": "", "alt": [], "t": {"en": ["I'd like a ticket to Porto, please.", "A ticket to Porto, please."], "ru": ["Мне билет до Порту, пожалуйста."]}},
+    {"s": "Um bilhete de ida e volta, por favor.", "tok": [], "r": "", "alt": [], "t": {"en": ["A return ticket, please.", "A round-trip ticket, please."], "ru": ["Билет туда и обратно, пожалуйста."]}},
+    {"s": "Quanto custa o bilhete?", "tok": [], "r": "", "alt": [], "t": {"en": ["How much is the ticket?", "How much does the ticket cost?"], "ru": ["Сколько стоит билет?"]}},
+    {"s": "O comboio está na linha cinco.", "tok": [], "r": "", "alt": [], "t": {"en": ["The train is on platform five."], "ru": ["Поезд стоит на пятом пути.", "Поезд на пятом пути."]}},
+    {"s": "Vamos ao aeroporto de táxi.", "tok": [], "r": "", "alt": [], "t": {"en": ["We're going to the airport by taxi.", "Let's take a taxi to the airport."], "ru": ["Мы едем в аэропорт на такси.", "Поедем в аэропорт на такси."]}},
+    {"s": "Posso ir a pé?", "tok": [], "r": "", "alt": [], "t": {"en": ["Can I walk there?", "Can I go on foot?"], "ru": ["Можно дойти пешком?", "Туда можно дойти пешком?"]}},
+    {"s": "Não, fica longe.", "tok": [], "r": "", "alt": ["Não, é longe."], "t": {"en": ["No, it's far.", "No, it's a long way."], "ru": ["Нет, это далеко."]}},
+    {"s": "Onde posso comprar um bilhete?", "tok": [], "r": "", "alt": [], "t": {"en": ["Where can I buy a ticket?"], "ru": ["Где можно купить билет?", "Где мне купить билет?"]}},
+    {"s": "Ela vai amanhã de avião.", "tok": [], "r": "", "alt": ["Amanhã ela vai de avião."], "t": {"en": ["She's flying tomorrow.", "She's going by plane tomorrow."], "ru": ["Она летит завтра.", "Завтра она летит на самолёте."]}},
+    {"s": "Hoje vamos ao museu de autocarro.", "tok": [], "r": "", "alt": ["Hoje vamos ao museu de ônibus."], "t": {"en": ["Today we're going to the museum by bus.", "Today we're taking the bus to the museum."], "ru": ["Сегодня мы едем в музей на автобусе."]}},
+    {"s": "Tem o passaporte?", "tok": [], "r": "", "alt": [], "t": {"en": ["Do you have your passport?", "Have you got your passport?"], "ru": ["Паспорт у вас с собой?", "У вас есть паспорт?"]}},
+    {"s": "A minha mala está no táxi!", "tok": [], "r": "", "alt": ["Minha mala está no táxi!"], "t": {"en": ["My suitcase is in the taxi!"], "ru": ["Мой чемодан в такси!", "Мой чемодан остался в такси!"]}},
+    {"s": "Este autocarro vai para a praça?", "tok": [], "r": "", "alt": ["Este ônibus vai para a praça?"], "t": {"en": ["Does this bus go to the square?"], "ru": ["Этот автобус идёт до площади?"]}},
+    {"s": "Podemos comprar os bilhetes aqui?", "tok": [], "r": "", "alt": [], "t": {"en": ["Can we buy the tickets here?"], "ru": ["Можно купить билеты здесь?", "Здесь можно купить билеты?"]}},
+    {"s": "Eles vão à estação a pé.", "tok": [], "r": "", "alt": [], "t": {"en": ["They're walking to the station.", "They go to the station on foot."], "ru": ["Они идут на вокзал пешком."]}},
+    {"s": "Um bilhete só ida para Faro, por favor.", "tok": [], "r": "", "alt": [], "t": {"en": ["A one-way ticket to Faro, please."], "ru": ["Билет в одну сторону до Фару, пожалуйста."]}},
+    {"s": "A que horas parte o comboio?", "tok": [], "r": "", "alt": ["A que horas sai o comboio?"], "t": {"en": ["What time does the train leave?"], "ru": ["Во сколько отправляется поезд?"]}},
+    {"s": "Quanto tempo demora?", "tok": [], "r": "", "alt": [], "t": {"en": ["How long does it take?"], "ru": ["Сколько времени это занимает?", "Сколько ехать?"]}},
+    {"s": "Demora duas horas.", "tok": [], "r": "", "alt": [], "t": {"en": ["It takes two hours."], "ru": ["Ехать два часа.", "Это занимает два часа."]}},
+    {"s": "Hoje vou de elétrico.", "tok": [], "r": "", "alt": [], "t": {"en": ["Today I'm going by tram."], "ru": ["Сегодня я еду на трамвае."]}},
+    {"s": "Onde posso comprar um passe?", "tok": [], "r": "", "alt": [], "t": {"en": ["Where can I buy a travel pass?"], "ru": ["Где можно купить проездной?"]}},
+    {"s": "O autocarro está cheio.", "tok": [], "r": "", "alt": [], "t": {"en": ["The bus is full."], "ru": ["Автобус переполнен.", "В автобусе нет мест."]}},
+    {"s": "Posso apanhar o autocarro aqui?", "tok": [], "r": "", "alt": ["Apanho o autocarro aqui?"], "t": {"en": ["Can I catch the bus here?"], "ru": ["Здесь можно сесть на автобус?"]}},
+    {"s": "A saída é à direita.", "tok": [], "r": "", "alt": [], "t": {"en": ["The exit is on the right."], "ru": ["Выход справа."]}},
+    {"s": "O último comboio parte agora.", "tok": [], "r": "", "alt": [], "t": {"en": ["The last train is leaving now."], "ru": ["Последний поезд отправляется прямо сейчас."]}},
+    {"s": "Pode validar o bilhete ali.", "tok": [], "r": "", "alt": [], "t": {"en": ["You can validate your ticket over there."], "ru": ["Билет можно прокомпостировать вон там."]}},
+    {"s": "É um comboio direto?", "tok": [], "r": "", "alt": [], "t": {"en": ["Is it a direct train?"], "ru": ["Это прямой поезд?"]}},
+    {"s": "O barco é lento mas barato.", "tok": [], "r": "", "alt": [], "t": {"en": ["The boat is slow but cheap."], "ru": ["Лодка медленная, зато дешёвая.", "Теплоход идёт медленно, зато дёшево."]}},
+    {"s": "Pare aqui, por favor.", "tok": [], "r": "", "alt": [], "t": {"en": ["Stop here, please."], "ru": ["Остановите здесь, пожалуйста."]}},
+    {"s": "O avião chega a horas?", "tok": [], "r": "", "alt": [], "t": {"en": ["Is the plane arriving on time?"], "ru": ["Самолёт прилетает вовремя?"]}},
+    {"s": "Queria um lugar à janela.", "tok": [], "r": "", "alt": [], "t": {"en": ["I'd like a window seat."], "ru": ["Мне место у окна, пожалуйста."]}}
+  ],
+  "dialog": {
+    "title": {"en": "At the ticket office", "ru": "В кассе вокзала"},
+    "lines": [
+      {"who": "pet", "s": "Bom dia! Um bilhete para Coimbra, por favor.", "tok": [], "r": "", "t": {"en": "Good morning! A ticket to Coimbra, please.", "ru": "Доброе утро! Билет до Коимбры, пожалуйста."}},
+      {"who": "local", "s": "Só ida ou ida e volta?", "tok": [], "r": "", "t": {"en": "One way or return?", "ru": "В одну сторону или туда и обратно?"}},
+      {"who": "pet", "s": "Ida e volta. Quanto custa?", "tok": [], "r": "", "t": {"en": "Return. How much is it?", "ru": "Туда и обратно. Сколько стоит?"}},
+      {"who": "local", "s": "São vinte euros.", "tok": [], "r": "", "t": {"en": "That's twenty euros.", "ru": "Двадцать евро."}},
+      {"who": "pet", "s": "Aqui tem. De que linha parte o comboio?", "tok": [], "r": "", "t": {"en": "Here you are. Which platform does the train leave from?", "ru": "Вот, пожалуйста. С какого пути отходит поезд?"}},
+      {"who": "local", "s": "Da linha três.", "tok": [], "r": "", "t": {"en": "From platform three.", "ru": "С третьего пути."}},
+      {"who": "pet", "s": "Obrigado!", "tok": [], "r": "", "t": {"en": "Thank you!", "ru": "Спасибо!"}},
+      {"who": "local", "s": "De nada. Boa viagem!", "tok": [], "r": "", "t": {"en": "You're welcome. Have a good trip!", "ru": "Не за что. Счастливого пути!"}}
+    ],
+    "questions": [
+      {"q": {"en": "Where is the pet going?", "ru": "Куда едет питомец?"}, "opts": {"en": ["to Porto", "to Coimbra", "to Lisbon"], "ru": ["в Порту", "в Коимбру", "в Лиссабон"]}, "a": 1},
+      {"q": {"en": "Which platform does the train leave from?", "ru": "С какого пути отходит поезд?"}, "opts": {"en": ["platform three", "platform five", "platform two"], "ru": ["с третьего", "с пятого", "со второго"]}, "a": 0}
+    ]
+  },
+  "reading": {
+    "title": {"en": "In a hurry", "ru": "Бегом в аэропорт"},
+    "lines": [
+      {"who": "text", "s": "O Rui vai a Londres de avião.", "tok": [], "r": "", "t": {"en": "Rui is flying to London.", "ru": "Руй летит в Лондон."}},
+      {"who": "text", "s": "Ele tem a mala, o passaporte e o bilhete.", "tok": [], "r": "", "t": {"en": "He has his suitcase, his passport and his ticket.", "ru": "У него с собой чемодан, паспорт и билет."}},
+      {"who": "text", "s": "Ele apanha o autocarro para o aeroporto.", "tok": [], "r": "", "t": {"en": "He takes the bus to the airport.", "ru": "Он садится на автобус до аэропорта."}},
+      {"who": "text", "s": "Mas o autocarro está cheio e é muito lento.", "tok": [], "r": "", "t": {"en": "But the bus is full and very slow.", "ru": "Но автобус битком набит и еле тащится."}},
+      {"who": "text", "s": "«Não! Vou chegar tarde!»", "tok": [], "r": "", "t": {"en": "“Oh no! I'm going to be late!”", "ru": "«Нет! Я опоздаю!»"}},
+      {"who": "text", "s": "O Rui apanha um táxi: «Ao aeroporto, depressa, por favor!»", "tok": [], "r": "", "t": {"en": "Rui takes a taxi: “To the airport, quickly, please!”", "ru": "Руй ловит такси: «В аэропорт, быстрее, пожалуйста!»"}},
+      {"who": "text", "s": "Ele chega ao terminal e vai ao guiché.", "tok": [], "r": "", "t": {"en": "He gets to the terminal and goes to the desk.", "ru": "Он приезжает в терминал и идёт к стойке."}},
+      {"who": "text", "s": "«Bom dia! O avião para Londres, por favor?»", "tok": [], "r": "", "t": {"en": "“Good morning! The plane to London, please?”", "ru": "«Доброе утро! Подскажите, где самолёт на Лондон?»"}},
+      {"who": "text", "s": "«Para Londres? Mas o avião é amanhã, senhor!»", "tok": [], "r": "", "t": {"en": "“To London? But the plane is tomorrow, sir!”", "ru": "«На Лондон? Но самолёт завтра, сеньор!»"}}
+    ],
+    "questions": [
+      {"q": {"en": "How does Rui go to the airport first?", "ru": "На чём Руй сначала едет в аэропорт?"}, "opts": {"en": ["By train", "By bus", "On foot"], "ru": ["На поезде", "На автобусе", "Пешком"]}, "a": 1},
+      {"q": {"en": "When is the plane?", "ru": "Когда самолёт?"}, "opts": {"en": ["Now", "Today in the evening", "Tomorrow"], "ru": ["Прямо сейчас", "Сегодня вечером", "Завтра"]}, "a": 2}
+    ]
+  },
+  "sections": [
+    {"key": "u6s1", "words": ["ir", "o_comboio", "o_autocarro", "o_eletrico", "o_taxi", "a_praca_de_taxis", "o_aviao", "o_barco", "o_navio", "a_camioneta", "a_mota", "o_camiao", "a_pe", "o_condutor", "a_autoestrada", "a_gasolina"], "grammar": ["ir_present"]},
+    {"key": "u6s2", "words": ["o_bilhete", "comprar", "ida_e_volta", "o_bilhete_de_ida_e_volta", "so_ida", "a_ida", "a_volta", "o_passe", "o_guiche", "a_maquina_de_bilhetes", "validar", "a_classe", "a_estacao", "a_linha"], "grammar": []},
+    {"key": "u6s3", "words": ["amanha", "agora", "a_horas", "depressa", "demorar", "quanto_tempo", "o_ultimo", "direto", "parar", "o_aeroporto", "o_terminal", "a_porta_de_embarque", "embarcar", "voar", "o_norte", "o_sul"], "grammar": []},
+    {"key": "u6s4", "words": ["a_viagem", "para", "o_passageiro", "a_mala", "a_bagagem_de_mao", "o_passaporte", "apanhar", "a_entrada", "a_saida", "o_lugar", "o_assento", "a_janela_lugar", "o_corredor", "o_cinto_de_seguranca", "o_porto", "vou", "vamos", "ao", "cheio", "lento", "chegar"], "grammar": ["poder_present"]}
+  ]
+}

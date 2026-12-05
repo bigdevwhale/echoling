@@ -1,0 +1,985 @@
+{
+  "id": "u27",
+  "level": "B1",
+  "place": "market",
+  "title": {
+    "en": "Holidays and traditions",
+    "ru": "Праздники и традиции"
+  },
+  "words": [
+    {"id": "jeontong", "w": "전통", "r": "jeontong", "k": "", "g": "", "t": {"en": ["tradition", "traditional"], "ru": ["традиция", "традиционный"]}, "pic": ""},
+    {"id": "myeongjeol", "w": "명절", "r": "myeongjeol", "k": "", "g": "", "t": {"en": ["traditional holiday", "festival"], "ru": ["праздник", "традиционный праздник"]}, "pic": ""},
+    {"id": "seollal", "w": "설날", "r": "seollal", "k": "", "g": "", "t": {"en": ["Lunar New Year", "Seollal"], "ru": ["Соллаль", "Новый год по лунному календарю"]}, "pic": ""},
+    {"id": "chuseok", "w": "추석", "r": "chuseok", "k": "", "g": "", "t": {"en": ["Chuseok", "harvest festival"], "ru": ["Чхусок", "праздник урожая"]}, "pic": ""},
+    {"id": "tteokguk", "w": "떡국", "r": "tteokguk", "k": "", "g": "", "t": {"en": ["tteokguk", "rice cake soup"], "ru": ["токкук", "суп с рисовыми клёцками"]}, "pic": ""},
+    {"id": "songpyeon", "w": "송편", "r": "songpyeon", "k": "", "g": "", "t": {"en": ["songpyeon", "half-moon rice cakes"], "ru": ["сонпхён", "рисовые пирожки"]}, "pic": ""},
+    {"id": "hanbok", "w": "한복", "r": "hanbok", "k": "", "g": "", "t": {"en": ["hanbok", "traditional Korean clothes"], "ru": ["ханбок", "корейский национальный костюм"]}, "pic": ""},
+    {"id": "sebae", "w": "세배", "r": "sebae", "k": "", "g": "", "t": {"en": ["New Year's bow"], "ru": ["новогодний поклон"]}, "pic": ""},
+    {"id": "josang", "w": "조상", "r": "josang", "k": "", "g": "", "t": {"en": ["ancestors"], "ru": ["предки"]}, "pic": ""},
+    {"id": "chincheok", "w": "친척", "r": "chincheok", "k": "", "g": "", "t": {"en": ["relatives", "relative"], "ru": ["родственники", "родня"]}, "pic": ""},
+    {"id": "moida", "w": "모이다", "r": "moida", "k": "", "g": "", "t": {"en": ["to gather", "to get together"], "ru": ["собираться"]}, "pic": "", "f": ["모여서", "모여요", "모였지만"]},
+    {"id": "gyesida", "w": "계시다", "r": "gyesida", "k": "", "g": "", "t": {"en": ["to be (honorific)", "to stay"], "ru": ["быть", "находиться (о старших)"]}, "pic": ""},
+    {"id": "chukje", "w": "축제", "r": "chukje", "k": "", "g": "", "t": {"en": ["festival"], "ru": ["фестиваль"]}, "pic": ""},
+    {"id": "munhwa", "w": "문화", "r": "munhwa", "k": "", "g": "", "t": {"en": ["culture"], "ru": ["культура"]}, "pic": ""},
+    {"id": "sebaetdon", "w": "세뱃돈", "r": "sebaetdon", "k": "", "g": "", "t": {"en": ["New Year money"], "ru": ["новогодние деньги"]}, "pic": ""},
+    {"id": "yunnori", "w": "윷놀이", "r": "yunnori", "k": "", "g": "", "t": {"en": ["yunnori (a board game)"], "ru": ["ютнори (настольная игра)"]}, "pic": ""},
+    {"id": "boreumdal", "w": "보름달", "r": "boreumdal", "k": "", "g": "", "t": {"en": ["full moon"], "ru": ["полная луна"]}, "pic": ""},
+    {"id": "sowon", "w": "소원", "r": "sowon", "k": "", "g": "", "t": {"en": ["wish"], "ru": ["желание"]}, "pic": ""},
+    {"id": "bilda", "w": "빌다", "r": "bilda", "k": "", "g": "", "t": {"en": ["to make a wish", "to pray"], "ru": ["загадывать желание", "молиться"]}, "pic": ""},
+    {"id": "deokdam", "w": "덕담", "r": "deokdam", "k": "", "g": "", "t": {"en": ["kind wishes", "New Year's blessings"], "ru": ["добрые пожелания"]}, "pic": ""},
+    {"id": "pungseup", "w": "풍습", "r": "pungseup", "k": "", "g": "", "t": {"en": ["custom"], "ru": ["обычай"]}, "pic": ""},
+    {"id": "gwanseup", "w": "관습", "r": "gwanseup", "k": "", "g": "", "t": {"en": ["convention", "custom"], "ru": ["обычай", "традиция"]}, "pic": ""},
+    {"id": "yejeol", "w": "예절", "r": "yejeol", "k": "", "g": "", "t": {"en": ["etiquette", "manners"], "ru": ["этикет", "правила вежливости"]}, "pic": ""},
+    {"id": "yeui_bareuda", "w": "예의 바르다", "r": "yeui bareuda", "k": "", "g": "", "t": {"en": ["to be polite"], "ru": ["быть вежливым"]}, "pic": ""},
+    {"id": "useoreun", "w": "웃어른", "r": "useoreun", "k": "", "g": "", "t": {"en": ["elders"], "ru": ["старшие"]}, "pic": ""},
+    {"id": "gonggyeonghada", "w": "공경하다", "r": "gonggyeonghada", "k": "", "g": "", "t": {"en": ["to respect (elders)"], "ru": ["почитать", "уважать (старших)"]}, "pic": ""},
+    {"id": "charye", "w": "차례", "r": "charye", "k": "", "g": "", "t": {"en": ["ancestral rite (on holidays)"], "ru": ["поминальный обряд (в праздники)"]}, "pic": ""},
+    {"id": "jesa", "w": "제사", "r": "jesa", "k": "", "g": "", "t": {"en": ["ancestral memorial service"], "ru": ["поминальный обряд"]}, "pic": ""},
+    {"id": "seongmyo", "w": "성묘", "r": "seongmyo", "k": "", "g": "", "t": {"en": ["visiting ancestral graves"], "ru": ["посещение могил предков"]}, "pic": ""},
+    {"id": "gohyange_naeryeogada", "w": "고향에 내려가다", "r": "gohyange naeryeogada", "k": "", "g": "", "t": {"en": ["to go back to one's hometown"], "ru": ["поехать в родные края"]}, "pic": ""},
+    {"id": "gwiseonggil", "w": "귀성길", "r": "gwiseonggil", "k": "", "g": "", "t": {"en": ["trip home for the holidays"], "ru": ["дорога домой на праздники"]}, "pic": ""},
+    {"id": "minjok", "w": "민족", "r": "minjok", "k": "", "g": "", "t": {"en": ["ethnic group", "people"], "ru": ["народ", "нация"]}, "pic": ""},
+    {"id": "daeboreum", "w": "대보름", "r": "daeboreum", "k": "", "g": "", "t": {"en": ["first full moon festival"], "ru": ["праздник первого полнолуния"]}, "pic": ""},
+    {"id": "dano", "w": "단오", "r": "dano", "k": "", "g": "", "t": {"en": ["Dano (spring festival)"], "ru": ["Тано (весенний праздник)"]}, "pic": ""},
+    {"id": "dongji", "w": "동지", "r": "dongji", "k": "", "g": "", "t": {"en": ["winter solstice"], "ru": ["зимнее солнцестояние"]}, "pic": ""},
+    {"id": "patjuk", "w": "팥죽", "r": "patjuk", "k": "", "g": "", "t": {"en": ["red bean porridge"], "ru": ["каша из красной фасоли"]}, "pic": ""},
+    {"id": "eumsigeul_charida", "w": "음식을 차리다", "r": "eumsigeul charida", "k": "", "g": "", "t": {"en": ["to lay out food"], "ru": ["накрывать на стол"]}, "pic": ""},
+    {"id": "sangeul_charida", "w": "상을 차리다", "r": "sangeul charida", "k": "", "g": "", "t": {"en": ["to set the table"], "ru": ["накрывать на стол"]}, "pic": "set_table"},
+    {"id": "jeolhada", "w": "절하다", "r": "jeolhada", "k": "", "g": "", "t": {"en": ["to bow (deeply)"], "ru": ["кланяться"]}, "pic": "bow"},
+    {"id": "pungmullori", "w": "풍물놀이", "r": "pungmullori", "k": "", "g": "", "t": {"en": ["traditional percussion performance"], "ru": ["народное представление с барабанами"]}, "pic": ""},
+    {"id": "talchum", "w": "탈춤", "r": "talchum", "k": "", "g": "", "t": {"en": ["mask dance"], "ru": ["танец в масках"]}, "pic": ""},
+    {"id": "minsokchon", "w": "민속촌", "r": "minsokchon", "k": "", "g": "", "t": {"en": ["folk village"], "ru": ["этнографическая деревня"]}, "pic": ""},
+    {"id": "jeontong_sijang", "w": "전통 시장", "r": "jeontong sijang", "k": "", "g": "", "t": {"en": ["traditional market"], "ru": ["традиционный рынок"]}, "pic": ""},
+    {"id": "haengsa", "w": "행사", "r": "haengsa", "k": "", "g": "", "t": {"en": ["event"], "ru": ["мероприятие"]}, "pic": ""},
+    {"id": "bulkkonnori", "w": "불꽃놀이", "r": "bulkkonnori", "k": "", "g": "", "t": {"en": ["fireworks"], "ru": ["фейерверк"]}, "pic": "fireworks"},
+    {"id": "peoreideu", "w": "퍼레이드", "r": "peoreideu", "k": "", "g": "", "t": {"en": ["parade"], "ru": ["парад"]}, "pic": "parade"},
+    {"id": "chamgahada", "w": "참가하다", "r": "chamgahada", "k": "", "g": "", "t": {"en": ["to participate"], "ru": ["принимать участие"]}, "pic": ""},
+    {"id": "yeollida", "w": "열리다", "r": "yeollida", "k": "", "g": "", "t": {"en": ["to be held"], "ru": ["проводиться", "открываться"]}, "pic": ""},
+    {"id": "yurae", "w": "유래", "r": "yurae", "k": "", "g": "", "t": {"en": ["origin"], "ru": ["происхождение"]}, "pic": ""},
+    {"id": "yuraehada", "w": "유래하다", "r": "yuraehada", "k": "", "g": "", "t": {"en": ["to originate"], "ru": ["происходить"]}, "pic": ""},
+    {"id": "jeonhaejida", "w": "전해지다", "r": "jeonhaejida", "k": "", "g": "", "t": {"en": ["to be handed down"], "ru": ["передаваться"]}, "pic": ""},
+    {"id": "ieojida", "w": "이어지다", "r": "ieojida", "k": "", "g": "", "t": {"en": ["to continue", "to be carried on"], "ru": ["продолжаться", "передаваться"]}, "pic": ""},
+    {"id": "soeda", "w": "쇠다", "r": "soeda", "k": "", "g": "", "t": {"en": ["to celebrate (a holiday)"], "ru": ["встречать", "отмечать (праздник)"]}, "pic": "celebrate"},
+    {"id": "yusan", "w": "유산", "r": "yusan", "k": "", "g": "", "t": {"en": ["heritage", "legacy"], "ru": ["наследие"]}, "pic": ""},
+    {"id": "gunggwol", "w": "궁궐", "r": "gunggwol", "k": "", "g": "", "t": {"en": ["royal palace"], "ru": ["королевский дворец"]}, "pic": "palace"},
+    {"id": "hanok", "w": "한옥", "r": "hanok", "k": "", "g": "", "t": {"en": ["traditional Korean house"], "ru": ["ханок (традиционный дом)"]}, "pic": ""},
+    {"id": "sachal", "w": "사찰", "r": "sachal", "k": "", "g": "", "t": {"en": ["Buddhist temple"], "ru": ["буддийский храм"]}, "pic": "buddhist_temple"},
+    {"id": "jonggyo", "w": "종교", "r": "jonggyo", "k": "", "g": "", "t": {"en": ["religion"], "ru": ["религия"]}, "pic": ""},
+    {"id": "haengun", "w": "행운", "r": "haengun", "k": "", "g": "", "t": {"en": ["good luck"], "ru": ["удача"]}, "pic": ""},
+    {"id": "bok", "w": "복", "r": "bok", "k": "", "g": "", "t": {"en": ["good fortune"], "ru": ["счастье", "благополучие"]}, "pic": ""},
+    {"id": "pungnyeon", "w": "풍년", "r": "pungnyeon", "k": "", "g": "", "t": {"en": ["good harvest"], "ru": ["урожайный год"]}, "pic": ""},
+    {"id": "suhwak", "w": "수확", "r": "suhwak", "k": "", "g": "", "t": {"en": ["harvest"], "ru": ["урожай", "сбор урожая"]}, "pic": "harvest"},
+    {"id": "josangnim", "w": "조상님", "r": "josangnim", "k": "", "g": "", "t": {"en": ["ancestors (honorific)"], "ru": ["предки (уважительно)"]}, "pic": ""},
+    {"id": "gajok_haengsa", "w": "가족 행사", "r": "gajok haengsa", "k": "", "g": "", "t": {"en": ["family occasion"], "ru": ["семейное событие"]}, "pic": ""},
+    {"id": "hwangapjanchi", "w": "환갑잔치", "r": "hwangapjanchi", "k": "", "g": "", "t": {"en": ["60th birthday party"], "ru": ["празднование шестидесятилетия"]}, "pic": ""},
+    {"id": "jangnyesik", "w": "장례식", "r": "jangnyesik", "k": "", "g": "", "t": {"en": ["funeral"], "ru": ["похороны"]}, "pic": "funeral"},
+    {"id": "chuguigeum", "w": "축의금", "r": "chuguigeum", "k": "", "g": "", "t": {"en": ["wedding gift money"], "ru": ["деньги в подарок на свадьбу"]}, "pic": ""},
+    {"id": "seonmureul_jugobatda", "w": "선물을 주고받다", "r": "seonmureul jugobatda", "k": "", "g": "", "t": {"en": ["to exchange gifts"], "ru": ["обмениваться подарками"]}, "pic": ""},
+    {"id": "munhwa_chai", "w": "문화 차이", "r": "munhwa chai", "k": "", "g": "", "t": {"en": ["cultural difference"], "ru": ["культурное различие"]}, "pic": ""},
+    {"id": "natseon_munhwa", "w": "낯선 문화", "r": "natseon munhwa", "k": "", "g": "", "t": {"en": ["unfamiliar culture"], "ru": ["незнакомая культура"]}, "pic": ""},
+    {"id": "jeogeung", "w": "적응", "r": "jeogeung", "k": "", "g": "", "t": {"en": ["adjustment", "adaptation"], "ru": ["адаптация"]}, "pic": ""},
+    {"id": "goyuhada", "w": "고유하다", "r": "goyuhada", "k": "", "g": "", "t": {"en": ["to be unique", "to be native"], "ru": ["быть самобытным", "исконным"]}, "pic": ""},
+    {"id": "singihada", "w": "신기하다", "r": "singihada", "k": "", "g": "", "t": {"en": ["to be fascinating", "to be amazing"], "ru": ["быть удивительным", "любопытным"]}, "pic": ""},
+    {"id": "heungmiropda", "w": "흥미롭다", "r": "heungmiropda", "k": "", "g": "", "t": {"en": ["to be interesting"], "ru": ["быть интересным"]}, "pic": "", "f": ["흥미로운", "흥미로웠어요"]},
+    {"id": "gyeongheomhae_boda", "w": "경험해 보다", "r": "gyeongheomhae boda", "k": "", "g": "", "t": {"en": ["to try (experience)"], "ru": ["попробовать", "испытать на себе"]}, "pic": ""},
+    {"id": "cheheom", "w": "체험", "r": "cheheom", "k": "", "g": "", "t": {"en": ["hands-on experience"], "ru": ["опыт", "практическое знакомство"]}, "pic": ""},
+    {"id": "munhwa_cheheom", "w": "문화 체험", "r": "munhwa cheheom", "k": "", "g": "", "t": {"en": ["cultural experience"], "ru": ["знакомство с культурой"]}, "pic": ""},
+    {"id": "teuksanmul", "w": "특산물", "r": "teuksanmul", "k": "", "g": "", "t": {"en": ["local speciality"], "ru": ["местный деликатес", "фирменный продукт региона"]}, "pic": ""},
+    {"id": "jibang", "w": "지방", "r": "jibang", "k": "", "g": "", "t": {"en": ["province", "region"], "ru": ["провинция", "регион"]}, "pic": ""},
+    {"id": "jiyeok_chukje", "w": "지역 축제", "r": "jiyeok chukje", "k": "", "g": "", "t": {"en": ["local festival"], "ru": ["местный праздник"]}, "pic": ""},
+    {"id": "yangnyeok", "w": "양력", "r": "yangnyeok", "k": "", "g": "", "t": {"en": ["solar calendar"], "ru": ["солнечный календарь"]}, "pic": "calendar"},
+    {"id": "eumnyeok", "w": "음력", "r": "eumnyeok", "k": "", "g": "", "t": {"en": ["lunar calendar"], "ru": ["лунный календарь"]}, "pic": "moon"},
+    {"id": "gukgyeongil", "w": "국경일", "r": "gukgyeongil", "k": "", "g": "", "t": {"en": ["national holiday"], "ru": ["государственный праздник"]}, "pic": ""},
+    {"id": "gonghyuil", "w": "공휴일", "r": "gonghyuil", "k": "", "g": "", "t": {"en": ["public holiday"], "ru": ["выходной день", "праздник"]}, "pic": ""},
+    {"id": "yeonhyu", "w": "연휴", "r": "yeonhyu", "k": "", "g": "", "t": {"en": ["long weekend", "consecutive holidays"], "ru": ["длинные выходные", "праздничные дни"]}, "pic": ""},
+    {"id": "minyo", "w": "민요", "r": "minyo", "k": "", "g": "", "t": {"en": ["folk song"], "ru": ["народная песня"]}, "pic": ""},
+    {"id": "noraejarang", "w": "노래자랑", "r": "noraejarang", "k": "", "g": "", "t": {"en": ["singing contest"], "ru": ["конкурс песни"]}, "pic": ""},
+    {"id": "sesi_pungsok", "w": "세시 풍속", "r": "sesi pungsok", "k": "", "g": "", "t": {"en": ["seasonal customs"], "ru": ["сезонные обычаи"]}, "pic": ""},
+    {"id": "minsongnori", "w": "민속놀이", "r": "minsongnori", "k": "", "g": "", "t": {"en": ["folk game"], "ru": ["народная игра"]}, "pic": ""},
+    {"id": "yeonnalligi", "w": "연날리기", "r": "yeonnalligi", "k": "", "g": "", "t": {"en": ["kite flying"], "ru": ["запуск воздушного змея"]}, "pic": "kite"},
+    {"id": "jegichagi", "w": "제기차기", "r": "jegichagi", "k": "", "g": "", "t": {"en": ["jegichagi (shuttlecock kicking)"], "ru": ["чегичаги (игра с воланом ногой)"]}, "pic": ""},
+    {"id": "ssireum", "w": "씨름", "r": "ssireum", "k": "", "g": "", "t": {"en": ["ssireum (Korean wrestling)"], "ru": ["ссирым (корейская борьба)"]}, "pic": ""},
+    {"id": "bureom", "w": "부럼", "r": "bureom", "k": "", "g": "", "t": {"en": ["nuts cracked on the first full moon"], "ru": ["орехи на праздник первого полнолуния"]}, "pic": ""},
+    {"id": "ogokbap", "w": "오곡밥", "r": "ogokbap", "k": "", "g": "", "t": {"en": ["five-grain rice"], "ru": ["рис из пяти злаков"]}, "pic": "rice"},
+    {"id": "charyereul_jinaeda", "w": "차례를 지내다", "r": "charyereul jinaeda", "k": "", "g": "", "t": {"en": ["to hold an ancestral rite"], "ru": ["проводить поминальный обряд"]}, "pic": ""},
+    {"id": "jeontong_hollye", "w": "전통 혼례", "r": "jeontong hollye", "k": "", "g": "", "t": {"en": ["traditional wedding"], "ru": ["традиционная свадьба"]}, "pic": ""},
+    {"id": "misin", "w": "미신", "r": "misin", "k": "", "g": "", "t": {"en": ["superstition"], "ru": ["суеверие"]}, "pic": ""},
+    {"id": "tti", "w": "띠", "r": "tti", "k": "", "g": "", "t": {"en": ["Chinese zodiac sign"], "ru": ["знак года по восточному календарю"]}, "pic": ""},
+    {"id": "jeomeul_boda", "w": "점을 보다", "r": "jeomeul boda", "k": "", "g": "", "t": {"en": ["to have one's fortune told"], "ru": ["гадать", "сходить к гадалке"]}, "pic": ""},
+    {"id": "unse", "w": "운세", "r": "unse", "k": "", "g": "", "t": {"en": ["fortune", "horoscope"], "ru": ["судьба", "гороскоп"]}, "pic": ""},
+    {"id": "bujeok", "w": "부적", "r": "bujeok", "k": "", "g": "", "t": {"en": ["talisman"], "ru": ["талисман", "оберег"]}, "pic": ""},
+    {"id": "hyodo", "w": "효도", "r": "hyodo", "k": "", "g": "", "t": {"en": ["filial piety"], "ru": ["почтение к родителям"]}, "pic": ""},
+    {"id": "hyodohada", "w": "효도하다", "r": "hyodohada", "k": "", "g": "", "t": {"en": ["to be a good son or daughter"], "ru": ["заботиться о родителях"]}, "pic": ""},
+    {"id": "haedoji", "w": "해돋이", "r": "haedoji", "k": "", "g": "", "t": {"en": ["watching the sunrise"], "ru": ["встреча рассвета"]}, "pic": ""},
+    {"id": "saehae_gyeolsim", "w": "새해 결심", "r": "saehae gyeolsim", "k": "", "g": "", "t": {"en": ["New Year's resolution"], "ru": ["новогоднее обещание себе"]}, "pic": ""},
+    {"id": "dajimhada", "w": "다짐하다", "r": "dajimhada", "k": "", "g": "", "t": {"en": ["to resolve", "to vow"], "ru": ["давать себе слово"]}, "pic": ""},
+    {"id": "songnyeonhoe", "w": "송년회", "r": "songnyeonhoe", "k": "", "g": "", "t": {"en": ["year-end party"], "ru": ["вечеринка в конце года"]}, "pic": ""},
+    {"id": "myeongjeol_jeunghugun", "w": "명절 증후군", "r": "myeongjeol jeunghugun", "k": "", "g": "", "t": {"en": ["holiday stress"], "ru": ["праздничный стресс"]}, "pic": ""},
+    {"id": "daek", "w": "댁", "r": "daek", "k": "", "g": "", "t": {"en": ["home (honorific)", "house"], "ru": ["дом (вежл.)"]}, "pic": "", "f": ["댁에"]},
+    {"id": "geongang", "w": "건강", "r": "geongang", "k": "", "g": "", "t": {"en": ["health"], "ru": ["здоровье"]}, "pic": "", "f": ["건강을"]},
+    {"id": "daehada", "w": "대하다", "r": "daehada", "k": "", "g": "", "t": {"en": ["about", "concerning (-에 대해서)"], "ru": ["о", "насчёт (-에 대해서)"]}, "pic": "", "f": ["대해서"]},
+    {"id": "yeojjwoboda", "w": "여쭤보다", "r": "yeojjwoboda", "k": "", "g": "", "t": {"en": ["to ask (humble, to an elder)"], "ru": ["спрашивать (вежл., у старшего)"]}, "pic": "", "f": ["여쭤보러", "여쭤볼", "여쭤봤어요", "여쭤봤을"]},
+    {"id": "gwail", "w": "과일", "r": "gwail", "k": "", "g": "", "t": {"en": ["fruit"], "ru": ["фрукты"]}, "pic": "", "f": ["과일을"]}
+  ],
+  "grammar": [
+    {
+      "id": "eusi_honorific",
+      "title": {
+        "en": "Respect for the doer: -(으)시-",
+        "ru": "Уважение к деятелю: -(으)시-"
+      },
+      "note": {
+        "en": "When the person doing the action deserves respect – a grandparent, a teacher, a boss, a customer – Korean puts -(으)시- into the verb. Present: 가세요, 읽으세요; past: 가셨어요, 읽으셨어요; future: 가실 거예요. Add 시 after a vowel and 으시 after a consonant; stems in ㄹ drop it: 살다 → 사세요, 만들다 → 만드셨어요. Never use it about yourself.",
+        "ru": "Если действие совершает человек, которого принято уважать, – бабушка, учитель, начальник, клиент, – в глагол вставляют -(으)시-. Настоящее: 가세요, 읽으세요; прошедшее: 가셨어요, 읽으셨어요; будущее: 가실 거예요. После гласной – 시, после согласной – 으시; у основ на ㄹ она выпадает: 살다 → 사세요, 만들다 → 만드셨어요. О себе так никогда не говорят."
+      },
+      "table": [
+        [
+          "가다",
+          "가세요 · 가셨어요"
+        ],
+        [
+          "읽다",
+          "읽으세요 · 읽으셨어요"
+        ],
+        [
+          "살다",
+          "사세요 · 사셨어요"
+        ],
+        [
+          "하다",
+          "하세요 · 하셨어요"
+        ],
+        [
+          "오다",
+          "오실 거예요"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "할아버지는 매일 아침 신문을 읽으세요.",
+          "t": {
+            "en": "Grandpa reads the paper every morning.",
+            "ru": "Дедушка каждое утро читает газету."
+          }
+        },
+        {
+          "s": "우리 선생님은 부산에서 오셨어요.",
+          "t": {
+            "en": "Our teacher is from Busan.",
+            "ru": "Наш учитель родом из Пусана."
+          }
+        },
+        {
+          "s": "할머니가 추석에 송편을 만드셨어요.",
+          "t": {
+            "en": "Grandma made songpyeon for Chuseok.",
+            "ru": "На Чхусок бабушка лепила сонпхён."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "할아버지는 매일 아침 신문을 ___. (읽다)",
+          "a": "읽으세요",
+          "opts": [
+            "읽으세요",
+            "읽세요",
+            "읽어세요"
+          ],
+          "t": {
+            "en": "Grandpa reads the paper every morning.",
+            "ru": "Дедушка каждое утро читает газету."
+          },
+          "why": {
+            "en": "consonant stem: 읽 + 으세요",
+            "ru": "основа на согласную: 읽 + 으세요"
+          }
+        },
+        {
+          "s": "선생님은 어제 부산에 ___. (가다, past)",
+          "a": "가셨어요",
+          "opts": [
+            "가셨어요",
+            "갔으세요",
+            "가었어요"
+          ],
+          "t": {
+            "en": "The teacher went to Busan yesterday.",
+            "ru": "Вчера учитель ездил в Пусан."
+          },
+          "why": {
+            "en": "past honorific: 가 + 셨어요",
+            "ru": "уважительное прошедшее: 가 + 셨어요"
+          }
+        },
+        {
+          "s": "할머니는 시골에 ___. (살다)",
+          "a": "사세요",
+          "opts": [
+            "사세요",
+            "살으세요",
+            "살세요"
+          ],
+          "t": {
+            "en": "Grandma lives in the countryside.",
+            "ru": "Бабушка живёт в деревне."
+          },
+          "why": {
+            "en": "ㄹ drops before 시: 사세요",
+            "ru": "ㄹ выпадает перед 시: 사세요"
+          }
+        },
+        {
+          "s": "사장님이 내일 ___ 거예요. (오다, honorific)",
+          "a": "오실",
+          "opts": [
+            "오실",
+            "오을",
+            "오셀"
+          ],
+          "t": {
+            "en": "The boss will come tomorrow.",
+            "ru": "Завтра придёт директор."
+          },
+          "why": {
+            "en": "future honorific: 오 + 실 거예요",
+            "ru": "уважительное будущее: 오 + 실 거예요"
+          }
+        },
+        {
+          "s": "아버지는 회사에서 ___. (일하다)",
+          "a": "일하세요",
+          "opts": [
+            "일하세요",
+            "일해세요",
+            "일하어요"
+          ],
+          "t": {
+            "en": "My father works at a company.",
+            "ru": "Отец работает в компании."
+          },
+          "why": {
+            "en": "vowel stem: 일하 + 세요",
+            "ru": "основа на гласную: 일하 + 세요"
+          }
+        },
+        {
+          "s": "할머니가 송편을 ___. (만들다, past)",
+          "a": "만드셨어요",
+          "opts": [
+            "만드셨어요",
+            "만들셨어요",
+            "만들었으세요"
+          ],
+          "t": {
+            "en": "Grandma made songpyeon.",
+            "ru": "Бабушка налепила сонпхён."
+          },
+          "why": {
+            "en": "ㄹ drops: 만드 + 셨어요",
+            "ru": "ㄹ выпадает: 만드 + 셨어요"
+          }
+        },
+        {
+          "s": "선생님, 주말에 뭐 ___? (하다, past)",
+          "a": "하셨어요",
+          "opts": [
+            "하셨어요",
+            "했으세요",
+            "하세었어요"
+          ],
+          "t": {
+            "en": "What did you do at the weekend, sir?",
+            "ru": "Что вы делали на выходных?"
+          },
+          "why": {
+            "en": "past honorific: 하 + 셨어요",
+            "ru": "уважительное прошедшее: 하 + 셨어요"
+          }
+        }
+      ]
+    },
+    {
+      "id": "honorific_words",
+      "title": {
+        "en": "Polite words for elders: 께서, 드리다, 드시다",
+        "ru": "Почтительные слова: 께서, 드리다, 드시다"
+      },
+      "note": {
+        "en": "Some everyday words have their own respectful forms for elders. The particle 께서 replaces 이/가, and 께 replaces 한테 (\"to\"). 먹다 and 마시다 become 드시다, 자다 becomes 주무시다, and 있다 (\"to be somewhere\") becomes 계시다. When you give something to an elder, 주다 turns humble: 드리다.",
+        "ru": "У некоторых обычных слов есть особые почтительные формы для старших. Частица 께서 заменяет 이/가, а 께 – 한테 («кому»). 먹다 и 마시다 превращаются в 드시다, 자다 – в 주무시다, а 있다 («находиться») – в 계시다. Когда ты сам что-то даёшь старшему, 주다 становится скромным 드리다."
+      },
+      "table": [
+        [
+          "먹다 · 마시다",
+          "드시다"
+        ],
+        [
+          "자다",
+          "주무시다"
+        ],
+        [
+          "있다",
+          "계시다"
+        ],
+        [
+          "주다",
+          "드리다"
+        ],
+        [
+          "이/가",
+          "께서"
+        ],
+        [
+          "한테",
+          "께"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "할아버지께서 지금 주무세요.",
+          "t": {
+            "en": "Grandpa is sleeping now.",
+            "ru": "Дедушка сейчас спит."
+          }
+        },
+        {
+          "s": "설날에 부모님께 세배를 드려요.",
+          "t": {
+            "en": "At Seollal we bow to our parents.",
+            "ru": "На Соллаль мы кланяемся родителям."
+          }
+        },
+        {
+          "s": "할머니, 떡국 많이 드세요!",
+          "t": {
+            "en": "Grandma, have plenty of tteokguk!",
+            "ru": "Бабуль, ешь побольше токкука!"
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "할아버지___ 신문을 읽으세요.",
+          "a": "께서",
+          "opts": [
+            "께서",
+            "께",
+            "한테"
+          ],
+          "t": {
+            "en": "Grandpa is reading the paper.",
+            "ru": "Дедушка читает газету."
+          },
+          "why": {
+            "en": "respected subject: 께서 instead of 이/가",
+            "ru": "уважаемый деятель: 께서 вместо 이/가"
+          }
+        },
+        {
+          "s": "할머니, 떡국 많이 ___! (먹다)",
+          "a": "드세요",
+          "opts": [
+            "드세요",
+            "주무세요",
+            "계세요"
+          ],
+          "t": {
+            "en": "Grandma, have plenty of tteokguk!",
+            "ru": "Бабуль, ешь побольше токкука!"
+          },
+          "why": {
+            "en": "먹다 for elders → 드시다",
+            "ru": "먹다 о старших → 드시다"
+          }
+        },
+        {
+          "s": "할아버지는 지금 방에서 ___. (자다)",
+          "a": "주무세요",
+          "opts": [
+            "주무세요",
+            "자세요",
+            "드세요"
+          ],
+          "t": {
+            "en": "Grandpa is sleeping in his room.",
+            "ru": "Дедушка спит у себя в комнате."
+          },
+          "why": {
+            "en": "자다 for elders → 주무시다",
+            "ru": "자다 о старших → 주무시다"
+          }
+        },
+        {
+          "s": "사장님은 지금 사무실에 ___. (있다)",
+          "a": "계세요",
+          "opts": [
+            "계세요",
+            "있으세요",
+            "드세요"
+          ],
+          "t": {
+            "en": "The boss is in the office now.",
+            "ru": "Директор сейчас у себя в кабинете."
+          },
+          "why": {
+            "en": "be somewhere, for elders → 계시다",
+            "ru": "«находиться» о старших → 계시다"
+          }
+        },
+        {
+          "s": "어머니께 꽃을 ___. (주다)",
+          "a": "드렸어요",
+          "opts": [
+            "드렸어요",
+            "주셨어요",
+            "줬어요"
+          ],
+          "t": {
+            "en": "I gave my mother flowers.",
+            "ru": "Я подарил маме цветы."
+          },
+          "why": {
+            "en": "giving to an elder → 드리다",
+            "ru": "даём старшему → 드리다"
+          }
+        },
+        {
+          "s": "부모님___ 전화를 드렸어요.",
+          "a": "께",
+          "opts": [
+            "께",
+            "께서",
+            "이"
+          ],
+          "t": {
+            "en": "I called my parents.",
+            "ru": "Я позвонил родителям."
+          },
+          "why": {
+            "en": "\"to\" an elder → 께",
+            "ru": "«кому» о старших → 께"
+          }
+        },
+        {
+          "s": "할아버지께서는 열 시에 ___. (자다)",
+          "a": "주무세요",
+          "opts": [
+            "주무세요",
+            "자세요",
+            "계세요"
+          ],
+          "t": {
+            "en": "Grandpa goes to bed at ten.",
+            "ru": "Дедушка ложится спать в десять."
+          },
+          "why": {
+            "en": "자다 for elders → 주무시다",
+            "ru": "자다 о старших → 주무시다"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "한국의 큰 명절은 설날하고 추석이에요.",
+      "tok": [],
+      "r": "Hangugui keun myeongjeoreun seollalhago chuseogieyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Korea's big holidays are Seollal and Chuseok."
+        ],
+        "ru": [
+          "Главные праздники в Корее – Соллаль и Чхусок."
+        ]
+      }
+    },
+    {
+      "s": "명절에는 친척들이 할머니 댁에 모여요.",
+      "tok": [],
+      "r": "Myeongjeoreneun chincheokdeuri halmeoni daege moyeoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "At the holidays the relatives get together at grandma's."
+        ],
+        "ru": [
+          "На праздники родня собирается у бабушки."
+        ]
+      }
+    },
+    {
+      "s": "설날 아침에 떡국을 먹으면 한 살을 더 먹어요.",
+      "tok": [],
+      "r": "Seollal achime tteokgugeul meogeumyeon han sareul deo meogeoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Eat tteokguk on New Year's morning and you're a year older."
+        ],
+        "ru": [
+          "Съел утром на Соллаль токкук – стал на год старше."
+        ]
+      }
+    },
+    {
+      "s": "아이들은 어른들께 세배를 하고 세뱃돈을 받아요.",
+      "tok": [],
+      "r": "Aideureun eoreundeulkke sebaereul hago sebaetdoneul badayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Children bow to their elders and get New Year money."
+        ],
+        "ru": [
+          "Дети кланяются старшим и получают новогодние деньги."
+        ]
+      }
+    },
+    {
+      "s": "할아버지께서 우리한테 덕담을 해 주셨어요.",
+      "tok": [],
+      "r": "Harabeojikkeseo urihante deokdameul hae jusyeosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Grandpa gave us his New Year's blessings."
+        ],
+        "ru": [
+          "Дедушка сказал нам добрые пожелания."
+        ]
+      }
+    },
+    {
+      "s": "추석에는 가족이 다 같이 송편을 만들어요.",
+      "tok": [],
+      "r": "Chuseogeneun gajogi da gachi songpyeoneul mandeureoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "At Chuseok the whole family makes songpyeon together."
+        ],
+        "ru": [
+          "На Чхусок вся семья вместе лепит сонпхён."
+        ]
+      }
+    },
+    {
+      "s": "추석 밤에는 보름달을 보면서 소원을 빌어요.",
+      "tok": [],
+      "r": "Chuseok bameneun boreumdareul bomyeonseo sowoneul bireoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "On Chuseok night people make a wish looking at the full moon."
+        ],
+        "ru": [
+          "В ночь Чхусока загадывают желание, глядя на полную луну."
+        ]
+      }
+    },
+    {
+      "s": "명절에 한복을 입은 아이들이 정말 귀여워요.",
+      "tok": [],
+      "r": "Myeongjeore hanbogeul ibeun aideuri jeongmal gwiyeowoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Children in hanbok at the holidays are so cute."
+        ],
+        "ru": [
+          "Дети в ханбоках на праздниках – просто прелесть."
+        ]
+      }
+    },
+    {
+      "s": "설날에는 가족들하고 윷놀이를 해요.",
+      "tok": [],
+      "r": "Seollareneun gajokdeulhago yunnorireul haeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "At Seollal we play yunnori with the family."
+        ],
+        "ru": [
+          "На Соллаль мы всей семьёй играем в ютнори."
+        ]
+      }
+    },
+    {
+      "s": "추석은 조상님께 감사하는 날이에요.",
+      "tok": [],
+      "r": "Chuseogeun josangnimkke gamsahaneun narieyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Chuseok is a day to give thanks to our ancestors."
+        ],
+        "ru": [
+          "Чхусок – день, когда благодарят предков."
+        ]
+      }
+    },
+    {
+      "s": "이 시장에서는 명절 음식을 많이 팔아요.",
+      "tok": [],
+      "r": "I sijangeseoneun myeongjeol eumsigeul mani parayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This market sells lots of holiday food."
+        ],
+        "ru": [
+          "На этом рынке продаётся много праздничной еды."
+        ]
+      }
+    },
+    {
+      "s": "부모님께 드릴 선물을 사러 시장에 왔어요.",
+      "tok": [],
+      "r": "Bumonimkke deuril seonmureul sareo sijange wasseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I've come to the market to buy presents for my parents."
+        ],
+        "ru": [
+          "Я на рынке – выбираю подарки родителям."
+        ]
+      }
+    },
+    {
+      "s": "할머니는 지금 시골에 계세요.",
+      "tok": [],
+      "r": "Halmeonineun jigeum sigore gyeseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Grandma is in the countryside at the moment."
+        ],
+        "ru": [
+          "Бабушка сейчас в деревне."
+        ]
+      }
+    },
+    {
+      "s": "가을마다 이 도시에서 큰 축제를 해요.",
+      "tok": [],
+      "r": "Gaeulmada i dosieseo keun chukjereul haeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Every autumn there's a big festival in this city."
+        ],
+        "ru": [
+          "Каждую осень в этом городе проходит большой фестиваль."
+        ]
+      }
+    },
+    {
+      "s": "다른 나라의 문화를 배우는 것은 재미있어요.",
+      "tok": [],
+      "r": "Dareun naraui munhwareul baeuneun geoseun jaemiisseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Learning about other countries' cultures is fun."
+        ],
+        "ru": [
+          "Узнавать культуру других стран интересно."
+        ]
+      }
+    },
+    {
+      "s": "한국에서는 어른께 물건을 드릴 때 두 손으로 드려요.",
+      "tok": [],
+      "r": "Hangugeseoneun eoreunkke mulgeoneul deuril ttae du soneuro deuryeoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "In Korea you hand things to elders with both hands."
+        ],
+        "ru": [
+          "В Корее старшим всё подают двумя руками."
+        ]
+      }
+    },
+    {
+      "s": "할아버지, 할머니, 새해 복 많이 받으세요!",
+      "tok": [],
+      "r": "Harabeoji, halmeoni, saehae bok mani badeuseyo!",
+      "alt": [],
+      "t": {
+        "en": [
+          "Grandpa, Grandma, Happy New Year!"
+        ],
+        "ru": [
+          "Дедушка, бабушка, с Новым годом!"
+        ]
+      }
+    },
+    {
+      "s": "전통 음식을 만드는 방법은 할머니께 배웠어요.",
+      "tok": [],
+      "r": "Jeontong eumsigeul mandeuneun bangbeobeun halmeonikke baewosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I learned how to make traditional food from my grandma."
+        ],
+        "ru": [
+          "Готовить традиционные блюда меня научила бабушка."
+        ]
+      }
+    },
+    {"s": "추석에는 온 가족이 모여서 차례를 지내고 성묘를 가요.", "tok": [], "r": "Chuseogeneun on gajogi moyeoseo charyereul jinaego seongmyoreul gayo.", "alt": [], "t": {"en": ["At Chuseok the whole family gathers, holds an ancestral rite and visits the graves."], "ru": ["На Чхусок вся семья собирается, проводит поминальный обряд и едет на могилы предков."]}},
+    {"s": "명절 때마다 귀성길은 차가 너무 막혀요.", "tok": [], "r": "Myeongjeol ttaemada gwiseonggireun chaga neomu makyeoyo.", "alt": [], "t": {"en": ["Every holiday the roads home are terribly jammed."], "ru": ["На каждый праздник дорога в родные края стоит в пробках."]}},
+    {"s": "할아버지께서는 아침마다 신문을 읽으세요.", "tok": [], "r": "Harabeojikkeseoneun achimmada sinmuneul ilgeuseyo.", "alt": [], "t": {"en": ["My grandfather reads the newspaper every morning."], "ru": ["Дедушка каждое утро читает газету."]}},
+    {"s": "설날 아침에 부모님께 세배를 드리고 덕담을 들었어요.", "tok": [], "r": "Seollal achime bumonimkke sebaereul deurigo deokdameul deureosseoyo.", "alt": [], "t": {"en": ["On New Year's morning I bowed to my parents and heard their kind wishes."], "ru": ["В новогоднее утро я поклонился родителям и выслушал их добрые пожелания."]}},
+    {"s": "한국에서는 웃어른을 공경하는 것을 중요하게 생각해요.", "tok": [], "r": "Hangugeseoneun useoreuneul gonggyeonghaneun geoseul jungyohage saenggakaeyo.", "alt": [], "t": {"en": ["In Korea, respecting your elders is considered important."], "ru": ["В Корее очень важно почитать старших."]}},
+    {"s": "대보름에는 부럼을 깨물고 오곡밥을 먹는 풍습이 있어요.", "tok": [], "r": "Daeboreumeneun bureomeul kkaemulgo ogokbabeul meongneun pungseubi isseoyo.", "alt": [], "t": {"en": ["On the first full moon there's a custom of cracking nuts and eating five-grain rice."], "ru": ["На праздник первого полнолуния принято грызть орехи и есть рис из пяти злаков."]}},
+    {"s": "이 축제는 매년 가을에 열리고 외국인 관광객도 많이 와요.", "tok": [], "r": "I chukjeneun maenyeon gaeure yeolligo oegugin gwangwanggaekdo mani wayo.", "alt": [], "t": {"en": ["This festival is held every autumn, and many foreign tourists come too."], "ru": ["Этот фестиваль проходит каждую осень, и на него приезжает много иностранных туристов."]}},
+    {"s": "민속촌에서 탈춤 공연을 보고 전통 혼례도 구경했어요.", "tok": [], "r": "Minsokchoneseo talchum gongyeoneul bogo jeontong hollyedo gugyeonghaesseoyo.", "alt": [], "t": {"en": ["At the folk village we saw a mask dance and watched a traditional wedding."], "ru": ["В этнографической деревне мы посмотрели танец в масках и традиционную свадьбу."]}},
+    {"s": "이 노래는 옛날부터 입에서 입으로 전해진 민요예요.", "tok": [], "r": "I noraeneun yennalbuteo ibeseo ibeuro jeonhaejin minyoyeyo.", "alt": [], "t": {"en": ["This song is a folk song handed down by word of mouth since long ago."], "ru": ["Это народная песня, которая с давних времён передаётся из уст в уста."]}},
+    {"s": "설날은 음력으로 지내기 때문에 해마다 날짜가 달라요.", "tok": [], "r": "Seollareun eumnyeogeuro jinaegi ttaemune haemada naljjaga dallayo.", "alt": [], "t": {"en": ["Lunar New Year follows the lunar calendar, so its date changes every year."], "ru": ["Сольналь отмечают по лунному календарю, поэтому дата каждый год разная."]}},
+    {"s": "어머니께서 명절 음식을 차리시느라고 고생하셨어요.", "tok": [], "r": "Eomeonikkeseo myeongjeol eumsigeul charisineurago gosaenghasyeosseoyo.", "alt": [], "t": {"en": ["Mum had a hard time laying out all the holiday food."], "ru": ["Мама очень устала, готовя праздничное угощение."]}},
+    {"s": "보름달을 보면서 가족의 건강을 빌었어요.", "tok": [], "r": "Boreumdareul bomyeonseo gajogui geongangeul bireosseoyo.", "alt": [], "t": {"en": ["Looking at the full moon, I wished for my family's health."], "ru": ["Глядя на полную луну, я загадал здоровья для семьи."]}},
+    {"s": "처음에는 문화 차이 때문에 당황한 적도 많았어요.", "tok": [], "r": "Cheoeumeneun munhwa chai ttaemune danghwanghan jeokdo manasseoyo.", "alt": [], "t": {"en": ["At first I was often flustered because of cultural differences."], "ru": ["Поначалу я часто терялся из-за культурных различий."]}},
+    {"s": "이번 연휴에는 고향에 내려가서 부모님께 효도하려고 해요.", "tok": [], "r": "Ibeon yeonhyueneun gohyange naeryeogaseo bumonimkke hyodoharyeogo haeyo.", "alt": [], "t": {"en": ["This long weekend I'm going home to look after my parents."], "ru": ["На этих праздниках я поеду домой и побуду с родителями."]}},
+    {"s": "새해 첫날 바닷가에서 해돋이를 보면서 새해 결심을 다짐했어요.", "tok": [], "r": "Saehae cheonnal badatgaeseo haedojireul bomyeonseo saehae gyeolsimeul dajimhaesseoyo.", "alt": [], "t": {"en": ["On New Year's Day I watched the sunrise by the sea and made my resolution."], "ru": ["В первый день года я встретил рассвет у моря и дал себе новогоднее обещание."]}},
+    {"s": "한국 사람들은 처음 만나면 나이나 띠를 물어보기도 해요.", "tok": [], "r": "Hanguk saramdeureun cheoeum mannamyeon naina ttireul mureobogido haeyo.", "alt": [], "t": {"en": ["When Koreans first meet, they sometimes ask about age or zodiac sign."], "ru": ["Корейцы при знакомстве иногда спрашивают возраст или знак года."]}},
+    {"s": "이 마을의 특산물로 만든 떡이 정말 맛있었어요.", "tok": [], "r": "I maeurui teuksanmullo mandeun tteogi jeongmal masisseosseoyo.", "alt": [], "t": {"en": ["The rice cakes made from this village's local speciality were really tasty."], "ru": ["Рисовые хлебцы из местного фирменного продукта были очень вкусными."]}},
+    {"s": "한복을 입고 궁궐에 가면 입장료가 무료예요.", "tok": [], "r": "Hanbogeul ipgo gunggwore gamyeon ipjangnyoga muryoyeyo.", "alt": [], "t": {"en": ["If you wear a hanbok to a royal palace, entry is free."], "ru": ["Если прийти во дворец в ханбоке, вход бесплатный."]}},
+    {"s": "요즘 젊은 사람들은 제사를 간단하게 지내는 편이에요.", "tok": [], "r": "Yojeum jeolmeun saramdeureun jesareul gandanhage jinaeneun pyeonieyo.", "alt": [], "t": {"en": ["Young people these days tend to keep memorial services simple."], "ru": ["Сейчас молодёжь обычно проводит поминальные обряды попроще."]}},
+    {"s": "이 행사의 유래에 대해서 할머니께 여쭤봤어요.", "tok": [], "r": "I haengsaui yuraee daehaeseo halmeonikke yeojjwobwasseoyo.", "alt": [], "t": {"en": ["I asked my grandmother about the origin of this event."], "ru": ["Я спросил у бабушки, откуда пошёл этот обычай."]}},
+    {"s": "미신이라고 생각하지만 시험 전에는 부적을 가지고 다녀요.", "tok": [], "r": "Misinirago saenggakajiman siheom jeoneneun bujeogeul gajigo danyeoyo.", "alt": [], "t": {"en": ["I think it's superstition, but before exams I carry a talisman."], "ru": ["Я считаю это суеверием, но перед экзаменами ношу с собой оберег."]}},
+    {"s": "전통 문화를 직접 체험해 보니까 더 흥미로웠어요.", "tok": [], "r": "Jeontong munhwareul jikjeop cheheomhae bonikka deo heungmirowosseoyo.", "alt": [], "t": {"en": ["Trying the traditional culture first-hand made it even more interesting."], "ru": ["Когда сам попробовал традиционную культуру, стало ещё интереснее."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Before Chuseok",
+      "ru": "Накануне Чхусока"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "시장에 사람이 정말 많아요. 다음 주가 추석이니까 다 명절 음식을 사요.",
+        "tok": [],
+        "r": "Sijange sarami jeongmal manayo. Daeum juga chuseoginikka da myeongjeol eumsigeul sayo.",
+        "t": {
+          "en": "The market is so busy. Chuseok is next week, so everyone's buying holiday food.",
+          "ru": "На рынке столько народу! Через неделю Чхусок, все закупаются к празднику."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "태호 씨는 추석에 뭐 해요?",
+        "tok": [],
+        "r": "Taeho ssineun chuseoge mwo haeyo?",
+        "t": {
+          "en": "What do you do at Chuseok, Taeho?",
+          "ru": "Тхэхо, а ты что делаешь на Чхусок?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "시골에 계시는 할머니 댁에 가요. 친척들이 다 모여요.",
+        "tok": [],
+        "r": "Sigore gyesineun halmeoni daege gayo. Chincheokdeuri da moyeoyo.",
+        "t": {
+          "en": "I go to my grandma's in the countryside. All the relatives get together.",
+          "ru": "Еду к бабушке в деревню. Там собирается вся родня."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "거기에서 뭘 해요?",
+        "tok": [],
+        "r": "Geogieseo mwol haeyo?",
+        "t": {
+          "en": "What do you do there?",
+          "ru": "И что вы там делаете?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "할머니하고 같이 송편을 만들어요. 할머니께서 송편을 정말 잘 만드세요.",
+        "tok": [],
+        "r": "Halmeonihago gachi songpyeoneul mandeureoyo. Halmeonikkeseo songpyeoneul jeongmal jal mandeuseyo.",
+        "t": {
+          "en": "We make songpyeon with grandma. She makes wonderful songpyeon.",
+          "ru": "Лепим с бабушкой сонпхён. У неё они получаются потрясающие."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "저도 송편을 먹어 본 적이 있어요. 정말 맛있었어요!",
+        "tok": [],
+        "r": "Jeodo songpyeoneul meogeo bon jeogi isseoyo. Jeongmal masisseosseoyo!",
+        "t": {
+          "en": "I've tried songpyeon. It was delicious!",
+          "ru": "Я пробовал сонпхён. Очень вкусно!"
+        }
+      },
+      {
+        "who": "local",
+        "s": "그리고 밤에는 보름달을 보면서 소원을 빌어요.",
+        "tok": [],
+        "r": "Geurigo bameneun boreumdareul bomyeonseo sowoneul bireoyo.",
+        "t": {
+          "en": "And at night we make wishes looking at the full moon.",
+          "ru": "А ночью загадываем желания, глядя на полную луну."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "멋있어요. 할머니께 드릴 선물도 사요?",
+        "tok": [],
+        "r": "Meosisseoyo. Halmeonikke deuril seonmuldo sayo?",
+        "t": {
+          "en": "How lovely. Are you buying your grandma a present too?",
+          "ru": "Как красиво. А бабушке подарок тоже купишь?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "네, 과일을 사려고 해요. 할머니께서 사과를 좋아하세요.",
+        "tok": [],
+        "r": "Ne, gwaireul saryeogo haeyo. Halmeonikkeseo sagwareul joahaseyo.",
+        "t": {
+          "en": "Yes, I'm going to get some fruit. Grandma loves apples.",
+          "ru": "Да, хочу купить фруктов. Бабушка любит яблоки."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "저 가게 사과가 정말 커요!",
+        "tok": [],
+        "r": "Jeo gage sagwaga jeongmal keoyo!",
+        "t": {
+          "en": "The apples at that stall are huge!",
+          "ru": "Смотри, какие огромные яблоки вон в той лавке!"
+        }
+      },
+      {
+        "who": "local",
+        "s": "좋아요. 저기에서 사요. 그런데 추석에 혼자 있어요?",
+        "tok": [],
+        "r": "Joayo. Jeogieseo sayo. Geureonde chuseoge honja isseoyo?",
+        "t": {
+          "en": "Great, let's buy them there. By the way, will you be on your own at Chuseok?",
+          "ru": "Отлично, там и купим. Слушай, а ты на Чхусок будешь один?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "네, 아마 집에 있을 거예요.",
+        "tok": [],
+        "r": "Ne, ama jibe isseul geoyeyo.",
+        "t": {
+          "en": "Yes, I'll probably stay at home.",
+          "ru": "Да, наверное, посижу дома."
+        }
+      },
+      {
+        "who": "local",
+        "s": "그럼 우리하고 같이 가요! 할머니께서 기뻐하실 거예요.",
+        "tok": [],
+        "r": "Geureom urihago gachi gayo! Halmeonikkeseo gippeohasil geoyeyo.",
+        "t": {
+          "en": "Then come with us! Grandma will be delighted.",
+          "ru": "Тогда поехали с нами! Бабушка будет очень рада."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Where does Taeho go for Chuseok?",
+          "ru": "Куда Тхэхо едет на Чхусок?"
+        },
+        "opts": {
+          "en": [
+            "to his grandma's in the countryside",
+            "to Busan",
+            "to a festival"
+          ],
+          "ru": [
+            "к бабушке в деревню",
+            "в Пусан",
+            "на фестиваль"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What does Taeho want to buy his grandma?",
+          "ru": "Что Тхэхо хочет купить бабушке?"
+        },
+        "opts": {
+          "en": [
+            "fruit",
+            "a hanbok",
+            "rice cakes"
+          ],
+          "ru": [
+            "фрукты",
+            "ханбок",
+            "рисовые пирожки"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What does Taeho suggest at the end?",
+          "ru": "Что Тхэхо предлагает в конце?"
+        },
+        "opts": {
+          "en": [
+            "coming to his grandma's with him",
+            "making songpyeon at home",
+            "going to the market again"
+          ],
+          "ru": [
+            "поехать к бабушке вместе",
+            "налепить сонпхён дома",
+            "снова сходить на рынок"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Two bowls of tteokguk", "ru": "Две тарелки ттоккука"},
+    "lines": [
+      {"who": "text", "s": "올해 설날에 저는 친구 지민의 고향에 내려갔어요.", "tok": [], "r": "Olhae seollare jeoneun chingu Jiminui gohyange naeryeogasseoyo.", "t": {"en": "This Seollal I went down to my friend Jimin's hometown.", "ru": "В этот Соллаль я поехала к подруге Чимин на её малую родину."}},
+      {"who": "text", "s": "저는 지민보다 나이가 한 살 적어요.", "tok": [], "r": "Jeoneun Jiminboda naiga han sal jeogeoyo.", "t": {"en": "I'm a year younger than Jimin.", "ru": "Я на год младше Чимин."}},
+      {"who": "text", "s": "지민의 집에는 친척들이 모여서 아주 복잡했어요.", "tok": [], "r": "Jiminui jibeneun chincheokdeuri moyeoseo aju bokjapaesseoyo.", "t": {"en": "Relatives had gathered at Jimin's house, and it was very crowded.", "ru": "В доме Чимин собралась родня, было очень людно."}},
+      {"who": "text", "s": "아침에는 모두 한복을 입고 조상님께 차례를 지냈어요.", "tok": [], "r": "Achimeneun modu hanbogeul ipgo josangnimkke charyereul jinaesseoyo.", "t": {"en": "In the morning everyone put on hanbok and held the memorial rite for the ancestors.", "ru": "Утром все надели ханбок и совершили обряд в честь предков."}},
+      {"who": "text", "s": "그다음에 저도 할머니께 세배를 했어요.", "tok": [], "r": "Geudaeume jeodo halmeonikke sebaereul haesseoyo.", "t": {"en": "After that I also gave the New Year bow to Grandma.", "ru": "Потом я тоже поклонилась бабушке по-новогоднему."}},
+      {"who": "text", "s": "할머니는 덕담을 해 주시고 세뱃돈도 주셨어요.", "tok": [], "r": "Halmeonineun deokdameul hae jusigo sebaetdondo jusyeosseoyo.", "t": {"en": "Grandma gave me her good wishes and some New Year money.", "ru": "Бабушка сказала добрые пожелания и дала мне новогодние деньги."}},
+      {"who": "text", "s": "그리고 떡국을 먹으면 한 살을 더 먹는다고 말씀하셨어요.", "tok": [], "r": "Geurigo tteokgugeul meogeumyeon han sareul deo meongneundago malsseumhasyeosseoyo.", "t": {"en": "And she said that eating tteokguk makes you a year older.", "ru": "А ещё сказала, что, если съешь ттоккук, станешь на год старше."}},
+      {"who": "text", "s": "떡국이 너무 맛있어서 저는 두 그릇을 먹었어요.", "tok": [], "r": "Tteokgugi neomu masisseoseo jeoneun du geureuseul meogeosseoyo.", "t": {"en": "The tteokguk was so tasty that I ate two bowls.", "ru": "Ттоккук был такой вкусный, что я съела две тарелки."}},
+      {"who": "text", "s": "그러자 지민의 동생이 말했어요.", "tok": [], "r": "Geureoja Jiminui dongsaengi malhaesseoyo.", "t": {"en": "Then Jimin's little sister said:", "ru": "Тут младшая сестра Чимин сказала:"}},
+      {"who": "text", "s": "\"그럼 이제 언니가 우리 언니보다 나이가 많네요!\"", "tok": [], "r": "\"Geureom ije eonniga uri eonniboda naiga manneyo!\"", "t": {"en": "\"So now you're older than my sister!\"", "ru": "«Значит, теперь ты старше моей сестры!»"}},
+      {"who": "text", "s": "그날 저는 한국의 명절이 정말 좋아졌어요.", "tok": [], "r": "Geunal jeoneun hangugui myeongjeori jeongmal joajyeosseoyo.", "t": {"en": "That day I really came to love Korean holidays.", "ru": "В тот день я по-настоящему полюбила корейские праздники."}}
+    ],
+    "questions": [
+      {"q": {"en": "Where did she spend Seollal?", "ru": "Где она встречала Соллаль?"}, "opts": {"en": ["At home", "In Jimin's hometown", "In a hotel"], "ru": ["Дома", "На родине Чимин", "В гостинице"]}, "a": 1},
+      {"q": {"en": "Why did she eat two bowls of tteokguk?", "ru": "Почему она съела две тарелки ттоккука?"}, "opts": {"en": ["It was very tasty", "She wanted to be older", "Grandma asked her to"], "ru": ["Было очень вкусно", "Хотела стать старше", "Попросила бабушка"]}, "a": 0},
+      {"q": {"en": "What was the joke at the end?", "ru": "В чём была шутка в конце?"}, "opts": {"en": ["She was now older than Jimin", "She got no money", "She forgot to bow"], "ru": ["Теперь она старше Чимин", "Ей не дали денег", "Она забыла поклониться"]}, "a": 0}
+    ]
+  },
+  "sections": [
+    {"key": "u27s1", "words": ["myeongjeol", "seollal", "chuseok", "daeboreum", "dano", "dongji", "gukgyeongil", "gonghyuil", "yeonhyu", "yangnyeok", "eumnyeok", "soeda", "chukje", "jiyeok_chukje", "haengsa", "yeollida", "chamgahada", "bulkkonnori", "peoreideu", "minyo", "noraejarang", "haedoji", "songnyeonhoe", "gohyange_naeryeogada", "gwiseonggil", "myeongjeol_jeunghugun", "daek", "geongang", "daehada", "yeojjwoboda", "gwail"], "grammar": []},
+    {"key": "u27s2", "words": ["jeontong", "pungseup", "gwanseup", "sesi_pungsok", "yurae", "yuraehada", "jeonhaejida", "ieojida", "josang", "josangnim", "charye", "charyereul_jinaeda", "jesa", "seongmyo", "jeolhada", "sebae", "minsongnori", "yunnori", "yeonnalligi", "jegichagi", "ssireum", "misin", "tti", "jeomeul_boda", "unse", "bujeok", "jonggyo"], "grammar": []},
+    {"key": "u27s3", "words": ["moida", "chincheok", "eumsigeul_charida", "sangeul_charida", "tteokguk", "songpyeon", "boreumdal", "patjuk", "ogokbap", "bureom", "pungnyeon", "suhwak", "teuksanmul", "jeontong_sijang"], "grammar": []},
+    {"key": "u27s4", "words": ["sebaetdon", "deokdam", "sowon", "bilda", "bok", "haengun", "saehae_gyeolsim", "dajimhada", "seonmureul_jugobatda", "hyodo", "hyodohada", "gajok_haengsa", "hwangapjanchi", "jeontong_hollye", "chuguigeum", "jangnyesik"], "grammar": ["honorific_words"]},
+    {"key": "u27s5", "words": ["munhwa", "munhwa_chai", "natseon_munhwa", "jeogeung", "goyuhada", "singihada", "heungmiropda", "gyeongheomhae_boda", "cheheom", "munhwa_cheheom", "minjok", "jibang", "yusan", "gunggwol", "hanok", "sachal", "minsokchon", "hanbok", "pungmullori", "talchum", "yejeol", "yeui_bareuda", "useoreun", "gonggyeonghada", "gyesida"], "grammar": ["eusi_honorific"]}
+  ]
+}

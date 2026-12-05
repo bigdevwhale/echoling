@@ -1,0 +1,986 @@
+{
+  "id": "u21",
+  "level": "B1",
+  "place": "home",
+  "title": {
+    "en": "Memories",
+    "ru": "Воспоминания"
+  },
+  "words": [
+    {"id": "ricordo", "w": "il ricordo", "r": "", "k": "", "g": "m", "t": {"en": ["memory"], "ru": ["воспоминание"]}, "pic": ""},
+    {"id": "infanzia", "w": "l'infanzia", "r": "", "k": "", "g": "f", "t": {"en": ["childhood"], "ru": ["детство"]}, "pic": ""},
+    {"id": "zio", "w": "lo zio", "r": "", "k": "", "g": "m", "t": {"en": ["uncle"], "ru": ["дядя"]}, "pic": ""},
+    {"id": "zia", "w": "la zia", "r": "", "k": "", "g": "f", "t": {"en": ["aunt"], "ru": ["тётя"]}, "pic": "aunt"},
+    {"id": "paese", "w": "il paese", "r": "", "k": "", "g": "m", "t": {"en": ["village", "small town", "country"], "ru": ["деревня", "городок", "страна"]}, "pic": "village"},
+    {"id": "esperienza", "w": "l'esperienza", "r": "", "k": "", "g": "f", "t": {"en": ["experience"], "ru": ["опыт"]}, "pic": "", "f": ["sull'esperienza"]},
+    {"id": "vita", "w": "la vita", "r": "", "k": "", "g": "f", "t": {"en": ["life"], "ru": ["жизнь"]}, "pic": ""},
+    {"id": "ricordare", "w": "ricordare", "r": "", "k": "", "g": "", "t": {"en": ["to remember"], "ru": ["помнить", "вспоминать"]}, "pic": ""},
+    {"id": "nascere", "w": "nascere", "r": "", "k": "", "g": "", "t": {"en": ["to be born"], "ru": ["родиться", "рождаться"]}, "pic": "", "f": ["nati", "nato"]},
+    {"id": "crescere", "w": "crescere", "r": "", "k": "", "g": "", "t": {"en": ["to grow up", "to grow"], "ru": ["расти", "вырасти"]}, "pic": ""},
+    {"id": "conoscere", "w": "conoscere", "r": "", "k": "", "g": "", "t": {"en": ["to know", "to meet"], "ru": ["знать", "знакомиться"]}, "pic": "", "f": ["conoscerebbero"]},
+    {"id": "trasferirsi", "w": "trasferirsi", "r": "", "k": "", "g": "", "t": {"en": ["to move (house)"], "ru": ["переезжать"]}, "pic": "", "f": ["trasferiti", "trasferito"]},
+    {"id": "succedere", "w": "succedere", "r": "", "k": "", "g": "", "t": {"en": ["to happen"], "ru": ["случаться", "происходить"]}, "pic": ""},
+    {"id": "raccontare", "w": "raccontare", "r": "", "k": "", "g": "", "t": {"en": ["to tell"], "ru": ["рассказывать"]}, "pic": ""},
+    {"id": "adolescenza", "w": "l'adolescenza", "r": "", "k": "", "g": "f", "t": {"en": ["adolescence", "teenage years"], "ru": ["подростковый возраст", "юность"]}, "pic": ""},
+    {"id": "giovinezza", "w": "la giovinezza", "r": "", "k": "", "g": "f", "t": {"en": ["youth"], "ru": ["молодость", "юность"]}, "pic": ""},
+    {"id": "gioventu", "w": "la gioventù", "r": "", "k": "", "g": "f", "t": {"en": ["youth", "young people"], "ru": ["молодость", "молодёжь"]}, "pic": ""},
+    {"id": "vecchiaia", "w": "la vecchiaia", "r": "", "k": "", "g": "f", "t": {"en": ["old age"], "ru": ["старость"]}, "pic": ""},
+    {"id": "nascita", "w": "la nascita", "r": "", "k": "", "g": "f", "t": {"en": ["birth"], "ru": ["рождение"]}, "pic": ""},
+    {"id": "morte", "w": "la morte", "r": "", "k": "", "g": "f", "t": {"en": ["death"], "ru": ["смерть"]}, "pic": "funeral"},
+    {"id": "perdita", "w": "la perdita", "r": "", "k": "", "g": "f", "t": {"en": ["loss"], "ru": ["потеря", "утрата"]}, "pic": ""},
+    {"id": "periodo", "w": "il periodo", "r": "", "k": "", "g": "m", "t": {"en": ["period", "time"], "ru": ["период", "время"]}, "pic": ""},
+    {"id": "tappa", "w": "la tappa", "r": "", "k": "", "g": "f", "t": {"en": ["stage", "milestone"], "ru": ["этап"]}, "pic": "stage"},
+    {"id": "traguardo", "w": "il traguardo", "r": "", "k": "", "g": "m", "t": {"en": ["milestone", "goal"], "ru": ["рубеж", "цель"]}, "pic": ""},
+    {"id": "avvenimento", "w": "l'avvenimento", "r": "", "k": "", "g": "m", "t": {"en": ["event"], "ru": ["событие"]}, "pic": ""},
+    {"id": "episodio", "w": "l'episodio", "r": "", "k": "", "g": "m", "t": {"en": ["episode", "incident"], "ru": ["эпизод", "случай"]}, "pic": ""},
+    {"id": "aneddoto", "w": "l'aneddoto", "r": "", "k": "", "g": "m", "t": {"en": ["anecdote"], "ru": ["случай из жизни", "забавная история"]}, "pic": ""},
+    {"id": "nostalgia", "w": "la nostalgia", "r": "", "k": "", "g": "f", "t": {"en": ["nostalgia", "homesickness"], "ru": ["ностальгия", "тоска"]}, "pic": ""},
+    {"id": "rimpianto", "w": "il rimpianto", "r": "", "k": "", "g": "m", "t": {"en": ["regret"], "ru": ["сожаление"]}, "pic": ""},
+    {"id": "rimorso", "w": "il rimorso", "r": "", "k": "", "g": "m", "t": {"en": ["remorse"], "ru": ["угрызения совести"]}, "pic": ""},
+    {"id": "svolta", "w": "la svolta", "r": "", "k": "", "g": "f", "t": {"en": ["turning point"], "ru": ["поворотный момент", "перелом"]}, "pic": ""},
+    {"id": "scelta", "w": "la scelta", "r": "", "k": "", "g": "f", "t": {"en": ["choice"], "ru": ["выбор"]}, "pic": ""},
+    {"id": "passato", "w": "il passato", "r": "", "k": "", "g": "m", "t": {"en": ["the past"], "ru": ["прошлое"]}, "pic": ""},
+    {"id": "radici", "w": "le radici", "r": "", "k": "", "g": "pl", "t": {"en": ["roots"], "ru": ["корни"]}, "pic": ""},
+    {"id": "origine", "w": "l'origine", "r": "", "k": "", "g": "f", "t": {"en": ["origin"], "ru": ["происхождение"]}, "pic": ""},
+    {"id": "citta_natale", "w": "la città natale", "r": "", "k": "", "g": "f", "t": {"en": ["hometown"], "ru": ["родной город"]}, "pic": ""},
+    {"id": "diario", "w": "il diario", "r": "", "k": "", "g": "m", "t": {"en": ["diary"], "ru": ["дневник"]}, "pic": "diary"},
+    {"id": "album_di_famiglia", "w": "l'album di famiglia", "r": "", "k": "", "g": "m", "t": {"en": ["family album"], "ru": ["семейный альбом"]}, "pic": ""},
+    {"id": "avventura", "w": "l'avventura", "r": "", "k": "", "g": "f", "t": {"en": ["adventure"], "ru": ["приключение"]}, "pic": ""},
+    {"id": "opportunita", "w": "l'opportunità", "r": "", "k": "", "g": "f", "t": {"en": ["opportunity"], "ru": ["возможность", "шанс"]}, "pic": ""},
+    {"id": "sfida", "w": "la sfida", "r": "", "k": "", "g": "f", "t": {"en": ["challenge"], "ru": ["вызов", "испытание"]}, "pic": ""},
+    {"id": "successo", "w": "il successo", "r": "", "k": "", "g": "m", "t": {"en": ["success"], "ru": ["успех"]}, "pic": ""},
+    {"id": "fallimento", "w": "il fallimento", "r": "", "k": "", "g": "m", "t": {"en": ["failure"], "ru": ["неудача", "провал"]}, "pic": ""},
+    {"id": "soddisfazione", "w": "la soddisfazione", "r": "", "k": "", "g": "f", "t": {"en": ["satisfaction"], "ru": ["удовлетворение"]}, "pic": ""},
+    {"id": "destino", "w": "il destino", "r": "", "k": "", "g": "m", "t": {"en": ["fate", "destiny"], "ru": ["судьба"]}, "pic": ""},
+    {"id": "fortuna", "w": "la fortuna", "r": "", "k": "", "g": "f", "t": {"en": ["luck", "fortune"], "ru": ["удача", "везение"]}, "pic": ""},
+    {"id": "sfortuna", "w": "la sfortuna", "r": "", "k": "", "g": "f", "t": {"en": ["bad luck"], "ru": ["невезение", "неудача"]}, "pic": ""},
+    {"id": "sbaglio", "w": "lo sbaglio", "r": "", "k": "", "g": "m", "t": {"en": ["mistake"], "ru": ["ошибка"]}, "pic": ""},
+    {"id": "trasloco", "w": "il trasloco", "r": "", "k": "", "g": "m", "t": {"en": ["move", "house move"], "ru": ["переезд"]}, "pic": ""},
+    {"id": "asilo", "w": "l'asilo", "r": "", "k": "", "g": "m", "t": {"en": ["nursery school", "kindergarten"], "ru": ["детский сад"]}, "pic": "kindergarten"},
+    {"id": "gita_scolastica", "w": "la gita scolastica", "r": "", "k": "", "g": "f", "t": {"en": ["school trip"], "ru": ["школьная экскурсия"]}, "pic": ""},
+    {"id": "soprannome", "w": "il soprannome", "r": "", "k": "", "g": "m", "t": {"en": ["nickname"], "ru": ["прозвище"]}, "pic": ""},
+    {"id": "ripensare", "w": "ripensare", "r": "", "k": "", "g": "", "t": {"en": ["to think back", "to think again"], "ru": ["вспоминать", "снова думать"]}, "pic": ""},
+    {"id": "rivivere", "w": "rivivere", "r": "", "k": "", "g": "", "t": {"en": ["to relive"], "ru": ["заново пережить"]}, "pic": ""},
+    {"id": "rimpiangere", "w": "rimpiangere", "r": "", "k": "", "g": "", "t": {"en": ["to regret", "to miss"], "ru": ["жалеть о", "скучать по"]}, "pic": ""},
+    {"id": "pentirsi", "w": "pentirsi", "r": "", "k": "", "g": "", "t": {"en": ["to regret", "to repent"], "ru": ["раскаиваться", "жалеть"]}, "pic": "", "f": ["pentita"]},
+    {"id": "realizzare", "w": "realizzare", "r": "", "k": "", "g": "", "t": {"en": ["to achieve", "to fulfil"], "ru": ["осуществить", "воплотить"]}, "pic": ""},
+    {"id": "ottenere", "w": "ottenere", "r": "", "k": "", "g": "", "t": {"en": ["to obtain", "to get"], "ru": ["получить", "добиться"]}, "pic": ""},
+    {"id": "sperimentare", "w": "sperimentare", "r": "", "k": "", "g": "", "t": {"en": ["to experience", "to try out"], "ru": ["испытать", "попробовать"]}, "pic": ""},
+    {"id": "commuoversi", "w": "commuoversi", "r": "", "k": "", "g": "", "t": {"en": ["to be moved"], "ru": ["растрогаться"]}, "pic": ""},
+    {"id": "emozionarsi", "w": "emozionarsi", "r": "", "k": "", "g": "", "t": {"en": ["to get emotional", "to get excited"], "ru": ["разволноваться", "расчувствоваться"]}, "pic": ""},
+    {"id": "maturare", "w": "maturare", "r": "", "k": "", "g": "", "t": {"en": ["to mature", "to grow up"], "ru": ["взрослеть", "созревать"]}, "pic": ""},
+    {"id": "nvecchiare", "w": "invecchiare", "r": "", "k": "", "g": "", "t": {"en": ["to grow old", "to age"], "ru": ["стареть"]}, "pic": ""},
+    {"id": "cavarsela", "w": "cavarsela", "r": "", "k": "", "g": "", "t": {"en": ["to manage", "to get by"], "ru": ["справиться", "выкрутиться"]}, "pic": ""},
+    {"id": "sistemarsi", "w": "sistemarsi", "r": "", "k": "", "g": "", "t": {"en": ["to settle down"], "ru": ["устроиться", "остепениться"]}, "pic": "", "f": ["sistemano"]},
+    {"id": "ambientarsi", "w": "ambientarsi", "r": "", "k": "", "g": "", "t": {"en": ["to settle in"], "ru": ["освоиться", "привыкнуть"]}, "pic": "", "f": ["ambientato"]},
+    {"id": "abituarsi", "w": "abituarsi", "r": "", "k": "", "g": "", "t": {"en": ["to get used to"], "ru": ["привыкнуть"]}, "pic": ""},
+    {"id": "farcela", "w": "farcela", "r": "", "k": "", "g": "", "t": {"en": ["to make it", "to manage"], "ru": ["справиться", "суметь"]}, "pic": ""},
+    {"id": "rendersi_conto", "w": "rendersi conto", "r": "", "k": "", "g": "", "t": {"en": ["to realize"], "ru": ["осознать", "понять"]}, "pic": "", "f": ["reso"]},
+    {"id": "accorgersi", "w": "accorgersi", "r": "", "k": "", "g": "", "t": {"en": ["to notice", "to realize"], "ru": ["заметить", "понять"]}, "pic": ""},
+    {"id": "capitare", "w": "capitare", "r": "", "k": "", "g": "", "t": {"en": ["to happen"], "ru": ["случаться"]}, "pic": ""},
+    {"id": "accadere", "w": "accadere", "r": "", "k": "", "g": "", "t": {"en": ["to happen", "to occur"], "ru": ["происходить", "случаться"]}, "pic": ""},
+    {"id": "confessare", "w": "confessare", "r": "", "k": "", "g": "", "t": {"en": ["to confess"], "ru": ["признаться", "признавать"]}, "pic": ""},
+    {"id": "morire", "w": "morire", "r": "", "k": "", "g": "", "t": {"en": ["to die"], "ru": ["умирать"]}, "pic": ""},
+    {"id": "andarsene", "w": "andarsene", "r": "", "k": "", "g": "", "t": {"en": ["to leave", "to go away"], "ru": ["уйти", "уехать"]}, "pic": ""},
+    {"id": "venire_in_mente", "w": "venire in mente", "r": "", "k": "", "g": "", "t": {"en": ["to come to mind"], "ru": ["приходить в голову", "вспоминаться"]}, "pic": ""},
+    {"id": "rimanere_impresso", "w": "rimanere impresso", "r": "", "k": "", "g": "", "t": {"en": ["to stick in one's mind"], "ru": ["запомниться", "врезаться в память"]}, "pic": ""},
+    {"id": "sciare_il_segno", "w": "lasciare il segno", "r": "", "k": "", "g": "", "t": {"en": ["to leave a mark"], "ru": ["оставить след"]}, "pic": ""},
+    {"id": "voltare_pagina", "w": "voltare pagina", "r": "", "k": "", "g": "", "t": {"en": ["to turn the page", "to move on"], "ru": ["перевернуть страницу", "начать с чистого листа"]}, "pic": ""},
+    {"id": "cambiare_vita", "w": "cambiare vita", "r": "", "k": "", "g": "", "t": {"en": ["to change one's life"], "ru": ["изменить жизнь", "начать новую жизнь"]}, "pic": ""},
+    {"id": "commettere_un_errore", "w": "commettere un errore", "r": "", "k": "", "g": "", "t": {"en": ["to make a mistake"], "ru": ["совершить ошибку", "ошибиться"]}, "pic": ""},
+    {"id": "realizzare_un_sogno", "w": "realizzare un sogno", "r": "", "k": "", "g": "", "t": {"en": ["to fulfil a dream"], "ru": ["осуществить мечту"]}, "pic": ""},
+    {"id": "mettere_su_famiglia", "w": "mettere su famiglia", "r": "", "k": "", "g": "", "t": {"en": ["to start a family"], "ru": ["завести семью"]}, "pic": ""},
+    {"id": "fare_esperienza", "w": "fare esperienza", "r": "", "k": "", "g": "", "t": {"en": ["to gain experience"], "ru": ["набираться опыта"]}, "pic": ""},
+    {"id": "fare_tesoro_di", "w": "fare tesoro di", "r": "", "k": "", "g": "", "t": {"en": ["to treasure", "to learn from"], "ru": ["дорожить", "извлечь урок из"]}, "pic": ""},
+    {"id": "da_giovane", "w": "da giovane", "r": "", "k": "", "g": "", "t": {"en": ["when young"], "ru": ["в молодости"]}, "pic": ""},
+    {"id": "ai_miei_tempi", "w": "ai miei tempi", "r": "", "k": "", "g": "", "t": {"en": ["in my day"], "ru": ["в моё время"]}, "pic": ""},
+    {"id": "a_quei_tempi", "w": "a quei tempi", "r": "", "k": "", "g": "", "t": {"en": ["in those days"], "ru": ["в те времена", "тогда"]}, "pic": ""},
+    {"id": "n_passato", "w": "in passato", "r": "", "k": "", "g": "", "t": {"en": ["in the past"], "ru": ["в прошлом", "раньше"]}, "pic": ""},
+    {"id": "tempo_fa", "w": "tempo fa", "r": "", "k": "", "g": "", "t": {"en": ["some time ago"], "ru": ["какое-то время назад", "давно"]}, "pic": ""},
+    {"id": "all_epoca", "w": "all'epoca", "r": "", "k": "", "g": "", "t": {"en": ["at the time"], "ru": ["в то время", "тогда"]}, "pic": ""},
+    {"id": "ormai", "w": "ormai", "r": "", "k": "", "g": "", "t": {"en": ["by now", "by then"], "ru": ["уже", "теперь уже"]}, "pic": ""},
+    {"id": "di_recente", "w": "di recente", "r": "", "k": "", "g": "", "t": {"en": ["recently"], "ru": ["недавно"]}, "pic": ""},
+    {"id": "da_allora", "w": "da allora", "r": "", "k": "", "g": "", "t": {"en": ["since then"], "ru": ["с тех пор"]}, "pic": ""},
+    {"id": "nel_frattempo", "w": "nel frattempo", "r": "", "k": "", "g": "", "t": {"en": ["meanwhile"], "ru": ["тем временем", "между тем"]}, "pic": ""},
+    {"id": "all_improvviso", "w": "all'improvviso", "r": "", "k": "", "g": "", "t": {"en": ["suddenly"], "ru": ["вдруг", "внезапно"]}, "pic": ""},
+    {"id": "mprovvisamente", "w": "improvvisamente", "r": "", "k": "", "g": "", "t": {"en": ["suddenly"], "ru": ["внезапно"]}, "pic": ""},
+    {"id": "a_un_certo_punto", "w": "a un certo punto", "r": "", "k": "", "g": "", "t": {"en": ["at some point"], "ru": ["в какой-то момент"]}, "pic": ""},
+    {"id": "finora", "w": "finora", "r": "", "k": "", "g": "", "t": {"en": ["so far", "until now"], "ru": ["до сих пор", "пока что"]}, "pic": ""},
+    {"id": "appena", "w": "appena", "r": "", "k": "", "g": "", "t": {"en": ["just", "as soon as"], "ru": ["только что", "как только"]}, "pic": ""},
+    {"id": "mai_piu", "w": "mai più", "r": "", "k": "", "g": "", "t": {"en": ["never again"], "ru": ["больше никогда"]}, "pic": ""},
+    {"id": "man_mano", "w": "man mano", "r": "", "k": "", "g": "", "t": {"en": ["gradually", "little by little"], "ru": ["постепенно"]}, "pic": ""},
+    {"id": "col_tempo", "w": "col tempo", "r": "", "k": "", "g": "", "t": {"en": ["over time", "in time"], "ru": ["со временем"]}, "pic": ""},
+    {"id": "ndimenticabile", "w": "indimenticabile", "r": "", "k": "", "g": "", "t": {"en": ["unforgettable"], "ru": ["незабываемый"]}, "pic": ""},
+    {"id": "memorabile", "w": "memorabile", "r": "", "k": "", "g": "", "t": {"en": ["memorable"], "ru": ["памятный", "запоминающийся"]}, "pic": ""},
+    {"id": "nostalgico", "w": "nostalgico", "r": "", "k": "", "g": "", "t": {"en": ["nostalgic"], "ru": ["ностальгический"]}, "pic": ""},
+    {"id": "spensierato", "w": "spensierato", "r": "", "k": "", "g": "", "t": {"en": ["carefree"], "ru": ["беззаботный"]}, "pic": ""},
+    {"id": "vivace", "w": "vivace", "r": "", "k": "", "g": "", "t": {"en": ["lively"], "ru": ["живой", "бойкий"]}, "pic": ""},
+    {"id": "ribelle", "w": "ribelle", "r": "", "k": "", "g": "", "t": {"en": ["rebellious"], "ru": ["бунтарский", "непокорный"]}, "pic": ""},
+    {"id": "coraggioso", "w": "coraggioso", "r": "", "k": "", "g": "", "t": {"en": ["brave"], "ru": ["смелый", "храбрый"]}, "pic": ""},
+    {"id": "pauroso", "w": "pauroso", "r": "", "k": "", "g": "", "t": {"en": ["fearful", "timid"], "ru": ["пугливый", "боязливый"]}, "pic": ""},
+    {"id": "vivido", "w": "vivido", "r": "", "k": "", "g": "", "t": {"en": ["vivid"], "ru": ["яркий", "живой"]}, "pic": ""},
+    {"id": "fortunato", "w": "fortunato", "r": "", "k": "", "g": "", "t": {"en": ["lucky"], "ru": ["везучий", "удачливый"]}, "pic": ""},
+    {"id": "cellulare", "w": "il cellulare", "r": "", "k": "", "g": "m", "t": {"en": ["mobile phone", "cell phone"], "ru": ["мобильный телефон", "мобильник"]}, "pic": "phone", "f": ["cellulari"]},
+    {"id": "vero", "w": "vero", "r": "", "k": "", "g": "", "t": {"en": ["true", "real"], "ru": ["правдивый", "настоящий"]}, "pic": "", "f": ["vera", "vero"]},
+    {"id": "ridere", "w": "ridere", "r": "", "k": "", "g": "", "t": {"en": ["to laugh"], "ru": ["смеяться"]}, "pic": "", "f": ["ridi"]},
+    {"id": "guerra", "w": "la guerra", "r": "", "k": "", "g": "f", "t": {"en": ["war"], "ru": ["война"]}, "pic": ""},
+    {"id": "difficile", "w": "difficile", "r": "", "k": "", "g": "", "t": {"en": ["difficult", "hard"], "ru": ["трудный", "сложный"]}, "pic": ""},
+    {"id": "divorzio", "w": "il divorzio", "r": "", "k": "", "g": "m", "t": {"en": ["divorce"], "ru": ["развод"]}, "pic": ""},
+    {"id": "all_inizio", "w": "all'inizio", "r": "", "k": "", "g": "", "t": {"en": ["at first", "at the beginning"], "ru": ["сначала", "в начале"]}, "pic": "", "f": ["inizio"]},
+    {"id": "ce", "w": "ce", "r": "", "k": "", "g": "", "t": {"en": ["it", "there", "us (ci before lo, la, ne: ce l'ho)"], "ru": ["нам", "там (ci перед lo, la, ne: ce l'ho)"]}, "pic": ""},
+    {"id": "siete", "w": "siete", "r": "", "k": "", "g": "", "t": {"en": ["you are (plural) (essere)"], "ru": ["вы есть (essere)"]}, "pic": ""},
+    {"id": "rifare", "w": "rifare", "r": "", "k": "", "g": "", "t": {"en": ["to redo", "to do again"], "ru": ["переделать", "сделать снова"]}, "pic": "", "f": ["rifarei"]},
+    {"id": "il_nord", "w": "il nord", "r": "", "k": "", "g": "", "t": {"en": ["north"], "ru": ["север"]}, "pic": "", "f": ["nord"]},
+    {"id": "il_mondo", "w": "il mondo", "r": "", "k": "", "g": "", "t": {"en": ["world"], "ru": ["мир"]}, "pic": "", "f": ["mondo"]}
+  ],
+  "grammar": [
+    {
+      "id": "passato_imperfetto",
+      "title": {
+        "en": "Passato prossimo or imperfetto?",
+        "ru": "Passato prossimo или imperfetto?"
+      },
+      "note": {
+        "en": "When you tell a story about the past, the two tenses share the work. The imperfetto paints the background: how things were, age, habits, what was going on (da piccolo vivevo in campagna, ogni estate andavamo al mare). The passato prossimo moves the story on: single events that happened and finished (un giorno è arrivata una lettera). A typical pattern: mentre + imperfetto for the action in progress, passato prossimo for the one that interrupts it.",
+        "ru": "В рассказе о прошлом эти два времени делят работу. Imperfetto рисует фон: как всё было, сколько кому было лет, что делали обычно, что происходило (da piccolo vivevo in campagna – «в детстве я жил в деревне», ogni estate andavamo al mare – «каждое лето мы ездили на море»). Passato prossimo двигает сюжет: отдельные законченные события (un giorno è arrivata una lettera – «однажды пришло письмо»). Частая схема: mentre + imperfetto – действие, которое шло, passato prossimo – то, что его прервало."
+      },
+      "table": [
+        [
+          "abitudine, descrizione, età",
+          "imperfetto: vivevo, era, avevo dieci anni"
+        ],
+        [
+          "evento singolo, finito",
+          "passato prossimo: è arrivato, ho conosciuto"
+        ],
+        [
+          "mentre… quando…",
+          "Mentre dormivo, è suonato il telefono."
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Da piccolo vivevo in un paese di montagna.",
+          "t": {
+            "en": "As a child I lived in a mountain village.",
+            "ru": "В детстве я жил в горной деревне."
+          }
+        },
+        {
+          "s": "Mentre dormivo, è arrivata mia zia.",
+          "t": {
+            "en": "While I was asleep, my aunt arrived.",
+            "ru": "Пока я спал, приехала тётя."
+          }
+        },
+        {
+          "s": "Ogni estate andavamo dai nonni, ma quell'anno siamo restati a casa.",
+          "t": {
+            "en": "Every summer we went to our grandparents', but that year we stayed at home.",
+            "ru": "Каждое лето мы ездили к бабушке с дедушкой, но в тот год остались дома."
+          }
+        },
+        {
+          "s": "Era una bella giornata quando ci siamo conosciuti.",
+          "t": {
+            "en": "It was a lovely day when we met.",
+            "ru": "Был чудесный день, когда мы познакомились."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Da bambino ___ sempre dai nonni. (andare)",
+          "a": "andavo",
+          "opts": [
+            "andavo",
+            "sono andato",
+            "andrò"
+          ],
+          "t": {
+            "en": "As a child I always went to my grandparents'.",
+            "ru": "В детстве я всегда ездил к бабушке с дедушкой."
+          },
+          "why": {
+            "en": "habit in the past → imperfetto",
+            "ru": "привычка в прошлом → imperfetto"
+          }
+        },
+        {
+          "s": "Ieri ___ mia zia al mercato. (incontrare)",
+          "a": "ho incontrato",
+          "opts": [
+            "ho incontrato",
+            "incontravo",
+            "incontrerò"
+          ],
+          "t": {
+            "en": "Yesterday I ran into my aunt at the market.",
+            "ru": "Вчера я встретил тётю на рынке."
+          },
+          "why": {
+            "en": "one event, finished → passato prossimo",
+            "ru": "одно законченное событие → passato prossimo"
+          }
+        },
+        {
+          "s": "Mentre cucinavo, ___ mio fratello. (arrivare)",
+          "a": "è arrivato",
+          "opts": [
+            "è arrivato",
+            "arrivava",
+            "arriverà"
+          ],
+          "t": {
+            "en": "While I was cooking, my brother arrived.",
+            "ru": "Пока я готовил, пришёл брат."
+          },
+          "why": {
+            "en": "the action that interrupts → passato prossimo",
+            "ru": "действие, которое прерывает, → passato prossimo"
+          }
+        },
+        {
+          "s": "Quando ___ piccola, vivevo in campagna. (essere)",
+          "a": "ero",
+          "opts": [
+            "ero",
+            "sono stata",
+            "sarò"
+          ],
+          "t": {
+            "en": "When I was little, I lived in the countryside.",
+            "ru": "Когда я была маленькой, я жила в деревне."
+          },
+          "why": {
+            "en": "age and description → imperfetto",
+            "ru": "возраст и описание → imperfetto"
+          }
+        },
+        {
+          "s": "L'anno scorso ___ a Roma per lavoro. (trasferirsi)",
+          "a": "mi sono trasferito",
+          "opts": [
+            "mi sono trasferito",
+            "mi trasferivo",
+            "mi trasferisco"
+          ],
+          "t": {
+            "en": "Last year I moved to Rome for work.",
+            "ru": "В прошлом году я переехал в Рим по работе."
+          },
+          "why": {
+            "en": "a single change, finished → passato prossimo",
+            "ru": "разовое событие → passato prossimo"
+          }
+        },
+        {
+          "s": "Il nonno ci ___ una storia ogni sera. (raccontare)",
+          "a": "raccontava",
+          "opts": [
+            "raccontava",
+            "ha raccontato",
+            "racconterà"
+          ],
+          "t": {
+            "en": "Grandad told us a story every evening.",
+            "ru": "Дедушка каждый вечер рассказывал нам сказку."
+          },
+          "why": {
+            "en": "ogni sera = habit → imperfetto",
+            "ru": "ogni sera – привычка → imperfetto"
+          }
+        },
+        {
+          "s": "Che cosa ___ ieri a scuola? (succedere)",
+          "a": "è successo",
+          "opts": [
+            "è successo",
+            "succedeva",
+            "succede"
+          ],
+          "t": {
+            "en": "What happened at school yesterday?",
+            "ru": "Что вчера случилось в школе?"
+          },
+          "why": {
+            "en": "a single event yesterday → passato prossimo",
+            "ru": "одно событие вчера → passato prossimo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "trapassato_prossimo",
+      "title": {
+        "en": "Had done: the trapassato prossimo",
+        "ru": "Давнопрошедшее: trapassato prossimo"
+      },
+      "note": {
+        "en": "The trapassato prossimo describes something that had already happened before another moment in the past. Form it with the imperfetto of avere or essere + past participle: avevo visto, ero partito. Avere or essere and the agreement work exactly as in the passato prossimo: Anna era già uscita. It often comes with già, mai, non ancora and prima.",
+        "ru": "Trapassato prossimo – это то, что случилось ещё раньше другого события в прошлом. Строится из imperfetto глаголов avere или essere и причастия: avevo visto, ero partito. Выбор avere или essere и согласование – как в passato prossimo: Anna era già uscita – «Анна уже ушла». Часто идёт вместе со словами già, mai, non ancora, prima."
+      },
+      "table": [
+        [
+          "io",
+          "avevo visto / ero arrivato(a)"
+        ],
+        [
+          "tu",
+          "avevi visto / eri arrivato(a)"
+        ],
+        [
+          "lui / lei",
+          "aveva visto / era arrivato(a)"
+        ],
+        [
+          "noi",
+          "avevamo visto / eravamo arrivati(e)"
+        ],
+        [
+          "voi",
+          "avevate visto / eravate arrivati(e)"
+        ],
+        [
+          "loro",
+          "avevano visto / erano arrivati(e)"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Quando sono arrivato alla stazione, il treno era già partito.",
+          "t": {
+            "en": "When I got to the station, the train had already left.",
+            "ru": "Когда я приехал на вокзал, поезд уже ушёл."
+          }
+        },
+        {
+          "s": "Non avevo mai visto il mare prima di quell'estate.",
+          "t": {
+            "en": "I had never seen the sea before that summer.",
+            "ru": "До того лета я ни разу не видел моря."
+          }
+        },
+        {
+          "s": "La nonna mi ha raccontato che si erano conosciuti a una festa.",
+          "t": {
+            "en": "Grandma told me they had met at a party.",
+            "ru": "Бабушка рассказала мне, что они познакомились на празднике."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Quando siamo arrivati, la festa ___ già finita.",
+          "a": "era",
+          "opts": [
+            "era",
+            "è",
+            "sarà"
+          ],
+          "t": {
+            "en": "When we arrived, the party had already finished.",
+            "ru": "Когда мы пришли, праздник уже закончился."
+          },
+          "why": {
+            "en": "before another past moment: era + participle",
+            "ru": "раньше другого события в прошлом: era + причастие"
+          }
+        },
+        {
+          "s": "Non ___ mai visto la neve prima. (io)",
+          "a": "avevo",
+          "opts": [
+            "avevo",
+            "ero",
+            "ho"
+          ],
+          "t": {
+            "en": "I had never seen snow before.",
+            "ru": "Раньше я никогда не видел снега."
+          },
+          "why": {
+            "en": "vedere takes avere → avevo visto",
+            "ru": "vedere спрягается с avere → avevo visto"
+          }
+        },
+        {
+          "s": "Mi ha detto che ___ già mangiato. (lui)",
+          "a": "aveva",
+          "opts": [
+            "aveva",
+            "era",
+            "avevano"
+          ],
+          "t": {
+            "en": "He told me he had already eaten.",
+            "ru": "Он сказал мне, что уже поел."
+          },
+          "why": {
+            "en": "lui → aveva mangiato",
+            "ru": "lui → aveva mangiato"
+          }
+        },
+        {
+          "s": "Quando l'ho chiamata, Anna ___ già uscita.",
+          "a": "era",
+          "opts": [
+            "era",
+            "aveva",
+            "è stata"
+          ],
+          "t": {
+            "en": "When I called her, Anna had already gone out.",
+            "ru": "Когда я ей позвонил, Анна уже ушла."
+          },
+          "why": {
+            "en": "uscire takes essere → era uscita",
+            "ru": "uscire спрягается с essere → era uscita"
+          }
+        },
+        {
+          "s": "I bambini erano stanchi perché non ___ dormito.",
+          "a": "avevano",
+          "opts": [
+            "avevano",
+            "erano",
+            "hanno"
+          ],
+          "t": {
+            "en": "The children were tired because they hadn't slept.",
+            "ru": "Дети устали, потому что не выспались."
+          },
+          "why": {
+            "en": "loro → avevano dormito",
+            "ru": "loro → avevano dormito"
+          }
+        },
+        {
+          "s": "Ho perso il libro che mi ___ dato il nonno.",
+          "a": "aveva",
+          "opts": [
+            "aveva",
+            "era",
+            "avrà"
+          ],
+          "t": {
+            "en": "I lost the book Grandad had given me.",
+            "ru": "Я потерял книгу, которую мне подарил дедушка."
+          },
+          "why": {
+            "en": "dare takes avere → aveva dato",
+            "ru": "dare спрягается с avere → aveva dato"
+          }
+        },
+        {
+          "s": "Ci siamo ricordati che ___ dimenticato le chiavi.",
+          "a": "avevamo",
+          "opts": [
+            "avevamo",
+            "eravamo",
+            "abbiamo"
+          ],
+          "t": {
+            "en": "We remembered that we had forgotten the keys.",
+            "ru": "Мы вспомнили, что забыли ключи."
+          },
+          "why": {
+            "en": "noi → avevamo dimenticato",
+            "ru": "noi → avevamo dimenticato"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Sei mai stata in montagna d'inverno?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Have you ever been to the mountains in winter?"
+        ],
+        "ru": [
+          "Ты когда-нибудь была в горах зимой?"
+        ]
+      }
+    },
+    {
+      "s": "Sono nato in un piccolo paese vicino al mare.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I was born in a small village by the sea."
+        ],
+        "ru": [
+          "Я родился в маленькой деревне у моря.",
+          "Я родился в маленьком городке у моря."
+        ]
+      }
+    },
+    {
+      "s": "Da piccola passavo tutte le estati dai nonni.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "As a child I spent every summer at my grandparents'.",
+          "As a little girl I spent all my summers with my grandparents."
+        ],
+        "ru": [
+          "В детстве я каждое лето проводила у бабушки с дедушкой."
+        ]
+      }
+    },
+    {
+      "s": "Mio nonno raccontava sempre storie della sua infanzia.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "My grandfather always told stories about his childhood."
+        ],
+        "ru": [
+          "Дедушка всегда рассказывал истории из своего детства."
+        ]
+      }
+    },
+    {
+      "s": "Non ho mai dimenticato il nostro primo viaggio insieme.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I've never forgotten our first trip together."
+        ],
+        "ru": [
+          "Я так и не забыл нашу первую совместную поездку.",
+          "Я до сих пор помню нашу первую совместную поездку."
+        ]
+      }
+    },
+    {
+      "s": "Ti ricordi la casa dove siamo cresciuti?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Do you remember the house where we grew up?"
+        ],
+        "ru": [
+          "Помнишь дом, где мы выросли?"
+        ]
+      }
+    },
+    {
+      "s": "Quando avevo dieci anni, ci siamo trasferiti a Torino.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "When I was ten, we moved to Turin."
+        ],
+        "ru": [
+          "Когда мне было десять, мы переехали в Турин."
+        ]
+      }
+    },
+    {
+      "s": "Mia zia ha vissuto per vent'anni all'estero.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "My aunt lived abroad for twenty years."
+        ],
+        "ru": [
+          "Тётя двадцать лет прожила за границей."
+        ]
+      }
+    },
+    {
+      "s": "Che cosa è successo dopo la festa?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "What happened after the party?"
+        ],
+        "ru": [
+          "Что было после праздника?",
+          "Что случилось после праздника?"
+        ]
+      }
+    },
+    {
+      "s": "Ci siamo conosciuti a scuola tanti anni fa.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "We met at school many years ago."
+        ],
+        "ru": [
+          "Мы познакомились в школе много лет назад."
+        ]
+      }
+    },
+    {
+      "s": "Allora non c'erano i telefoni, scrivevamo lettere.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Back then there were no phones, we wrote letters."
+        ],
+        "ru": [
+          "Тогда телефонов не было, мы писали письма."
+        ]
+      }
+    },
+    {
+      "s": "È stata un'esperienza che non dimenticherò mai.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "It was an experience I'll never forget."
+        ],
+        "ru": [
+          "Этого я никогда не забуду.",
+          "Такое не забывается."
+        ]
+      }
+    },
+    {
+      "s": "Quando sono arrivata, la nonna aveva già preparato il pranzo.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "When I arrived, Grandma had already made lunch."
+        ],
+        "ru": [
+          "Когда я пришла, бабушка уже приготовила обед."
+        ]
+      }
+    },
+    {
+      "s": "Da bambino ero molto timido e parlavo poco.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "As a child I was very shy and didn't talk much."
+        ],
+        "ru": [
+          "В детстве я был очень застенчивым и мало говорил."
+        ]
+      }
+    },
+    {
+      "s": "I miei nonni sono nati e cresciuti in campagna.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "My grandparents were born and grew up in the countryside."
+        ],
+        "ru": [
+          "Мои бабушка и дедушка родились и выросли в деревне."
+        ]
+      }
+    },
+    {
+      "s": "Non mi ricordo come si chiamava la mia prima maestra.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I don't remember what my first teacher was called."
+        ],
+        "ru": [
+          "Не помню, как звали мою первую учительницу."
+        ]
+      }
+    },
+    {
+      "s": "Prima di trasferirmi qui, non avevo mai vissuto da solo.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Before I moved here, I'd never lived on my own."
+        ],
+        "ru": [
+          "До переезда сюда я никогда не жил один."
+        ]
+      }
+    },
+    {
+      "s": "Ho conosciuto tuo zio al matrimonio di un'amica.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I met your uncle at a friend's wedding."
+        ],
+        "ru": [
+          "С твоим дядей я познакомился на свадьбе у подруги."
+        ]
+      }
+    },
+    {"s": "Da piccolo passavo tutte le estati dai nonni in campagna.", "tok": [], "r": "", "alt": [], "t": {"en": ["As a child I spent every summer at my grandparents' in the country."], "ru": ["В детстве я проводил каждое лето у бабушки с дедушкой в деревне.", "Маленьким я каждое лето жил у бабушки с дедушкой за городом."]}},
+    {"s": "Ai miei tempi non c'erano i cellulari.", "tok": [], "r": "", "alt": [], "t": {"en": ["In my day there were no mobile phones.", "Back in my day there were no cell phones."], "ru": ["В моё время не было мобильных телефонов."]}},
+    {"s": "L'adolescenza è stata per me un periodo difficile.", "tok": [], "r": "", "alt": [], "t": {"en": ["Adolescence was a difficult time for me."], "ru": ["Подростковый возраст был для меня трудным временем."]}},
+    {"s": "Quel viaggio è stato una vera svolta nella mia vita.", "tok": [], "r": "", "alt": [], "t": {"en": ["That trip was a real turning point in my life."], "ru": ["Та поездка стала настоящим поворотным моментом в моей жизни."]}},
+    {"s": "Non ho nessun rimpianto, rifarei tutto.", "tok": [], "r": "", "alt": [], "t": {"en": ["I have no regrets, I would do it all again."], "ru": ["Я ни о чём не жалею, я бы всё повторил."]}},
+    {"s": "All'improvviso mi è venuto in mente il suo nome.", "tok": [], "r": "", "alt": [], "t": {"en": ["Suddenly his name came to mind.", "Suddenly I remembered his name."], "ru": ["Вдруг я вспомнил его имя."]}},
+    {"s": "Quella giornata mi è rimasta impressa per sempre.", "tok": [], "r": "", "alt": [], "t": {"en": ["That day has stuck in my mind forever."], "ru": ["Тот день навсегда врезался мне в память."]}},
+    {"s": "Dopo il divorzio ha deciso di voltare pagina.", "tok": [], "r": "", "alt": [], "t": {"en": ["After the divorce she decided to turn the page.", "After the divorce she decided to move on."], "ru": ["После развода она решила начать с чистого листа."]}},
+    {"s": "A trent'anni si è trasferito all'estero e ha cambiato vita.", "tok": [], "r": "", "alt": [], "t": {"en": ["At thirty he moved abroad and changed his life."], "ru": ["В тридцать лет он переехал за границу и начал новую жизнь."]}},
+    {"s": "All'inizio è stato duro, ma col tempo mi sono ambientato.", "tok": [], "r": "", "alt": [], "t": {"en": ["At first it was hard, but over time I settled in."], "ru": ["Сначала было тяжело, но со временем я освоился."]}},
+    {"s": "Non mi sono mai abituato al freddo del nord.", "tok": [], "r": "", "alt": [], "t": {"en": ["I never got used to the cold in the north."], "ru": ["Я так и не привык к холоду на севере."]}},
+    {"s": "Mi sono reso conto troppo tardi di aver commesso un errore.", "tok": [], "r": "", "alt": [], "t": {"en": ["I realized too late that I had made a mistake."], "ru": ["Я слишком поздно понял, что совершил ошибку."]}},
+    {"s": "Per la prima volta ho preso un aereo da solo.", "tok": [], "r": "", "alt": [], "t": {"en": ["For the first time I took a plane on my own."], "ru": ["Я впервые полетел на самолёте один."]}},
+    {"s": "Da allora non l'ho mai più visto.", "tok": [], "r": "", "alt": [], "t": {"en": ["Since then I have never seen him again."], "ru": ["С тех пор я больше никогда его не видел."]}},
+    {"s": "Ogni volta che guardo l'album di famiglia mi commuovo.", "tok": [], "r": "", "alt": [], "t": {"en": ["Every time I look at the family album I get emotional.", "Every time I look at the family album I am moved."], "ru": ["Каждый раз, когда я смотрю семейный альбом, у меня наворачиваются слёзы.", "Каждый раз, листая семейный альбом, я расчувствуюсь."]}},
+    {"s": "Mio nonno raccontava sempre lo stesso aneddoto sulla guerra.", "tok": [], "r": "", "alt": [], "t": {"en": ["My grandfather always told the same anecdote about the war."], "ru": ["Мой дедушка всегда рассказывал одну и ту же историю о войне."]}},
+    {"s": "A quei tempi la vita era più semplice e spensierata.", "tok": [], "r": "", "alt": [], "t": {"en": ["In those days life was simpler and more carefree."], "ru": ["В те времена жизнь была проще и беззаботнее."]}},
+    {"s": "La morte di mia nonna ha lasciato il segno su tutta la famiglia.", "tok": [], "r": "", "alt": [], "t": {"en": ["My grandmother's death left its mark on the whole family."], "ru": ["Смерть бабушки оставила след на всей семье."]}},
+    {"s": "Era un bambino molto vivace e un po' ribelle.", "tok": [], "r": "", "alt": [], "t": {"en": ["He was a very lively and slightly rebellious child."], "ru": ["Он был очень бойким и немного непокорным ребёнком."]}},
+    {"s": "Finora è stata un'esperienza indimenticabile.", "tok": [], "r": "", "alt": [], "t": {"en": ["So far it has been an unforgettable experience."], "ru": ["Пока что это незабываемый опыт."]}},
+    {"s": "Quando ero giovane volevo fare esperienza in giro per il mondo.", "tok": [], "r": "", "alt": [], "t": {"en": ["When I was young I wanted to gain experience around the world."], "ru": ["Когда я был молод, я хотел набраться опыта, путешествуя по миру."]}},
+    {"s": "Si sono sposati presto e hanno messo su famiglia.", "tok": [], "r": "", "alt": [], "t": {"en": ["They got married young and started a family."], "ru": ["Они рано поженились и завели семью."]}},
+    {"s": "Non so come, ma alla fine ce l'abbiamo fatta.", "tok": [], "r": "", "alt": [], "t": {"en": ["I don't know how, but in the end we made it."], "ru": ["Не знаю как, но в итоге мы справились."]}},
+    {"s": "Ormai sono passati vent'anni dal trasloco.", "tok": [], "r": "", "alt": [], "t": {"en": ["Twenty years have passed since the move by now.", "It has been twenty years since the move."], "ru": ["С переезда прошло уже двадцать лет."]}},
+    {"s": "A un certo punto ho capito che dovevo andarmene.", "tok": [], "r": "", "alt": [], "t": {"en": ["At some point I understood I had to leave."], "ru": ["В какой-то момент я понял, что мне надо уехать."]}},
+    {"s": "Ripenso spesso alla mia città natale con nostalgia.", "tok": [], "r": "", "alt": [], "t": {"en": ["I often think back to my hometown with nostalgia."], "ru": ["Я часто с тоской вспоминаю родной город."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Old photos",
+      "ru": "Старые фотографии"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Guarda, ho trovato le vecchie foto di famiglia!",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Look, I've found the old family photos!",
+          "ru": "Смотри, я нашёл старые семейные фотографии!"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Che belle! Chi è questo bambino con il cappello?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "How lovely! Who's this little boy in the hat?",
+          "ru": "Какие чудесные! А кто этот мальчик в шляпе?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Sono io! Avevo sei anni e vivevamo ancora in paese.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "That's me! I was six and we still lived in the village.",
+          "ru": "Это я! Мне было шесть, и мы ещё жили в деревне."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "E la signora accanto a te?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "And the lady next to you?",
+          "ru": "А женщина рядом с тобой?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "È mia nonna Rosa. Ogni domenica cucinava per tutta la famiglia.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "That's my grandma Rosa. Every Sunday she cooked for the whole family.",
+          "ru": "Это моя бабушка Роза. Каждое воскресенье она готовила на всю семью."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Ti ricordi i suoi piatti?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Do you remember her cooking?",
+          "ru": "Помнишь, что она готовила?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Certo! Non ho mai mangiato una pasta così buona.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Of course! I've never had pasta that good since.",
+          "ru": "Конечно! Такой вкусной пасты я больше нигде не ел."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "E quando vi siete trasferiti in città?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "And when did you move to the city?",
+          "ru": "А когда вы переехали в город?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Quando avevo dodici anni. All'inizio piangevo sempre.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "When I was twelve. At first I cried all the time.",
+          "ru": "Когда мне было двенадцать. Поначалу я всё время плакал."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Perché? Che cosa era successo?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Why? What had happened?",
+          "ru": "Почему? Что случилось?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Avevo lasciato tutti i miei amici in paese.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I'd left all my friends behind in the village.",
+          "ru": "Все мои друзья остались в деревне."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Capisco. Però guarda qui: in questa foto ridi!",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I see. But look here: in this photo you're laughing!",
+          "ru": "Понимаю. Но смотри: здесь ты смеёшься!"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Sì, era il mio primo compleanno in città.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Yes, it was my first birthday in the city.",
+          "ru": "Да, это мой первый день рождения в городе."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Who cooked for the family every Sunday?",
+          "ru": "Кто каждое воскресенье готовил на всю семью?"
+        },
+        "opts": {
+          "en": [
+            "his grandma Rosa",
+            "his mother",
+            "he did"
+          ],
+          "ru": [
+            "бабушка Роза",
+            "его мама",
+            "он сам"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "Why was he sad at first in the city?",
+          "ru": "Почему поначалу в городе ему было грустно?"
+        },
+        "opts": {
+          "en": [
+            "he had left his friends in the village",
+            "he didn't like his new school",
+            "the flat was too small"
+          ],
+          "ru": [
+            "его друзья остались в деревне",
+            "ему не нравилась новая школа",
+            "квартира была слишком маленькой"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "The old diary", "ru": "Старый дневник"},
+    "names": ["Giorgio", "Franco", "Leone", "Paola"],
+    "lines": [
+      {"who": "text", "s": "Mentre preparava il trasloco, Giorgio ha trovato sotto il letto una vecchia scatola.", "tok": [], "r": "", "t": {"en": "While he was packing for the move, Giorgio found an old box under the bed.", "ru": "Собираясь к переезду, Джорджо нашёл под кроватью старую коробку."}},
+      {"who": "text", "s": "Dentro c'erano l'album di famiglia, le foto del paese e il suo diario di quando aveva dieci anni.", "tok": [], "r": "", "t": {"en": "Inside were the family album, photos of his village and the diary he kept when he was ten.", "ru": "В ней лежали семейный альбом, фотографии родной деревни и его дневник, который он вёл в десять лет."}},
+      {"who": "text", "s": "Si è seduto per terra e ha cominciato a leggere.", "tok": [], "r": "", "t": {"en": "He sat down on the floor and started to read.", "ru": "Он сел прямо на пол и начал читать."}},
+      {"who": "text", "s": "A quei tempi viveva in paese con i genitori e con lo zio Franco, che lo chiamava «Leone».", "tok": [], "r": "", "t": {"en": "In those days he lived in the village with his parents and his uncle Franco, who called him \"Lion\".", "ru": "Тогда он жил в деревне с родителями и дядей Франко, который звал его «Лев»."}},
+      {"who": "text", "s": "Lo chiamava così per ridere: da piccolo Giorgio era così pauroso che dormiva sempre con la luce accesa.", "tok": [], "r": "", "t": {"en": "He called him that as a joke: as a child Giorgio was so timid that he always slept with the light on.", "ru": "Звал он его так в шутку: маленький Джорджо был таким трусишкой, что всегда спал при свете."}},
+      {"who": "text", "s": "Nel diario raccontava le sue avventure: il bosco, il fiume, le gite con gli amici.", "tok": [], "r": "", "t": {"en": "In the diary he wrote about his adventures: the woods, the river, the trips with his friends.", "ru": "В дневнике он описывал свои приключения: лес, речку, походы с друзьями."}},
+      {"who": "text", "s": "In una pagina aveva scritto in rosso: «Da grande voglio sposare Paola, la bambina più coraggiosa del paese.»", "tok": [], "r": "", "t": {"en": "On one page he had written in red: \"When I grow up I want to marry Paola, the bravest girl in the village.\"", "ru": "На одной странице красным было написано: «Когда вырасту, женюсь на Паоле – она самая смелая девочка в деревне»."}},
+      {"who": "text", "s": "Giorgio ha riso così tanto che sua moglie è venuta a vedere che cosa era successo.", "tok": [], "r": "", "t": {"en": "Giorgio laughed so hard that his wife came to see what had happened.", "ru": "Джорджо так расхохотался, что жена пришла посмотреть, что случилось."}},
+      {"who": "text", "s": "Ha letto la pagina e ha detto: «Vedi? Da allora non sei cambiato: sei sempre un po' pauroso, ma hai fatto la scelta giusta!»", "tok": [], "r": "", "t": {"en": "She read the page and said: \"See? You haven't changed since then: you're still a bit timid, but you made the right choice!\"", "ru": "Она прочитала страницу и сказала: «Видишь? С тех пор ты не изменился: всё такой же трусишка, но выбор сделал правильный!»"}},
+      {"who": "text", "s": "La moglie di Giorgio, naturalmente, si chiama Paola.", "tok": [], "r": "", "t": {"en": "Giorgio's wife, of course, is called Paola.", "ru": "Жену Джорджо, конечно же, зовут Паола."}}
+    ],
+    "questions": [
+      {"q": {"en": "Where did Giorgio find the diary?", "ru": "Где Джорджо нашёл дневник?"}, "opts": {"en": ["Under the bed", "At his uncle's", "In the village"], "ru": ["Под кроватью", "У дяди", "В деревне"]}, "a": 0},
+      {"q": {"en": "Why did his uncle call him \"Lion\"?", "ru": "Почему дядя звал его «Лев»?"}, "opts": {"en": ["He was very brave", "As a joke: he was timid", "He had long hair"], "ru": ["Он был очень смелым", "В шутку: он был трусишкой", "У него были длинные волосы"]}, "a": 1},
+      {"q": {"en": "Who is Paola?", "ru": "Кто такая Паола?"}, "opts": {"en": ["His sister", "His wife", "His teacher"], "ru": ["Его сестра", "Его жена", "Его учительница"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u21s1", "words": ["infanzia", "adolescenza", "giovinezza", "gioventu", "nascere", "nascita", "crescere", "asilo", "gita_scolastica", "paese", "citta_natale", "radici", "origine", "da_giovane", "spensierato", "vivace", "ribelle", "coraggioso", "pauroso", "avventura"], "grammar": []},
+    {"key": "u21s2", "words": ["ricordo", "ricordare", "ripensare", "rivivere", "venire_in_mente", "rimanere_impresso", "sciare_il_segno", "nostalgia", "nostalgico", "rimpianto", "rimpiangere", "rimorso", "pentirsi", "diario", "album_di_famiglia", "ndimenticabile", "memorabile", "vivido", "commuoversi", "emozionarsi", "fare_tesoro_di", "accorgersi", "rendersi_conto", "rifare"], "grammar": ["trapassato_prossimo"]},
+    {"key": "u21s3", "words": ["vita", "svolta", "scelta", "tappa", "traguardo", "trasloco", "trasferirsi", "sistemarsi", "ambientarsi", "abituarsi", "cambiare_vita", "voltare_pagina", "mettere_su_famiglia", "realizzare", "realizzare_un_sogno", "ottenere", "successo", "fallimento", "opportunita", "sfida", "farcela", "cavarsela", "maturare", "nvecchiare", "vecchiaia", "morte", "morire", "perdita", "andarsene", "vero"], "grammar": []},
+    {"key": "u21s4", "words": ["passato", "periodo", "ai_miei_tempi", "a_quei_tempi", "n_passato", "tempo_fa", "all_epoca", "ormai", "di_recente", "da_allora", "nel_frattempo", "all_improvviso", "mprovvisamente", "a_un_certo_punto", "finora", "appena", "mai_piu", "man_mano", "col_tempo", "raccontare", "aneddoto", "episodio", "avvenimento", "succedere", "capitare", "accadere", "cellulare", "ridere", "all_inizio", "siete", "il_nord"], "grammar": ["passato_imperfetto"]},
+    {"key": "u21s5", "words": ["zio", "zia", "conoscere", "soprannome", "confessare", "esperienza", "fare_esperienza", "sperimentare", "sbaglio", "commettere_un_errore", "soddisfazione", "destino", "fortuna", "sfortuna", "fortunato", "guerra", "difficile", "divorzio", "ce", "il_mondo"], "grammar": []}
+  ]
+}

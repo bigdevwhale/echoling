@@ -1,0 +1,197 @@
+{
+  "id": "u6",
+  "level": "A1",
+  "place": "station",
+  "title": {"en": "On the move", "ru": "В дорогу"},
+  "words": [
+    {"id": "densha", "w": "電車", "r": "densha", "k": "でんしゃ", "g": "", "t": {"en": ["train"], "ru": ["поезд", "электричка"]}, "pic": "train"},
+    {"id": "basu", "w": "バス", "r": "basu", "k": "バス", "g": "", "t": {"en": ["bus"], "ru": ["автобус"]}, "pic": "bus"},
+    {"id": "takushii", "w": "タクシー", "r": "takushī", "k": "タクシー", "g": "", "t": {"en": ["taxi"], "ru": ["такси"]}, "pic": "taxi"},
+    {"id": "hikouki", "w": "飛行機", "r": "hikōki", "k": "ひこうき", "g": "", "t": {"en": ["plane", "aeroplane"], "ru": ["самолёт"]}, "pic": "plane"},
+    {"id": "jitensha", "w": "自転車", "r": "jitensha", "k": "じてんしゃ", "g": "", "t": {"en": ["bicycle", "bike"], "ru": ["велосипед"]}, "pic": "bicycle"},
+    {"id": "chikatetsu", "w": "地下鉄", "r": "chikatetsu", "k": "ちかてつ", "g": "", "t": {"en": ["underground", "subway", "metro"], "ru": ["метро"]}, "pic": "underground"},
+    {"id": "kippu", "w": "切符", "r": "kippu", "k": "きっぷ", "g": "", "t": {"en": ["ticket"], "ru": ["билет"]}, "pic": "ticket"},
+    {"id": "kuukou", "w": "空港", "r": "kūkō", "k": "くうこう", "g": "", "t": {"en": ["airport"], "ru": ["аэропорт"]}, "pic": "airport"},
+    {"id": "iku", "w": "行く", "r": "iku", "k": "いく", "g": "", "t": {"en": ["to go"], "ru": ["идти", "ехать"]}, "pic": ""},
+    {"id": "kuru", "w": "来る", "r": "kuru", "k": "くる", "g": "", "t": {"en": ["to come"], "ru": ["приходить", "приезжать"]}, "pic": ""},
+    {"id": "kaeru", "w": "帰る", "r": "kaeru", "k": "かえる", "g": "", "t": {"en": ["to go home", "to return"], "ru": ["возвращаться", "идти домой"]}, "pic": ""},
+    {"id": "kau", "w": "買う", "r": "kau", "k": "かう", "g": "", "t": {"en": ["to buy"], "ru": ["покупать", "купить"]}, "pic": ""},
+    {"id": "toukyou", "w": "東京", "r": "Tōkyō", "k": "とうきょう", "g": "", "t": {"en": ["Tokyo"], "ru": ["Токио"]}, "pic": ""},
+    {"id": "kyouto", "w": "京都", "r": "Kyōto", "k": "きょうと", "g": "", "t": {"en": ["Kyoto"], "ru": ["Киото"]}, "pic": ""},
+    {"id": "kyou", "w": "今日", "r": "kyō", "k": "きょう", "g": "", "t": {"en": ["today"], "ru": ["сегодня"]}, "pic": ""},
+    {"id": "ashita", "w": "明日", "r": "ashita", "k": "あした", "g": "", "t": {"en": ["tomorrow"], "ru": ["завтра"]}, "pic": ""},
+    {"id": "aruite", "w": "歩いて", "r": "aruite", "k": "あるいて", "g": "", "t": {"en": ["on foot"], "ru": ["пешком"]}, "pic": ""},
+    {"id": "tsugi", "w": "次", "r": "tsugi", "k": "つぎ", "g": "", "t": {"en": ["next"], "ru": ["следующий"]}, "pic": ""},
+    {"id": "oriru", "w": "降りる", "r": "oriru", "k": "おりる", "g": "", "t": {"en": ["to get off"], "ru": ["выходить (из транспорта)", "сходить"]}, "pic": ""},
+    {"id": "basutei", "w": "バス停", "r": "basutei", "k": "バスてい", "g": "", "t": {"en": ["bus stop"], "ru": ["автобусная остановка", "остановка"]}, "pic": "bus_stop"},
+    {"id": "hayai", "w": "早い", "r": "hayai", "k": "はやい", "g": "", "t": {"en": ["early", "fast"], "ru": ["ранний", "быстрый"]}, "pic": ""},
+    {"id": "osoi", "w": "遅い", "r": "osoi", "k": "おそい", "g": "", "t": {"en": ["late", "slow"], "ru": ["поздний", "медленный"]}, "pic": ""},
+    {"id": "bansen", "w": "番線", "r": "bansen", "k": "ばんせん", "g": "", "t": {"en": ["track number", "platform number"], "ru": ["путь", "номер пути"]}, "pic": ""},
+    {"id": "kakaru", "w": "かかる", "r": "kakaru", "k": "かかる", "g": "", "t": {"en": ["to take (time)", "to cost"], "ru": ["занимать (время)", "стоить"]}, "pic": ""},
+    {"id": "jikan", "w": "時間", "r": "jikan", "k": "じかん", "g": "", "t": {"en": ["time", "hour"], "ru": ["время", "час"]}, "pic": ""},
+    {"id": "oosaka", "w": "大阪", "r": "ōsaka", "k": "おおさか", "g": "", "t": {"en": ["Osaka"], "ru": ["Осака"]}, "pic": ""},
+    {"id": "kyuukou", "w": "急行", "r": "kyūkō", "k": "きゅうこう", "g": "", "t": {"en": ["express (train)"], "ru": ["экспресс"]}, "pic": ""},
+    {"id": "futsuu", "w": "普通", "r": "futsū", "k": "ふつう", "g": "", "t": {"en": ["local train", "normal"], "ru": ["обычный", "пригородный поезд"]}, "pic": ""},
+    {"id": "isogu", "w": "急ぐ", "r": "isogu", "k": "いそぐ", "g": "", "t": {"en": ["to hurry"], "ru": ["спешить", "торопиться"]}, "pic": "hurry"},
+    {"id": "unten_suru", "w": "運転する", "r": "unten suru", "k": "うんてんする", "g": "", "t": {"en": ["to drive"], "ru": ["водить машину", "вести"]}, "pic": "to_drive"},
+    {"id": "iki", "w": "行き", "r": "iki", "k": "いき", "g": "", "t": {"en": ["bound for", "going"], "ru": ["в направлении", "до"]}, "pic": ""},
+    {"id": "noriba", "w": "乗り場", "r": "noriba", "k": "のりば", "g": "", "t": {"en": ["stop", "stand (for transport)"], "ru": ["остановка", "стоянка"]}, "pic": "stop"},
+    {"id": "ekiin", "w": "駅員", "r": "ekiin", "k": "えきいん", "g": "", "t": {"en": ["station staff"], "ru": ["работник станции"]}, "pic": ""},
+    {"id": "joukyaku", "w": "乗客", "r": "jōkyaku", "k": "じょうきゃく", "g": "", "t": {"en": ["passenger"], "ru": ["пассажир"]}, "pic": "passenger"},
+    {"id": "kippu_uriba", "w": "切符売り場", "r": "kippu uriba", "k": "きっぷうりば", "g": "", "t": {"en": ["ticket office"], "ru": ["билетная касса", "касса"]}, "pic": "ticket_office"},
+    {"id": "kenbaiki", "w": "券売機", "r": "kenbaiki", "k": "けんばいき", "g": "", "t": {"en": ["ticket machine"], "ru": ["билетный автомат"]}, "pic": "ticket_machine"},
+    {"id": "hassha", "w": "発車", "r": "hassha", "k": "はっしゃ", "g": "", "t": {"en": ["departure (of a train or bus)"], "ru": ["отправление"]}, "pic": ""},
+    {"id": "shuuden", "w": "終電", "r": "shūden", "k": "しゅうでん", "g": "", "t": {"en": ["last train"], "ru": ["последний поезд", "последняя электричка"]}, "pic": ""},
+    {"id": "shihatsu", "w": "始発", "r": "shihatsu", "k": "しはつ", "g": "", "t": {"en": ["first train"], "ru": ["первый поезд"]}, "pic": "train"},
+    {"id": "manin", "w": "満員", "r": "man'in", "k": "まんいん", "g": "", "t": {"en": ["full", "packed"], "ru": ["переполненный", "битком"]}, "pic": "full_glass"},
+    {"id": "tokkyuu", "w": "特急", "r": "tokkyū", "k": "とっきゅう", "g": "", "t": {"en": ["limited express"], "ru": ["скорый поезд", "экспресс"]}, "pic": "train"},
+    {"id": "kakueki_teisha", "w": "各駅停車", "r": "kakueki teisha", "k": "かくえきていしゃ", "g": "", "t": {"en": ["local train (stops at every station)"], "ru": ["поезд со всеми остановками"]}, "pic": ""},
+    {"id": "kaisoku", "w": "快速", "r": "kaisoku", "k": "かいそく", "g": "", "t": {"en": ["rapid train"], "ru": ["скорый поезд", "ускоренный поезд"]}, "pic": "train"},
+    {"id": "gousha", "w": "号車", "r": "gōsha", "k": "ごうしゃ", "g": "", "t": {"en": ["car number (of a train)"], "ru": ["вагон", "номер вагона"]}, "pic": ""},
+    {"id": "minato", "w": "港", "r": "minato", "k": "みなと", "g": "", "t": {"en": ["port", "harbour"], "ru": ["порт", "гавань"]}, "pic": "port"},
+    {"id": "douro", "w": "道路", "r": "dōro", "k": "どうろ", "g": "", "t": {"en": ["road"], "ru": ["дорога", "шоссе"]}, "pic": "road"},
+    {"id": "jidousha", "w": "自動車", "r": "jidōsha", "k": "じどうしゃ", "g": "", "t": {"en": ["car", "automobile"], "ru": ["автомобиль"]}, "pic": "car"},
+    {"id": "baiku", "w": "バイク", "r": "baiku", "k": "バイク", "g": "", "t": {"en": ["motorbike"], "ru": ["мотоцикл"]}, "pic": "motorbike"},
+    {"id": "rentakaa", "w": "レンタカー", "r": "rentakā", "k": "レンタカー", "g": "", "t": {"en": ["rental car", "hire car"], "ru": ["машина напрокат", "прокатная машина"]}, "pic": ""},
+    {"id": "annaijo", "w": "案内所", "r": "annaijo", "k": "あんないじょ", "g": "", "t": {"en": ["information desk"], "ru": ["справочное бюро", "справочная"]}, "pic": "information_desk"},
+    {"id": "meisho", "w": "名所", "r": "meisho", "k": "めいしょ", "g": "", "t": {"en": ["famous place", "sight"], "ru": ["достопримечательность"]}, "pic": ""},
+    {"id": "nanbansen", "w": "何番線", "r": "nanbansen", "k": "なんばんせん", "g": "", "t": {"en": ["which platform", "which track"], "ru": ["какой путь", "с какого пути"]}, "pic": ""},
+    {"id": "teikiken", "w": "定期券", "r": "teikiken", "k": "ていきけん", "g": "", "t": {"en": ["season ticket", "commuter pass"], "ru": ["проездной"]}, "pic": ""},
+    {"id": "tobu", "w": "飛ぶ", "r": "tobu", "k": "とぶ", "g": "", "t": {"en": ["to fly"], "ru": ["летать", "лететь"]}, "pic": "to_fly"},
+    {"id": "suwaru", "w": "座る", "r": "suwaru", "k": "すわる", "g": "", "t": {"en": ["to sit down", "to sit"], "ru": ["садиться", "сидеть"]}, "pic": "to_sit"},
+    {"id": "tatsu", "w": "立つ", "r": "tatsu", "k": "たつ", "g": "", "t": {"en": ["to stand", "to stand up"], "ru": ["стоять", "вставать"]}, "pic": ""},
+    {"id": "komu", "w": "混む", "r": "komu", "k": "こむ", "g": "", "t": {"en": ["to be crowded"], "ru": ["быть переполненным", "толпиться"]}, "pic": "crowded"},
+    {"id": "kousoku_douro", "w": "高速道路", "r": "kōsoku dōro", "k": "こうそくどうろ", "g": "", "t": {"en": ["motorway", "highway"], "ru": ["скоростная дорога", "автомагистраль"]}, "pic": "motorway"},
+    {"id": "byou", "w": "秒", "r": "byō", "k": "びょう", "g": "", "t": {"en": ["second (of time)"], "ru": ["секунда"]}, "pic": ""},
+    {"id": "ekimae", "w": "駅前", "r": "ekimae", "k": "えきまえ", "g": "", "t": {"en": ["in front of the station"], "ru": ["привокзальная площадь", "у станции"]}, "pic": ""},
+    {"id": "shinkansen", "w": "新幹線", "r": "shinkansen", "k": "しんかんせん", "g": "", "t": {"en": ["bullet train", "shinkansen"], "ru": ["скоростной поезд", "синкансэн"]}, "pic": "train"},
+    {"id": "oufuku", "w": "往復", "r": "ōfuku", "k": "おうふく", "g": "", "t": {"en": ["round trip", "return (ticket)"], "ru": ["туда и обратно"]}, "pic": ""},
+    {"id": "katamichi", "w": "片道", "r": "katamichi", "k": "かたみち", "g": "", "t": {"en": ["one way", "single (ticket)"], "ru": ["в одну сторону"]}, "pic": ""},
+    {"id": "hoomu", "w": "ホーム", "r": "hōmu", "k": "ホーム", "g": "", "t": {"en": ["platform (station)"], "ru": ["платформа", "перрон"]}, "pic": "platform"},
+    {"id": "otona", "w": "大人", "r": "otona", "k": "おとな", "g": "", "t": {"en": ["adult", "grown-up"], "ru": ["взрослый"]}, "pic": ""},
+    {"id": "e_2", "w": "へ", "r": "e", "k": "へ", "g": "", "t": {"en": ["(particle of direction) to"], "ru": ["(частица направления) в", "на"]}, "pic": ""},
+    {"id": "shinjuku", "w": "新宿", "r": "Shinjuku", "k": "しんじゅく", "g": "", "t": {"en": ["Shinjuku (district of Tokyo)"], "ru": ["Синдзюку (район Токио)"]}, "pic": ""},
+    {"id": "norikaemasu", "w": "乗り換えます", "r": "norikaemasu", "k": "のりかえます", "g": "", "t": {"en": ["change trains (polite)"], "ru": ["делать пересадку (вежл.)"]}, "pic": ""},
+    {"id": "umi_e_iku", "w": "海へ行く", "r": "umi e iku", "k": "うみへいく", "g": "", "t": {"en": ["go to the sea"], "ru": ["поехать на море"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "e_ni_motion",
+      "title": {"en": "Going places: 行きます・来ます・帰ります + へ / に", "ru": "Куда: 行きます・来ます・帰ります + へ / に"},
+      "note": {
+        "en": "行きます (go), 来ます (come) and 帰ります (go back home) mark the destination with へ or に: 京都へ行きます。 – “I'm going to Kyoto.” へ is written へ but read “e”. 家に帰ります。 – “I'm going home.” Time words like 今日 and 明日 need no particle. One verb covers both “walk” and “ride”: 行きます is “go” by any means.",
+        "ru": "Глаголы 行きます («идти, ехать»), 来ます («приходить, приезжать») и 帰ります («возвращаться домой») отмечают цель частицей へ или に: 京都へ行きます。 – «Я еду в Киото». へ пишется へ, а читается «э». 家に帰ります。 – «Я иду домой». Слова 今日 и 明日 частиц не требуют. Японский глагол не различает «идти» и «ехать»: 行きます – и то и другое."
+      },
+      "table": [["行く", "行きます", "行きません"], ["来る", "来ます", "来ません"], ["帰る", "帰ります", "帰りません"]],
+      "examples": [
+        {"s": "明日、京都へ行きます。", "t": {"en": "Tomorrow I'm going to Kyoto.", "ru": "Завтра я еду в Киото."}},
+        {"s": "今日、家に帰ります。", "t": {"en": "I'm going home today.", "ru": "Сегодня я еду домой."}},
+        {"s": "父は明日来ます。", "t": {"en": "My father is coming tomorrow.", "ru": "Папа приедет завтра."}}
+      ],
+      "drills": [
+        {"s": "明日、京都___行きます。", "a": "へ", "opts": ["へ", "を", "で"], "t": {"en": "Tomorrow I'm going to Kyoto.", "ru": "Завтра я еду в Киото."}, "why": {"en": "Destination – へ (read “e”).", "ru": "Направление – へ (читается «э»)."}},
+        {"s": "今日、家___帰ります。", "a": "に", "opts": ["に", "を", "の"], "t": {"en": "I'm going home today.", "ru": "Сегодня я еду домой."}, "why": {"en": "Destination – に (or へ).", "ru": "Направление – に (или へ)."}},
+        {"s": "友だちは明日___。", "a": "来ます", "opts": ["来ます", "帰ります", "買います"], "t": {"en": "My friend is coming tomorrow.", "ru": "Друг приедет завтра."}, "why": {"en": "Coming to where you are – 来ます.", "ru": "Приезжать сюда, к нам – 来ます."}},
+        {"s": "東京へ行き___か。", "a": "ます", "opts": ["ます", "です", "を"], "t": {"en": "Are you going to Tokyo?", "ru": "Вы едете в Токио?"}, "why": {"en": "Verb + ます, then か.", "ru": "Глагол + ます, затем か."}},
+        {"s": "明日は京都へ___。", "a": "行きません", "opts": ["行きません", "行きます", "じゃありません"], "t": {"en": "I'm not going to Kyoto tomorrow.", "ru": "Завтра я в Киото не еду."}, "why": {"en": "“Not going” – 行きません.", "ru": "«Не еду» – 行きません."}},
+        {"s": "私は家に___。", "a": "帰ります", "opts": ["帰ります", "来ます", "あります"], "t": {"en": "I'm going home.", "ru": "Я иду домой."}, "why": {"en": "Going back home – 帰ります.", "ru": "Возвращаться домой – 帰ります."}}
+      ]
+    },
+    {
+      "id": "de_kara_made",
+      "title": {"en": "で, から, まで – by, at, from, to", "ru": "で, から, まで – «на», «в», «из», «до»"},
+      "note": {
+        "en": "で after a vehicle means “by”: 電車で行きます。 – “I go by train.” で after a place shows where something happens: 駅で切符を買います。 – “I buy a ticket at the station.” から means “from” and まで “to, as far as”: 東京から京都まで. “On foot” is 歩いて, with no particle. To ask “how?”, say 何で行きますか。",
+        "ru": "で после транспорта означает «на чём»: 電車で行きます。 – «Еду на поезде». で после места показывает, где происходит действие: 駅で切符を買います。 – «Покупаю билет на вокзале». から – «из, от», まで – «до»: 東京から京都まで – «из Токио до Киото». «Пешком» – 歩いて, без частицы. «На чём поедете?» – 何で行きますか。"
+      },
+      "table": [["電車で", "densha de"], ["駅で", "eki de"], ["東京から", "Tōkyō kara"], ["京都まで", "Kyōto made"]],
+      "examples": [
+        {"s": "電車で行きます。", "t": {"en": "I'll go by train.", "ru": "Я поеду на поезде."}},
+        {"s": "駅で切符を買います。", "t": {"en": "I buy a ticket at the station.", "ru": "Я покупаю билет на вокзале."}},
+        {"s": "東京から京都まで電車で行きます。", "t": {"en": "I go from Tokyo to Kyoto by train.", "ru": "Из Токио в Киото я еду на поезде."}}
+      ],
+      "drills": [
+        {"s": "バス___行きます。", "a": "で", "opts": ["で", "を", "に"], "t": {"en": "I'll go by bus.", "ru": "Я поеду на автобусе."}, "why": {"en": "By a vehicle – で.", "ru": "На каком транспорте – で."}},
+        {"s": "駅___切符を買います。", "a": "で", "opts": ["で", "に", "を"], "t": {"en": "I buy a ticket at the station.", "ru": "Я покупаю билет на вокзале."}, "why": {"en": "Where an action happens – で.", "ru": "Место действия – で."}},
+        {"s": "東京___京都まで行きます。", "a": "から", "opts": ["から", "まで", "で"], "t": {"en": "I'm going from Tokyo to Kyoto.", "ru": "Я еду из Токио в Киото."}, "why": {"en": "“From” – から.", "ru": "«Из, от» – から."}},
+        {"s": "東京から京都___電車で行きます。", "a": "まで", "opts": ["まで", "から", "を"], "t": {"en": "I go from Tokyo to Kyoto by train.", "ru": "Из Токио до Киото я еду на поезде."}, "why": {"en": "“To, as far as” – まで.", "ru": "«До» – まで."}},
+        {"s": "___行きますか。", "a": "何で", "opts": ["何で", "どこ", "いくら"], "t": {"en": "How are you getting there?", "ru": "На чём вы поедете?"}, "why": {"en": "何で = by what means.", "ru": "何で – «на чём»."}},
+        {"s": "私は___行きます。", "a": "歩いて", "opts": ["歩いて", "バスに", "何で"], "t": {"en": "I'll walk there.", "ru": "Я пойду пешком."}, "why": {"en": "On foot – 歩いて, no particle.", "ru": "Пешком – 歩いて, без частицы."}}
+      ]
+    }
+  ],
+  "sentences": [
+    {"s": "明日、京都へ行きます。", "tok": ["明日、", "京都", "へ", "行きます。"], "r": "Ashita, Kyōto e ikimasu.", "alt": ["明日、京都に行きます。"], "t": {"en": ["Tomorrow I'm going to Kyoto.", "I'm going to Kyoto tomorrow."], "ru": ["Завтра я еду в Киото."]}},
+    {"s": "電車で行きます。", "tok": ["電車", "で", "行きます。"], "r": "Densha de ikimasu.", "alt": [], "t": {"en": ["I'll go by train.", "I'm going by train."], "ru": ["Я поеду на поезде.", "Поеду на поезде."]}},
+    {"s": "京都までの切符を一枚ください。", "tok": ["京都", "まで", "の", "切符", "を", "一", "枚", "ください。"], "r": "Kyōto made no kippu o ichimai kudasai.", "alt": [], "t": {"en": ["One ticket to Kyoto, please."], "ru": ["Один билет до Киото, пожалуйста."]}},
+    {"s": "次の電車は京都へ行きますか。", "tok": ["次", "の", "電車", "は", "京都", "へ", "行きます", "か。"], "r": "Tsugi no densha wa Kyōto e ikimasu ka.", "alt": ["次の電車は京都に行きますか。"], "t": {"en": ["Does the next train go to Kyoto?"], "ru": ["Следующий поезд идёт в Киото?"]}},
+    {"s": "はい、行きます。", "tok": ["はい、", "行きます。"], "r": "Hai, ikimasu.", "alt": [], "t": {"en": ["Yes, it does.", "Yes, it goes there."], "ru": ["Да, идёт."]}},
+    {"s": "空港までバスで行きます。", "tok": ["空港", "まで", "バス", "で", "行きます。"], "r": "Kūkō made basu de ikimasu.", "alt": [], "t": {"en": ["I take the bus to the airport.", "I'll go to the airport by bus."], "ru": ["До аэропорта я еду на автобусе."]}},
+    {"s": "今日、家に帰ります。", "tok": ["今日、", "家", "に", "帰ります。"], "r": "Kyō, ie ni kaerimasu.", "alt": ["今日、家へ帰ります。"], "t": {"en": ["I'm going home today."], "ru": ["Сегодня я еду домой."]}},
+    {"s": "父はタクシーで来ます。", "tok": ["父", "は", "タクシー", "で", "来ます。"], "r": "Chichi wa takushī de kimasu.", "alt": [], "t": {"en": ["My father is coming by taxi.", "My dad will come by taxi."], "ru": ["Папа приедет на такси."]}},
+    {"s": "兄は自転車で駅へ行きます。", "tok": ["兄", "は", "自転車", "で", "駅", "へ", "行きます。"], "r": "Ani wa jitensha de eki e ikimasu.", "alt": ["兄は自転車で駅に行きます。"], "t": {"en": ["My older brother cycles to the station.", "My older brother goes to the station by bike."], "ru": ["Старший брат ездит на станцию на велосипеде."]}},
+    {"s": "私は歩いて行きます。", "tok": ["私", "は", "歩いて", "行きます。"], "r": "Watashi wa aruite ikimasu.", "alt": [], "t": {"en": ["I'll walk.", "I'm going on foot."], "ru": ["Я пойду пешком."]}},
+    {"s": "東京から京都まで電車で行きます。", "tok": ["東京", "から", "京都", "まで", "電車", "で", "行きます。"], "r": "Tōkyō kara Kyōto made densha de ikimasu.", "alt": [], "t": {"en": ["I go from Tokyo to Kyoto by train."], "ru": ["Из Токио в Киото я еду на поезде."]}},
+    {"s": "飛行機で東京へ行きますか。", "tok": ["飛行機", "で", "東京", "へ", "行きます", "か。"], "r": "Hikōki de Tōkyō e ikimasu ka.", "alt": ["飛行機で東京に行きますか。"], "t": {"en": ["Are you flying to Tokyo?", "Are you going to Tokyo by plane?"], "ru": ["Вы летите в Токио?", "В Токио вы полетите на самолёте?"]}},
+    {"s": "いいえ、電車で行きます。", "tok": ["いいえ、", "電車", "で", "行きます。"], "r": "Iie, densha de ikimasu.", "alt": [], "t": {"en": ["No, I'm going by train."], "ru": ["Нет, поеду на поезде."]}},
+    {"s": "地下鉄の駅はどこですか。", "tok": ["地下鉄", "の", "駅", "は", "どこ", "です", "か。"], "r": "Chikatetsu no eki wa doko desu ka.", "alt": [], "t": {"en": ["Where's the underground station?", "Where is the subway station?"], "ru": ["Где станция метро?"]}},
+    {"s": "友だちは東京から来ます。", "tok": ["友だち", "は", "東京", "から", "来ます。"], "r": "Tomodachi wa Tōkyō kara kimasu.", "alt": [], "t": {"en": ["My friend is coming from Tokyo."], "ru": ["Друг приезжает из Токио.", "Подруга приедет из Токио."]}},
+    {"s": "切符はいくらですか。", "tok": ["切符", "は", "いくら", "です", "か。"], "r": "Kippu wa ikura desu ka.", "alt": [], "t": {"en": ["How much is the ticket?"], "ru": ["Сколько стоит билет?"]}},
+    {"s": "何で行きますか。", "tok": ["何", "で", "行きます", "か。"], "r": "Nan de ikimasu ka.", "alt": [], "t": {"en": ["How are you getting there?", "How will you go?"], "ru": ["На чём вы поедете?", "Как вы туда доберётесь?"]}},
+    {"s": "駅で切符を買います。", "tok": ["駅", "で", "切符", "を", "買います。"], "r": "Eki de kippu o kaimasu.", "alt": [], "t": {"en": ["I buy a ticket at the station.", "I'll buy a ticket at the station."], "ru": ["Я куплю билет на вокзале.", "Билет я покупаю на станции."]}},
+    {"s": "新幹線で大阪へ行きます。", "tok": ["新幹線", "で", "大阪", "へ", "行きます。"], "r": "Shinkansen de Ōsaka e ikimasu.", "alt": [], "t": {"en": ["I'll go to Osaka by bullet train."], "ru": ["Я поеду в Осаку на синкансэне."]}},
+    {"s": "次の駅で降ります。", "tok": ["次", "の", "駅", "で", "降ります。"], "r": "Tsugi no eki de orimasu.", "alt": [], "t": {"en": ["I'm getting off at the next station."], "ru": ["Я выхожу на следующей станции."]}},
+    {"s": "京都まで片道一枚ください。", "tok": ["京都", "まで", "片道", "一", "枚", "ください。"], "r": "Kyōto made katamichi ichimai kudasai.", "alt": [], "t": {"en": ["One single to Kyoto, please.", "A one-way ticket to Kyoto, please."], "ru": ["Один билет до Киото в одну сторону, пожалуйста."]}},
+    {"s": "往復でいくらですか。", "tok": ["往復", "で", "いくら", "です", "か。"], "r": "Ōfuku de ikura desu ka.", "alt": [], "t": {"en": ["How much is a return ticket?", "How much is it round trip?"], "ru": ["Сколько стоит туда и обратно?"]}},
+    {"s": "電車は何時に出ますか。", "tok": ["電車", "は", "何時", "に", "出ます", "か。"], "r": "Densha wa nanji ni demasu ka.", "alt": [], "t": {"en": ["What time does the train leave?"], "ru": ["Во сколько отходит поезд?"]}},
+    {"s": "東京まで二時間かかります。", "tok": ["東京", "まで", "二", "時間", "かかります。"], "r": "Tōkyō made ni-jikan kakarimasu.", "alt": [], "t": {"en": ["It takes two hours to Tokyo."], "ru": ["До Токио ехать два часа."]}},
+    {"s": "バス停はどこですか。", "tok": ["バス停", "は", "どこ", "です", "か。"], "r": "Basutei wa doko desu ka.", "alt": [], "t": {"en": ["Where is the bus stop?"], "ru": ["Где автобусная остановка?"]}},
+    {"s": "新宿で乗り換えます。", "tok": ["新宿", "で", "乗り換えます。"], "r": "Shinjuku de norikaemasu.", "alt": [], "t": {"en": ["I change trains at Shinjuku."], "ru": ["В Синдзюку я делаю пересадку."]}},
+    {"s": "この電車は急行ですか。", "tok": ["この", "電車", "は", "急行", "です", "か。"], "r": "Kono densha wa kyūkō desu ka.", "alt": [], "t": {"en": ["Is this train an express?"], "ru": ["Это экспресс?"]}},
+    {"s": "三番線のホームです。", "tok": ["三", "番線", "の", "ホーム", "です。"], "r": "Sanbansen no hōmu desu.", "alt": [], "t": {"en": ["It's platform three.", "It's the platform for track three."], "ru": ["Это платформа третьего пути."]}},
+    {"s": "明日、海へ行きます。", "tok": ["明日、", "海", "へ", "行きます。"], "r": "Ashita, umi e ikimasu.", "alt": [], "t": {"en": ["Tomorrow I'm going to the sea."], "ru": ["Завтра я еду на море."]}},
+    {"s": "大人二枚お願いします。", "tok": ["大人", "二", "枚", "お願いします。"], "r": "Otona nimai onegaishimasu.", "alt": [], "t": {"en": ["Two adults, please."], "ru": ["Два взрослых, пожалуйста."]}}
+  ],
+  "dialog": {
+    "title": {"en": "At the ticket office", "ru": "В билетной кассе"},
+    "lines": [
+      {"who": "pet", "s": "すみません、京都までの切符をください。", "tok": ["すみません、", "京都", "まで", "の", "切符", "を", "ください。"], "r": "Sumimasen, Kyōto made no kippu o kudasai.", "t": {"en": "Excuse me, a ticket to Kyoto, please.", "ru": "Извините, билет до Киото, пожалуйста."}},
+      {"who": "local", "s": "次の電車ですか。", "tok": ["次", "の", "電車", "です", "か。"], "r": "Tsugi no densha desu ka.", "t": {"en": "For the next train?", "ru": "На ближайший поезд?"}},
+      {"who": "pet", "s": "いいえ、明日の電車です。", "tok": ["いいえ、", "明日", "の", "電車", "です。"], "r": "Iie, ashita no densha desu.", "t": {"en": "No, for a train tomorrow.", "ru": "Нет, на завтрашний."}},
+      {"who": "local", "s": "一枚ですか。", "tok": ["一", "枚", "です", "か。"], "r": "Ichimai desu ka.", "t": {"en": "Just one?", "ru": "Один билет?"}},
+      {"who": "pet", "s": "はい、一枚お願いします。いくらですか。", "tok": ["はい、", "一", "枚", "お願いします。", "いくら", "です", "か。"], "r": "Hai, ichimai onegaishimasu. Ikura desu ka.", "t": {"en": "Yes, one, please. How much is it?", "ru": "Да, один, пожалуйста. Сколько стоит?"}},
+      {"who": "local", "s": "八百円です。", "tok": ["八百", "円", "です。"], "r": "Happyaku-en desu.", "t": {"en": "It's 800 yen.", "ru": "Восемьсот иен."}},
+      {"who": "pet", "s": "京都駅から空港までバスがありますか。", "tok": ["京都", "駅", "から", "空港", "まで", "バス", "が", "あります", "か。"], "r": "Kyōto-eki kara kūkō made basu ga arimasu ka.", "t": {"en": "Is there a bus from Kyoto Station to the airport?", "ru": "От вокзала Киото до аэропорта есть автобус?"}},
+      {"who": "local", "s": "はい、あります。", "tok": ["はい、", "あります。"], "r": "Hai, arimasu.", "t": {"en": "Yes, there is.", "ru": "Да, есть."}},
+      {"who": "pet", "s": "ありがとうございます。", "tok": ["ありがとう", "ございます。"], "r": "Arigatō gozaimasu.", "t": {"en": "Thank you.", "ru": "Спасибо."}}
+    ],
+    "questions": [
+      {"q": {"en": "When is the pet going to Kyoto?", "ru": "Когда питомец едет в Киото?"}, "opts": {"en": ["today", "tomorrow", "on the next train"], "ru": ["сегодня", "завтра", "ближайшим поездом"]}, "a": 1},
+      {"q": {"en": "How much is the ticket?", "ru": "Сколько стоит билет?"}, "opts": {"en": ["800 yen", "300 yen", "80 yen"], "ru": ["800 иен", "300 иен", "80 иен"]}, "a": 0}
+    ]
+  },
+  "reading": {
+    "title": {"en": "Grandpa's surprise", "ru": "Сюрприз для внука"},
+    "lines": [
+      {"who": "text", "s": "今日、おじいさんは大阪から東京へ行きます。", "tok": ["今日、", "おじいさん", "は", "大阪", "から", "東京", "へ", "行きます。"], "r": "Kyō, ojiisan wa Ōsaka kara Tōkyō e ikimasu.", "t": {"en": "Today Grandpa is going from Osaka to Tokyo.", "ru": "Сегодня дедушка едет из Осаки в Токио."}},
+      {"who": "text", "s": "東京に孫がいます。", "tok": ["東京", "に", "孫", "が", "います。"], "r": "Tōkyō ni mago ga imasu.", "t": {"en": "His grandson lives in Tokyo.", "ru": "В Токио живёт его внук."}},
+      {"who": "text", "s": "おじいさんは駅で新幹線の切符を買います。", "tok": ["おじいさん", "は", "駅", "で", "新幹線", "の", "切符", "を", "買います。"], "r": "Ojiisan wa eki de shinkansen no kippu o kaimasu.", "t": {"en": "At the station Grandpa buys a bullet-train ticket.", "ru": "На вокзале дедушка покупает билет на синкансэн."}},
+      {"who": "text", "s": "新幹線は早いです。東京まで三時間ぐらいかかります。", "tok": ["新幹線", "は", "早い", "です。", "東京", "まで", "三時間", "ぐらい", "かかります。"], "r": "Shinkansen wa hayai desu. Tōkyō made sanjikan gurai kakarimasu.", "t": {"en": "The bullet train is fast. It takes about three hours to Tokyo.", "ru": "Синкансэн быстрый. До Токио – около трёх часов."}},
+      {"who": "text", "s": "東京駅で、おじいさんは新幹線を降ります。", "tok": ["東京駅", "で、", "おじいさん", "は", "新幹線", "を", "降ります。"], "r": "Tōkyō-eki de, ojiisan wa shinkansen o orimasu.", "t": {"en": "At Tokyo Station Grandpa gets off the train.", "ru": "На Токийском вокзале дедушка выходит из поезда."}},
+      {"who": "text", "s": "「あれ？孫はどこですか。」", "tok": ["「あれ？", "孫", "は", "どこ", "です", "か。」"], "r": "\"Are? Mago wa doko desu ka.\"", "t": {"en": "\"Huh? Where's my grandson?\"", "ru": "«А где же внук?»"}},
+      {"who": "text", "s": "孫も今日、東京から大阪へ行きます。", "tok": ["孫", "も", "今日、", "東京", "から", "大阪", "へ", "行きます。"], "r": "Mago mo kyō, Tōkyō kara Ōsaka e ikimasu.", "t": {"en": "Today the grandson is also travelling – from Tokyo to Osaka.", "ru": "А внук сегодня тоже едет – из Токио в Осаку."}},
+      {"who": "text", "s": "おじいさんの家へ！", "tok": ["おじいさん", "の", "家", "へ！"], "r": "Ojiisan no ie e!", "t": {"en": "To Grandpa's house!", "ru": "К дедушке в гости!"}},
+      {"who": "text", "s": "おじいさんは次の新幹線で大阪へ帰ります。", "tok": ["おじいさん", "は", "次", "の", "新幹線", "で", "大阪", "へ", "帰ります。"], "r": "Ojiisan wa tsugi no shinkansen de Ōsaka e kaerimasu.", "t": {"en": "Grandpa takes the next bullet train back to Osaka.", "ru": "Дедушка садится на следующий синкансэн и едет обратно в Осаку."}}
+    ],
+    "questions": [
+      {"q": {"en": "How does Grandpa travel to Tokyo?", "ru": "На чём дедушка едет в Токио?"}, "opts": {"en": ["By plane", "By bullet train", "By bus"], "ru": ["На самолёте", "На синкансэне", "На автобусе"]}, "a": 1},
+      {"q": {"en": "Why isn't the grandson at Tokyo Station?", "ru": "Почему внука нет на Токийском вокзале?"}, "opts": {"en": ["He is going to Osaka to see Grandpa", "He is at school", "He is still asleep"], "ru": ["Он сам едет к дедушке в Осаку", "Он в школе", "Он ещё спит"]}, "a": 0}
+    ]
+  },
+  "sections": [
+    {"key": "u6s1", "words": ["densha", "basu", "takushii", "chikatetsu", "shinkansen", "hikouki", "jitensha", "baiku", "jidousha", "rentakaa", "aruite", "unten_suru", "tobu", "douro", "kousoku_douro", "kuukou", "minato", "basutei", "shinjuku", "norikaemasu"], "grammar": []},
+    {"key": "u6s2", "words": ["kippu", "katamichi", "oufuku", "teikiken", "otona", "kippu_uriba", "kenbaiki", "hoomu", "bansen", "nanbansen", "gousha", "kyuukou", "tokkyuu", "kaisoku", "kakueki_teisha", "futsuu"], "grammar": []},
+    {"key": "u6s3", "words": ["iku", "kuru", "kaeru", "hassha", "shihatsu", "shuuden", "hayai", "osoi", "isogu", "kakaru", "jikan", "byou", "kyou", "ashita", "tsugi", "iki", "e_2", "umi_e_iku"], "grammar": ["e_ni_motion"]},
+    {"key": "u6s4", "words": ["oriru", "noriba", "suwaru", "tatsu", "komu", "manin", "joukyaku", "ekiin", "annaijo", "ekimae", "meisho", "toukyou", "kyouto", "oosaka", "kau"], "grammar": ["de_kara_made"]}
+  ]
+}

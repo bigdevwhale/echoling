@@ -1,0 +1,980 @@
+{
+  "id": "u22",
+  "level": "B1",
+  "place": "cafe",
+  "title": {
+    "en": "How do you feel?",
+    "ru": "Что на душе?"
+  },
+  "words": [
+    {"id": "gibun", "w": "기분", "r": "gibun", "k": "", "g": "", "t": {"en": ["mood", "feeling"], "ru": ["настроение"]}, "pic": ""},
+    {"id": "gippeuda", "w": "기쁘다", "r": "gippeuda", "k": "", "g": "", "t": {"en": ["to be glad", "happy"], "ru": ["радостный", "радоваться"]}, "pic": "", "f": ["기뻐하실", "기뻤어요"]},
+    {"id": "seulpeuda", "w": "슬프다", "r": "seulpeuda", "k": "", "g": "", "t": {"en": ["to be sad", "sad"], "ru": ["грустный", "грустно"]}, "pic": "", "f": ["슬퍼서", "슬퍼해요", "슬퍼했어요", "슬펐어요"]},
+    {"id": "hwanada", "w": "화나다", "r": "hwanada", "k": "", "g": "", "t": {"en": ["to get angry", "to be angry"], "ru": ["злиться", "сердиться"]}, "pic": "", "f": ["화가", "화난", "화도"]},
+    {"id": "oeropda", "w": "외롭다", "r": "oeropda", "k": "", "g": "", "t": {"en": ["to be lonely", "lonely"], "ru": ["одиноко", "одинокий"]}, "pic": "", "f": ["외로웠어요"]},
+    {"id": "bukkeureopda", "w": "부끄럽다", "r": "bukkeureopda", "k": "", "g": "", "t": {"en": ["to be shy", "to be embarrassed"], "ru": ["стыдно", "неловко", "стесняться"]}, "pic": "", "f": ["부끄러운", "부끄러워요"]},
+    {"id": "museopda", "w": "무섭다", "r": "museopda", "k": "", "g": "", "t": {"en": ["to be scary", "to be scared"], "ru": ["страшно", "страшный"]}, "pic": "", "f": ["무서워요", "무서워해요", "무서웠어요"]},
+    {"id": "nollada", "w": "놀라다", "r": "nollada", "k": "", "g": "", "t": {"en": ["to be surprised", "to be startled"], "ru": ["удивляться", "пугаться"]}, "pic": ""},
+    {"id": "saranghada", "w": "사랑하다", "r": "saranghada", "k": "", "g": "", "t": {"en": ["to love"], "ru": ["любить"]}, "pic": ""},
+    {"id": "namja_chingu", "w": "남자 친구", "r": "namja chingu", "k": "", "g": "", "t": {"en": ["boyfriend"], "ru": ["парень", "молодой человек"]}, "pic": ""},
+    {"id": "yeoja_chingu", "w": "여자 친구", "r": "yeoja chingu", "k": "", "g": "", "t": {"en": ["girlfriend"], "ru": ["девушка"]}, "pic": ""},
+    {"id": "sagwida", "w": "사귀다", "r": "sagwida", "k": "", "g": "", "t": {"en": ["to go out with", "to date"], "ru": ["встречаться", "дружить"]}, "pic": ""},
+    {"id": "heeojida", "w": "헤어지다", "r": "heeojida", "k": "", "g": "", "t": {"en": ["to break up", "to split up"], "ru": ["расставаться", "расстаться"]}, "pic": ""},
+    {"id": "ssauda", "w": "싸우다", "r": "ssauda", "k": "", "g": "", "t": {"en": ["to fight", "to quarrel"], "ru": ["ссориться", "драться"]}, "pic": ""},
+    {"id": "hwahaehada", "w": "화해하다", "r": "hwahaehada", "k": "", "g": "", "t": {"en": ["to make up", "to reconcile"], "ru": ["мириться", "помириться"]}, "pic": "", "f": ["화해했어요"]},
+    {"id": "maeum", "w": "마음", "r": "maeum", "k": "", "g": "", "t": {"en": ["heart", "feelings", "mind"], "ru": ["душа", "сердце", "чувства"]}, "pic": ""},
+    {"id": "ihaehada", "w": "이해하다", "r": "ihaehada", "k": "", "g": "", "t": {"en": ["to understand"], "ru": ["понимать"]}, "pic": ""},
+    {"id": "gomin", "w": "고민", "r": "gomin", "k": "", "g": "", "t": {"en": ["worry", "problem on your mind"], "ru": ["забота", "переживание"]}, "pic": ""},
+    {"id": "soljikhage", "w": "솔직하게", "r": "soljikhage", "k": "", "g": "", "t": {"en": ["honestly", "frankly"], "ru": ["честно", "откровенно"]}, "pic": ""},
+    {"id": "sai", "w": "사이", "r": "sai", "k": "", "g": "", "t": {"en": ["relationship", "terms"], "ru": ["отношения"]}, "pic": ""},
+    {"id": "neukkim", "w": "느낌", "r": "neukkim", "k": "", "g": "", "t": {"en": ["feeling", "impression"], "ru": ["ощущение", "впечатление"]}, "pic": ""},
+    {"id": "seolleda", "w": "설레다", "r": "seolleda", "k": "", "g": "", "t": {"en": ["to be excited", "to flutter (heart)"], "ru": ["волноваться (приятно)", "трепетать"]}, "pic": ""},
+    {"id": "dapdapada", "w": "답답하다", "r": "dapdapada", "k": "", "g": "", "t": {"en": ["to feel frustrated", "to feel stifled"], "ru": ["тяжело на душе", "досадно"]}, "pic": ""},
+    {"id": "seounhada", "w": "서운하다", "r": "seounhada", "k": "", "g": "", "t": {"en": ["to feel hurt", "to feel let down"], "ru": ["обидно", "грустно (из-за чьего-то поступка)"]}, "pic": ""},
+    {"id": "seopseopada", "w": "섭섭하다", "r": "seopseopada", "k": "", "g": "", "t": {"en": ["to feel sad", "to be disappointed"], "ru": ["обидно", "жаль"]}, "pic": ""},
+    {"id": "soksanghada", "w": "속상하다", "r": "soksanghada", "k": "", "g": "", "t": {"en": ["to be upset"], "ru": ["расстраиваться", "быть огорчённым"]}, "pic": ""},
+    {"id": "eogulhada", "w": "억울하다", "r": "eogulhada", "k": "", "g": "", "t": {"en": ["to feel wronged"], "ru": ["обидно (из-за несправедливости)"]}, "pic": "", "f": ["억울했어요"]},
+    {"id": "silmanghada", "w": "실망하다", "r": "silmanghada", "k": "", "g": "", "t": {"en": ["to be disappointed"], "ru": ["разочароваться"]}, "pic": ""},
+    {"id": "jiltuhada", "w": "질투하다", "r": "jiltuhada", "k": "", "g": "", "t": {"en": ["to be jealous"], "ru": ["ревновать", "завидовать"]}, "pic": ""},
+    {"id": "bureopda", "w": "부럽다", "r": "bureopda", "k": "", "g": "", "t": {"en": ["to envy"], "ru": ["завидовать"]}, "pic": "", "f": ["부러워요"]},
+    {"id": "gamdonghada", "w": "감동하다", "r": "gamdonghada", "k": "", "g": "", "t": {"en": ["to be moved"], "ru": ["растрогаться"]}, "pic": ""},
+    {"id": "pyeonanhada", "w": "편안하다", "r": "pyeonanhada", "k": "", "g": "", "t": {"en": ["to be at ease", "to be comfortable"], "ru": ["спокойно", "уютно"]}, "pic": ""},
+    {"id": "jjajeung_nada", "w": "짜증 나다", "r": "jjajeung nada", "k": "", "g": "", "t": {"en": ["to be annoyed"], "ru": ["раздражаться", "злиться"]}, "pic": ""},
+    {"id": "gwichanta", "w": "귀찮다", "r": "gwichanta", "k": "", "g": "", "t": {"en": ["to be a bother", "can't be bothered"], "ru": ["лень", "надоело"]}, "pic": ""},
+    {"id": "danghwanghada", "w": "당황하다", "r": "danghwanghada", "k": "", "g": "", "t": {"en": ["to be flustered"], "ru": ["растеряться"]}, "pic": "", "f": ["당황한", "당황했어요"]},
+    {"id": "changpihada", "w": "창피하다", "r": "changpihada", "k": "", "g": "", "t": {"en": ["to be embarrassed"], "ru": ["стыдно", "неловко"]}, "pic": "", "f": ["창피했어요"]},
+    {"id": "huryeonhada", "w": "후련하다", "r": "huryeonhada", "k": "", "g": "", "t": {"en": ["to feel relieved"], "ru": ["стало легче", "отлегло"]}, "pic": ""},
+    {"id": "ansimhada", "w": "안심하다", "r": "ansimhada", "k": "", "g": "", "t": {"en": ["to feel relieved", "to be reassured"], "ru": ["успокоиться"]}, "pic": ""},
+    {"id": "gidaehada", "w": "기대하다", "r": "gidaehada", "k": "", "g": "", "t": {"en": ["to look forward to", "to expect"], "ru": ["ждать с нетерпением", "надеяться"]}, "pic": ""},
+    {"id": "gamjeongeul_pyohyeonhada", "w": "감정을 표현하다", "r": "gamjeongeul pyohyeonhada", "k": "", "g": "", "t": {"en": ["to express one's feelings"], "ru": ["выражать чувства"]}, "pic": ""},
+    {"id": "singyeong_sseuda", "w": "신경 쓰다", "r": "singyeong sseuda", "k": "", "g": "", "t": {"en": ["to pay attention", "to worry about"], "ru": ["обращать внимание", "переживать"]}, "pic": ""},
+    {"id": "sangcheoreul_batda", "w": "상처를 받다", "r": "sangcheoreul batda", "k": "", "g": "", "t": {"en": ["to get hurt (emotionally)"], "ru": ["обидеться", "быть задетым"]}, "pic": ""},
+    {"id": "wirohada", "w": "위로하다", "r": "wirohada", "k": "", "g": "", "t": {"en": ["to comfort"], "ru": ["утешать"]}, "pic": ""},
+    {"id": "gyeongnyeohada", "w": "격려하다", "r": "gyeongnyeohada", "k": "", "g": "", "t": {"en": ["to encourage"], "ru": ["подбадривать"]}, "pic": ""},
+    {"id": "baeryeohada", "w": "배려하다", "r": "baeryeohada", "k": "", "g": "", "t": {"en": ["to be considerate"], "ru": ["проявлять заботу", "быть внимательным к другим"]}, "pic": ""},
+    {"id": "mideum", "w": "믿음", "r": "mideum", "k": "", "g": "", "t": {"en": ["faith", "trust"], "ru": ["вера", "доверие"]}, "pic": ""},
+    {"id": "ohae", "w": "오해", "r": "ohae", "k": "", "g": "", "t": {"en": ["misunderstanding"], "ru": ["недоразумение"]}, "pic": ""},
+    {"id": "ohaehada", "w": "오해하다", "r": "ohaehada", "k": "", "g": "", "t": {"en": ["to misunderstand"], "ru": ["неправильно понять"]}, "pic": ""},
+    {"id": "datuda", "w": "다투다", "r": "datuda", "k": "", "g": "", "t": {"en": ["to quarrel"], "ru": ["ссориться", "спорить"]}, "pic": "quarrel"},
+    {"id": "sagwahada", "w": "사과하다", "r": "sagwahada", "k": "", "g": "", "t": {"en": ["to apologise"], "ru": ["извиняться"]}, "pic": ""},
+    {"id": "yongseohada", "w": "용서하다", "r": "yongseohada", "k": "", "g": "", "t": {"en": ["to forgive"], "ru": ["прощать"]}, "pic": ""},
+    {"id": "yeonae", "w": "연애", "r": "yeonae", "k": "", "g": "", "t": {"en": ["dating", "romance"], "ru": ["роман", "отношения"]}, "pic": "dating"},
+    {"id": "gobaekada", "w": "고백하다", "r": "gobaekada", "k": "", "g": "", "t": {"en": ["to confess (one's love)"], "ru": ["признаться (в любви)"]}, "pic": "", "f": ["고백했어요"]},
+    {"id": "cheonnune_banhada", "w": "첫눈에 반하다", "r": "cheonnune banhada", "k": "", "g": "", "t": {"en": ["to fall in love at first sight"], "ru": ["влюбиться с первого взгляда"]}, "pic": ""},
+    {"id": "banhada", "w": "반하다", "r": "banhada", "k": "", "g": "", "t": {"en": ["to fall for"], "ru": ["влюбиться", "очароваться"]}, "pic": ""},
+    {"id": "jjaksarang", "w": "짝사랑", "r": "jjaksarang", "k": "", "g": "", "t": {"en": ["unrequited love"], "ru": ["безответная любовь"]}, "pic": ""},
+    {"id": "aein", "w": "애인", "r": "aein", "k": "", "g": "", "t": {"en": ["sweetheart", "lover"], "ru": ["возлюбленный", "любимый человек"]}, "pic": ""},
+    {"id": "yeonin", "w": "연인", "r": "yeonin", "k": "", "g": "", "t": {"en": ["lovers", "couple"], "ru": ["влюблённые", "пара"]}, "pic": ""},
+    {"id": "ibyeol", "w": "이별", "r": "ibyeol", "k": "", "g": "", "t": {"en": ["parting", "breakup"], "ru": ["расставание"]}, "pic": ""},
+    {"id": "chaida", "w": "차이다", "r": "chaida", "k": "", "g": "", "t": {"en": ["to be dumped"], "ru": ["быть брошенным"]}, "pic": ""},
+    {"id": "barameul_piuda", "w": "바람을 피우다", "r": "barameul piuda", "k": "", "g": "", "t": {"en": ["to cheat (on a partner)"], "ru": ["изменять"]}, "pic": "cheat"},
+    {"id": "cheonghonhada", "w": "청혼하다", "r": "cheonghonhada", "k": "", "g": "", "t": {"en": ["to propose (marriage)"], "ru": ["сделать предложение"]}, "pic": "propose"},
+    {"id": "sogaeting", "w": "소개팅", "r": "sogaeting", "k": "", "g": "", "t": {"en": ["blind date"], "ru": ["свидание вслепую"]}, "pic": ""},
+    {"id": "chinhada", "w": "친하다", "r": "chinhada", "k": "", "g": "", "t": {"en": ["to be close (friends)"], "ru": ["быть близкими", "дружить"]}, "pic": "", "f": ["친한"]},
+    {"id": "gakkawojida", "w": "가까워지다", "r": "gakkawojida", "k": "", "g": "", "t": {"en": ["to get closer"], "ru": ["сблизиться"]}, "pic": "", "f": ["가까워졌어요"]},
+    {"id": "meoreojida", "w": "멀어지다", "r": "meoreojida", "k": "", "g": "", "t": {"en": ["to drift apart"], "ru": ["отдалиться"]}, "pic": ""},
+    {"id": "gwangye", "w": "관계", "r": "gwangye", "k": "", "g": "", "t": {"en": ["relationship", "relation"], "ru": ["отношения", "связь"]}, "pic": ""},
+    {"id": "ujeong", "w": "우정", "r": "ujeong", "k": "", "g": "", "t": {"en": ["friendship"], "ru": ["дружба"]}, "pic": ""},
+    {"id": "jeolchin", "w": "절친", "r": "jeolchin", "k": "", "g": "", "t": {"en": ["best friend"], "ru": ["лучший друг"]}, "pic": ""},
+    {"id": "saiga_jota", "w": "사이가 좋다", "r": "saiga jota", "k": "", "g": "", "t": {"en": ["to get on well"], "ru": ["ладить", "хорошо относиться друг к другу"]}, "pic": ""},
+    {"id": "saiga_nappeuda", "w": "사이가 나쁘다", "r": "saiga nappeuda", "k": "", "g": "", "t": {"en": ["to be on bad terms"], "ru": ["не ладить"]}, "pic": ""},
+    {"id": "uijihada", "w": "의지하다", "r": "uijihada", "k": "", "g": "", "t": {"en": ["to rely on"], "ru": ["опираться", "полагаться"]}, "pic": "", "f": ["의지할"]},
+    {"id": "maeumi_apeuda", "w": "마음이 아프다", "r": "maeumi apeuda", "k": "", "g": "", "t": {"en": ["to be heartbroken", "to feel for"], "ru": ["сердце болит", "жаль"]}, "pic": ""},
+    {"id": "maeumeul_yeolda", "w": "마음을 열다", "r": "maeumeul yeolda", "k": "", "g": "", "t": {"en": ["to open up"], "ru": ["открыться", "раскрыть душу"]}, "pic": ""},
+    {"id": "jinsim", "w": "진심", "r": "jinsim", "k": "", "g": "", "t": {"en": ["sincerity", "true feelings"], "ru": ["искренность", "от всего сердца"]}, "pic": ""},
+    {"id": "jinsimeuro", "w": "진심으로", "r": "jinsimeuro", "k": "", "g": "", "t": {"en": ["sincerely"], "ru": ["искренне", "от души"]}, "pic": ""},
+    {"id": "soljikada", "w": "솔직하다", "r": "soljikada", "k": "", "g": "", "t": {"en": ["to be honest", "to be frank"], "ru": ["быть откровенным"]}, "pic": ""},
+    {"id": "yeminhada", "w": "예민하다", "r": "yeminhada", "k": "", "g": "", "t": {"en": ["to be sensitive", "to be touchy"], "ru": ["быть чувствительным", "обидчивым"]}, "pic": ""},
+    {"id": "dajeonghada", "w": "다정하다", "r": "dajeonghada", "k": "", "g": "", "t": {"en": ["to be affectionate", "to be kind"], "ru": ["быть ласковым", "нежным"]}, "pic": ""},
+    {"id": "seonggyeogi_matda", "w": "성격이 맞다", "r": "seonggyeogi matda", "k": "", "g": "", "t": {"en": ["to get on (personalities match)"], "ru": ["сходиться характерами"]}, "pic": ""},
+    {"id": "jansori", "w": "잔소리", "r": "jansori", "k": "", "g": "", "t": {"en": ["nagging"], "ru": ["ворчание", "нотации"]}, "pic": ""},
+    {"id": "chamda", "w": "참다", "r": "chamda", "k": "", "g": "", "t": {"en": ["to hold back", "to put up with"], "ru": ["терпеть", "сдерживаться"]}, "pic": ""},
+    {"id": "hwareul_naeda", "w": "화를 내다", "r": "hwareul naeda", "k": "", "g": "", "t": {"en": ["to get angry (at someone)"], "ru": ["сердиться", "злиться"]}, "pic": ""},
+    {"id": "nunmul", "w": "눈물", "r": "nunmul", "k": "", "g": "", "t": {"en": ["tears"], "ru": ["слёзы"]}, "pic": ""},
+    {"id": "hansum", "w": "한숨", "r": "hansum", "k": "", "g": "", "t": {"en": ["sigh"], "ru": ["вздох"]}, "pic": ""},
+    {"id": "gibuni_sanghada", "w": "기분이 상하다", "r": "gibuni sanghada", "k": "", "g": "", "t": {"en": ["to be offended"], "ru": ["обидеться", "настроение испорчено"]}, "pic": ""},
+    {"id": "aejeong", "w": "애정", "r": "aejeong", "k": "", "g": "", "t": {"en": ["affection"], "ru": ["привязанность", "нежность"]}, "pic": ""},
+    {"id": "seoro", "w": "서로", "r": "seoro", "k": "", "g": "", "t": {"en": ["each other"], "ru": ["друг друга", "взаимно"]}, "pic": ""},
+    {"id": "gamjeongi_sanghada", "w": "감정이 상하다", "r": "gamjeongi sanghada", "k": "", "g": "", "t": {"en": ["to have one's feelings hurt"], "ru": ["обидеться", "задеть чувства"]}, "pic": ""},
+    {"id": "songmaeum", "w": "속마음", "r": "songmaeum", "k": "", "g": "", "t": {"en": ["true feelings", "what one really thinks"], "ru": ["истинные чувства", "что на душе"]}, "pic": ""},
+    {"id": "gomineul_teoreonota", "w": "고민을 털어놓다", "r": "gomineul teoreonota", "k": "", "g": "", "t": {"en": ["to share one's worries"], "ru": ["поделиться переживаниями"]}, "pic": ""},
+    {"id": "uisimhada", "w": "의심하다", "r": "uisimhada", "k": "", "g": "", "t": {"en": ["to doubt", "to suspect"], "ru": ["сомневаться", "подозревать"]}, "pic": ""},
+    {"id": "baesinhada", "w": "배신하다", "r": "baesinhada", "k": "", "g": "", "t": {"en": ["to betray"], "ru": ["предать"]}, "pic": ""},
+    {"id": "baesingam", "w": "배신감", "r": "baesingam", "k": "", "g": "", "t": {"en": ["sense of betrayal"], "ru": ["чувство предательства"]}, "pic": ""},
+    {"id": "oeroum", "w": "외로움", "r": "oeroum", "k": "", "g": "", "t": {"en": ["loneliness"], "ru": ["одиночество"]}, "pic": ""},
+    {"id": "jeong", "w": "정", "r": "jeong", "k": "", "g": "", "t": {"en": ["affection", "attachment"], "ru": ["привязанность", "душевное тепло"]}, "pic": ""},
+    {"id": "jeongi_deulda", "w": "정이 들다", "r": "jeongi deulda", "k": "", "g": "", "t": {"en": ["to grow attached"], "ru": ["привязаться"]}, "pic": ""},
+    {"id": "heeojijago_hada", "w": "헤어지자고 하다", "r": "heeojijago hada", "k": "", "g": "", "t": {"en": ["to suggest breaking up"], "ru": ["предложить расстаться"]}, "pic": ""},
+    {"id": "yeonaehada", "w": "연애하다", "r": "yeonaehada", "k": "", "g": "", "t": {"en": ["to date", "to be in a relationship"], "ru": ["встречаться", "крутить роман"]}, "pic": ""},
+    {"id": "seollem", "w": "설렘", "r": "seollem", "k": "", "g": "", "t": {"en": ["excitement", "flutter"], "ru": ["трепет", "волнение"]}, "pic": ""},
+    {"id": "singyeongjil", "w": "신경질", "r": "singyeongjil", "k": "", "g": "", "t": {"en": ["irritability", "temper"], "ru": ["раздражительность", "нервы"]}, "pic": ""},
+    {"id": "jjajeung", "w": "짜증", "r": "jjajeung", "k": "", "g": "", "t": {"en": ["irritation"], "ru": ["раздражение"]}, "pic": ""},
+    {"id": "gibun_jeonhwan", "w": "기분 전환", "r": "gibun jeonhwan", "k": "", "g": "", "t": {"en": ["change of mood", "cheering up"], "ru": ["смена обстановки", "развеяться"]}, "pic": ""},
+    {"id": "wiro", "w": "위로", "r": "wiro", "k": "", "g": "", "t": {"en": ["comfort", "consolation"], "ru": ["утешение"]}, "pic": ""},
+    {"id": "chingureul_sagwida", "w": "친구를 사귀다", "r": "chingureul sagwida", "k": "", "g": "", "t": {"en": ["to make friends"], "ru": ["заводить друзей"]}, "pic": ""},
+    {"id": "dagagada", "w": "다가가다", "r": "dagagada", "k": "", "g": "", "t": {"en": ["to approach", "to reach out"], "ru": ["подойти", "сделать шаг навстречу"]}, "pic": ""},
+    {"id": "muttukttukada", "w": "무뚝뚝하다", "r": "muttukttukada", "k": "", "g": "", "t": {"en": ["to be blunt", "to be unsociable"], "ru": ["быть угрюмым", "неразговорчивым"]}, "pic": ""},
+    {"id": "seomeokada", "w": "서먹하다", "r": "seomeokada", "k": "", "g": "", "t": {"en": ["to feel distant", "to be awkward with someone"], "ru": ["чувствовать холодок", "общаться натянуто"]}, "pic": ""},
+    {"id": "nyeon", "w": "년", "r": "nyeon", "k": "", "g": "", "t": {"en": ["year (counter)"], "ru": ["год (счётное слово)"]}, "pic": "", "f": ["년까지", "년을", "년이", "년이다", "년째", "년쯤"]},
+    {"id": "geumbang", "w": "금방", "r": "geumbang", "k": "", "g": "", "t": {"en": ["soon", "quickly", "in no time"], "ru": ["скоро", "быстро", "мигом"]}, "pic": ""},
+    {"id": "amu", "w": "아무", "r": "amu", "k": "", "g": "", "t": {"en": ["any (with a negative: 아무 말도 – not a word)"], "ru": ["никакой (при отрицании)"]}, "pic": "", "f": ["아무한테도"]},
+    {"id": "mal", "w": "말", "r": "mal", "k": "", "g": "", "t": {"en": ["word", "speech", "language"], "ru": ["слово", "речь"]}, "pic": "", "f": ["말도", "말로"]},
+    {"id": "anida", "w": "아니다", "r": "anida", "k": "", "g": "", "t": {"en": ["to not be (negative copula)"], "ru": ["не быть", "не являться"]}, "pic": "", "f": ["아니네요", "아닌", "아닌데", "아닌지", "아닐", "아닙니다"]},
+    {"id": "pogihada", "w": "포기하다", "r": "pogihada", "k": "", "g": "", "t": {"en": ["to give up"], "ru": ["сдаваться", "бросать"]}, "pic": "", "f": ["포기했어요"]},
+    {"id": "danghada", "w": "당하다", "r": "danghada", "k": "", "g": "", "t": {"en": ["to suffer", "to undergo (배신을 당하다 – be betrayed)"], "ru": ["подвергаться (배신을 당하다 – быть преданным)"]}, "pic": "", "f": ["당해서", "당했다면"]},
+    {"id": "silsu", "w": "실수", "r": "silsu", "k": "", "g": "", "t": {"en": ["mistake", "slip"], "ru": ["ошибка", "оплошность"]}, "pic": "", "f": ["실수해서"]},
+    {"id": "mitda", "w": "믿다", "r": "mitda", "k": "", "g": "", "t": {"en": ["to believe", "to trust"], "ru": ["верить", "доверять"]}, "pic": "", "f": ["믿고"]}
+  ],
+  "grammar": [
+    {
+      "id": "neunde",
+      "title": {
+        "en": "Setting the scene: -(으)ㄴ/는데",
+        "ru": "Фон и «но»: -(으)ㄴ/는데"
+      },
+      "note": {
+        "en": "-는데 links two clauses: the first one gives the background, the second asks, suggests or says something about it. It also gives a soft \"but\". Verbs and 있다/없다 take -는데 (가는데, 있는데); adjectives take -ㄴ데 after a vowel and -은데 after a consonant (바쁜데, 좋은데); the past is -았/었는데 (갔는데), and nouns take 인데 (학생인데).",
+        "ru": "-는데 связывает две части: первая задаёт фон, а вторая о нём спрашивает, что-то предлагает или сообщает. Ещё это мягкое «но, а». Глаголы и 있다/없다 берут -는데 (가는데, 있는데); прилагательные – -ㄴ데 после гласной и -은데 после согласной (바쁜데, 좋은데); в прошедшем – -았/었는데 (갔는데), а существительные – 인데 (학생인데)."
+      },
+      "table": [
+        [
+          "가다",
+          "가는데"
+        ],
+        [
+          "있다",
+          "있는데"
+        ],
+        [
+          "바쁘다",
+          "바쁜데"
+        ],
+        [
+          "좋다",
+          "좋은데"
+        ],
+        [
+          "갔다",
+          "갔는데"
+        ],
+        [
+          "학생",
+          "학생인데"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "지금 카페에 가는데 같이 갈까요?",
+          "t": {
+            "en": "I'm off to a café – shall we go together?",
+            "ru": "Я сейчас иду в кафе, пойдёшь со мной?"
+          }
+        },
+        {
+          "s": "이 케이크는 비싼데 정말 맛있어요.",
+          "t": {
+            "en": "This cake is expensive, but it's really good.",
+            "ru": "Торт дорогой, зато очень вкусный."
+          }
+        },
+        {
+          "s": "어제 민준 씨한테 전화했는데 안 받았어요.",
+          "t": {
+            "en": "I called Minjun yesterday, but he didn't pick up.",
+            "ru": "Вчера я звонил Минджуну, но он не взял трубку."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "지금 영화를 ___ 같이 볼까요? (보다)",
+          "a": "보는데",
+          "opts": [
+            "보는데",
+            "본데",
+            "보은데"
+          ],
+          "t": {
+            "en": "I'm watching a film now – want to watch it with me?",
+            "ru": "Я смотрю фильм – посмотрим вместе?"
+          },
+          "why": {
+            "en": "verb: 보 + 는데",
+            "ru": "глагол: 보 + 는데"
+          }
+        },
+        {
+          "s": "날씨가 ___ 산책할까요? (좋다)",
+          "a": "좋은데",
+          "opts": [
+            "좋은데",
+            "좋는데",
+            "좋인데"
+          ],
+          "t": {
+            "en": "The weather's nice – shall we go for a walk?",
+            "ru": "Погода хорошая – может, прогуляемся?"
+          },
+          "why": {
+            "en": "adjective after a consonant: 좋 + 은데",
+            "ru": "прилагательное на согласную: 좋 + 은데"
+          }
+        },
+        {
+          "s": "오늘은 ___ 내일은 괜찮아요. (바쁘다)",
+          "a": "바쁜데",
+          "opts": [
+            "바쁜데",
+            "바쁘는데",
+            "바빠는데"
+          ],
+          "t": {
+            "en": "I'm busy today, but tomorrow is fine.",
+            "ru": "Сегодня я занят, а завтра свободен."
+          },
+          "why": {
+            "en": "adjective after a vowel: 바쁘 + ㄴ데",
+            "ru": "прилагательное на гласную: 바쁘 + ㄴ데"
+          }
+        },
+        {
+          "s": "어제 그 카페에 ___ 사람이 많았어요. (가다)",
+          "a": "갔는데",
+          "opts": [
+            "갔는데",
+            "갔은데",
+            "간데"
+          ],
+          "t": {
+            "en": "I went to that café yesterday, and it was packed.",
+            "ru": "Вчера я ходил в то кафе – там было полно народу."
+          },
+          "why": {
+            "en": "past: 갔 + 는데",
+            "ru": "прошедшее: 갔 + 는데"
+          }
+        },
+        {
+          "s": "저는 ___ 동생은 회사원이에요.",
+          "a": "학생인데",
+          "opts": [
+            "학생인데",
+            "학생는데",
+            "학생은데"
+          ],
+          "t": {
+            "en": "I'm a student, but my younger brother works in an office.",
+            "ru": "Я студент, а младший брат работает в офисе."
+          },
+          "why": {
+            "en": "noun + 인데",
+            "ru": "существительное + 인데"
+          }
+        },
+        {
+          "s": "시간이 ___ 커피 마실까요? (있다)",
+          "a": "있는데",
+          "opts": [
+            "있는데",
+            "있은데",
+            "있인데"
+          ],
+          "t": {
+            "en": "I've got some time – shall we have a coffee?",
+            "ru": "У меня есть время – выпьем кофе?"
+          },
+          "why": {
+            "en": "있다 takes 는데",
+            "ru": "있다 берёт 는데"
+          }
+        },
+        {
+          "s": "이 옷은 ___ 너무 비싸요. (예쁘다)",
+          "a": "예쁜데",
+          "opts": [
+            "예쁜데",
+            "예쁘는데",
+            "예쁘은데"
+          ],
+          "t": {
+            "en": "These clothes are pretty, but far too expensive.",
+            "ru": "Вещь красивая, но слишком дорогая."
+          },
+          "why": {
+            "en": "adjective after a vowel: 예쁘 + ㄴ데",
+            "ru": "прилагательное на гласную: 예쁘 + ㄴ데"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a_hada_feel",
+      "title": {
+        "en": "Other people's feelings: -아/어하다",
+        "ru": "Чужие чувства: -아/어하다"
+      },
+      "note": {
+        "en": "Feeling words like 기쁘다, 슬프다, 무섭다, 외롭다 describe your own feelings: 저는 개가 무서워요. To say how someone else feels, turn them into verbs with -아/어하다: 동생은 개를 무서워해요. These verbs take an object with 을/를. You already know one: 좋다 → 좋아하다. Stems in ㅂ change to 워: 무섭다 → 무서워하다.",
+        "ru": "Слова чувств – 기쁘다, 슬프다, 무섭다, 외롭다 – говорят о твоих собственных ощущениях: 저는 개가 무서워요 – «Мне страшно собак». Чтобы сказать о чувствах другого человека, их превращают в глаголы на -아/어하다: 동생은 개를 무서워해요 – «Брат боится собак». Такие глаголы берут дополнение с 을/를. Один ты уже знаешь: 좋다 → 좋아하다. Основы на ㅂ меняют его на 워: 무섭다 → 무서워하다."
+      },
+      "table": [
+        [
+          "기쁘다",
+          "기뻐해요"
+        ],
+        [
+          "슬프다",
+          "슬퍼해요"
+        ],
+        [
+          "무섭다",
+          "무서워해요"
+        ],
+        [
+          "외롭다",
+          "외로워해요"
+        ],
+        [
+          "부끄럽다",
+          "부끄러워해요"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "동생이 개를 무서워해요.",
+          "t": {
+            "en": "My younger brother is scared of dogs.",
+            "ru": "Младший брат боится собак."
+          }
+        },
+        {
+          "s": "엄마가 제 선물을 정말 기뻐했어요.",
+          "t": {
+            "en": "My mum was really pleased with my present.",
+            "ru": "Мама очень обрадовалась моему подарку."
+          }
+        },
+        {
+          "s": "친구가 헤어지고 많이 슬퍼해요.",
+          "t": {
+            "en": "My friend is very sad after the break-up.",
+            "ru": "Подруга очень переживает после расставания."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "동생은 개를 ___. (무섭다)",
+          "a": "무서워해요",
+          "opts": [
+            "무서워해요",
+            "무서워요",
+            "무섭해요"
+          ],
+          "t": {
+            "en": "My younger brother is scared of dogs.",
+            "ru": "Младший брат боится собак."
+          },
+          "why": {
+            "en": "someone else → 무서워하다, with 을/를",
+            "ru": "о другом → 무서워하다, с 을/를"
+          }
+        },
+        {
+          "s": "저는 개가 ___. (무섭다)",
+          "a": "무서워요",
+          "opts": [
+            "무서워요",
+            "무서워해요",
+            "무섭어요"
+          ],
+          "t": {
+            "en": "I'm scared of dogs.",
+            "ru": "Я боюсь собак."
+          },
+          "why": {
+            "en": "about yourself: the adjective 무서워요",
+            "ru": "о себе: прилагательное 무서워요"
+          }
+        },
+        {
+          "s": "민준 씨가 요즘 ___. (외롭다)",
+          "a": "외로워해요",
+          "opts": [
+            "외로워해요",
+            "외롭해요",
+            "외롭어해요"
+          ],
+          "t": {
+            "en": "Minjun has been feeling lonely lately.",
+            "ru": "Минджуну в последнее время одиноко."
+          },
+          "why": {
+            "en": "someone else: 외롭 → 외로워하다",
+            "ru": "о другом: 외롭 → 외로워하다"
+          }
+        },
+        {
+          "s": "엄마가 제 선물을 정말 ___. (기쁘다)",
+          "a": "기뻐했어요",
+          "opts": [
+            "기뻐했어요",
+            "기뻤어요",
+            "기쁘했어요"
+          ],
+          "t": {
+            "en": "My mum was really pleased with my present.",
+            "ru": "Мама очень обрадовалась моему подарку."
+          },
+          "why": {
+            "en": "someone else, past: 기뻐 + 했어요",
+            "ru": "о другом, прошедшее: 기뻐 + 했어요"
+          }
+        },
+        {
+          "s": "친구가 그 영화를 보고 많이 ___. (슬프다)",
+          "a": "슬퍼했어요",
+          "opts": [
+            "슬퍼했어요",
+            "슬펐어요",
+            "슬프했어요"
+          ],
+          "t": {
+            "en": "My friend was very sad after seeing that film.",
+            "ru": "Подруга очень расстроилась после этого фильма."
+          },
+          "why": {
+            "en": "someone else, past: 슬퍼 + 했어요",
+            "ru": "о другом, прошедшее: 슬퍼 + 했어요"
+          }
+        },
+        {
+          "s": "동생은 사진을 찍을 때 ___. (부끄럽다)",
+          "a": "부끄러워해요",
+          "opts": [
+            "부끄러워해요",
+            "부끄럽해요",
+            "부끄러해요"
+          ],
+          "t": {
+            "en": "My little sister gets shy when someone takes her photo.",
+            "ru": "Младшая сестра стесняется, когда её фотографируют."
+          },
+          "why": {
+            "en": "someone else: 부끄럽 → 부끄러워하다",
+            "ru": "о другом: 부끄럽 → 부끄러워하다"
+          }
+        },
+        {
+          "s": "저는 오늘 정말 ___. (기쁘다)",
+          "a": "기뻐요",
+          "opts": [
+            "기뻐요",
+            "기뻐해요",
+            "기쁘어요"
+          ],
+          "t": {
+            "en": "I'm really happy today.",
+            "ru": "Я сегодня так рад!"
+          },
+          "why": {
+            "en": "about yourself: the adjective 기뻐요",
+            "ru": "о себе: прилагательное 기뻐요"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "오늘은 기분이 좋은데 같이 산책할까요?",
+      "tok": [],
+      "r": "Oneureun gibuni joeunde gachi sanchaekhalkkayo?",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm in a good mood today – shall we go for a walk?"
+        ],
+        "ru": [
+          "У меня сегодня хорошее настроение – может, прогуляемся?"
+        ]
+      }
+    },
+    {
+      "s": "서연 씨는 남자 친구하고 삼 년 동안 사귀었어요.",
+      "tok": [],
+      "r": "Seoyeon ssineun namja chinguhago sam nyeon dongan sagwieosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Seoyeon went out with her boyfriend for three years."
+        ],
+        "ru": [
+          "Сонён встречалась со своим парнем три года."
+        ]
+      }
+    },
+    {
+      "s": "어제 여자 친구하고 싸워서 기분이 안 좋아요.",
+      "tok": [],
+      "r": "Eoje yeoja chinguhago ssawoseo gibuni an joayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I had a fight with my girlfriend yesterday, so I'm in a bad mood."
+        ],
+        "ru": [
+          "Вчера я поссорился с девушкой, и настроение у меня так себе."
+        ]
+      }
+    },
+    {
+      "s": "미안해요. 그때는 제가 너무 화가 났어요.",
+      "tok": [],
+      "r": "Mianhaeyo. Geuttaeneun jega neomu hwaga nasseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm sorry. I was far too angry back then."
+        ],
+        "ru": [
+          "Прости, я тогда слишком разозлился."
+        ]
+      }
+    },
+    {
+      "s": "우리는 싸운 후에 바로 화해했어요.",
+      "tok": [],
+      "r": "Urineun ssaun hue baro hwahaehaesseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "We made up right after the fight."
+        ],
+        "ru": [
+          "Мы помирились сразу после ссоры."
+        ]
+      }
+    },
+    {
+      "s": "고민이 있으면 솔직하게 말해 주세요.",
+      "tok": [],
+      "r": "Gomini isseumyeon soljikhage malhae juseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "If something's bothering you, tell me honestly."
+        ],
+        "ru": [
+          "Если тебя что-то тревожит, скажи честно."
+        ]
+      }
+    },
+    {
+      "s": "그 친구는 제 마음을 잘 이해해 줘요.",
+      "tok": [],
+      "r": "Geu chinguneun je maeumeul jal ihaehae jwoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "That friend really understands how I feel."
+        ],
+        "ru": [
+          "Этот друг хорошо меня понимает."
+        ]
+      }
+    },
+    {
+      "s": "엄마는 제가 혼자 여행할 때 걱정을 많이 해요.",
+      "tok": [],
+      "r": "Eommaneun jega honja yeohaenghal ttae geokjeongeul mani haeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My mum worries a lot when I travel on my own."
+        ],
+        "ru": [
+          "Мама очень волнуется, когда я путешествую один."
+        ]
+      }
+    },
+    {
+      "s": "동생은 밤에 혼자 있는 것을 무서워해요.",
+      "tok": [],
+      "r": "Dongsaengeun bame honja inneun geoseul museowohaeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My little brother is scared of being alone at night."
+        ],
+        "ru": [
+          "Младший брат боится оставаться ночью один."
+        ]
+      }
+    },
+    {
+      "s": "이사한 후에 친구가 없어서 외로웠어요.",
+      "tok": [],
+      "r": "Isahan hue chinguga eopseoseo oerowosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "After I moved, I had no friends, so I was lonely."
+        ],
+        "ru": [
+          "После переезда у меня не было друзей, и мне было одиноко."
+        ]
+      }
+    },
+    {
+      "s": "생일 파티에 친구들이 다 와서 정말 놀랐어요.",
+      "tok": [],
+      "r": "Saengil patie chingudeuri da waseo jeongmal nollasseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "All my friends came to my birthday party – I was so surprised!"
+        ],
+        "ru": [
+          "На мой день рождения пришли все друзья – я был просто поражён!"
+        ]
+      }
+    },
+    {
+      "s": "두 사람은 사이가 정말 좋아요.",
+      "tok": [],
+      "r": "Du sarameun saiga jeongmal joayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The two of them get on really well."
+        ],
+        "ru": [
+          "Эти двое прекрасно ладят."
+        ]
+      }
+    },
+    {
+      "s": "민준 씨는 여자 친구하고 헤어지고 많이 슬퍼했어요.",
+      "tok": [],
+      "r": "Minjun ssineun yeoja chinguhago heeojigo mani seulpeohaesseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Minjun was very sad after he broke up with his girlfriend."
+        ],
+        "ru": [
+          "Минджун очень переживал, когда расстался с девушкой."
+        ]
+      }
+    },
+    {
+      "s": "사람들 앞에서 노래할 때 너무 부끄러워요.",
+      "tok": [],
+      "r": "Saramdeul apeseo noraehal ttae neomu bukkeureowoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I get so embarrassed when I sing in front of people."
+        ],
+        "ru": [
+          "Мне ужасно неловко петь при людях."
+        ]
+      }
+    },
+    {
+      "s": "저는 우리 가족을 정말 사랑해요.",
+      "tok": [],
+      "r": "Jeoneun uri gajogeul jeongmal saranghaeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I really love my family."
+        ],
+        "ru": [
+          "Я очень люблю свою семью."
+        ]
+      }
+    },
+    {
+      "s": "그 친구는 착한데 가끔 약속에 너무 늦어요.",
+      "tok": [],
+      "r": "Geu chinguneun chakhande gakkeum yaksoge neomu neujeoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "That friend is kind, but sometimes far too late for plans."
+        ],
+        "ru": [
+          "Он добрый, но иногда сильно опаздывает на встречи."
+        ]
+      }
+    },
+    {
+      "s": "늦어서 정말 미안해요. 버스가 안 왔어요.",
+      "tok": [],
+      "r": "Neujeoseo jeongmal mianhaeyo. Beoseuga an wasseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm so sorry I'm late. The bus didn't come."
+        ],
+        "ru": [
+          "Прости, что опоздал. Автобус так и не пришёл."
+        ]
+      }
+    },
+    {
+      "s": "기분이 안 좋을 때 저는 맛있는 음식을 먹어요.",
+      "tok": [],
+      "r": "Gibuni an joeul ttae jeoneun masinneun eumsigeul meogeoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "When I'm in a bad mood, I eat something tasty."
+        ],
+        "ru": [
+          "Когда у меня плохое настроение, я ем что-нибудь вкусное."
+        ]
+      }
+    },
+    {"s": "처음 만났을 때 너무 설레서 아무 말도 못 했어요.", "tok": [], "r": "Cheoeum mannasseul ttae neomu seolleseo amu maldo mot haesseoyo.", "alt": [], "t": {"en": ["When we first met, I was so excited that I couldn't say a word."], "ru": ["При первой встрече я так волновался, что не мог вымолвить ни слова."]}},
+    {"s": "친구가 제 생일을 잊어버려서 좀 서운했어요.", "tok": [], "r": "Chinguga je saengireul ijeobeoryeoseo jom seounhaesseoyo.", "alt": [], "t": {"en": ["My friend forgot my birthday, so I felt a bit hurt."], "ru": ["Друг забыл про мой день рождения, и мне было немного обидно."]}},
+    {"s": "제 잘못이 아닌데 혼나서 너무 억울했어요.", "tok": [], "r": "Je jalmosi aninde honnaseo neomu eogulhaesseoyo.", "alt": [], "t": {"en": ["It wasn't my fault, but I got told off, so it felt really unfair."], "ru": ["Я был не виноват, а мне влетело – было очень обидно."]}},
+    {"s": "그 사람한테 첫눈에 반했어요.", "tok": [], "r": "Geu saramhante cheonnune banhaesseoyo.", "alt": [], "t": {"en": ["I fell for that person at first sight."], "ru": ["Я влюбился в этого человека с первого взгляда."]}},
+    {"s": "용기를 내서 좋아한다고 고백했어요.", "tok": [], "r": "Yonggireul naeseo joahandago gobaekaesseoyo.", "alt": [], "t": {"en": ["I plucked up the courage and told them I liked them."], "ru": ["Я набрался смелости и признался, что он мне нравится."]}},
+    {"s": "작은 오해 때문에 친구하고 다퉜어요.", "tok": [], "r": "Jageun ohae ttaemune chinguhago datwosseoyo.", "alt": [], "t": {"en": ["I quarrelled with my friend because of a small misunderstanding."], "ru": ["Из-за маленького недоразумения я поссорился с другом."]}},
+    {"s": "진심으로 사과했더니 친구가 용서해 줬어요.", "tok": [], "r": "Jinsimeuro sagwahaetdeoni chinguga yongseohae jwosseoyo.", "alt": [], "t": {"en": ["I apologised sincerely, and my friend forgave me."], "ru": ["Я искренне извинился, и друг меня простил."]}},
+    {"s": "힘들 때 옆에서 위로해 주는 친구가 있어서 다행이에요.", "tok": [], "r": "Himdeul ttae yeopeseo wirohae juneun chinguga isseoseo dahaengieyo.", "alt": [], "t": {"en": ["I'm lucky to have a friend who comforts me when things are hard."], "ru": ["Хорошо, что рядом есть друг, который утешит в трудную минуту."]}},
+    {"s": "남자 친구가 너무 무뚝뚝해서 가끔 답답해요.", "tok": [], "r": "Namja chinguga neomu muttukttukaeseo gakkeum dapdapaeyo.", "alt": [], "t": {"en": ["My boyfriend is so blunt that it's sometimes frustrating."], "ru": ["Мой парень такой неразговорчивый, что иногда это раздражает."]}},
+    {"s": "같이 일하면서 점점 정이 들었어요.", "tok": [], "r": "Gachi ilhamyeonseo jeomjeom jeongi deureosseoyo.", "alt": [], "t": {"en": ["Working together, we gradually grew attached."], "ru": ["Пока мы работали вместе, постепенно привязались друг к другу."]}},
+    {"s": "대학교에 가서 친구들하고 멀어졌어요.", "tok": [], "r": "Daehakgyoe gaseo chingudeulhago meoreojyeosseoyo.", "alt": [], "t": {"en": ["After going to university I drifted apart from my friends."], "ru": ["Когда я поступил в университет, мы с друзьями отдалились."]}},
+    {"s": "그 친구는 다른 사람의 감정을 잘 배려해요.", "tok": [], "r": "Geu chinguneun dareun saramui gamjeongeul jal baeryeohaeyo.", "alt": [], "t": {"en": ["That friend is very considerate of other people's feelings."], "ru": ["Этот друг очень бережно относится к чувствам других."]}},
+    {"s": "오랫동안 짝사랑만 하다가 결국 포기했어요.", "tok": [], "r": "Oraetdongan jjaksarangman hadaga gyeolguk pogihaesseoyo.", "alt": [], "t": {"en": ["I loved them from afar for a long time and finally gave up."], "ru": ["Я долго любил безответно и в конце концов сдался."]}},
+    {"s": "소개팅에서 만난 사람하고 연애를 시작했어요.", "tok": [], "r": "Sogaetingeseo mannan saramhago yeonaereul sijakaesseoyo.", "alt": [], "t": {"en": ["I started dating someone I met on a blind date."], "ru": ["Я начал встречаться с человеком, с которым познакомился на свидании вслепую."]}},
+    {"s": "여자 친구가 헤어지자고 해서 마음이 아팠어요.", "tok": [], "r": "Yeoja chinguga heeojijago haeseo maeumi apasseoyo.", "alt": [], "t": {"en": ["My girlfriend said we should break up, and it broke my heart."], "ru": ["Девушка предложила расстаться, и у меня болело сердце."]}},
+    {"s": "솔직하게 털어놓으니까 마음이 후련해요.", "tok": [], "r": "Soljikage teoreonoeunikka maeumi huryeonhaeyo.", "alt": [], "t": {"en": ["Now that I've told it honestly, I feel relieved."], "ru": ["Я честно всё рассказал, и на душе стало легче."]}},
+    {"s": "엄마의 잔소리가 가끔 귀찮지만 고마워요.", "tok": [], "r": "Eommaui jansoriga gakkeum gwichanchiman gomawoyo.", "alt": [], "t": {"en": ["Mum's nagging is sometimes annoying, but I'm grateful."], "ru": ["Мамины нотации иногда утомляют, но я ей благодарен."]}},
+    {"s": "친한 친구한테 배신을 당해서 상처를 받았어요.", "tok": [], "r": "Chinhan chinguhante baesineul danghaeseo sangcheoreul badasseoyo.", "alt": [], "t": {"en": ["I was hurt because a close friend betrayed me."], "ru": ["Меня предал близкий друг, и мне было очень больно."]}},
+    {"s": "우리는 성격이 잘 맞아서 금방 가까워졌어요.", "tok": [], "r": "Urineun seonggyeogi jal majaseo geumbang gakkawojyeosseoyo.", "alt": [], "t": {"en": ["Our personalities matched, so we got close quickly."], "ru": ["Мы сошлись характерами и быстро сблизились."]}},
+    {"s": "발표 때 실수해서 너무 창피했어요.", "tok": [], "r": "Balpyo ttae silsuhaeseo neomu changpihaesseoyo.", "alt": [], "t": {"en": ["I made a mistake during my presentation and was so embarrassed."], "ru": ["Я ошибся во время выступления, и мне было очень стыдно."]}},
+    {"s": "요즘 일이 잘 안 돼서 좀 속상해요.", "tok": [], "r": "Yojeum iri jal an dwaeseo jom soksanghaeyo.", "alt": [], "t": {"en": ["Work isn't going well lately, so I'm a bit upset."], "ru": ["Последнее время работа не ладится, и я немного расстроен."]}},
+    {"s": "서로 믿고 의지할 수 있는 관계가 제일 소중해요.", "tok": [], "r": "Seoro mitgo uijihal su inneun gwangyega jeil sojunghaeyo.", "alt": [], "t": {"en": ["A relationship where you can trust and rely on each other is the most precious."], "ru": ["Самое ценное – отношения, в которых можно доверять друг другу и опираться друг на друга."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "A friend in a bad mood",
+      "ru": "Подруга не в духе"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "은지 씨, 괜찮아요? 커피를 하나도 안 마셨어요.",
+        "tok": [],
+        "r": "Eunji ssi, gwaenchanayo? Keopireul hanado an masyeosseoyo.",
+        "t": {
+          "en": "Eunji, are you OK? You haven't touched your coffee.",
+          "ru": "Ынджи, ты в порядке? Ты даже не притронулась к кофе."
+        }
+      },
+      {
+        "who": "local",
+        "s": "고민이 좀 있는데 말해도 돼요?",
+        "tok": [],
+        "r": "Gomini jom inneunde malhaedo dwaeyo?",
+        "t": {
+          "en": "Something's on my mind – can I tell you?",
+          "ru": "Меня кое-что тревожит. Можно, расскажу?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "그럼요. 솔직하게 말해 주세요.",
+        "tok": [],
+        "r": "Geureomyo. Soljikhage malhae juseyo.",
+        "t": {
+          "en": "Of course. Tell me honestly.",
+          "ru": "Конечно. Рассказывай как есть."
+        }
+      },
+      {
+        "who": "local",
+        "s": "어제 남자 친구하고 크게 싸웠어요.",
+        "tok": [],
+        "r": "Eoje namja chinguhago keuge ssawosseoyo.",
+        "t": {
+          "en": "I had a big fight with my boyfriend yesterday.",
+          "ru": "Вчера я сильно поссорилась со своим парнем."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "정말요? 왜 싸웠어요?",
+        "tok": [],
+        "r": "Jeongmallyo? Wae ssawosseoyo?",
+        "t": {
+          "en": "Really? What did you fight about?",
+          "ru": "Правда? Из-за чего?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "그 사람이 또 한 시간 늦었어요. 그래서 제가 화가 났어요.",
+        "tok": [],
+        "r": "Geu sarami tto han sigan neujeosseoyo. Geuraeseo jega hwaga nasseoyo.",
+        "t": {
+          "en": "He was an hour late again. So I got angry.",
+          "ru": "Он опять опоздал на час. Вот я и разозлилась."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "은지 씨 마음을 이해해요. 남자 친구는 지금 어때요?",
+        "tok": [],
+        "r": "Eunji ssi maeumeul ihaehaeyo. Namja chinguneun jigeum eottaeyo?",
+        "t": {
+          "en": "I understand how you feel. How's your boyfriend now?",
+          "ru": "Я тебя понимаю. А он сейчас как?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "그 사람도 많이 슬퍼해요. 아침에 전화했는데 제가 안 받았어요.",
+        "tok": [],
+        "r": "Geu saramdo mani seulpeohaeyo. Achime jeonhwahaenneunde jega an badasseoyo.",
+        "t": {
+          "en": "He's very upset too. He called this morning, but I didn't pick up.",
+          "ru": "Он тоже очень переживает. Утром звонил, но я не взяла трубку."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "두 사람은 사이가 정말 좋은데 빨리 화해하세요.",
+        "tok": [],
+        "r": "Du sarameun saiga jeongmal joeunde ppalli hwahaehaseyo.",
+        "t": {
+          "en": "You two get on so well – make up soon.",
+          "ru": "Вы же так хорошо ладите – помиритесь поскорее."
+        }
+      },
+      {
+        "who": "local",
+        "s": "맞아요. 저도 그 사람을 사랑해요. 그런데 먼저 전화하는 게 좀 부끄러워요.",
+        "tok": [],
+        "r": "Majayo. Jeodo geu sarameul saranghaeyo. Geureonde meonjeo jeonhwahaneun ge jom bukkeureowoyo.",
+        "t": {
+          "en": "You're right. I love him too. But I feel a bit awkward calling first.",
+          "ru": "Ты прав. Я его тоже люблю. Только звонить первой как-то неловко."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "괜찮아요. 지금 전화하세요. 저는 여기에서 기다려요.",
+        "tok": [],
+        "r": "Gwaenchanayo. Jigeum jeonhwahaseyo. Jeoneun yeogieseo gidaryeoyo.",
+        "t": {
+          "en": "It's fine. Call him now. I'll wait here.",
+          "ru": "Ничего страшного. Звони прямо сейчас, а я тут подожду."
+        }
+      },
+      {
+        "who": "local",
+        "s": "고마워요. 이제 기분이 좀 괜찮아요.",
+        "tok": [],
+        "r": "Gomawoyo. Ije gibuni jom gwaenchanayo.",
+        "t": {
+          "en": "Thanks. I feel a bit better now.",
+          "ru": "Спасибо. Мне уже немного полегче."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Why is Eunji upset?",
+          "ru": "Почему Ынджи расстроена?"
+        },
+        "opts": {
+          "en": [
+            "she had a fight with her boyfriend",
+            "she lost her phone",
+            "she failed an exam"
+          ],
+          "ru": [
+            "поссорилась со своим парнем",
+            "потеряла телефон",
+            "не сдала экзамен"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What was the fight about?",
+          "ru": "Из-за чего они поссорились?"
+        },
+        "opts": {
+          "en": [
+            "he was an hour late",
+            "he forgot her birthday",
+            "he didn't call her"
+          ],
+          "ru": [
+            "он опоздал на час",
+            "он забыл про её день рождения",
+            "он ей не позвонил"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What does the pet advise?",
+          "ru": "Что советует питомец?"
+        },
+        "opts": {
+          "en": [
+            "to call him now",
+            "to wait a week",
+            "to break up"
+          ],
+          "ru": [
+            "позвонить ему прямо сейчас",
+            "подождать неделю",
+            "расстаться"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "A week without replies", "ru": "Неделя без ответа"},
+    "names": ["은지", "은지는", "은지에게", "지은은", "지은을", "지은이"],
+    "lines": [
+      {"who": "text", "s": "은지는 요즘 기분이 별로예요.", "tok": [], "r": "Eunjineun yojeum gibuni byeolloyeyo.", "t": {"en": "Eunji isn't in a great mood these days.", "ru": "У Ынджи в последнее время плохое настроение."}},
+      {"who": "text", "s": "절친 지은이 일주일 동안 메시지에 답장을 안 했어요.", "tok": [], "r": "Jeolchin Jieuni iljuil dongan mesijie dapjangeul an haesseoyo.", "t": {"en": "Her best friend Jieun hasn't answered her messages for a week.", "ru": "Лучшая подруга Джиын целую неделю не отвечает на сообщения."}},
+      {"who": "text", "s": "그런데 지난 토요일에 지은이 다른 친구하고 카페에 있는 것을 봤어요.", "tok": [], "r": "Geureonde jinan toyoire Jieuni dareun chinguhago kapee inneun geoseul bwasseoyo.", "t": {"en": "And last Saturday she saw Jieun in a café with another friend.", "ru": "А в прошлую субботу Ынджи увидела её в кафе с другой подругой."}},
+      {"who": "text", "s": "은지는 너무 서운하고 속상해요. ‘우리 사이가 멀어지는 것 같아요.’", "tok": [], "r": "Eunjineun neomu seounhago soksanghaeyo. ‘Uri saiga meoreojineun geot gatayo.’", "t": {"en": "Eunji feels hurt and upset. “I think we're drifting apart.”", "ru": "Ынджи обидно и горько. «Кажется, мы отдаляемся друг от друга»."}},
+      {"who": "text", "s": "결국 은지는 지은을 만나서 솔직하게 말했어요. “저 정말 서운해요. 왜 답장을 안 해요?”", "tok": [], "r": "Gyeolguk Eunjineun Jieuneul mannaseo soljikage malhaesseoyo. “Jeo jeongmal seounhaeyo. Wae dapjangeul an haeyo?”", "t": {"en": "In the end Eunji met Jieun and told her honestly: “I'm really hurt. Why don't you answer?”", "ru": "В конце концов Ынджи встретилась с ней и честно сказала: «Мне правда обидно. Почему ты не отвечаешь?»"}},
+      {"who": "text", "s": "지은은 놀라서 가방 안의 작은 상자를 은지에게 주었어요.", "tok": [], "r": "Jieuneun nollaseo gabang anui jageun sangjareul Eunjiege jueosseoyo.", "t": {"en": "Jieun, surprised, handed Eunji a small box from her bag.", "ru": "Джиын удивилась и протянула Ынджи маленькую коробку из сумки."}},
+      {"who": "text", "s": "상자 안에는 손으로 만든 목도리가 있었어요.", "tok": [], "r": "Sangja aneneun soneuro mandeun mokdoriga isseosseoyo.", "t": {"en": "Inside the box was a hand-made scarf.", "ru": "В коробке лежал шарф ручной работы."}},
+      {"who": "text", "s": "“다음 주가 은지 생일인데, 이걸 만들어서 바빴어요. 카페의 그 친구는 뜨개질 선생님이에요.”", "tok": [], "r": "“Daeum juga Eunji saengirinde, igeol mandeureoseo bappasseoyo. Kapeui geu chinguneun tteugaejil seonsaengnimieyo.”", "t": {"en": "“Your birthday is next week, and I was busy making this. The friend in the café is my knitting teacher.”", "ru": "«У тебя же день рождения на следующей неделе, а я была занята – вязала вот это. А в кафе была моя учительница по вязанию»."}},
+      {"who": "text", "s": "은지는 너무 미안해서 눈물이 났어요.", "tok": [], "r": "Eunjineun neomu mianhaeseo nunmuri nasseoyo.", "t": {"en": "Eunji felt so sorry that tears came to her eyes.", "ru": "Ынджи стало так стыдно, что на глазах выступили слёзы."}},
+      {"who": "text", "s": "“제가 오해했어요. 미안해요. 그리고 정말 고마워요.”", "tok": [], "r": "“Jega ohaehaesseoyo. Mianhaeyo. Geurigo jeongmal gomawoyo.”", "t": {"en": "“I misunderstood. I'm sorry. And thank you so much.”", "ru": "«Я всё не так поняла. Прости. И огромное спасибо»."}},
+      {"who": "text", "s": "두 사람은 금방 화해했어요. 목도리는 정말 따뜻해요.", "tok": [], "r": "Du sarameun geumbang hwahaehaesseoyo. Mokdorineun jeongmal ttatteutaeyo.", "t": {"en": "The two quickly made up. The scarf is really warm.", "ru": "Подруги быстро помирились. А шарф и правда очень тёплый."}}
+    ],
+    "questions": [
+      {"q": {"en": "Why is Eunji upset?", "ru": "Почему Ынджи расстроена?"}, "opts": {"en": ["She lost her scarf", "Jieun didn't reply for a week", "She failed an exam"], "ru": ["Она потеряла шарф", "Джиын неделю не отвечала", "Она провалила экзамен"]}, "a": 1},
+      {"q": {"en": "Who was the friend in the café?", "ru": "Кто была подруга в кафе?"}, "opts": {"en": ["Jieun's new best friend", "Jieun's sister", "A knitting teacher"], "ru": ["Новая лучшая подруга Джиын", "Сестра Джиын", "Учительница по вязанию"]}, "a": 2},
+      {"q": {"en": "What was in the box?", "ru": "Что было в коробке?"}, "opts": {"en": ["A hand-made scarf", "A cake", "A letter"], "ru": ["Шарф ручной работы", "Торт", "Письмо"]}, "a": 0}
+    ]
+  },
+  "sections": [
+    {"key": "u22s1", "words": ["gibun", "maeum", "neukkim", "gippeuda", "seulpeuda", "hwanada", "museopda", "nollada", "oeropda", "oeroum", "changpihada", "danghwanghada", "dapdapada", "soksanghada", "silmanghada", "bureopda", "gamdonghada", "pyeonanhada", "ansimhada", "huryeonhada", "gidaehada", "nunmul", "hansum", "gibun_jeonhwan", "amu", "mal", "anida", "pogihada", "silsu"], "grammar": ["a_hada_feel"]},
+    {"key": "u22s2", "words": ["chinhada", "jeolchin", "ujeong", "chingureul_sagwida", "dagagada", "gakkawojida", "meoreojida", "seomeokada", "sai", "saiga_jota", "saiga_nappeuda", "gwangye", "seoro", "mideum", "uijihada", "gomin", "gomineul_teoreonota", "wirohada", "wiro", "gyeongnyeohada", "jeong", "jeongi_deulda", "uisimhada", "baesinhada", "baesingam", "mitda"], "grammar": ["neunde"]},
+    {"key": "u22s3", "words": ["saranghada", "namja_chingu", "yeoja_chingu", "aein", "yeonin", "sogaeting", "sagwida", "yeonae", "yeonaehada", "banhada", "cheonnune_banhada", "seolleda", "seollem", "jjaksarang", "gobaekada", "aejeong", "cheonghonhada", "jiltuhada", "barameul_piuda", "heeojida", "heeojijago_hada", "chaida", "ibyeol", "nyeon"], "grammar": []},
+    {"key": "u22s4", "words": ["ssauda", "datuda", "ohae", "ohaehada", "hwareul_naeda", "jansori", "chamda", "eogulhada", "seounhada", "seopseopada", "sangcheoreul_batda", "gibuni_sanghada", "gamjeongi_sanghada", "maeumi_apeuda", "sagwahada", "yongseohada", "hwahaehada", "ihaehada", "soljikhage", "jinsim", "jinsimeuro", "songmaeum", "danghada"], "grammar": []},
+    {"key": "u22s5", "words": ["soljikada", "dajeonghada", "baeryeohada", "singyeong_sseuda", "bukkeureopda", "muttukttukada", "yeminhada", "singyeongjil", "jjajeung", "jjajeung_nada", "gwichanta", "maeumeul_yeolda", "gamjeongeul_pyohyeonhada", "seonggyeogi_matda", "geumbang"], "grammar": []}
+  ]
+}

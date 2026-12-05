@@ -1,0 +1,967 @@
+{
+  "id": "u23",
+  "level": "B1",
+  "place": "school",
+  "title": {
+    "en": "Studies and learning",
+    "ru": "Учёба"
+  },
+  "words": [
+    {"id": "universita", "w": "l'università", "r": "", "k": "", "g": "f", "t": {"en": ["university"], "ru": ["университет"]}, "pic": "university", "f": ["dell'università"]},
+    {"id": "esame", "w": "l'esame", "r": "", "k": "", "g": "m", "t": {"en": ["exam"], "ru": ["экзамен"]}, "pic": ""},
+    {"id": "corso", "w": "il corso", "r": "", "k": "", "g": "m", "t": {"en": ["course", "class"], "ru": ["курс", "курсы"]}, "pic": ""},
+    {"id": "materia", "w": "la materia", "r": "", "k": "", "g": "f", "t": {"en": ["subject"], "ru": ["предмет"]}, "pic": ""},
+    {"id": "voto", "w": "il voto", "r": "", "k": "", "g": "m", "t": {"en": ["mark", "grade"], "ru": ["оценка"]}, "pic": ""},
+    {"id": "appunti", "w": "gli appunti", "r": "", "k": "", "g": "pl", "t": {"en": ["notes"], "ru": ["конспект", "записи"]}, "pic": ""},
+    {"id": "laurearsi", "w": "laurearsi", "r": "", "k": "", "g": "", "t": {"en": ["to graduate"], "ru": ["окончить вуз", "получить диплом"]}, "pic": "graduation_cap"},
+    {"id": "iscriversi", "w": "iscriversi", "r": "", "k": "", "g": "", "t": {"en": ["to enrol", "to sign up"], "ru": ["записаться", "поступить"]}, "pic": "", "f": ["iscritta", "iscritto"]},
+    {"id": "professore", "w": "il professore", "r": "", "k": "", "g": "m", "t": {"en": ["teacher", "professor"], "ru": ["преподаватель", "учитель"]}, "pic": "teacher"},
+    {"id": "insegnare", "w": "insegnare", "r": "", "k": "", "g": "", "t": {"en": ["to teach"], "ru": ["преподавать", "учить"]}, "pic": ""},
+    {"id": "superare", "w": "superare", "r": "", "k": "", "g": "", "t": {"en": ["to pass (an exam)", "to get through"], "ru": ["сдать (экзамен)", "преодолеть"]}, "pic": ""},
+    {"id": "ripassare", "w": "ripassare", "r": "", "k": "", "g": "", "t": {"en": ["to revise", "to go over"], "ru": ["повторять (материал)"]}, "pic": ""},
+    {"id": "spiegare", "w": "spiegare", "r": "", "k": "", "g": "", "t": {"en": ["to explain"], "ru": ["объяснять"]}, "pic": ""},
+    {"id": "capire", "w": "capire", "r": "", "k": "", "g": "", "t": {"en": ["to understand"], "ru": ["понимать"]}, "pic": ""},
+    {"id": "domanda", "w": "la domanda", "r": "", "k": "", "g": "f", "t": {"en": ["question"], "ru": ["вопрос"]}, "pic": ""},
+    {"id": "risposta", "w": "la risposta", "r": "", "k": "", "g": "f", "t": {"en": ["answer"], "ru": ["ответ"]}, "pic": ""},
+    {"id": "rispondere", "w": "rispondere", "r": "", "k": "", "g": "", "t": {"en": ["to answer", "to reply"], "ru": ["отвечать"]}, "pic": ""},
+    {"id": "lingua", "w": "la lingua", "r": "", "k": "", "g": "f", "t": {"en": ["language"], "ru": ["язык"]}, "pic": ""},
+    {"id": "facolta", "w": "la facoltà", "r": "", "k": "", "g": "f", "t": {"en": ["faculty", "department"], "ru": ["факультет"]}, "pic": ""},
+    {"id": "laurea_triennale", "w": "la laurea triennale", "r": "", "k": "", "g": "f", "t": {"en": ["bachelor's degree"], "ru": ["бакалавриат", "диплом бакалавра"]}, "pic": ""},
+    {"id": "laurea_magistrale", "w": "la laurea magistrale", "r": "", "k": "", "g": "f", "t": {"en": ["master's degree"], "ru": ["магистратура", "диплом магистра"]}, "pic": ""},
+    {"id": "master", "w": "il master", "r": "", "k": "", "g": "m", "t": {"en": ["master's course"], "ru": ["магистерский курс", "программа дополнительного образования"]}, "pic": ""},
+    {"id": "dottorato", "w": "il dottorato", "r": "", "k": "", "g": "m", "t": {"en": ["PhD", "doctorate"], "ru": ["аспирантура", "докторантура"]}, "pic": ""},
+    {"id": "borsa_di_studio", "w": "la borsa di studio", "r": "", "k": "", "g": "f", "t": {"en": ["scholarship", "grant"], "ru": ["стипендия"]}, "pic": ""},
+    {"id": "tasse_universitarie", "w": "le tasse universitarie", "r": "", "k": "", "g": "pl", "t": {"en": ["tuition fees"], "ru": ["плата за обучение"]}, "pic": ""},
+    {"id": "iscrizione", "w": "l'iscrizione", "r": "", "k": "", "g": "f", "t": {"en": ["enrolment", "registration"], "ru": ["запись", "зачисление"]}, "pic": ""},
+    {"id": "seminario", "w": "il seminario", "r": "", "k": "", "g": "m", "t": {"en": ["seminar"], "ru": ["семинар"]}, "pic": ""},
+    {"id": "libretto", "w": "il libretto", "r": "", "k": "", "g": "m", "t": {"en": ["student record book"], "ru": ["зачётная книжка", "зачётка"]}, "pic": ""},
+    {"id": "semestre", "w": "il semestre", "r": "", "k": "", "g": "m", "t": {"en": ["semester"], "ru": ["семестр"]}, "pic": ""},
+    {"id": "anno_accademico", "w": "l'anno accademico", "r": "", "k": "", "g": "m", "t": {"en": ["academic year"], "ru": ["учебный год"]}, "pic": ""},
+    {"id": "sessione_d_esami", "w": "la sessione d'esami", "r": "", "k": "", "g": "f", "t": {"en": ["exam session", "exam period"], "ru": ["сессия"]}, "pic": ""},
+    {"id": "appello", "w": "l'appello", "r": "", "k": "", "g": "m", "t": {"en": ["exam date", "roll call"], "ru": ["дата экзамена", "перекличка"]}, "pic": ""},
+    {"id": "orale", "w": "l'orale", "r": "", "k": "", "g": "m", "t": {"en": ["oral exam"], "ru": ["устный экзамен"]}, "pic": ""},
+    {"id": "scritto", "w": "lo scritto", "r": "", "k": "", "g": "m", "t": {"en": ["written exam"], "ru": ["письменный экзамен"]}, "pic": ""},
+    {"id": "prova", "w": "la prova", "r": "", "k": "", "g": "f", "t": {"en": ["test", "trial"], "ru": ["проверка", "испытание"]}, "pic": ""},
+    {"id": "compito_in_classe", "w": "il compito in classe", "r": "", "k": "", "g": "m", "t": {"en": ["class test"], "ru": ["контрольная работа"]}, "pic": ""},
+    {"id": "interrogazione", "w": "l'interrogazione", "r": "", "k": "", "g": "f", "t": {"en": ["oral test (at school)"], "ru": ["устный опрос", "ответ у доски"]}, "pic": ""},
+    {"id": "pagella", "w": "la pagella", "r": "", "k": "", "g": "f", "t": {"en": ["school report", "report card"], "ru": ["табель", "дневник с оценками"]}, "pic": ""},
+    {"id": "media", "w": "la media", "r": "", "k": "", "g": "f", "t": {"en": ["average", "grade point average"], "ru": ["средний балл"]}, "pic": ""},
+    {"id": "diploma", "w": "il diploma", "r": "", "k": "", "g": "m", "t": {"en": ["diploma", "school-leaving certificate"], "ru": ["аттестат", "диплом"]}, "pic": "diploma"},
+    {"id": "maturita", "w": "la maturità", "r": "", "k": "", "g": "f", "t": {"en": ["school-leaving exam"], "ru": ["выпускные экзамены", "аттестат зрелости"]}, "pic": ""},
+    {"id": "liceo", "w": "il liceo", "r": "", "k": "", "g": "m", "t": {"en": ["high school (academic)"], "ru": ["лицей", "старшая школа"]}, "pic": ""},
+    {"id": "elementari", "w": "le elementari", "r": "", "k": "", "g": "pl", "t": {"en": ["primary school"], "ru": ["начальная школа"]}, "pic": "school"},
+    {"id": "medie", "w": "le medie", "r": "", "k": "", "g": "pl", "t": {"en": ["middle school"], "ru": ["средняя школа (с 11 до 14 лет)"]}, "pic": ""},
+    {"id": "superiori", "w": "le superiori", "r": "", "k": "", "g": "pl", "t": {"en": ["secondary school", "high school"], "ru": ["старшая школа"]}, "pic": ""},
+    {"id": "preside", "w": "il preside", "r": "", "k": "", "g": "m", "t": {"en": ["headteacher", "principal"], "ru": ["директор школы"]}, "pic": ""},
+    {"id": "docente", "w": "il / la docente", "r": "", "k": "", "g": "m", "t": {"en": ["lecturer", "teacher"], "ru": ["преподаватель"]}, "pic": "teacher"},
+    {"id": "matricola", "w": "la matricola", "r": "", "k": "", "g": "f", "t": {"en": ["first-year student", "fresher"], "ru": ["первокурсник", "первокурсница"]}, "pic": ""},
+    {"id": "mensa", "w": "la mensa", "r": "", "k": "", "g": "f", "t": {"en": ["canteen"], "ru": ["столовая"]}, "pic": "canteen"},
+    {"id": "manuale", "w": "il manuale", "r": "", "k": "", "g": "m", "t": {"en": ["textbook", "manual"], "ru": ["учебник", "пособие"]}, "pic": "textbook"},
+    {"id": "libro_di_testo", "w": "il libro di testo", "r": "", "k": "", "g": "m", "t": {"en": ["textbook"], "ru": ["учебник"]}, "pic": "textbook"},
+    {"id": "dispensa", "w": "la dispensa", "r": "", "k": "", "g": "f", "t": {"en": ["lecture notes", "handout"], "ru": ["конспект лекций", "методичка"]}, "pic": ""},
+    {"id": "riassunto", "w": "il riassunto", "r": "", "k": "", "g": "m", "t": {"en": ["summary"], "ru": ["краткое изложение", "конспект"]}, "pic": ""},
+    {"id": "conoscenza", "w": "la conoscenza", "r": "", "k": "", "g": "f", "t": {"en": ["knowledge"], "ru": ["знание"]}, "pic": ""},
+    {"id": "competenza", "w": "la competenza", "r": "", "k": "", "g": "f", "t": {"en": ["competence", "skill"], "ru": ["компетенция", "навык"]}, "pic": ""},
+    {"id": "formazione", "w": "la formazione", "r": "", "k": "", "g": "f", "t": {"en": ["training", "education"], "ru": ["образование", "подготовка"]}, "pic": ""},
+    {"id": "apprendimento", "w": "l'apprendimento", "r": "", "k": "", "g": "m", "t": {"en": ["learning"], "ru": ["обучение", "усвоение"]}, "pic": ""},
+    {"id": "metodo_di_studio", "w": "il metodo di studio", "r": "", "k": "", "g": "m", "t": {"en": ["study method"], "ru": ["метод учёбы"]}, "pic": ""},
+    {"id": "concentrazione", "w": "la concentrazione", "r": "", "k": "", "g": "f", "t": {"en": ["concentration"], "ru": ["сосредоточенность", "концентрация"]}, "pic": ""},
+    {"id": "sforzo", "w": "lo sforzo", "r": "", "k": "", "g": "m", "t": {"en": ["effort"], "ru": ["усилие"]}, "pic": ""},
+    {"id": "livello", "w": "il livello", "r": "", "k": "", "g": "m", "t": {"en": ["level"], "ru": ["уровень"]}, "pic": ""},
+    {"id": "certificato", "w": "il certificato", "r": "", "k": "", "g": "m", "t": {"en": ["certificate"], "ru": ["сертификат", "свидетельство"]}, "pic": ""},
+    {"id": "attestato", "w": "l'attestato", "r": "", "k": "", "g": "m", "t": {"en": ["certificate of attendance"], "ru": ["свидетельство", "справка"]}, "pic": ""},
+    {"id": "scambio", "w": "lo scambio", "r": "", "k": "", "g": "m", "t": {"en": ["exchange"], "ru": ["обмен"]}, "pic": ""},
+    {"id": "frequenza", "w": "la frequenza", "r": "", "k": "", "g": "f", "t": {"en": ["attendance"], "ru": ["посещаемость"]}, "pic": ""},
+    {"id": "assenza", "w": "l'assenza", "r": "", "k": "", "g": "f", "t": {"en": ["absence"], "ru": ["отсутствие", "пропуск"]}, "pic": ""},
+    {"id": "bocciatura", "w": "la bocciatura", "r": "", "k": "", "g": "f", "t": {"en": ["failing (a year or exam)"], "ru": ["провал", "оставление на второй год"]}, "pic": ""},
+    {"id": "lacuna", "w": "la lacuna", "r": "", "k": "", "g": "f", "t": {"en": ["gap (in knowledge)"], "ru": ["пробел"]}, "pic": ""},
+    {"id": "secchione", "w": "il secchione", "r": "", "k": "", "g": "m", "t": {"en": ["swot", "nerd"], "ru": ["зубрила", "ботаник"]}, "pic": ""},
+    {"id": "frequentare", "w": "frequentare", "r": "", "k": "", "g": "", "t": {"en": ["to attend"], "ru": ["посещать"]}, "pic": ""},
+    {"id": "diplomarsi", "w": "diplomarsi", "r": "", "k": "", "g": "", "t": {"en": ["to graduate from school"], "ru": ["окончить школу", "получить диплом"]}, "pic": ""},
+    {"id": "bocciare", "w": "bocciare", "r": "", "k": "", "g": "", "t": {"en": ["to fail (a student)"], "ru": ["провалить", "оставить на второй год"]}, "pic": ""},
+    {"id": "essere_promosso", "w": "essere promosso", "r": "", "k": "", "g": "", "t": {"en": ["to pass", "to move up a year"], "ru": ["перейти в следующий класс", "сдать"]}, "pic": ""},
+    {"id": "dare_un_esame", "w": "dare un esame", "r": "", "k": "", "g": "", "t": {"en": ["to take an exam"], "ru": ["сдавать экзамен"]}, "pic": ""},
+    {"id": "memorizzare", "w": "memorizzare", "r": "", "k": "", "g": "", "t": {"en": ["to memorize"], "ru": ["запоминать"]}, "pic": ""},
+    {"id": "mparare_a_memoria", "w": "imparare a memoria", "r": "", "k": "", "g": "", "t": {"en": ["to learn by heart"], "ru": ["выучить наизусть"]}, "pic": ""},
+    {"id": "riassumere", "w": "riassumere", "r": "", "k": "", "g": "", "t": {"en": ["to summarize"], "ru": ["кратко изложить", "подытожить"]}, "pic": ""},
+    {"id": "sottolineare", "w": "sottolineare", "r": "", "k": "", "g": "", "t": {"en": ["to underline", "to stress"], "ru": ["подчёркивать"]}, "pic": ""},
+    {"id": "correggere", "w": "correggere", "r": "", "k": "", "g": "", "t": {"en": ["to correct", "to mark"], "ru": ["исправлять", "проверять"]}, "pic": ""},
+    {"id": "valutare", "w": "valutare", "r": "", "k": "", "g": "", "t": {"en": ["to assess", "to evaluate"], "ru": ["оценивать"]}, "pic": ""},
+    {"id": "consegnare", "w": "consegnare", "r": "", "k": "", "g": "", "t": {"en": ["to hand in", "to deliver"], "ru": ["сдавать", "вручать"]}, "pic": ""},
+    {"id": "copiare", "w": "copiare", "r": "", "k": "", "g": "", "t": {"en": ["to copy", "to cheat"], "ru": ["списывать", "копировать"]}, "pic": "cheat"},
+    {"id": "esercitarsi", "w": "esercitarsi", "r": "", "k": "", "g": "", "t": {"en": ["to practise"], "ru": ["упражняться", "тренироваться"]}, "pic": ""},
+    {"id": "distrarsi", "w": "distrarsi", "r": "", "k": "", "g": "", "t": {"en": ["to get distracted"], "ru": ["отвлекаться"]}, "pic": "", "f": ["distraggo", "distratto"]},
+    {"id": "fare_progressi", "w": "fare progressi", "r": "", "k": "", "g": "", "t": {"en": ["to make progress"], "ru": ["делать успехи"]}, "pic": ""},
+    {"id": "prendere_appunti", "w": "prendere appunti", "r": "", "k": "", "g": "", "t": {"en": ["to take notes"], "ru": ["делать записи", "конспектировать"]}, "pic": ""},
+    {"id": "prendere_un_bel_voto", "w": "prendere un bel voto", "r": "", "k": "", "g": "", "t": {"en": ["to get a good mark"], "ru": ["получить хорошую оценку"]}, "pic": ""},
+    {"id": "abbandonare_gli_studi", "w": "abbandonare gli studi", "r": "", "k": "", "g": "", "t": {"en": ["to drop out"], "ru": ["бросить учёбу"]}, "pic": ""},
+    {"id": "recuperare", "w": "recuperare", "r": "", "k": "", "g": "", "t": {"en": ["to catch up", "to make up"], "ru": ["наверстать", "пересдать"]}, "pic": ""},
+    {"id": "dedicarsi", "w": "dedicarsi", "r": "", "k": "", "g": "", "t": {"en": ["to devote oneself"], "ru": ["посвящать себя", "заниматься"]}, "pic": "", "f": ["dedicata"]},
+    {"id": "applicarsi", "w": "applicarsi", "r": "", "k": "", "g": "", "t": {"en": ["to apply oneself"], "ru": ["стараться", "прилежно заниматься"]}, "pic": ""},
+    {"id": "comprendere", "w": "comprendere", "r": "", "k": "", "g": "", "t": {"en": ["to understand", "to include"], "ru": ["понимать", "включать"]}, "pic": ""},
+    {"id": "ragionare", "w": "ragionare", "r": "", "k": "", "g": "", "t": {"en": ["to reason", "to think logically"], "ru": ["рассуждать"]}, "pic": ""},
+    {"id": "marinare_la_scuola", "w": "marinare la scuola", "r": "", "k": "", "g": "", "t": {"en": ["to skip school", "to play truant"], "ru": ["прогуливать школу"]}, "pic": ""},
+    {"id": "essere_portato_per", "w": "essere portato per", "r": "", "k": "", "g": "", "t": {"en": ["to have a gift for"], "ru": ["иметь способности к"]}, "pic": ""},
+    {"id": "diligente", "w": "diligente", "r": "", "k": "", "g": "", "t": {"en": ["diligent"], "ru": ["прилежный", "старательный"]}, "pic": ""},
+    {"id": "studioso", "w": "studioso", "r": "", "k": "", "g": "", "t": {"en": ["studious"], "ru": ["прилежный", "усердный"]}, "pic": ""},
+    {"id": "svogliato", "w": "svogliato", "r": "", "k": "", "g": "", "t": {"en": ["lazy", "listless"], "ru": ["ленивый", "без энтузиазма"]}, "pic": "lazy"},
+    {"id": "preparato", "w": "preparato", "r": "", "k": "", "g": "", "t": {"en": ["prepared", "well-prepared"], "ru": ["подготовленный"]}, "pic": ""},
+    {"id": "mpreparato", "w": "impreparato", "r": "", "k": "", "g": "", "t": {"en": ["unprepared"], "ru": ["неподготовленный"]}, "pic": ""},
+    {"id": "facoltativo", "w": "facoltativo", "r": "", "k": "", "g": "", "t": {"en": ["optional"], "ru": ["факультативный", "необязательный"]}, "pic": ""},
+    {"id": "teorico", "w": "teorico", "r": "", "k": "", "g": "", "t": {"en": ["theoretical"], "ru": ["теоретический"]}, "pic": ""},
+    {"id": "pratico", "w": "pratico", "r": "", "k": "", "g": "", "t": {"en": ["practical"], "ru": ["практический", "практичный"]}, "pic": ""},
+    {"id": "accademico", "w": "accademico", "r": "", "k": "", "g": "", "t": {"en": ["academic"], "ru": ["академический"]}, "pic": ""},
+    {"id": "universitario", "w": "universitario", "r": "", "k": "", "g": "", "t": {"en": ["university"], "ru": ["университетский"]}, "pic": "university"},
+    {"id": "scolastico", "w": "scolastico", "r": "", "k": "", "g": "", "t": {"en": ["school"], "ru": ["школьный"]}, "pic": "school"},
+    {"id": "esigente", "w": "esigente", "r": "", "k": "", "g": "", "t": {"en": ["demanding"], "ru": ["требовательный"]}, "pic": ""},
+    {"id": "comprensibile", "w": "comprensibile", "r": "", "k": "", "g": "", "t": {"en": ["understandable"], "ru": ["понятный"]}, "pic": ""},
+    {"id": "mpegnativo", "w": "impegnativo", "r": "", "k": "", "g": "", "t": {"en": ["demanding", "challenging"], "ru": ["трудный", "требующий усилий"]}, "pic": ""},
+    {"id": "preoccuparsi", "w": "preoccuparsi", "r": "", "k": "", "g": "", "t": {"en": ["to worry"], "ru": ["волноваться", "беспокоиться"]}, "pic": "", "f": ["preoccupi"]},
+    {"id": "obbligatorio", "w": "obbligatorio", "r": "", "k": "", "g": "", "t": {"en": ["compulsory", "mandatory"], "ru": ["обязательный"]}, "pic": "", "f": ["obbligatoria"]},
+    {"id": "la_tesina", "w": "la tesina", "r": "", "k": "", "g": "f", "t": {"en": ["short essay", "term paper"], "ru": ["реферат", "курсовая"]}, "pic": ""},
+    {"id": "latino", "w": "il latino", "r": "", "k": "", "g": "m", "t": {"en": ["Latin"], "ru": ["латынь"]}, "pic": ""},
+    {"id": "bisogna", "w": "bisogna", "r": "", "k": "", "g": "", "t": {"en": ["it is necessary", "one must"], "ru": ["нужно", "надо"]}, "pic": "", "f": ["bisognasse"]},
+    {"id": "spagnolo", "w": "spagnolo", "r": "", "k": "", "g": "", "t": {"en": ["Spanish"], "ru": ["испанский"]}, "pic": ""},
+    {"id": "efficace", "w": "efficace", "r": "", "k": "", "g": "", "t": {"en": ["effective"], "ru": ["эффективный"]}, "pic": ""},
+    {"id": "l_app", "w": "l'app", "r": "", "k": "", "g": "", "t": {"en": ["app"], "ru": ["приложение"]}, "pic": "", "f": ["app", "un'app"]}
+  ],
+  "grammar": [
+    {
+      "id": "congiuntivo_irregolari",
+      "title": {
+        "en": "Irregular subjunctive: faccia, vada, possa",
+        "ru": "Неправильный congiuntivo: faccia, vada, possa"
+      },
+      "note": {
+        "en": "Many common verbs have an irregular present subjunctive, usually built on the io-form of the present: faccio → faccia, vado → vada, vengo → venga, dico → dica, posso → possa, esco → esca. Also learn sappia (sapere), stia (stare), dia (dare), debba (dovere), voglia (volere). The noi and voi forms are mostly regular: andiamo, andiate. Impersonal phrases also take the subjunctive: bisogna che, è importante che, è meglio che, è possibile che.",
+        "ru": "У многих частых глаголов congiuntivo неправильный и обычно строится от формы io настоящего времени: faccio → faccia, vado → vada, vengo → venga, dico → dica, posso → possa, esco → esca. Запомни также sappia (sapere), stia (stare), dia (dare), debba (dovere), voglia (volere). Формы noi и voi чаще правильные: andiamo, andiate. Congiuntivo нужен и после безличных оборотов: bisogna che – «нужно, чтобы», è importante che, è meglio che, è possibile che."
+      },
+      "table": [
+        [
+          "fare",
+          "faccia, facciamo, facciano"
+        ],
+        [
+          "andare",
+          "vada, andiamo, vadano"
+        ],
+        [
+          "venire",
+          "venga, veniamo, vengano"
+        ],
+        [
+          "dire",
+          "dica, diciamo, dicano"
+        ],
+        [
+          "potere",
+          "possa, possiamo, possano"
+        ],
+        [
+          "sapere",
+          "sappia, sappiamo, sappiano"
+        ],
+        [
+          "stare / dare",
+          "stia / dia"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Bisogna che tu faccia gli esercizi ogni giorno.",
+          "t": {
+            "en": "You need to do the exercises every day.",
+            "ru": "Тебе нужно делать упражнения каждый день."
+          }
+        },
+        {
+          "s": "È meglio che andiate a lezione un po' prima.",
+          "t": {
+            "en": "You'd better get to class a bit early.",
+            "ru": "Лучше вам прийти на занятие чуть пораньше."
+          }
+        },
+        {
+          "s": "Il professore vuole che diciamo tutto in italiano.",
+          "t": {
+            "en": "The teacher wants us to say everything in Italian.",
+            "ru": "Преподаватель хочет, чтобы мы всё говорили по-итальянски."
+          }
+        },
+        {
+          "s": "Non credo che Luca sappia la risposta.",
+          "t": {
+            "en": "I don't think Luca knows the answer.",
+            "ru": "Не думаю, что Лука знает ответ."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "È importante che tu ___ i compiti. (fare)",
+          "a": "faccia",
+          "opts": [
+            "faccia",
+            "fai",
+            "fa"
+          ],
+          "t": {
+            "en": "It's important that you do your homework.",
+            "ru": "Важно, чтобы ты делал домашнее задание."
+          },
+          "why": {
+            "en": "fare → faccia",
+            "ru": "fare → faccia"
+          }
+        },
+        {
+          "s": "Bisogna che noi ___ in biblioteca. (andare)",
+          "a": "andiamo",
+          "opts": [
+            "andiamo",
+            "vadiamo",
+            "andremo"
+          ],
+          "t": {
+            "en": "We need to go to the library.",
+            "ru": "Нам нужно сходить в библиотеку."
+          },
+          "why": {
+            "en": "noi is regular: andiamo",
+            "ru": "форма noi правильная: andiamo"
+          }
+        },
+        {
+          "s": "Penso che Marco non ___ venire stasera. (potere)",
+          "a": "possa",
+          "opts": [
+            "possa",
+            "può",
+            "potrà"
+          ],
+          "t": {
+            "en": "I don't think Marco can come tonight.",
+            "ru": "Думаю, Марко сегодня не сможет прийти."
+          },
+          "why": {
+            "en": "potere → possa",
+            "ru": "potere → possa"
+          }
+        },
+        {
+          "s": "Voglio che i ragazzi ___ la verità. (dire)",
+          "a": "dicano",
+          "opts": [
+            "dicano",
+            "dicono",
+            "dichino"
+          ],
+          "t": {
+            "en": "I want the kids to tell the truth.",
+            "ru": "Я хочу, чтобы ребята говорили правду."
+          },
+          "why": {
+            "en": "dire → dica, dicano",
+            "ru": "dire → dica, dicano"
+          }
+        },
+        {
+          "s": "Non credo che lei ___ la risposta. (sapere)",
+          "a": "sappia",
+          "opts": [
+            "sappia",
+            "sa",
+            "sapia"
+          ],
+          "t": {
+            "en": "I don't think she knows the answer.",
+            "ru": "Не думаю, что она знает ответ."
+          },
+          "why": {
+            "en": "sapere → sappia",
+            "ru": "sapere → sappia"
+          }
+        },
+        {
+          "s": "È meglio che voi ___ a casa stasera. (stare)",
+          "a": "stiate",
+          "opts": [
+            "stiate",
+            "state",
+            "stiamo"
+          ],
+          "t": {
+            "en": "You'd better stay at home tonight.",
+            "ru": "Вам лучше сегодня вечером побыть дома."
+          },
+          "why": {
+            "en": "stare → stia, voi: stiate",
+            "ru": "stare → stia, для voi: stiate"
+          }
+        },
+        {
+          "s": "Spero che Giulia ___ alla festa. (venire)",
+          "a": "venga",
+          "opts": [
+            "venga",
+            "viene",
+            "vena"
+          ],
+          "t": {
+            "en": "I hope Giulia comes to the party.",
+            "ru": "Надеюсь, Джулия придёт на праздник."
+          },
+          "why": {
+            "en": "venire → venga",
+            "ru": "venire → venga"
+          }
+        }
+      ]
+    },
+    {
+      "id": "relative_che_cui",
+      "title": {
+        "en": "Che and cui: who, which, that",
+        "ru": "Che и cui: который"
+      },
+      "note": {
+        "en": "Che links two sentences and stands for a subject or a direct object: il libro che leggo, lo studente che parla. After a preposition use cui: la ragazza con cui studio, il corso di cui ti ho parlato, la città in cui vivo, il professore a cui ho scritto. Che and cui never change for gender or number. In more formal style il quale, la quale, i quali, le quali can replace them.",
+        "ru": "Che связывает два предложения и заменяет подлежащее или прямое дополнение: il libro che leggo – «книга, которую я читаю», lo studente che parla – «студент, который говорит». После предлога ставится cui: la ragazza con cui studio – «девушка, с которой я занимаюсь», il corso di cui ti ho parlato, la città in cui vivo, il professore a cui ho scritto. Che и cui не меняются по роду и числу. В более официальной речи вместо них бывает il quale, la quale, i quali, le quali."
+      },
+      "table": [
+        [
+          "che",
+          "il corso che seguo"
+        ],
+        [
+          "di cui",
+          "il libro di cui parlo"
+        ],
+        [
+          "con cui",
+          "l'amica con cui studio"
+        ],
+        [
+          "in cui",
+          "la città in cui vivo"
+        ],
+        [
+          "a cui",
+          "il professore a cui scrivo"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Il professore che insegna storia spiega benissimo.",
+          "t": {
+            "en": "The teacher who teaches history explains things really well.",
+            "ru": "Учитель истории объясняет просто отлично."
+          }
+        },
+        {
+          "s": "Questo è il corso di cui ti ho parlato.",
+          "t": {
+            "en": "This is the course I told you about.",
+            "ru": "Вот тот курс, о котором я тебе говорил."
+          }
+        },
+        {
+          "s": "La ragazza con cui studio viene da Bari.",
+          "t": {
+            "en": "The girl I study with is from Bari.",
+            "ru": "Девушка, с которой я занимаюсь, из Бари."
+          }
+        },
+        {
+          "s": "Ricordo ancora il giorno in cui mi sono laureata.",
+          "t": {
+            "en": "I still remember the day I graduated.",
+            "ru": "Я до сих пор помню день, когда получила диплом."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Il libro ___ leggo è difficile.",
+          "a": "che",
+          "opts": [
+            "che",
+            "cui",
+            "di cui"
+          ],
+          "t": {
+            "en": "The book I'm reading is difficult.",
+            "ru": "Книга, которую я читаю, трудная."
+          },
+          "why": {
+            "en": "direct object, no preposition → che",
+            "ru": "прямое дополнение без предлога → che"
+          }
+        },
+        {
+          "s": "La materia di ___ ti parlavo è filosofia.",
+          "a": "cui",
+          "opts": [
+            "cui",
+            "che",
+            "quale"
+          ],
+          "t": {
+            "en": "The subject I was telling you about is philosophy.",
+            "ru": "Предмет, о котором я тебе рассказывал, – философия."
+          },
+          "why": {
+            "en": "after a preposition → cui",
+            "ru": "после предлога → cui"
+          }
+        },
+        {
+          "s": "Questo è l'amico con ___ studio.",
+          "a": "cui",
+          "opts": [
+            "cui",
+            "che",
+            "chi"
+          ],
+          "t": {
+            "en": "This is the friend I study with.",
+            "ru": "Это друг, с которым я занимаюсь."
+          },
+          "why": {
+            "en": "con + cui",
+            "ru": "con + cui"
+          }
+        },
+        {
+          "s": "Gli studenti ___ hanno superato l'esame sono contenti.",
+          "a": "che",
+          "opts": [
+            "che",
+            "cui",
+            "chi"
+          ],
+          "t": {
+            "en": "The students who passed the exam are happy.",
+            "ru": "Студенты, которые сдали экзамен, довольны."
+          },
+          "why": {
+            "en": "subject → che",
+            "ru": "подлежащее → che"
+          }
+        },
+        {
+          "s": "La città ___ vivo è piccola.",
+          "a": "in cui",
+          "opts": [
+            "in cui",
+            "che",
+            "di cui"
+          ],
+          "t": {
+            "en": "The town I live in is small.",
+            "ru": "Город, в котором я живу, маленький."
+          },
+          "why": {
+            "en": "vivere in → in cui",
+            "ru": "vivere in → in cui"
+          }
+        },
+        {
+          "s": "Il professore ___ ho scritto non mi ha risposto.",
+          "a": "a cui",
+          "opts": [
+            "a cui",
+            "che",
+            "di cui"
+          ],
+          "t": {
+            "en": "The teacher I wrote to hasn't replied.",
+            "ru": "Преподаватель, которому я написал, мне не ответил."
+          },
+          "why": {
+            "en": "scrivere a qualcuno → a cui",
+            "ru": "scrivere a qualcuno → a cui"
+          }
+        },
+        {
+          "s": "Ecco gli appunti ___ mi hai chiesto.",
+          "a": "che",
+          "opts": [
+            "che",
+            "cui",
+            "a cui"
+          ],
+          "t": {
+            "en": "Here are the notes you asked me for.",
+            "ru": "Вот конспект, который ты просил."
+          },
+          "why": {
+            "en": "direct object → che",
+            "ru": "прямое дополнение → che"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Domani ho un esame difficile e devo ancora ripassare.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I've got a hard exam tomorrow and I still have to revise."
+        ],
+        "ru": [
+          "Завтра у меня трудный экзамен, а я ещё не всё повторил."
+        ]
+      }
+    },
+    {
+      "s": "Quale materia ti piaceva di più a scuola?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Which subject did you like best at school?"
+        ],
+        "ru": [
+          "Какой предмет тебе больше всего нравился в школе?"
+        ]
+      }
+    },
+    {
+      "s": "Mi sono iscritta a un corso di spagnolo.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I've signed up for a Spanish course."
+        ],
+        "ru": [
+          "Я записалась на курсы испанского."
+        ]
+      }
+    },
+    {
+      "s": "Mi presti i tuoi appunti? Ieri non c'ero.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Can I borrow your notes? I wasn't there yesterday."
+        ],
+        "ru": [
+          "Дашь мне свой конспект? Меня вчера не было."
+        ]
+      }
+    },
+    {
+      "s": "Il professore spiega bene, ma parla troppo veloce.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The teacher explains well, but he talks too fast."
+        ],
+        "ru": [
+          "Преподаватель хорошо объясняет, но говорит слишком быстро."
+        ]
+      }
+    },
+    {
+      "s": "Ho preso un bel voto in matematica, finalmente!",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I got a good mark in maths at last!"
+        ],
+        "ru": [
+          "Наконец-то я получил хорошую оценку по математике!"
+        ]
+      }
+    },
+    {
+      "s": "Mia sorella si è laureata in medicina l'anno scorso.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "My sister graduated in medicine last year."
+        ],
+        "ru": [
+          "Сестра в прошлом году окончила медицинский."
+        ]
+      }
+    },
+    {
+      "s": "Non ho capito la domanda, può ripetere?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I didn't understand the question, could you repeat it?"
+        ],
+        "ru": [
+          "Я не понял вопрос, можете повторить?"
+        ]
+      }
+    },
+    {
+      "s": "È importante che tu faccia i compiti ogni giorno.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "It's important that you do your homework every day."
+        ],
+        "ru": [
+          "Важно, чтобы ты делал уроки каждый день."
+        ]
+      }
+    },
+    {
+      "s": "Imparare una lingua non è facile, ma è bellissimo.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Learning a language isn't easy, but it's wonderful."
+        ],
+        "ru": [
+          "Учить язык непросто, но это прекрасно."
+        ]
+      }
+    },
+    {
+      "s": "La ragazza con cui studio è bravissima in inglese.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The girl I study with is brilliant at English."
+        ],
+        "ru": [
+          "Девушка, с которой я занимаюсь, отлично знает английский."
+        ]
+      }
+    },
+    {
+      "s": "Mia madre insegna italiano agli stranieri.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "My mother teaches Italian to foreigners."
+        ],
+        "ru": [
+          "Мама преподаёт итальянский иностранцам."
+        ]
+      }
+    },
+    {
+      "s": "Non so la risposta, ma posso cercarla.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I don't know the answer, but I can look it up."
+        ],
+        "ru": [
+          "Не знаю ответа, но могу поискать."
+        ]
+      }
+    },
+    {
+      "s": "All'università ho imparato a organizzare il mio tempo.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "At university I learnt to organise my time."
+        ],
+        "ru": [
+          "В университете я научился распределять своё время."
+        ]
+      }
+    },
+    {
+      "s": "Bisogna che andiate in biblioteca prima dell'esame.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "You need to go to the library before the exam."
+        ],
+        "ru": [
+          "Вам нужно сходить в библиотеку перед экзаменом."
+        ]
+      }
+    },
+    {
+      "s": "Il corso che seguo comincia alle otto di mattina.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The course I'm taking starts at eight in the morning."
+        ],
+        "ru": [
+          "Курсы, на которые я хожу, начинаются в восемь утра."
+        ]
+      }
+    },
+    {
+      "s": "Finalmente ho superato l'esame di guida!",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I've finally passed my driving test!"
+        ],
+        "ru": [
+          "Наконец-то я сдал на права!"
+        ]
+      }
+    },
+    {"s": "Mi sono iscritto alla facoltà di lettere a diciannove anni.", "tok": [], "r": "", "alt": [], "t": {"en": ["I enrolled in the faculty of humanities at nineteen."], "ru": ["Я поступил на филологический факультет в девятнадцать лет."]}},
+    {"s": "Grazie alla borsa di studio non pago le tasse universitarie.", "tok": [], "r": "", "alt": [], "t": {"en": ["Thanks to the scholarship I don't pay tuition fees."], "ru": ["Благодаря стипендии я не плачу за учёбу."]}},
+    {"s": "Durante la sessione d'esami studio anche dieci ore al giorno.", "tok": [], "r": "", "alt": [], "t": {"en": ["During the exam period I study up to ten hours a day."], "ru": ["Во время сессии я занимаюсь по десять часов в день."]}},
+    {"s": "Domani ho l'orale di storia e sono completamente impreparato.", "tok": [], "r": "", "alt": [], "t": {"en": ["Tomorrow I have my history oral and I'm completely unprepared."], "ru": ["Завтра у меня устный экзамен по истории, а я совсем не готов."]}},
+    {"s": "Quando ero al liceo odiavo le interrogazioni.", "tok": [], "r": "", "alt": [], "t": {"en": ["When I was in high school I hated oral tests."], "ru": ["Когда я учился в лицее, я терпеть не мог отвечать у доски."]}},
+    {"s": "Se non studi, rischi di essere bocciato.", "tok": [], "r": "", "alt": [], "t": {"en": ["If you don't study, you risk failing the year."], "ru": ["Если не будешь учиться, рискуешь остаться на второй год."]}},
+    {"s": "Quest'anno mio figlio è stato promosso con una media alta.", "tok": [], "r": "", "alt": [], "t": {"en": ["This year my son moved up a year with a high average."], "ru": ["В этом году сын перешёл в следующий класс с высоким средним баллом."]}},
+    {"s": "Il professore è molto esigente, ma spiega in modo comprensibile.", "tok": [], "r": "", "alt": [], "t": {"en": ["The professor is very demanding, but he explains things clearly."], "ru": ["Профессор очень требовательный, но объясняет понятно."]}},
+    {"s": "Durante la lezione prendo appunti e la sera li riassumo.", "tok": [], "r": "", "alt": [], "t": {"en": ["During the lecture I take notes and in the evening I summarize them."], "ru": ["На лекции я конспектирую, а вечером делаю краткое изложение."]}},
+    {"s": "Non riesco a imparare le date a memoria.", "tok": [], "r": "", "alt": [], "t": {"en": ["I can't learn dates by heart."], "ru": ["Я не могу выучить даты наизусть."]}},
+    {"s": "Bisogna consegnare la tesina entro venerdì.", "tok": [], "r": "", "alt": [], "t": {"en": ["The paper must be handed in by Friday."], "ru": ["Реферат надо сдать до пятницы."]}},
+    {"s": "Durante il compito in classe Luca ha copiato dal compagno.", "tok": [], "r": "", "alt": [], "t": {"en": ["During the class test Luca copied from his classmate."], "ru": ["На контрольной Лука списал у соседа."]}},
+    {"s": "Mi distraggo facilmente se studio con il telefono vicino.", "tok": [], "r": "", "alt": [], "t": {"en": ["I get distracted easily if I study with my phone nearby."], "ru": ["Я легко отвлекаюсь, если занимаюсь с телефоном рядом."]}},
+    {"s": "Hai fatto molti progressi in italiano quest'anno!", "tok": [], "r": "", "alt": [], "t": {"en": ["You've made a lot of progress in Italian this year!"], "ru": ["Ты сильно продвинулся в итальянском в этом году!"]}},
+    {"s": "Ho delle lacune in matematica che devo recuperare.", "tok": [], "r": "", "alt": [], "t": {"en": ["I have some gaps in maths that I need to make up."], "ru": ["У меня есть пробелы в математике, которые нужно наверстать."]}},
+    {"s": "Non è mai stato portato per le lingue straniere.", "tok": [], "r": "", "alt": [], "t": {"en": ["He has never had a gift for foreign languages."], "ru": ["У него никогда не было способностей к иностранным языкам."]}},
+    {"s": "Il corso di latino è facoltativo, ma molto interessante.", "tok": [], "r": "", "alt": [], "t": {"en": ["The Latin course is optional, but very interesting."], "ru": ["Курс латыни факультативный, но очень интересный."]}},
+    {"s": "Dopo la laurea triennale voglio fare la magistrale all'estero.", "tok": [], "r": "", "alt": [], "t": {"en": ["After my bachelor's degree I want to do a master's abroad."], "ru": ["После бакалавриата я хочу пойти в магистратуру за границей."]}},
+    {"s": "Ha abbandonato gli studi al secondo anno per lavorare.", "tok": [], "r": "", "alt": [], "t": {"en": ["He dropped out in his second year to work."], "ru": ["Он бросил учёбу на втором курсе, чтобы работать."]}},
+    {"s": "Per superare l'esame serve un metodo di studio efficace.", "tok": [], "r": "", "alt": [], "t": {"en": ["To pass the exam you need an effective study method."], "ru": ["Чтобы сдать экзамен, нужен эффективный метод учёбы."]}},
+    {"s": "Da piccola marinavo la scuola per andare al mare.", "tok": [], "r": "", "alt": [], "t": {"en": ["As a little girl I skipped school to go to the beach."], "ru": ["В детстве я прогуливала школу, чтобы сходить на море."]}},
+    {"s": "La frequenza alle lezioni è obbligatoria.", "tok": [], "r": "", "alt": [], "t": {"en": ["Attendance at lectures is compulsory."], "ru": ["Посещение занятий обязательно."]}},
+    {"s": "Ha fatto un anno di scambio in Germania durante il liceo.", "tok": [], "r": "", "alt": [], "t": {"en": ["She did an exchange year in Germany during high school."], "ru": ["В старших классах она год училась по обмену в Германии."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Signing up for a course",
+      "ru": "Запись на курсы"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "Buongiorno, vorrei iscrivermi a un corso d'italiano.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Good morning, I'd like to sign up for an Italian course.",
+          "ru": "Здравствуйте, я хотел бы записаться на курс итальянского."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Benissimo. Ha già studiato l'italiano?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Very good. Have you studied Italian before?",
+          "ru": "Отлично. Вы уже учили итальянский?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Sì, da solo, con un'app e con i libri.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Yes, on my own, with an app and books.",
+          "ru": "Да, сам – по приложению и по книгам."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Allora bisogna che faccia un piccolo test.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Then you'll need to take a short test.",
+          "ru": "Тогда вам нужно пройти небольшой тест."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Un test? Spero che non sia troppo difficile!",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "A test? I hope it isn't too hard!",
+          "ru": "Тест? Надеюсь, он не слишком трудный!"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Non si preoccupi, sono solo dieci domande.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Don't worry, it's only ten questions.",
+          "ru": "Не волнуйтесь, всего десять вопросов."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "E quando cominciano le lezioni?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "And when do the classes start?",
+          "ru": "А когда начинаются занятия?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Lunedì prossimo. Il corso che le consiglio è la sera, dalle sei alle otto.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Next Monday. The course I'd recommend is in the evening, from six to eight.",
+          "ru": "В следующий понедельник. Я советую вам вечерний курс, с шести до восьми."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Perfetto, la mattina lavoro. Chi è l'insegnante?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Perfect, I work in the mornings. Who's the teacher?",
+          "ru": "Отлично, по утрам я работаю. А кто преподаёт?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "La professoressa Bianchi, una persona con cui gli studenti si trovano molto bene.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Professor Bianchi – the students get on with her really well.",
+          "ru": "Синьора Бьянки – студенты её очень любят."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Ottimo! E dove faccio il test?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Great! And where do I take the test?",
+          "ru": "Прекрасно! А где сдавать тест?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Qui, adesso. Ecco il foglio e una penna. Buona fortuna!",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Right here, right now. Here's the sheet and a pen. Good luck!",
+          "ru": "Прямо здесь и сейчас. Вот листок и ручка. Удачи!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "When are the classes?",
+          "ru": "Когда проходят занятия?"
+        },
+        "opts": {
+          "en": [
+            "in the evening, from six to eight",
+            "in the morning",
+            "at the weekend"
+          ],
+          "ru": [
+            "вечером, с шести до восьми",
+            "утром",
+            "по выходным"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What does he have to do first?",
+          "ru": "Что ему нужно сделать сначала?"
+        },
+        "opts": {
+          "en": [
+            "take a short test",
+            "pay for the course",
+            "buy a textbook"
+          ],
+          "ru": [
+            "пройти небольшой тест",
+            "оплатить курс",
+            "купить учебник"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "A teacher at home", "ru": "Репетитор на дому"},
+    "names": ["Rita", "Matteo"],
+    "lines": [
+      {"who": "text", "s": "Quando è andata in pensione, la nonna Rita ha deciso di iscriversi all'università.", "tok": [], "r": "", "t": {"en": "When she retired, Grandma Rita decided to enrol at university.", "ru": "Выйдя на пенсию, бабушка Рита решила поступить в университет."}},
+      {"who": "text", "s": "Voleva studiare latino, la materia che da giovane non aveva potuto studiare.", "tok": [], "r": "", "t": {"en": "She wanted to study Latin, the subject she hadn't been able to study when she was young.", "ru": "Она хотела изучать латынь – в молодости у неё не было такой возможности."}},
+      {"who": "text", "s": "Ogni mattina prende l'autobus con gli studenti e in aula prende appunti in prima fila.", "tok": [], "r": "", "t": {"en": "Every morning she takes the bus with the students and takes notes in the front row.", "ru": "Каждое утро она едет на автобусе вместе со студентами и конспектирует в первом ряду."}},
+      {"who": "text", "s": "Pranza alla mensa e il pomeriggio ripassa in biblioteca.", "tok": [], "r": "", "t": {"en": "She has lunch in the canteen and revises in the library in the afternoon.", "ru": "Обедает в столовой, а после обеда повторяет материал в библиотеке."}},
+      {"who": "text", "s": "Suo nipote Matteo frequenta la stessa università, ma è un po' svogliato.", "tok": [], "r": "", "t": {"en": "Her grandson Matteo goes to the same university, but he's a bit lazy.", "ru": "Её внук Маттео учится в том же университете, но особого рвения не проявляет."}},
+      {"who": "text", "s": "A lezione guarda sempre il cellulare e non prende mai appunti.", "tok": [], "r": "", "t": {"en": "In class he's always looking at his phone and never takes notes.", "ru": "На лекциях он вечно сидит в телефоне и ничего не записывает."}},
+      {"who": "text", "s": "Una settimana prima dell'esame, Matteo ha telefonato alla nonna: «Nonna, posso copiare i tuoi appunti?»", "tok": [], "r": "", "t": {"en": "A week before the exam Matteo phoned his grandma: \"Grandma, can I copy your notes?\"", "ru": "За неделю до экзамена Маттео позвонил бабушке: «Ба, можно я перепишу твои конспекты?»"}},
+      {"who": "text", "s": "«Certo, ma bisogna che tu venga a studiare da me, ogni giorno alle otto.»", "tok": [], "r": "", "t": {"en": "\"Of course, but you have to come and study at my place, every day at eight.\"", "ru": "«Конечно, но тогда приходи заниматься ко мне – каждый день к восьми»."}},
+      {"who": "text", "s": "Così per una settimana hanno ripassato insieme: lei spiegava, lui faceva domande.", "tok": [], "r": "", "t": {"en": "So for a week they revised together: she explained, he asked questions.", "ru": "И целую неделю они занимались вместе: она объясняла, он задавал вопросы."}},
+      {"who": "text", "s": "All'esame orale hanno preso tutti e due trenta.", "tok": [], "r": "", "t": {"en": "At the oral exam they both got top marks.", "ru": "На устном экзамене оба получили высший балл."}},
+      {"who": "text", "s": "Il professore, sorpreso, ha chiesto a Matteo: «Come mai è così preparato?»", "tok": [], "r": "", "t": {"en": "The surprised professor asked Matteo: \"How come you're so well prepared?\"", "ru": "Удивлённый профессор спросил Маттео: «Как это вы так хорошо подготовились?»"}},
+      {"who": "text", "s": "«Ho una professoressa a casa: mia nonna!»", "tok": [], "r": "", "t": {"en": "\"I've got a professor at home: my grandma!\"", "ru": "«У меня дома свой профессор – бабушка!»"}}
+    ],
+    "questions": [
+      {"q": {"en": "What does Grandma Rita study?", "ru": "Что изучает бабушка Рита?"}, "opts": {"en": ["Latin", "English", "Maths"], "ru": ["Латынь", "Английский", "Математику"]}, "a": 0},
+      {"q": {"en": "What is Matteo like at lectures?", "ru": "Какой Маттео на лекциях?"}, "opts": {"en": ["He takes lots of notes", "He looks at his phone", "He asks many questions"], "ru": ["Много записывает", "Сидит в телефоне", "Задаёт много вопросов"]}, "a": 1},
+      {"q": {"en": "How did Matteo pass the exam so well?", "ru": "Как Маттео так хорошо сдал экзамен?"}, "opts": {"en": ["He copied in the exam", "He studied with his grandma", "He used an app"], "ru": ["Списал на экзамене", "Занимался с бабушкой", "Учил по приложению"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u23s1", "words": ["universita", "facolta", "liceo", "elementari", "medie", "superiori", "maturita", "diploma", "laurea_triennale", "laurea_magistrale", "master", "dottorato", "laurearsi", "diplomarsi", "iscriversi", "iscrizione", "tasse_universitarie", "borsa_di_studio", "anno_accademico", "semestre", "corso", "seminario", "materia", "matricola", "docente", "professore", "preside", "mensa", "universitario", "accademico", "scolastico", "frequentare", "frequenza", "preoccuparsi"], "grammar": ["relative_che_cui"]},
+    {"key": "u23s2", "words": ["esame", "sessione_d_esami", "appello", "orale", "scritto", "prova", "compito_in_classe", "interrogazione", "voto", "media", "pagella", "libretto", "superare", "essere_promosso", "bocciare", "bocciatura", "dare_un_esame", "prendere_un_bel_voto", "consegnare", "copiare", "correggere", "valutare", "assenza", "marinare_la_scuola", "bisogna", "l_app"], "grammar": []},
+    {"key": "u23s3", "words": ["metodo_di_studio", "apprendimento", "concentrazione", "sforzo", "appunti", "prendere_appunti", "memorizzare", "mparare_a_memoria", "ripassare", "riassunto", "riassumere", "sottolineare", "manuale", "libro_di_testo", "dispensa", "esercitarsi", "lacuna", "recuperare", "ragionare", "preparato", "mpreparato", "spagnolo"], "grammar": []},
+    {"key": "u23s4", "words": ["lingua", "capire", "comprendere", "spiegare", "insegnare", "domanda", "risposta", "rispondere", "livello", "certificato", "attestato", "scambio", "conoscenza", "competenza", "comprensibile", "teorico", "pratico"], "grammar": []},
+    {"key": "u23s5", "words": ["formazione", "dedicarsi", "applicarsi", "distrarsi", "fare_progressi", "diligente", "studioso", "svogliato", "secchione", "essere_portato_per", "abbandonare_gli_studi", "facoltativo", "esigente", "mpegnativo", "obbligatorio", "la_tesina", "latino", "efficace"], "grammar": ["congiuntivo_irregolari"]}
+  ]
+}

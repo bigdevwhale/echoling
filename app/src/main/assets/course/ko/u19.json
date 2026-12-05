@@ -1,0 +1,894 @@
+{
+  "id": "u19",
+  "level": "A2",
+  "place": "park",
+  "title": {
+    "en": "Sport and hobbies",
+    "ru": "Спорт и увлечения"
+  },
+  "words": [
+    {"id": "suyeong", "w": "수영", "r": "suyeong", "k": "", "g": "", "t": {"en": ["swimming"], "ru": ["плавание"]}, "pic": "to_swim"},
+    {"id": "nonggu", "w": "농구", "r": "nonggu", "k": "", "g": "", "t": {"en": ["basketball"], "ru": ["баскетбол"]}, "pic": "basketball"},
+    {"id": "yagu", "w": "야구", "r": "yagu", "k": "", "g": "", "t": {"en": ["baseball"], "ru": ["бейсбол"]}, "pic": "baseball"},
+    {"id": "teniseu", "w": "테니스", "r": "teniseu", "k": "", "g": "", "t": {"en": ["tennis"], "ru": ["теннис"]}, "pic": "tennis"},
+    {"id": "takgu", "w": "탁구", "r": "takgu", "k": "", "g": "", "t": {"en": ["table tennis", "ping-pong"], "ru": ["настольный теннис", "пинг-понг"]}, "pic": "table_tennis"},
+    {"id": "yoga", "w": "요가", "r": "yoga", "k": "", "g": "", "t": {"en": ["yoga"], "ru": ["йога"]}, "pic": "yoga"},
+    {"id": "deungsan", "w": "등산", "r": "deungsan", "k": "", "g": "", "t": {"en": ["hiking", "mountain climbing"], "ru": ["поход в горы", "восхождение"]}, "pic": "hike"},
+    {"id": "dalligi", "w": "달리기", "r": "dalligi", "k": "", "g": "", "t": {"en": ["running", "jogging"], "ru": ["бег", "пробежка"]}, "pic": "to_run"},
+    {"id": "gyeonggi", "w": "경기", "r": "gyeonggi", "k": "", "g": "", "t": {"en": ["match", "game", "competition"], "ru": ["матч", "игра", "соревнование"]}, "pic": ""},
+    {"id": "tim", "w": "팀", "r": "tim", "k": "", "g": "", "t": {"en": ["team"], "ru": ["команда"]}, "pic": "team"},
+    {"id": "igida", "w": "이기다", "r": "igida", "k": "", "g": "", "t": {"en": ["to win", "to beat"], "ru": ["выигрывать", "побеждать"]}, "pic": "to_win"},
+    {"id": "jida", "w": "지다", "r": "jida", "k": "", "g": "", "t": {"en": ["to lose (a game)"], "ru": ["проигрывать"]}, "pic": "", "f": ["졌어요", "진"]},
+    {"id": "yeonseuphada", "w": "연습하다", "r": "yeonseuphada", "k": "", "g": "", "t": {"en": ["to practise", "to train"], "ru": ["тренироваться", "упражняться"]}, "pic": ""},
+    {"id": "geurim", "w": "그림", "r": "geurim", "k": "", "g": "", "t": {"en": ["picture", "drawing", "painting"], "ru": ["рисунок", "картина"]}, "pic": "picture"},
+    {"id": "geurida", "w": "그리다", "r": "geurida", "k": "", "g": "", "t": {"en": ["to draw", "to paint"], "ru": ["рисовать"]}, "pic": "to_draw"},
+    {"id": "piano", "w": "피아노", "r": "piano", "k": "", "g": "", "t": {"en": ["piano"], "ru": ["пианино", "фортепиано"]}, "pic": "piano"},
+    {"id": "chum", "w": "춤", "r": "chum", "k": "", "g": "", "t": {"en": ["dance", "dancing"], "ru": ["танец", "танцы"]}, "pic": "to_dance"},
+    {"id": "chuda", "w": "추다", "r": "chuda", "k": "", "g": "", "t": {"en": ["to dance (춤을 추다)"], "ru": ["танцевать (춤을 추다)"]}, "pic": "to_dance"},
+    {"id": "maeju", "w": "매주", "r": "maeju", "k": "", "g": "", "t": {"en": ["every week"], "ru": ["каждую неделю"]}, "pic": ""},
+    {"id": "gong", "w": "공", "r": "gong", "k": "", "g": "", "t": {"en": ["ball"], "ru": ["мяч"]}, "pic": "ball"},
+    {"id": "baegu", "w": "배구", "r": "baegu", "k": "", "g": "", "t": {"en": ["volleyball"], "ru": ["волейбол"]}, "pic": "volleyball"},
+    {"id": "golpeu", "w": "골프", "r": "golpeu", "k": "", "g": "", "t": {"en": ["golf"], "ru": ["гольф"]}, "pic": "golf"},
+    {"id": "seuki", "w": "스키", "r": "seuki", "k": "", "g": "", "t": {"en": ["skiing", "skis"], "ru": ["лыжи", "горные лыжи"]}, "pic": "to_ski"},
+    {"id": "seukeiteu", "w": "스케이트", "r": "seukeiteu", "k": "", "g": "", "t": {"en": ["skating", "skates"], "ru": ["коньки", "катание на коньках"]}, "pic": "ice_skates"},
+    {"id": "baedeuminteon", "w": "배드민턴", "r": "baedeuminteon", "k": "", "g": "", "t": {"en": ["badminton"], "ru": ["бадминтон"]}, "pic": "badminton"},
+    {"id": "taegwondo", "w": "태권도", "r": "taegwondo", "k": "", "g": "", "t": {"en": ["taekwondo"], "ru": ["тхэквондо"]}, "pic": ""},
+    {"id": "bolling", "w": "볼링", "r": "bolling", "k": "", "g": "", "t": {"en": ["bowling"], "ru": ["боулинг"]}, "pic": "bowling"},
+    {"id": "naksi", "w": "낚시", "r": "naksi", "k": "", "g": "", "t": {"en": ["fishing"], "ru": ["рыбалка"]}, "pic": "to_fish"},
+    {"id": "maraton", "w": "마라톤", "r": "maraton", "k": "", "g": "", "t": {"en": ["marathon"], "ru": ["марафон"]}, "pic": "marathon"},
+    {"id": "cheyukgwan", "w": "체육관", "r": "cheyukgwan", "k": "", "g": "", "t": {"en": ["sports hall", "gym"], "ru": ["спортзал"]}, "pic": "gym"},
+    {"id": "suyeongjang", "w": "수영장", "r": "suyeongjang", "k": "", "g": "", "t": {"en": ["swimming pool"], "ru": ["бассейн"]}, "pic": "swimming_pool"},
+    {"id": "undongjang", "w": "운동장", "r": "undongjang", "k": "", "g": "", "t": {"en": ["sports ground", "playground"], "ru": ["стадион", "спортплощадка"]}, "pic": "playground"},
+    {"id": "gyeonggijang", "w": "경기장", "r": "gyeonggijang", "k": "", "g": "", "t": {"en": ["stadium"], "ru": ["стадион"]}, "pic": "stadium"},
+    {"id": "seonsu", "w": "선수", "r": "seonsu", "k": "", "g": "", "t": {"en": ["athlete", "player"], "ru": ["спортсмен", "игрок"]}, "pic": "athlete"},
+    {"id": "kochi", "w": "코치", "r": "kochi", "k": "", "g": "", "t": {"en": ["coach"], "ru": ["тренер"]}, "pic": "coach"},
+    {"id": "eungwonhada", "w": "응원하다", "r": "eungwonhada", "k": "", "g": "", "t": {"en": ["to cheer", "to support (a team)"], "ru": ["болеть (за команду)", "поддерживать"]}, "pic": "cheer", "f": ["응원했어요"]},
+    {"id": "jeomsu", "w": "점수", "r": "jeomsu", "k": "", "g": "", "t": {"en": ["score", "points"], "ru": ["счёт", "очки"]}, "pic": ""},
+    {"id": "useunghada", "w": "우승하다", "r": "useunghada", "k": "", "g": "", "t": {"en": ["to win (a championship)"], "ru": ["победить (в турнире)", "стать чемпионом"]}, "pic": "to_win", "f": ["우승했어요"]},
+    {"id": "bigida", "w": "비기다", "r": "bigida", "k": "", "g": "", "t": {"en": ["to draw", "to tie"], "ru": ["сыграть вничью"]}, "pic": "to_draw"},
+    {"id": "daehoe", "w": "대회", "r": "daehoe", "k": "", "g": "", "t": {"en": ["competition", "tournament"], "ru": ["соревнование", "турнир"]}, "pic": "tournament"},
+    {"id": "gongeul_chada", "w": "공을 차다", "r": "gongeul chada", "k": "", "g": "", "t": {"en": ["to kick a ball"], "ru": ["бить по мячу", "пинать мяч"]}, "pic": "kick"},
+    {"id": "deonjida", "w": "던지다", "r": "deonjida", "k": "", "g": "", "t": {"en": ["to throw"], "ru": ["бросать"]}, "pic": "to_throw", "f": ["던졌다가"]},
+    {"id": "ttwida", "w": "뛰다", "r": "ttwida", "k": "", "g": "", "t": {"en": ["to run", "to jump"], "ru": ["бегать", "прыгать"]}, "pic": "to_run"},
+    {"id": "geotda", "w": "걷다", "r": "geotda", "k": "", "g": "", "t": {"en": ["to walk"], "ru": ["ходить пешком", "гулять"]}, "pic": "to_walk", "f": ["걸어요", "걸으면서"]},
+    {"id": "seuteureching", "w": "스트레칭", "r": "seuteureching", "k": "", "g": "", "t": {"en": ["stretching"], "ru": ["растяжка"]}, "pic": "stretching"},
+    {"id": "dokseo", "w": "독서", "r": "dokseo", "k": "", "g": "", "t": {"en": ["reading (books)"], "ru": ["чтение"]}, "pic": ""},
+    {"id": "tteugaejil", "w": "뜨개질", "r": "tteugaejil", "k": "", "g": "", "t": {"en": ["knitting"], "ru": ["вязание"]}, "pic": "knitting"},
+    {"id": "akgi", "w": "악기", "r": "akgi", "k": "", "g": "", "t": {"en": ["musical instrument"], "ru": ["музыкальный инструмент"]}, "pic": "musical_instrument"},
+    {"id": "baiollin", "w": "바이올린", "r": "baiollin", "k": "", "g": "", "t": {"en": ["violin"], "ru": ["скрипка"]}, "pic": "violin"},
+    {"id": "deureom", "w": "드럼", "r": "deureom", "k": "", "g": "", "t": {"en": ["drums"], "ru": ["барабаны", "ударные"]}, "pic": "drums"},
+    {"id": "yeonjuhada", "w": "연주하다", "r": "yeonjuhada", "k": "", "g": "", "t": {"en": ["to play (an instrument)", "to perform"], "ru": ["играть (на инструменте)", "исполнять"]}, "pic": "to_play"},
+    {"id": "donghohoe", "w": "동호회", "r": "donghohoe", "k": "", "g": "", "t": {"en": ["club", "hobby group"], "ru": ["клуб по интересам", "кружок"]}, "pic": ""},
+    {"id": "gwansim", "w": "관심", "r": "gwansim", "k": "", "g": "", "t": {"en": ["interest"], "ru": ["интерес"]}, "pic": ""},
+    {"id": "sillyeok", "w": "실력", "r": "sillyeok", "k": "", "g": "", "t": {"en": ["skill", "ability"], "ru": ["уровень", "мастерство"]}, "pic": ""},
+    {"id": "chobo", "w": "초보", "r": "chobo", "k": "", "g": "", "t": {"en": ["beginner"], "ru": ["новичок"]}, "pic": ""},
+    {"id": "jaemi", "w": "재미", "r": "jaemi", "k": "", "g": "", "t": {"en": ["fun", "enjoyment"], "ru": ["интерес", "удовольствие"]}, "pic": ""},
+    {"id": "bodeugeim", "w": "보드게임", "r": "bodeugeim", "k": "", "g": "", "t": {"en": ["board game"], "ru": ["настольная игра"]}, "pic": "board_game"},
+    {"id": "peojeul", "w": "퍼즐", "r": "peojeul", "k": "", "g": "", "t": {"en": ["puzzle", "jigsaw"], "ru": ["пазл", "головоломка"]}, "pic": "jigsaw_puzzle"},
+    {"id": "yeoga", "w": "여가", "r": "yeoga", "k": "", "g": "", "t": {"en": ["leisure", "free time"], "ru": ["досуг", "свободное время"]}, "pic": ""},
+    {"id": "sigani_nada", "w": "시간이 나다", "r": "sigani nada", "k": "", "g": "", "t": {"en": ["to have free time"], "ru": ["появляется время", "быть свободным"]}, "pic": ""},
+    {"id": "gakkeum", "w": "가끔", "r": "gakkeum", "k": "", "g": "", "t": {"en": ["sometimes"], "ru": ["иногда"]}, "pic": ""},
+    {"id": "hangsang", "w": "항상", "r": "hangsang", "k": "", "g": "", "t": {"en": ["always"], "ru": ["всегда"]}, "pic": ""},
+    {"id": "jeonhyeo", "w": "전혀", "r": "jeonhyeo", "k": "", "g": "", "t": {"en": ["not at all", "never"], "ru": ["совсем не", "вовсе не"]}, "pic": ""},
+    {"id": "sincheonghada", "w": "신청하다", "r": "sincheonghada", "k": "", "g": "", "t": {"en": ["to sign up", "to apply"], "ru": ["записаться", "подать заявку"]}, "pic": ""},
+    {"id": "hoewon", "w": "회원", "r": "hoewon", "k": "", "g": "", "t": {"en": ["member"], "ru": ["член (клуба)", "участник"]}, "pic": ""},
+    {"id": "ttam", "w": "땀", "r": "ttam", "k": "", "g": "", "t": {"en": ["sweat"], "ru": ["пот"]}, "pic": "sweat"},
+    {"id": "gongyeon", "w": "공연", "r": "gongyeon", "k": "", "g": "", "t": {"en": ["performance", "show"], "ru": ["выступление", "спектакль"]}, "pic": "stage_show"},
+    {"id": "baksu", "w": "박수", "r": "baksu", "k": "", "g": "", "t": {"en": ["applause", "clapping"], "ru": ["аплодисменты"]}, "pic": ""},
+    {"id": "gyeolseung", "w": "결승", "r": "gyeolseung", "k": "", "g": "", "t": {"en": ["final (match)"], "ru": ["финал"]}, "pic": ""},
+    {"id": "ajik", "w": "아직", "r": "ajik", "k": "", "g": "", "t": {"en": ["still", "yet"], "ru": ["ещё", "до сих пор"]}, "pic": ""},
+    {"id": "dae", "w": "대", "r": "dae", "k": "", "g": "", "t": {"en": ["to (in scores: 3 대 2)"], "ru": ["(в счёте: 3 대 2 – три–два)"]}, "pic": ""},
+    {"id": "ikda", "w": "읽다", "r": "ikda", "k": "", "g": "", "t": {"en": ["to read"], "ru": ["читать"]}, "pic": "", "f": ["읽는"]},
+    {"id": "bujokhada", "w": "부족하다", "r": "bujokhada", "k": "", "g": "", "t": {"en": ["to be lacking", "not enough"], "ru": ["не хватать", "недостаточный"]}, "pic": "", "f": ["부족해요"]}
+  ],
+  "grammar": [
+    {
+      "id": "eureo_gada",
+      "title": {
+        "en": "Going to do: -(으)러 가요",
+        "ru": "Идти, чтобы: -(으)러 가요"
+      },
+      "note": {
+        "en": "To say you go or come somewhere to do something, add 러 to a stem ending in a vowel or ㄹ and 으러 to other consonant stems, then 가다 or 오다: 수영하러 가요 – \"I'm going swimming\", 먹으러 가요 – \"I'm going to eat\", 놀러 오세요 – \"Come over (to hang out)\". It is used only with verbs of movement like 가다 and 오다.",
+        "ru": "Чтобы сказать, что идёте или приходите куда-то с целью, добавьте 러 к основе на гласную или ㄹ и 으러 к остальным основам на согласную, а потом 가다 или 오다: 수영하러 가요 – «иду плавать», 먹으러 가요 – «иду поесть», 놀러 오세요 – «приходите в гости». Эта форма бывает только с глаголами движения – 가다, 오다."
+      },
+      "table": [
+        [
+          "수영하다",
+          "수영하러 가요"
+        ],
+        [
+          "보다",
+          "보러 가요"
+        ],
+        [
+          "먹다",
+          "먹으러 가요"
+        ],
+        [
+          "놀다",
+          "놀러 가요"
+        ],
+        [
+          "배우다",
+          "배우러 와요"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "주말에 등산하러 산에 가요.",
+          "t": {
+            "en": "At the weekend I go hiking in the mountains.",
+            "ru": "По выходным я хожу в горы."
+          }
+        },
+        {
+          "s": "친구하고 농구 경기를 보러 갔어요.",
+          "t": {
+            "en": "I went to watch a basketball game with a friend.",
+            "ru": "Мы с другом ходили на баскетбольный матч."
+          }
+        },
+        {
+          "s": "공원에 놀러 오세요.",
+          "t": {
+            "en": "Come and hang out at the park.",
+            "ru": "Приходите погулять в парк."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "수영___ 가요.",
+          "a": "하러",
+          "opts": [
+            "하러",
+            "해러",
+            "하으러"
+          ],
+          "t": {
+            "en": "I'm going swimming.",
+            "ru": "Я иду плавать."
+          },
+          "why": {
+            "en": "vowel stem: 수영하 + 러",
+            "ru": "основа на гласную: 수영하 + 러"
+          }
+        },
+        {
+          "s": "야구 경기를 ___ 갔어요. (보다)",
+          "a": "보러",
+          "opts": [
+            "보러",
+            "보으러",
+            "봐러"
+          ],
+          "t": {
+            "en": "I went to watch a baseball game.",
+            "ru": "Я ходил на бейсбольный матч."
+          },
+          "why": {
+            "en": "vowel stem: 보 + 러",
+            "ru": "основа на гласную: 보 + 러"
+          }
+        },
+        {
+          "s": "점심을 ___ 식당에 가요. (먹다)",
+          "a": "먹으러",
+          "opts": [
+            "먹으러",
+            "먹러",
+            "먹어러"
+          ],
+          "t": {
+            "en": "I'm going to a restaurant to have lunch.",
+            "ru": "Я иду в столовую пообедать."
+          },
+          "why": {
+            "en": "consonant stem: 먹 + 으러",
+            "ru": "основа на согласную: 먹 + 으러"
+          }
+        },
+        {
+          "s": "친구 집에 ___ 갔어요. (놀다)",
+          "a": "놀러",
+          "opts": [
+            "놀러",
+            "놀으러",
+            "노러"
+          ],
+          "t": {
+            "en": "I went over to a friend's place.",
+            "ru": "Я ходил в гости к другу."
+          },
+          "why": {
+            "en": "ㄹ stem: 놀 + 러, no 으",
+            "ru": "основа на ㄹ: 놀 + 러, без 으"
+          }
+        },
+        {
+          "s": "요가를 ___ 공원에 와요. (배우다)",
+          "a": "배우러",
+          "opts": [
+            "배우러",
+            "배워러",
+            "배우으러"
+          ],
+          "t": {
+            "en": "I come to the park to learn yoga.",
+            "ru": "Я прихожу в парк заниматься йогой."
+          },
+          "why": {
+            "en": "vowel stem: 배우 + 러",
+            "ru": "основа на гласную: 배우 + 러"
+          }
+        },
+        {
+          "s": "테니스를 ___ 가요. (치다)",
+          "a": "치러",
+          "opts": [
+            "치러",
+            "치으러",
+            "쳐러"
+          ],
+          "t": {
+            "en": "I'm going to play tennis.",
+            "ru": "Я иду играть в теннис."
+          },
+          "why": {
+            "en": "vowel stem: 치 + 러",
+            "ru": "основа на гласную: 치 + 러"
+          }
+        },
+        {
+          "s": "사진을 ___ 산에 가요. (찍다)",
+          "a": "찍으러",
+          "opts": [
+            "찍으러",
+            "찍러",
+            "찍어러"
+          ],
+          "t": {
+            "en": "I go to the mountains to take photos.",
+            "ru": "Я езжу в горы фотографировать."
+          },
+          "why": {
+            "en": "consonant stem: 찍 + 으러",
+            "ru": "основа на согласную: 찍 + 으러"
+          }
+        }
+      ]
+    },
+    {
+      "id": "neun_geot",
+      "title": {
+        "en": "Doing as a noun: -는 것",
+        "ru": "Действие как существительное: -는 것"
+      },
+      "note": {
+        "en": "To talk about an activity as a thing (\"swimming\", \"drawing pictures\"), add 는 것 to the stem: 수영하다 → 수영하는 것. Then use it like any noun: 수영하는 것을 좋아해요 – \"I like swimming\". \"My hobby is …\" is 제 취미는 … 는 거예요 (것이에요 shortens to 거예요). A stem in ㄹ drops it: 만드는 것.",
+        "ru": "Чтобы говорить о занятии как о предмете («плавание», «рисовать»), добавьте к основе 는 것: 수영하다 → 수영하는 것. Дальше это обычное существительное: 수영하는 것을 좋아해요 – «Я люблю плавать». «Моё хобби – …» – 제 취미는 … 는 거예요 (것이에요 сокращается до 거예요). Основа на ㄹ её теряет: 만드는 것."
+      },
+      "table": [
+        [
+          "수영하다",
+          "수영하는 것"
+        ],
+        [
+          "그리다",
+          "그리는 것"
+        ],
+        [
+          "듣다",
+          "듣는 것"
+        ],
+        [
+          "만들다",
+          "만드는 것"
+        ],
+        [
+          "추다",
+          "춤추는 것"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "저는 수영하는 것을 좋아해요.",
+          "t": {
+            "en": "I like swimming.",
+            "ru": "Я люблю плавать."
+          }
+        },
+        {
+          "s": "제 취미는 그림을 그리는 거예요.",
+          "t": {
+            "en": "My hobby is drawing.",
+            "ru": "Моё хобби – рисование."
+          }
+        },
+        {
+          "s": "춤추는 것은 재미있어요.",
+          "t": {
+            "en": "Dancing is fun.",
+            "ru": "Танцевать весело."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "저는 테니스 ___ 것을 좋아해요. (치다)",
+          "a": "치는",
+          "opts": [
+            "치는",
+            "친",
+            "칠"
+          ],
+          "t": {
+            "en": "I like playing tennis.",
+            "ru": "Я люблю играть в теннис."
+          },
+          "why": {
+            "en": "stem + 는 것",
+            "ru": "основа + 는 것"
+          }
+        },
+        {
+          "s": "제 취미는 그림을 ___ 거예요. (그리다)",
+          "a": "그리는",
+          "opts": [
+            "그리는",
+            "그린",
+            "그리기는"
+          ],
+          "t": {
+            "en": "My hobby is drawing.",
+            "ru": "Моё хобби – рисовать."
+          },
+          "why": {
+            "en": "그리 + 는 거예요",
+            "ru": "그리 + 는 거예요"
+          }
+        },
+        {
+          "s": "음악을 ___ 것이 좋아요. (듣다)",
+          "a": "듣는",
+          "opts": [
+            "듣는",
+            "들는",
+            "듣은"
+          ],
+          "t": {
+            "en": "I like listening to music.",
+            "ru": "Мне нравится слушать музыку."
+          },
+          "why": {
+            "en": "듣 + 는 → 듣는",
+            "ru": "듣 + 는 → 듣는"
+          }
+        },
+        {
+          "s": "요리를 ___ 것은 재미있어요. (하다)",
+          "a": "하는",
+          "opts": [
+            "하는",
+            "한",
+            "할"
+          ],
+          "t": {
+            "en": "Cooking is fun.",
+            "ru": "Готовить – это интересно."
+          },
+          "why": {
+            "en": "하 + 는 것",
+            "ru": "하 + 는 것"
+          }
+        },
+        {
+          "s": "케이크를 ___ 것을 좋아해요. (만들다)",
+          "a": "만드는",
+          "opts": [
+            "만드는",
+            "만들는",
+            "만든"
+          ],
+          "t": {
+            "en": "I like making cakes.",
+            "ru": "Я люблю печь торты."
+          },
+          "why": {
+            "en": "ㄹ drops before 는: 만드는",
+            "ru": "перед 는 ㄹ выпадает: 만드는"
+          }
+        },
+        {
+          "s": "매일 ___ 것은 힘들어요. (연습하다)",
+          "a": "연습하는",
+          "opts": [
+            "연습하는",
+            "연습한",
+            "연습해"
+          ],
+          "t": {
+            "en": "Practising every day is hard.",
+            "ru": "Тренироваться каждый день тяжело."
+          },
+          "why": {
+            "en": "연습하 + 는 것",
+            "ru": "연습하 + 는 것"
+          }
+        },
+        {
+          "s": "춤을 ___ 것을 배우고 싶어요. (추다)",
+          "a": "추는",
+          "opts": [
+            "추는",
+            "춘",
+            "춰는"
+          ],
+          "t": {
+            "en": "I want to learn to dance.",
+            "ru": "Я хочу научиться танцевать."
+          },
+          "why": {
+            "en": "추 + 는 것",
+            "ru": "추 + 는 것"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "주말에 보통 뭐 해요?",
+      "tok": [],
+      "r": "Jumare botong mwo haeyo?",
+      "alt": [],
+      "t": {
+        "en": [
+          "What do you usually do at the weekend?"
+        ],
+        "ru": [
+          "Чем ты обычно занимаешься на выходных?"
+        ]
+      }
+    },
+    {
+      "s": "저는 운동하는 것을 좋아해요.",
+      "tok": [],
+      "r": "Jeoneun undonghaneun geoseul joahaeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I like doing sport.",
+          "I like working out."
+        ],
+        "ru": [
+          "Я люблю заниматься спортом."
+        ]
+      }
+    },
+    {
+      "s": "매주 토요일에 테니스를 쳐요.",
+      "tok": [],
+      "r": "Maeju toyoire teniseureul chyeoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I play tennis every Saturday."
+        ],
+        "ru": [
+          "Каждую субботу я играю в теннис."
+        ]
+      }
+    },
+    {
+      "s": "일요일에는 등산하러 산에 가요.",
+      "tok": [],
+      "r": "Iryoireneun deungsanhareo sane gayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "On Sundays I go hiking in the mountains."
+        ],
+        "ru": [
+          "По воскресеньям я хожу в горы."
+        ]
+      }
+    },
+    {
+      "s": "친구들하고 농구를 했어요.",
+      "tok": [],
+      "r": "Chingudeulhago nonggureul haesseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I played basketball with my friends."
+        ],
+        "ru": [
+          "Я играл с друзьями в баскетбол."
+        ]
+      }
+    },
+    {
+      "s": "어제 야구 경기를 보러 갔어요.",
+      "tok": [],
+      "r": "Eoje yagu gyeonggireul boreo gasseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Yesterday I went to see a baseball game."
+        ],
+        "ru": [
+          "Вчера я ходил на бейсбольный матч.",
+          "Вчера я ходила на бейсбольный матч."
+        ]
+      }
+    },
+    {
+      "s": "우리 팀이 이겼어요!",
+      "tok": [],
+      "r": "Uri timi igyeosseoyo!",
+      "alt": [],
+      "t": {
+        "en": [
+          "Our team won!"
+        ],
+        "ru": [
+          "Наша команда выиграла!"
+        ]
+      }
+    },
+    {
+      "s": "어제 경기에서 우리 팀이 졌어요.",
+      "tok": [],
+      "r": "Eoje gyeonggieseo uri timi jyeosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Our team lost yesterday's game."
+        ],
+        "ru": [
+          "Вчера наша команда проиграла."
+        ]
+      }
+    },
+    {
+      "s": "아침마다 공원에서 달리기를 해요.",
+      "tok": [],
+      "r": "Achimmada gongwoneseo dalligireul haeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I go running in the park every morning."
+        ],
+        "ru": [
+          "Каждое утро я бегаю в парке."
+        ]
+      }
+    },
+    {
+      "s": "저는 수영을 못 해요.",
+      "tok": [],
+      "r": "Jeoneun suyeongeul mot haeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I can't swim."
+        ],
+        "ru": [
+          "Я не умею плавать."
+        ]
+      }
+    },
+    {
+      "s": "요가를 배우고 싶어요.",
+      "tok": [],
+      "r": "Yogareul baeugo sipeoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I want to learn yoga."
+        ],
+        "ru": [
+          "Я хочу заняться йогой."
+        ]
+      }
+    },
+    {
+      "s": "제 취미는 그림을 그리는 거예요.",
+      "tok": [],
+      "r": "Je chwimineun geurimeul geurineun geoyeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My hobby is drawing."
+        ],
+        "ru": [
+          "Моё хобби – рисование."
+        ]
+      }
+    },
+    {
+      "s": "피아노를 칠 수 있어요?",
+      "tok": [],
+      "r": "Pianoreul chil su isseoyo?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Can you play the piano?"
+        ],
+        "ru": [
+          "Ты умеешь играть на пианино?"
+        ]
+      }
+    },
+    {
+      "s": "춤추는 것은 재미있지만 어려워요.",
+      "tok": [],
+      "r": "Chumchuneun geoseun jaemiitjiman eoryeowoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Dancing is fun but difficult."
+        ],
+        "ru": [
+          "Танцевать весело, но трудно."
+        ]
+      }
+    },
+    {
+      "s": "잘하고 싶으면 매일 연습해야 해요.",
+      "tok": [],
+      "r": "Jalhago sipeumyeon maeil yeonseuphaeya haeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "If you want to be good, you have to practise every day."
+        ],
+        "ru": [
+          "Хочешь научиться – надо тренироваться каждый день."
+        ]
+      }
+    },
+    {
+      "s": "공원에 공 차러 가요.",
+      "tok": [],
+      "r": "Gongwone gong chareo gayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Let's go and kick a ball around in the park."
+        ],
+        "ru": [
+          "Пойдём погоняем мяч в парке."
+        ]
+      }
+    },
+    {
+      "s": "같이 탁구 치러 가요!",
+      "tok": [],
+      "r": "Gachi takgu chireo gayo!",
+      "alt": [],
+      "t": {
+        "en": [
+          "Let's go and play table tennis together!"
+        ],
+        "ru": [
+          "Пойдём вместе поиграем в пинг-понг!"
+        ]
+      }
+    },
+    {"s": "주말마다 친구들하고 배드민턴을 치러 가요.", "tok": [], "r": "Jumalmada chingudeulhago baedeuminteoneul chireo gayo.", "alt": [], "t": {"en": ["Every weekend I go to play badminton with friends."], "ru": ["Каждые выходные я хожу с друзьями играть в бадминтон."]}},
+    {"s": "제 취미는 사진을 찍는 거예요.", "tok": [], "r": "Je chwimineun sajineul jjingneun geoyeyo.", "alt": [], "t": {"en": ["My hobby is taking photos."], "ru": ["Моё хобби – фотографировать."]}},
+    {"s": "저는 책 읽는 것을 좋아해요.", "tok": [], "r": "Jeoneun chaek ingneun geoseul joahaeyo.", "alt": [], "t": {"en": ["I like reading books."], "ru": ["Я люблю читать книги."]}},
+    {"s": "겨울에는 스키를 타러 산에 가요.", "tok": [], "r": "Gyeoureneun seukireul tareo sane gayo.", "alt": [], "t": {"en": ["In winter I go to the mountains to ski."], "ru": ["Зимой я езжу в горы кататься на лыжах."]}},
+    {"s": "오늘 저녁에 수영장에 수영하러 갈 거예요.", "tok": [], "r": "Oneul jeonyeoge suyeongjange suyeonghareo gal geoyeyo.", "alt": [], "t": {"en": ["This evening I'm going to the pool for a swim."], "ru": ["Сегодня вечером я пойду в бассейн поплавать."]}},
+    {"s": "우리 팀이 3 대 2로 이겼어요.", "tok": [], "r": "Uri timi sam dae iro igyeosseoyo.", "alt": [], "t": {"en": ["Our team won 3–2."], "ru": ["Наша команда выиграла со счётом 3:2."]}},
+    {"s": "어제 경기는 1 대 1로 비겼어요.", "tok": [], "r": "Eoje gyeonggineun il dae illo bigyeosseoyo.", "alt": [], "t": {"en": ["Yesterday's game was a 1–1 draw."], "ru": ["Вчерашний матч закончился вничью, 1:1."]}},
+    {"s": "경기장에서 우리 팀을 응원했어요.", "tok": [], "r": "Gyeonggijangeseo uri timeul eungwonhaesseoyo.", "alt": [], "t": {"en": ["We cheered for our team at the stadium."], "ru": ["Мы болели за нашу команду на стадионе."]}},
+    {"s": "저는 아직 초보라서 실력이 부족해요.", "tok": [], "r": "Jeoneun ajik choboraseo sillyeogi bujokaeyo.", "alt": [], "t": {"en": ["I'm still a beginner, so I'm not very good yet."], "ru": ["Я ещё новичок, мне пока не хватает навыков."]}},
+    {"s": "시간이 나면 가끔 낚시를 해요.", "tok": [], "r": "Sigani namyeon gakkeum naksireul haeyo.", "alt": [], "t": {"en": ["When I have time, I sometimes go fishing."], "ru": ["Когда есть время, я иногда хожу на рыбалку."]}},
+    {"s": "태권도를 배우러 체육관에 다녀요.", "tok": [], "r": "Taegwondoreul baeureo cheyukgwane danyeoyo.", "alt": [], "t": {"en": ["I go to a gym to learn taekwondo."], "ru": ["Я хожу в спортзал заниматься тхэквондо."]}},
+    {"s": "운동하기 전에 꼭 스트레칭을 하세요.", "tok": [], "r": "Undonghagi jeone kkok seuteurechingeul haseyo.", "alt": [], "t": {"en": ["Always stretch before exercising."], "ru": ["Перед тренировкой обязательно делайте растяжку."]}},
+    {"s": "무슨 악기를 연주할 수 있어요?", "tok": [], "r": "Museun akgireul yeonjuhal su isseoyo?", "alt": [], "t": {"en": ["What instrument can you play?"], "ru": ["На каком инструменте ты умеешь играть?"]}},
+    {"s": "저는 운동에 전혀 관심이 없어요.", "tok": [], "r": "Jeoneun undonge jeonhyeo gwansimi eopseoyo.", "alt": [], "t": {"en": ["I'm not interested in sport at all."], "ru": ["Спорт меня совсем не интересует."]}},
+    {"s": "등산 동호회에 신청했어요.", "tok": [], "r": "Deungsan donghohoee sincheonghaesseoyo.", "alt": [], "t": {"en": ["I signed up for a hiking club."], "ru": ["Я записался в клуб любителей походов."]}},
+    {"s": "매일 아침 공원에서 삼십 분씩 걸어요.", "tok": [], "r": "Maeil achim gongwoneseo samsip bunssik georeoyo.", "alt": [], "t": {"en": ["Every morning I walk for thirty minutes in the park."], "ru": ["Каждое утро я полчаса гуляю в парке."]}},
+    {"s": "그 선수가 마라톤 대회에서 우승했어요.", "tok": [], "r": "Geu seonsuga maraton daehoeeseo useunghaesseoyo.", "alt": [], "t": {"en": ["That athlete won the marathon."], "ru": ["Этот спортсмен выиграл марафон."]}},
+    {"s": "비가 오는 날에는 집에서 보드게임을 해요.", "tok": [], "r": "Biga oneun nareneun jibeseo bodeugeimeul haeyo.", "alt": [], "t": {"en": ["On rainy days we play board games at home."], "ru": ["В дождливые дни мы играем дома в настольные игры."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Tennis or yoga?",
+      "ru": "Теннис или йога?"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "어디 가요?",
+        "tok": [],
+        "r": "Eodi gayo?",
+        "t": {
+          "en": "Where are you going?",
+          "ru": "Куда идёшь?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "테니스 치러 공원에 가요.",
+        "tok": [],
+        "r": "Teniseu chireo gongwone gayo.",
+        "t": {
+          "en": "I'm going to the park to play tennis.",
+          "ru": "В парк, играть в теннис."
+        }
+      },
+      {
+        "who": "local",
+        "s": "와, 테니스를 칠 수 있어요?",
+        "tok": [],
+        "r": "Wa, teniseureul chil su isseoyo?",
+        "t": {
+          "en": "Wow, you can play tennis?",
+          "ru": "Ого, ты умеешь играть в теннис?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "네, 매주 연습해요. 테니스 치는 것을 정말 좋아해요.",
+        "tok": [],
+        "r": "Ne, maeju yeonseuphaeyo. Teniseu chineun geoseul jeongmal joahaeyo.",
+        "t": {
+          "en": "Yes, I practise every week. I really love playing tennis.",
+          "ru": "Да, тренируюсь каждую неделю. Очень люблю теннис."
+        }
+      },
+      {
+        "who": "local",
+        "s": "저는 운동을 잘 못 해요. 그림 그리는 것을 좋아해요.",
+        "tok": [],
+        "r": "Jeoneun undongeul jal mot haeyo. Geurim geurineun geoseul joahaeyo.",
+        "t": {
+          "en": "I'm not good at sport. I like drawing.",
+          "ru": "А у меня со спортом не очень. Я люблю рисовать."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "그림도 좋은 취미예요!",
+        "tok": [],
+        "r": "Geurimdo joeun chwimiyeyo!",
+        "t": {
+          "en": "Drawing is a great hobby too!",
+          "ru": "Рисование – тоже отличное хобби!"
+        }
+      },
+      {
+        "who": "local",
+        "s": "그런데 요즘은 요가를 배우고 싶어요.",
+        "tok": [],
+        "r": "Geureonde yojeumeun yogareul baeugo sipeoyo.",
+        "t": {
+          "en": "But these days I'd like to learn yoga.",
+          "ru": "Но вот в последнее время хочется заняться йогой."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "이 공원에서 아침마다 요가 수업이 있어요.",
+        "tok": [],
+        "r": "I gongwoneseo achimmada yoga sueobi isseoyo.",
+        "t": {
+          "en": "There's a yoga class in this park every morning.",
+          "ru": "В этом парке каждое утро проходят занятия йогой."
+        }
+      },
+      {
+        "who": "local",
+        "s": "정말요? 그럼 내일 아침에 요가하러 와야 해요!",
+        "tok": [],
+        "r": "Jeongmallyo? Geureom naeil achime yogahareo waya haeyo!",
+        "t": {
+          "en": "Really? Then I have to come to yoga tomorrow morning!",
+          "ru": "Правда? Тогда завтра утром обязательно приду на йогу!"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "좋아요. 같이 해요!",
+        "tok": [],
+        "r": "Joayo. Gachi haeyo!",
+        "t": {
+          "en": "Great. Let's do it together!",
+          "ru": "Отлично. Будем заниматься вместе!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Why is the pet going to the park?",
+          "ru": "Зачем питомец идёт в парк?"
+        },
+        "opts": {
+          "en": [
+            "to play tennis",
+            "to do yoga",
+            "to draw"
+          ],
+          "ru": [
+            "играть в теннис",
+            "заниматься йогой",
+            "рисовать"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What does the friend like doing?",
+          "ru": "Что любит делать подруга?"
+        },
+        "opts": {
+          "en": [
+            "drawing",
+            "playing tennis",
+            "dancing"
+          ],
+          "ru": [
+            "рисовать",
+            "играть в теннис",
+            "танцевать"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "When is the yoga class in the park?",
+          "ru": "Когда в парке занятия йогой?"
+        },
+        "opts": {
+          "en": [
+            "every morning",
+            "every evening",
+            "only at weekends"
+          ],
+          "ru": [
+            "каждое утро",
+            "каждый вечер",
+            "только по выходным"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "The quiet lady at the club", "ru": "Тихая дама из клуба"},
+    "names": ["민수가", "민수는"],
+    "lines": [
+      {"who": "text", "s": "민수는 운동을 전혀 안 했어요.", "tok": [], "r": "Minsuneun undongeul jeonhyeo an haesseoyo.", "t": {"en": "Minsu never did any sport.", "ru": "Минсу никогда не занимался спортом."}},
+      {"who": "text", "s": "올해 민수는 테니스 동호회에 신청했어요. 매주 토요일에 테니스를 치러 가요.", "tok": [], "r": "Olhae Minsuneun teniseu donghohoee sincheonghaesseoyo. Maeju toyoire teniseureul chireo gayo.", "t": {"en": "This year Minsu signed up for a tennis club. Every Saturday he goes to play tennis.", "ru": "В этом году он записался в теннисный клуб. Каждую субботу ходит играть."}},
+      {"who": "text", "s": "아직 초보라서 공을 치는 것이 어려워요.", "tok": [], "r": "Ajik choboraseo gongeul chineun geosi eoryeowoyo.", "t": {"en": "He's still a beginner, so hitting the ball is hard.", "ru": "Он пока новичок, и попасть по мячу непросто."}},
+      {"who": "text", "s": "동호회에는 아주머니 회원이 한 분 있어요. 아주 조용해요.", "tok": [], "r": "Donghohoeeneun ajumeoni hoewoni han bun isseoyo. Aju joyonghaeyo.", "t": {"en": "There's an older lady in the club. She's very quiet.", "ru": "В клубе есть одна дама. Очень тихая."}},
+      {"who": "text", "s": "아주머니는 항상 벤치에서 책을 읽어요. 경기는 안 해요.", "tok": [], "r": "Ajumeonineun hangsang benchieseo chaegeul ilgeoyo. Gyeonggineun an haeyo.", "t": {"en": "She always reads a book on the bench. She never plays.", "ru": "Она всегда читает на скамейке и никогда не играет."}},
+      {"who": "text", "s": "어느 날 민수가 말했어요. “아주머니, 같이 쳐요! 제가 가르쳐 드릴 수 있어요!”", "tok": [], "r": "Eoneu nal Minsuga malhaesseoyo. “Ajumeoni, gachi chyeoyo! Jega gareuchyeo deuril su isseoyo!”", "t": {"en": "One day Minsu said: “Let's play together! I can teach you!”", "ru": "Однажды Минсу говорит: «Давайте сыграем! Я могу вас научить!»"}},
+      {"who": "text", "s": "경기는 육 대 영. 아주머니가 이겼어요.", "tok": [], "r": "Gyeonggineun yuk dae yeong. Ajumeoniga igyeosseoyo.", "t": {"en": "The match ended six–nil. The lady won.", "ru": "Счёт – шесть–ноль. Победила дама."}},
+      {"who": "text", "s": "민수는 땀이 많이 나요. 하지만 아주머니는 땀이 전혀 안 나요.", "tok": [], "r": "Minsuneun ttami mani nayo. Hajiman ajumeonineun ttami jeonhyeo an nayo.", "t": {"en": "Minsu is dripping with sweat. But the lady isn't sweating at all.", "ru": "Минсу весь мокрый. А дама даже не вспотела."}},
+      {"who": "text", "s": "다른 회원이 말했어요. “아주머니는 30년 전에 테니스 선수였어요!”", "tok": [], "r": "Dareun hoewoni malhaesseoyo. “Ajumeonineun 30nyeon jeone teniseu seonsuyeosseoyo!”", "t": {"en": "Another member said: “Thirty years ago she was a professional tennis player!”", "ru": "Другой член клуба шепчет: «Да она тридцать лет назад была теннисисткой!»"}},
+      {"who": "text", "s": "다음 주부터 민수는 아주머니에게 테니스를 배우러 가요.", "tok": [], "r": "Daeum jubuteo Minsuneun ajumeoniege teniseureul baeureo gayo.", "t": {"en": "From next week Minsu is going to take tennis lessons from her.", "ru": "Со следующей недели Минсу ходит к ней учиться теннису."}}
+    ],
+    "questions": [
+      {"q": {"en": "Why is tennis hard for Minsu?", "ru": "Почему Минсу трудно играть в теннис?"}, "opts": {"en": ["His knee hurts", "He's still a beginner", "The ball is heavy"], "ru": ["У него болит колено", "Он ещё новичок", "Мяч тяжёлый"]}, "a": 1},
+      {"q": {"en": "What was the score?", "ru": "Какой был счёт?"}, "opts": {"en": ["6–0 to Minsu", "A draw", "6–0 to the lady"], "ru": ["6:0 в пользу Минсу", "Ничья", "6:0 в пользу дамы"]}, "a": 2},
+      {"q": {"en": "Who was the lady thirty years ago?", "ru": "Кем была дама тридцать лет назад?"}, "opts": {"en": ["A tennis player", "A teacher", "A coach of Minsu's dad"], "ru": ["Теннисисткой", "Учительницей", "Тренером папы Минсу"]}, "a": 0}
+    ]
+  },
+  "sections": [
+    {"key": "u19s1", "words": ["suyeong", "nonggu", "yagu", "baegu", "teniseu", "takgu", "baedeuminteon", "golpeu", "bolling", "taegwondo", "yoga", "seuki", "seukeiteu", "gong", "gongeul_chada", "deonjida", "kochi", "undongjang", "dae", "ikda"], "grammar": ["eureo_gada"]},
+    {"key": "u19s2", "words": ["yeoga", "sigani_nada", "gwansim", "jaemi", "geurim", "geurida", "chum", "chuda", "akgi", "piano", "baiollin", "deureom", "yeonjuhada", "dokseo", "tteugaejil", "bodeugeim", "peojeul", "naksi", "donghohoe", "hoewon", "sincheonghada"], "grammar": ["neun_geot"]},
+    {"key": "u19s3", "words": ["maeju", "gakkeum", "hangsang", "jeonhyeo", "ajik", "yeonseuphada", "chobo", "sillyeok", "geotda", "dalligi", "ttwida", "deungsan", "maraton", "seuteureching", "ttam", "cheyukgwan", "suyeongjang", "bujokhada"], "grammar": []},
+    {"key": "u19s4", "words": ["gyeonggi", "gyeonggijang", "tim", "seonsu", "eungwonhada", "baksu", "gongyeon", "jeomsu", "igida", "jida", "bigida", "useunghada", "daehoe", "gyeolseung"], "grammar": []}
+  ]
+}

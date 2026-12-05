@@ -1,0 +1,912 @@
+{
+  "id": "u34",
+  "level": "B2",
+  "place": "shop",
+  "title": {
+    "en": "Money, economy, consumption"
+  },
+  "words": [
+    {"id": "ekonomika", "w": "экономика", "r": "ekonomika", "k": "", "g": "f", "t": {"en": ["economy", "economics"]}, "pic": ""},
+    {"id": "stoimost", "w": "стоимость", "r": "stoimost", "k": "", "g": "f", "t": {"en": ["cost", "value"]}, "pic": ""},
+    {"id": "snizhatsya", "w": "снижаться", "r": "snizhatsya", "k": "", "g": "", "t": {"en": ["to fall", "to go down", "to decrease"]}, "pic": ""},
+    {"id": "uvelichitsya", "w": "увеличиться", "r": "uvelichitsya", "k": "", "g": "", "t": {"en": ["to increase", "to grow"]}, "pic": ""},
+    {"id": "umenshitsya", "w": "уменьшиться", "r": "umenshitsya", "k": "", "g": "", "t": {"en": ["to decrease", "to shrink"]}, "pic": ""},
+    {"id": "v_dva_raza", "w": "в два раза", "r": "v dva raza", "k": "", "g": "", "t": {"en": ["twice", "by half", "double"]}, "pic": ""},
+    {"id": "inflyatsiya", "w": "инфляция", "r": "inflyatsiya", "k": "", "g": "f", "t": {"en": ["inflation"]}, "pic": ""},
+    {"id": "dokhod", "w": "доход", "r": "dokhod", "k": "", "g": "m", "t": {"en": ["income", "revenue"]}, "pic": ""},
+    {"id": "raskhody", "w": "расходы", "r": "raskhody", "k": "", "g": "pl", "t": {"en": ["expenses", "spending"]}, "pic": ""},
+    {"id": "byudzhet", "w": "бюджет", "r": "byudzhet", "k": "", "g": "m", "t": {"en": ["budget"]}, "pic": ""},
+    {"id": "tratit", "w": "тратить", "r": "tratit", "k": "", "g": "", "t": {"en": ["to spend"]}, "pic": "money"},
+    {"id": "kopit", "w": "копить", "r": "kopit", "k": "", "g": "", "t": {"en": ["to save up", "to save"]}, "pic": ""},
+    {"id": "nalichnye", "w": "наличные", "r": "nalichnye", "k": "", "g": "pl", "t": {"en": ["cash"]}, "pic": "money"},
+    {"id": "kredit", "w": "кредит", "r": "kredit", "k": "", "g": "m", "t": {"en": ["loan", "credit"]}, "pic": ""},
+    {"id": "dolg", "w": "долг", "r": "dolg", "k": "", "g": "m", "t": {"en": ["debt"]}, "pic": ""},
+    {"id": "nalog", "w": "налог", "r": "nalog", "k": "", "g": "m", "t": {"en": ["tax"]}, "pic": ""},
+    {"id": "pokupatel", "w": "покупатель", "r": "pokupatel", "k": "", "g": "m", "t": {"en": ["customer", "buyer"]}, "pic": ""},
+    {"id": "potrebitel", "w": "потребитель", "r": "potrebitel", "k": "", "g": "m", "t": {"en": ["consumer"]}, "pic": ""},
+    {"id": "vygodnyy", "w": "выгодный", "r": "vygodnyy", "k": "", "g": "", "t": {"en": ["good value", "profitable", "advantageous"]}, "pic": ""},
+    {"id": "pozvolit_sebe", "w": "позволить себе", "r": "pozvolit sebe", "k": "", "g": "", "t": {"en": ["to afford"]}, "pic": ""},
+    {"id": "ekonomicheskiy", "w": "экономический", "r": "ekonomicheskiy", "k": "", "g": "", "t": {"en": ["economic"]}, "pic": ""},
+    {"id": "ekonomnyy", "w": "экономный", "r": "ekonomnyy", "k": "", "g": "", "t": {"en": ["thrifty", "economical"]}, "pic": ""},
+    {"id": "sberezheniya", "w": "сбережения", "r": "sberezheniya", "k": "", "g": "pl", "t": {"en": ["savings"]}, "pic": ""},
+    {"id": "vklad", "w": "вклад", "r": "vklad", "k": "", "g": "m", "t": {"en": ["deposit", "contribution"]}, "pic": ""},
+    {"id": "bankovskiy_schyot", "w": "банковский счёт", "r": "bankovskiy schyot", "k": "", "g": "m", "t": {"en": ["bank account"]}, "pic": ""},
+    {"id": "protsentnaya_stavka", "w": "процентная ставка", "r": "protsentnaya stavka", "k": "", "g": "f", "t": {"en": ["interest rate"]}, "pic": ""},
+    {"id": "ipoteka", "w": "ипотека", "r": "ipoteka", "k": "", "g": "f", "t": {"en": ["mortgage"]}, "pic": ""},
+    {"id": "vzyat_kredit", "w": "взять кредит", "r": "vzyat kredit", "k": "", "g": "", "t": {"en": ["to take out a loan"]}, "pic": ""},
+    {"id": "zayom", "w": "заём", "r": "zayom", "k": "", "g": "m", "t": {"en": ["loan"]}, "pic": ""},
+    {"id": "odolzhit", "w": "одолжить", "r": "odolzhit", "k": "", "g": "", "t": {"en": ["to lend", "to borrow"]}, "pic": "lend"},
+    {"id": "vernut_dolg", "w": "вернуть долг", "r": "vernut dolg", "k": "", "g": "", "t": {"en": ["to pay back a debt"]}, "pic": ""},
+    {"id": "dolzhnik", "w": "должник", "r": "dolzhnik", "k": "", "g": "m", "t": {"en": ["debtor"]}, "pic": ""},
+    {"id": "zadolzhennost", "w": "задолженность", "r": "zadolzhennost", "k": "", "g": "f", "t": {"en": ["arrears", "debt"]}, "pic": ""},
+    {"id": "pogasit_kredit", "w": "погасить кредит", "r": "pogasit kredit", "k": "", "g": "", "t": {"en": ["to pay off a loan"]}, "pic": ""},
+    {"id": "v_rassrochku", "w": "в рассрочку", "r": "v rassrochku", "k": "", "g": "", "t": {"en": ["in instalments"]}, "pic": ""},
+    {"id": "pereplachivat", "w": "переплачивать", "r": "pereplachivat", "k": "", "g": "", "t": {"en": ["to overpay"]}, "pic": ""},
+    {"id": "investitsiya", "w": "инвестиция", "r": "investitsiya", "k": "", "g": "f", "t": {"en": ["investment"]}, "pic": ""},
+    {"id": "investirovat", "w": "инвестировать", "r": "investirovat", "k": "", "g": "", "t": {"en": ["to invest"]}, "pic": ""},
+    {"id": "vkladyvat_dengi", "w": "вкладывать деньги", "r": "vkladyvat dengi", "k": "", "g": "", "t": {"en": ["to invest money", "to put money into"]}, "pic": ""},
+    {"id": "birzha", "w": "биржа", "r": "birzha", "k": "", "g": "f", "t": {"en": ["stock exchange"]}, "pic": ""},
+    {"id": "kurs_valyut", "w": "курс валют", "r": "kurs valyut", "k": "", "g": "m", "t": {"en": ["exchange rate"]}, "pic": ""},
+    {"id": "oborot", "w": "оборот", "r": "oborot", "k": "", "g": "m", "t": {"en": ["turnover"]}, "pic": ""},
+    {"id": "rentabelnyy", "w": "рентабельный", "r": "rentabelnyy", "k": "", "g": "", "t": {"en": ["profitable", "cost-effective"]}, "pic": ""},
+    {"id": "okupatsya", "w": "окупаться", "r": "okupatsya", "k": "", "g": "", "t": {"en": ["to pay off", "to pay for itself"]}, "pic": ""},
+    {"id": "bankrotstvo", "w": "банкротство", "r": "bankrotstvo", "k": "", "g": "n", "t": {"en": ["bankruptcy"]}, "pic": ""},
+    {"id": "obankrotitsya", "w": "обанкротиться", "r": "obankrotitsya", "k": "", "g": "", "t": {"en": ["to go bankrupt"]}, "pic": ""},
+    {"id": "spad", "w": "спад", "r": "spad", "k": "", "g": "m", "t": {"en": ["downturn", "decline"]}, "pic": ""},
+    {"id": "retsessiya", "w": "рецессия", "r": "retsessiya", "k": "", "g": "f", "t": {"en": ["recession"]}, "pic": ""},
+    {"id": "ekonomicheskiy_rost", "w": "экономический рост", "r": "ekonomicheskiy rost", "k": "", "g": "m", "t": {"en": ["economic growth"]}, "pic": ""},
+    {"id": "spros", "w": "спрос", "r": "spros", "k": "", "g": "m", "t": {"en": ["demand"]}, "pic": ""},
+    {"id": "spros_i_predlozhenie", "w": "спрос и предложение", "r": "spros i predlozhenie", "k": "", "g": "pl", "t": {"en": ["supply and demand"]}, "pic": ""},
+    {"id": "monopoliya", "w": "монополия", "r": "monopoliya", "k": "", "g": "f", "t": {"en": ["monopoly"]}, "pic": ""},
+    {"id": "proizvoditel", "w": "производитель", "r": "proizvoditel", "k": "", "g": "m", "t": {"en": ["manufacturer", "producer"]}, "pic": ""},
+    {"id": "import", "w": "импорт", "r": "import", "k": "", "g": "m", "t": {"en": ["imports", "import"]}, "pic": ""},
+    {"id": "eksport", "w": "экспорт", "r": "eksport", "k": "", "g": "m", "t": {"en": ["exports", "export"]}, "pic": ""},
+    {"id": "poshlina", "w": "пошлина", "r": "poshlina", "k": "", "g": "f", "t": {"en": ["customs duty", "duty"]}, "pic": ""},
+    {"id": "dorozhat", "w": "дорожать", "r": "dorozhat", "k": "", "g": "", "t": {"en": ["to go up in price", "to get more expensive"]}, "pic": ""},
+    {"id": "deshevet", "w": "дешеветь", "r": "deshevet", "k": "", "g": "", "t": {"en": ["to get cheaper"]}, "pic": ""},
+    {"id": "podorozhanie", "w": "подорожание", "r": "podorozhanie", "k": "", "g": "n", "t": {"en": ["price rise"]}, "pic": ""},
+    {"id": "tseny_kusayutsya", "w": "цены кусаются", "r": "tseny kusayutsya", "k": "", "g": "", "t": {"en": ["prices are steep"]}, "pic": ""},
+    {"id": "stoit_tseloe_sostoyanie", "w": "стоить целое состояние", "r": "stoit tseloe sostoyanie", "k": "", "g": "", "t": {"en": ["to cost a fortune"]}, "pic": ""},
+    {"id": "po_karmanu", "w": "по карману", "r": "po karmanu", "k": "", "g": "", "t": {"en": ["affordable"]}, "pic": ""},
+    {"id": "ne_po_karmanu", "w": "не по карману", "r": "ne po karmanu", "k": "", "g": "", "t": {"en": ["unaffordable", "too expensive"]}, "pic": ""},
+    {"id": "vlezt_v_dolgi", "w": "влезть в долги", "r": "vlezt v dolgi", "k": "", "g": "", "t": {"en": ["to get into debt"]}, "pic": ""},
+    {"id": "zhit_ne_po_sredstvam", "w": "жить не по средствам", "r": "zhit ne po sredstvam", "k": "", "g": "", "t": {"en": ["to live beyond one's means"]}, "pic": ""},
+    {"id": "zhit_na_shirokuyu_nogu", "w": "жить на широкую ногу", "r": "zhit na shirokuyu nogu", "k": "", "g": "", "t": {"en": ["to live in style", "to live large"]}, "pic": ""},
+    {"id": "kazhdaya_kopeyka_na_schetu", "w": "каждая копейка на счету", "r": "kazhdaya kopeyka na schetu", "k": "", "g": "", "t": {"en": ["every penny counts"]}, "pic": ""},
+    {"id": "sredstva", "w": "средства", "r": "sredstva", "k": "", "g": "pl", "t": {"en": ["means", "funds"]}, "pic": ""},
+    {"id": "finansy", "w": "финансы", "r": "finansy", "k": "", "g": "pl", "t": {"en": ["finances"]}, "pic": ""},
+    {"id": "finansovyy", "w": "финансовый", "r": "finansovyy", "k": "", "g": "", "t": {"en": ["financial"]}, "pic": ""},
+    {"id": "finansovaya_gramotnost", "w": "финансовая грамотность", "r": "finansovaya gramotnost", "k": "", "g": "f", "t": {"en": ["financial literacy"]}, "pic": ""},
+    {"id": "kvartplata", "w": "квартплата", "r": "kvartplata", "k": "", "g": "f", "t": {"en": ["rent", "housing charges"]}, "pic": ""},
+    {"id": "nalogovyy_vychet", "w": "налоговый вычет", "r": "nalogovyy vychet", "k": "", "g": "m", "t": {"en": ["tax deduction"]}, "pic": ""},
+    {"id": "nalogoplatelshchik", "w": "налогоплательщик", "r": "nalogoplatelshchik", "k": "", "g": "m", "t": {"en": ["taxpayer"]}, "pic": ""},
+    {"id": "potreblenie", "w": "потребление", "r": "potreblenie", "k": "", "g": "n", "t": {"en": ["consumption"]}, "pic": ""},
+    {"id": "obshchestvo_potrebleniya", "w": "общество потребления", "r": "obshchestvo potrebleniya", "k": "", "g": "n", "t": {"en": ["consumer society"]}, "pic": ""},
+    {"id": "potrebitelskiy", "w": "потребительский", "r": "potrebitelskiy", "k": "", "g": "", "t": {"en": ["consumer"]}, "pic": ""},
+    {"id": "impulsivnaya_pokupka", "w": "импульсивная покупка", "r": "impulsivnaya pokupka", "k": "", "g": "f", "t": {"en": ["impulse buy"]}, "pic": ""},
+    {"id": "shopogolik", "w": "шопоголик", "r": "shopogolik", "k": "", "g": "m", "t": {"en": ["shopaholic"]}, "pic": ""},
+    {"id": "brend", "w": "бренд", "r": "brend", "k": "", "g": "m", "t": {"en": ["brand"]}, "pic": ""},
+    {"id": "marketing", "w": "маркетинг", "r": "marketing", "k": "", "g": "m", "t": {"en": ["marketing"]}, "pic": ""},
+    {"id": "vygoda", "w": "выгода", "r": "vygoda", "k": "", "g": "f", "t": {"en": ["benefit", "profit"]}, "pic": ""},
+    {"id": "nevygodnyy", "w": "невыгодный", "r": "nevygodnyy", "k": "", "g": "", "t": {"en": ["unprofitable", "not worth it"]}, "pic": ""},
+    {"id": "vernut_dengi", "w": "вернуть деньги", "r": "vernut dengi", "k": "", "g": "", "t": {"en": ["to get a refund", "to give money back"]}, "pic": ""},
+    {"id": "keshbek", "w": "кэшбэк", "r": "keshbek", "k": "", "g": "m", "t": {"en": ["cashback"]}, "pic": ""},
+    {"id": "beznalichnyy_raschyot", "w": "безналичный расчёт", "r": "beznalichnyy raschyot", "k": "", "g": "m", "t": {"en": ["cashless payment"]}, "pic": ""},
+    {"id": "perevesti_dengi", "w": "перевести деньги", "r": "perevesti dengi", "k": "", "g": "", "t": {"en": ["to transfer money"]}, "pic": ""},
+    {"id": "bogatet", "w": "богатеть", "r": "bogatet", "k": "", "g": "", "t": {"en": ["to get richer"]}, "pic": ""},
+    {"id": "bednet", "w": "беднеть", "r": "bednet", "k": "", "g": "", "t": {"en": ["to get poorer"]}, "pic": ""},
+    {"id": "obestsenivatsya", "w": "обесцениваться", "r": "obestsenivatsya", "k": "", "g": "", "t": {"en": ["to lose value", "to depreciate"]}, "pic": ""},
+    {"id": "stabilnyy", "w": "стабильный", "r": "stabilnyy", "k": "", "g": "", "t": {"en": ["stable"]}, "pic": ""},
+    {"id": "passivnyy_dokhod", "w": "пассивный доход", "r": "passivnyy dokhod", "k": "", "g": "m", "t": {"en": ["passive income"]}, "pic": ""},
+    {"id": "sostoyatelnyy", "w": "состоятельный", "r": "sostoyatelnyy", "k": "", "g": "", "t": {"en": ["wealthy", "affluent"]}, "pic": ""},
+    {"id": "millioner", "w": "миллионер", "r": "millioner", "k": "", "g": "m", "t": {"en": ["millionaire"]}, "pic": ""},
+    {"id": "skupoy", "w": "скупой", "r": "skupoy", "k": "", "g": "", "t": {"en": ["stingy", "mean"]}, "pic": ""},
+    {"id": "rastochitelnyy", "w": "расточительный", "r": "rastochitelnyy", "k": "", "g": "", "t": {"en": ["wasteful", "extravagant"]}, "pic": ""},
+    {"id": "berezhlivyy", "w": "бережливый", "r": "berezhlivyy", "k": "", "g": "", "t": {"en": ["thrifty", "careful with money"]}, "pic": ""},
+    {"id": "tranzhira", "w": "транжира", "r": "tranzhira", "k": "", "g": "m", "t": {"en": ["spendthrift"]}, "pic": ""},
+    {"id": "shchedryy", "w": "щедрый", "r": "shchedryy", "k": "", "g": "", "t": {"en": ["generous"]}, "pic": ""},
+    {"id": "zarabatyvat_na_zhizn", "w": "зарабатывать на жизнь", "r": "zarabatyvat na zhizn", "k": "", "g": "", "t": {"en": ["to earn a living"]}, "pic": ""},
+    {"id": "prozhitochnyy_minimum", "w": "прожиточный минимум", "r": "prozhitochnyy minimum", "k": "", "g": "m", "t": {"en": ["subsistence minimum", "minimum living wage"]}, "pic": ""},
+    {"id": "minimalnaya_zarplata", "w": "минимальная зарплата", "r": "minimalnaya zarplata", "k": "", "g": "f", "t": {"en": ["minimum wage"]}, "pic": ""},
+    {"id": "povyshenie_zarplaty", "w": "повышение зарплаты", "r": "povyshenie zarplaty", "k": "", "g": "n", "t": {"en": ["pay rise"]}, "pic": ""},
+    {"id": "sebestoimost", "w": "себестоимость", "r": "sebestoimost", "k": "", "g": "f", "t": {"en": ["cost price", "production cost"]}, "pic": ""},
+    {"id": "natsenka", "w": "наценка", "r": "natsenka", "k": "", "g": "f", "t": {"en": ["mark-up"]}, "pic": ""},
+    {"id": "optom", "w": "оптом", "r": "optom", "k": "", "g": "", "t": {"en": ["wholesale", "in bulk"]}, "pic": ""},
+    {"id": "v_roznitsu", "w": "в розницу", "r": "v roznitsu", "k": "", "g": "", "t": {"en": ["retail"]}, "pic": ""},
+    {"id": "roznichnyy", "w": "розничный", "r": "roznichnyy", "k": "", "g": "", "t": {"en": ["retail"]}, "pic": ""},
+    {"id": "assortiment", "w": "ассортимент", "r": "assortiment", "k": "", "g": "m", "t": {"en": ["range (of goods)", "assortment"]}, "pic": ""},
+    {"id": "sootnoshenie_tseny_i_kachestva", "w": "соотношение цены и качества", "r": "sootnoshenie tseny i kachestva", "k": "", "g": "n", "t": {"en": ["value for money"]}, "pic": ""},
+    {"id": "besplatnyy_syr_byvaet_tolko_v_myshelovke", "w": "бесплатный сыр бывает только в мышеловке", "r": "besplatnyy syr byvaet tolko v myshelovke", "k": "", "g": "", "t": {"en": ["there's no such thing as a free lunch"]}, "pic": ""},
+    {"id": "vremya_dengi", "w": "время – деньги", "r": "vremya – dengi", "k": "", "g": "", "t": {"en": ["time is money"]}, "pic": ""},
+    {"id": "kreditnaya_karta", "w": "кредитная карта", "r": "kreditnaya karta", "k": "", "g": "f", "t": {"en": ["credit card"]}, "pic": "credit_card"},
+    {"id": "debetovaya_karta", "w": "дебетовая карта", "r": "debetovaya karta", "k": "", "g": "f", "t": {"en": ["debit card"]}, "pic": "credit_card"},
+    {"id": "komissiya", "w": "комиссия", "r": "komissiya", "k": "", "g": "f", "t": {"en": ["fee", "commission"]}, "pic": ""},
+    {"id": "nakopleniya", "w": "накопления", "r": "nakopleniya", "k": "", "g": "pl", "t": {"en": ["savings", "accumulated money"]}, "pic": ""},
+    {"id": "kopilka", "w": "копилка", "r": "kopilka", "k": "", "g": "f", "t": {"en": ["piggy bank"]}, "pic": "piggy_bank"},
+    {"id": "finansovaya_podushka", "w": "финансовая подушка", "r": "finansovaya podushka", "k": "", "g": "f", "t": {"en": ["financial cushion", "emergency fund"]}, "pic": ""},
+    {"id": "na_chyornyy_den", "w": "на чёрный день", "r": "na chyornyy den", "k": "", "g": "", "t": {"en": ["for a rainy day"]}, "pic": ""},
+    {"id": "otkladyvat_dengi", "w": "откладывать деньги", "r": "otkladyvat dengi", "k": "", "g": "", "t": {"en": ["to put money aside", "to save up"]}, "pic": ""},
+    {"id": "spustit_vse_dengi", "w": "спустить все деньги", "r": "spustit vse dengi", "k": "", "g": "", "t": {"en": ["to blow all one's money"]}, "pic": ""},
+    {"id": "razoritsya", "w": "разориться", "r": "razoritsya", "k": "", "g": "", "t": {"en": ["to be ruined", "to go broke"]}, "pic": ""},
+    {"id": "nazhitsya", "w": "нажиться", "r": "nazhitsya", "k": "", "g": "", "t": {"en": ["to profit (from)", "to cash in"]}, "pic": ""},
+    {"id": "sekonomit", "w": "сэкономить", "r": "sekonomit", "k": "", "g": "", "t": {"en": ["to save (money)"]}, "pic": ""},
+    {"id": "priobresti", "w": "приобрести", "r": "priobresti", "k": "", "g": "", "t": {"en": ["to acquire", "to purchase"]}, "pic": ""},
+    {"id": "priobretenie", "w": "приобретение", "r": "priobretenie", "k": "", "g": "n", "t": {"en": ["purchase", "acquisition"]}, "pic": ""},
+    {"id": "pokupatelnaya_sposobnost", "w": "покупательная способность", "r": "pokupatelnaya sposobnost", "k": "", "g": "f", "t": {"en": ["purchasing power"]}, "pic": ""},
+    {"id": "potrebitelskaya_korzina", "w": "потребительская корзина", "r": "potrebitelskaya korzina", "k": "", "g": "f", "t": {"en": ["consumer basket", "basket of goods"]}, "pic": ""},
+    {"id": "dorogostoyashchiy", "w": "дорогостоящий", "r": "dorogostoyashchiy", "k": "", "g": "", "t": {"en": ["costly", "expensive"]}, "pic": ""},
+    {"id": "byudzhetnyy", "w": "бюджетный", "r": "byudzhetnyy", "k": "", "g": "", "t": {"en": ["budget", "low-cost"]}, "pic": ""},
+    {"id": "podschitat", "w": "подсчитать", "r": "podschitat", "k": "", "g": "", "t": {"en": ["to count up", "to work out"]}, "pic": ""},
+    {"id": "traty", "w": "траты", "r": "traty", "k": "", "g": "pl", "t": {"en": ["spending", "expenses"]}, "pic": ""},
+    {"id": "statya_raskhodov", "w": "статья расходов", "r": "statya raskhodov", "k": "", "g": "f", "t": {"en": ["item of expenditure", "expense item"]}, "pic": ""},
+    {"id": "rasporyazhatsya_dengami", "w": "распоряжаться деньгами", "r": "rasporyazhatsya dengami", "k": "", "g": "", "t": {"en": ["to manage money"]}, "pic": ""},
+    {"id": "vesti_byudzhet", "w": "вести бюджет", "r": "vesti byudzhet", "k": "", "g": "", "t": {"en": ["to keep a budget"]}, "pic": ""},
+    {"id": "zhadnost", "w": "жадность", "r": "zhadnost", "k": "", "g": "f", "t": {"en": ["greed"]}, "pic": ""},
+    {"id": "snova", "w": "снова", "r": "snova", "k": "", "g": "", "t": {"en": ["again"]}, "pic": ""},
+    {"id": "tovar", "w": "товар", "r": "tovar", "k": "", "g": "", "t": {"en": ["goods", "product"]}, "pic": "", "f": ["товаре", "товары"]},
+    {"id": "prevyshat", "w": "превышать", "r": "prevyshat", "k": "", "g": "", "t": {"en": ["to exceed"]}, "pic": "", "f": ["превышает"]},
+    {"id": "zapisyvat", "w": "записывать", "r": "zapisyvat", "k": "", "g": "", "t": {"en": ["to write down", "to record"]}, "pic": "", "f": ["записывать", "записываю"]},
+    {"id": "podnimat", "w": "поднимать", "r": "podnimat", "k": "", "g": "", "t": {"en": ["to raise", "to lift"]}, "pic": "", "f": ["поднимают"]},
+    {"id": "prodolzhat", "w": "продолжать", "r": "prodolzhat", "k": "", "g": "", "t": {"en": ["to continue"]}, "pic": "", "f": ["продолжают"]},
+    {"id": "upakovka", "w": "упаковка", "r": "upakovka", "k": "", "g": "", "t": {"en": ["packaging", "packet"]}, "pic": ""},
+    {"id": "neft", "w": "нефть", "r": "neft", "k": "", "g": "f", "t": {"en": ["oil", "petroleum"]}, "pic": "oil"},
+    {"id": "nizkiy", "w": "низкий", "r": "nizkiy", "k": "", "g": "", "t": {"en": ["low"]}, "pic": "", "f": ["низкая", "низкой", "низкому"]},
+    {"id": "rasstoyanie", "w": "расстояние", "r": "rasstoyanie", "k": "", "g": "", "t": {"en": ["distance"]}, "pic": "", "f": ["расстояния"]},
+    {"id": "podozhdat", "w": "подождать", "r": "podozhdat", "k": "", "g": "", "t": {"en": ["to wait (a while)"]}, "pic": "", "f": ["подожду", "подождёт"]},
+    {"id": "vyderzhat", "w": "выдержать", "r": "vyderzhat", "k": "", "g": "", "t": {"en": ["to withstand", "to stand"]}, "pic": "", "f": ["выдержала"]},
+    {"id": "krizis", "w": "кризис", "r": "krizis", "k": "", "g": "m", "t": {"en": ["crisis"]}, "pic": "", "f": ["кризиса"]},
+    {"id": "shans", "w": "шанс", "r": "shans", "k": "", "g": "", "t": {"en": ["chance"]}, "pic": ""},
+    {"id": "zarabotat", "w": "заработать", "r": "zarabotat", "k": "", "g": "", "t": {"en": ["to earn"]}, "pic": ""},
+    {"id": "vyplachivat", "w": "выплачивать", "r": "vyplachivat", "k": "", "g": "", "t": {"en": ["to pay off"]}, "pic": "", "f": ["выплачивает"]},
+    {"id": "kofemashina", "w": "кофемашина", "r": "kofemashina", "k": "", "g": "", "t": {"en": ["coffee machine"]}, "pic": ""},
+    {"id": "okupitsya", "w": "окупиться", "r": "okupitsya", "k": "", "g": "", "t": {"en": ["to pay off", "to pay for itself"]}, "pic": "", "f": ["окупилась"]},
+    {"id": "garantiya", "w": "гарантия", "r": "garantiya", "k": "", "g": "f", "t": {"en": ["guarantee", "warranty"]}, "pic": "warranty"},
+    {"id": "um", "w": "ум", "r": "um", "k": "", "g": "", "t": {"en": ["mind", "intelligence (с умом – wisely)"]}, "pic": "", "f": ["ума", "умом"]},
+    {"id": "ubezhdat", "w": "убеждать", "r": "ubezhdat", "k": "", "g": "", "t": {"en": ["to persuade", "to convince"]}, "pic": "", "f": ["убеждают"]},
+    {"id": "syedat", "w": "съедать", "r": "syedat", "k": "", "g": "", "t": {"en": ["to eat up"]}, "pic": "", "f": ["съедает"]},
+    {"id": "vpustuyu", "w": "впустую", "r": "vpustuyu", "k": "", "g": "", "t": {"en": ["for nothing", "in vain"]}, "pic": ""},
+    {"id": "brat_2", "w": "брать", "r": "brat", "k": "", "g": "", "t": {"en": ["to take"]}, "pic": "", "f": ["берите", "берут", "берёт", "берёте"]},
+    {"id": "pribyl", "w": "прибыль", "r": "pribyl", "k": "", "g": "f", "t": {"en": ["profit"]}, "pic": ""},
+    {"id": "vyruchka", "w": "выручка", "r": "vyruchka", "k": "", "g": "f", "t": {"en": ["revenue", "takings"]}, "pic": ""},
+    {"id": "arenda", "w": "аренда", "r": "arenda", "k": "", "g": "", "t": {"en": ["rent"]}, "pic": "", "f": ["аренду"]},
+    {"id": "nauchitsya", "w": "научиться", "r": "nauchitsya", "k": "", "g": "", "t": {"en": ["to learn (how to)"]}, "pic": "", "f": ["научился", "научитесь", "научиться"]},
+    {"id": "vechno", "w": "вечно", "r": "vechno", "k": "", "g": "", "t": {"en": ["always", "forever"]}, "pic": ""},
+    {"id": "spuskat", "w": "спускать", "r": "spuskat", "k": "", "g": "", "t": {"en": ["to lower", "to blow (money)"]}, "pic": "", "f": ["спускаю"]},
+    {"id": "zamedlitsya", "w": "замедлиться", "r": "zamedlitsya", "k": "", "g": "", "t": {"en": ["to slow down"]}, "pic": "", "f": ["замедлился"]},
+    {"id": "podnyat", "w": "поднять", "r": "podnyat", "k": "", "g": "", "t": {"en": ["to raise", "to lift"]}, "pic": "", "f": ["подняли"]},
+    {"id": "tryuk", "w": "трюк", "r": "tryuk", "k": "", "g": "", "t": {"en": ["trick"]}, "pic": ""},
+    {"id": "khvatat", "w": "хватать", "r": "khvatat", "k": "", "g": "", "t": {"en": ["to grab", "to be enough"]}, "pic": "", "f": ["хватает", "хватают"]},
+    {"id": "ele", "w": "еле", "r": "ele", "k": "", "g": "", "t": {"en": ["barely"]}, "pic": ""},
+    {"id": "predlagat", "w": "предлагать", "r": "predlagat", "k": "", "g": "", "t": {"en": ["to offer", "to suggest"]}, "pic": "", "f": ["предлагает", "предлагаю", "предлагают"]},
+    {"id": "poschitat", "w": "посчитать", "r": "poschitat", "k": "", "g": "", "t": {"en": ["to count", "to work out"]}, "pic": "", "f": ["посчитай"]},
+    {"id": "nakopit", "w": "накопить", "r": "nakopit", "k": "", "g": "", "t": {"en": ["to save up"]}, "pic": "", "f": ["накоплю"]}
+  ],
+  "grammar": [
+    {
+      "id": "numeral_cases",
+      "title": {
+        "en": "With five friends: numbers change too"
+      },
+      "note": {
+        "en": "Russian numbers decline like other words. Один behaves like an adjective. Два, три, четыре: genitive двух, трёх, четырёх; dative двум, трём, четырём; instrumental двумя, тремя, четырьмя. Пять to двадцать and тридцать end like «дверь»: пяти, пятью. Сорок, девяносто and сто have just one extra form, сорока, девяноста, ста, in every case except the accusative. Тысяча and миллион are nouns, so the next word is in the genitive plural: тысяча рублей, с миллионом жителей. In a sentence the noun takes the same case as the number: «от пяти до десяти процентов», «с двумя друзьями», «больше ста покупателей»."
+      },
+      "table": [
+        [
+          "два",
+          "двух",
+          "двум / двумя"
+        ],
+        [
+          "три",
+          "трёх",
+          "трём / тремя"
+        ],
+        [
+          "пять",
+          "пяти",
+          "пяти / пятью"
+        ],
+        [
+          "сто",
+          "ста",
+          "ста / ста"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Цены выросли от пяти до десяти процентов.",
+          "t": {
+            "en": "Prices have risen by five to ten percent."
+          }
+        },
+        {
+          "s": "Я живу в квартире с двумя друзьями.",
+          "t": {
+            "en": "I live in a flat with two friends."
+          }
+        },
+        {
+          "s": "В магазин в первый день пришло больше ста покупателей.",
+          "t": {
+            "en": "More than a hundred customers came to the shop on the first day."
+          }
+        },
+        {
+          "s": "Она рассказала о трёх способах сэкономить деньги.",
+          "t": {
+            "en": "She talked about three ways to save money."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Цены выросли от пяти до ___ процентов.",
+          "a": "десяти",
+          "opts": [
+            "десяти",
+            "десять",
+            "десятью"
+          ],
+          "t": {
+            "en": "Prices have risen by five to ten percent."
+          },
+          "why": {
+            "en": "до + genitive: десяти"
+          }
+        },
+        {
+          "s": "Я живу с ___ друзьями.",
+          "a": "двумя",
+          "opts": [
+            "двумя",
+            "двух",
+            "двум"
+          ],
+          "t": {
+            "en": "I live with two friends."
+          },
+          "why": {
+            "en": "с + instrumental: двумя"
+          }
+        },
+        {
+          "s": "В первый день пришло больше ___ покупателей.",
+          "a": "ста",
+          "opts": [
+            "ста",
+            "сто",
+            "сотни"
+          ],
+          "t": {
+            "en": "More than a hundred customers came on the first day."
+          },
+          "why": {
+            "en": "больше + genitive: ста"
+          }
+        },
+        {
+          "s": "Она рассказала о ___ способах сэкономить.",
+          "a": "трёх",
+          "opts": [
+            "трёх",
+            "три",
+            "тремя"
+          ],
+          "t": {
+            "en": "She talked about three ways to save."
+          },
+          "why": {
+            "en": "о + prepositional: о трёх"
+          }
+        },
+        {
+          "s": "Эта модель стоит около ___ тысяч рублей.",
+          "a": "пяти",
+          "opts": [
+            "пяти",
+            "пять",
+            "пятью"
+          ],
+          "t": {
+            "en": "This model costs around five thousand roubles."
+          },
+          "why": {
+            "en": "около + genitive: пяти"
+          }
+        },
+        {
+          "s": "Мы помогли ___ семьям.",
+          "a": "четырём",
+          "opts": [
+            "четырём",
+            "четырёх",
+            "четыре"
+          ],
+          "t": {
+            "en": "We helped four families."
+          },
+          "why": {
+            "en": "помочь кому? → dative: четырём"
+          }
+        },
+        {
+          "s": "В городе живёт миллион ___.",
+          "a": "жителей",
+          "opts": [
+            "жителей",
+            "жители",
+            "жителям"
+          ],
+          "t": {
+            "en": "A million people live in the city."
+          },
+          "why": {
+            "en": "миллион + genitive plural"
+          }
+        }
+      ]
+    },
+    {
+      "id": "change_na",
+      "title": {
+        "en": "Up by 5 %, down to 3 %: на, до, в раза"
+      },
+      "note": {
+        "en": "To say how much something changed, use «на» + accusative: «Цены выросли на пять процентов» – prices rose by five percent. The new level is «до» + genitive: «Инфляция снизилась до трёх процентов» – inflation fell to three percent. The starting point is «с» + genitive: «с двух до трёх процентов». «В два раза» means twice: «увеличиться в два раза» – to double, «уменьшиться в два раза» – to halve. Compare: «дороже на сто рублей» (by 100 roubles), «дороже в три раза» (three times as expensive)."
+      },
+      "table": [
+        [
+          "на + accusative",
+          "by how much"
+        ],
+        [
+          "до + genitive",
+          "to what level"
+        ],
+        [
+          "с + genitive … до + genitive",
+          "from … to"
+        ],
+        [
+          "в два раза",
+          "twice / by half"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "За год цены на хлеб выросли на десять процентов.",
+          "t": {
+            "en": "Over the year, bread prices went up by ten percent."
+          }
+        },
+        {
+          "s": "Инфляция снизилась с семи до четырёх процентов.",
+          "t": {
+            "en": "Inflation fell from seven to four percent."
+          }
+        },
+        {
+          "s": "Наши расходы на еду увеличились почти в два раза.",
+          "t": {
+            "en": "Our spending on food has almost doubled."
+          }
+        },
+        {
+          "s": "Это пальто дороже того на три тысячи рублей.",
+          "t": {
+            "en": "This coat is three thousand roubles more expensive than that one."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Цены выросли ___ десять процентов.",
+          "a": "на",
+          "opts": [
+            "на",
+            "до",
+            "в"
+          ],
+          "t": {
+            "en": "Prices went up by ten percent."
+          },
+          "why": {
+            "en": "by how much → на"
+          }
+        },
+        {
+          "s": "Инфляция снизилась ___ трёх процентов.",
+          "a": "до",
+          "opts": [
+            "до",
+            "на",
+            "в"
+          ],
+          "t": {
+            "en": "Inflation fell to three percent."
+          },
+          "why": {
+            "en": "to what level → до + genitive"
+          }
+        },
+        {
+          "s": "Расходы увеличились ___ два раза.",
+          "a": "в",
+          "opts": [
+            "в",
+            "на",
+            "до"
+          ],
+          "t": {
+            "en": "Expenses doubled."
+          },
+          "why": {
+            "en": "в два раза – twice"
+          }
+        },
+        {
+          "s": "Доход компании вырос на пять ___.",
+          "a": "процентов",
+          "opts": [
+            "процентов",
+            "процента",
+            "процент"
+          ],
+          "t": {
+            "en": "The company's income rose by five percent."
+          },
+          "why": {
+            "en": "пять + genitive plural: процентов"
+          }
+        },
+        {
+          "s": "Зарплата выросла с тридцати до ___ тысяч.",
+          "a": "сорока",
+          "opts": [
+            "сорока",
+            "сорок",
+            "сороками"
+          ],
+          "t": {
+            "en": "The salary went up from thirty to forty thousand."
+          },
+          "why": {
+            "en": "до + genitive: сорока"
+          }
+        },
+        {
+          "s": "Этот телефон дороже на две ___ рублей.",
+          "a": "тысячи",
+          "opts": [
+            "тысячи",
+            "тысяч",
+            "тысячу"
+          ],
+          "t": {
+            "en": "This phone is two thousand roubles more expensive."
+          },
+          "why": {
+            "en": "на две + genitive singular: тысячи"
+          }
+        },
+        {
+          "s": "Население города уменьшилось почти в ___ раза.",
+          "a": "три",
+          "opts": [
+            "три",
+            "трёх",
+            "трое"
+          ],
+          "t": {
+            "en": "The city's population has shrunk almost threefold."
+          },
+          "why": {
+            "en": "в три раза – threefold"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Цены на продукты за последний год выросли почти на пятнадцать процентов.",
+      "tok": [],
+      "r": "Tseny na produkty za posledniy god vyrosli pochti na pyatnadtsat protsentov.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Food prices have gone up by almost fifteen percent over the last year."
+        ]
+      }
+    },
+    {
+      "s": "Если инфляция будет расти, людям придётся тратить меньше.",
+      "tok": [],
+      "r": "Esli inflyatsiya budet rasti, lyudyam pridyotsya tratit menshe.",
+      "alt": [],
+      "t": {
+        "en": [
+          "If inflation keeps rising, people will have to spend less."
+        ]
+      }
+    },
+    {
+      "s": "Мы с мужем копим на квартиру и стараемся не брать кредит.",
+      "tok": [],
+      "r": "My s muzhem kopim na kvartiru i staraemsya ne brat kredit.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My husband and I are saving for a flat and trying not to take out a loan."
+        ]
+      }
+    },
+    {
+      "s": "Честно говоря, я не могу позволить себе отпуск у моря в этом году.",
+      "tok": [],
+      "r": "Chestno govorya, ya ne mogu pozvolit sebe otpusk u morya v etom godu.",
+      "alt": [],
+      "t": {
+        "en": [
+          "To be honest, I can't afford a holiday by the sea this year."
+        ]
+      }
+    },
+    {
+      "s": "Я давно не ношу с собой наличные: везде можно платить телефоном.",
+      "tok": [],
+      "r": "Ya davno ne noshu s soboy nalichnye: vezde mozhno platit telefonom.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I stopped carrying cash long ago – you can pay with your phone everywhere."
+        ]
+      }
+    },
+    {
+      "s": "Половина моего дохода уходит на квартиру и транспорт.",
+      "tok": [],
+      "r": "Polovina moego dokhoda ukhodit na kvartiru i transport.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Half my income goes on rent and transport."
+        ]
+      }
+    },
+    {
+      "s": "Каждый месяц я записываю все расходы, чтобы не выйти из бюджета.",
+      "tok": [],
+      "r": "Kazhdyy mesyats ya zapisyvayu vse raskhody, chtoby ne vyyti iz byudzheta.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Every month I write down all my expenses so I don't go over budget."
+        ]
+      }
+    },
+    {
+      "s": "Скидка кажется выгодной, но часто цену сначала поднимают, а потом снижают.",
+      "tok": [],
+      "r": "Skidka kazhetsya vygodnoy, no chasto tsenu snachala podnimayut, a potom snizhayut.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The discount looks like a good deal, but often the price is raised first and then lowered."
+        ]
+      }
+    },
+    {
+      "s": "Современный потребитель покупает гораздо больше, чем ему на самом деле нужно.",
+      "tok": [],
+      "r": "Sovremennyy potrebitel pokupaet gorazdo bolshe, chem emu na samom dele nuzhno.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The modern consumer buys far more than they actually need."
+        ]
+      }
+    },
+    {
+      "s": "Он вернул долг другу только через два года.",
+      "tok": [],
+      "r": "On vernul dolg drugu tolko cherez dva goda.",
+      "alt": [],
+      "t": {
+        "en": [
+          "He only paid his friend back two years later."
+        ]
+      }
+    },
+    {
+      "s": "Налоги в нашей стране снизились, но цены продолжают расти.",
+      "tok": [],
+      "r": "Nalogi v nashey strane snizilis, no tseny prodolzhayut rasti.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Taxes in our country have gone down, but prices keep rising."
+        ]
+      }
+    },
+    {
+      "s": "Покупатели жалуются, что упаковка уменьшилась, а стоимость осталась прежней.",
+      "tok": [],
+      "r": "Pokupateli zhaluyutsya, chto upakovka umenshilas, a stoimost ostalas prezhney.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Customers complain that the packets have got smaller but the price has stayed the same."
+        ]
+      }
+    },
+    {
+      "s": "За десять лет число магазинов в нашем районе увеличилось в два раза.",
+      "tok": [],
+      "r": "Za desyat let chislo magazinov v nashem rayone uvelichilos v dva raza.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Over ten years the number of shops in our area has doubled."
+        ]
+      }
+    },
+    {
+      "s": "Экономика страны во многом зависит от цен на нефть и газ.",
+      "tok": [],
+      "r": "Ekonomika strany vo mnogom zavisit ot tsen na neft i gaz.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The country's economy depends heavily on oil and gas prices."
+        ]
+      }
+    },
+    {
+      "s": "Кредит по низкому проценту – это выгодно, только если ты уверен в своём доходе.",
+      "tok": [],
+      "r": "Kredit po nizkomu protsentu – eto vygodno, tolko esli ty uveren v svoyom dokhode.",
+      "alt": [],
+      "t": {
+        "en": [
+          "A low-interest loan is a good deal only if you're sure of your income."
+        ]
+      }
+    },
+    {
+      "s": "Я стараюсь не тратить деньги на вещи, которые мне не нужны.",
+      "tok": [],
+      "r": "Ya starayus ne tratit dengi na veshchi, kotorye mne ne nuzhny.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I try not to spend money on things I don't need."
+        ]
+      }
+    },
+    {
+      "s": "Стоимость доставки зависит от веса посылки и расстояния.",
+      "tok": [],
+      "r": "Stoimost dostavki zavisit ot vesa posylki i rasstoyaniya.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The delivery cost depends on the weight of the parcel and the distance."
+        ]
+      }
+    },
+    {"s": "Цены кусаются, поэтому многие начали экономить даже на еде.", "tok": [], "r": "Tseny kusayutsya, poetomu mnogie nachali ekonomit dazhe na ede.", "alt": [], "t": {"en": ["Prices are steep, so many people have started cutting back even on food."]}},
+    {"s": "Мы взяли ипотеку на двадцать лет и теперь каждая копейка на счету.", "tok": [], "r": "My vzyali ipoteku na dvadtsat let i teper kazhdaya kopeyka na schetu.", "alt": [], "t": {"en": ["We took out a twenty-year mortgage, and now every penny counts."]}},
+    {"s": "Если процентная ставка снова вырастет, брать кредит станет совсем невыгодно.", "tok": [], "r": "Esli protsentnaya stavka snova vyrastet, brat kredit stanet sovsem nevygodno.", "alt": [], "t": {"en": ["If the interest rate goes up again, taking out a loan won't be worth it at all."]}},
+    {"s": "Он живёт не по средствам и постоянно влезает в долги.", "tok": [], "r": "On zhivyot ne po sredstvam i postoyanno vlezaet v dolgi.", "alt": [], "t": {"en": ["He lives beyond his means and keeps getting into debt."]}},
+    {"s": "Финансовая подушка нужна на случай, если вы вдруг потеряете работу.", "tok": [], "r": "Finansovaya podushka nuzhna na sluchay, esli vy vdrug poteryaete rabotu.", "alt": [], "t": {"en": ["You need a financial cushion in case you suddenly lose your job."]}},
+    {"s": "Бабушка всегда откладывала немного денег на чёрный день.", "tok": [], "r": "Babushka vsegda otkladyvala nemnogo deneg na chyornyy den.", "alt": [], "t": {"en": ["Grandma always put a little money aside for a rainy day."]}},
+    {"s": "Новая машина мне пока не по карману, придётся подождать.", "tok": [], "r": "Novaya mashina mne poka ne po karmanu, pridyotsya podozhdat.", "alt": [], "t": {"en": ["A new car is beyond my budget for now; I'll have to wait."]}},
+    {"s": "Компания обанкротилась, потому что не выдержала конкуренции с крупными сетями.", "tok": [], "r": "Kompaniya obankrotilas, potomu chto ne vyderzhala konkurentsii s krupnymi setyami.", "alt": [], "t": {"en": ["The company went bankrupt because it couldn't stand up to competition from the big chains."]}},
+    {"s": "Во время кризиса спрос на дорогие товары резко падает.", "tok": [], "r": "Vo vremya krizisa spros na dorogie tovary rezko padaet.", "alt": [], "t": {"en": ["During a crisis demand for expensive goods falls sharply."]}},
+    {"s": "Из-за подорожания импорта местные производители получили шанс заработать.", "tok": [], "r": "Iz-za podorozhaniya importa mestnye proizvoditeli poluchili shans zarabotat.", "alt": [], "t": {"en": ["Because imports became more expensive, local producers got a chance to make money."]}},
+    {"s": "Курс валют меняется каждый день, поэтому планировать поездку трудно.", "tok": [], "r": "Kurs valyut menyaetsya kazhdyy den, poetomu planirovat poezdku trudno.", "alt": [], "t": {"en": ["The exchange rate changes every day, so it's hard to plan a trip."]}},
+    {"s": "Я предпочитаю безналичный расчёт: так проще следить за своими тратами.", "tok": [], "r": "Ya predpochitayu beznalichnyy raschyot: tak proshche sledit za svoimi tratami.", "alt": [], "t": {"en": ["I prefer paying by card: it's easier to keep track of my spending that way."]}},
+    {"s": "Финансовой грамотности стоит учить детей ещё в школе.", "tok": [], "r": "Finansovoy gramotnosti stoit uchit detey eshchyo v shkole.", "alt": [], "t": {"en": ["Children should be taught financial literacy at school."]}},
+    {"s": "Она купила телефон в рассрочку и выплачивает его уже полгода.", "tok": [], "r": "Ona kupila telefon v rassrochku i vyplachivaet ego uzhe polgoda.", "alt": [], "t": {"en": ["She bought the phone in instalments and has been paying it off for six months."]}},
+    {"s": "Эта кофемашина стоила целое состояние, но окупилась за год.", "tok": [], "r": "Eta kofemashina stoila tseloe sostoyanie, no okupilas za god.", "alt": [], "t": {"en": ["This coffee machine cost a fortune, but it paid for itself within a year."]}},
+    {"s": "Магазин отказался вернуть деньги, хотя гарантия ещё не закончилась.", "tok": [], "r": "Magazin otkazalsya vernut dengi, khotya garantiya eshchyo ne zakonchilas.", "alt": [], "t": {"en": ["The shop refused to give a refund, even though the warranty hadn't run out yet."]}},
+    {"s": "Если вкладывать деньги с умом, можно со временем получать пассивный доход.", "tok": [], "r": "Esli vkladyvat dengi s umom, mozhno so vremenem poluchat passivnyy dokhod.", "alt": [], "t": {"en": ["If you invest money wisely, over time you can earn a passive income."]}},
+    {"s": "В обществе потребления людей убеждают, что счастье можно купить.", "tok": [], "r": "V obshchestve potrebleniya lyudey ubezhdayut, chto schaste mozhno kupit.", "alt": [], "t": {"en": ["In a consumer society people are convinced that happiness can be bought."]}},
+    {"s": "Импульсивные покупки – главная статья расходов в моём бюджете.", "tok": [], "r": "Impulsivnye pokupki – glavnaya statya raskhodov v moyom byudzhete.", "alt": [], "t": {"en": ["Impulse buys are the biggest item of expenditure in my budget."]}},
+    {"s": "Инфляция съедает сбережения, и деньги быстро обесцениваются.", "tok": [], "r": "Inflyatsiya sedaet sberezheniya, i dengi bystro obestsenivayutsya.", "alt": [], "t": {"en": ["Inflation eats up savings, and money quickly loses its value."]}},
+    {"s": "Он был очень бережливым человеком и никогда не тратил деньги впустую.", "tok": [], "r": "On byl ochen berezhlivym chelovekom i nikogda ne tratil dengi vpustuyu.", "alt": [], "t": {"en": ["He was a very thrifty man and never wasted money."]}},
+    {"s": "Покупательная способность населения за год заметно снизилась.", "tok": [], "r": "Pokupatelnaya sposobnost naseleniya za god zametno snizilas.", "alt": [], "t": {"en": ["People's purchasing power has dropped noticeably over the year."]}},
+    {"s": "Банк берёт комиссию за перевод денег на карту другого банка.", "tok": [], "r": "Bank beryot komissiyu za perevod deneg na kartu drugogo banka.", "alt": [], "t": {"en": ["The bank charges a fee for transferring money to another bank's card."]}},
+    {"s": "Не доверяйте тем, кто обещает лёгкую прибыль: бесплатный сыр бывает только в мышеловке.", "tok": [], "r": "Ne doveryayte tem, kto obeshchaet lyogkuyu pribyl: besplatnyy syr byvaet tolko v myshelovke.", "alt": [], "t": {"en": ["Don't trust people who promise easy profits: there's no such thing as a free lunch."]}},
+    {"s": "Вся выручка магазина уходит на аренду и зарплату сотрудникам.", "tok": [], "r": "Vsya vyruchka magazina ukhodit na arendu i zarplatu sotrudnikam.", "alt": [], "t": {"en": ["All the shop's takings go on rent and staff wages."]}},
+    {"s": "Минимальная зарплата едва превышает прожиточный минимум.", "tok": [], "r": "Minimalnaya zarplata edva prevyshaet prozhitochnyy minimum.", "alt": [], "t": {"en": ["The minimum wage is barely above the subsistence level."]}},
+    {"s": "После повышения зарплаты он стал жить на широкую ногу.", "tok": [], "r": "Posle povysheniya zarplaty on stal zhit na shirokuyu nogu.", "alt": [], "t": {"en": ["After his pay rise he started living in style."]}},
+    {"s": "Наценка в этом магазине огромная, но соотношение цены и качества хорошее.", "tok": [], "r": "Natsenka v etom magazine ogromnaya, no sootnoshenie tseny i kachestva khoroshee.", "alt": [], "t": {"en": ["The mark-up in this shop is huge, but it's good value for money."]}},
+    {"s": "Покупать продукты оптом гораздо дешевле, чем в розницу.", "tok": [], "r": "Pokupat produkty optom gorazdo deshevle, chem v roznitsu.", "alt": [], "t": {"en": ["Buying food in bulk is much cheaper than buying retail."]}},
+    {"s": "Я так и не научился распоряжаться деньгами и вечно их спускаю.", "tok": [], "r": "Ya tak i ne nauchilsya rasporyazhatsya dengami i vechno ikh spuskayu.", "alt": [], "t": {"en": ["I never learned to manage money, and I always blow it."]}},
+    {"s": "Экономический рост замедлился, и эксперты опасаются рецессии.", "tok": [], "r": "Ekonomicheskiy rost zamedlilsya, i eksperty opasayutsya retsessii.", "alt": [], "t": {"en": ["Economic growth has slowed, and experts fear a recession."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "A big purchase"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "Смотри, этот телевизор стоит на двадцать процентов меньше, чем вчера.",
+        "tok": [],
+        "r": "Smotri, etot televizor stoit na dvadtsat protsentov menshe, chem vchera.",
+        "t": {
+          "en": "Look, this TV costs twenty percent less than yesterday."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Не спеши. Я видел его неделю назад – тогда он стоил столько же.",
+        "tok": [],
+        "r": "Ne speshi. Ya videl ego nedelyu nazad – togda on stoil stolko zhe.",
+        "t": {
+          "en": "Don't rush. I saw it a week ago – it cost exactly the same then."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "То есть сначала цену подняли, а теперь сделали «скидку»?",
+        "tok": [],
+        "r": "To est snachala tsenu podnyali, a teper sdelali «skidku»?",
+        "t": {
+          "en": "So first they raised the price and now they've made a «discount»?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Именно. Старый трюк. Покупатели видят красную цену и сразу хватают.",
+        "tok": [],
+        "r": "Imenno. Staryy tryuk. Pokupateli vidyat krasnuyu tsenu i srazu khvatayut.",
+        "t": {
+          "en": "Exactly. An old trick. Customers see a red price tag and grab it straight away."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Всё равно хочу его купить. Наш старый уже еле работает.",
+        "tok": [],
+        "r": "Vsyo ravno khochu ego kupit. Nash staryy uzhe ele rabotaet.",
+        "t": {
+          "en": "I still want to buy it. Our old one barely works."
+        }
+      },
+      {
+        "who": "local",
+        "s": "А ты можешь позволить себе такую покупку прямо сейчас?",
+        "tok": [],
+        "r": "A ty mozhesh pozvolit sebe takuyu pokupku pryamo seychas?",
+        "t": {
+          "en": "But can you afford a purchase like that right now?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Не совсем. Продавец предлагает кредит на двенадцать месяцев.",
+        "tok": [],
+        "r": "Ne sovsem. Prodavets predlagaet kredit na dvenadtsat mesyatsev.",
+        "t": {
+          "en": "Not quite. The sales assistant is offering a twelve-month loan."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Под какой процент? Посчитай, сколько ты заплатишь в итоге.",
+        "tok": [],
+        "r": "Pod kakoy protsent? Poschitay, skolko ty zaplatish v itoge.",
+        "t": {
+          "en": "At what interest rate? Work out how much you'll pay in the end."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Он говорит, без процентов. Но нужно купить страховку за пять тысяч.",
+        "tok": [],
+        "r": "On govorit, bez protsentov. No nuzhno kupit strakhovku za pyat tysyach.",
+        "t": {
+          "en": "He says it's interest-free. But you have to buy insurance for five thousand."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Вот видишь: значит, телевизор дороже на пять тысяч. Это невыгодно.",
+        "tok": [],
+        "r": "Vot vidish: znachit, televizor dorozhe na pyat tysyach. Eto nevygodno.",
+        "t": {
+          "en": "There you go: so the TV is five thousand more expensive. It's not a good deal."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Ладно, ты прав. Подожду пару месяцев и накоплю.",
+        "tok": [],
+        "r": "Ladno, ty prav. Podozhdu paru mesyatsev i nakoplyu.",
+        "t": {
+          "en": "All right, you're right. I'll wait a couple of months and save up."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Разумно. К тому времени, может быть, будет настоящая скидка.",
+        "tok": [],
+        "r": "Razumno. K tomu vremeni, mozhet byt, budet nastoyashchaya skidka.",
+        "t": {
+          "en": "Sensible. By then there may even be a real discount."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Why is the friend suspicious of the discount?"
+        },
+        "opts": {
+          "en": [
+            "the TV is broken",
+            "the price was the same a week ago",
+            "the shop is closing"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "What is the catch in the loan?"
+        },
+        "opts": {
+          "en": [
+            "a high interest rate",
+            "you must buy insurance for five thousand",
+            "you must pay in cash"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "What does the buyer decide?"
+        },
+        "opts": {
+          "en": [
+            "to take the loan",
+            "to buy a different TV",
+            "to wait and save up"
+          ]
+        },
+        "a": 2
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Money in a box"},
+    "lines": [
+      {"who": "text", "s": "Мой дед никогда не доверял банкам.", "tok": [], "r": "Moy ded nikogda ne doveryal bankam.", "t": {"en": "My grandfather never trusted banks."}},
+      {"who": "text", "s": "Сбережения он хранил наличными в старом ящике под кроватью.", "tok": [], "r": "Sberezheniya on khranil nalichnymi v starom yashchike pod krovatyu.", "t": {"en": "He kept his savings in cash in an old box under the bed."}},
+      {"who": "text", "s": "«Банк может закрыться, а ящик – никогда», – говорил он.", "tok": [], "r": "«Bank mozhet zakrytsya, a yashchik – nikogda», – govoril on.", "t": {"en": "\"A bank can close, but a box never can,\" he used to say."}},
+      {"who": "text", "s": "Каждый месяц он откладывал часть пенсии и мечтал купить машину.", "tok": [], "r": "Kazhdyy mesyats on otkladyval chast pensii i mechtal kupit mashinu.", "t": {"en": "Every month he put aside part of his pension and dreamed of buying a car."}},
+      {"who": "text", "s": "За двадцать лет в ящике накопилось много денег.", "tok": [], "r": "Za dvadtsat let v yashchike nakopilos mnogo deneg.", "t": {"en": "Over twenty years a lot of money built up in the box."}},
+      {"who": "text", "s": "Но из-за инфляции цены выросли в несколько раз.", "tok": [], "r": "No iz-za inflyatsii tseny vyrosli v neskolko raz.", "t": {"en": "But because of inflation, prices went up several times over."}},
+      {"who": "text", "s": "Когда дед наконец поехал за машиной, на эти деньги можно было купить только велосипед.", "tok": [], "r": "Kogda ded nakonets poekhal za mashinoy, na eti dengi mozhno bylo kupit tolko velosiped.", "t": {"en": "When Grandad finally went to buy a car, the money was only enough for a bicycle."}},
+      {"who": "text", "s": "Сначала ему было грустно, а потом он начал смеяться.", "tok": [], "r": "Snachala emu bylo grustno, a potom on nachal smeyatsya.", "t": {"en": "At first he felt sad, and then he started laughing."}},
+      {"who": "text", "s": "«Зато на велосипеде не нужно стоять в пробках», – сказал он.", "tok": [], "r": "«Zato na velosipede ne nuzhno stoyat v probkakh», – skazal on.", "t": {"en": "\"At least on a bicycle you don't have to sit in traffic jams,\" he said."}},
+      {"who": "text", "s": "Теперь он ездит на велосипеде каждый день и выглядит моложе своих лет.", "tok": [], "r": "Teper on ezdit na velosipede kazhdyy den i vyglyadit molozhe svoikh let.", "t": {"en": "Now he rides the bicycle every day and looks younger than his age."}}
+    ],
+    "questions": [
+      {"q": {"en": "Where did the grandfather keep his savings?"}, "opts": {"en": ["In a bank account", "In shares", "In a box under the bed"]}, "a": 2},
+      {"q": {"en": "What could he buy in the end?"}, "opts": {"en": ["A flat", "A bicycle", "A car"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u34s1", "words": ["byudzhet", "vesti_byudzhet", "dokhod", "raskhody", "traty", "statya_raskhodov", "tratit", "kopit", "otkladyvat_dengi", "sekonomit", "ekonomnyy", "berezhlivyy", "sberezheniya", "nakopleniya", "kopilka", "finansovaya_podushka", "na_chyornyy_den", "kazhdaya_kopeyka_na_schetu", "podschitat", "rasporyazhatsya_dengami", "finansovaya_gramotnost", "sredstva", "finansy", "finansovyy", "kvartplata", "zarabatyvat_na_zhizn", "passivnyy_dokhod", "minimalnaya_zarplata", "povyshenie_zarplaty", "prozhitochnyy_minimum", "pozvolit_sebe", "zhit_ne_po_sredstvam", "zhit_na_shirokuyu_nogu", "spustit_vse_dengi", "prevyshat", "podnimat", "shans", "zarabotat", "brat_2", "podnyat", "ele"], "grammar": ["numeral_cases"]},
+    {"key": "u34s2", "words": ["bankovskiy_schyot", "vklad", "protsentnaya_stavka", "kredit", "vzyat_kredit", "zayom", "ipoteka", "v_rassrochku", "pogasit_kredit", "dolg", "vernut_dolg", "dolzhnik", "zadolzhennost", "vlezt_v_dolgi", "odolzhit", "kreditnaya_karta", "debetovaya_karta", "nalichnye", "beznalichnyy_raschyot", "perevesti_dengi", "nalog", "nalogovyy_vychet", "nalogoplatelshchik", "investitsiya", "investirovat", "vkladyvat_dengi", "birzha", "kurs_valyut", "snova"], "grammar": []},
+    {"key": "u34s3", "words": ["potreblenie", "potrebitelskiy", "obshchestvo_potrebleniya", "impulsivnaya_pokupka", "shopogolik", "brend", "marketing", "assortiment", "priobresti", "priobretenie", "byudzhetnyy", "dorogostoyashchiy", "po_karmanu", "ne_po_karmanu", "tseny_kusayutsya", "stoit_tseloe_sostoyanie", "optom", "v_roznitsu", "roznichnyy", "skupoy", "shchedryy", "rastochitelnyy", "tranzhira", "zhadnost", "zapisyvat", "podozhdat", "vyderzhat", "kofemashina", "okupitsya", "predlagat"], "grammar": []},
+    {"key": "u34s4", "words": ["potrebitel", "pokupatel", "vernut_dengi", "pereplachivat", "natsenka", "sebestoimost", "sootnoshenie_tseny_i_kachestva", "vygoda", "vygodnyy", "nevygodnyy", "keshbek", "komissiya", "nazhitsya", "besplatnyy_syr_byvaet_tolko_v_myshelovke", "vremya_dengi", "garantiya", "um"], "grammar": []},
+    {"key": "u34s5", "words": ["ekonomika", "ekonomicheskiy", "ekonomicheskiy_rost", "stoimost", "snizhatsya", "uvelichitsya", "umenshitsya", "v_dva_raza", "dorozhat", "deshevet", "podorozhanie", "inflyatsiya", "obestsenivatsya", "stabilnyy", "spad", "retsessiya", "bankrotstvo", "obankrotitsya", "razoritsya", "oborot", "rentabelnyy", "okupatsya", "spros", "spros_i_predlozhenie", "monopoliya", "proizvoditel", "import", "eksport", "poshlina", "pokupatelnaya_sposobnost", "potrebitelskaya_korzina", "bogatet", "bednet", "sostoyatelnyy", "millioner", "tovar", "prodolzhat", "upakovka", "neft", "nizkiy", "rasstoyanie", "krizis", "vyplachivat", "ubezhdat", "syedat", "vpustuyu", "pribyl", "vyruchka", "arenda", "nauchitsya", "vechno", "spuskat", "zamedlitsya", "tryuk", "khvatat", "poschitat", "nakopit"], "grammar": ["change_na"]}
+  ]
+}

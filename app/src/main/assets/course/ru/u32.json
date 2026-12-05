@@ -1,0 +1,904 @@
+{
+  "id": "u32",
+  "level": "B2",
+  "place": "school",
+  "title": {
+    "en": "Society and change"
+  },
+  "words": [
+    {"id": "obshchestvo", "w": "общество", "r": "obshchestvo", "k": "", "g": "n", "t": {"en": ["society"]}, "pic": ""},
+    {"id": "izmenenie", "w": "изменение", "r": "izmenenie", "k": "", "g": "n", "t": {"en": ["change"]}, "pic": ""},
+    {"id": "menyatsya", "w": "меняться", "r": "menyatsya", "k": "", "g": "", "t": {"en": ["to change"]}, "pic": ""},
+    {"id": "razvivatsya", "w": "развиваться", "r": "razvivatsya", "k": "", "g": "", "t": {"en": ["to develop", "to grow"]}, "pic": ""},
+    {"id": "pokolenie", "w": "поколение", "r": "pokolenie", "k": "", "g": "n", "t": {"en": ["generation"]}, "pic": ""},
+    {"id": "molodyozh", "w": "молодёжь", "r": "molodyozh", "k": "", "g": "f", "t": {"en": ["young people", "the youth"]}, "pic": ""},
+    {"id": "pozhiloy", "w": "пожилой", "r": "pozhiloy", "k": "", "g": "", "t": {"en": ["elderly", "older"]}, "pic": ""},
+    {"id": "ravenstvo", "w": "равенство", "r": "ravenstvo", "k": "", "g": "n", "t": {"en": ["equality"]}, "pic": ""},
+    {"id": "uroven", "w": "уровень", "r": "uroven", "k": "", "g": "m", "t": {"en": ["level", "standard"]}, "pic": "", "f": ["уровня"]},
+    {"id": "obraz_zhizni", "w": "образ жизни", "r": "obraz zhizni", "k": "", "g": "m", "t": {"en": ["lifestyle", "way of life"]}, "pic": ""},
+    {"id": "vliyanie", "w": "влияние", "r": "vliyanie", "k": "", "g": "n", "t": {"en": ["influence", "impact"]}, "pic": ""},
+    {"id": "bednost", "w": "бедность", "r": "bednost", "k": "", "g": "f", "t": {"en": ["poverty"]}, "pic": ""},
+    {"id": "sredniy", "w": "средний", "r": "sredniy", "k": "", "g": "", "t": {"en": ["average", "middle"]}, "pic": ""},
+    {"id": "sovremennyy", "w": "современный", "r": "sovremennyy", "k": "", "g": "", "t": {"en": ["modern", "contemporary"]}, "pic": ""},
+    {"id": "uvazhat", "w": "уважать", "r": "uvazhat", "k": "", "g": "", "t": {"en": ["to respect"]}, "pic": ""},
+    {"id": "vozrast", "w": "возраст", "r": "vozrast", "k": "", "g": "m", "t": {"en": ["age"]}, "pic": ""},
+    {"id": "bolshinstvo", "w": "большинство", "r": "bolshinstvo", "k": "", "g": "n", "t": {"en": ["majority", "most"]}, "pic": ""},
+    {"id": "otlichatsya", "w": "отличаться", "r": "otlichatsya", "k": "", "g": "", "t": {"en": ["to differ", "to be different"]}, "pic": ""},
+    {"id": "po_sravneniyu_s", "w": "по сравнению с", "r": "po sravneniyu s", "k": "", "g": "", "t": {"en": ["compared with", "compared to"]}, "pic": ""},
+    {"id": "neravenstvo", "w": "неравенство", "r": "neravenstvo", "k": "", "g": "n", "t": {"en": ["inequality"]}, "pic": ""},
+    {"id": "sotsialnyy", "w": "социальный", "r": "sotsialnyy", "k": "", "g": "", "t": {"en": ["social"]}, "pic": ""},
+    {"id": "sloi_obshchestva", "w": "слои общества", "r": "sloi obshchestva", "k": "", "g": "pl", "t": {"en": ["social strata", "levels of society"]}, "pic": ""},
+    {"id": "sredniy_klass", "w": "средний класс", "r": "sredniy klass", "k": "", "g": "m", "t": {"en": ["middle class"]}, "pic": ""},
+    {"id": "bogatstvo", "w": "богатство", "r": "bogatstvo", "k": "", "g": "n", "t": {"en": ["wealth"]}, "pic": ""},
+    {"id": "nishcheta", "w": "нищета", "r": "nishcheta", "k": "", "g": "f", "t": {"en": ["poverty", "destitution"]}, "pic": ""},
+    {"id": "pensioner", "w": "пенсионер", "r": "pensioner", "k": "", "g": "m", "t": {"en": ["pensioner", "retiree"]}, "pic": "elderly_person"},
+    {"id": "sotsialnaya_zashchita", "w": "социальная защита", "r": "sotsialnaya zashchita", "k": "", "g": "f", "t": {"en": ["social security", "welfare"]}, "pic": ""},
+    {"id": "blagotvoritelnost", "w": "благотворительность", "r": "blagotvoritelnost", "k": "", "g": "f", "t": {"en": ["charity"]}, "pic": ""},
+    {"id": "menshinstvo", "w": "меньшинство", "r": "menshinstvo", "k": "", "g": "n", "t": {"en": ["minority"]}, "pic": ""},
+    {"id": "diskriminatsiya", "w": "дискриминация", "r": "diskriminatsiya", "k": "", "g": "f", "t": {"en": ["discrimination"]}, "pic": ""},
+    {"id": "predubezhdenie", "w": "предубеждение", "r": "predubezhdenie", "k": "", "g": "n", "t": {"en": ["prejudice", "bias"]}, "pic": ""},
+    {"id": "gendernyy", "w": "гендерный", "r": "gendernyy", "k": "", "g": "", "t": {"en": ["gender", "gender-related"]}, "pic": ""},
+    {"id": "ravnopravie", "w": "равноправие", "r": "ravnopravie", "k": "", "g": "n", "t": {"en": ["equal rights", "equality"]}, "pic": ""},
+    {"id": "tsennosti", "w": "ценности", "r": "tsennosti", "k": "", "g": "pl", "t": {"en": ["values"]}, "pic": ""},
+    {"id": "semeynye_tsennosti", "w": "семейные ценности", "r": "semeynye tsennosti", "k": "", "g": "pl", "t": {"en": ["family values"]}, "pic": ""},
+    {"id": "konservativnyy", "w": "консервативный", "r": "konservativnyy", "k": "", "g": "", "t": {"en": ["conservative"]}, "pic": ""},
+    {"id": "progressivnyy", "w": "прогрессивный", "r": "progressivnyy", "k": "", "g": "", "t": {"en": ["progressive"]}, "pic": ""},
+    {"id": "peremeny", "w": "перемены", "r": "peremeny", "k": "", "g": "pl", "t": {"en": ["changes", "change"]}, "pic": "coins_change"},
+    {"id": "perekhodnyy_period", "w": "переходный период", "r": "perekhodnyy period", "k": "", "g": "m", "t": {"en": ["transition period"]}, "pic": ""},
+    {"id": "tendentsiya", "w": "тенденция", "r": "tendentsiya", "k": "", "g": "f", "t": {"en": ["tendency", "trend"]}, "pic": ""},
+    {"id": "sokrashchatsya", "w": "сокращаться", "r": "sokrashchatsya", "k": "", "g": "", "t": {"en": ["to shrink", "to decrease"]}, "pic": ""},
+    {"id": "stremitelno", "w": "стремительно", "r": "stremitelno", "k": "", "g": "", "t": {"en": ["rapidly", "swiftly"]}, "pic": ""},
+    {"id": "rezko", "w": "резко", "r": "rezko", "k": "", "g": "", "t": {"en": ["sharply", "abruptly"]}, "pic": ""},
+    {"id": "zametno", "w": "заметно", "r": "zametno", "k": "", "g": "", "t": {"en": ["noticeably"]}, "pic": ""},
+    {"id": "urbanizatsiya", "w": "урбанизация", "r": "urbanizatsiya", "k": "", "g": "f", "t": {"en": ["urbanization"]}, "pic": ""},
+    {"id": "prodolzhitelnost_zhizni", "w": "продолжительность жизни", "r": "prodolzhitelnost zhizni", "k": "", "g": "f", "t": {"en": ["life expectancy"]}, "pic": ""},
+    {"id": "rozhdaemost", "w": "рождаемость", "r": "rozhdaemost", "k": "", "g": "f", "t": {"en": ["birth rate"]}, "pic": ""},
+    {"id": "smertnost", "w": "смертность", "r": "smertnost", "k": "", "g": "f", "t": {"en": ["mortality", "death rate"]}, "pic": ""},
+    {"id": "starenie_naseleniya", "w": "старение населения", "r": "starenie naseleniya", "k": "", "g": "n", "t": {"en": ["ageing of the population"]}, "pic": ""},
+    {"id": "demograficheskiy", "w": "демографический", "r": "demograficheskiy", "k": "", "g": "", "t": {"en": ["demographic"]}, "pic": ""},
+    {"id": "mnogodetnaya_semya", "w": "многодетная семья", "r": "mnogodetnaya semya", "k": "", "g": "f", "t": {"en": ["large family"]}, "pic": ""},
+    {"id": "nepolnaya_semya", "w": "неполная семья", "r": "nepolnaya semya", "k": "", "g": "f", "t": {"en": ["single-parent family"]}, "pic": ""},
+    {"id": "grazhdanskiy_brak", "w": "гражданский брак", "r": "grazhdanskiy brak", "k": "", "g": "m", "t": {"en": ["cohabitation", "living together unmarried"]}, "pic": ""},
+    {"id": "konflikt_pokoleniy", "w": "конфликт поколений", "r": "konflikt pokoleniy", "k": "", "g": "m", "t": {"en": ["generation gap", "clash of generations"]}, "pic": ""},
+    {"id": "samostoyatelnyy", "w": "самостоятельный", "r": "samostoyatelnyy", "k": "", "g": "", "t": {"en": ["independent", "self-reliant"]}, "pic": ""},
+    {"id": "dostup", "w": "доступ", "r": "dostup", "k": "", "g": "m", "t": {"en": ["access"]}, "pic": ""},
+    {"id": "gramotnost", "w": "грамотность", "r": "gramotnost", "k": "", "g": "f", "t": {"en": ["literacy"]}, "pic": ""},
+    {"id": "prestizhnyy", "w": "престижный", "r": "prestizhnyy", "k": "", "g": "", "t": {"en": ["prestigious"]}, "pic": ""},
+    {"id": "status", "w": "статус", "r": "status", "k": "", "g": "m", "t": {"en": ["status"]}, "pic": ""},
+    {"id": "polozhenie", "w": "положение", "r": "polozhenie", "k": "", "g": "n", "t": {"en": ["position", "situation"]}, "pic": ""},
+    {"id": "igrat_rol", "w": "играть роль", "r": "igrat rol", "k": "", "g": "", "t": {"en": ["to play a role"]}, "pic": ""},
+    {"id": "norma", "w": "норма", "r": "norma", "k": "", "g": "f", "t": {"en": ["norm"]}, "pic": ""},
+    {"id": "obshcheprinyatyy", "w": "общепринятый", "r": "obshcheprinyatyy", "k": "", "g": "", "t": {"en": ["generally accepted", "conventional"]}, "pic": ""},
+    {"id": "ustarevshiy", "w": "устаревший", "r": "ustarevshiy", "k": "", "g": "", "t": {"en": ["outdated", "obsolete"]}, "pic": ""},
+    {"id": "ustaret", "w": "устареть", "r": "ustaret", "k": "", "g": "", "t": {"en": ["to become outdated"]}, "pic": ""},
+    {"id": "prisposablivatsya", "w": "приспосабливаться", "r": "prisposablivatsya", "k": "", "g": "", "t": {"en": ["to adapt", "to adjust"]}, "pic": ""},
+    {"id": "soprotivlyatsya", "w": "сопротивляться", "r": "soprotivlyatsya", "k": "", "g": "", "t": {"en": ["to resist"]}, "pic": ""},
+    {"id": "soprotivlenie", "w": "сопротивление", "r": "soprotivlenie", "k": "", "g": "n", "t": {"en": ["resistance"]}, "pic": ""},
+    {"id": "protest", "w": "протест", "r": "protest", "k": "", "g": "m", "t": {"en": ["protest"]}, "pic": "protest"},
+    {"id": "aktivist", "w": "активист", "r": "aktivist", "k": "", "g": "m", "t": {"en": ["activist"]}, "pic": ""},
+    {"id": "obshchestvennyy", "w": "общественный", "r": "obshchestvennyy", "k": "", "g": "", "t": {"en": ["public", "social"]}, "pic": ""},
+    {"id": "soobshchestvo", "w": "сообщество", "r": "soobshchestvo", "k": "", "g": "n", "t": {"en": ["community"]}, "pic": ""},
+    {"id": "izolyatsiya", "w": "изоляция", "r": "izolyatsiya", "k": "", "g": "f", "t": {"en": ["isolation"]}, "pic": ""},
+    {"id": "splochyonnyy", "w": "сплочённый", "r": "splochyonnyy", "k": "", "g": "", "t": {"en": ["close-knit", "united"]}, "pic": ""},
+    {"id": "solidarnost", "w": "солидарность", "r": "solidarnost", "k": "", "g": "f", "t": {"en": ["solidarity"]}, "pic": ""},
+    {"id": "nedoverie", "w": "недоверие", "r": "nedoverie", "k": "", "g": "n", "t": {"en": ["distrust", "mistrust"]}, "pic": ""},
+    {"id": "blagosostoyanie", "w": "благосостояние", "r": "blagosostoyanie", "k": "", "g": "n", "t": {"en": ["prosperity", "well-being"]}, "pic": ""},
+    {"id": "uroven_zhizni", "w": "уровень жизни", "r": "uroven zhizni", "k": "", "g": "m", "t": {"en": ["standard of living"]}, "pic": ""},
+    {"id": "kachestvo_zhizni", "w": "качество жизни", "r": "kachestvo zhizni", "k": "", "g": "n", "t": {"en": ["quality of life"]}, "pic": ""},
+    {"id": "prestupnost", "w": "преступность", "r": "prestupnost", "k": "", "g": "f", "t": {"en": ["crime", "crime rate"]}, "pic": ""},
+    {"id": "vyzov", "w": "вызов", "r": "vyzov", "k": "", "g": "m", "t": {"en": ["challenge"]}, "pic": ""},
+    {"id": "vliyatelnyy", "w": "влиятельный", "r": "vliyatelnyy", "k": "", "g": "", "t": {"en": ["influential"]}, "pic": ""},
+    {"id": "yavlenie", "w": "явление", "r": "yavlenie", "k": "", "g": "n", "t": {"en": ["phenomenon"]}, "pic": ""},
+    {"id": "protsess", "w": "процесс", "r": "protsess", "k": "", "g": "m", "t": {"en": ["process"]}, "pic": ""},
+    {"id": "modernizatsiya", "w": "модернизация", "r": "modernizatsiya", "k": "", "g": "f", "t": {"en": ["modernization"]}, "pic": ""},
+    {"id": "globalizatsiya", "w": "глобализация", "r": "globalizatsiya", "k": "", "g": "f", "t": {"en": ["globalization"]}, "pic": ""},
+    {"id": "pereosmyslit", "w": "переосмыслить", "r": "pereosmyslit", "k": "", "g": "", "t": {"en": ["to rethink", "to reconsider"]}, "pic": ""},
+    {"id": "otnoshenie_k", "w": "отношение к", "r": "otnoshenie k", "k": "", "g": "n", "t": {"en": ["attitude to", "attitude towards"]}, "pic": ""},
+    {"id": "mentalitet", "w": "менталитет", "r": "mentalitet", "k": "", "g": "m", "t": {"en": ["mentality"]}, "pic": ""},
+    {"id": "uvazhitelnyy", "w": "уважительный", "r": "uvazhitelnyy", "k": "", "g": "", "t": {"en": ["respectful"]}, "pic": ""},
+    {"id": "neravnyy", "w": "неравный", "r": "neravnyy", "k": "", "g": "", "t": {"en": ["unequal"]}, "pic": ""},
+    {"id": "ravnye_vozmozhnosti", "w": "равные возможности", "r": "ravnye vozmozhnosti", "k": "", "g": "pl", "t": {"en": ["equal opportunities"]}, "pic": ""},
+    {"id": "uluchshatsya", "w": "улучшаться", "r": "uluchshatsya", "k": "", "g": "", "t": {"en": ["to improve", "to get better"]}, "pic": ""},
+    {"id": "ukhudshatsya", "w": "ухудшаться", "r": "ukhudshatsya", "k": "", "g": "", "t": {"en": ["to get worse", "to deteriorate"]}, "pic": ""},
+    {"id": "otstavat", "w": "отставать", "r": "otstavat", "k": "", "g": "", "t": {"en": ["to lag behind", "to fall behind"]}, "pic": ""},
+    {"id": "idti_v_nogu_so_vremenem", "w": "идти в ногу со временем", "r": "idti v nogu so vremenem", "k": "", "g": "", "t": {"en": ["to keep up with the times"]}, "pic": ""},
+    {"id": "vremena_menyayutsya", "w": "времена меняются", "r": "vremena menyayutsya", "k": "", "g": "", "t": {"en": ["times change", "times are changing"]}, "pic": ""},
+    {"id": "v_nashi_dni", "w": "в наши дни", "r": "v nashi dni", "k": "", "g": "", "t": {"en": ["nowadays", "these days"]}, "pic": ""},
+    {"id": "s_godami", "w": "с годами", "r": "s godami", "k": "", "g": "", "t": {"en": ["over the years", "with the years"]}, "pic": ""},
+    {"id": "na_protyazhenii", "w": "на протяжении", "r": "na protyazhenii", "k": "", "g": "", "t": {"en": ["throughout", "over the course of"]}, "pic": ""},
+    {"id": "vsyo_bolshe", "w": "всё больше", "r": "vsyo bolshe", "k": "", "g": "", "t": {"en": ["more and more"]}, "pic": ""},
+    {"id": "vsyo_menshe", "w": "всё меньше", "r": "vsyo menshe", "k": "", "g": "", "t": {"en": ["less and less"]}, "pic": ""},
+    {"id": "ni_dlya_kogo_ne_sekret", "w": "ни для кого не секрет", "r": "ni dlya kogo ne sekret", "k": "", "g": "", "t": {"en": ["it's no secret"]}, "pic": ""},
+    {"id": "obespechennyy", "w": "обеспеченный", "r": "obespechennyy", "k": "", "g": "", "t": {"en": ["well-off", "well-to-do"]}, "pic": ""},
+    {"id": "maloobespechennyy", "w": "малообеспеченный", "r": "maloobespechennyy", "k": "", "g": "", "t": {"en": ["low-income", "poor"]}, "pic": ""},
+    {"id": "neblagopoluchnyy", "w": "неблагополучный", "r": "neblagopoluchnyy", "k": "", "g": "", "t": {"en": ["troubled", "disadvantaged"]}, "pic": ""},
+    {"id": "razryv", "w": "разрыв", "r": "razryv", "k": "", "g": "m", "t": {"en": ["gap", "divide"]}, "pic": ""},
+    {"id": "rassloenie", "w": "расслоение", "r": "rassloenie", "k": "", "g": "n", "t": {"en": ["stratification", "division"]}, "pic": ""},
+    {"id": "privilegiya", "w": "привилегия", "r": "privilegiya", "k": "", "g": "f", "t": {"en": ["privilege"]}, "pic": ""},
+    {"id": "stremitsya", "w": "стремиться", "r": "stremitsya", "k": "", "g": "", "t": {"en": ["to strive", "to aim"]}, "pic": ""},
+    {"id": "ravnodushie", "w": "равнодушие", "r": "ravnodushie", "k": "", "g": "n", "t": {"en": ["indifference"]}, "pic": ""},
+    {"id": "uchastvovat_v_zhizni_obshchestva", "w": "участвовать в жизни общества", "r": "uchastvovat v zhizni obshchestva", "k": "", "g": "", "t": {"en": ["to take part in public life"]}, "pic": ""},
+    {"id": "korennym_obrazom", "w": "коренным образом", "r": "korennym obrazom", "k": "", "g": "", "t": {"en": ["radically", "fundamentally"]}, "pic": ""},
+    {"id": "blagopoluchie", "w": "благополучие", "r": "blagopoluchie", "k": "", "g": "n", "t": {"en": ["well-being", "welfare"]}, "pic": ""},
+    {"id": "obezdolennyy", "w": "обездоленный", "r": "obezdolennyy", "k": "", "g": "", "t": {"en": ["deprived", "underprivileged"]}, "pic": ""},
+    {"id": "uyazvimyy", "w": "уязвимый", "r": "uyazvimyy", "k": "", "g": "", "t": {"en": ["vulnerable"]}, "pic": ""},
+    {"id": "chelovek_s_invalidnostyu", "w": "человек с инвалидностью", "r": "chelovek s invalidnostyu", "k": "", "g": "m", "t": {"en": ["person with a disability"]}, "pic": "wheelchair"},
+    {"id": "inklyuzivnyy", "w": "инклюзивный", "r": "inklyuzivnyy", "k": "", "g": "", "t": {"en": ["inclusive"]}, "pic": ""},
+    {"id": "dostupnaya_sreda", "w": "доступная среда", "r": "dostupnaya sreda", "k": "", "g": "f", "t": {"en": ["barrier-free environment", "accessible environment"]}, "pic": ""},
+    {"id": "pozhilye_lyudi", "w": "пожилые люди", "r": "pozhilye lyudi", "k": "", "g": "pl", "t": {"en": ["the elderly", "older people"]}, "pic": ""},
+    {"id": "dom_prestarelykh", "w": "дом престарелых", "r": "dom prestarelykh", "k": "", "g": "m", "t": {"en": ["care home", "old people's home"]}, "pic": ""},
+    {"id": "grazhdanskaya_pozitsiya", "w": "гражданская позиция", "r": "grazhdanskaya pozitsiya", "k": "", "g": "f", "t": {"en": ["civic stance", "sense of civic duty"]}, "pic": ""},
+    {"id": "obshchestvennaya_zhizn", "w": "общественная жизнь", "r": "obshchestvennaya zhizn", "k": "", "g": "f", "t": {"en": ["public life", "social life"]}, "pic": ""},
+    {"id": "sotsiolog", "w": "социолог", "r": "sotsiolog", "k": "", "g": "m", "t": {"en": ["sociologist"]}, "pic": ""},
+    {"id": "statistika", "w": "статистика", "r": "statistika", "k": "", "g": "f", "t": {"en": ["statistics"]}, "pic": ""},
+    {"id": "pokazatel", "w": "показатель", "r": "pokazatel", "k": "", "g": "m", "t": {"en": ["indicator", "figure"]}, "pic": ""},
+    {"id": "chislennost", "w": "численность", "r": "chislennost", "k": "", "g": "f", "t": {"en": ["number", "size (of a population)"]}, "pic": ""},
+    {"id": "perenaselenie", "w": "перенаселение", "r": "perenaselenie", "k": "", "g": "n", "t": {"en": ["overpopulation"]}, "pic": ""},
+    {"id": "povsednevnost", "w": "повседневность", "r": "povsednevnost", "k": "", "g": "f", "t": {"en": ["everyday life", "daily routine"]}, "pic": ""},
+    {"id": "k_luchshemu", "w": "к лучшему", "r": "k luchshemu", "k": "", "g": "", "t": {"en": ["for the better"]}, "pic": ""},
+    {"id": "k_khudshemu", "w": "к худшему", "r": "k khudshemu", "k": "", "g": "", "t": {"en": ["for the worse"]}, "pic": ""},
+    {"id": "otkazyvatsya_ot", "w": "отказываться от", "r": "otkazyvatsya ot", "k": "", "g": "", "t": {"en": ["to give up", "to abandon"]}, "pic": ""},
+    {"id": "preodolet", "w": "преодолеть", "r": "preodolet", "k": "", "g": "", "t": {"en": ["to overcome"]}, "pic": ""},
+    {"id": "za_chertoy_bednosti", "w": "за чертой бедности", "r": "za chertoy bednosti", "k": "", "g": "", "t": {"en": ["below the poverty line"]}, "pic": ""},
+    {"id": "sotsialnyy_lift", "w": "социальный лифт", "r": "sotsialnyy lift", "k": "", "g": "m", "t": {"en": ["social mobility", "social ladder"]}, "pic": ""},
+    {"id": "vykhodets_iz", "w": "выходец из", "r": "vykhodets iz", "k": "", "g": "m", "t": {"en": ["someone from", "a person who comes from"]}, "pic": ""},
+    {"id": "pri", "w": "при", "r": "pri", "k": "", "g": "", "t": {"en": ["at", "during", "in (при приёме – when hiring)"]}, "pic": ""},
+    {"id": "padat", "w": "падать", "r": "padat", "k": "", "g": "", "t": {"en": ["to fall", "to decline"]}, "pic": "", "f": ["падает"]},
+    {"id": "po_drugomu", "w": "по-другому", "r": "po-drugomu", "k": "", "g": "", "t": {"en": ["differently"]}, "pic": ""},
+    {"id": "edva", "w": "едва", "r": "edva", "k": "", "g": "", "t": {"en": ["barely", "hardly"]}, "pic": ""},
+    {"id": "region", "w": "регион", "r": "region", "k": "", "g": "", "t": {"en": ["region"]}, "pic": "", "f": ["региона", "регионах"]},
+    {"id": "pozzhe", "w": "позже", "r": "pozzhe", "k": "", "g": "", "t": {"en": ["later"]}, "pic": ""},
+    {"id": "bogatyy", "w": "богатый", "r": "bogatyy", "k": "", "g": "", "t": {"en": ["rich"]}, "pic": "", "f": ["богат", "богатыми"]},
+    {"id": "bednyy", "w": "бедный", "r": "bednyy", "k": "", "g": "", "t": {"en": ["poor"]}, "pic": "", "f": ["бедным", "бедными"]},
+    {"id": "privesti", "w": "привести", "r": "privesti", "k": "", "g": "", "t": {"en": ["to lead (to)", "to bring"]}, "pic": "", "f": ["привела"]},
+    {"id": "ustupka", "w": "уступка", "r": "ustupka", "k": "", "g": "f", "t": {"en": ["concession"]}, "pic": "", "f": ["уступки", "уступок"]},
+    {"id": "snizitsya", "w": "снизиться", "r": "snizitsya", "k": "", "g": "", "t": {"en": ["to fall", "to decrease"]}, "pic": "", "f": ["снизилась", "снизились"]},
+    {"id": "predstoit", "w": "предстоит", "r": "predstoit", "k": "", "g": "", "t": {"en": ["lies ahead", "(we) have to"]}, "pic": ""},
+    {"id": "naprimer", "w": "например", "r": "naprimer", "k": "", "g": "", "t": {"en": ["for example"]}, "pic": ""},
+    {"id": "nachat", "w": "начать", "r": "nachat", "k": "", "g": "", "t": {"en": ["to start", "to begin"]}, "pic": "", "f": ["начать", "начните", "начну", "начнём", "начнёте"]},
+    {"id": "realnost", "w": "реальность", "r": "realnost", "k": "", "g": "", "t": {"en": ["reality"]}, "pic": ""},
+    {"id": "smartfon", "w": "смартфон", "r": "smartfon", "k": "", "g": "", "t": {"en": ["smartphone"]}, "pic": "", "f": ["смартфонами"]},
+    {"id": "otnositsya", "w": "относиться", "r": "otnositsya", "k": "", "g": "", "t": {"en": ["to treat", "to relate (to)"]}, "pic": "", "f": ["относится"]},
+    {"id": "zritel", "w": "зритель", "r": "zritel", "k": "", "g": "m", "t": {"en": ["spectator", "viewer"]}, "pic": "spectator", "f": ["зрителей"]},
+    {"id": "svodit", "w": "сводить", "r": "svodit", "k": "", "g": "", "t": {"en": ["to bring together (сводить концы с концами – to make ends meet)"]}, "pic": "", "f": ["сводят"]},
+    {"id": "vyshe", "w": "выше", "r": "vyshe", "k": "", "g": "", "t": {"en": ["higher", "above"]}, "pic": ""},
+    {"id": "sushchestvovat", "w": "существовать", "r": "sushchestvovat", "k": "", "g": "", "t": {"en": ["to exist"]}, "pic": "", "f": ["существовал"]},
+    {"id": "zametnyy", "w": "заметный", "r": "zametnyy", "k": "", "g": "", "t": {"en": ["noticeable"]}, "pic": "", "f": ["заметен"]},
+    {"id": "prisposobitsya", "w": "приспособиться", "r": "prisposobitsya", "k": "", "g": "", "t": {"en": ["to adapt"]}, "pic": ""},
+    {"id": "tekhnologiya", "w": "технология", "r": "tekhnologiya", "k": "", "g": "f", "t": {"en": ["technology"]}, "pic": "", "f": ["технологиям"]},
+    {"id": "protsent", "w": "процент", "r": "protsent", "k": "", "g": "m", "t": {"en": ["percent", "interest (on a loan)"]}, "pic": "", "f": ["процентов"]},
+    {"id": "pandemiya", "w": "пандемия", "r": "pandemiya", "k": "", "g": "f", "t": {"en": ["pandemic"]}, "pic": ""},
+    {"id": "zastavit", "w": "заставить", "r": "zastavit", "k": "", "g": "", "t": {"en": ["to make", "to force"]}, "pic": "", "f": ["заставила"]},
+    {"id": "pozor", "w": "позор", "r": "pozor", "k": "", "g": "", "t": {"en": ["disgrace", "shame"]}, "pic": "", "f": ["позором"]},
+    {"id": "opustet", "w": "опустеть", "r": "opustet", "k": "", "g": "", "t": {"en": ["to become empty", "to be deserted"]}, "pic": "", "f": ["опустели"]},
+    {"id": "prodolzhatsya", "w": "продолжаться", "r": "prodolzhatsya", "k": "", "g": "", "t": {"en": ["to continue", "to go on"]}, "pic": "", "f": ["продолжались", "продолжался"]},
+    {"id": "ukhudshitsya", "w": "ухудшиться", "r": "ukhudshitsya", "k": "", "g": "", "t": {"en": ["to get worse"]}, "pic": "", "f": ["ухудшилась"]},
+    {"id": "zadat", "w": "задать", "r": "zadat", "k": "", "g": "", "t": {"en": ["to set (a task)", "to ask (a question)"]}, "pic": "", "f": ["задал", "задали"]},
+    {"id": "interesovat", "w": "интересовать", "r": "interesovat", "k": "", "g": "", "t": {"en": ["to interest"]}, "pic": "", "f": ["интересует"]},
+    {"id": "rebyata", "w": "ребята", "r": "rebyata", "k": "", "g": "", "t": {"en": ["guys", "kids"]}, "pic": ""},
+    {"id": "prigotovitsya", "w": "приготовиться", "r": "prigotovitsya", "k": "", "g": "", "t": {"en": ["to get ready"]}, "pic": "", "f": ["приготовьтесь"]}
+  ],
+  "grammar": [
+    {
+      "id": "participles_active_present",
+      "title": {
+        "en": "People who live here: present active participles"
+      },
+      "note": {
+        "en": "A present active participle is an adjective made from a verb: «человек, который читает» → «читающий человек» (a person reading). Take the «они»-form of an imperfective verb, drop the -т and add -щий: читают → читающий, живут → живущий, говорят → говорящий, учатся → учащийся (-ся stays, always -ся). They agree like any adjective: живущий, живущая, живущее, живущие; живущих, живущим… They belong mostly to writing and the news; in conversation people usually say «который»."
+      },
+      "table": [
+        [
+          "читают",
+          "читающий"
+        ],
+        [
+          "живут",
+          "живущий"
+        ],
+        [
+          "говорят",
+          "говорящий"
+        ],
+        [
+          "меняются",
+          "меняющийся"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Люди, живущие в больших городах, часто чувствуют себя одинокими.",
+          "t": {
+            "en": "People living in big cities often feel lonely."
+          }
+        },
+        {
+          "s": "Это книга для студентов, изучающих русский язык.",
+          "t": {
+            "en": "This is a book for students learning Russian."
+          }
+        },
+        {
+          "s": "Мы живём в быстро меняющемся мире.",
+          "t": {
+            "en": "We live in a rapidly changing world."
+          }
+        },
+        {
+          "s": "Число работающих пенсионеров постоянно растёт.",
+          "t": {
+            "en": "The number of working pensioners keeps growing."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Люди, ___ в деревне, встают рано.",
+          "a": "живущие",
+          "opts": [
+            "живущие",
+            "живущий",
+            "живущих"
+          ],
+          "t": {
+            "en": "People who live in the countryside get up early."
+          },
+          "why": {
+            "en": "люди (pl, nom) → живущие"
+          }
+        },
+        {
+          "s": "Я знаю девушку, ___ на трёх языках.",
+          "a": "говорящую",
+          "opts": [
+            "говорящую",
+            "говорящая",
+            "говорящей"
+          ],
+          "t": {
+            "en": "I know a girl who speaks three languages."
+          },
+          "why": {
+            "en": "знаю кого? девушку → говорящую"
+          }
+        },
+        {
+          "s": "Мы живём в быстро ___ мире.",
+          "a": "меняющемся",
+          "opts": [
+            "меняющемся",
+            "меняющийся",
+            "меняющимся"
+          ],
+          "t": {
+            "en": "We live in a rapidly changing world."
+          },
+          "why": {
+            "en": "в + prepositional: в меняющемся мире"
+          }
+        },
+        {
+          "s": "Это программа для студентов, ___ за границей.",
+          "a": "учащихся",
+          "opts": [
+            "учащихся",
+            "учащиеся",
+            "учащимся"
+          ],
+          "t": {
+            "en": "This is a programme for students studying abroad."
+          },
+          "why": {
+            "en": "для + genitive: для учащихся"
+          }
+        },
+        {
+          "s": "Число ___ пенсионеров растёт.",
+          "a": "работающих",
+          "opts": [
+            "работающих",
+            "работающие",
+            "работающим"
+          ],
+          "t": {
+            "en": "The number of working pensioners is growing."
+          },
+          "why": {
+            "en": "число кого? → genitive plural"
+          }
+        },
+        {
+          "s": "Человек, ___ газету, – мой сосед.",
+          "a": "читающий",
+          "opts": [
+            "читающий",
+            "читающая",
+            "читающего"
+          ],
+          "t": {
+            "en": "The man reading the newspaper is my neighbour."
+          },
+          "why": {
+            "en": "человек (m, nom) → читающий"
+          }
+        },
+        {
+          "s": "Она помогает семьям, ___ в бедности.",
+          "a": "живущим",
+          "opts": [
+            "живущим",
+            "живущих",
+            "живущие"
+          ],
+          "t": {
+            "en": "She helps families living in poverty."
+          },
+          "why": {
+            "en": "помогать кому? → dative: живущим"
+          }
+        }
+      ]
+    },
+    {
+      "id": "participles_active_past",
+      "title": {
+        "en": "Those who left: past active participles"
+      },
+      "note": {
+        "en": "The past active participle replaces «который» + past tense: «человек, который уехал» → «уехавший человек». Take the past tense, drop -л and add -вший: уехал → уехавший, читал → читавший, изменился → изменившийся. If the past form has no -л (вырос, привёз), add -ший: вырос → выросший, привёз → привёзший. A few are irregular: шёл → шедший, пришёл → пришедший. They can come from both aspects and agree like adjectives."
+      },
+      "table": [
+        [
+          "уехал",
+          "уехавший"
+        ],
+        [
+          "изменился",
+          "изменившийся"
+        ],
+        [
+          "вырос",
+          "выросший"
+        ],
+        [
+          "пришёл",
+          "пришедший"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Поколение, выросшее без интернета, помнит совсем другой мир.",
+          "t": {
+            "en": "The generation that grew up without the internet remembers a completely different world."
+          }
+        },
+        {
+          "s": "Молодёжь, уехавшая в столицу, редко возвращается в родной город.",
+          "t": {
+            "en": "Young people who have left for the capital rarely return to their home town."
+          }
+        },
+        {
+          "s": "Мы поговорили с людьми, пришедшими на собрание.",
+          "t": {
+            "en": "We talked to the people who had come to the meeting."
+          }
+        },
+        {
+          "s": "Изменившиеся цены сильно повлияли на средний класс.",
+          "t": {
+            "en": "The changed prices hit the middle class hard."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Люди, ___ в другую страну, часто скучают по дому.",
+          "a": "уехавшие",
+          "opts": [
+            "уехавшие",
+            "уехавший",
+            "уехавших"
+          ],
+          "t": {
+            "en": "People who have moved to another country often miss home."
+          },
+          "why": {
+            "en": "уехал → уехавший, plural → уехавшие"
+          }
+        },
+        {
+          "s": "Поколение, ___ без интернета, мыслит иначе.",
+          "a": "выросшее",
+          "opts": [
+            "выросшее",
+            "выросший",
+            "вырастающее"
+          ],
+          "t": {
+            "en": "The generation that grew up without the internet thinks differently."
+          },
+          "why": {
+            "en": "вырос → выросший; поколение (n) → выросшее"
+          }
+        },
+        {
+          "s": "Мы поговорили с гостями, ___ на праздник.",
+          "a": "пришедшими",
+          "opts": [
+            "пришедшими",
+            "пришедших",
+            "пришедшие"
+          ],
+          "t": {
+            "en": "We talked to the guests who had come to the party."
+          },
+          "why": {
+            "en": "с + instrumental: с пришедшими"
+          }
+        },
+        {
+          "s": "Я не узнал ___ город.",
+          "a": "изменившийся",
+          "opts": [
+            "изменившийся",
+            "изменившегося",
+            "изменяющийся"
+          ],
+          "t": {
+            "en": "I didn't recognise the changed city."
+          },
+          "why": {
+            "en": "город already changed → past: изменившийся"
+          }
+        },
+        {
+          "s": "Студентка, ___ экзамен первой, ушла домой.",
+          "a": "сдавшая",
+          "opts": [
+            "сдавшая",
+            "сдавший",
+            "сдающая"
+          ],
+          "t": {
+            "en": "The student who passed the exam first went home."
+          },
+          "why": {
+            "en": "сдала → сдавшая (f)"
+          }
+        },
+        {
+          "s": "Спасибо всем, ___ нам в трудное время.",
+          "a": "помогавшим",
+          "opts": [
+            "помогавшим",
+            "помогавших",
+            "помогавшие"
+          ],
+          "t": {
+            "en": "Thanks to everyone who helped us in hard times."
+          },
+          "why": {
+            "en": "спасибо кому? → dative: помогавшим"
+          }
+        },
+        {
+          "s": "Человек, ___ эту статью, хорошо знает тему.",
+          "a": "написавший",
+          "opts": [
+            "написавший",
+            "написавшая",
+            "написавшего"
+          ],
+          "t": {
+            "en": "The person who wrote this article knows the subject well."
+          },
+          "why": {
+            "en": "человек (m, nom) → написавший"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Общество меняется так быстро, что старшее поколение не всегда успевает за ним.",
+      "tok": [],
+      "r": "Obshchestvo menyaetsya tak bystro, chto starshee pokolenie ne vsegda uspevaet za nim.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Society is changing so fast that the older generation can't always keep up."
+        ]
+      }
+    },
+    {
+      "s": "По сравнению с прошлым веком, уровень жизни заметно вырос.",
+      "tok": [],
+      "r": "Po sravneniyu s proshlym vekom, uroven zhizni zametno vyros.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Compared with the last century, the standard of living has risen noticeably."
+        ]
+      }
+    },
+    {
+      "s": "Современная молодёжь проводит в интернете гораздо больше времени, чем её родители.",
+      "tok": [],
+      "r": "Sovremennaya molodyozh provodit v internete gorazdo bolshe vremeni, chem eyo roditeli.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Young people today spend much more time online than their parents."
+        ]
+      }
+    },
+    {
+      "s": "Сегодня большинство населения страны живёт в больших городах.",
+      "tok": [],
+      "r": "Segodnya bolshinstvo naseleniya strany zhivyot v bolshikh gorodakh.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Today most of the country's population lives in big cities."
+        ]
+      }
+    },
+    {
+      "s": "Безработица среди молодёжи – одна из самых серьёзных проблем региона.",
+      "tok": [],
+      "r": "Bezrabotitsa sredi molodyozhi – odna iz samykh seryoznykh problem regiona.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Youth unemployment is one of the region's most serious problems."
+        ]
+      }
+    },
+    {
+      "s": "Пожилые люди часто чувствуют себя одинокими, особенно если дети живут далеко.",
+      "tok": [],
+      "r": "Pozhilye lyudi chasto chuvstvuyut sebya odinokimi, osobenno esli deti zhivut daleko.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Elderly people often feel lonely, especially if their children live far away."
+        ]
+      }
+    },
+    {
+      "s": "Образ жизни моих бабушки и дедушки сильно отличался от нашего.",
+      "tok": [],
+      "r": "Obraz zhizni moikh babushki i dedushki silno otlichalsya ot nashego.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My grandparents' way of life was very different from ours."
+        ]
+      }
+    },
+    {
+      "s": "Социальные сети сильно влияют на то, как мы общаемся друг с другом.",
+      "tok": [],
+      "r": "Sotsialnye seti silno vliyayut na to, kak my obshchaemsya drug s drugom.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Social networks have a strong influence on how we communicate with each other."
+        ]
+      }
+    },
+    {
+      "s": "Изменения в обществе происходят постепенно, а не за один день.",
+      "tok": [],
+      "r": "Izmeneniya v obshchestve proiskhodyat postepenno, a ne za odin den.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Changes in society happen gradually, not overnight."
+        ]
+      }
+    },
+    {
+      "s": "Равенство мужчин и женщин на работе – пока скорее цель, чем реальность.",
+      "tok": [],
+      "r": "Ravenstvo muzhchin i zhenshchin na rabote – poka skoree tsel, chem realnost.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Equality between men and women at work is still more of a goal than a reality."
+        ]
+      }
+    },
+    {
+      "s": "Средний возраст жителей нашего района – около шестидесяти лет.",
+      "tok": [],
+      "r": "Sredniy vozrast zhiteley nashego rayona – okolo shestidesyati let.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The average age of residents in our area is about sixty."
+        ]
+      }
+    },
+    {
+      "s": "Люди, живущие в бедности, часто не могут дать детям хорошее образование.",
+      "tok": [],
+      "r": "Lyudi, zhivushchie v bednosti, chasto ne mogut dat detyam khoroshee obrazovanie.",
+      "alt": [],
+      "t": {
+        "en": [
+          "People living in poverty often can't give their children a good education."
+        ]
+      }
+    },
+    {
+      "s": "Я уважаю традиции, но не считаю, что всё старое лучше нового.",
+      "tok": [],
+      "r": "Ya uvazhayu traditsii, no ne schitayu, chto vsyo staroe luchshe novogo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I respect traditions, but I don't think everything old is better than everything new."
+        ]
+      }
+    },
+    {
+      "s": "Поколение, выросшее со смартфонами, по-другому относится к деньгам и работе.",
+      "tok": [],
+      "r": "Pokolenie, vyrosshee so smartfonami, po-drugomu otnositsya k dengam i rabote.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The generation that grew up with smartphones has a different attitude to money and work."
+        ]
+      }
+    },
+    {
+      "s": "Город развивается, но цены на квартиры растут быстрее зарплат.",
+      "tok": [],
+      "r": "Gorod razvivaetsya, no tseny na kvartiry rastut bystree zarplat.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The city is developing, but flat prices are rising faster than salaries."
+        ]
+      }
+    },
+    {
+      "s": "Влияние телевидения постепенно падает, особенно среди молодых зрителей.",
+      "tok": [],
+      "r": "Vliyanie televideniya postepenno padaet, osobenno sredi molodykh zriteley.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The influence of television is gradually declining, especially among young viewers."
+        ]
+      }
+    },
+    {
+      "s": "Многие уехавшие в столицу специалисты так и не вернулись домой.",
+      "tok": [],
+      "r": "Mnogie uekhavshie v stolitsu spetsialisty tak i ne vernulis domoy.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Many of the specialists who left for the capital never came back home."
+        ]
+      }
+    },
+    {"s": "За последние двадцать лет общество изменилось коренным образом.", "tok": [], "r": "Za poslednie dvadtsat let obshchestvo izmenilos korennym obrazom.", "alt": [], "t": {"en": ["Over the last twenty years society has changed radically."]}},
+    {"s": "В наши дни молодёжь всё позже заводит семью и детей.", "tok": [], "r": "V nashi dni molodyozh vsyo pozzhe zavodit semyu i detey.", "alt": [], "t": {"en": ["Nowadays young people start families and have children later and later."]}},
+    {"s": "Разрыв между богатыми и бедными, к сожалению, только растёт.", "tok": [], "r": "Razryv mezhdu bogatymi i bednymi, k sozhaleniyu, tolko rastyot.", "alt": [], "t": {"en": ["The gap between rich and poor, unfortunately, is only growing."]}},
+    {"s": "Продолжительность жизни растёт, а рождаемость в стране падает.", "tok": [], "r": "Prodolzhitelnost zhizni rastyot, a rozhdaemost v strane padaet.", "alt": [], "t": {"en": ["Life expectancy is rising, while the birth rate in the country is falling."]}},
+    {"s": "Старение населения – один из главных вызовов для экономики.", "tok": [], "r": "Starenie naseleniya – odin iz glavnykh vyzovov dlya ekonomiki.", "alt": [], "t": {"en": ["The ageing of the population is one of the main challenges for the economy."]}},
+    {"s": "Многие пенсионеры живут на одну пенсию и едва сводят концы с концами.", "tok": [], "r": "Mnogie pensionery zhivut na odnu pensiyu i edva svodyat kontsy s kontsami.", "alt": [], "t": {"en": ["Many pensioners live on their pension alone and barely make ends meet."]}},
+    {"s": "Ни для кого не секрет, что уровень жизни в столице выше, чем в регионах.", "tok": [], "r": "Ni dlya kogo ne sekret, chto uroven zhizni v stolitse vyshe, chem v regionakh.", "alt": [], "t": {"en": ["It's no secret that the standard of living in the capital is higher than in the regions."]}},
+    {"s": "Её родители – люди консервативные и не понимают её взглядов.", "tok": [], "r": "Eyo roditeli – lyudi konservativnye i ne ponimayut eyo vzglyadov.", "alt": [], "t": {"en": ["Her parents are conservative people and don't understand her views."]}},
+    {"s": "Конфликт поколений существовал всегда, но сейчас он особенно заметен.", "tok": [], "r": "Konflikt pokoleniy sushchestvoval vsegda, no seychas on osobenno zameten.", "alt": [], "t": {"en": ["There has always been a generation gap, but now it is especially noticeable."]}},
+    {"s": "Старшему поколению бывает трудно приспособиться к новым технологиям.", "tok": [], "r": "Starshemu pokoleniyu byvaet trudno prisposobitsya k novym tekhnologiyam.", "alt": [], "t": {"en": ["It can be hard for the older generation to adapt to new technology."]}},
+    {"s": "Чтобы идти в ногу со временем, приходится всё время учиться.", "tok": [], "r": "Chtoby idti v nogu so vremenem, prikhoditsya vsyo vremya uchitsya.", "alt": [], "t": {"en": ["To keep up with the times, you have to keep learning all the time."]}},
+    {"s": "Он выходец из простой рабочей семьи, а сейчас руководит крупной компанией.", "tok": [], "r": "On vykhodets iz prostoy rabochey semi, a seychas rukovodit krupnoy kompaniey.", "alt": [], "t": {"en": ["He comes from a simple working-class family and now runs a large company."]}},
+    {"s": "Хорошее образование до сих пор остаётся главным социальным лифтом.", "tok": [], "r": "Khoroshee obrazovanie do sikh por ostayotsya glavnym sotsialnym liftom.", "alt": [], "t": {"en": ["A good education is still the main route up the social ladder."]}},
+    {"s": "Опросы показывают, что общество всё меньше доверяет политикам.", "tok": [], "r": "Oprosy pokazyvayut, chto obshchestvo vsyo menshe doveryaet politikam.", "alt": [], "t": {"en": ["Polls show that society trusts politicians less and less."]}},
+    {"s": "Около десяти процентов жителей живут за чертой бедности.", "tok": [], "r": "Okolo desyati protsentov zhiteley zhivut za chertoy bednosti.", "alt": [], "t": {"en": ["About ten percent of residents live below the poverty line."]}},
+    {"s": "Город должен быть удобным для всех, в том числе для людей с инвалидностью.", "tok": [], "r": "Gorod dolzhen byt udobnym dlya vsekh, v tom chisle dlya lyudey s invalidnostyu.", "alt": [], "t": {"en": ["A city should be convenient for everyone, including people with disabilities."]}},
+    {"s": "Пандемия заставила многих переосмыслить своё отношение к работе.", "tok": [], "r": "Pandemiya zastavila mnogikh pereosmyslit svoyo otnoshenie k rabote.", "alt": [], "t": {"en": ["The pandemic made many people rethink their attitude to work."]}},
+    {"s": "Раньше развод считался позором, а теперь это обычное явление.", "tok": [], "r": "Ranshe razvod schitalsya pozorom, a teper eto obychnoe yavlenie.", "alt": [], "t": {"en": ["Divorce used to be considered a disgrace, but now it's an ordinary thing."]}},
+    {"s": "Перемены не всегда бывают к лучшему, но остановить их невозможно.", "tok": [], "r": "Peremeny ne vsegda byvayut k luchshemu, no ostanovit ikh nevozmozhno.", "alt": [], "t": {"en": ["Changes aren't always for the better, but it's impossible to stop them."]}},
+    {"s": "С годами эти взгляды устарели, и от них постепенно отказались.", "tok": [], "r": "S godami eti vzglyady ustareli, i ot nikh postepenno otkazalis.", "alt": [], "t": {"en": ["Over the years these views became outdated and were gradually abandoned."]}},
+    {"s": "Жители нашего двора – очень сплочённое сообщество, все друг друга знают.", "tok": [], "r": "Zhiteli nashego dvora – ochen splochyonnoe soobshchestvo, vse drug druga znayut.", "alt": [], "t": {"en": ["The people in our block are a very close-knit community; everyone knows each other."]}},
+    {"s": "Благотворительность помогает самым уязвимым слоям общества.", "tok": [], "r": "Blagotvoritelnost pomogaet samym uyazvimym sloyam obshchestva.", "alt": [], "t": {"en": ["Charity helps the most vulnerable groups in society."]}},
+    {"s": "Он считает, что равноправие мужчин и женщин пока существует только на бумаге.", "tok": [], "r": "On schitaet, chto ravnopravie muzhchin i zhenshchin poka sushchestvuet tolko na bumage.", "alt": [], "t": {"en": ["He thinks that equal rights for men and women exist only on paper so far."]}},
+    {"s": "Дискриминация по возрасту при приёме на работу – по-прежнему серьёзная проблема.", "tok": [], "r": "Diskriminatsiya po vozrastu pri priyome na rabotu – po-prezhnemu seryoznaya problema.", "alt": [], "t": {"en": ["Age discrimination in hiring is still a serious problem."]}},
+    {"s": "Урбанизация привела к тому, что многие деревни опустели.", "tok": [], "r": "Urbanizatsiya privela k tomu, chto mnogie derevni opusteli.", "alt": [], "t": {"en": ["Urbanization has led to many villages becoming deserted."]}},
+    {"s": "На протяжении всего века роль женщин в обществе заметно менялась.", "tok": [], "r": "Na protyazhenii vsego veka rol zhenshchin v obshchestve zametno menyalas.", "alt": [], "t": {"en": ["Throughout the century the role of women in society changed noticeably."]}},
+    {"s": "Сегодня дети становятся самостоятельными гораздо позже, чем их родители.", "tok": [], "r": "Segodnya deti stanovyatsya samostoyatelnymi gorazdo pozzhe, chem ikh roditeli.", "alt": [], "t": {"en": ["Today children become independent much later than their parents did."]}},
+    {"s": "Протесты продолжались несколько недель, и власти пошли на уступки.", "tok": [], "r": "Protesty prodolzhalis neskolko nedel, i vlasti poshli na ustupki.", "alt": [], "t": {"en": ["The protests went on for several weeks, and the authorities made concessions."]}},
+    {"s": "Статистика показывает, что преступность в городе снизилась на треть.", "tok": [], "r": "Statistika pokazyvaet, chto prestupnost v gorode snizilas na tret.", "alt": [], "t": {"en": ["Statistics show that crime in the city has fallen by a third."]}},
+    {"s": "Ситуация в стране резко ухудшилась после закрытия завода.", "tok": [], "r": "Situatsiya v strane rezko ukhudshilas posle zakrytiya zavoda.", "alt": [], "t": {"en": ["The situation in the country got sharply worse after the factory closed."]}},
+    {"s": "Нам ещё многое предстоит преодолеть, прежде чем все получат равные возможности.", "tok": [], "r": "Nam eshchyo mnogoe predstoit preodolet, prezhde chem vse poluchat ravnye vozmozhnosti.", "alt": [], "t": {"en": ["We still have a lot to overcome before everyone gets equal opportunities."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "A school project"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Нам задали проект: как изменилась жизнь в нашем городе за пятьдесят лет.",
+        "tok": [],
+        "r": "Nam zadali proekt: kak izmenilas zhizn v nashem gorode za pyatdesyat let.",
+        "t": {
+          "en": "We've been set a project: how life in our town has changed over fifty years."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Интересно! С чего начнёте?",
+        "tok": [],
+        "r": "Interesno! S chego nachnyote?",
+        "t": {
+          "en": "Interesting! Where will you start?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Хотим поговорить с пожилыми людьми, живущими здесь всю жизнь.",
+        "tok": [],
+        "r": "Khotim pogovorit s pozhilymi lyudmi, zhivushchimi zdes vsyu zhizn.",
+        "t": {
+          "en": "We want to talk to elderly people who have lived here all their lives."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Отличная идея. Моя соседка, например, работала учительницей в этой школе сорок лет.",
+        "tok": [],
+        "r": "Otlichnaya ideya. Moya sosedka, naprimer, rabotala uchitelnitsey v etoy shkole sorok let.",
+        "t": {
+          "en": "Great idea. My neighbour, for example, taught at this school for forty years."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Правда? А она согласится с нами поговорить?",
+        "tok": [],
+        "r": "Pravda? A ona soglasitsya s nami pogovorit?",
+        "t": {
+          "en": "Really? Would she agree to talk to us?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Думаю, с удовольствием. Она любит рассказывать, каким был город раньше.",
+        "tok": [],
+        "r": "Dumayu, s udovolstviem. Ona lyubit rasskazyvat, kakim byl gorod ranshe.",
+        "t": {
+          "en": "I think she'd be glad to. She loves talking about what the town used to be like."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Нас интересует, как менялся образ жизни: работа, семья, отдых.",
+        "tok": [],
+        "r": "Nas interesuet, kak menyalsya obraz zhizni: rabota, semya, otdykh.",
+        "t": {
+          "en": "We're interested in how the way of life changed: work, family, leisure."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "По сравнению с тем временем, всё стало быстрее. Раньше люди писали письма, а не сообщения.",
+        "tok": [],
+        "r": "Po sravneniyu s tem vremenem, vsyo stalo bystree. Ranshe lyudi pisali pisma, a ne soobshcheniya.",
+        "t": {
+          "en": "Compared with back then, everything has got faster. People used to write letters, not messages."
+        }
+      },
+      {
+        "who": "local",
+        "s": "А ещё раньше большинство молодёжи оставалось в городе. Сейчас все уезжают.",
+        "tok": [],
+        "r": "A eshchyo ranshe bolshinstvo molodyozhi ostavalos v gorode. Seychas vse uezzhayut.",
+        "t": {
+          "en": "And back then most young people stayed in the town. Now everyone leaves."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Да, многие уехавшие ребята работают в столице и приезжают только летом.",
+        "tok": [],
+        "r": "Da, mnogie uekhavshie rebyata rabotayut v stolitse i priezzhayut tolko letom.",
+        "t": {
+          "en": "Yes, a lot of the young people who left work in the capital and only come back in the summer."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Вот об этом мы и хотим написать: что город потерял и что получил.",
+        "tok": [],
+        "r": "Vot ob etom my i khotim napisat: chto gorod poteryal i chto poluchil.",
+        "t": {
+          "en": "That's exactly what we want to write about: what the town has lost and what it has gained."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Тогда начните с моей соседки. Только приготовьтесь слушать часа три!",
+        "tok": [],
+        "r": "Togda nachnite s moey sosedki. Tolko prigotovtes slushat chasa tri!",
+        "t": {
+          "en": "Then start with my neighbour. Just be ready to listen for about three hours!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What is the school project about?"
+        },
+        "opts": {
+          "en": [
+            "how life in the town has changed over fifty years",
+            "the history of the school",
+            "young people in the capital"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "Who is the neighbour?"
+        },
+        "opts": {
+          "en": [
+            "a former teacher at the school",
+            "a journalist",
+            "a young student"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What has changed, according to the students?"
+        },
+        "opts": {
+          "en": [
+            "young people stay in the town",
+            "most young people now leave",
+            "people write more letters"
+          ]
+        },
+        "a": 1
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Two generations"},
+    "lines": [
+      {"who": "text", "s": "Моей бабушке семьдесят восемь лет, а мне – девятнадцать.", "tok": [], "r": "Moey babushke semdesyat vosem let, a mne – devyatnadtsat.", "t": {"en": "My grandmother is seventy-eight, and I'm nineteen."}},
+      {"who": "text", "s": "Когда она была молодой, жизнь в нашем городе была совсем другой.", "tok": [], "r": "Kogda ona byla molodoy, zhizn v nashem gorode byla sovsem drugoy.", "t": {"en": "When she was young, life in our town was completely different."}},
+      {"who": "text", "s": "Телефон был не в каждой семье, а письма шли неделями.", "tok": [], "r": "Telefon byl ne v kazhdoy seme, a pisma shli nedelyami.", "t": {"en": "Not every family had a phone, and letters took weeks."}},
+      {"who": "text", "s": "По сравнению с её молодостью, сейчас всё меняется стремительно.", "tok": [], "r": "Po sravneniyu s eyo molodostyu, seychas vsyo menyaetsya stremitelno.", "t": {"en": "Compared with her youth, everything now changes at lightning speed."}},
+      {"who": "text", "s": "Многие пенсионеры не успевают за переменами и чувствуют себя лишними.", "tok": [], "r": "Mnogie pensionery ne uspevayut za peremenami i chuvstvuyut sebya lishnimi.", "t": {"en": "Many pensioners can't keep up with the changes and feel unwanted."}},
+      {"who": "text", "s": "Но бабушка не такая.", "tok": [], "r": "No babushka ne takaya.", "t": {"en": "But Grandma isn't like that."}},
+      {"who": "text", "s": "В прошлом году она попросила меня показать ей, как работает смартфон.", "tok": [], "r": "V proshlom godu ona poprosila menya pokazat ey, kak rabotaet smartfon.", "t": {"en": "Last year she asked me to show her how a smartphone works."}},
+      {"who": "text", "s": "Теперь она ведёт блог о старых рецептах, и у неё больше подписчиков, чем у меня.", "tok": [], "r": "Teper ona vedyot blog o starykh retseptakh, i u neyo bolshe podpischikov, chem u menya.", "t": {"en": "Now she runs a blog about old recipes, and she has more followers than I do."}},
+      {"who": "text", "s": "Иногда мне кажется, что разница между поколениями – это не возраст, а желание узнавать новое.", "tok": [], "r": "Inogda mne kazhetsya, chto raznitsa mezhdu pokoleniyami – eto ne vozrast, a zhelanie uznavat novoe.", "t": {"en": "Sometimes I think the difference between generations isn't age but the wish to learn new things."}}
+    ],
+    "questions": [
+      {"q": {"en": "What did the grandmother ask for last year?"}, "opts": {"en": ["To get a pension", "To be shown how a smartphone works", "To move to the city"]}, "a": 1},
+      {"q": {"en": "What does the narrator think divides generations?"}, "opts": {"en": ["The wish to learn new things", "Money", "Age only"]}, "a": 0}
+    ]
+  },
+  "sections": [
+    {"key": "u32s1", "words": ["pokolenie", "molodyozh", "pozhiloy", "pozhilye_lyudi", "pensioner", "dom_prestarelykh", "vozrast", "konflikt_pokoleniy", "uvazhat", "uvazhitelnyy", "tsennosti", "konservativnyy", "progressivnyy", "mentalitet", "otnoshenie_k", "obshcheprinyatyy", "norma", "ustarevshiy", "ustaret", "otstavat", "idti_v_nogu_so_vremenem", "vremena_menyayutsya", "v_nashi_dni", "s_godami", "sushchestvovat", "zametnyy"], "grammar": []},
+    {"key": "u32s2", "words": ["obshchestvo", "sotsialnyy", "obshchestvennyy", "sloi_obshchestva", "sredniy_klass", "sredniy", "bogatstvo", "obespechennyy", "maloobespechennyy", "bednost", "nishcheta", "za_chertoy_bednosti", "neblagopoluchnyy", "obezdolennyy", "uyazvimyy", "neravenstvo", "neravnyy", "razryv", "rassloenie", "privilegiya", "sotsialnyy_lift", "sotsialnaya_zashchita", "blagotvoritelnost", "bolshinstvo", "menshinstvo", "diskriminatsiya", "predubezhdenie", "soobshchestvo", "splochyonnyy", "solidarnost", "izolyatsiya", "nedoverie", "ravnodushie", "aktivist", "protest", "grazhdanskaya_pozitsiya", "obshchestvennaya_zhizn", "uchastvovat_v_zhizni_obshchestva", "naprimer", "protsent", "zadat", "rebyata"], "grammar": ["participles_active_present"]},
+    {"key": "u32s3", "words": ["izmenenie", "menyatsya", "peremeny", "razvivatsya", "sovremennyy", "stremitelno", "rezko", "zametno", "korennym_obrazom", "tendentsiya", "protsess", "yavlenie", "modernizatsiya", "globalizatsiya", "perekhodnyy_period", "uluchshatsya", "ukhudshatsya", "k_luchshemu", "k_khudshemu", "vsyo_bolshe", "vsyo_menshe", "na_protyazhenii", "po_sravneniyu_s", "otlichatsya", "prisposablivatsya", "soprotivlyatsya", "soprotivlenie", "pereosmyslit", "otkazyvatsya_ot", "preodolet", "vyzov", "stremitsya", "ni_dlya_kogo_ne_sekret", "pri", "po_drugomu", "pozzhe", "bogatyy", "bednyy", "ustupka", "smartfon", "otnositsya", "prisposobitsya", "tekhnologiya", "pandemiya", "zastavit", "pozor", "prodolzhatsya", "ukhudshitsya"], "grammar": ["participles_active_past"]},
+    {"key": "u32s4", "words": ["semeynye_tsennosti", "mnogodetnaya_semya", "nepolnaya_semya", "grazhdanskiy_brak", "rozhdaemost", "gendernyy", "ravenstvo", "ravnopravie", "ravnye_vozmozhnosti", "igrat_rol", "status", "polozhenie", "samostoyatelnyy", "obraz_zhizni", "povsednevnost", "vliyanie", "vliyatelnyy", "padat", "predstoit", "realnost", "zritel"], "grammar": []},
+    {"key": "u32s5", "words": ["urbanizatsiya", "chislennost", "sokrashchatsya", "perenaselenie", "demograficheskiy", "starenie_naseleniya", "prodolzhitelnost_zhizni", "smertnost", "statistika", "pokazatel", "sotsiolog", "vykhodets_iz", "uroven", "uroven_zhizni", "kachestvo_zhizni", "blagosostoyanie", "blagopoluchie", "dostup", "gramotnost", "prestupnost", "prestizhnyy", "dostupnaya_sreda", "chelovek_s_invalidnostyu", "inklyuzivnyy", "edva", "region", "privesti", "snizitsya", "nachat", "svodit", "vyshe", "opustet", "interesovat", "prigotovitsya"], "grammar": []}
+  ]
+}

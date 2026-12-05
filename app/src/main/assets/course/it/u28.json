@@ -1,0 +1,959 @@
+{
+  "id": "u28",
+  "level": "B1",
+  "place": "station",
+  "title": {
+    "en": "Travel problems and complaints",
+    "ru": "Неприятности в дороге"
+  },
+  "words": [
+    {"id": "sciopero", "w": "lo sciopero", "r": "", "k": "", "g": "m", "t": {"en": ["strike"], "ru": ["забастовка"]}, "pic": "strike_picket"},
+    {"id": "coincidenza", "w": "la coincidenza", "r": "", "k": "", "g": "f", "t": {"en": ["connection (train, flight)"], "ru": ["пересадка", "стыковка"]}, "pic": ""},
+    {"id": "bagaglio", "w": "il bagaglio", "r": "", "k": "", "g": "m", "t": {"en": ["luggage", "baggage"], "ru": ["багаж"]}, "pic": "suitcase"},
+    {"id": "rimborso", "w": "il rimborso", "r": "", "k": "", "g": "m", "t": {"en": ["refund"], "ru": ["возврат денег", "компенсация"]}, "pic": ""},
+    {"id": "reclamo", "w": "il reclamo", "r": "", "k": "", "g": "m", "t": {"en": ["complaint"], "ru": ["жалоба", "претензия"]}, "pic": ""},
+    {"id": "biglietteria", "w": "la biglietteria", "r": "", "k": "", "g": "f", "t": {"en": ["ticket office"], "ru": ["билетная касса", "касса"]}, "pic": "ticket_office"},
+    {"id": "controllore", "w": "il controllore", "r": "", "k": "", "g": "m", "t": {"en": ["ticket inspector"], "ru": ["контролёр"]}, "pic": "ticket_inspector"},
+    {"id": "multa", "w": "la multa", "r": "", "k": "", "g": "f", "t": {"en": ["fine"], "ru": ["штраф"]}, "pic": ""},
+    {"id": "guasto", "w": "il guasto", "r": "", "k": "", "g": "m", "t": {"en": ["breakdown", "fault"], "ru": ["поломка", "неисправность"]}, "pic": "broken_down_car"},
+    {"id": "modulo", "w": "il modulo", "r": "", "k": "", "g": "m", "t": {"en": ["form"], "ru": ["бланк", "анкета"]}, "pic": ""},
+    {"id": "sala_attesa", "w": "la sala d'attesa", "r": "", "k": "", "g": "f", "t": {"en": ["waiting room"], "ru": ["зал ожидания"]}, "pic": "waiting_room"},
+    {"id": "cancellare", "w": "cancellare", "r": "", "k": "", "g": "", "t": {"en": ["to cancel"], "ru": ["отменять"]}, "pic": ""},
+    {"id": "lamentarsi", "w": "lamentarsi", "r": "", "k": "", "g": "", "t": {"en": ["to complain"], "ru": ["жаловаться"]}, "pic": "", "f": ["lamentano", "lamentato"]},
+    {"id": "compilare", "w": "compilare", "r": "", "k": "", "g": "", "t": {"en": ["to fill in (a form)"], "ru": ["заполнять"]}, "pic": "fill_in_form"},
+    {"id": "avvisare", "w": "avvisare", "r": "", "k": "", "g": "", "t": {"en": ["to warn", "to let know"], "ru": ["предупреждать", "сообщать"]}, "pic": ""},
+    {"id": "aspettare", "w": "aspettare", "r": "", "k": "", "g": "", "t": {"en": ["to wait", "to wait for"], "ru": ["ждать"]}, "pic": "wait"},
+    {"id": "chiedere_scusa", "w": "chiedere scusa", "r": "", "k": "", "g": "", "t": {"en": ["to apologise"], "ru": ["извиняться", "просить прощения"]}, "pic": ""},
+    {"id": "scomodo", "w": "scomodo", "r": "", "k": "", "g": "", "t": {"en": ["uncomfortable", "inconvenient"], "ru": ["неудобный"]}, "pic": ""},
+    {"id": "inaccettabile", "w": "inaccettabile", "r": "", "k": "", "g": "", "t": {"en": ["unacceptable"], "ru": ["недопустимый", "возмутительный"]}, "pic": ""},
+    {"id": "inconveniente", "w": "l'inconveniente", "r": "", "k": "", "g": "m", "t": {"en": ["inconvenience", "mishap"], "ru": ["неприятность", "неудобство"]}, "pic": ""},
+    {"id": "disservizio", "w": "il disservizio", "r": "", "k": "", "g": "m", "t": {"en": ["poor service", "service failure"], "ru": ["плохое обслуживание", "сбой в работе"]}, "pic": ""},
+    {"id": "cancellazione", "w": "la cancellazione", "r": "", "k": "", "g": "f", "t": {"en": ["cancellation"], "ru": ["отмена"]}, "pic": ""},
+    {"id": "overbooking", "w": "l'overbooking", "r": "", "k": "", "g": "m", "t": {"en": ["overbooking"], "ru": ["овербукинг", "перебронирование"]}, "pic": ""},
+    {"id": "bagaglio_smarrito", "w": "il bagaglio smarrito", "r": "", "k": "", "g": "m", "t": {"en": ["lost luggage"], "ru": ["потерянный багаж"]}, "pic": ""},
+    {"id": "ufficio_oggetti_smarriti", "w": "l'ufficio oggetti smarriti", "r": "", "k": "", "g": "m", "t": {"en": ["lost property office"], "ru": ["бюро находок"]}, "pic": ""},
+    {"id": "furto", "w": "il furto", "r": "", "k": "", "g": "m", "t": {"en": ["theft"], "ru": ["кража"]}, "pic": ""},
+    {"id": "borseggiatore", "w": "il borseggiatore", "r": "", "k": "", "g": "m", "t": {"en": ["pickpocket"], "ru": ["карманник"]}, "pic": "thief"},
+    {"id": "scippo", "w": "lo scippo", "r": "", "k": "", "g": "m", "t": {"en": ["bag-snatching"], "ru": ["уличный грабёж (вырывание сумки)"]}, "pic": ""},
+    {"id": "truffa", "w": "la truffa", "r": "", "k": "", "g": "f", "t": {"en": ["scam", "fraud"], "ru": ["мошенничество", "обман"]}, "pic": ""},
+    {"id": "risarcimento", "w": "il risarcimento", "r": "", "k": "", "g": "m", "t": {"en": ["compensation"], "ru": ["компенсация", "возмещение ущерба"]}, "pic": ""},
+    {"id": "indennizzo", "w": "l'indennizzo", "r": "", "k": "", "g": "m", "t": {"en": ["compensation", "indemnity"], "ru": ["компенсация"]}, "pic": ""},
+    {"id": "lamentela", "w": "la lamentela", "r": "", "k": "", "g": "f", "t": {"en": ["complaint"], "ru": ["жалоба"]}, "pic": ""},
+    {"id": "servizio_clienti", "w": "il servizio clienti", "r": "", "k": "", "g": "m", "t": {"en": ["customer service"], "ru": ["служба поддержки клиентов"]}, "pic": ""},
+    {"id": "numero_verde", "w": "il numero verde", "r": "", "k": "", "g": "m", "t": {"en": ["freephone number"], "ru": ["бесплатный номер", "горячая линия"]}, "pic": ""},
+    {"id": "assistenza", "w": "l'assistenza", "r": "", "k": "", "g": "f", "t": {"en": ["assistance", "support"], "ru": ["помощь", "поддержка"]}, "pic": ""},
+    {"id": "addetto", "w": "l'addetto", "r": "", "k": "", "g": "m", "t": {"en": ["staff member", "attendant"], "ru": ["сотрудник", "служащий"]}, "pic": ""},
+    {"id": "personale", "w": "il personale", "r": "", "k": "", "g": "m", "t": {"en": ["staff"], "ru": ["персонал"]}, "pic": ""},
+    {"id": "colpa", "w": "la colpa", "r": "", "k": "", "g": "f", "t": {"en": ["fault", "blame"], "ru": ["вина"]}, "pic": ""},
+    {"id": "conferma", "w": "la conferma", "r": "", "k": "", "g": "f", "t": {"en": ["confirmation"], "ru": ["подтверждение"]}, "pic": ""},
+    {"id": "voucher", "w": "il voucher", "r": "", "k": "", "g": "m", "t": {"en": ["voucher"], "ru": ["ваучер"]}, "pic": ""},
+    {"id": "supplemento", "w": "il supplemento", "r": "", "k": "", "g": "m", "t": {"en": ["supplement", "extra charge"], "ru": ["доплата"]}, "pic": ""},
+    {"id": "treno_regionale", "w": "il treno regionale", "r": "", "k": "", "g": "m", "t": {"en": ["regional train", "local train"], "ru": ["региональный поезд", "электричка"]}, "pic": "train"},
+    {"id": "deposito_bagagli", "w": "il deposito bagagli", "r": "", "k": "", "g": "m", "t": {"en": ["left-luggage office"], "ru": ["камера хранения"]}, "pic": "left_luggage"},
+    {"id": "nastro_trasportatore", "w": "il nastro trasportatore", "r": "", "k": "", "g": "m", "t": {"en": ["baggage carousel", "conveyor belt"], "ru": ["багажная лента"]}, "pic": "luggage_carousel"},
+    {"id": "check_in", "w": "il check-in", "r": "", "k": "", "g": "m", "t": {"en": ["check-in"], "ru": ["регистрация"]}, "pic": ""},
+    {"id": "gate", "w": "il gate", "r": "", "k": "", "g": "m", "t": {"en": ["gate"], "ru": ["выход на посадку"]}, "pic": "gate"},
+    {"id": "scalo", "w": "lo scalo", "r": "", "k": "", "g": "m", "t": {"en": ["stopover", "layover"], "ru": ["пересадка", "промежуточная посадка"]}, "pic": ""},
+    {"id": "transito", "w": "il transito", "r": "", "k": "", "g": "m", "t": {"en": ["transit"], "ru": ["транзит"]}, "pic": ""},
+    {"id": "deviazione", "w": "la deviazione", "r": "", "k": "", "g": "f", "t": {"en": ["diversion", "detour"], "ru": ["объезд"]}, "pic": ""},
+    {"id": "incidente", "w": "l'incidente", "r": "", "k": "", "g": "m", "t": {"en": ["accident"], "ru": ["авария", "происшествие"]}, "pic": "car_accident"},
+    {"id": "frana", "w": "la frana", "r": "", "k": "", "g": "f", "t": {"en": ["landslide"], "ru": ["оползень"]}, "pic": "landslide"},
+    {"id": "maltempo", "w": "il maltempo", "r": "", "k": "", "g": "m", "t": {"en": ["bad weather"], "ru": ["непогода"]}, "pic": ""},
+    {"id": "avaria", "w": "l'avaria", "r": "", "k": "", "g": "f", "t": {"en": ["breakdown", "failure"], "ru": ["поломка", "неисправность"]}, "pic": "broken_down_car"},
+    {"id": "gomma_bucata", "w": "la gomma bucata", "r": "", "k": "", "g": "f", "t": {"en": ["flat tyre"], "ru": ["спущенное колесо", "прокол"]}, "pic": "flat_tire"},
+    {"id": "carro_attrezzi", "w": "il carro attrezzi", "r": "", "k": "", "g": "m", "t": {"en": ["tow truck"], "ru": ["эвакуатор"]}, "pic": "tow_truck"},
+    {"id": "soccorso_stradale", "w": "il soccorso stradale", "r": "", "k": "", "g": "m", "t": {"en": ["roadside assistance"], "ru": ["техпомощь на дороге"]}, "pic": ""},
+    {"id": "officina", "w": "l'officina", "r": "", "k": "", "g": "f", "t": {"en": ["garage", "workshop"], "ru": ["автомастерская", "мастерская"]}, "pic": "garage"},
+    {"id": "coda", "w": "la coda", "r": "", "k": "", "g": "f", "t": {"en": ["queue"], "ru": ["очередь"]}, "pic": "queue"},
+    {"id": "attesa", "w": "l'attesa", "r": "", "k": "", "g": "f", "t": {"en": ["wait"], "ru": ["ожидание"]}, "pic": "wait"},
+    {"id": "scarafaggio", "w": "lo scarafaggio", "r": "", "k": "", "g": "m", "t": {"en": ["cockroach"], "ru": ["таракан"]}, "pic": "cockroach"},
+    {"id": "muffa", "w": "la muffa", "r": "", "k": "", "g": "f", "t": {"en": ["mould"], "ru": ["плесень"]}, "pic": ""},
+    {"id": "caparra", "w": "la caparra", "r": "", "k": "", "g": "f", "t": {"en": ["deposit"], "ru": ["залог", "задаток"]}, "pic": ""},
+    {"id": "acconto", "w": "l'acconto", "r": "", "k": "", "g": "m", "t": {"en": ["down payment"], "ru": ["аванс", "предоплата"]}, "pic": ""},
+    {"id": "protestare", "w": "protestare", "r": "", "k": "", "g": "", "t": {"en": ["to protest", "to complain"], "ru": ["протестовать", "возмущаться"]}, "pic": "protest"},
+    {"id": "reclamare", "w": "reclamare", "r": "", "k": "", "g": "", "t": {"en": ["to complain", "to claim"], "ru": ["жаловаться", "требовать"]}, "pic": ""},
+    {"id": "pretendere", "w": "pretendere", "r": "", "k": "", "g": "", "t": {"en": ["to demand", "to expect"], "ru": ["требовать", "ожидать"]}, "pic": ""},
+    {"id": "rimborsare", "w": "rimborsare", "r": "", "k": "", "g": "", "t": {"en": ["to refund"], "ru": ["возвращать деньги"]}, "pic": ""},
+    {"id": "risarcire", "w": "risarcire", "r": "", "k": "", "g": "", "t": {"en": ["to compensate"], "ru": ["возмещать ущерб"]}, "pic": ""},
+    {"id": "garantire", "w": "garantire", "r": "", "k": "", "g": "", "t": {"en": ["to guarantee"], "ru": ["гарантировать"]}, "pic": ""},
+    {"id": "sostituire", "w": "sostituire", "r": "", "k": "", "g": "", "t": {"en": ["to replace"], "ru": ["заменить"]}, "pic": ""},
+    {"id": "smarrire", "w": "smarrire", "r": "", "k": "", "g": "", "t": {"en": ["to lose", "to mislay"], "ru": ["терять"]}, "pic": ""},
+    {"id": "derubare", "w": "derubare", "r": "", "k": "", "g": "", "t": {"en": ["to rob"], "ru": ["обокрасть", "ограбить"]}, "pic": "robber"},
+    {"id": "denunciare", "w": "denunciare", "r": "", "k": "", "g": "", "t": {"en": ["to report (to the police)"], "ru": ["заявить в полицию"]}, "pic": ""},
+    {"id": "spostare", "w": "spostare", "r": "", "k": "", "g": "", "t": {"en": ["to move", "to reschedule"], "ru": ["перенести", "передвинуть"]}, "pic": ""},
+    {"id": "anticipare", "w": "anticipare", "r": "", "k": "", "g": "", "t": {"en": ["to bring forward"], "ru": ["перенести на более раннее время"]}, "pic": ""},
+    {"id": "posticipare", "w": "posticipare", "r": "", "k": "", "g": "", "t": {"en": ["to postpone"], "ru": ["отложить", "перенести на позже"]}, "pic": ""},
+    {"id": "rimanere_a_piedi", "w": "rimanere a piedi", "r": "", "k": "", "g": "", "t": {"en": ["to be left stranded"], "ru": ["остаться без транспорта"]}, "pic": ""},
+    {"id": "perdere_la_coincidenza", "w": "perdere la coincidenza", "r": "", "k": "", "g": "", "t": {"en": ["to miss the connection"], "ru": ["опоздать на пересадку"]}, "pic": ""},
+    {"id": "restare_bloccato", "w": "restare bloccato", "r": "", "k": "", "g": "", "t": {"en": ["to be stuck"], "ru": ["застрять"]}, "pic": ""},
+    {"id": "forare", "w": "forare", "r": "", "k": "", "g": "", "t": {"en": ["to get a puncture"], "ru": ["проколоть колесо"]}, "pic": "flat_tire"},
+    {"id": "guastarsi", "w": "guastarsi", "r": "", "k": "", "g": "", "t": {"en": ["to break down"], "ru": ["сломаться"]}, "pic": "break_down"},
+    {"id": "rimediare", "w": "rimediare", "r": "", "k": "", "g": "", "t": {"en": ["to fix", "to make up for"], "ru": ["исправить", "загладить"]}, "pic": "repair"},
+    {"id": "arrangiarsi", "w": "arrangiarsi", "r": "", "k": "", "g": "", "t": {"en": ["to make do", "to manage"], "ru": ["выкручиваться", "обходиться"]}, "pic": ""},
+    {"id": "rivolgersi_a", "w": "rivolgersi a", "r": "", "k": "", "g": "", "t": {"en": ["to turn to", "to contact"], "ru": ["обратиться к"]}, "pic": "", "f": ["rivolga"]},
+    {"id": "smarrito", "w": "smarrito", "r": "", "k": "", "g": "", "t": {"en": ["lost"], "ru": ["потерянный", "пропавший"]}, "pic": "lost_person"},
+    {"id": "soppresso", "w": "soppresso", "r": "", "k": "", "g": "", "t": {"en": ["cancelled (train)"], "ru": ["отменённый"]}, "pic": ""},
+    {"id": "sovraffollato", "w": "sovraffollato", "r": "", "k": "", "g": "", "t": {"en": ["overcrowded"], "ru": ["переполненный"]}, "pic": "crowded"},
+    {"id": "fuori_servizio", "w": "fuori servizio", "r": "", "k": "", "g": "", "t": {"en": ["out of order"], "ru": ["не работает", "неисправен"]}, "pic": ""},
+    {"id": "vergognoso", "w": "vergognoso", "r": "", "k": "", "g": "", "t": {"en": ["disgraceful"], "ru": ["позорный", "возмутительный"]}, "pic": ""},
+    {"id": "nsoddisfatto", "w": "insoddisfatto", "r": "", "k": "", "g": "", "t": {"en": ["dissatisfied"], "ru": ["недовольный"]}, "pic": ""},
+    {"id": "furioso", "w": "furioso", "r": "", "k": "", "g": "", "t": {"en": ["furious"], "ru": ["взбешённый", "в ярости"]}, "pic": ""},
+    {"id": "esasperato", "w": "esasperato", "r": "", "k": "", "g": "", "t": {"en": ["exasperated"], "ru": ["доведённый до отчаяния", "раздражённый"]}, "pic": ""},
+    {"id": "rimborsabile", "w": "rimborsabile", "r": "", "k": "", "g": "", "t": {"en": ["refundable"], "ru": ["с возвратом денег"]}, "pic": ""},
+    {"id": "non_rimborsabile", "w": "non rimborsabile", "r": "", "k": "", "g": "", "t": {"en": ["non-refundable"], "ru": ["невозвратный"]}, "pic": ""},
+    {"id": "per_colpa_di", "w": "per colpa di", "r": "", "k": "", "g": "", "t": {"en": ["because of (someone's fault)"], "ru": ["по вине", "из-за"]}, "pic": ""},
+    {"id": "non_e_colpa_mia", "w": "Non è colpa mia.", "r": "", "k": "", "g": "", "t": {"en": ["It's not my fault."], "ru": ["Я не виноват.", "Это не моя вина."]}, "pic": ""},
+    {"id": "che_disastro", "w": "Che disastro!", "r": "", "k": "", "g": "", "t": {"en": ["What a disaster!"], "ru": ["Какой кошмар!", "Вот беда!"]}, "pic": ""},
+    {"id": "ritardo_prolungato", "w": "il ritardo prolungato", "r": "", "k": "", "g": "m", "t": {"en": ["long delay"], "ru": ["длительная задержка"]}, "pic": ""},
+    {"id": "sala_d_imbarco", "w": "la sala d'imbarco", "r": "", "k": "", "g": "f", "t": {"en": ["departure lounge"], "ru": ["зал ожидания вылета"]}, "pic": ""},
+    {"id": "treno_soppresso", "w": "il treno soppresso", "r": "", "k": "", "g": "m", "t": {"en": ["cancelled train"], "ru": ["отменённый поезд"]}, "pic": ""},
+    {"id": "lista_d_attesa", "w": "la lista d'attesa", "r": "", "k": "", "g": "f", "t": {"en": ["waiting list"], "ru": ["лист ожидания"]}, "pic": ""},
+    {"id": "cambio_di_binario", "w": "il cambio di binario", "r": "", "k": "", "g": "m", "t": {"en": ["platform change"], "ru": ["смена платформы"]}, "pic": ""},
+    {"id": "annuncio_sonoro", "w": "l'annuncio sonoro", "r": "", "k": "", "g": "m", "t": {"en": ["announcement (over speakers)"], "ru": ["объявление по громкой связи"]}, "pic": ""},
+    {"id": "sportello_informazioni", "w": "lo sportello informazioni", "r": "", "k": "", "g": "m", "t": {"en": ["information desk"], "ru": ["справочное окно"]}, "pic": "information_desk"},
+    {"id": "modulo_di_reclamo", "w": "il modulo di reclamo", "r": "", "k": "", "g": "m", "t": {"en": ["complaint form"], "ru": ["бланк жалобы"]}, "pic": ""},
+    {"id": "oggetto_smarrito", "w": "l'oggetto smarrito", "r": "", "k": "", "g": "m", "t": {"en": ["lost item"], "ru": ["потерянная вещь"]}, "pic": ""},
+    {"id": "valigia_danneggiata", "w": "la valigia danneggiata", "r": "", "k": "", "g": "f", "t": {"en": ["damaged suitcase"], "ru": ["повреждённый чемодан"]}, "pic": ""},
+    {"id": "disagio", "w": "il disagio", "r": "", "k": "", "g": "m", "t": {"en": ["inconvenience", "discomfort"], "ru": ["неудобство", "неловкость"]}, "pic": ""},
+    {"id": "nsistere", "w": "insistere", "r": "", "k": "", "g": "", "t": {"en": ["to insist"], "ru": ["настаивать"]}, "pic": ""},
+    {"id": "voce", "w": "la voce", "r": "", "k": "", "g": "f", "t": {"en": ["entry (in a dictionary)"], "ru": ["статья (в словаре)"]}, "pic": ""},
+    {"id": "rubare", "w": "rubare", "r": "", "k": "", "g": "", "t": {"en": ["to steal"], "ru": ["красть", "воровать"]}, "pic": "", "f": ["rubato"]},
+    {"id": "circa", "w": "circa", "r": "", "k": "", "g": "", "t": {"en": ["about", "approximately"], "ru": ["около", "примерно"]}, "pic": ""},
+    {"id": "alzare", "w": "alzare", "r": "", "k": "", "g": "", "t": {"en": ["to raise", "to lift"], "ru": ["поднимать"]}, "pic": "", "f": ["alza", "alzato"]},
+    {"id": "il_sistema", "w": "il sistema", "r": "", "k": "", "g": "", "t": {"en": ["system"], "ru": ["система"]}, "pic": "", "f": ["sistema"]},
+    {"id": "l_avviso", "w": "l'avviso", "r": "", "k": "", "g": "", "t": {"en": ["notice", "announcement"], "ru": ["объявление", "уведомление"]}, "pic": ""},
+    {"id": "oppure", "w": "oppure", "r": "", "k": "", "g": "", "t": {"en": ["or", "or else"], "ru": ["или", "либо"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "condizionale_passato",
+      "title": {
+        "en": "Would have, should have: condizionale passato",
+        "ru": "Прошедшее условное: condizionale passato"
+      },
+      "note": {
+        "en": "The condizionale passato is the conditional of avere or essere + past participle: avrei preso, sarei partito. It talks about things that would have happened but didn't: Sarei venuto, ma il treno era in ritardo. With dovere and potere it voices complaints and regrets: Il treno sarebbe dovuto arrivare alle otto. Avreste dovuto avvisarci! After a past verb of saying it expresses a future seen from the past: Ha detto che sarebbe arrivato presto.",
+        "ru": "Condizionale passato – это condizionale глаголов avere или essere плюс причастие: avrei preso, sarei partito. Оно говорит о том, что могло бы случиться, но не случилось: Sarei venuto, ma il treno era in ritardo – «Я бы приехал, но поезд опоздал». С dovere и potere выражает упрёк и сожаление: Il treno sarebbe dovuto arrivare alle otto – «Поезд должен был прибыть в восемь». Avreste dovuto avvisarci! – «Надо было нас предупредить!». После глагола речи в прошедшем времени оно передаёт будущее в прошлом: Ha detto che sarebbe arrivato presto – «Он сказал, что скоро приедет»."
+      },
+      "table": [
+        [
+          "io",
+          "avrei preso / sarei partito(a)"
+        ],
+        [
+          "tu",
+          "avresti preso / saresti partito(a)"
+        ],
+        [
+          "lui / lei",
+          "avrebbe preso / sarebbe partito(a)"
+        ],
+        [
+          "noi",
+          "avremmo preso / saremmo partiti(e)"
+        ],
+        [
+          "voi",
+          "avreste preso / sareste partiti(e)"
+        ],
+        [
+          "loro",
+          "avrebbero preso / sarebbero partiti(e)"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Il treno sarebbe dovuto partire alle nove.",
+          "t": {
+            "en": "The train was supposed to leave at nine.",
+            "ru": "Поезд должен был отправиться в девять."
+          }
+        },
+        {
+          "s": "Avrei preso l'aereo, ma costava troppo.",
+          "t": {
+            "en": "I would have flown, but it was too expensive.",
+            "ru": "Я бы полетел самолётом, но билеты были слишком дорогие."
+          }
+        },
+        {
+          "s": "Ci avevano detto che il bagaglio sarebbe arrivato il giorno dopo.",
+          "t": {
+            "en": "They had told us the luggage would arrive the next day.",
+            "ru": "Нам сказали, что багаж привезут на следующий день."
+          }
+        },
+        {
+          "s": "Avreste dovuto avvisarci prima!",
+          "t": {
+            "en": "You should have warned us earlier!",
+            "ru": "Надо было предупредить нас раньше!"
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Il treno ___ dovuto arrivare alle sei.",
+          "a": "sarebbe",
+          "opts": [
+            "sarebbe",
+            "avrebbe",
+            "sarà"
+          ],
+          "t": {
+            "en": "The train was supposed to arrive at six.",
+            "ru": "Поезд должен был прибыть в шесть."
+          },
+          "why": {
+            "en": "dovere + arrivare (essere) → sarebbe dovuto",
+            "ru": "dovere + arrivare (с essere) → sarebbe dovuto"
+          }
+        },
+        {
+          "s": "Io ___ preso un taxi, ma non ce n'erano.",
+          "a": "avrei",
+          "opts": [
+            "avrei",
+            "sarei",
+            "avrò"
+          ],
+          "t": {
+            "en": "I'd have taken a taxi, but there weren't any.",
+            "ru": "Я бы взял такси, но их не было."
+          },
+          "why": {
+            "en": "prendere → avrei preso",
+            "ru": "prendere → avrei preso"
+          }
+        },
+        {
+          "s": "Voi ___ dovuto avvisarci!",
+          "a": "avreste",
+          "opts": [
+            "avreste",
+            "avresti",
+            "avremmo"
+          ],
+          "t": {
+            "en": "You should have let us know!",
+            "ru": "Надо было нас предупредить!"
+          },
+          "why": {
+            "en": "voi → avreste",
+            "ru": "voi → avreste"
+          }
+        },
+        {
+          "s": "Ha detto che ___ arrivato alle otto. (lui)",
+          "a": "sarebbe",
+          "opts": [
+            "sarebbe",
+            "sarà",
+            "è"
+          ],
+          "t": {
+            "en": "He said he would arrive at eight.",
+            "ru": "Он сказал, что приедет в восемь."
+          },
+          "why": {
+            "en": "future in the past → condizionale passato",
+            "ru": "будущее в прошлом → condizionale passato"
+          }
+        },
+        {
+          "s": "Noi ___ partiti ieri, ma c'era lo sciopero.",
+          "a": "saremmo",
+          "opts": [
+            "saremmo",
+            "avremmo",
+            "saremo"
+          ],
+          "t": {
+            "en": "We would have left yesterday, but there was the strike.",
+            "ru": "Мы бы уехали вчера, но была забастовка."
+          },
+          "why": {
+            "en": "partire → essere: saremmo partiti",
+            "ru": "partire спрягается с essere: saremmo partiti"
+          }
+        },
+        {
+          "s": "Mi ___ piaciuto restare di più.",
+          "a": "sarebbe",
+          "opts": [
+            "sarebbe",
+            "avrebbe",
+            "è"
+          ],
+          "t": {
+            "en": "I would have liked to stay longer.",
+            "ru": "Я бы с удовольствием остался подольше."
+          },
+          "why": {
+            "en": "piacere → essere: sarebbe piaciuto",
+            "ru": "piacere спрягается с essere: sarebbe piaciuto"
+          }
+        },
+        {
+          "s": "Loro ___ voluto un rimborso, ma non l'hanno avuto.",
+          "a": "avrebbero",
+          "opts": [
+            "avrebbero",
+            "sarebbero",
+            "avrebbe"
+          ],
+          "t": {
+            "en": "They would have liked a refund, but they didn't get one.",
+            "ru": "Они хотели вернуть деньги, но им отказали."
+          },
+          "why": {
+            "en": "loro → avrebbero",
+            "ru": "loro → avrebbero"
+          }
+        }
+      ]
+    },
+    {
+      "id": "verbi_pronominali",
+      "title": {
+        "en": "Me ne vado, ce la faccio: verbs with ci, ne, la",
+        "ru": "Me ne vado, ce la faccio: глаголы с ci, ne, la"
+      },
+      "note": {
+        "en": "Some everyday verbs carry little words – ci, ne, la – that change their meaning. Andarsene: to leave, go away (me ne vado). Farcela: to manage, make it (ce la faccio?). Prendersela: to get upset, take offence (non te la prendere). Avercela con qualcuno: to be cross with someone (ce l'ho con te). Metterci: to take time (ci metto un'ora). Learn them as whole pieces, pronouns included.",
+        "ru": "У некоторых частых глаголов есть «прицепы» – ci, ne, la, и они меняют смысл. Andarsene – «уходить» (me ne vado – «я ухожу»). Farcela – «справиться, успеть» (ce la faccio? – «успею?»). Prendersela – «обижаться, расстраиваться» (non te la prendere – «не обижайся»). Avercela con qualcuno – «злиться на кого-то» (ce l'ho con te – «я на тебя сержусь»). Metterci – «тратить время» (ci metto un'ora – «у меня уходит час»). Учи их целиком, вместе с местоимениями."
+      },
+      "table": [
+        [
+          "andarsene",
+          "me ne vado, te ne vai, se ne va"
+        ],
+        [
+          "farcela",
+          "ce la faccio, ce la fai, ce la fa"
+        ],
+        [
+          "prendersela",
+          "me la prendo, non te la prendere"
+        ],
+        [
+          "avercela con",
+          "ce l'ho con te, ce l'ha con me"
+        ],
+        [
+          "metterci",
+          "ci metto un'ora, ci mette poco"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Basta aspettare, me ne vado!",
+          "t": {
+            "en": "I've had enough of waiting, I'm leaving!",
+            "ru": "Всё, хватит ждать, я ухожу!"
+          }
+        },
+        {
+          "s": "Ce la facciamo a prendere la coincidenza?",
+          "t": {
+            "en": "Will we make the connection?",
+            "ru": "Успеем на пересадку?"
+          }
+        },
+        {
+          "s": "Non te la prendere, non è colpa tua.",
+          "t": {
+            "en": "Don't get upset, it's not your fault.",
+            "ru": "Не расстраивайся, ты не виноват."
+          }
+        },
+        {
+          "s": "Ci abbiamo messo sei ore invece di tre.",
+          "t": {
+            "en": "It took us six hours instead of three.",
+            "ru": "Мы ехали шесть часов вместо трёх."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Il treno non arriva: io me ne ___ a casa.",
+          "a": "vado",
+          "opts": [
+            "vado",
+            "va",
+            "vai"
+          ],
+          "t": {
+            "en": "The train isn't coming: I'm going home.",
+            "ru": "Поезда всё нет – я пошёл домой."
+          },
+          "why": {
+            "en": "io → me ne vado",
+            "ru": "io → me ne vado"
+          }
+        },
+        {
+          "s": "Corri! Ce la ___ a prendere il treno!",
+          "a": "fai",
+          "opts": [
+            "fai",
+            "faccio",
+            "fa"
+          ],
+          "t": {
+            "en": "Run! You can still make the train!",
+            "ru": "Беги! Ещё успеешь на поезд!"
+          },
+          "why": {
+            "en": "tu → ce la fai",
+            "ru": "tu → ce la fai"
+          }
+        },
+        {
+          "s": "Non ___ prendere, il ritardo non è colpa tua.",
+          "a": "te la",
+          "opts": [
+            "te la",
+            "ti la",
+            "te lo"
+          ],
+          "t": {
+            "en": "Don't get upset, the delay isn't your fault.",
+            "ru": "Не расстраивайся, ты не виноват в задержке."
+          },
+          "why": {
+            "en": "prendersela → non te la prendere",
+            "ru": "prendersela → non te la prendere"
+          }
+        },
+        {
+          "s": "Quanto ci ___ il treno per Roma? (mettere)",
+          "a": "mette",
+          "opts": [
+            "mette",
+            "metti",
+            "metto"
+          ],
+          "t": {
+            "en": "How long does the train to Rome take?",
+            "ru": "Сколько едет поезд до Рима?"
+          },
+          "why": {
+            "en": "il treno → ci mette",
+            "ru": "il treno → ci mette"
+          }
+        },
+        {
+          "s": "Il controllore ___ con me, non so perché.",
+          "a": "ce l'ha",
+          "opts": [
+            "ce l'ha",
+            "ce l'ho",
+            "ce la fa"
+          ],
+          "t": {
+            "en": "The inspector has got it in for me, I don't know why.",
+            "ru": "Контролёр на меня взъелся, не знаю почему."
+          },
+          "why": {
+            "en": "avercela: lui → ce l'ha",
+            "ru": "avercela: lui → ce l'ha"
+          }
+        },
+        {
+          "s": "Siamo stanchi: ce ne ___ subito. (andare)",
+          "a": "andiamo",
+          "opts": [
+            "andiamo",
+            "andate",
+            "vanno"
+          ],
+          "t": {
+            "en": "We're tired: we're leaving right away.",
+            "ru": "Мы устали – уходим прямо сейчас."
+          },
+          "why": {
+            "en": "noi → ce ne andiamo",
+            "ru": "noi → ce ne andiamo"
+          }
+        },
+        {
+          "s": "Con questo sciopero non ce la ___ ad arrivare in tempo. (noi)",
+          "a": "facciamo",
+          "opts": [
+            "facciamo",
+            "fanno",
+            "fate"
+          ],
+          "t": {
+            "en": "With this strike we won't make it on time.",
+            "ru": "Из-за забастовки мы не успеем вовремя."
+          },
+          "why": {
+            "en": "noi → ce la facciamo",
+            "ru": "noi → ce la facciamo"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Il treno per Firenze ha quaranta minuti di ritardo.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The train to Florence is forty minutes late."
+        ],
+        "ru": [
+          "Поезд до Флоренции опаздывает на сорок минут."
+        ]
+      }
+    },
+    {
+      "s": "A causa dello sciopero hanno cancellato molti treni.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Because of the strike they've cancelled lots of trains."
+        ],
+        "ru": [
+          "Из-за забастовки отменили много поездов."
+        ]
+      }
+    },
+    {
+      "s": "Ho perso la coincidenza e ho dovuto aspettare due ore.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I missed my connection and had to wait two hours."
+        ],
+        "ru": [
+          "Я опоздал на пересадку и два часа ждал следующий поезд."
+        ]
+      }
+    },
+    {
+      "s": "Il mio bagaglio non è arrivato, a chi posso rivolgermi?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "My luggage hasn't arrived – who should I speak to?"
+        ],
+        "ru": [
+          "Мой багаж не прилетел. К кому мне обратиться?"
+        ]
+      }
+    },
+    {
+      "s": "Vorrei fare un reclamo: il riscaldamento era rotto.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'd like to make a complaint: the heating was broken."
+        ],
+        "ru": [
+          "Я хочу подать жалобу: не работало отопление."
+        ]
+      }
+    },
+    {
+      "s": "Per avere il rimborso deve compilare questo modulo.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "To get a refund, you need to fill in this form."
+        ],
+        "ru": [
+          "Чтобы получить деньги обратно, заполните этот бланк."
+        ]
+      }
+    },
+    {
+      "s": "Il controllore mi ha dato una multa perché non avevo timbrato il biglietto.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The inspector fined me because I hadn't validated my ticket."
+        ],
+        "ru": [
+          "Контролёр оштрафовал меня, потому что я не прокомпостировал билет."
+        ]
+      }
+    },
+    {
+      "s": "Avreste dovuto avvisarci del ritardo molto prima!",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "You should have told us about the delay much earlier!"
+        ],
+        "ru": [
+          "Надо было предупредить нас о задержке гораздо раньше!"
+        ]
+      }
+    },
+    {
+      "s": "È inaccettabile: aspettiamo da un'ora e nessuno ci dice niente.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "This is unacceptable: we've been waiting an hour and nobody tells us anything."
+        ],
+        "ru": [
+          "Это возмутительно: мы ждём уже час, и никто ничего не объясняет."
+        ]
+      }
+    },
+    {
+      "s": "Il posto era scomodo e non ho dormito per niente.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The seat was uncomfortable and I didn't sleep a wink."
+        ],
+        "ru": [
+          "Место было неудобное, я совсем не спал."
+        ]
+      }
+    },
+    {
+      "s": "C'è stato un guasto, ripartiamo tra venti minuti.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "There's been a breakdown; we'll set off again in twenty minutes."
+        ],
+        "ru": [
+          "Поезд сломался, отправимся через двадцать минут."
+        ]
+      }
+    },
+    {
+      "s": "Ci scusiamo con i passeggeri per il disagio.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "We apologise to passengers for the inconvenience."
+        ],
+        "ru": [
+          "Приносим пассажирам извинения за неудобства."
+        ]
+      }
+    },
+    {
+      "s": "La biglietteria è chiusa, compra il biglietto alla macchinetta.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The ticket office is closed, buy your ticket from the machine."
+        ],
+        "ru": [
+          "Касса закрыта, купи билет в автомате."
+        ]
+      }
+    },
+    {
+      "s": "Ci abbiamo messo otto ore invece di cinque.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "It took us eight hours instead of five."
+        ],
+        "ru": [
+          "Мы ехали восемь часов вместо пяти."
+        ]
+      }
+    },
+    {
+      "s": "Non te la prendere, sono cose che succedono.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Don't get upset, these things happen."
+        ],
+        "ru": [
+          "Не расстраивайся, всякое бывает."
+        ]
+      }
+    },
+    {
+      "s": "Mi sono lamentato con il capotreno, ma non è cambiato niente.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I complained to the guard, but nothing changed."
+        ],
+        "ru": [
+          "Я пожаловался начальнику поезда, но ничего не изменилось."
+        ]
+      }
+    },
+    {
+      "s": "Aspettiamo nella sala d'attesa, fuori fa troppo freddo.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Let's wait in the waiting room, it's too cold outside."
+        ],
+        "ru": [
+          "Давай подождём в зале ожидания, на улице слишком холодно."
+        ]
+      }
+    },
+    {"s": "Il mio volo è stato cancellato a causa del maltempo.", "tok": [], "r": "", "alt": [], "t": {"en": ["My flight was cancelled because of the bad weather."], "ru": ["Мой рейс отменили из-за непогоды."]}},
+    {"s": "Il treno è stato soppresso e siamo rimasti a piedi.", "tok": [], "r": "", "alt": [], "t": {"en": ["The train was cancelled and we were left stranded."], "ru": ["Поезд отменили, и мы остались без транспорта."]}},
+    {"s": "Per colpa del ritardo ho perso la coincidenza per Napoli.", "tok": [], "r": "", "alt": [], "t": {"en": ["Because of the delay I missed my connection to Naples."], "ru": ["Из-за задержки я опоздал на пересадку до Неаполя."]}},
+    {"s": "La mia valigia non è arrivata: devo andare all'ufficio bagagli smarriti.", "tok": [], "r": "", "alt": [], "t": {"en": ["My suitcase hasn't arrived: I have to go to the lost luggage office."], "ru": ["Мой чемодан не прилетел: нужно идти в отдел розыска багажа."]}},
+    {"s": "Mi hanno rubato il portafoglio in metropolitana: era un borseggiatore.", "tok": [], "r": "", "alt": [], "t": {"en": ["My wallet was stolen on the underground: it was a pickpocket."], "ru": ["У меня украли кошелёк в метро – это был карманник."]}},
+    {"s": "Sono andata in questura a denunciare il furto.", "tok": [], "r": "", "alt": [], "t": {"en": ["I went to the police station to report the theft."], "ru": ["Я пошла в полицию, чтобы заявить о краже."]}},
+    {"s": "Vorrei parlare con il responsabile, per favore.", "tok": [], "r": "", "alt": [], "t": {"en": ["I'd like to speak to the person in charge, please."], "ru": ["Я хотел бы поговорить с ответственным, пожалуйста."]}},
+    {"s": "Il servizio clienti non risponde da due giorni.", "tok": [], "r": "", "alt": [], "t": {"en": ["Customer service hasn't answered for two days."], "ru": ["Служба поддержки не отвечает уже два дня."]}},
+    {"s": "Pretendo un rimborso completo del biglietto.", "tok": [], "r": "", "alt": [], "t": {"en": ["I demand a full refund for the ticket."], "ru": ["Я требую полного возврата денег за билет."]}},
+    {"s": "Ci scusiamo per il disagio.", "tok": [], "r": "", "alt": [], "t": {"en": ["We apologize for the inconvenience."], "ru": ["Приносим извинения за неудобства."]}},
+    {"s": "Il biglietto era non rimborsabile, ma ci hanno dato un voucher.", "tok": [], "r": "", "alt": [], "t": {"en": ["The ticket was non-refundable, but they gave us a voucher."], "ru": ["Билет был невозвратный, но нам дали ваучер."]}},
+    {"s": "Abbiamo forato una gomma in autostrada e abbiamo chiamato il soccorso stradale.", "tok": [], "r": "", "alt": [], "t": {"en": ["We got a flat tyre on the motorway and called roadside assistance."], "ru": ["На трассе мы прокололи колесо и вызвали техпомощь."]}},
+    {"s": "La macchina si è guastata e il carro attrezzi l'ha portata in officina.", "tok": [], "r": "", "alt": [], "t": {"en": ["The car broke down and the tow truck took it to the garage."], "ru": ["Машина сломалась, и эвакуатор отвёз её в мастерскую."]}},
+    {"s": "Siamo restati bloccati sul treno per tre ore per una frana.", "tok": [], "r": "", "alt": [], "t": {"en": ["We were stuck on the train for three hours because of a landslide."], "ru": ["Мы три часа простояли в поезде из-за оползня."]}},
+    {"s": "Il treno regionale era sovraffollato, non c'era un posto libero.", "tok": [], "r": "", "alt": [], "t": {"en": ["The local train was overcrowded, there wasn't a free seat."], "ru": ["Электричка была переполнена, ни одного свободного места."]}},
+    {"s": "L'ascensore è fuori servizio da una settimana.", "tok": [], "r": "", "alt": [], "t": {"en": ["The lift has been out of order for a week."], "ru": ["Лифт не работает уже неделю."]}},
+    {"s": "In bagno c'era la muffa e abbiamo visto uno scarafaggio: vergognoso!", "tok": [], "r": "", "alt": [], "t": {"en": ["There was mould in the bathroom and we saw a cockroach: disgraceful!"], "ru": ["В ванной была плесень, и мы видели таракана – возмутительно!"]}},
+    {"s": "Hanno anticipato la partenza di un'ora senza avvisarci.", "tok": [], "r": "", "alt": [], "t": {"en": ["They brought the departure forward by an hour without telling us."], "ru": ["Отправление перенесли на час раньше и нас не предупредили."]}},
+    {"s": "Il concerto è stato posticipato a causa dello sciopero.", "tok": [], "r": "", "alt": [], "t": {"en": ["The concert was postponed because of the strike."], "ru": ["Концерт перенесли из-за забастовки."]}},
+    {"s": "Se il problema persiste, si rivolga allo sportello informazioni.", "tok": [], "r": "", "alt": [], "t": {"en": ["If the problem persists, please contact the information desk."], "ru": ["Если проблема не решится, обратитесь в справочное окно."]}},
+    {"s": "C'è stato un cambio di binario: il treno parte dal binario sette.", "tok": [], "r": "", "alt": [], "t": {"en": ["There's been a platform change: the train leaves from platform seven."], "ru": ["Поменялась платформа: поезд отправляется с седьмого пути."]}},
+    {"s": "Ho dovuto insistere molto, ma alla fine mi hanno sostituito la valigia danneggiata.", "tok": [], "r": "", "alt": [], "t": {"en": ["I had to insist a lot, but in the end they replaced the damaged suitcase."], "ru": ["Пришлось долго настаивать, но в итоге мне заменили повреждённый чемодан."]}},
+    {"s": "Non è colpa mia se il sistema non funziona!", "tok": [], "r": "", "alt": [], "t": {"en": ["It's not my fault if the system doesn't work!"], "ru": ["Я не виноват, что система не работает!"]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "A cancelled train",
+      "ru": "Поезд отменили"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "Scusi, il treno delle dieci per Bologna è stato cancellato?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Excuse me, has the ten o'clock train to Bologna been cancelled?",
+          "ru": "Простите, поезд на Болонью в десять отменили?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Sì, purtroppo. C'è uno sciopero fino alle sei di sera.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Yes, I'm afraid so. There's a strike until six this evening.",
+          "ru": "Да, к сожалению. Забастовка до шести вечера."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Fino alle sei?! Ma nessuno ci ha avvisato!",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Until six?! But nobody warned us!",
+          "ru": "До шести?! Но нас никто не предупредил!"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Mi dispiace, l'avviso è stato pubblicato sul sito ieri.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I'm sorry, the notice was put on the website yesterday.",
+          "ru": "Мне очень жаль, объявление вчера было на сайте."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Sarei dovuto essere a Bologna per pranzo. Ho un appuntamento importante.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I was supposed to be in Bologna by lunchtime. I've got an important meeting.",
+          "ru": "Я должен был быть в Болонье к обеду. У меня важная встреча."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Capisco. Può prendere l'autobus sostitutivo delle undici.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I understand. You can take the replacement bus at eleven.",
+          "ru": "Понимаю. Можете поехать на замещающем автобусе в одиннадцать."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "E quanto ci mette?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "And how long does it take?",
+          "ru": "А сколько он едет?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Circa tre ore. Oppure può chiedere il rimborso del biglietto.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "About three hours. Or you can ask for a refund on your ticket.",
+          "ru": "Около трёх часов. Или можете вернуть деньги за билет."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Preferisco il rimborso. Che cosa devo fare?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I'd rather have the refund. What do I need to do?",
+          "ru": "Лучше верну деньги. Что для этого нужно?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Compili questo modulo e lo lasci qui alla biglietteria.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Fill in this form and leave it here at the ticket office.",
+          "ru": "Заполните этот бланк и оставьте его здесь, в кассе."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Va bene. Le chiedo scusa se ho alzato la voce, non ce l'ho con lei.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "All right. I'm sorry I raised my voice – I'm not cross with you.",
+          "ru": "Хорошо. Простите, что повысил голос, я не на вас сержусь."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Non si preoccupi, oggi se la prendono tutti!",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Don't worry, everyone's upset today!",
+          "ru": "Не переживайте, сегодня все на нервах!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Why was the train cancelled?",
+          "ru": "Почему отменили поезд?"
+        },
+        "opts": {
+          "en": [
+            "because of a strike",
+            "because of a breakdown",
+            "because of bad weather"
+          ],
+          "ru": [
+            "из-за забастовки",
+            "из-за поломки",
+            "из-за плохой погоды"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What does the traveller choose?",
+          "ru": "Что выбирает пассажир?"
+        },
+        "opts": {
+          "en": [
+            "a refund",
+            "the replacement bus",
+            "a later train"
+          ],
+          "ru": [
+            "вернуть деньги",
+            "замещающий автобус",
+            "более поздний поезд"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "The longest trip", "ru": "Самая долгая поездка"},
+    "lines": [
+      {"who": "text", "s": "Martedì dovevo prendere l'aereo per Palermo, dove mi aspettava un colloquio di lavoro.", "tok": [], "r": "", "t": {"en": "On Tuesday I was supposed to fly to Palermo, where a job interview was waiting for me.", "ru": "Во вторник я должен был лететь в Палермо – там меня ждало собеседование."}},
+      {"who": "text", "s": "All'aeroporto, però, c'era uno sciopero e il mio volo è stato cancellato.", "tok": [], "r": "", "t": {"en": "At the airport, though, there was a strike, and my flight was cancelled.", "ru": "Но в аэропорту была забастовка, и мой рейс отменили."}},
+      {"who": "text", "s": "Mi hanno dato un posto su un altro volo, con scalo a Roma.", "tok": [], "r": "", "t": {"en": "They gave me a seat on another flight, with a stopover in Rome.", "ru": "Мне дали место на другой рейс, с пересадкой в Риме."}},
+      {"who": "text", "s": "A Roma l'aereo è arrivato in ritardo e ho perso la coincidenza.", "tok": [], "r": "", "t": {"en": "In Rome the plane arrived late and I missed my connection.", "ru": "В Рим самолёт прилетел с опозданием, и я опоздал на стыковку."}},
+      {"who": "text", "s": "Quando finalmente sono arrivato a Palermo, la mia valigia non c'era.", "tok": [], "r": "", "t": {"en": "When I finally got to Palermo, my suitcase wasn't there.", "ru": "Когда я наконец добрался до Палермо, моего чемодана не оказалось."}},
+      {"who": "text", "s": "All'ufficio oggetti smarriti ho compilato un modulo e ho chiesto un rimborso.", "tok": [], "r": "", "t": {"en": "At the lost property office I filled in a form and asked for a refund.", "ru": "В бюро находок я заполнил бланк и потребовал компенсацию."}},
+      {"who": "text", "s": "L'addetto mi ha detto che non era colpa sua e che dovevo scrivere un reclamo.", "tok": [], "r": "", "t": {"en": "The clerk told me it wasn't his fault and that I had to write a complaint.", "ru": "Сотрудник сказал, что он ни при чём и что мне надо писать жалобу."}},
+      {"who": "text", "s": "Il giorno dopo sono andato al colloquio con i vestiti del viaggio, sporchi e brutti.", "tok": [], "r": "", "t": {"en": "The next day I went to the interview in my travel clothes, dirty and ugly.", "ru": "На следующий день я пошёл на собеседование в дорожной одежде, грязной и мятой."}},
+      {"who": "text", "s": "Ho raccontato tutto al direttore, e lui ha riso molto.", "tok": [], "r": "", "t": {"en": "I told the director everything, and he laughed a lot.", "ru": "Я всё рассказал директору, и он долго смеялся."}},
+      {"who": "text", "s": "«Anche a me è successo la settimana scorsa», ha detto. «Lei comincia lunedì.»", "tok": [], "r": "", "t": {"en": "\"The same thing happened to me last week,\" he said. \"You start on Monday.\"", "ru": "«Со мной то же самое было на прошлой неделе, – сказал он. – Вы выходите в понедельник»."}}
+    ],
+    "questions": [
+      {"q": {"en": "Why was the first flight cancelled?", "ru": "Почему отменили первый рейс?"}, "opts": {"en": ["Because of bad weather", "Because of a strike", "Because of a fault"], "ru": ["Из-за непогоды", "Из-за забастовки", "Из-за поломки"]}, "a": 1},
+      {"q": {"en": "What was missing in Palermo?", "ru": "Чего не оказалось в Палермо?"}, "opts": {"en": ["His suitcase", "His passport", "His ticket"], "ru": ["Его чемодана", "Его паспорта", "Его билета"]}, "a": 0},
+      {"q": {"en": "How did the interview end?", "ru": "Чем закончилось собеседование?"}, "opts": {"en": ["He was asked to come back", "The director was angry", "He got the job"], "ru": ["Его попросили прийти ещё раз", "Директор рассердился", "Его взяли на работу"]}, "a": 2}
+    ]
+  },
+  "sections": [
+    {"key": "u28s1", "words": ["sciopero", "ritardo_prolungato", "coincidenza", "perdere_la_coincidenza", "cancellare", "cancellazione", "treno_soppresso", "soppresso", "treno_regionale", "posticipare", "anticipare", "spostare", "overbooking", "scalo", "transito", "deviazione", "maltempo", "frana", "incidente", "cambio_di_binario", "annuncio_sonoro", "sala_attesa", "lista_d_attesa", "attesa", "aspettare", "coda", "sovraffollato", "restare_bloccato"], "grammar": []},
+    {"key": "u28s2", "words": ["bagaglio", "check_in", "gate", "sala_d_imbarco", "nastro_trasportatore", "bagaglio_smarrito", "valigia_danneggiata", "oggetto_smarrito", "ufficio_oggetti_smarriti", "deposito_bagagli", "smarrire", "smarrito", "furto", "borseggiatore", "scippo", "derubare", "denunciare", "truffa"], "grammar": []},
+    {"key": "u28s3", "words": ["scomodo", "fuori_servizio", "scarafaggio", "muffa", "caparra", "acconto", "sostituire", "guasto", "avaria", "guastarsi", "gomma_bucata", "forare", "carro_attrezzi", "soccorso_stradale", "officina", "rimanere_a_piedi"], "grammar": []},
+    {"key": "u28s4", "words": ["reclamo", "reclamare", "lamentarsi", "lamentela", "protestare", "pretendere", "modulo", "modulo_di_reclamo", "compilare", "rimborso", "rimborsare", "rimborsabile", "non_rimborsabile", "risarcimento", "risarcire", "indennizzo", "voucher", "supplemento", "inaccettabile", "vergognoso", "nsoddisfatto", "furioso", "esasperato", "disservizio", "inconveniente"], "grammar": ["condizionale_passato"]},
+    {"key": "u28s5", "words": ["servizio_clienti", "numero_verde", "sportello_informazioni", "assistenza", "addetto", "personale", "biglietteria", "controllore", "multa", "conferma", "garantire", "rimediare", "arrangiarsi", "rivolgersi_a", "avvisare", "chiedere_scusa", "colpa", "per_colpa_di", "non_e_colpa_mia", "che_disastro", "disagio", "nsistere", "voce", "rubare", "circa", "alzare", "il_sistema", "l_avviso", "oppure"], "grammar": ["verbi_pronominali"]}
+  ]
+}

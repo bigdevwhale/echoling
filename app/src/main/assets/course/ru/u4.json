@@ -1,0 +1,786 @@
+{
+  "id": "u4",
+  "level": "A1",
+  "place": "market",
+  "title": {
+    "en": "Numbers and prices"
+  },
+  "words": [
+    {"id": "odin", "w": "один", "r": "odin", "k": "", "g": "", "t": {"en": ["one"]}, "pic": "", "f": ["одна", "одни", "одно", "одного", "одной", "одном"]},
+    {"id": "dva", "w": "два", "r": "dva", "k": "", "g": "", "t": {"en": ["two"]}, "pic": "", "f": ["две", "двух"]},
+    {"id": "tri", "w": "три", "r": "tri", "k": "", "g": "", "t": {"en": ["three"]}, "pic": "", "f": ["тремя", "трёх"]},
+    {"id": "chetyre", "w": "четыре", "r": "chetyre", "k": "", "g": "", "t": {"en": ["four"]}, "pic": ""},
+    {"id": "pyat", "w": "пять", "r": "pyat", "k": "", "g": "", "t": {"en": ["five"]}, "pic": ""},
+    {"id": "shest", "w": "шесть", "r": "shest", "k": "", "g": "", "t": {"en": ["six"]}, "pic": ""},
+    {"id": "sem", "w": "семь", "r": "sem", "k": "", "g": "", "t": {"en": ["seven"]}, "pic": ""},
+    {"id": "vosem", "w": "восемь", "r": "vosem", "k": "", "g": "", "t": {"en": ["eight"]}, "pic": ""},
+    {"id": "devyat", "w": "девять", "r": "devyat", "k": "", "g": "", "t": {"en": ["nine"]}, "pic": ""},
+    {"id": "desyat", "w": "десять", "r": "desyat", "k": "", "g": "", "t": {"en": ["ten"]}, "pic": ""},
+    {"id": "dvadtsat", "w": "двадцать", "r": "dvadtsat", "k": "", "g": "", "t": {"en": ["twenty"]}, "pic": ""},
+    {"id": "rubl", "w": "рубль", "r": "rubl", "k": "", "g": "m", "t": {"en": ["rouble", "ruble"]}, "pic": "money"},
+    {"id": "skolko", "w": "сколько", "r": "skolko", "k": "", "g": "", "t": {"en": ["how much", "how many"]}, "pic": ""},
+    {"id": "stoit", "w": "стоить", "r": "stoit", "k": "", "g": "", "t": {"en": ["to cost"]}, "pic": "", "f": ["стоят"]},
+    {"id": "pomidor", "w": "помидор", "r": "pomidor", "k": "", "g": "m", "t": {"en": ["tomato"]}, "pic": "tomato"},
+    {"id": "kartoshka", "w": "картошка", "r": "kartoshka", "k": "", "g": "f", "t": {"en": ["potatoes", "potato"]}, "pic": "potato"},
+    {"id": "banan", "w": "банан", "r": "banan", "k": "", "g": "m", "t": {"en": ["banana"]}, "pic": "banana"},
+    {"id": "apelsin", "w": "апельсин", "r": "apelsin", "k": "", "g": "m", "t": {"en": ["orange"]}, "pic": "orange"},
+    {"id": "nol", "w": "ноль", "r": "nol", "k": "", "g": "m", "t": {"en": ["zero"]}, "pic": ""},
+    {"id": "odinnadtsat", "w": "одиннадцать", "r": "odinnadtsat", "k": "", "g": "", "t": {"en": ["eleven"]}, "pic": ""},
+    {"id": "dvenadtsat", "w": "двенадцать", "r": "dvenadtsat", "k": "", "g": "", "t": {"en": ["twelve"]}, "pic": ""},
+    {"id": "trinadtsat", "w": "тринадцать", "r": "trinadtsat", "k": "", "g": "", "t": {"en": ["thirteen"]}, "pic": ""},
+    {"id": "chetyrnadtsat", "w": "четырнадцать", "r": "chetyrnadtsat", "k": "", "g": "", "t": {"en": ["fourteen"]}, "pic": ""},
+    {"id": "pyatnadtsat", "w": "пятнадцать", "r": "pyatnadtsat", "k": "", "g": "", "t": {"en": ["fifteen"]}, "pic": ""},
+    {"id": "shestnadtsat", "w": "шестнадцать", "r": "shestnadtsat", "k": "", "g": "", "t": {"en": ["sixteen"]}, "pic": ""},
+    {"id": "semnadtsat", "w": "семнадцать", "r": "semnadtsat", "k": "", "g": "", "t": {"en": ["seventeen"]}, "pic": ""},
+    {"id": "vosemnadtsat", "w": "восемнадцать", "r": "vosemnadtsat", "k": "", "g": "", "t": {"en": ["eighteen"]}, "pic": ""},
+    {"id": "devyatnadtsat", "w": "девятнадцать", "r": "devyatnadtsat", "k": "", "g": "", "t": {"en": ["nineteen"]}, "pic": ""},
+    {"id": "tridtsat", "w": "тридцать", "r": "tridtsat", "k": "", "g": "", "t": {"en": ["thirty"]}, "pic": ""},
+    {"id": "sorok", "w": "сорок", "r": "sorok", "k": "", "g": "", "t": {"en": ["forty"]}, "pic": ""},
+    {"id": "pyatdesyat", "w": "пятьдесят", "r": "pyatdesyat", "k": "", "g": "", "t": {"en": ["fifty"]}, "pic": ""},
+    {"id": "sto", "w": "сто", "r": "sto", "k": "", "g": "", "t": {"en": ["a hundred", "one hundred"]}, "pic": ""},
+    {"id": "kopeyka", "w": "копейка", "r": "kopeyka", "k": "", "g": "f", "t": {"en": ["kopeck"]}, "pic": "coin"},
+    {"id": "arbuz", "w": "арбуз", "r": "arbuz", "k": "", "g": "m", "t": {"en": ["watermelon"]}, "pic": "watermelon"},
+    {"id": "vishnya", "w": "вишня", "r": "vishnya", "k": "", "g": "f", "t": {"en": ["cherries", "cherry"]}, "pic": "cherry"},
+    {"id": "persik", "w": "персик", "r": "persik", "k": "", "g": "m", "t": {"en": ["peach"]}, "pic": "peach"},
+    {"id": "gramm", "w": "грамм", "r": "gramm", "k": "", "g": "m", "t": {"en": ["gram", "gramme"]}, "pic": ""},
+    {"id": "shtuka", "w": "штука", "r": "shtuka", "k": "", "g": "f", "t": {"en": ["piece", "item", "one (of something)"]}, "pic": ""},
+    {"id": "sdacha", "w": "сдача", "r": "sdacha", "k": "", "g": "f", "t": {"en": ["change (money back)", "change"]}, "pic": "coins_change"},
+    {"id": "platit", "w": "платить", "r": "platit", "k": "", "g": "", "t": {"en": ["to pay"]}, "pic": "pay"},
+    {"id": "pokupat", "w": "покупать", "r": "pokupat", "k": "", "g": "", "t": {"en": ["to buy"]}, "pic": ""},
+    {"id": "vsego", "w": "всего", "r": "vsego", "k": "", "g": "", "t": {"en": ["in total", "altogether"]}, "pic": ""},
+    {"id": "dorogo", "w": "дорого", "r": "dorogo", "k": "", "g": "", "t": {"en": ["expensive", "it's expensive"]}, "pic": ""},
+    {"id": "dyoshevo", "w": "дёшево", "r": "dyoshevo", "k": "", "g": "", "t": {"en": ["cheap", "it's cheap", "cheaply"]}, "pic": ""},
+    {"id": "skolko_stoit", "w": "сколько стоит?", "r": "skolko stoit?", "k": "", "g": "", "t": {"en": ["how much is it?", "how much does it cost?"]}, "pic": ""},
+    {"id": "chislo", "w": "число", "r": "chislo", "k": "", "g": "n", "t": {"en": ["number"]}, "pic": ""},
+    {"id": "pervyy", "w": "первый", "r": "pervyy", "k": "", "g": "", "t": {"en": ["first"]}, "pic": ""},
+    {"id": "vtoroy", "w": "второй", "r": "vtoroy", "k": "", "g": "", "t": {"en": ["second"]}, "pic": ""},
+    {"id": "tretiy", "w": "третий", "r": "tretiy", "k": "", "g": "", "t": {"en": ["third"]}, "pic": ""},
+    {"id": "polovina", "w": "половина", "r": "polovina", "k": "", "g": "f", "t": {"en": ["half"]}, "pic": ""},
+    {"id": "litr", "w": "литр", "r": "litr", "k": "", "g": "m", "t": {"en": ["litre", "liter"]}, "pic": ""},
+    {"id": "shestdesyat", "w": "шестьдесят", "r": "shestdesyat", "k": "", "g": "", "t": {"en": ["sixty"]}, "pic": "", "f": ["шестидесяти"]},
+    {"id": "semdesyat", "w": "семьдесят", "r": "semdesyat", "k": "", "g": "", "t": {"en": ["seventy"]}, "pic": ""},
+    {"id": "vosemdesyat", "w": "восемьдесят", "r": "vosemdesyat", "k": "", "g": "", "t": {"en": ["eighty"]}, "pic": ""},
+    {"id": "devyanosto", "w": "девяносто", "r": "devyanosto", "k": "", "g": "", "t": {"en": ["ninety"]}, "pic": ""},
+    {"id": "dvesti", "w": "двести", "r": "dvesti", "k": "", "g": "", "t": {"en": ["two hundred"]}, "pic": ""},
+    {"id": "pyatsot", "w": "пятьсот", "r": "pyatsot", "k": "", "g": "", "t": {"en": ["five hundred"]}, "pic": ""},
+    {"id": "tysyacha", "w": "тысяча", "r": "tysyacha", "k": "", "g": "f", "t": {"en": ["a thousand", "one thousand"]}, "pic": ""},
+    {"id": "rediska", "w": "редиска", "r": "rediska", "k": "", "g": "f", "t": {"en": ["radish", "radishes"]}, "pic": "radish"},
+    {"id": "dynya", "w": "дыня", "r": "dynya", "k": "", "g": "f", "t": {"en": ["melon"]}, "pic": "melon"},
+    {"id": "koshelyok", "w": "кошелёк", "r": "koshelyok", "k": "", "g": "m", "t": {"en": ["wallet", "purse"]}, "pic": "wallet"},
+    {"id": "rynok", "w": "рынок", "r": "rynok", "k": "", "g": "m", "t": {"en": ["market"]}, "pic": "market", "f": ["рынке"]},
+    {"id": "ogurets", "w": "огурец", "r": "ogurets", "k": "", "g": "m", "t": {"en": ["cucumber"]}, "pic": "cucumber", "f": ["огурца", "огурцов"]},
+    {"id": "karta", "w": "карта", "r": "karta", "k": "", "g": "f", "t": {"en": ["map", "card"]}, "pic": "map", "f": ["картой"]},
+    {"id": "konechno", "w": "конечно", "r": "konechno", "k": "", "g": "", "t": {"en": ["of course", "sure"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "numbers",
+      "title": {
+        "en": "Numbers 1–20"
+      },
+      "note": {
+        "en": "Learn 1 to 10 first. From 11 to 19 Russian adds «-надцать» (roughly \"on ten\"): один → одиннадцать, два → двенадцать, пять → пятнадцать. Twenty is «двадцать». Prices are said the same way: «двадцать рублей»."
+      },
+      "table": [
+        [
+          "1",
+          "один",
+          "11 одиннадцать"
+        ],
+        [
+          "2",
+          "два",
+          "12 двенадцать"
+        ],
+        [
+          "3",
+          "три",
+          "13 тринадцать"
+        ],
+        [
+          "4",
+          "четыре",
+          "14 четырнадцать"
+        ],
+        [
+          "5",
+          "пять",
+          "15 пятнадцать"
+        ],
+        [
+          "6",
+          "шесть",
+          "16 шестнадцать"
+        ],
+        [
+          "7",
+          "семь",
+          "17 семнадцать"
+        ],
+        [
+          "8",
+          "восемь",
+          "18 восемнадцать"
+        ],
+        [
+          "9",
+          "девять",
+          "19 девятнадцать"
+        ],
+        [
+          "10",
+          "десять",
+          "20 двадцать"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Один, два, три.",
+          "t": {
+            "en": "One, two, three."
+          }
+        },
+        {
+          "s": "Пять, шесть, семь.",
+          "t": {
+            "en": "Five, six, seven."
+          }
+        },
+        {
+          "s": "Пятнадцать рублей.",
+          "t": {
+            "en": "Fifteen roubles."
+          }
+        },
+        {
+          "s": "Двадцать рублей.",
+          "t": {
+            "en": "Twenty roubles."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Два, три, ___, пять.",
+          "a": "четыре",
+          "opts": [
+            "четыре",
+            "шесть",
+            "восемь"
+          ],
+          "t": {
+            "en": "Two, three, four, five."
+          },
+          "why": {
+            "en": "4 = четыре"
+          }
+        },
+        {
+          "s": "Семь, ___, девять.",
+          "a": "восемь",
+          "opts": [
+            "шесть",
+            "восемь",
+            "десять"
+          ],
+          "t": {
+            "en": "Seven, eight, nine."
+          },
+          "why": {
+            "en": "8 = восемь"
+          }
+        },
+        {
+          "s": "Один, два, ___.",
+          "a": "три",
+          "opts": [
+            "три",
+            "пять",
+            "семь"
+          ],
+          "t": {
+            "en": "One, two, three."
+          },
+          "why": {
+            "en": "3 = три"
+          }
+        },
+        {
+          "s": "Пять, ___, семь.",
+          "a": "шесть",
+          "opts": [
+            "шесть",
+            "девять",
+            "четыре"
+          ],
+          "t": {
+            "en": "Five, six, seven."
+          },
+          "why": {
+            "en": "6 = шесть"
+          }
+        },
+        {
+          "s": "Восемь, девять, ___.",
+          "a": "десять",
+          "opts": [
+            "двадцать",
+            "десять",
+            "два"
+          ],
+          "t": {
+            "en": "Eight, nine, ten."
+          },
+          "why": {
+            "en": "10 = десять"
+          }
+        },
+        {
+          "s": "Десять, ___, двенадцать.",
+          "a": "одиннадцать",
+          "opts": [
+            "один",
+            "одиннадцать",
+            "двадцать"
+          ],
+          "t": {
+            "en": "Ten, eleven, twelve."
+          },
+          "why": {
+            "en": "11 = один + надцать"
+          }
+        },
+        {
+          "s": "Девятнадцать, ___.",
+          "a": "двадцать",
+          "opts": [
+            "двадцать",
+            "двенадцать",
+            "два"
+          ],
+          "t": {
+            "en": "Nineteen, twenty."
+          },
+          "why": {
+            "en": "20 = двадцать"
+          }
+        }
+      ]
+    },
+    {
+      "id": "rubles",
+      "title": {
+        "en": "1 рубль, 2 рубля, 5 рублей"
+      },
+      "note": {
+        "en": "The noun after a number changes its ending. After 1 – «рубль». After 2, 3 and 4 – «рубля». After 5 to 20 – «рублей». The same goes for things: «два банана», «четыре помидора». To ask the price: «Сколько стоит…?» – how much is…?"
+      },
+      "table": [
+        [
+          "1",
+          "рубль"
+        ],
+        [
+          "2, 3, 4",
+          "рубля"
+        ],
+        [
+          "5 – 20",
+          "рублей"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Один рубль.",
+          "t": {
+            "en": "One rouble."
+          }
+        },
+        {
+          "s": "Три рубля.",
+          "t": {
+            "en": "Three roubles."
+          }
+        },
+        {
+          "s": "Десять рублей.",
+          "t": {
+            "en": "Ten roubles."
+          }
+        },
+        {
+          "s": "Сколько стоит хлеб?",
+          "t": {
+            "en": "How much is the bread?"
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Один ___.",
+          "a": "рубль",
+          "opts": [
+            "рубль",
+            "рубля",
+            "рублей"
+          ],
+          "t": {
+            "en": "One rouble."
+          },
+          "why": {
+            "en": "1 → рубль"
+          }
+        },
+        {
+          "s": "Три ___.",
+          "a": "рубля",
+          "opts": [
+            "рубль",
+            "рубля",
+            "рублей"
+          ],
+          "t": {
+            "en": "Three roubles."
+          },
+          "why": {
+            "en": "2, 3, 4 → рубля"
+          }
+        },
+        {
+          "s": "Семь ___.",
+          "a": "рублей",
+          "opts": [
+            "рубль",
+            "рубля",
+            "рублей"
+          ],
+          "t": {
+            "en": "Seven roubles."
+          },
+          "why": {
+            "en": "5–20 → рублей"
+          }
+        },
+        {
+          "s": "Двадцать ___.",
+          "a": "рублей",
+          "opts": [
+            "рубль",
+            "рубля",
+            "рублей"
+          ],
+          "t": {
+            "en": "Twenty roubles."
+          },
+          "why": {
+            "en": "5–20 → рублей"
+          }
+        },
+        {
+          "s": "Четыре ___.",
+          "a": "рубля",
+          "opts": [
+            "рубль",
+            "рубля",
+            "рублей"
+          ],
+          "t": {
+            "en": "Four roubles."
+          },
+          "why": {
+            "en": "2, 3, 4 → рубля"
+          }
+        },
+        {
+          "s": "Одиннадцать ___.",
+          "a": "рублей",
+          "opts": [
+            "рубль",
+            "рубля",
+            "рублей"
+          ],
+          "t": {
+            "en": "Eleven roubles."
+          },
+          "why": {
+            "en": "11–19 always → рублей"
+          }
+        },
+        {
+          "s": "Сколько ___ хлеб?",
+          "a": "стоит",
+          "opts": [
+            "стоит",
+            "стоить",
+            "сколько"
+          ],
+          "t": {
+            "en": "How much is the bread?"
+          },
+          "why": {
+            "en": "it costs = стоит"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Сколько стоит хлеб?",
+      "tok": [],
+      "r": "Skolko stoit khleb?",
+      "alt": [],
+      "t": {
+        "en": [
+          "How much is the bread?",
+          "How much does the bread cost?"
+        ]
+      }
+    },
+    {
+      "s": "Хлеб стоит двадцать рублей.",
+      "tok": [],
+      "r": "Khleb stoit dvadtsat rubley.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The bread is twenty roubles.",
+          "The bread costs twenty roubles."
+        ]
+      }
+    },
+    {
+      "s": "Сколько стоит банан?",
+      "tok": [],
+      "r": "Skolko stoit banan?",
+      "alt": [],
+      "t": {
+        "en": [
+          "How much is a banana?",
+          "How much is the banana?"
+        ]
+      }
+    },
+    {
+      "s": "Банан стоит десять рублей.",
+      "tok": [],
+      "r": "Banan stoit desyat rubley.",
+      "alt": [],
+      "t": {
+        "en": [
+          "A banana is ten roubles.",
+          "The banana costs ten roubles."
+        ]
+      }
+    },
+    {
+      "s": "Один рубль.",
+      "tok": [],
+      "r": "Odin rubl.",
+      "alt": [],
+      "t": {
+        "en": [
+          "One rouble.",
+          "One ruble."
+        ]
+      }
+    },
+    {
+      "s": "Два рубля.",
+      "tok": [],
+      "r": "Dva rublya.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Two roubles.",
+          "Two rubles."
+        ]
+      }
+    },
+    {
+      "s": "Пять рублей.",
+      "tok": [],
+      "r": "Pyat rubley.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Five roubles.",
+          "Five rubles."
+        ]
+      }
+    },
+    {
+      "s": "Яблоко стоит семь рублей.",
+      "tok": [],
+      "r": "Yabloko stoit sem rubley.",
+      "alt": [],
+      "t": {
+        "en": [
+          "An apple is seven roubles.",
+          "The apple costs seven roubles."
+        ]
+      }
+    },
+    {
+      "s": "Я хочу два банана.",
+      "tok": [],
+      "r": "Ya khochu dva banana.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'd like two bananas.",
+          "I want two bananas."
+        ]
+      }
+    },
+    {
+      "s": "Можно четыре помидора?",
+      "tok": [],
+      "r": "Mozhno chetyre pomidora?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Can I have four tomatoes?",
+          "Could I have four tomatoes?"
+        ]
+      }
+    },
+    {
+      "s": "Апельсин стоит девять рублей.",
+      "tok": [],
+      "r": "Apelsin stoit devyat rubley.",
+      "alt": [],
+      "t": {
+        "en": [
+          "An orange is nine roubles.",
+          "The orange costs nine roubles."
+        ]
+      }
+    },
+    {
+      "s": "Сколько стоит картошка?",
+      "tok": [],
+      "r": "Skolko stoit kartoshka?",
+      "alt": [],
+      "t": {
+        "en": [
+          "How much are the potatoes?",
+          "How much do the potatoes cost?"
+        ]
+      }
+    },
+    {
+      "s": "Вот десять рублей.",
+      "tok": [],
+      "r": "Vot desyat rubley.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Here's ten roubles.",
+          "Here are ten roubles."
+        ]
+      }
+    },
+    {
+      "s": "Это всё? Двадцать рублей.",
+      "tok": [],
+      "r": "Eto vsyo? Dvadtsat rubley.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Is that all? Twenty roubles.",
+          "Is that everything? That's twenty roubles."
+        ]
+      }
+    },
+    {
+      "s": "Один, два, три, четыре, пять.",
+      "tok": [],
+      "r": "Odin, dva, tri, chetyre, pyat.",
+      "alt": [],
+      "t": {
+        "en": [
+          "One, two, three, four, five."
+        ]
+      }
+    },
+    {
+      "s": "Шесть, семь, восемь, девять, десять.",
+      "tok": [],
+      "r": "Shest, sem, vosem, devyat, desyat.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Six, seven, eight, nine, ten."
+        ]
+      }
+    },
+    {
+      "s": "Это дорого.",
+      "tok": [],
+      "r": "Eto dorogo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "That's expensive.",
+          "It's expensive."
+        ]
+      }
+    },
+    {
+      "s": "Вот пятнадцать рублей.",
+      "tok": [],
+      "r": "Vot pyatnadtsat rubley.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Here's fifteen roubles.",
+          "Here are fifteen roubles."
+        ]
+      }
+    },
+    {"s": "Сколько стоит арбуз?", "tok": [], "r": "Skolko stoit arbuz?", "alt": [], "t": {"en": ["How much is the watermelon?", "How much does the watermelon cost?"]}},
+    {"s": "Арбуз стоит сто рублей.", "tok": [], "r": "Arbuz stoit sto rubley.", "alt": [], "t": {"en": ["The watermelon costs a hundred roubles.", "The watermelon is one hundred roubles."]}},
+    {"s": "Это дорого!", "tok": [], "r": "Eto dorogo!", "alt": [], "t": {"en": ["That's expensive!", "It's expensive!"]}},
+    {"s": "Это очень дёшево.", "tok": [], "r": "Eto ochen dyoshevo.", "alt": [], "t": {"en": ["That's very cheap.", "It's very cheap."]}},
+    {"s": "Дайте два огурца, пожалуйста.", "tok": [], "r": "Dayte dva ogurtsa, pozhaluysta.", "alt": [], "t": {"en": ["Two cucumbers, please.", "Can I have two cucumbers, please?"]}},
+    {"s": "Вот ваша сдача.", "tok": [], "r": "Vot vasha sdacha.", "alt": [], "t": {"en": ["Here's your change.", "Here is your change."]}},
+    {"s": "Можно картой?", "tok": [], "r": "Mozhno kartoy?", "alt": [], "t": {"en": ["Can I pay by card?", "Is card OK?"]}},
+    {"s": "Я покупаю вишню на рынке.", "tok": [], "r": "Ya pokupayu vishnyu na rynke.", "alt": [], "t": {"en": ["I buy cherries at the market.", "I'm buying cherries at the market."]}},
+    {"s": "Всего пятьдесят рублей.", "tok": [], "r": "Vsego pyatdesyat rubley.", "alt": [], "t": {"en": ["Fifty roubles in total.", "That's fifty roubles altogether."]}},
+    {"s": "Один литр молока, пожалуйста.", "tok": [], "r": "Odin litr moloka, pozhaluysta.", "alt": [], "t": {"en": ["One litre of milk, please.", "A litre of milk, please."]}},
+    {"s": "Где мой кошелёк?", "tok": [], "r": "Gde moy koshelyok?", "alt": [], "t": {"en": ["Where's my wallet?", "Where is my wallet?"]}},
+    {"s": "Мне двенадцать лет.", "tok": [], "r": "Mne dvenadtsat let.", "alt": [], "t": {"en": ["I'm twelve.", "I am twelve years old."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "At the fruit stall"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "Здравствуйте! Сколько стоит яблоко?",
+        "tok": [],
+        "r": "Zdravstvuyte! Skolko stoit yabloko?",
+        "t": {
+          "en": "Hello! How much is an apple?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Яблоко – десять рублей.",
+        "tok": [],
+        "r": "Yabloko – desyat rubley.",
+        "t": {
+          "en": "An apple is ten roubles."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "А банан?",
+        "tok": [],
+        "r": "A banan?",
+        "t": {
+          "en": "And a banana?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Банан стоит восемь рублей.",
+        "tok": [],
+        "r": "Banan stoit vosem rubley.",
+        "t": {
+          "en": "A banana is eight roubles."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Хорошо. Можно два яблока и банан?",
+        "tok": [],
+        "r": "Khorosho. Mozhno dva yabloka i banan?",
+        "t": {
+          "en": "OK. Can I have two apples and a banana?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Да, конечно. Двадцать восемь рублей.",
+        "tok": [],
+        "r": "Da, konechno. Dvadtsat vosem rubley.",
+        "t": {
+          "en": "Yes, of course. Twenty-eight roubles."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Вот, пожалуйста.",
+        "tok": [],
+        "r": "Vot, pozhaluysta.",
+        "t": {
+          "en": "Here you are."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Спасибо! До свидания!",
+        "tok": [],
+        "r": "Spasibo! Do svidaniya!",
+        "t": {
+          "en": "Thank you! Goodbye!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "How much is one apple?"
+        },
+        "opts": {
+          "en": [
+            "8 roubles",
+            "10 roubles",
+            "20 roubles"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "What does the pet buy?"
+        },
+        "opts": {
+          "en": [
+            "two apples and a banana",
+            "two bananas and an apple",
+            "four tomatoes"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "The watermelon"},
+    "lines": [
+      {"who": "text", "s": "Мама и я на рынке.", "tok": [], "r": "Mama i ya na rynke.", "t": {"en": "Mum and I are at the market."}},
+      {"who": "text", "s": "Мама хочет арбуз.", "tok": [], "r": "Mama khochet arbuz.", "t": {"en": "Mum wants a watermelon."}},
+      {"who": "text", "s": "– Сколько стоит арбуз? – Пятьсот рублей.", "tok": [], "r": "– Skolko stoit arbuz? – Pyatsot rubley.", "t": {"en": "\"How much is the watermelon?\" \"Five hundred roubles.\""}},
+      {"who": "text", "s": "– Пятьсот? Дорого! А дыня? – Сто.", "tok": [], "r": "– Pyatsot? Dorogo! A dynya? – Sto.", "t": {"en": "\"Five hundred? That's expensive! And the melon?\" \"A hundred.\""}},
+      {"who": "text", "s": "Мама покупает дыню, два огурца и пять помидоров.", "tok": [], "r": "Mama pokupaet dynyu, dva ogurtsa i pyat pomidorov.", "t": {"en": "Mum buys a melon, two cucumbers and five tomatoes."}},
+      {"who": "text", "s": "– Всего двести рублей.", "tok": [], "r": "– Vsego dvesti rubley.", "t": {"en": "\"Two hundred roubles altogether.\""}},
+      {"who": "text", "s": "Мама платит картой.", "tok": [], "r": "Mama platit kartoy.", "t": {"en": "Mum pays by card."}},
+      {"who": "text", "s": "– А арбуз? Арбуз – двести рублей! Дёшево!", "tok": [], "r": "– A arbuz? Arbuz – dvesti rubley! Dyoshevo!", "t": {"en": "\"And the watermelon? The watermelon is two hundred roubles! Cheap!\""}},
+      {"who": "text", "s": "Конечно, мама покупает и арбуз.", "tok": [], "r": "Konechno, mama pokupaet i arbuz.", "t": {"en": "Of course, Mum buys the watermelon too."}}
+    ],
+    "questions": [
+      {"q": {"en": "How much is the watermelon at first?"}, "opts": {"en": ["100 roubles", "200 roubles", "500 roubles"]}, "a": 2},
+      {"q": {"en": "How does Mum pay?"}, "opts": {"en": ["In cash", "By card", "She doesn't pay"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u4s1", "words": ["pomidor", "kartoshka", "rediska", "banan", "apelsin", "persik", "vishnya", "arbuz", "dynya", "rynok", "karta"], "grammar": []},
+    {"key": "u4s2", "words": ["chislo", "nol", "odin", "dva", "tri", "chetyre", "pyat", "shest", "sem", "vosem", "devyat", "desyat", "odinnadtsat", "dvenadtsat", "trinadtsat", "chetyrnadtsat", "pyatnadtsat", "shestnadtsat", "semnadtsat", "vosemnadtsat", "devyatnadtsat", "dvadtsat", "tridtsat", "sorok", "pyatdesyat", "pervyy", "vtoroy", "tretiy", "ogurets", "konechno"], "grammar": ["numbers"]},
+    {"key": "u4s3", "words": ["skolko", "skolko_stoit", "stoit", "rubl", "kopeyka", "shestdesyat", "semdesyat", "vosemdesyat", "devyanosto", "sto", "dvesti", "pyatsot", "tysyacha", "dorogo", "dyoshevo"], "grammar": ["rubles"]},
+    {"key": "u4s4", "words": ["pokupat", "platit", "vsego", "sdacha", "koshelyok", "shtuka", "gramm", "litr", "polovina"], "grammar": []}
+  ]
+}

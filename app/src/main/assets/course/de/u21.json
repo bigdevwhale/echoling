@@ -1,0 +1,959 @@
+{
+  "id": "u21",
+  "level": "B1",
+  "place": "home",
+  "title": {
+    "en": "Memories",
+    "ru": "Воспоминания"
+  },
+  "words": [
+    {"id": "die_erinnerung", "w": "die Erinnerung", "r": "", "k": "", "g": "f", "t": {"en": ["memory", "recollection"], "ru": ["воспоминание", "память"]}, "pic": ""},
+    {"id": "sich_erinnern", "w": "sich erinnern (an)", "r": "", "k": "", "g": "", "t": {"en": ["to remember"], "ru": ["помнить", "вспоминать"]}, "pic": ""},
+    {"id": "die_kindheit", "w": "die Kindheit", "r": "", "k": "", "g": "f", "t": {"en": ["childhood"], "ru": ["детство"]}, "pic": ""},
+    {"id": "die_jugend", "w": "die Jugend", "r": "", "k": "", "g": "f", "t": {"en": ["youth", "teenage years"], "ru": ["юность", "молодость"]}, "pic": ""},
+    {"id": "das_erlebnis", "w": "das Erlebnis", "r": "", "k": "", "g": "n", "t": {"en": ["experience", "event (something you lived through)"], "ru": ["впечатление", "событие (пережитое)"]}, "pic": ""},
+    {"id": "die_erfahrung", "w": "die Erfahrung", "r": "", "k": "", "g": "f", "t": {"en": ["experience (knowledge you gain)"], "ru": ["опыт"]}, "pic": ""},
+    {"id": "das_foto", "w": "das Foto", "r": "", "k": "", "g": "n", "t": {"en": ["photo"], "ru": ["фотография", "фото"]}, "pic": "picture"},
+    {"id": "das_dorf", "w": "das Dorf", "r": "", "k": "", "g": "n", "t": {"en": ["village"], "ru": ["деревня", "село"]}, "pic": "village", "f": ["dörfern"]},
+    {"id": "die_grosseltern", "w": "die Großeltern", "r": "", "k": "", "g": "pl", "t": {"en": ["grandparents"], "ru": ["бабушка и дедушка"]}, "pic": ""},
+    {"id": "der_nachbar", "w": "der Nachbar", "r": "", "k": "", "g": "m", "t": {"en": ["neighbour"], "ru": ["сосед"]}, "pic": "neighbour"},
+    {"id": "aufwachsen", "w": "aufwachsen", "r": "", "k": "", "g": "", "t": {"en": ["to grow up"], "ru": ["вырасти", "расти"]}, "pic": "", "f": ["aufgewachsen", "aufzuwachsen"]},
+    {"id": "umziehen", "w": "umziehen", "r": "", "k": "", "g": "", "t": {"en": ["to move (house)"], "ru": ["переезжать"]}, "pic": "", "f": ["umgezogen"]},
+    {"id": "erleben", "w": "erleben", "r": "", "k": "", "g": "", "t": {"en": ["to experience", "to go through"], "ru": ["пережить", "испытать"]}, "pic": ""},
+    {"id": "damals", "w": "damals", "r": "", "k": "", "g": "", "t": {"en": ["back then", "at that time"], "ru": ["тогда", "в то время"]}, "pic": ""},
+    {"id": "einmal", "w": "einmal", "r": "", "k": "", "g": "", "t": {"en": ["once", "one time"], "ru": ["однажды", "один раз"]}, "pic": ""},
+    {"id": "ploetzlich", "w": "plötzlich", "r": "", "k": "", "g": "", "t": {"en": ["suddenly"], "ru": ["вдруг", "внезапно"]}, "pic": ""},
+    {"id": "jung", "w": "jung", "r": "", "k": "", "g": "", "t": {"en": ["young"], "ru": ["молодой"]}, "pic": ""},
+    {"id": "gluecklich", "w": "glücklich", "r": "", "k": "", "g": "", "t": {"en": ["happy"], "ru": ["счастливый"]}, "pic": "happy"},
+    {"id": "das_ereignis", "w": "das Ereignis", "r": "", "k": "", "g": "n", "t": {"en": ["event"], "ru": ["событие"]}, "pic": ""},
+    {"id": "das_abenteuer", "w": "das Abenteuer", "r": "", "k": "", "g": "n", "t": {"en": ["adventure"], "ru": ["приключение"]}, "pic": ""},
+    {"id": "der_augenblick", "w": "der Augenblick", "r": "", "k": "", "g": "m", "t": {"en": ["moment", "instant"], "ru": ["мгновение", "момент"]}, "pic": ""},
+    {"id": "die_heimatstadt", "w": "die Heimatstadt", "r": "", "k": "", "g": "f", "t": {"en": ["hometown"], "ru": ["родной город"]}, "pic": ""},
+    {"id": "das_heimweh", "w": "das Heimweh", "r": "", "k": "", "g": "n", "t": {"en": ["homesickness"], "ru": ["тоска по дому", "тоска по родине"]}, "pic": ""},
+    {"id": "die_sehnsucht", "w": "die Sehnsucht", "r": "", "k": "", "g": "f", "t": {"en": ["longing", "yearning"], "ru": ["тоска", "стремление"]}, "pic": ""},
+    {"id": "der_umzug", "w": "der Umzug", "r": "", "k": "", "g": "m", "t": {"en": ["move (house)", "relocation"], "ru": ["переезд"]}, "pic": ""},
+    {"id": "das_elternhaus", "w": "das Elternhaus", "r": "", "k": "", "g": "n", "t": {"en": ["parents' home", "family home"], "ru": ["родительский дом"]}, "pic": ""},
+    {"id": "die_schulzeit", "w": "die Schulzeit", "r": "", "k": "", "g": "f", "t": {"en": ["school days", "schooldays"], "ru": ["школьные годы"]}, "pic": ""},
+    {"id": "das_tagebuch", "w": "das Tagebuch", "r": "", "k": "", "g": "n", "t": {"en": ["diary"], "ru": ["дневник"]}, "pic": "diary"},
+    {"id": "das_fotoalbum", "w": "das Fotoalbum", "r": "", "k": "", "g": "n", "t": {"en": ["photo album"], "ru": ["фотоальбом"]}, "pic": "photo_album"},
+    {"id": "das_andenken", "w": "das Andenken", "r": "", "k": "", "g": "n", "t": {"en": ["keepsake", "souvenir"], "ru": ["память", "сувенир на память"]}, "pic": "souvenir"},
+    {"id": "die_geburt", "w": "die Geburt", "r": "", "k": "", "g": "f", "t": {"en": ["birth"], "ru": ["рождение"]}, "pic": ""},
+    {"id": "der_tod", "w": "der Tod", "r": "", "k": "", "g": "m", "t": {"en": ["death"], "ru": ["смерть"]}, "pic": "funeral"},
+    {"id": "der_ruhestand", "w": "der Ruhestand", "r": "", "k": "", "g": "m", "t": {"en": ["retirement"], "ru": ["пенсия", "выход на пенсию"]}, "pic": "retirement"},
+    {"id": "der_lebensabschnitt", "w": "der Lebensabschnitt", "r": "", "k": "", "g": "m", "t": {"en": ["stage of life", "chapter of life"], "ru": ["этап жизни"]}, "pic": ""},
+    {"id": "die_entscheidung", "w": "die Entscheidung", "r": "", "k": "", "g": "f", "t": {"en": ["decision"], "ru": ["решение"]}, "pic": ""},
+    {"id": "der_wendepunkt", "w": "der Wendepunkt", "r": "", "k": "", "g": "m", "t": {"en": ["turning point"], "ru": ["поворотный момент"]}, "pic": ""},
+    {"id": "der_zufall", "w": "der Zufall", "r": "", "k": "", "g": "m", "t": {"en": ["coincidence", "chance"], "ru": ["случайность", "совпадение"]}, "pic": ""},
+    {"id": "das_pech", "w": "das Pech", "r": "", "k": "", "g": "n", "t": {"en": ["bad luck"], "ru": ["невезение", "неудача"]}, "pic": ""},
+    {"id": "die_gelegenheit", "w": "die Gelegenheit", "r": "", "k": "", "g": "f", "t": {"en": ["opportunity", "chance"], "ru": ["возможность", "случай"]}, "pic": ""},
+    {"id": "die_lebenserfahrung", "w": "die Lebenserfahrung", "r": "", "k": "", "g": "f", "t": {"en": ["life experience"], "ru": ["жизненный опыт"]}, "pic": ""},
+    {"id": "die_erziehung", "w": "die Erziehung", "r": "", "k": "", "g": "f", "t": {"en": ["upbringing", "education"], "ru": ["воспитание"]}, "pic": ""},
+    {"id": "der_freundeskreis", "w": "der Freundeskreis", "r": "", "k": "", "g": "m", "t": {"en": ["circle of friends"], "ru": ["круг друзей"]}, "pic": ""},
+    {"id": "der_jugendfreund", "w": "der Jugendfreund", "r": "", "k": "", "g": "m", "t": {"en": ["childhood friend", "friend from one's youth"], "ru": ["друг юности", "друг детства"]}, "pic": ""},
+    {"id": "das_klassentreffen", "w": "das Klassentreffen", "r": "", "k": "", "g": "n", "t": {"en": ["class reunion"], "ru": ["встреча одноклассников"]}, "pic": ""},
+    {"id": "der_geburtsort", "w": "der Geburtsort", "r": "", "k": "", "g": "m", "t": {"en": ["place of birth", "birthplace"], "ru": ["место рождения"]}, "pic": ""},
+    {"id": "die_biografie", "w": "die Biografie", "r": "", "k": "", "g": "f", "t": {"en": ["biography"], "ru": ["биография"]}, "pic": ""},
+    {"id": "der_rueckblick", "w": "der Rückblick", "r": "", "k": "", "g": "m", "t": {"en": ["look back", "retrospective"], "ru": ["взгляд назад", "ретроспектива"]}, "pic": ""},
+    {"id": "der_dachboden", "w": "der Dachboden", "r": "", "k": "", "g": "m", "t": {"en": ["attic", "loft"], "ru": ["чердак"]}, "pic": "attic"},
+    {"id": "die_kiste", "w": "die Kiste", "r": "", "k": "", "g": "f", "t": {"en": ["box", "crate"], "ru": ["ящик", "коробка"]}, "pic": "box"},
+    {"id": "der_lebensweg", "w": "der Lebensweg", "r": "", "k": "", "g": "m", "t": {"en": ["path of life", "life's journey"], "ru": ["жизненный путь"]}, "pic": ""},
+    {"id": "die_kindheitserinnerung", "w": "die Kindheitserinnerung", "r": "", "k": "", "g": "f", "t": {"en": ["childhood memory"], "ru": ["детское воспоминание", "воспоминание детства"]}, "pic": ""},
+    {"id": "zurueckdenken", "w": "zurückdenken (an)", "r": "", "k": "", "g": "", "t": {"en": ["to think back (to)"], "ru": ["вспоминать", "мысленно возвращаться"]}, "pic": ""},
+    {"id": "aufgeben", "w": "aufgeben", "r": "", "k": "", "g": "", "t": {"en": ["to give up"], "ru": ["сдаваться", "бросать"]}, "pic": ""},
+    {"id": "verbringen", "w": "verbringen", "r": "", "k": "", "g": "", "t": {"en": ["to spend (time)"], "ru": ["проводить (время)"]}, "pic": "", "f": ["verbracht"]},
+    {"id": "gruenden", "w": "gründen", "r": "", "k": "", "g": "", "t": {"en": ["to found", "to start"], "ru": ["основать", "создать"]}, "pic": ""},
+    {"id": "sich_trauen", "w": "sich trauen", "r": "", "k": "", "g": "", "t": {"en": ["to dare"], "ru": ["осмелиться", "решиться"]}, "pic": "", "f": ["getraut"]},
+    {"id": "zurueckkehren", "w": "zurückkehren", "r": "", "k": "", "g": "", "t": {"en": ["to return", "to come back"], "ru": ["вернуться"]}, "pic": ""},
+    {"id": "sich_gewoehnen", "w": "sich gewöhnen (an)", "r": "", "k": "", "g": "", "t": {"en": ["to get used to"], "ru": ["привыкать (к)"]}, "pic": ""},
+    {"id": "bereuen", "w": "bereuen", "r": "", "k": "", "g": "", "t": {"en": ["to regret"], "ru": ["жалеть (о)", "сожалеть"]}, "pic": ""},
+    {"id": "erfahren", "w": "erfahren", "r": "", "k": "", "g": "", "t": {"en": ["to find out", "to learn"], "ru": ["узнать"]}, "pic": "", "f": ["erfährt"]},
+    {"id": "geschehen", "w": "geschehen", "r": "", "k": "", "g": "", "t": {"en": ["to happen"], "ru": ["случиться", "произойти"]}, "pic": ""},
+    {"id": "ausprobieren", "w": "ausprobieren", "r": "", "k": "", "g": "", "t": {"en": ["to try out"], "ru": ["попробовать"]}, "pic": ""},
+    {"id": "ueberleben", "w": "überleben", "r": "", "k": "", "g": "", "t": {"en": ["to survive"], "ru": ["выжить", "пережить"]}, "pic": ""},
+    {"id": "aufbewahren", "w": "aufbewahren", "r": "", "k": "", "g": "", "t": {"en": ["to keep", "to store"], "ru": ["хранить"]}, "pic": "", "f": ["bewahrt"]},
+    {"id": "wegziehen", "w": "wegziehen", "r": "", "k": "", "g": "", "t": {"en": ["to move away"], "ru": ["уехать", "переехать"]}, "pic": ""},
+    {"id": "verwoehnen", "w": "verwöhnen", "r": "", "k": "", "g": "", "t": {"en": ["to spoil", "to pamper"], "ru": ["баловать"]}, "pic": ""},
+    {"id": "vorkommen", "w": "vorkommen", "r": "", "k": "", "g": "", "t": {"en": ["to happen", "to occur"], "ru": ["случаться", "бывать"]}, "pic": ""},
+    {"id": "inzwischen", "w": "inzwischen", "r": "", "k": "", "g": "", "t": {"en": ["meanwhile", "by now"], "ru": ["тем временем", "уже"]}, "pic": ""},
+    {"id": "seitdem", "w": "seitdem", "r": "", "k": "", "g": "", "t": {"en": ["since then"], "ru": ["с тех пор"]}, "pic": ""},
+    {"id": "jahrelang", "w": "jahrelang", "r": "", "k": "", "g": "", "t": {"en": ["for years"], "ru": ["годами", "много лет"]}, "pic": ""},
+    {"id": "unvergesslich", "w": "unvergesslich", "r": "", "k": "", "g": "", "t": {"en": ["unforgettable"], "ru": ["незабываемый"]}, "pic": ""},
+    {"id": "nostalgisch", "w": "nostalgisch", "r": "", "k": "", "g": "", "t": {"en": ["nostalgic"], "ru": ["ностальгический"]}, "pic": ""},
+    {"id": "sorglos", "w": "sorglos", "r": "", "k": "", "g": "", "t": {"en": ["carefree"], "ru": ["беззаботный"]}, "pic": ""},
+    {"id": "aufregend", "w": "aufregend", "r": "", "k": "", "g": "", "t": {"en": ["exciting"], "ru": ["волнующий", "захватывающий"]}, "pic": ""},
+    {"id": "ungewoehnlich", "w": "ungewöhnlich", "r": "", "k": "", "g": "", "t": {"en": ["unusual"], "ru": ["необычный"]}, "pic": ""},
+    {"id": "einzigartig", "w": "einzigartig", "r": "", "k": "", "g": "", "t": {"en": ["unique"], "ru": ["уникальный", "неповторимый"]}, "pic": ""},
+    {"id": "streng", "w": "streng", "r": "", "k": "", "g": "", "t": {"en": ["strict"], "ru": ["строгий"]}, "pic": ""},
+    {"id": "bisher", "w": "bisher", "r": "", "k": "", "g": "", "t": {"en": ["so far", "until now"], "ru": ["до сих пор", "пока что"]}, "pic": ""},
+    {"id": "schliesslich", "w": "schließlich", "r": "", "k": "", "g": "", "t": {"en": ["finally", "after all"], "ru": ["в конце концов", "наконец"]}, "pic": ""},
+    {"id": "anschliessend", "w": "anschließend", "r": "", "k": "", "g": "", "t": {"en": ["afterwards", "then"], "ru": ["затем", "после этого"]}, "pic": ""},
+    {"id": "kaum", "w": "kaum", "r": "", "k": "", "g": "", "t": {"en": ["hardly", "barely"], "ru": ["едва", "почти не"]}, "pic": ""},
+    {"id": "von_klein_auf", "w": "von klein auf", "r": "", "k": "", "g": "", "t": {"en": ["from an early age", "since childhood"], "ru": ["с детства", "с малых лет"]}, "pic": ""},
+    {"id": "vor_langer_zeit", "w": "vor langer Zeit", "r": "", "k": "", "g": "", "t": {"en": ["a long time ago"], "ru": ["давным-давно", "много лет назад"]}, "pic": ""},
+    {"id": "zum_ersten_mal", "w": "zum ersten Mal", "r": "", "k": "", "g": "", "t": {"en": ["for the first time"], "ru": ["впервые", "в первый раз"]}, "pic": ""},
+    {"id": "im_nachhinein", "w": "im Nachhinein", "r": "", "k": "", "g": "", "t": {"en": ["in hindsight", "looking back"], "ru": ["задним числом", "оглядываясь назад"]}, "pic": ""},
+    {"id": "die_heimatstadt_verlassen", "w": "die Heimatstadt verlassen", "r": "", "k": "", "g": "f", "t": {"en": ["to leave one's hometown"], "ru": ["уехать из родного города"]}, "pic": ""},
+    {"id": "erfahrungen_sammeln", "w": "Erfahrungen sammeln", "r": "", "k": "", "g": "", "t": {"en": ["to gain experience"], "ru": ["набираться опыта"]}, "pic": ""},
+    {"id": "eine_entscheidung_treffen", "w": "eine Entscheidung treffen", "r": "", "k": "", "g": "", "t": {"en": ["to make a decision"], "ru": ["принять решение"]}, "pic": ""},
+    {"id": "der_mitschueler", "w": "der Mitschüler", "r": "", "k": "", "g": "m", "t": {"en": ["schoolmate", "classmate"], "ru": ["одноклассник", "соученик"]}, "pic": "student"},
+    {"id": "die_jugendzeit", "w": "die Jugendzeit", "r": "", "k": "", "g": "f", "t": {"en": ["youth", "teenage years"], "ru": ["юность", "молодые годы"]}, "pic": ""},
+    {"id": "das_erbstueck", "w": "das Erbstück", "r": "", "k": "", "g": "n", "t": {"en": ["heirloom"], "ru": ["семейная реликвия"]}, "pic": ""},
+    {"id": "der_lebenstraum", "w": "der Lebenstraum", "r": "", "k": "", "g": "m", "t": {"en": ["lifelong dream"], "ru": ["мечта всей жизни"]}, "pic": ""},
+    {"id": "erwachsen", "w": "erwachsen", "r": "", "k": "", "g": "", "t": {"en": ["grown-up", "adult"], "ru": ["взрослый"]}, "pic": ""},
+    {"id": "das_lebensjahr", "w": "das Lebensjahr", "r": "", "k": "", "g": "n", "t": {"en": ["year of one's life"], "ru": ["год жизни"]}, "pic": ""},
+    {"id": "sich_zurueckerinnern", "w": "sich zurückerinnern (an)", "r": "", "k": "", "g": "", "t": {"en": ["to remember back", "to recall"], "ru": ["вспоминать", "припоминать"]}, "pic": ""},
+    {"id": "der_jahrestag", "w": "der Jahrestag", "r": "", "k": "", "g": "m", "t": {"en": ["anniversary"], "ru": ["годовщина"]}, "pic": ""},
+    {"id": "die_hausgemeinschaft", "w": "die Hausgemeinschaft", "r": "", "k": "", "g": "f", "t": {"en": ["residents of a building", "house community"], "ru": ["соседи по дому"]}, "pic": ""},
+    {"id": "das_kinderzimmer", "w": "das Kinderzimmer", "r": "", "k": "", "g": "n", "t": {"en": ["children's room", "nursery"], "ru": ["детская"]}, "pic": "children_room"},
+    {"id": "der_schulweg", "w": "der Schulweg", "r": "", "k": "", "g": "m", "t": {"en": ["way to school"], "ru": ["дорога в школу"]}, "pic": ""},
+    {"id": "der_neuanfang", "w": "der Neuanfang", "r": "", "k": "", "g": "m", "t": {"en": ["fresh start", "new beginning"], "ru": ["новое начало", "начало с чистого листа"]}, "pic": ""},
+    {"id": "die_wurzeln", "w": "die Wurzeln", "r": "", "k": "", "g": "pl", "t": {"en": ["roots"], "ru": ["корни"]}, "pic": ""},
+    {"id": "wiedersehen", "w": "wiedersehen", "r": "", "k": "", "g": "", "t": {"en": ["to see again"], "ru": ["снова увидеть", "увидеться снова"]}, "pic": "", "f": ["wiedergesehen"]},
+    {"id": "der_abschied", "w": "der Abschied", "r": "", "k": "", "g": "m", "t": {"en": ["farewell", "parting"], "ru": ["прощание", "расставание"]}, "pic": ""},
+    {"id": "die_kindheitsfreundin", "w": "die Kindheitsfreundin", "r": "", "k": "", "g": "f", "t": {"en": ["childhood friend (female)"], "ru": ["подруга детства"]}, "pic": ""},
+    {"id": "der_meilenstein", "w": "der Meilenstein", "r": "", "k": "", "g": "m", "t": {"en": ["milestone"], "ru": ["веха", "важный этап"]}, "pic": ""},
+    {"id": "frueher_oder_spaeter", "w": "früher oder später", "r": "", "k": "", "g": "", "t": {"en": ["sooner or later"], "ru": ["рано или поздно"]}, "pic": ""},
+    {"id": "die_anekdote", "w": "die Anekdote", "r": "", "k": "", "g": "f", "t": {"en": ["anecdote"], "ru": ["забавная история", "анекдот из жизни"]}, "pic": ""},
+    {"id": "leben_das_leben", "w": "leben, das Leben", "r": "", "k": "", "g": "", "t": {"en": ["live", "life"], "ru": ["жить", "жизнь"]}, "pic": "", "f": ["gelebt", "leben", "lebens", "lebt"]},
+    {"id": "daran", "w": "daran", "r": "", "k": "", "g": "", "t": {"en": ["of it, about it, on it"], "ru": ["об этом, о том"]}, "pic": ""},
+    {"id": "ungefahr", "w": "ungefähr", "r": "", "k": "", "g": "", "t": {"en": ["about, approximately"], "ru": ["примерно, около"]}, "pic": ""},
+    {"id": "richtig", "w": "richtig", "r": "", "k": "", "g": "", "t": {"en": ["right, correct"], "ru": ["правильный, верный"]}, "pic": "", "f": ["richtig", "richtige"]},
+    {"id": "rein", "w": "rein", "r": "", "k": "", "g": "", "t": {"en": ["pure, sheer", "(colloq.) in, inside"], "ru": ["чистый", "(разг.) внутрь"]}, "pic": "", "f": ["rein", "reiner"]},
+    {"id": "wiedertreffen", "w": "wiedertreffen", "r": "", "k": "", "g": "", "t": {"en": ["meet again"], "ru": ["снова встретить(ся)"]}, "pic": "", "f": ["wiedergetroffen"]},
+    {"id": "romantisch", "w": "romantisch", "r": "", "k": "", "g": "", "t": {"en": ["romantic"], "ru": ["романтичный"]}, "pic": ""},
+    {"id": "die_geschichte", "w": "die Geschichte", "r": "", "k": "", "g": "f", "t": {"en": ["story", "history"], "ru": ["история", "рассказ"]}, "pic": ""},
+    {"id": "kennenlernen", "w": "kennenlernen", "r": "", "k": "", "g": "", "t": {"en": ["to get to know", "to meet (for the first time)"], "ru": ["познакомиться", "знакомиться"]}, "pic": "", "f": ["kennengelernt"]},
+    {"id": "der_krieg", "w": "der Krieg", "r": "", "k": "", "g": "m", "t": {"en": ["war"], "ru": ["война"]}, "pic": ""},
+    {"id": "wichtig", "w": "wichtig", "r": "", "k": "", "g": "", "t": {"en": ["important"], "ru": ["важный"]}, "pic": "", "f": ["wichtige"]},
+    {"id": "die_wahrheit", "w": "die Wahrheit", "r": "", "k": "", "g": "f", "t": {"en": ["truth"], "ru": ["правда", "истина"]}, "pic": ""},
+    {"id": "auswandern", "w": "auswandern", "r": "", "k": "", "g": "", "t": {"en": ["to emigrate"], "ru": ["эмигрировать", "уезжать из страны"]}, "pic": "", "f": ["ausgewandert"]},
+    {"id": "peinlich", "w": "peinlich", "r": "", "k": "", "g": "", "t": {"en": ["embarrassing", "awkward"], "ru": ["неловкий", "стыдный"]}, "pic": "", "f": ["peinlichste"]},
+    {"id": "sich_veraendern", "w": "sich verändern", "r": "", "k": "", "g": "", "t": {"en": ["to change"], "ru": ["меняться", "изменяться"]}, "pic": "", "f": ["verändert"]}
+  ],
+  "grammar": [
+    {
+      "id": "praeteritum_regular",
+      "title": {
+        "en": "Telling the past: Präteritum of regular verbs",
+        "ru": "Прошедшее время Präteritum: слабые глаголы"
+      },
+      "note": {
+        "en": "German has a second past tense, the Präteritum. In speech people mostly use the Perfekt, but in stories, memories and anything written the Präteritum is normal. Regular verbs add -te to the stem: wohnen → ich wohnte, spielen → er spielte. ich and er/sie/es have the same form. If the stem ends in -t or -d (or a hard cluster like regn-), add -ete: arbeiten → arbeitete, regnen → regnete.",
+        "ru": "В немецком есть второе прошедшее время – Präteritum. В разговоре чаще говорят в Perfekt, а вот в рассказах, воспоминаниях и в письменной речи Präteritum – обычное дело. Слабые (правильные) глаголы получают -te после основы: wohnen → ich wohnte, spielen → er spielte. У ich и er/sie/es форма одинаковая. Если основа кончается на -t или -d (или на неудобное сочетание, как regn-), добавляется -ete: arbeiten → arbeitete, regnen → regnete."
+      },
+      "table": [
+        [
+          "ich",
+          "wohnte",
+          "arbeitete"
+        ],
+        [
+          "du",
+          "wohntest",
+          "arbeitetest"
+        ],
+        [
+          "er / sie / es",
+          "wohnte",
+          "arbeitete"
+        ],
+        [
+          "wir",
+          "wohnten",
+          "arbeiteten"
+        ],
+        [
+          "ihr",
+          "wohntet",
+          "arbeitetet"
+        ],
+        [
+          "sie / Sie",
+          "wohnten",
+          "arbeiteten"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Als Kind wohnte ich in einem kleinen Dorf.",
+          "t": {
+            "en": "As a child I lived in a small village.",
+            "ru": "В детстве я жил в маленькой деревне."
+          }
+        },
+        {
+          "s": "Meine Oma kochte jeden Sonntag für die ganze Familie.",
+          "t": {
+            "en": "Every Sunday my grandma cooked for the whole family.",
+            "ru": "Каждое воскресенье бабушка готовила на всю семью."
+          }
+        },
+        {
+          "s": "Wir spielten den ganzen Tag im Wald.",
+          "t": {
+            "en": "We played in the woods all day long.",
+            "ru": "Мы целыми днями играли в лесу."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Damals ___ wir in einem Dorf.",
+          "a": "wohnten",
+          "opts": [
+            "wohnten",
+            "wohnte",
+            "wohntet"
+          ],
+          "t": {
+            "en": "Back then we lived in a village.",
+            "ru": "Тогда мы жили в деревне."
+          },
+          "why": {
+            "en": "wir → wohnten",
+            "ru": "wir → wohnten"
+          }
+        },
+        {
+          "s": "Mein Opa ___ in einer Fabrik.",
+          "a": "arbeitete",
+          "opts": [
+            "arbeitete",
+            "arbeitte",
+            "arbeiteten"
+          ],
+          "t": {
+            "en": "My grandpa worked in a factory.",
+            "ru": "Дедушка работал на заводе."
+          },
+          "why": {
+            "en": "stem ends in -t → arbeit-ete",
+            "ru": "основа на -t → arbeit-ete"
+          }
+        },
+        {
+          "s": "Ich ___ damals oft Gitarre.",
+          "a": "spielte",
+          "opts": [
+            "spielte",
+            "spielten",
+            "spieltest"
+          ],
+          "t": {
+            "en": "Back then I often played the guitar.",
+            "ru": "Тогда я часто играл на гитаре."
+          },
+          "why": {
+            "en": "ich → spielte",
+            "ru": "ich → spielte"
+          }
+        },
+        {
+          "s": "Jeden Sommer ___ meine Eltern Urlaub am See.",
+          "a": "machten",
+          "opts": [
+            "machten",
+            "machte",
+            "machtet"
+          ],
+          "t": {
+            "en": "Every summer my parents went on holiday to the lake.",
+            "ru": "Каждое лето родители отдыхали на озере."
+          },
+          "why": {
+            "en": "meine Eltern = sie (plural) → machten",
+            "ru": "meine Eltern = sie (мн. ч.) → machten"
+          }
+        },
+        {
+          "s": "Ihr ___ in der Schule viel Englisch.",
+          "a": "lerntet",
+          "opts": [
+            "lerntet",
+            "lernten",
+            "lernte"
+          ],
+          "t": {
+            "en": "You learned a lot of English at school.",
+            "ru": "В школе вы много учили английский."
+          },
+          "why": {
+            "en": "ihr → lerntet",
+            "ru": "ihr → lerntet"
+          }
+        },
+        {
+          "s": "Am Abend ___ es plötzlich.",
+          "a": "regnete",
+          "opts": [
+            "regnete",
+            "regnte",
+            "regneten"
+          ],
+          "t": {
+            "en": "In the evening it suddenly rained.",
+            "ru": "Вечером вдруг пошёл дождь."
+          },
+          "why": {
+            "en": "regn- + -ete, so it's easy to say",
+            "ru": "regn- + -ete, чтобы легче произносить"
+          }
+        },
+        {
+          "s": "Was ___ du als Kind am liebsten?",
+          "a": "spieltest",
+          "opts": [
+            "spieltest",
+            "spielte",
+            "spieltet"
+          ],
+          "t": {
+            "en": "What did you like playing most as a child?",
+            "ru": "Во что ты больше всего любил играть в детстве?"
+          },
+          "why": {
+            "en": "du → spieltest",
+            "ru": "du → spieltest"
+          }
+        }
+      ]
+    },
+    {
+      "id": "als_wenn_vergangenheit",
+      "title": {
+        "en": "When in the past: als or wenn?",
+        "ru": "«Когда» в прошлом: als или wenn?"
+      },
+      "note": {
+        "en": "Both als and wenn mean 'when' and send the verb to the end. For one single event or one period in the past, use als: Als ich zehn war … For things that happened again and again in the past, use (immer) wenn. For the present and the future it's always wenn. If the clause comes first, the main clause starts with its verb: Als ich jung war, machte ich viel Sport.",
+        "ru": "И als, и wenn значат «когда» и отправляют глагол в конец. Если речь об одном событии или одном периоде в прошлом – als: Als ich zehn war … Если что-то повторялось много раз – (immer) wenn. О настоящем и будущем – всегда wenn. Если придаточное стоит первым, главное предложение начинается с глагола: Als ich jung war, machte ich viel Sport."
+      },
+      "table": [
+        [
+          "einmal in der Vergangenheit",
+          "als"
+        ],
+        [
+          "oft / immer in der Vergangenheit",
+          "(immer) wenn"
+        ],
+        [
+          "Gegenwart und Zukunft",
+          "wenn"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Als ich sechs war, sind wir nach Hamburg umgezogen.",
+          "t": {
+            "en": "When I was six, we moved to Hamburg.",
+            "ru": "Когда мне было шесть, мы переехали в Гамбург."
+          }
+        },
+        {
+          "s": "Immer wenn wir Oma besuchten, kochte sie Nudeln.",
+          "t": {
+            "en": "Whenever we visited Grandma, she made pasta.",
+            "ru": "Каждый раз, когда мы приезжали к бабушке, она варила макароны."
+          }
+        },
+        {
+          "s": "Als ich das alte Foto sah, erinnerte ich mich an alles.",
+          "t": {
+            "en": "When I saw the old photo, I remembered everything.",
+            "ru": "Когда я увидел старую фотографию, я всё вспомнил."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "___ ich ein Kind war, hatten wir einen Hund.",
+          "a": "Als",
+          "opts": [
+            "Als",
+            "Wenn",
+            "Wann"
+          ],
+          "t": {
+            "en": "When I was a child, we had a dog.",
+            "ru": "Когда я был маленьким, у нас была собака."
+          },
+          "why": {
+            "en": "one period in the past → als",
+            "ru": "один период в прошлом → als"
+          }
+        },
+        {
+          "s": "Immer ___ es regnete, spielten wir zu Hause.",
+          "a": "wenn",
+          "opts": [
+            "wenn",
+            "als",
+            "wann"
+          ],
+          "t": {
+            "en": "Whenever it rained, we played at home.",
+            "ru": "Когда шёл дождь, мы всегда играли дома."
+          },
+          "why": {
+            "en": "again and again → immer wenn",
+            "ru": "повторялось много раз → immer wenn"
+          }
+        },
+        {
+          "s": "Ich war so glücklich, ___ ich den Brief bekommen habe.",
+          "a": "als",
+          "opts": [
+            "als",
+            "wenn",
+            "wann"
+          ],
+          "t": {
+            "en": "I was so happy when I got the letter.",
+            "ru": "Я так обрадовался, когда получил письмо."
+          },
+          "why": {
+            "en": "one event in the past → als",
+            "ru": "одно событие в прошлом → als"
+          }
+        },
+        {
+          "s": "___ ich nach Hause komme, rufe ich dich an.",
+          "a": "Wenn",
+          "opts": [
+            "Wenn",
+            "Als",
+            "Wann"
+          ],
+          "t": {
+            "en": "When I get home, I'll call you.",
+            "ru": "Когда приду домой, позвоню тебе."
+          },
+          "why": {
+            "en": "future → wenn",
+            "ru": "будущее → wenn"
+          }
+        },
+        {
+          "s": "Jedes Mal, ___ wir Oma besuchten, gab es Kuchen.",
+          "a": "wenn",
+          "opts": [
+            "wenn",
+            "als",
+            "dass"
+          ],
+          "t": {
+            "en": "Every time we visited Grandma, there was cake.",
+            "ru": "Каждый раз, когда мы приезжали к бабушке, был пирог."
+          },
+          "why": {
+            "en": "jedes Mal = repeated → wenn",
+            "ru": "jedes Mal – повтор → wenn"
+          }
+        },
+        {
+          "s": "___ ich nach Wien kam, sprach ich kein Deutsch.",
+          "a": "Als",
+          "opts": [
+            "Als",
+            "Wenn",
+            "Ob"
+          ],
+          "t": {
+            "en": "When I came to Vienna, I didn't speak any German.",
+            "ru": "Когда я приехал в Вену, я совсем не говорил по-немецки."
+          },
+          "why": {
+            "en": "one event in the past → als",
+            "ru": "одно событие в прошлом → als"
+          }
+        },
+        {
+          "s": "Als ich jung war, ___ viel Sport.",
+          "a": "machte ich",
+          "opts": [
+            "machte ich",
+            "ich machte",
+            "machte"
+          ],
+          "t": {
+            "en": "When I was young, I did a lot of sport.",
+            "ru": "В молодости я много занимался спортом."
+          },
+          "why": {
+            "en": "after the als-clause the verb comes first",
+            "ru": "после придаточного с als глагол идёт первым"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Ich erinnere mich gern an meine Kindheit.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I like remembering my childhood.",
+          "I have fond memories of my childhood."
+        ],
+        "ru": [
+          "Я с удовольствием вспоминаю своё детство.",
+          "У меня тёплые воспоминания о детстве."
+        ]
+      }
+    },
+    {
+      "s": "Als Kind wohnte ich bei meinen Großeltern in einem Dorf.",
+      "tok": [],
+      "r": "",
+      "alt": [
+        "Als Kind habe ich bei meinen Großeltern in einem Dorf gewohnt."
+      ],
+      "t": {
+        "en": [
+          "As a child I lived with my grandparents in a village."
+        ],
+        "ru": [
+          "В детстве я жил у бабушки с дедушкой в деревне."
+        ]
+      }
+    },
+    {
+      "s": "Unser Nachbar hatte einen großen Hund und drei Katzen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Our neighbour had a big dog and three cats."
+        ],
+        "ru": [
+          "У нашего соседа была большая собака и три кошки."
+        ]
+      }
+    },
+    {
+      "s": "Mit zwölf Jahren bin ich mit meinen Eltern nach Leipzig umgezogen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "At twelve I moved to Leipzig with my parents."
+        ],
+        "ru": [
+          "В двенадцать лет я переехал с родителями в Лейпциг."
+        ]
+      }
+    },
+    {
+      "s": "Ich bin auf dem Land aufgewachsen, nicht in der Stadt.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I grew up in the countryside, not in the city."
+        ],
+        "ru": [
+          "Я вырос в деревне, а не в городе."
+        ]
+      }
+    },
+    {
+      "s": "Damals fuhr nur ein Bus am Tag in unser Dorf.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Back then only one bus a day went to our village."
+        ],
+        "ru": [
+          "Тогда в нашу деревню ходил всего один автобус в день."
+        ]
+      }
+    },
+    {
+      "s": "Als ich das alte Foto sah, musste ich lachen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "When I saw the old photo, I had to laugh."
+        ],
+        "ru": [
+          "Когда я увидел старую фотографию, я не мог не рассмеяться.",
+          "Увидев старое фото, я рассмеялся."
+        ]
+      }
+    },
+    {
+      "s": "In meiner Jugend spielte ich jeden Tag Fußball.",
+      "tok": [],
+      "r": "",
+      "alt": [
+        "In meiner Jugend habe ich jeden Tag Fußball gespielt."
+      ],
+      "t": {
+        "en": [
+          "In my youth I played football every day."
+        ],
+        "ru": [
+          "В юности я каждый день играл в футбол."
+        ]
+      }
+    },
+    {
+      "s": "Das war ein tolles Erlebnis, das vergesse ich nie.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "That was an amazing experience, I'll never forget it."
+        ],
+        "ru": [
+          "Это было потрясающе, никогда не забуду."
+        ]
+      }
+    },
+    {
+      "s": "Hast du so etwas schon einmal erlebt?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Have you ever experienced anything like that?"
+        ],
+        "ru": [
+          "С тобой такое когда-нибудь случалось?",
+          "Ты когда-нибудь переживал что-то подобное?"
+        ]
+      }
+    },
+    {
+      "s": "Plötzlich stand meine alte Freundin vor der Tür.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Suddenly my old friend was standing at the door."
+        ],
+        "ru": [
+          "Вдруг на пороге появилась моя старая подруга."
+        ]
+      }
+    },
+    {
+      "s": "Nach drei Jahren habe ich meinen Bruder endlich wiedergesehen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "After three years I finally saw my brother again."
+        ],
+        "ru": [
+          "Через три года я наконец снова увидел брата."
+        ]
+      }
+    },
+    {
+      "s": "Im Ausland habe ich viele wichtige Erfahrungen gemacht.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I gained a lot of important experience abroad."
+        ],
+        "ru": [
+          "За границей я получил много важного опыта."
+        ]
+      }
+    },
+    {
+      "s": "Immer wenn es Kuchen gab, war ich glücklich.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Whenever there was cake, I was happy."
+        ],
+        "ru": [
+          "Когда был пирог, я всегда был счастлив."
+        ]
+      }
+    },
+    {
+      "s": "Meine Großeltern waren damals jung und hatten wenig Geld.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Back then my grandparents were young and didn't have much money."
+        ],
+        "ru": [
+          "Бабушка с дедушкой тогда были молодыми, и денег у них было мало."
+        ]
+      }
+    },
+    {
+      "s": "Erinnerst du dich an unseren ersten Urlaub am Meer?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Do you remember our first holiday by the sea?"
+        ],
+        "ru": [
+          "Помнишь наш первый отпуск на море?"
+        ]
+      }
+    },
+    {
+      "s": "Als ich klein war, wollte ich Koch werden.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "When I was little, I wanted to be a cook."
+        ],
+        "ru": [
+          "Когда я был маленьким, я хотел стать поваром."
+        ]
+      }
+    },
+    {"s": "Als Kind habe ich jeden Sommer bei meinen Großeltern verbracht.", "tok": [], "r": "", "alt": [], "t": {"en": ["As a child I spent every summer at my grandparents'."], "ru": ["В детстве я каждое лето проводил у бабушки с дедушкой."]}},
+    {"s": "Seitdem haben wir uns nicht mehr gesehen.", "tok": [], "r": "", "alt": [], "t": {"en": ["We haven't seen each other since then."], "ru": ["С тех пор мы больше не виделись."]}},
+    {"s": "Auf dem Dachboden habe ich eine Kiste mit alten Fotos gefunden.", "tok": [], "r": "", "alt": [], "t": {"en": ["I found a box of old photos in the attic."], "ru": ["На чердаке я нашёл коробку со старыми фотографиями."]}},
+    {"s": "Der Umzug nach Berlin war ein Wendepunkt in meinem Leben.", "tok": [], "r": "", "alt": [], "t": {"en": ["The move to Berlin was a turning point in my life."], "ru": ["Переезд в Берлин стал поворотным моментом в моей жизни."]}},
+    {"s": "Am Anfang hatte ich großes Heimweh.", "tok": [], "r": "", "alt": [], "t": {"en": ["At first I was very homesick."], "ru": ["Поначалу я очень скучал по дому."]}},
+    {"s": "Daran kann ich mich kaum erinnern.", "tok": [], "r": "", "alt": [], "t": {"en": ["I can hardly remember that."], "ru": ["Я это почти не помню."]}},
+    {"s": "Im Nachhinein war das die richtige Entscheidung.", "tok": [], "r": "", "alt": [], "t": {"en": ["In hindsight it was the right decision."], "ru": ["Оглядываясь назад, это было правильное решение."]}},
+    {"s": "Meine Eltern waren sehr streng, aber sie haben mich nie verwöhnt.", "tok": [], "r": "", "alt": [], "t": {"en": ["My parents were very strict, but they never spoiled me."], "ru": ["Родители были очень строгими, но никогда меня не баловали."]}},
+    {"s": "Ich bereue nichts, auch nicht die Fehler.", "tok": [], "r": "", "alt": [], "t": {"en": ["I don't regret anything, not even the mistakes."], "ru": ["Я ни о чём не жалею, даже об ошибках."]}},
+    {"s": "Mein Großvater ist nach dem Krieg nach Kanada ausgewandert.", "tok": [], "r": "", "alt": [], "t": {"en": ["My grandfather emigrated to Canada after the war."], "ru": ["Мой дедушка после войны эмигрировал в Канаду."]}},
+    {"s": "Es war reiner Zufall, dass wir uns wiedergetroffen haben.", "tok": [], "r": "", "alt": [], "t": {"en": ["It was pure coincidence that we met again."], "ru": ["Мы снова встретились по чистой случайности."]}},
+    {"s": "Beim Klassentreffen habe ich viele ehemalige Mitschüler wiedergesehen.", "tok": [], "r": "", "alt": [], "t": {"en": ["At the class reunion I saw many former classmates again."], "ru": ["На встрече одноклассников я увидел многих бывших одноклассников."]}},
+    {"s": "Ich habe mich schnell an das neue Leben gewöhnt.", "tok": [], "r": "", "alt": [], "t": {"en": ["I quickly got used to the new life."], "ru": ["Я быстро привык к новой жизни."]}},
+    {"s": "Diese Reise war ein unvergessliches Abenteuer.", "tok": [], "r": "", "alt": [], "t": {"en": ["This trip was an unforgettable adventure."], "ru": ["Эта поездка стала незабываемым приключением."]}},
+    {"s": "Meine Oma bewahrt alle meine Briefe in einer Kiste auf.", "tok": [], "r": "", "alt": [], "t": {"en": ["My grandma keeps all my letters in a box."], "ru": ["Бабушка хранит все мои письма в коробке."]}},
+    {"s": "Erst Jahre später habe ich die Wahrheit erfahren.", "tok": [], "r": "", "alt": [], "t": {"en": ["Only years later did I find out the truth."], "ru": ["Правду я узнал только спустя годы."]}},
+    {"s": "Von klein auf wollte ich Ärztin werden.", "tok": [], "r": "", "alt": [], "t": {"en": ["Since childhood I wanted to become a doctor."], "ru": ["С детства я хотела стать врачом."]}},
+    {"s": "Was war der peinlichste Moment deiner Schulzeit?", "tok": [], "r": "", "alt": [], "t": {"en": ["What was the most embarrassing moment of your school days?"], "ru": ["Какой момент в школе был для тебя самым неловким?"]}},
+    {"s": "Nach vierzig Jahren im Beruf ist mein Vater jetzt im Ruhestand.", "tok": [], "r": "", "alt": [], "t": {"en": ["After forty years of work my father is now retired."], "ru": ["После сорока лет работы мой отец теперь на пенсии."]}},
+    {"s": "Ich habe damals jeden Abend Tagebuch geschrieben.", "tok": [], "r": "", "alt": [], "t": {"en": ["Back then I wrote in my diary every evening."], "ru": ["Тогда я каждый вечер вёл дневник."]}},
+    {"s": "Im Ausland habe ich viele wichtige Erfahrungen gesammelt.", "tok": [], "r": "", "alt": [], "t": {"en": ["I gained a lot of important experience abroad."], "ru": ["За границей я набрался важного опыта."]}},
+    {"s": "Wir sind in einem kleinen Dorf aufgewachsen und hatten eine sorglose Kindheit.", "tok": [], "r": "", "alt": [], "t": {"en": ["We grew up in a small village and had a carefree childhood."], "ru": ["Мы выросли в маленькой деревне, и детство у нас было беззаботное."]}},
+    {"s": "Inzwischen hat sich die Stadt sehr verändert.", "tok": [], "r": "", "alt": [], "t": {"en": ["The city has changed a lot since then."], "ru": ["С тех пор город сильно изменился."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Grandma's photo album",
+      "ru": "Бабушкин фотоальбом"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Schau mal, hier ist ein altes Foto von mir.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Look, here's an old photo of me.",
+          "ru": "Смотри, вот моя старая фотография."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Wow! Wie alt warst du da?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Wow! How old were you there?",
+          "ru": "Ого! Сколько тебе тут лет?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Ungefähr zwanzig. Damals wohnte ich noch in einem kleinen Dorf.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "About twenty. Back then I still lived in a small village.",
+          "ru": "Около двадцати. Я тогда ещё жила в маленькой деревне."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Und wer ist der junge Mann neben dir?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "And who's the young man next to you?",
+          "ru": "А кто этот молодой человек рядом с тобой?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Das ist dein Opa. Wir haben uns auf einem Fest kennengelernt.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "That's your grandpa. We met at a festival.",
+          "ru": "Это твой дедушка. Мы познакомились на празднике."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Wirklich? Erzähl mal! Wie war das?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Really? Tell me! What was it like?",
+          "ru": "Правда? Расскажи! Как это было?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Es regnete, und er hatte keinen Schirm. Ich hatte zwei.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "It was raining and he had no umbrella. I had two.",
+          "ru": "Шёл дождь, а у него не было зонта. А у меня было два."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Ha! Und dann?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Ha! And then?",
+          "ru": "Ха! А дальше?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Ich habe ihm einen gegeben, und er hat mich nach Hause gebracht.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I gave him one, and he walked me home.",
+          "ru": "Я дала ему один, и он проводил меня до дома."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Das ist ja romantisch!",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "That's so romantic!",
+          "ru": "Как романтично!"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Ein Jahr später haben wir geheiratet. Ich erinnere mich an jeden Tag.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "A year later we got married. I remember every single day.",
+          "ru": "Через год мы поженились. Я помню каждый день."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Was für eine schöne Geschichte!",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "What a lovely story!",
+          "ru": "Какая чудесная история!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Where did the grandparents meet?",
+          "ru": "Где познакомились бабушка с дедушкой?"
+        },
+        "opts": {
+          "en": [
+            "at a festival",
+            "at school",
+            "at the station"
+          ],
+          "ru": [
+            "на празднике",
+            "в школе",
+            "на вокзале"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What didn't Grandpa have?",
+          "ru": "Чего не было у дедушки?"
+        },
+        "opts": {
+          "en": [
+            "an umbrella",
+            "money",
+            "a car"
+          ],
+          "ru": [
+            "зонта",
+            "денег",
+            "машины"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "The diary in the attic", "ru": "Дневник на чердаке"},
+    "names": ["Ella", "Karl"],
+    "lines": [
+      {"who": "text", "s": "Am Sonntag ist Ella mit ihrer Oma auf dem Dachboden.", "tok": [], "r": "", "t": {"en": "On Sunday Ella is up in the attic with her grandma.", "ru": "В воскресенье Элла с бабушкой разбирают чердак."}},
+      {"who": "text", "s": "In einer alten Kiste findet sie Fotos, ein Fotoalbum und ein kleines Tagebuch.", "tok": [], "r": "", "t": {"en": "In an old box she finds photos, a photo album and a small diary.", "ru": "В старом ящике она находит фотографии, альбом и маленький дневник."}},
+      {"who": "text", "s": "„Das ist mein Tagebuch von damals“, sagt Oma. „Ich war fünfzehn und bin in einem Dorf aufgewachsen.“", "tok": [], "r": "", "t": {"en": "“That's my diary from back then,” says Grandma. “I was fifteen and grew up in a village.”", "ru": "«Это мой дневник тех лет, – говорит бабушка. – Мне было пятнадцать, я росла в деревне»."}},
+      {"who": "text", "s": "Ella liest laut: „Heute habe ich den neuen Nachbarn kennengelernt. Er heißt Karl.“", "tok": [], "r": "", "t": {"en": "Ella reads aloud: “Today I met the new neighbour. His name is Karl.”", "ru": "Элла читает вслух: «Сегодня я познакомилась с новым соседом. Его зовут Карл»."}},
+      {"who": "text", "s": "„Ich habe zum ersten Mal einen Kuchen gebacken, und er hat ihn ganz gegessen.“", "tok": [], "r": "", "t": {"en": "“I baked a cake for the first time, and he ate the whole thing.”", "ru": "«Я впервые испекла пирог, и он съел его целиком»."}},
+      {"who": "text", "s": "„Der Kuchen war schrecklich. Wie peinlich! Aber Karl hat gelacht und gesagt, er war lecker.“", "tok": [], "r": "", "t": {"en": "“The cake was terrible. How embarrassing! But Karl laughed and said it was delicious.”", "ru": "«Пирог был ужасный. Как стыдно! А Карл засмеялся и сказал, что было вкусно»."}},
+      {"who": "text", "s": "Ella sieht ihre Oma an: „Karl? Das ist doch Opa!“", "tok": [], "r": "", "t": {"en": "Ella looks at her grandma: “Karl? But that's Grandpa!”", "ru": "Элла смотрит на бабушку: «Карл? Так это же дедушка!»"}},
+      {"who": "text", "s": "Oma lacht. Plötzlich steht Opa an der Treppe.", "tok": [], "r": "", "t": {"en": "Grandma laughs. Suddenly Grandpa is standing on the stairs.", "ru": "Бабушка смеётся. И тут на лестнице появляется дедушка."}},
+      {"who": "text", "s": "„Ich erinnere mich gut an diesen Kuchen“, sagt er. „Er war wirklich furchtbar.“", "tok": [], "r": "", "t": {"en": "“I remember that cake well,” he says. “It really was awful.”", "ru": "«Я хорошо помню этот пирог, – говорит он. – Он и правда был кошмарный»."}},
+      {"who": "text", "s": "„Warum hast du ihn dann gegessen?“ – „Weil ich deine Oma damals schon sehr lieb hatte.“", "tok": [], "r": "", "t": {"en": "“Then why did you eat it?” – “Because I already loved your grandma back then.”", "ru": "«Зачем же ты его съел?» – «Потому что уже тогда любил твою бабушку»."}},
+      {"who": "text", "s": "Heute bäckt Oma sehr leckere Kuchen. Aber Opa erzählt immer noch gern diese Geschichte.", "tok": [], "r": "", "t": {"en": "Today Grandma bakes very tasty cakes. But Grandpa still loves telling this story.", "ru": "Сейчас бабушка печёт очень вкусные пироги. Но дедушка до сих пор любит рассказывать эту историю."}}
+    ],
+    "questions": [
+      {"q": {"en": "What does Ella find in the box?", "ru": "Что Элла находит в ящике?"}, "opts": {"en": ["Letters", "A diary and photos", "Toys"], "ru": ["Письма", "Дневник и фотографии", "Игрушки"]}, "a": 1},
+      {"q": {"en": "Who is Karl?", "ru": "Кто такой Карл?"}, "opts": {"en": ["Grandma's brother", "Ella's grandpa", "A teacher"], "ru": ["Бабушкин брат", "Дедушка Эллы", "Учитель"]}, "a": 1},
+      {"q": {"en": "Why did Karl eat the cake?", "ru": "Почему Карл съел пирог?"}, "opts": {"en": ["He was very hungry", "He already loved Grandma", "It was delicious"], "ru": ["Он был очень голодный", "Он уже тогда любил бабушку", "Пирог был вкусный"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u21s1", "words": ["die_kindheit", "die_kindheitserinnerung", "von_klein_auf", "aufwachsen", "die_jugend", "die_jugendzeit", "jung", "erwachsen", "die_schulzeit", "der_schulweg", "das_kinderzimmer", "das_elternhaus", "die_erziehung", "streng", "verwoehnen", "sorglos", "das_dorf", "die_heimatstadt", "der_geburtsort", "die_wurzeln", "der_krieg", "auswandern"], "grammar": ["als_wenn_vergangenheit"]},
+    {"key": "u21s2", "words": ["die_erinnerung", "sich_erinnern", "sich_zurueckerinnern", "zurueckdenken", "das_erlebnis", "erleben", "das_foto", "das_fotoalbum", "das_tagebuch", "das_andenken", "das_erbstueck", "der_dachboden", "die_kiste", "aufbewahren", "das_heimweh", "die_sehnsucht", "nostalgisch", "unvergesslich", "der_rueckblick", "im_nachhinein", "die_biografie"], "grammar": []},
+    {"key": "u21s3", "words": ["umziehen", "der_umzug", "wegziehen", "die_heimatstadt_verlassen", "der_neuanfang", "die_geburt", "der_tod", "der_ruhestand", "der_lebensabschnitt", "der_meilenstein", "der_wendepunkt", "die_entscheidung", "eine_entscheidung_treffen", "der_lebensweg", "das_lebensjahr", "der_jahrestag", "die_erfahrung", "die_lebenserfahrung", "erfahrungen_sammeln", "aufgeben", "gruenden", "sich_trauen", "sich_gewoehnen", "bereuen", "der_lebenstraum", "zurueckkehren", "die_geschichte", "wichtig"], "grammar": []},
+    {"key": "u21s4", "words": ["damals", "einmal", "vor_langer_zeit", "zum_ersten_mal", "ploetzlich", "bisher", "schliesslich", "anschliessend", "kaum", "frueher_oder_spaeter", "das_ereignis", "das_abenteuer", "der_augenblick", "der_zufall", "das_pech", "die_gelegenheit", "geschehen", "vorkommen", "erfahren", "ueberleben", "ausprobieren", "aufregend", "ungewoehnlich", "einzigartig", "die_anekdote", "daran", "ungefahr", "rein", "wiedertreffen"], "grammar": ["praeteritum_regular"]},
+    {"key": "u21s5", "words": ["der_freundeskreis", "der_jugendfreund", "die_kindheitsfreundin", "der_mitschueler", "das_klassentreffen", "wiedersehen", "der_abschied", "die_grosseltern", "der_nachbar", "die_hausgemeinschaft", "gluecklich", "verbringen", "inzwischen", "seitdem", "jahrelang", "leben_das_leben", "richtig", "romantisch", "kennenlernen", "die_wahrheit", "peinlich", "sich_veraendern"], "grammar": []}
+  ]
+}

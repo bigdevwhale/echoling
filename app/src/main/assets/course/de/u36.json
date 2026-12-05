@@ -1,0 +1,975 @@
+{
+  "id": "u36",
+  "level": "B2",
+  "place": "museum",
+  "title": {
+    "en": "Arts and literature",
+    "ru": "Искусство и литература"
+  },
+  "words": [
+    {"id": "die_kunst", "w": "die Kunst", "r": "", "k": "", "g": "f", "t": {"en": ["art"], "ru": ["искусство"]}, "pic": ""},
+    {"id": "der_kuenstler", "w": "der Künstler", "r": "", "k": "", "g": "m", "t": {"en": ["artist"], "ru": ["художник", "деятель искусства"]}, "pic": ""},
+    {"id": "das_gemaelde", "w": "das Gemälde", "r": "", "k": "", "g": "n", "t": {"en": ["painting"], "ru": ["картина"]}, "pic": ""},
+    {"id": "das_kunstwerk", "w": "das Kunstwerk", "r": "", "k": "", "g": "n", "t": {"en": ["work of art"], "ru": ["произведение искусства"]}, "pic": ""},
+    {"id": "die_skulptur", "w": "die Skulptur", "r": "", "k": "", "g": "f", "t": {"en": ["sculpture"], "ru": ["скульптура"]}, "pic": ""},
+    {"id": "die_malerei", "w": "die Malerei", "r": "", "k": "", "g": "f", "t": {"en": ["painting (the art)"], "ru": ["живопись"]}, "pic": ""},
+    {"id": "die_leinwand", "w": "die Leinwand", "r": "", "k": "", "g": "f", "t": {"en": ["canvas", "screen"], "ru": ["холст", "экран"]}, "pic": ""},
+    {"id": "der_dichter", "w": "der Dichter", "r": "", "k": "", "g": "m", "t": {"en": ["poet"], "ru": ["поэт"]}, "pic": ""},
+    {"id": "die_literatur", "w": "die Literatur", "r": "", "k": "", "g": "f", "t": {"en": ["literature"], "ru": ["литература"]}, "pic": ""},
+    {"id": "die_figur", "w": "die Figur", "r": "", "k": "", "g": "f", "t": {"en": ["character", "figure"], "ru": ["персонаж", "фигура"]}, "pic": ""},
+    {"id": "der_stil", "w": "der Stil", "r": "", "k": "", "g": "m", "t": {"en": ["style"], "ru": ["стиль"]}, "pic": ""},
+    {"id": "die_epoche", "w": "die Epoche", "r": "", "k": "", "g": "f", "t": {"en": ["era", "period"], "ru": ["эпоха"]}, "pic": ""},
+    {"id": "das_motiv", "w": "das Motiv", "r": "", "k": "", "g": "n", "t": {"en": ["subject (of a picture)", "motif"], "ru": ["сюжет", "мотив"]}, "pic": ""},
+    {"id": "ausdruecken", "w": "ausdrücken", "r": "", "k": "", "g": "", "t": {"en": ["to express"], "ru": ["выражать"]}, "pic": ""},
+    {"id": "darstellen", "w": "darstellen", "r": "", "k": "", "g": "", "t": {"en": ["to depict", "to represent"], "ru": ["изображать"]}, "pic": "", "f": ["dar", "dargestellt"]},
+    {"id": "beeindrucken", "w": "beeindrucken", "r": "", "k": "", "g": "", "t": {"en": ["to impress"], "ru": ["впечатлять"]}, "pic": ""},
+    {"id": "inspirieren", "w": "inspirieren", "r": "", "k": "", "g": "", "t": {"en": ["to inspire"], "ru": ["вдохновлять"]}, "pic": ""},
+    {"id": "abstrakt", "w": "abstrakt", "r": "", "k": "", "g": "", "t": {"en": ["abstract"], "ru": ["абстрактный"]}, "pic": ""},
+    {"id": "kitschig", "w": "kitschig", "r": "", "k": "", "g": "", "t": {"en": ["kitschy", "cheesy"], "ru": ["слащавый", "китчевый"]}, "pic": ""},
+    {"id": "zeitgenoessisch", "w": "zeitgenössisch", "r": "", "k": "", "g": "", "t": {"en": ["contemporary"], "ru": ["современный"]}, "pic": ""},
+    {"id": "das_ist_geschmackssache", "w": "Das ist Geschmackssache.", "r": "", "k": "", "g": "", "t": {"en": ["That's a matter of taste."], "ru": ["Это дело вкуса.", "На вкус и цвет товарищей нет."]}, "pic": ""},
+    {"id": "der_maler", "w": "der Maler", "r": "", "k": "", "g": "m", "t": {"en": ["painter"], "ru": ["художник", "живописец"]}, "pic": "painter"},
+    {"id": "der_bildhauer", "w": "der Bildhauer", "r": "", "k": "", "g": "m", "t": {"en": ["sculptor"], "ru": ["скульптор"]}, "pic": "sculptor"},
+    {"id": "die_zeichnung", "w": "die Zeichnung", "r": "", "k": "", "g": "f", "t": {"en": ["drawing"], "ru": ["рисунок"]}, "pic": ""},
+    {"id": "das_portraet", "w": "das Porträt", "r": "", "k": "", "g": "n", "t": {"en": ["portrait"], "ru": ["портрет"]}, "pic": "portrait"},
+    {"id": "das_selbstportraet", "w": "das Selbstporträt", "r": "", "k": "", "g": "n", "t": {"en": ["self-portrait"], "ru": ["автопортрет"]}, "pic": ""},
+    {"id": "das_stillleben", "w": "das Stillleben", "r": "", "k": "", "g": "n", "t": {"en": ["still life"], "ru": ["натюрморт"]}, "pic": ""},
+    {"id": "das_aquarell", "w": "das Aquarell", "r": "", "k": "", "g": "n", "t": {"en": ["watercolour", "watercolor"], "ru": ["акварель"]}, "pic": "paints"},
+    {"id": "der_pinselstrich", "w": "der Pinselstrich", "r": "", "k": "", "g": "m", "t": {"en": ["brushstroke"], "ru": ["мазок"]}, "pic": ""},
+    {"id": "der_vordergrund", "w": "der Vordergrund", "r": "", "k": "", "g": "m", "t": {"en": ["foreground"], "ru": ["передний план"]}, "pic": ""},
+    {"id": "der_hintergrund", "w": "der Hintergrund", "r": "", "k": "", "g": "m", "t": {"en": ["background"], "ru": ["задний план", "фон"]}, "pic": ""},
+    {"id": "die_komposition", "w": "die Komposition", "r": "", "k": "", "g": "f", "t": {"en": ["composition"], "ru": ["композиция"]}, "pic": ""},
+    {"id": "der_kontrast", "w": "der Kontrast", "r": "", "k": "", "g": "m", "t": {"en": ["contrast"], "ru": ["контраст"]}, "pic": ""},
+    {"id": "das_meisterwerk", "w": "das Meisterwerk", "r": "", "k": "", "g": "n", "t": {"en": ["masterpiece"], "ru": ["шедевр"]}, "pic": ""},
+    {"id": "die_faelschung", "w": "die Fälschung", "r": "", "k": "", "g": "f", "t": {"en": ["forgery", "fake"], "ru": ["подделка"]}, "pic": ""},
+    {"id": "der_kurator", "w": "der Kurator", "r": "", "k": "", "g": "m", "t": {"en": ["curator"], "ru": ["куратор"]}, "pic": ""},
+    {"id": "die_vernissage", "w": "die Vernissage", "r": "", "k": "", "g": "f", "t": {"en": ["private view", "opening of an exhibition"], "ru": ["вернисаж", "открытие выставки"]}, "pic": ""},
+    {"id": "der_kunstkritiker", "w": "der Kunstkritiker", "r": "", "k": "", "g": "m", "t": {"en": ["art critic"], "ru": ["художественный критик", "искусствовед"]}, "pic": ""},
+    {"id": "die_rezension", "w": "die Rezension", "r": "", "k": "", "g": "f", "t": {"en": ["review"], "ru": ["рецензия", "отзыв"]}, "pic": ""},
+    {"id": "der_schriftsteller", "w": "der Schriftsteller", "r": "", "k": "", "g": "m", "t": {"en": ["writer", "author"], "ru": ["писатель"]}, "pic": ""},
+    {"id": "die_erzaehlung", "w": "die Erzählung", "r": "", "k": "", "g": "f", "t": {"en": ["story", "narrative"], "ru": ["рассказ", "повесть"]}, "pic": ""},
+    {"id": "die_kurzgeschichte", "w": "die Kurzgeschichte", "r": "", "k": "", "g": "f", "t": {"en": ["short story"], "ru": ["рассказ", "новелла"]}, "pic": "book"},
+    {"id": "das_drama", "w": "das Drama", "r": "", "k": "", "g": "n", "t": {"en": ["drama"], "ru": ["драма"]}, "pic": ""},
+    {"id": "die_tragoedie", "w": "die Tragödie", "r": "", "k": "", "g": "f", "t": {"en": ["tragedy"], "ru": ["трагедия"]}, "pic": ""},
+    {"id": "die_komoedie", "w": "die Komödie", "r": "", "k": "", "g": "f", "t": {"en": ["comedy"], "ru": ["комедия"]}, "pic": ""},
+    {"id": "der_erzaehler", "w": "der Erzähler", "r": "", "k": "", "g": "m", "t": {"en": ["narrator"], "ru": ["рассказчик"]}, "pic": ""},
+    {"id": "der_protagonist", "w": "der Protagonist", "r": "", "k": "", "g": "m", "t": {"en": ["protagonist", "main character"], "ru": ["главный герой", "протагонист"]}, "pic": ""},
+    {"id": "der_vers", "w": "der Vers", "r": "", "k": "", "g": "m", "t": {"en": ["verse", "line"], "ru": ["стих", "строка"]}, "pic": ""},
+    {"id": "die_strophe", "w": "die Strophe", "r": "", "k": "", "g": "f", "t": {"en": ["stanza", "verse"], "ru": ["строфа", "куплет"]}, "pic": ""},
+    {"id": "der_reim", "w": "der Reim", "r": "", "k": "", "g": "m", "t": {"en": ["rhyme"], "ru": ["рифма"]}, "pic": ""},
+    {"id": "die_metapher", "w": "die Metapher", "r": "", "k": "", "g": "f", "t": {"en": ["metaphor"], "ru": ["метафора"]}, "pic": ""},
+    {"id": "die_fantasie", "w": "die Fantasie", "r": "", "k": "", "g": "f", "t": {"en": ["imagination", "fantasy"], "ru": ["фантазия", "воображение"]}, "pic": ""},
+    {"id": "die_kreativitaet", "w": "die Kreativität", "r": "", "k": "", "g": "f", "t": {"en": ["creativity"], "ru": ["творчество", "креативность"]}, "pic": ""},
+    {"id": "der_klassiker", "w": "der Klassiker", "r": "", "k": "", "g": "m", "t": {"en": ["classic"], "ru": ["классика", "классическое произведение"]}, "pic": ""},
+    {"id": "das_werk", "w": "das Werk", "r": "", "k": "", "g": "n", "t": {"en": ["work", "body of work"], "ru": ["произведение", "творчество"]}, "pic": ""},
+    {"id": "die_gattung", "w": "die Gattung", "r": "", "k": "", "g": "f", "t": {"en": ["genre"], "ru": ["жанр"]}, "pic": ""},
+    {"id": "der_verlag", "w": "der Verlag", "r": "", "k": "", "g": "m", "t": {"en": ["publisher", "publishing house"], "ru": ["издательство"]}, "pic": ""},
+    {"id": "die_neuerscheinung", "w": "die Neuerscheinung", "r": "", "k": "", "g": "f", "t": {"en": ["new release", "new publication"], "ru": ["новинка", "новое издание"]}, "pic": ""},
+    {"id": "der_bestseller", "w": "der Bestseller", "r": "", "k": "", "g": "m", "t": {"en": ["bestseller"], "ru": ["бестселлер"]}, "pic": "book"},
+    {"id": "die_uebersetzung", "w": "die Übersetzung", "r": "", "k": "", "g": "f", "t": {"en": ["translation"], "ru": ["перевод"]}, "pic": ""},
+    {"id": "das_kapitel", "w": "das Kapitel", "r": "", "k": "", "g": "n", "t": {"en": ["chapter"], "ru": ["глава"]}, "pic": ""},
+    {"id": "die_lesung", "w": "die Lesung", "r": "", "k": "", "g": "f", "t": {"en": ["reading", "author reading"], "ru": ["чтения", "литературные чтения"]}, "pic": ""},
+    {"id": "der_literaturpreis", "w": "der Literaturpreis", "r": "", "k": "", "g": "m", "t": {"en": ["literary prize"], "ru": ["литературная премия"]}, "pic": ""},
+    {"id": "die_romantik", "w": "die Romantik", "r": "", "k": "", "g": "f", "t": {"en": ["Romanticism"], "ru": ["романтизм"]}, "pic": ""},
+    {"id": "der_expressionismus", "w": "der Expressionismus", "r": "", "k": "", "g": "m", "t": {"en": ["Expressionism"], "ru": ["экспрессионизм"]}, "pic": ""},
+    {"id": "die_moderne", "w": "die Moderne", "r": "", "k": "", "g": "f", "t": {"en": ["modernism", "the modern era"], "ru": ["модерн", "модернизм"]}, "pic": ""},
+    {"id": "die_avantgarde", "w": "die Avantgarde", "r": "", "k": "", "g": "f", "t": {"en": ["avant-garde"], "ru": ["авангард"]}, "pic": ""},
+    {"id": "die_buehne", "w": "die Bühne", "r": "", "k": "", "g": "f", "t": {"en": ["stage"], "ru": ["сцена"]}, "pic": "stage"},
+    {"id": "die_inszenierung", "w": "die Inszenierung", "r": "", "k": "", "g": "f", "t": {"en": ["production", "staging"], "ru": ["постановка"]}, "pic": ""},
+    {"id": "die_auffuehrung", "w": "die Aufführung", "r": "", "k": "", "g": "f", "t": {"en": ["performance"], "ru": ["представление", "спектакль"]}, "pic": ""},
+    {"id": "der_regisseur", "w": "der Regisseur", "r": "", "k": "", "g": "m", "t": {"en": ["director"], "ru": ["режиссёр"]}, "pic": ""},
+    {"id": "der_betrachter", "w": "der Betrachter", "r": "", "k": "", "g": "m", "t": {"en": ["viewer", "beholder"], "ru": ["зритель"]}, "pic": ""},
+    {"id": "das_feuilleton", "w": "das Feuilleton", "r": "", "k": "", "g": "n", "t": {"en": ["arts section", "culture pages"], "ru": ["раздел культуры", "фельетон"]}, "pic": ""},
+    {"id": "der_kunstmarkt", "w": "der Kunstmarkt", "r": "", "k": "", "g": "m", "t": {"en": ["art market"], "ru": ["рынок искусства", "арт-рынок"]}, "pic": ""},
+    {"id": "die_versteigerung", "w": "die Versteigerung", "r": "", "k": "", "g": "f", "t": {"en": ["auction"], "ru": ["аукцион"]}, "pic": "auction"},
+    {"id": "die_interpretation", "w": "die Interpretation", "r": "", "k": "", "g": "f", "t": {"en": ["interpretation"], "ru": ["интерпретация", "трактовка"]}, "pic": ""},
+    {"id": "deuten", "w": "deuten", "r": "", "k": "", "g": "", "t": {"en": ["to interpret", "to read into"], "ru": ["толковать", "истолковывать"]}, "pic": ""},
+    {"id": "die_deutung", "w": "die Deutung", "r": "", "k": "", "g": "f", "t": {"en": ["interpretation"], "ru": ["толкование", "трактовка"]}, "pic": ""},
+    {"id": "schildern", "w": "schildern", "r": "", "k": "", "g": "", "t": {"en": ["to depict", "to describe"], "ru": ["описывать", "изображать"]}, "pic": ""},
+    {"id": "verfassen", "w": "verfassen", "r": "", "k": "", "g": "", "t": {"en": ["to write", "to compose"], "ru": ["написать", "сочинить"]}, "pic": "to_write"},
+    {"id": "bewundern", "w": "bewundern", "r": "", "k": "", "g": "", "t": {"en": ["to admire"], "ru": ["восхищаться", "любоваться"]}, "pic": ""},
+    {"id": "hervorrufen", "w": "hervorrufen", "r": "", "k": "", "g": "", "t": {"en": ["to evoke", "to cause"], "ru": ["вызывать", "пробуждать"]}, "pic": "", "f": ["hervor", "ruft"]},
+    {"id": "vermitteln", "w": "vermitteln", "r": "", "k": "", "g": "", "t": {"en": ["to convey"], "ru": ["передавать", "доносить"]}, "pic": ""},
+    {"id": "widerspiegeln", "w": "widerspiegeln", "r": "", "k": "", "g": "", "t": {"en": ["to reflect", "to mirror"], "ru": ["отражать"]}, "pic": ""},
+    {"id": "beruehren", "w": "berühren", "r": "", "k": "", "g": "", "t": {"en": ["to move", "to touch"], "ru": ["трогать", "волновать"]}, "pic": ""},
+    {"id": "provozieren", "w": "provozieren", "r": "", "k": "", "g": "", "t": {"en": ["to provoke"], "ru": ["провоцировать"]}, "pic": ""},
+    {"id": "anregen", "w": "anregen", "r": "", "k": "", "g": "", "t": {"en": ["to stimulate", "to inspire"], "ru": ["побуждать", "наводить на мысли"]}, "pic": ""},
+    {"id": "sich_auseinandersetzen_mit", "w": "sich auseinandersetzen mit", "r": "", "k": "", "g": "", "t": {"en": ["to engage with", "to deal with"], "ru": ["разбираться в", "осмыслять"]}, "pic": "", "f": ["auseinander"]},
+    {"id": "aesthetisch", "w": "ästhetisch", "r": "", "k": "", "g": "", "t": {"en": ["aesthetic"], "ru": ["эстетический"]}, "pic": ""},
+    {"id": "kuenstlerisch", "w": "künstlerisch", "r": "", "k": "", "g": "", "t": {"en": ["artistic"], "ru": ["художественный", "творческий"]}, "pic": ""},
+    {"id": "literarisch", "w": "literarisch", "r": "", "k": "", "g": "", "t": {"en": ["literary"], "ru": ["литературный"]}, "pic": ""},
+    {"id": "realistisch", "w": "realistisch", "r": "", "k": "", "g": "", "t": {"en": ["realistic"], "ru": ["реалистичный", "реалистический"]}, "pic": ""},
+    {"id": "surreal", "w": "surreal", "r": "", "k": "", "g": "", "t": {"en": ["surreal"], "ru": ["сюрреалистичный"]}, "pic": ""},
+    {"id": "ausdrucksstark", "w": "ausdrucksstark", "r": "", "k": "", "g": "", "t": {"en": ["expressive"], "ru": ["выразительный"]}, "pic": ""},
+    {"id": "vielschichtig", "w": "vielschichtig", "r": "", "k": "", "g": "", "t": {"en": ["complex", "many-layered"], "ru": ["многослойный", "неоднозначный"]}, "pic": ""},
+    {"id": "anspruchsvoll", "w": "anspruchsvoll", "r": "", "k": "", "g": "", "t": {"en": ["demanding", "sophisticated"], "ru": ["сложный", "требовательный"]}, "pic": ""},
+    {"id": "eindrucksvoll", "w": "eindrucksvoll", "r": "", "k": "", "g": "", "t": {"en": ["impressive"], "ru": ["впечатляющий"]}, "pic": ""},
+    {"id": "schlicht", "w": "schlicht", "r": "", "k": "", "g": "", "t": {"en": ["plain", "simple"], "ru": ["простой", "скромный"]}, "pic": ""},
+    {"id": "farbenfroh", "w": "farbenfroh", "r": "", "k": "", "g": "", "t": {"en": ["colourful", "colorful"], "ru": ["красочный", "яркий"]}, "pic": "colourful_parrot"},
+    {"id": "duester", "w": "düster", "r": "", "k": "", "g": "", "t": {"en": ["gloomy", "dark"], "ru": ["мрачный"]}, "pic": "dark"},
+    {"id": "poetisch", "w": "poetisch", "r": "", "k": "", "g": "", "t": {"en": ["poetic"], "ru": ["поэтичный", "поэтический"]}, "pic": ""},
+    {"id": "gelungen", "w": "gelungen", "r": "", "k": "", "g": "", "t": {"en": ["successful", "well done"], "ru": ["удачный"]}, "pic": ""},
+    {"id": "originell", "w": "originell", "r": "", "k": "", "g": "", "t": {"en": ["original", "inventive"], "ru": ["оригинальный", "самобытный"]}, "pic": ""},
+    {"id": "fiktiv", "w": "fiktiv", "r": "", "k": "", "g": "", "t": {"en": ["fictional"], "ru": ["вымышленный"]}, "pic": ""},
+    {"id": "autobiografisch", "w": "autobiografisch", "r": "", "k": "", "g": "", "t": {"en": ["autobiographical"], "ru": ["автобиографический"]}, "pic": ""},
+    {"id": "zwischen_den_zeilen_lesen", "w": "zwischen den Zeilen lesen", "r": "", "k": "", "g": "", "t": {"en": ["to read between the lines"], "ru": ["читать между строк"]}, "pic": ""},
+    {"id": "einen_nerv_treffen", "w": "einen Nerv treffen", "r": "", "k": "", "g": "", "t": {"en": ["to strike a chord"], "ru": ["задеть за живое", "попасть в нерв"]}, "pic": ""},
+    {"id": "in_den_bann_ziehen", "w": "in den Bann ziehen", "r": "", "k": "", "g": "", "t": {"en": ["to captivate", "to cast a spell"], "ru": ["заворожить", "увлечь"]}, "pic": ""},
+    {"id": "die_urauffuehrung", "w": "die Uraufführung", "r": "", "k": "", "g": "f", "t": {"en": ["premiere"], "ru": ["премьера", "первая постановка"]}, "pic": "premiere_carpet"},
+    {"id": "die_lyrik", "w": "die Lyrik", "r": "", "k": "", "g": "f", "t": {"en": ["poetry", "lyric poetry"], "ru": ["лирика", "поэзия"]}, "pic": ""},
+    {"id": "die_prosa", "w": "die Prosa", "r": "", "k": "", "g": "f", "t": {"en": ["prose"], "ru": ["проза"]}, "pic": ""},
+    {"id": "das_theaterstueck", "w": "das Theaterstück", "r": "", "k": "", "g": "n", "t": {"en": ["play"], "ru": ["пьеса"]}, "pic": ""},
+    {"id": "das_gesamtwerk", "w": "das Gesamtwerk", "r": "", "k": "", "g": "n", "t": {"en": ["complete works", "oeuvre"], "ru": ["полное собрание произведений", "всё творчество"]}, "pic": ""},
+    {"id": "der_kunstliebhaber", "w": "der Kunstliebhaber", "r": "", "k": "", "g": "m", "t": {"en": ["art lover"], "ru": ["любитель искусства"]}, "pic": ""},
+    {"id": "der_sammler", "w": "der Sammler", "r": "", "k": "", "g": "m", "t": {"en": ["collector"], "ru": ["коллекционер"]}, "pic": ""},
+    {"id": "die_sammlung", "w": "die Sammlung", "r": "", "k": "", "g": "f", "t": {"en": ["collection"], "ru": ["коллекция", "собрание"]}, "pic": ""},
+    {"id": "die_leihgabe", "w": "die Leihgabe", "r": "", "k": "", "g": "f", "t": {"en": ["loan", "item on loan"], "ru": ["экспонат из чужого собрания", "временно предоставленная работа"]}, "pic": ""},
+    {"id": "das_atelier", "w": "das Atelier", "r": "", "k": "", "g": "n", "t": {"en": ["studio"], "ru": ["мастерская", "ателье"]}, "pic": ""},
+    {"id": "die_skizze", "w": "die Skizze", "r": "", "k": "", "g": "f", "t": {"en": ["sketch"], "ru": ["эскиз", "набросок"]}, "pic": ""},
+    {"id": "das_fresko", "w": "das Fresko", "r": "", "k": "", "g": "n", "t": {"en": ["fresco"], "ru": ["фреска"]}, "pic": "fresco_wall"},
+    {"id": "der_rahmen", "w": "der Rahmen", "r": "", "k": "", "g": "m", "t": {"en": ["frame"], "ru": ["рама"]}, "pic": "frame"},
+    {"id": "die_belletristik", "w": "die Belletristik", "r": "", "k": "", "g": "f", "t": {"en": ["fiction"], "ru": ["художественная литература"]}, "pic": ""},
+    {"id": "das_sachbuch", "w": "das Sachbuch", "r": "", "k": "", "g": "n", "t": {"en": ["non-fiction book"], "ru": ["научно-популярная книга", "нон-фикшн"]}, "pic": ""},
+    {"id": "die_ausdruckskraft", "w": "die Ausdruckskraft", "r": "", "k": "", "g": "f", "t": {"en": ["expressiveness"], "ru": ["выразительность"]}, "pic": ""},
+    {"id": "der_ruhm", "w": "der Ruhm", "r": "", "k": "", "g": "m", "t": {"en": ["fame"], "ru": ["слава"]}, "pic": ""},
+    {"id": "verkannt", "w": "verkannt", "r": "", "k": "", "g": "", "t": {"en": ["unrecognised", "unrecognized"], "ru": ["непризнанный"]}, "pic": ""},
+    {"id": "die_muse", "w": "die Muse", "r": "", "k": "", "g": "f", "t": {"en": ["muse"], "ru": ["муза"]}, "pic": ""},
+    {"id": "das_stilmittel", "w": "das Stilmittel", "r": "", "k": "", "g": "n", "t": {"en": ["stylistic device"], "ru": ["стилистический приём"]}, "pic": ""},
+    {"id": "die_kunstrichtung", "w": "die Kunstrichtung", "r": "", "k": "", "g": "f", "t": {"en": ["art movement"], "ru": ["направление в искусстве"]}, "pic": ""},
+    {"id": "die_erstausgabe", "w": "die Erstausgabe", "r": "", "k": "", "g": "f", "t": {"en": ["first edition"], "ru": ["первое издание"]}, "pic": ""},
+    {"id": "die_hommage", "w": "die Hommage", "r": "", "k": "", "g": "f", "t": {"en": ["homage", "tribute"], "ru": ["дань уважения", "оммаж"]}, "pic": ""},
+    {"id": "das_leitmotiv", "w": "das Leitmotiv", "r": "", "k": "", "g": "n", "t": {"en": ["leitmotif", "recurring theme"], "ru": ["лейтмотив"]}, "pic": ""},
+    {"id": "der_impressionismus", "w": "der Impressionismus", "r": "", "k": "", "g": "m", "t": {"en": ["Impressionism"], "ru": ["импрессионизм"]}, "pic": ""},
+    {"id": "der_saal", "w": "der Saal", "r": "", "k": "", "g": "", "t": {"en": ["hall"], "ru": ["зал"]}, "pic": "", "f": ["saal"]},
+    {"id": "hangen", "w": "hängen", "r": "", "k": "", "g": "", "t": {"en": ["hang"], "ru": ["висеть, вешать"]}, "pic": ""},
+    {"id": "darin", "w": "darin", "r": "", "k": "", "g": "", "t": {"en": ["in it"], "ru": ["в этом, в нём"]}, "pic": ""},
+    {"id": "erkennen", "w": "erkennen", "r": "", "k": "", "g": "", "t": {"en": ["recognize"], "ru": ["узнавать"]}, "pic": "", "f": ["erkennt"]},
+    {"id": "die_summe", "w": "die Summe", "r": "", "k": "", "g": "", "t": {"en": ["sum"], "ru": ["сумма"]}, "pic": "", "f": ["summe"]},
+    {"id": "das_holz", "w": "das Holz", "r": "", "k": "", "g": "", "t": {"en": ["wood"], "ru": ["дерево (материал)"]}, "pic": "", "f": ["holz"]},
+    {"id": "bemalen", "w": "bemalen", "r": "", "k": "", "g": "", "t": {"en": ["paint (on)"], "ru": ["расписывать"]}, "pic": "", "f": ["bemalt"]},
+    {"id": "sich_herausstellen", "w": "sich herausstellen", "r": "", "k": "", "g": "", "t": {"en": ["turn out"], "ru": ["оказываться"]}, "pic": "", "f": ["heraus"]},
+    {"id": "vernichtend", "w": "vernichtend", "r": "", "k": "", "g": "", "t": {"en": ["devastating"], "ru": ["разгромный, уничтожающий"]}, "pic": ""},
+    {"id": "zu_lebzeiten", "w": "zu Lebzeiten", "r": "", "k": "", "g": "", "t": {"en": ["in (one's) lifetime"], "ru": ["при жизни"]}, "pic": "", "f": ["lebzeiten"]},
+    {"id": "zugleich", "w": "zugleich", "r": "", "k": "", "g": "", "t": {"en": ["at the same time"], "ru": ["одновременно, вместе с тем"]}, "pic": ""},
+    {"id": "die_funfzigerjahre", "w": "die Fünfzigerjahre", "r": "", "k": "", "g": "", "t": {"en": ["the fifties"], "ru": ["пятидесятые годы"]}, "pic": "", "f": ["fünfzigerjahre"]},
+    {"id": "druben", "w": "drüben", "r": "", "k": "", "g": "", "t": {"en": ["over there"], "ru": ["там, на той стороне (da drüben – вон там)"]}, "pic": ""},
+    {"id": "sich_anfuhlen", "w": "sich anfühlen", "r": "", "k": "", "g": "", "t": {"en": ["feel"], "ru": ["ощущаться"]}, "pic": "", "f": ["anfühlt"]},
+    {"id": "die_auflage", "w": "die Auflage", "r": "", "k": "", "g": "f", "t": {"en": ["circulation", "print run", "edition"], "ru": ["тираж", "издание"]}, "pic": ""},
+    {"id": "die_ironie", "w": "die Ironie", "r": "", "k": "", "g": "f", "t": {"en": ["irony"], "ru": ["ирония"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "als_ob",
+      "title": {
+        "en": "As if: als ob, als wenn, als",
+        "ru": "Как будто: als ob, als wenn, als"
+      },
+      "note": {
+        "en": "To say how something seems but isn't (or might not be), use als ob or als wenn + Konjunktiv II, verb at the end: Er tut so, als ob er alles wüsste. In more elegant style just als, with the verb straight after it: Es sieht aus, als wäre das Bild gestern gemalt worden. For the past use wäre / hätte + Partizip II: Sie sah mich an, als hätte sie einen Geist gesehen.",
+        "ru": "Когда что-то только кажется (а на деле не так или неизвестно), бери als ob или als wenn + Konjunktiv II, глагол в конце: Er tut so, als ob er alles wüsste. Изящнее – одно als, и глагол сразу за ним: Es sieht aus, als wäre das Bild gestern gemalt worden. Для прошлого – wäre / hätte + Partizip II: Sie sah mich an, als hätte sie einen Geist gesehen."
+      },
+      "table": [
+        [
+          "als ob …",
+          "als ob er alles wüsste"
+        ],
+        [
+          "als …",
+          "als wüsste er alles"
+        ],
+        [
+          "past",
+          "als hätte sie einen Geist gesehen"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Die Figuren auf dem Bild wirken, als ob sie gleich lebendig würden.",
+          "t": {
+            "en": "The figures in the picture look as if they were about to come alive.",
+            "ru": "Фигуры на картине выглядят так, будто вот-вот оживут."
+          }
+        },
+        {
+          "s": "Er redet über Kunst, als wäre er ein großer Experte.",
+          "t": {
+            "en": "He talks about art as if he were a great expert.",
+            "ru": "Он рассуждает об искусстве, будто великий знаток."
+          }
+        },
+        {
+          "s": "Es fühlte sich an, als hätte ich dieses Gedicht schon einmal gelesen.",
+          "t": {
+            "en": "It felt as if I had read this poem before.",
+            "ru": "У меня было чувство, будто я уже где-то читал это стихотворение."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Er tut so, als ob er den Roman gelesen ___.",
+          "a": "hätte",
+          "opts": [
+            "hätte",
+            "hat",
+            "wäre"
+          ],
+          "t": {
+            "en": "He acts as if he had read the novel.",
+            "ru": "Он делает вид, будто читал этот роман."
+          },
+          "why": {
+            "en": "als ob + Konjunktiv II, past → hätte … gelesen",
+            "ru": "als ob + Konjunktiv II, прошлое → hätte … gelesen"
+          }
+        },
+        {
+          "s": "Das Bild sieht aus, als ___ es ein Foto.",
+          "a": "wäre",
+          "opts": [
+            "wäre",
+            "ist",
+            "würde"
+          ],
+          "t": {
+            "en": "The picture looks as if it were a photo.",
+            "ru": "Картина выглядит как фотография."
+          },
+          "why": {
+            "en": "als + verb right after it: wäre",
+            "ru": "als + глагол сразу: wäre"
+          }
+        },
+        {
+          "s": "Sie lächelt, als ob sie ein Geheimnis ___.",
+          "a": "hätte",
+          "opts": [
+            "hätte",
+            "hat",
+            "haben"
+          ],
+          "t": {
+            "en": "She smiles as if she had a secret.",
+            "ru": "Она улыбается, будто знает какую-то тайну."
+          },
+          "why": {
+            "en": "als ob → Konjunktiv II at the end",
+            "ru": "als ob → Konjunktiv II в конце"
+          }
+        },
+        {
+          "s": "Du siehst aus, ___ du die ganze Nacht nicht geschlafen hättest.",
+          "a": "als ob",
+          "opts": [
+            "als ob",
+            "als",
+            "wie"
+          ],
+          "t": {
+            "en": "You look as if you hadn't slept all night.",
+            "ru": "У тебя такой вид, будто ты всю ночь не спал."
+          },
+          "why": {
+            "en": "verb at the end → als ob",
+            "ru": "глагол в конце → als ob"
+          }
+        },
+        {
+          "s": "Er malt, als ___ er nie etwas anderes gemacht.",
+          "a": "hätte",
+          "opts": [
+            "hätte",
+            "ob",
+            "wäre"
+          ],
+          "t": {
+            "en": "He paints as if he had never done anything else.",
+            "ru": "Он пишет так, будто никогда ничем другим не занимался."
+          },
+          "why": {
+            "en": "als + hätte straight after",
+            "ru": "als + сразу hätte"
+          }
+        },
+        {
+          "s": "Es war so still, als wäre niemand im Museum ___.",
+          "a": "gewesen",
+          "opts": [
+            "gewesen",
+            "sein",
+            "war"
+          ],
+          "t": {
+            "en": "It was so quiet, as if nobody had been in the museum.",
+            "ru": "Было так тихо, будто в музее никого не было."
+          },
+          "why": {
+            "en": "past: wäre + gewesen",
+            "ru": "прошлое: wäre + gewesen"
+          }
+        },
+        {
+          "s": "Der Dichter schreibt, als ___ er direkt zu mir sprechen.",
+          "a": "würde",
+          "opts": [
+            "würde",
+            "wird",
+            "hätte"
+          ],
+          "t": {
+            "en": "The poet writes as if he were speaking straight to me.",
+            "ru": "Поэт пишет так, будто обращается прямо ко мне."
+          },
+          "why": {
+            "en": "als + würde + infinitive",
+            "ru": "als + würde + инфинитив"
+          }
+        }
+      ]
+    },
+    {
+      "id": "adjektiv_nullartikel",
+      "title": {
+        "en": "Adjectives with no article: frisches Brot, mit großer Liebe",
+        "ru": "Прилагательные без артикля: frisches Brot, mit großer Liebe"
+      },
+      "note": {
+        "en": "When there is no article, the adjective itself shows the case and gender – it takes the ending the article would have had: kalter Kaffee (der), frische Milch (die), frisches Brot (das), alte Bilder (die, plural). With dative: mit großer Liebe (der), mit viel Geduld. One exception: masculine and neuter genitive end in -en: trotz schlechten Wetters. The same endings follow numbers and words like viele, einige, wenige: viele junge Künstler.",
+        "ru": "Если артикля нет, падеж и род показывает само прилагательное – оно берёт окончание, которое было бы у артикля: kalter Kaffee (der), frische Milch (die), frisches Brot (das), alte Bilder (die, мн. ч.). В дательном: mit großer Liebe (der). Одно исключение: родительный мужского и среднего рода – на -en: trotz schlechten Wetters. Такие же окончания после чисел и слов viele, einige, wenige: viele junge Künstler."
+      },
+      "table": [
+        [
+          "Nom",
+          "alter Stil",
+          "moderne Kunst",
+          "großes Talent",
+          "neue Bilder"
+        ],
+        [
+          "Akk",
+          "alten Stil",
+          "moderne Kunst",
+          "großes Talent",
+          "neue Bilder"
+        ],
+        [
+          "Dat",
+          "altem Stil",
+          "moderner Kunst",
+          "großem Talent",
+          "neuen Bildern"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Zeitgenössische Kunst ist nicht jedermanns Sache.",
+          "t": {
+            "en": "Contemporary art isn't everybody's cup of tea.",
+            "ru": "Современное искусство нравится далеко не всем."
+          }
+        },
+        {
+          "s": "Das Bild ist mit schnellem Pinsel und kräftigen Farben gemalt.",
+          "t": {
+            "en": "The picture is painted with quick brushstrokes and strong colours.",
+            "ru": "Картина написана быстрыми мазками и яркими красками."
+          }
+        },
+        {
+          "s": "In diesem Saal hängen viele berühmte Gemälde.",
+          "t": {
+            "en": "Many famous paintings hang in this room.",
+            "ru": "В этом зале висит много известных картин."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Ich mag ___ Kunst mehr als moderne.",
+          "a": "alte",
+          "opts": [
+            "alte",
+            "alter",
+            "altes"
+          ],
+          "t": {
+            "en": "I like old art more than modern.",
+            "ru": "Старое искусство мне нравится больше, чем современное."
+          },
+          "why": {
+            "en": "die Kunst, accusative → alte",
+            "ru": "die Kunst, винительный → alte"
+          }
+        },
+        {
+          "s": "Er trinkt am liebsten ___ Kaffee.",
+          "a": "schwarzen",
+          "opts": [
+            "schwarzen",
+            "schwarzer",
+            "schwarzes"
+          ],
+          "t": {
+            "en": "He likes his coffee black best.",
+            "ru": "Больше всего он любит чёрный кофе."
+          },
+          "why": {
+            "en": "der Kaffee, accusative → -en",
+            "ru": "der Kaffee, винительный → -en"
+          }
+        },
+        {
+          "s": "Das Museum zeigt Werke ___ Künstler.",
+          "a": "junger",
+          "opts": [
+            "junger",
+            "jungen",
+            "junge"
+          ],
+          "t": {
+            "en": "The museum shows works by young artists.",
+            "ru": "Музей показывает работы молодых художников."
+          },
+          "why": {
+            "en": "genitive plural → -er",
+            "ru": "родительный мн. ч. → -er"
+          }
+        },
+        {
+          "s": "Sie hat das Bild mit ___ Geduld restauriert.",
+          "a": "großer",
+          "opts": [
+            "großer",
+            "großen",
+            "große"
+          ],
+          "t": {
+            "en": "She restored the painting with great patience.",
+            "ru": "Она с огромным терпением отреставрировала картину."
+          },
+          "why": {
+            "en": "mit + dative, feminine → -er",
+            "ru": "mit + дательный, женский род → -er"
+          }
+        },
+        {
+          "s": "___ Wetter ist gut für einen Museumsbesuch.",
+          "a": "Schlechtes",
+          "opts": [
+            "Schlechtes",
+            "Schlechter",
+            "Schlechten"
+          ],
+          "t": {
+            "en": "Bad weather is good for a museum visit.",
+            "ru": "Плохая погода – отличный повод сходить в музей."
+          },
+          "why": {
+            "en": "das Wetter, nominative → -es",
+            "ru": "das Wetter, именительный → -es"
+          }
+        },
+        {
+          "s": "Das Gedicht ist in ___ Sprache geschrieben.",
+          "a": "einfacher",
+          "opts": [
+            "einfacher",
+            "einfache",
+            "einfachen"
+          ],
+          "t": {
+            "en": "The poem is written in simple language.",
+            "ru": "Стихотворение написано простым языком."
+          },
+          "why": {
+            "en": "in + dative, feminine → -er",
+            "ru": "in + дательный, женский род → -er"
+          }
+        },
+        {
+          "s": "Trotz ___ Regens standen viele Leute vor dem Museum.",
+          "a": "starken",
+          "opts": [
+            "starken",
+            "starkes",
+            "starker"
+          ],
+          "t": {
+            "en": "Despite heavy rain many people were standing outside the museum.",
+            "ru": "Несмотря на сильный дождь, у музея стояло много людей."
+          },
+          "why": {
+            "en": "masculine genitive → -en",
+            "ru": "мужской род, родительный → -en"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Ich verstehe nicht viel von Kunst, aber dieses Bild beeindruckt mich sehr.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I don't know much about art, but this picture really impresses me."
+        ],
+        "ru": [
+          "Я мало понимаю в искусстве, но эта картина меня очень впечатляет."
+        ]
+      }
+    },
+    {
+      "s": "Das Gemälde stellt eine Familie beim Abendessen dar, aber niemand spricht.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The painting shows a family at dinner, but nobody is speaking."
+        ],
+        "ru": [
+          "На картине изображена семья за ужином, но никто не разговаривает."
+        ]
+      }
+    },
+    {
+      "s": "Viele Künstler dieser Epoche wurden erst nach ihrem Tod berühmt.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Many artists of this period only became famous after their death."
+        ],
+        "ru": [
+          "Многие художники той эпохи прославились только после смерти."
+        ]
+      }
+    },
+    {
+      "s": "Was will der Künstler mit diesen roten Linien eigentlich ausdrücken?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "What is the artist actually trying to express with these red lines?"
+        ],
+        "ru": [
+          "Что, собственно, художник хотел выразить этими красными линиями?"
+        ]
+      }
+    },
+    {
+      "s": "Abstrakte Malerei finde ich schwierig, aber manchmal berührt sie mich trotzdem.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I find abstract painting difficult, but sometimes it moves me anyway."
+        ],
+        "ru": [
+          "Абстрактная живопись мне даётся трудно, но порой всё равно трогает."
+        ]
+      }
+    },
+    {
+      "s": "„Das ist doch kitschig!“ – „Na ja, das ist Geschmackssache.“",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "'That's so kitschy!' – 'Well, that's a matter of taste.'"
+        ],
+        "ru": [
+          "«Ну это же слащаво!» – «Ну, это дело вкуса»."
+        ]
+      }
+    },
+    {
+      "s": "Das Gedicht ist nur acht Zeilen lang, aber ich muss es immer wieder lesen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The poem is only eight lines long, but I have to read it again and again."
+        ],
+        "ru": [
+          "Стихотворение всего в восемь строк, но я перечитываю его снова и снова."
+        ]
+      }
+    },
+    {
+      "s": "Die Hauptfigur des Romans wirkt am Anfang kalt, aber später versteht man sie.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The main character of the novel seems cold at first, but later you understand her."
+        ],
+        "ru": [
+          "Главная героиня романа поначалу кажется холодной, но потом её понимаешь."
+        ]
+      }
+    },
+    {
+      "s": "Diese Skulptur ist aus altem Holz gemacht, das am Strand gefunden wurde.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "This sculpture is made of old wood that was found on the beach."
+        ],
+        "ru": [
+          "Эта скульптура сделана из старого дерева, найденного на пляже."
+        ]
+      }
+    },
+    {
+      "s": "Der Dichter wurde von den Bergen seiner Heimat inspiriert.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The poet was inspired by the mountains of his homeland."
+        ],
+        "ru": [
+          "Поэта вдохновляли горы его родного края."
+        ]
+      }
+    },
+    {
+      "s": "Ein Kunstwerk muss nicht schön sein, es soll uns zum Nachdenken bringen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "A work of art doesn't have to be beautiful, it should make us think."
+        ],
+        "ru": [
+          "Произведение искусства не обязано быть красивым – оно должно заставлять думать."
+        ]
+      }
+    },
+    {
+      "s": "Im Erdgeschoss gibt es eine Ausstellung zeitgenössischer Fotografie aus Afrika.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "On the ground floor there's an exhibition of contemporary photography from Africa."
+        ],
+        "ru": [
+          "На первом этаже – выставка современной африканской фотографии."
+        ]
+      }
+    },
+    {
+      "s": "Man erkennt seinen Stil sofort an den dunklen Farben und dem hellen Licht.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "You recognise his style at once from the dark colours and bright light."
+        ],
+        "ru": [
+          "Его стиль узнаёшь сразу – по тёмным краскам и яркому свету."
+        ]
+      }
+    },
+    {
+      "s": "Ein beliebtes Motiv der Malerei war damals das einfache Leben auf dem Land.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "A popular subject of painting at the time was simple country life."
+        ],
+        "ru": [
+          "Излюбленным сюжетом живописи тогда была простая деревенская жизнь."
+        ]
+      }
+    },
+    {
+      "s": "Der Künstler hat die riesige Leinwand ganz allein in seiner Küche bemalt.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The artist painted the huge canvas all by himself in his kitchen."
+        ],
+        "ru": [
+          "Художник расписал огромный холст в одиночку у себя на кухне."
+        ]
+      }
+    },
+    {
+      "s": "Ohne Literatur wäre mein Leben viel ärmer, davon bin ich überzeugt.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Without literature my life would be much poorer, I'm convinced of that."
+        ],
+        "ru": [
+          "Без литературы моя жизнь была бы куда беднее – в этом я уверена."
+        ]
+      }
+    },
+    {
+      "s": "Es ist, als ob das Mädchen auf dem Bild dir überallhin folgen würde.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "It's as if the girl in the picture follows you everywhere."
+        ],
+        "ru": [
+          "Кажется, будто девочка на картине следит за тобой повсюду."
+        ]
+      }
+    },
+    {"s": "Die Galerie zeigt ab Freitag Porträts einer jungen Malerin aus Leipzig.", "tok": [], "r": "", "alt": [], "t": {"en": ["From Friday the gallery is showing portraits by a young painter from Leipzig."], "ru": ["С пятницы в галерее выставляют портреты молодой художницы из Лейпцига."]}},
+    {"s": "Im Vordergrund sieht man eine Frau, im Hintergrund ein dunkles Meer.", "tok": [], "r": "", "alt": [], "t": {"en": ["In the foreground you see a woman, in the background a dark sea."], "ru": ["На переднем плане – женщина, на заднем – тёмное море."]}},
+    {"s": "Der Kurator hat die Werke so angeordnet, als ob sie eine Geschichte erzählten.", "tok": [], "r": "", "alt": [], "t": {"en": ["The curator arranged the works as if they were telling a story."], "ru": ["Куратор расположил работы так, будто они рассказывают историю."]}},
+    {"s": "Erst nach Jahren stellte sich heraus, dass das Gemälde eine Fälschung war.", "tok": [], "r": "", "alt": [], "t": {"en": ["Only years later did it turn out that the painting was a forgery."], "ru": ["Лишь спустя годы выяснилось, что картина – подделка."]}},
+    {"s": "Bei der Vernissage war es so voll, dass man die Bilder kaum sehen konnte.", "tok": [], "r": "", "alt": [], "t": {"en": ["It was so crowded at the opening that you could hardly see the pictures."], "ru": ["На вернисаже было столько народу, что картины едва удавалось разглядеть."]}},
+    {"s": "Das Selbstporträt wirkt schlicht, aber die Pinselstriche verraten viel über den Maler.", "tok": [], "r": "", "alt": [], "t": {"en": ["The self-portrait looks plain, but the brushstrokes reveal a lot about the painter."], "ru": ["Автопортрет выглядит просто, но мазки многое говорят о художнике."]}},
+    {"s": "Ich bewundere Künstler, die mit wenigen Farben so viel ausdrücken können.", "tok": [], "r": "", "alt": [], "t": {"en": ["I admire artists who can express so much with just a few colours."], "ru": ["Я восхищаюсь художниками, которые умеют так много выразить всего несколькими красками."]}},
+    {"s": "Der Roman ist vielschichtig und man muss oft zwischen den Zeilen lesen.", "tok": [], "r": "", "alt": [], "t": {"en": ["The novel is complex and you often have to read between the lines."], "ru": ["Роман многослойный, и часто приходится читать между строк."]}},
+    {"s": "Die Handlung spielt in einer fiktiven Stadt an der Ostsee.", "tok": [], "r": "", "alt": [], "t": {"en": ["The plot is set in a fictional town on the Baltic Sea."], "ru": ["Действие происходит в вымышленном городке на Балтийском море."]}},
+    {"s": "Der Erzähler weiß mehr, als er dem Leser verrät.", "tok": [], "r": "", "alt": [], "t": {"en": ["The narrator knows more than he reveals to the reader."], "ru": ["Рассказчик знает больше, чем открывает читателю."]}},
+    {"s": "Die Hauptfigur ist mir sympathisch, obwohl sie ständig Fehler macht.", "tok": [], "r": "", "alt": [], "t": {"en": ["I like the main character, even though she keeps making mistakes."], "ru": ["Главная героиня мне симпатична, хотя постоянно ошибается."]}},
+    {"s": "Sein erster Roman wurde von einem kleinen Verlag veröffentlicht und sofort ein Bestseller.", "tok": [], "r": "", "alt": [], "t": {"en": ["His first novel was published by a small publisher and immediately became a bestseller."], "ru": ["Его первый роман выпустило небольшое издательство, и книга сразу стала бестселлером."]}},
+    {"s": "Die Kritik im Feuilleton war vernichtend, trotzdem lesen ihn alle.", "tok": [], "r": "", "alt": [], "t": {"en": ["The review in the arts pages was devastating, but everyone still reads him."], "ru": ["Рецензия в разделе культуры была разгромной, и всё же его читают все."]}},
+    {"s": "Das Buch hat offenbar einen Nerv getroffen, die erste Auflage war in einer Woche weg.", "tok": [], "r": "", "alt": [], "t": {"en": ["The book clearly struck a chord, the first print run sold out in a week."], "ru": ["Книга явно задела за живое: первый тираж разошёлся за неделю."]}},
+    {"s": "In der Übersetzung geht leider viel von der Ironie des Originals verloren.", "tok": [], "r": "", "alt": [], "t": {"en": ["Unfortunately a lot of the original's irony is lost in translation."], "ru": ["В переводе, к сожалению, теряется многое из иронии оригинала."]}},
+    {"s": "Das Gedicht hat vier Strophen, aber keinen einzigen Reim.", "tok": [], "r": "", "alt": [], "t": {"en": ["The poem has four stanzas but not a single rhyme."], "ru": ["В стихотворении четыре строфы и ни одной рифмы."]}},
+    {"s": "Das Meer ist in diesem Gedicht eine Metapher für die Freiheit.", "tok": [], "r": "", "alt": [], "t": {"en": ["In this poem the sea is a metaphor for freedom."], "ru": ["Море в этом стихотворении – метафора свободы."]}},
+    {"s": "Bei der Lesung las die Autorin das erste Kapitel ihres neuen Buches vor.", "tok": [], "r": "", "alt": [], "t": {"en": ["At the reading the author read out the first chapter of her new book."], "ru": ["На чтениях писательница прочла первую главу своей новой книги."]}},
+    {"s": "Die Inszenierung war umstritten, manche Zuschauer verließen schon nach der Pause den Saal.", "tok": [], "r": "", "alt": [], "t": {"en": ["The production was controversial, some of the audience left after the interval."], "ru": ["Постановка вызвала споры: некоторые зрители ушли уже после антракта."]}},
+    {"s": "Der Regisseur hat die Tragödie in die Gegenwart verlegt.", "tok": [], "r": "", "alt": [], "t": {"en": ["The director moved the tragedy to the present day."], "ru": ["Режиссёр перенёс трагедию в наши дни."]}},
+    {"s": "Dieses Bild ruft bei jedem Betrachter andere Gefühle hervor.", "tok": [], "r": "", "alt": [], "t": {"en": ["This picture evokes different feelings in every viewer."], "ru": ["Эта картина у каждого зрителя вызывает свои чувства."]}},
+    {"s": "Die Ausstellung setzt sich mit der Frage auseinander, was Kunst heute bedeutet.", "tok": [], "r": "", "alt": [], "t": {"en": ["The exhibition engages with the question of what art means today."], "ru": ["Выставка разбирается с вопросом, что сегодня значит искусство."]}},
+    {"s": "Die Farben sind düster, als wollte der Maler seine Angst vor dem Krieg zeigen.", "tok": [], "r": "", "alt": [], "t": {"en": ["The colours are gloomy, as if the painter wanted to show his fear of war."], "ru": ["Краски мрачные, словно художник хотел показать свой страх перед войной."]}},
+    {"s": "Ich finde die Komposition gelungen, nur der Rahmen passt überhaupt nicht.", "tok": [], "r": "", "alt": [], "t": {"en": ["I think the composition works, only the frame doesn't fit at all."], "ru": ["По-моему, композиция удачная, только рама совсем не подходит."]}},
+    {"s": "Bei der Versteigerung wurde das Aquarell für eine unglaubliche Summe verkauft.", "tok": [], "r": "", "alt": [], "t": {"en": ["The watercolour sold for an incredible sum at the auction."], "ru": ["На аукционе акварель ушла за невероятную сумму."]}},
+    {"s": "Viele Maler waren zu Lebzeiten verkannt und starben arm.", "tok": [], "r": "", "alt": [], "t": {"en": ["Many painters went unrecognised in their lifetime and died poor."], "ru": ["Многие художники при жизни оставались непризнанными и умерли в бедности."]}},
+    {"s": "Ihre Erzählungen sind poetisch und zugleich sehr realistisch.", "tok": [], "r": "", "alt": [], "t": {"en": ["Her stories are poetic and very realistic at the same time."], "ru": ["Её рассказы поэтичны и одновременно очень реалистичны."]}},
+    {"s": "Kann man ein Kunstwerk deuten, ohne etwas über das Leben des Künstlers zu wissen?", "tok": [], "r": "", "alt": [], "t": {"en": ["Can you interpret a work of art without knowing anything about the artist's life?"], "ru": ["Можно ли истолковать произведение, ничего не зная о жизни художника?"]}},
+    {"s": "Schon das erste Kapitel hat mich in seinen Bann gezogen.", "tok": [], "r": "", "alt": [], "t": {"en": ["The very first chapter captivated me."], "ru": ["Меня заворожила уже первая глава."]}},
+    {"s": "In seinem Atelier hängen Hunderte Skizzen, die nie jemand gesehen hat.", "tok": [], "r": "", "alt": [], "t": {"en": ["Hundreds of sketches that nobody has ever seen hang in his studio."], "ru": ["В его мастерской висят сотни эскизов, которых никто никогда не видел."]}},
+    {"s": "Der Film ist eine Hommage an die großen Komödien der Fünfzigerjahre.", "tok": [], "r": "", "alt": [], "t": {"en": ["The film is a homage to the great comedies of the fifties."], "ru": ["Фильм – дань уважения великим комедиям пятидесятых."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Even a child could paint that",
+      "ru": "Такое и ребёнок нарисует"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "Schau mal, das Bild da drüben. Es sieht aus, als hätte ein Kind es gemalt.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Look at that picture over there. It looks as if a child painted it.",
+          "ru": "Смотри, вон та картина. Как будто ребёнок нарисовал."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Das ist aber eines der wichtigsten Werke der Sammlung.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "But that's one of the most important works in the collection.",
+          "ru": "Вообще-то это одна из главных работ коллекции."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Wirklich? Ein paar Linien und drei Farben – das könnte ich auch.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Really? A few lines and three colours – I could do that too.",
+          "ru": "Правда? Пара линий и три цвета – я бы тоже так смогла."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Das sagen alle. Aber der Maler hat zuerst jahrelang ganz realistische Porträts gemalt.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Everyone says that. But the painter spent years painting completely realistic portraits first.",
+          "ru": "Все так говорят. Но художник сначала много лет писал вполне реалистичные портреты."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Und warum hat er dann damit aufgehört?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "So why did he stop doing that?",
+          "ru": "А почему он тогда это бросил?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Nach dem Krieg wollte er nicht mehr zeigen, wie die Welt aussieht, sondern wie sie sich anfühlt.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "After the war he no longer wanted to show what the world looks like, but how it feels.",
+          "ru": "После войны он хотел показывать уже не то, как выглядит мир, а то, каким он ощущается."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Hm. Wenn man es so sieht, wirkt das Bild plötzlich ganz anders.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Hm. If you look at it that way, the picture suddenly seems quite different.",
+          "ru": "Хм. Если так посмотреть, картина вдруг воспринимается совсем иначе."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Das schwarze Feld unten soll die Angst darstellen, das gelbe die Hoffnung.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "The black area at the bottom is meant to represent fear, the yellow one hope.",
+          "ru": "Чёрное поле внизу – это страх, а жёлтое – надежда."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Und wenn ich darin etwas ganz anderes sehe?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "And what if I see something completely different in it?",
+          "ru": "А если я вижу в нём что-то совсем другое?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Dann ist das auch richtig. Abstrakte Kunst lebt davon, was jeder selbst darin findet.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Then that's right too. Abstract art lives from what each person finds in it.",
+          "ru": "Тогда это тоже правильно. Абстрактное искусство живёт тем, что каждый находит в нём сам."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Gut, ich nehme alles zurück. Aber in mein Wohnzimmer würde ich es trotzdem nicht hängen.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "OK, I take it all back. But I still wouldn't hang it in my living room.",
+          "ru": "Ладно, беру свои слова обратно. Но в гостиную я бы её всё равно не повесила."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Das ist Geschmackssache. Kommen Sie, im nächsten Raum hängen ein paar Landschaften.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "That's a matter of taste. Come along, there are a few landscapes in the next room.",
+          "ru": "Это дело вкуса. Пойдёмте, в соседнем зале висят пейзажи."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What did the painter do before he painted abstract pictures?",
+          "ru": "Чем художник занимался до абстрактных картин?"
+        },
+        "opts": {
+          "en": [
+            "realistic portraits",
+            "sculptures",
+            "children's books"
+          ],
+          "ru": [
+            "писал реалистичные портреты",
+            "делал скульптуры",
+            "иллюстрировал детские книги"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What does the yellow area stand for?",
+          "ru": "Что означает жёлтое поле?"
+        },
+        "opts": {
+          "en": [
+            "hope",
+            "fear",
+            "the war"
+          ],
+          "ru": [
+            "надежду",
+            "страх",
+            "войну"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "The woman in the red hat", "ru": "Женщина в красной шляпе"},
+    "names": ["Greta"],
+    "lines": [
+      {"who": "text", "s": "In der Galerie hängt seit Jahren ein Porträt einer jungen Frau mit einem roten Hut.", "tok": [], "r": "", "t": {"en": "For years a portrait of a young woman in a red hat has hung in the gallery.", "ru": "В галерее уже много лет висит портрет молодой женщины в красной шляпе."}},
+      {"who": "text", "s": "Niemand weiß, wer die Frau ist; der Maler hat das Geheimnis nie verraten.", "tok": [], "r": "", "t": {"en": "Nobody knows who the woman is; the painter never gave the secret away.", "ru": "Никто не знает, кто она: художник так и не выдал тайну."}},
+      {"who": "text", "s": "Die Kritiker finden das Bild düster und geheimnisvoll.", "tok": [], "r": "", "t": {"en": "Critics find the painting dark and mysterious.", "ru": "Критики считают картину мрачной и загадочной."}},
+      {"who": "text", "s": "Letzten Sonntag stand eine alte Frau lange vor dem Gemälde.", "tok": [], "r": "", "t": {"en": "Last Sunday an old woman stood in front of the painting for a long time.", "ru": "В прошлое воскресенье перед картиной долго стояла пожилая женщина."}},
+      {"who": "text", "s": "Dann sagte sie leise zu der Kuratorin: „Das bin ich.“", "tok": [], "r": "", "t": {"en": "Then she said quietly to the curator: \"That's me.\"", "ru": "Потом она тихо сказала смотрительнице выставки: «Это я»."}},
+      {"who": "text", "s": "Vor 60 Jahren hatte sie im Atelier des Malers gearbeitet.", "tok": [], "r": "", "t": {"en": "Sixty years ago she had worked in the painter's studio.", "ru": "Шестьдесят лет назад она работала в мастерской художника."}},
+      {"who": "text", "s": "Er hatte sie gemalt, aber ihr das Bild nie gezeigt.", "tok": [], "r": "", "t": {"en": "He had painted her but never shown her the picture.", "ru": "Он написал её портрет, но так ей его и не показал."}},
+      {"who": "text", "s": "Im Hintergrund sah sie das Fenster ihres Elternhauses.", "tok": [], "r": "", "t": {"en": "In the background she saw the window of her parents' house.", "ru": "На заднем плане она узнала окно родительского дома."}},
+      {"who": "text", "s": "Die Kuratorin war tief berührt.", "tok": [], "r": "", "t": {"en": "The curator was deeply moved.", "ru": "Смотрительница была глубоко тронута."}},
+      {"who": "text", "s": "Seitdem heißt das Gemälde nicht mehr „Frau mit Hut“, sondern „Greta, 1965“.", "tok": [], "r": "", "t": {"en": "Since then the painting has no longer been called \"Woman with a Hat\" but \"Greta, 1965\".", "ru": "С тех пор картина называется не «Женщина в шляпе», а «Грета, 1965»."}}
+    ],
+    "questions": [
+      {"q": {"en": "Who was the woman in the portrait?", "ru": "Кто была женщина на портрете?"}, "opts": {"en": ["The painter's sister", "The old visitor herself", "A famous actress"], "ru": ["Сестра художника", "Сама пожилая посетительница", "Известная актриса"]}, "a": 1},
+      {"q": {"en": "What did she recognise in the background?", "ru": "Что она узнала на заднем плане?"}, "opts": {"en": ["The window of her parents' house", "The gallery", "A church"], "ru": ["Окно родительского дома", "Галерею", "Церковь"]}, "a": 0}
+    ]
+  },
+  "sections": [
+    {"key": "u36s1", "words": ["die_kunst", "der_kuenstler", "kuenstlerisch", "die_malerei", "der_maler", "das_gemaelde", "das_kunstwerk", "das_meisterwerk", "die_skulptur", "der_bildhauer", "die_zeichnung", "die_skizze", "das_portraet", "das_selbstportraet", "das_stillleben", "das_aquarell", "das_fresko", "die_leinwand", "der_rahmen", "das_atelier", "die_vernissage", "der_kurator", "der_sammler", "die_sammlung", "die_leihgabe", "der_kunstmarkt", "die_versteigerung", "die_faelschung", "der_kunstliebhaber", "darin"], "grammar": []},
+    {"key": "u36s2", "words": ["die_literatur", "literarisch", "der_schriftsteller", "der_dichter", "verfassen", "die_lyrik", "der_vers", "die_strophe", "der_reim", "poetisch", "die_prosa", "die_erzaehlung", "die_kurzgeschichte", "die_belletristik", "das_sachbuch", "die_gattung", "der_klassiker", "das_werk", "das_gesamtwerk", "der_verlag", "die_neuerscheinung", "der_bestseller", "die_erstausgabe", "die_uebersetzung", "das_kapitel", "die_lesung", "der_literaturpreis", "der_erzaehler", "fiktiv", "autobiografisch"], "grammar": []},
+    {"key": "u36s3", "words": ["die_buehne", "das_theaterstueck", "das_drama", "die_tragoedie", "die_komoedie", "die_inszenierung", "die_auffuehrung", "die_urauffuehrung", "der_regisseur", "die_figur", "der_protagonist", "der_ruhm", "verkannt", "die_muse", "zu_lebzeiten"], "grammar": []},
+    {"key": "u36s4", "words": ["der_stil", "das_motiv", "die_komposition", "der_kontrast", "der_vordergrund", "der_hintergrund", "der_pinselstrich", "das_stilmittel", "die_metapher", "das_leitmotiv", "darstellen", "schildern", "ausdruecken", "die_ausdruckskraft", "ausdrucksstark", "abstrakt", "realistisch", "surreal", "schlicht", "farbenfroh", "duester", "zeitgenoessisch", "die_fantasie", "die_kreativitaet", "die_kunstrichtung", "die_epoche", "die_romantik", "der_impressionismus", "der_expressionismus", "die_moderne", "die_avantgarde", "zugleich"], "grammar": ["adjektiv_nullartikel"]},
+    {"key": "u36s5", "words": ["der_betrachter", "beeindrucken", "inspirieren", "bewundern", "beruehren", "hervorrufen", "vermitteln", "widerspiegeln", "provozieren", "anregen", "sich_auseinandersetzen_mit", "die_interpretation", "deuten", "die_deutung", "zwischen_den_zeilen_lesen", "einen_nerv_treffen", "in_den_bann_ziehen", "aesthetisch", "kitschig", "das_ist_geschmackssache", "vielschichtig", "anspruchsvoll", "eindrucksvoll", "gelungen", "originell", "der_kunstkritiker", "die_rezension", "das_feuilleton", "die_hommage", "der_saal", "hangen", "erkennen", "die_summe", "das_holz", "bemalen", "sich_herausstellen", "vernichtend", "die_funfzigerjahre", "druben", "sich_anfuhlen", "die_auflage", "die_ironie"], "grammar": ["als_ob"]}
+  ]
+}

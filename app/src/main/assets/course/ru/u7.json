@@ -1,0 +1,786 @@
+{
+  "id": "u7",
+  "level": "A1",
+  "place": "school",
+  "title": {
+    "en": "My week"
+  },
+  "words": [
+    {"id": "ponedelnik", "w": "понедельник", "r": "ponedelnik", "k": "", "g": "m", "t": {"en": ["Monday"]}, "pic": ""},
+    {"id": "vtornik", "w": "вторник", "r": "vtornik", "k": "", "g": "m", "t": {"en": ["Tuesday"]}, "pic": ""},
+    {"id": "sreda", "w": "среда", "r": "sreda", "k": "", "g": "f", "t": {"en": ["Wednesday"]}, "pic": ""},
+    {"id": "chetverg", "w": "четверг", "r": "chetverg", "k": "", "g": "m", "t": {"en": ["Thursday"]}, "pic": ""},
+    {"id": "pyatnitsa", "w": "пятница", "r": "pyatnitsa", "k": "", "g": "f", "t": {"en": ["Friday"]}, "pic": ""},
+    {"id": "subbota", "w": "суббота", "r": "subbota", "k": "", "g": "f", "t": {"en": ["Saturday"]}, "pic": ""},
+    {"id": "voskresenye", "w": "воскресенье", "r": "voskresene", "k": "", "g": "n", "t": {"en": ["Sunday"]}, "pic": ""},
+    {"id": "utrom", "w": "утром", "r": "utrom", "k": "", "g": "", "t": {"en": ["in the morning"]}, "pic": ""},
+    {"id": "vecherom", "w": "вечером", "r": "vecherom", "k": "", "g": "", "t": {"en": ["in the evening", "at night"]}, "pic": ""},
+    {"id": "delat", "w": "делать", "r": "delat", "k": "", "g": "", "t": {"en": ["to do", "to make"]}, "pic": ""},
+    {"id": "chitat", "w": "читать", "r": "chitat", "k": "", "g": "", "t": {"en": ["to read"]}, "pic": "to_read"},
+    {"id": "uchit", "w": "учить", "r": "uchit", "k": "", "g": "", "t": {"en": ["to learn", "to study", "to teach"]}, "pic": "to_study", "f": ["учу"]},
+    {"id": "po_russki", "w": "по-русски", "r": "po-russki", "k": "", "g": "", "t": {"en": ["in Russian", "Russian"]}, "pic": ""},
+    {"id": "russkiy", "w": "русский", "r": "russkiy", "k": "", "g": "m", "t": {"en": ["Russian", "the Russian language"]}, "pic": ""},
+    {"id": "urok", "w": "урок", "r": "urok", "k": "", "g": "m", "t": {"en": ["lesson", "class"]}, "pic": ""},
+    {"id": "kniga", "w": "книга", "r": "kniga", "k": "", "g": "f", "t": {"en": ["book"]}, "pic": "book"},
+    {"id": "minuta", "w": "минута", "r": "minuta", "k": "", "g": "f", "t": {"en": ["minute"]}, "pic": ""},
+    {"id": "skolko_vremeni", "w": "сколько времени?", "r": "skolko vremeni?", "k": "", "g": "", "t": {"en": ["what time is it?", "what's the time?"]}, "pic": ""},
+    {"id": "kotoryy_chas", "w": "который час?", "r": "kotoryy chas?", "k": "", "g": "", "t": {"en": ["what time is it?", "what's the time?"]}, "pic": ""},
+    {"id": "dnyom", "w": "днём", "r": "dnyom", "k": "", "g": "", "t": {"en": ["in the afternoon", "during the day"]}, "pic": ""},
+    {"id": "nochyu", "w": "ночью", "r": "nochyu", "k": "", "g": "", "t": {"en": ["at night"]}, "pic": ""},
+    {"id": "vstavat", "w": "вставать", "r": "vstavat", "k": "", "g": "", "t": {"en": ["to get up"]}, "pic": "get_out_of_bed", "f": ["встаю"]},
+    {"id": "prosypatsya", "w": "просыпаться", "r": "prosypatsya", "k": "", "g": "", "t": {"en": ["to wake up"]}, "pic": "to_wake_up"},
+    {"id": "umyvatsya", "w": "умываться", "r": "umyvatsya", "k": "", "g": "", "t": {"en": ["to wash (face and hands)", "to wash"]}, "pic": "to_wash"},
+    {"id": "odevatsya", "w": "одеваться", "r": "odevatsya", "k": "", "g": "", "t": {"en": ["to get dressed"]}, "pic": "get_dressed"},
+    {"id": "lozhitsya", "w": "ложиться", "r": "lozhitsya", "k": "", "g": "", "t": {"en": ["to go to bed", "to lie down"]}, "pic": "to_sleep", "f": ["ложусь"]},
+    {"id": "pisat", "w": "писать", "r": "pisat", "k": "", "g": "", "t": {"en": ["to write"]}, "pic": "to_write", "f": ["пишите", "пишут"]},
+    {"id": "domoy", "w": "домой", "r": "domoy", "k": "", "g": "", "t": {"en": ["home (to home)", "home"]}, "pic": ""},
+    {"id": "doma", "w": "дома", "r": "doma", "k": "", "g": "", "t": {"en": ["at home", "home"]}, "pic": ""},
+    {"id": "obychno", "w": "обычно", "r": "obychno", "k": "", "g": "", "t": {"en": ["usually"]}, "pic": ""},
+    {"id": "vsegda", "w": "всегда", "r": "vsegda", "k": "", "g": "", "t": {"en": ["always"]}, "pic": ""},
+    {"id": "inogda", "w": "иногда", "r": "inogda", "k": "", "g": "", "t": {"en": ["sometimes"]}, "pic": ""},
+    {"id": "do", "w": "до", "r": "do", "k": "", "g": "", "t": {"en": ["before", "until", "to"]}, "pic": ""},
+    {"id": "klass", "w": "класс", "r": "klass", "k": "", "g": "m", "t": {"en": ["class", "classroom", "year (at school)"]}, "pic": "classroom"},
+    {"id": "tetrad", "w": "тетрадь", "r": "tetrad", "k": "", "g": "f", "t": {"en": ["exercise book", "notebook"]}, "pic": "notebook"},
+    {"id": "ruchka", "w": "ручка", "r": "ruchka", "k": "", "g": "f", "t": {"en": ["pen"]}, "pic": "pen"},
+    {"id": "karandash", "w": "карандаш", "r": "karandash", "k": "", "g": "m", "t": {"en": ["pencil"]}, "pic": "pencil"},
+    {"id": "doska", "w": "доска", "r": "doska", "k": "", "g": "f", "t": {"en": ["board", "blackboard"]}, "pic": "blackboard"},
+    {"id": "domashnee_zadanie", "w": "домашнее задание", "r": "domashnee zadanie", "k": "", "g": "", "t": {"en": ["homework"]}, "pic": "homework"},
+    {"id": "otvet", "w": "ответ", "r": "otvet", "k": "", "g": "m", "t": {"en": ["answer", "reply"]}, "pic": ""},
+    {"id": "slovo", "w": "слово", "r": "slovo", "k": "", "g": "n", "t": {"en": ["word"]}, "pic": ""},
+    {"id": "budilnik", "w": "будильник", "r": "budilnik", "k": "", "g": "m", "t": {"en": ["alarm clock", "alarm"]}, "pic": "alarm_clock"},
+    {"id": "nachinatsya", "w": "начинаться", "r": "nachinatsya", "k": "", "g": "", "t": {"en": ["to begin", "to start"]}, "pic": ""},
+    {"id": "zakanchivatsya", "w": "заканчиваться", "r": "zakanchivatsya", "k": "", "g": "", "t": {"en": ["to end", "to finish"]}, "pic": ""},
+    {"id": "pora", "w": "пора", "r": "pora", "k": "", "g": "", "t": {"en": ["it's time", "time to"]}, "pic": ""},
+    {"id": "shkolnik", "w": "школьник", "r": "shkolnik", "k": "", "g": "m", "t": {"en": ["schoolboy", "schoolchild"]}, "pic": "student"},
+    {"id": "chistit", "w": "чистить", "r": "chistit", "k": "", "g": "", "t": {"en": ["to brush", "to clean"]}, "pic": "to_clean"},
+    {"id": "ukhodit", "w": "уходить", "r": "ukhodit", "k": "", "g": "", "t": {"en": ["to leave", "to go away"]}, "pic": "", "f": ["уходят", "ухожу"]},
+    {"id": "polden", "w": "полдень", "r": "polden", "k": "", "g": "m", "t": {"en": ["noon", "midday"]}, "pic": ""},
+    {"id": "polnoch", "w": "полночь", "r": "polnoch", "k": "", "g": "f", "t": {"en": ["midnight"]}, "pic": ""},
+    {"id": "chetvert", "w": "четверть", "r": "chetvert", "k": "", "g": "f", "t": {"en": ["quarter"]}, "pic": "quarter"},
+    {"id": "sekunda", "w": "секунда", "r": "sekunda", "k": "", "g": "f", "t": {"en": ["second"]}, "pic": ""},
+    {"id": "vovremya", "w": "вовремя", "r": "vovremya", "k": "", "g": "", "t": {"en": ["on time", "in time"]}, "pic": ""},
+    {"id": "opazdyvat", "w": "опаздывать", "r": "opazdyvat", "k": "", "g": "", "t": {"en": ["to be late"]}, "pic": "be_late"},
+    {"id": "uchebnik", "w": "учебник", "r": "uchebnik", "k": "", "g": "m", "t": {"en": ["textbook", "coursebook"]}, "pic": "textbook"},
+    {"id": "peremena", "w": "перемена", "r": "peremena", "k": "", "g": "f", "t": {"en": ["break (at school)", "break"]}, "pic": ""},
+    {"id": "uchitelnitsa", "w": "учительница", "r": "uchitelnitsa", "k": "", "g": "f", "t": {"en": ["teacher (female)", "teacher"]}, "pic": "teacher"},
+    {"id": "kontrolnaya", "w": "контрольная", "r": "kontrolnaya", "k": "", "g": "f", "t": {"en": ["test", "quiz"]}, "pic": ""},
+    {"id": "zasypat", "w": "засыпать", "r": "zasypat", "k": "", "g": "", "t": {"en": ["to fall asleep"]}, "pic": "to_sleep"},
+    {"id": "spat", "w": "спать", "r": "spat", "k": "", "g": "", "t": {"en": ["to sleep"]}, "pic": "to_sleep", "f": ["спите", "сплю"]},
+    {"id": "posle", "w": "после", "r": "posle", "k": "", "g": "", "t": {"en": ["after"]}, "pic": ""},
+    {"id": "smotret", "w": "смотреть", "r": "smotret", "k": "", "g": "", "t": {"en": ["to watch", "to look"]}, "pic": "", "f": ["смотри", "смотрим", "смотрите", "смотрю", "смотрят"]},
+    {"id": "seychas", "w": "сейчас", "r": "seychas", "k": "", "g": "", "t": {"en": ["now", "right away", "in a moment"]}, "pic": ""},
+    {"id": "film", "w": "фильм", "r": "film", "k": "", "g": "m", "t": {"en": ["film", "movie"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "conj_two",
+      "title": {
+        "en": "Two verb families: читаю and говорю"
+      },
+      "note": {
+        "en": "Most Russian verbs follow one of two patterns. Verbs like «читать» and «делать» take the endings you know from «работать»: -ю, -ешь, -ет. Verbs ending in «-ить», like «говорить» and «учить», use «и» instead: -ю/-у, -ишь, -ит, -им, -ите, -ят/-ат. Learn the «я» and «ты» forms of each new verb and the rest follows."
+      },
+      "table": [
+        [
+          "я",
+          "читаю",
+          "говорю"
+        ],
+        [
+          "ты",
+          "читаешь",
+          "говоришь"
+        ],
+        [
+          "он / она",
+          "читает",
+          "говорит"
+        ],
+        [
+          "мы",
+          "читаем",
+          "говорим"
+        ],
+        [
+          "вы",
+          "читаете",
+          "говорите"
+        ],
+        [
+          "они",
+          "читают",
+          "говорят"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Я читаю книгу.",
+          "t": {
+            "en": "I'm reading a book."
+          }
+        },
+        {
+          "s": "Вы говорите по-русски?",
+          "t": {
+            "en": "Do you speak Russian?"
+          }
+        },
+        {
+          "s": "Я учу русский.",
+          "t": {
+            "en": "I'm learning Russian."
+          }
+        },
+        {
+          "s": "Что ты делаешь?",
+          "t": {
+            "en": "What are you doing?"
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Я ___ по-русски.",
+          "a": "говорю",
+          "opts": [
+            "говорю",
+            "говоришь",
+            "говорит"
+          ],
+          "t": {
+            "en": "I speak Russian."
+          },
+          "why": {
+            "en": "я → говорю"
+          }
+        },
+        {
+          "s": "Вы ___ по-русски?",
+          "a": "говорите",
+          "opts": [
+            "говорите",
+            "говорят",
+            "говорим"
+          ],
+          "t": {
+            "en": "Do you speak Russian?"
+          },
+          "why": {
+            "en": "вы → говорите"
+          }
+        },
+        {
+          "s": "Что ты ___?",
+          "a": "делаешь",
+          "opts": [
+            "делаю",
+            "делаешь",
+            "делает"
+          ],
+          "t": {
+            "en": "What are you doing?"
+          },
+          "why": {
+            "en": "ты → делаешь"
+          }
+        },
+        {
+          "s": "Мама ___ книгу.",
+          "a": "читает",
+          "opts": [
+            "читаю",
+            "читает",
+            "читают"
+          ],
+          "t": {
+            "en": "Mum is reading a book."
+          },
+          "why": {
+            "en": "она → читает"
+          }
+        },
+        {
+          "s": "Я ___ русский.",
+          "a": "учу",
+          "opts": [
+            "учу",
+            "учишь",
+            "учат"
+          ],
+          "t": {
+            "en": "I'm learning Russian."
+          },
+          "why": {
+            "en": "я → учу"
+          }
+        },
+        {
+          "s": "Анна и Олег ___ по-русски.",
+          "a": "говорят",
+          "opts": [
+            "говорит",
+            "говорим",
+            "говорят"
+          ],
+          "t": {
+            "en": "Anna and Oleg speak Russian."
+          },
+          "why": {
+            "en": "они → говорят"
+          }
+        },
+        {
+          "s": "Брат ___ русский в школе.",
+          "a": "учит",
+          "opts": [
+            "учу",
+            "учит",
+            "учите"
+          ],
+          "t": {
+            "en": "My brother learns Russian at school."
+          },
+          "why": {
+            "en": "он → учит"
+          }
+        }
+      ]
+    },
+    {
+      "id": "days",
+      "title": {
+        "en": "On Monday: в понедельник"
+      },
+      "note": {
+        "en": "\"On Monday\" is «в понедельник» – Russian uses «в», not «на». Feminine days change «-а» to «-у», just like the things you want: «в среду», «в пятницу», «в субботу». Tuesday gets an extra «о» so it's easier to say: «во вторник». To name today, use the plain form: «Сегодня суббота»."
+      },
+      "table": [
+        [
+          "понедельник",
+          "в понедельник"
+        ],
+        [
+          "вторник",
+          "во вторник"
+        ],
+        [
+          "среда",
+          "в среду"
+        ],
+        [
+          "четверг",
+          "в четверг"
+        ],
+        [
+          "пятница",
+          "в пятницу"
+        ],
+        [
+          "суббота",
+          "в субботу"
+        ],
+        [
+          "воскресенье",
+          "в воскресенье"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Урок в среду.",
+          "t": {
+            "en": "The lesson is on Wednesday."
+          }
+        },
+        {
+          "s": "В пятницу я работаю.",
+          "t": {
+            "en": "I work on Friday."
+          }
+        },
+        {
+          "s": "Сегодня понедельник.",
+          "t": {
+            "en": "Today is Monday."
+          }
+        },
+        {
+          "s": "Во вторник я читаю.",
+          "t": {
+            "en": "On Tuesday I read."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Урок в ___.",
+          "a": "среду",
+          "opts": [
+            "среда",
+            "среду",
+            "среде"
+          ],
+          "t": {
+            "en": "The lesson is on Wednesday."
+          },
+          "why": {
+            "en": "в + среда → в среду"
+          }
+        },
+        {
+          "s": "Я работаю в ___.",
+          "a": "пятницу",
+          "opts": [
+            "пятница",
+            "пятницу",
+            "пятнице"
+          ],
+          "t": {
+            "en": "I work on Friday."
+          },
+          "why": {
+            "en": "в + пятница → в пятницу"
+          }
+        },
+        {
+          "s": "Я читаю ___ вторник.",
+          "a": "во",
+          "opts": [
+            "в",
+            "во",
+            "на"
+          ],
+          "t": {
+            "en": "I read on Tuesday."
+          },
+          "why": {
+            "en": "Tuesday → во вторник"
+          }
+        },
+        {
+          "s": "Сегодня ___.",
+          "a": "суббота",
+          "opts": [
+            "суббота",
+            "субботу",
+            "субботе"
+          ],
+          "t": {
+            "en": "Today is Saturday."
+          },
+          "why": {
+            "en": "naming the day → plain form"
+          }
+        },
+        {
+          "s": "Что вы делаете в ___?",
+          "a": "четверг",
+          "opts": [
+            "четверг",
+            "четверга",
+            "четвергу"
+          ],
+          "t": {
+            "en": "What are you doing on Thursday?"
+          },
+          "why": {
+            "en": "masculine days don't change"
+          }
+        },
+        {
+          "s": "Я не работаю в ___.",
+          "a": "субботу",
+          "opts": [
+            "суббота",
+            "субботу",
+            "субботе"
+          ],
+          "t": {
+            "en": "I don't work on Saturday."
+          },
+          "why": {
+            "en": "в + суббота → в субботу"
+          }
+        },
+        {
+          "s": "Урок ___ понедельник.",
+          "a": "в",
+          "opts": [
+            "в",
+            "во",
+            "на"
+          ],
+          "t": {
+            "en": "The lesson is on Monday."
+          },
+          "why": {
+            "en": "on Monday → в понедельник"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Что ты делаешь?",
+      "tok": [],
+      "r": "Chto ty delaesh?",
+      "alt": [],
+      "t": {
+        "en": [
+          "What are you doing?",
+          "What do you do?"
+        ]
+      }
+    },
+    {
+      "s": "Я читаю книгу.",
+      "tok": [],
+      "r": "Ya chitayu knigu.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm reading a book.",
+          "I read a book."
+        ]
+      }
+    },
+    {
+      "s": "Сегодня понедельник.",
+      "tok": [],
+      "r": "Segodnya ponedelnik.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Today is Monday.",
+          "It's Monday today."
+        ]
+      }
+    },
+    {
+      "s": "Завтра вторник.",
+      "tok": [],
+      "r": "Zavtra vtornik.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Tomorrow is Tuesday.",
+          "It's Tuesday tomorrow."
+        ]
+      }
+    },
+    {
+      "s": "Урок в среду.",
+      "tok": [],
+      "r": "Urok v sredu.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The lesson is on Wednesday.",
+          "The class is on Wednesday."
+        ]
+      }
+    },
+    {
+      "s": "Я говорю по-русски.",
+      "tok": [],
+      "r": "Ya govoryu po-russki.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I speak Russian."
+        ]
+      }
+    },
+    {
+      "s": "Вы говорите по-русски?",
+      "tok": [],
+      "r": "Vy govorite po-russki?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Do you speak Russian?"
+        ]
+      }
+    },
+    {
+      "s": "Я учу русский.",
+      "tok": [],
+      "r": "Ya uchu russkiy.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm learning Russian.",
+          "I study Russian."
+        ]
+      }
+    },
+    {
+      "s": "Утром я читаю.",
+      "tok": [],
+      "r": "Utrom ya chitayu.",
+      "alt": [
+        "Я читаю утром."
+      ],
+      "t": {
+        "en": [
+          "I read in the morning.",
+          "In the morning I read."
+        ]
+      }
+    },
+    {
+      "s": "Вечером мы делаем уроки.",
+      "tok": [],
+      "r": "Vecherom my delaem uroki.",
+      "alt": [],
+      "t": {
+        "en": [
+          "In the evening we do our homework.",
+          "We do homework in the evening."
+        ]
+      }
+    },
+    {
+      "s": "В пятницу я работаю.",
+      "tok": [],
+      "r": "V pyatnitsu ya rabotayu.",
+      "alt": [
+        "Я работаю в пятницу."
+      ],
+      "t": {
+        "en": [
+          "I work on Friday.",
+          "On Friday I work."
+        ]
+      }
+    },
+    {
+      "s": "В субботу и в воскресенье я не работаю.",
+      "tok": [],
+      "r": "V subbotu i v voskresene ya ne rabotayu.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I don't work on Saturday and Sunday.",
+          "I don't work at the weekend."
+        ]
+      }
+    },
+    {
+      "s": "Анна хорошо говорит по-русски.",
+      "tok": [],
+      "r": "Anna khorosho govorit po-russki.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Anna speaks Russian well.",
+          "Anna speaks good Russian."
+        ]
+      }
+    },
+    {
+      "s": "Брат учит русский в школе.",
+      "tok": [],
+      "r": "Brat uchit russkiy v shkole.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My brother learns Russian at school.",
+          "My brother studies Russian at school."
+        ]
+      }
+    },
+    {
+      "s": "Что вы делаете в четверг?",
+      "tok": [],
+      "r": "Chto vy delaete v chetverg?",
+      "alt": [],
+      "t": {
+        "en": [
+          "What are you doing on Thursday?",
+          "What do you do on Thursday?"
+        ]
+      }
+    },
+    {
+      "s": "Урок утром.",
+      "tok": [],
+      "r": "Urok utrom.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The lesson is in the morning.",
+          "The class is in the morning."
+        ]
+      }
+    },
+    {
+      "s": "Мама читает вечером.",
+      "tok": [],
+      "r": "Mama chitaet vecherom.",
+      "alt": [
+        "Вечером мама читает."
+      ],
+      "t": {
+        "en": [
+          "Mum reads in the evening.",
+          "Mom reads at night."
+        ]
+      }
+    },
+    {
+      "s": "Они говорят по-русски?",
+      "tok": [],
+      "r": "Oni govoryat po-russki?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Do they speak Russian?"
+        ]
+      }
+    },
+    {"s": "Сейчас семь часов.", "tok": [], "r": "Seychas sem chasov.", "alt": [], "t": {"en": ["It's seven o'clock now.", "It's seven now."]}},
+    {"s": "Я встаю в семь часов.", "tok": [], "r": "Ya vstayu v sem chasov.", "alt": [], "t": {"en": ["I get up at seven o'clock.", "I get up at seven."]}},
+    {"s": "Обычно я завтракаю дома.", "tok": [], "r": "Obychno ya zavtrakayu doma.", "alt": [], "t": {"en": ["I usually have breakfast at home."]}},
+    {"s": "Урок начинается в девять.", "tok": [], "r": "Urok nachinaetsya v devyat.", "alt": [], "t": {"en": ["The lesson starts at nine.", "The lesson begins at nine."]}},
+    {"s": "Я иду домой в пять.", "tok": [], "r": "Ya idu domoy v pyat.", "alt": [], "t": {"en": ["I go home at five.", "I'm going home at five."]}},
+    {"s": "Вечером я читаю книгу.", "tok": [], "r": "Vecherom ya chitayu knigu.", "alt": [], "t": {"en": ["In the evening I read a book.", "I read a book in the evening."]}},
+    {"s": "Иногда я смотрю фильм.", "tok": [], "r": "Inogda ya smotryu film.", "alt": [], "t": {"en": ["Sometimes I watch a film.", "Sometimes I watch a movie."]}},
+    {"s": "Где моя ручка?", "tok": [], "r": "Gde moya ruchka?", "alt": [], "t": {"en": ["Where's my pen?", "Where is my pen?"]}},
+    {"s": "Пора спать!", "tok": [], "r": "Pora spat!", "alt": [], "t": {"en": ["Time for bed!", "It's time to sleep!"]}},
+    {"s": "В субботу я не работаю.", "tok": [], "r": "V subbotu ya ne rabotayu.", "alt": [], "t": {"en": ["I don't work on Saturday.", "On Saturdays I don't work."]}},
+    {"s": "После урока я иду в кафе.", "tok": [], "r": "Posle uroka ya idu v kafe.", "alt": [], "t": {"en": ["After the lesson I go to a café.", "After class I go to the café."]}},
+    {"s": "У меня нет времени.", "tok": [], "r": "U menya net vremeni.", "alt": [], "t": {"en": ["I don't have time.", "I have no time."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Plans for the week"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Привет! Что ты делаешь?",
+        "tok": [],
+        "r": "Privet! Chto ty delaesh?",
+        "t": {
+          "en": "Hi! What are you doing?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Привет! Я учу русский.",
+        "tok": [],
+        "r": "Privet! Ya uchu russkiy.",
+        "t": {
+          "en": "Hi! I'm learning Russian."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Отлично! Урок сегодня?",
+        "tok": [],
+        "r": "Otlichno! Urok segodnya?",
+        "t": {
+          "en": "Great! Is the lesson today?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Нет, урок завтра, в среду.",
+        "tok": [],
+        "r": "Net, urok zavtra, v sredu.",
+        "t": {
+          "en": "No, the lesson is tomorrow, on Wednesday."
+        }
+      },
+      {
+        "who": "local",
+        "s": "А что ты делаешь в субботу?",
+        "tok": [],
+        "r": "A chto ty delaesh v subbotu?",
+        "t": {
+          "en": "And what are you doing on Saturday?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "В субботу я читаю, а вечером работаю.",
+        "tok": [],
+        "r": "V subbotu ya chitayu, a vecherom rabotayu.",
+        "t": {
+          "en": "On Saturday I'm reading, and in the evening I'm working."
+        }
+      },
+      {
+        "who": "local",
+        "s": "А в воскресенье?",
+        "tok": [],
+        "r": "A v voskresene?",
+        "t": {
+          "en": "And on Sunday?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "В воскресенье я не работаю!",
+        "tok": [],
+        "r": "V voskresene ya ne rabotayu!",
+        "t": {
+          "en": "On Sunday I'm not working!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What is the pet learning?"
+        },
+        "opts": {
+          "en": [
+            "Russian",
+            "music",
+            "chess"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "When is the lesson?"
+        },
+        "opts": {
+          "en": [
+            "on Saturday",
+            "on Sunday",
+            "on Wednesday"
+          ]
+        },
+        "a": 2
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Petya is late"},
+    "lines": [
+      {"who": "text", "s": "Меня зовут Петя, я школьник.", "tok": [], "r": "Menya zovut Petya, ya shkolnik.", "t": {"en": "My name is Petya, I'm a schoolboy."}},
+      {"who": "text", "s": "С понедельника по пятницу у меня уроки.", "tok": [], "r": "S ponedelnika po pyatnitsu u menya uroki.", "t": {"en": "From Monday to Friday I have lessons."}},
+      {"who": "text", "s": "Обычно я встаю в семь часов.", "tok": [], "r": "Obychno ya vstayu v sem chasov.", "t": {"en": "I usually get up at seven o'clock."}},
+      {"who": "text", "s": "Сегодня я просыпаюсь – восемь часов!", "tok": [], "r": "Segodnya ya prosypayus – vosem chasov!", "t": {"en": "Today I wake up – it's eight o'clock!"}},
+      {"who": "text", "s": "Ой, я опаздываю!", "tok": [], "r": "Oy, ya opazdyvayu!", "t": {"en": "Oh no, I'm late!"}},
+      {"who": "text", "s": "Я быстро умываюсь, одеваюсь и иду в школу.", "tok": [], "r": "Ya bystro umyvayus, odevayus i idu v shkolu.", "t": {"en": "I quickly wash, get dressed and go to school."}},
+      {"who": "text", "s": "Где учительница? Где класс? Где урок?", "tok": [], "r": "Gde uchitelnitsa? Gde klass? Gde urok?", "t": {"en": "Where's the teacher? Where's the class? Where's the lesson?"}},
+      {"who": "text", "s": "А сегодня суббота!", "tok": [], "r": "A segodnya subbota!", "t": {"en": "But today is Saturday!"}},
+      {"who": "text", "s": "Я иду домой. В субботу я сплю до десяти!", "tok": [], "r": "Ya idu domoy. V subbotu ya splyu do desyati!", "t": {"en": "I go home. On Saturdays I sleep until ten!"}}
+    ],
+    "questions": [
+      {"q": {"en": "When does Petya usually get up?"}, "opts": {"en": ["At seven", "At eight", "At ten"]}, "a": 0},
+      {"q": {"en": "Why is there no lesson?"}, "opts": {"en": ["The teacher is ill", "It's Saturday", "Petya is too late"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u7s1", "words": ["ponedelnik", "vtornik", "sreda", "chetverg", "pyatnitsa", "subbota", "voskresenye", "doma", "domoy", "seychas"], "grammar": ["days"]},
+    {"key": "u7s2", "words": ["skolko_vremeni", "kotoryy_chas", "minuta", "sekunda", "chetvert", "polden", "polnoch", "utrom", "dnyom", "vecherom", "nochyu", "vovremya", "opazdyvat", "pora", "do", "posle"], "grammar": []},
+    {"key": "u7s3", "words": ["budilnik", "prosypatsya", "vstavat", "umyvatsya", "chistit", "odevatsya", "ukhodit", "delat", "chitat", "pisat", "nachinatsya", "zakanchivatsya", "lozhitsya", "zasypat", "spat"], "grammar": ["conj_two"]},
+    {"key": "u7s4", "words": ["obychno", "vsegda", "inogda", "shkolnik", "urok", "klass", "uchitelnitsa", "uchit", "russkiy", "po_russki", "kniga", "uchebnik", "tetrad", "ruchka", "karandash", "doska", "slovo", "otvet", "domashnee_zadanie", "kontrolnaya", "peremena", "smotret", "film"], "grammar": []}
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": "u3",
+  "level": "A1",
+  "place": "bakery",
+  "title": {"en": "At the bakery", "ru": "В пекарне"},
+  "words": [
+    {"id": "ekmek", "w": "ekmek", "r": "", "k": "", "g": "", "t": {"en": ["bread"], "ru": ["хлеб"]}, "pic": "bread"},
+    {"id": "simit", "w": "simit", "r": "", "k": "", "g": "", "t": {"en": ["simit", "sesame bread ring"], "ru": ["симит", "бублик с кунжутом"]}, "pic": "simit"},
+    {"id": "pogaca", "w": "poğaça", "r": "", "k": "", "g": "", "t": {"en": ["pogaca", "savoury bun"], "ru": ["погача", "булочка"]}, "pic": ""},
+    {"id": "pasta", "w": "pasta", "r": "", "k": "", "g": "", "t": {"en": ["cake"], "ru": ["торт", "пирожное"]}, "pic": "cake"},
+    {"id": "peynir", "w": "peynir", "r": "", "k": "", "g": "", "t": {"en": ["cheese"], "ru": ["сыр"]}, "pic": "cheese"},
+    {"id": "cikolata", "w": "çikolata", "r": "", "k": "", "g": "", "t": {"en": ["chocolate"], "ru": ["шоколад"]}, "pic": "chocolate"},
+    {"id": "cay", "w": "çay", "r": "", "k": "", "g": "", "t": {"en": ["tea"], "ru": ["чай"]}, "pic": "tea", "f": ["çaya", "çaylar"]},
+    {"id": "sut", "w": "süt", "r": "", "k": "", "g": "", "t": {"en": ["milk"], "ru": ["молоко"]}, "pic": "milk"},
+    {"id": "su", "w": "su", "r": "", "k": "", "g": "", "t": {"en": ["water"], "ru": ["вода"]}, "pic": "water"},
+    {"id": "meyve_suyu", "w": "meyve suyu", "r": "", "k": "", "g": "", "t": {"en": ["juice", "fruit juice"], "ru": ["сок"]}, "pic": "juice"},
+    {"id": "var", "w": "var", "r": "", "k": "", "g": "", "t": {"en": ["there is", "there are", "have"], "ru": ["есть", "имеется"]}, "pic": ""},
+    {"id": "yok", "w": "yok", "r": "", "k": "", "g": "", "t": {"en": ["there isn't", "there aren't", "no"], "ru": ["нет", "не имеется"]}, "pic": "", "f": ["yoktu", "yoktur"]},
+    {"id": "taze", "w": "taze", "r": "", "k": "", "g": "", "t": {"en": ["fresh"], "ru": ["свежий"]}, "pic": ""},
+    {"id": "maalesef", "w": "maalesef", "r": "", "k": "", "g": "", "t": {"en": ["unfortunately", "I'm afraid"], "ru": ["к сожалению"]}, "pic": ""},
+    {"id": "baska_bir_sey", "w": "başka bir şey?", "r": "", "k": "", "g": "", "t": {"en": ["anything else?", "something else?"], "ru": ["что-нибудь ещё?"]}, "pic": ""},
+    {"id": "bu_kadar", "w": "bu kadar", "r": "", "k": "", "g": "", "t": {"en": ["that's all", "that's it"], "ru": ["это всё", "больше ничего"]}, "pic": ""},
+    {"id": "afiyet_olsun", "w": "afiyet olsun", "r": "", "k": "", "g": "", "t": {"en": ["enjoy your meal", "bon appétit"], "ru": ["приятного аппетита"]}, "pic": ""},
+    {"id": "yumurta", "w": "yumurta", "r": "", "k": "", "g": "", "t": {"en": ["egg"], "ru": ["яйцо"]}, "pic": "egg"},
+    {"id": "bal", "w": "bal", "r": "", "k": "", "g": "", "t": {"en": ["honey"], "ru": ["мёд"]}, "pic": "honey"},
+    {"id": "recel", "w": "reçel", "r": "", "k": "", "g": "", "t": {"en": ["jam"], "ru": ["варенье", "джем"]}, "pic": "jam"},
+    {"id": "zeytin", "w": "zeytin", "r": "", "k": "", "g": "", "t": {"en": ["olive"], "ru": ["оливка", "маслина"]}, "pic": "olive"},
+    {"id": "kurabiye", "w": "kurabiye", "r": "", "k": "", "g": "", "t": {"en": ["cookie", "biscuit"], "ru": ["печенье"]}, "pic": "biscuit"},
+    {"id": "borek", "w": "börek", "r": "", "k": "", "g": "", "t": {"en": ["borek", "filled pastry"], "ru": ["бёрек", "слоёный пирог"]}, "pic": "pie"},
+    {"id": "dondurma", "w": "dondurma", "r": "", "k": "", "g": "", "t": {"en": ["ice cream"], "ru": ["мороженое"]}, "pic": "icecream"},
+    {"id": "kek", "w": "kek", "r": "", "k": "", "g": "", "t": {"en": ["sponge cake"], "ru": ["кекс"]}, "pic": "cake"},
+    {"id": "sandvic", "w": "sandviç", "r": "", "k": "", "g": "", "t": {"en": ["sandwich"], "ru": ["сэндвич", "бутерброд"]}, "pic": "sandwich"},
+    {"id": "tost", "w": "tost", "r": "", "k": "", "g": "", "t": {"en": ["toasted sandwich"], "ru": ["тост", "горячий бутерброд"]}, "pic": "sandwich"},
+    {"id": "tavuk", "w": "tavuk", "r": "", "k": "", "g": "", "t": {"en": ["chicken"], "ru": ["курица"]}, "pic": "chicken"},
+    {"id": "et", "w": "et", "r": "", "k": "", "g": "", "t": {"en": ["meat"], "ru": ["мясо"]}, "pic": "meat", "f": ["eti"]},
+    {"id": "balik", "w": "balık", "r": "", "k": "", "g": "", "t": {"en": ["fish"], "ru": ["рыба"]}, "pic": "fish"},
+    {"id": "pilav", "w": "pilav", "r": "", "k": "", "g": "", "t": {"en": ["rice", "pilaf"], "ru": ["рис", "плов"]}, "pic": "rice"},
+    {"id": "corba", "w": "çorba", "r": "", "k": "", "g": "", "t": {"en": ["soup"], "ru": ["суп"]}, "pic": "soup"},
+    {"id": "salata", "w": "salata", "r": "", "k": "", "g": "", "t": {"en": ["salad"], "ru": ["салат"]}, "pic": "salad"},
+    {"id": "makarna", "w": "makarna", "r": "", "k": "", "g": "", "t": {"en": ["pasta"], "ru": ["макароны", "паста"]}, "pic": "pasta"},
+    {"id": "pizza", "w": "pizza", "r": "", "k": "", "g": "", "t": {"en": ["pizza"], "ru": ["пицца"]}, "pic": "pizza"},
+    {"id": "yogurt", "w": "yoğurt", "r": "", "k": "", "g": "", "t": {"en": ["yogurt"], "ru": ["йогурт"]}, "pic": "yogurt"},
+    {"id": "ayran", "w": "ayran", "r": "", "k": "", "g": "", "t": {"en": ["ayran", "yogurt drink"], "ru": ["айран"]}, "pic": ""},
+    {"id": "limonata", "w": "limonata", "r": "", "k": "", "g": "", "t": {"en": ["lemonade"], "ru": ["лимонад"]}, "pic": "juice"},
+    {"id": "maden_suyu", "w": "maden suyu", "r": "", "k": "", "g": "", "t": {"en": ["mineral water"], "ru": ["минеральная вода", "минералка"]}, "pic": "water"},
+    {"id": "bira", "w": "bira", "r": "", "k": "", "g": "", "t": {"en": ["beer"], "ru": ["пиво"]}, "pic": "beer"},
+    {"id": "sarap", "w": "şarap", "r": "", "k": "", "g": "", "t": {"en": ["wine"], "ru": ["вино"]}, "pic": "wine"},
+    {"id": "tuz", "w": "tuz", "r": "", "k": "", "g": "", "t": {"en": ["salt"], "ru": ["соль"]}, "pic": "salt", "f": ["tuzu"]},
+    {"id": "yemek", "w": "yemek", "r": "", "k": "", "g": "", "t": {"en": ["food", "meal", "to eat"], "ru": ["еда", "есть"]}, "pic": "food", "f": ["ye", "yersin", "yiyemiyor", "yiyorum"]},
+    {"id": "icmek", "w": "içmek", "r": "", "k": "", "g": "", "t": {"en": ["to drink"], "ru": ["пить"]}, "pic": "to_drink", "f": ["iç", "içelim", "içiyorum", "içmeli", "içmelisiniz", "içmenin", "içmeye", "içmeyi"]},
+    {"id": "ac", "w": "aç", "r": "", "k": "", "g": "", "t": {"en": ["hungry"], "ru": ["голодный"]}, "pic": "hungry", "f": ["açım"]},
+    {"id": "tok", "w": "tok", "r": "", "k": "", "g": "", "t": {"en": ["full (after eating)"], "ru": ["сытый"]}, "pic": "full_glass", "f": ["tokum"]},
+    {"id": "paket", "w": "paket", "r": "", "k": "", "g": "", "t": {"en": ["package", "takeaway"], "ru": ["пакет", "с собой"]}, "pic": "parcel"},
+    {"id": "parca", "w": "parça", "r": "", "k": "", "g": "", "t": {"en": ["piece"], "ru": ["кусок", "кусочек"]}, "pic": ""},
+    {"id": "catal", "w": "çatal", "r": "", "k": "", "g": "", "t": {"en": ["fork"], "ru": ["вилка"]}, "pic": "fork"},
+    {"id": "kasik", "w": "kaşık", "r": "", "k": "", "g": "", "t": {"en": ["spoon"], "ru": ["ложка"]}, "pic": "spoon"},
+    {"id": "pastane", "w": "pastane", "r": "", "k": "", "g": "", "t": {"en": ["patisserie", "cake shop"], "ru": ["кондитерская"]}, "pic": "bakery"},
+    {"id": "restoran", "w": "restoran", "r": "", "k": "", "g": "", "t": {"en": ["restaurant"], "ru": ["ресторан"]}, "pic": "restaurant", "f": ["restoranlarda", "restoranımızda"]},
+    {"id": "menu", "w": "menü", "r": "", "k": "", "g": "", "t": {"en": ["menu"], "ru": ["меню"]}, "pic": ""},
+    {"id": "kebap", "w": "kebap", "r": "", "k": "", "g": "", "t": {"en": ["kebab"], "ru": ["кебаб", "шашлык"]}, "pic": "kebab"},
+    {"id": "kofte", "w": "köfte", "r": "", "k": "", "g": "", "t": {"en": ["meatballs"], "ru": ["котлеты", "кёфте"]}, "pic": "meatballs"},
+    {"id": "lahmacun", "w": "lahmacun", "r": "", "k": "", "g": "", "t": {"en": ["lahmacun", "Turkish flatbread with mince"], "ru": ["лахмаджун", "лепёшка с фаршем"]}, "pic": ""},
+    {"id": "pecete", "w": "peçete", "r": "", "k": "", "g": "", "t": {"en": ["napkin"], "ru": ["салфетка"]}, "pic": "napkin"},
+    {"id": "susamak", "w": "susamak", "r": "", "k": "", "g": "", "t": {"en": ["to be thirsty"], "ru": ["хотеть пить"]}, "pic": "thirsty"},
+    {"id": "nefis", "w": "nefis", "r": "", "k": "", "g": "", "t": {"en": ["delicious"], "ru": ["восхитительный", "очень вкусный"]}, "pic": "delicious_food"},
+    {"id": "tuzlu", "w": "tuzlu", "r": "", "k": "", "g": "", "t": {"en": ["salty"], "ru": ["солёный"]}, "pic": ""},
+    {"id": "lezzetli", "w": "lezzetli", "r": "", "k": "", "g": "", "t": {"en": ["tasty", "delicious"], "ru": ["вкусный"]}, "pic": "delicious_food"},
+    {"id": "tereyagi", "w": "tereyağı", "r": "", "k": "", "g": "", "t": {"en": ["butter"], "ru": ["сливочное масло"]}, "pic": "butter"},
+    {"id": "tamam", "w": "tamam", "r": "", "k": "", "g": "", "t": {"en": ["OK", "all right"], "ru": ["хорошо", "ладно"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "var_yok",
+      "title": {"en": "There is, there isn't: var, yok", "ru": "Есть и нет: var, yok"},
+      "note": {
+        "en": "Var means 'there is / there are', yok means 'there isn't / there aren't'. They come at the end: Çay var. – There's tea. Süt yok. – There's no milk. To ask, add the question particle: Simit var mı? Su yok mu? With 'my, your' endings var and yok mean 'to have': Kedim var. – I have a cat.",
+        "ru": "Var значит «есть, имеется», yok – «нет, не имеется». Они стоят в конце фразы: Çay var. – «Чай есть». Süt yok. – «Молока нет». Вопрос строят с частицей: Simit var mı? – «Симиты есть?», Su yok mu? – «А воды нет?». С окончаниями «мой, твой» var и yok означают «у меня есть»: Kedim var. – «У меня есть кошка»."
+      },
+      "table": [["Çay var.", "Çay var mı?"], ["Süt yok.", "Süt yok mu?"], ["Kedim var.", "Kedin var mı?"]],
+      "examples": [
+        {"s": "Simit var mı?", "t": {"en": "Do you have simit?", "ru": "Симиты есть?"}},
+        {"s": "Maalesef süt yok.", "t": {"en": "I'm afraid there's no milk.", "ru": "К сожалению, молока нет."}},
+        {"s": "Bir kardeşim var.", "t": {"en": "I have a brother.", "ru": "У меня есть брат."}}
+      ],
+      "drills": [
+        {"s": "Simit ___ mı?", "a": "var", "opts": ["var", "yok", "değil"], "t": {"en": "Do you have simit?", "ru": "Симиты есть?"}, "why": {"en": "is there? → var mı?", "ru": "«есть?» → var mı?"}},
+        {"s": "Hayır, peynir ___.", "a": "yok", "opts": ["var", "yok", "değil"], "t": {"en": "No, there's no cheese.", "ru": "Нет, сыра нет."}, "why": {"en": "there isn't → yok", "ru": "«нет в наличии» → yok"}},
+        {"s": "Çay var ___?", "a": "mı", "opts": ["mı", "mi", "mu"], "t": {"en": "Is there any tea?", "ru": "Чай есть?"}, "why": {"en": "var: a → mı", "ru": "var: a → mı"}},
+        {"s": "Süt yok ___?", "a": "mu", "opts": ["mı", "mu", "mü"], "t": {"en": "Is there no milk?", "ru": "А молока нет?"}, "why": {"en": "yok: o → mu", "ru": "yok: o → mu"}},
+        {"s": "Bir kedim ___.", "a": "var", "opts": ["var", "yok", "mı"], "t": {"en": "I have a cat.", "ru": "У меня есть кошка."}, "why": {"en": "kedim var – I have a cat", "ru": "kedim var – «у меня есть кошка»"}},
+        {"s": "Bu çay ___, kahve.", "a": "değil", "opts": ["değil", "yok", "var"], "t": {"en": "This isn't tea, it's coffee.", "ru": "Это не чай, а кофе."}, "why": {"en": "'is not' → değil; yok = there isn't", "ru": "«не является» → değil; yok – «нет в наличии»"}},
+        {"s": "Pasta yok, poğaça ___.", "a": "var", "opts": ["var", "yok", "değil"], "t": {"en": "There's no cake, but there are pogacas.", "ru": "Торта нет, а погача есть."}, "why": {"en": "there is → var", "ru": "«есть» → var"}}
+      ]
+    },
+    {
+      "id": "plural_lar",
+      "title": {"en": "Plural: -lar, -ler", "ru": "Множественное число: -lar, -ler"},
+      "note": {
+        "en": "The plural ending is -ler after e, i, ö, ü and -lar after a, ı, o, u: simit → simitler, çay → çaylar. It never changes the word itself. Personal endings come after it: Simitler taze. – The simits are fresh.",
+        "ru": "Окончание множественного числа – -ler после e, i, ö, ü и -lar после a, ı, o, u: simit → simitler, çay → çaylar. Само слово при этом не меняется. Остальные окончания идут после него: Simitler taze. – «Симиты свежие»."
+      },
+      "table": [["ekmek", "ekmekler"], ["simit", "simitler"], ["çay", "çaylar"], ["pasta", "pastalar"], ["çocuk", "çocuklar"]],
+      "examples": [
+        {"s": "Simitler taze.", "t": {"en": "The simits are fresh.", "ru": "Симиты свежие."}},
+        {"s": "Pastalar taze mi?", "t": {"en": "Are the cakes fresh?", "ru": "Пирожные свежие?"}},
+        {"s": "Kediler ve köpekler.", "t": {"en": "Cats and dogs.", "ru": "Кошки и собаки."}}
+      ],
+      "drills": [
+        {"s": "Simit___ taze.", "a": "ler", "opts": ["ler", "lar"], "t": {"en": "The simits are fresh.", "ru": "Симиты свежие."}, "why": {"en": "last vowel i → -ler", "ru": "последняя гласная i → -ler"}},
+        {"s": "Pasta___ taze mi?", "a": "lar", "opts": ["ler", "lar"], "t": {"en": "Are the cakes fresh?", "ru": "Пирожные свежие?"}, "why": {"en": "last vowel a → -lar", "ru": "последняя гласная a → -lar"}},
+        {"s": "Ekmek___ taze.", "a": "ler", "opts": ["ler", "lar"], "t": {"en": "The loaves are fresh.", "ru": "Буханки свежие."}, "why": {"en": "last vowel e → -ler", "ru": "последняя гласная e → -ler"}},
+        {"s": "Poğaça___ var mı?", "a": "lar", "opts": ["ler", "lar"], "t": {"en": "Are there any pogacas?", "ru": "Погачи есть?"}, "why": {"en": "last vowel a → -lar", "ru": "последняя гласная a → -lar"}},
+        {"s": "Kedi___ ve köpekler.", "a": "ler", "opts": ["ler", "lar"], "t": {"en": "Cats and dogs.", "ru": "Кошки и собаки."}, "why": {"en": "last vowel i → -ler", "ru": "последняя гласная i → -ler"}},
+        {"s": "Çocuk___ iyi.", "a": "lar", "opts": ["ler", "lar"], "t": {"en": "The children are fine.", "ru": "Дети в порядке."}, "why": {"en": "last vowel u → -lar", "ru": "последняя гласная u → -lar"}},
+        {"s": "Köpek___ ve kediler.", "a": "ler", "opts": ["ler", "lar"], "t": {"en": "Dogs and cats.", "ru": "Собаки и кошки."}, "why": {"en": "last vowel e → -ler", "ru": "последняя гласная e → -ler"}}
+      ]
+    }
+  ],
+  "sentences": [
+    {"s": "Simit var mı?", "tok": [], "r": "", "alt": [], "t": {"en": ["Do you have simit?", "Are there any simits?"], "ru": ["Симиты есть?", "У вас есть симиты?"]}},
+    {"s": "Evet, var. Simitler taze.", "tok": [], "r": "", "alt": [], "t": {"en": ["Yes, we do. The simits are fresh."], "ru": ["Да, есть. Симиты свежие."]}},
+    {"s": "Bir çay, lütfen.", "tok": [], "r": "", "alt": [], "t": {"en": ["A tea, please.", "One tea, please."], "ru": ["Чай, пожалуйста.", "Один чай, пожалуйста."]}},
+    {"s": "Maalesef süt yok.", "tok": [], "r": "", "alt": [], "t": {"en": ["I'm afraid there's no milk.", "Unfortunately, there's no milk."], "ru": ["К сожалению, молока нет."]}},
+    {"s": "Ekmek taze mi?", "tok": [], "r": "", "alt": [], "t": {"en": ["Is the bread fresh?"], "ru": ["Хлеб свежий?"]}},
+    {"s": "Poğaça ve çay, lütfen.", "tok": [], "r": "", "alt": [], "t": {"en": ["A pogaca and a tea, please."], "ru": ["Погачу и чай, пожалуйста."]}},
+    {"s": "Başka bir şey?", "tok": [], "r": "", "alt": [], "t": {"en": ["Anything else?"], "ru": ["Что-нибудь ещё?"]}},
+    {"s": "Hayır, bu kadar. Teşekkür ederim.", "tok": [], "r": "", "alt": [], "t": {"en": ["No, that's all. Thank you."], "ru": ["Нет, это всё. Спасибо."]}},
+    {"s": "Meyve suyu yok mu?", "tok": [], "r": "", "alt": [], "t": {"en": ["Is there no juice?", "Don't you have any juice?"], "ru": ["А сока нет?"]}},
+    {"s": "Bir su, lütfen.", "tok": [], "r": "", "alt": [], "t": {"en": ["A water, please.", "Some water, please."], "ru": ["Воду, пожалуйста.", "Бутылку воды, пожалуйста."]}},
+    {"s": "Afiyet olsun!", "tok": [], "r": "", "alt": [], "t": {"en": ["Enjoy your meal!", "Bon appétit!"], "ru": ["Приятного аппетита!"]}},
+    {"s": "Pastalar taze mi?", "tok": [], "r": "", "alt": [], "t": {"en": ["Are the cakes fresh?"], "ru": ["Пирожные свежие?"]}},
+    {"s": "Peynir var, ekmek yok.", "tok": [], "r": "", "alt": [], "t": {"en": ["There's cheese, but no bread."], "ru": ["Сыр есть, а хлеба нет."]}},
+    {"s": "Çay ve simit, lütfen.", "tok": [], "r": "", "alt": [], "t": {"en": ["Tea and a simit, please."], "ru": ["Чай и симит, пожалуйста."]}},
+    {"s": "Bir kedim var.", "tok": [], "r": "", "alt": ["Benim bir kedim var."], "t": {"en": ["I have a cat.", "I've got a cat."], "ru": ["У меня есть кошка."]}},
+    {"s": "Kardeşin var mı?", "tok": [], "r": "", "alt": ["Senin kardeşin var mı?"], "t": {"en": ["Do you have any brothers or sisters?", "Have you got a brother or sister?"], "ru": ["У тебя есть брат или сестра?"]}},
+    {"s": "Çikolata yok mu?", "tok": [], "r": "", "alt": [], "t": {"en": ["Isn't there any chocolate?", "No chocolate?"], "ru": ["А шоколада нет?"]}},
+    {"s": "Aç mısın?", "tok": [], "r": "", "alt": [], "t": {"en": ["Are you hungry?"], "ru": ["Ты голоден?", "Ты голодна?", "Хочешь есть?"]}},
+    {"s": "Evet, çok açım.", "tok": [], "r": "", "alt": [], "t": {"en": ["Yes, I'm very hungry."], "ru": ["Да, я очень голоден.", "Да, я очень хочу есть."]}},
+    {"s": "Menü, lütfen.", "tok": [], "r": "", "alt": [], "t": {"en": ["The menu, please."], "ru": ["Меню, пожалуйста."]}},
+    {"s": "Bir çorba ve bir salata, lütfen.", "tok": [], "r": "", "alt": [], "t": {"en": ["A soup and a salad, please."], "ru": ["Суп и салат, пожалуйста."]}},
+    {"s": "Çorba çok lezzetli!", "tok": [], "r": "", "alt": [], "t": {"en": ["The soup is very tasty!"], "ru": ["Суп очень вкусный!"]}},
+    {"s": "Bal ve tereyağı var mı?", "tok": [], "r": "", "alt": [], "t": {"en": ["Is there any honey and butter?"], "ru": ["Мёд и масло есть?"]}},
+    {"s": "Yumurtalar taze mi?", "tok": [], "r": "", "alt": [], "t": {"en": ["Are the eggs fresh?"], "ru": ["Яйца свежие?"]}},
+    {"s": "Maalesef balık yok.", "tok": [], "r": "", "alt": [], "t": {"en": ["Unfortunately there's no fish."], "ru": ["К сожалению, рыбы нет."]}},
+    {"s": "Bir ayran, lütfen.", "tok": [], "r": "", "alt": [], "t": {"en": ["An ayran, please."], "ru": ["Айран, пожалуйста."]}},
+    {"s": "Dondurma var mı?", "tok": [], "r": "", "alt": [], "t": {"en": ["Do you have ice cream?"], "ru": ["Мороженое есть?"]}},
+    {"s": "Tavuk ve pilav, lütfen.", "tok": [], "r": "", "alt": [], "t": {"en": ["Chicken and rice, please."], "ru": ["Курицу с рисом, пожалуйста."]}},
+    {"s": "Teşekkürler, tokum.", "tok": [], "r": "", "alt": [], "t": {"en": ["Thanks, I'm full."], "ru": ["Спасибо, я сыт.", "Спасибо, я наелся."]}},
+    {"s": "Peynir tuzlu mu?", "tok": [], "r": "", "alt": [], "t": {"en": ["Is the cheese salty?"], "ru": ["Сыр солёный?"]}},
+    {"s": "Paket, lütfen.", "tok": [], "r": "", "alt": [], "t": {"en": ["To take away, please."], "ru": ["С собой, пожалуйста."]}}
+  ],
+  "dialog": {
+    "title": {"en": "At the bakery", "ru": "В пекарне"},
+    "lines": [
+      {"who": "pet", "s": "Günaydın! Simit var mı?", "tok": [], "r": "", "t": {"en": "Good morning! Do you have simit?", "ru": "Доброе утро! Симиты есть?"}},
+      {"who": "local", "s": "Günaydın! Evet, var. Simitler taze.", "tok": [], "r": "", "t": {"en": "Good morning! Yes, we do. The simits are fresh.", "ru": "Доброе утро! Да, есть. Симиты свежие."}},
+      {"who": "pet", "s": "Bir simit ve bir çay, lütfen.", "tok": [], "r": "", "t": {"en": "A simit and a tea, please.", "ru": "Один симит и чай, пожалуйста."}},
+      {"who": "local", "s": "Maalesef çay yok. Meyve suyu var.", "tok": [], "r": "", "t": {"en": "I'm afraid there's no tea. There's juice.", "ru": "К сожалению, чая нет. Есть сок."}},
+      {"who": "pet", "s": "Tamam, meyve suyu, lütfen.", "tok": [], "r": "", "t": {"en": "OK, juice, please.", "ru": "Хорошо, тогда сок, пожалуйста."}},
+      {"who": "local", "s": "Başka bir şey?", "tok": [], "r": "", "t": {"en": "Anything else?", "ru": "Что-нибудь ещё?"}},
+      {"who": "pet", "s": "Hayır, bu kadar. Teşekkür ederim.", "tok": [], "r": "", "t": {"en": "No, that's all. Thank you.", "ru": "Нет, это всё. Спасибо."}},
+      {"who": "local", "s": "Rica ederim. Afiyet olsun!", "tok": [], "r": "", "t": {"en": "You're welcome. Enjoy!", "ru": "Пожалуйста. Приятного аппетита!"}}
+    ],
+    "questions": [
+      {"q": {"en": "What is there none of?", "ru": "Чего нет в пекарне?"}, "opts": {"en": ["simit", "tea", "juice"], "ru": ["симитов", "чая", "сока"]}, "a": 1},
+      {"q": {"en": "What does the pet drink?", "ru": "Что питомец будет пить?"}, "opts": {"en": ["milk", "juice", "coffee"], "ru": ["молоко", "сок", "кофе"]}, "a": 1}
+    ]
+  },
+  "reading": {
+    "title": {"en": "No simit today", "ru": "Симитов нет"},
+    "names": ["Zeynep"],
+    "lines": [
+      {"who": "text", "s": "Zeynep pastanede. O çok aç.", "tok": [], "r": "", "t": {"en": "Zeynep is at the patisserie. She is very hungry.", "ru": "Зейнеп в кондитерской. Она очень голодная."}},
+      {"who": "text", "s": "\"Merhaba! Simit var mı?\" \"Maalesef simit yok.\"", "tok": [], "r": "", "t": {"en": "\"Hello! Do you have simit?\" \"Unfortunately there's no simit.\"", "ru": "«Здравствуйте! Симиты есть?» – «К сожалению, симитов нет»."}},
+      {"who": "text", "s": "\"Poğaça var mı?\" \"Maalesef poğaça yok.\"", "tok": [], "r": "", "t": {"en": "\"Is there any poğaça?\" \"Sorry, no poğaça.\"", "ru": "«А погача есть?» – «К сожалению, погачи нет»."}},
+      {"who": "text", "s": "\"Peki, ne var?\" \"Taze ekmek ve çikolatalı pasta var.\"", "tok": [], "r": "", "t": {"en": "\"Okay, what is there?\" \"There's fresh bread and chocolate cake.\"", "ru": "«Ладно, а что есть?» – «Есть свежий хлеб и шоколадный торт»."}},
+      {"who": "text", "s": "Masada küçük bir kız var.", "tok": [], "r": "", "t": {"en": "There's a little girl at a table.", "ru": "За столиком сидит маленькая девочка."}},
+      {"who": "text", "s": "Kız simit yiyor, poğaça yiyor, kurabiye yiyor.", "tok": [], "r": "", "t": {"en": "The girl is eating simit, poğaça and cookies.", "ru": "Девочка ест симит, погачу и печенье."}},
+      {"who": "text", "s": "\"Bu kız kim?\" \"Benim kızım. O çok aç bir kız!\"", "tok": [], "r": "", "t": {"en": "\"Who is this girl?\" \"My daughter. She's a very hungry girl!\"", "ru": "«А кто эта девочка?» – «Моя дочка. Она у нас вечно голодная!»"}},
+      {"who": "text", "s": "\"Tamam. Bir pasta ve bir çay, lütfen.\"", "tok": [], "r": "", "t": {"en": "\"OK. A cake and a tea, please.\"", "ru": "«Ладно. Кусок торта и чай, пожалуйста»."}},
+      {"who": "text", "s": "Küçük kız: \"Afiyet olsun!\"", "tok": [], "r": "", "t": {"en": "The little girl: \"Enjoy your meal!\"", "ru": "Девочка: «Приятного аппетита!»"}}
+    ],
+    "questions": [
+      {"q": {"en": "What is there in the patisserie?", "ru": "Что есть в кондитерской?"}, "opts": {"en": ["Simit and poğaça", "Bread and cake", "Soup and salad"], "ru": ["Симиты и погача", "Хлеб и торт", "Суп и салат"]}, "a": 1},
+      {"q": {"en": "Who ate the simit?", "ru": "Кто съел симиты?"}, "opts": {"en": ["Zeynep", "The baker's daughter", "A cat"], "ru": ["Зейнеп", "Дочка продавца", "Кошка"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u3s1", "words": ["ekmek", "simit", "pogaca", "borek", "pasta", "kek", "kurabiye", "cikolata", "dondurma", "pastane", "taze", "sandvic", "tost", "lahmacun"], "grammar": ["plural_lar"]},
+    {"key": "u3s2", "words": ["cay", "sut", "su", "meyve_suyu", "peynir", "yumurta", "bal", "recel", "zeytin", "tereyagi", "yogurt", "ayran", "limonata", "maden_suyu", "bira", "sarap", "icmek", "tamam"], "grammar": []},
+    {"key": "u3s3", "words": ["yemek", "ac", "tok", "susamak", "catal", "kasik", "pecete", "tuz", "tuzlu", "lezzetli", "nefis", "afiyet_olsun", "corba", "salata", "et", "tavuk", "balik", "pilav", "makarna"], "grammar": []},
+    {"key": "u3s4", "words": ["var", "yok", "restoran", "menu", "pizza", "kebap", "kofte", "paket", "parca", "baska_bir_sey", "bu_kadar", "maalesef"], "grammar": ["var_yok"]}
+  ]
+}

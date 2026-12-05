@@ -1,0 +1,197 @@
+{
+  "id": "u10",
+  "level": "A1",
+  "place": "hotel",
+  "title": {"en": "At the hotel", "ru": "В гостинице"},
+  "words": [
+    {"id": "hoteru", "w": "ホテル", "r": "hoteru", "k": "ホテル", "g": "", "t": {"en": ["hotel"], "ru": ["гостиница", "отель"]}, "pic": "hotel"},
+    {"id": "heya", "w": "部屋", "r": "heya", "k": "へや", "g": "", "t": {"en": ["room"], "ru": ["комната", "номер"]}, "pic": ""},
+    {"id": "yoyaku", "w": "予約", "r": "yoyaku", "k": "よやく", "g": "", "t": {"en": ["reservation", "booking"], "ru": ["бронь", "бронирование"]}, "pic": ""},
+    {"id": "kagi", "w": "鍵", "r": "kagi", "k": "かぎ", "g": "", "t": {"en": ["key"], "ru": ["ключ"]}, "pic": "key"},
+    {"id": "taoru", "w": "タオル", "r": "taoru", "k": "タオル", "g": "", "t": {"en": ["towel"], "ru": ["полотенце"]}, "pic": "towel"},
+    {"id": "mado", "w": "窓", "r": "mado", "k": "まど", "g": "", "t": {"en": ["window"], "ru": ["окно"]}, "pic": "window"},
+    {"id": "erebeetaa", "w": "エレベーター", "r": "erebētā", "k": "エレベーター", "g": "", "t": {"en": ["lift", "elevator"], "ru": ["лифт"]}, "pic": "lift"},
+    {"id": "kai", "w": "階", "r": "-kai / -gai", "k": "かい", "g": "", "t": {"en": ["floor (counter)"], "ru": ["этаж"]}, "pic": ""},
+    {"id": "ippaku", "w": "一泊", "r": "ippaku", "k": "いっぱく", "g": "", "t": {"en": ["one night (stay)"], "ru": ["одна ночь (в гостинице)", "сутки"]}, "pic": ""},
+    {"id": "hitori", "w": "一人", "r": "hitori", "k": "ひとり", "g": "", "t": {"en": ["one person", "alone"], "ru": ["один человек", "один"]}, "pic": "alone"},
+    {"id": "futari", "w": "二人", "r": "futari", "k": "ふたり", "g": "", "t": {"en": ["two people"], "ru": ["два человека", "двое"]}, "pic": ""},
+    {"id": "daijoubu", "w": "大丈夫", "r": "daijōbu", "k": "だいじょうぶ", "g": "", "t": {"en": ["all right", "OK", "fine"], "ru": ["в порядке", "ничего страшного"]}, "pic": ""},
+    {"id": "tomaru", "w": "泊まる", "r": "tomaru", "k": "とまる", "g": "", "t": {"en": ["to stay (overnight)"], "ru": ["останавливаться (на ночь)", "ночевать"]}, "pic": ""},
+    {"id": "matsu", "w": "待つ", "r": "matsu", "k": "まつ", "g": "", "t": {"en": ["to wait"], "ru": ["ждать", "подождать"]}, "pic": "wait"},
+    {"id": "oshieru", "w": "教える", "r": "oshieru", "k": "おしえる", "g": "", "t": {"en": ["to tell", "to teach", "to show"], "ru": ["сказать, подсказать", "учить, преподавать"]}, "pic": ""},
+    {"id": "kaku", "w": "書く", "r": "kaku", "k": "かく", "g": "", "t": {"en": ["to write"], "ru": ["писать", "написать"]}, "pic": "to_write"},
+    {"id": "akeru", "w": "開ける", "r": "akeru", "k": "あける", "g": "", "t": {"en": ["to open"], "ru": ["открывать", "открыть"]}, "pic": ""},
+    {"id": "tetsudau", "w": "手伝う", "r": "tetsudau", "k": "てつだう", "g": "", "t": {"en": ["to help"], "ru": ["помогать", "помочь"]}, "pic": ""},
+    {"id": "chekkuin", "w": "チェックイン", "r": "chekkuin", "k": "チェックイン", "g": "", "t": {"en": ["check-in"], "ru": ["заселение", "регистрация"]}, "pic": ""},
+    {"id": "chekkuauto", "w": "チェックアウト", "r": "chekkuauto", "k": "チェックアウト", "g": "", "t": {"en": ["check-out"], "ru": ["выезд", "выселение"]}, "pic": ""},
+    {"id": "ofuro", "w": "お風呂", "r": "ofuro", "k": "おふろ", "g": "", "t": {"en": ["bath"], "ru": ["ванна", "баня"]}, "pic": "bath"},
+    {"id": "beddo", "w": "ベッド", "r": "beddo", "k": "ベッド", "g": "", "t": {"en": ["bed"], "ru": ["кровать"]}, "pic": "bed"},
+    {"id": "makura", "w": "枕", "r": "makura", "k": "まくら", "g": "", "t": {"en": ["pillow"], "ru": ["подушка"]}, "pic": "pillow"},
+    {"id": "moufu", "w": "毛布", "r": "mōfu", "k": "もうふ", "g": "", "t": {"en": ["blanket"], "ru": ["одеяло", "плед"]}, "pic": "blanket"},
+    {"id": "pasuwaado", "w": "パスワード", "r": "pasuwādo", "k": "パスワード", "g": "", "t": {"en": ["password"], "ru": ["пароль"]}, "pic": ""},
+    {"id": "choushoku", "w": "朝食", "r": "chōshoku", "k": "ちょうしょく", "g": "", "t": {"en": ["breakfast"], "ru": ["завтрак"]}, "pic": "breakfast"},
+    {"id": "tsukau", "w": "使う", "r": "tsukau", "k": "つかう", "g": "", "t": {"en": ["to use"], "ru": ["пользоваться", "использовать"]}, "pic": ""},
+    {"id": "shimeru", "w": "閉める", "r": "shimeru", "k": "しめる", "g": "", "t": {"en": ["to close", "to shut"], "ru": ["закрывать"]}, "pic": "to_close"},
+    {"id": "tsukeru", "w": "つける", "r": "tsukeru", "k": "つける", "g": "", "t": {"en": ["to turn on", "to switch on"], "ru": ["включать"]}, "pic": "light_switch"},
+    {"id": "kesu", "w": "消す", "r": "kesu", "k": "けす", "g": "", "t": {"en": ["to turn off", "to switch off"], "ru": ["выключать", "гасить"]}, "pic": ""},
+    {"id": "kaidan", "w": "階段", "r": "kaidan", "k": "かいだん", "g": "", "t": {"en": ["stairs"], "ru": ["лестница"]}, "pic": "stairs"},
+    {"id": "nihaku", "w": "二泊", "r": "nihaku", "k": "にはく", "g": "", "t": {"en": ["two nights"], "ru": ["две ночи"]}, "pic": ""},
+    {"id": "tasukete", "w": "助けて", "r": "tasukete", "k": "たすけて", "g": "", "t": {"en": ["help!"], "ru": ["помогите!"]}, "pic": ""},
+    {"id": "mochiron", "w": "もちろん", "r": "mochiron", "k": "もちろん", "g": "", "t": {"en": ["of course"], "ru": ["конечно"]}, "pic": ""},
+    {"id": "shoushou_omachi_kudasai", "w": "少々お待ちください", "r": "shōshō omachi kudasai", "k": "しょうしょうおまちください", "g": "", "t": {"en": ["one moment, please"], "ru": ["подождите минутку, пожалуйста", "одну минуту"]}, "pic": ""},
+    {"id": "ryoukin", "w": "料金", "r": "ryōkin", "k": "りょうきん", "g": "", "t": {"en": ["charge", "fee", "price"], "ru": ["плата", "стоимость"]}, "pic": "charge"},
+    {"id": "yobu", "w": "呼ぶ", "r": "yobu", "k": "よぶ", "g": "", "t": {"en": ["to call", "to send for"], "ru": ["звать", "вызывать"]}, "pic": ""},
+    {"id": "sekken", "w": "せっけん", "r": "sekken", "k": "せっけん", "g": "", "t": {"en": ["soap"], "ru": ["мыло"]}, "pic": "soap"},
+    {"id": "haburashi", "w": "歯ブラシ", "r": "haburashi", "k": "はブラシ", "g": "", "t": {"en": ["toothbrush"], "ru": ["зубная щётка"]}, "pic": "toothbrush"},
+    {"id": "kagami", "w": "鏡", "r": "kagami", "k": "かがみ", "g": "", "t": {"en": ["mirror"], "ru": ["зеркало"]}, "pic": "mirror"},
+    {"id": "washitsu", "w": "和室", "r": "washitsu", "k": "わしつ", "g": "", "t": {"en": ["Japanese-style room"], "ru": ["комната в японском стиле"]}, "pic": ""},
+    {"id": "youshitsu", "w": "洋室", "r": "yōshitsu", "k": "ようしつ", "g": "", "t": {"en": ["Western-style room"], "ru": ["комната в европейском стиле"]}, "pic": ""},
+    {"id": "robii", "w": "ロビー", "r": "robī", "k": "ロビー", "g": "", "t": {"en": ["lobby"], "ru": ["лобби", "холл"]}, "pic": "lobby"},
+    {"id": "kuushitsu", "w": "空室", "r": "kūshitsu", "k": "くうしつ", "g": "", "t": {"en": ["vacant room", "vacancy"], "ru": ["свободный номер"]}, "pic": ""},
+    {"id": "manshitsu", "w": "満室", "r": "manshitsu", "k": "まんしつ", "g": "", "t": {"en": ["fully booked", "no vacancies"], "ru": ["мест нет", "все номера заняты"]}, "pic": ""},
+    {"id": "shinguru", "w": "シングル", "r": "shinguru", "k": "シングル", "g": "", "t": {"en": ["single room"], "ru": ["одноместный номер"]}, "pic": "single_room"},
+    {"id": "tsuin", "w": "ツイン", "r": "tsuin", "k": "ツイン", "g": "", "t": {"en": ["twin room"], "ru": ["двухместный номер с двумя кроватями"]}, "pic": ""},
+    {"id": "shukuhaku", "w": "宿泊", "r": "shukuhaku", "k": "しゅくはく", "g": "", "t": {"en": ["stay", "lodging"], "ru": ["проживание"]}, "pic": ""},
+    {"id": "kichouhin", "w": "貴重品", "r": "kichōhin", "k": "きちょうひん", "g": "", "t": {"en": ["valuables"], "ru": ["ценные вещи"]}, "pic": ""},
+    {"id": "kinko", "w": "金庫", "r": "kinko", "k": "きんこ", "g": "", "t": {"en": ["safe"], "ru": ["сейф"]}, "pic": "safe"},
+    {"id": "shiitsu", "w": "シーツ", "r": "shītsu", "k": "シーツ", "g": "", "t": {"en": ["sheet", "bed sheet"], "ru": ["простыня"]}, "pic": "sheet"},
+    {"id": "hangaa", "w": "ハンガー", "r": "hangā", "k": "ハンガー", "g": "", "t": {"en": ["hanger", "coat hanger"], "ru": ["вешалка", "плечики"]}, "pic": "hanger"},
+    {"id": "surippa", "w": "スリッパ", "r": "surippa", "k": "スリッパ", "g": "", "t": {"en": ["slippers"], "ru": ["тапочки", "тапки"]}, "pic": "slippers"},
+    {"id": "doraiyaa", "w": "ドライヤー", "r": "doraiyā", "k": "ドライヤー", "g": "", "t": {"en": ["hair dryer"], "ru": ["фен"]}, "pic": "hairdryer"},
+    {"id": "shanpuu", "w": "シャンプー", "r": "shanpū", "k": "シャンプー", "g": "", "t": {"en": ["shampoo"], "ru": ["шампунь"]}, "pic": "shampoo"},
+    {"id": "oyu", "w": "お湯", "r": "oyu", "k": "おゆ", "g": "", "t": {"en": ["hot water"], "ru": ["горячая вода", "кипяток"]}, "pic": "hot_water"},
+    {"id": "okosu", "w": "起こす", "r": "okosu", "k": "おこす", "g": "", "t": {"en": ["to wake (someone) up"], "ru": ["будить"]}, "pic": "to_wake_up"},
+    {"id": "hijouguchi", "w": "非常口", "r": "hijōguchi", "k": "ひじょうぐち", "g": "", "t": {"en": ["emergency exit"], "ru": ["запасной выход"]}, "pic": "emergency_exit"},
+    {"id": "abunai", "w": "危ない", "r": "abunai", "k": "あぶない", "g": "", "t": {"en": ["dangerous", "watch out!"], "ru": ["опасный", "осторожно!"]}, "pic": ""},
+    {"id": "keitai_denwa", "w": "携帯電話", "r": "keitai denwa", "k": "けいたいでんわ", "g": "", "t": {"en": ["mobile phone", "cell phone"], "ru": ["мобильный телефон", "мобильник"]}, "pic": "phone"},
+    {"id": "chotto", "w": "ちょっと", "r": "chotto", "k": "ちょっと", "g": "", "t": {"en": ["a little", "a bit"], "ru": ["немного", "чуть-чуть"]}, "pic": ""},
+    {"id": "genkin", "w": "現金", "r": "genkin", "k": "げんきん", "g": "", "t": {"en": ["cash"], "ru": ["наличные"]}, "pic": "money"},
+    {"id": "eakon", "w": "エアコン", "r": "eakon", "k": "エアコン", "g": "", "t": {"en": ["air conditioner"], "ru": ["кондиционер"]}, "pic": "air_conditioner"},
+    {"id": "shizuka", "w": "静か", "r": "shizuka", "k": "しずか", "g": "", "t": {"en": ["quiet", "calm"], "ru": ["тихий", "спокойный"]}, "pic": ""},
+    {"id": "denki", "w": "電気", "r": "denki", "k": "でんき", "g": "", "t": {"en": ["electricity", "light"], "ru": ["электричество", "свет"]}, "pic": "lamp"},
+    {"id": "kowaremashita", "w": "壊れました", "r": "kowaremashita", "k": "こわれました", "g": "", "t": {"en": ["broke", "broke down"], "ru": ["сломался"]}, "pic": ""},
+    {"id": "kashite_kudasai", "w": "貸してください", "r": "kashite kudasai", "k": "かしてください", "g": "", "t": {"en": ["please lend me"], "ru": ["одолжите, пожалуйста", "дайте, пожалуйста"]}, "pic": ""},
+    {"id": "azukemasu", "w": "預けます", "r": "azukemasu", "k": "あずけます", "g": "", "t": {"en": ["leave (in someone's care)"], "ru": ["оставлять (на хранение)", "сдавать"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "tai",
+      "title": {"en": "〜たいです – “I want to…”", "ru": "〜たいです – «хочу…»"},
+      "note": {
+        "en": "To say what you want to do, take the ます-form, drop ます and add たいです: 食べます → 食べたいです – “I want to eat.” “I don't want to” is たくないです. 〜たいです is about your own wishes; it sounds natural at a hotel desk: 一泊したいです – “I'd like to stay one night.”",
+        "ru": "Чтобы сказать, что хочется сделать, берут форму на ます, отбрасывают ます и добавляют たいです: 食べます → 食べたいです – «хочу есть». «Не хочу» – たくないです. 〜たいです говорят о собственных желаниях; у стойки гостиницы это звучит вполне естественно: 一泊したいです – «Я бы хотел остановиться на одну ночь»."
+      },
+      "table": [["食べます", "食べたいです", "食べたくないです"], ["泊まります", "泊まりたいです", "泊まりたくないです"], ["行きます", "行きたいです", "行きたくないです"]],
+      "examples": [
+        {"s": "京都のホテルに泊まりたいです。", "t": {"en": "I want to stay at a hotel in Kyoto.", "ru": "Я хочу остановиться в гостинице в Киото."}},
+        {"s": "朝ご飯を食べたいです。", "t": {"en": "I'd like to have breakfast.", "ru": "Я хочу позавтракать."}},
+        {"s": "明日、東京へ行きたいです。", "t": {"en": "I want to go to Tokyo tomorrow.", "ru": "Завтра я хочу поехать в Токио."}}
+      ],
+      "drills": [
+        {"s": "朝ご飯を食べ___です。", "a": "たい", "opts": ["たい", "ます", "ましょう"], "t": {"en": "I'd like to have breakfast.", "ru": "Я хочу позавтракать."}, "why": {"en": "Stem + たいです = want to.", "ru": "Основа + たいです – «хочу»."}},
+        {"s": "京都のホテルに泊まり___。", "a": "たいです", "opts": ["たいです", "たいます", "ますです"], "t": {"en": "I want to stay at a hotel in Kyoto.", "ru": "Я хочу остановиться в гостинице в Киото."}, "why": {"en": "たい + です, never たいます.", "ru": "たい + です; формы たいます не бывает."}},
+        {"s": "今日は働き___です。", "a": "たくない", "opts": ["たくない", "たい", "ません"], "t": {"en": "I don't want to work today.", "ru": "Сегодня я не хочу работать."}, "why": {"en": "“Don't want to” – たくないです.", "ru": "«Не хочу» – たくないです."}},
+        {"s": "映画を___たいです。", "a": "見", "opts": ["見", "見ます", "見る"], "t": {"en": "I want to watch a film.", "ru": "Я хочу посмотреть фильм."}, "why": {"en": "見ます minus ます = 見.", "ru": "見ます без ます – 見."}},
+        {"s": "どこへ行き___ですか。", "a": "たい", "opts": ["たい", "ます", "ましょう"], "t": {"en": "Where do you want to go?", "ru": "Куда вы хотите поехать?"}, "why": {"en": "行きます → 行きたい.", "ru": "行きます → 行きたい."}},
+        {"s": "お茶を___たいです。", "a": "飲み", "opts": ["飲み", "飲む", "飲みます"], "t": {"en": "I'd like to drink some tea.", "ru": "Я хочу выпить чаю."}, "why": {"en": "飲みます minus ます = 飲み.", "ru": "飲みます без ます – 飲み."}}
+      ]
+    },
+    {
+      "id": "te_kudasai",
+      "title": {"en": "〜てください – “please do…”", "ru": "〜てください – «сделайте, пожалуйста»"},
+      "note": {
+        "en": "To ask someone to do something, use the て-form of the verb + ください: 待ってください – “Please wait.” The て-form has several patterns, so for now learn these as phrases: 待つ → 待って, 書く → 書いて, 開ける → 開けて, 教える → 教えて, 手伝う → 手伝って, 見る → 見て. Start with すみません to sound softer.",
+        "ru": "Чтобы попросить кого-то что-то сделать, берут て-форму глагола и добавляют ください: 待ってください – «Подождите, пожалуйста». Образуется て-форма по нескольким правилам, поэтому пока запомните её как готовые выражения: 待つ → 待って, 書く → 書いて, 開ける → 開けて, 教える → 教えて, 手伝う → 手伝って, 見る → 見て. Если начать с すみません, просьба прозвучит мягче."
+      },
+      "table": [["待つ", "待って", "待ってください"], ["書く", "書いて", "書いてください"], ["開ける", "開けて", "開けてください"], ["教える", "教えて", "教えてください"], ["手伝う", "手伝って", "手伝ってください"]],
+      "examples": [
+        {"s": "ちょっと待ってください。", "t": {"en": "Please wait a moment.", "ru": "Подождите минутку, пожалуйста."}},
+        {"s": "窓を開けてください。", "t": {"en": "Please open the window.", "ru": "Откройте, пожалуйста, окно."}},
+        {"s": "ここに名前を書いてください。", "t": {"en": "Please write your name here.", "ru": "Напишите здесь, пожалуйста, ваше имя."}}
+      ],
+      "drills": [
+        {"s": "ちょっと待って___。", "a": "ください", "opts": ["ください", "です", "ます"], "t": {"en": "Please wait a moment.", "ru": "Подождите минутку, пожалуйста."}, "why": {"en": "て-form + ください = please do.", "ru": "て-форма + ください – вежливая просьба."}},
+        {"s": "窓を___ください。", "a": "開けて", "opts": ["開けて", "開けます", "開ける"], "t": {"en": "Please open the window.", "ru": "Откройте, пожалуйста, окно."}, "why": {"en": "ください needs the て-form: 開けて.", "ru": "Перед ください нужна て-форма: 開けて."}},
+        {"s": "名前を___ください。", "a": "書いて", "opts": ["書いて", "書きて", "書く"], "t": {"en": "Please write your name.", "ru": "Напишите, пожалуйста, ваше имя."}, "why": {"en": "書く → 書いて.", "ru": "書く → 書いて."}},
+        {"s": "すみません、___ください。", "a": "手伝って", "opts": ["手伝って", "手伝いて", "手伝う"], "t": {"en": "Excuse me, please help me.", "ru": "Простите, помогите, пожалуйста."}, "why": {"en": "手伝う → 手伝って.", "ru": "手伝う → 手伝って."}},
+        {"s": "駅までの道を教えて___。", "a": "ください", "opts": ["ください", "たいです", "ましょう"], "t": {"en": "Could you tell me the way to the station?", "ru": "Подскажите, пожалуйста, как пройти к станции."}, "why": {"en": "A request – てください.", "ru": "Просьба – てください."}},
+        {"s": "ここに名前___書いてください。", "a": "を", "opts": ["を", "で", "が"], "t": {"en": "Please write your name here.", "ru": "Напишите здесь, пожалуйста, ваше имя."}, "why": {"en": "What you write takes を.", "ru": "То, что пишут, отмечают を."}}
+      ]
+    }
+  ],
+  "sentences": [
+    {"s": "田中です。予約があります。", "tok": ["田中", "です。", "予約", "が", "あります。"], "r": "Tanaka desu. Yoyaku ga arimasu.", "alt": [], "t": {"en": ["I'm Tanaka. I have a reservation.", "My name is Tanaka, I have a booking."], "ru": ["Я Танака. У меня бронь.", "Моя фамилия Танака, у меня забронирован номер."]}},
+    {"s": "一泊、二人です。", "tok": ["一泊、", "二人", "です。"], "r": "Ippaku, futari desu.", "alt": [], "t": {"en": ["One night, two people.", "For two people, one night."], "ru": ["На одну ночь, на двоих."]}},
+    {"s": "部屋は三階です。", "tok": ["部屋", "は", "三階", "です。"], "r": "Heya wa sangai desu.", "alt": [], "t": {"en": ["Your room is on the third floor.", "The room is on the third floor."], "ru": ["Ваш номер на третьем этаже.", "Номер на третьем этаже."]}},
+    {"s": "エレベーターはあそこです。", "tok": ["エレベーター", "は", "あそこ", "です。"], "r": "Erebētā wa asoko desu.", "alt": [], "t": {"en": ["The lift is over there.", "The elevator is over there."], "ru": ["Лифт вон там."]}},
+    {"s": "鍵をお願いします。", "tok": ["鍵", "を", "お願いします。"], "r": "Kagi o onegaishimasu.", "alt": [], "t": {"en": ["The key, please.", "Could I have the key, please?"], "ru": ["Ключ, пожалуйста."]}},
+    {"s": "タオルをもう一枚ください。", "tok": ["タオル", "を", "もう", "一", "枚", "ください。"], "r": "Taoru o mō ichimai kudasai.", "alt": [], "t": {"en": ["One more towel, please.", "Could I have another towel, please?"], "ru": ["Ещё одно полотенце, пожалуйста."]}},
+    {"s": "ちょっと待ってください。", "tok": ["ちょっと", "待って", "ください。"], "r": "Chotto matte kudasai.", "alt": [], "t": {"en": ["Please wait a moment.", "Just a moment, please."], "ru": ["Подождите минутку, пожалуйста.", "Минуточку, пожалуйста."]}},
+    {"s": "窓を開けてください。", "tok": ["窓", "を", "開けて", "ください。"], "r": "Mado o akete kudasai.", "alt": [], "t": {"en": ["Please open the window.", "Could you open the window, please?"], "ru": ["Откройте, пожалуйста, окно."]}},
+    {"s": "ここに名前を書いてください。", "tok": ["ここ", "に", "名前", "を", "書いて", "ください。"], "r": "Koko ni namae o kaite kudasai.", "alt": [], "t": {"en": ["Please write your name here."], "ru": ["Напишите здесь, пожалуйста, ваше имя.", "Впишите сюда, пожалуйста, имя."]}},
+    {"s": "駅までの道を教えてください。", "tok": ["駅", "まで", "の", "道", "を", "教えて", "ください。"], "r": "Eki made no michi o oshiete kudasai.", "alt": [], "t": {"en": ["Could you tell me the way to the station?", "Please tell me how to get to the station."], "ru": ["Подскажите, пожалуйста, как пройти к станции."]}},
+    {"s": "京都のホテルに泊まりたいです。", "tok": ["京都", "の", "ホテル", "に", "泊まりたい", "です。"], "r": "Kyōto no hoteru ni tomaritai desu.", "alt": [], "t": {"en": ["I want to stay at a hotel in Kyoto.", "I'd like to stay at a Kyoto hotel."], "ru": ["Я хочу остановиться в гостинице в Киото."]}},
+    {"s": "朝ご飯を食べたいです。", "tok": ["朝ご飯", "を", "食べたい", "です。"], "r": "Asagohan o tabetai desu.", "alt": [], "t": {"en": ["I'd like to have breakfast.", "I want to have breakfast."], "ru": ["Я хочу позавтракать."]}},
+    {"s": "朝ご飯は何時からですか。", "tok": ["朝ご飯", "は", "何時", "から", "です", "か。"], "r": "Asagohan wa nanji kara desu ka.", "alt": [], "t": {"en": ["What time does breakfast start?", "From what time is breakfast?"], "ru": ["С какого часа завтрак?", "Во сколько начинается завтрак?"]}},
+    {"s": "七時からです。", "tok": ["七時", "から", "です。"], "r": "Shichiji kara desu.", "alt": [], "t": {"en": ["From seven.", "It starts at seven."], "ru": ["С семи.", "С семи часов."]}},
+    {"s": "すみません、手伝ってください。", "tok": ["すみません、", "手伝って", "ください。"], "r": "Sumimasen, tetsudatte kudasai.", "alt": [], "t": {"en": ["Excuse me, could you help me, please?", "Excuse me, please help me."], "ru": ["Простите, помогите, пожалуйста."]}},
+    {"s": "大丈夫ですか。", "tok": ["大丈夫", "です", "か。"], "r": "Daijōbu desu ka.", "alt": [], "t": {"en": ["Are you all right?", "Are you OK?"], "ru": ["Вы в порядке?", "Всё хорошо?"]}},
+    {"s": "はい、大丈夫です。ありがとうございます。", "tok": ["はい、", "大丈夫", "です。", "ありがとう", "ございます。"], "r": "Hai, daijōbu desu. Arigatō gozaimasu.", "alt": [], "t": {"en": ["Yes, I'm fine. Thank you.", "Yes, I'm OK, thanks."], "ru": ["Да, всё в порядке. Спасибо."]}},
+    {"s": "部屋の鍵がありません。", "tok": ["部屋", "の", "鍵", "が", "ありません。"], "r": "Heya no kagi ga arimasen.", "alt": [], "t": {"en": ["I don't have my room key.", "I can't find my room key."], "ru": ["У меня нет ключа от номера.", "Я не могу найти ключ от номера."]}},
+    {"s": "チェックインをお願いします。", "tok": ["チェックイン", "を", "お願いします。"], "r": "Chekkuin o onegaishimasu.", "alt": [], "t": {"en": ["I'd like to check in, please.", "Check-in, please."], "ru": ["Я хочу заселиться.", "Заселение, пожалуйста."]}},
+    {"s": "朝食は何時からですか。", "tok": ["朝食", "は", "何時", "から", "です", "か。"], "r": "Chōshoku wa nanji kara desu ka.", "alt": [], "t": {"en": ["What time is breakfast from?", "When does breakfast start?"], "ru": ["Со скольки завтрак?", "Во сколько начинается завтрак?"]}},
+    {"s": "部屋のエアコンが壊れました。", "tok": ["部屋", "の", "エアコン", "が", "壊れました。"], "r": "Heya no eakon ga kowaremashita.", "alt": [], "t": {"en": ["The air conditioner in my room is broken."], "ru": ["В номере сломался кондиционер."]}},
+    {"s": "タオルを貸してください。", "tok": ["タオル", "を", "貸して", "ください。"], "r": "Taoru o kashite kudasai.", "alt": [], "t": {"en": ["Could you lend me a towel?", "Please give me a towel."], "ru": ["Дайте, пожалуйста, полотенце."]}},
+    {"s": "荷物を預けたいです。", "tok": ["荷物", "を", "預けたい", "です。"], "r": "Nimotsu o azuketai desu.", "alt": [], "t": {"en": ["I'd like to leave my luggage."], "ru": ["Я хотел бы оставить багаж.", "Можно оставить вещи?"]}},
+    {"s": "窓を閉めてください。", "tok": ["窓", "を", "閉めて", "ください。"], "r": "Mado o shimete kudasai.", "alt": [], "t": {"en": ["Please close the window."], "ru": ["Закройте, пожалуйста, окно."]}},
+    {"s": "電気を消してください。", "tok": ["電気", "を", "消して", "ください。"], "r": "Denki o keshite kudasai.", "alt": [], "t": {"en": ["Please turn off the light."], "ru": ["Выключите, пожалуйста, свет."]}},
+    {"s": "この部屋は静かですね。", "tok": ["この", "部屋", "は", "静か", "です", "ね。"], "r": "Kono heya wa shizuka desu ne.", "alt": [], "t": {"en": ["This room is quiet, isn't it?"], "ru": ["В этом номере тихо, правда?"]}},
+    {"s": "鍵をなくしました。", "tok": ["鍵", "を", "なくしました。"], "r": "Kagi o nakushimashita.", "alt": [], "t": {"en": ["I lost my key.", "I've lost the key."], "ru": ["Я потерял ключ.", "Я потеряла ключ."]}},
+    {"s": "少々お待ちください。", "tok": ["少々", "お待ち", "ください。"], "r": "Shōshō omachi kudasai.", "alt": [], "t": {"en": ["One moment, please."], "ru": ["Подождите минутку, пожалуйста."]}},
+    {"s": "警察を呼んでください。", "tok": ["警察", "を", "呼んで", "ください。"], "r": "Keisatsu o yonde kudasai.", "alt": [], "t": {"en": ["Please call the police."], "ru": ["Вызовите, пожалуйста, полицию."]}},
+    {"s": "現金で払いたいです。", "tok": ["現金", "で", "払いたい", "です。"], "r": "Genkin de haraitai desu.", "alt": [], "t": {"en": ["I'd like to pay in cash."], "ru": ["Я хотел бы заплатить наличными.", "Можно наличными?"]}}
+  ],
+  "dialog": {
+    "title": {"en": "At the reception desk", "ru": "У стойки администратора"},
+    "lines": [
+      {"who": "local", "s": "こんばんは。いらっしゃいませ。", "tok": ["こんばんは。", "いらっしゃいませ。"], "r": "Konbanwa. Irasshaimase.", "t": {"en": "Good evening. Welcome.", "ru": "Добрый вечер. Добро пожаловать."}},
+      {"who": "pet", "s": "こんばんは。予約があります。一泊、一人です。", "tok": ["こんばんは。", "予約", "が", "あります。", "一泊、", "一人", "です。"], "r": "Konbanwa. Yoyaku ga arimasu. Ippaku, hitori desu.", "t": {"en": "Good evening. I have a reservation. One night, one person.", "ru": "Добрый вечер. У меня бронь. На одну ночь, на одного."}},
+      {"who": "local", "s": "はい。ここに名前を書いてください。", "tok": ["はい。", "ここ", "に", "名前", "を", "書いて", "ください。"], "r": "Hai. Koko ni namae o kaite kudasai.", "t": {"en": "Certainly. Please write your name here.", "ru": "Хорошо. Напишите здесь, пожалуйста, ваше имя."}},
+      {"who": "pet", "s": "はい。朝ご飯は何時からですか。", "tok": ["はい。", "朝ご飯", "は", "何時", "から", "です", "か。"], "r": "Hai. Asagohan wa nanji kara desu ka.", "t": {"en": "Sure. What time does breakfast start?", "ru": "Вот. А завтрак с какого часа?"}},
+      {"who": "local", "s": "七時からです。部屋は五階です。鍵をどうぞ。", "tok": ["七時", "から", "です。", "部屋", "は", "五階", "です。", "鍵", "を", "どうぞ。"], "r": "Shichiji kara desu. Heya wa gokai desu. Kagi o dōzo.", "t": {"en": "From seven. Your room is on the fifth floor. Here's your key.", "ru": "С семи. Ваш номер на пятом этаже. Вот ключ."}},
+      {"who": "pet", "s": "すみません、タオルをもう一枚ください。", "tok": ["すみません、", "タオル", "を", "もう", "一", "枚", "ください。"], "r": "Sumimasen, taoru o mō ichimai kudasai.", "t": {"en": "Excuse me, could I have one more towel?", "ru": "Простите, можно ещё одно полотенце?"}},
+      {"who": "local", "s": "はい、ちょっと待ってください。", "tok": ["はい、", "ちょっと", "待って", "ください。"], "r": "Hai, chotto matte kudasai.", "t": {"en": "Of course, just a moment.", "ru": "Конечно, минуточку."}},
+      {"who": "pet", "s": "エレベーターはどこですか。", "tok": ["エレベーター", "は", "どこ", "です", "か。"], "r": "Erebētā wa doko desu ka.", "t": {"en": "Where's the lift?", "ru": "А где лифт?"}},
+      {"who": "local", "s": "あそこです。どうぞ。", "tok": ["あそこ", "です。", "どうぞ。"], "r": "Asoko desu. Dōzo.", "t": {"en": "Over there. This way, please.", "ru": "Вон там. Проходите."}}
+    ],
+    "questions": [
+      {"q": {"en": "What floor is the pet's room on?", "ru": "На каком этаже номер питомца?"}, "opts": {"en": ["the third", "the fifth", "the seventh"], "ru": ["на третьем", "на пятом", "на седьмом"]}, "a": 1},
+      {"q": {"en": "What time does breakfast start?", "ru": "Во сколько начинается завтрак?"}, "opts": {"en": ["at seven", "at eight", "at five"], "ru": ["в семь", "в восемь", "в пять"]}, "a": 0}
+    ]
+  },
+  "reading": {
+    "title": {"en": "The light won't come on", "ru": "Свет не горит"},
+    "lines": [
+      {"who": "text", "s": "田中さんはホテルに一泊します。", "tok": ["田中", "さん", "は", "ホテル", "に", "一泊", "します。"], "r": "Tanaka-san wa hoteru ni ippaku shimasu.", "t": {"en": "Mr Tanaka is staying one night at a hotel.", "ru": "Танака-сан остановился в гостинице на одну ночь."}},
+      {"who": "text", "s": "「予約の田中です。チェックインをお願いします。」", "tok": ["「予約", "の", "田中", "です。", "チェックイン", "を", "お願いします。」"], "r": "\"Yoyaku no Tanaka desu. Chekkuin o onegaishimasu.\"", "t": {"en": "\"I have a reservation, the name is Tanaka. I'd like to check in, please.\"", "ru": "«У меня бронь на имя Танака. Я бы хотел заселиться»."}},
+      {"who": "text", "s": "「はい、三階の部屋です。こちらが鍵です。」", "tok": ["「はい、", "三階", "の", "部屋", "です。", "こちら", "が", "鍵", "です。」"], "r": "\"Hai, sangai no heya desu. Kochira ga kagi desu.\"", "t": {"en": "\"Certainly, your room is on the third floor. Here is the key.\"", "ru": "«Пожалуйста, ваш номер на третьем этаже. Вот ключ»."}},
+      {"who": "text", "s": "部屋は静かです。田中さんは電気をつけたいです。", "tok": ["部屋", "は", "静か", "です。", "田中", "さん", "は", "電気", "を", "つけたい", "です。"], "r": "Heya wa shizuka desu. Tanaka-san wa denki o tsuketai desu.", "t": {"en": "The room is quiet. Mr Tanaka wants to turn on the light.", "ru": "В номере тихо. Танака-сан хочет включить свет."}},
+      {"who": "text", "s": "「あれ？電気がつきません。」", "tok": ["「あれ？", "電気", "が", "つきません。」"], "r": "\"Are? Denki ga tsukimasen.\"", "t": {"en": "\"Huh? The light won't come on.\"", "ru": "«Что такое? Свет не включается»."}},
+      {"who": "text", "s": "田中さんはロビーへ行きました。", "tok": ["田中", "さん", "は", "ロビー", "へ", "行きました。"], "r": "Tanaka-san wa robī e ikimashita.", "t": {"en": "Mr Tanaka went down to the lobby.", "ru": "Танака-сан спустился в холл."}},
+      {"who": "text", "s": "「すみません、部屋の電気が壊れました。手伝ってください。」", "tok": ["「すみません、", "部屋", "の", "電気", "が", "壊れました。", "手伝って", "ください。」"], "r": "\"Sumimasen, heya no denki ga kowaremashita. Tetsudatte kudasai.\"", "t": {"en": "\"Excuse me, the light in my room is broken. Please help me.\"", "ru": "«Простите, у меня в номере сломался свет. Помогите, пожалуйста»."}},
+      {"who": "text", "s": "「鍵はどこですか。」「ここです。」", "tok": ["「鍵", "は", "どこ", "です", "か。」", "「ここ", "です。」"], "r": "\"Kagi wa doko desu ka.\" \"Koko desu.\"", "t": {"en": "\"Where is your key?\" \"Here.\"", "ru": "«А где ваш ключ?» – «Вот он»."}},
+      {"who": "text", "s": "「この鍵を、部屋のドアの近くに入れてください。」", "tok": ["「この", "鍵", "を、", "部屋", "の", "ドア", "の", "近く", "に", "入れて", "ください。」"], "r": "\"Kono kagi o, heya no doa no chikaku ni irete kudasai.\"", "t": {"en": "\"Please put this key in the slot by the door of your room.\"", "ru": "«Вставьте этот ключ в гнездо у двери номера»."}},
+      {"who": "text", "s": "電気がつきました！大丈夫です。", "tok": ["電気", "が", "つきました！", "大丈夫", "です。"], "r": "Denki ga tsukimashita! Daijōbu desu.", "t": {"en": "The light came on! Everything is fine.", "ru": "Свет загорелся! Всё в порядке."}}
+    ],
+    "questions": [
+      {"q": {"en": "How many nights is Mr Tanaka staying?", "ru": "Сколько ночей Танака-сан проведёт в гостинице?"}, "opts": {"en": ["One", "Two", "Three"], "ru": ["Одну", "Две", "Три"]}, "a": 0},
+      {"q": {"en": "What was really wrong with the light?", "ru": "Что на самом деле было со светом?"}, "opts": {"en": ["It was broken", "The key wasn't in its place by the door", "There was no electricity in the hotel"], "ru": ["Он сломался", "Ключ не был вставлен у двери", "Во всей гостинице не было электричества"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u10s1", "words": ["hoteru", "yoyaku", "heya", "shinguru", "tsuin", "washitsu", "youshitsu", "ippaku", "nihaku", "hitori", "futari", "tomaru", "shukuhaku", "kuushitsu", "manshitsu", "ryoukin", "choushoku", "kowaremashita", "kashite_kudasai", "azukemasu"], "grammar": ["tai"]},
+    {"key": "u10s2", "words": ["chekkuin", "chekkuauto", "robii", "kagi", "kai", "erebeetaa", "kaidan", "pasuwaado", "kichouhin", "kinko", "genkin", "kaku", "shoushou_omachi_kudasai", "matsu", "hijouguchi"], "grammar": []},
+    {"key": "u10s3", "words": ["beddo", "makura", "moufu", "shiitsu", "mado", "ofuro", "oyu", "taoru", "sekken", "shanpuu", "haburashi", "kagami", "hangaa", "surippa", "doraiyaa", "eakon", "denki"], "grammar": []},
+    {"key": "u10s4", "words": ["akeru", "shimeru", "tsukeru", "kesu", "tsukau", "oshieru", "tetsudau", "yobu", "okosu", "daijoubu", "mochiron", "chotto", "tasukete", "abunai", "keitai_denwa", "shizuka"], "grammar": ["te_kudasai"]}
+  ]
+}

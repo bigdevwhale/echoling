@@ -1,0 +1,198 @@
+{
+  "id": "u2",
+  "level": "A1",
+  "place": "home",
+  "title": {"en": "My family", "ru": "Моя семья"},
+  "words": [
+    {"id": "anne", "w": "anne", "r": "", "k": "", "g": "", "t": {"en": ["mother", "mum"], "ru": ["мама", "мать"]}, "pic": "mother"},
+    {"id": "baba", "w": "baba", "r": "", "k": "", "g": "", "t": {"en": ["father", "dad"], "ru": ["папа", "отец"]}, "pic": "father"},
+    {"id": "kardes", "w": "kardeş", "r": "", "k": "", "g": "", "t": {"en": ["brother or sister", "sibling", "brother", "sister"], "ru": ["брат или сестра", "брат", "сестра"]}, "pic": "brother"},
+    {"id": "kiz", "w": "kız", "r": "", "k": "", "g": "", "t": {"en": ["girl", "daughter"], "ru": ["девочка", "дочь"]}, "pic": "girl", "f": ["kızım", "kızıma", "kızımla", "kızın"]},
+    {"id": "cocuk", "w": "çocuk", "r": "", "k": "", "g": "", "t": {"en": ["child", "kid"], "ru": ["ребёнок"]}, "pic": ""},
+    {"id": "es", "w": "eş", "r": "", "k": "", "g": "", "t": {"en": ["husband or wife", "spouse", "husband", "wife"], "ru": ["муж или жена", "муж", "жена", "супруг"]}, "pic": "wife", "f": ["eşin"]},
+    {"id": "arkadas", "w": "arkadaş", "r": "", "k": "", "g": "", "t": {"en": ["friend"], "ru": ["друг", "подруга"]}, "pic": "friends", "f": ["arkadaşlarla", "arkadaşlarımdan", "arkadaşlarımla", "arkadaşlığımızı"]},
+    {"id": "ev", "w": "ev", "r": "", "k": "", "g": "", "t": {"en": ["house", "home"], "ru": ["дом"]}, "pic": "house", "f": ["evde", "evdeyim", "eve", "evi", "evim", "evime", "evimiz", "evimizi", "evimizin", "evin", "evinde", "evlerin"]},
+    {"id": "kedi", "w": "kedi", "r": "", "k": "", "g": "", "t": {"en": ["cat"], "ru": ["кошка", "кот"]}, "pic": "cat"},
+    {"id": "kopek", "w": "köpek", "r": "", "k": "", "g": "", "t": {"en": ["dog"], "ru": ["собака"]}, "pic": "dog"},
+    {"id": "bu", "w": "bu", "r": "", "k": "", "g": "", "t": {"en": ["this"], "ru": ["это", "этот"]}, "pic": "", "f": ["bundan", "bunu", "buydu"]},
+    {"id": "su_that", "w": "şu", "r": "", "k": "", "g": "", "t": {"en": ["that"], "ru": ["вон то", "тот"]}, "pic": "", "f": ["şuna"]},
+    {"id": "benim", "w": "benim", "r": "", "k": "", "g": "", "t": {"en": ["my", "mine"], "ru": ["мой", "моя", "моё"]}, "pic": ""},
+    {"id": "senin", "w": "senin", "r": "", "k": "", "g": "", "t": {"en": ["your", "yours"], "ru": ["твой", "твоя", "твоё"]}, "pic": ""},
+    {"id": "kim", "w": "kim", "r": "", "k": "", "g": "", "t": {"en": ["who"], "ru": ["кто"]}, "pic": "", "f": ["kimden", "kimin"]},
+    {"id": "ne", "w": "ne", "r": "", "k": "", "g": "", "t": {"en": ["what"], "ru": ["что"]}, "pic": "", "f": ["nedir", "neler", "neyden", "neye", "neyi", "neyin", "neyiniz"]},
+    {"id": "agabey", "w": "ağabey", "r": "", "k": "", "g": "", "t": {"en": ["older brother"], "ru": ["старший брат"]}, "pic": "brother"},
+    {"id": "abla", "w": "abla", "r": "", "k": "", "g": "", "t": {"en": ["older sister"], "ru": ["старшая сестра"]}, "pic": "sister"},
+    {"id": "erkek_kardes", "w": "erkek kardeş", "r": "", "k": "", "g": "", "t": {"en": ["brother", "younger brother"], "ru": ["брат", "младший брат"]}, "pic": "brother"},
+    {"id": "kiz_kardes", "w": "kız kardeş", "r": "", "k": "", "g": "", "t": {"en": ["sister", "younger sister"], "ru": ["сестра", "младшая сестра"]}, "pic": "sister"},
+    {"id": "ogul", "w": "oğul", "r": "", "k": "", "g": "", "t": {"en": ["son"], "ru": ["сын"]}, "pic": "son", "f": ["oğlu", "oğlum"]},
+    {"id": "dede", "w": "dede", "r": "", "k": "", "g": "", "t": {"en": ["grandfather", "grandpa"], "ru": ["дедушка"]}, "pic": "grandfather"},
+    {"id": "babaanne", "w": "babaanne", "r": "", "k": "", "g": "", "t": {"en": ["grandmother (father's mother)"], "ru": ["бабушка (мама отца)"]}, "pic": "grandmother"},
+    {"id": "anneanne", "w": "anneanne", "r": "", "k": "", "g": "", "t": {"en": ["grandmother (mother's mother)"], "ru": ["бабушка (мама мамы)"]}, "pic": "grandmother"},
+    {"id": "torun", "w": "torun", "r": "", "k": "", "g": "", "t": {"en": ["grandchild"], "ru": ["внук", "внучка"]}, "pic": "grandchild"},
+    {"id": "amca", "w": "amca", "r": "", "k": "", "g": "", "t": {"en": ["uncle (father's brother)"], "ru": ["дядя (брат отца)"]}, "pic": ""},
+    {"id": "dayi", "w": "dayı", "r": "", "k": "", "g": "", "t": {"en": ["uncle (mother's brother)"], "ru": ["дядя (брат мамы)"]}, "pic": ""},
+    {"id": "teyze", "w": "teyze", "r": "", "k": "", "g": "", "t": {"en": ["aunt (mother's sister)"], "ru": ["тётя (сестра мамы)"]}, "pic": "aunt"},
+    {"id": "hala", "w": "hala", "r": "", "k": "", "g": "", "t": {"en": ["aunt (father's sister)"], "ru": ["тётя (сестра отца)"]}, "pic": "aunt"},
+    {"id": "kuzen", "w": "kuzen", "r": "", "k": "", "g": "", "t": {"en": ["cousin"], "ru": ["двоюродный брат", "двоюродная сестра"]}, "pic": ""},
+    {"id": "yegen", "w": "yeğen", "r": "", "k": "", "g": "", "t": {"en": ["nephew", "niece"], "ru": ["племянник", "племянница"]}, "pic": ""},
+    {"id": "aile", "w": "aile", "r": "", "k": "", "g": "", "t": {"en": ["family"], "ru": ["семья"]}, "pic": "family"},
+    {"id": "koca", "w": "koca", "r": "", "k": "", "g": "", "t": {"en": ["husband"], "ru": ["муж"]}, "pic": ""},
+    {"id": "kadin", "w": "kadın", "r": "", "k": "", "g": "", "t": {"en": ["woman"], "ru": ["женщина"]}, "pic": "woman"},
+    {"id": "erkek", "w": "erkek", "r": "", "k": "", "g": "", "t": {"en": ["man", "male"], "ru": ["мужчина"]}, "pic": "man"},
+    {"id": "adam", "w": "adam", "r": "", "k": "", "g": "", "t": {"en": ["man"], "ru": ["мужчина", "человек"]}, "pic": "man"},
+    {"id": "bebek", "w": "bebek", "r": "", "k": "", "g": "", "t": {"en": ["baby"], "ru": ["малыш", "младенец"]}, "pic": "baby"},
+    {"id": "ikiz", "w": "ikiz", "r": "", "k": "", "g": "", "t": {"en": ["twin"], "ru": ["близнец"]}, "pic": "twins"},
+    {"id": "genc", "w": "genç", "r": "", "k": "", "g": "", "t": {"en": ["young"], "ru": ["молодой"]}, "pic": "", "f": ["gençlerimizi"]},
+    {"id": "yasli", "w": "yaşlı", "r": "", "k": "", "g": "", "t": {"en": ["old (person)"], "ru": ["пожилой", "старый"]}, "pic": ""},
+    {"id": "yas_age", "w": "yaş", "r": "", "k": "", "g": "", "t": {"en": ["age"], "ru": ["возраст"]}, "pic": "", "f": ["yaşındaydım", "yaşındayken"]},
+    {"id": "kac_yasindasin", "w": "kaç yaşındasın?", "r": "", "k": "", "g": "", "t": {"en": ["how old are you?"], "ru": ["сколько тебе лет?"]}, "pic": ""},
+    {"id": "evli", "w": "evli", "r": "", "k": "", "g": "", "t": {"en": ["married"], "ru": ["женат", "замужем"]}, "pic": "get_married"},
+    {"id": "bekar", "w": "bekâr", "r": "", "k": "", "g": "", "t": {"en": ["single"], "ru": ["холост", "не замужем"]}, "pic": ""},
+    {"id": "uzun", "w": "uzun", "r": "", "k": "", "g": "", "t": {"en": ["tall", "long"], "ru": ["высокий", "длинный"]}, "pic": "tall"},
+    {"id": "kisa", "w": "kısa", "r": "", "k": "", "g": "", "t": {"en": ["short"], "ru": ["низкий", "короткий"]}, "pic": ""},
+    {"id": "kucuk", "w": "küçük", "r": "", "k": "", "g": "", "t": {"en": ["small", "little"], "ru": ["маленький"]}, "pic": ""},
+    {"id": "yakisikli", "w": "yakışıklı", "r": "", "k": "", "g": "", "t": {"en": ["handsome"], "ru": ["красивый (о мужчине)"]}, "pic": ""},
+    {"id": "mutlu", "w": "mutlu", "r": "", "k": "", "g": "", "t": {"en": ["happy"], "ru": ["счастливый"]}, "pic": "happy"},
+    {"id": "bunlar", "w": "bunlar", "r": "", "k": "", "g": "", "t": {"en": ["these"], "ru": ["эти"]}, "pic": ""},
+    {"id": "onun", "w": "onun", "r": "", "k": "", "g": "", "t": {"en": ["his", "her", "its"], "ru": ["его", "её"]}, "pic": ""},
+    {"id": "bizim", "w": "bizim", "r": "", "k": "", "g": "", "t": {"en": ["our"], "ru": ["наш"]}, "pic": ""},
+    {"id": "sizin", "w": "sizin", "r": "", "k": "", "g": "", "t": {"en": ["your (plural, polite)"], "ru": ["ваш"]}, "pic": ""},
+    {"id": "yasamak", "w": "yaşamak", "r": "", "k": "", "g": "", "t": {"en": ["to live"], "ru": ["жить"]}, "pic": "", "f": ["yaşadıklarım"]},
+    {"id": "iste", "w": "işte", "r": "", "k": "", "g": "", "t": {"en": ["here is", "look"], "ru": ["вот"]}, "pic": ""},
+    {"id": "fotograf", "w": "fotoğraf", "r": "", "k": "", "g": "", "t": {"en": ["photo"], "ru": ["фотография"]}, "pic": "picture"},
+    {"id": "kus", "w": "kuş", "r": "", "k": "", "g": "", "t": {"en": ["bird"], "ru": ["птица"]}, "pic": "bird"},
+    {"id": "sevimli", "w": "sevimli", "r": "", "k": "", "g": "", "t": {"en": ["cute", "lovely"], "ru": ["милый", "симпатичный"]}, "pic": ""},
+    {"id": "mi", "w": "mi", "r": "", "k": "", "g": "", "t": {"en": ["question particle"], "ru": ["вопросительная частица (ли)"]}, "pic": "", "f": ["mi", "midir", "misin", "misiniz", "miyim", "mu", "musun", "musunuz", "muyum", "mü", "mı", "mıdır", "mısın", "mısınız", "mıydı", "mıyım"]},
+    {"id": "cok", "w": "çok", "r": "", "k": "", "g": "", "t": {"en": ["very", "a lot", "much"], "ru": ["очень", "много"]}, "pic": ""},
+    {"id": "guzel", "w": "güzel", "r": "", "k": "", "g": "", "t": {"en": ["beautiful", "nice", "pretty"], "ru": ["красивый", "хороший"]}, "pic": ""},
+    {"id": "ve", "w": "ve", "r": "", "k": "", "g": "", "t": {"en": ["and"], "ru": ["и"]}, "pic": ""},
+    {"id": "tatli", "w": "tatlı", "r": "", "k": "", "g": "", "t": {"en": ["dessert", "sweet"], "ru": ["десерт", "сладкое", "сладкий"]}, "pic": "cake"},
+    {"id": "ama", "w": "ama", "r": "", "k": "", "g": "", "t": {"en": ["but"], "ru": ["но", "а"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "question_mi",
+      "title": {"en": "Yes / no questions: mı, mi, mu, mü", "ru": "Вопрос «да или нет»: mı, mi, mu, mü"},
+      "note": {
+        "en": "To ask a yes / no question, put mi after the word you are asking about. It is written separately but follows four-way vowel harmony: mı, mi, mu, mü. Personal endings move onto it: Sen Can mısın? – Are you Can? For 'he / she / it' it is just mi: Bu kedi mi? – Is this a cat?",
+        "ru": "Чтобы задать вопрос «да или нет», после слова, о котором спрашивают, ставят частицу mi. Её пишут отдельно, но она меняется по гармонии гласных: mı, mi, mu, mü. Личное окончание переезжает на частицу: Sen Can mısın? – «Ты Джан?». Для «он / она / это» остаётся просто mi: Bu kedi mi? – «Это кошка?»"
+      },
+      "table": [["ben", "Can mıyım?"], ["sen", "Can mısın?"], ["o", "Can mı?"], ["siz", "Can mısınız?"]],
+      "examples": [
+        {"s": "Bu kedi mi?", "t": {"en": "Is this a cat?", "ru": "Это кошка?"}},
+        {"s": "Sen Elif misin?", "t": {"en": "Are you Elif?", "ru": "Ты Элиф?"}},
+        {"s": "O Can mı?", "t": {"en": "Is that Can?", "ru": "Это Джан?"}},
+        {"s": "Bu çocuk Umut mu?", "t": {"en": "Is this child Umut?", "ru": "Этот ребёнок – Умут?"}}
+      ],
+      "drills": [
+        {"s": "Bu kedi ___?", "a": "mi", "opts": ["mi", "mı", "mu", "mü"], "t": {"en": "Is this a cat?", "ru": "Это кошка?"}, "why": {"en": "last vowel i → mi", "ru": "последняя гласная i → mi"}},
+        {"s": "O Can ___?", "a": "mı", "opts": ["mi", "mı", "mu", "mü"], "t": {"en": "Is that Can?", "ru": "Это Джан?"}, "why": {"en": "last vowel a → mı", "ru": "последняя гласная a → mı"}},
+        {"s": "Bu çocuk ___?", "a": "mu", "opts": ["mi", "mı", "mu", "mü"], "t": {"en": "Is this a child?", "ru": "Это ребёнок?"}, "why": {"en": "last vowel u → mu", "ru": "последняя гласная u → mu"}},
+        {"s": "O Gül ___?", "a": "mü", "opts": ["mi", "mı", "mu", "mü"], "t": {"en": "Is that Gül?", "ru": "Это Гюль?"}, "why": {"en": "last vowel ü → mü", "ru": "последняя гласная ü → mü"}},
+        {"s": "Sen Mehmet ___?", "a": "misin", "opts": ["misin", "mısın", "musun"], "t": {"en": "Are you Mehmet?", "ru": "Ты Мехмет?"}, "why": {"en": "Mehmet: e → mi, sen → misin", "ru": "Mehmet: e → mi, sen → misin"}},
+        {"s": "Siz Ayşe ___?", "a": "misiniz", "opts": ["misin", "misiniz", "miyim"], "t": {"en": "Are you Ayşe?", "ru": "Вы Айше?"}, "why": {"en": "siz → misiniz", "ru": "siz → misiniz"}},
+        {"s": "Bu köpek ___?", "a": "mi", "opts": ["mi", "mı", "mu", "mü"], "t": {"en": "Is this a dog?", "ru": "Это собака?"}, "why": {"en": "köpek: last vowel e → mi", "ru": "köpek: последняя гласная e → mi"}}
+      ]
+    },
+    {
+      "id": "possessive_my_your",
+      "title": {"en": "My and your: -(ı)m, -(ı)n", "ru": "Мой и твой: -(ı)m, -(ı)n"},
+      "note": {
+        "en": "'My' is an ending on the noun: anne → annem (my mother), ev → evim (my house). After a vowel it is just -m; after a consonant -ım, -im, -um, -üm by vowel harmony. 'Your' works the same way with -n: annen, evin. Benim and senin in front add emphasis: Bu benim kedim. A final k usually softens to ğ: köpek → köpeğim, çocuk → çocuğum.",
+        "ru": "«Мой» в турецком – окончание существительного: anne → annem («моя мама»), ev → evim («мой дом»). После гласной это просто -m, после согласной – -ım, -im, -um, -üm по гармонии гласных. «Твой» строится так же, только с -n: annen, evin. Benim и senin перед словом добавляют акцент: Bu benim kedim – «Это моя кошка». Конечное k обычно смягчается в ğ: köpek → köpeğim, çocuk → çocuğum."
+      },
+      "table": [["anne", "annem", "annen"], ["baba", "babam", "baban"], ["ev", "evim", "evin"], ["kız", "kızım", "kızın"], ["köpek", "köpeğim", "köpeğin"]],
+      "examples": [
+        {"s": "Bu benim annem.", "t": {"en": "This is my mother.", "ru": "Это моя мама."}},
+        {"s": "Bu senin kedin mi?", "t": {"en": "Is this your cat?", "ru": "Это твоя кошка?"}},
+        {"s": "Can benim arkadaşım.", "t": {"en": "Can is my friend.", "ru": "Джан – мой друг."}},
+        {"s": "Şu benim köpeğim.", "t": {"en": "That's my dog.", "ru": "Вон там моя собака."}}
+      ],
+      "drills": [
+        {"s": "Bu benim anne___.", "a": "m", "opts": ["m", "im", "n"], "t": {"en": "This is my mother.", "ru": "Это моя мама."}, "why": {"en": "after a vowel: -m", "ru": "после гласной: -m"}},
+        {"s": "Bu benim ev___.", "a": "im", "opts": ["im", "ım", "m"], "t": {"en": "This is my house.", "ru": "Это мой дом."}, "why": {"en": "consonant, last vowel e → -im", "ru": "согласная, последняя гласная e → -im"}},
+        {"s": "Bu senin baba___ mı?", "a": "n", "opts": ["n", "m", "in"], "t": {"en": "Is this your father?", "ru": "Это твой папа?"}, "why": {"en": "your, after a vowel: -n", "ru": "«твой» после гласной: -n"}},
+        {"s": "Elif benim kız___.", "a": "ım", "opts": ["im", "ım", "um"], "t": {"en": "Elif is my daughter.", "ru": "Элиф – моя дочь."}, "why": {"en": "last vowel ı → -ım", "ru": "последняя гласная ı → -ım"}},
+        {"s": "Bu senin ___ mi?", "a": "kedin", "opts": ["kedin", "kedim", "kedi"], "t": {"en": "Is this your cat?", "ru": "Это твоя кошка?"}, "why": {"en": "senin → kedin", "ru": "senin → kedin"}},
+        {"s": "Şu benim ___.", "a": "köpeğim", "opts": ["köpeğim", "köpekim", "köpeğin"], "t": {"en": "That's my dog.", "ru": "Вон там моя собака."}, "why": {"en": "k softens to ğ: köpeğim", "ru": "k смягчается в ğ: köpeğim"}},
+        {"s": "___ arkadaşım Can.", "a": "Benim", "opts": ["Benim", "Senin", "Ben"], "t": {"en": "My friend is Can.", "ru": "Мой друг – Джан."}, "why": {"en": "arkadaşım (my) goes with benim", "ru": "arkadaşım («мой») – с benim"}}
+      ]
+    }
+  ],
+  "sentences": [
+    {"s": "Bu benim annem.", "tok": [], "r": "", "alt": ["Bu annem."], "t": {"en": ["This is my mother.", "This is my mum."], "ru": ["Это моя мама."]}},
+    {"s": "Bu kim?", "tok": [], "r": "", "alt": [], "t": {"en": ["Who is this?", "Who's this?"], "ru": ["Кто это?"]}},
+    {"s": "Bu benim babam, Mehmet.", "tok": [], "r": "", "alt": [], "t": {"en": ["This is my father, Mehmet.", "This is my dad, Mehmet."], "ru": ["Это мой папа, Мехмет."]}},
+    {"s": "Bu senin evin mi?", "tok": [], "r": "", "alt": [], "t": {"en": ["Is this your house?", "Is this your home?"], "ru": ["Это твой дом?"]}},
+    {"s": "Evet, bu benim evim.", "tok": [], "r": "", "alt": [], "t": {"en": ["Yes, this is my house."], "ru": ["Да, это мой дом."]}},
+    {"s": "Şu senin kedin mi?", "tok": [], "r": "", "alt": [], "t": {"en": ["Is that your cat?"], "ru": ["Вон там твоя кошка?"]}},
+    {"s": "Hayır, şu kedi değil, köpek!", "tok": [], "r": "", "alt": [], "t": {"en": ["No, that's not a cat, it's a dog!"], "ru": ["Нет, это не кошка, а собака!"]}},
+    {"s": "Ayşe benim kardeşim.", "tok": [], "r": "", "alt": [], "t": {"en": ["Ayşe is my sister."], "ru": ["Айше – моя сестра."]}},
+    {"s": "Can senin arkadaşın mı?", "tok": [], "r": "", "alt": [], "t": {"en": ["Is Can your friend?"], "ru": ["Джан – твой друг?"]}},
+    {"s": "Merhaba, nasılsın?", "tok": [], "r": "", "alt": [], "t": {"en": ["Hi, how are you?"], "ru": ["Привет, как дела?", "Привет, как ты?"]}},
+    {"s": "İyiyim, teşekkür ederim.", "tok": [], "r": "", "alt": [], "t": {"en": ["I'm fine, thank you.", "I'm well, thanks."], "ru": ["Хорошо, спасибо.", "У меня всё хорошо, спасибо."]}},
+    {"s": "Bu ne?", "tok": [], "r": "", "alt": [], "t": {"en": ["What is this?", "What's this?"], "ru": ["Что это?"]}},
+    {"s": "Elif benim kızım.", "tok": [], "r": "", "alt": [], "t": {"en": ["Elif is my daughter."], "ru": ["Элиф – моя дочь."]}},
+    {"s": "O senin eşin mi?", "tok": [], "r": "", "alt": [], "t": {"en": ["Is that your husband?", "Is that your wife?"], "ru": ["Это твой муж?", "Это твоя жена?"]}},
+    {"s": "Annen nasıl?", "tok": [], "r": "", "alt": [], "t": {"en": ["How is your mother?", "How's your mum?"], "ru": ["Как твоя мама?", "Как поживает твоя мама?"]}},
+    {"s": "Annem iyi, teşekkür ederim.", "tok": [], "r": "", "alt": [], "t": {"en": ["My mother is fine, thank you."], "ru": ["У мамы всё хорошо, спасибо."]}},
+    {"s": "Bu kedi senin mi?", "tok": [], "r": "", "alt": [], "t": {"en": ["Is this cat yours?", "Is this your cat?"], "ru": ["Это твоя кошка?"]}},
+    {"s": "Bu çocuk kim?", "tok": [], "r": "", "alt": [], "t": {"en": ["Who is this child?", "Who's this kid?"], "ru": ["Кто этот ребёнок?"]}},
+    {"s": "Bu benim ağabeyim.", "tok": [], "r": "", "alt": [], "t": {"en": ["This is my older brother."], "ru": ["Это мой старший брат."]}},
+    {"s": "Ablam evli.", "tok": [], "r": "", "alt": [], "t": {"en": ["My older sister is married."], "ru": ["Моя старшая сестра замужем."]}},
+    {"s": "Sen evli misin?", "tok": [], "r": "", "alt": [], "t": {"en": ["Are you married?"], "ru": ["Ты женат?", "Ты замужем?"]}},
+    {"s": "Hayır, bekârım.", "tok": [], "r": "", "alt": [], "t": {"en": ["No, I'm single."], "ru": ["Нет, я не женат.", "Нет, я не замужем."]}},
+    {"s": "Kaç yaşındasın?", "tok": [], "r": "", "alt": [], "t": {"en": ["How old are you?"], "ru": ["Сколько тебе лет?"]}},
+    {"s": "Bu bizim ailemiz.", "tok": [], "r": "", "alt": [], "t": {"en": ["This is our family."], "ru": ["Это наша семья."]}},
+    {"s": "İşte dedem ve babaannem.", "tok": [], "r": "", "alt": [], "t": {"en": ["Here are my grandpa and grandma."], "ru": ["Вот мои дедушка и бабушка."]}},
+    {"s": "Bebek çok tatlı!", "tok": [], "r": "", "alt": [], "t": {"en": ["The baby is so cute!"], "ru": ["Малыш такой милый!"]}},
+    {"s": "Onun oğlu çok uzun.", "tok": [], "r": "", "alt": [], "t": {"en": ["Her son is very tall."], "ru": ["Её сын очень высокий.", "Его сын очень высокий."]}},
+    {"s": "Teyzem çok mutlu.", "tok": [], "r": "", "alt": [], "t": {"en": ["My aunt is very happy."], "ru": ["Моя тётя очень счастлива."]}},
+    {"s": "Bunlar kim?", "tok": [], "r": "", "alt": [], "t": {"en": ["Who are these people?"], "ru": ["Кто это?"]}},
+    {"s": "Bu senin fotoğrafın mı?", "tok": [], "r": "", "alt": [], "t": {"en": ["Is this your photo?"], "ru": ["Это твоя фотография?"]}},
+    {"s": "Kız kardeşim küçük.", "tok": [], "r": "", "alt": [], "t": {"en": ["My sister is little."], "ru": ["Моя сестра ещё маленькая."]}},
+    {"s": "Dedem yaşlı ama mutlu.", "tok": [], "r": "", "alt": [], "t": {"en": ["My grandpa is old but happy."], "ru": ["Мой дедушка старый, но счастливый."]}}
+  ],
+  "dialog": {
+    "title": {"en": "Visiting a friend", "ru": "В гостях у друга"},
+    "lines": [
+      {"who": "local", "s": "Merhaba! Nasılsın?", "tok": [], "r": "", "t": {"en": "Hi! How are you?", "ru": "Привет! Как дела?"}},
+      {"who": "pet", "s": "İyiyim, teşekkür ederim. Bu senin evin mi?", "tok": [], "r": "", "t": {"en": "I'm fine, thanks. Is this your house?", "ru": "Хорошо, спасибо. Это твой дом?"}},
+      {"who": "local", "s": "Evet, bu benim evim.", "tok": [], "r": "", "t": {"en": "Yes, this is my house.", "ru": "Да, это мой дом."}},
+      {"who": "pet", "s": "Bu kim?", "tok": [], "r": "", "t": {"en": "Who is this?", "ru": "А это кто?"}},
+      {"who": "local", "s": "Bu benim annem, şu benim babam.", "tok": [], "r": "", "t": {"en": "This is my mother, and that's my father.", "ru": "Это моя мама, а вон там мой папа."}},
+      {"who": "pet", "s": "Bu kedi senin mi?", "tok": [], "r": "", "t": {"en": "Is this cat yours?", "ru": "Это твоя кошка?"}},
+      {"who": "local", "s": "Evet, bu benim kedim!", "tok": [], "r": "", "t": {"en": "Yes, this is my cat!", "ru": "Да, это моя кошка!"}},
+      {"who": "pet", "s": "Kedin güzel!", "tok": [], "r": "", "t": {"en": "Your cat is beautiful!", "ru": "Красивая у тебя кошка!"}}
+    ],
+    "questions": [
+      {"q": {"en": "Who does the friend show first?", "ru": "Кого друг показывает первым?"}, "opts": {"en": ["the mother", "the father", "the sister"], "ru": ["маму", "папу", "сестру"]}, "a": 0},
+      {"q": {"en": "Whose cat is it?", "ru": "Чья это кошка?"}, "opts": {"en": ["the pet's", "the friend's", "the mother's"], "ru": ["питомца", "друга", "мамы"]}, "a": 1}
+    ]
+  },
+  "reading": {
+    "title": {"en": "The family photo", "ru": "Семейное фото"},
+    "lines": [
+      {"who": "text", "s": "Elif, Can'ın evinde.", "tok": [], "r": "", "t": {"en": "Elif is at Can's house.", "ru": "Элиф в гостях у Джана."}},
+      {"who": "text", "s": "\"İşte bir aile fotoğrafı!\"", "tok": [], "r": "", "t": {"en": "\"Here is a family photo!\"", "ru": "«Вот наше семейное фото!»"}},
+      {"who": "text", "s": "\"Bu kim?\" \"Bu benim annem ve bu benim babam.\"", "tok": [], "r": "", "t": {"en": "\"Who is this?\" \"This is my mother, and this is my father.\"", "ru": "«Кто это?» – «Это моя мама, а это мой папа»."}},
+      {"who": "text", "s": "\"Bu yaşlı adam kim?\" \"O benim dedem. Çok mutlu bir adam.\"", "tok": [], "r": "", "t": {"en": "\"Who is this old man?\" \"That's my grandfather. He's a very happy man.\"", "ru": "«А кто этот пожилой мужчина?» – «Это мой дедушка. Он очень весёлый»."}},
+      {"who": "text", "s": "\"Ya bu küçük bebek kim?\" \"O bebek benim!\"", "tok": [], "r": "", "t": {"en": "\"And who is this little baby?\" \"That baby is me!\"", "ru": "«А этот маленький малыш кто?» – «Этот малыш – я!»"}},
+      {"who": "text", "s": "\"Ve bu kim? Kardeşin mi?\"", "tok": [], "r": "", "t": {"en": "\"And who is this? Your brother or sister?\"", "ru": "«А это кто? Твой брат или сестра?»"}},
+      {"who": "text", "s": "\"Evet, benim küçük kardeşim Pamuk.\"", "tok": [], "r": "", "t": {"en": "\"Yes, my little sibling Pamuk.\"", "ru": "«Да, это мой младший братишка Памук»."}},
+      {"who": "text", "s": "\"Çok sevimli! Ama Pamuk bir kedi!\"", "tok": [], "r": "", "t": {"en": "\"So cute! But Pamuk is a cat!\"", "ru": "«Какой милый! Но ведь Памук – кот!»"}},
+      {"who": "text", "s": "\"Evet. Pamuk benim kedim ve benim kardeşim!\"", "tok": [], "r": "", "t": {"en": "\"Yes. Pamuk is my cat and my little brother!\"", "ru": "«Да. Памук – мой кот и мой братишка!»"}}
+    ],
+    "questions": [
+      {"q": {"en": "Who is the old man in the photo?", "ru": "Кто пожилой мужчина на фото?"}, "opts": {"en": ["Can's father", "Can's grandfather", "Can's uncle"], "ru": ["Папа Джана", "Дедушка Джана", "Дядя Джана"]}, "a": 1},
+      {"q": {"en": "Who is the baby in the photo?", "ru": "Кто малыш на фото?"}, "opts": {"en": ["Elif", "Pamuk", "Can"], "ru": ["Элиф", "Памук", "Джан"]}, "a": 2},
+      {"q": {"en": "Who is Pamuk?", "ru": "Кто такой Памук?"}, "opts": {"en": ["A cat", "A dog", "A baby"], "ru": ["Кот", "Пёс", "Малыш"]}, "a": 0}
+    ]
+  },
+  "sections": [
+    {"key": "u2s1", "words": ["aile", "anne", "baba", "cocuk", "ogul", "kiz", "kardes", "erkek_kardes", "kiz_kardes", "agabey", "abla", "bebek", "ikiz", "bu", "su_that", "bunlar", "kim", "ne", "cok", "guzel", "tatli"], "grammar": ["question_mi"]},
+    {"key": "u2s2", "words": ["dede", "babaanne", "anneanne", "torun", "amca", "dayi", "teyze", "hala", "kuzen", "yegen", "es", "koca", "evli", "bekar", "kadin", "erkek", "adam"], "grammar": []},
+    {"key": "u2s3", "words": ["yas_age", "kac_yasindasin", "genc", "yasli", "uzun", "kisa", "kucuk", "yakisikli", "mutlu", "sevimli", "ama"], "grammar": []},
+    {"key": "u2s4", "words": ["ev", "benim", "senin", "onun", "bizim", "sizin", "yasamak", "iste", "fotograf", "kedi", "kopek", "kus", "arkadas", "mi", "ve"], "grammar": ["possessive_my_your"]}
+  ]
+}

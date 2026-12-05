@@ -1,0 +1,980 @@
+{
+  "id": "u40",
+  "level": "B2",
+  "place": "pharmacy",
+  "title": {
+    "en": "Mind and wellbeing",
+    "ru": "Душевное равновесие"
+  },
+  "words": [
+    {"id": "la_mente", "w": "la mente", "r": "", "k": "", "g": "f", "t": {"en": ["mind"], "ru": ["разум", "психика", "голова"]}, "pic": ""},
+    {"id": "el_bienestar", "w": "el bienestar", "r": "", "k": "", "g": "m", "t": {"en": ["wellbeing", "well-being"], "ru": ["благополучие", "хорошее самочувствие"]}, "pic": ""},
+    {"id": "la_ansiedad", "w": "la ansiedad", "r": "", "k": "", "g": "f", "t": {"en": ["anxiety"], "ru": ["тревожность", "тревога"]}, "pic": ""},
+    {"id": "la_depresion", "w": "la depresión", "r": "", "k": "", "g": "f", "t": {"en": ["depression"], "ru": ["депрессия"]}, "pic": ""},
+    {"id": "el_insomnio", "w": "el insomnio", "r": "", "k": "", "g": "m", "t": {"en": ["insomnia"], "ru": ["бессонница"]}, "pic": ""},
+    {"id": "la_autoestima", "w": "la autoestima", "r": "", "k": "", "g": "f", "t": {"en": ["self-esteem"], "ru": ["самооценка"]}, "pic": ""},
+    {"id": "el_psicologo", "w": "el psicólogo, la psicóloga", "r": "", "k": "", "g": "", "t": {"en": ["psychologist", "therapist"], "ru": ["психолог"]}, "pic": ""},
+    {"id": "la_terapia", "w": "la terapia", "r": "", "k": "", "g": "f", "t": {"en": ["therapy"], "ru": ["терапия", "психотерапия"]}, "pic": ""},
+    {"id": "la_meditacion", "w": "la meditación", "r": "", "k": "", "g": "f", "t": {"en": ["meditation"], "ru": ["медитация"]}, "pic": ""},
+    {"id": "agobiarse", "w": "agobiarse", "r": "", "k": "", "g": "", "t": {"en": ["to get stressed", "to feel overwhelmed"], "ru": ["нервничать", "паниковать", "чувствовать, что не справляешься"]}, "pic": ""},
+    {"id": "el_apoyo", "w": "el apoyo", "r": "", "k": "", "g": "m", "t": {"en": ["support"], "ru": ["поддержка"]}, "pic": ""},
+    {"id": "el_equilibrio", "w": "el equilibrio", "r": "", "k": "", "g": "m", "t": {"en": ["balance"], "ru": ["равновесие", "баланс"]}, "pic": ""},
+    {"id": "el_animo", "w": "el ánimo", "r": "", "k": "", "g": "m", "t": {"en": ["mood", "spirits"], "ru": ["настроение", "бодрость духа"]}, "pic": ""},
+    {"id": "la_soledad", "w": "la soledad", "r": "", "k": "", "g": "f", "t": {"en": ["loneliness", "solitude"], "ru": ["одиночество"]}, "pic": ""},
+    {"id": "el_somnifero", "w": "el somnífero", "r": "", "k": "", "g": "m", "t": {"en": ["sleeping pill"], "ru": ["снотворное"]}, "pic": ""},
+    {"id": "la_tila", "w": "la tila", "r": "", "k": "", "g": "f", "t": {"en": ["lime-blossom tea", "linden tea"], "ru": ["липовый чай"]}, "pic": "tea"},
+    {"id": "quemado", "w": "quemado", "r": "", "k": "", "g": "", "t": {"en": ["burnt out", "fed up"], "ru": ["выгоревший", "вымотанный"]}, "pic": ""},
+    {"id": "estar_de_bajon", "w": "estar de bajón", "r": "", "k": "", "g": "", "t": {"en": ["to feel down"], "ru": ["хандрить", "быть не в духе"]}, "pic": ""},
+    {"id": "tomarselo_con_calma", "w": "tomárselo con calma", "r": "", "k": "", "g": "", "t": {"en": ["to take it easy", "to not let it get to you"], "ru": ["не волноваться", "не торопиться", "не принимать близко к сердцу"]}, "pic": ""},
+    {"id": "salir_adelante", "w": "salir adelante", "r": "", "k": "", "g": "", "t": {"en": ["to pull through", "to get by"], "ru": ["справиться", "выкарабкаться"]}, "pic": ""},
+    {"id": "el_agotamiento", "w": "el agotamiento", "r": "", "k": "", "g": "m", "t": {"en": ["exhaustion"], "ru": ["истощение", "изнеможение"]}, "pic": ""},
+    {"id": "la_fatiga", "w": "la fatiga", "r": "", "k": "", "g": "f", "t": {"en": ["fatigue"], "ru": ["усталость"]}, "pic": ""},
+    {"id": "el_cansancio_mental", "w": "el cansancio mental", "r": "", "k": "", "g": "m", "t": {"en": ["mental fatigue"], "ru": ["умственная усталость"]}, "pic": ""},
+    {"id": "el_trastorno", "w": "el trastorno", "r": "", "k": "", "g": "m", "t": {"en": ["disorder"], "ru": ["расстройство"]}, "pic": ""},
+    {"id": "el_trastorno_alimentario", "w": "el trastorno alimentario", "r": "", "k": "", "g": "m", "t": {"en": ["eating disorder"], "ru": ["расстройство пищевого поведения"]}, "pic": ""},
+    {"id": "el_ataque_de_panico", "w": "el ataque de pánico", "r": "", "k": "", "g": "m", "t": {"en": ["panic attack"], "ru": ["паническая атака"]}, "pic": ""},
+    {"id": "la_fobia", "w": "la fobia", "r": "", "k": "", "g": "f", "t": {"en": ["phobia"], "ru": ["фобия"]}, "pic": ""},
+    {"id": "la_angustia", "w": "la angustia", "r": "", "k": "", "g": "f", "t": {"en": ["anguish", "distress"], "ru": ["тоска", "тревога"]}, "pic": ""},
+    {"id": "angustiarse", "w": "angustiarse", "r": "", "k": "", "g": "", "t": {"en": ["to get distressed"], "ru": ["тревожиться", "мучиться"]}, "pic": ""},
+    {"id": "el_nerviosismo", "w": "el nerviosismo", "r": "", "k": "", "g": "m", "t": {"en": ["nervousness"], "ru": ["нервозность"]}, "pic": ""},
+    {"id": "la_inquietud", "w": "la inquietud", "r": "", "k": "", "g": "f", "t": {"en": ["unease", "restlessness"], "ru": ["беспокойство"]}, "pic": ""},
+    {"id": "la_melancolia", "w": "la melancolía", "r": "", "k": "", "g": "f", "t": {"en": ["melancholy"], "ru": ["меланхолия", "грусть"]}, "pic": ""},
+    {"id": "el_duelo", "w": "el duelo", "r": "", "k": "", "g": "m", "t": {"en": ["grief", "mourning"], "ru": ["горе", "траур"]}, "pic": "funeral"},
+    {"id": "el_luto", "w": "el luto", "r": "", "k": "", "g": "m", "t": {"en": ["mourning"], "ru": ["траур"]}, "pic": "funeral"},
+    {"id": "el_trauma", "w": "el trauma", "r": "", "k": "", "g": "m", "t": {"en": ["trauma"], "ru": ["травма"]}, "pic": ""},
+    {"id": "traumatico", "w": "traumático", "r": "", "k": "", "g": "", "t": {"en": ["traumatic"], "ru": ["травмирующий"]}, "pic": ""},
+    {"id": "sentirse_culpable", "w": "sentirse culpable", "r": "", "k": "", "g": "", "t": {"en": ["to feel guilty"], "ru": ["чувствовать себя виноватым"]}, "pic": ""},
+    {"id": "el_rencor", "w": "el rencor", "r": "", "k": "", "g": "m", "t": {"en": ["resentment", "grudge"], "ru": ["обида", "злопамятство"]}, "pic": ""},
+    {"id": "frustrarse", "w": "frustrarse", "r": "", "k": "", "g": "", "t": {"en": ["to get frustrated"], "ru": ["расстраиваться", "опускать руки"]}, "pic": ""},
+    {"id": "la_ira", "w": "la ira", "r": "", "k": "", "g": "f", "t": {"en": ["anger", "rage"], "ru": ["гнев"]}, "pic": ""},
+    {"id": "la_impotencia", "w": "la impotencia", "r": "", "k": "", "g": "f", "t": {"en": ["helplessness"], "ru": ["бессилие"]}, "pic": ""},
+    {"id": "el_desanimo", "w": "el desánimo", "r": "", "k": "", "g": "m", "t": {"en": ["discouragement", "low spirits"], "ru": ["уныние"]}, "pic": ""},
+    {"id": "desanimarse", "w": "desanimarse", "r": "", "k": "", "g": "", "t": {"en": ["to lose heart"], "ru": ["падать духом"]}, "pic": ""},
+    {"id": "la_confianza_en_uno_mismo", "w": "la confianza en uno mismo", "r": "", "k": "", "g": "f", "t": {"en": ["self-confidence"], "ru": ["уверенность в себе"]}, "pic": ""},
+    {"id": "la_inseguridad", "w": "la inseguridad", "r": "", "k": "", "g": "f", "t": {"en": ["insecurity"], "ru": ["неуверенность"]}, "pic": ""},
+    {"id": "el_perfeccionismo", "w": "el perfeccionismo", "r": "", "k": "", "g": "m", "t": {"en": ["perfectionism"], "ru": ["перфекционизм"]}, "pic": ""},
+    {"id": "la_autoexigencia", "w": "la autoexigencia", "r": "", "k": "", "g": "f", "t": {"en": ["high self-demands"], "ru": ["требовательность к себе"]}, "pic": ""},
+    {"id": "la_autocritica", "w": "la autocrítica", "r": "", "k": "", "g": "f", "t": {"en": ["self-criticism"], "ru": ["самокритика"]}, "pic": ""},
+    {"id": "la_gratitud", "w": "la gratitud", "r": "", "k": "", "g": "f", "t": {"en": ["gratitude"], "ru": ["благодарность"]}, "pic": ""},
+    {"id": "la_resiliencia", "w": "la resiliencia", "r": "", "k": "", "g": "f", "t": {"en": ["resilience"], "ru": ["жизнестойкость", "устойчивость"]}, "pic": ""},
+    {"id": "la_serenidad", "w": "la serenidad", "r": "", "k": "", "g": "f", "t": {"en": ["serenity", "calm"], "ru": ["спокойствие", "безмятежность"]}, "pic": ""},
+    {"id": "la_paz_interior", "w": "la paz interior", "r": "", "k": "", "g": "f", "t": {"en": ["inner peace"], "ru": ["душевный покой"]}, "pic": ""},
+    {"id": "la_atencion_plena", "w": "la atención plena", "r": "", "k": "", "g": "f", "t": {"en": ["mindfulness"], "ru": ["осознанность"]}, "pic": ""},
+    {"id": "la_relajacion", "w": "la relajación", "r": "", "k": "", "g": "f", "t": {"en": ["relaxation"], "ru": ["расслабление"]}, "pic": ""},
+    {"id": "la_desconexion_digital", "w": "la desconexión digital", "r": "", "k": "", "g": "f", "t": {"en": ["digital detox"], "ru": ["цифровой детокс"]}, "pic": ""},
+    {"id": "el_autocuidado", "w": "el autocuidado", "r": "", "k": "", "g": "m", "t": {"en": ["self-care"], "ru": ["забота о себе"]}, "pic": ""},
+    {"id": "poner_limites", "w": "poner límites", "r": "", "k": "", "g": "", "t": {"en": ["to set boundaries"], "ru": ["устанавливать границы"]}, "pic": ""},
+    {"id": "la_sobrecarga", "w": "la sobrecarga", "r": "", "k": "", "g": "f", "t": {"en": ["overload"], "ru": ["перегрузка"]}, "pic": ""},
+    {"id": "desbordado", "w": "desbordado", "r": "", "k": "", "g": "", "t": {"en": ["overwhelmed"], "ru": ["перегруженный", "не справляющийся"]}, "pic": ""},
+    {"id": "saturado", "w": "saturado", "r": "", "k": "", "g": "", "t": {"en": ["swamped", "saturated"], "ru": ["перегруженный", "заваленный"]}, "pic": ""},
+    {"id": "el_bloqueo", "w": "el bloqueo", "r": "", "k": "", "g": "m", "t": {"en": ["block", "mental block"], "ru": ["ступор", "блок"]}, "pic": ""},
+    {"id": "bloquearse", "w": "bloquearse", "r": "", "k": "", "g": "", "t": {"en": ["to freeze", "to go blank"], "ru": ["впадать в ступор"]}, "pic": "freeze"},
+    {"id": "el_terapeuta_la_terapeuta", "w": "el terapeuta, la terapeuta", "r": "", "k": "", "g": "", "t": {"en": ["therapist"], "ru": ["психотерапевт"]}, "pic": ""},
+    {"id": "el_psiquiatra_la_psiquiatra", "w": "el psiquiatra, la psiquiatra", "r": "", "k": "", "g": "", "t": {"en": ["psychiatrist"], "ru": ["психиатр"]}, "pic": ""},
+    {"id": "el_antidepresivo", "w": "el antidepresivo", "r": "", "k": "", "g": "m", "t": {"en": ["antidepressant"], "ru": ["антидепрессант"]}, "pic": ""},
+    {"id": "la_recaida", "w": "la recaída", "r": "", "k": "", "g": "f", "t": {"en": ["relapse"], "ru": ["рецидив", "срыв"]}, "pic": ""},
+    {"id": "recaer", "w": "recaer", "r": "", "k": "", "g": "", "t": {"en": ["to relapse"], "ru": ["снова заболеть", "сорваться"]}, "pic": ""},
+    {"id": "la_recuperacion", "w": "la recuperación", "r": "", "k": "", "g": "f", "t": {"en": ["recovery"], "ru": ["выздоровление", "восстановление"]}, "pic": ""},
+    {"id": "la_mejoria", "w": "la mejoría", "r": "", "k": "", "g": "f", "t": {"en": ["improvement"], "ru": ["улучшение"]}, "pic": ""},
+    {"id": "pedir_ayuda", "w": "pedir ayuda", "r": "", "k": "", "g": "", "t": {"en": ["to ask for help"], "ru": ["просить о помощи"]}, "pic": ""},
+    {"id": "desahogarse", "w": "desahogarse", "r": "", "k": "", "g": "", "t": {"en": ["to let off steam", "to unburden oneself"], "ru": ["выговориться", "отвести душу"]}, "pic": ""},
+    {"id": "abrirse_a_alguien", "w": "abrirse (a alguien)", "r": "", "k": "", "g": "", "t": {"en": ["to open up (to someone)"], "ru": ["открыться (кому-то)"]}, "pic": ""},
+    {"id": "contar_con_alguien", "w": "contar con alguien", "r": "", "k": "", "g": "", "t": {"en": ["to count on someone"], "ru": ["рассчитывать на кого-то"]}, "pic": ""},
+    {"id": "apoyarse_en", "w": "apoyarse en", "r": "", "k": "", "g": "", "t": {"en": ["to lean on"], "ru": ["опираться на"]}, "pic": ""},
+    {"id": "el_estigma", "w": "el estigma", "r": "", "k": "", "g": "m", "t": {"en": ["stigma"], "ru": ["клеймо", "стигма"]}, "pic": ""},
+    {"id": "sobrellevar", "w": "sobrellevar", "r": "", "k": "", "g": "", "t": {"en": ["to cope with", "to bear"], "ru": ["справляться (с)", "переносить"]}, "pic": ""},
+    {"id": "la_inteligencia_emocional", "w": "la inteligencia emocional", "r": "", "k": "", "g": "f", "t": {"en": ["emotional intelligence"], "ru": ["эмоциональный интеллект"]}, "pic": ""},
+    {"id": "los_altibajos", "w": "los altibajos", "r": "", "k": "", "g": "pl", "t": {"en": ["ups and downs"], "ru": ["взлёты и падения"]}, "pic": ""},
+    {"id": "estar_hecho_polvo", "w": "estar hecho polvo", "r": "", "k": "", "g": "", "t": {"en": ["to be shattered"], "ru": ["быть совершенно без сил"]}, "pic": ""},
+    {"id": "estar_al_limite", "w": "estar al límite", "r": "", "k": "", "g": "", "t": {"en": ["to be at the end of one's tether"], "ru": ["быть на пределе"]}, "pic": ""},
+    {"id": "perder_los_nervios", "w": "perder los nervios", "r": "", "k": "", "g": "", "t": {"en": ["to lose one's temper"], "ru": ["выйти из себя"]}, "pic": ""},
+    {"id": "mantener_la_calma", "w": "mantener la calma", "r": "", "k": "", "g": "", "t": {"en": ["to keep calm"], "ru": ["сохранять спокойствие"]}, "pic": ""},
+    {"id": "ver_el_vaso_medio_lleno", "w": "ver el vaso medio lleno", "r": "", "k": "", "g": "", "t": {"en": ["to see the glass half full"], "ru": ["смотреть на вещи с оптимизмом"]}, "pic": ""},
+    {"id": "tocar_fondo", "w": "tocar fondo", "r": "", "k": "", "g": "", "t": {"en": ["to hit rock bottom"], "ru": ["достичь дна"]}, "pic": ""},
+    {"id": "levantar_cabeza", "w": "levantar cabeza", "r": "", "k": "", "g": "", "t": {"en": ["to get back on one's feet"], "ru": ["прийти в себя", "оправиться"]}, "pic": ""},
+    {"id": "hacerse_un_mundo_de_algo", "w": "hacerse un mundo (de algo)", "r": "", "k": "", "g": "", "t": {"en": ["to make a mountain out of a molehill"], "ru": ["делать из мухи слона"]}, "pic": ""},
+    {"id": "quitarse_un_peso_de_encima", "w": "quitarse un peso de encima", "r": "", "k": "", "g": "", "t": {"en": ["to take a weight off one's mind"], "ru": ["гора с плеч"]}, "pic": ""},
+    {"id": "ser_un_manojo_de_nervios", "w": "ser un manojo de nervios", "r": "", "k": "", "g": "", "t": {"en": ["to be a bundle of nerves"], "ru": ["быть комком нервов"]}, "pic": ""},
+    {"id": "no_pegar_ojo", "w": "no pegar ojo", "r": "", "k": "", "g": "", "t": {"en": ["not to sleep a wink"], "ru": ["не сомкнуть глаз"]}, "pic": ""},
+    {"id": "cargar_las_pilas", "w": "cargar las pilas", "r": "", "k": "", "g": "", "t": {"en": ["to recharge one's batteries"], "ru": ["восстановить силы", "подзарядиться"]}, "pic": ""},
+    {"id": "sacar_fuerzas_de_donde_no_hay", "w": "sacar fuerzas (de donde no hay)", "r": "", "k": "", "g": "", "t": {"en": ["to find the strength"], "ru": ["находить в себе силы"]}, "pic": ""},
+    {"id": "venirse_abajo", "w": "venirse abajo", "r": "", "k": "", "g": "", "t": {"en": ["to break down", "to fall apart"], "ru": ["сломаться", "пасть духом"]}, "pic": "break_down"},
+    {"id": "pasarlo_mal", "w": "pasarlo mal", "r": "", "k": "", "g": "", "t": {"en": ["to have a hard time"], "ru": ["тяжело переживать", "мучиться"]}, "pic": ""},
+    {"id": "irritable", "w": "irritable", "r": "", "k": "", "g": "", "t": {"en": ["irritable"], "ru": ["раздражительный"]}, "pic": ""},
+    {"id": "la_apatia", "w": "la apatía", "r": "", "k": "", "g": "f", "t": {"en": ["apathy"], "ru": ["апатия"]}, "pic": ""},
+    {"id": "apatico", "w": "apático", "r": "", "k": "", "g": "", "t": {"en": ["apathetic"], "ru": ["апатичный", "вялый"]}, "pic": ""},
+    {"id": "la_estabilidad", "w": "la estabilidad", "r": "", "k": "", "g": "f", "t": {"en": ["stability"], "ru": ["стабильность", "устойчивость"]}, "pic": ""},
+    {"id": "la_autoayuda", "w": "la autoayuda", "r": "", "k": "", "g": "f", "t": {"en": ["self-help"], "ru": ["самопомощь"]}, "pic": ""},
+    {"id": "el_libro_de_autoayuda", "w": "el libro de autoayuda", "r": "", "k": "", "g": "m", "t": {"en": ["self-help book"], "ru": ["книга по самопомощи"]}, "pic": ""},
+    {"id": "el_psicoterapeuta_la_psicoterapeuta", "w": "el psicoterapeuta, la psicoterapeuta", "r": "", "k": "", "g": "", "t": {"en": ["psychotherapist"], "ru": ["психотерапевт"]}, "pic": ""},
+    {"id": "la_sesion", "w": "la sesión", "r": "", "k": "", "g": "f", "t": {"en": ["session"], "ru": ["сеанс", "сессия"]}, "pic": ""},
+    {"id": "el_diagnostico", "w": "el diagnóstico", "r": "", "k": "", "g": "m", "t": {"en": ["diagnosis"], "ru": ["диагноз"]}, "pic": ""},
+    {"id": "la_medicacion", "w": "la medicación", "r": "", "k": "", "g": "f", "t": {"en": ["medication"], "ru": ["лекарства", "медикаментозное лечение"]}, "pic": "medicine"},
+    {"id": "el_bienestar_emocional", "w": "el bienestar emocional", "r": "", "k": "", "g": "m", "t": {"en": ["emotional wellbeing"], "ru": ["эмоциональное благополучие"]}, "pic": ""},
+    {"id": "la_conciencia_corporal", "w": "la conciencia corporal", "r": "", "k": "", "g": "f", "t": {"en": ["body awareness"], "ru": ["осознание своего тела"]}, "pic": ""},
+    {"id": "la_respiracion_profunda", "w": "la respiración profunda", "r": "", "k": "", "g": "f", "t": {"en": ["deep breathing"], "ru": ["глубокое дыхание"]}, "pic": ""},
+    {"id": "la_terapia_de_grupo", "w": "la terapia de grupo", "r": "", "k": "", "g": "f", "t": {"en": ["group therapy"], "ru": ["групповая терапия"]}, "pic": ""},
+    {"id": "el_pensamiento_negativo", "w": "el pensamiento negativo", "r": "", "k": "", "g": "m", "t": {"en": ["negative thought"], "ru": ["негативная мысль"]}, "pic": ""},
+    {"id": "la_rumiacion", "w": "la rumiación", "r": "", "k": "", "g": "f", "t": {"en": ["rumination"], "ru": ["навязчивые размышления"]}, "pic": ""},
+    {"id": "la_hiperactividad", "w": "la hiperactividad", "r": "", "k": "", "g": "f", "t": {"en": ["hyperactivity"], "ru": ["гиперактивность"]}, "pic": ""},
+    {"id": "el_deficit_de_atencion", "w": "el déficit de atención", "r": "", "k": "", "g": "m", "t": {"en": ["attention deficit"], "ru": ["дефицит внимания"]}, "pic": ""},
+    {"id": "el_burnout", "w": "el burnout", "r": "", "k": "", "g": "m", "t": {"en": ["burnout"], "ru": ["выгорание"]}, "pic": ""},
+    {"id": "reirse_de_uno_mismo", "w": "reírse de uno mismo", "r": "", "k": "", "g": "", "t": {"en": ["to laugh at oneself"], "ru": ["смеяться над собой"]}, "pic": ""},
+    {"id": "el_autoconocimiento", "w": "el autoconocimiento", "r": "", "k": "", "g": "m", "t": {"en": ["self-knowledge"], "ru": ["самопознание"]}, "pic": ""},
+    {"id": "quererse", "w": "quererse", "r": "", "k": "", "g": "", "t": {"en": ["to love oneself"], "ru": ["любить себя"]}, "pic": ""},
+    {"id": "el_vacio", "w": "el vacío", "r": "", "k": "", "g": "m", "t": {"en": ["emptiness"], "ru": ["пустота"]}, "pic": ""},
+    {"id": "la_euforia", "w": "la euforia", "r": "", "k": "", "g": "f", "t": {"en": ["euphoria"], "ru": ["эйфория"]}, "pic": ""},
+    {"id": "euforico", "w": "eufórico", "r": "", "k": "", "g": "", "t": {"en": ["euphoric"], "ru": ["в эйфории", "восторженный"]}, "pic": ""},
+    {"id": "el_estado_de_alerta", "w": "el estado de alerta", "r": "", "k": "", "g": "m", "t": {"en": ["state of alert"], "ru": ["состояние тревоги", "настороженность"]}, "pic": ""},
+    {"id": "el_agradecimiento", "w": "el agradecimiento", "r": "", "k": "", "g": "m", "t": {"en": ["thankfulness", "gratitude"], "ru": ["признательность"]}, "pic": ""},
+    {"id": "el_diario_de_gratitud", "w": "el diario de gratitud", "r": "", "k": "", "g": "m", "t": {"en": ["gratitude journal"], "ru": ["дневник благодарности"]}, "pic": ""},
+    {"id": "la_vulnerabilidad", "w": "la vulnerabilidad", "r": "", "k": "", "g": "f", "t": {"en": ["vulnerability"], "ru": ["уязвимость"]}, "pic": ""},
+    {"id": "la_somnolencia", "w": "la somnolencia", "r": "", "k": "", "g": "f", "t": {"en": ["drowsiness"], "ru": ["сонливость"]}, "pic": ""},
+    {"id": "el_agobio", "w": "el agobio", "r": "", "k": "", "g": "m", "t": {"en": ["stress", "feeling overwhelmed"], "ru": ["напряжение", "ощущение, что не справляешься"]}, "pic": ""},
+    {"id": "el_sentimiento_de_culpa", "w": "el sentimiento de culpa", "r": "", "k": "", "g": "m", "t": {"en": ["feeling of guilt"], "ru": ["чувство вины"]}, "pic": ""},
+    {"id": "tenso", "w": "tenso", "r": "", "k": "", "g": "", "t": {"en": ["tense"], "ru": ["напряжённый"]}, "pic": ""},
+    {"id": "el_desgaste", "w": "el desgaste", "r": "", "k": "", "g": "m", "t": {"en": ["wear and tear", "strain"], "ru": ["износ", "истощение"]}, "pic": ""},
+    {"id": "relativizar", "w": "relativizar", "r": "", "k": "", "g": "", "t": {"en": ["to put into perspective"], "ru": ["смотреть на вещи проще", "относиться спокойнее"]}, "pic": ""},
+    {"id": "la_aceptacion", "w": "la aceptación", "r": "", "k": "", "g": "f", "t": {"en": ["acceptance"], "ru": ["принятие"]}, "pic": ""},
+    {"id": "el_optimismo", "w": "el optimismo", "r": "", "k": "", "g": "m", "t": {"en": ["optimism"], "ru": ["оптимизм"]}, "pic": ""},
+    {"id": "el_pesimismo", "w": "el pesimismo", "r": "", "k": "", "g": "m", "t": {"en": ["pessimism"], "ru": ["пессимизм"]}, "pic": ""},
+    {"id": "el_aislamiento", "w": "el aislamiento", "r": "", "k": "", "g": "m", "t": {"en": ["isolation"], "ru": ["изоляция", "одиночество"]}, "pic": ""},
+    {"id": "aislarse", "w": "aislarse", "r": "", "k": "", "g": "", "t": {"en": ["to isolate oneself"], "ru": ["замыкаться в себе", "отгораживаться"]}, "pic": ""},
+    {"id": "el_autocontrol", "w": "el autocontrol", "r": "", "k": "", "g": "m", "t": {"en": ["self-control"], "ru": ["самоконтроль"]}, "pic": ""},
+    {"id": "hacer_las_paces_consigo_mismo", "w": "hacer las paces consigo mismo", "r": "", "k": "", "g": "", "t": {"en": ["to make peace with oneself"], "ru": ["примириться с собой"]}, "pic": ""},
+    {"id": "tener_los_nervios_a_flor_de_piel", "w": "tener los nervios a flor de piel", "r": "", "k": "", "g": "", "t": {"en": ["to be on edge"], "ru": ["быть как на иголках", "нервы на пределе"]}, "pic": ""},
+    {"id": "tomarse_un_respiro", "w": "tomarse un respiro", "r": "", "k": "", "g": "", "t": {"en": ["to take a breather"], "ru": ["взять передышку"]}, "pic": ""},
+    {"id": "dejarse_llevar", "w": "dejarse llevar", "r": "", "k": "", "g": "", "t": {"en": ["to go with the flow", "to let oneself go"], "ru": ["плыть по течению", "отпустить себя"]}, "pic": ""},
+    {"id": "hondo", "w": "hondo", "r": "", "k": "", "g": "", "t": {"en": ["deep", "respirar hondo – to breathe deeply"], "ru": ["глубокий", "respirar hondo – глубоко дышать"]}, "pic": ""},
+    {"id": "aun", "w": "aún", "r": "", "k": "", "g": "", "t": {"en": ["still, yet"], "ru": ["ещё, всё ещё"]}, "pic": ""},
+    {"id": "introvertido", "w": "introvertido", "r": "", "k": "", "g": "", "t": {"en": ["introverted"], "ru": ["замкнутый", "интроверт"]}, "pic": ""},
+    {"id": "el_nudo", "w": "el nudo", "r": "", "k": "", "g": "m", "t": {"en": ["knot", "un nudo en el estómago – a knot in one's stomach"], "ru": ["узел", "ком (в горле, в животе)"]}, "pic": "", "f": ["nudo"]},
+    {"id": "la_capsula", "w": "la cápsula", "r": "", "k": "", "g": "f", "t": {"en": ["capsule"], "ru": ["капсула"]}, "pic": "", "f": ["cápsulas"]}
+  ],
+  "grammar": [
+    {
+      "id": "verbos_cambio",
+      "title": {
+        "en": "To become: ponerse, volverse, quedarse, hacerse, convertirse en",
+        "ru": "«Стать»: ponerse, volverse, quedarse, hacerse, convertirse en"
+      },
+      "note": {
+        "en": "Spanish has no single verb for 'to become'. Ponerse + adjective is a quick, temporary change of mood or appearance: ponerse nervioso, rojo, triste. Volverse is a deep, lasting change of character: volverse desconfiado. Quedarse is the result of something, often a loss: quedarse sin trabajo, quedarse callado. Hacerse is a gradual change, often by choice or effort: hacerse médico, vegetariano, mayor. Convertirse en + noun is a complete transformation: convertirse en un problema.",
+        "ru": "В испанском нет одного глагола со значением «стать». Ponerse + прилагательное – быстрая, временная перемена настроения или вида: ponerse nervioso («занервничать»), rojo («покраснеть»), triste. Volverse – глубокая, стойкая перемена характера: volverse desconfiado («стать недоверчивым»). Quedarse – результат чего-то, часто потеря: quedarse sin trabajo («остаться без работы»), quedarse callado («замолчать»). Hacerse – постепенная перемена, часто по собственному выбору или благодаря усилиям: hacerse médico, vegetariano, mayor. Convertirse en + существительное – полное превращение: convertirse en un problema."
+      },
+      "table": [
+        [
+          "ponerse + adj.",
+          "quick, temporary: nervioso, rojo"
+        ],
+        [
+          "volverse + adj.",
+          "deep, lasting: desconfiado, egoísta"
+        ],
+        [
+          "quedarse + adj. / sin…",
+          "result, loss: sordo, sin trabajo"
+        ],
+        [
+          "hacerse + noun / adj.",
+          "gradual, by effort: médico, mayor"
+        ],
+        [
+          "convertirse en + noun",
+          "total change: un problema"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Me pongo nervioso cada vez que tengo que hablar en público.",
+          "t": {
+            "en": "I get nervous every time I have to speak in public.",
+            "ru": "Я нервничаю каждый раз, когда приходится выступать перед публикой."
+          }
+        },
+        {
+          "s": "Después del divorcio se volvió muy desconfiado.",
+          "t": {
+            "en": "After the divorce he became very distrustful.",
+            "ru": "После развода он стал очень недоверчивым."
+          }
+        },
+        {
+          "s": "Lo que empezó como un poco de estrés se convirtió en una depresión.",
+          "t": {
+            "en": "What started as a bit of stress turned into depression.",
+            "ru": "То, что начиналось как небольшой стресс, переросло в депрессию."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Cuando vi los resultados, me ___ muy contento.",
+          "a": "puse",
+          "opts": [
+            "puse",
+            "volví",
+            "hice"
+          ],
+          "t": {
+            "en": "When I saw the results, I was over the moon.",
+            "ru": "Когда я увидел результаты, я очень обрадовался."
+          },
+          "why": {
+            "en": "quick change of mood → ponerse",
+            "ru": "быстрая перемена настроения → ponerse"
+          }
+        },
+        {
+          "s": "Con los años, mi abuelo se ___ más tranquilo y paciente.",
+          "a": "volvió",
+          "opts": [
+            "volvió",
+            "puso",
+            "quedó"
+          ],
+          "t": {
+            "en": "Over the years my grandfather became calmer and more patient.",
+            "ru": "С годами дедушка стал спокойнее и терпеливее."
+          },
+          "why": {
+            "en": "lasting change of character → volverse",
+            "ru": "стойкая перемена характера → volverse"
+          }
+        },
+        {
+          "s": "Cuando cerró la fábrica, mucha gente se ___ sin trabajo.",
+          "a": "quedó",
+          "opts": [
+            "quedó",
+            "puso",
+            "hizo"
+          ],
+          "t": {
+            "en": "When the factory closed, a lot of people were left without work.",
+            "ru": "Когда закрыли фабрику, многие остались без работы."
+          },
+          "why": {
+            "en": "result, loss → quedarse",
+            "ru": "результат, потеря → quedarse"
+          }
+        },
+        {
+          "s": "Estudió muchos años y se ___ psicóloga.",
+          "a": "hizo",
+          "opts": [
+            "hizo",
+            "puso",
+            "volvió"
+          ],
+          "t": {
+            "en": "She studied for many years and became a psychologist.",
+            "ru": "Она много лет училась и стала психологом."
+          },
+          "why": {
+            "en": "profession reached by effort → hacerse",
+            "ru": "профессия, достигнутая усилиями → hacerse"
+          }
+        },
+        {
+          "s": "El insomnio se ha ___ en un problema serio.",
+          "a": "convertido",
+          "opts": [
+            "convertido",
+            "hecho",
+            "puesto"
+          ],
+          "t": {
+            "en": "Insomnia has turned into a serious problem.",
+            "ru": "Бессонница превратилась в серьёзную проблему."
+          },
+          "why": {
+            "en": "+ en + noun → convertirse en",
+            "ru": "+ en + существительное → convertirse en"
+          }
+        },
+        {
+          "s": "No te ___ así, que solo es un examen.",
+          "a": "pongas",
+          "opts": [
+            "pongas",
+            "vuelvas",
+            "hagas"
+          ],
+          "t": {
+            "en": "Don't get so worked up, it's only an exam.",
+            "ru": "Не нервничай ты так, это всего лишь экзамен."
+          },
+          "why": {
+            "en": "temporary state → ponerse",
+            "ru": "временное состояние → ponerse"
+          }
+        },
+        {
+          "s": "Cuando le conté la noticia, se ___ callado un buen rato.",
+          "a": "quedó",
+          "opts": [
+            "quedó",
+            "puso",
+            "convirtió"
+          ],
+          "t": {
+            "en": "When I told him the news, he went quiet for quite a while.",
+            "ru": "Когда я рассказал ему новость, он надолго замолчал."
+          },
+          "why": {
+            "en": "resulting state → quedarse",
+            "ru": "состояние как результат → quedarse"
+          }
+        }
+      ]
+    },
+    {
+      "id": "perifrasis",
+      "title": {
+        "en": "Stop, start again, keep on: verb phrases",
+        "ru": "Перестать, снова, продолжать: глагольные перифразы"
+      },
+      "note": {
+        "en": "Verb phrases add a shade of meaning to the main verb. Dejar de + infinitive: to stop doing (Dejé de fumar). Volver a + infinitive: to do again (He vuelto a dormir bien). Ponerse a + infinitive: to start doing (Se puso a estudiar). Echarse a + reír, llorar or correr: to burst out. Seguir + gerund: to keep doing, to still do (Sigo yendo a terapia). Acabar + gerund: to end up doing (Acabé llamando a mi hermana).",
+        "ru": "Перифразы добавляют к глаголу оттенок значения. Dejar de + инфинитив – перестать что-то делать (Dejé de fumar – «Я бросил курить»). Volver a + инфинитив – делать снова (He vuelto a dormir bien – «Я снова хорошо сплю»). Ponerse a + инфинитив – взяться за что-то, начать (Se puso a estudiar). Echarse a + reír, llorar, correr – расхохотаться, расплакаться, броситься бежать. Seguir + герундий – продолжать, всё ещё делать (Sigo yendo a terapia – «Я всё ещё хожу на терапию»). Acabar + герундий – в итоге сделать (Acabé llamando a mi hermana – «В конце концов я позвонил сестре»)."
+      },
+      "table": [
+        [
+          "dejar de + infinitivo",
+          "stop doing / перестать"
+        ],
+        [
+          "volver a + infinitivo",
+          "do again / снова"
+        ],
+        [
+          "ponerse a + infinitivo",
+          "start doing / взяться"
+        ],
+        [
+          "echarse a + reír, llorar, correr",
+          "burst out / расплакаться, расхохотаться"
+        ],
+        [
+          "seguir + gerundio",
+          "keep doing / всё ещё"
+        ],
+        [
+          "acabar + gerundio",
+          "end up doing / в итоге"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Cuando dejé de mirar el móvil antes de dormir, volví a dormir ocho horas.",
+          "t": {
+            "en": "When I stopped looking at my phone before bed, I went back to sleeping eight hours.",
+            "ru": "Когда я перестал смотреть в телефон перед сном, я снова стал спать по восемь часов."
+          }
+        },
+        {
+          "s": "Aunque ya me encuentro mejor, sigo yendo a la psicóloga una vez al mes.",
+          "t": {
+            "en": "Although I feel better now, I still see my therapist once a month.",
+            "ru": "Хотя мне уже лучше, я по-прежнему хожу к психологу раз в месяц."
+          }
+        },
+        {
+          "s": "Al oír la noticia, se echó a llorar.",
+          "t": {
+            "en": "When she heard the news, she burst into tears.",
+            "ru": "Услышав новость, она расплакалась."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Hace un año que ___ de fumar.",
+          "a": "dejé",
+          "opts": [
+            "dejé",
+            "volví",
+            "seguí"
+          ],
+          "t": {
+            "en": "I quit smoking a year ago.",
+            "ru": "Я бросил курить год назад."
+          },
+          "why": {
+            "en": "stop → dejar de",
+            "ru": "перестать → dejar de"
+          }
+        },
+        {
+          "s": "Después de la terapia, he vuelto ___ con mis amigos.",
+          "a": "a salir",
+          "opts": [
+            "a salir",
+            "de salir",
+            "saliendo"
+          ],
+          "t": {
+            "en": "Since therapy, I've started going out with my friends again.",
+            "ru": "После терапии я снова начал встречаться с друзьями."
+          },
+          "why": {
+            "en": "again → volver a + infinitive",
+            "ru": "снова → volver a + инфинитив"
+          }
+        },
+        {
+          "s": "¿Todavía ___ meditando por las mañanas?",
+          "a": "sigues",
+          "opts": [
+            "sigues",
+            "dejas",
+            "vuelves"
+          ],
+          "t": {
+            "en": "Do you still meditate in the mornings?",
+            "ru": "Ты всё ещё медитируешь по утрам?"
+          },
+          "why": {
+            "en": "keep doing → seguir + gerund",
+            "ru": "продолжать → seguir + герундий"
+          }
+        },
+        {
+          "s": "Llegó a casa, se sentó en el sofá y se ___ a llorar.",
+          "a": "puso",
+          "opts": [
+            "puso",
+            "dejó",
+            "siguió"
+          ],
+          "t": {
+            "en": "He got home, sat down on the sofa and started crying.",
+            "ru": "Он пришёл домой, сел на диван и заплакал."
+          },
+          "why": {
+            "en": "start doing → ponerse a",
+            "ru": "начать → ponerse a"
+          }
+        },
+        {
+          "s": "Cuando vio la cara de su hermano, se echó ___ reír.",
+          "a": "a",
+          "opts": [
+            "a",
+            "de",
+            "en"
+          ],
+          "t": {
+            "en": "When she saw her brother's face, she burst out laughing.",
+            "ru": "Увидев лицо брата, она расхохоталась."
+          },
+          "why": {
+            "en": "echarse a + infinitive",
+            "ru": "echarse a + инфинитив"
+          }
+        },
+        {
+          "s": "No quería ir al médico, pero acabé ___ a urgencias.",
+          "a": "yendo",
+          "opts": [
+            "yendo",
+            "ir",
+            "a ir"
+          ],
+          "t": {
+            "en": "I didn't want to see a doctor, but I ended up going to A&E.",
+            "ru": "Я не хотел идти к врачу, но в итоге всё-таки поехал в неотложку."
+          },
+          "why": {
+            "en": "end up → acabar + gerund",
+            "ru": "в итоге → acabar + герундий"
+          }
+        },
+        {
+          "s": "Sigo ___ mal por las noches, aunque tomo tila.",
+          "a": "durmiendo",
+          "opts": [
+            "durmiendo",
+            "dormir",
+            "dormido"
+          ],
+          "t": {
+            "en": "I'm still sleeping badly at night, even though I drink lime-blossom tea.",
+            "ru": "Я по-прежнему плохо сплю по ночам, хотя пью липовый чай."
+          },
+          "why": {
+            "en": "seguir + gerund",
+            "ru": "seguir + герундий"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Desde que hago meditación, me agobio mucho menos en el trabajo.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Since I took up meditation, I get much less stressed at work."
+        ],
+        "ru": [
+          "С тех пор как я медитирую, на работе я нервничаю гораздо меньше."
+        ]
+      }
+    },
+    {
+      "s": "Estoy quemado: llevo meses trabajando sin vacaciones y no duermo bien.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm burnt out: I've been working for months without a holiday and I'm not sleeping well."
+        ],
+        "ru": [
+          "Я выгорел: уже несколько месяцев работаю без отпуска и плохо сплю."
+        ]
+      }
+    },
+    {
+      "s": "Ir a terapia no es de débiles; al contrario, hace falta valor.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Going to therapy isn't a sign of weakness; on the contrary, it takes courage."
+        ],
+        "ru": [
+          "Ходить к психотерапевту – не слабость, наоборот, для этого нужна смелость."
+        ]
+      }
+    },
+    {
+      "s": "Para mí, desconectar significa apagar el móvil y salir a caminar por el campo.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "For me, switching off means turning off my phone and going for a walk in the countryside."
+        ],
+        "ru": [
+          "Для меня отключиться – значит выключить телефон и пойти погулять за город."
+        ]
+      }
+    },
+    {
+      "s": "Hoy estoy un poco de bajón, pero mañana se me pasará.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm feeling a bit down today, but it'll pass by tomorrow."
+        ],
+        "ru": [
+          "Сегодня что-то настроение на нуле, но к завтрашнему дню пройдёт."
+        ]
+      }
+    },
+    {
+      "s": "El farmacéutico me recomendó una tila antes de recurrir a los somníferos.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The pharmacist recommended lime-blossom tea before resorting to sleeping pills."
+        ],
+        "ru": [
+          "Фармацевт посоветовал мне липовый чай, прежде чем переходить на снотворное."
+        ]
+      }
+    },
+    {
+      "s": "La ansiedad se puede tratar, pero es importante pedir ayuda a tiempo.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Anxiety can be treated, but it's important to ask for help in time."
+        ],
+        "ru": [
+          "Тревожность лечится, но важно вовремя обратиться за помощью."
+        ]
+      }
+    },
+    {
+      "s": "Sin el apoyo de mis amigos, no habría salido adelante tan rápido.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Without my friends' support, I wouldn't have pulled through so quickly."
+        ],
+        "ru": [
+          "Без поддержки друзей я бы так быстро не справился."
+        ]
+      }
+    },
+    {
+      "s": "Cuando me pongo nervioso, respiro hondo y cuento hasta diez.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "When I get nervous, I take a deep breath and count to ten."
+        ],
+        "ru": [
+          "Когда я начинаю нервничать, я глубоко дышу и считаю до десяти."
+        ]
+      }
+    },
+    {
+      "s": "Mucha gente mayor sufre de soledad, sobre todo en las grandes ciudades.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Many older people suffer from loneliness, especially in big cities."
+        ],
+        "ru": [
+          "Многие пожилые люди страдают от одиночества, особенно в больших городах."
+        ]
+      }
+    },
+    {
+      "s": "Tómatelo con calma: nadie espera que lo hagas todo perfecto.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Take it easy: nobody expects you to do everything perfectly."
+        ],
+        "ru": [
+          "Не переживай так: никто не ждёт, что у тебя всё будет идеально."
+        ]
+      }
+    },
+    {
+      "s": "Hacer deporte mejora el ánimo y ayuda a combatir el insomnio.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Exercise lifts your mood and helps fight insomnia."
+        ],
+        "ru": [
+          "Спорт поднимает настроение и помогает бороться с бессонницей."
+        ]
+      }
+    },
+    {
+      "s": "Después de superar la depresión, se hizo voluntaria en una asociación de salud mental.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "After getting over depression, she became a volunteer at a mental health charity."
+        ],
+        "ru": [
+          "Справившись с депрессией, она стала волонтёром в организации, которая помогает людям с психическими расстройствами."
+        ]
+      }
+    },
+    {
+      "s": "Encontrar el equilibrio entre el trabajo y la vida personal no es nada fácil.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Finding the balance between work and personal life isn't easy at all."
+        ],
+        "ru": [
+          "Найти баланс между работой и личной жизнью совсем непросто."
+        ]
+      }
+    },
+    {
+      "s": "Tener una buena autoestima no significa creerse mejor que los demás.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Having good self-esteem doesn't mean thinking you're better than others."
+        ],
+        "ru": [
+          "Здоровая самооценка не означает, что ты считаешь себя лучше других."
+        ]
+      }
+    },
+    {
+      "s": "Dejé de leer las noticias antes de dormir y ahora descanso mucho mejor.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I stopped reading the news before bed and now I rest much better."
+        ],
+        "ru": [
+          "Я перестал читать новости перед сном и теперь высыпаюсь гораздо лучше."
+        ]
+      }
+    },
+    {
+      "s": "El bienestar de la mente es tan importante como la salud del cuerpo.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Mental wellbeing is as important as physical health."
+        ],
+        "ru": [
+          "Душевное благополучие так же важно, как здоровье тела."
+        ]
+      }
+    },
+    {"s": "Desde que empecé terapia me cuesta menos pedir ayuda cuando estoy al límite.", "tok": [], "r": "", "alt": [], "t": {"en": ["Since I started therapy it's easier for me to ask for help when I'm at the end of my tether."], "ru": ["С тех пор как я хожу к психотерапевту, мне легче просить о помощи, когда я на пределе."]}},
+    {"s": "Después de la mudanza estaba hecho polvo y me volví muy irritable.", "tok": [], "r": "", "alt": [], "t": {"en": ["After the move I was shattered and became very irritable."], "ru": ["После переезда я был совершенно без сил и стал очень раздражительным."]}},
+    {"s": "Se puso muy nerviosa en la entrevista y se bloqueó en la primera pregunta.", "tok": [], "r": "", "alt": [], "t": {"en": ["She got very nervous in the interview and froze on the first question."], "ru": ["На собеседовании она сильно разволновалась и впала в ступор на первом же вопросе."]}},
+    {"s": "Si no paras de darle vueltas, al final no vas a pegar ojo en toda la noche.", "tok": [], "r": "", "alt": [], "t": {"en": ["If you don't stop dwelling on it, you won't sleep a wink all night."], "ru": ["Если ты не перестанешь об этом думать, то всю ночь не сомкнёшь глаз."]}},
+    {"s": "No te hagas un mundo: es solo un examen y puedes repetirlo en septiembre.", "tok": [], "r": "", "alt": [], "t": {"en": ["Don't make a mountain out of a molehill: it's only an exam and you can resit it in September."], "ru": ["Не делай из мухи слона: это всего лишь экзамен, пересдашь в сентябре."]}},
+    {"s": "Hablar con mi hermana me ayudó a desahogarme; me quité un peso de encima.", "tok": [], "r": "", "alt": [], "t": {"en": ["Talking to my sister helped me let off steam", "it was a weight off my mind."], "ru": ["Разговор с сестрой помог мне выговориться – как гора с плеч."]}},
+    {"s": "Tras la muerte de su padre pasó un duelo muy largo, pero poco a poco levantó cabeza.", "tok": [], "r": "", "alt": [], "t": {"en": ["After his father's death he went through a very long period of grief, but little by little he got back on his feet."], "ru": ["После смерти отца он долго горевал, но постепенно пришёл в себя."]}},
+    {"s": "Mi perfeccionismo me hace sentir culpable cada vez que descanso.", "tok": [], "r": "", "alt": [], "t": {"en": ["My perfectionism makes me feel guilty every time I rest."], "ru": ["Из-за перфекционизма я чувствую себя виноватой каждый раз, когда отдыхаю."]}},
+    {"s": "Aprender a poner límites en el trabajo fue lo mejor que hice por mi salud mental.", "tok": [], "r": "", "alt": [], "t": {"en": ["Learning to set boundaries at work was the best thing I did for my mental health."], "ru": ["Научиться ставить границы на работе – лучшее, что я сделала для своего психического здоровья."]}},
+    {"s": "Se ha vuelto muy apática; ya no le interesa nada de lo que antes le encantaba.", "tok": [], "r": "", "alt": [], "t": {"en": ["She has become very apathetic", "nothing she used to love interests her any more."], "ru": ["Она стала очень апатичной: ей больше неинтересно ничего из того, что раньше нравилось."]}},
+    {"s": "Dejó de tomar el antidepresivo de golpe y tuvo una recaída.", "tok": [], "r": "", "alt": [], "t": {"en": ["He stopped taking the antidepressant all at once and had a relapse."], "ru": ["Он резко бросил принимать антидепрессант, и у него случился срыв."]}},
+    {"s": "La psiquiatra le recomendó combinar la medicación con sesiones de terapia.", "tok": [], "r": "", "alt": [], "t": {"en": ["The psychiatrist recommended that he combine the medication with therapy sessions."], "ru": ["Психиатр посоветовала ему совмещать лекарства с сеансами психотерапии."]}},
+    {"s": "Aún hay mucho estigma: a mucha gente le da vergüenza decir que va al psicólogo.", "tok": [], "r": "", "alt": [], "t": {"en": ["There is still a lot of stigma: many people are embarrassed to say they see a psychologist."], "ru": ["Стигма всё ещё сильна: многие стесняются признаться, что ходят к психологу."]}},
+    {"s": "La primera vez que tuve un ataque de pánico pensé que me estaba dando un infarto.", "tok": [], "r": "", "alt": [], "t": {"en": ["The first time I had a panic attack I thought I was having a heart attack."], "ru": ["Когда у меня впервые случилась паническая атака, я подумал, что у меня инфаркт."]}},
+    {"s": "Cuando noto que me agobio, hago unos minutos de respiración profunda.", "tok": [], "r": "", "alt": [], "t": {"en": ["When I notice I'm getting overwhelmed, I do a few minutes of deep breathing."], "ru": ["Когда я чувствую, что накатывает, несколько минут глубоко дышу."]}},
+    {"s": "Este fin de semana me voy a la montaña sin móvil para cargar las pilas.", "tok": [], "r": "", "alt": [], "t": {"en": ["This weekend I'm going to the mountains without my phone to recharge my batteries."], "ru": ["На выходных уезжаю в горы без телефона – восстановить силы."]}},
+    {"s": "Todos tenemos altibajos; lo importante es tener a alguien con quien contar.", "tok": [], "r": "", "alt": [], "t": {"en": ["We all have ups and downs", "the important thing is having someone you can count on."], "ru": ["У всех бывают взлёты и падения", "главное – чтобы было на кого опереться."]}},
+    {"s": "Por mucho que intentara mantener la calma, al final perdió los nervios y gritó.", "tok": [], "r": "", "alt": [], "t": {"en": ["However hard he tried to keep calm, in the end he lost his temper and shouted."], "ru": ["Как он ни старался сохранять спокойствие, в конце концов сорвался и накричал."]}},
+    {"s": "Mi madre siempre ve el vaso medio lleno, incluso cuando las cosas van fatal.", "tok": [], "r": "", "alt": [], "t": {"en": ["My mother always sees the glass half full, even when things are going terribly."], "ru": ["Мама всегда смотрит на вещи с оптимизмом, даже когда всё совсем плохо."]}},
+    {"s": "Tocó fondo el año pasado, pero ha sabido sacar fuerzas y ahora está mucho mejor.", "tok": [], "r": "", "alt": [], "t": {"en": ["He hit rock bottom last year, but he managed to find the strength and now he's much better."], "ru": ["В прошлом году он достиг дна, но сумел найти в себе силы, и теперь ему гораздо лучше."]}},
+    {"s": "Con tanto trabajo estaba desbordada y no tenía tiempo ni para cuidarme.", "tok": [], "r": "", "alt": [], "t": {"en": ["With so much work I was overwhelmed and didn't even have time to look after myself."], "ru": ["Работы было столько, что я не справлялась и даже на себя времени не оставалось."]}},
+    {"s": "Antes de dormir apunto tres cosas en mi diario de gratitud; me cambia el estado de ánimo.", "tok": [], "r": "", "alt": [], "t": {"en": ["Before going to sleep I write three things in my gratitude journal", "it changes my mood."], "ru": ["Перед сном я записываю три вещи в дневник благодарности – это меняет настроение."]}},
+    {"s": "La empatía no consiste en dar consejos, sino en escuchar sin juzgar.", "tok": [], "r": "", "alt": [], "t": {"en": ["Empathy isn't about giving advice but about listening without judging."], "ru": ["Эмпатия – это не советы давать, а слушать, не осуждая."]}},
+    {"s": "Es muy introvertido y le cuesta abrirse, pero cuando lo hace es encantador.", "tok": [], "r": "", "alt": [], "t": {"en": ["He's very introverted and finds it hard to open up, but when he does he's charming."], "ru": ["Он очень замкнутый, ему трудно открыться, но когда открывается – он очарователен."]}},
+    {"s": "Guardar rencor solo te hace daño a ti; perdonar es una forma de autocuidado.", "tok": [], "r": "", "alt": [], "t": {"en": ["Holding a grudge only hurts you", "forgiving is a form of self-care."], "ru": ["Обида вредит только тебе самому", "прощение – тоже способ позаботиться о себе."]}},
+    {"s": "Saber reírse de uno mismo es una señal de inteligencia emocional.", "tok": [], "r": "", "alt": [], "t": {"en": ["Being able to laugh at yourself is a sign of emotional intelligence."], "ru": ["Умение посмеяться над собой – признак эмоционального интеллекта."]}},
+    {"s": "Ojalá hubiera hecho caso a las señales antes de llegar al agotamiento total.", "tok": [], "r": "", "alt": [], "t": {"en": ["I wish I had paid attention to the signs before reaching total exhaustion."], "ru": ["Жаль, что я не обратила внимания на сигналы, пока не дошла до полного истощения."]}},
+    {"s": "Me di un capricho después de un mes muy duro y no me siento nada culpable.", "tok": [], "r": "", "alt": [], "t": {"en": ["I treated myself after a very hard month and I don't feel at all guilty."], "ru": ["Я побаловала себя после очень тяжёлого месяца и ни капли об этом не жалею."]}},
+    {"s": "Lleva semanas con un nudo en el estómago y una inquietud que no sabe explicar.", "tok": [], "r": "", "alt": [], "t": {"en": ["She's had a knot in her stomach for weeks and an unease she can't explain."], "ru": ["Уже несколько недель у неё ком в желудке и какое-то беспокойство, которое она не может объяснить."]}},
+    {"s": "La desconexión digital del domingo se ha convertido en mi momento favorito de la semana.", "tok": [], "r": "", "alt": [], "t": {"en": ["My Sunday digital detox has become my favourite moment of the week."], "ru": ["Воскресный цифровой детокс стал моим любимым временем недели."]}},
+    {"s": "Cuando se vino abajo, sus amigos estuvieron a su lado y no lo dejaron solo.", "tok": [], "r": "", "alt": [], "t": {"en": ["When he broke down, his friends stood by him and didn't leave him alone."], "ru": ["Когда он сломался, друзья были рядом и не оставили его одного."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Something to help me sleep",
+      "ru": "Что-нибудь для сна"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Buenas tardes. ¿En qué puedo ayudarle?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Good afternoon. How can I help you?",
+          "ru": "Добрый день. Чем могу помочь?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Buenas tardes. Quería algo para dormir. Llevo semanas durmiendo fatal.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Good afternoon. I'd like something to help me sleep. I've been sleeping terribly for weeks.",
+          "ru": "Добрый день. Мне бы что-нибудь для сна. Уже несколько недель ужасно сплю."
+        }
+      },
+      {
+        "who": "local",
+        "s": "¿Le cuesta quedarse dormido o se despierta por la noche?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Do you find it hard to fall asleep, or do you wake up in the night?",
+          "ru": "Вам трудно заснуть или вы просыпаетесь среди ночи?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Las dos cosas. Me acuesto, me pongo a pensar en el trabajo y ya no hay manera.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Both. I go to bed, start thinking about work, and then there's no way.",
+          "ru": "И то и другое. Ложусь, начинаю думать о работе – и всё, никак."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Entiendo. ¿Está pasando por una época de mucho estrés?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I see. Are you going through a stressful time?",
+          "ru": "Понимаю. У вас сейчас напряжённый период?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Sí, estoy bastante quemado. Y cuanto menos duermo, más me agobio.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Yes, I'm pretty burnt out. And the less I sleep, the more stressed I get.",
+          "ru": "Да, я порядком выгорел. И чем меньше сплю, тем сильнее нервничаю."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Para empezar, le recomiendo estas cápsulas de valeriana. No son somníferos, son naturales.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "To start with, I'd recommend these valerian capsules. They're not sleeping pills, they're natural.",
+          "ru": "Для начала советую вот эти капсулы валерианы. Это не снотворное, они натуральные."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "¿Y si no me funcionan?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "And what if they don't work?",
+          "ru": "А если не помогут?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Entonces debería ir al médico. Si el insomnio sigue, puede convertirse en un problema serio.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Then you should see a doctor. If the insomnia goes on, it can turn into a serious problem.",
+          "ru": "Тогда стоит сходить к врачу. Если бессонница не пройдёт, она может перерасти в серьёзную проблему."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "De acuerdo. ¿Algún consejo más?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "All right. Any other advice?",
+          "ru": "Хорошо. Ещё что-нибудь посоветуете?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Deje de mirar el móvil una hora antes de acostarse y tómese una tila. Y, sobre todo, tómeselo con calma.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Stop looking at your phone an hour before bed and have a lime-blossom tea. And above all, take it easy.",
+          "ru": "За час до сна откладывайте телефон и выпейте липового чаю. А главное – не принимайте всё так близко к сердцу."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Lo intentaré. Muchas gracias, de verdad.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I'll try. Thank you so much, really.",
+          "ru": "Постараюсь. Огромное спасибо, правда."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What does the pharmacist recommend first?",
+          "ru": "Что фармацевт советует для начала?"
+        },
+        "opts": {
+          "en": [
+            "sleeping pills",
+            "valerian capsules",
+            "seeing a psychologist"
+          ],
+          "ru": [
+            "снотворное",
+            "капсулы валерианы",
+            "сходить к психологу"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "What should he stop doing an hour before bed?",
+          "ru": "Чего ему не стоит делать за час до сна?"
+        },
+        "opts": {
+          "en": [
+            "looking at his phone",
+            "drinking tea",
+            "going for a walk"
+          ],
+          "ru": [
+            "смотреть в телефон",
+            "пить чай",
+            "гулять"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Three good things", "ru": "Три хороших вещи"},
+    "lines": [
+      {"who": "text", "s": "El año pasado estaba quemado: trabajaba doce horas al día y no pegaba ojo por las noches.", "tok": [], "r": "", "t": {"en": "Last year I was burnt out: I worked twelve hours a day and couldn't sleep a wink at night.", "ru": "В прошлом году я выгорел: работал по двенадцать часов в день и ночами не мог сомкнуть глаз."}},
+      {"who": "text", "s": "Me agobiaba por cualquier detalle y perdía los nervios con mi familia.", "tok": [], "r": "", "t": {"en": "Every little detail stressed me out and I lost my temper with my family.", "ru": "Любая мелочь выбивала меня из колеи, я срывался на семью."}},
+      {"who": "text", "s": "Un día me vine abajo en la oficina, delante de todos.", "tok": [], "r": "", "t": {"en": "One day I broke down at the office in front of everyone.", "ru": "Однажды я сломался прямо в офисе, на глазах у всех."}},
+      {"who": "text", "s": "Mi médica me recomendó ir a una psicóloga.", "tok": [], "r": "", "t": {"en": "My doctor recommended that I see a psychologist.", "ru": "Врач посоветовала мне сходить к психологу."}},
+      {"who": "text", "s": "Al principio me daba vergüenza pedir ayuda, pero las sesiones me ayudaron mucho.", "tok": [], "r": "", "t": {"en": "At first I was ashamed to ask for help, but the sessions helped me a lot.", "ru": "Сначала мне было стыдно просить о помощи, но сеансы очень помогли."}},
+      {"who": "text", "s": "Aprendí a poner límites, a apagar el móvil por la tarde y a tomarme las cosas con calma.", "tok": [], "r": "", "t": {"en": "I learnt to set limits, to switch off my phone in the evening and to take things calmly.", "ru": "Я научился ставить границы, выключать телефон по вечерам и относиться ко всему спокойнее."}},
+      {"who": "text", "s": "También empecé un diario de gratitud: cada noche escribo tres cosas buenas del día.", "tok": [], "r": "", "t": {"en": "I also started a gratitude journal: every night I write down three good things from the day.", "ru": "А ещё я завёл дневник благодарности: каждый вечер записываю три хороших события дня."}},
+      {"who": "text", "s": "Al principio solo escribía «café», «sol» y «sofá».", "tok": [], "r": "", "t": {"en": "At first I only wrote “coffee”, “sun” and “sofa”.", "ru": "Сначала я писал только «кофе», «солнце» и «диван»."}},
+      {"who": "text", "s": "Ahora las listas son cada vez más largas.", "tok": [], "r": "", "t": {"en": "Now the lists keep getting longer.", "ru": "Теперь списки становятся всё длиннее."}},
+      {"who": "text", "s": "No ha sido fácil, y todavía tengo altibajos.", "tok": [], "r": "", "t": {"en": "It hasn't been easy, and I still have ups and downs.", "ru": "Было непросто, и у меня до сих пор бывают взлёты и падения."}},
+      {"who": "text", "s": "Pero he aprendido a ver el vaso medio lleno, y eso ya es mucho.", "tok": [], "r": "", "t": {"en": "But I've learnt to see the glass half full, and that's already a lot.", "ru": "Но я научился видеть стакан наполовину полным, а это уже немало."}}
+    ],
+    "questions": [
+      {"q": {"en": "What happened at the office?", "ru": "Что случилось в офисе?"}, "opts": {"en": ["He got a promotion", "He broke down in front of everyone", "He lost his job"], "ru": ["Его повысили", "Он сломался на глазах у всех", "Его уволили"]}, "a": 1},
+      {"q": {"en": "What does he write every night?", "ru": "Что он записывает каждый вечер?"}, "opts": {"en": ["Three good things from the day", "His worries", "His work plans"], "ru": ["Три хороших события дня", "Свои тревоги", "Планы по работе"]}, "a": 0}
+    ]
+  },
+  "sections": [
+    {"key": "u40s1", "words": ["el_animo", "los_altibajos", "estar_de_bajon", "la_melancolia", "la_soledad", "el_vacio", "la_euforia", "euforico", "la_apatia", "apatico", "el_desanimo", "desanimarse", "frustrarse", "la_impotencia", "la_ira", "irritable", "perder_los_nervios", "el_rencor", "sentirse_culpable", "el_sentimiento_de_culpa", "la_inseguridad", "la_vulnerabilidad", "la_gratitud", "el_agradecimiento", "el_optimismo", "el_pesimismo", "ver_el_vaso_medio_lleno", "el_duelo", "el_luto", "pasarlo_mal"], "grammar": []},
+    {"key": "u40s2", "words": ["el_agobio", "agobiarse", "desbordado", "saturado", "la_sobrecarga", "quemado", "el_burnout", "el_agotamiento", "la_fatiga", "el_cansancio_mental", "el_desgaste", "estar_hecho_polvo", "estar_al_limite", "tenso", "el_nerviosismo", "la_inquietud", "ser_un_manojo_de_nervios", "tener_los_nervios_a_flor_de_piel", "la_ansiedad", "la_angustia", "angustiarse", "el_ataque_de_panico", "la_fobia", "el_estado_de_alerta", "el_bloqueo", "bloquearse", "el_insomnio", "no_pegar_ojo", "la_somnolencia", "el_somnifero", "el_pensamiento_negativo", "la_rumiacion", "hacerse_un_mundo_de_algo"], "grammar": []},
+    {"key": "u40s3", "words": ["el_bienestar", "el_bienestar_emocional", "el_autocuidado", "el_equilibrio", "la_estabilidad", "la_desconexion_digital", "cargar_las_pilas", "tomarse_un_respiro", "tomarselo_con_calma", "mantener_la_calma", "la_relajacion", "la_respiracion_profunda", "la_meditacion", "la_atencion_plena", "la_conciencia_corporal", "la_serenidad", "la_paz_interior", "la_tila", "poner_limites", "el_diario_de_gratitud", "relativizar", "dejarse_llevar", "hondo"], "grammar": ["perifrasis"]},
+    {"key": "u40s4", "words": ["la_mente", "el_autoconocimiento", "la_autoestima", "la_confianza_en_uno_mismo", "quererse", "la_inteligencia_emocional", "el_autocontrol", "el_perfeccionismo", "la_autoexigencia", "la_autocritica", "reirse_de_uno_mismo", "la_aceptacion", "hacer_las_paces_consigo_mismo", "la_resiliencia", "salir_adelante", "tocar_fondo", "venirse_abajo", "levantar_cabeza", "sacar_fuerzas_de_donde_no_hay", "quitarse_un_peso_de_encima", "la_autoayuda", "el_libro_de_autoayuda"], "grammar": ["verbos_cambio"]},
+    {"key": "u40s5", "words": ["el_apoyo", "pedir_ayuda", "desahogarse", "abrirse_a_alguien", "contar_con_alguien", "apoyarse_en", "el_aislamiento", "aislarse", "el_estigma", "sobrellevar", "el_psicologo", "el_terapeuta_la_terapeuta", "el_psicoterapeuta_la_psicoterapeuta", "el_psiquiatra_la_psiquiatra", "la_terapia", "la_terapia_de_grupo", "la_sesion", "el_diagnostico", "la_medicacion", "el_antidepresivo", "la_depresion", "el_trastorno", "el_trastorno_alimentario", "la_hiperactividad", "el_deficit_de_atencion", "el_trauma", "traumatico", "la_recaida", "recaer", "la_recuperacion", "la_mejoria", "aun", "introvertido", "el_nudo", "la_capsula"], "grammar": []}
+  ]
+}

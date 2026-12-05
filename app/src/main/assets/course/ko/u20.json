@@ -1,0 +1,902 @@
+{
+  "id": "u20",
+  "level": "A2",
+  "place": "hotel",
+  "title": {
+    "en": "Plans and invitations",
+    "ru": "Планы и приглашения"
+  },
+  "words": [
+    {"id": "sigan", "w": "시간", "r": "sigan", "k": "", "g": "", "t": {"en": ["time", "free time"], "ru": ["время", "свободное время"]}, "pic": ""},
+    {"id": "yaksok", "w": "약속", "r": "yaksok", "k": "", "g": "", "t": {"en": ["plans", "appointment", "promise"], "ru": ["встреча", "договорённость", "обещание"]}, "pic": ""},
+    {"id": "chodaehada", "w": "초대하다", "r": "chodaehada", "k": "", "g": "", "t": {"en": ["to invite"], "ru": ["приглашать"]}, "pic": "invite_guests"},
+    {"id": "moim", "w": "모임", "r": "moim", "k": "", "g": "", "t": {"en": ["get-together", "gathering", "meeting"], "ru": ["встреча", "сбор", "посиделки"]}, "pic": "meeting_table"},
+    {"id": "gyeolhonsik", "w": "결혼식", "r": "gyeolhonsik", "k": "", "g": "", "t": {"en": ["wedding"], "ru": ["свадьба"]}, "pic": "wedding"},
+    {"id": "joreop", "w": "졸업", "r": "joreop", "k": "", "g": "", "t": {"en": ["graduation"], "ru": ["окончание учёбы", "выпуск"]}, "pic": "graduation_cap"},
+    {"id": "chukahada", "w": "축하하다", "r": "chukahada", "k": "", "g": "", "t": {"en": ["to congratulate"], "ru": ["поздравлять"]}, "pic": ""},
+    {"id": "daeum_dal", "w": "다음 달", "r": "daeum dal", "k": "", "g": "", "t": {"en": ["next month"], "ru": ["в следующем месяце", "следующий месяц"]}, "pic": ""},
+    {"id": "naenyeon", "w": "내년", "r": "naenyeon", "k": "", "g": "", "t": {"en": ["next year"], "ru": ["в следующем году", "следующий год"]}, "pic": ""},
+    {"id": "mirae", "w": "미래", "r": "mirae", "k": "", "g": "", "t": {"en": ["future"], "ru": ["будущее"]}, "pic": ""},
+    {"id": "kkum", "w": "꿈", "r": "kkum", "k": "", "g": "", "t": {"en": ["dream"], "ru": ["мечта", "сон"]}, "pic": ""},
+    {"id": "najunge", "w": "나중에", "r": "najunge", "k": "", "g": "", "t": {"en": ["later", "afterwards"], "ru": ["потом", "позже"]}, "pic": ""},
+    {"id": "gidarida", "w": "기다리다", "r": "gidarida", "k": "", "g": "", "t": {"en": ["to wait"], "ru": ["ждать"]}, "pic": "wait", "f": ["기다려요", "기다렸는데"]},
+    {"id": "junbihada", "w": "준비하다", "r": "junbihada", "k": "", "g": "", "t": {"en": ["to prepare", "to get ready"], "ru": ["готовить", "готовиться"]}, "pic": "", "f": ["준비", "준비는", "준비할까요"]},
+    {"id": "yeollakhada", "w": "연락하다", "r": "yeollakhada", "k": "", "g": "", "t": {"en": ["to contact", "to get in touch"], "ru": ["связываться", "писать", "звонить"]}, "pic": ""},
+    {"id": "neutda", "w": "늦다", "r": "neutda", "k": "", "g": "", "t": {"en": ["to be late"], "ru": ["опаздывать", "быть поздно"]}, "pic": "be_late"},
+    {"id": "chwisohada", "w": "취소하다", "r": "chwisohada", "k": "", "g": "", "t": {"en": ["to cancel"], "ru": ["отменять"]}, "pic": ""},
+    {"id": "robi", "w": "로비", "r": "robi", "k": "", "g": "", "t": {"en": ["lobby"], "ru": ["холл", "вестибюль"]}, "pic": "lobby"},
+    {"id": "chodaejang", "w": "초대장", "r": "chodaejang", "k": "", "g": "", "t": {"en": ["invitation (card)"], "ru": ["приглашение (открытка)"]}, "pic": "invitation"},
+    {"id": "jipdeuri", "w": "집들이", "r": "jipdeuri", "k": "", "g": "", "t": {"en": ["housewarming party"], "ru": ["новоселье"]}, "pic": ""},
+    {"id": "doljanchi", "w": "돌잔치", "r": "doljanchi", "k": "", "g": "", "t": {"en": ["first birthday party"], "ru": ["празднование первого дня рождения"]}, "pic": ""},
+    {"id": "songbyeolhoe", "w": "송별회", "r": "songbyeolhoe", "k": "", "g": "", "t": {"en": ["farewell party"], "ru": ["проводы", "прощальная вечеринка"]}, "pic": ""},
+    {"id": "hwanyeonghoe", "w": "환영회", "r": "hwanyeonghoe", "k": "", "g": "", "t": {"en": ["welcome party"], "ru": ["приветственная вечеринка"]}, "pic": ""},
+    {"id": "hoesik", "w": "회식", "r": "hoesik", "k": "", "g": "", "t": {"en": ["staff dinner", "work dinner"], "ru": ["корпоративный ужин", "посиделки с коллегами"]}, "pic": ""},
+    {"id": "dongchanghoe", "w": "동창회", "r": "dongchanghoe", "k": "", "g": "", "t": {"en": ["class reunion", "alumni meeting"], "ru": ["встреча выпускников"]}, "pic": ""},
+    {"id": "deryeooda", "w": "데려오다", "r": "deryeooda", "k": "", "g": "", "t": {"en": ["to bring (someone)"], "ru": ["приводить (кого-то)"]}, "pic": "", "f": ["데려와도"]},
+    {"id": "gajyeooda", "w": "가져오다", "r": "gajyeooda", "k": "", "g": "", "t": {"en": ["to bring (something)"], "ru": ["приносить"]}, "pic": ""},
+    {"id": "deulleuda", "w": "들르다", "r": "deulleuda", "k": "", "g": "", "t": {"en": ["to drop by", "to stop by"], "ru": ["заходить", "заглядывать"]}, "pic": ""},
+    {"id": "nolleo_oda", "w": "놀러 오다", "r": "nolleo oda", "k": "", "g": "", "t": {"en": ["to come over", "to visit"], "ru": ["приходить в гости"]}, "pic": "to_visit"},
+    {"id": "hangahada", "w": "한가하다", "r": "hangahada", "k": "", "g": "", "t": {"en": ["to be free", "not busy"], "ru": ["свободный", "не занятой"]}, "pic": ""},
+    {"id": "jeonghada", "w": "정하다", "r": "jeonghada", "k": "", "g": "", "t": {"en": ["to decide", "to set (a time)"], "ru": ["решать", "назначать"]}, "pic": "", "f": ["정했어요"]},
+    {"id": "geojeolhada", "w": "거절하다", "r": "geojeolhada", "k": "", "g": "", "t": {"en": ["to turn down", "to refuse"], "ru": ["отказываться", "отклонять"]}, "pic": "", "f": ["거절할"]},
+    {"id": "ijeobeorida", "w": "잊어버리다", "r": "ijeobeorida", "k": "", "g": "", "t": {"en": ["to forget (completely)"], "ru": ["забыть", "позабыть"]}, "pic": "", "f": ["잊어버렸어요"]},
+    {"id": "ittaga", "w": "이따가", "r": "ittaga", "k": "", "g": "", "t": {"en": ["later (today)", "in a bit"], "ru": ["попозже", "чуть позже"]}, "pic": ""},
+    {"id": "more", "w": "모레", "r": "more", "k": "", "g": "", "t": {"en": ["the day after tomorrow"], "ru": ["послезавтра"]}, "pic": ""},
+    {"id": "pyeongil", "w": "평일", "r": "pyeongil", "k": "", "g": "", "t": {"en": ["weekday"], "ru": ["будний день", "будни"]}, "pic": ""},
+    {"id": "yeonmal", "w": "연말", "r": "yeonmal", "k": "", "g": "", "t": {"en": ["end of the year"], "ru": ["конец года"]}, "pic": ""},
+    {"id": "saehae", "w": "새해", "r": "saehae", "k": "", "g": "", "t": {"en": ["New Year"], "ru": ["Новый год"]}, "pic": "fireworks"},
+    {"id": "saehae_bok_mani_badeuseyo", "w": "새해 복 많이 받으세요", "r": "saehae bok mani badeuseyo", "k": "", "g": "", "t": {"en": ["Happy New Year"], "ru": ["С Новым годом"]}, "pic": ""},
+    {"id": "keuriseumaseu", "w": "크리스마스", "r": "keuriseumaseu", "k": "", "g": "", "t": {"en": ["Christmas"], "ru": ["Рождество"]}, "pic": "christmas"},
+    {"id": "ginyeomil", "w": "기념일", "r": "ginyeomil", "k": "", "g": "", "t": {"en": ["anniversary"], "ru": ["годовщина", "памятная дата"]}, "pic": ""},
+    {"id": "jangso", "w": "장소", "r": "jangso", "k": "", "g": "", "t": {"en": ["place", "venue"], "ru": ["место"]}, "pic": ""},
+    {"id": "naljja", "w": "날짜", "r": "naljja", "k": "", "g": "", "t": {"en": ["date"], "ru": ["дата", "число"]}, "pic": ""},
+    {"id": "yoil", "w": "요일", "r": "yoil", "k": "", "g": "", "t": {"en": ["day of the week"], "ru": ["день недели"]}, "pic": ""},
+    {"id": "ibeon", "w": "이번", "r": "ibeon", "k": "", "g": "", "t": {"en": ["this (time)", "this coming"], "ru": ["этот", "в этот раз"]}, "pic": ""},
+    {"id": "apeuro", "w": "앞으로", "r": "apeuro", "k": "", "g": "", "t": {"en": ["from now on", "in the future"], "ru": ["впредь", "в будущем"]}, "pic": ""},
+    {"id": "eonjenga", "w": "언젠가", "r": "eonjenga", "k": "", "g": "", "t": {"en": ["someday", "one day"], "ru": ["когда-нибудь"]}, "pic": ""},
+    {"id": "mokpyo", "w": "목표", "r": "mokpyo", "k": "", "g": "", "t": {"en": ["goal", "aim"], "ru": ["цель"]}, "pic": ""},
+    {"id": "barada", "w": "바라다", "r": "barada", "k": "", "g": "", "t": {"en": ["to hope", "to wish"], "ru": ["надеяться", "желать"]}, "pic": ""},
+    {"id": "wonhada", "w": "원하다", "r": "wonhada", "k": "", "g": "", "t": {"en": ["to want"], "ru": ["хотеть"]}, "pic": ""},
+    {"id": "huimang", "w": "희망", "r": "huimang", "k": "", "g": "", "t": {"en": ["hope"], "ru": ["надежда"]}, "pic": ""},
+    {"id": "gyeolsimhada", "w": "결심하다", "r": "gyeolsimhada", "k": "", "g": "", "t": {"en": ["to make up one's mind", "to resolve"], "ru": ["решиться", "твёрдо решить"]}, "pic": "", "f": ["결심했어요"]},
+    {"id": "yuhak", "w": "유학", "r": "yuhak", "k": "", "g": "", "t": {"en": ["studying abroad"], "ru": ["учёба за границей"]}, "pic": ""},
+    {"id": "gyeolhonhada", "w": "결혼하다", "r": "gyeolhonhada", "k": "", "g": "", "t": {"en": ["to get married"], "ru": ["жениться", "выйти замуж"]}, "pic": "get_married", "f": ["결혼을", "결혼한다고"]},
+    {"id": "moeuda", "w": "모으다", "r": "moeuda", "k": "", "g": "", "t": {"en": ["to save (up)", "to collect"], "ru": ["копить", "собирать"]}, "pic": "", "f": ["모아서", "모았어요", "모을"]},
+    {"id": "geulsseyo", "w": "글쎄요", "r": "geulsseyo", "k": "", "g": "", "t": {"en": ["well…", "I'm not sure"], "ru": ["ну…", "даже не знаю"]}, "pic": ""},
+    {"id": "daeume", "w": "다음에", "r": "daeume", "k": "", "g": "", "t": {"en": ["next time", "later"], "ru": ["в следующий раз", "потом"]}, "pic": ""},
+    {"id": "aswipda", "w": "아쉽다", "r": "aswipda", "k": "", "g": "", "t": {"en": ["to be a pity", "to be sorry"], "ru": ["жаль"]}, "pic": "", "f": ["아쉬워요"]},
+    {"id": "iri_saenggida", "w": "일이 생기다", "r": "iri saenggida", "k": "", "g": "", "t": {"en": ["something comes up"], "ru": ["что-то случается", "возникают дела"]}, "pic": ""},
+    {"id": "hwaksilhada", "w": "확실하다", "r": "hwaksilhada", "k": "", "g": "", "t": {"en": ["to be certain", "sure"], "ru": ["точный", "верный"]}, "pic": ""},
+    {"id": "yejeong", "w": "예정", "r": "yejeong", "k": "", "g": "", "t": {"en": ["plan", "schedule"], "ru": ["план", "намечено"]}, "pic": ""},
+    {"id": "mesiji", "w": "메시지", "r": "mesiji", "k": "", "g": "", "t": {"en": ["message"], "ru": ["сообщение"]}, "pic": ""},
+    {"id": "dapjang", "w": "답장", "r": "dapjang", "k": "", "g": "", "t": {"en": ["reply"], "ru": ["ответ (на письмо или сообщение)"]}, "pic": ""},
+    {"id": "sigani_itda", "w": "시간이 있다", "r": "sigani itda", "k": "", "g": "", "t": {"en": ["to have time", "to be free"], "ru": ["есть время", "быть свободным"]}, "pic": ""},
+    {"id": "kkotdabal", "w": "꽃다발", "r": "kkotdabal", "k": "", "g": "", "t": {"en": ["bouquet"], "ru": ["букет"]}, "pic": "bouquet"},
+    {"id": "euntoehada", "w": "은퇴하다", "r": "euntoehada", "k": "", "g": "", "t": {"en": ["to retire"], "ru": ["выйти на пенсию"]}, "pic": ""},
+    {"id": "hamkke", "w": "함께", "r": "hamkke", "k": "", "g": "", "t": {"en": ["together"], "ru": ["вместе"]}, "pic": ""},
+    {"id": "gapjagi", "w": "갑자기", "r": "gapjagi", "k": "", "g": "", "t": {"en": ["suddenly"], "ru": ["вдруг", "внезапно"]}, "pic": ""},
+    {"id": "mianhada", "w": "미안하다", "r": "mianhada", "k": "", "g": "", "t": {"en": ["to be sorry"], "ru": ["извиняться", "быть виноватым"]}, "pic": "", "f": ["미안하지만", "미안해요"]},
+    {"id": "geunal", "w": "그날", "r": "geunal", "k": "", "g": "", "t": {"en": ["that day"], "ru": ["тот день"]}, "pic": "", "f": ["그날은"]}
+  ],
+  "grammar": [
+    {
+      "id": "eulkkayo",
+      "title": {
+        "en": "Shall we…?: -(으)ㄹ까요?",
+        "ru": "Давай…?: -(으)ㄹ까요?"
+      },
+      "note": {
+        "en": "To suggest doing something together (\"Shall we…?\") or to offer help (\"Shall I…?\"), add ㄹ까요 after a vowel and 을까요 after a consonant: 가다 → 갈까요?, 먹다 → 먹을까요? Stems in ㄹ just add 까요: 만들다 → 만들까요? It also asks for an opinion: 뭐 먹을까요? – \"What shall we eat?\" To agree, answer with the plain -아/어요 form: 네, 같이 가요!",
+        "ru": "Чтобы предложить что-то сделать вместе («давай…?») или предложить помощь («может, мне…?»), добавьте ㄹ까요 после гласной и 을까요 после согласной: 가다 → 갈까요?, 먹다 → 먹을까요? Основы на ㄹ получают просто 까요: 만들다 → 만들까요? Так же спрашивают мнение: 뭐 먹을까요? – «Что будем есть?» Соглашаются обычной формой на -아/어요: 네, 같이 가요! – «Да, пойдём!»"
+      },
+      "table": [
+        [
+          "가다",
+          "갈까요?"
+        ],
+        [
+          "보다",
+          "볼까요?"
+        ],
+        [
+          "먹다",
+          "먹을까요?"
+        ],
+        [
+          "만들다",
+          "만들까요?"
+        ],
+        [
+          "만나다",
+          "만날까요?"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "토요일에 같이 영화 볼까요?",
+          "t": {
+            "en": "Shall we see a film together on Saturday?",
+            "ru": "Сходим в субботу вместе в кино?"
+          }
+        },
+        {
+          "s": "몇 시에 만날까요?",
+          "t": {
+            "en": "What time shall we meet?",
+            "ru": "Во сколько встретимся?"
+          }
+        },
+        {
+          "s": "제가 케이크를 만들까요?",
+          "t": {
+            "en": "Shall I make a cake?",
+            "ru": "Может, мне испечь торт?"
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "내일 같이 점심 ___? (먹다)",
+          "a": "먹을까요",
+          "opts": [
+            "먹을까요",
+            "먹까요",
+            "먹어까요"
+          ],
+          "t": {
+            "en": "Shall we have lunch together tomorrow?",
+            "ru": "Пообедаем завтра вместе?"
+          },
+          "why": {
+            "en": "consonant stem: 먹 + 을까요",
+            "ru": "основа на согласную: 먹 + 을까요"
+          }
+        },
+        {
+          "s": "몇 시에 ___? (만나다)",
+          "a": "만날까요",
+          "opts": [
+            "만날까요",
+            "만나을까요",
+            "만난까요"
+          ],
+          "t": {
+            "en": "What time shall we meet?",
+            "ru": "Во сколько встретимся?"
+          },
+          "why": {
+            "en": "vowel stem: 만나 + ㄹ까요",
+            "ru": "основа на гласную: 만나 + ㄹ까요"
+          }
+        },
+        {
+          "s": "주말에 같이 영화 ___? (보다)",
+          "a": "볼까요",
+          "opts": [
+            "볼까요",
+            "보을까요",
+            "봐까요"
+          ],
+          "t": {
+            "en": "Shall we watch a film together at the weekend?",
+            "ru": "Посмотрим на выходных вместе фильм?"
+          },
+          "why": {
+            "en": "vowel stem: 보 + ㄹ까요",
+            "ru": "основа на гласную: 보 + ㄹ까요"
+          }
+        },
+        {
+          "s": "제가 음식을 ___? (만들다)",
+          "a": "만들까요",
+          "opts": [
+            "만들까요",
+            "만들을까요",
+            "만드까요"
+          ],
+          "t": {
+            "en": "Shall I make the food?",
+            "ru": "Может, мне приготовить еду?"
+          },
+          "why": {
+            "en": "ㄹ stem: just 까요",
+            "ru": "основа на ㄹ: просто 까요"
+          }
+        },
+        {
+          "s": "창문을 ___? 더워요. (열다)",
+          "a": "열까요",
+          "opts": [
+            "열까요",
+            "열을까요",
+            "여까요"
+          ],
+          "t": {
+            "en": "Shall I open the window? It's hot.",
+            "ru": "Открыть окно? Жарко."
+          },
+          "why": {
+            "en": "ㄹ stem: 열 + 까요",
+            "ru": "основа на ㄹ: 열 + 까요"
+          }
+        },
+        {
+          "s": "어디에서 ___? (기다리다)",
+          "a": "기다릴까요",
+          "opts": [
+            "기다릴까요",
+            "기다리을까요",
+            "기다린까요"
+          ],
+          "t": {
+            "en": "Where shall I wait?",
+            "ru": "Где мне подождать?"
+          },
+          "why": {
+            "en": "vowel stem: 기다리 + ㄹ까요",
+            "ru": "основа на гласную: 기다리 + ㄹ까요"
+          }
+        },
+        {
+          "s": "오늘 저녁에 뭐 ___? (하다)",
+          "a": "할까요",
+          "opts": [
+            "할까요",
+            "하을까요",
+            "해까요"
+          ],
+          "t": {
+            "en": "What shall we do this evening?",
+            "ru": "Что будем делать сегодня вечером?"
+          },
+          "why": {
+            "en": "하 + ㄹ까요 → 할까요",
+            "ru": "하 + ㄹ까요 → 할까요"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eunikka",
+      "title": {
+        "en": "Since, so: -(으)니까",
+        "ru": "Раз так, поэтому: -(으)니까"
+      },
+      "note": {
+        "en": "-(으)니까 gives a reason, like -아/어서, but it can come before a suggestion or a request: 비가 오니까 집에서 영화 봐요 – \"It's raining, so let's watch a film at home.\" (With -아/어서 that sentence would be wrong.) Add 니까 after a vowel and 으니까 after a consonant; stems in ㄹ drop it: 멀다 → 머니까. The past works too: 늦었으니까.",
+        "ru": "-(으)니까 тоже называет причину, как -아/어서, но после него можно предлагать и просить: 비가 오니까 집에서 영화 봐요 – «Идёт дождь, так что давай посмотрим фильм дома». (С -아/어서 так сказать нельзя.) После гласной добавляем 니까, после согласной – 으니까; основы на ㄹ её теряют: 멀다 → 머니까. С прошедшим тоже можно: 늦었으니까."
+      },
+      "table": [
+        [
+          "오다",
+          "오니까"
+        ],
+        [
+          "바쁘다",
+          "바쁘니까"
+        ],
+        [
+          "없다",
+          "없으니까"
+        ],
+        [
+          "멀다",
+          "머니까"
+        ],
+        [
+          "늦었다 (past)",
+          "늦었으니까"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "비가 오니까 집에서 영화 볼까요?",
+          "t": {
+            "en": "It's raining, so shall we watch a film at home?",
+            "ru": "Идёт дождь – может, посмотрим фильм дома?"
+          }
+        },
+        {
+          "s": "시간이 없으니까 택시를 타요.",
+          "t": {
+            "en": "We don't have time, so let's take a taxi.",
+            "ru": "Времени нет, давай возьмём такси."
+          }
+        },
+        {
+          "s": "내일은 바쁘니까 금요일에 만나요.",
+          "t": {
+            "en": "I'm busy tomorrow, so let's meet on Friday.",
+            "ru": "Завтра я занят, давай встретимся в пятницу."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "비가 ___ 집에서 놀까요? (오다)",
+          "a": "오니까",
+          "opts": [
+            "오니까",
+            "오으니까",
+            "와서니까"
+          ],
+          "t": {
+            "en": "It's raining, so shall we stay in?",
+            "ru": "Идёт дождь – может, побудем дома?"
+          },
+          "why": {
+            "en": "vowel stem: 오 + 니까",
+            "ru": "основа на гласную: 오 + 니까"
+          }
+        },
+        {
+          "s": "시간이 ___ 택시를 타세요. (없다)",
+          "a": "없으니까",
+          "opts": [
+            "없으니까",
+            "없니까",
+            "없어서까"
+          ],
+          "t": {
+            "en": "There's no time, so take a taxi.",
+            "ru": "Времени нет, так что езжайте на такси."
+          },
+          "why": {
+            "en": "consonant stem: 없 + 으니까",
+            "ru": "основа на согласную: 없 + 으니까"
+          }
+        },
+        {
+          "s": "내일은 ___ 금요일에 만나요. (바쁘다)",
+          "a": "바쁘니까",
+          "opts": [
+            "바쁘니까",
+            "바빠니까",
+            "바쁘으니까"
+          ],
+          "t": {
+            "en": "I'm busy tomorrow, so let's meet on Friday.",
+            "ru": "Завтра я занят, давай в пятницу."
+          },
+          "why": {
+            "en": "vowel stem: 바쁘 + 니까",
+            "ru": "основа на гласную: 바쁘 + 니까"
+          }
+        },
+        {
+          "s": "늦었___ 빨리 가요.",
+          "a": "으니까",
+          "opts": [
+            "으니까",
+            "니까",
+            "어서"
+          ],
+          "t": {
+            "en": "We're late, so let's hurry.",
+            "ru": "Мы опаздываем, давай быстрее."
+          },
+          "why": {
+            "en": "past 늦었 + 으니까; 어서 can't go before \"let's\"",
+            "ru": "прошедшее 늦었 + 으니까; 어서 перед «давай» нельзя"
+          }
+        },
+        {
+          "s": "역이 ___ 버스를 타요. (멀다)",
+          "a": "머니까",
+          "opts": [
+            "머니까",
+            "멀으니까",
+            "멀니까"
+          ],
+          "t": {
+            "en": "The station is far, so let's take the bus.",
+            "ru": "Вокзал далеко, давай поедем на автобусе."
+          },
+          "why": {
+            "en": "ㄹ drops: 멀 → 머니까",
+            "ru": "ㄹ выпадает: 멀 → 머니까"
+          }
+        },
+        {
+          "s": "날씨가 ___ 공원에 갈까요? (좋다)",
+          "a": "좋으니까",
+          "opts": [
+            "좋으니까",
+            "좋니까",
+            "좋아니까"
+          ],
+          "t": {
+            "en": "The weather's nice, so shall we go to the park?",
+            "ru": "Погода хорошая – может, сходим в парк?"
+          },
+          "why": {
+            "en": "consonant stem: 좋 + 으니까",
+            "ru": "основа на согласную: 좋 + 으니까"
+          }
+        },
+        {
+          "s": "제가 지금 ___ 나중에 전화하세요. (일하다)",
+          "a": "일하니까",
+          "opts": [
+            "일하니까",
+            "일해니까",
+            "일하으니까"
+          ],
+          "t": {
+            "en": "I'm working now, so call me later.",
+            "ru": "Я сейчас на работе, позвоните попозже."
+          },
+          "why": {
+            "en": "vowel stem: 일하 + 니까",
+            "ru": "основа на гласную: 일하 + 니까"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "이번 주말에 시간 있어요?",
+      "tok": [],
+      "r": "Ibeon jumare sigan isseoyo?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Are you free this weekend?"
+        ],
+        "ru": [
+          "У тебя будет время на этих выходных?"
+        ]
+      }
+    },
+    {
+      "s": "토요일에 같이 영화 볼까요?",
+      "tok": [],
+      "r": "Toyoire gachi yeonghwa bolkkayo?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Shall we see a film together on Saturday?"
+        ],
+        "ru": [
+          "Сходим в субботу в кино?"
+        ]
+      }
+    },
+    {
+      "s": "미안해요. 토요일에는 약속이 있어요.",
+      "tok": [],
+      "r": "Mianhaeyo. Toyoireneun yaksogi isseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Sorry. I already have plans on Saturday."
+        ],
+        "ru": [
+          "Извини, на субботу у меня уже есть планы."
+        ]
+      }
+    },
+    {
+      "s": "그럼 일요일은 어때요?",
+      "tok": [],
+      "r": "Geureom iryoireun eottaeyo?",
+      "alt": [],
+      "t": {
+        "en": [
+          "How about Sunday, then?"
+        ],
+        "ru": [
+          "Тогда как насчёт воскресенья?"
+        ]
+      }
+    },
+    {
+      "s": "몇 시에 어디에서 만날까요?",
+      "tok": [],
+      "r": "Myeot sie eodieseo mannalkkayo?",
+      "alt": [],
+      "t": {
+        "en": [
+          "What time and where shall we meet?"
+        ],
+        "ru": [
+          "Во сколько и где встретимся?"
+        ]
+      }
+    },
+    {
+      "s": "금요일에는 회사 모임이 있어서 못 가요.",
+      "tok": [],
+      "r": "Geumyoireneun hoesa moimi isseoseo mot gayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I have a work get-together on Friday, so I can't come."
+        ],
+        "ru": [
+          "В пятницу у меня корпоратив, так что я не смогу."
+        ]
+      }
+    },
+    {
+      "s": "다음 달에 친구 결혼식이 있어요.",
+      "tok": [],
+      "r": "Daeum dare chingu gyeolhonsigi isseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My friend's wedding is next month."
+        ],
+        "ru": [
+          "В следующем месяце у друга свадьба."
+        ]
+      }
+    },
+    {
+      "s": "친구들을 제 생일 파티에 초대하고 싶어요.",
+      "tok": [],
+      "r": "Chingudeureul je saengil patie chodaehago sipeoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I want to invite my friends to my birthday party."
+        ],
+        "ru": [
+          "Я хочу пригласить друзей на свой день рождения."
+        ]
+      }
+    },
+    {
+      "s": "지호 씨, 졸업 정말 축하해요!",
+      "tok": [],
+      "r": "Jiho ssi, joreop jeongmal chukahaeyo!",
+      "alt": [],
+      "t": {
+        "en": [
+          "Jiho, congratulations on your graduation!"
+        ],
+        "ru": [
+          "Чжихо, поздравляю с окончанием учёбы!"
+        ]
+      }
+    },
+    {
+      "s": "비가 오니까 집에서 영화 봐요.",
+      "tok": [],
+      "r": "Biga onikka jibeseo yeonghwa bwayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "It's raining, so let's watch a film at home."
+        ],
+        "ru": [
+          "Идёт дождь, давай посмотрим фильм дома."
+        ]
+      }
+    },
+    {
+      "s": "늦었으니까 택시를 탈까요?",
+      "tok": [],
+      "r": "Neujeosseunikka taeksireul talkkayo?",
+      "alt": [],
+      "t": {
+        "en": [
+          "We're late, so shall we take a taxi?"
+        ],
+        "ru": [
+          "Мы опаздываем – может, возьмём такси?"
+        ]
+      }
+    },
+    {
+      "s": "내년에 한국에 갈 거예요.",
+      "tok": [],
+      "r": "Naenyeone hanguge gal geoyeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm going to Korea next year."
+        ],
+        "ru": [
+          "В следующем году я поеду в Корею."
+        ]
+      }
+    },
+    {
+      "s": "제 꿈은 요리사가 되는 거예요.",
+      "tok": [],
+      "r": "Je kkumeun yorisaga doeneun geoyeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My dream is to become a chef."
+        ],
+        "ru": [
+          "Я мечтаю стать поваром."
+        ]
+      }
+    },
+    {
+      "s": "나중에 연락해 주세요.",
+      "tok": [],
+      "r": "Najunge yeollakhae juseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Please get in touch later."
+        ],
+        "ru": [
+          "Свяжитесь со мной попозже, пожалуйста."
+        ]
+      }
+    },
+    {
+      "s": "파티를 같이 준비할까요?",
+      "tok": [],
+      "r": "Patireul gachi junbihalkkayo?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Shall we get the party ready together?"
+        ],
+        "ru": [
+          "Давай вместе подготовим вечеринку?"
+        ]
+      }
+    },
+    {
+      "s": "미안해요, 약속을 취소해야 해요.",
+      "tok": [],
+      "r": "Mianhaeyo, yaksogeul chwisohaeya haeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Sorry, I have to cancel our plans."
+        ],
+        "ru": [
+          "Прости, мне придётся отменить встречу."
+        ]
+      }
+    },
+    {
+      "s": "미래에 뭐 하고 싶어요?",
+      "tok": [],
+      "r": "Miraee mwo hago sipeoyo?",
+      "alt": [],
+      "t": {
+        "en": [
+          "What do you want to do in the future?"
+        ],
+        "ru": [
+          "Чем ты хочешь заниматься в будущем?"
+        ]
+      }
+    },
+    {
+      "s": "늦지 마세요! 일곱 시에 시작해요.",
+      "tok": [],
+      "r": "Neutji maseyo! Ilgop sie sijakhaeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Don't be late! It starts at seven."
+        ],
+        "ru": [
+          "Не опаздывай! Начинаем в семь."
+        ]
+      }
+    },
+    {"s": "이번 주말에 시간 있어요?", "tok": [], "r": "Ibeon jumare sigan isseoyo?", "alt": [], "t": {"en": ["Are you free this weekend?"], "ru": ["У тебя есть время в эти выходные?"]}},
+    {"s": "토요일에 저희 집들이에 놀러 오세요.", "tok": [], "r": "Toyoire jeohui jipdeurie nolleo oseyo.", "alt": [], "t": {"en": ["Come to our housewarming on Saturday."], "ru": ["Приходите к нам на новоселье в субботу."]}},
+    {"s": "날씨가 좋으니까 같이 소풍 갈까요?", "tok": [], "r": "Nalssiga joeunikka gachi sopung galkkayo?", "alt": [], "t": {"en": ["The weather's nice, so shall we go on a picnic?"], "ru": ["Погода хорошая, может, съездим на пикник?"]}},
+    {"s": "몇 시에 어디에서 만날까요?", "tok": [], "r": "Myeot sie eodieseo mannalkkayo?", "alt": [], "t": {"en": ["What time and where shall we meet?"], "ru": ["Во сколько и где встретимся?"]}},
+    {"s": "미안하지만 그날은 약속이 있어요.", "tok": [], "r": "Mianhajiman geunareun yaksogi isseoyo.", "alt": [], "t": {"en": ["Sorry, but I already have plans that day."], "ru": ["Извини, но в этот день я занят."]}},
+    {"s": "아쉽지만 다음에 같이 가요.", "tok": [], "r": "Aswipjiman daeume gachi gayo.", "alt": [], "t": {"en": ["It's a pity, but let's go together next time."], "ru": ["Жаль, но давай сходим вместе в следующий раз."]}},
+    {"s": "갑자기 일이 생겨서 못 갈 것 같아요.", "tok": [], "r": "Gapjagi iri saenggyeoseo mot gal geot gatayo.", "alt": [], "t": {"en": ["Something's come up, so I don't think I can go."], "ru": ["У меня внезапно появились дела, наверное, не смогу прийти."]}},
+    {"s": "제가 케이크를 가져올까요?", "tok": [], "r": "Jega keikeureul gajyeoolkkayo?", "alt": [], "t": {"en": ["Shall I bring a cake?"], "ru": ["Мне принести торт?"]}},
+    {"s": "여자 친구를 데려와도 돼요?", "tok": [], "r": "Yeoja chingureul deryeowado dwaeyo?", "alt": [], "t": {"en": ["Can I bring my girlfriend?"], "ru": ["Можно я приведу свою девушку?"]}},
+    {"s": "퇴근 후에 잠깐 들를게요.", "tok": [], "r": "Toegeun hue jamkkan deulleulgeyo.", "alt": [], "t": {"en": ["I'll drop by for a bit after work."], "ru": ["После работы я ненадолго загляну."]}},
+    {"s": "결혼식 날짜를 아직 안 정했어요.", "tok": [], "r": "Gyeolhonsik naljjareul ajik an jeonghaesseoyo.", "alt": [], "t": {"en": ["We haven't set the wedding date yet."], "ru": ["Мы ещё не назначили дату свадьбы."]}},
+    {"s": "내년에 일본으로 유학을 갈 예정이에요.", "tok": [], "r": "Naenyeone ilboneuro yuhageul gal yejeongieyo.", "alt": [], "t": {"en": ["I'm planning to go and study in Japan next year."], "ru": ["В следующем году я собираюсь учиться в Японии."]}},
+    {"s": "올해 목표는 돈을 모으는 거예요.", "tok": [], "r": "Olhae mokpyoneun doneul moeuneun geoyeyo.", "alt": [], "t": {"en": ["My goal this year is to save money."], "ru": ["Моя цель в этом году – накопить денег."]}},
+    {"s": "앞으로 매일 운동하기로 결심했어요.", "tok": [], "r": "Apeuro maeil undonghagiro gyeolsimhaesseoyo.", "alt": [], "t": {"en": ["I've made up my mind to exercise every day from now on."], "ru": ["Я решил, что теперь буду заниматься спортом каждый день."]}},
+    {"s": "이따가 메시지 보낼게요.", "tok": [], "r": "Ittaga mesiji bonaelgeyo.", "alt": [], "t": {"en": ["I'll send you a message later."], "ru": ["Я тебе попозже напишу."]}},
+    {"s": "금요일에 동료 송별회가 있으니까 늦을 거예요.", "tok": [], "r": "Geumyoire dongnyo songbyeolhoega isseunikka neujeul geoyeyo.", "alt": [], "t": {"en": ["There's a farewell party for a colleague on Friday, so I'll be late."], "ru": ["В пятницу проводы коллеги, так что я приду поздно."]}},
+    {"s": "언젠가 바닷가 마을에서 살고 싶어요.", "tok": [], "r": "Eonjenga badatga maeureseo salgo sipeoyo.", "alt": [], "t": {"en": ["Someday I'd like to live in a seaside village."], "ru": ["Когда-нибудь я хочу жить в деревне у моря."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "A birthday dinner",
+      "ru": "Ужин в день рождения"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "지호 씨, 이번 주말에 시간 있어요?",
+        "tok": [],
+        "r": "Jiho ssi, ibeon jumare sigan isseoyo?",
+        "t": {
+          "en": "Jiho, are you free this weekend?",
+          "ru": "Чжихо, у вас есть время на этих выходных?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "토요일은 약속이 있지만 일요일은 괜찮아요. 왜요?",
+        "tok": [],
+        "r": "Toyoireun yaksogi itjiman iryoireun gwaenchanayo. Waeyo?",
+        "t": {
+          "en": "I have plans on Saturday, but Sunday is fine. Why?",
+          "ru": "В субботу я занят, а в воскресенье свободен. А что?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "일요일이 제 생일이에요. 같이 저녁 먹을까요?",
+        "tok": [],
+        "r": "Iryoiri je saengirieyo. Gachi jeonyeok meogeulkkayo?",
+        "t": {
+          "en": "Sunday is my birthday. Shall we have dinner together?",
+          "ru": "В воскресенье у меня день рождения. Поужинаем вместе?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "와, 생일 축하해요! 좋아요. 어디에서 먹을까요?",
+        "tok": [],
+        "r": "Wa, saengil chukahaeyo! Joayo. Eodieseo meogeulkkayo?",
+        "t": {
+          "en": "Wow, happy birthday! Sure. Where shall we eat?",
+          "ru": "О, с днём рождения! С удовольствием. Где будем ужинать?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "이 호텔 식당이 맛있어요. 여기에서 먹을까요?",
+        "tok": [],
+        "r": "I hotel sikdangi masisseoyo. Yeogieseo meogeulkkayo?",
+        "t": {
+          "en": "The restaurant in this hotel is good. Shall we eat here?",
+          "ru": "В ресторане этой гостиницы вкусно кормят. Может, здесь?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "좋아요. 몇 시에 만날까요?",
+        "tok": [],
+        "r": "Joayo. Myeot sie mannalkkayo?",
+        "t": {
+          "en": "Sounds good. What time shall we meet?",
+          "ru": "Давайте. Во сколько встретимся?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "일곱 시에 로비에서 만나요.",
+        "tok": [],
+        "r": "Ilgop sie robieseo mannayo.",
+        "t": {
+          "en": "Let's meet in the lobby at seven.",
+          "ru": "Давайте в семь в холле."
+        }
+      },
+      {
+        "who": "local",
+        "s": "그 식당은 사람이 많으니까 예약해야 해요.",
+        "tok": [],
+        "r": "Geu sikdangeun sarami maneunikka yeyakhaeya haeyo.",
+        "t": {
+          "en": "That restaurant gets busy, so we have to book.",
+          "ru": "В этом ресторане много народу, так что нужно заказать столик."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "그럼 지금 같이 예약할까요?",
+        "tok": [],
+        "r": "Geureom jigeum gachi yeyakhalkkayo?",
+        "t": {
+          "en": "Then shall we book it together now?",
+          "ru": "Тогда давайте забронируем прямо сейчас?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "네! 아, 다른 친구들도 초대할까요?",
+        "tok": [],
+        "r": "Ne! A, dareun chingudeuldo chodaehalkkayo?",
+        "t": {
+          "en": "Yes! Oh, shall we invite other friends too?",
+          "ru": "Давайте! Ой, а может, позовём и других друзей?"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Why is Sunday special?",
+          "ru": "Чем особенно воскресенье?"
+        },
+        "opts": {
+          "en": [
+            "it's the pet's birthday",
+            "it's a friend's wedding",
+            "it's a graduation"
+          ],
+          "ru": [
+            "у питомца день рождения",
+            "у друга свадьба",
+            "выпускной"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "Where and when will they meet?",
+          "ru": "Где и когда они встретятся?"
+        },
+        "opts": {
+          "en": [
+            "in the lobby at seven",
+            "at the station at six",
+            "in the restaurant at eight"
+          ],
+          "ru": [
+            "в холле в семь",
+            "на вокзале в шесть",
+            "в ресторане в восемь"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "Why do they need to book?",
+          "ru": "Почему нужно бронировать столик?"
+        },
+        "opts": {
+          "en": [
+            "the restaurant is busy",
+            "it's a holiday",
+            "the restaurant is small"
+          ],
+          "ru": [
+            "в ресторане много народу",
+            "праздник",
+            "ресторан маленький"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Nobody can come", "ru": "Никто не может прийти"},
+    "names": ["민수", "은지", "은지가", "지은", "지은은", "현우"],
+    "lines": [
+      {"who": "text", "s": "지은은 지난달부터 새 아파트에 살아요.", "tok": [], "r": "Jieuneun jinandalbuteo sae apateue sarayo.", "t": {"en": "Since last month Jieun has been living in a new flat.", "ru": "С прошлого месяца Джиын живёт в новой квартире."}},
+      {"who": "text", "s": "그래서 친구들에게 메시지를 보냈어요. “토요일 저녁 일곱 시에 우리 집에서 집들이를 할까요?”", "tok": [], "r": "Geuraeseo chingudeurege mesijireul bonaesseoyo. “Toyoil jeonyeok ilgop sie uri jibeseo jipdeurireul halkkayo?”", "t": {"en": "So she sent her friends a message: “Shall we have a housewarming at my place on Saturday at seven?”", "ru": "И она написала друзьям: «Может, устроим новоселье в субботу в семь у меня?»"}},
+      {"who": "text", "s": "민수: “미안해요, 그날 일이 생겼어요.”", "tok": [], "r": "Minsu: “Mianhaeyo, geunal iri saenggyeosseoyo.”", "t": {"en": "Minsu: “Sorry, something's come up that day.”", "ru": "Минсу: «Прости, в этот день у меня дела»."}},
+      {"who": "text", "s": "현우: “글쎄요… 이번 주는 바쁘니까 다음에 갈게요.”", "tok": [], "r": "Hyeonu: “Geulsseyo… ibeon juneun bappeunikka daeume galgeyo.”", "t": {"en": "Hyunwoo: “Hmm… I'm busy this week, so next time.”", "ru": "Хёну: «Даже не знаю… На этой неделе я занят, так что в другой раз»."}},
+      {"who": "text", "s": "은지: “미안해요. 그날 결혼식이 있어요.”", "tok": [], "r": "Eunji: “Mianhaeyo. Geunal gyeolhonsigi isseoyo.”", "t": {"en": "Eunji: “Sorry. I've got a wedding that day.”", "ru": "Ынджи: «Извини. У меня в этот день свадьба»."}},
+      {"who": "text", "s": "지은은 조금 아쉬워요. 하지만 혼자 음식을 많이 준비했어요.", "tok": [], "r": "Jieuneun jogeum aswiwoyo. Hajiman honja eumsigeul mani junbihaesseoyo.", "t": {"en": "Jieun is a little disappointed. But she cooked lots of food anyway.", "ru": "Джиын немного расстроена. Но всё равно наготовила кучу еды."}},
+      {"who": "text", "s": "토요일 저녁 일곱 시, 갑자기 누가 왔어요.", "tok": [], "r": "Toyoil jeonyeok ilgop si, gapjagi nuga wasseoyo.", "t": {"en": "On Saturday at seven, someone suddenly turned up.", "ru": "В субботу ровно в семь вдруг кто-то пришёл."}},
+      {"who": "text", "s": "문을 열었어요. 민수, 현우, 은지가 꽃다발과 케이크를 가져왔어요!", "tok": [], "r": "Muneul yeoreosseoyo. Minsu, Hyeonu, Eunjiga kkotdabalgwa keikeureul gajyeowasseoyo!", "t": {"en": "She opened the door. Minsu, Hyunwoo and Eunji had brought flowers and a cake!", "ru": "Она открыла дверь – а там Минсу, Хёну и Ынджи с цветами и тортом!"}},
+      {"who": "text", "s": "“집들이 축하해요! 우리 다 왔어요!”", "tok": [], "r": "“Jipdeuri chukahaeyo! Uri da wasseoyo!”", "t": {"en": "“Happy housewarming! We're all here!”", "ru": "«С новосельем! Мы все пришли!»"}},
+      {"who": "text", "s": "지은: “어서 오세요! 음식이 많으니까 다 같이 먹어요!”", "tok": [], "r": "Jieun: “Eoseo oseyo! Eumsigi maneunikka da gachi meogeoyo!”", "t": {"en": "Jieun: “Come in! There's plenty of food, so let's all eat together!”", "ru": "Джиын: «Заходите! Еды много, так что едим все вместе!»"}}
+    ],
+    "questions": [
+      {"q": {"en": "Why did Jieun invite her friends?", "ru": "Зачем Джиын позвала друзей?"}, "opts": {"en": ["For her birthday", "For a wedding", "For a housewarming"], "ru": ["На день рождения", "На свадьбу", "На новоселье"]}, "a": 2},
+      {"q": {"en": "What did Eunji say she had that day?", "ru": "Что, по словам Ынджи, у неё в тот день?"}, "opts": {"en": ["A wedding", "Work", "An exam"], "ru": ["Свадьба", "Работа", "Экзамен"]}, "a": 0},
+      {"q": {"en": "What happened at seven on Saturday?", "ru": "Что случилось в субботу в семь?"}, "opts": {"en": ["Jieun went out", "All the friends came", "The party was cancelled"], "ru": ["Джиын ушла из дома", "Пришли все друзья", "Новоселье отменили"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u20s1", "words": ["yejeong", "ibeon", "daeum_dal", "naenyeon", "najunge", "mirae", "apeuro", "eonjenga", "mokpyo", "kkum", "barada", "wonhada", "huimang", "gyeolsimhada", "hwaksilhada", "yuhak", "gyeolhonhada", "euntoehada", "moeuda", "mianhada", "geunal"], "grammar": []},
+    {"key": "u20s2", "words": ["chodaehada", "chodaejang", "nolleo_oda", "deulleuda", "sigan", "sigani_itda", "hangahada", "geulsseyo", "geojeolhada", "aswipda", "iri_saenggida", "chwisohada", "daeume", "mesiji", "dapjang"], "grammar": ["eunikka"]},
+    {"key": "u20s3", "words": ["yaksok", "jeonghada", "jangso", "naljja", "yoil", "pyeongil", "more", "ittaga", "hamkke", "robi", "gidarida", "neutda", "gapjagi", "yeollakhada", "ijeobeorida"], "grammar": ["eulkkayo"]},
+    {"key": "u20s4", "words": ["moim", "junbihada", "chukahada", "gyeolhonsik", "joreop", "jipdeuri", "doljanchi", "songbyeolhoe", "hwanyeonghoe", "hoesik", "dongchanghoe", "ginyeomil", "keuriseumaseu", "yeonmal", "saehae", "saehae_bok_mani_badeuseyo", "kkotdabal", "deryeooda", "gajyeooda"], "grammar": []}
+  ]
+}

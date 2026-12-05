@@ -1,0 +1,988 @@
+{
+  "id": "u23",
+  "level": "B1",
+  "place": "school",
+  "title": {
+    "en": "Never too late to learn",
+    "ru": "Век живи – век учись"
+  },
+  "words": [
+    {"id": "jeongong", "w": "전공", "r": "jeongong", "k": "", "g": "", "t": {"en": ["major", "subject"], "ru": ["специальность", "профиль"]}, "pic": ""},
+    {"id": "siheom", "w": "시험", "r": "siheom", "k": "", "g": "", "t": {"en": ["exam", "test"], "ru": ["экзамен", "контрольная"]}, "pic": ""},
+    {"id": "gyosil", "w": "교실", "r": "gyosil", "k": "", "g": "", "t": {"en": ["classroom"], "ru": ["класс", "аудитория"]}, "pic": ""},
+    {"id": "daneo", "w": "단어", "r": "daneo", "k": "", "g": "", "t": {"en": ["word"], "ru": ["слово"]}, "pic": ""},
+    {"id": "munbeop", "w": "문법", "r": "munbeop", "k": "", "g": "", "t": {"en": ["grammar"], "ru": ["грамматика"]}, "pic": ""},
+    {"id": "bareum", "w": "발음", "r": "bareum", "k": "", "g": "", "t": {"en": ["pronunciation"], "ru": ["произношение"]}, "pic": ""},
+    {"id": "oeuda", "w": "외우다", "r": "oeuda", "k": "", "g": "", "t": {"en": ["to memorise", "to learn by heart"], "ru": ["учить наизусть", "запоминать"]}, "pic": "", "f": ["외울", "외워요", "외웠어요"]},
+    {"id": "bokseuphada", "w": "복습하다", "r": "bokseuphada", "k": "", "g": "", "t": {"en": ["to review", "to revise"], "ru": ["повторять пройденное"]}, "pic": ""},
+    {"id": "jilmun", "w": "질문", "r": "jilmun", "k": "", "g": "", "t": {"en": ["question"], "ru": ["вопрос"]}, "pic": ""},
+    {"id": "daedaphada", "w": "대답하다", "r": "daedaphada", "k": "", "g": "", "t": {"en": ["to answer", "to reply"], "ru": ["отвечать"]}, "pic": "", "f": ["대답했어요"]},
+    {"id": "hakgi", "w": "학기", "r": "hakgi", "k": "", "g": "", "t": {"en": ["semester", "term"], "ru": ["семестр"]}, "pic": ""},
+    {"id": "seongjeok", "w": "성적", "r": "seongjeok", "k": "", "g": "", "t": {"en": ["grades", "marks"], "ru": ["оценки", "успеваемость"]}, "pic": ""},
+    {"id": "yeolsimhi", "w": "열심히", "r": "yeolsimhi", "k": "", "g": "", "t": {"en": ["hard", "diligently"], "ru": ["усердно", "старательно"]}, "pic": ""},
+    {"id": "teullida", "w": "틀리다", "r": "teullida", "k": "", "g": "", "t": {"en": ["to be wrong", "to get wrong"], "ru": ["ошибаться", "быть неправильным"]}, "pic": "", "f": ["틀려", "틀려도", "틀렸어요"]},
+    {"id": "matda", "w": "맞다", "r": "matda", "k": "", "g": "", "t": {"en": ["to be right", "to be correct"], "ru": ["быть правильным", "верно"]}, "pic": ""},
+    {"id": "gongbubeop", "w": "공부법", "r": "gongbubeop", "k": "", "g": "", "t": {"en": ["study method"], "ru": ["способ учиться", "методика"]}, "pic": ""},
+    {"id": "yeseupada", "w": "예습하다", "r": "yeseupada", "k": "", "g": "", "t": {"en": ["to prepare for class"], "ru": ["готовиться к уроку заранее"]}, "pic": ""},
+    {"id": "sueobeul_deutda", "w": "수업을 듣다", "r": "sueobeul deutda", "k": "", "g": "", "t": {"en": ["to take a class"], "ru": ["посещать занятия", "слушать лекцию"]}, "pic": ""},
+    {"id": "gangui", "w": "강의", "r": "gangui", "k": "", "g": "", "t": {"en": ["lecture"], "ru": ["лекция"]}, "pic": "lecture_hall"},
+    {"id": "gangsa", "w": "강사", "r": "gangsa", "k": "", "g": "", "t": {"en": ["instructor", "lecturer"], "ru": ["преподаватель"]}, "pic": ""},
+    {"id": "hakjeom", "w": "학점", "r": "hakjeom", "k": "", "g": "", "t": {"en": ["credit", "grade (university)"], "ru": ["зачётная единица", "оценка"]}, "pic": ""},
+    {"id": "gwamok", "w": "과목", "r": "gwamok", "k": "", "g": "", "t": {"en": ["subject"], "ru": ["предмет"]}, "pic": ""},
+    {"id": "pilsu_gwamok", "w": "필수 과목", "r": "pilsu gwamok", "k": "", "g": "", "t": {"en": ["compulsory subject"], "ru": ["обязательный предмет"]}, "pic": ""},
+    {"id": "seontaek_gwamok", "w": "선택 과목", "r": "seontaek gwamok", "k": "", "g": "", "t": {"en": ["elective"], "ru": ["предмет по выбору"]}, "pic": ""},
+    {"id": "sugang_sincheong", "w": "수강 신청", "r": "sugang sincheong", "k": "", "g": "", "t": {"en": ["course registration"], "ru": ["запись на курсы"]}, "pic": ""},
+    {"id": "gyojae", "w": "교재", "r": "gyojae", "k": "", "g": "", "t": {"en": ["teaching materials", "coursebook"], "ru": ["учебные материалы", "учебник"]}, "pic": ""},
+    {"id": "balpyo", "w": "발표", "r": "balpyo", "k": "", "g": "", "t": {"en": ["presentation"], "ru": ["выступление", "презентация"]}, "pic": ""},
+    {"id": "balpyohada", "w": "발표하다", "r": "balpyohada", "k": "", "g": "", "t": {"en": ["to give a presentation"], "ru": ["выступать с докладом"]}, "pic": ""},
+    {"id": "junggangosa", "w": "중간고사", "r": "junggangosa", "k": "", "g": "", "t": {"en": ["midterm exam"], "ru": ["промежуточный экзамен"]}, "pic": ""},
+    {"id": "gimalgosa", "w": "기말고사", "r": "gimalgosa", "k": "", "g": "", "t": {"en": ["final exam"], "ru": ["итоговый экзамен"]}, "pic": ""},
+    {"id": "siheomeul_boda", "w": "시험을 보다", "r": "siheomeul boda", "k": "", "g": "", "t": {"en": ["to take an exam"], "ru": ["сдавать экзамен"]}, "pic": ""},
+    {"id": "siheome_butda", "w": "시험에 붙다", "r": "siheome butda", "k": "", "g": "", "t": {"en": ["to pass an exam"], "ru": ["сдать экзамен"]}, "pic": ""},
+    {"id": "siheome_tteoreojida", "w": "시험에 떨어지다", "r": "siheome tteoreojida", "k": "", "g": "", "t": {"en": ["to fail an exam"], "ru": ["провалить экзамен"]}, "pic": ""},
+    {"id": "janghakgeum", "w": "장학금", "r": "janghakgeum", "k": "", "g": "", "t": {"en": ["scholarship"], "ru": ["стипендия"]}, "pic": ""},
+    {"id": "deungnokgeum", "w": "등록금", "r": "deungnokgeum", "k": "", "g": "", "t": {"en": ["tuition fees"], "ru": ["плата за обучение"]}, "pic": ""},
+    {"id": "joreopada", "w": "졸업하다", "r": "joreopada", "k": "", "g": "", "t": {"en": ["to graduate"], "ru": ["окончить (учебное заведение)"]}, "pic": "graduation_cap"},
+    {"id": "joreopjang", "w": "졸업장", "r": "joreopjang", "k": "", "g": "", "t": {"en": ["diploma"], "ru": ["диплом"]}, "pic": "diploma"},
+    {"id": "hagwi", "w": "학위", "r": "hagwi", "k": "", "g": "", "t": {"en": ["degree"], "ru": ["учёная степень"]}, "pic": "thermometer"},
+    {"id": "seoksa", "w": "석사", "r": "seoksa", "k": "", "g": "", "t": {"en": ["master's degree"], "ru": ["магистратура", "магистр"]}, "pic": ""},
+    {"id": "baksa", "w": "박사", "r": "baksa", "k": "", "g": "", "t": {"en": ["doctorate", "PhD"], "ru": ["доктор наук", "аспирантура"]}, "pic": ""},
+    {"id": "yuhaksaeng", "w": "유학생", "r": "yuhaksaeng", "k": "", "g": "", "t": {"en": ["international student"], "ru": ["иностранный студент"]}, "pic": ""},
+    {"id": "eohangnyeonsu", "w": "어학연수", "r": "eohangnyeonsu", "k": "", "g": "", "t": {"en": ["language course abroad"], "ru": ["языковая стажировка"]}, "pic": ""},
+    {"id": "gwaoe", "w": "과외", "r": "gwaoe", "k": "", "g": "", "t": {"en": ["private tutoring"], "ru": ["репетиторство"]}, "pic": ""},
+    {"id": "gisuksa", "w": "기숙사", "r": "gisuksa", "k": "", "g": "", "t": {"en": ["dormitory"], "ru": ["общежитие"]}, "pic": "dormitory"},
+    {"id": "jipjunghada", "w": "집중하다", "r": "jipjunghada", "k": "", "g": "", "t": {"en": ["to concentrate"], "ru": ["сосредоточиться"]}, "pic": ""},
+    {"id": "ihaeryeok", "w": "이해력", "r": "ihaeryeok", "k": "", "g": "", "t": {"en": ["comprehension"], "ru": ["понимание", "способность понимать"]}, "pic": ""},
+    {"id": "amgihada", "w": "암기하다", "r": "amgihada", "k": "", "g": "", "t": {"en": ["to memorise by heart"], "ru": ["заучивать"]}, "pic": ""},
+    {"id": "banbokada", "w": "반복하다", "r": "banbokada", "k": "", "g": "", "t": {"en": ["to repeat"], "ru": ["повторять"]}, "pic": ""},
+    {"id": "sillyeogi_neulda", "w": "실력이 늘다", "r": "sillyeogi neulda", "k": "", "g": "", "t": {"en": ["to improve (one's skills)"], "ru": ["подтянуть уровень", "стать лучше"]}, "pic": ""},
+    {"id": "hyangsangdoeda", "w": "향상되다", "r": "hyangsangdoeda", "k": "", "g": "", "t": {"en": ["to improve"], "ru": ["улучшаться"]}, "pic": ""},
+    {"id": "noryeokada", "w": "노력하다", "r": "noryeokada", "k": "", "g": "", "t": {"en": ["to make an effort"], "ru": ["стараться", "прилагать усилия"]}, "pic": ""},
+    {"id": "noryeok", "w": "노력", "r": "noryeok", "k": "", "g": "", "t": {"en": ["effort"], "ru": ["усилие", "старание"]}, "pic": ""},
+    {"id": "kkujunhi", "w": "꾸준히", "r": "kkujunhi", "k": "", "g": "", "t": {"en": ["steadily", "consistently"], "ru": ["постоянно", "регулярно"]}, "pic": ""},
+    {"id": "geeureuda", "w": "게으르다", "r": "geeureuda", "k": "", "g": "", "t": {"en": ["to be lazy"], "ru": ["быть ленивым"]}, "pic": "", "f": ["게으름을"]},
+    {"id": "bujireonhada", "w": "부지런하다", "r": "bujireonhada", "k": "", "g": "", "t": {"en": ["to be diligent"], "ru": ["быть усердным", "трудолюбивым"]}, "pic": ""},
+    {"id": "byeorakchigi", "w": "벼락치기", "r": "byeorakchigi", "k": "", "g": "", "t": {"en": ["cramming"], "ru": ["зубрёжка в последний момент"]}, "pic": ""},
+    {"id": "bameul_saeuda", "w": "밤을 새우다", "r": "bameul saeuda", "k": "", "g": "", "t": {"en": ["to stay up all night"], "ru": ["не спать всю ночь"]}, "pic": ""},
+    {"id": "jisik", "w": "지식", "r": "jisik", "k": "", "g": "", "t": {"en": ["knowledge"], "ru": ["знания"]}, "pic": ""},
+    {"id": "baeum", "w": "배움", "r": "baeum", "k": "", "g": "", "t": {"en": ["learning"], "ru": ["учёба", "обучение"]}, "pic": ""},
+    {"id": "gyoyuk", "w": "교육", "r": "gyoyuk", "k": "", "g": "", "t": {"en": ["education"], "ru": ["образование"]}, "pic": ""},
+    {"id": "hakseup", "w": "학습", "r": "hakseup", "k": "", "g": "", "t": {"en": ["learning", "study"], "ru": ["обучение", "учёба"]}, "pic": ""},
+    {"id": "mokpyoreul_seuda", "w": "목표를 세우다", "r": "mokpyoreul seuda", "k": "", "g": "", "t": {"en": ["to set a goal"], "ru": ["поставить цель"]}, "pic": ""},
+    {"id": "gyehoegeul_seuda", "w": "계획을 세우다", "r": "gyehoegeul seuda", "k": "", "g": "", "t": {"en": ["to make a plan"], "ru": ["составить план"]}, "pic": ""},
+    {"id": "jagyeokjeung", "w": "자격증", "r": "jagyeokjeung", "k": "", "g": "", "t": {"en": ["certificate", "qualification"], "ru": ["сертификат", "свидетельство о квалификации"]}, "pic": ""},
+    {"id": "mogugeo", "w": "모국어", "r": "mogugeo", "k": "", "g": "", "t": {"en": ["mother tongue"], "ru": ["родной язык"]}, "pic": ""},
+    {"id": "hoehwa", "w": "회화", "r": "hoehwa", "k": "", "g": "", "t": {"en": ["conversation (practice)"], "ru": ["разговорная практика"]}, "pic": ""},
+    {"id": "deutgi", "w": "듣기", "r": "deutgi", "k": "", "g": "", "t": {"en": ["listening"], "ru": ["аудирование"]}, "pic": ""},
+    {"id": "malhagi", "w": "말하기", "r": "malhagi", "k": "", "g": "", "t": {"en": ["speaking"], "ru": ["говорение"]}, "pic": ""},
+    {"id": "ikgi", "w": "읽기", "r": "ikgi", "k": "", "g": "", "t": {"en": ["reading"], "ru": ["чтение"]}, "pic": ""},
+    {"id": "sseugi", "w": "쓰기", "r": "sseugi", "k": "", "g": "", "t": {"en": ["writing"], "ru": ["письмо"]}, "pic": ""},
+    {"id": "seolmyeonghada", "w": "설명하다", "r": "seolmyeonghada", "k": "", "g": "", "t": {"en": ["to explain"], "ru": ["объяснять"]}, "pic": "", "f": ["설명은", "설명할"]},
+    {"id": "yemun", "w": "예문", "r": "yemun", "k": "", "g": "", "t": {"en": ["example sentence"], "ru": ["пример (предложение)"]}, "pic": ""},
+    {"id": "teullin_bubun", "w": "틀린 부분", "r": "teullin bubun", "k": "", "g": "", "t": {"en": ["mistake (the wrong part)"], "ru": ["ошибка", "неправильное место"]}, "pic": ""},
+    {"id": "memohada", "w": "메모하다", "r": "memohada", "k": "", "g": "", "t": {"en": ["to take notes"], "ru": ["записывать", "делать заметки"]}, "pic": ""},
+    {"id": "pilgihada", "w": "필기하다", "r": "pilgihada", "k": "", "g": "", "t": {"en": ["to take notes (in class)"], "ru": ["конспектировать"]}, "pic": "", "f": ["필기를"]},
+    {"id": "gyeolseokada", "w": "결석하다", "r": "gyeolseokada", "k": "", "g": "", "t": {"en": ["to be absent"], "ru": ["пропускать (занятия)"]}, "pic": ""},
+    {"id": "gaegang", "w": "개강", "r": "gaegang", "k": "", "g": "", "t": {"en": ["start of term"], "ru": ["начало семестра"]}, "pic": ""},
+    {"id": "hyuhakada", "w": "휴학하다", "r": "hyuhakada", "k": "", "g": "", "t": {"en": ["to take time off school"], "ru": ["взять академический отпуск"]}, "pic": "", "f": ["휴학했어요"]},
+    {"id": "jeongonghada", "w": "전공하다", "r": "jeongonghada", "k": "", "g": "", "t": {"en": ["to major in"], "ru": ["специализироваться"]}, "pic": ""},
+    {"id": "iphaksiheom", "w": "입학시험", "r": "iphaksiheom", "k": "", "g": "", "t": {"en": ["entrance exam"], "ru": ["вступительный экзамен"]}, "pic": ""},
+    {"id": "suneung", "w": "수능", "r": "suneung", "k": "", "g": "", "t": {"en": ["college entrance exam (Korea)"], "ru": ["единый вступительный экзамен (в Корее)"]}, "pic": ""},
+    {"id": "gyeongjaeng", "w": "경쟁", "r": "gyeongjaeng", "k": "", "g": "", "t": {"en": ["competition"], "ru": ["конкуренция"]}, "pic": ""},
+    {"id": "gunggeumhada", "w": "궁금하다", "r": "gunggeumhada", "k": "", "g": "", "t": {"en": ["to be curious"], "ru": ["интересно", "любопытно"]}, "pic": ""},
+    {"id": "hogisim", "w": "호기심", "r": "hogisim", "k": "", "g": "", "t": {"en": ["curiosity"], "ru": ["любопытство"]}, "pic": ""},
+    {"id": "jaeneung", "w": "재능", "r": "jaeneung", "k": "", "g": "", "t": {"en": ["talent"], "ru": ["талант"]}, "pic": ""},
+    {"id": "eohwi", "w": "어휘", "r": "eohwi", "k": "", "g": "", "t": {"en": ["vocabulary"], "ru": ["лексика", "словарный запас"]}, "pic": ""},
+    {"id": "ollain_gangui", "w": "온라인 강의", "r": "ollain gangui", "k": "", "g": "", "t": {"en": ["online course"], "ru": ["онлайн-курс"]}, "pic": ""},
+    {"id": "seongjeokpyo", "w": "성적표", "r": "seongjeokpyo", "k": "", "g": "", "t": {"en": ["report card"], "ru": ["табель успеваемости"]}, "pic": ""},
+    {"id": "suganghada", "w": "수강하다", "r": "suganghada", "k": "", "g": "", "t": {"en": ["to take (a course)"], "ru": ["проходить курс", "записаться на курс"]}, "pic": ""},
+    {"id": "hakseupja", "w": "학습자", "r": "hakseupja", "k": "", "g": "", "t": {"en": ["learner"], "ru": ["учащийся"]}, "pic": ""},
+    {"id": "keoninghada", "w": "커닝하다", "r": "keoninghada", "k": "", "g": "", "t": {"en": ["to cheat in an exam"], "ru": ["списывать"]}, "pic": ""},
+    {"id": "seongjeogi_oreuda", "w": "성적이 오르다", "r": "seongjeogi oreuda", "k": "", "g": "", "t": {"en": ["grades go up"], "ru": ["оценки улучшаются"]}, "pic": ""},
+    {"id": "woneomin", "w": "원어민", "r": "woneomin", "k": "", "g": "", "t": {"en": ["native speaker"], "ru": ["носитель языка"]}, "pic": ""},
+    {"id": "jeongdap", "w": "정답", "r": "jeongdap", "k": "", "g": "", "t": {"en": ["correct answer"], "ru": ["правильный ответ"]}, "pic": ""},
+    {"id": "munjereul_pulda", "w": "문제를 풀다", "r": "munjereul pulda", "k": "", "g": "", "t": {"en": ["to solve a problem"], "ru": ["решать задачу"]}, "pic": ""},
+    {"id": "siheom_beomwi", "w": "시험 범위", "r": "siheom beomwi", "k": "", "g": "", "t": {"en": ["exam material (what the exam covers)"], "ru": ["материал к экзамену"]}, "pic": ""},
+    {"id": "dokakada", "w": "독학하다", "r": "dokakada", "k": "", "g": "", "t": {"en": ["to teach oneself"], "ru": ["учиться самостоятельно"]}, "pic": ""},
+    {"id": "hageop", "w": "학업", "r": "hageop", "k": "", "g": "", "t": {"en": ["studies", "schoolwork"], "ru": ["учёба"]}, "pic": ""},
+    {"id": "jinhakada", "w": "진학하다", "r": "jinhakada", "k": "", "g": "", "t": {"en": ["to go on to (higher education)"], "ru": ["поступать (в следующую ступень обучения)"]}, "pic": ""},
+    {"id": "dongari", "w": "동아리", "r": "dongari", "k": "", "g": "", "t": {"en": ["club (student)"], "ru": ["кружок", "студенческий клуб"]}, "pic": ""},
+    {"id": "kaempeoseu", "w": "캠퍼스", "r": "kaempeoseu", "k": "", "g": "", "t": {"en": ["campus"], "ru": ["кампус"]}, "pic": "campus"},
+    {"id": "gyoyang_gwamok", "w": "교양 과목", "r": "gyoyang gwamok", "k": "", "g": "", "t": {"en": ["general education course"], "ru": ["общеобразовательный предмет"]}, "pic": ""},
+    {"id": "kkeut", "w": "끝", "r": "kkeut", "k": "", "g": "", "t": {"en": ["end"], "ru": ["конец"]}, "pic": "", "f": ["끝까지", "끝에"]},
+    {"id": "saenggakhada", "w": "생각하다", "r": "saenggakhada", "k": "", "g": "", "t": {"en": ["to think"], "ru": ["думать", "считать"]}, "pic": "", "f": ["생각하지만", "생각해요"]},
+    {"id": "oreuda", "w": "오르다", "r": "oreuda", "k": "", "g": "", "t": {"en": ["to rise", "to go up"], "ru": ["расти", "подниматься"]}, "pic": "", "f": ["올라", "올라서", "올랐다", "올랐어요"]},
+    {"id": "gigan", "w": "기간", "r": "gigan", "k": "", "g": "", "t": {"en": ["period", "term"], "ru": ["период", "срок"]}, "pic": "", "f": ["기간에는"]},
+    {"id": "ingi", "w": "인기", "r": "ingi", "k": "", "g": "", "t": {"en": ["popularity"], "ru": ["популярность"]}, "pic": ""},
+    {"id": "magamdoeda", "w": "마감되다", "r": "magamdoeda", "k": "", "g": "", "t": {"en": ["to close", "to fill up (enrolment)"], "ru": ["закрываться (о записи)", "заканчиваться"]}, "pic": "", "f": ["마감돼요"]},
+    {"id": "tteut", "w": "뜻", "r": "tteut", "k": "", "g": "", "t": {"en": ["meaning", "sense"], "ru": ["значение", "смысл"]}, "pic": "", "f": ["뜻을"]},
+    {"id": "mangchida", "w": "망치다", "r": "mangchida", "k": "", "g": "", "t": {"en": ["to ruin", "to mess up (an exam)"], "ru": ["портить", "завалить (экзамен)"]}, "pic": "", "f": ["망쳐서", "망칠까"]},
+    {"id": "gwajeong", "w": "과정", "r": "gwajeong", "k": "", "g": "", "t": {"en": ["course", "programme (석사 과정 – master's)"], "ru": ["курс", "программа (석사 과정 – магистратура)"]}, "pic": "", "f": ["과정에"]},
+    {"id": "hyogwajeogida", "w": "효과적이다", "r": "hyogwajeogida", "k": "", "g": "", "t": {"en": ["to be effective"], "ru": ["быть эффективным"]}, "pic": "", "f": ["효과적이에요"]},
+    {"id": "hwaldong", "w": "활동", "r": "hwaldong", "k": "", "g": "", "t": {"en": ["activity"], "ru": ["деятельность", "занятия"]}, "pic": "", "f": ["활동을"]},
+    {"id": "hakgwa", "w": "학과", "r": "hakgwa", "k": "", "g": "", "t": {"en": ["department (at university)"], "ru": ["факультет", "кафедра"]}, "pic": ""},
+    {"id": "tongyeoksa", "w": "통역사", "r": "tongyeoksa", "k": "", "g": "", "t": {"en": ["interpreter"], "ru": ["устный переводчик"]}, "pic": "", "f": ["통역사로"]},
+    {"id": "anda", "w": "앉다", "r": "anda", "k": "", "g": "", "t": {"en": ["to sit", "to sit down"], "ru": ["сидеть", "садиться"]}, "pic": "", "f": ["앉아", "앉으세요"]},
+    {"id": "sori", "w": "소리", "r": "sori", "k": "", "g": "", "t": {"en": ["sound", "voice"], "ru": ["звук", "голос"]}, "pic": "", "f": ["소리로"]},
+    {"id": "geokjeongdoeda", "w": "걱정되다", "r": "geokjeongdoeda", "k": "", "g": "", "t": {"en": ["to be worried"], "ru": ["волноваться", "беспокоиться"]}, "pic": "", "f": ["걱정돼서", "걱정돼요"]}
+  ],
+  "grammar": [
+    {
+      "id": "a_boda_try",
+      "title": {
+        "en": "Have a go: -아/어 보다",
+        "ru": "Попробовать: -아/어 보다"
+      },
+      "note": {
+        "en": "Put 보다 after the -아/어 form of a verb to say \"try doing, give it a go\": 먹어 보세요 – \"try it\", 가 봤어요 – \"I've been there (and seen it)\". The choice of -아 or -어 is the same as in -아요/-어요: 가 보다, 먹어 보다, 해 보다. With 적이 있다 it is the usual way to ask about experience: 가 본 적이 있어요?",
+        "ru": "Глагол 보다 после формы на -아/어 значит «попробовать сделать»: 먹어 보세요 – «попробуй», 가 봤어요 – «я там бывал». -아 или -어 выбираем так же, как в -아요/-어요: 가 보다, 먹어 보다, 해 보다. Вместе с 적이 있다 это обычный способ спросить об опыте: 가 본 적이 있어요? – «Бывать там приходилось?»"
+      },
+      "table": [
+        [
+          "가다",
+          "가 보세요"
+        ],
+        [
+          "먹다",
+          "먹어 보세요"
+        ],
+        [
+          "하다",
+          "해 보세요"
+        ],
+        [
+          "입다",
+          "입어 봤어요"
+        ],
+        [
+          "듣다",
+          "들어 봤어요"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "모르는 단어는 사전에서 찾아 보세요.",
+          "t": {
+            "en": "Look up the words you don't know in a dictionary.",
+            "ru": "Незнакомые слова поищи в словаре."
+          }
+        },
+        {
+          "s": "한국 노래로 공부해 봤어요?",
+          "t": {
+            "en": "Have you tried studying with Korean songs?",
+            "ru": "Ты пробовал учить корейский по песням?"
+          }
+        },
+        {
+          "s": "이 문법은 어려운데 한번 써 보고 싶어요.",
+          "t": {
+            "en": "This grammar is hard, but I want to try using it.",
+            "ru": "Эта конструкция трудная, но я хочу попробовать её написать."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "이 김치 한번 ___ 보세요. (먹다)",
+          "a": "먹어",
+          "opts": [
+            "먹어",
+            "먹아",
+            "먹고"
+          ],
+          "t": {
+            "en": "Try this kimchi.",
+            "ru": "Попробуй это кимчхи."
+          },
+          "why": {
+            "en": "먹 → 먹어 보다",
+            "ru": "먹 → 먹어 보다"
+          }
+        },
+        {
+          "s": "제주도에 ___ 본 적이 있어요? (가다)",
+          "a": "가",
+          "opts": [
+            "가",
+            "가서",
+            "가고"
+          ],
+          "t": {
+            "en": "Have you ever been to Jeju Island?",
+            "ru": "Ты бывал на Чеджудо?"
+          },
+          "why": {
+            "en": "가 + 아 → 가 보다",
+            "ru": "가 + 아 → 가 보다"
+          }
+        },
+        {
+          "s": "이 문법으로 문장을 ___ 보세요. (만들다)",
+          "a": "만들어",
+          "opts": [
+            "만들어",
+            "만들아",
+            "만들"
+          ],
+          "t": {
+            "en": "Try making a sentence with this grammar.",
+            "ru": "Попробуй составить предложение с этой конструкцией."
+          },
+          "why": {
+            "en": "만들 → 만들어 보다",
+            "ru": "만들 → 만들어 보다"
+          }
+        },
+        {
+          "s": "그 옷을 ___ 봤는데 너무 작았어요. (입다)",
+          "a": "입어",
+          "opts": [
+            "입어",
+            "입아",
+            "입고"
+          ],
+          "t": {
+            "en": "I tried those clothes on, but they were too small.",
+            "ru": "Я примерил эту вещь, но она оказалась мала."
+          },
+          "why": {
+            "en": "입 → 입어 봤어요",
+            "ru": "입 → 입어 봤어요"
+          }
+        },
+        {
+          "s": "이 노래 ___ 봤어요? 정말 좋아요. (듣다)",
+          "a": "들어",
+          "opts": [
+            "들어",
+            "듣어",
+            "들"
+          ],
+          "t": {
+            "en": "Have you heard this song? It's really good.",
+            "ru": "Слышал эту песню? Она чудесная."
+          },
+          "why": {
+            "en": "ㄷ becomes ㄹ: 들어 보다",
+            "ru": "ㄷ меняется на ㄹ: 들어 보다"
+          }
+        },
+        {
+          "s": "한국어로 일기를 ___ 보세요. (쓰다)",
+          "a": "써",
+          "opts": [
+            "써",
+            "쓰어",
+            "쓰아"
+          ],
+          "t": {
+            "en": "Try keeping a diary in Korean.",
+            "ru": "Попробуй вести дневник по-корейски."
+          },
+          "why": {
+            "en": "쓰 + 어 → 써 보다",
+            "ru": "쓰 + 어 → 써 보다"
+          }
+        },
+        {
+          "s": "발음이 어려우면 천천히 ___ 보세요. (하다)",
+          "a": "해",
+          "opts": [
+            "해",
+            "하",
+            "하어"
+          ],
+          "t": {
+            "en": "If the pronunciation is hard, try saying it slowly.",
+            "ru": "Если с произношением трудно, попробуй говорить медленно."
+          },
+          "why": {
+            "en": "하다 → 해 보다",
+            "ru": "하다 → 해 보다"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eumyeonseo",
+      "title": {
+        "en": "While: -(으)면서",
+        "ru": "Одновременно: -(으)면서"
+      },
+      "note": {
+        "en": "-(으)면서 joins two actions that one person does at the same time: 음악을 들으면서 공부해요 – \"I study while listening to music\". Add 면서 after a vowel or ㄹ and 으면서 after a consonant. 듣다 and 걷다 change ㄷ to ㄹ: 들으면서, 걸으면서. Both actions must have the same subject.",
+        "ru": "-(으)면서 соединяет два действия, которые один человек делает одновременно: 음악을 들으면서 공부해요 – «Я занимаюсь под музыку». После гласной или ㄹ добавляем 면서, после согласной – 으면서. У 듣다 и 걷다 ㄷ меняется на ㄹ: 들으면서, 걸으면서. Делать оба действия должен один и тот же человек."
+      },
+      "table": [
+        [
+          "듣다",
+          "들으면서"
+        ],
+        [
+          "먹다",
+          "먹으면서"
+        ],
+        [
+          "걷다",
+          "걸으면서"
+        ],
+        [
+          "일하다",
+          "일하면서"
+        ],
+        [
+          "만들다",
+          "만들면서"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "저는 음악을 들으면서 공부해요.",
+          "t": {
+            "en": "I study while listening to music.",
+            "ru": "Я занимаюсь под музыку."
+          }
+        },
+        {
+          "s": "일하면서 대학교에 다녀요.",
+          "t": {
+            "en": "I go to university while working.",
+            "ru": "Я и работаю, и учусь в университете."
+          }
+        },
+        {
+          "s": "밥을 먹으면서 책을 읽지 마세요.",
+          "t": {
+            "en": "Don't read while you're eating.",
+            "ru": "Не читай за едой."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "저는 음악을 ___ 공부해요. (듣다)",
+          "a": "들으면서",
+          "opts": [
+            "들으면서",
+            "듣으면서",
+            "듣면서"
+          ],
+          "t": {
+            "en": "I study while listening to music.",
+            "ru": "Я занимаюсь под музыку."
+          },
+          "why": {
+            "en": "ㄷ → ㄹ: 들 + 으면서",
+            "ru": "ㄷ → ㄹ: 들 + 으면서"
+          }
+        },
+        {
+          "s": "커피를 ___ 숙제를 해요. (마시다)",
+          "a": "마시면서",
+          "opts": [
+            "마시면서",
+            "마시으면서",
+            "마셔면서"
+          ],
+          "t": {
+            "en": "I do my homework over a coffee.",
+            "ru": "Я делаю домашку за чашкой кофе."
+          },
+          "why": {
+            "en": "vowel stem: 마시 + 면서",
+            "ru": "основа на гласную: 마시 + 면서"
+          }
+        },
+        {
+          "s": "밥을 ___ 책을 읽지 마세요. (먹다)",
+          "a": "먹으면서",
+          "opts": [
+            "먹으면서",
+            "먹면서",
+            "먹어면서"
+          ],
+          "t": {
+            "en": "Don't read while you're eating.",
+            "ru": "Не читай за едой."
+          },
+          "why": {
+            "en": "consonant stem: 먹 + 으면서",
+            "ru": "основа на согласную: 먹 + 으면서"
+          }
+        },
+        {
+          "s": "저는 ___ 대학교에 다녀요. (일하다)",
+          "a": "일하면서",
+          "opts": [
+            "일하면서",
+            "일하으면서",
+            "일해면서"
+          ],
+          "t": {
+            "en": "I go to university while working.",
+            "ru": "Я учусь в университете и одновременно работаю."
+          },
+          "why": {
+            "en": "vowel stem: 일하 + 면서",
+            "ru": "основа на гласную: 일하 + 면서"
+          }
+        },
+        {
+          "s": "동생은 노래를 ___ 요리를 해요. (하다)",
+          "a": "하면서",
+          "opts": [
+            "하면서",
+            "해면서",
+            "하으면서"
+          ],
+          "t": {
+            "en": "My sister sings while she cooks.",
+            "ru": "Сестра поёт, пока готовит."
+          },
+          "why": {
+            "en": "하 + 면서",
+            "ru": "하 + 면서"
+          }
+        },
+        {
+          "s": "공원을 ___ 단어를 외워요. (걷다)",
+          "a": "걸으면서",
+          "opts": [
+            "걸으면서",
+            "걷으면서",
+            "걷면서"
+          ],
+          "t": {
+            "en": "I memorise words while walking in the park.",
+            "ru": "Я учу слова, гуляя по парку."
+          },
+          "why": {
+            "en": "ㄷ → ㄹ: 걸 + 으면서",
+            "ru": "ㄷ → ㄹ: 걸 + 으면서"
+          }
+        },
+        {
+          "s": "그 가수는 춤을 ___ 노래해요. (추다)",
+          "a": "추면서",
+          "opts": [
+            "추면서",
+            "추으면서",
+            "춰면서"
+          ],
+          "t": {
+            "en": "That singer dances while singing.",
+            "ru": "Этот певец поёт и одновременно танцует."
+          },
+          "why": {
+            "en": "vowel stem: 추 + 면서",
+            "ru": "основа на гласную: 추 + 면서"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "저는 대학교에서 외국어를 전공해요.",
+      "tok": [],
+      "r": "Jeoneun daehakgyoeseo oegugeoreul jeongonghaeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm majoring in foreign languages at university.",
+          "I study foreign languages at university."
+        ],
+        "ru": [
+          "В университете я изучаю иностранные языки."
+        ]
+      }
+    },
+    {
+      "s": "다음 주에 시험이 있어서 매일 도서관에 가요.",
+      "tok": [],
+      "r": "Daeum jue siheomi isseoseo maeil doseogwane gayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I have an exam next week, so I go to the library every day."
+        ],
+        "ru": [
+          "На следующей неделе у меня экзамен, поэтому я каждый день хожу в библиотеку."
+        ]
+      }
+    },
+    {
+      "s": "숙제를 다 하고 친구를 만날 거예요.",
+      "tok": [],
+      "r": "Sukjereul da hago chingureul mannal geoyeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'll finish all my homework and then meet a friend."
+        ],
+        "ru": [
+          "Сделаю всю домашку и пойду встречаться с другом."
+        ]
+      }
+    },
+    {
+      "s": "새 단어는 자기 전에 외우면 잘 기억나요.",
+      "tok": [],
+      "r": "Sae daneoneun jagi jeone oeumyeon jal gieongnayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "If you learn new words before bed, you remember them well."
+        ],
+        "ru": [
+          "Новые слова лучше запоминаются, если учить их перед сном."
+        ]
+      }
+    },
+    {
+      "s": "한국어 발음은 어렵지만 정말 재미있어요.",
+      "tok": [],
+      "r": "Hangugeo bareumeun eoryeopjiman jeongmal jaemiisseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Korean pronunciation is hard, but really fun."
+        ],
+        "ru": [
+          "Корейское произношение трудное, но очень интересное."
+        ]
+      }
+    },
+    {
+      "s": "모르는 단어가 있으면 선생님한테 질문하세요.",
+      "tok": [],
+      "r": "Moreuneun daneoga isseumyeon seonsaengnimhante jilmunhaseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "If there's a word you don't know, ask the teacher."
+        ],
+        "ru": [
+          "Если встретишь незнакомое слово, спроси преподавателя."
+        ]
+      }
+    },
+    {
+      "s": "학생들이 선생님의 질문에 열심히 대답했어요.",
+      "tok": [],
+      "r": "Haksaengdeuri seonsaengnimui jilmune yeolsimhi daedaphaesseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The students eagerly answered the teacher's questions."
+        ],
+        "ru": [
+          "Ученики старательно отвечали на вопросы учителя."
+        ]
+      }
+    },
+    {
+      "s": "이번 학기 성적이 지난 학기보다 좋아요.",
+      "tok": [],
+      "r": "Ibeon hakgi seongjeogi jinan hakgiboda joayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My grades this semester are better than last semester's."
+        ],
+        "ru": [
+          "Оценки в этом семестре лучше, чем в прошлом."
+        ]
+      }
+    },
+    {
+      "s": "실수해도 괜찮아요. 실수하면서 배워요.",
+      "tok": [],
+      "r": "Silsuhaedo gwaenchanayo. Silsuhamyeonseo baewoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "It's fine to make mistakes. We learn by making them."
+        ],
+        "ru": [
+          "Ошибаться не страшно. На ошибках учатся."
+        ]
+      }
+    },
+    {
+      "s": "시험에서 문제를 두 개 틀렸어요.",
+      "tok": [],
+      "r": "Siheomeseo munjereul du gae teullyeosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I got two questions wrong in the exam."
+        ],
+        "ru": [
+          "На экзамене я ошибся в двух заданиях."
+        ]
+      }
+    },
+    {
+      "s": "이 문장이 맞아요? 한번 봐 주세요.",
+      "tok": [],
+      "r": "I munjangi majayo? Hanbeon bwa juseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Is this sentence correct? Could you have a look?"
+        ],
+        "ru": [
+          "Это предложение правильное? Посмотри, пожалуйста."
+        ]
+      }
+    },
+    {
+      "s": "이 책은 쉬워서 하루에 다 읽었어요.",
+      "tok": [],
+      "r": "I chaegeun swiwoseo harue da ilgeosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This book was easy, so I read it all in one day."
+        ],
+        "ru": [
+          "Книга лёгкая, я прочитал её за день."
+        ]
+      }
+    },
+    {
+      "s": "수업이 끝난 후에 교실에서 복습했어요.",
+      "tok": [],
+      "r": "Sueobi kkeunnan hue gyosireseo bokseuphaesseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "After the lesson I revised in the classroom."
+        ],
+        "ru": [
+          "После урока я повторял материал прямо в классе."
+        ]
+      }
+    },
+    {
+      "s": "문법을 공부할 때 예문을 많이 써 보세요.",
+      "tok": [],
+      "r": "Munbeobeul gongbuhal ttae yemuneul mani sseo boseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "When you study grammar, try writing lots of example sentences."
+        ],
+        "ru": [
+          "Когда учишь грамматику, пиши побольше своих примеров."
+        ]
+      }
+    },
+    {
+      "s": "저는 음악을 들으면서 단어를 외워요.",
+      "tok": [],
+      "r": "Jeoneun eumageul deureumyeonseo daneoreul oewoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I memorise words while listening to music."
+        ],
+        "ru": [
+          "Я учу слова под музыку."
+        ]
+      }
+    },
+    {
+      "s": "열심히 공부했는데 시험이 너무 어려웠어요.",
+      "tok": [],
+      "r": "Yeolsimhi gongbuhaenneunde siheomi neomu eoryeowosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I studied hard, but the exam was too difficult."
+        ],
+        "ru": [
+          "Я усердно готовился, но экзамен оказался слишком трудным."
+        ]
+      }
+    },
+    {
+      "s": "그 단어를 몰라서 사전에서 찾아 봤어요.",
+      "tok": [],
+      "r": "Geu daneoreul mollaseo sajeoneseo chaja bwasseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I didn't know that word, so I looked it up in the dictionary."
+        ],
+        "ru": [
+          "Я не знал этого слова и посмотрел его в словаре."
+        ]
+      }
+    },
+    {
+      "s": "한국 드라마를 보면서 한국어를 배웠어요.",
+      "tok": [],
+      "r": "Hanguk deuramareul bomyeonseo hangugeoreul baewosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I learned Korean by watching Korean dramas."
+        ],
+        "ru": [
+          "Я учил корейский по корейским сериалам."
+        ]
+      }
+    },
+    {"s": "시험 전날 벼락치기를 하느라고 밤을 새웠어요.", "tok": [], "r": "Siheom jeonnal byeorakchigireul haneurago bameul saewosseoyo.", "alt": [], "t": {"en": ["I stayed up all night cramming the day before the exam."], "ru": ["Накануне экзамена я всю ночь зубрил."]}},
+    {"s": "장학금을 받으려면 학점이 좋아야 해요.", "tok": [], "r": "Janghakgeumeul badeuryeomyeon hakjeomi joaya haeyo.", "alt": [], "t": {"en": ["You need good grades to get a scholarship."], "ru": ["Чтобы получать стипендию, нужны хорошие оценки."]}},
+    {"s": "수강 신청 기간에는 인기 있는 강의가 금방 마감돼요.", "tok": [], "r": "Sugang sincheong giganeneun ingi inneun ganguiga geumbang magamdwaeyo.", "alt": [], "t": {"en": ["During course registration, popular lectures fill up fast."], "ru": ["Во время записи на курсы популярные лекции быстро заполняются."]}},
+    {"s": "매일 꾸준히 연습하면 실력이 늘 거예요.", "tok": [], "r": "Maeil kkujunhi yeonseupamyeon sillyeogi neul geoyeyo.", "alt": [], "t": {"en": ["If you practise steadily every day, you'll improve."], "ru": ["Если заниматься понемногу каждый день, уровень обязательно вырастет."]}},
+    {"s": "원어민하고 회화 연습을 하면서 발음을 고쳤어요.", "tok": [], "r": "Woneominhago hoehwa yeonseubeul hamyeonseo bareumeul gochyeosseoyo.", "alt": [], "t": {"en": ["I fixed my pronunciation while practising conversation with a native speaker."], "ru": ["Я исправил произношение, занимаясь разговорной практикой с носителем языка."]}},
+    {"s": "등록금이 너무 비싸서 한 학기 휴학했어요.", "tok": [], "r": "Deungnokgeumi neomu bissaseo han hakgi hyuhakaesseoyo.", "alt": [], "t": {"en": ["Tuition was so expensive that I took a semester off."], "ru": ["Плата за обучение была такой высокой, что я взял академ на семестр."]}},
+    {"s": "수업 시간에 필기를 열심히 하면 복습이 쉬워요.", "tok": [], "r": "Sueop sigane pilgireul yeolsimhi hamyeon bokseubi swiwoyo.", "alt": [], "t": {"en": ["If you take good notes in class, reviewing is easy."], "ru": ["Если старательно конспектировать на занятиях, повторять легко."]}},
+    {"s": "모르는 단어는 사전을 찾지 말고 먼저 뜻을 추측해 보세요.", "tok": [], "r": "Moreuneun daneoneun sajeoneul chatji malgo meonjeo tteuseul chucheukae boseyo.", "alt": [], "t": {"en": ["Don't look unknown words up straight away", "try guessing the meaning first."], "ru": ["Незнакомые слова не ищите сразу в словаре, сначала попробуйте угадать значение."]}},
+    {"s": "다음 주에 팀 발표가 있어서 자료를 준비하고 있어요.", "tok": [], "r": "Daeum jue tim balpyoga isseoseo jaryoreul junbihago isseoyo.", "alt": [], "t": {"en": ["We have a team presentation next week, so I'm preparing the materials."], "ru": ["На следующей неделе у нас командная презентация, и я готовлю материалы."]}},
+    {"s": "기말고사를 망쳐서 이번 학기 성적이 떨어졌어요.", "tok": [], "r": "Gimalgosareul mangchyeoseo ibeon hakgi seongjeogi tteoreojyeosseoyo.", "alt": [], "t": {"en": ["I messed up the final exam, so my grades dropped this semester."], "ru": ["Я завалил итоговый экзамен, и оценки за семестр упали."]}},
+    {"s": "대학교를 졸업하고 석사 과정에 진학하고 싶어요.", "tok": [], "r": "Daehakgyoreul joreopago seoksa gwajeonge jinhakago sipeoyo.", "alt": [], "t": {"en": ["After graduating I want to go on to a master's programme."], "ru": ["После университета я хочу поступить в магистратуру."]}},
+    {"s": "작년에 일 년 동안 어학연수를 다녀왔어요.", "tok": [], "r": "Jangnyeone il nyeon dongan eohangnyeonsureul danyeowasseoyo.", "alt": [], "t": {"en": ["Last year I spent a year on a language course abroad."], "ru": ["В прошлом году я год провёл на языковой стажировке."]}},
+    {"s": "혼자 독학하는 것보다 학원에 다니는 게 더 효과적이에요.", "tok": [], "r": "Honja dokakaneun geotboda hagwone danineun ge deo hyogwajeogieyo.", "alt": [], "t": {"en": ["Going to a language school is more effective than teaching yourself."], "ru": ["Ходить на курсы эффективнее, чем учиться самому."]}},
+    {"s": "너무 어려워서 포기하고 싶었지만 끝까지 노력했어요.", "tok": [], "r": "Neomu eoryeowoseo pogihago sipeotjiman kkeutkkaji noryeokaesseoyo.", "alt": [], "t": {"en": ["It was so hard that I wanted to give up, but I kept trying to the end."], "ru": ["Было так трудно, что хотелось бросить, но я старался до конца."]}},
+    {"s": "집중이 안 될 때는 잠깐 쉬는 게 좋아요.", "tok": [], "r": "Jipjungi an doel ttaeneun jamkkan swineun ge joayo.", "alt": [], "t": {"en": ["When you can't concentrate, it's good to take a short break."], "ru": ["Когда не получается сосредоточиться, лучше немного отдохнуть."]}},
+    {"s": "선생님이 문법을 아주 쉽게 설명해 주셨어요.", "tok": [], "r": "Seonsaengnimi munbeobeul aju swipge seolmyeonghae jusyeosseoyo.", "alt": [], "t": {"en": ["The teacher explained the grammar very simply."], "ru": ["Учитель очень просто объяснил грамматику."]}},
+    {"s": "시험 범위가 너무 넓어서 다 외울 수가 없어요.", "tok": [], "r": "Siheom beomwiga neomu neolbeoseo da oeul suga eopseoyo.", "alt": [], "t": {"en": ["The exam covers so much that I can't memorise it all."], "ru": ["Материала к экзамену так много, что всё не выучить."]}},
+    {"s": "동아리 활동을 하면서 다른 학과 친구들도 사귀었어요.", "tok": [], "r": "Dongari hwaldongeul hamyeonseo dareun hakgwa chingudeuldo sagwieosseoyo.", "alt": [], "t": {"en": ["Through club activities I made friends from other departments too."], "ru": ["Занимаясь в кружке, я подружился и с ребятами с других факультетов."]}},
+    {"s": "저는 한국어를 전공하고 지금은 통역사로 일해요.", "tok": [], "r": "Jeoneun hangugeoreul jeongonghago jigeumeun tongyeoksaro ilhaeyo.", "alt": [], "t": {"en": ["I majored in Korean and now work as an interpreter."], "ru": ["Я изучал корейский по специальности, а сейчас работаю переводчиком."]}},
+    {"s": "목표를 세우고 계획대로 공부하니까 성적이 올랐어요.", "tok": [], "r": "Mokpyoreul seugo gyehoekdaero gongbuhanikka seongjeogi ollasseoyo.", "alt": [], "t": {"en": ["I set a goal, studied to plan, and my grades went up."], "ru": ["Я поставил цель, занимался по плану, и оценки улучшились."]}},
+    {"s": "책상에 앉아 있어도 머리에 하나도 안 들어와요.", "tok": [], "r": "Chaeksange anja isseodo meorie hanado an deureowayo.", "alt": [], "t": {"en": ["Even sitting at my desk, nothing goes into my head."], "ru": ["Сижу за столом, а в голову ничего не лезет."]}},
+    {"s": "배움에는 나이가 없다고 생각해요.", "tok": [], "r": "Baeumeneun naiga eopdago saenggakaeyo.", "alt": [], "t": {"en": ["I think there's no age limit on learning."], "ru": ["Я считаю, что учиться никогда не поздно."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Before the exam",
+      "ru": "Перед экзаменом"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "내일 시험인데 공부 많이 했어요?",
+        "tok": [],
+        "r": "Naeil siheominde gongbu mani haesseoyo?",
+        "t": {
+          "en": "The exam's tomorrow – have you studied much?",
+          "ru": "Завтра экзамен – ты много занимался?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "아니요, 아직 단어를 다 못 외웠어요.",
+        "tok": [],
+        "r": "Aniyo, ajik daneoreul da mot oewosseoyo.",
+        "t": {
+          "en": "No, I still haven't learned all the words.",
+          "ru": "Нет, я ещё не все слова выучил."
+        }
+      },
+      {
+        "who": "local",
+        "s": "저도요. 문법은 괜찮은데 단어가 너무 많아요.",
+        "tok": [],
+        "r": "Jeodoyo. Munbeobeun gwaenchaneunde daneoga neomu manayo.",
+        "t": {
+          "en": "Me neither. The grammar's fine, but there are too many words.",
+          "ru": "Я тоже. С грамматикой всё в порядке, а вот слов слишком много."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "하준 씨는 단어를 어떻게 외워요?",
+        "tok": [],
+        "r": "Hajun ssineun daneoreul eotteoke oewoyo?",
+        "t": {
+          "en": "How do you memorise words, Hajun?",
+          "ru": "Хаджун, а как ты учишь слова?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "저는 걸으면서 큰 소리로 읽어요. 그럼 잘 기억나요.",
+        "tok": [],
+        "r": "Jeoneun georeumyeonseo keun soriro ilgeoyo. Geureom jal gieongnayo.",
+        "t": {
+          "en": "I read them out loud while walking. That way I remember them well.",
+          "ru": "Я читаю их вслух на ходу. Так они лучше запоминаются."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "재미있는 방법이에요. 저도 오늘 해 보고 싶어요.",
+        "tok": [],
+        "r": "Jaemiinneun bangbeobieyo. Jeodo oneul hae bogo sipeoyo.",
+        "t": {
+          "en": "That's a fun method. I want to try it today too.",
+          "ru": "Интересный способ. Хочу сегодня тоже попробовать."
+        }
+      },
+      {
+        "who": "local",
+        "s": "그리고 자기 전에 한 번 더 복습해 보세요.",
+        "tok": [],
+        "r": "Geurigo jagi jeone han beon deo bokseuphae boseyo.",
+        "t": {
+          "en": "And try going over them once more before bed.",
+          "ru": "И перед сном повтори ещё разок."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "좋아요. 그런데 발음 시험도 있어요?",
+        "tok": [],
+        "r": "Joayo. Geureonde bareum siheomdo isseoyo?",
+        "t": {
+          "en": "OK. But is there a pronunciation test too?",
+          "ru": "Хорошо. А произношение тоже будут проверять?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "네, 선생님이 질문하면 한국어로 대답해야 해요.",
+        "tok": [],
+        "r": "Ne, seonsaengnimi jilmunhamyeon hangugeoro daedaphaeya haeyo.",
+        "t": {
+          "en": "Yes, the teacher asks questions and we have to answer in Korean.",
+          "ru": "Да, преподаватель задаёт вопросы, а отвечать нужно по-корейски."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "아, 실수할 것 같아요. 너무 걱정돼요.",
+        "tok": [],
+        "r": "A, silsuhal geot gatayo. Neomu geokjeongdwaeyo.",
+        "t": {
+          "en": "Oh, I think I'll make mistakes. I'm so worried.",
+          "ru": "Ой, я точно наделаю ошибок. Так волнуюсь!"
+        }
+      },
+      {
+        "who": "local",
+        "s": "틀려도 괜찮아요. 천천히 말하세요.",
+        "tok": [],
+        "r": "Teullyeodo gwaenchanayo. Cheoncheonhi malhaseyo.",
+        "t": {
+          "en": "It's fine if you get it wrong. Just speak slowly.",
+          "ru": "Ошибёшься – ничего страшного. Главное, говори не спеша."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "고마워요. 시험 끝나고 같이 떡볶이 먹으러 갈까요?",
+        "tok": [],
+        "r": "Gomawoyo. Siheom kkeunnago gachi tteokbokki meogeureo galkkayo?",
+        "t": {
+          "en": "Thanks. Shall we go for tteokbokki after the exam?",
+          "ru": "Спасибо. После экзамена сходим поесть токпокки?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "좋아요! 그럼 오늘은 열심히 공부해요.",
+        "tok": [],
+        "r": "Joayo! Geureom oneureun yeolsimhi gongbuhaeyo.",
+        "t": {
+          "en": "Sure! Then let's study hard today.",
+          "ru": "Давай! А сегодня – зубрить."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What is hard for Hajun?",
+          "ru": "Что даётся Хаджуну труднее всего?"
+        },
+        "opts": {
+          "en": [
+            "there are too many words",
+            "the grammar",
+            "the pronunciation"
+          ],
+          "ru": [
+            "слов слишком много",
+            "грамматика",
+            "произношение"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "How does Hajun memorise words?",
+          "ru": "Как Хаджун учит слова?"
+        },
+        "opts": {
+          "en": [
+            "he reads them aloud while walking",
+            "he writes each one ten times",
+            "he listens to songs"
+          ],
+          "ru": [
+            "читает их вслух на ходу",
+            "пишет каждое по десять раз",
+            "слушает песни"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What will they do after the exam?",
+          "ru": "Что они сделают после экзамена?"
+        },
+        "opts": {
+          "en": [
+            "go and eat tteokbokki",
+            "study some more",
+            "go straight home"
+          ],
+          "ru": [
+            "сходят поесть токпокки",
+            "снова сядут заниматься",
+            "разойдутся по домам"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "The student in the front row", "ru": "Студент за первой партой"},
+    "names": ["박", "준서", "준서가", "준서는"],
+    "lines": [
+      {"who": "text", "s": "박 할아버지는 은퇴하고 대학교에 입학했어요. 전공은 영어예요.", "tok": [], "r": "Bak harabeojineun euntoehago daehakgyoe ipakaesseoyo. Jeongongeun yeongeoyeyo.", "t": {"en": "Grandpa Park retired and went to university. His major is English.", "ru": "Дедушка Пак вышел на пенсию и поступил в университет. Учит английский."}},
+      {"who": "text", "s": "할아버지는 교실에서 항상 제일 앞에 앉아요. 질문도 제일 많아요.", "tok": [], "r": "Harabeojineun gyosireseo hangsang jeil ape anjayo. Jilmundo jeil manayo.", "t": {"en": "He always sits in the very front of the classroom. He asks the most questions, too.", "ru": "В аудитории он всегда сидит за первой партой. И вопросов задаёт больше всех."}},
+      {"who": "text", "s": "단어의 뜻, 발음, 문법… 할아버지는 모든 것이 궁금해요.", "tok": [], "r": "Daneoui tteut, bareum, munbeop… harabeojineun modeun geosi gunggeumhaeyo.", "t": {"en": "Word meanings, pronunciation, grammar… he's curious about everything.", "ru": "Значения слов, произношение, грамматика… Ему всё интересно."}},
+      {"who": "text", "s": "옆에 앉은 준서는 처음에 한숨을 쉬었어요. ‘질문이 너무 많아요. 수업이 언제 끝나요?’", "tok": [], "r": "Yeope anjeun Junseoneun cheoeume hansumeul swieosseoyo. ‘Jilmuni neomu manayo. Sueobi eonje kkeunnayo?’", "t": {"en": "At first Junseo, who sits next to him, sighed: “Too many questions. When will the class end?”", "ru": "Его сосед Джунсо поначалу только вздыхал: «Сколько можно спрашивать? Когда уже конец пары?»"}},
+      {"who": "text", "s": "할아버지는 매일 버스에서 단어를 외우면서 학교에 와요. 집에서는 꾸준히 복습해요.", "tok": [], "r": "Harabeojineun maeil beoseueseo daneoreul oeumyeonseo hakgyoe wayo. Jibeseoneun kkujunhi bokseupaeyo.", "t": {"en": "Every day Grandpa memorises words on the bus on his way in. At home he reviews steadily.", "ru": "Каждый день дедушка учит слова в автобусе по дороге на учёбу. А дома постоянно повторяет."}},
+      {"who": "text", "s": "하지만 준서는 시험 전에 벼락치기를 했어요. 밤도 새웠어요.", "tok": [], "r": "Hajiman Junseoneun siheom jeone byeorakchigireul haesseoyo. Bamdo saewosseoyo.", "t": {"en": "But Junseo crammed right before the exam. He even stayed up all night.", "ru": "А Джунсо готовился в последнюю ночь. Даже не спал."}},
+      {"who": "text", "s": "시험 날 준서는 너무 피곤해서 집중할 수 없었어요.", "tok": [], "r": "Siheom nal Junseoneun neomu pigonhaeseo jipjunghal su eopseosseoyo.", "t": {"en": "On exam day Junseo was so tired he couldn't concentrate.", "ru": "На экзамене он так устал, что не мог сосредоточиться."}},
+      {"who": "text", "s": "할아버지 성적은 아주 좋았어요. 준서 성적은… 별로였어요.", "tok": [], "r": "Harabeoji seongjeogeun aju joasseoyo. Junseo seongjeogeun… byeolloyeosseoyo.", "t": {"en": "Grandpa's grade was excellent. Junseo's… not so much.", "ru": "У дедушки – отличная оценка. У Джунсо… так себе."}},
+      {"who": "text", "s": "준서가 말했어요. “할아버지, 저도 같이 공부해 봐도 돼요?”", "tok": [], "r": "Junseoga malhaesseoyo. “Harabeoji, jeodo gachi gongbuhae bwado dwaeyo?”", "t": {"en": "Junseo said: “Grandpa, can I try studying with you?”", "ru": "Джунсо спрашивает: «Дедушка, можно я попробую заниматься с вами?»"}},
+      {"who": "text", "s": "할아버지: “좋아요. 그런데 준서 씨도 저를 도와줘야 해요.”", "tok": [], "r": "Harabeoji: “Joayo. Geureonde Junseo ssido jeoreul dowajwoya haeyo.”", "t": {"en": "Grandpa: “All right. But you have to help me too.”", "ru": "Дедушка: «Можно. Но и ты мне помоги»."}},
+      {"who": "text", "s": "“요즘 가요는 발음이 너무 어려워요. 손자에게 노래를 불러 주고 싶어요!”", "tok": [], "r": "“Yojeum gayoneun bareumi neomu eoryeowoyo. Sonjaege noraereul bulleo jugo sipeoyo!”", "t": {"en": "“Today's pop songs are so hard to pronounce. I want to sing one to my grandson!”", "ru": "«В нынешних песнях такое трудное произношение! А я хочу спеть внуку!»"}}
+    ],
+    "questions": [
+      {"q": {"en": "Where does Grandpa Park sit in class?", "ru": "Где сидит дедушка Пак на занятиях?"}, "opts": {"en": ["At the back", "By the window", "In the front row"], "ru": ["На задней парте", "У окна", "За первой партой"]}, "a": 2},
+      {"q": {"en": "How does Grandpa study?", "ru": "Как занимается дедушка?"}, "opts": {"en": ["A little every day", "All night before the exam", "Only in class"], "ru": ["Понемногу каждый день", "Всю ночь перед экзаменом", "Только на занятиях"]}, "a": 0},
+      {"q": {"en": "What does Grandpa want help with?", "ru": "С чем дедушка хочет помощи?"}, "opts": {"en": ["Using a computer", "Pronouncing pop songs", "Writing essays"], "ru": ["С компьютером", "С произношением в песнях", "С сочинениями"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u23s1", "words": ["kaempeoseu", "gisuksa", "dongari", "jeongong", "jeongonghada", "gwamok", "pilsu_gwamok", "seontaek_gwamok", "gyoyang_gwamok", "sugang_sincheong", "suganghada", "hakgi", "gaegang", "hakjeom", "deungnokgeum", "janghakgeum", "iphaksiheom", "suneung", "jinhakada", "joreopada", "joreopjang", "hagwi", "seoksa", "baksa", "hyuhakada", "kkeut", "saenggakhada", "gigan", "ingi", "magamdoeda", "tteut", "gwajeong", "hyogwajeogida", "hwaldong", "hakgwa", "tongyeoksa", "anda", "sori", "geokjeongdoeda"], "grammar": []},
+    {"key": "u23s2", "words": ["gyosil", "sueobeul_deutda", "gangui", "ollain_gangui", "gangsa", "gyojae", "jilmun", "daedaphada", "balpyo", "balpyohada", "pilgihada", "gyeolseokada", "siheom", "siheomeul_boda", "siheom_beomwi", "junggangosa", "gimalgosa", "siheome_butda", "siheome_tteoreojida", "keoninghada", "jeongdap", "seongjeok", "seongjeokpyo", "seongjeogi_oreuda", "mangchida"], "grammar": []},
+    {"key": "u23s3", "words": ["gongbubeop", "hakseup", "hakseupja", "yeseupada", "bokseuphada", "oeuda", "amgihada", "banbokada", "memohada", "jipjunghada", "byeorakchigi", "bameul_saeuda", "matda", "teullida", "teullin_bubun", "munjereul_pulda", "ihaeryeok", "sillyeogi_neulda", "hyangsangdoeda", "dokakada"], "grammar": ["eumyeonseo"]},
+    {"key": "u23s4", "words": ["daneo", "eohwi", "munbeop", "bareum", "yemun", "hoehwa", "deutgi", "malhagi", "ikgi", "sseugi", "seolmyeonghada", "mogugeo", "woneomin", "yuhaksaeng", "eohangnyeonsu"], "grammar": []},
+    {"key": "u23s5", "words": ["yeolsimhi", "noryeokada", "noryeok", "kkujunhi", "geeureuda", "bujireonhada", "mokpyoreul_seuda", "gyehoegeul_seuda", "gwaoe", "jagyeokjeung", "jisik", "baeum", "gyoyuk", "hageop", "gyeongjaeng", "gunggeumhada", "hogisim", "jaeneung", "oreuda"], "grammar": ["a_boda_try"]}
+  ]
+}

@@ -1,0 +1,867 @@
+{
+  "id": "u26",
+  "level": "B1",
+  "place": "park",
+  "title": {
+    "en": "The city and the environment"
+  },
+  "words": [
+    {"id": "priroda", "w": "природа", "r": "priroda", "k": "", "g": "f", "t": {"en": ["nature"]}, "pic": ""},
+    {"id": "okruzhayushchaya_sreda", "w": "окружающая среда", "r": "okruzhayushchaya sreda", "k": "", "g": "f", "t": {"en": ["the environment"]}, "pic": ""},
+    {"id": "vozdukh", "w": "воздух", "r": "vozdukh", "k": "", "g": "m", "t": {"en": ["air"]}, "pic": ""},
+    {"id": "musor", "w": "мусор", "r": "musor", "k": "", "g": "m", "t": {"en": ["rubbish", "trash", "litter"]}, "pic": ""},
+    {"id": "vybrasyvat", "w": "выбрасывать", "r": "vybrasyvat", "k": "", "g": "", "t": {"en": ["to throw away", "to throw out"]}, "pic": ""},
+    {"id": "plastik", "w": "пластик", "r": "plastik", "k": "", "g": "m", "t": {"en": ["plastic"]}, "pic": ""},
+    {"id": "paket", "w": "пакет", "r": "paket", "k": "", "g": "m", "t": {"en": ["bag", "plastic bag", "carrier bag"]}, "pic": "bag"},
+    {"id": "sortirovat", "w": "сортировать", "r": "sortirovat", "k": "", "g": "", "t": {"en": ["to sort", "to separate"]}, "pic": "", "f": ["сортируем"]},
+    {"id": "ekonomit", "w": "экономить", "r": "ekonomit", "k": "", "g": "", "t": {"en": ["to save", "to economise"]}, "pic": ""},
+    {"id": "energiya", "w": "энергия", "r": "energiya", "k": "", "g": "f", "t": {"en": ["energy", "power"]}, "pic": ""},
+    {"id": "chistyy", "w": "чистый", "r": "chistyy", "k": "", "g": "", "t": {"en": ["clean"]}, "pic": "", "f": ["чище"]},
+    {"id": "gryaznyy", "w": "грязный", "r": "gryaznyy", "k": "", "g": "", "t": {"en": ["dirty"]}, "pic": ""},
+    {"id": "shumnyy", "w": "шумный", "r": "shumnyy", "k": "", "g": "", "t": {"en": ["noisy", "loud"]}, "pic": ""},
+    {"id": "tikhiy", "w": "тихий", "r": "tikhiy", "k": "", "g": "", "t": {"en": ["quiet", "calm"]}, "pic": "", "f": ["потише", "тише"]},
+    {"id": "zhitel", "w": "житель", "r": "zhitel", "k": "", "g": "m", "t": {"en": ["resident", "inhabitant"]}, "pic": ""},
+    {"id": "rayon", "w": "район", "r": "rayon", "k": "", "g": "m", "t": {"en": ["district", "neighbourhood", "area"]}, "pic": ""},
+    {"id": "doroga", "w": "дорога", "r": "doroga", "k": "", "g": "f", "t": {"en": ["road", "way"]}, "pic": ""},
+    {"id": "probka", "w": "пробка", "r": "probka", "k": "", "g": "f", "t": {"en": ["traffic jam", "cork"]}, "pic": "", "f": ["пробок"]},
+    {"id": "dvor", "w": "двор", "r": "dvor", "k": "", "g": "m", "t": {"en": ["courtyard", "yard"]}, "pic": ""},
+    {"id": "sazhat", "w": "сажать", "r": "sazhat", "k": "", "g": "", "t": {"en": ["to plant"]}, "pic": ""},
+    {"id": "zhivotnoe", "w": "животное", "r": "zhivotnoe", "k": "", "g": "n", "t": {"en": ["animal"]}, "pic": ""},
+    {"id": "zashchishchat", "w": "защищать", "r": "zashchishchat", "k": "", "g": "", "t": {"en": ["to protect", "to defend"]}, "pic": ""},
+    {"id": "ekologiya", "w": "экология", "r": "ekologiya", "k": "", "g": "f", "t": {"en": ["ecology", "the environment"]}, "pic": ""},
+    {"id": "ekologicheskiy", "w": "экологический", "r": "ekologicheskiy", "k": "", "g": "", "t": {"en": ["ecological", "environmental"]}, "pic": ""},
+    {"id": "zagryaznenie", "w": "загрязнение", "r": "zagryaznenie", "k": "", "g": "n", "t": {"en": ["pollution"]}, "pic": ""},
+    {"id": "zagryaznyat", "w": "загрязнять", "r": "zagryaznyat", "k": "", "g": "", "t": {"en": ["to pollute"]}, "pic": ""},
+    {"id": "vykhlopnye_gazy", "w": "выхлопные газы", "r": "vykhlopnye gazy", "k": "", "g": "pl", "t": {"en": ["exhaust fumes"]}, "pic": "exhaust_fumes"},
+    {"id": "otkhody", "w": "отходы", "r": "otkhody", "k": "", "g": "pl", "t": {"en": ["waste"]}, "pic": ""},
+    {"id": "pererabotka", "w": "переработка", "r": "pererabotka", "k": "", "g": "f", "t": {"en": ["recycling", "processing"]}, "pic": "recycling"},
+    {"id": "pererabatyvat", "w": "перерабатывать", "r": "pererabatyvat", "k": "", "g": "", "t": {"en": ["to recycle", "to process"]}, "pic": "recycling"},
+    {"id": "konteyner", "w": "контейнер", "r": "konteyner", "k": "", "g": "m", "t": {"en": ["container", "(recycling) bin"]}, "pic": "container"},
+    {"id": "urna", "w": "урна", "r": "urna", "k": "", "g": "f", "t": {"en": ["litter bin"]}, "pic": "trash_bin"},
+    {"id": "svalka", "w": "свалка", "r": "svalka", "k": "", "g": "f", "t": {"en": ["landfill", "rubbish dump"]}, "pic": "landfill"},
+    {"id": "berech", "w": "беречь", "r": "berech", "k": "", "g": "", "t": {"en": ["to take care of", "to protect", "to save"]}, "pic": ""},
+    {"id": "otoplenie", "w": "отопление", "r": "otoplenie", "k": "", "g": "n", "t": {"en": ["heating"]}, "pic": "radiator"},
+    {"id": "obshchestvennyy_transport", "w": "общественный транспорт", "r": "obshchestvennyy transport", "k": "", "g": "m", "t": {"en": ["public transport"]}, "pic": "public_transport"},
+    {"id": "velodorozhka", "w": "велодорожка", "r": "velodorozhka", "k": "", "g": "f", "t": {"en": ["cycle lane"]}, "pic": "", "f": ["велодорожек"]},
+    {"id": "peshekhodnaya_zona", "w": "пешеходная зона", "r": "peshekhodnaya zona", "k": "", "g": "f", "t": {"en": ["pedestrian zone"]}, "pic": "pedestrian_zone"},
+    {"id": "infrastruktura", "w": "инфраструктура", "r": "infrastruktura", "k": "", "g": "f", "t": {"en": ["infrastructure"]}, "pic": ""},
+    {"id": "klumba", "w": "клумба", "r": "klumba", "k": "", "g": "f", "t": {"en": ["flower bed"]}, "pic": "flower_bed"},
+    {"id": "gazon", "w": "газон", "r": "gazon", "k": "", "g": "m", "t": {"en": ["lawn"]}, "pic": "grass"},
+    {"id": "okraina", "w": "окраина", "r": "okraina", "k": "", "g": "f", "t": {"en": ["outskirts"]}, "pic": ""},
+    {"id": "prigorod", "w": "пригород", "r": "prigorod", "k": "", "g": "m", "t": {"en": ["suburb"]}, "pic": ""},
+    {"id": "spalnyy_rayon", "w": "спальный район", "r": "spalnyy rayon", "k": "", "g": "m", "t": {"en": ["residential area", "commuter district"]}, "pic": ""},
+    {"id": "megapolis", "w": "мегаполис", "r": "megapolis", "k": "", "g": "m", "t": {"en": ["megacity", "big city"]}, "pic": ""},
+    {"id": "perepolnennyy", "w": "переполненный", "r": "perepolnennyy", "k": "", "g": "", "t": {"en": ["overcrowded", "packed"]}, "pic": "crowded"},
+    {"id": "mnogoetazhka", "w": "многоэтажка", "r": "mnogoetazhka", "k": "", "g": "f", "t": {"en": ["high-rise", "block of flats"]}, "pic": "apartment_block"},
+    {"id": "novostroyka", "w": "новостройка", "r": "novostroyka", "k": "", "g": "f", "t": {"en": ["new-build", "new block of flats"]}, "pic": ""},
+    {"id": "stroyka", "w": "стройка", "r": "stroyka", "k": "", "g": "f", "t": {"en": ["building site"]}, "pic": "building_site"},
+    {"id": "snesti", "w": "снести", "r": "snesti", "k": "", "g": "", "t": {"en": ["to demolish", "to pull down"]}, "pic": "demolish"},
+    {"id": "ischeznut", "w": "исчезнуть", "r": "ischeznut", "k": "", "g": "", "t": {"en": ["to disappear", "to vanish"]}, "pic": "", "f": ["исчез", "исчезла"]},
+    {"id": "vymirat", "w": "вымирать", "r": "vymirat", "k": "", "g": "", "t": {"en": ["to die out", "to become extinct"]}, "pic": ""},
+    {"id": "okhranyat", "w": "охранять", "r": "okhranyat", "k": "", "g": "", "t": {"en": ["to protect", "to guard"]}, "pic": ""},
+    {"id": "zapovednik", "w": "заповедник", "r": "zapovednik", "k": "", "g": "m", "t": {"en": ["nature reserve"]}, "pic": ""},
+    {"id": "volontyor", "w": "волонтёр", "r": "volontyor", "k": "", "g": "m", "t": {"en": ["volunteer"]}, "pic": ""},
+    {"id": "subbotnik", "w": "субботник", "r": "subbotnik", "k": "", "g": "m", "t": {"en": ["community clean-up day"]}, "pic": ""},
+    {"id": "aktsiya", "w": "акция", "r": "aktsiya", "k": "", "g": "f", "t": {"en": ["campaign", "event"]}, "pic": ""},
+    {"id": "odnorazovyy", "w": "одноразовый", "r": "odnorazovyy", "k": "", "g": "", "t": {"en": ["disposable", "single-use"]}, "pic": "disposable"},
+    {"id": "mnogorazovyy", "w": "многоразовый", "r": "mnogorazovyy", "k": "", "g": "", "t": {"en": ["reusable"]}, "pic": ""},
+    {"id": "steklyannyy", "w": "стеклянный", "r": "steklyannyy", "k": "", "g": "", "t": {"en": ["glass (adj.)"]}, "pic": "glass"},
+    {"id": "batareyka", "w": "батарейка", "r": "batareyka", "k": "", "g": "f", "t": {"en": ["battery"]}, "pic": "battery"},
+    {"id": "ekologichnyy", "w": "экологичный", "r": "ekologichnyy", "k": "", "g": "", "t": {"en": ["eco-friendly"]}, "pic": ""},
+    {"id": "smog", "w": "смог", "r": "smog", "k": "", "g": "m", "t": {"en": ["smog"]}, "pic": "smog"},
+    {"id": "dyshat", "w": "дышать", "r": "dyshat", "k": "", "g": "", "t": {"en": ["to breathe"]}, "pic": ""},
+    {"id": "shum", "w": "шум", "r": "shum", "k": "", "g": "m", "t": {"en": ["noise"]}, "pic": ""},
+    {"id": "tishina", "w": "тишина", "r": "tishina", "k": "", "g": "f", "t": {"en": ["silence", "quiet"]}, "pic": ""},
+    {"id": "bezdomnyy", "w": "бездомный", "r": "bezdomnyy", "k": "", "g": "", "t": {"en": ["homeless", "stray"]}, "pic": "homeless_person"},
+    {"id": "priyut", "w": "приют", "r": "priyut", "k": "", "g": "m", "t": {"en": ["shelter"]}, "pic": ""},
+    {"id": "gorodskie_vlasti", "w": "городские власти", "r": "gorodskie vlasti", "k": "", "g": "pl", "t": {"en": ["city authorities"]}, "pic": ""},
+    {"id": "blagoustroystvo", "w": "благоустройство", "r": "blagoustroystvo", "k": "", "g": "n", "t": {"en": ["improvement (of public spaces)"]}, "pic": ""},
+    {"id": "ozelenenie", "w": "озеленение", "r": "ozelenenie", "k": "", "g": "n", "t": {"en": ["planting greenery"]}, "pic": ""},
+    {"id": "raskhodovat", "w": "расходовать", "r": "raskhodovat", "k": "", "g": "", "t": {"en": ["to use up", "to consume"]}, "pic": ""},
+    {"id": "vredit", "w": "вредить", "r": "vredit", "k": "", "g": "", "t": {"en": ["to harm", "to damage"]}, "pic": ""},
+    {"id": "vred", "w": "вред", "r": "vred", "k": "", "g": "m", "t": {"en": ["harm", "damage"]}, "pic": ""},
+    {"id": "polza", "w": "польза", "r": "polza", "k": "", "g": "f", "t": {"en": ["benefit", "use"]}, "pic": ""},
+    {"id": "zagryaznyonnyy", "w": "загрязнённый", "r": "zagryaznyonnyy", "k": "", "g": "", "t": {"en": ["polluted"]}, "pic": ""},
+    {"id": "svezhiy_vozdukh", "w": "свежий воздух", "r": "svezhiy vozdukh", "k": "", "g": "m", "t": {"en": ["fresh air"]}, "pic": ""},
+    {"id": "pustyr", "w": "пустырь", "r": "pustyr", "k": "", "g": "m", "t": {"en": ["wasteland", "vacant lot"]}, "pic": ""},
+    {"id": "zastroyka", "w": "застройка", "r": "zastroyka", "k": "", "g": "f", "t": {"en": ["development", "buildings"]}, "pic": ""},
+    {"id": "transportnyy", "w": "транспортный", "r": "transportnyy", "k": "", "g": "", "t": {"en": ["transport (adj.)"]}, "pic": ""},
+    {"id": "elektromobil", "w": "электромобиль", "r": "elektromobil", "k": "", "g": "m", "t": {"en": ["electric car"]}, "pic": "electric_car"},
+    {"id": "karshering", "w": "каршеринг", "r": "karshering", "k": "", "g": "m", "t": {"en": ["car sharing"]}, "pic": ""},
+    {"id": "chas_pik", "w": "час пик", "r": "chas pik", "k": "", "g": "m", "t": {"en": ["rush hour"]}, "pic": "traffic_jam"},
+    {"id": "ekonomiya", "w": "экономия", "r": "ekonomiya", "k": "", "g": "f", "t": {"en": ["saving", "economy"]}, "pic": ""},
+    {"id": "schyotchik", "w": "счётчик", "r": "schyotchik", "k": "", "g": "m", "t": {"en": ["meter"]}, "pic": ""},
+    {"id": "utilizirovat", "w": "утилизировать", "r": "utilizirovat", "k": "", "g": "", "t": {"en": ["to dispose of"]}, "pic": ""},
+    {"id": "vtorichnoe_syryo", "w": "вторичное сырьё", "r": "vtorichnoe syryo", "k": "", "g": "n", "t": {"en": ["recyclable materials"]}, "pic": "recycling"},
+    {"id": "pishchevye_otkhody", "w": "пищевые отходы", "r": "pishchevye otkhody", "k": "", "g": "pl", "t": {"en": ["food waste"]}, "pic": ""},
+    {"id": "gorodskoy", "w": "городской", "r": "gorodskoy", "k": "", "g": "", "t": {"en": ["urban", "city (adj.)"]}, "pic": "city"},
+    {"id": "selskiy", "w": "сельский", "r": "selskiy", "k": "", "g": "", "t": {"en": ["rural", "country (adj.)"]}, "pic": ""},
+    {"id": "pereselitsya", "w": "переселиться", "r": "pereselitsya", "k": "", "g": "", "t": {"en": ["to move", "to resettle"]}, "pic": ""},
+    {"id": "zagorodnyy", "w": "загородный", "r": "zagorodnyy", "k": "", "g": "", "t": {"en": ["out-of-town", "country (adj.)"]}, "pic": ""},
+    {"id": "dachnyy_posyolok", "w": "дачный посёлок", "r": "dachnyy posyolok", "k": "", "g": "m", "t": {"en": ["dacha settlement"]}, "pic": ""},
+    {"id": "munitsipalnyy", "w": "муниципальный", "r": "munitsipalnyy", "k": "", "g": "", "t": {"en": ["municipal"]}, "pic": ""},
+    {"id": "kommunalnye_uslugi", "w": "коммунальные услуги", "r": "kommunalnye uslugi", "k": "", "g": "pl", "t": {"en": ["utilities", "utility services"]}, "pic": ""},
+    {"id": "zhkkh", "w": "ЖКХ", "r": "ZhKKh", "k": "", "g": "n", "t": {"en": ["housing and utilities"]}, "pic": ""},
+    {"id": "musorovoz", "w": "мусоровоз", "r": "musorovoz", "k": "", "g": "m", "t": {"en": ["rubbish lorry", "garbage truck"]}, "pic": "garbage_truck"},
+    {"id": "solnechnaya_batareya", "w": "солнечная батарея", "r": "solnechnaya batareya", "k": "", "g": "f", "t": {"en": ["solar panel"]}, "pic": "solar_panel"},
+    {"id": "vozobnovlyaemyy", "w": "возобновляемый", "r": "vozobnovlyaemyy", "k": "", "g": "", "t": {"en": ["renewable"]}, "pic": ""},
+    {"id": "uglekislyy_gaz", "w": "углекислый газ", "r": "uglekislyy gaz", "k": "", "g": "m", "t": {"en": ["carbon dioxide"]}, "pic": ""},
+    {"id": "vyrubka_lesov", "w": "вырубка лесов", "r": "vyrubka lesov", "k": "", "g": "f", "t": {"en": ["deforestation"]}, "pic": ""},
+    {"id": "lesnoy_pozhar", "w": "лесной пожар", "r": "lesnoy pozhar", "k": "", "g": "m", "t": {"en": ["forest fire", "wildfire"]}, "pic": "fire"},
+    {"id": "vodoprovod", "w": "водопровод", "r": "vodoprovod", "k": "", "g": "m", "t": {"en": ["water supply", "water mains"]}, "pic": "tap"},
+    {"id": "osveshchenie", "w": "освещение", "r": "osveshchenie", "k": "", "g": "n", "t": {"en": ["lighting"]}, "pic": ""},
+    {"id": "detskaya_ploshchadka", "w": "детская площадка", "r": "detskaya ploshchadka", "k": "", "g": "f", "t": {"en": ["playground"]}, "pic": "playground"},
+    {"id": "gorodskaya_sreda", "w": "городская среда", "r": "gorodskaya sreda", "k": "", "g": "f", "t": {"en": ["urban environment"]}, "pic": ""},
+    {"id": "zelyonaya_zona", "w": "зелёная зона", "r": "zelyonaya zona", "k": "", "g": "f", "t": {"en": ["green space", "green belt"]}, "pic": "park"},
+    {"id": "sortirovka", "w": "сортировка", "r": "sortirovka", "k": "", "g": "f", "t": {"en": ["sorting"]}, "pic": ""},
+    {"id": "ekoaktivist", "w": "экоактивист", "r": "ekoaktivist", "k": "", "g": "m", "t": {"en": ["environmental activist"]}, "pic": ""},
+    {"id": "vdvoe", "w": "вдвое", "r": "vdvoe", "k": "", "g": "", "t": {"en": ["twice (as much)", "doubled"]}, "pic": ""},
+    {"id": "kran", "w": "кран", "r": "kran", "k": "", "g": "", "t": {"en": ["tap", "faucet"]}, "pic": ""},
+    {"id": "vyklyuchat", "w": "выключать", "r": "vyklyuchat", "k": "", "g": "", "t": {"en": ["to switch off"]}, "pic": "", "f": ["выключай", "выключайте"]},
+    {"id": "vidy", "w": "виды", "r": "vidy", "k": "", "g": "", "t": {"en": ["species", "kinds"]}, "pic": ""},
+    {"id": "ogromnyy", "w": "огромный", "r": "ogromnyy", "k": "", "g": "", "t": {"en": ["huge"]}, "pic": "", "f": ["огромная", "огромное", "огромные"]},
+    {"id": "bumaga", "w": "бумага", "r": "bumaga", "k": "", "g": "", "t": {"en": ["paper"]}, "pic": "", "f": ["бумаге", "бумагу"]},
+    {"id": "steklo", "w": "стекло", "r": "steklo", "k": "", "g": "", "t": {"en": ["glass (material)"]}, "pic": ""},
+    {"id": "prichina", "w": "причина", "r": "prichina", "k": "", "g": "f", "t": {"en": ["cause", "reason"]}, "pic": ""},
+    {"id": "vyyti", "w": "выйти", "r": "vyyti", "k": "", "g": "", "t": {"en": ["to go out", "to get off", "to exit"]}, "pic": "", "f": ["вышел"]},
+    {"id": "okean", "w": "океан", "r": "okean", "k": "", "g": "", "t": {"en": ["ocean"]}, "pic": "", "f": ["океаны"]},
+    {"id": "naselenie", "w": "население", "r": "naselenie", "k": "", "g": "n", "t": {"en": ["population"]}, "pic": ""},
+    {"id": "posadit", "w": "посадить", "r": "posadit", "k": "", "g": "", "t": {"en": ["to plant", "to seat"]}, "pic": "", "f": ["посадили", "посадим"]},
+    {"id": "protiv", "w": "против", "r": "protiv", "k": "", "g": "", "t": {"en": ["against"]}, "pic": ""},
+    {"id": "udobrenie", "w": "удобрение", "r": "udobrenie", "k": "", "g": "", "t": {"en": ["fertiliser"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "gen_plural",
+      "title": {
+        "en": "No trees, lots of cars: the genitive plural"
+      },
+      "note": {
+        "en": "After много, мало, сколько, нет and numbers from five up, nouns go into the genitive plural. Feminine -а and neuter -о simply drop the ending: машина → машин, улица → улиц, место → мест; sometimes a vowel slips in: пробка → пробок, окно → окон. Masculine nouns add -ов (парков, домов) or -ей after ж, ш, ч, щ and soft sign: этаж → этажей, житель → жителей; feminine -ь also takes -ей: площадь → площадей. -ие becomes -ий: здание → зданий. Learn a few by heart: люди → людей, дети → детей, деньги → денег, деревья → деревьев. Adjectives end in -ых/-их: много старых домов."
+      },
+      "table": [
+        [
+          "машина",
+          "машин"
+        ],
+        [
+          "пробка",
+          "пробок"
+        ],
+        [
+          "парк",
+          "парков"
+        ],
+        [
+          "житель",
+          "жителей"
+        ],
+        [
+          "площадь",
+          "площадей"
+        ],
+        [
+          "здание",
+          "зданий"
+        ],
+        [
+          "люди",
+          "людей"
+        ],
+        [
+          "деревья",
+          "деревьев"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "В центре слишком много машин.",
+          "t": {
+            "en": "There are too many cars in the centre."
+          }
+        },
+        {
+          "s": "В нашем районе мало деревьев.",
+          "t": {
+            "en": "There aren't many trees in our neighbourhood."
+          }
+        },
+        {
+          "s": "В городе нет хороших парков.",
+          "t": {
+            "en": "There are no good parks in the town."
+          }
+        },
+        {
+          "s": "На улицах тысячи людей.",
+          "t": {
+            "en": "There are thousands of people in the streets."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "В центре очень много ___.",
+          "a": "машин",
+          "opts": [
+            "машин",
+            "машины",
+            "машинах"
+          ],
+          "t": {
+            "en": "There are lots of cars in the centre."
+          },
+          "why": {
+            "en": "много + genitive plural: машина → машин"
+          }
+        },
+        {
+          "s": "У нас во дворе нет ___.",
+          "a": "деревьев",
+          "opts": [
+            "деревьев",
+            "деревья",
+            "дерево"
+          ],
+          "t": {
+            "en": "There are no trees in our courtyard."
+          },
+          "why": {
+            "en": "нет + genitive plural: деревьев"
+          }
+        },
+        {
+          "s": "В этом районе пять ___.",
+          "a": "парков",
+          "opts": [
+            "парков",
+            "парки",
+            "парка"
+          ],
+          "t": {
+            "en": "There are five parks in this district."
+          },
+          "why": {
+            "en": "5 and up → genitive plural: парков"
+          }
+        },
+        {
+          "s": "Сколько ___ живёт в вашем городе?",
+          "a": "людей",
+          "opts": [
+            "людей",
+            "люди",
+            "людях"
+          ],
+          "t": {
+            "en": "How many people live in your town?"
+          },
+          "why": {
+            "en": "люди → людей"
+          }
+        },
+        {
+          "s": "Утром на дорогах много ___.",
+          "a": "пробок",
+          "opts": [
+            "пробок",
+            "пробки",
+            "пробка"
+          ],
+          "t": {
+            "en": "There are lots of traffic jams on the roads in the morning."
+          },
+          "why": {
+            "en": "пробка → пробок (a vowel slips in)"
+          }
+        },
+        {
+          "s": "В старом центре много красивых ___.",
+          "a": "зданий",
+          "opts": [
+            "зданий",
+            "здания",
+            "зданиях"
+          ],
+          "t": {
+            "en": "There are lots of beautiful buildings in the old centre."
+          },
+          "why": {
+            "en": "здание → зданий"
+          }
+        },
+        {
+          "s": "Для ___ района построили новую школу.",
+          "a": "жителей",
+          "opts": [
+            "жителей",
+            "жители",
+            "жителям"
+          ],
+          "t": {
+            "en": "A new school has been built for the district's residents."
+          },
+          "why": {
+            "en": "для + genitive: житель → жителей"
+          }
+        }
+      ]
+    },
+    {
+      "id": "plural_cases",
+      "title": {
+        "en": "In the parks, with friends: plural cases"
+      },
+      "note": {
+        "en": "Good news: in the plural three cases have the same endings for all genders. Dative -ам/-ям: по улицам, по паркам, помогать соседям. Instrumental -ами/-ями: с друзьями, между домами, с деревьями. Prepositional -ах/-ях: в парках, на улицах, о проблемах. Adjectives and мой, наш follow along: -ым/-им, -ыми/-ими, -ых/-их – по чистым улицам, с новыми соседями, в наших дворах. A few irregulars: людям, людьми; детям, детьми."
+      },
+      "table": [
+        [
+          "по улицам",
+          "по паркам",
+          "по площадям"
+        ],
+        [
+          "с друзьями",
+          "с деревьями",
+          "с людьми"
+        ],
+        [
+          "в парках",
+          "на улицах",
+          "о проблемах"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Мы любим гулять по старым улицам.",
+          "t": {
+            "en": "We love walking around the old streets."
+          }
+        },
+        {
+          "s": "Во дворах между домами почти нет деревьев.",
+          "t": {
+            "en": "There are hardly any trees in the yards between the houses."
+          }
+        },
+        {
+          "s": "В больших городах воздух грязный.",
+          "t": {
+            "en": "The air is dirty in big cities."
+          }
+        },
+        {
+          "s": "Мы с соседями посадили во дворе цветы.",
+          "t": {
+            "en": "The neighbours and I planted flowers in the courtyard."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Мы гуляли по ___ улицам.",
+          "a": "старым",
+          "opts": [
+            "старым",
+            "старыми",
+            "старых"
+          ],
+          "t": {
+            "en": "We walked around the old streets."
+          },
+          "why": {
+            "en": "по + dative plural: старым"
+          }
+        },
+        {
+          "s": "В больших ___ много пробок.",
+          "a": "городах",
+          "opts": [
+            "городах",
+            "городам",
+            "городами"
+          ],
+          "t": {
+            "en": "There are lots of traffic jams in big cities."
+          },
+          "why": {
+            "en": "в + prepositional plural: -ах"
+          }
+        },
+        {
+          "s": "Я говорил с ___ о мусоре.",
+          "a": "соседями",
+          "opts": [
+            "соседями",
+            "соседям",
+            "соседях"
+          ],
+          "t": {
+            "en": "I talked to the neighbours about the rubbish."
+          },
+          "why": {
+            "en": "с + instrumental plural: -ями"
+          }
+        },
+        {
+          "s": "Дети играют между ___.",
+          "a": "деревьями",
+          "opts": [
+            "деревьями",
+            "деревьям",
+            "деревьях"
+          ],
+          "t": {
+            "en": "The children are playing among the trees."
+          },
+          "why": {
+            "en": "между + instrumental plural: деревьями"
+          }
+        },
+        {
+          "s": "Мы помогаем пожилым ___ из нашего района.",
+          "a": "жителям",
+          "opts": [
+            "жителям",
+            "жителями",
+            "жителях"
+          ],
+          "t": {
+            "en": "We help elderly residents from our district."
+          },
+          "why": {
+            "en": "помогать кому? → dative plural: жителям"
+          }
+        },
+        {
+          "s": "Я часто езжу на работу с ___.",
+          "a": "друзьями",
+          "opts": [
+            "друзьями",
+            "друзьям",
+            "друзьях"
+          ],
+          "t": {
+            "en": "I often go to work with friends."
+          },
+          "why": {
+            "en": "с + instrumental plural: друзьями"
+          }
+        },
+        {
+          "s": "Мы много говорим о ___ проблемах.",
+          "a": "наших",
+          "opts": [
+            "наших",
+            "нашим",
+            "нашими"
+          ],
+          "t": {
+            "en": "We talk a lot about our problems."
+          },
+          "why": {
+            "en": "о + prepositional plural: наших"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "В нашем городе слишком много машин и пробок.",
+      "tok": [],
+      "r": "V nashem gorode slishkom mnogo mashin i probok.",
+      "alt": [],
+      "t": {
+        "en": [
+          "There are too many cars and traffic jams in our city."
+        ]
+      }
+    },
+    {
+      "s": "Летом воздух в центре очень грязный.",
+      "tok": [],
+      "r": "Letom vozdukh v tsentre ochen gryaznyy.",
+      "alt": [],
+      "t": {
+        "en": [
+          "In summer the air in the centre is really dirty."
+        ]
+      }
+    },
+    {
+      "s": "Мы живём в тихом районе рядом с парком.",
+      "tok": [],
+      "r": "My zhivyom v tikhom rayone ryadom s parkom.",
+      "alt": [],
+      "t": {
+        "en": [
+          "We live in a quiet neighbourhood next to a park."
+        ]
+      }
+    },
+    {
+      "s": "Мы сортируем мусор: пластик, бумагу и стекло.",
+      "tok": [],
+      "r": "My sortiruem musor: plastik, bumagu i steklo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "We sort our rubbish: plastic, paper and glass."
+        ]
+      }
+    },
+    {
+      "s": "Возьми с собой сумку, чтобы не покупать пакет.",
+      "tok": [],
+      "r": "Vozmi s soboy sumku, chtoby ne pokupat paket.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Take a bag with you so you don't have to buy a plastic one."
+        ]
+      }
+    },
+    {
+      "s": "Выключай свет, когда выходишь, – надо экономить энергию.",
+      "tok": [],
+      "r": "Vyklyuchay svet, kogda vykhodish, – nado ekonomit energiyu.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Turn off the light when you go out – we need to save energy."
+        ]
+      }
+    },
+    {
+      "s": "В выходные жители района сажали деревья во дворах.",
+      "tok": [],
+      "r": "V vykhodnye zhiteli rayona sazhali derevya vo dvorakh.",
+      "alt": [],
+      "t": {
+        "en": [
+          "At the weekend the local residents planted trees in the courtyards."
+        ]
+      }
+    },
+    {
+      "s": "Раньше здесь было много деревьев, а теперь одни дома.",
+      "tok": [],
+      "r": "Ranshe zdes bylo mnogo derevev, a teper odni doma.",
+      "alt": [],
+      "t": {
+        "en": [
+          "There used to be lots of trees here, and now there are only buildings."
+        ]
+      }
+    },
+    {
+      "s": "Я каждый день езжу на работу на велосипеде.",
+      "tok": [],
+      "r": "Ya kazhdyy den ezzhu na rabotu na velosipede.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I cycle to work every day.",
+          "I ride my bike to work every day."
+        ]
+      }
+    },
+    {
+      "s": "В больших городах люди почти не видят звёзд.",
+      "tok": [],
+      "r": "V bolshikh gorodakh lyudi pochti ne vidyat zvyozd.",
+      "alt": [],
+      "t": {
+        "en": [
+          "In big cities people hardly ever see the stars."
+        ]
+      }
+    },
+    {
+      "s": "Эта дорога очень шумная, особенно утром.",
+      "tok": [],
+      "r": "Eta doroga ochen shumnaya, osobenno utrom.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This road is very noisy, especially in the morning."
+        ]
+      }
+    },
+    {
+      "s": "Мы должны защищать природу и животных.",
+      "tok": [],
+      "r": "My dolzhny zashchishchat prirodu i zhivotnykh.",
+      "alt": [],
+      "t": {
+        "en": [
+          "We must protect nature and animals."
+        ]
+      }
+    },
+    {
+      "s": "По чистым улицам гулять гораздо приятнее.",
+      "tok": [],
+      "r": "Po chistym ulitsam gulyat gorazdo priyatnee.",
+      "alt": [],
+      "t": {
+        "en": [
+          "It's much nicer to walk along clean streets."
+        ]
+      }
+    },
+    {
+      "s": "Я поговорил с соседями о мусоре во дворе.",
+      "tok": [],
+      "r": "Ya pogovoril s sosedyami o musore vo dvore.",
+      "alt": [
+        "Я поговорила с соседями о мусоре во дворе."
+      ],
+      "t": {
+        "en": [
+          "I talked to the neighbours about the rubbish in the courtyard."
+        ]
+      }
+    },
+    {
+      "s": "В нашем парке живут белки и много птиц.",
+      "tok": [],
+      "r": "V nashem parke zhivut belki i mnogo ptits.",
+      "alt": [],
+      "t": {
+        "en": [
+          "There are squirrels and lots of birds in our park."
+        ]
+      }
+    },
+    {
+      "s": "На этой улице нет ни одного дерева.",
+      "tok": [],
+      "r": "Na etoy ulitse net ni odnogo dereva.",
+      "alt": [],
+      "t": {
+        "en": [
+          "There isn't a single tree on this street."
+        ]
+      }
+    },
+    {
+      "s": "Нам всем надо больше думать об окружающей среде.",
+      "tok": [],
+      "r": "Nam vsem nado bolshe dumat ob okruzhayushchey srede.",
+      "alt": [],
+      "t": {
+        "en": [
+          "We all need to think more about the environment."
+        ]
+      }
+    },
+    {"s": "В час пик в метро невозможно дышать.", "tok": [], "r": "V chas pik v metro nevozmozhno dyshat.", "alt": [], "t": {"en": ["At rush hour you can hardly breathe in the metro.", "In rush hour the underground is unbearable."]}},
+    {"s": "Мы переехали в пригород, там тише и чище.", "tok": [], "r": "My pereekhali v prigorod, tam tishe i chishche.", "alt": [], "t": {"en": ["We moved to the suburbs – it's quieter and cleaner there."]}},
+    {"s": "Выхлопные газы – главная причина смога в городе.", "tok": [], "r": "Vykhlopnye gazy – glavnaya prichina smoga v gorode.", "alt": [], "t": {"en": ["Exhaust fumes are the main cause of smog in the city."]}},
+    {"s": "На месте старого парка построили многоэтажки.", "tok": [], "r": "Na meste starogo parka postroili mnogoetazhki.", "alt": [], "t": {"en": ["High-rises have been built where the old park used to be."]}},
+    {"s": "Я всегда ношу с собой многоразовую сумку.", "tok": [], "r": "Ya vsegda noshu s soboy mnogorazovuyu sumku.", "alt": [], "t": {"en": ["I always carry a reusable bag with me."]}},
+    {"s": "Старые батарейки нельзя выбрасывать в обычный мусор.", "tok": [], "r": "Starye batareyki nelzya vybrasyvat v obychnyy musor.", "alt": [], "t": {"en": ["Old batteries mustn't be thrown away with ordinary rubbish."]}},
+    {"s": "В субботу весь двор вышел на субботник.", "tok": [], "r": "V subbotu ves dvor vyshel na subbotnik.", "alt": [], "t": {"en": ["On Saturday the whole block came out for the clean-up day."]}},
+    {"s": "Многие виды животных вымирают из-за человека.", "tok": [], "r": "Mnogie vidy zhivotnykh vymirayut iz-za cheloveka.", "alt": [], "t": {"en": ["Many animal species are dying out because of humans."]}},
+    {"s": "Мэр обещал сделать больше велодорожек.", "tok": [], "r": "Mer obeshchal sdelat bolshe velodorozhek.", "alt": [], "t": {"en": ["The mayor promised to build more cycle lanes."]}},
+    {"s": "Давай поедем на общественном транспорте, а не на машине.", "tok": [], "r": "Davay poedem na obshchestvennom transporte, a ne na mashine.", "alt": [], "t": {"en": ["Let's go by public transport, not by car."]}},
+    {"s": "Эту собаку мы взяли из приюта.", "tok": [], "r": "Etu sobaku my vzyali iz priyuta.", "alt": [], "t": {"en": ["We took this dog from a shelter.", "We adopted this dog from a shelter."]}},
+    {"s": "Пластик загрязняет океаны и вредит рыбам.", "tok": [], "r": "Plastik zagryaznyaet okeany i vredit rybam.", "alt": [], "t": {"en": ["Plastic pollutes the oceans and harms fish."]}},
+    {"s": "Выключай свет, когда выходишь из комнаты, – так мы экономим энергию.", "tok": [], "r": "Vyklyuchay svet, kogda vykhodish iz komnaty, – tak my ekonomim energiyu.", "alt": [], "t": {"en": ["Switch off the light when you leave the room – that's how we save energy."]}},
+    {"s": "Население города за десять лет выросло вдвое.", "tok": [], "r": "Naselenie goroda za desyat let vyroslo vdvoe.", "alt": [], "t": {"en": ["The city's population has doubled in ten years."]}},
+    {"s": "В центре почти нет парковок, все стоят в пробках.", "tok": [], "r": "V tsentre pochti net parkovok, vse stoyat v probkakh.", "alt": [], "t": {"en": ["There's hardly any parking in the centre, and everyone's stuck in traffic."]}},
+    {"s": "Я работаю волонтёром в заповеднике по выходным.", "tok": [], "r": "Ya rabotayu volontyorom v zapovednike po vykhodnym.", "alt": [], "t": {"en": ["I volunteer at a nature reserve at weekends."]}},
+    {"s": "Старый дом снесут, а на его месте будет сквер.", "tok": [], "r": "Staryy dom snesut, a na ego meste budet skver.", "alt": [], "t": {"en": ["The old house will be pulled down and a little park will go in its place."]}},
+    {"s": "На окраине города появилась огромная свалка.", "tok": [], "r": "Na okraine goroda poyavilas ogromnaya svalka.", "alt": [], "t": {"en": ["A huge rubbish dump has appeared on the outskirts of the town."]}},
+    {"s": "Не ходи по газону, его только что посадили.", "tok": [], "r": "Ne khodi po gazonu, ego tolko chto posadili.", "alt": [], "t": {"en": ["Don't walk on the lawn – it's just been planted."]}},
+    {"s": "Нужно беречь воду и не оставлять кран открытым.", "tok": [], "r": "Nuzhno berech vodu i ne ostavlyat kran otkrytym.", "alt": [], "t": {"en": ["We should save water and not leave the tap running."]}},
+    {"s": "Жители района против новой стройки во дворе.", "tok": [], "r": "Zhiteli rayona protiv novoy stroyki vo dvore.", "alt": [], "t": {"en": ["Local residents are against the new building site in the courtyard."]}},
+    {"s": "Летом на дачу едут за тишиной и свежим воздухом.", "tok": [], "r": "Letom na dachu edut za tishinoy i svezhim vozdukhom.", "alt": [], "t": {"en": ["In summer people go to their dachas for peace and fresh air."]}},
+    {"s": "Пищевые отходы можно перерабатывать в удобрение.", "tok": [], "r": "Pishchevye otkhody mozhno pererabatyvat v udobrenie.", "alt": [], "t": {"en": ["Food waste can be turned into fertiliser."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Clean-up day"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Доброе утро! Вы пришли на субботник?",
+        "tok": [],
+        "r": "Dobroe utro! Vy prishli na subbotnik?",
+        "t": {
+          "en": "Good morning! Have you come for the clean-up day?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Да! А что нужно делать?",
+        "tok": [],
+        "r": "Da! A chto nuzhno delat?",
+        "t": {
+          "en": "Yes! What do we need to do?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Сначала соберём мусор между деревьями, потом посадим цветы.",
+        "tok": [],
+        "r": "Snachala soberyom musor mezhdu derevyami, potom posadim tsvety.",
+        "t": {
+          "en": "First we'll pick up the rubbish among the trees, then we'll plant flowers."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Как много пакетов и бутылок! Откуда столько мусора?",
+        "tok": [],
+        "r": "Kak mnogo paketov i butylok! Otkuda stolko musora?",
+        "t": {
+          "en": "So many bags and bottles! Where does all this rubbish come from?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Люди отдыхают в парке и всё оставляют. Это очень грустно.",
+        "tok": [],
+        "r": "Lyudi otdykhayut v parke i vsyo ostavlyayut. Eto ochen grustno.",
+        "t": {
+          "en": "People relax in the park and leave everything behind. It's very sad."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "А пластик мы будем сортировать?",
+        "tok": [],
+        "r": "A plastik my budem sortirovat?",
+        "t": {
+          "en": "Are we going to sort the plastic?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Конечно. Пластик – в синие пакеты, всё остальное – в чёрные.",
+        "tok": [],
+        "r": "Konechno. Plastik – v sinie pakety, vsyo ostalnoe – v chyornye.",
+        "t": {
+          "en": "Of course. Plastic goes in the blue bags, everything else in the black ones."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Понятно. А сколько людей сегодня пришло?",
+        "tok": [],
+        "r": "Ponyatno. A skolko lyudey segodnya prishlo?",
+        "t": {
+          "en": "Got it. How many people have come today?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Около тридцати жителей района и ещё дети из школы.",
+        "tok": [],
+        "r": "Okolo tridtsati zhiteley rayona i eshchyo deti iz shkoly.",
+        "t": {
+          "en": "About thirty local residents, plus some children from the school."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Здорово! Вместе мы быстро всё сделаем.",
+        "tok": [],
+        "r": "Zdorovo! Vmeste my bystro vsyo sdelaem.",
+        "t": {
+          "en": "Great! Together we'll get it done in no time."
+        }
+      },
+      {
+        "who": "local",
+        "s": "А после работы – чай с пирогами для всех!",
+        "tok": [],
+        "r": "A posle raboty – chay s pirogami dlya vsekh!",
+        "t": {
+          "en": "And after the work there's tea and pies for everyone!"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Отличный план! Где можно взять перчатки?",
+        "tok": [],
+        "r": "Otlichnyy plan! Gde mozhno vzyat perchatki?",
+        "t": {
+          "en": "Great plan! Where can I get some gloves?"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What will they do after picking up the rubbish?"
+        },
+        "opts": {
+          "en": [
+            "plant flowers",
+            "paint benches",
+            "go home"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "Where does the plastic go?"
+        },
+        "opts": {
+          "en": [
+            "in the black bags",
+            "in the blue bags",
+            "in a bin by the gate"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "How many residents have come?"
+        },
+        "opts": {
+          "en": [
+            "about ten",
+            "about thirty",
+            "about a hundred"
+          ]
+        },
+        "a": 1
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "The empty lot"},
+    "lines": [
+      {"who": "text", "s": "За нашей многоэтажкой много лет был пустырь.", "tok": [], "r": "Za nashey mnogoetazhkoy mnogo let byl pustyr.", "t": {"en": "For many years there was an empty lot behind our block of flats."}},
+      {"who": "text", "s": "Жители выбрасывали туда старые вещи, пакеты и пластиковые бутылки.", "tok": [], "r": "Zhiteli vybrasyvali tuda starye veshchi, pakety i plastikovye butylki.", "t": {"en": "Residents threw old things, bags and plastic bottles there."}},
+      {"who": "text", "s": "Весной мы узнали, что городские власти хотели построить там новостройку.", "tok": [], "r": "Vesnoy my uznali, chto gorodskie vlasti khoteli postroit tam novostroyku.", "t": {"en": "In spring we learned that the city authorities wanted to put up a new building there."}},
+      {"who": "text", "s": "Весь район был против: у нас и так шумно, а дороги каждый вечер стоят в пробках.", "tok": [], "r": "Ves rayon byl protiv: u nas i tak shumno, a dorogi kazhdyy vecher stoyat v probkakh.", "t": {"en": "The whole district was against it: it's noisy enough as it is, and the roads are jammed every evening."}},
+      {"who": "text", "s": "Тогда одна соседка решила провести субботник.", "tok": [], "r": "Togda odna sosedka reshila provesti subbotnik.", "t": {"en": "So one of our neighbours decided to hold a clean-up day."}},
+      {"who": "text", "s": "Пришли человек тридцать – и взрослые, и дети.", "tok": [], "r": "Prishli chelovek tridtsat – i vzroslye, i deti.", "t": {"en": "About thirty people came – adults and children alike."}},
+      {"who": "text", "s": "Мы убрали с пустыря целый мусоровоз отходов и посадили деревья.", "tok": [], "r": "My ubrali s pustyrya tselyy musorovoz otkhodov i posadili derevya.", "t": {"en": "We cleared a whole rubbish lorry of waste off the lot and planted trees."}},
+      {"who": "text", "s": "Через месяц на месте свалки появились клумбы и детская площадка.", "tok": [], "r": "Cherez mesyats na meste svalki poyavilis klumby i detskaya ploshchadka.", "t": {"en": "A month later there were flower beds and a playground where the dump had been."}},
+      {"who": "text", "s": "А осенью пришло письмо: строить здесь ничего не будут, потому что это теперь зелёная зона.", "tok": [], "r": "A osenyu prishlo pismo: stroit zdes nichego ne budut, potomu chto eto teper zelyonaya zona.", "t": {"en": "And in autumn a letter came: nothing would be built here, because this was now a green zone."}},
+      {"who": "text", "s": "Иногда, чтобы беречь природу, не нужны большие слова – нужны руки.", "tok": [], "r": "Inogda, chtoby berech prirodu, ne nuzhny bolshie slova – nuzhny ruki.", "t": {"en": "Sometimes, to look after nature, you don't need big words – you need hands."}}
+    ],
+    "questions": [
+      {"q": {"en": "What was behind the block of flats?"}, "opts": {"en": ["A school", "An empty lot used as a dump", "A big park"]}, "a": 1},
+      {"q": {"en": "Why was the building cancelled?"}, "opts": {"en": ["The place had become a green zone", "The residents paid money", "There was no money for it"]}, "a": 0}
+    ]
+  },
+  "sections": [
+    {"key": "u26s1", "words": ["gorodskoy", "gorodskaya_sreda", "zhitel", "rayon", "dvor", "spalnyy_rayon", "okraina", "prigorod", "megapolis", "perepolnennyy", "mnogoetazhka", "novostroyka", "stroyka", "snesti", "zastroyka", "pustyr", "shum", "shumnyy", "tishina", "tikhiy", "bezdomnyy", "priyut", "kommunalnye_uslugi", "zhkkh", "vodoprovod", "otoplenie", "vdvoe", "vidy", "naselenie", "posadit", "protiv"], "grammar": []},
+    {"key": "u26s2", "words": ["doroga", "probka", "chas_pik", "obshchestvennyy_transport", "transportnyy", "infrastruktura", "velodorozhka", "peshekhodnaya_zona", "elektromobil", "karshering", "vykhlopnye_gazy", "smog", "dyshat", "prichina"], "grammar": []},
+    {"key": "u26s3", "words": ["priroda", "okruzhayushchaya_sreda", "ekologiya", "ekologicheskiy", "vozdukh", "svezhiy_vozdukh", "chistyy", "gryaznyy", "zagryaznenie", "zagryaznyat", "zagryaznyonnyy", "vred", "vredit", "uglekislyy_gaz", "vyrubka_lesov", "lesnoy_pozhar", "zhivotnoe", "ischeznut", "vymirat", "zashchishchat", "okhranyat", "zapovednik", "berech", "kran"], "grammar": ["gen_plural"]},
+    {"key": "u26s4", "words": ["musor", "vybrasyvat", "otkhody", "pishchevye_otkhody", "sortirovat", "sortirovka", "pererabotka", "pererabatyvat", "vtorichnoe_syryo", "utilizirovat", "konteyner", "urna", "svalka", "musorovoz", "plastik", "paket", "steklyannyy", "odnorazovyy", "mnogorazovyy", "batareyka", "ekologichnyy", "ekonomit", "ekonomiya", "energiya", "raskhodovat", "schyotchik", "vyklyuchat", "ogromnyy", "bumaga", "steklo", "okean", "udobrenie"], "grammar": []},
+    {"key": "u26s5", "words": ["blagoustroystvo", "ozelenenie", "zelyonaya_zona", "gazon", "klumba", "sazhat", "detskaya_ploshchadka", "osveshchenie", "gorodskie_vlasti", "munitsipalnyy", "solnechnaya_batareya", "vozobnovlyaemyy", "volontyor", "ekoaktivist", "subbotnik", "aktsiya", "polza", "selskiy", "zagorodnyy", "dachnyy_posyolok", "pereselitsya", "vyyti"], "grammar": ["plural_cases"]}
+  ]
+}

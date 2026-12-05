@@ -1,0 +1,973 @@
+{
+  "id": "u24",
+  "level": "B1",
+  "place": "post",
+  "title": {
+    "en": "A job interview",
+    "ru": "Собеседование"
+  },
+  "words": [
+    {"id": "die_stelle", "w": "die Stelle", "r": "", "k": "", "g": "f", "t": {"en": ["job", "position"], "ru": ["место (работы)", "должность"]}, "pic": ""},
+    {"id": "die_bewerbung", "w": "die Bewerbung", "r": "", "k": "", "g": "f", "t": {"en": ["application"], "ru": ["заявление (о приёме на работу)", "отклик на вакансию"]}, "pic": ""},
+    {"id": "sich_bewerben", "w": "sich bewerben (um)", "r": "", "k": "", "g": "", "t": {"en": ["to apply (for)"], "ru": ["подавать заявление (на)", "откликаться на вакансию"]}, "pic": "", "f": ["beworben"]},
+    {"id": "das_vorstellungsgespraech", "w": "das Vorstellungsgespräch", "r": "", "k": "", "g": "n", "t": {"en": ["job interview"], "ru": ["собеседование"]}, "pic": "job_interview"},
+    {"id": "der_lebenslauf", "w": "der Lebenslauf", "r": "", "k": "", "g": "m", "t": {"en": ["CV", "résumé"], "ru": ["резюме"]}, "pic": ""},
+    {"id": "das_gehalt", "w": "das Gehalt", "r": "", "k": "", "g": "n", "t": {"en": ["salary"], "ru": ["зарплата", "оклад"]}, "pic": ""},
+    {"id": "die_ausbildung", "w": "die Ausbildung", "r": "", "k": "", "g": "f", "t": {"en": ["vocational training", "apprenticeship"], "ru": ["профессиональное обучение", "профобразование"]}, "pic": ""},
+    {"id": "die_staerke", "w": "die Stärke", "r": "", "k": "", "g": "f", "t": {"en": ["strength"], "ru": ["сильная сторона"]}, "pic": ""},
+    {"id": "die_schwaeche", "w": "die Schwäche", "r": "", "k": "", "g": "f", "t": {"en": ["weakness"], "ru": ["слабость", "слабая сторона"]}, "pic": ""},
+    {"id": "das_team", "w": "das Team", "r": "", "k": "", "g": "n", "t": {"en": ["team"], "ru": ["команда", "коллектив"]}, "pic": "team"},
+    {"id": "der_kunde", "w": "der Kunde", "r": "", "k": "", "g": "m", "t": {"en": ["customer", "client"], "ru": ["клиент", "покупатель"]}, "pic": "customer"},
+    {"id": "die_aufgabe", "w": "die Aufgabe", "r": "", "k": "", "g": "f", "t": {"en": ["task", "duty"], "ru": ["задача", "обязанность"]}, "pic": ""},
+    {"id": "die_kenntnisse", "w": "die Kenntnisse", "r": "", "k": "", "g": "pl", "t": {"en": ["knowledge", "skills"], "ru": ["знания", "навыки"]}, "pic": ""},
+    {"id": "die_vollzeit", "w": "die Vollzeit", "r": "", "k": "", "g": "f", "t": {"en": ["full-time"], "ru": ["полный день", "полная занятость"]}, "pic": ""},
+    {"id": "zuverlaessig", "w": "zuverlässig", "r": "", "k": "", "g": "", "t": {"en": ["reliable"], "ru": ["надёжный"]}, "pic": ""},
+    {"id": "selbststaendig", "w": "selbstständig", "r": "", "k": "", "g": "", "t": {"en": ["independent", "self-employed"], "ru": ["самостоятельный", "самостоятельно"]}, "pic": ""},
+    {"id": "flexibel", "w": "flexibel", "r": "", "k": "", "g": "", "t": {"en": ["flexible"], "ru": ["гибкий"]}, "pic": ""},
+    {"id": "kuendigen", "w": "kündigen", "r": "", "k": "", "g": "", "t": {"en": ["to quit (a job)", "to give notice"], "ru": ["увольняться", "уволиться"]}, "pic": "", "f": ["gekündigt"]},
+    {"id": "einstellen", "w": "einstellen", "r": "", "k": "", "g": "", "t": {"en": ["to hire", "to take on"], "ru": ["нанимать", "брать на работу"]}, "pic": "", "f": ["eingestellt"]},
+    {"id": "sich_vorstellen", "w": "sich vorstellen", "r": "", "k": "", "g": "", "t": {"en": ["to introduce oneself"], "ru": ["представляться"]}, "pic": ""},
+    {"id": "die_stellenanzeige", "w": "die Stellenanzeige", "r": "", "k": "", "g": "f", "t": {"en": ["job advertisement"], "ru": ["объявление о вакансии"]}, "pic": ""},
+    {"id": "das_anschreiben", "w": "das Anschreiben", "r": "", "k": "", "g": "n", "t": {"en": ["cover letter"], "ru": ["сопроводительное письмо"]}, "pic": "letter"},
+    {"id": "die_bewerbungsunterlagen", "w": "die Bewerbungsunterlagen", "r": "", "k": "", "g": "pl", "t": {"en": ["application documents"], "ru": ["документы для отклика на вакансию"]}, "pic": ""},
+    {"id": "das_arbeitszeugnis", "w": "das Arbeitszeugnis", "r": "", "k": "", "g": "n", "t": {"en": ["reference (from an employer)"], "ru": ["рекомендация с места работы", "характеристика"]}, "pic": ""},
+    {"id": "die_qualifikation", "w": "die Qualifikation", "r": "", "k": "", "g": "f", "t": {"en": ["qualification"], "ru": ["квалификация"]}, "pic": ""},
+    {"id": "die_berufserfahrung", "w": "die Berufserfahrung", "r": "", "k": "", "g": "f", "t": {"en": ["work experience"], "ru": ["опыт работы"]}, "pic": ""},
+    {"id": "der_arbeitgeber", "w": "der Arbeitgeber", "r": "", "k": "", "g": "m", "t": {"en": ["employer"], "ru": ["работодатель"]}, "pic": ""},
+    {"id": "der_arbeitnehmer", "w": "der Arbeitnehmer", "r": "", "k": "", "g": "m", "t": {"en": ["employee"], "ru": ["работник", "наёмный работник"]}, "pic": ""},
+    {"id": "der_bewerber", "w": "der Bewerber", "r": "", "k": "", "g": "m", "t": {"en": ["applicant", "candidate"], "ru": ["соискатель", "кандидат"]}, "pic": ""},
+    {"id": "der_mitarbeiter", "w": "der Mitarbeiter", "r": "", "k": "", "g": "m", "t": {"en": ["employee", "member of staff"], "ru": ["сотрудник"]}, "pic": ""},
+    {"id": "der_vorgesetzte", "w": "der Vorgesetzte", "r": "", "k": "", "g": "m", "t": {"en": ["superior", "boss"], "ru": ["начальник", "руководитель"]}, "pic": ""},
+    {"id": "die_branche", "w": "die Branche", "r": "", "k": "", "g": "f", "t": {"en": ["industry", "sector"], "ru": ["отрасль"]}, "pic": ""},
+    {"id": "der_arbeitsvertrag", "w": "der Arbeitsvertrag", "r": "", "k": "", "g": "m", "t": {"en": ["employment contract"], "ru": ["трудовой договор"]}, "pic": ""},
+    {"id": "die_probezeit", "w": "die Probezeit", "r": "", "k": "", "g": "f", "t": {"en": ["probation period"], "ru": ["испытательный срок"]}, "pic": ""},
+    {"id": "die_kuendigung", "w": "die Kündigung", "r": "", "k": "", "g": "f", "t": {"en": ["notice", "dismissal"], "ru": ["увольнение", "заявление об увольнении"]}, "pic": ""},
+    {"id": "die_kuendigungsfrist", "w": "die Kündigungsfrist", "r": "", "k": "", "g": "f", "t": {"en": ["notice period"], "ru": ["срок предупреждения об увольнении"]}, "pic": ""},
+    {"id": "der_urlaubsanspruch", "w": "der Urlaubsanspruch", "r": "", "k": "", "g": "m", "t": {"en": ["holiday entitlement"], "ru": ["право на отпуск"]}, "pic": ""},
+    {"id": "die_gehaltsvorstellung", "w": "die Gehaltsvorstellung", "r": "", "k": "", "g": "f", "t": {"en": ["salary expectations"], "ru": ["желаемая зарплата"]}, "pic": ""},
+    {"id": "das_einkommen", "w": "das Einkommen", "r": "", "k": "", "g": "n", "t": {"en": ["income"], "ru": ["доход"]}, "pic": ""},
+    {"id": "brutto", "w": "brutto", "r": "", "k": "", "g": "", "t": {"en": ["gross"], "ru": ["брутто", "до вычета налогов"]}, "pic": ""},
+    {"id": "netto", "w": "netto", "r": "", "k": "", "g": "", "t": {"en": ["net"], "ru": ["нетто", "на руки"]}, "pic": ""},
+    {"id": "die_karriere", "w": "die Karriere", "r": "", "k": "", "g": "f", "t": {"en": ["career"], "ru": ["карьера"]}, "pic": ""},
+    {"id": "die_befoerderung", "w": "die Beförderung", "r": "", "k": "", "g": "f", "t": {"en": ["promotion"], "ru": ["повышение (по службе)"]}, "pic": ""},
+    {"id": "die_herausforderung", "w": "die Herausforderung", "r": "", "k": "", "g": "f", "t": {"en": ["challenge"], "ru": ["вызов", "сложная задача"]}, "pic": ""},
+    {"id": "die_teamfaehigkeit", "w": "die Teamfähigkeit", "r": "", "k": "", "g": "f", "t": {"en": ["ability to work in a team"], "ru": ["умение работать в команде"]}, "pic": ""},
+    {"id": "die_belastbarkeit", "w": "die Belastbarkeit", "r": "", "k": "", "g": "f", "t": {"en": ["ability to work under pressure"], "ru": ["стрессоустойчивость"]}, "pic": ""},
+    {"id": "die_arbeitslosigkeit", "w": "die Arbeitslosigkeit", "r": "", "k": "", "g": "f", "t": {"en": ["unemployment"], "ru": ["безработица"]}, "pic": ""},
+    {"id": "das_arbeitsamt", "w": "das Arbeitsamt", "r": "", "k": "", "g": "n", "t": {"en": ["job centre"], "ru": ["биржа труда", "центр занятости"]}, "pic": ""},
+    {"id": "die_selbststaendigkeit", "w": "die Selbstständigkeit", "r": "", "k": "", "g": "f", "t": {"en": ["self-employment", "independence"], "ru": ["самостоятельность", "работа на себя"]}, "pic": ""},
+    {"id": "die_weiterbildungsmoeglichkeit", "w": "die Weiterbildungsmöglichkeit", "r": "", "k": "", "g": "f", "t": {"en": ["opportunity for further training"], "ru": ["возможность повышения квалификации"]}, "pic": ""},
+    {"id": "die_aufstiegschance", "w": "die Aufstiegschance", "r": "", "k": "", "g": "f", "t": {"en": ["chance of promotion", "career prospects"], "ru": ["возможность карьерного роста"]}, "pic": ""},
+    {"id": "das_betriebsklima", "w": "das Betriebsklima", "r": "", "k": "", "g": "n", "t": {"en": ["working atmosphere"], "ru": ["атмосфера в коллективе"]}, "pic": ""},
+    {"id": "der_schichtdienst", "w": "der Schichtdienst", "r": "", "k": "", "g": "m", "t": {"en": ["shift work"], "ru": ["посменная работа"]}, "pic": ""},
+    {"id": "die_gleitzeit", "w": "die Gleitzeit", "r": "", "k": "", "g": "f", "t": {"en": ["flexitime"], "ru": ["гибкий график"]}, "pic": ""},
+    {"id": "das_homeoffice", "w": "das Homeoffice", "r": "", "k": "", "g": "n", "t": {"en": ["working from home"], "ru": ["удалённая работа", "работа из дома"]}, "pic": ""},
+    {"id": "entlassen", "w": "entlassen", "r": "", "k": "", "g": "", "t": {"en": ["to dismiss", "to lay off"], "ru": ["уволить"]}, "pic": ""},
+    {"id": "befoerdern", "w": "befördern", "r": "", "k": "", "g": "", "t": {"en": ["to promote"], "ru": ["повысить (в должности)"]}, "pic": ""},
+    {"id": "leiten", "w": "leiten", "r": "", "k": "", "g": "", "t": {"en": ["to manage", "to lead"], "ru": ["руководить"]}, "pic": ""},
+    {"id": "verantwortlich_sein", "w": "verantwortlich sein (für)", "r": "", "k": "", "g": "", "t": {"en": ["to be responsible (for)"], "ru": ["отвечать (за)", "быть ответственным"]}, "pic": ""},
+    {"id": "erledigen", "w": "erledigen", "r": "", "k": "", "g": "", "t": {"en": ["to deal with", "to get done"], "ru": ["выполнить", "сделать"]}, "pic": ""},
+    {"id": "sich_einarbeiten", "w": "sich einarbeiten", "r": "", "k": "", "g": "", "t": {"en": ["to get to know a new job", "to settle in"], "ru": ["вникнуть в работу", "освоиться"]}, "pic": ""},
+    {"id": "zusammenarbeiten", "w": "zusammenarbeiten", "r": "", "k": "", "g": "", "t": {"en": ["to work together", "to cooperate"], "ru": ["сотрудничать", "работать вместе"]}, "pic": ""},
+    {"id": "anbieten", "w": "anbieten", "r": "", "k": "", "g": "", "t": {"en": ["to offer"], "ru": ["предлагать"]}, "pic": "", "f": ["bietet"]},
+    {"id": "ablehnen", "w": "ablehnen", "r": "", "k": "", "g": "", "t": {"en": ["to turn down", "to reject"], "ru": ["отклонить", "отказаться"]}, "pic": "", "f": ["abgelehnt", "lehnen"]},
+    {"id": "zusagen", "w": "zusagen", "r": "", "k": "", "g": "", "t": {"en": ["to accept", "to confirm"], "ru": ["дать согласие", "подтвердить"]}, "pic": "", "f": ["zugesagt"]},
+    {"id": "sich_weiterbilden", "w": "sich weiterbilden", "r": "", "k": "", "g": "", "t": {"en": ["to continue one's education"], "ru": ["повышать квалификацию"]}, "pic": ""},
+    {"id": "pendeln", "w": "pendeln", "r": "", "k": "", "g": "", "t": {"en": ["to commute"], "ru": ["ездить на работу (из другого города)"]}, "pic": "", "f": ["pendle"]},
+    {"id": "belastbar", "w": "belastbar", "r": "", "k": "", "g": "", "t": {"en": ["resilient", "able to work under pressure"], "ru": ["стрессоустойчивый"]}, "pic": ""},
+    {"id": "motiviert", "w": "motiviert", "r": "", "k": "", "g": "", "t": {"en": ["motivated"], "ru": ["мотивированный"]}, "pic": ""},
+    {"id": "kommunikativ", "w": "kommunikativ", "r": "", "k": "", "g": "", "t": {"en": ["communicative"], "ru": ["коммуникабельный"]}, "pic": ""},
+    {"id": "befristet", "w": "befristet", "r": "", "k": "", "g": "", "t": {"en": ["fixed-term", "temporary"], "ru": ["срочный", "временный"]}, "pic": ""},
+    {"id": "unbefristet", "w": "unbefristet", "r": "", "k": "", "g": "", "t": {"en": ["permanent"], "ru": ["бессрочный", "постоянный"]}, "pic": ""},
+    {"id": "erfolgreich", "w": "erfolgreich", "r": "", "k": "", "g": "", "t": {"en": ["successful"], "ru": ["успешный"]}, "pic": ""},
+    {"id": "gruendlich", "w": "gründlich", "r": "", "k": "", "g": "", "t": {"en": ["thorough"], "ru": ["основательный", "тщательный"]}, "pic": ""},
+    {"id": "in_elternzeit_gehen", "w": "in Elternzeit gehen", "r": "", "k": "", "g": "", "t": {"en": ["to go on parental leave"], "ru": ["уйти в декретный отпуск"]}, "pic": ""},
+    {"id": "die_stelle_antreten", "w": "die Stelle antreten", "r": "", "k": "", "g": "f", "t": {"en": ["to take up a post"], "ru": ["приступить к работе"]}, "pic": ""},
+    {"id": "ein_praktikum_machen", "w": "ein Praktikum machen", "r": "", "k": "", "g": "", "t": {"en": ["to do an internship"], "ru": ["пройти стажировку"]}, "pic": ""},
+    {"id": "auf_geschaeftsreise_sein", "w": "auf Geschäftsreise sein", "r": "", "k": "", "g": "", "t": {"en": ["to be on a business trip"], "ru": ["быть в командировке"]}, "pic": ""},
+    {"id": "die_geschaeftsreise", "w": "die Geschäftsreise", "r": "", "k": "", "g": "f", "t": {"en": ["business trip"], "ru": ["командировка"]}, "pic": ""},
+    {"id": "die_elternzeit", "w": "die Elternzeit", "r": "", "k": "", "g": "f", "t": {"en": ["parental leave"], "ru": ["отпуск по уходу за ребёнком"]}, "pic": ""},
+    {"id": "die_krankmeldung", "w": "die Krankmeldung", "r": "", "k": "", "g": "f", "t": {"en": ["sick note"], "ru": ["больничный"]}, "pic": ""},
+    {"id": "krankgeschrieben_sein", "w": "krankgeschrieben sein", "r": "", "k": "", "g": "", "t": {"en": ["to be on sick leave"], "ru": ["быть на больничном"]}, "pic": ""},
+    {"id": "die_gewerkschaft", "w": "die Gewerkschaft", "r": "", "k": "", "g": "f", "t": {"en": ["trade union"], "ru": ["профсоюз"]}, "pic": ""},
+    {"id": "das_bewerbungsfoto", "w": "das Bewerbungsfoto", "r": "", "k": "", "g": "n", "t": {"en": ["application photo"], "ru": ["фото для резюме"]}, "pic": ""},
+    {"id": "die_absage", "w": "die Absage", "r": "", "k": "", "g": "f", "t": {"en": ["rejection", "refusal"], "ru": ["отказ"]}, "pic": ""},
+    {"id": "die_zusage", "w": "die Zusage", "r": "", "k": "", "g": "f", "t": {"en": ["acceptance", "offer"], "ru": ["согласие", "положительный ответ"]}, "pic": ""},
+    {"id": "die_personalabteilung", "w": "die Personalabteilung", "r": "", "k": "", "g": "f", "t": {"en": ["HR department"], "ru": ["отдел кадров"]}, "pic": ""},
+    {"id": "die_fuehrungskraft", "w": "die Führungskraft", "r": "", "k": "", "g": "f", "t": {"en": ["manager", "executive"], "ru": ["руководитель"]}, "pic": ""},
+    {"id": "der_geschaeftsfuehrer", "w": "der Geschäftsführer", "r": "", "k": "", "g": "m", "t": {"en": ["managing director"], "ru": ["генеральный директор"]}, "pic": ""},
+    {"id": "die_kompetenz", "w": "die Kompetenz", "r": "", "k": "", "g": "f", "t": {"en": ["competence", "skill"], "ru": ["компетенция"]}, "pic": ""},
+    {"id": "die_arbeitsbedingungen", "w": "die Arbeitsbedingungen", "r": "", "k": "", "g": "pl", "t": {"en": ["working conditions"], "ru": ["условия труда"]}, "pic": ""},
+    {"id": "die_gehaltserhoehung", "w": "die Gehaltserhöhung", "r": "", "k": "", "g": "f", "t": {"en": ["pay rise"], "ru": ["повышение зарплаты"]}, "pic": ""},
+    {"id": "der_mindestlohn", "w": "der Mindestlohn", "r": "", "k": "", "g": "m", "t": {"en": ["minimum wage"], "ru": ["минимальная зарплата"]}, "pic": ""},
+    {"id": "die_bewerbungsfrist", "w": "die Bewerbungsfrist", "r": "", "k": "", "g": "f", "t": {"en": ["application deadline"], "ru": ["срок подачи заявок"]}, "pic": ""},
+    {"id": "die_referenz", "w": "die Referenz", "r": "", "k": "", "g": "f", "t": {"en": ["reference"], "ru": ["рекомендация", "отзыв"]}, "pic": ""},
+    {"id": "sich_durchsetzen", "w": "sich durchsetzen", "r": "", "k": "", "g": "", "t": {"en": ["to assert oneself"], "ru": ["добиться своего", "утвердиться"]}, "pic": "", "f": ["durchgesetzt"]},
+    {"id": "delegieren", "w": "delegieren", "r": "", "k": "", "g": "", "t": {"en": ["to delegate"], "ru": ["делегировать", "поручать"]}, "pic": ""},
+    {"id": "praesentieren", "w": "präsentieren", "r": "", "k": "", "g": "", "t": {"en": ["to present"], "ru": ["представлять", "презентовать"]}, "pic": ""},
+    {"id": "die_praesentation", "w": "die Präsentation", "r": "", "k": "", "g": "f", "t": {"en": ["presentation"], "ru": ["презентация"]}, "pic": ""},
+    {"id": "die_teamarbeit", "w": "die Teamarbeit", "r": "", "k": "", "g": "f", "t": {"en": ["teamwork"], "ru": ["командная работа"]}, "pic": ""},
+    {"id": "die_fachkraft", "w": "die Fachkraft", "r": "", "k": "", "g": "f", "t": {"en": ["skilled worker", "specialist"], "ru": ["специалист", "квалифицированный работник"]}, "pic": ""},
+    {"id": "der_nebenjob", "w": "der Nebenjob", "r": "", "k": "", "g": "m", "t": {"en": ["side job", "part-time job"], "ru": ["подработка"]}, "pic": ""},
+    {"id": "die_einarbeitung", "w": "die Einarbeitung", "r": "", "k": "", "g": "f", "t": {"en": ["induction", "training period"], "ru": ["ввод в должность", "обучение на новом месте"]}, "pic": ""},
+    {"id": "der_berufseinsteiger", "w": "der Berufseinsteiger", "r": "", "k": "", "g": "m", "t": {"en": ["career starter", "graduate entrant"], "ru": ["молодой специалист", "новичок в профессии"]}, "pic": ""},
+    {"id": "der_quereinsteiger", "w": "der Quereinsteiger", "r": "", "k": "", "g": "m", "t": {"en": ["career changer"], "ru": ["человек, пришедший из другой профессии"]}, "pic": ""},
+    {"id": "selbstbewusst", "w": "selbstbewusst", "r": "", "k": "", "g": "", "t": {"en": ["self-confident"], "ru": ["уверенный в себе"]}, "pic": ""},
+    {"id": "lernbereit", "w": "lernbereit", "r": "", "k": "", "g": "", "t": {"en": ["willing to learn"], "ru": ["готовый учиться"]}, "pic": ""},
+    {"id": "teamfaehig", "w": "teamfähig", "r": "", "k": "", "g": "", "t": {"en": ["able to work in a team"], "ru": ["умеющий работать в команде"]}, "pic": ""},
+    {"id": "zielstrebig", "w": "zielstrebig", "r": "", "k": "", "g": "", "t": {"en": ["determined", "goal-oriented"], "ru": ["целеустремлённый"]}, "pic": ""},
+    {"id": "ob", "w": "ob", "r": "", "k": "", "g": "", "t": {"en": ["whether, if"], "ru": ["ли"]}, "pic": ""},
+    {"id": "sich_entscheiden", "w": "sich entscheiden", "r": "", "k": "", "g": "", "t": {"en": ["decide"], "ru": ["решать, решаться"]}, "pic": "", "f": ["entscheiden", "entscheidet", "entschieden"]},
+    {"id": "zunachst", "w": "zunächst", "r": "", "k": "", "g": "", "t": {"en": ["at first, initially"], "ru": ["сначала, пока что"]}, "pic": ""},
+    {"id": "per", "w": "per", "r": "", "k": "", "g": "", "t": {"en": ["by, via"], "ru": ["по (почте), через"]}, "pic": ""},
+    {"id": "ungeduldig", "w": "ungeduldig", "r": "", "k": "", "g": "", "t": {"en": ["impatient"], "ru": ["нетерпеливый"]}, "pic": ""},
+    {"id": "denen", "w": "denen", "r": "", "k": "", "g": "", "t": {"en": ["(to) whom, which (dative plural)"], "ru": ["которым, с которыми"]}, "pic": ""},
+    {"id": "vollstandig", "w": "vollständig", "r": "", "k": "", "g": "", "t": {"en": ["complete"], "ru": ["полный"]}, "pic": "", "f": ["vollständig", "vollständigen"]},
+    {"id": "wechseln", "w": "wechseln", "r": "", "k": "", "g": "", "t": {"en": ["change"], "ru": ["менять"]}, "pic": ""},
+    {"id": "die_abteilungsleiterin", "w": "die Abteilungsleiterin", "r": "", "k": "", "g": "", "t": {"en": ["head of department"], "ru": ["начальница отдела"]}, "pic": "", "f": ["abteilungsleiterin"]},
+    {"id": "betragen", "w": "betragen", "r": "", "k": "", "g": "", "t": {"en": ["amount to"], "ru": ["составлять"]}, "pic": "", "f": ["beträgt"]},
+    {"id": "achtundzwanzig", "w": "achtundzwanzig", "r": "", "k": "", "g": "", "t": {"en": ["twenty-eight"], "ru": ["двадцать восемь"]}, "pic": ""},
+    {"id": "der_vertrag", "w": "der Vertrag", "r": "", "k": "", "g": "m", "t": {"en": ["contract"], "ru": ["договор", "контракт"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "relativsatz",
+      "title": {
+        "en": "Relative clauses: der Job, der mir gefällt",
+        "ru": "Относительные придаточные: der Job, der mir gefällt"
+      },
+      "note": {
+        "en": "A relative clause describes a noun, like 'who' or 'which' in English. The relative pronoun looks like der/die/das and takes the gender and number of the noun, but its case comes from its job inside the clause. The verb goes to the end, and there's always a comma. With prepositions the preposition comes first: die Kollegen, mit denen ich arbeite. Note the dative plural: denen.",
+        "ru": "Относительное придаточное описывает существительное, как русское «который». Относительное местоимение похоже на der/die/das: род и число оно берёт от существительного, а падеж – от своей роли в придаточном. Глагол уходит в конец, перед придаточным всегда запятая. Предлог ставится перед местоимением: die Kollegen, mit denen ich arbeite. Обрати внимание на дательный множественного числа: denen."
+      },
+      "table": [
+        [
+          "Nom",
+          "der / die / das / die (Pl)"
+        ],
+        [
+          "Akk",
+          "den / die / das / die (Pl)"
+        ],
+        [
+          "Dat",
+          "dem / der / dem / denen (Pl)"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Wir suchen einen Kollegen, der gut Englisch spricht.",
+          "t": {
+            "en": "We're looking for a colleague who speaks good English.",
+            "ru": "Мы ищем сотрудника, который хорошо говорит по-английски."
+          }
+        },
+        {
+          "s": "Das ist die Stelle, die ich im Internet gefunden habe.",
+          "t": {
+            "en": "This is the job I found online.",
+            "ru": "Вот вакансия, которую я нашёл в интернете."
+          }
+        },
+        {
+          "s": "Die Kunden, mit denen ich arbeite, sind sehr nett.",
+          "t": {
+            "en": "The clients I work with are very nice.",
+            "ru": "Клиенты, с которыми я работаю, очень приятные."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Wir suchen eine Kollegin, ___ flexibel ist.",
+          "a": "die",
+          "opts": [
+            "die",
+            "der",
+            "den"
+          ],
+          "t": {
+            "en": "We're looking for a colleague who is flexible.",
+            "ru": "Мы ищем сотрудницу, которая готова к гибкому графику."
+          },
+          "why": {
+            "en": "die Kollegin, subject → die",
+            "ru": "die Kollegin, подлежащее → die"
+          }
+        },
+        {
+          "s": "Das ist der Chef, ___ ich gestern kennengelernt habe.",
+          "a": "den",
+          "opts": [
+            "den",
+            "der",
+            "dem"
+          ],
+          "t": {
+            "en": "That's the boss I met yesterday.",
+            "ru": "Это начальник, с которым я вчера познакомился."
+          },
+          "why": {
+            "en": "der Chef, object (Akk) → den",
+            "ru": "der Chef, дополнение (Akk) → den"
+          }
+        },
+        {
+          "s": "Ich habe eine Stelle, ___ mir sehr gefällt.",
+          "a": "die",
+          "opts": [
+            "die",
+            "der",
+            "das"
+          ],
+          "t": {
+            "en": "I have a job that I really like.",
+            "ru": "У меня работа, которая мне очень нравится."
+          },
+          "why": {
+            "en": "die Stelle, subject → die",
+            "ru": "die Stelle, подлежащее → die"
+          }
+        },
+        {
+          "s": "Das Team, mit ___ ich arbeite, ist super.",
+          "a": "dem",
+          "opts": [
+            "dem",
+            "das",
+            "den"
+          ],
+          "t": {
+            "en": "The team I work with is great.",
+            "ru": "Команда, с которой я работаю, – супер."
+          },
+          "why": {
+            "en": "mit + Dat, das Team → dem",
+            "ru": "mit + Dat, das Team → dem"
+          }
+        },
+        {
+          "s": "Der Kunde, ___ ich geholfen habe, war sehr zufrieden.",
+          "a": "dem",
+          "opts": [
+            "dem",
+            "den",
+            "der"
+          ],
+          "t": {
+            "en": "The customer I helped was very satisfied.",
+            "ru": "Клиент, которому я помог, остался очень доволен."
+          },
+          "why": {
+            "en": "helfen + Dat → dem",
+            "ru": "helfen + Dat → dem"
+          }
+        },
+        {
+          "s": "Die Kollegen, mit ___ ich arbeite, sind nett.",
+          "a": "denen",
+          "opts": [
+            "denen",
+            "den",
+            "die"
+          ],
+          "t": {
+            "en": "The colleagues I work with are nice.",
+            "ru": "Коллеги, с которыми я работаю, хорошие."
+          },
+          "why": {
+            "en": "dative plural → denen",
+            "ru": "дательный мн. ч. → denen"
+          }
+        },
+        {
+          "s": "Wie heißt das Hotel, ___ du gebucht hast?",
+          "a": "das",
+          "opts": [
+            "das",
+            "dem",
+            "der"
+          ],
+          "t": {
+            "en": "What's the name of the hotel you booked?",
+            "ru": "Как называется отель, который ты забронировал?"
+          },
+          "why": {
+            "en": "das Hotel, object (Akk) → das",
+            "ru": "das Hotel, дополнение (Akk) → das"
+          }
+        }
+      ]
+    },
+    {
+      "id": "indirekte_fragen",
+      "title": {
+        "en": "Indirect questions: Können Sie mir sagen, ob …?",
+        "ru": "Косвенные вопросы: Können Sie mir sagen, ob …?"
+      },
+      "note": {
+        "en": "Polite questions are often packed into another sentence: Können Sie mir sagen, …? Ich möchte wissen, … Ich weiß nicht, … A question word (wann, wo, wie viel, was) stays at the start of the clause. A yes/no question gets ob (whether). In both cases the verb goes to the end.",
+        "ru": "Вежливые вопросы часто «упаковывают» в другое предложение: Können Sie mir sagen, …? Ich möchte wissen, … Ich weiß nicht, … Вопросительное слово (wann, wo, wie viel, was) остаётся в начале придаточного. Вопрос «да/нет» вводится словом ob («ли»). В обоих случаях глагол уходит в конец."
+      },
+      "table": [
+        [
+          "Wann beginnt die Arbeit?",
+          "…, wann die Arbeit beginnt."
+        ],
+        [
+          "Ist die Stelle noch frei?",
+          "…, ob die Stelle noch frei ist."
+        ],
+        [
+          "Wie viel verdient man?",
+          "…, wie viel man verdient."
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Können Sie mir sagen, ob die Stelle noch frei ist?",
+          "t": {
+            "en": "Could you tell me whether the position is still open?",
+            "ru": "Подскажите, пожалуйста, вакансия ещё открыта?"
+          }
+        },
+        {
+          "s": "Ich möchte wissen, wann ich anfangen kann.",
+          "t": {
+            "en": "I'd like to know when I can start.",
+            "ru": "Я хотел бы узнать, когда я могу приступить."
+          }
+        },
+        {
+          "s": "Ich weiß noch nicht, ob ich die Stelle nehme.",
+          "t": {
+            "en": "I don't know yet whether I'll take the job.",
+            "ru": "Я ещё не знаю, соглашусь ли на эту работу."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Können Sie mir sagen, ___ die Stelle noch frei ist?",
+          "a": "ob",
+          "opts": [
+            "ob",
+            "wenn",
+            "dass"
+          ],
+          "t": {
+            "en": "Could you tell me whether the position is still open?",
+            "ru": "Не подскажете, вакансия ещё открыта?"
+          },
+          "why": {
+            "en": "yes/no question → ob",
+            "ru": "вопрос «да/нет» → ob"
+          }
+        },
+        {
+          "s": "Ich weiß nicht, wann ___.",
+          "a": "das Gespräch beginnt",
+          "opts": [
+            "das Gespräch beginnt",
+            "beginnt das Gespräch",
+            "das Gespräch beginnen"
+          ],
+          "t": {
+            "en": "I don't know when the interview starts.",
+            "ru": "Я не знаю, когда начинается собеседование."
+          },
+          "why": {
+            "en": "indirect question: verb at the end",
+            "ru": "косвенный вопрос: глагол в конце"
+          }
+        },
+        {
+          "s": "Darf ich fragen, ___ man in dieser Stelle verdient?",
+          "a": "wie viel",
+          "opts": [
+            "wie viel",
+            "ob",
+            "dass"
+          ],
+          "t": {
+            "en": "May I ask how much you earn in this position?",
+            "ru": "Можно спросить, сколько платят на этой должности?"
+          },
+          "why": {
+            "en": "the question word stays: wie viel",
+            "ru": "вопросительное слово остаётся: wie viel"
+          }
+        },
+        {
+          "s": "Wissen Sie, ___ der Chef heute im Büro ist?",
+          "a": "ob",
+          "opts": [
+            "ob",
+            "wenn",
+            "als"
+          ],
+          "t": {
+            "en": "Do you know whether the boss is in the office today?",
+            "ru": "Вы не знаете, начальник сегодня в офисе?"
+          },
+          "why": {
+            "en": "yes/no question → ob",
+            "ru": "вопрос «да/нет» → ob"
+          }
+        },
+        {
+          "s": "Ich möchte wissen, wo ich mich bewerben ___.",
+          "a": "kann",
+          "opts": [
+            "kann",
+            "können",
+            "zu können"
+          ],
+          "t": {
+            "en": "I'd like to know where I can apply.",
+            "ru": "Я хотел бы узнать, куда подавать заявление."
+          },
+          "why": {
+            "en": "ich … kann at the end",
+            "ru": "ich … kann в конце"
+          }
+        },
+        {
+          "s": "Sie hat gefragt, ___ ich Teilzeit oder Vollzeit arbeiten möchte.",
+          "a": "ob",
+          "opts": [
+            "ob",
+            "dass",
+            "wenn"
+          ],
+          "t": {
+            "en": "She asked whether I'd like to work part-time or full-time.",
+            "ru": "Она спросила, хочу ли я работать на полставки или на полный день."
+          },
+          "why": {
+            "en": "a choice question → ob",
+            "ru": "вопрос с выбором → ob"
+          }
+        },
+        {
+          "s": "Können Sie mir sagen, ___ meine Aufgaben sind?",
+          "a": "was",
+          "opts": [
+            "was",
+            "ob",
+            "dass"
+          ],
+          "t": {
+            "en": "Could you tell me what my duties are?",
+            "ru": "Не могли бы вы рассказать, в чём будут мои обязанности?"
+          },
+          "why": {
+            "en": "question word was stays",
+            "ru": "вопросительное слово was остаётся"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Ich habe mich um eine Stelle als Kellner beworben.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I've applied for a job as a waiter."
+        ],
+        "ru": [
+          "Я откликнулся на вакансию официанта."
+        ]
+      }
+    },
+    {
+      "s": "Morgen habe ich ein Vorstellungsgespräch bei einer großen Firma.",
+      "tok": [],
+      "r": "",
+      "alt": [
+        "Ich habe morgen ein Vorstellungsgespräch bei einer großen Firma."
+      ],
+      "t": {
+        "en": [
+          "Tomorrow I have a job interview at a big company."
+        ],
+        "ru": [
+          "Завтра у меня собеседование в крупной компании."
+        ]
+      }
+    },
+    {
+      "s": "Bitte schicken Sie uns Ihre Bewerbung mit Lebenslauf.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Please send us your application with your CV."
+        ],
+        "ru": [
+          "Пожалуйста, пришлите нам заявление и резюме."
+        ]
+      }
+    },
+    {
+      "s": "Erzählen Sie uns bitte etwas über sich.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Please tell us a bit about yourself."
+        ],
+        "ru": [
+          "Расскажите, пожалуйста, немного о себе."
+        ]
+      }
+    },
+    {
+      "s": "Was sind Ihre Stärken und Schwächen?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "What are your strengths and weaknesses?"
+        ],
+        "ru": [
+          "Каковы ваши сильные и слабые стороны?"
+        ]
+      }
+    },
+    {
+      "s": "Ich bin zuverlässig und arbeite gern im Team.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm reliable and I like working in a team."
+        ],
+        "ru": [
+          "Я надёжный человек и люблю работать в команде."
+        ]
+      }
+    },
+    {
+      "s": "Wir suchen jemanden, der selbstständig arbeiten kann.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "We're looking for someone who can work independently."
+        ],
+        "ru": [
+          "Мы ищем человека, который умеет работать самостоятельно."
+        ]
+      }
+    },
+    {
+      "s": "Nach der Schule habe ich eine Ausbildung als Koch gemacht.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "After school I trained as a cook."
+        ],
+        "ru": [
+          "После школы я выучился на повара."
+        ]
+      }
+    },
+    {
+      "s": "Haben Sie schon Erfahrung mit Kunden?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Do you have any experience with customers?"
+        ],
+        "ru": [
+          "У вас есть опыт работы с клиентами?"
+        ]
+      }
+    },
+    {
+      "s": "Können Sie mir sagen, wie hoch das Gehalt ist?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Could you tell me what the salary is?"
+        ],
+        "ru": [
+          "Не подскажете, какая зарплата?"
+        ]
+      }
+    },
+    {
+      "s": "Ich möchte lieber Teilzeit arbeiten, weil ich noch studiere.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'd rather work part-time because I'm still studying."
+        ],
+        "ru": [
+          "Я бы предпочёл работать неполный день – я ещё учусь."
+        ]
+      }
+    },
+    {
+      "s": "Die Firma hat letzten Monat zehn neue Leute eingestellt.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The company took on ten new people last month."
+        ],
+        "ru": [
+          "В прошлом месяце компания наняла десять новых сотрудников."
+        ]
+      }
+    },
+    {
+      "s": "Mein Bruder hat gekündigt, weil er mehr verdienen will.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "My brother quit because he wants to earn more."
+        ],
+        "ru": [
+          "Брат уволился, потому что хочет больше зарабатывать."
+        ]
+      }
+    },
+    {
+      "s": "Zu meinen Aufgaben gehören E-Mails und Termine.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "My duties include e-mails and appointments."
+        ],
+        "ru": [
+          "В мои обязанности входят письма и запись встреч."
+        ]
+      }
+    },
+    {
+      "s": "Ich weiß noch nicht, ob ich die Stelle nehme.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I don't know yet whether I'll take the job."
+        ],
+        "ru": [
+          "Я ещё не решил, соглашусь ли на эту работу."
+        ]
+      }
+    },
+    {
+      "s": "Wann könnten Sie bei uns anfangen?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "When could you start with us?"
+        ],
+        "ru": [
+          "Когда вы могли бы к нам выйти?"
+        ]
+      }
+    },
+    {
+      "s": "Die Kunden, mit denen ich arbeite, sind sehr freundlich.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The customers I work with are very friendly."
+        ],
+        "ru": [
+          "Клиенты, с которыми я работаю, очень приветливые."
+        ]
+      }
+    },
+    {"s": "Ich habe die Stellenanzeige in der Zeitung gesehen und mich sofort beworben.", "tok": [], "r": "", "alt": [], "t": {"en": ["I saw the job advert in the paper and applied straight away."], "ru": ["Я увидел объявление о вакансии в газете и сразу откликнулся."]}},
+    {"s": "Bitte schicken Sie uns Ihre vollständigen Bewerbungsunterlagen per E-Mail.", "tok": [], "r": "", "alt": [], "t": {"en": ["Please send us your complete application documents by email."], "ru": ["Пожалуйста, пришлите нам полный пакет документов по электронной почте."]}},
+    {"s": "Welche Gehaltsvorstellung haben Sie?", "tok": [], "r": "", "alt": [], "t": {"en": ["What are your salary expectations?"], "ru": ["На какую зарплату вы рассчитываете?"]}},
+    {"s": "Ich habe fünf Jahre Berufserfahrung in der Branche.", "tok": [], "r": "", "alt": [], "t": {"en": ["I have five years' work experience in the industry."], "ru": ["У меня пять лет опыта работы в этой отрасли."]}},
+    {"s": "Die Probezeit dauert sechs Monate.", "tok": [], "r": "", "alt": [], "t": {"en": ["The probation period lasts six months."], "ru": ["Испытательный срок длится шесть месяцев."]}},
+    {"s": "Leider haben wir uns für einen anderen Bewerber entschieden.", "tok": [], "r": "", "alt": [], "t": {"en": ["Unfortunately we have decided on another candidate."], "ru": ["К сожалению, мы выбрали другого кандидата."]}},
+    {"s": "Warum möchten Sie Ihre jetzige Stelle wechseln?", "tok": [], "r": "", "alt": [], "t": {"en": ["Why do you want to change your current job?"], "ru": ["Почему вы хотите сменить нынешнее место работы?"]}},
+    {"s": "In meinem letzten Job war ich für ein kleines Team verantwortlich.", "tok": [], "r": "", "alt": [], "t": {"en": ["In my last job I was responsible for a small team."], "ru": ["На прошлой работе я отвечал за небольшую команду."]}},
+    {"s": "Der Vertrag ist zunächst auf ein Jahr befristet.", "tok": [], "r": "", "alt": [], "t": {"en": ["The contract is initially for a fixed term of one year."], "ru": ["Договор сначала заключается на один год."]}},
+    {"s": "Ich pendle jeden Tag eine Stunde zur Arbeit.", "tok": [], "r": "", "alt": [], "t": {"en": ["I commute an hour to work every day."], "ru": ["Я каждый день трачу час на дорогу до работы."]}},
+    {"s": "Das Betriebsklima in unserer Abteilung ist sehr gut.", "tok": [], "r": "", "alt": [], "t": {"en": ["The atmosphere in our department is very good."], "ru": ["Атмосфера в нашем отделе очень хорошая."]}},
+    {"s": "Zweimal pro Woche arbeite ich im Homeoffice.", "tok": [], "r": "", "alt": [], "t": {"en": ["Twice a week I work from home."], "ru": ["Два раза в неделю я работаю из дома."]}},
+    {"s": "Letzten Monat musste ich viele Überstunden machen.", "tok": [], "r": "", "alt": [], "t": {"en": ["Last month I had to do a lot of overtime."], "ru": ["В прошлом месяце мне пришлось много работать сверхурочно."]}},
+    {"s": "Nach zwei Jahren wurde sie zur Abteilungsleiterin befördert.", "tok": [], "r": "", "alt": [], "t": {"en": ["After two years she was promoted to head of department."], "ru": ["Через два года её повысили до начальника отдела."]}},
+    {"s": "Ich suche eine neue Herausforderung.", "tok": [], "r": "", "alt": [], "t": {"en": ["I'm looking for a new challenge."], "ru": ["Я ищу новые задачи."]}},
+    {"s": "Wie viel verdient man netto in diesem Beruf?", "tok": [], "r": "", "alt": [], "t": {"en": ["How much do you earn net in this job?"], "ru": ["Сколько в этой профессии получают на руки?"]}},
+    {"s": "Ich kann gut im Team arbeiten, aber auch selbstständig.", "tok": [], "r": "", "alt": [], "t": {"en": ["I can work well in a team, but also independently."], "ru": ["Я умею хорошо работать в команде, но и самостоятельно тоже."]}},
+    {"s": "Wann könnten Sie die Stelle antreten?", "tok": [], "r": "", "alt": [], "t": {"en": ["When could you start the job?"], "ru": ["Когда вы могли бы приступить к работе?"]}},
+    {"s": "Die Kündigungsfrist beträgt drei Monate.", "tok": [], "r": "", "alt": [], "t": {"en": ["The notice period is three months."], "ru": ["Срок предупреждения об увольнении – три месяца."]}},
+    {"s": "Heute ist er krankgeschrieben, er kommt erst am Montag wieder.", "tok": [], "r": "", "alt": [], "t": {"en": ["He's on sick leave today and won't be back until Monday."], "ru": ["Сегодня он на больничном и вернётся только в понедельник."]}},
+    {"s": "Ich habe die Zusage bekommen! Ich fange nächsten Monat an.", "tok": [], "r": "", "alt": [], "t": {"en": ["I got the job offer! I'm starting next month."], "ru": ["Меня взяли! Я начинаю в следующем месяце."]}},
+    {"s": "In den ersten Wochen muss ich mich erst einarbeiten.", "tok": [], "r": "", "alt": [], "t": {"en": ["In the first weeks I first have to get to know the job."], "ru": ["Первые недели мне нужно вникнуть в работу."]}},
+    {"s": "Endlich Feierabend! Gehen wir noch etwas trinken?", "tok": [], "r": "", "alt": [], "t": {"en": ["Finally the working day is over! Shall we go for a drink?"], "ru": ["Наконец-то рабочий день закончился! Пойдём чего-нибудь выпьем?"]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "A job interview at the post office",
+      "ru": "Собеседование на почте"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Guten Tag! Bitte nehmen Sie Platz.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Good afternoon! Please take a seat.",
+          "ru": "Добрый день! Присаживайтесь, пожалуйста."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Danke. Guten Tag!",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Thank you. Good afternoon!",
+          "ru": "Спасибо. Добрый день!"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Stellen Sie sich bitte kurz vor.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Please introduce yourself briefly.",
+          "ru": "Расскажите коротко о себе."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Gern. Ich bin achtundzwanzig und habe eine Ausbildung als Verkäufer gemacht.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Sure. I'm twenty-eight and I trained as a sales assistant.",
+          "ru": "Конечно. Мне двадцать восемь, по образованию я продавец."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Warum haben Sie sich bei uns beworben?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Why did you apply to us?",
+          "ru": "Почему вы решили работать у нас?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Ich arbeite gern mit Kunden, und die Stelle passt gut zu mir.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I like working with customers, and the job suits me well.",
+          "ru": "Мне нравится работать с людьми, и эта работа мне подходит."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Was ist Ihre größte Stärke?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "What is your greatest strength?",
+          "ru": "Какая ваша главная сильная сторона?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Ich bin zuverlässig und sehr flexibel.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I'm reliable and very flexible.",
+          "ru": "На меня можно положиться, и я легко подстраиваюсь под обстоятельства."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Und Ihre Schwäche?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "And your weakness?",
+          "ru": "А слабая сторона?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Manchmal bin ich zu ungeduldig. Aber ich arbeite daran.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Sometimes I'm too impatient. But I'm working on it.",
+          "ru": "Иногда мне не хватает терпения. Но я над этим работаю."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Gut. Haben Sie noch Fragen an uns?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Good. Do you have any questions for us?",
+          "ru": "Хорошо. У вас есть к нам вопросы?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Ja. Können Sie mir sagen, ob die Stelle Vollzeit oder Teilzeit ist?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Yes. Could you tell me whether the job is full-time or part-time?",
+          "ru": "Да. Скажите, пожалуйста, это работа на полный день или на неполный?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Vollzeit. Sie könnten am ersten Mai anfangen.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Full-time. You could start on the first of May.",
+          "ru": "На полный. Вы могли бы выйти первого мая."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Das klingt super. Vielen Dank!",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "That sounds great. Thank you very much!",
+          "ru": "Звучит отлично. Большое спасибо!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What training does the applicant have?",
+          "ru": "Какое у кандидата образование?"
+        },
+        "opts": {
+          "en": [
+            "sales assistant",
+            "cook",
+            "teacher"
+          ],
+          "ru": [
+            "продавец",
+            "повар",
+            "учитель"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What is the job?",
+          "ru": "Какая это работа?"
+        },
+        "opts": {
+          "en": [
+            "full-time",
+            "part-time",
+            "it isn't said"
+          ],
+          "ru": [
+            "на полный день",
+            "на неполный день",
+            "не сказано"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "When could the applicant start?",
+          "ru": "Когда кандидат мог бы начать?"
+        },
+        "opts": {
+          "en": [
+            "on 1 May",
+            "tomorrow",
+            "next year"
+          ],
+          "ru": [
+            "первого мая",
+            "завтра",
+            "в следующем году"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "One weakness", "ru": "Одна слабость"},
+    "names": ["Tobias", "Wagner", "Bruno"],
+    "lines": [
+      {"who": "text", "s": "Tobias liest eine Stellenanzeige: Die Post sucht einen zuverlässigen Briefträger.", "tok": [], "r": "", "t": {"en": "Tobias reads a job advert: the post office is looking for a reliable postman.", "ru": "Тобиас читает объявление: почте требуется надёжный почтальон."}},
+      {"who": "text", "s": "Er schickt seine Bewerbung mit Lebenslauf per E-Mail. Bald hat er einen Termin für ein Vorstellungsgespräch.", "tok": [], "r": "", "t": {"en": "He sends his application and CV by e-mail. Soon he has an appointment for an interview.", "ru": "Он отправляет заявление и резюме по электронной почте. Вскоре его зовут на собеседование."}},
+      {"who": "text", "s": "Die Abteilungsleiterin, Frau Wagner, fragt zunächst nach seinen Stärken.", "tok": [], "r": "", "t": {"en": "The head of department, Mrs Wagner, first asks about his strengths.", "ru": "Начальница отдела, госпожа Вагнер, сначала спрашивает о его сильных сторонах."}},
+      {"who": "text", "s": "„Ich bin pünktlich, flexibel und laufe gern. Bei jedem Wetter!“", "tok": [], "r": "", "t": {"en": "“I'm punctual, flexible and I like walking. In any weather!”", "ru": "«Я пунктуальный, гибкий и люблю ходить пешком. В любую погоду!»"}},
+      {"who": "text", "s": "„Und Ihre Schwächen?“ Tobias ist ehrlich: „Ich habe Angst vor Hunden.“", "tok": [], "r": "", "t": {"en": "“And your weaknesses?” Tobias is honest: “I'm afraid of dogs.”", "ru": "«А слабые стороны?» Тобиас честно признаётся: «Я боюсь собак»."}},
+      {"who": "text", "s": "Frau Wagner lacht nur. Eine Woche später bekommt er den Vertrag.", "tok": [], "r": "", "t": {"en": "Mrs Wagner just laughs. A week later he gets the contract.", "ru": "Госпожа Вагнер только смеётся. Через неделю ему присылают договор."}},
+      {"who": "text", "s": "An seinem ersten Tag steht vor dem ersten Haus ein sehr großer Hund.", "tok": [], "r": "", "t": {"en": "On his first day a very big dog is standing in front of the very first house.", "ru": "В первый же день перед первым же домом стоит огромный пёс."}},
+      {"who": "text", "s": "Tobias bleibt stehen. Der Hund kommt zu ihm – und will nur spielen.", "tok": [], "r": "", "t": {"en": "Tobias stops. The dog comes up to him – and just wants to play.", "ru": "Тобиас застывает. Пёс подходит к нему – и хочет только поиграть."}},
+      {"who": "text", "s": "Er heißt Bruno, und er läuft den ganzen Weg mit Tobias mit, von Haus zu Haus.", "tok": [], "r": "", "t": {"en": "His name is Bruno, and he walks the whole round with Tobias, from house to house.", "ru": "Его зовут Бруно, и он проходит с Тобиасом весь маршрут, от дома к дому."}},
+      {"who": "text", "s": "Am Abend ruft Frau Wagner an: „Na, wie war es?“ – „Gut. Ich habe jetzt einen Mitarbeiter.“", "tok": [], "r": "", "t": {"en": "In the evening Mrs Wagner calls: “So, how was it?” – “Good. I've got a colleague now.”", "ru": "Вечером звонит госпожа Вагнер: «Ну, как всё прошло?» – «Хорошо. Теперь у меня есть напарник»."}},
+      {"who": "text", "s": "Seitdem arbeiten Tobias und Bruno jeden Tag als Team.", "tok": [], "r": "", "t": {"en": "Since then Tobias and Bruno have worked as a team every day.", "ru": "С тех пор Тобиас и Бруно каждый день работают в паре."}}
+    ],
+    "questions": [
+      {"q": {"en": "What job does Tobias apply for?", "ru": "На какую должность претендует Тобиас?"}, "opts": {"en": ["Postman", "Cook", "Teacher"], "ru": ["Почтальона", "Повара", "Учителя"]}, "a": 0},
+      {"q": {"en": "What is Tobias afraid of?", "ru": "Чего боится Тобиас?"}, "opts": {"en": ["Rain", "Dogs", "Customers"], "ru": ["Дождя", "Собак", "Клиентов"]}, "a": 1},
+      {"q": {"en": "Who is Bruno?", "ru": "Кто такой Бруно?"}, "opts": {"en": ["A colleague", "A dog", "The boss"], "ru": ["Коллега", "Пёс", "Начальник"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u24s1", "words": ["die_stelle", "die_stellenanzeige", "die_branche", "sich_bewerben", "die_bewerbung", "die_bewerbungsunterlagen", "der_lebenslauf", "das_anschreiben", "das_bewerbungsfoto", "das_arbeitszeugnis", "die_referenz", "die_bewerbungsfrist", "der_bewerber", "die_absage", "die_zusage", "zusagen", "ablehnen", "das_arbeitsamt", "die_arbeitslosigkeit", "der_berufseinsteiger", "der_quereinsteiger", "der_nebenjob", "ein_praktikum_machen", "sich_entscheiden", "per", "ungeduldig", "vollstandig", "die_abteilungsleiterin"], "grammar": []},
+    {"key": "u24s2", "words": ["das_vorstellungsgespraech", "sich_vorstellen", "die_staerke", "die_schwaeche", "die_kenntnisse", "die_qualifikation", "die_kompetenz", "die_berufserfahrung", "die_teamfaehigkeit", "die_belastbarkeit", "zuverlaessig", "selbststaendig", "flexibel", "belastbar", "motiviert", "kommunikativ", "gruendlich", "selbstbewusst", "lernbereit", "teamfaehig", "zielstrebig", "die_gehaltsvorstellung"], "grammar": ["indirekte_fragen"]},
+    {"key": "u24s3", "words": ["die_karriere", "die_befoerderung", "befoerdern", "die_aufstiegschance", "die_gehaltserhoehung", "die_herausforderung", "erfolgreich", "die_ausbildung", "sich_weiterbilden", "die_weiterbildungsmoeglichkeit", "die_selbststaendigkeit", "die_fachkraft", "die_fuehrungskraft", "die_stelle_antreten", "sich_einarbeiten", "die_einarbeitung", "sich_durchsetzen", "wechseln", "achtundzwanzig"], "grammar": ["relativsatz"]},
+    {"key": "u24s4", "words": ["der_arbeitsvertrag", "befristet", "unbefristet", "die_probezeit", "die_vollzeit", "das_gehalt", "das_einkommen", "brutto", "netto", "der_mindestlohn", "die_arbeitsbedingungen", "der_urlaubsanspruch", "der_schichtdienst", "die_gleitzeit", "das_homeoffice", "pendeln", "die_elternzeit", "in_elternzeit_gehen", "die_krankmeldung", "krankgeschrieben_sein", "einstellen", "kuendigen", "die_kuendigung", "die_kuendigungsfrist", "entlassen", "die_gewerkschaft"], "grammar": []},
+    {"key": "u24s5", "words": ["das_team", "die_teamarbeit", "zusammenarbeiten", "der_arbeitgeber", "der_arbeitnehmer", "der_mitarbeiter", "der_vorgesetzte", "der_geschaeftsfuehrer", "die_personalabteilung", "leiten", "delegieren", "verantwortlich_sein", "die_aufgabe", "erledigen", "der_kunde", "anbieten", "das_betriebsklima", "praesentieren", "die_praesentation", "die_geschaeftsreise", "auf_geschaeftsreise_sein", "ob", "zunachst", "denen", "betragen", "der_vertrag"], "grammar": []}
+  ]
+}

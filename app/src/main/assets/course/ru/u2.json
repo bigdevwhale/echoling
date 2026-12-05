@@ -1,0 +1,718 @@
+{
+  "id": "u2",
+  "level": "A1",
+  "place": "home",
+  "title": {
+    "en": "My family"
+  },
+  "words": [
+    {"id": "eto", "w": "это", "r": "eto", "k": "", "g": "", "t": {"en": ["this is", "that is", "it is", "this"]}, "pic": ""},
+    {"id": "kto", "w": "кто", "r": "kto", "k": "", "g": "", "t": {"en": ["who"]}, "pic": "", "f": ["кем"]},
+    {"id": "chto", "w": "что", "r": "chto", "k": "", "g": "", "t": {"en": ["what"]}, "pic": "", "f": ["чего", "чему", "чём"]},
+    {"id": "i", "w": "и", "r": "i", "k": "", "g": "", "t": {"en": ["and"]}, "pic": ""},
+    {"id": "ne", "w": "не", "r": "ne", "k": "", "g": "", "t": {"en": ["not"]}, "pic": ""},
+    {"id": "on", "w": "он", "r": "on", "k": "", "g": "", "t": {"en": ["he", "it"]}, "pic": "", "f": ["ему", "него", "нему", "ним", "нём"]},
+    {"id": "ona", "w": "она", "r": "ona", "k": "", "g": "", "t": {"en": ["she", "it"]}, "pic": "", "f": ["ей", "ней", "неё"]},
+    {"id": "mama", "w": "мама", "r": "mama", "k": "", "g": "f", "t": {"en": ["mum", "mom", "mother"]}, "pic": ""},
+    {"id": "papa", "w": "папа", "r": "papa", "k": "", "g": "m", "t": {"en": ["dad", "father"]}, "pic": ""},
+    {"id": "brat", "w": "брат", "r": "brat", "k": "", "g": "m", "t": {"en": ["brother"]}, "pic": ""},
+    {"id": "sestra", "w": "сестра", "r": "sestra", "k": "", "g": "f", "t": {"en": ["sister"]}, "pic": ""},
+    {"id": "drug", "w": "друг", "r": "drug", "k": "", "g": "m", "t": {"en": ["friend"]}, "pic": "", "f": ["друзей", "друзья", "друзьям", "друзьями"]},
+    {"id": "moy", "w": "мой", "r": "moy", "k": "", "g": "m", "t": {"en": ["my"]}, "pic": "", "f": ["моего", "моей", "мои", "моим", "моими", "моих", "моём"]},
+    {"id": "moyo", "w": "моё", "r": "moyo", "k": "", "g": "n", "t": {"en": ["my"]}, "pic": ""},
+    {"id": "dom", "w": "дом", "r": "dom", "k": "", "g": "m", "t": {"en": ["house", "home"]}, "pic": "house", "f": ["дома"]},
+    {"id": "kot", "w": "кот", "r": "kot", "k": "", "g": "m", "t": {"en": ["cat", "tomcat"]}, "pic": "cat"},
+    {"id": "okno", "w": "окно", "r": "okno", "k": "", "g": "n", "t": {"en": ["window"]}, "pic": "window"},
+    {"id": "semya", "w": "семья", "r": "semya", "k": "", "g": "f", "t": {"en": ["family"]}, "pic": "family"},
+    {"id": "mat", "w": "мать", "r": "mat", "k": "", "g": "f", "t": {"en": ["mother"]}, "pic": "mother", "f": ["матери"]},
+    {"id": "otets", "w": "отец", "r": "otets", "k": "", "g": "m", "t": {"en": ["father"]}, "pic": "father", "f": ["отца"]},
+    {"id": "syn", "w": "сын", "r": "syn", "k": "", "g": "m", "t": {"en": ["son"]}, "pic": "son", "f": ["сына"]},
+    {"id": "doch", "w": "дочь", "r": "doch", "k": "", "g": "f", "t": {"en": ["daughter"]}, "pic": "daughter"},
+    {"id": "muzh", "w": "муж", "r": "muzh", "k": "", "g": "m", "t": {"en": ["husband"]}, "pic": "", "f": ["мужем"]},
+    {"id": "zhena", "w": "жена", "r": "zhena", "k": "", "g": "f", "t": {"en": ["wife"]}, "pic": "wife"},
+    {"id": "deti", "w": "дети", "r": "deti", "k": "", "g": "pl", "t": {"en": ["children", "kids"]}, "pic": "", "f": ["детей", "детьми", "детям"]},
+    {"id": "dyadya", "w": "дядя", "r": "dyadya", "k": "", "g": "m", "t": {"en": ["uncle"]}, "pic": ""},
+    {"id": "tyotya", "w": "тётя", "r": "tyotya", "k": "", "g": "f", "t": {"en": ["aunt"]}, "pic": "aunt"},
+    {"id": "vnuk", "w": "внук", "r": "vnuk", "k": "", "g": "m", "t": {"en": ["grandson"]}, "pic": ""},
+    {"id": "vnuchka", "w": "внучка", "r": "vnuchka", "k": "", "g": "f", "t": {"en": ["granddaughter"]}, "pic": ""},
+    {"id": "malchik", "w": "мальчик", "r": "malchik", "k": "", "g": "m", "t": {"en": ["boy"]}, "pic": "boy"},
+    {"id": "devochka", "w": "девочка", "r": "devochka", "k": "", "g": "f", "t": {"en": ["girl", "little girl"]}, "pic": "girl"},
+    {"id": "muzhchina", "w": "мужчина", "r": "muzhchina", "k": "", "g": "m", "t": {"en": ["man"]}, "pic": "man"},
+    {"id": "zhenshchina", "w": "женщина", "r": "zhenshchina", "k": "", "g": "f", "t": {"en": ["woman"]}, "pic": "woman"},
+    {"id": "chelovek", "w": "человек", "r": "chelovek", "k": "", "g": "m", "t": {"en": ["person", "man", "human"]}, "pic": "man"},
+    {"id": "lyudi", "w": "люди", "r": "lyudi", "k": "", "g": "pl", "t": {"en": ["people"]}, "pic": ""},
+    {"id": "tvoy", "w": "твой", "r": "tvoy", "k": "", "g": "", "t": {"en": ["your (to a friend)", "your", "yours"]}, "pic": ""},
+    {"id": "tvoya", "w": "твоя", "r": "tvoya", "k": "", "g": "", "t": {"en": ["your (feminine, to a friend)", "your", "yours"]}, "pic": ""},
+    {"id": "nash", "w": "наш", "r": "nash", "k": "", "g": "", "t": {"en": ["our", "ours"]}, "pic": "", "f": ["наша", "нашего", "нашей", "нашем", "нашу"]},
+    {"id": "vash", "w": "ваш", "r": "vash", "k": "", "g": "", "t": {"en": ["your (polite or plural)", "your", "yours"]}, "pic": "", "f": ["ваша", "ваше", "вашего", "вашей", "вашем", "ваши", "вашу"]},
+    {"id": "ego", "w": "его", "r": "ego", "k": "", "g": "", "t": {"en": ["his", "him", "its"]}, "pic": ""},
+    {"id": "eyo", "w": "её", "r": "eyo", "k": "", "g": "", "t": {"en": ["her", "hers"]}, "pic": ""},
+    {"id": "ikh", "w": "их", "r": "ikh", "k": "", "g": "", "t": {"en": ["their", "them", "theirs"]}, "pic": ""},
+    {"id": "komnata", "w": "комната", "r": "komnata", "k": "", "g": "f", "t": {"en": ["room"]}, "pic": ""},
+    {"id": "stul", "w": "стул", "r": "stul", "k": "", "g": "m", "t": {"en": ["chair"]}, "pic": "chair"},
+    {"id": "krovat", "w": "кровать", "r": "krovat", "k": "", "g": "f", "t": {"en": ["bed"]}, "pic": "bed"},
+    {"id": "dver", "w": "дверь", "r": "dver", "k": "", "g": "f", "t": {"en": ["door"]}, "pic": "door"},
+    {"id": "lampa", "w": "лампа", "r": "lampa", "k": "", "g": "f", "t": {"en": ["lamp"]}, "pic": "lamp"},
+    {"id": "sad", "w": "сад", "r": "sad", "k": "", "g": "m", "t": {"en": ["garden"]}, "pic": "garden"},
+    {"id": "skolko_tebe_let", "w": "сколько тебе лет?", "r": "skolko tebe let?", "k": "", "g": "", "t": {"en": ["how old are you?"]}, "pic": ""},
+    {"id": "khoroshiy", "w": "хороший", "r": "khoroshiy", "k": "", "g": "", "t": {"en": ["good", "nice"]}, "pic": ""},
+    {"id": "dobryy", "w": "добрый", "r": "dobryy", "k": "", "g": "", "t": {"en": ["kind", "good-natured"]}, "pic": ""},
+    {"id": "starshiy", "w": "старший", "r": "starshiy", "k": "", "g": "", "t": {"en": ["older", "elder", "eldest"]}, "pic": ""},
+    {"id": "mladshiy", "w": "младший", "r": "mladshiy", "k": "", "g": "", "t": {"en": ["younger", "youngest"]}, "pic": ""},
+    {"id": "zhenat", "w": "женат", "r": "zhenat", "k": "", "g": "", "t": {"en": ["married (of a man)", "married"]}, "pic": "get_married"},
+    {"id": "zamuzhem", "w": "замужем", "r": "zamuzhem", "k": "", "g": "", "t": {"en": ["married (of a woman)", "married"]}, "pic": "get_married"},
+    {"id": "koshka", "w": "кошка", "r": "koshka", "k": "", "g": "f", "t": {"en": ["cat", "female cat"]}, "pic": "cat", "f": ["кошек"]},
+    {"id": "vysokiy", "w": "высокий", "r": "vysokiy", "k": "", "g": "", "t": {"en": ["tall", "high"]}, "pic": "tall", "f": ["высшая"]},
+    {"id": "umnyy", "w": "умный", "r": "umnyy", "k": "", "g": "", "t": {"en": ["clever", "smart", "intelligent"]}, "pic": ""},
+    {"id": "dvoyurodnyy_brat", "w": "двоюродный брат", "r": "dvoyurodnyy brat", "k": "", "g": "", "t": {"en": ["cousin (male)", "cousin"]}, "pic": ""},
+    {"id": "na", "w": "на", "r": "na", "k": "", "g": "", "t": {"en": ["on", "at"]}, "pic": ""},
+    {"id": "gde", "w": "где", "r": "gde", "k": "", "g": "", "t": {"en": ["where"]}, "pic": ""},
+    {"id": "kukhnya", "w": "кухня", "r": "kukhnya", "k": "", "g": "f", "t": {"en": ["kitchen", "cuisine"]}, "pic": "kitchen", "f": ["кухне"]},
+    {"id": "stol", "w": "стол", "r": "stol", "k": "", "g": "m", "t": {"en": ["table", "desk"]}, "pic": "table", "f": ["стол", "столе"]}
+  ],
+  "grammar": [
+    {
+      "id": "eto",
+      "title": {
+        "en": "Это – this is"
+      },
+      "note": {
+        "en": "«Это» means \"this is\", \"that is\" or \"these are\" – one little word, no verb needed. Ask «Кто это?» (who is it?) about people and animals, and «Что это?» (what is it?) about things. To say \"not\", put «не» right before the word: «Это не мой кот»."
+      },
+      "examples": [
+        {
+          "s": "Это мама.",
+          "t": {
+            "en": "This is Mum."
+          }
+        },
+        {
+          "s": "Кто это? – Это мой брат.",
+          "t": {
+            "en": "Who's this? – It's my brother."
+          }
+        },
+        {
+          "s": "Что это? – Это дом.",
+          "t": {
+            "en": "What's this? – It's a house."
+          }
+        },
+        {
+          "s": "Это мама и папа.",
+          "t": {
+            "en": "These are Mum and Dad."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "___ это? – Это мама.",
+          "a": "Кто",
+          "opts": [
+            "Кто",
+            "Что",
+            "Это"
+          ],
+          "t": {
+            "en": "Who's this? – It's Mum."
+          },
+          "why": {
+            "en": "a person → кто"
+          }
+        },
+        {
+          "s": "___ это? – Это окно.",
+          "a": "Что",
+          "opts": [
+            "Кто",
+            "Что",
+            "Это"
+          ],
+          "t": {
+            "en": "What's this? – It's a window."
+          },
+          "why": {
+            "en": "a thing → что"
+          }
+        },
+        {
+          "s": "___ это? – Это мой кот.",
+          "a": "Кто",
+          "opts": [
+            "Кто",
+            "Что",
+            "Как"
+          ],
+          "t": {
+            "en": "Who's this? – It's my cat."
+          },
+          "why": {
+            "en": "animals are «кто» in Russian"
+          }
+        },
+        {
+          "s": "___ мой брат.",
+          "a": "Это",
+          "opts": [
+            "Это",
+            "Кто",
+            "Что"
+          ],
+          "t": {
+            "en": "This is my brother."
+          },
+          "why": {
+            "en": "this is = это"
+          }
+        },
+        {
+          "s": "Это ___ мой кот.",
+          "a": "не",
+          "opts": [
+            "не",
+            "и",
+            "да"
+          ],
+          "t": {
+            "en": "That's not my cat."
+          },
+          "why": {
+            "en": "not = не, right before the word"
+          }
+        },
+        {
+          "s": "Это мама ___ папа.",
+          "a": "и",
+          "opts": [
+            "и",
+            "не",
+            "а"
+          ],
+          "t": {
+            "en": "These are Mum and Dad."
+          },
+          "why": {
+            "en": "and = и"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gender_moy",
+      "title": {
+        "en": "He, she, it: gender and мой / моя / моё"
+      },
+      "note": {
+        "en": "Every Russian noun is masculine, feminine or neuter, and the ending usually tells you which. A consonant at the end – masculine (дом, брат). «-а» or «-я» – feminine (мама, сестра). «-о» or «-е» – neuter (окно). Men are always masculine, so «папа» is too. \"My\" changes to match: «мой» brother, «моя» sister, «моё» window."
+      },
+      "table": [
+        [
+          "мой",
+          "дом, брат, папа"
+        ],
+        [
+          "моя",
+          "мама, сестра"
+        ],
+        [
+          "моё",
+          "окно"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Это мой дом.",
+          "t": {
+            "en": "This is my house."
+          }
+        },
+        {
+          "s": "Это моя сестра.",
+          "t": {
+            "en": "This is my sister."
+          }
+        },
+        {
+          "s": "Это моё окно.",
+          "t": {
+            "en": "This is my window."
+          }
+        },
+        {
+          "s": "Это мой папа.",
+          "t": {
+            "en": "This is my dad."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Это ___ сестра.",
+          "a": "моя",
+          "opts": [
+            "мой",
+            "моя",
+            "моё"
+          ],
+          "t": {
+            "en": "This is my sister."
+          },
+          "why": {
+            "en": "сестра ends in -а → моя"
+          }
+        },
+        {
+          "s": "Это ___ дом.",
+          "a": "мой",
+          "opts": [
+            "мой",
+            "моя",
+            "моё"
+          ],
+          "t": {
+            "en": "This is my house."
+          },
+          "why": {
+            "en": "дом ends in a consonant → мой"
+          }
+        },
+        {
+          "s": "Это ___ окно.",
+          "a": "моё",
+          "opts": [
+            "мой",
+            "моя",
+            "моё"
+          ],
+          "t": {
+            "en": "This is my window."
+          },
+          "why": {
+            "en": "окно ends in -о → моё"
+          }
+        },
+        {
+          "s": "Это ___ папа.",
+          "a": "мой",
+          "opts": [
+            "мой",
+            "моя",
+            "моё"
+          ],
+          "t": {
+            "en": "This is my dad."
+          },
+          "why": {
+            "en": "папа is a man → мой"
+          }
+        },
+        {
+          "s": "Она ___ мама.",
+          "a": "моя",
+          "opts": [
+            "мой",
+            "моя",
+            "моё"
+          ],
+          "t": {
+            "en": "She's my mum."
+          },
+          "why": {
+            "en": "мама ends in -а → моя"
+          }
+        },
+        {
+          "s": "Он ___ друг.",
+          "a": "мой",
+          "opts": [
+            "мой",
+            "моя",
+            "моё"
+          ],
+          "t": {
+            "en": "He's my friend."
+          },
+          "why": {
+            "en": "друг ends in a consonant → мой"
+          }
+        },
+        {
+          "s": "Это мой кот. ___ дома.",
+          "a": "Он",
+          "opts": [
+            "Он",
+            "Она",
+            "Я"
+          ],
+          "t": {
+            "en": "This is my cat. He's at home."
+          },
+          "why": {
+            "en": "кот is masculine → он"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Это мама.",
+      "tok": [],
+      "r": "Eto mama.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This is Mum.",
+          "This is my mum.",
+          "This is Mom."
+        ]
+      }
+    },
+    {
+      "s": "Это мой папа.",
+      "tok": [],
+      "r": "Eto moy papa.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This is my dad.",
+          "This is my father."
+        ]
+      }
+    },
+    {
+      "s": "Кто это?",
+      "tok": [],
+      "r": "Kto eto?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Who's this?",
+          "Who is that?",
+          "Who is it?"
+        ]
+      }
+    },
+    {
+      "s": "Это мой брат Иван.",
+      "tok": [],
+      "r": "Eto moy brat Ivan.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This is my brother Ivan."
+        ]
+      }
+    },
+    {
+      "s": "Это моя сестра Анна.",
+      "tok": [],
+      "r": "Eto moya sestra Anna.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This is my sister Anna."
+        ]
+      }
+    },
+    {
+      "s": "Что это?",
+      "tok": [],
+      "r": "Chto eto?",
+      "alt": [],
+      "t": {
+        "en": [
+          "What's this?",
+          "What is that?",
+          "What is it?"
+        ]
+      }
+    },
+    {
+      "s": "Это мой дом.",
+      "tok": [],
+      "r": "Eto moy dom.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This is my house.",
+          "This is my home."
+        ]
+      }
+    },
+    {
+      "s": "Это моё окно.",
+      "tok": [],
+      "r": "Eto moyo okno.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This is my window.",
+          "That's my window."
+        ]
+      }
+    },
+    {
+      "s": "Это мой кот.",
+      "tok": [],
+      "r": "Eto moy kot.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This is my cat.",
+          "That's my cat."
+        ]
+      }
+    },
+    {
+      "s": "Он мой друг.",
+      "tok": [],
+      "r": "On moy drug.",
+      "alt": [],
+      "t": {
+        "en": [
+          "He's my friend.",
+          "He is my friend."
+        ]
+      }
+    },
+    {
+      "s": "Она моя мама.",
+      "tok": [],
+      "r": "Ona moya mama.",
+      "alt": [],
+      "t": {
+        "en": [
+          "She's my mum.",
+          "She is my mother."
+        ]
+      }
+    },
+    {
+      "s": "Это не мой кот.",
+      "tok": [],
+      "r": "Eto ne moy kot.",
+      "alt": [],
+      "t": {
+        "en": [
+          "That's not my cat.",
+          "This isn't my cat."
+        ]
+      }
+    },
+    {
+      "s": "Это моя семья.",
+      "tok": [],
+      "r": "Eto moya semya.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This is my family."
+        ]
+      }
+    },
+    {
+      "s": "Это мама и папа.",
+      "tok": [],
+      "r": "Eto mama i papa.",
+      "alt": [],
+      "t": {
+        "en": [
+          "These are Mum and Dad.",
+          "This is Mum and Dad."
+        ]
+      }
+    },
+    {
+      "s": "Он не мой брат.",
+      "tok": [],
+      "r": "On ne moy brat.",
+      "alt": [],
+      "t": {
+        "en": [
+          "He's not my brother.",
+          "He isn't my brother."
+        ]
+      }
+    },
+    {
+      "s": "Она не моя сестра.",
+      "tok": [],
+      "r": "Ona ne moya sestra.",
+      "alt": [],
+      "t": {
+        "en": [
+          "She's not my sister.",
+          "She isn't my sister."
+        ]
+      }
+    },
+    {
+      "s": "Кто он?",
+      "tok": [],
+      "r": "Kto on?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Who is he?",
+          "Who's he?"
+        ]
+      }
+    },
+    {
+      "s": "Мама и папа дома.",
+      "tok": [],
+      "r": "Mama i papa doma.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Mum and Dad are at home.",
+          "Mom and Dad are home."
+        ]
+      }
+    },
+    {"s": "Это мой отец, а это моя мать.", "tok": [], "r": "Eto moy otets, a eto moya mat.", "alt": [], "t": {"en": ["This is my father, and this is my mother."]}},
+    {"s": "Кто это? Это мой дядя.", "tok": [], "r": "Kto eto? Eto moy dyadya.", "alt": [], "t": {"en": ["Who is this? This is my uncle.", "Who's that? That's my uncle."]}},
+    {"s": "Его зовут Павел.", "tok": [], "r": "Ego zovut Pavel.", "alt": [], "t": {"en": ["His name is Pavel."]}},
+    {"s": "Её зовут Мария.", "tok": [], "r": "Eyo zovut Mariya.", "alt": [], "t": {"en": ["Her name is Maria."]}},
+    {"s": "Это наш дом.", "tok": [], "r": "Eto nash dom.", "alt": [], "t": {"en": ["This is our house.", "This is our home."]}},
+    {"s": "Где твоя комната?", "tok": [], "r": "Gde tvoya komnata?", "alt": [], "t": {"en": ["Where is your room?", "Where's your room?"]}},
+    {"s": "Мама на кухне.", "tok": [], "r": "Mama na kukhne.", "alt": [], "t": {"en": ["Mum is in the kitchen.", "Mom is in the kitchen."]}},
+    {"s": "Кот на столе.", "tok": [], "r": "Kot na stole.", "alt": [], "t": {"en": ["The cat is on the table."]}},
+    {"s": "Моя сестра замужем.", "tok": [], "r": "Moya sestra zamuzhem.", "alt": [], "t": {"en": ["My sister is married."]}},
+    {"s": "Мой брат не женат.", "tok": [], "r": "Moy brat ne zhenat.", "alt": [], "t": {"en": ["My brother isn't married.", "My brother is not married."]}},
+    {"s": "Это ваши дети?", "tok": [], "r": "Eto vashi deti?", "alt": [], "t": {"en": ["Are these your children?", "Are they your children?"]}},
+    {"s": "Мой сын – хороший мальчик.", "tok": [], "r": "Moy syn – khoroshiy malchik.", "alt": [], "t": {"en": ["My son is a good boy."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Family photos"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Это моя семья.",
+        "tok": [],
+        "r": "Eto moya semya.",
+        "t": {
+          "en": "This is my family."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Кто это?",
+        "tok": [],
+        "r": "Kto eto?",
+        "t": {
+          "en": "Who's this?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Это моя мама, а это мой папа.",
+        "tok": [],
+        "r": "Eto moya mama, a eto moy papa.",
+        "t": {
+          "en": "This is my mum, and this is my dad."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "А кто это?",
+        "tok": [],
+        "r": "A kto eto?",
+        "t": {
+          "en": "And who's this?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Это мой брат Олег.",
+        "tok": [],
+        "r": "Eto moy brat Oleg.",
+        "t": {
+          "en": "This is my brother Oleg."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "А это кот?",
+        "tok": [],
+        "r": "A eto kot?",
+        "t": {
+          "en": "And is that a cat?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Да, это мой кот Барсик.",
+        "tok": [],
+        "r": "Da, eto moy kot Barsik.",
+        "t": {
+          "en": "Yes, that's my cat Barsik."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Привет, Барсик!",
+        "tok": [],
+        "r": "Privet, Barsik!",
+        "t": {
+          "en": "Hi, Barsik!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Who is Oleg?"
+        },
+        "opts": {
+          "en": [
+            "her dad",
+            "her brother",
+            "her friend"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "What is the cat called?"
+        },
+        "opts": {
+          "en": [
+            "Barsik",
+            "Oleg",
+            "Misha"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Where is Barsik?"},
+    "lines": [
+      {"who": "text", "s": "Это мой дом. Это моя семья.", "tok": [], "r": "Eto moy dom. Eto moya semya.", "t": {"en": "This is my house. This is my family."}},
+      {"who": "text", "s": "Мама, папа, моя сестра Катя и я.", "tok": [], "r": "Mama, papa, moya sestra Katya i ya.", "t": {"en": "Mum, Dad, my sister Katya and me."}},
+      {"who": "text", "s": "А где наш кот Барсик?", "tok": [], "r": "A gde nash kot Barsik?", "t": {"en": "And where is our cat Barsik?"}},
+      {"who": "text", "s": "Он на кухне? Нет.", "tok": [], "r": "On na kukhne? Net.", "t": {"en": "Is he in the kitchen? No."}},
+      {"who": "text", "s": "Он на кровати? Нет.", "tok": [], "r": "On na krovati? Net.", "t": {"en": "Is he on the bed? No."}},
+      {"who": "text", "s": "Он на стуле? Нет.", "tok": [], "r": "On na stule? Net.", "t": {"en": "Is he on the chair? No."}},
+      {"who": "text", "s": "А кто это на окне? Это Барсик!", "tok": [], "r": "A kto eto na okne? Eto Barsik!", "t": {"en": "And who's that on the window sill? It's Barsik!"}},
+      {"who": "text", "s": "А это кто? Это кошка, его жена!", "tok": [], "r": "A eto kto? Eto koshka, ego zhena!", "t": {"en": "And who's this? It's a cat – his wife!"}}
+    ],
+    "questions": [
+      {"q": {"en": "Where is Barsik?"}, "opts": {"en": ["In the kitchen", "On the bed", "On the window sill"]}, "a": 2},
+      {"q": {"en": "Who is with Barsik?"}, "opts": {"en": ["Katya", "A cat, his \"wife\"", "Dad"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u2s1", "words": ["eto", "kto", "chto", "i", "ne", "on", "ona", "semya", "mama", "papa", "mat", "otets", "syn", "doch", "brat", "sestra", "deti", "malchik", "devochka", "na", "kukhnya"], "grammar": ["eto"]},
+    {"key": "u2s2", "words": ["muzh", "zhena", "zhenat", "zamuzhem", "dyadya", "tyotya", "vnuk", "vnuchka", "dvoyurodnyy_brat", "drug"], "grammar": []},
+    {"key": "u2s3", "words": ["chelovek", "lyudi", "muzhchina", "zhenshchina", "skolko_tebe_let", "starshiy", "mladshiy", "khoroshiy", "dobryy", "vysokiy", "umnyy"], "grammar": []},
+    {"key": "u2s4", "words": ["moy", "moyo", "tvoy", "tvoya", "nash", "vash", "ego", "eyo", "ikh", "dom", "komnata", "okno", "dver", "stul", "krovat", "lampa", "sad", "kot", "koshka", "gde", "stol"], "grammar": ["gender_moy"]}
+  ]
+}

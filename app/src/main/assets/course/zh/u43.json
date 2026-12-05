@@ -1,0 +1,631 @@
+{
+  "id": "u43",
+  "level": "C1",
+  "place": "school",
+  "title": {"en": "Making the case", "ru": "Доказать свою мысль"},
+  "words": [
+    {"id": "lunwen", "w": "论文", "r": "lùnwén", "k": "", "g": "", "t": {"en": ["paper", "thesis", "dissertation"], "ru": ["научная работа", "статья", "диссертация"]}, "pic": "paper"},
+    {"id": "lundian", "w": "论点", "r": "lùndiǎn", "k": "", "g": "", "t": {"en": ["thesis", "argument", "main point"], "ru": ["тезис", "основная мысль"]}, "pic": ""},
+    {"id": "lunju", "w": "论据", "r": "lùnjù", "k": "", "g": "", "t": {"en": ["supporting evidence", "grounds of an argument"], "ru": ["аргументы", "доводы"]}, "pic": ""},
+    {"id": "jiashe", "w": "假设", "r": "jiǎshè", "k": "", "g": "", "t": {"en": ["hypothesis", "to suppose"], "ru": ["гипотеза", "предполагать"]}, "pic": ""},
+    {"id": "jielun", "w": "结论", "r": "jiélùn", "k": "", "g": "", "t": {"en": ["conclusion"], "ru": ["вывод", "заключение"]}, "pic": ""},
+    {"id": "yinyong", "w": "引用", "r": "yǐnyòng", "k": "", "g": "", "t": {"en": ["to quote", "to cite"], "ru": ["цитировать", "ссылаться"]}, "pic": ""},
+    {"id": "wenxian", "w": "文献", "r": "wénxiàn", "k": "", "g": "", "t": {"en": ["literature (academic)", "sources"], "ru": ["литература (научная)", "источники"]}, "pic": ""},
+    {"id": "fenxi", "w": "分析", "r": "fēnxī", "k": "", "g": "", "t": {"en": ["to analyse", "analysis"], "ru": ["анализировать", "анализ"]}, "pic": ""},
+    {"id": "zhengju", "w": "证据", "r": "zhèngjù", "k": "", "g": "", "t": {"en": ["evidence", "proof"], "ru": ["доказательство", "улика"]}, "pic": ""},
+    {"id": "fanbo", "w": "反驳", "r": "fǎnbó", "k": "", "g": "", "t": {"en": ["to refute", "to rebut"], "ru": ["опровергать", "возражать"]}, "pic": ""},
+    {"id": "luoji", "w": "逻辑", "r": "luójí", "k": "", "g": "", "t": {"en": ["logic"], "ru": ["логика"]}, "pic": ""},
+    {"id": "qianti", "w": "前提", "r": "qiántí", "k": "", "g": "", "t": {"en": ["premise", "precondition"], "ru": ["предпосылка", "условие"]}, "pic": ""},
+    {"id": "qici", "w": "其次", "r": "qícì", "k": "", "g": "", "t": {"en": ["secondly", "next"], "ru": ["во-вторых", "затем"]}, "pic": ""},
+    {"id": "ciwai", "w": "此外", "r": "cǐwài", "k": "", "g": "", "t": {"en": ["in addition", "besides"], "ru": ["кроме того", "помимо этого"]}, "pic": ""},
+    {"id": "zongzhi", "w": "总之", "r": "zǒngzhī", "k": "", "g": "", "t": {"en": ["in short", "in conclusion"], "ru": ["одним словом", "в итоге"]}, "pic": ""},
+    {"id": "huan_yan_zhi", "w": "换言之", "r": "huàn yán zhī", "k": "", "g": "", "t": {"en": ["in other words"], "ru": ["иначе говоря", "другими словами"]}, "pic": ""},
+    {"id": "you_ci_ke_jian", "w": "由此可见", "r": "yóu cǐ kě jiàn", "k": "", "g": "", "t": {"en": ["it follows that", "this shows that"], "ru": ["отсюда видно", "из этого следует"]}, "pic": ""},
+    {"id": "guran", "w": "固然", "r": "gùrán", "k": "", "g": "", "t": {"en": ["admittedly", "it's true that"], "ru": ["конечно", "безусловно", "правда, что"]}, "pic": ""},
+    {"id": "zhi_of", "w": "之", "r": "zhī", "k": "", "g": "", "t": {"en": ["of (written form of 的)"], "ru": ["(письменный вариант 的)"]}, "pic": ""},
+    {"id": "qi_its", "w": "其", "r": "qí", "k": "", "g": "", "t": {"en": ["its", "his", "their (written)"], "ru": ["его", "её", "их (письм.)"]}, "pic": ""},
+    {"id": "ci_this", "w": "此", "r": "cǐ", "k": "", "g": "", "t": {"en": ["this (written)"], "ru": ["это", "этот (письм.)"]}, "pic": ""},
+    {"id": "pianmian", "w": "片面", "r": "piànmiàn", "k": "", "g": "", "t": {"en": ["one-sided", "biased"], "ru": ["однобокий", "односторонний"]}, "pic": ""},
+    {"id": "yan_zhi_you_li", "w": "言之有理", "r": "yán zhī yǒu lǐ", "k": "", "g": "", "t": {"en": ["to make sense", "that's a fair point"], "ru": ["в этом есть резон", "разумно сказано"]}, "pic": ""},
+    {"id": "zi_yuan_qi_shuo", "w": "自圆其说", "r": "zì yuán qí shuō", "k": "", "g": "", "t": {"en": ["to make one's argument hold together"], "ru": ["свести концы с концами (в рассуждении)", "обосновать свою позицию"]}, "pic": ""},
+    {"id": "lunzheng", "w": "论证", "r": "lùnzhèng", "k": "", "g": "", "t": {"en": ["argumentation", "to demonstrate"], "ru": ["аргументация", "доказывать"]}, "pic": ""},
+    {"id": "lunshu", "w": "论述", "r": "lùnshù", "k": "", "g": "", "t": {"en": ["to expound", "exposition"], "ru": ["излагать", "изложение"]}, "pic": ""},
+    {"id": "chanshu", "w": "阐述", "r": "chǎnshù", "k": "", "g": "", "t": {"en": ["to elaborate", "to set out"], "ru": ["излагать", "разъяснять"]}, "pic": ""},
+    {"id": "shijiao", "w": "视角", "r": "shìjiǎo", "k": "", "g": "", "t": {"en": ["perspective", "angle"], "ru": ["ракурс", "угол зрения"]}, "pic": ""},
+    {"id": "weidu", "w": "维度", "r": "wéidù", "k": "", "g": "", "t": {"en": ["dimension"], "ru": ["измерение", "аспект"]}, "pic": ""},
+    {"id": "kuangjia", "w": "框架", "r": "kuàngjià", "k": "", "g": "", "t": {"en": ["framework"], "ru": ["рамки", "каркас"]}, "pic": ""},
+    {"id": "dingyi", "w": "定义", "r": "dìngyì", "k": "", "g": "", "t": {"en": ["definition", "to define"], "ru": ["определение", "определять"]}, "pic": ""},
+    {"id": "fanchou", "w": "范畴", "r": "fànchóu", "k": "", "g": "", "t": {"en": ["category", "scope"], "ru": ["категория", "сфера"]}, "pic": ""},
+    {"id": "cengmian", "w": "层面", "r": "céngmiàn", "k": "", "g": "", "t": {"en": ["level", "aspect"], "ru": ["уровень", "аспект"]}, "pic": ""},
+    {"id": "yaosu", "w": "要素", "r": "yàosù", "k": "", "g": "", "t": {"en": ["key element"], "ru": ["ключевой элемент"]}, "pic": ""},
+    {"id": "xiangguanxing", "w": "相关性", "r": "xiāngguānxìng", "k": "", "g": "", "t": {"en": ["correlation"], "ru": ["корреляция", "взаимосвязь"]}, "pic": ""},
+    {"id": "bianliang", "w": "变量", "r": "biànliàng", "k": "", "g": "", "t": {"en": ["variable"], "ru": ["переменная"]}, "pic": ""},
+    {"id": "shizheng", "w": "实证", "r": "shízhèng", "k": "", "g": "", "t": {"en": ["empirical evidence"], "ru": ["эмпирическое доказательство"]}, "pic": ""},
+    {"id": "tuilun", "w": "推论", "r": "tuīlùn", "k": "", "g": "", "t": {"en": ["inference", "to deduce"], "ru": ["вывод", "умозаключение"]}, "pic": ""},
+    {"id": "tuiduan", "w": "推断", "r": "tuīduàn", "k": "", "g": "", "t": {"en": ["to infer"], "ru": ["делать вывод", "предполагать"]}, "pic": ""},
+    {"id": "guina", "w": "归纳", "r": "guīnà", "k": "", "g": "", "t": {"en": ["to sum up", "induction"], "ru": ["обобщать", "индукция"]}, "pic": ""},
+    {"id": "yanyi", "w": "演绎", "r": "yǎnyì", "k": "", "g": "", "t": {"en": ["deduction"], "ru": ["дедукция"]}, "pic": ""},
+    {"id": "leibi", "w": "类比", "r": "lèibǐ", "k": "", "g": "", "t": {"en": ["analogy"], "ru": ["аналогия"]}, "pic": ""},
+    {"id": "zongshu", "w": "综述", "r": "zōngshù", "k": "", "g": "", "t": {"en": ["review", "overview"], "ru": ["обзор", "сводка"]}, "pic": ""},
+    {"id": "zhaiyao", "w": "摘要", "r": "zhāiyào", "k": "", "g": "", "t": {"en": ["abstract (of a paper)"], "ru": ["аннотация", "реферат"]}, "pic": ""},
+    {"id": "guanjianci", "w": "关键词", "r": "guānjiàncí", "k": "", "g": "", "t": {"en": ["keyword"], "ru": ["ключевое слово"]}, "pic": ""},
+    {"id": "zhushi", "w": "注释", "r": "zhùshì", "k": "", "g": "", "t": {"en": ["annotation", "note"], "ru": ["примечание", "комментарий"]}, "pic": ""},
+    {"id": "jiaozhu", "w": "脚注", "r": "jiǎozhù", "k": "", "g": "", "t": {"en": ["footnote"], "ru": ["сноска"]}, "pic": ""},
+    {"id": "cankao_wenxian", "w": "参考文献", "r": "cānkǎo wénxiàn", "k": "", "g": "", "t": {"en": ["references", "bibliography"], "ru": ["список литературы"]}, "pic": ""},
+    {"id": "xueshu", "w": "学术", "r": "xuéshù", "k": "", "g": "", "t": {"en": ["academic", "scholarship"], "ru": ["научный", "академический"]}, "pic": ""},
+    {"id": "dabian", "w": "答辩", "r": "dábiàn", "k": "", "g": "", "t": {"en": ["thesis defence"], "ru": ["защита (диссертации)"]}, "pic": ""},
+    {"id": "keti", "w": "课题", "r": "kètí", "k": "", "g": "", "t": {"en": ["research topic", "project"], "ru": ["тема исследования", "проект"]}, "pic": ""},
+    {"id": "chugao", "w": "初稿", "r": "chūgǎo", "k": "", "g": "", "t": {"en": ["first draft"], "ru": ["первый вариант", "черновик"]}, "pic": ""},
+    {"id": "piaoqie", "w": "剽窃", "r": "piāoqiè", "k": "", "g": "", "t": {"en": ["plagiarism", "to plagiarize"], "ru": ["плагиат"]}, "pic": ""},
+    {"id": "chaoxi", "w": "抄袭", "r": "chāoxí", "k": "", "g": "", "t": {"en": ["to copy", "to plagiarize"], "ru": ["списывать", "заимствовать без ссылки"]}, "pic": ""},
+    {"id": "yanjin_2", "w": "严谨", "r": "yánjǐn", "k": "", "g": "", "t": {"en": ["rigorous"], "ru": ["строгий", "тщательный"]}, "pic": ""},
+    {"id": "youli", "w": "有力", "r": "yǒulì", "k": "", "g": "", "t": {"en": ["strong", "compelling"], "ru": ["убедительный", "веский"]}, "pic": ""},
+    {"id": "zhan_bu_zhu_jiao", "w": "站不住脚", "r": "zhàn bu zhù jiǎo", "k": "", "g": "", "t": {"en": ["untenable", "won't hold up"], "ru": ["не выдерживает критики"]}, "pic": ""},
+    {"id": "qianqiang", "w": "牵强", "r": "qiānqiǎng", "k": "", "g": "", "t": {"en": ["far-fetched", "forced"], "ru": ["натянутый", "притянутый за уши"]}, "pic": ""},
+    {"id": "miuwu", "w": "谬误", "r": "miùwù", "k": "", "g": "", "t": {"en": ["fallacy", "error"], "ru": ["ошибка", "заблуждение"]}, "pic": ""},
+    {"id": "zong_shang_suo_shu", "w": "综上所述", "r": "zōng shàng suǒ shù", "k": "", "g": "", "t": {"en": ["to sum up", "in conclusion"], "ru": ["подводя итог", "исходя из сказанного"]}, "pic": ""},
+    {"id": "jiyu_2", "w": "基于", "r": "jīyú", "k": "", "g": "", "t": {"en": ["based on"], "ru": ["на основе", "исходя из"]}, "pic": ""},
+    {"id": "cong_er", "w": "从而", "r": "cóng'ér", "k": "", "g": "", "t": {"en": ["thus", "thereby"], "ru": ["тем самым"]}, "pic": ""},
+    {"id": "jin_er", "w": "进而", "r": "jìn'ér", "k": "", "g": "", "t": {"en": ["and further", "and then"], "ru": ["далее", "а затем"]}, "pic": ""},
+    {"id": "fanzhi", "w": "反之", "r": "fǎnzhī", "k": "", "g": "", "t": {"en": ["conversely"], "ru": ["напротив", "и наоборот"]}, "pic": ""},
+    {"id": "chengran", "w": "诚然", "r": "chéngrán", "k": "", "g": "", "t": {"en": ["admittedly", "to be sure"], "ru": ["разумеется", "правда"]}, "pic": ""},
+    {"id": "jinguan_ruci", "w": "尽管如此", "r": "jǐnguǎn rúcǐ", "k": "", "g": "", "t": {"en": ["nevertheless"], "ru": ["тем не менее"]}, "pic": ""},
+    {"id": "yu_ci_tongshi", "w": "与此同时", "r": "yǔ cǐ tóngshí", "k": "", "g": "", "t": {"en": ["at the same time", "meanwhile"], "ru": ["в то же время"]}, "pic": ""},
+    {"id": "bujin_ruci", "w": "不仅如此", "r": "bùjǐn rúcǐ", "k": "", "g": "", "t": {"en": ["not only that", "moreover"], "ru": ["более того"]}, "pic": ""},
+    {"id": "ji_2", "w": "即", "r": "jí", "k": "", "g": "", "t": {"en": ["namely", "that is"], "ru": ["то есть", "а именно"]}, "pic": ""},
+    {"id": "yi_2", "w": "亦", "r": "yì", "k": "", "g": "", "t": {"en": ["also (written)"], "ru": ["также (книжн.)"]}, "pic": ""},
+    {"id": "jie", "w": "皆", "r": "jiē", "k": "", "g": "", "t": {"en": ["all", "each (written)"], "ru": ["все (книжн.)"]}, "pic": ""},
+    {"id": "nai", "w": "乃", "r": "nǎi", "k": "", "g": "", "t": {"en": ["to be", "is (written)"], "ru": ["является", "есть (книжн.)"]}, "pic": ""},
+    {"id": "zaiyu", "w": "在于", "r": "zàiyú", "k": "", "g": "", "t": {"en": ["to lie in"], "ru": ["заключаться в"]}, "pic": ""},
+    {"id": "qujue_yu", "w": "取决于", "r": "qǔjué yú", "k": "", "g": "", "t": {"en": ["to depend on"], "ru": ["зависеть от"]}, "pic": ""},
+    {"id": "guiyin_yu", "w": "归因于", "r": "guīyīn yú", "k": "", "g": "", "t": {"en": ["to attribute to"], "ru": ["объяснять (чем-то)", "приписывать"]}, "pic": ""},
+    {"id": "youdai", "w": "有待", "r": "yǒudài", "k": "", "g": "", "t": {"en": ["remains to be (done)"], "ru": ["ещё предстоит", "требует"]}, "pic": ""},
+    {"id": "zhide_shangque", "w": "值得商榷", "r": "zhíde shāngquè", "k": "", "g": "", "t": {"en": ["open to debate", "debatable"], "ru": ["спорно", "требует обсуждения"]}, "pic": ""},
+    {"id": "wuyong_zhiyi", "w": "毋庸置疑", "r": "wúyōng zhìyí", "k": "", "g": "", "t": {"en": ["beyond doubt"], "ru": ["бесспорно", "не подлежит сомнению"]}, "pic": ""},
+    {"id": "xian_er_yi_jian", "w": "显而易见", "r": "xiǎn ér yì jiàn", "k": "", "g": "", "t": {"en": ["obvious", "evident"], "ru": ["очевидно"]}, "pic": ""},
+    {"id": "yi_ci_lei_tui", "w": "以此类推", "r": "yǐ cǐ lèi tuī", "k": "", "g": "", "t": {"en": ["and so on by analogy"], "ru": ["и так далее по аналогии"]}, "pic": ""},
+    {"id": "yigai_er_lun", "w": "一概而论", "r": "yígài ér lùn", "k": "", "g": "", "t": {"en": ["to lump everything together"], "ru": ["грести всех под одну гребёнку", "обобщать"]}, "pic": ""},
+    {"id": "you_li_you_ju", "w": "有理有据", "r": "yǒu lǐ yǒu jù", "k": "", "g": "", "t": {"en": ["well-reasoned and well-supported"], "ru": ["обоснованно и аргументированно"]}, "pic": ""},
+    {"id": "yin_ren_shen_si", "w": "引人深思", "r": "yǐn rén shēn sī", "k": "", "g": "", "t": {"en": ["thought-provoking"], "ru": ["заставляет задуматься"]}, "pic": ""},
+    {"id": "yiyi_2", "w": "异议", "r": "yìyì", "k": "", "g": "", "t": {"en": ["objection"], "ru": ["возражение"]}, "pic": ""},
+    {"id": "pipanxing_siwei", "w": "批判性思维", "r": "pīpànxìng sīwéi", "k": "", "g": "", "t": {"en": ["critical thinking"], "ru": ["критическое мышление"]}, "pic": ""},
+    {"id": "tiaoli_2", "w": "条理", "r": "tiáolǐ", "k": "", "g": "", "t": {"en": ["logical order", "coherence"], "ru": ["стройность", "последовательность"]}, "pic": ""},
+    {"id": "cengci_fenming", "w": "层次分明", "r": "céngcì fēnmíng", "k": "", "g": "", "t": {"en": ["clearly structured"], "ru": ["чётко структурированный"]}, "pic": ""},
+    {"id": "yanjiu_fangfa", "w": "研究方法", "r": "yánjiū fāngfǎ", "k": "", "g": "", "t": {"en": ["research method"], "ru": ["метод исследования"]}, "pic": ""},
+    {"id": "dingxing", "w": "定性", "r": "dìngxìng", "k": "", "g": "", "t": {"en": ["qualitative"], "ru": ["качественный"]}, "pic": ""},
+    {"id": "dingliang", "w": "定量", "r": "dìngliàng", "k": "", "g": "", "t": {"en": ["quantitative"], "ru": ["количественный"]}, "pic": ""},
+    {"id": "wenjuan", "w": "问卷", "r": "wènjuàn", "k": "", "g": "", "t": {"en": ["questionnaire"], "ru": ["анкета", "опросник"]}, "pic": ""},
+    {"id": "fangtan", "w": "访谈", "r": "fǎngtán", "k": "", "g": "", "t": {"en": ["interview (for research)"], "ru": ["интервью", "беседа"]}, "pic": "job_interview"},
+    {"id": "yinwen", "w": "引文", "r": "yǐnwén", "k": "", "g": "", "t": {"en": ["quotation", "citation"], "ru": ["цитата"]}, "pic": ""},
+    {"id": "yuanwen", "w": "原文", "r": "yuánwén", "k": "", "g": "", "t": {"en": ["original text"], "ru": ["оригинал", "исходный текст"]}, "pic": ""},
+    {"id": "juxianxing", "w": "局限性", "r": "júxiànxìng", "k": "", "g": "", "t": {"en": ["limitations"], "ru": ["ограниченность", "ограничения"]}, "pic": ""},
+    {"id": "pubianxing", "w": "普遍性", "r": "pǔbiànxìng", "k": "", "g": "", "t": {"en": ["universality", "generality"], "ru": ["всеобщность", "универсальность"]}, "pic": ""},
+    {"id": "chongfen_tiaojian", "w": "充分条件", "r": "chōngfèn tiáojiàn", "k": "", "g": "", "t": {"en": ["sufficient condition"], "ru": ["достаточное условие"]}, "pic": ""},
+    {"id": "biyao_tiaojian", "w": "必要条件", "r": "bìyào tiáojiàn", "k": "", "g": "", "t": {"en": ["necessary condition"], "ru": ["необходимое условие"]}, "pic": ""},
+    {"id": "jiashuo", "w": "假说", "r": "jiǎshuō", "k": "", "g": "", "t": {"en": ["hypothesis"], "ru": ["гипотеза"]}, "pic": ""},
+    {"id": "xueshuo", "w": "学说", "r": "xuéshuō", "k": "", "g": "", "t": {"en": ["doctrine", "theory"], "ru": ["учение", "теория"]}, "pic": ""},
+    {"id": "lunju_chongfen", "w": "论据充分", "r": "lùnjù chōngfèn", "k": "", "g": "", "t": {"en": ["well-supported by evidence"], "ru": ["хорошо аргументированный"]}, "pic": ""},
+    {"id": "juzheng", "w": "举证", "r": "jǔzhèng", "k": "", "g": "", "t": {"en": ["to provide evidence"], "ru": ["приводить доказательства"]}, "pic": ""},
+    {"id": "fanli", "w": "反例", "r": "fǎnlì", "k": "", "g": "", "t": {"en": ["counterexample"], "ru": ["контрпример"]}, "pic": ""},
+    {"id": "shexiang", "w": "设想", "r": "shèxiǎng", "k": "", "g": "", "t": {"en": ["to envisage", "tentative idea"], "ru": ["представлять", "замысел"]}, "pic": ""},
+    {"id": "yushe", "w": "预设", "r": "yùshè", "k": "", "g": "", "t": {"en": ["presupposition"], "ru": ["исходное допущение", "пресуппозиция"]}, "pic": ""},
+    {"id": "xunhuan_lunzheng", "w": "循环论证", "r": "xúnhuán lùnzhèng", "k": "", "g": "", "t": {"en": ["circular reasoning"], "ru": ["порочный круг в доказательстве"]}, "pic": ""},
+    {"id": "gui_gen_dao_di", "w": "归根到底", "r": "guī gēn dào dǐ", "k": "", "g": "", "t": {"en": ["in the final analysis"], "ru": ["в конечном счёте"]}, "pic": ""},
+    {"id": "juti_er_yan", "w": "具体而言", "r": "jùtǐ ér yán", "k": "", "g": "", "t": {"en": ["specifically"], "ru": ["если конкретно", "в частности"]}, "pic": ""},
+    {"id": "juci", "w": "据此", "r": "jùcǐ", "k": "", "g": "", "t": {"en": ["on this basis", "accordingly"], "ru": ["на этом основании"]}, "pic": ""},
+    {"id": "youci", "w": "由此", "r": "yóucǐ", "k": "", "g": "", "t": {"en": ["from this", "hence"], "ru": ["отсюда", "из этого"]}, "pic": ""},
+    {"id": "zhuoyan_yu", "w": "着眼于", "r": "zhuóyǎn yú", "k": "", "g": "", "t": {"en": ["to focus on"], "ru": ["ориентироваться на", "делать упор на"]}, "pic": ""},
+    {"id": "cezhong", "w": "侧重", "r": "cèzhòng", "k": "", "g": "", "t": {"en": ["to emphasize"], "ru": ["делать акцент"]}, "pic": ""},
+    {"id": "jieding", "w": "界定", "r": "jièdìng", "k": "", "g": "", "t": {"en": ["to define", "to delimit"], "ru": ["определять", "разграничивать"]}, "pic": ""},
+    {"id": "shuyu", "w": "术语", "r": "shùyǔ", "k": "", "g": "", "t": {"en": ["term", "terminology"], "ru": ["термин", "терминология"]}, "pic": ""},
+    {"id": "kua_xueke", "w": "跨学科", "r": "kuà xuékē", "k": "", "g": "", "t": {"en": ["interdisciplinary"], "ru": ["междисциплинарный"]}, "pic": ""},
+    {"id": "qikan", "w": "期刊", "r": "qīkān", "k": "", "g": "", "t": {"en": ["journal", "periodical"], "ru": ["научный журнал"]}, "pic": ""},
+    {"id": "tonghang_pingshen", "w": "同行评审", "r": "tóngháng píngshěn", "k": "", "g": "", "t": {"en": ["peer review"], "ru": ["рецензирование"]}, "pic": ""},
+    {"id": "wenben", "w": "文本", "r": "wénběn", "k": "", "g": "", "t": {"en": ["text"], "ru": ["текст"]}, "pic": ""},
+    {"id": "yujing_2", "w": "语境", "r": "yǔjìng", "k": "", "g": "", "t": {"en": ["context"], "ru": ["контекст"]}, "pic": ""},
+    {"id": "kaiti_baogao", "w": "开题报告", "r": "kāití bàogào", "k": "", "g": "", "t": {"en": ["research proposal"], "ru": ["заявка на тему исследования"]}, "pic": ""},
+    {"id": "zonghe", "w": "综合", "r": "zōnghé", "k": "", "g": "", "t": {"en": ["to synthesize", "comprehensive"], "ru": ["обобщать", "комплексный"]}, "pic": ""},
+    {"id": "anli", "w": "案例", "r": "ànlì", "k": "", "g": "", "t": {"en": ["case", "case study"], "ru": ["кейс", "случай"]}, "pic": ""},
+    {"id": "duizhaozu", "w": "对照组", "r": "duìzhàozǔ", "k": "", "g": "", "t": {"en": ["control group"], "ru": ["контрольная группа"]}, "pic": ""},
+    {"id": "shiyanzu", "w": "实验组", "r": "shíyànzǔ", "k": "", "g": "", "t": {"en": ["experimental group"], "ru": ["экспериментальная группа"]}, "pic": ""},
+    {"id": "piancha", "w": "偏差", "r": "piānchā", "k": "", "g": "", "t": {"en": ["deviation", "bias"], "ru": ["отклонение", "перекос"]}, "pic": ""},
+    {"id": "fulu", "w": "附录", "r": "fùlù", "k": "", "g": "", "t": {"en": ["appendix"], "ru": ["приложение"]}, "pic": ""},
+    {"id": "zhangjie", "w": "章节", "r": "zhāngjié", "k": "", "g": "", "t": {"en": ["chapter", "section"], "ru": ["глава", "раздел"]}, "pic": ""},
+    {"id": "duanluo", "w": "段落", "r": "duànluò", "k": "", "g": "", "t": {"en": ["paragraph"], "ru": ["абзац"]}, "pic": ""},
+    {"id": "biaozhu", "w": "标注", "r": "biāozhù", "k": "", "g": "", "t": {"en": ["to mark", "to indicate (a source)"], "ru": ["помечать", "указывать (источник)"]}, "pic": ""},
+    {"id": "zhuanshu", "w": "转述", "r": "zhuǎnshù", "k": "", "g": "", "t": {"en": ["to paraphrase", "to report"], "ru": ["пересказывать"]}, "pic": ""},
+    {"id": "gaikuo", "w": "概括", "r": "gàikuò", "k": "", "g": "", "t": {"en": ["to summarize"], "ru": ["обобщать", "резюмировать"]}, "pic": ""},
+    {"id": "tilian", "w": "提炼", "r": "tíliàn", "k": "", "g": "", "t": {"en": ["to distil", "to extract the essence"], "ru": ["выделять главное"]}, "pic": ""},
+    {"id": "quanshi", "w": "诠释", "r": "quánshì", "k": "", "g": "", "t": {"en": ["to interpret", "interpretation"], "ru": ["толковать", "толкование"]}, "pic": ""},
+    {"id": "pingshu", "w": "评述", "r": "píngshù", "k": "", "g": "", "t": {"en": ["to review and comment on"], "ru": ["обзор с оценкой", "комментировать"]}, "pic": ""},
+    {"id": "lunduan", "w": "论断", "r": "lùnduàn", "k": "", "g": "", "t": {"en": ["assertion", "judgment"], "ru": ["утверждение", "суждение"]}, "pic": ""},
+    {"id": "duanyan", "w": "断言", "r": "duànyán", "k": "", "g": "", "t": {"en": ["to assert"], "ru": ["категорически утверждать"]}, "pic": ""},
+    {"id": "zuozheng", "w": "佐证", "r": "zuǒzhèng", "k": "", "g": "", "t": {"en": ["supporting evidence"], "ru": ["подтверждение", "доказательство"]}, "pic": ""},
+    {"id": "yinzheng", "w": "印证", "r": "yìnzhèng", "k": "", "g": "", "t": {"en": ["to corroborate"], "ru": ["подтверждать"]}, "pic": ""},
+    {"id": "zhengwei", "w": "证伪", "r": "zhèngwěi", "k": "", "g": "", "t": {"en": ["to falsify (a theory)"], "ru": ["опровергнуть (теорию)"]}, "pic": ""},
+    {"id": "bu_chengli", "w": "不成立", "r": "bù chénglì", "k": "", "g": "", "t": {"en": ["does not hold"], "ru": ["несостоятельно", "не выдерживает"]}, "pic": ""},
+    {"id": "yiju_2", "w": "依据", "r": "yījù", "k": "", "g": "", "t": {"en": ["basis", "according to"], "ru": ["основание", "согласно"]}, "pic": ""},
+    {"id": "kongbai", "w": "空白", "r": "kòngbái", "k": "", "g": "", "t": {"en": ["gap (in research)"], "ru": ["пробел (в исследованиях)"]}, "pic": ""},
+    {"id": "chuangxindian", "w": "创新点", "r": "chuàngxīndiǎn", "k": "", "g": "", "t": {"en": ["novel contribution"], "ru": ["научная новизна"]}, "pic": ""},
+    {"id": "burong_hushi", "w": "不容忽视", "r": "bùróng hūshì", "k": "", "g": "", "t": {"en": ["cannot be ignored"], "ru": ["нельзя оставить без внимания"]}, "pic": ""},
+    {"id": "zhide_zhuyi_de_shi", "w": "值得注意的是", "r": "zhíde zhùyì de shì", "k": "", "g": "", "t": {"en": ["it is worth noting that"], "ru": ["стоит отметить, что"]}, "pic": ""},
+    {"id": "bu_nan_kan_chu", "w": "不难看出", "r": "bù nán kàn chū", "k": "", "g": "", "t": {"en": ["it is not hard to see"], "ru": ["нетрудно заметить"]}, "pic": ""},
+    {"id": "jibian", "w": "即便", "r": "jíbiàn", "k": "", "g": "", "t": {"en": ["even if"], "ru": ["даже если"]}, "pic": ""},
+    {"id": "tangruo", "w": "倘若", "r": "tǎngruò", "k": "", "g": "", "t": {"en": ["if (written)"], "ru": ["если (книжн.)"]}, "pic": ""},
+    {"id": "ruo", "w": "若", "r": "ruò", "k": "", "g": "", "t": {"en": ["if (written)"], "ru": ["если (книжн.)"]}, "pic": ""},
+    {"id": "ze", "w": "则", "r": "zé", "k": "", "g": "", "t": {"en": ["then (written)"], "ru": ["то", "тогда (книжн.)"]}, "pic": ""},
+    {"id": "gu", "w": "故", "r": "gù", "k": "", "g": "", "t": {"en": ["therefore (written)"], "ru": ["поэтому (книжн.)"]}, "pic": ""},
+    {"id": "qie_2", "w": "且", "r": "qiě", "k": "", "g": "", "t": {"en": ["moreover", "and (written)"], "ru": ["к тому же", "и (книжн.)"]}, "pic": ""},
+    {"id": "yufou", "w": "与否", "r": "yǔfǒu", "k": "", "g": "", "t": {"en": ["whether or not"], "ru": ["или нет"]}, "pic": ""},
+    {"id": "zhuru", "w": "诸如", "r": "zhūrú", "k": "", "g": "", "t": {"en": ["such as"], "ru": ["такие как"]}, "pic": ""},
+    {"id": "ruxia", "w": "如下", "r": "rúxià", "k": "", "g": "", "t": {"en": ["as follows"], "ru": ["следующий", "как указано ниже"]}, "pic": ""},
+    {"id": "shangshu", "w": "上述", "r": "shàngshù", "k": "", "g": "", "t": {"en": ["above-mentioned"], "ru": ["вышеупомянутый"]}, "pic": ""},
+    {"id": "qianzhe", "w": "前者", "r": "qiánzhě", "k": "", "g": "", "t": {"en": ["the former"], "ru": ["первый (из названных)"]}, "pic": ""},
+    {"id": "houzhe", "w": "后者", "r": "hòuzhě", "k": "", "g": "", "t": {"en": ["the latter"], "ru": ["последний (из названных)"]}, "pic": ""},
+    {"id": "erzhe", "w": "二者", "r": "èrzhě", "k": "", "g": "", "t": {"en": ["both", "the two"], "ru": ["оба", "и то и другое"]}, "pic": ""},
+    {"id": "yinyan", "w": "引言", "r": "yǐnyán", "k": "", "g": "", "t": {"en": ["introduction (of a paper)"], "ru": ["введение (в работе)"]}, "pic": ""},
+    {"id": "bing_bu", "w": "并不", "r": "bìng bù", "k": "", "g": "", "t": {"en": ["not at all", "not actually"], "ru": ["вовсе не", "отнюдь не"]}, "pic": ""},
+    {"id": "wai_2", "w": "歪", "r": "wāi", "k": "", "g": "", "t": {"en": ["crooked", "askew"], "ru": ["кривой"]}, "pic": ""},
+    {"id": "tigang", "w": "提纲", "r": "tígāng", "k": "", "g": "", "t": {"en": ["outline"], "ru": ["план", "конспект"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "zhi_qi_ci",
+      "title": {
+        "en": "Written classics in modern texts: 之, 其, 此",
+        "ru": "Книжные слова в современном тексте: 之, 其, 此"
+      },
+      "note": {
+        "en": "Academic and official Chinese keeps a few words from the classical language. 之 works like 的, but only in fixed patterns: 原因之一 \"one of the reasons\", 三分之一 \"one third\". 其 means \"its, his, their\" and refers back to something already named: 其方法 \"its method\", 其中 \"among them\". 此 means \"this\" and lives in short formal phrases: 对此 \"regarding this\", 为此 \"for this reason\", 由此 \"from this\". In everyday speech you'd say 的, 他的 and 这.",
+        "ru": "Научный и официальный китайский сохранил несколько слов из древнего языка. 之 работает как 的, но только в готовых конструкциях: 原因之一 «одна из причин», 三分之一 «одна треть». 其 – «его, её, их», отсылает к уже названному: 其方法 «его метод», 其中 «среди них». 此 – «это», живёт в коротких книжных оборотах: 对此 «на этот счёт», 为此 «ради этого», 由此 «отсюда». В обычной речи вместо них говорят 的, 他的 и 这."
+      },
+      "table": [
+        [
+          "…之一",
+          "один из …"
+        ],
+        [
+          "三分之一",
+          "одна треть"
+        ],
+        [
+          "其 + noun / 其中",
+          "его, их / среди них"
+        ],
+        [
+          "对此 · 为此 · 由此",
+          "на этот счёт · ради этого · отсюда"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "污染是城市面临的最严重的问题之一。",
+          "t": {
+            "en": "Pollution is one of the most serious problems cities face.",
+            "ru": "Загрязнение – одна из самых серьёзных проблем городов."
+          }
+        },
+        {
+          "s": "这项调查很有意义，但其方法还有一些问题。",
+          "t": {
+            "en": "The survey is valuable, but its method still has some problems.",
+            "ru": "Исследование ценное, но с методикой у него пока не всё гладко."
+          }
+        },
+        {
+          "s": "对此，专家们有不同的看法。",
+          "t": {
+            "en": "Experts hold different views on this.",
+            "ru": "На этот счёт у специалистов разные мнения."
+          }
+        },
+        {
+          "s": "很多学生参加了调查，其中一半是女生。",
+          "t": {
+            "en": "Many students took part in the survey, half of them women.",
+            "ru": "В опросе участвовало много студентов, половина из них – девушки."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "这是失败的主要原因___一。",
+          "a": "之",
+          "opts": [
+            "之",
+            "其",
+            "此"
+          ],
+          "t": {
+            "en": "This is one of the main reasons for the failure.",
+            "ru": "Это одна из главных причин неудачи."
+          },
+          "why": {
+            "en": "one of … → …之一",
+            "ru": "один из … → …之一"
+          }
+        },
+        {
+          "s": "这项研究很有意义，但___方法还有问题。",
+          "a": "其",
+          "opts": [
+            "其",
+            "之",
+            "此"
+          ],
+          "t": {
+            "en": "The study is valuable, but its method has problems.",
+            "ru": "Работа ценная, но с методом есть проблемы."
+          },
+          "why": {
+            "en": "its → 其",
+            "ru": "его (метод) → 其"
+          }
+        },
+        {
+          "s": "对___，大家有不同的看法。",
+          "a": "此",
+          "opts": [
+            "此",
+            "其",
+            "之"
+          ],
+          "t": {
+            "en": "People have different views on this.",
+            "ru": "На этот счёт мнения расходятся."
+          },
+          "why": {
+            "en": "regarding this → 对此",
+            "ru": "на этот счёт → 对此"
+          }
+        },
+        {
+          "s": "全国三分___一的人口住在这个地区。",
+          "a": "之",
+          "opts": [
+            "之",
+            "其",
+            "此"
+          ],
+          "t": {
+            "en": "A third of the country's population lives in this region.",
+            "ru": "В этом регионе живёт треть населения страны."
+          },
+          "why": {
+            "en": "one third → 三分之一",
+            "ru": "треть → 三分之一"
+          }
+        },
+        {
+          "s": "很多学生参加了调查，___中一半是女生。",
+          "a": "其",
+          "opts": [
+            "其",
+            "之",
+            "此"
+          ],
+          "t": {
+            "en": "Many students took part, half of them women.",
+            "ru": "Участвовало много студентов, половина – девушки."
+          },
+          "why": {
+            "en": "among them → 其中",
+            "ru": "среди них → 其中"
+          }
+        },
+        {
+          "s": "由___可见，这个假设是正确的。",
+          "a": "此",
+          "opts": [
+            "此",
+            "其",
+            "之"
+          ],
+          "t": {
+            "en": "It follows that the hypothesis is correct.",
+            "ru": "Отсюда видно, что гипотеза верна."
+          },
+          "why": {
+            "en": "it follows → 由此可见",
+            "ru": "отсюда видно → 由此可见"
+          }
+        },
+        {
+          "s": "为___，学校决定延长图书馆的开放时间。",
+          "a": "此",
+          "opts": [
+            "此",
+            "其",
+            "之"
+          ],
+          "t": {
+            "en": "For this reason, the university decided to extend the library's opening hours.",
+            "ru": "Поэтому университет решил продлить часы работы библиотеки."
+          },
+          "why": {
+            "en": "for this reason → 为此",
+            "ru": "ради этого → 为此"
+          }
+        }
+      ]
+    },
+    {
+      "id": "guran_dan",
+      "title": {
+        "en": "Admittedly…, but…: 固然…但…",
+        "ru": "Конечно…, но…: 固然…但…"
+      },
+      "note": {
+        "en": "In an argument you often grant the other side a point before making your own. 固然 (after the subject) admits that something is true or valid, and 但(是) or 可是 brings your real point: 数据固然重要，但不能代替思考 – \"data matters, of course, but it can't replace thinking\". It differs from 虽然: 虽然 just states a fact you set aside, while 固然 openly agrees with an argument before outweighing it. 固然 belongs to careful writing and serious discussion.",
+        "ru": "В споре часто сначала уступают оппоненту, а потом приводят свой довод. 固然 (после подлежащего) признаёт, что что-то верно, а 但(是) или 可是 вводит твою главную мысль: 数据固然重要，但不能代替思考 – «данные, конечно, важны, но думать за нас они не будут». Отличие от 虽然: 虽然 просто отмечает факт, который ты отодвигаешь, а 固然 прямо соглашается с доводом, чтобы потом перевесить его. 固然 – слово продуманного текста и серьёзного разговора."
+      },
+      "table": [
+        [
+          "A 固然 …，但(是) …",
+          "A, конечно, …, но …"
+        ],
+        [
+          "虽然 …，但是 …",
+          "хотя …, но … (просто факт)"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "数据固然重要，但不能代替思考。",
+          "t": {
+            "en": "Data matters, of course, but it can't replace thinking.",
+            "ru": "Данные, конечно, важны, но думать за нас они не будут."
+          }
+        },
+        {
+          "s": "网上的资料固然方便，但不一定可靠。",
+          "t": {
+            "en": "Online material is convenient, admittedly, but not always reliable.",
+            "ru": "Материалы из интернета удобны, спору нет, но не всегда надёжны."
+          }
+        },
+        {
+          "s": "这个结论固然有道理，可是论据还不够。",
+          "t": {
+            "en": "The conclusion makes sense, but the evidence isn't sufficient yet.",
+            "ru": "Вывод, конечно, разумный, но доводов пока маловато."
+          }
+        },
+        {
+          "s": "你的说法固然没错，不过有点儿片面。",
+          "t": {
+            "en": "What you say isn't wrong, of course, but it's a bit one-sided.",
+            "ru": "То, что ты говоришь, конечно, верно, но несколько однобоко."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "数据___重要，但不能代替思考。",
+          "a": "固然",
+          "opts": [
+            "固然",
+            "因此",
+            "否则"
+          ],
+          "t": {
+            "en": "Data matters, of course, but it can't replace thinking.",
+            "ru": "Данные, конечно, важны, но думать за нас не будут."
+          },
+          "why": {
+            "en": "admitting a point → 固然",
+            "ru": "уступаешь в споре → 固然"
+          }
+        },
+        {
+          "s": "网上的资料固然方便，___不一定可靠。",
+          "a": "但",
+          "opts": [
+            "但",
+            "所以",
+            "而且"
+          ],
+          "t": {
+            "en": "Online material is convenient, but not always reliable.",
+            "ru": "Материалы из интернета удобны, но не всегда надёжны."
+          },
+          "why": {
+            "en": "固然… pairs with 但…",
+            "ru": "固然… – в паре с 但…"
+          }
+        },
+        {
+          "s": "这个结论固然有道理，可是论据还___够。",
+          "a": "不",
+          "opts": [
+            "不",
+            "没",
+            "别"
+          ],
+          "t": {
+            "en": "The conclusion makes sense, but the evidence isn't enough.",
+            "ru": "Вывод разумный, но доводов маловато."
+          },
+          "why": {
+            "en": "not enough → 不够",
+            "ru": "недостаточно → 不够"
+          }
+        },
+        {
+          "s": "他的观点固然有一定道理，但是太___了。",
+          "a": "片面",
+          "opts": [
+            "片面",
+            "客观",
+            "逻辑"
+          ],
+          "t": {
+            "en": "His view has some merit, but it's too one-sided.",
+            "ru": "В его позиции есть резон, но она слишком однобока."
+          },
+          "why": {
+            "en": "one-sided → 片面",
+            "ru": "однобокий → 片面"
+          }
+        },
+        {
+          "s": "实验结果___不错，但样本太少了。",
+          "a": "固然",
+          "opts": [
+            "固然",
+            "由于",
+            "于是"
+          ],
+          "t": {
+            "en": "The results are good, admittedly, but the sample is too small.",
+            "ru": "Результаты неплохие, спору нет, но выборка слишком мала."
+          },
+          "why": {
+            "en": "admittedly → 固然",
+            "ru": "конечно, спору нет → 固然"
+          }
+        },
+        {
+          "s": "这个方法固然简单，___效率不高。",
+          "a": "但是",
+          "opts": [
+            "但是",
+            "因为",
+            "于是"
+          ],
+          "t": {
+            "en": "This method is simple, admittedly, but it isn't efficient.",
+            "ru": "Метод, конечно, простой, но малоэффективный."
+          },
+          "why": {
+            "en": "固然…，但是…",
+            "ru": "固然…，但是…"
+          }
+        },
+        {
+          "s": "引用别人的观点固然可以，___一定要写清楚出处。",
+          "a": "但",
+          "opts": [
+            "但",
+            "就",
+            "才"
+          ],
+          "t": {
+            "en": "Quoting others is fine, of course, but you must state the source.",
+            "ru": "Цитировать других можно, но источник указывай обязательно."
+          },
+          "why": {
+            "en": "固然…，但…",
+            "ru": "固然…，但…"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {"s": "写论文的时候，首先要提出一个清楚的论点。", "tok": ["写", "论文", "的", "时候，", "首先", "要", "提出", "一", "个", "清楚", "的", "论点。"], "r": "Xiě lùnwén de shíhou, shǒuxiān yào tíchū yí ge qīngchu de lùndiǎn.", "alt": [], "t": {"en": ["When you write a paper, first you need to put forward a clear thesis."], "ru": ["Когда пишешь научную работу, первым делом нужен ясный тезис."]}},
+    {"s": "光有论点还不够，还需要足够的论据来支持它。", "tok": ["光", "有", "论点", "还", "不够，", "还", "需要", "足够", "的", "论据", "来", "支持", "它。"], "r": "Guāng yǒu lùndiǎn hái bú gòu, hái xūyào zúgòu de lùnjù lái zhīchí tā.", "alt": [], "t": {"en": ["A thesis alone isn't enough – you need enough evidence to back it up."], "ru": ["Одного тезиса мало – нужны доводы, которые его подкрепят."]}},
+    {"s": "这只是一个假设，还需要更多的实验来证明。", "tok": ["这", "只是", "一", "个", "假设，", "还", "需要", "更", "多", "的", "实验", "来", "证明。"], "r": "Zhè zhǐshì yí ge jiǎshè, hái xūyào gèng duō de shíyàn lái zhèngmíng.", "alt": [], "t": {"en": ["This is only a hypothesis – it still needs more experiments to prove it."], "ru": ["Это пока лишь гипотеза, её нужно подтвердить новыми экспериментами."]}},
+    {"s": "在下结论以前，我们应该先把数据分析清楚。", "tok": ["在", "下", "结论", "以前，", "我们", "应该", "先", "把", "数据", "分析", "清楚。"], "r": "Zài xià jiélùn yǐqián, wǒmen yīnggāi xiān bǎ shùjù fēnxī qīngchu.", "alt": [], "t": {"en": ["Before drawing conclusions, we should analyse the data properly."], "ru": ["Прежде чем делать выводы, надо как следует проанализировать данные."]}},
+    {"s": "引用别人的观点时，必须写清楚文献的出处。", "tok": ["引用", "别人", "的", "观点", "时，", "必须", "写", "清楚", "文献", "的", "出处。"], "r": "Yǐnyòng biérén de guāndiǎn shí, bìxū xiě qīngchu wénxiàn de chūchù.", "alt": [], "t": {"en": ["When you quote other people's views, you must state the source clearly."], "ru": ["Цитируя чужие мысли, обязательно указывай источник."]}},
+    {"s": "你说的固然有道理，但是缺少证据。", "tok": ["你", "说", "的", "固然", "有", "道理，", "但是", "缺少", "证据。"], "r": "Nǐ shuō de gùrán yǒu dàoli, dànshì quēshǎo zhèngjù.", "alt": [], "t": {"en": ["What you say makes sense, admittedly, but there's no evidence."], "ru": ["В твоих словах, конечно, есть резон, но доказательств нет."]}},
+    {"s": "他的论文逻辑很清楚，别人很难反驳。", "tok": ["他", "的", "论文", "逻辑", "很", "清楚，", "别人", "很", "难", "反驳。"], "r": "Tā de lùnwén luójí hěn qīngchu, biérén hěn nán fǎnbó.", "alt": [], "t": {"en": ["The logic of his paper is so clear that it's hard to refute."], "ru": ["Логика в его работе такая чёткая, что возразить трудно."]}},
+    {"s": "这个结论有一个前提：所有的数据都是真实的。", "tok": ["这个", "结论", "有", "一", "个", "前提：", "所有", "的", "数据", "都", "是", "真实", "的。"], "r": "Zhège jiélùn yǒu yí ge qiántí: suǒyǒu de shùjù dōu shì zhēnshí de.", "alt": [], "t": {"en": ["This conclusion rests on one premise: that all the data are genuine."], "ru": ["Этот вывод держится на одном условии: все данные должны быть подлинными."]}},
+    {"s": "首先，这种方法成本太高；其次，效率也不理想。", "tok": ["首先，", "这", "种", "方法", "成本", "太", "高；", "其次，", "效率", "也", "不", "理想。"], "r": "Shǒuxiān, zhè zhǒng fāngfǎ chéngběn tài gāo; qícì, xiàolǜ yě bù lǐxiǎng.", "alt": [], "t": {"en": ["First, this method is too expensive; second, its efficiency isn't ideal either."], "ru": ["Во-первых, этот метод слишком дорог; во-вторых, и эффективность у него так себе."]}},
+    {"s": "此外，我们还应该考虑到不同国家的文化差异。", "tok": ["此外，", "我们", "还", "应该", "考虑到", "不同", "国家", "的", "文化", "差异。"], "r": "Cǐwài, wǒmen hái yīnggāi kǎolǜ dào bùtóng guójiā de wénhuà chāyì.", "alt": [], "t": {"en": ["In addition, we should take into account cultural differences between countries."], "ru": ["Кроме того, нужно учитывать культурные различия между странами."]}},
+    {"s": "总之，这项研究证明了睡眠对记忆的影响。", "tok": ["总之，", "这", "项", "研究", "证明", "了", "睡眠", "对", "记忆", "的", "影响。"], "r": "Zǒngzhī, zhè xiàng yánjiū zhèngmíng le shuìmián duì jìyì de yǐngxiǎng.", "alt": [], "t": {"en": ["In short, this study demonstrated the effect of sleep on memory."], "ru": ["Одним словом, исследование доказало, что сон влияет на память."]}},
+    {"s": "换言之，睡得越少，记得就越差。", "tok": ["换言之，", "睡", "得", "越", "少，", "记", "得", "就", "越", "差。"], "r": "Huàn yán zhī, shuì de yuè shǎo, jì de jiù yuè chà.", "alt": [], "t": {"en": ["In other words, the less you sleep, the worse you remember."], "ru": ["Иначе говоря, чем меньше спишь, тем хуже запоминаешь."]}},
+    {"s": "只看一个例子就下结论，这种看法太片面了。", "tok": ["只", "看", "一", "个", "例子", "就", "下", "结论，", "这", "种", "看法", "太", "片面", "了。"], "r": "Zhǐ kàn yí ge lìzi jiù xià jiélùn, zhè zhǒng kànfǎ tài piànmiàn le.", "alt": [], "t": {"en": ["Drawing a conclusion from a single example is far too one-sided."], "ru": ["Делать вывод по одному примеру – слишком однобоко."]}},
+    {"s": "由此可见，家庭环境对孩子的成长非常重要。", "tok": ["由此可见，", "家庭", "环境", "对", "孩子", "的", "成长", "非常", "重要。"], "r": "Yóu cǐ kě jiàn, jiātíng huánjìng duì háizi de chéngzhǎng fēicháng zhòngyào.", "alt": [], "t": {"en": ["This shows that the home environment matters a great deal to a child's development."], "ru": ["Отсюда видно, что обстановка в семье очень важна для развития ребёнка."]}},
+    {"s": "污染是城市面临的最严重的问题之一。", "tok": ["污染", "是", "城市", "面临", "的", "最", "严重", "的", "问题", "之", "一。"], "r": "Wūrǎn shì chéngshì miànlín de zuì yánzhòng de wèntí zhī yī.", "alt": [], "t": {"en": ["Pollution is one of the most serious problems cities face."], "ru": ["Загрязнение – одна из самых серьёзных проблем городов."]}},
+    {"s": "这项调查很有意义，但其方法还有一些问题。", "tok": ["这", "项", "调查", "很", "有", "意义，", "但", "其", "方法", "还", "有", "一些", "问题。"], "r": "Zhè xiàng diàochá hěn yǒu yìyì, dàn qí fāngfǎ hái yǒu yìxiē wèntí.", "alt": [], "t": {"en": ["The survey is valuable, but its method still has some problems."], "ru": ["Исследование ценное, но с методикой у него пока не всё гладко."]}},
+    {"s": "他的观点前后矛盾，根本无法自圆其说。", "tok": ["他", "的", "观点", "前后", "矛盾，", "根本", "无法", "自圆其说。"], "r": "Tā de guāndiǎn qiánhòu máodùn, gēnběn wúfǎ zì yuán qí shuō.", "alt": [], "t": {"en": ["His position contradicts itself – he simply can't make his argument hold together."], "ru": ["Его позиция противоречива, концы с концами у него никак не сходятся."]}},
+    {"s": "教授听完以后点点头，说：言之有理。", "tok": ["教授", "听", "完", "以后", "点点", "头，", "说：", "言之有理。"], "r": "Jiàoshòu tīng wán yǐhòu diǎndiǎn tóu, shuō: yán zhī yǒu lǐ.", "alt": [], "t": {"en": ["The professor listened, nodded and said, \"That's a fair point.\""], "ru": ["Профессор выслушал, кивнул и сказал: «Резонно»."]}},
+    {"s": "这篇论文论证严谨，结论很有力。", "tok": ["这篇", "论文", "论证", "严谨，", "结论", "很", "有力。"], "r": "Zhè piān lùnwén lùnzhèng yánjǐn, jiélùn hěn yǒulì.", "alt": [], "t": {"en": ["This paper's argument is rigorous and its conclusion compelling."], "ru": ["Аргументация в этой статье строгая, а вывод убедительный."]}},
+    {"s": "作者从三个视角阐述了这一问题。", "tok": ["作者", "从", "三个", "视角", "阐述", "了", "这一", "问题。"], "r": "Zuòzhě cóng sān gè shìjiǎo chǎnshù le zhè yī wèntí.", "alt": [], "t": {"en": ["The author examines the issue from three perspectives."], "ru": ["Автор рассматривает эту проблему с трёх точек зрения."]}},
+    {"s": "在讨论之前，我们先要给这个词下一个定义。", "tok": ["在", "讨论", "之前，", "我们", "先", "要", "给", "这个", "词", "下", "一个", "定义。"], "r": "Zài tǎolùn zhīqián, wǒmen xiān yào gěi zhège cí xià yí gè dìngyì.", "alt": [], "t": {"en": ["Before we discuss it, we first need to define the term."], "ru": ["Прежде чем обсуждать, нужно дать этому слову определение."]}},
+    {"s": "相关性并不等于因果关系。", "tok": ["相关性", "并不", "等于", "因果关系。"], "r": "Xiāngguānxìng bìng bù děngyú yīnguǒ guānxì.", "alt": [], "t": {"en": ["Correlation does not imply causation."], "ru": ["Корреляция ещё не означает причинно-следственной связи."]}},
+    {"s": "样本太小，统计结果恐怕不可靠。", "tok": ["样本", "太", "小，", "统计", "结果", "恐怕", "不", "可靠。"], "r": "Yàngběn tài xiǎo, tǒngjì jiéguǒ kǒngpà bù kěkào.", "alt": [], "t": {"en": ["The sample is too small, so I'm afraid the statistics aren't reliable."], "ru": ["Выборка слишком мала, боюсь, статистике нельзя доверять."]}},
+    {"s": "这个假说还有待实证研究来验证。", "tok": ["这个", "假说", "还", "有待", "实证", "研究", "来", "验证。"], "r": "Zhège jiǎshuō hái yǒudài shízhèng yánjiū lái yànzhèng.", "alt": [], "t": {"en": ["This hypothesis still needs to be tested by empirical research."], "ru": ["Эту гипотезу ещё предстоит проверить эмпирическими исследованиями."]}},
+    {"s": "由这些数据，我们可以推断出一个明显的趋势。", "tok": ["由", "这些", "数据，", "我们", "可以", "推断", "出", "一个", "明显", "的", "趋势。"], "r": "Yóu zhèxiē shùjù, wǒmen kěyǐ tuīduàn chū yí gè míngxiǎn de qūshì.", "alt": [], "t": {"en": ["From these data we can infer a clear trend."], "ru": ["Из этих данных можно вывести явную тенденцию."]}},
+    {"s": "用类比来论证很生动，但不一定严谨。", "tok": ["用", "类比", "来", "论证", "很", "生动，", "但", "不", "一定", "严谨。"], "r": "Yòng lèibǐ lái lùnzhèng hěn shēngdòng, dàn bù yídìng yánjǐn.", "alt": [], "t": {"en": ["Arguing by analogy is vivid, but not necessarily rigorous."], "ru": ["Доказательство по аналогии наглядно, но не всегда строго."]}},
+    {"s": "摘要里要写清楚研究目的、方法和结论。", "tok": ["摘要", "里", "要", "写清楚", "研究", "目的、", "方法", "和", "结论。"], "r": "Zhāiyào lǐ yào xiě qīngchu yánjiū mùdì, fāngfǎ hé jiélùn.", "alt": [], "t": {"en": ["The abstract should state the aim, method and conclusion clearly."], "ru": ["В аннотации нужно чётко указать цель, метод и выводы."]}},
+    {"s": "所有引文都必须在脚注里注明出处。", "tok": ["所有", "引文", "都", "必须", "在", "脚注", "里", "注明", "出处。"], "r": "Suǒyǒu yǐnwén dōu bìxū zài jiǎozhù lǐ zhùmíng chūchù.", "alt": [], "t": {"en": ["Every quotation must have its source given in a footnote."], "ru": ["Источник каждой цитаты нужно указать в сноске."]}},
+    {"s": "导师看完初稿，提了不少修改意见。", "tok": ["导师", "看完", "初稿，", "提", "了", "不少", "修改", "意见。"], "r": "Dǎoshī kànwán chūgǎo, tí le bù shǎo xiūgǎi yìjiàn.", "alt": [], "t": {"en": ["After reading the first draft, my supervisor suggested quite a few changes."], "ru": ["Прочитав черновик, научный руководитель сделал немало замечаний."]}},
+    {"s": "下个月我就要论文答辩了，紧张得睡不着。", "tok": ["下个月", "我", "就要", "论文", "答辩", "了，", "紧张", "得", "睡不着。"], "r": "Xià gè yuè wǒ jiù yào lùnwén dábiàn le, jǐnzhāng de shuì bu zháo.", "alt": [], "t": {"en": ["My thesis defence is next month and I'm so nervous I can't sleep."], "ru": ["В следующем месяце у меня защита, от волнения не могу уснуть."]}},
+    {"s": "抄袭别人的文章在学术界是严重的问题。", "tok": ["抄袭", "别人", "的", "文章", "在", "学术界", "是", "严重", "的", "问题。"], "r": "Chāoxí biérén de wénzhāng zài xuéshùjiè shì yánzhòng de wèntí.", "alt": [], "t": {"en": ["Copying other people's work is a serious problem in academia."], "ru": ["Списывание чужих работ – серьёзная проблема в научном мире."]}},
+    {"s": "这个论点站不住脚，因为一个反例就能推翻它。", "tok": ["这个", "论点", "站不住脚，", "因为", "一个", "反例", "就", "能", "推翻", "它。"], "r": "Zhège lùndiǎn zhàn bu zhù jiǎo, yīnwèi yí gè fǎnlì jiù néng tuīfān tā.", "alt": [], "t": {"en": ["This argument doesn't hold up, because a single counterexample can overturn it."], "ru": ["Этот тезис не выдерживает критики: его опровергает один-единственный контрпример."]}},
+    {"s": "你的解释有点牵强，证据也不够充分。", "tok": ["你", "的", "解释", "有点", "牵强，", "证据", "也", "不够", "充分。"], "r": "Nǐ de jiěshì yǒudiǎn qiānqiǎng, zhèngjù yě bú gòu chōngfèn.", "alt": [], "t": {"en": ["Your explanation is a bit far-fetched and the evidence isn't sufficient."], "ru": ["Твоё объяснение притянуто за уши, да и доказательств недостаточно."]}},
+    {"s": "媒体常常断章取义，歪曲专家的原意。", "tok": ["媒体", "常常", "断章取义，", "歪曲", "专家", "的", "原意。"], "r": "Méitǐ chángcháng duàn zhāng qǔ yì, wāiqū zhuānjiā de yuányì.", "alt": [], "t": {"en": ["The media often quote experts out of context and distort what they meant."], "ru": ["СМИ часто вырывают слова экспертов из контекста и искажают их смысл."]}},
+    {"s": "综上所述，这种方法既经济又有效。", "tok": ["综上所述，", "这种", "方法", "既", "经济", "又", "有效。"], "r": "Zōng shàng suǒ shù, zhè zhǒng fāngfǎ jì jīngjì yòu yǒuxiào.", "alt": [], "t": {"en": ["To sum up, this method is both economical and effective."], "ru": ["Подводя итог, этот метод и экономичен, и эффективен."]}},
+    {"s": "基于以上分析，我们提出三点建议。", "tok": ["基于", "以上", "分析，", "我们", "提出", "三点", "建议。"], "r": "Jīyú yǐshàng fēnxī, wǒmen tíchū sān diǎn jiànyì.", "alt": [], "t": {"en": ["Based on the analysis above, we put forward three proposals."], "ru": ["На основе приведённого анализа мы предлагаем три рекомендации."]}},
+    {"s": "政府增加了投入，从而改善了农村教育。", "tok": ["政府", "增加", "了", "投入，", "从而", "改善", "了", "农村", "教育。"], "r": "Zhèngfǔ zēngjiā le tóurù, cóng'ér gǎishàn le nóngcūn jiàoyù.", "alt": [], "t": {"en": ["The government increased investment, thereby improving rural education."], "ru": ["Правительство увеличило вложения и тем самым улучшило образование в деревне."]}},
+    {"s": "诚然，技术带来了便利，但也带来了新的问题。", "tok": ["诚然，", "技术", "带来", "了", "便利，", "但", "也", "带来", "了", "新", "的", "问题。"], "r": "Chéngrán, jìshù dàilái le biànlì, dàn yě dàilái le xīn de wèntí.", "alt": [], "t": {"en": ["Admittedly, technology has brought convenience, but it has also created new problems."], "ru": ["Безусловно, технологии сделали жизнь удобнее, но и породили новые проблемы."]}},
+    {"s": "问题的关键在于如何平衡效率与公平。", "tok": ["问题", "的", "关键", "在于", "如何", "平衡", "效率", "与", "公平。"], "r": "Wèntí de guānjiàn zàiyú rúhé pínghéng xiàolǜ yǔ gōngpíng.", "alt": [], "t": {"en": ["The crux of the matter lies in balancing efficiency and fairness."], "ru": ["Суть вопроса заключается в том, как совместить эффективность и справедливость."]}},
+    {"s": "成功与否取决于我们能否坚持下去。", "tok": ["成功", "与否", "取决于", "我们", "能否", "坚持", "下去。"], "r": "Chénggōng yǔfǒu qǔjué yú wǒmen néngfǒu jiānchí xiàqù.", "alt": [], "t": {"en": ["Whether we succeed depends on whether we can keep going."], "ru": ["Успех зависит от того, сможем ли мы не сдаваться."]}},
+    {"s": "他把失败归因于运气不好，这一点值得商榷。", "tok": ["他", "把", "失败", "归因于", "运气", "不好，", "这", "一点", "值得商榷。"], "r": "Tā bǎ shībài guīyīn yú yùnqi bù hǎo, zhè yì diǎn zhíde shāngquè.", "alt": [], "t": {"en": ["He puts his failure down to bad luck, which is debatable."], "ru": ["Он объясняет неудачу невезением, но это спорно."]}},
+    {"s": "气候正在变暖，这一点毋庸置疑。", "tok": ["气候", "正在", "变暖，", "这", "一点", "毋庸置疑。"], "r": "Qìhòu zhèngzài biàn nuǎn, zhè yì diǎn wúyōng zhìyí.", "alt": [], "t": {"en": ["The climate is getting warmer – that is beyond doubt."], "ru": ["Климат теплеет, это не подлежит сомнению."]}},
+    {"s": "每个地区情况不同，不能一概而论。", "tok": ["每个", "地区", "情况", "不同，", "不能", "一概而论。"], "r": "Měi gè dìqū qíngkuàng bùtóng, bù néng yígài ér lùn.", "alt": [], "t": {"en": ["Every region is different, so you can't lump them all together."], "ru": ["Все регионы разные, нельзя всё обобщать."]}},
+    {"s": "他的发言有理有据，连反对的人也无话可说。", "tok": ["他", "的", "发言", "有理有据，", "连", "反对", "的", "人", "也", "无话可说。"], "r": "Tā de fāyán yǒu lǐ yǒu jù, lián fǎnduì de rén yě wú huà kě shuō.", "alt": [], "t": {"en": ["His talk was so well-reasoned that even his opponents had nothing to say."], "ru": ["Его выступление было настолько обоснованным, что даже противникам нечего было возразить."]}},
+    {"s": "如果有异议，请在会上提出来。", "tok": ["如果", "有", "异议，", "请", "在", "会", "上", "提出", "来。"], "r": "Rúguǒ yǒu yìyì, qǐng zài huì shàng tíchū lái.", "alt": [], "t": {"en": ["If you have any objections, please raise them at the meeting."], "ru": ["Если есть возражения, выскажите их на собрании."]}},
+    {"s": "大学应该培养学生的批判性思维。", "tok": ["大学", "应该", "培养", "学生", "的", "批判性思维。"], "r": "Dàxué yīnggāi péiyǎng xuésheng de pīpànxìng sīwéi.", "alt": [], "t": {"en": ["Universities should develop students' critical thinking."], "ru": ["Университет должен развивать у студентов критическое мышление."]}},
+    {"s": "这篇文章条理清楚，层次分明。", "tok": ["这篇", "文章", "条理", "清楚，", "层次分明。"], "r": "Zhè piān wénzhāng tiáolǐ qīngchu, céngcì fēnmíng.", "alt": [], "t": {"en": ["This essay is coherent and clearly structured."], "ru": ["Эта статья логична и чётко выстроена."]}},
+    {"s": "我们结合了问卷和访谈两种研究方法。", "tok": ["我们", "结合", "了", "问卷", "和", "访谈", "两种", "研究方法。"], "r": "Wǒmen jiéhé le wènjuàn hé fǎngtán liǎng zhǒng yánjiū fāngfǎ.", "alt": [], "t": {"en": ["We combined two research methods: questionnaires and interviews."], "ru": ["Мы сочетали два метода исследования: анкетирование и интервью."]}},
+    {"s": "本研究也有一定的局限性，比如样本只来自一个城市。", "tok": ["本", "研究", "也", "有", "一定", "的", "局限性，", "比如", "样本", "只", "来自", "一个", "城市。"], "r": "Běn yánjiū yě yǒu yídìng de júxiànxìng, bǐrú yàngběn zhǐ láizì yí gè chéngshì.", "alt": [], "t": {"en": ["This study also has limitations – for example, the sample comes from just one city."], "ru": ["У этого исследования есть и ограничения: например, выборка взята только из одного города."]}},
+    {"s": "努力是成功的必要条件，但不是充分条件。", "tok": ["努力", "是", "成功", "的", "必要条件，", "但", "不是", "充分条件。"], "r": "Nǔlì shì chénggōng de bìyào tiáojiàn, dàn bú shì chōngfèn tiáojiàn.", "alt": [], "t": {"en": ["Hard work is a necessary condition for success, but not a sufficient one."], "ru": ["Усердие – необходимое условие успеха, но не достаточное."]}},
+    {"s": "倘若前提不成立，则结论也无从谈起。", "tok": ["倘若", "前提", "不", "成立，", "则", "结论", "也", "无从", "谈起。"], "r": "Tǎngruò qiántí bù chénglì, zé jiélùn yě wúcóng tán qǐ.", "alt": [], "t": {"en": ["If the premise doesn't hold, the conclusion falls apart too."], "ru": ["Если посылка неверна, то и о выводе говорить не приходится."]}},
+    {"s": "诸如此类的例子在历史上并不少见。", "tok": ["诸如", "此类", "的", "例子", "在", "历史", "上", "并", "不", "少见。"], "r": "Zhūrú cǐ lèi de lìzi zài lìshǐ shàng bìng bù shǎojiàn.", "alt": [], "t": {"en": ["Examples like this are far from rare in history."], "ru": ["Подобные примеры в истории встречаются нередко."]}},
+    {"s": "前者强调自由，后者强调秩序，二者各有道理。", "tok": ["前者", "强调", "自由，", "后者", "强调", "秩序，", "二者", "各", "有", "道理。"], "r": "Qiánzhě qiángdiào zìyóu, hòuzhě qiángdiào zhìxù, èrzhě gè yǒu dàolǐ.", "alt": [], "t": {"en": ["The former stresses freedom and the latter order – both have a point."], "ru": ["Первые делают упор на свободу, вторые – на порядок, и у обеих сторон есть резон."]}},
+    {"s": "值得注意的是，上述结论只适用于城市人口。", "tok": ["值得注意的是，", "上述", "结论", "只", "适用于", "城市", "人口。"], "r": "Zhíde zhùyì de shì, shàngshù jiélùn zhǐ shìyòng yú chéngshì rénkǒu.", "alt": [], "t": {"en": ["It is worth noting that the above conclusion applies only to the urban population."], "ru": ["Стоит отметить, что приведённый вывод относится только к городскому населению."]}},
+    {"s": "这个研究填补了该领域的一项空白。", "tok": ["这个", "研究", "填补", "了", "该", "领域", "的", "一项", "空白。"], "r": "Zhège yánjiū tiánbǔ le gāi lǐngyù de yí xiàng kòngbái.", "alt": [], "t": {"en": ["This study fills a gap in the field."], "ru": ["Это исследование восполняет пробел в данной области."]}}
+  ],
+  "dialog": {
+    "title": {"en": "Office hours", "ru": "На консультации у научного руководителя"},
+    "lines": [
+      {"who": "local", "s": "你的论文我看了，论点很有意思。", "tok": ["你", "的", "论文", "我", "看", "了，", "论点", "很", "有意思。"], "r": "Nǐ de lùnwén wǒ kàn le, lùndiǎn hěn yǒu yìsi.", "t": {"en": "I've read your paper – the thesis is very interesting.", "ru": "Я прочитал твою работу – тезис очень интересный."}},
+      {"who": "pet", "s": "谢谢老师！不过我总觉得哪里有问题。", "tok": ["谢谢", "老师！", "不过", "我", "总", "觉得", "哪里", "有", "问题。"], "r": "Xièxie lǎoshī! Búguò wǒ zǒng juéde nǎli yǒu wèntí.", "t": {"en": "Thank you! But I keep feeling something's wrong somewhere.", "ru": "Спасибо! Но мне всё кажется, что где-то есть проблема."}},
+      {"who": "local", "s": "问题在于论据。你只调查了二十个人，样本太少了。", "tok": ["问题", "在于", "论据。", "你", "只", "调查", "了", "二十", "个", "人，", "样本", "太", "少", "了。"], "r": "Wèntí zàiyú lùnjù. Nǐ zhǐ diàochá le èrshí ge rén, yàngběn tài shǎo le.", "t": {"en": "The problem is the evidence. You only surveyed twenty people – the sample's too small.", "ru": "Проблема в доводах. Ты опросил всего двадцать человек – выборка слишком мала."}},
+      {"who": "pet", "s": "二十个人固然不多，但他们的回答都很一致。", "tok": ["二十", "个", "人", "固然", "不", "多，", "但", "他们", "的", "回答", "都", "很", "一致。"], "r": "Èrshí ge rén gùrán bù duō, dàn tāmen de huídá dōu hěn yízhì.", "t": {"en": "Twenty people isn't many, admittedly, but their answers were very consistent.", "ru": "Двадцать человек – немного, не спорю, но ответы у всех совпадают."}},
+      {"who": "local", "s": "一致不等于可靠。换言之，你的结论可能只适合这二十个人。", "tok": ["一致", "不", "等于", "可靠。", "换言之，", "你", "的", "结论", "可能", "只", "适合", "这", "二十", "个", "人。"], "r": "Yízhì bù děngyú kěkào. Huàn yán zhī, nǐ de jiélùn kěnéng zhǐ shìhé zhè èrshí ge rén.", "t": {"en": "Consistent doesn't mean reliable. In other words, your conclusion might only hold for those twenty people.", "ru": "Совпадают – не значит надёжны. Иначе говоря, твой вывод может быть верен только для этих двадцати."}},
+      {"who": "pet", "s": "那我应该怎么改？", "tok": ["那", "我", "应该", "怎么", "改？"], "r": "Nà wǒ yīnggāi zěnme gǎi?", "t": {"en": "So how should I revise it?", "ru": "Как же тогда переделать?"}},
+      {"who": "local", "s": "首先，多看一些文献，看看别人是怎么研究的。其次，把样本扩大到一百人。", "tok": ["首先，", "多", "看", "一些", "文献，", "看看", "别人", "是", "怎么", "研究", "的。", "其次，", "把", "样本", "扩大", "到", "一百", "人。"], "r": "Shǒuxiān, duō kàn yìxiē wénxiàn, kànkan biérén shì zěnme yánjiū de. Qícì, bǎ yàngběn kuòdà dào yìbǎi rén.", "t": {"en": "First, read more of the literature and see how others have studied it. Second, expand the sample to a hundred people.", "ru": "Во-первых, почитай литературу, посмотри, как это исследовали другие. Во-вторых, расширь выборку до ста человек."}},
+      {"who": "pet", "s": "一百人？时间恐怕不够。", "tok": ["一百", "人？", "时间", "恐怕", "不", "够。"], "r": "Yìbǎi rén? Shíjiān kǒngpà bú gòu.", "t": {"en": "A hundred? I'm afraid there won't be enough time.", "ru": "Сто человек? Боюсь, времени не хватит."}},
+      {"who": "local", "s": "那你可以换个角度，把题目改小一点儿。", "tok": ["那", "你", "可以", "换", "个", "角度，", "把", "题目", "改", "小", "一点儿。"], "r": "Nà nǐ kěyǐ huàn ge jiǎodù, bǎ tímù gǎi xiǎo yìdiǎnr.", "t": {"en": "Then you could change your angle and narrow down the topic.", "ru": "Тогда можно зайти с другой стороны и сузить тему."}},
+      {"who": "pet", "s": "言之有理。题目小了，也更容易自圆其说。", "tok": ["言之有理。", "题目", "小", "了，", "也", "更", "容易", "自圆其说。"], "r": "Yán zhī yǒu lǐ. Tímù xiǎo le, yě gèng róngyì zì yuán qí shuō.", "t": {"en": "That makes sense. With a narrower topic, it'll also be easier to make the argument hold together.", "ru": "Резонно. Если тема уже, то и обосновать её проще."}},
+      {"who": "local", "s": "对。此外，第三章引用的数据太旧了，最好用最近五年的。", "tok": ["对。", "此外，", "第三", "章", "引用", "的", "数据", "太", "旧", "了，", "最好", "用", "最近", "五", "年", "的。"], "r": "Duì. Cǐwài, dì-sān zhāng yǐnyòng de shùjù tài jiù le, zuìhǎo yòng zuìjìn wǔ nián de.", "t": {"en": "Right. Also, the data you cite in chapter three are too old – better to use figures from the last five years.", "ru": "Именно. Кроме того, данные в третьей главе слишком старые – лучше взять за последние пять лет."}},
+      {"who": "pet", "s": "明白了。下周我把新的提纲发给您。", "tok": ["明白", "了。", "下周", "我", "把", "新", "的", "提纲", "发", "给", "您。"], "r": "Míngbai le. Xià zhōu wǒ bǎ xīn de tígāng fā gěi nín.", "t": {"en": "Understood. I'll send you the new outline next week.", "ru": "Понятно. На следующей неделе пришлю вам новый план."}},
+      {"who": "local", "s": "好，别着急。写论文好比盖房子，地基最重要。", "tok": ["好，", "别", "着急。", "写", "论文", "好比", "盖", "房子，", "地基", "最", "重要。"], "r": "Hǎo, bié zháojí. Xiě lùnwén hǎobǐ gài fángzi, dìjī zuì zhòngyào.", "t": {"en": "Good, don't rush. Writing a thesis is like building a house – the foundation matters most.", "ru": "Хорошо, не торопись. Писать диссертацию – как строить дом: главное – фундамент."}}
+    ],
+    "questions": [
+      {"q": {"en": "What is the main problem with the paper?", "ru": "В чём главная проблема работы?"}, "opts": {"en": ["the sample is too small", "the topic is boring", "there are too many quotations"], "ru": ["слишком маленькая выборка", "скучная тема", "слишком много цитат"]}, "a": 0},
+      {"q": {"en": "What will the pet send next week?", "ru": "Что питомец пришлёт на следующей неделе?"}, "opts": {"en": ["the whole thesis", "a new outline", "the survey results"], "ru": ["всю работу целиком", "новый план", "результаты опроса"]}, "a": 1}
+    ]
+  },
+  "reading": {
+    "title": {"en": "The front row", "ru": "Первая парта"},
+    "lines": [
+      {"who": "text", "s": "小李的论文题目是：坐在前面的学生成绩更好吗？", "tok": ["小李", "的", "论文", "题目", "是：", "坐", "在", "前面", "的", "学生", "成绩", "更", "好", "吗？"], "r": "Xiǎo Lǐ de lùnwén tímù shì: zuò zài qiánmian de xuésheng chéngjì gèng hǎo ma?", "t": {"en": "Xiao Li's paper was titled: Do students who sit at the front get better marks?", "ru": "Тема курсовой Сяо Ли звучала так: правда ли, что те, кто сидит впереди, учатся лучше?"}},
+      {"who": "text", "s": "他的假设是：坐在前面，能听得更清楚，也更不容易玩手机。", "tok": ["他", "的", "假设", "是：", "坐", "在", "前面，", "能", "听", "得", "更", "清楚，", "也", "更", "不", "容易", "玩", "手机。"], "r": "Tā de jiǎshè shì: zuò zài qiánmian, néng tīng de gèng qīngchu, yě gèng bù róngyì wán shǒujī.", "t": {"en": "His hypothesis was: at the front you can hear better, and it's harder to play on your phone.", "ru": "Его гипотеза была такой: впереди лучше слышно и труднее отвлечься на телефон."}},
+      {"who": "text", "s": "他调查了三个班的一百五十个学生，数据很清楚。", "tok": ["他", "调查", "了", "三", "个", "班", "的", "一百", "五十", "个", "学生，", "数据", "很", "清楚。"], "r": "Tā diàochá le sān ge bān de yìbǎi wǔshí ge xuésheng, shùjù hěn qīngchu.", "t": {"en": "He surveyed a hundred and fifty students in three classes, and the data were clear.", "ru": "Он опросил сто пятьдесят студентов из трёх групп, и данные получились однозначными."}},
+      {"who": "text", "s": "坐前三排的学生，成绩比坐后面的高很多。", "tok": ["坐", "前", "三", "排", "的", "学生，", "成绩", "比", "坐", "后面", "的", "高", "很多。"], "r": "Zuò qián sān pái de xuésheng, chéngjì bǐ zuò hòumian de gāo hěn duō.", "t": {"en": "Students in the first three rows had much higher marks than those at the back.", "ru": "У тех, кто сидел в первых трёх рядах, оценки были намного выше, чем у сидевших сзади."}},
+      {"who": "text", "s": "他的结论是：由此可见，学校应该让学生都坐前面。", "tok": ["他", "的", "结论", "是：", "由此可见，", "学校", "应该", "让", "学生", "都", "坐", "前面。"], "r": "Tā de jiélùn shì: yóucǐ kějiàn, xuéxiào yīnggāi ràng xuésheng dōu zuò qiánmian.", "t": {"en": "His conclusion was: it follows that schools should have all students sit at the front.", "ru": "Вывод он сделал такой: следовательно, школам надо сажать всех вперёд."}},
+      {"who": "text", "s": "老师看完以后，只问了一个问题：“是谁决定学生坐在哪儿？”", "tok": ["老师", "看完", "以后，", "只", "问了", "一个", "问题：", "“是", "谁", "决定", "学生", "坐", "在", "哪儿？”"], "r": "Lǎoshī kànwán yǐhòu, zhǐ wènle yí ge wèntí: \"Shì shéi juédìng xuésheng zuò zài nǎr?\"", "t": {"en": "After reading it, the teacher asked just one question: \"Who decides where the students sit?\"", "ru": "Прочитав работу, преподаватель задал всего один вопрос: «А кто решает, где сядет студент?»"}},
+      {"who": "text", "s": "小李想了想：是学生自己。", "tok": ["小李", "想了想：", "是", "学生", "自己。"], "r": "Xiǎo Lǐ xiǎnglexiǎng: shì xuésheng zìjǐ.", "t": {"en": "Xiao Li thought about it: the students themselves.", "ru": "Сяо Ли подумал: сами студенты."}},
+      {"who": "text", "s": "“你的数据固然没有问题，可是也许是爱学习的学生喜欢坐前面。”", "tok": ["“你", "的", "数据", "固然", "没有", "问题，", "可是", "也许", "是", "爱", "学习", "的", "学生", "喜欢", "坐", "前面。”"], "r": "\"Nǐ de shùjù gùrán méiyǒu wèntí, kěshì yěxǔ shì ài xuéxí de xuésheng xǐhuan zuò qiánmian.\"", "t": {"en": "\"Your data are fine, of course, but perhaps it's the students who love studying that like to sit at the front.\"", "ru": "«С данными у тебя всё в порядке, но, может быть, это прилежные студенты любят садиться впереди»."}},
+      {"who": "text", "s": "“换言之，不是座位让他们成绩好，而是成绩好的人选了座位。”", "tok": ["“换言之，", "不是", "座位", "让", "他们", "成绩", "好，", "而是", "成绩", "好", "的", "人", "选了", "座位。”"], "r": "\"Huàn yán zhī, bú shì zuòwèi ràng tāmen chéngjì hǎo, ér shì chéngjì hǎo de rén xuǎnle zuòwèi.\"", "t": {"en": "\"In other words, it's not the seat that gives them good marks, it's the good students who chose the seat.\"", "ru": "«Иначе говоря, не место делает оценки хорошими, а хорошие студенты выбирают место»."}},
+      {"who": "text", "s": "小李把论文改了一遍，第二天上课，他第一次坐在了第一排。", "tok": ["小李", "把", "论文", "改了", "一", "遍，", "第二", "天", "上课，", "他", "第一", "次", "坐", "在", "了", "第一", "排。"], "r": "Xiǎo Lǐ bǎ lùnwén gǎile yí biàn, dì'èr tiān shàngkè, tā dì yī cì zuò zài le dì yī pái.", "t": {"en": "Xiao Li revised his paper, and in class the next day he sat in the front row for the first time.", "ru": "Сяо Ли переписал работу, а на следующий день впервые сел за первую парту."}}
+    ],
+    "questions": [
+      {"q": {"en": "What did Xiao Li's data show?", "ru": "Что показали данные Сяо Ли?"}, "opts": {"en": ["Seats make no difference", "Students at the front had better marks", "Students at the back studied more"], "ru": ["Место не имеет значения", "У сидящих впереди оценки лучше", "Сидящие сзади занимаются больше"]}, "a": 1},
+      {"q": {"en": "What was the problem with his conclusion?", "ru": "В чём была ошибка его вывода?"}, "opts": {"en": ["Good students may choose the front seats themselves", "He asked too few students", "His data were wrong"], "ru": ["Хорошие студенты сами могут выбирать передние места", "Он опросил слишком мало людей", "Данные были неверными"]}, "a": 0}
+    ]
+  },
+  "sections": [
+    {"key": "u43s1", "words": ["yanjiu_fangfa", "dingxing", "dingliang", "wenjuan", "fangtan", "anli", "duizhaozu", "shiyanzu", "bianliang", "xiangguanxing", "shizheng", "piancha", "jiashe", "jiashuo", "wenxian", "yinwen", "yuanwen", "wenben", "yujing_2", "kuangjia", "shijiao", "weidu", "juxianxing", "pubianxing", "fenxi", "zonghe", "bing_bu", "wai_2", "tigang"], "grammar": []},
+    {"key": "u43s2", "words": ["lundian", "lunju", "lunzheng", "lunshu", "chanshu", "lunduan", "duanyan", "zhengju", "juzheng", "zuozheng", "yinzheng", "zhengwei", "fanbo", "fanli", "yiyi_2", "youli", "lunju_chongfen", "you_li_you_ju", "yan_zhi_you_li", "zi_yuan_qi_shuo", "zhide_shangque", "wuyong_zhiyi", "xian_er_yi_jian", "burong_hushi", "zhide_zhuyi_de_shi", "bu_nan_kan_chu", "yiju_2", "jiyu_2", "guran", "chengran"], "grammar": ["guran_dan"]},
+    {"key": "u43s3", "words": ["qici", "ciwai", "zongzhi", "huan_yan_zhi", "you_ci_ke_jian", "cong_er", "jin_er", "fanzhi", "jinguan_ruci", "yu_ci_tongshi", "bujin_ruci", "juci", "youci", "juti_er_yan", "zhi_of", "qi_its", "ci_this", "ji_2", "yi_2", "jie", "nai", "jibian", "tangruo", "ruo", "ze", "gu", "qie_2", "yufou", "zhuru", "ruxia", "shangshu", "qianzhe", "houzhe", "erzhe"], "grammar": ["zhi_qi_ci"]},
+    {"key": "u43s4", "words": ["luoji", "qianti", "tuilun", "tuiduan", "guina", "yanyi", "leibi", "miuwu", "xunhuan_lunzheng", "chongfen_tiaojian", "biyao_tiaojian", "yushe", "bu_chengli", "zhan_bu_zhu_jiao", "qianqiang", "pianmian", "yigai_er_lun", "zaiyu", "qujue_yu", "guiyin_yu", "dingyi", "jieding", "fanchou", "cengmian", "yaosu"], "grammar": []},
+    {"key": "u43s5", "words": ["lunwen", "yinyan", "zhaiyao", "guanjianci", "zhangjie", "duanluo", "fulu", "zhushi", "jiaozhu", "cankao_wenxian", "yinyong", "biaozhu", "zhuanshu", "gaikuo", "tilian", "quanshi", "pingshu", "tiaoli_2", "cengci_fenming", "jielun", "shuyu", "zhuoyan_yu", "cezhong", "youdai", "yin_ren_shen_si", "zong_shang_suo_shu", "gui_gen_dao_di", "yi_ci_lei_tui"], "grammar": []},
+    {"key": "u43s6", "words": ["xueshu", "keti", "kaiti_baogao", "chugao", "zongshu", "dabian", "qikan", "tonghang_pingshen", "piaoqie", "chaoxi", "yanjin_2", "kongbai", "chuangxindian", "kua_xueke", "pipanxing_siwei", "shexiang", "xueshuo"], "grammar": []}
+  ]
+}

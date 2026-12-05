@@ -1,0 +1,875 @@
+{
+  "id": "u23",
+  "level": "B1",
+  "place": "school",
+  "title": {
+    "en": "Studies and learning"
+  },
+  "words": [
+    {"id": "uchitsya", "w": "учиться", "r": "uchitsya", "k": "", "g": "", "t": {"en": ["to study", "to be a student", "to learn"]}, "pic": "to_study", "f": ["учатся"]},
+    {"id": "izuchat", "w": "изучать", "r": "izuchat", "k": "", "g": "", "t": {"en": ["to study (a subject)", "to learn"]}, "pic": "to_study"},
+    {"id": "student", "w": "студент", "r": "student", "k": "", "g": "m", "t": {"en": ["student"]}, "pic": "student"},
+    {"id": "ekzamen", "w": "экзамен", "r": "ekzamen", "k": "", "g": "m", "t": {"en": ["exam", "examination"]}, "pic": ""},
+    {"id": "predmet", "w": "предмет", "r": "predmet", "k": "", "g": "m", "t": {"en": ["subject", "object"]}, "pic": ""},
+    {"id": "istoriya", "w": "история", "r": "istoriya", "k": "", "g": "f", "t": {"en": ["history", "story"]}, "pic": ""},
+    {"id": "matematika", "w": "математика", "r": "matematika", "k": "", "g": "f", "t": {"en": ["maths", "math", "mathematics"]}, "pic": ""},
+    {"id": "inostrannyy", "w": "иностранный", "r": "inostrannyy", "k": "", "g": "", "t": {"en": ["foreign"]}, "pic": ""},
+    {"id": "yazyk", "w": "язык", "r": "yazyk", "k": "", "g": "m", "t": {"en": ["language", "tongue"]}, "pic": ""},
+    {"id": "slovar", "w": "словарь", "r": "slovar", "k": "", "g": "m", "t": {"en": ["dictionary"]}, "pic": "book"},
+    {"id": "zadanie", "w": "задание", "r": "zadanie", "k": "", "g": "n", "t": {"en": ["task", "assignment", "homework"]}, "pic": "homework"},
+    {"id": "oshibka", "w": "ошибка", "r": "oshibka", "k": "", "g": "f", "t": {"en": ["mistake", "error"]}, "pic": "", "f": ["ошибок"]},
+    {"id": "ponimat", "w": "понимать", "r": "ponimat", "k": "", "g": "", "t": {"en": ["to understand"]}, "pic": ""},
+    {"id": "obyasnit", "w": "объяснить", "r": "obyasnit", "k": "", "g": "", "t": {"en": ["to explain"]}, "pic": "", "f": ["объясню"]},
+    {"id": "povtoryat", "w": "повторять", "r": "povtoryat", "k": "", "g": "", "t": {"en": ["to repeat", "to revise", "to go over"]}, "pic": ""},
+    {"id": "gotovitsya", "w": "готовиться", "r": "gotovitsya", "k": "", "g": "", "t": {"en": ["to prepare", "to get ready", "to revise"]}, "pic": "", "f": ["готовлюсь"]},
+    {"id": "otsenka", "w": "оценка", "r": "otsenka", "k": "", "g": "f", "t": {"en": ["mark", "grade"]}, "pic": ""},
+    {"id": "lektsiya", "w": "лекция", "r": "lektsiya", "k": "", "g": "f", "t": {"en": ["lecture"]}, "pic": "lecture_hall"},
+    {"id": "kotoryy", "w": "который", "r": "kotoryy", "k": "", "g": "", "t": {"en": ["which", "who", "that"]}, "pic": ""},
+    {"id": "chtoby", "w": "чтобы", "r": "chtoby", "k": "", "g": "", "t": {"en": ["in order to", "so that", "to"]}, "pic": ""},
+    {"id": "obuchenie", "w": "обучение", "r": "obuchenie", "k": "", "g": "n", "t": {"en": ["education", "training", "learning"]}, "pic": ""},
+    {"id": "uchyoba", "w": "учёба", "r": "uchyoba", "k": "", "g": "f", "t": {"en": ["studies", "studying"]}, "pic": ""},
+    {"id": "abiturient", "w": "абитуриент", "r": "abiturient", "k": "", "g": "m", "t": {"en": ["university applicant"]}, "pic": ""},
+    {"id": "vstupitelnyy_ekzamen", "w": "вступительный экзамен", "r": "vstupitelnyy ekzamen", "k": "", "g": "m", "t": {"en": ["entrance exam"]}, "pic": ""},
+    {"id": "fakultet", "w": "факультет", "r": "fakultet", "k": "", "g": "m", "t": {"en": ["faculty", "department"]}, "pic": ""},
+    {"id": "spetsialnost", "w": "специальность", "r": "spetsialnost", "k": "", "g": "f", "t": {"en": ["major", "speciality"]}, "pic": ""},
+    {"id": "diplom", "w": "диплом", "r": "diplom", "k": "", "g": "m", "t": {"en": ["diploma", "degree", "thesis"]}, "pic": "diploma"},
+    {"id": "bakalavr", "w": "бакалавр", "r": "bakalavr", "k": "", "g": "m", "t": {"en": ["bachelor (degree holder)"]}, "pic": ""},
+    {"id": "magistratura", "w": "магистратура", "r": "magistratura", "k": "", "g": "f", "t": {"en": ["master's programme"]}, "pic": ""},
+    {"id": "stipendiya", "w": "стипендия", "r": "stipendiya", "k": "", "g": "f", "t": {"en": ["grant", "scholarship"]}, "pic": ""},
+    {"id": "obshchezhitie", "w": "общежитие", "r": "obshchezhitie", "k": "", "g": "n", "t": {"en": ["hall of residence", "dorm"]}, "pic": ""},
+    {"id": "semestr", "w": "семестр", "r": "semestr", "k": "", "g": "m", "t": {"en": ["semester", "term"]}, "pic": ""},
+    {"id": "sessiya", "w": "сессия", "r": "sessiya", "k": "", "g": "f", "t": {"en": ["exam session", "exam period"]}, "pic": ""},
+    {"id": "zachyot", "w": "зачёт", "r": "zachyot", "k": "", "g": "m", "t": {"en": ["pass/fail test", "credit"]}, "pic": ""},
+    {"id": "kursovaya_rabota", "w": "курсовая работа", "r": "kursovaya rabota", "k": "", "g": "f", "t": {"en": ["term paper", "coursework"]}, "pic": ""},
+    {"id": "konspekt", "w": "конспект", "r": "konspekt", "k": "", "g": "m", "t": {"en": ["lecture notes"]}, "pic": ""},
+    {"id": "prepodavatel", "w": "преподаватель", "r": "prepodavatel", "k": "", "g": "m", "t": {"en": ["teacher", "lecturer"]}, "pic": "teacher"},
+    {"id": "professor", "w": "профессор", "r": "professor", "k": "", "g": "m", "t": {"en": ["professor"]}, "pic": "professor_lecture"},
+    {"id": "dekan", "w": "декан", "r": "dekan", "k": "", "g": "m", "t": {"en": ["dean"]}, "pic": ""},
+    {"id": "odnokursnik", "w": "однокурсник", "r": "odnokursnik", "k": "", "g": "m", "t": {"en": ["fellow student", "coursemate"]}, "pic": ""},
+    {"id": "seminar", "w": "семинар", "r": "seminar", "k": "", "g": "m", "t": {"en": ["seminar"]}, "pic": ""},
+    {"id": "auditoriya", "w": "аудитория", "r": "auditoriya", "k": "", "g": "f", "t": {"en": ["lecture hall", "classroom"]}, "pic": "lecture_hall"},
+    {"id": "znanie", "w": "знание", "r": "znanie", "k": "", "g": "n", "t": {"en": ["knowledge"]}, "pic": ""},
+    {"id": "navyk", "w": "навык", "r": "navyk", "k": "", "g": "m", "t": {"en": ["skill"]}, "pic": ""},
+    {"id": "umenie", "w": "умение", "r": "umenie", "k": "", "g": "n", "t": {"en": ["ability", "skill"]}, "pic": ""},
+    {"id": "sposobnyy", "w": "способный", "r": "sposobnyy", "k": "", "g": "", "t": {"en": ["able", "capable", "talented"]}, "pic": ""},
+    {"id": "sposobnost", "w": "способность", "r": "sposobnost", "k": "", "g": "f", "t": {"en": ["ability", "aptitude"]}, "pic": ""},
+    {"id": "prilezhnyy", "w": "прилежный", "r": "prilezhnyy", "k": "", "g": "", "t": {"en": ["diligent", "hard-working"]}, "pic": ""},
+    {"id": "lenitsya", "w": "лениться", "r": "lenitsya", "k": "", "g": "", "t": {"en": ["to be lazy"]}, "pic": ""},
+    {"id": "progulivat", "w": "прогуливать", "r": "progulivat", "k": "", "g": "", "t": {"en": ["to skip (classes)", "to play truant"]}, "pic": ""},
+    {"id": "spisyvat", "w": "списывать", "r": "spisyvat", "k": "", "g": "", "t": {"en": ["to copy", "to cheat (in a test)"]}, "pic": "cheat"},
+    {"id": "shpargalka", "w": "шпаргалка", "r": "shpargalka", "k": "", "g": "f", "t": {"en": ["crib sheet", "cheat sheet"]}, "pic": ""},
+    {"id": "provalit", "w": "провалить", "r": "provalit", "k": "", "g": "", "t": {"en": ["to fail (an exam)"]}, "pic": ""},
+    {"id": "peresdat", "w": "пересдать", "r": "peresdat", "k": "", "g": "", "t": {"en": ["to retake (an exam)"]}, "pic": ""},
+    {"id": "naizust", "w": "наизусть", "r": "naizust", "k": "", "g": "", "t": {"en": ["by heart"]}, "pic": ""},
+    {"id": "zapominat", "w": "запоминать", "r": "zapominat", "k": "", "g": "", "t": {"en": ["to memorise", "to remember"]}, "pic": ""},
+    {"id": "usilie", "w": "усилие", "r": "usilie", "k": "", "g": "n", "t": {"en": ["effort"]}, "pic": ""},
+    {"id": "progress", "w": "прогресс", "r": "progress", "k": "", "g": "m", "t": {"en": ["progress"]}, "pic": ""},
+    {"id": "otlichnik", "w": "отличник", "r": "otlichnik", "k": "", "g": "m", "t": {"en": ["top student", "straight-A student"]}, "pic": ""},
+    {"id": "sredniy_ball", "w": "средний балл", "r": "sredniy ball", "k": "", "g": "m", "t": {"en": ["average mark", "GPA"]}, "pic": ""},
+    {"id": "platnyy", "w": "платный", "r": "platnyy", "k": "", "g": "", "t": {"en": ["fee-paying", "paid"]}, "pic": ""},
+    {"id": "vysshee_obrazovanie", "w": "высшее образование", "r": "vysshee obrazovanie", "k": "", "g": "n", "t": {"en": ["higher education"]}, "pic": "", "f": ["высшим"]},
+    {"id": "poluchit_obrazovanie", "w": "получить образование", "r": "poluchit obrazovanie", "k": "", "g": "", "t": {"en": ["to get an education"]}, "pic": ""},
+    {"id": "kurs", "w": "курс", "r": "kurs", "k": "", "g": "m", "t": {"en": ["year (of study)", "course"]}, "pic": ""},
+    {"id": "doklad", "w": "доклад", "r": "doklad", "k": "", "g": "m", "t": {"en": ["talk", "presentation", "paper"]}, "pic": "paper"},
+    {"id": "referat", "w": "реферат", "r": "referat", "k": "", "g": "m", "t": {"en": ["essay", "research paper"]}, "pic": ""},
+    {"id": "sochinenie", "w": "сочинение", "r": "sochinenie", "k": "", "g": "n", "t": {"en": ["essay", "composition"]}, "pic": ""},
+    {"id": "praktika", "w": "практика", "r": "praktika", "k": "", "g": "f", "t": {"en": ["practice", "work placement"]}, "pic": ""},
+    {"id": "grammatika", "w": "грамматика", "r": "grammatika", "k": "", "g": "f", "t": {"en": ["grammar"]}, "pic": ""},
+    {"id": "perevod", "w": "перевод", "r": "perevod", "k": "", "g": "m", "t": {"en": ["translation"]}, "pic": ""},
+    {"id": "svobodno", "w": "свободно", "r": "svobodno", "k": "", "g": "", "t": {"en": ["fluently", "freely"]}, "pic": ""},
+    {"id": "distantsionnoe_obuchenie", "w": "дистанционное обучение", "r": "distantsionnoe obuchenie", "k": "", "g": "n", "t": {"en": ["distance learning"]}, "pic": ""},
+    {"id": "repetitor", "w": "репетитор", "r": "repetitor", "k": "", "g": "m", "t": {"en": ["private tutor"]}, "pic": ""},
+    {"id": "sosredotochitsya", "w": "сосредоточиться", "r": "sosredotochitsya", "k": "", "g": "", "t": {"en": ["to concentrate", "to focus"]}, "pic": ""},
+    {"id": "vnimatelnyy", "w": "внимательный", "r": "vnimatelnyy", "k": "", "g": "", "t": {"en": ["attentive", "careful"]}, "pic": ""},
+    {"id": "rasseyannyy", "w": "рассеянный", "r": "rasseyannyy", "k": "", "g": "", "t": {"en": ["absent-minded"]}, "pic": ""},
+    {"id": "vypusknoy_ekzamen", "w": "выпускной экзамен", "r": "vypusknoy ekzamen", "k": "", "g": "m", "t": {"en": ["final exam"]}, "pic": ""},
+    {"id": "postuplenie", "w": "поступление", "r": "postuplenie", "k": "", "g": "n", "t": {"en": ["admission", "enrolment"]}, "pic": ""},
+    {"id": "byudzhetnoe_mesto", "w": "бюджетное место", "r": "byudzhetnoe mesto", "k": "", "g": "n", "t": {"en": ["state-funded place (at university)"]}, "pic": ""},
+    {"id": "otchislit", "w": "отчислить", "r": "otchislit", "k": "", "g": "", "t": {"en": ["to expel (from university)"]}, "pic": ""},
+    {"id": "uchebnyy_god", "w": "учебный год", "r": "uchebnyy god", "k": "", "g": "m", "t": {"en": ["academic year", "school year"]}, "pic": ""},
+    {"id": "raspisanie_zanyatiy", "w": "расписание занятий", "r": "raspisanie zanyatiy", "k": "", "g": "n", "t": {"en": ["class timetable"]}, "pic": ""},
+    {"id": "vyuchit", "w": "выучить", "r": "vyuchit", "k": "", "g": "", "t": {"en": ["to learn (thoroughly)", "to learn by heart"]}, "pic": ""},
+    {"id": "zubrit", "w": "зубрить", "r": "zubrit", "k": "", "g": "", "t": {"en": ["to cram", "to learn by rote"]}, "pic": ""},
+    {"id": "razbiratsya", "w": "разбираться", "r": "razbiratsya", "k": "", "g": "", "t": {"en": ["to understand", "to know about"]}, "pic": ""},
+    {"id": "lyuboznatelnyy", "w": "любознательный", "r": "lyuboznatelnyy", "k": "", "g": "", "t": {"en": ["curious", "inquisitive"]}, "pic": ""},
+    {"id": "krugozor", "w": "кругозор", "r": "krugozor", "k": "", "g": "m", "t": {"en": ["outlook", "general knowledge"]}, "pic": ""},
+    {"id": "erudirovannyy", "w": "эрудированный", "r": "erudirovannyy", "k": "", "g": "", "t": {"en": ["well-read", "erudite"]}, "pic": ""},
+    {"id": "obrazovannyy", "w": "образованный", "r": "obrazovannyy", "k": "", "g": "", "t": {"en": ["educated"]}, "pic": ""},
+    {"id": "progulyat", "w": "прогулять", "r": "progulyat", "k": "", "g": "", "t": {"en": ["to skip", "to bunk off (classes)"]}, "pic": ""},
+    {"id": "spravochnik", "w": "справочник", "r": "spravochnik", "k": "", "g": "m", "t": {"en": ["reference book", "handbook"]}, "pic": ""},
+    {"id": "termin", "w": "термин", "r": "termin", "k": "", "g": "m", "t": {"en": ["term (technical word)"]}, "pic": ""},
+    {"id": "opredelenie", "w": "определение", "r": "opredelenie", "k": "", "g": "n", "t": {"en": ["definition"]}, "pic": ""},
+    {"id": "uchebnyy", "w": "учебный", "r": "uchebnyy", "k": "", "g": "", "t": {"en": ["academic", "educational"]}, "pic": ""},
+    {"id": "pyatyorka", "w": "пятёрка", "r": "pyatyorka", "k": "", "g": "f", "t": {"en": ["top mark (five)"]}, "pic": ""},
+    {"id": "dvoyka", "w": "двойка", "r": "dvoyka", "k": "", "g": "f", "t": {"en": ["fail mark (two)"]}, "pic": ""},
+    {"id": "kontrolnaya_rabota", "w": "контрольная работа", "r": "kontrolnaya rabota", "k": "", "g": "f", "t": {"en": ["test (in class)"]}, "pic": ""},
+    {"id": "uspevaemost", "w": "успеваемость", "r": "uspevaemost", "k": "", "g": "f", "t": {"en": ["academic performance", "grades"]}, "pic": ""},
+    {"id": "chitalnyy_zal", "w": "читальный зал", "r": "chitalnyy zal", "k": "", "g": "m", "t": {"en": ["reading room"]}, "pic": ""},
+    {"id": "povtorenie", "w": "повторение", "r": "povtorenie", "k": "", "g": "n", "t": {"en": ["revision", "repetition"]}, "pic": ""},
+    {"id": "podgotovka", "w": "подготовка", "r": "podgotovka", "k": "", "g": "f", "t": {"en": ["preparation"]}, "pic": ""},
+    {"id": "prodvinutyy", "w": "продвинутый", "r": "prodvinutyy", "k": "", "g": "", "t": {"en": ["advanced"]}, "pic": ""},
+    {"id": "sertifikat", "w": "сертификат", "r": "sertifikat", "k": "", "g": "m", "t": {"en": ["certificate"]}, "pic": ""},
+    {"id": "otsenivat", "w": "оценивать", "r": "otsenivat", "k": "", "g": "", "t": {"en": ["to assess", "to evaluate"]}, "pic": ""},
+    {"id": "starosta", "w": "староста", "r": "starosta", "k": "", "g": "m", "t": {"en": ["class representative", "head student"]}, "pic": ""},
+    {"id": "poseshchaemost", "w": "посещаемость", "r": "poseshchaemost", "k": "", "g": "f", "t": {"en": ["attendance"]}, "pic": ""},
+    {"id": "uchebnaya_programma", "w": "учебная программа", "r": "uchebnaya programma", "k": "", "g": "f", "t": {"en": ["curriculum", "syllabus"]}, "pic": ""},
+    {"id": "olimpiada", "w": "олимпиада", "r": "olimpiada", "k": "", "g": "f", "t": {"en": ["academic competition", "olympiad"]}, "pic": ""},
+    {"id": "vuz", "w": "вуз", "r": "vuz", "k": "", "g": "m", "t": {"en": ["university", "higher education institution"]}, "pic": "university"},
+    {"id": "teper", "w": "теперь", "r": "teper", "k": "", "g": "", "t": {"en": ["now"]}, "pic": ""},
+    {"id": "neskolko", "w": "несколько", "r": "neskolko", "k": "", "g": "", "t": {"en": ["several", "a few"]}, "pic": "", "f": ["нескольких"]},
+    {"id": "nu", "w": "ну", "r": "nu", "k": "", "g": "", "t": {"en": ["well", "so"]}, "pic": ""},
+    {"id": "poetomu", "w": "поэтому", "r": "poetomu", "k": "", "g": "", "t": {"en": ["so", "that's why"]}, "pic": ""},
+    {"id": "imenno", "w": "именно", "r": "imenno", "k": "", "g": "", "t": {"en": ["exactly", "precisely"]}, "pic": ""},
+    {"id": "nastoyashchiy", "w": "настоящий", "r": "nastoyashchiy", "k": "", "g": "", "t": {"en": ["real", "true"]}, "pic": "", "f": ["настоящая", "настоящего", "настоящее", "настоящей", "настоящим"]},
+    {"id": "ladno", "w": "ладно", "r": "ladno", "k": "", "g": "", "t": {"en": ["OK", "all right"]}, "pic": ""},
+    {"id": "zachem", "w": "зачем", "r": "zachem", "k": "", "g": "", "t": {"en": ["why", "what for"]}, "pic": ""},
+    {"id": "obyasnyat", "w": "объяснять", "r": "obyasnyat", "k": "", "g": "", "t": {"en": ["to explain"]}, "pic": "", "f": ["объясняет", "объясняют"]},
+    {"id": "data", "w": "дата", "r": "data", "k": "", "g": "", "t": {"en": ["date"]}, "pic": "", "f": ["даты"]},
+    {"id": "propustit", "w": "пропустить", "r": "propustit", "k": "", "g": "", "t": {"en": ["to miss", "to skip"]}, "pic": "", "f": ["пропустил"]},
+    {"id": "nechestno", "w": "нечестно", "r": "nechestno", "k": "", "g": "", "t": {"en": ["unfair", "dishonest"]}, "pic": ""},
+    {"id": "stikhi", "w": "стихи", "r": "stikhi", "k": "", "g": "pl", "t": {"en": ["poetry", "poems", "verse"]}, "pic": ""},
+    {"id": "uchyonyy", "w": "учёный", "r": "uchyonyy", "k": "", "g": "m", "t": {"en": ["scientist", "researcher"]}, "pic": "", "f": ["учёные"]},
+    {"id": "issledovanie", "w": "исследование", "r": "issledovanie", "k": "", "g": "n", "t": {"en": ["research", "study"]}, "pic": ""},
+    {"id": "proiznoshenie", "w": "произношение", "r": "proiznoshenie", "k": "", "g": "n", "t": {"en": ["pronunciation"]}, "pic": "", "f": ["произношением"]},
+    {"id": "porabotat", "w": "поработать", "r": "porabotat", "k": "", "g": "", "t": {"en": ["to work (for a while)"]}, "pic": ""},
+    {"id": "perevesti", "w": "перевести", "r": "perevesti", "k": "", "g": "", "t": {"en": ["to translate"]}, "pic": "", "f": ["переведены"]},
+    {"id": "fizika", "w": "физика", "r": "fizika", "k": "", "g": "", "t": {"en": ["physics"]}, "pic": "", "f": ["физике"]},
+    {"id": "neponyatno", "w": "непонятно", "r": "neponyatno", "k": "", "g": "", "t": {"en": ["unclear", "hard to understand"]}, "pic": ""},
+    {"id": "putat", "w": "путать", "r": "putat", "k": "", "g": "", "t": {"en": ["to mix up", "to confuse"]}, "pic": "", "f": ["путаю", "путают"]},
+    {"id": "sam", "w": "сам", "r": "sam", "k": "", "g": "", "t": {"en": ["oneself (emphatic)", "myself, by myself", "on one's own"]}, "pic": ""},
+    {"id": "storona", "w": "сторона", "r": "storona", "k": "", "g": "", "t": {"en": ["side"]}, "pic": "", "f": ["стороне", "стороны"]},
+    {"id": "proverit", "w": "проверить", "r": "proverit", "k": "", "g": "", "t": {"en": ["to check", "to test", "to verify"]}, "pic": "", "f": ["проверишь", "проверю"]},
+    {"id": "pozanimatsya", "w": "позаниматься", "r": "pozanimatsya", "k": "", "g": "", "t": {"en": ["to study (for a while)"]}, "pic": "", "f": ["позанимаемся"]}
+  ],
+  "grammar": [
+    {
+      "id": "kotoryy",
+      "title": {
+        "en": "The book that…: который"
+      },
+      "note": {
+        "en": "«Который» joins two sentences like English «who, which, that». It takes its gender and number from the noun it refers to, but its case from its own part of the sentence: «Это студент, который живёт рядом» (он живёт → который). «Это книга, которую я читаю» (я читаю её → которую). «Это университет, в котором учился папа» (в нём → в котором). It changes like an adjective, and a comma always goes before it."
+      },
+      "table": [
+        [
+          "который",
+          "который / которого",
+          "о котором"
+        ],
+        [
+          "которая",
+          "которую",
+          "о которой"
+        ],
+        [
+          "которое",
+          "которое",
+          "о котором"
+        ],
+        [
+          "которые",
+          "которые / которых",
+          "о которых"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "У меня есть друг, который изучает японский язык.",
+          "t": {
+            "en": "I have a friend who's studying Japanese."
+          }
+        },
+        {
+          "s": "Это книга, которую нам дал учитель.",
+          "t": {
+            "en": "This is the book the teacher gave us."
+          }
+        },
+        {
+          "s": "Экзамен, который я сдавал вчера, был очень трудный.",
+          "t": {
+            "en": "The exam I took yesterday was really hard."
+          }
+        },
+        {
+          "s": "Это университет, в котором учился мой папа.",
+          "t": {
+            "en": "This is the university where my dad studied."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Это студент, ___ живёт рядом с нами.",
+          "a": "который",
+          "opts": [
+            "который",
+            "которая",
+            "которую"
+          ],
+          "t": {
+            "en": "This is a student who lives next door to us."
+          },
+          "why": {
+            "en": "студент (m), the subject → который"
+          }
+        },
+        {
+          "s": "Где книга, ___ я читала?",
+          "a": "которую",
+          "opts": [
+            "которую",
+            "которая",
+            "который"
+          ],
+          "t": {
+            "en": "Where's the book I was reading?"
+          },
+          "why": {
+            "en": "книга (f), я читала её → которую"
+          }
+        },
+        {
+          "s": "Это задание, ___ нам дали вчера.",
+          "a": "которое",
+          "opts": [
+            "которое",
+            "который",
+            "которая"
+          ],
+          "t": {
+            "en": "This is the assignment we were given yesterday."
+          },
+          "why": {
+            "en": "задание (n) → которое"
+          }
+        },
+        {
+          "s": "Вот университет, в ___ я учусь.",
+          "a": "котором",
+          "opts": [
+            "котором",
+            "который",
+            "которой"
+          ],
+          "t": {
+            "en": "Here's the university where I study."
+          },
+          "why": {
+            "en": "в + prepositional: в котором"
+          }
+        },
+        {
+          "s": "У меня есть подруга, ___ хорошо знает математику.",
+          "a": "которая",
+          "opts": [
+            "которая",
+            "которую",
+            "которой"
+          ],
+          "t": {
+            "en": "I have a friend who's good at maths."
+          },
+          "why": {
+            "en": "подруга (f), the subject → которая"
+          }
+        },
+        {
+          "s": "Это ошибки, ___ делают все студенты.",
+          "a": "которые",
+          "opts": [
+            "которые",
+            "который",
+            "которая"
+          ],
+          "t": {
+            "en": "These are the mistakes all students make."
+          },
+          "why": {
+            "en": "ошибки (plural) → которые"
+          }
+        },
+        {
+          "s": "Я помню учителя, о ___ ты рассказывал.",
+          "a": "котором",
+          "opts": [
+            "котором",
+            "который",
+            "которого"
+          ],
+          "t": {
+            "en": "I remember the teacher you told me about."
+          },
+          "why": {
+            "en": "о + prepositional: о котором"
+          }
+        }
+      ]
+    },
+    {
+      "id": "chtoby_purpose",
+      "title": {
+        "en": "In order to: чтобы + infinitive"
+      },
+      "note": {
+        "en": "To say why you do something, use «чтобы» plus the infinitive, with a comma before it: «Я учу русский, чтобы читать книги» – I'm learning Russian to read books. For «so as not to» put «не» after чтобы: «чтобы не забыть». The question is «Зачем?» – what for? Compare «Почему?» – why, for what reason. After verbs of motion «чтобы» is often left out: «Я пришёл поговорить»."
+      },
+      "table": [
+        [
+          "Зачем?",
+          "чтобы + infinitive"
+        ],
+        [
+          "Я учусь,",
+          "чтобы стать врачом."
+        ],
+        [
+          "Я повторяю слова,",
+          "чтобы не забыть их."
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Я изучаю русский, чтобы понимать песни.",
+          "t": {
+            "en": "I'm learning Russian so I can understand songs."
+          }
+        },
+        {
+          "s": "Она пошла в библиотеку, чтобы готовиться к экзамену.",
+          "t": {
+            "en": "She went to the library to revise for the exam."
+          }
+        },
+        {
+          "s": "Повторяй слова каждый день, чтобы не забыть их.",
+          "t": {
+            "en": "Go over the words every day so you don't forget them."
+          }
+        },
+        {
+          "s": "– Зачем ты учишь французский? – Чтобы поехать в Париж.",
+          "t": {
+            "en": "– Why are you learning French? – To go to Paris."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Я учу слова, ___ сдать экзамен.",
+          "a": "чтобы",
+          "opts": [
+            "чтобы",
+            "потому что",
+            "когда"
+          ],
+          "t": {
+            "en": "I'm learning words to pass the exam."
+          },
+          "why": {
+            "en": "purpose → чтобы + infinitive"
+          }
+        },
+        {
+          "s": "Он пошёл в библиотеку, чтобы ___ книгу.",
+          "a": "взять",
+          "opts": [
+            "взять",
+            "взял",
+            "возьмёт"
+          ],
+          "t": {
+            "en": "He went to the library to borrow a book."
+          },
+          "why": {
+            "en": "after чтобы (same person) → the infinitive"
+          }
+        },
+        {
+          "s": "Я записываю слова, чтобы не ___ их.",
+          "a": "забыть",
+          "opts": [
+            "забыть",
+            "забыл",
+            "забуду"
+          ],
+          "t": {
+            "en": "I write words down so as not to forget them."
+          },
+          "why": {
+            "en": "чтобы + не + infinitive"
+          }
+        },
+        {
+          "s": "___ ты изучаешь японский? – Чтобы работать в Токио.",
+          "a": "Зачем",
+          "opts": [
+            "Зачем",
+            "Где",
+            "Когда"
+          ],
+          "t": {
+            "en": "Why are you learning Japanese? – To work in Tokyo."
+          },
+          "why": {
+            "en": "asking about a purpose → Зачем?"
+          }
+        },
+        {
+          "s": "Мы пришли, ___ помочь тебе.",
+          "a": "чтобы",
+          "opts": [
+            "чтобы",
+            "что",
+            "который"
+          ],
+          "t": {
+            "en": "We came to help you."
+          },
+          "why": {
+            "en": "purpose → чтобы"
+          }
+        },
+        {
+          "s": "Она много занимается, чтобы ___ врачом.",
+          "a": "стать",
+          "opts": [
+            "стать",
+            "стала",
+            "станет"
+          ],
+          "t": {
+            "en": "She studies hard to become a doctor."
+          },
+          "why": {
+            "en": "чтобы + infinitive: стать"
+          }
+        },
+        {
+          "s": "Мне нужен словарь, чтобы ___ этот текст.",
+          "a": "понять",
+          "opts": [
+            "понять",
+            "понял",
+            "понимаю"
+          ],
+          "t": {
+            "en": "I need a dictionary to understand this text."
+          },
+          "why": {
+            "en": "чтобы + infinitive: понять"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Мой брат учится в университете в Казани.",
+      "tok": [],
+      "r": "Moy brat uchitsya v universitete v Kazani.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My brother is at university in Kazan.",
+          "My brother studies at a university in Kazan."
+        ]
+      }
+    },
+    {
+      "s": "Какие предметы тебе нравятся больше всего?",
+      "tok": [],
+      "r": "Kakie predmety tebe nravyatsya bolshe vsego?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Which subjects do you like most?",
+          "What are your favourite subjects?"
+        ]
+      }
+    },
+    {
+      "s": "Я изучаю историю и иностранные языки.",
+      "tok": [],
+      "r": "Ya izuchayu istoriyu i inostrannye yazyki.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I study history and foreign languages."
+        ]
+      }
+    },
+    {
+      "s": "Завтра у нас экзамен по математике, я так волнуюсь!",
+      "tok": [],
+      "r": "Zavtra u nas ekzamen po matematike, ya tak volnuyus!",
+      "alt": [],
+      "t": {
+        "en": [
+          "We've got a maths exam tomorrow – I'm so nervous!"
+        ]
+      }
+    },
+    {
+      "s": "Я всю ночь готовился к экзамену.",
+      "tok": [],
+      "r": "Ya vsyu noch gotovilsya k ekzamenu.",
+      "alt": [
+        "Я всю ночь готовилась к экзамену."
+      ],
+      "t": {
+        "en": [
+          "I spent all night revising for the exam.",
+          "I was preparing for the exam all night."
+        ]
+      }
+    },
+    {
+      "s": "Ура, я сдал экзамен на пятёрку!",
+      "tok": [],
+      "r": "Ura, ya sdal ekzamen na pyatyorku!",
+      "alt": [
+        "Ура, я сдала экзамен на пятёрку!"
+      ],
+      "t": {
+        "en": [
+          "Hooray, I passed the exam with top marks!",
+          "Yay, I got an A in the exam!"
+        ]
+      }
+    },
+    {
+      "s": "Объясните, пожалуйста, ещё раз, я не понимаю.",
+      "tok": [],
+      "r": "Obyasnite, pozhaluysta, eshchyo raz, ya ne ponimayu.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Could you explain it again, please? I don't understand."
+        ]
+      }
+    },
+    {
+      "s": "Это слово, которое я всегда забываю.",
+      "tok": [],
+      "r": "Eto slovo, kotoroe ya vsegda zabyvayu.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This is a word I always forget.",
+          "That's the word I keep forgetting."
+        ]
+      }
+    },
+    {
+      "s": "Лекция, которую мы слушали вчера, была очень интересной.",
+      "tok": [],
+      "r": "Lektsiya, kotoruyu my slushali vchera, byla ochen interesnoy.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The lecture we went to yesterday was really interesting."
+        ]
+      }
+    },
+    {
+      "s": "У меня есть словарь, который мне подарил дедушка.",
+      "tok": [],
+      "r": "U menya est slovar, kotoryy mne podaril dedushka.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I've got a dictionary my grandpa gave me."
+        ]
+      }
+    },
+    {
+      "s": "В этом задании у меня три ошибки.",
+      "tok": [],
+      "r": "V etom zadanii u menya tri oshibki.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I've got three mistakes in this assignment."
+        ]
+      }
+    },
+    {
+      "s": "Не бойся ошибок, без них нельзя выучить язык.",
+      "tok": [],
+      "r": "Ne boysya oshibok, bez nikh nelzya vyuchit yazyk.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Don't be afraid of mistakes – you can't learn a language without them."
+        ]
+      }
+    },
+    {
+      "s": "Я повторяю новые слова каждый вечер, чтобы не забыть их.",
+      "tok": [],
+      "r": "Ya povtoryayu novye slova kazhdyy vecher, chtoby ne zabyt ikh.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I go over new words every evening so I don't forget them."
+        ]
+      }
+    },
+    {
+      "s": "Я учу русский, чтобы разговаривать с бабушкой.",
+      "tok": [],
+      "r": "Ya uchu russkiy, chtoby razgovarivat s babushkoy.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm learning Russian so I can talk to my grandma."
+        ]
+      }
+    },
+    {
+      "s": "Какую оценку ты получил за экзамен?",
+      "tok": [],
+      "r": "Kakuyu otsenku ty poluchil za ekzamen?",
+      "alt": [
+        "Какую оценку ты получила за экзамен?"
+      ],
+      "t": {
+        "en": [
+          "What mark did you get in the exam?",
+          "What grade did you get for the exam?"
+        ]
+      }
+    },
+    {
+      "s": "Зачем ты взял в библиотеке столько книг?",
+      "tok": [],
+      "r": "Zachem ty vzyal v biblioteke stolko knig?",
+      "alt": [
+        "Зачем ты взяла в библиотеке столько книг?"
+      ],
+      "t": {
+        "en": [
+          "Why did you take so many books out of the library?"
+        ]
+      }
+    },
+    {
+      "s": "Чтобы хорошо говорить, нужно много говорить.",
+      "tok": [],
+      "r": "Chtoby khorosho govorit, nuzhno mnogo govorit.",
+      "alt": [],
+      "t": {
+        "en": [
+          "To speak well, you need to speak a lot."
+        ]
+      }
+    },
+    {"s": "Я поступил на исторический факультет с первого раза.", "tok": [], "r": "Ya postupil na istoricheskiy fakultet s pervogo raza.", "alt": ["Я поступила на исторический факультет с первого раза."], "t": {"en": ["I got into the history faculty on my first try."]}},
+    {"s": "На первом курсе я жил в общежитии.", "tok": [], "r": "Na pervom kurse ya zhil v obshchezhitii.", "alt": ["На первом курсе я жила в общежитии."], "t": {"en": ["In my first year I lived in a hall of residence.", "In first year I lived in the dorm."]}},
+    {"s": "Если хорошо сдашь сессию, будешь получать стипендию.", "tok": [], "r": "Esli khorosho sdash sessiyu, budesh poluchat stipendiyu.", "alt": [], "t": {"en": ["If you do well in your exams, you'll get a grant."]}},
+    {"s": "Он провалил экзамен и теперь должен его пересдать.", "tok": [], "r": "On provalil ekzamen i teper dolzhen ego peresdat.", "alt": [], "t": {"en": ["He failed the exam and now has to retake it."]}},
+    {"s": "Можно я возьму твой конспект? Я пропустил лекцию.", "tok": [], "r": "Mozhno ya vozmu tvoy konspekt? Ya propustil lektsiyu.", "alt": ["Можно я возьму твой конспект? Я пропустила лекцию."], "t": {"en": ["Can I borrow your notes? I missed the lecture."]}},
+    {"s": "Нельзя списывать на экзамене, это нечестно.", "tok": [], "r": "Nelzya spisyvat na ekzamene, eto nechestno.", "alt": [], "t": {"en": ["You mustn't copy in an exam – it's cheating.", "Cheating in an exam isn't fair."]}},
+    {"s": "Стихи нужно выучить наизусть к понедельнику.", "tok": [], "r": "Stikhi nuzhno vyuchit naizust k ponedelniku.", "alt": [], "t": {"en": ["The poem has to be learned by heart by Monday."]}},
+    {"s": "Чтобы свободно говорить, нужно больше общаться с носителями языка.", "tok": [], "r": "Chtoby svobodno govorit, nuzhno bolshe obshchatsya s nositelyami yazyka.", "alt": [], "t": {"en": ["To speak fluently you need to talk to native speakers more."]}},
+    {"s": "Мой репетитор объясняет грамматику понятнее, чем учебник.", "tok": [], "r": "Moy repetitor obyasnyaet grammatiku ponyatnee, chem uchebnik.", "alt": [], "t": {"en": ["My tutor explains grammar more clearly than the textbook."]}},
+    {"s": "Мне трудно сосредоточиться, когда в комнате шумно.", "tok": [], "r": "Mne trudno sosredotochitsya, kogda v komnate shumno.", "alt": [], "t": {"en": ["I find it hard to concentrate when the room is noisy."]}},
+    {"s": "Он очень способный, но немного ленится.", "tok": [], "r": "On ochen sposobnyy, no nemnogo lenitsya.", "alt": [], "t": {"en": ["He's very bright, but a bit lazy."]}},
+    {"s": "Я всю ночь зубрил даты для экзамена по истории.", "tok": [], "r": "Ya vsyu noch zubril daty dlya ekzamena po istorii.", "alt": ["Я всю ночь зубрила даты для экзамена по истории."], "t": {"en": ["I crammed dates all night for the history exam."]}},
+    {"s": "В нашей стране высшее образование бывает платным и бесплатным.", "tok": [], "r": "V nashey strane vysshee obrazovanie byvaet platnym i besplatnym.", "alt": [], "t": {"en": ["In our country higher education can be paid or free."]}},
+    {"s": "Завтра я делаю доклад на семинаре, поэтому волнуюсь.", "tok": [], "r": "Zavtra ya delayu doklad na seminare, poetomu volnuyus.", "alt": [], "t": {"en": ["Tomorrow I'm giving a talk at the seminar, so I'm nervous."]}},
+    {"s": "Учёные провели новое исследование о том, как мы запоминаем слова.", "tok": [], "r": "Uchyonye proveli novoe issledovanie o tom, kak my zapominaem slova.", "alt": [], "t": {"en": ["Scientists have done a new study on how we memorise words."]}},
+    {"s": "Её отчислили, потому что она часто прогуливала занятия.", "tok": [], "r": "Eyo otchislili, potomu chto ona chasto progulivala zanyatiya.", "alt": [], "t": {"en": ["She was expelled because she often skipped classes."]}},
+    {"s": "Без усилий прогресса не будет.", "tok": [], "r": "Bez usiliy progressa ne budet.", "alt": [], "t": {"en": ["Without effort there will be no progress.", "No pain, no gain."]}},
+    {"s": "Я учу английский самостоятельно, по видео и книгам.", "tok": [], "r": "Ya uchu angliyskiy samostoyatelno, po video i knigam.", "alt": [], "t": {"en": ["I'm learning English on my own, from videos and books."]}},
+    {"s": "Над произношением мне ещё нужно поработать.", "tok": [], "r": "Nad proiznosheniem mne eshchyo nuzhno porabotat.", "alt": [], "t": {"en": ["I still need to work on my pronunciation."]}},
+    {"s": "Дистанционное обучение удобно, но не всем подходит.", "tok": [], "r": "Distantsionnoe obuchenie udobno, no ne vsem podkhodit.", "alt": [], "t": {"en": ["Distance learning is convenient, but it doesn't suit everyone."]}},
+    {"s": "Мой дедушка – образованный человек с широким кругозором.", "tok": [], "r": "Moy dedushka – obrazovannyy chelovek s shirokim krugozorom.", "alt": [], "t": {"en": ["My grandad is an educated man with broad general knowledge."]}},
+    {"s": "Это слово трудно перевести на английский.", "tok": [], "r": "Eto slovo trudno perevesti na angliyskiy.", "alt": [], "t": {"en": ["This word is hard to translate into English."]}},
+    {"s": "По математике у меня пятёрка, а по физике – двойка.", "tok": [], "r": "Po matematike u menya pyatyorka, a po fizike – dvoyka.", "alt": [], "t": {"en": ["I've got a top mark in maths and a fail in physics."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Before the exam"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Привет! Ну как, готовишься к экзамену?",
+        "tok": [],
+        "r": "Privet! Nu kak, gotovishsya k ekzamenu?",
+        "t": {
+          "en": "Hi! So, are you revising for the exam?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Готовлюсь, но история – это так трудно!",
+        "tok": [],
+        "r": "Gotovlyus, no istoriya – eto tak trudno!",
+        "t": {
+          "en": "I am, but history is so hard!"
+        }
+      },
+      {
+        "who": "local",
+        "s": "А что именно тебе непонятно?",
+        "tok": [],
+        "r": "A chto imenno tebe neponyatno?",
+        "t": {
+          "en": "What exactly don't you get?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Я всё время путаю даты.",
+        "tok": [],
+        "r": "Ya vsyo vremya putayu daty.",
+        "t": {
+          "en": "I keep mixing up the dates."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Знаешь, что помогает? Карточки, которые я делаю сам.",
+        "tok": [],
+        "r": "Znaesh, chto pomogaet? Kartochki, kotorye ya delayu sam.",
+        "t": {
+          "en": "You know what helps? Flashcards I make myself."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Карточки? А как это?",
+        "tok": [],
+        "r": "Kartochki? A kak eto?",
+        "t": {
+          "en": "Flashcards? How does that work?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "На одной стороне событие, на другой – год. Я повторяю их каждый вечер.",
+        "tok": [],
+        "r": "Na odnoy storone sobytie, na drugoy – god. Ya povtoryayu ikh kazhdyy vecher.",
+        "t": {
+          "en": "An event on one side, the year on the other. I go over them every evening."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Хорошая идея. А ты сделаешь мне несколько?",
+        "tok": [],
+        "r": "Khoroshaya ideya. A ty sdelaesh mne neskolko?",
+        "t": {
+          "en": "Good idea. Will you make me a few?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Лучше сделай свои – так лучше запоминается.",
+        "tok": [],
+        "r": "Luchshe sdelay svoi – tak luchshe zapominaetsya.",
+        "t": {
+          "en": "Better make your own – that way it sticks better."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Ладно. А потом проверишь меня?",
+        "tok": [],
+        "r": "Ladno. A potom proverish menya?",
+        "t": {
+          "en": "OK. And then will you test me?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Давай. Приходи в библиотеку в пять, позанимаемся вместе.",
+        "tok": [],
+        "r": "Davay. Prikhodi v biblioteku v pyat, pozanimaemsya vmeste.",
+        "t": {
+          "en": "Sure. Come to the library at five and we'll study together."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Договорились! Спасибо, ты настоящий друг.",
+        "tok": [],
+        "r": "Dogovorilis! Spasibo, ty nastoyashchiy drug.",
+        "t": {
+          "en": "Deal! Thanks, you're a real friend."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What is hard for the pet?"
+        },
+        "opts": {
+          "en": [
+            "remembering dates",
+            "writing essays",
+            "maths"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What does the friend use to revise?"
+        },
+        "opts": {
+          "en": [
+            "a dictionary",
+            "flashcards he makes himself",
+            "old exams"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "Where will they meet?"
+        },
+        "opts": {
+          "en": [
+            "at the café",
+            "at the library",
+            "at school"
+          ]
+        },
+        "a": 1
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "The cheat sheet"},
+    "lines": [
+      {"who": "text", "s": "Завтра у Кости экзамен по истории, а он ничего не знает.", "tok": [], "r": "Zavtra u Kosti ekzamen po istorii, a on nichego ne znaet.", "t": {"en": "Tomorrow Kostya has a history exam, and he knows nothing."}},
+      {"who": "text", "s": "Весь семестр он прогуливал лекции и не писал конспекты.", "tok": [], "r": "Ves semestr on progulival lektsii i ne pisal konspekty.", "t": {"en": "All term he skipped lectures and didn't take notes."}},
+      {"who": "text", "s": "– Ничего, – решил Костя, – напишу шпаргалку!", "tok": [], "r": "– Nichego, – reshil Kostya, – napishu shpargalku!", "t": {"en": "\"Never mind,\" Kostya decided, \"I'll write a cheat sheet!\""}},
+      {"who": "text", "s": "Он взял учебник и до ночи писал на маленьких листках даты и термины.", "tok": [], "r": "On vzyal uchebnik i do nochi pisal na malenkikh listkakh daty i terminy.", "t": {"en": "He took the textbook and until late at night wrote dates and terms on little slips of paper."}},
+      {"who": "text", "s": "Чтобы шпаргалка была маленькой, нужно было писать только самое главное.", "tok": [], "r": "Chtoby shpargalka byla malenkoy, nuzhno bylo pisat tolko samoe glavnoe.", "t": {"en": "To keep the cheat sheet small, he had to write only the most important things."}},
+      {"who": "text", "s": "А чтобы знать, что главное, нужно было прочитать весь учебник.", "tok": [], "r": "A chtoby znat, chto glavnoe, nuzhno bylo prochitat ves uchebnik.", "t": {"en": "And to know what was important, he had to read the whole textbook."}},
+      {"who": "text", "s": "В три часа ночи Костя закончил шпаргалку.", "tok": [], "r": "V tri chasa nochi Kostya zakonchil shpargalku.", "t": {"en": "At three in the morning Kostya finished the cheat sheet."}},
+      {"who": "text", "s": "Утром на экзамене он получил трудное задание.", "tok": [], "r": "Utrom na ekzamene on poluchil trudnoe zadanie.", "t": {"en": "In the morning at the exam he got a difficult task."}},
+      {"who": "text", "s": "Шпаргалка лежала в кармане, а Костя рассказывал без неё: он помнил каждую дату.", "tok": [], "r": "Shpargalka lezhala v karmane, a Kostya rasskazyval bez neyo: on pomnil kazhduyu datu.", "t": {"en": "The cheat sheet stayed in his pocket, and Kostya answered without it: he remembered every date."}},
+      {"who": "text", "s": "– Отлично! Пятёрка, – сказал профессор.", "tok": [], "r": "– Otlichno! Pyatyorka, – skazal professor.", "t": {"en": "\"Excellent! Top marks,\" said the professor."}},
+      {"who": "text", "s": "Теперь Костя всем говорит: «Хочешь выучить историю – сделай шпаргалку!»", "tok": [], "r": "Teper Kostya vsem govorit: «Khochesh vyuchit istoriyu – sdelay shpargalku!»", "t": {"en": "Now Kostya tells everyone, \"Want to learn history? Make a cheat sheet!\""}}
+    ],
+    "questions": [
+      {"q": {"en": "Why did Kostya need a cheat sheet?"}, "opts": {"en": ["He was ill", "He had skipped lectures all term", "His friend asked him to"]}, "a": 1},
+      {"q": {"en": "Why didn't Kostya use the cheat sheet?"}, "opts": {"en": ["The exam was cancelled", "He remembered everything", "The professor helped him"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u23s1", "words": ["uchitsya", "student", "vuz", "vysshee_obrazovanie", "poluchit_obrazovanie", "postuplenie", "abiturient", "vstupitelnyy_ekzamen", "byudzhetnoe_mesto", "platnyy", "fakultet", "spetsialnost", "kurs", "odnokursnik", "starosta", "prepodavatel", "professor", "dekan", "diplom", "bakalavr", "magistratura", "stipendiya", "obshchezhitie", "otchislit", "neskolko", "nu", "imenno", "nastoyashchiy", "ladno", "zachem", "data", "uchyonyy", "issledovanie", "proiznoshenie", "porabotat", "perevesti", "neponyatno", "putat", "sam", "proverit", "pozanimatsya"], "grammar": []},
+    {"key": "u23s2", "words": ["predmet", "istoriya", "matematika", "uchebnyy_god", "semestr", "raspisanie_zanyatiy", "lektsiya", "seminar", "auditoriya", "konspekt", "zadanie", "doklad", "referat", "sochinenie", "kursovaya_rabota", "kontrolnaya_rabota", "ekzamen", "sessiya", "zachyot", "vypusknoy_ekzamen", "provalit", "peresdat", "otsenka", "pyatyorka", "dvoyka", "sredniy_ball", "otlichnik", "uspevaemost", "poseshchaemost", "teper", "poetomu", "propustit", "fizika", "storona"], "grammar": []},
+    {"key": "u23s3", "words": ["izuchat", "obuchenie", "uchyoba", "znanie", "navyk", "umenie", "zapominat", "naizust", "vyuchit", "zubrit", "povtoryat", "povtorenie", "podgotovka", "gotovitsya", "oshibka", "usilie", "progress", "vnimatelnyy", "rasseyannyy", "prilezhnyy", "sposobnyy", "sposobnost", "stikhi"], "grammar": []},
+    {"key": "u23s4", "words": ["kotoryy", "yazyk", "inostrannyy", "ponimat", "obyasnit", "slovar", "grammatika", "perevod", "svobodno", "termin", "opredelenie", "spravochnik", "razbiratsya", "prodvinutyy", "sertifikat"], "grammar": ["kotoryy"]},
+    {"key": "u23s5", "words": ["chtoby", "repetitor", "distantsionnoe_obuchenie", "chitalnyy_zal", "uchebnaya_programma", "uchebnyy", "praktika", "olimpiada", "otsenivat", "sosredotochitsya", "lenitsya", "progulivat", "progulyat", "spisyvat", "shpargalka", "lyuboznatelnyy", "krugozor", "erudirovannyy", "obrazovannyy", "obyasnyat", "nechestno"], "grammar": ["chtoby_purpose"]}
+  ]
+}

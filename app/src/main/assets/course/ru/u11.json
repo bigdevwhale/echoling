@@ -1,0 +1,776 @@
+{
+  "id": "u11",
+  "level": "A2",
+  "place": "shop",
+  "title": {
+    "en": "Shopping for clothes"
+  },
+  "words": [
+    {"id": "sviter", "w": "свитер", "r": "sviter", "k": "", "g": "m", "t": {"en": ["sweater", "jumper"]}, "pic": "jumper"},
+    {"id": "yubka", "w": "юбка", "r": "yubka", "k": "", "g": "f", "t": {"en": ["skirt"]}, "pic": "skirt"},
+    {"id": "kurtka", "w": "куртка", "r": "kurtka", "k": "", "g": "f", "t": {"en": ["jacket"]}, "pic": "coat"},
+    {"id": "dzhinsy", "w": "джинсы", "r": "dzhinsy", "k": "", "g": "pl", "t": {"en": ["jeans"]}, "pic": "jeans"},
+    {"id": "tufli", "w": "туфли", "r": "tufli", "k": "", "g": "pl", "t": {"en": ["shoes"]}, "pic": "shoes"},
+    {"id": "noski", "w": "носки", "r": "noski", "k": "", "g": "pl", "t": {"en": ["socks"]}, "pic": "socks"},
+    {"id": "razmer", "w": "размер", "r": "razmer", "k": "", "g": "m", "t": {"en": ["size"]}, "pic": ""},
+    {"id": "primerit", "w": "примерить", "r": "primerit", "k": "", "g": "", "t": {"en": ["to try on"]}, "pic": "try_on"},
+    {"id": "kupit", "w": "купить", "r": "kupit", "k": "", "g": "", "t": {"en": ["to buy"]}, "pic": ""},
+    {"id": "prodavets", "w": "продавец", "r": "prodavets", "k": "", "g": "m", "t": {"en": ["shop assistant", "sales assistant", "seller"]}, "pic": "shop_assistant"},
+    {"id": "kassa", "w": "касса", "r": "kassa", "k": "", "g": "f", "t": {"en": ["checkout", "till", "cash desk"]}, "pic": "cashier"},
+    {"id": "dorogoy", "w": "дорогой", "r": "dorogoy", "k": "", "g": "", "t": {"en": ["expensive", "dear"]}, "pic": "", "f": ["дороже"]},
+    {"id": "deshyovyy", "w": "дешёвый", "r": "deshyovyy", "k": "", "g": "", "t": {"en": ["cheap"]}, "pic": "", "f": ["дешевле"]},
+    {"id": "bolshoy", "w": "большой", "r": "bolshoy", "k": "", "g": "", "t": {"en": ["big", "large"]}, "pic": ""},
+    {"id": "malenkiy", "w": "маленький", "r": "malenkiy", "k": "", "g": "", "t": {"en": ["small", "little"]}, "pic": "", "f": ["малы"]},
+    {"id": "etot", "w": "этот", "r": "etot", "k": "", "g": "", "t": {"en": ["this", "this one"]}, "pic": "", "f": ["эта", "эти", "этим", "этих", "этого", "этой", "этом", "этому", "эту"]},
+    {"id": "skidka", "w": "скидка", "r": "skidka", "k": "", "g": "f", "t": {"en": ["discount", "sale"]}, "pic": "sale_tag"},
+    {"id": "futbolka", "w": "футболка", "r": "futbolka", "k": "", "g": "f", "t": {"en": ["T-shirt", "tee"]}, "pic": "t_shirt"},
+    {"id": "bluzka", "w": "блузка", "r": "bluzka", "k": "", "g": "f", "t": {"en": ["blouse"]}, "pic": "blouse"},
+    {"id": "kostyum", "w": "костюм", "r": "kostyum", "k": "", "g": "m", "t": {"en": ["suit"]}, "pic": "suit"},
+    {"id": "krossovki", "w": "кроссовки", "r": "krossovki", "k": "", "g": "pl", "t": {"en": ["trainers", "sneakers"]}, "pic": "trainers"},
+    {"id": "botinki", "w": "ботинки", "r": "botinki", "k": "", "g": "pl", "t": {"en": ["boots", "ankle boots"]}, "pic": "boots"},
+    {"id": "galstuk", "w": "галстук", "r": "galstuk", "k": "", "g": "m", "t": {"en": ["tie"]}, "pic": "tie"},
+    {"id": "remen", "w": "ремень", "r": "remen", "k": "", "g": "m", "t": {"en": ["belt"]}, "pic": "belt"},
+    {"id": "sumka", "w": "сумка", "r": "sumka", "k": "", "g": "f", "t": {"en": ["bag", "handbag"]}, "pic": "bag"},
+    {"id": "chasy", "w": "часы", "r": "chasy", "k": "", "g": "pl", "t": {"en": ["watch", "clock"]}, "pic": "watch"},
+    {"id": "koltso", "w": "кольцо", "r": "koltso", "k": "", "g": "n", "t": {"en": ["ring"]}, "pic": "ring"},
+    {"id": "sergi", "w": "серьги", "r": "sergi", "k": "", "g": "pl", "t": {"en": ["earrings"]}, "pic": "earrings"},
+    {"id": "karman", "w": "карман", "r": "karman", "k": "", "g": "m", "t": {"en": ["pocket"]}, "pic": "pocket"},
+    {"id": "odezhda", "w": "одежда", "r": "odezhda", "k": "", "g": "f", "t": {"en": ["clothes", "clothing"]}, "pic": "clothes"},
+    {"id": "obuv", "w": "обувь", "r": "obuv", "k": "", "g": "f", "t": {"en": ["shoes", "footwear"]}, "pic": "shoes"},
+    {"id": "primerochnaya", "w": "примерочная", "r": "primerochnaya", "k": "", "g": "f", "t": {"en": ["fitting room", "changing room"]}, "pic": "fitting_room"},
+    {"id": "zerkalo", "w": "зеркало", "r": "zerkalo", "k": "", "g": "n", "t": {"en": ["mirror"]}, "pic": "mirror"},
+    {"id": "chek", "w": "чек", "r": "chek", "k": "", "g": "m", "t": {"en": ["receipt"]}, "pic": "receipt"},
+    {"id": "rasprodazha", "w": "распродажа", "r": "rasprodazha", "k": "", "g": "f", "t": {"en": ["sale", "clearance sale"]}, "pic": "sale_tag"},
+    {"id": "pokupka", "w": "покупка", "r": "pokupka", "k": "", "g": "f", "t": {"en": ["purchase", "shopping"]}, "pic": ""},
+    {"id": "otdel", "w": "отдел", "r": "otdel", "k": "", "g": "m", "t": {"en": ["department", "section"]}, "pic": ""},
+    {"id": "torgovyy_tsentr", "w": "торговый центр", "r": "torgovyy tsentr", "k": "", "g": "m", "t": {"en": ["shopping centre", "mall"]}, "pic": "shopping_centre"},
+    {"id": "moda", "w": "мода", "r": "moda", "k": "", "g": "f", "t": {"en": ["fashion"]}, "pic": ""},
+    {"id": "modnyy", "w": "модный", "r": "modnyy", "k": "", "g": "", "t": {"en": ["fashionable", "trendy"]}, "pic": ""},
+    {"id": "udobnyy", "w": "удобный", "r": "udobnyy", "k": "", "g": "", "t": {"en": ["comfortable", "convenient"]}, "pic": ""},
+    {"id": "uzkiy", "w": "узкий", "r": "uzkiy", "k": "", "g": "", "t": {"en": ["tight", "narrow"]}, "pic": "tight_clothes"},
+    {"id": "shirokiy", "w": "широкий", "r": "shirokiy", "k": "", "g": "", "t": {"en": ["wide", "loose", "broad"]}, "pic": ""},
+    {"id": "korotkiy", "w": "короткий", "r": "korotkiy", "k": "", "g": "", "t": {"en": ["short"]}, "pic": ""},
+    {"id": "myagkiy", "w": "мягкий", "r": "myagkiy", "k": "", "g": "", "t": {"en": ["soft"]}, "pic": ""},
+    {"id": "seryy", "w": "серый", "r": "seryy", "k": "", "g": "", "t": {"en": ["grey", "gray"]}, "pic": "grey"},
+    {"id": "korichnevyy", "w": "коричневый", "r": "korichnevyy", "k": "", "g": "", "t": {"en": ["brown"]}, "pic": "brown"},
+    {"id": "rozovyy", "w": "розовый", "r": "rozovyy", "k": "", "g": "", "t": {"en": ["pink"]}, "pic": "pink"},
+    {"id": "podkhodit", "w": "подходить", "r": "podkhodit", "k": "", "g": "", "t": {"en": ["to suit", "to fit", "to match"]}, "pic": ""},
+    {"id": "snyat", "w": "снять", "r": "snyat", "k": "", "g": "", "t": {"en": ["to take off"]}, "pic": "take_off_coat", "f": ["сними", "снимут"]},
+    {"id": "vybrat", "w": "выбрать", "r": "vybrat", "k": "", "g": "", "t": {"en": ["to choose", "to pick"]}, "pic": ""},
+    {"id": "pomenyat", "w": "поменять", "r": "pomenyat", "k": "", "g": "", "t": {"en": ["to exchange", "to change"]}, "pic": ""},
+    {"id": "zaplatit", "w": "заплатить", "r": "zaplatit", "k": "", "g": "", "t": {"en": ["to pay"]}, "pic": "pay"},
+    {"id": "khlopok", "w": "хлопок", "r": "khlopok", "k": "", "g": "m", "t": {"en": ["cotton"]}, "pic": "cotton", "f": ["хлопка"]},
+    {"id": "v_polosku", "w": "в полоску", "r": "v polosku", "k": "", "g": "", "t": {"en": ["striped"]}, "pic": "striped_shirt"},
+    {"id": "v_kletku", "w": "в клетку", "r": "v kletku", "k": "", "g": "", "t": {"en": ["checked", "plaid"]}, "pic": ""},
+    {"id": "esli", "w": "если", "r": "esli", "k": "", "g": "", "t": {"en": ["if"]}, "pic": ""},
+    {"id": "shutki_shutkami_no", "w": "шутки шутками, но", "r": "shutki shutkami, no", "k": "", "g": "", "t": {"en": ["joking apart, but"]}, "pic": ""},
+    {"id": "tolko", "w": "только", "r": "tolko", "k": "", "g": "", "t": {"en": ["only", "just"]}, "pic": ""},
+    {"id": "zima", "w": "зима", "r": "zima", "k": "", "g": "f", "t": {"en": ["winter"]}, "pic": "winter_scene", "f": ["зиму"]},
+    {"id": "sokhranit", "w": "сохранить", "r": "sokhranit", "k": "", "g": "", "t": {"en": ["to preserve", "to keep", "to save"]}, "pic": "", "f": ["сохраните"]},
+    {"id": "zakhotet", "w": "захотеть", "r": "zakhotet", "k": "", "g": "", "t": {"en": ["to want", "to feel like"]}, "pic": "", "f": ["захотите"]},
+    {"id": "posmotret", "w": "посмотреть", "r": "posmotret", "k": "", "g": "", "t": {"en": ["to watch", "to see", "to have a look"]}, "pic": "", "f": ["посмотри", "посмотрим", "посмотрите", "посмотрю"]}
+  ],
+  "grammar": [
+    {
+      "id": "etot",
+      "title": {
+        "en": "This one: этот, эта, это, эти"
+      },
+      "note": {
+        "en": "«Этот» points at a thing, like English \"this\", and it matches the noun: этот свитер (m), эта юбка (f), это платье (n), эти джинсы (plural). Don't mix it up with «это» from Unit 2, which means \"this is…\": «Это свитер» – this is a sweater, but «Этот свитер красный» – this sweater is red. After хочу, купить or примерить a feminine noun changes, and so does «эта»: «Я хочу эту юбку»."
+      },
+      "table": [
+        [
+          "свитер",
+          "этот свитер"
+        ],
+        [
+          "юбка",
+          "эта юбка"
+        ],
+        [
+          "платье",
+          "это платье"
+        ],
+        [
+          "джинсы",
+          "эти джинсы"
+        ],
+        [
+          "хочу…",
+          "эту юбку"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Этот свитер очень дорогой.",
+          "t": {
+            "en": "This sweater is very expensive."
+          }
+        },
+        {
+          "s": "Сколько стоит эта куртка?",
+          "t": {
+            "en": "How much is this jacket?"
+          }
+        },
+        {
+          "s": "Эти джинсы новые?",
+          "t": {
+            "en": "Are these jeans new?"
+          }
+        },
+        {
+          "s": "Я хочу эту юбку.",
+          "t": {
+            "en": "I want this skirt."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "___ свитер красный.",
+          "a": "Этот",
+          "opts": [
+            "Этот",
+            "Эта",
+            "Эти"
+          ],
+          "t": {
+            "en": "This sweater is red."
+          },
+          "why": {
+            "en": "свитер is masculine → этот"
+          }
+        },
+        {
+          "s": "Сколько стоит ___ куртка?",
+          "a": "эта",
+          "opts": [
+            "этот",
+            "эта",
+            "это"
+          ],
+          "t": {
+            "en": "How much is this jacket?"
+          },
+          "why": {
+            "en": "куртка is feminine → эта"
+          }
+        },
+        {
+          "s": "___ джинсы новые?",
+          "a": "Эти",
+          "opts": [
+            "Этот",
+            "Эта",
+            "Эти"
+          ],
+          "t": {
+            "en": "Are these jeans new?"
+          },
+          "why": {
+            "en": "джинсы is plural → эти"
+          }
+        },
+        {
+          "s": "Я хочу ___ юбку.",
+          "a": "эту",
+          "opts": [
+            "эта",
+            "эту",
+            "этот"
+          ],
+          "t": {
+            "en": "I want this skirt."
+          },
+          "why": {
+            "en": "feminine after хочу → эту юбку"
+          }
+        },
+        {
+          "s": "___ платье очень дорогое.",
+          "a": "Это",
+          "opts": [
+            "Это",
+            "Этот",
+            "Эта"
+          ],
+          "t": {
+            "en": "This dress is very expensive."
+          },
+          "why": {
+            "en": "платье is neuter → это"
+          }
+        },
+        {
+          "s": "Можно примерить ___ туфли?",
+          "a": "эти",
+          "opts": [
+            "эти",
+            "этот",
+            "эту"
+          ],
+          "t": {
+            "en": "Can I try on these shoes?"
+          },
+          "why": {
+            "en": "туфли is plural → эти"
+          }
+        },
+        {
+          "s": "Я хочу купить ___ шапку.",
+          "a": "эту",
+          "opts": [
+            "эта",
+            "эту",
+            "это"
+          ],
+          "t": {
+            "en": "I want to buy this hat."
+          },
+          "why": {
+            "en": "feminine after купить → эту"
+          }
+        }
+      ]
+    },
+    {
+      "id": "net_gen",
+      "title": {
+        "en": "There's no…: нет + genitive"
+      },
+      "note": {
+        "en": "To say that something isn't there or that you don't have it, use «нет» plus the genitive case. Feminine -а becomes -ы, or -и after к, г, х, ж, ш, ч, щ: скидка → нет скидки, машина → нет машины. Masculine nouns ending in a consonant add -а: шарф → нет шарфа. Neuter -о/-е becomes -а: полотенце → нет полотенца. «У меня есть шарф» turns into «У меня нет шарфа» – I don't have a scarf."
+      },
+      "table": [
+        [
+          "шарф",
+          "нет шарфа"
+        ],
+        [
+          "паспорт",
+          "нет паспорта"
+        ],
+        [
+          "скидка",
+          "нет скидки"
+        ],
+        [
+          "машина",
+          "нет машины"
+        ],
+        [
+          "полотенце",
+          "нет полотенца"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "У меня нет шарфа.",
+          "t": {
+            "en": "I don't have a scarf."
+          }
+        },
+        {
+          "s": "Сегодня нет скидки.",
+          "t": {
+            "en": "There's no discount today."
+          }
+        },
+        {
+          "s": "У меня нет паспорта.",
+          "t": {
+            "en": "I don't have my passport."
+          }
+        },
+        {
+          "s": "В магазине нет продавца.",
+          "t": {
+            "en": "There's no shop assistant in the shop."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "У меня нет ___.",
+          "a": "шарфа",
+          "opts": [
+            "шарф",
+            "шарфа",
+            "шарфу"
+          ],
+          "t": {
+            "en": "I don't have a scarf."
+          },
+          "why": {
+            "en": "нет + genitive: шарф → шарфа"
+          }
+        },
+        {
+          "s": "Сегодня нет ___.",
+          "a": "скидки",
+          "opts": [
+            "скидка",
+            "скидки",
+            "скидку"
+          ],
+          "t": {
+            "en": "There's no discount today."
+          },
+          "why": {
+            "en": "скидка → скидки (и after к)"
+          }
+        },
+        {
+          "s": "У меня нет ___.",
+          "a": "паспорта",
+          "opts": [
+            "паспорт",
+            "паспорта",
+            "паспорте"
+          ],
+          "t": {
+            "en": "I don't have my passport."
+          },
+          "why": {
+            "en": "нет + genitive: паспорт → паспорта"
+          }
+        },
+        {
+          "s": "В номере нет ___.",
+          "a": "полотенца",
+          "opts": [
+            "полотенце",
+            "полотенца",
+            "полотенцу"
+          ],
+          "t": {
+            "en": "There's no towel in the room."
+          },
+          "why": {
+            "en": "neuter -е → -а"
+          }
+        },
+        {
+          "s": "Здесь нет ___.",
+          "a": "лифта",
+          "opts": [
+            "лифт",
+            "лифта",
+            "лифте"
+          ],
+          "t": {
+            "en": "There's no lift here."
+          },
+          "why": {
+            "en": "нет + genitive: лифт → лифта"
+          }
+        },
+        {
+          "s": "У нас нет ___.",
+          "a": "машины",
+          "opts": [
+            "машина",
+            "машины",
+            "машину"
+          ],
+          "t": {
+            "en": "We don't have a car."
+          },
+          "why": {
+            "en": "машина → машины"
+          }
+        },
+        {
+          "s": "У тебя ___ куртки?",
+          "a": "нет",
+          "opts": [
+            "нет",
+            "не",
+            "есть"
+          ],
+          "t": {
+            "en": "Don't you have a jacket?"
+          },
+          "why": {
+            "en": "there is no → нет, never не"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Скажите, можно примерить этот свитер?",
+      "tok": [],
+      "r": "Skazhite, mozhno primerit etot sviter?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Excuse me, can I try on this sweater?",
+          "Could I try this jumper on?"
+        ]
+      }
+    },
+    {
+      "s": "Какой у вас размер?",
+      "tok": [],
+      "r": "Kakoy u vas razmer?",
+      "alt": [],
+      "t": {
+        "en": [
+          "What size are you?",
+          "What's your size?"
+        ]
+      }
+    },
+    {
+      "s": "Сколько стоит эта синяя куртка?",
+      "tok": [],
+      "r": "Skolko stoit eta sinyaya kurtka?",
+      "alt": [],
+      "t": {
+        "en": [
+          "How much is this blue jacket?",
+          "How much does this blue jacket cost?"
+        ]
+      }
+    },
+    {
+      "s": "Эти джинсы очень дорогие.",
+      "tok": [],
+      "r": "Eti dzhinsy ochen dorogie.",
+      "alt": [],
+      "t": {
+        "en": [
+          "These jeans are very expensive.",
+          "These jeans are really expensive."
+        ]
+      }
+    },
+    {
+      "s": "Эта юбка дешёвая, но маленькая.",
+      "tok": [],
+      "r": "Eta yubka deshyovaya, no malenkaya.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This skirt is cheap, but it's small.",
+          "This skirt is cheap but too small."
+        ]
+      }
+    },
+    {
+      "s": "Сегодня в магазине большие скидки.",
+      "tok": [],
+      "r": "Segodnya v magazine bolshie skidki.",
+      "alt": [],
+      "t": {
+        "en": [
+          "There are big discounts in the shop today.",
+          "The shop has a big sale on today."
+        ]
+      }
+    },
+    {
+      "s": "Я хочу купить новые туфли.",
+      "tok": [],
+      "r": "Ya khochu kupit novye tufli.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I want to buy new shoes.",
+          "I'd like to buy some new shoes."
+        ]
+      }
+    },
+    {
+      "s": "У меня нет шарфа, а сегодня холодно.",
+      "tok": [],
+      "r": "U menya net sharfa, a segodnya kholodno.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I don't have a scarf, and it's cold today."
+        ]
+      }
+    },
+    {
+      "s": "Скажите, пожалуйста, где здесь касса?",
+      "tok": [],
+      "r": "Skazhite, pozhaluysta, gde zdes kassa?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Excuse me, where's the checkout?",
+          "Could you tell me where the till is?"
+        ]
+      }
+    },
+    {
+      "s": "Скидки сегодня нет, только завтра.",
+      "tok": [],
+      "r": "Skidki segodnya net, tolko zavtra.",
+      "alt": [],
+      "t": {
+        "en": [
+          "There's no discount today, only tomorrow."
+        ]
+      }
+    },
+    {
+      "s": "Какой цвет ты хочешь?",
+      "tok": [],
+      "r": "Kakoy tsvet ty khochesh?",
+      "alt": [],
+      "t": {
+        "en": [
+          "What colour do you want?",
+          "Which colour do you want?"
+        ]
+      }
+    },
+    {
+      "s": "Я хочу чёрную куртку, а не белую.",
+      "tok": [],
+      "r": "Ya khochu chyornuyu kurtku, a ne beluyu.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I want a black jacket, not a white one."
+        ]
+      }
+    },
+    {
+      "s": "Эти носки маленькие, а эти большие.",
+      "tok": [],
+      "r": "Eti noski malenkie, a eti bolshie.",
+      "alt": [],
+      "t": {
+        "en": [
+          "These socks are small, and these are big."
+        ]
+      }
+    },
+    {
+      "s": "Это платье красивое, но дорогое.",
+      "tok": [],
+      "r": "Eto plate krasivoe, no dorogoe.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This dress is pretty, but it's expensive.",
+          "This dress is beautiful but expensive."
+        ]
+      }
+    },
+    {
+      "s": "Извините, у вас есть другой размер?",
+      "tok": [],
+      "r": "Izvinite, u vas est drugoy razmer?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Excuse me, do you have another size?",
+          "Sorry, have you got a different size?"
+        ]
+      }
+    },
+    {
+      "s": "Сколько стоят эти туфли?",
+      "tok": [],
+      "r": "Skolko stoyat eti tufli?",
+      "alt": [],
+      "t": {
+        "en": [
+          "How much are these shoes?",
+          "How much do these shoes cost?"
+        ]
+      }
+    },
+    {
+      "s": "Ты хочешь эту красную шапку?",
+      "tok": [],
+      "r": "Ty khochesh etu krasnuyu shapku?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Do you want this red hat?"
+        ]
+      }
+    },
+    {"s": "Мне нужна тёплая куртка на зиму.", "tok": [], "r": "Mne nuzhna tyoplaya kurtka na zimu.", "alt": [], "t": {"en": ["I need a warm jacket for the winter.", "I need a warm winter jacket."]}},
+    {"s": "Где здесь примерочная?", "tok": [], "r": "Gde zdes primerochnaya?", "alt": [], "t": {"en": ["Where is the fitting room?", "Where's the changing room?"]}},
+    {"s": "Эти джинсы мне малы.", "tok": [], "r": "Eti dzhinsy mne maly.", "alt": [], "t": {"en": ["These jeans are too small for me.", "These jeans are too tight."]}},
+    {"s": "Можно этот свитер на размер больше?", "tok": [], "r": "Mozhno etot sviter na razmer bolshe?", "alt": [], "t": {"en": ["Can I have this sweater one size bigger?", "Do you have this sweater in a bigger size?"]}},
+    {"s": "Этот цвет вам очень идёт.", "tok": [], "r": "Etot tsvet vam ochen idyot.", "alt": [], "t": {"en": ["This colour really suits you.", "This color really suits you."]}},
+    {"s": "Я обычно ношу кроссовки и джинсы.", "tok": [], "r": "Ya obychno noshu krossovki i dzhinsy.", "alt": [], "t": {"en": ["I usually wear trainers and jeans.", "I usually wear sneakers and jeans."]}},
+    {"s": "Сегодня в торговом центре большая распродажа.", "tok": [], "r": "Segodnya v torgovom tsentre bolshaya rasprodazha.", "alt": [], "t": {"en": ["There's a big sale at the shopping centre today.", "There's a big sale at the mall today."]}},
+    {"s": "Можно заплатить картой?", "tok": [], "r": "Mozhno zaplatit kartoy?", "alt": [], "t": {"en": ["Can I pay by card?"]}},
+    {"s": "Сохраните чек, если захотите поменять.", "tok": [], "r": "Sokhranite chek, esli zakhotite pomenyat.", "alt": [], "t": {"en": ["Keep the receipt in case you want to exchange it.", "Keep the receipt if you want to exchange it."]}},
+    {"s": "Эти ботинки очень удобные.", "tok": [], "r": "Eti botinki ochen udobnye.", "alt": [], "t": {"en": ["These boots are very comfortable."]}},
+    {"s": "Посмотрите в зеркало: как вам?", "tok": [], "r": "Posmotrite v zerkalo: kak vam?", "alt": [], "t": {"en": ["Look in the mirror – what do you think?", "Look in the mirror: how do you like it?"]}},
+    {"s": "Где отдел обуви?", "tok": [], "r": "Gde otdel obuvi?", "alt": [], "t": {"en": ["Where is the shoe department?"]}},
+    {"s": "Я хочу купить папе галстук и ремень.", "tok": [], "r": "Ya khochu kupit pape galstuk i remen.", "alt": [], "t": {"en": ["I want to buy Dad a tie and a belt."]}},
+    {"s": "Эта футболка из хлопка, она очень мягкая.", "tok": [], "r": "Eta futbolka iz khlopka, ona ochen myagkaya.", "alt": [], "t": {"en": ["This T-shirt is cotton, it's very soft.", "This T-shirt is made of cotton, it's very soft."]}},
+    {"s": "Платье длинное, а юбка короткая.", "tok": [], "r": "Plate dlinnoe, a yubka korotkaya.", "alt": [], "t": {"en": ["The dress is long and the skirt is short.", "The dress is long, but the skirt is short."]}},
+    {"s": "Сними пальто, здесь тепло.", "tok": [], "r": "Snimi palto, zdes teplo.", "alt": [], "t": {"en": ["Take off your coat, it's warm here."]}},
+    {"s": "Какой зонт ты выбрала – чёрный или серый?", "tok": [], "r": "Kakoy zont ty vybrala – chyornyy ili seryy?", "alt": [], "t": {"en": ["Which umbrella did you choose, the black one or the grey one?", "Which umbrella did you pick, black or grey?"]}},
+    {"s": "Я люблю рубашки в клетку.", "tok": [], "r": "Ya lyublyu rubashki v kletku.", "alt": [], "t": {"en": ["I love checked shirts.", "I like checked shirts."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Buying a jacket"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "Здравствуйте! Можно примерить эту куртку?",
+        "tok": [],
+        "r": "Zdravstvuyte! Mozhno primerit etu kurtku?",
+        "t": {
+          "en": "Hello! Can I try on this jacket?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Конечно! Вот, пожалуйста.",
+        "tok": [],
+        "r": "Konechno! Vot, pozhaluysta.",
+        "t": {
+          "en": "Of course! Here you are."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Она очень маленькая. У вас есть другой размер?",
+        "tok": [],
+        "r": "Ona ochen malenkaya. U vas est drugoy razmer?",
+        "t": {
+          "en": "It's very small. Do you have another size?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Есть, но только чёрная.",
+        "tok": [],
+        "r": "Est, no tolko chyornaya.",
+        "t": {
+          "en": "We do, but only in black."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Хорошо, чёрная тоже красивая. Сколько она стоит?",
+        "tok": [],
+        "r": "Khorosho, chyornaya tozhe krasivaya. Skolko ona stoit?",
+        "t": {
+          "en": "All right, black is nice too. How much is it?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Она дорогая, но сегодня у нас скидка.",
+        "tok": [],
+        "r": "Ona dorogaya, no segodnya u nas skidka.",
+        "t": {
+          "en": "It's expensive, but we have a discount today."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Очень хорошо! А где касса?",
+        "tok": [],
+        "r": "Ochen khorosho! A gde kassa?",
+        "t": {
+          "en": "Great! And where's the checkout?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Касса там, рядом.",
+        "tok": [],
+        "r": "Kassa tam, ryadom.",
+        "t": {
+          "en": "The checkout is over there, close by."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Спасибо! И эти носки тоже, пожалуйста.",
+        "tok": [],
+        "r": "Spasibo! I eti noski tozhe, pozhaluysta.",
+        "t": {
+          "en": "Thank you! And these socks too, please."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Why does the pet ask for another jacket?"
+        },
+        "opts": {
+          "en": [
+            "it's too small",
+            "it's too expensive",
+            "it's the wrong colour"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What colour is the bigger jacket?"
+        },
+        "opts": {
+          "en": [
+            "blue",
+            "black",
+            "white"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "What else does the pet buy?"
+        },
+        "opts": {
+          "en": [
+            "a hat",
+            "a scarf",
+            "socks"
+          ]
+        },
+        "a": 2
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "The red skirt"},
+    "lines": [
+      {"who": "text", "s": "В субботу мы с сестрой в торговом центре.", "tok": [], "r": "V subbotu my s sestroy v torgovom tsentre.", "t": {"en": "On Saturday my sister and I are at the shopping centre."}},
+      {"who": "text", "s": "Сестра хочет купить новую юбку.", "tok": [], "r": "Sestra khochet kupit novuyu yubku.", "t": {"en": "My sister wants to buy a new skirt."}},
+      {"who": "text", "s": "Первая юбка – красная, очень красивая и не очень дорогая.", "tok": [], "r": "Pervaya yubka – krasnaya, ochen krasivaya i ne ochen dorogaya.", "t": {"en": "The first skirt is red, very pretty and not too expensive."}},
+      {"who": "text", "s": "– Можно примерить? – Конечно, примерочная там.", "tok": [], "r": "– Mozhno primerit? – Konechno, primerochnaya tam.", "t": {"en": "\"Can I try it on?\" \"Of course, the fitting room is over there.\""}},
+      {"who": "text", "s": "Ещё сестра хочет примерить синюю юбку, серую, юбку в клетку и юбку в полоску.", "tok": [], "r": "Eshchyo sestra khochet primerit sinyuyu yubku, seruyu, yubku v kletku i yubku v polosku.", "t": {"en": "My sister also wants to try on a blue skirt, a grey one, a checked skirt and a striped skirt."}},
+      {"who": "text", "s": "Эта слишком длинная, эта слишком короткая, а эта – дорогая.", "tok": [], "r": "Eta slishkom dlinnaya, eta slishkom korotkaya, a eta – dorogaya.", "t": {"en": "This one's too long, this one's too short, and this one's expensive."}},
+      {"who": "text", "s": "Я сижу и жду. Час, два часа…", "tok": [], "r": "Ya sizhu i zhdu. Chas, dva chasa…", "t": {"en": "I sit and wait. An hour, two hours…"}},
+      {"who": "text", "s": "– Я хочу только красную! – говорит сестра.", "tok": [], "r": "– Ya khochu tolko krasnuyu! – govorit sestra.", "t": {"en": "\"I only want the red one!\" says my sister."}},
+      {"who": "text", "s": "Но красной юбки нет: её купили.", "tok": [], "r": "No krasnoy yubki net: eyo kupili.", "t": {"en": "But the red skirt is gone: someone has bought it."}},
+      {"who": "text", "s": "Сестра смотрит на меня: – Какая у тебя красивая юбка! Можно примерить?", "tok": [], "r": "Sestra smotrit na menya: – Kakaya u tebya krasivaya yubka! Mozhno primerit?", "t": {"en": "My sister looks at me: \"What a pretty skirt you've got! Can I try it on?\""}}
+    ],
+    "questions": [
+      {"q": {"en": "Which skirt does the sister want in the end?"}, "opts": {"en": ["The grey one", "The red one", "The checked one"]}, "a": 1},
+      {"q": {"en": "What does the sister ask at the end?"}, "opts": {"en": ["To try on my skirt", "To go home", "To have a coffee"]}, "a": 0}
+    ]
+  },
+  "sections": [
+    {"key": "u11s1", "words": ["odezhda", "obuv", "torgovyy_tsentr", "otdel", "prodavets", "razmer", "kupit", "sviter", "yubka", "kurtka", "dzhinsy", "futbolka", "bluzka", "kostyum", "tufli", "krossovki", "botinki", "noski", "shutki_shutkami_no", "tolko", "zima"], "grammar": []},
+    {"key": "u11s2", "words": ["primerit", "primerochnaya", "zerkalo", "snyat", "podkhodit", "bolshoy", "malenkiy", "uzkiy", "shirokiy", "korotkiy", "udobnyy"], "grammar": ["net_gen"]},
+    {"key": "u11s3", "words": ["etot", "vybrat", "seryy", "korichnevyy", "rozovyy", "modnyy", "moda", "myagkiy", "khlopok", "v_polosku", "v_kletku", "karman", "galstuk", "remen", "sumka", "chasy", "koltso", "sergi", "posmotret"], "grammar": ["etot"]},
+    {"key": "u11s4", "words": ["kassa", "zaplatit", "chek", "skidka", "rasprodazha", "pokupka", "dorogoy", "deshyovyy", "pomenyat", "esli", "sokhranit", "zakhotet"], "grammar": []}
+  ]
+}

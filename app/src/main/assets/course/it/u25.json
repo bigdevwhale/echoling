@@ -1,0 +1,945 @@
+{
+  "id": "u25",
+  "level": "B1",
+  "place": "museum",
+  "title": {
+    "en": "News and the internet",
+    "ru": "Новости и интернет"
+  },
+  "words": [
+    {"id": "notizia", "w": "la notizia", "r": "", "k": "", "g": "f", "t": {"en": ["piece of news", "news story"], "ru": ["новость"]}, "pic": ""},
+    {"id": "giornalista", "w": "il / la giornalista", "r": "", "k": "", "g": "", "t": {"en": ["journalist", "reporter"], "ru": ["журналист", "корреспондент"]}, "pic": "reporter"},
+    {"id": "articolo", "w": "l'articolo", "r": "", "k": "", "g": "m", "t": {"en": ["article"], "ru": ["статья"]}, "pic": ""},
+    {"id": "rivista", "w": "la rivista", "r": "", "k": "", "g": "f", "t": {"en": ["magazine"], "ru": ["журнал"]}, "pic": "magazine"},
+    {"id": "televisione", "w": "la televisione", "r": "", "k": "", "g": "f", "t": {"en": ["television", "TV"], "ru": ["телевидение", "телевизор"]}, "pic": "television"},
+    {"id": "radio", "w": "la radio", "r": "", "k": "", "g": "f", "t": {"en": ["radio"], "ru": ["радио"]}, "pic": "radio"},
+    {"id": "telegiornale", "w": "il telegiornale", "r": "", "k": "", "g": "m", "t": {"en": ["TV news", "the news"], "ru": ["новости (по телевизору)", "выпуск новостей"]}, "pic": "television"},
+    {"id": "sito", "w": "il sito", "r": "", "k": "", "g": "m", "t": {"en": ["website", "site"], "ru": ["сайт"]}, "pic": "computer"},
+    {"id": "internet", "w": "internet", "r": "", "k": "", "g": "", "t": {"en": ["internet"], "ru": ["интернет"]}, "pic": ""},
+    {"id": "messaggio", "w": "il messaggio", "r": "", "k": "", "g": "m", "t": {"en": ["message", "text"], "ru": ["сообщение"]}, "pic": ""},
+    {"id": "commento", "w": "il commento", "r": "", "k": "", "g": "m", "t": {"en": ["comment"], "ru": ["комментарий"]}, "pic": ""},
+    {"id": "social", "w": "i social", "r": "", "k": "", "g": "pl", "t": {"en": ["social media"], "ru": ["соцсети"]}, "pic": ""},
+    {"id": "fonte", "w": "la fonte", "r": "", "k": "", "g": "f", "t": {"en": ["source"], "ru": ["источник"]}, "pic": ""},
+    {"id": "scaricare", "w": "scaricare", "r": "", "k": "", "g": "", "t": {"en": ["to download"], "ru": ["скачивать"]}, "pic": ""},
+    {"id": "condividere", "w": "condividere", "r": "", "k": "", "g": "", "t": {"en": ["to share"], "ru": ["делиться", "репостить"]}, "pic": ""},
+    {"id": "pubblicare", "w": "pubblicare", "r": "", "k": "", "g": "", "t": {"en": ["to publish", "to post"], "ru": ["публиковать", "выкладывать"]}, "pic": ""},
+    {"id": "informarsi", "w": "informarsi", "r": "", "k": "", "g": "", "t": {"en": ["to keep informed", "to find out"], "ru": ["узнавать", "следить за новостями"]}, "pic": ""},
+    {"id": "falso", "w": "falso", "r": "", "k": "", "g": "", "t": {"en": ["false", "fake"], "ru": ["ложный", "фальшивый"]}, "pic": ""},
+    {"id": "informazione", "w": "l'informazione", "r": "", "k": "", "g": "f", "t": {"en": ["information"], "ru": ["информация"]}, "pic": ""},
+    {"id": "cronaca", "w": "la cronaca", "r": "", "k": "", "g": "f", "t": {"en": ["news report", "local news"], "ru": ["хроника", "новости"]}, "pic": ""},
+    {"id": "cronaca_nera", "w": "la cronaca nera", "r": "", "k": "", "g": "f", "t": {"en": ["crime news"], "ru": ["криминальная хроника"]}, "pic": ""},
+    {"id": "attualita", "w": "l'attualità", "r": "", "k": "", "g": "f", "t": {"en": ["current affairs"], "ru": ["текущие события", "актуальные новости"]}, "pic": ""},
+    {"id": "quotidiano", "w": "il quotidiano", "r": "", "k": "", "g": "m", "t": {"en": ["daily newspaper"], "ru": ["ежедневная газета"]}, "pic": "newspaper"},
+    {"id": "settimanale", "w": "il settimanale", "r": "", "k": "", "g": "m", "t": {"en": ["weekly magazine"], "ru": ["еженедельник"]}, "pic": ""},
+    {"id": "conduttore", "w": "il / la conduttore", "r": "", "k": "", "g": "m", "t": {"en": ["presenter", "host"], "ru": ["ведущий"]}, "pic": "tv_presenter"},
+    {"id": "canale", "w": "il canale", "r": "", "k": "", "g": "m", "t": {"en": ["channel"], "ru": ["канал"]}, "pic": ""},
+    {"id": "puntata", "w": "la puntata", "r": "", "k": "", "g": "f", "t": {"en": ["episode"], "ru": ["серия", "выпуск"]}, "pic": ""},
+    {"id": "diretta", "w": "la diretta", "r": "", "k": "", "g": "f", "t": {"en": ["live broadcast"], "ru": ["прямой эфир", "трансляция"]}, "pic": ""},
+    {"id": "trasmissione", "w": "la trasmissione", "r": "", "k": "", "g": "f", "t": {"en": ["programme", "broadcast"], "ru": ["передача", "трансляция"]}, "pic": ""},
+    {"id": "pubblico", "w": "il pubblico", "r": "", "k": "", "g": "m", "t": {"en": ["audience", "public"], "ru": ["публика", "аудитория"]}, "pic": ""},
+    {"id": "spettatore", "w": "lo spettatore", "r": "", "k": "", "g": "m", "t": {"en": ["viewer", "spectator"], "ru": ["зритель"]}, "pic": "spectator"},
+    {"id": "ascoltatore", "w": "l'ascoltatore", "r": "", "k": "", "g": "m", "t": {"en": ["listener"], "ru": ["слушатель"]}, "pic": ""},
+    {"id": "spot", "w": "lo spot", "r": "", "k": "", "g": "m", "t": {"en": ["advert", "commercial"], "ru": ["рекламный ролик"]}, "pic": ""},
+    {"id": "ultime_notizie", "w": "le ultime notizie", "r": "", "k": "", "g": "pl", "t": {"en": ["latest news"], "ru": ["последние новости"]}, "pic": ""},
+    {"id": "notiziario", "w": "il notiziario", "r": "", "k": "", "g": "m", "t": {"en": ["news bulletin"], "ru": ["выпуск новостей"]}, "pic": ""},
+    {"id": "blog", "w": "il blog", "r": "", "k": "", "g": "m", "t": {"en": ["blog"], "ru": ["блог"]}, "pic": ""},
+    {"id": "influencer", "w": "l'influencer", "r": "", "k": "", "g": "m", "t": {"en": ["influencer"], "ru": ["блогер", "инфлюенсер"]}, "pic": "influencer"},
+    {"id": "profilo", "w": "il profilo", "r": "", "k": "", "g": "m", "t": {"en": ["profile"], "ru": ["профиль"]}, "pic": ""},
+    {"id": "post", "w": "il post", "r": "", "k": "", "g": "m", "t": {"en": ["post"], "ru": ["пост", "публикация"]}, "pic": ""},
+    {"id": "piattaforma", "w": "la piattaforma", "r": "", "k": "", "g": "f", "t": {"en": ["platform"], "ru": ["платформа"]}, "pic": "platform"},
+    {"id": "applicazione", "w": "l'applicazione", "r": "", "k": "", "g": "f", "t": {"en": ["app", "application"], "ru": ["приложение"]}, "pic": "app"},
+    {"id": "motore_di_ricerca", "w": "il motore di ricerca", "r": "", "k": "", "g": "m", "t": {"en": ["search engine"], "ru": ["поисковик", "поисковая система"]}, "pic": "search_engine"},
+    {"id": "connessione", "w": "la connessione", "r": "", "k": "", "g": "f", "t": {"en": ["connection"], "ru": ["соединение", "подключение"]}, "pic": ""},
+    {"id": "account", "w": "l'account", "r": "", "k": "", "g": "m", "t": {"en": ["account"], "ru": ["аккаунт", "учётная запись"]}, "pic": ""},
+    {"id": "utente", "w": "l'utente", "r": "", "k": "", "g": "m", "t": {"en": ["user"], "ru": ["пользователь"]}, "pic": ""},
+    {"id": "link", "w": "il link", "r": "", "k": "", "g": "m", "t": {"en": ["link"], "ru": ["ссылка"]}, "pic": ""},
+    {"id": "pagina_web", "w": "la pagina web", "r": "", "k": "", "g": "f", "t": {"en": ["web page"], "ru": ["веб-страница"]}, "pic": "computer"},
+    {"id": "video", "w": "il video", "r": "", "k": "", "g": "m", "t": {"en": ["video"], "ru": ["видео"]}, "pic": ""},
+    {"id": "podcast", "w": "il podcast", "r": "", "k": "", "g": "m", "t": {"en": ["podcast"], "ru": ["подкаст"]}, "pic": "podcast"},
+    {"id": "streaming", "w": "lo streaming", "r": "", "k": "", "g": "m", "t": {"en": ["streaming"], "ru": ["стриминг", "онлайн-трансляция"]}, "pic": ""},
+    {"id": "chat", "w": "la chat", "r": "", "k": "", "g": "f", "t": {"en": ["chat"], "ru": ["чат", "переписка"]}, "pic": "chat_bubbles"},
+    {"id": "email", "w": "l'email", "r": "", "k": "", "g": "f", "t": {"en": ["email"], "ru": ["электронное письмо", "имейл"]}, "pic": ""},
+    {"id": "newsletter", "w": "la newsletter", "r": "", "k": "", "g": "f", "t": {"en": ["newsletter"], "ru": ["рассылка"]}, "pic": ""},
+    {"id": "spam", "w": "lo spam", "r": "", "k": "", "g": "m", "t": {"en": ["spam"], "ru": ["спам"]}, "pic": ""},
+    {"id": "virus", "w": "il virus", "r": "", "k": "", "g": "m", "t": {"en": ["virus"], "ru": ["вирус"]}, "pic": "virus"},
+    {"id": "privacy", "w": "la privacy", "r": "", "k": "", "g": "f", "t": {"en": ["privacy"], "ru": ["конфиденциальность", "личная жизнь"]}, "pic": ""},
+    {"id": "fake_news", "w": "le fake news", "r": "", "k": "", "g": "pl", "t": {"en": ["fake news"], "ru": ["фейковые новости", "фейки"]}, "pic": ""},
+    {"id": "disinformazione", "w": "la disinformazione", "r": "", "k": "", "g": "f", "t": {"en": ["disinformation"], "ru": ["дезинформация"]}, "pic": ""},
+    {"id": "portatile", "w": "il portatile", "r": "", "k": "", "g": "m", "t": {"en": ["laptop"], "ru": ["ноутбук"]}, "pic": "laptop"},
+    {"id": "tablet", "w": "il tablet", "r": "", "k": "", "g": "m", "t": {"en": ["tablet"], "ru": ["планшет"]}, "pic": "medicine"},
+    {"id": "tastiera", "w": "la tastiera", "r": "", "k": "", "g": "f", "t": {"en": ["keyboard"], "ru": ["клавиатура"]}, "pic": "keyboard"},
+    {"id": "stampa", "w": "la stampa", "r": "", "k": "", "g": "f", "t": {"en": ["the press", "printing"], "ru": ["пресса", "печать"]}, "pic": ""},
+    {"id": "liberta_di_stampa", "w": "la libertà di stampa", "r": "", "k": "", "g": "f", "t": {"en": ["freedom of the press"], "ru": ["свобода печати"]}, "pic": ""},
+    {"id": "cronista", "w": "il / la cronista", "r": "", "k": "", "g": "m", "t": {"en": ["reporter"], "ru": ["репортёр", "корреспондент"]}, "pic": "reporter"},
+    {"id": "sondaggio", "w": "il sondaggio", "r": "", "k": "", "g": "m", "t": {"en": ["poll", "survey"], "ru": ["опрос"]}, "pic": ""},
+    {"id": "abbonato", "w": "l'abbonato", "r": "", "k": "", "g": "m", "t": {"en": ["subscriber"], "ru": ["подписчик"]}, "pic": ""},
+    {"id": "navigare", "w": "navigare", "r": "", "k": "", "g": "", "t": {"en": ["to browse", "to surf"], "ru": ["сидеть в интернете", "путешествовать по сети"]}, "pic": "surfing"},
+    {"id": "cliccare", "w": "cliccare", "r": "", "k": "", "g": "", "t": {"en": ["to click"], "ru": ["кликать", "нажимать"]}, "pic": ""},
+    {"id": "digitare", "w": "digitare", "r": "", "k": "", "g": "", "t": {"en": ["to type"], "ru": ["набирать", "вводить"]}, "pic": ""},
+    {"id": "accedere", "w": "accedere", "r": "", "k": "", "g": "", "t": {"en": ["to log in", "to access"], "ru": ["войти", "получить доступ"]}, "pic": ""},
+    {"id": "registrarsi", "w": "registrarsi", "r": "", "k": "", "g": "", "t": {"en": ["to sign up", "to register"], "ru": ["зарегистрироваться"]}, "pic": ""},
+    {"id": "postare", "w": "postare", "r": "", "k": "", "g": "", "t": {"en": ["to post"], "ru": ["выкладывать", "постить"]}, "pic": ""},
+    {"id": "caricare", "w": "caricare", "r": "", "k": "", "g": "", "t": {"en": ["to upload", "to load"], "ru": ["загружать", "выкладывать"]}, "pic": ""},
+    {"id": "aggiornare", "w": "aggiornare", "r": "", "k": "", "g": "", "t": {"en": ["to update"], "ru": ["обновлять"]}, "pic": ""},
+    {"id": "noltrare", "w": "inoltrare", "r": "", "k": "", "g": "", "t": {"en": ["to forward"], "ru": ["переслать"]}, "pic": ""},
+    {"id": "commentare", "w": "commentare", "r": "", "k": "", "g": "", "t": {"en": ["to comment"], "ru": ["комментировать"]}, "pic": ""},
+    {"id": "bloccare", "w": "bloccare", "r": "", "k": "", "g": "", "t": {"en": ["to block"], "ru": ["блокировать", "заблокировать"]}, "pic": ""},
+    {"id": "segnalare", "w": "segnalare", "r": "", "k": "", "g": "", "t": {"en": ["to report", "to point out"], "ru": ["пожаловаться", "сообщить"]}, "pic": ""},
+    {"id": "disiscriversi", "w": "disiscriversi", "r": "", "k": "", "g": "", "t": {"en": ["to unsubscribe"], "ru": ["отписаться"]}, "pic": "", "f": ["disiscritto"]},
+    {"id": "salvare", "w": "salvare", "r": "", "k": "", "g": "", "t": {"en": ["to save"], "ru": ["сохранять"]}, "pic": ""},
+    {"id": "trasmettere", "w": "trasmettere", "r": "", "k": "", "g": "", "t": {"en": ["to broadcast", "to transmit"], "ru": ["транслировать", "передавать"]}, "pic": "", "f": ["trasmessa"]},
+    {"id": "ntervistare", "w": "intervistare", "r": "", "k": "", "g": "", "t": {"en": ["to interview"], "ru": ["брать интервью"]}, "pic": ""},
+    {"id": "annunciare", "w": "annunciare", "r": "", "k": "", "g": "", "t": {"en": ["to announce"], "ru": ["объявлять"]}, "pic": ""},
+    {"id": "diffondere", "w": "diffondere", "r": "", "k": "", "g": "", "t": {"en": ["to spread"], "ru": ["распространять"]}, "pic": ""},
+    {"id": "riportare", "w": "riportare", "r": "", "k": "", "g": "", "t": {"en": ["to report", "to bring back"], "ru": ["сообщать", "передавать"]}, "pic": ""},
+    {"id": "criticare", "w": "criticare", "r": "", "k": "", "g": "", "t": {"en": ["to criticize"], "ru": ["критиковать"]}, "pic": ""},
+    {"id": "nformare", "w": "informare", "r": "", "k": "", "g": "", "t": {"en": ["to inform"], "ru": ["информировать", "сообщать"]}, "pic": ""},
+    {"id": "tenersi_informato", "w": "tenersi informato", "r": "", "k": "", "g": "", "t": {"en": ["to keep informed"], "ru": ["быть в курсе"]}, "pic": ""},
+    {"id": "andare_in_onda", "w": "andare in onda", "r": "", "k": "", "g": "", "t": {"en": ["to go on air", "to be broadcast"], "ru": ["выходить в эфир"]}, "pic": ""},
+    {"id": "diventare_virale", "w": "diventare virale", "r": "", "k": "", "g": "", "t": {"en": ["to go viral"], "ru": ["стать вирусным", "разлететься по сети"]}, "pic": ""},
+    {"id": "fare_zapping", "w": "fare zapping", "r": "", "k": "", "g": "", "t": {"en": ["to channel-hop"], "ru": ["щёлкать каналами", "переключать каналы"]}, "pic": ""},
+    {"id": "mettere_mi_piace", "w": "mettere mi piace", "r": "", "k": "", "g": "", "t": {"en": ["to like (a post)"], "ru": ["ставить лайк"]}, "pic": ""},
+    {"id": "online", "w": "online", "r": "", "k": "", "g": "", "t": {"en": ["online"], "ru": ["онлайн", "в сети"]}, "pic": ""},
+    {"id": "virale", "w": "virale", "r": "", "k": "", "g": "", "t": {"en": ["viral"], "ru": ["вирусный"]}, "pic": ""},
+    {"id": "aggiornato", "w": "aggiornato", "r": "", "k": "", "g": "", "t": {"en": ["up to date"], "ru": ["актуальный", "свежий"]}, "pic": ""},
+    {"id": "recente", "w": "recente", "r": "", "k": "", "g": "", "t": {"en": ["recent"], "ru": ["недавний"]}, "pic": ""},
+    {"id": "anonimo", "w": "anonimo", "r": "", "k": "", "g": "", "t": {"en": ["anonymous"], "ru": ["анонимный"]}, "pic": ""},
+    {"id": "privato", "w": "privato", "r": "", "k": "", "g": "", "t": {"en": ["private"], "ru": ["частный", "личный"]}, "pic": ""},
+    {"id": "nterattivo", "w": "interattivo", "r": "", "k": "", "g": "", "t": {"en": ["interactive"], "ru": ["интерактивный"]}, "pic": ""},
+    {"id": "gratuito", "w": "gratuito", "r": "", "k": "", "g": "", "t": {"en": ["free (of charge)"], "ru": ["бесплатный"]}, "pic": ""},
+    {"id": "mparziale", "w": "imparziale", "r": "", "k": "", "g": "", "t": {"en": ["impartial", "unbiased"], "ru": ["беспристрастный"]}, "pic": ""},
+    {"id": "n_diretta", "w": "in diretta", "r": "", "k": "", "g": "", "t": {"en": ["live"], "ru": ["в прямом эфире", "вживую"]}, "pic": ""},
+    {"id": "titolo_di_giornale", "w": "il titolo di giornale", "r": "", "k": "", "g": "m", "t": {"en": ["headline"], "ru": ["заголовок"]}, "pic": ""},
+    {"id": "emittente", "w": "l'emittente", "r": "", "k": "", "g": "f", "t": {"en": ["broadcaster"], "ru": ["телекомпания", "вещатель"]}, "pic": ""},
+    {"id": "fonte_attendibile", "w": "la fonte attendibile", "r": "", "k": "", "g": "f", "t": {"en": ["reliable source"], "ru": ["надёжный источник"]}, "pic": ""},
+    {"id": "commentatore", "w": "il commentatore", "r": "", "k": "", "g": "m", "t": {"en": ["commentator"], "ru": ["комментатор"]}, "pic": ""},
+    {"id": "censura_online", "w": "la censura online", "r": "", "k": "", "g": "f", "t": {"en": ["online censorship"], "ru": ["интернет-цензура"]}, "pic": ""},
+    {"id": "traffico", "w": "il traffico", "r": "", "k": "", "g": "m", "t": {"en": ["traffic"], "ru": ["движение", "пробки"]}, "pic": "traffic_jam"},
+    {"id": "inutile", "w": "inutile", "r": "", "k": "", "g": "", "t": {"en": ["useless"], "ru": ["бесполезный", "ненужный"]}, "pic": "", "f": ["inutili"]},
+    {"id": "fondamentale", "w": "fondamentale", "r": "", "k": "", "g": "", "t": {"en": ["fundamental", "essential"], "ru": ["основополагающий", "очень важный"]}, "pic": ""},
+    {"id": "la_democrazia", "w": "la democrazia", "r": "", "k": "", "g": "", "t": {"en": ["democracy"], "ru": ["демократия"]}, "pic": "", "f": ["democrazia"]},
+    {"id": "controllare", "w": "controllare", "r": "", "k": "", "g": "", "t": {"en": ["to check"], "ru": ["проверять"]}, "pic": "", "f": ["controlliamo"]}
+  ],
+  "grammar": [
+    {
+      "id": "si_impersonale",
+      "title": {
+        "en": "One, people, you: si + verb",
+        "ru": "Безличное si: «говорят», «здесь едят»"
+      },
+      "note": {
+        "en": "To talk about people in general, Italian uses si + the verb in the third person: Si dice che… (they say that…), Qui si parla italiano. If the verb has a plural object, the verb goes plural: Oggi si leggono meno giornali. With essere the adjective after it is plural: Quando si è giovani… Reflexive verbs can't have si twice, so si si becomes ci si: Ci si sveglia presto.",
+        "ru": "Чтобы говорить о людях вообще, итальянцы берут si + глагол в третьем лице: Si dice che… – «Говорят, что…», Qui si parla italiano – «Здесь говорят по-итальянски». Если при глаголе дополнение во множественном числе, глагол тоже во множественном: Oggi si leggono meno giornali – «Сейчас газет читают меньше». С essere прилагательное ставится во множественном числе: Quando si è giovani… – «Когда ты молод…». У возвратных глаголов двух si подряд быть не может, поэтому si si превращается в ci si: Ci si sveglia presto – «Встают рано»."
+      },
+      "table": [
+        [
+          "si + verbo (sing.)",
+          "Si dice che…"
+        ],
+        [
+          "si + verbo (pl.)",
+          "Si vendono giornali."
+        ],
+        [
+          "si è + aggettivo (pl.)",
+          "Si è contenti."
+        ],
+        [
+          "ci si + verbo riflessivo",
+          "Ci si informa online."
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Si dice che domani ci sarà uno sciopero.",
+          "t": {
+            "en": "They say there'll be a strike tomorrow.",
+            "ru": "Говорят, завтра будет забастовка."
+          }
+        },
+        {
+          "s": "Oggi si leggono le notizie soprattutto sul cellulare.",
+          "t": {
+            "en": "These days people mostly read the news on their phones.",
+            "ru": "Сейчас новости читают в основном с телефона."
+          }
+        },
+        {
+          "s": "Su internet non si sa mai cosa è vero.",
+          "t": {
+            "en": "On the internet you never know what's true.",
+            "ru": "В интернете никогда не знаешь, что правда."
+          }
+        },
+        {
+          "s": "Quando si è giovani, ci si informa sui social.",
+          "t": {
+            "en": "When you're young, you get your news from social media.",
+            "ru": "В молодости новости узнают из соцсетей."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "In Italia ___ molti caffè al giorno. (bere)",
+          "a": "si bevono",
+          "opts": [
+            "si bevono",
+            "si beve",
+            "si bevi"
+          ],
+          "t": {
+            "en": "In Italy people drink a lot of coffees a day.",
+            "ru": "В Италии пьют много кофе в день."
+          },
+          "why": {
+            "en": "plural object (molti caffè) → plural verb",
+            "ru": "дополнение во мн. ч. (molti caffè) → глагол во мн. ч."
+          }
+        },
+        {
+          "s": "Come ___ «news» in italiano?",
+          "a": "si dice",
+          "opts": [
+            "si dice",
+            "si dicono",
+            "dice si"
+          ],
+          "t": {
+            "en": "How do you say \"news\" in Italian?",
+            "ru": "Как по-итальянски «news»?"
+          },
+          "why": {
+            "en": "si + 3rd person singular",
+            "ru": "si + третье лицо ед. ч."
+          }
+        },
+        {
+          "s": "In questa edicola ___ giornali stranieri.",
+          "a": "si vendono",
+          "opts": [
+            "si vendono",
+            "si vende",
+            "vendono si"
+          ],
+          "t": {
+            "en": "This newsstand sells foreign newspapers.",
+            "ru": "В этом киоске продают иностранные газеты."
+          },
+          "why": {
+            "en": "giornali (pl.) → si vendono",
+            "ru": "giornali (мн. ч.) → si vendono"
+          }
+        },
+        {
+          "s": "Quando ___ stanchi, si legge male.",
+          "a": "si è",
+          "opts": [
+            "si è",
+            "si sono",
+            "ci si è"
+          ],
+          "t": {
+            "en": "When you're tired, you can't read properly.",
+            "ru": "Когда устаёшь, читать трудно."
+          },
+          "why": {
+            "en": "si è + plural adjective",
+            "ru": "si è + прилагательное во мн. ч."
+          }
+        },
+        {
+          "s": "La mattina ___ presto per andare al lavoro.",
+          "a": "ci si alza",
+          "opts": [
+            "ci si alza",
+            "si si alza",
+            "si alza"
+          ],
+          "t": {
+            "en": "In the morning people get up early to go to work.",
+            "ru": "Утром встают рано, чтобы идти на работу."
+          },
+          "why": {
+            "en": "reflexive: si si → ci si",
+            "ru": "возвратный глагол: si si → ci si"
+          }
+        },
+        {
+          "s": "Su questo sito ___ scaricare tanti libri.",
+          "a": "si possono",
+          "opts": [
+            "si possono",
+            "si puoi",
+            "si potete"
+          ],
+          "t": {
+            "en": "You can download lots of books from this site.",
+            "ru": "С этого сайта можно скачать много книг."
+          },
+          "why": {
+            "en": "libri (pl.) → si possono",
+            "ru": "libri (мн. ч.) → si possono"
+          }
+        },
+        {
+          "s": "In questo museo non ___ entrare con il cane.",
+          "a": "si può",
+          "opts": [
+            "si può",
+            "si possono",
+            "si puoi"
+          ],
+          "t": {
+            "en": "You can't go into this museum with a dog.",
+            "ru": "В этот музей нельзя с собакой."
+          },
+          "why": {
+            "en": "no plural object → si può",
+            "ru": "нет дополнения во мн. ч. → si può"
+          }
+        }
+      ]
+    },
+    {
+      "id": "discorso_indiretto",
+      "title": {
+        "en": "He said that…: reported speech",
+        "ru": "Косвенная речь: он сказал, что…"
+      },
+      "note": {
+        "en": "To report what someone said, use dire che, scrivere che, chiedere se. If the reporting verb is in the present (dice, scrive), the tenses stay as they were: «Sono stanco» → Dice che è stanco. If it is in the past (ha detto, diceva), the tenses move back: presente → imperfetto, passato prossimo → trapassato prossimo. Persons and words of time and place change too: io → lui, qui → lì, oggi → quel giorno, ieri → il giorno prima.",
+        "ru": "Чтобы передать чужие слова, говорят dire che, scrivere che, chiedere se. Если вводящий глагол в настоящем времени (dice, scrive), времена не меняются: «Sono stanco» → Dice che è stanco. Если в прошедшем (ha detto, diceva), времена сдвигаются назад: presente → imperfetto, passato prossimo → trapassato prossimo. Меняются и лица, и слова времени и места: io → lui, qui → lì, oggi → quel giorno, ieri → il giorno prima. В русском такого сдвига нет, поэтому за ним приходится следить."
+      },
+      "table": [
+        [
+          "«Sono stanco.»",
+          "Ha detto che era stanco."
+        ],
+        [
+          "«Ho letto l'articolo.»",
+          "Ha detto che aveva letto l'articolo."
+        ],
+        [
+          "«Vieni?»",
+          "Mi ha chiesto se venivo."
+        ],
+        [
+          "«Arrivo oggi.»",
+          "Ha detto che arrivava quel giorno."
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Il telegiornale dice che domani nevicherà.",
+          "t": {
+            "en": "The news says it'll snow tomorrow.",
+            "ru": "По новостям сказали, что завтра пойдёт снег."
+          }
+        },
+        {
+          "s": "Marco ha scritto che non poteva venire.",
+          "t": {
+            "en": "Marco wrote that he couldn't come.",
+            "ru": "Марко написал, что не сможет прийти."
+          }
+        },
+        {
+          "s": "La giornalista ha detto che aveva parlato con il sindaco.",
+          "t": {
+            "en": "The journalist said she had spoken to the mayor.",
+            "ru": "Журналистка сказала, что поговорила с мэром."
+          }
+        },
+        {
+          "s": "Mi hanno chiesto se usavo i social.",
+          "t": {
+            "en": "They asked me if I used social media.",
+            "ru": "Меня спросили, сижу ли я в соцсетях."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Anna dice che ___ stanca. (essere)",
+          "a": "è",
+          "opts": [
+            "è",
+            "era",
+            "sarà"
+          ],
+          "t": {
+            "en": "Anna says she's tired.",
+            "ru": "Анна говорит, что устала."
+          },
+          "why": {
+            "en": "dice (present) → no change",
+            "ru": "dice (настоящее) → время не меняется"
+          }
+        },
+        {
+          "s": "Ieri Anna ha detto che ___ stanca. (essere)",
+          "a": "era",
+          "opts": [
+            "era",
+            "è",
+            "sarà"
+          ],
+          "t": {
+            "en": "Yesterday Anna said she was tired.",
+            "ru": "Вчера Анна сказала, что устала."
+          },
+          "why": {
+            "en": "ha detto → presente becomes imperfetto",
+            "ru": "ha detto → presente становится imperfetto"
+          }
+        },
+        {
+          "s": "«Ho letto la notizia.» → Luca ha detto che ___ letto la notizia.",
+          "a": "aveva",
+          "opts": [
+            "aveva",
+            "ha",
+            "avrà"
+          ],
+          "t": {
+            "en": "Luca said he had read the news.",
+            "ru": "Лука сказал, что прочитал новость."
+          },
+          "why": {
+            "en": "passato prossimo → trapassato",
+            "ru": "passato prossimo → trapassato"
+          }
+        },
+        {
+          "s": "«Vieni alla festa?» → Mi ha chiesto ___ andavo alla festa.",
+          "a": "se",
+          "opts": [
+            "se",
+            "che",
+            "di"
+          ],
+          "t": {
+            "en": "He asked me if I was going to the party.",
+            "ru": "Он спросил, пойду ли я на праздник."
+          },
+          "why": {
+            "en": "yes/no question → chiedere se",
+            "ru": "общий вопрос → chiedere se"
+          }
+        },
+        {
+          "s": "«Lavoro da casa.» → Ha scritto che ___ da casa.",
+          "a": "lavorava",
+          "opts": [
+            "lavorava",
+            "lavoro",
+            "lavorerà"
+          ],
+          "t": {
+            "en": "She wrote that she worked from home.",
+            "ru": "Она написала, что работает из дома."
+          },
+          "why": {
+            "en": "ha scritto → imperfetto",
+            "ru": "ha scritto → imperfetto"
+          }
+        },
+        {
+          "s": "«Io non ci credo.» → Ha detto che ___ non ci credeva.",
+          "a": "lui",
+          "opts": [
+            "lui",
+            "io",
+            "tu"
+          ],
+          "t": {
+            "en": "He said he didn't believe it.",
+            "ru": "Он сказал, что не верит в это."
+          },
+          "why": {
+            "en": "io → lui",
+            "ru": "io → lui"
+          }
+        },
+        {
+          "s": "«Sono arrivati ieri.» → Ha detto che ___ arrivati il giorno prima.",
+          "a": "erano",
+          "opts": [
+            "erano",
+            "sono",
+            "avevano"
+          ],
+          "t": {
+            "en": "She said they had arrived the day before.",
+            "ru": "Она сказала, что они приехали накануне."
+          },
+          "why": {
+            "en": "sono arrivati → erano arrivati",
+            "ru": "sono arrivati → erano arrivati"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Ogni mattina leggo le notizie sul cellulare.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Every morning I read the news on my phone."
+        ],
+        "ru": [
+          "Каждое утро я читаю новости в телефоне."
+        ]
+      }
+    },
+    {
+      "s": "Mio nonno compra ancora il giornale tutti i giorni.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "My grandad still buys a newspaper every day."
+        ],
+        "ru": [
+          "Дедушка до сих пор каждый день покупает газету."
+        ]
+      }
+    },
+    {
+      "s": "Hai visto il telegiornale ieri sera?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Did you watch the news last night?"
+        ],
+        "ru": [
+          "Ты смотрел вчера вечером новости?"
+        ]
+      }
+    },
+    {
+      "s": "Non condividere una notizia se non conosci la fonte.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Don't share a story if you don't know the source."
+        ],
+        "ru": [
+          "Не делись новостью, если не знаешь, откуда она."
+        ]
+      }
+    },
+    {
+      "s": "Questo articolo è interessante, te lo mando subito.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "This article is interesting, I'll send it to you right away."
+        ],
+        "ru": [
+          "Интересная статья, сейчас тебе скину."
+        ]
+      }
+    },
+    {
+      "s": "Si dice che la notizia sia falsa.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "People say the story is fake."
+        ],
+        "ru": [
+          "Говорят, это фейк.",
+          "Говорят, что новость ложная."
+        ]
+      }
+    },
+    {
+      "s": "Ho scaricato una app per imparare l'italiano.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I've downloaded an app to learn Italian."
+        ],
+        "ru": [
+          "Я скачал приложение, чтобы учить итальянский."
+        ]
+      }
+    },
+    {
+      "s": "Mia sorella fa la giornalista per una rivista di viaggi.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "My sister is a journalist for a travel magazine."
+        ],
+        "ru": [
+          "Сестра работает журналисткой в журнале о путешествиях."
+        ]
+      }
+    },
+    {
+      "s": "Quante ore al giorno passi su internet?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "How many hours a day do you spend online?"
+        ],
+        "ru": [
+          "Сколько часов в день ты проводишь в интернете?"
+        ]
+      }
+    },
+    {
+      "s": "Ha pubblicato una foto e ha ricevuto cento commenti.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "She posted a photo and got a hundred comments."
+        ],
+        "ru": [
+          "Она выложила фото и получила сто комментариев."
+        ]
+      }
+    },
+    {
+      "s": "La sera in macchina ascolto sempre la radio.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "In the car in the evening I always listen to the radio."
+        ],
+        "ru": [
+          "Вечером в машине я всегда слушаю радио."
+        ]
+      }
+    },
+    {
+      "s": "Non tutto quello che si legge in rete è vero.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Not everything you read online is true."
+        ],
+        "ru": [
+          "Не всё, что пишут в интернете, правда."
+        ]
+      }
+    },
+    {
+      "s": "Preferisco informarmi su siti seri, non sui social.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I prefer to get my news from serious websites, not social media."
+        ],
+        "ru": [
+          "Я предпочитаю узнавать новости на серьёзных сайтах, а не в соцсетях."
+        ]
+      }
+    },
+    {
+      "s": "Il giornalista ha detto che c'era molto traffico.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The reporter said there was a lot of traffic."
+        ],
+        "ru": [
+          "Корреспондент сказал, что на дорогах пробки."
+        ]
+      }
+    },
+    {
+      "s": "Mi ha scritto un messaggio, ma non gli ho ancora risposto.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "He sent me a message, but I haven't replied yet."
+        ],
+        "ru": [
+          "Он написал мне сообщение, а я ещё не ответил."
+        ]
+      }
+    },
+    {
+      "s": "Stasera in televisione c'è un bel film italiano.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "There's a good Italian film on TV tonight."
+        ],
+        "ru": [
+          "Сегодня вечером по телевизору хороший итальянский фильм."
+        ]
+      }
+    },
+    {
+      "s": "Una volta si leggevano più giornali di oggi.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "People used to read more newspapers than they do today."
+        ],
+        "ru": [
+          "Раньше газеты читали больше, чем сейчас."
+        ]
+      }
+    },
+    {"s": "Ogni mattina leggo il quotidiano mentre faccio colazione.", "tok": [], "r": "", "alt": [], "t": {"en": ["Every morning I read the daily paper while I have breakfast."], "ru": ["Каждое утро за завтраком я читаю газету."]}},
+    {"s": "Non guardo più il telegiornale, mi informo online.", "tok": [], "r": "", "alt": [], "t": {"en": ["I don't watch the TV news any more, I keep informed online."], "ru": ["Я больше не смотрю новости по телевизору, узнаю всё в интернете."]}},
+    {"s": "La partita è trasmessa in diretta su un canale gratuito.", "tok": [], "r": "", "alt": [], "t": {"en": ["The match is broadcast live on a free channel."], "ru": ["Матч транслируют в прямом эфире на бесплатном канале."]}},
+    {"s": "Il programma va in onda ogni giovedì alle nove.", "tok": [], "r": "", "alt": [], "t": {"en": ["The show goes on air every Thursday at nine."], "ru": ["Передача выходит в эфир каждый четверг в девять."]}},
+    {"s": "Il suo video è diventato virale in poche ore.", "tok": [], "r": "", "alt": [], "t": {"en": ["His video went viral in a few hours."], "ru": ["Его видео разлетелось по сети за несколько часов."]}},
+    {"s": "Prima di condividere una notizia, controlla che la fonte sia attendibile.", "tok": [], "r": "", "alt": [], "t": {"en": ["Before sharing a news story, check that the source is reliable."], "ru": ["Прежде чем делиться новостью, проверь, надёжен ли источник."]}},
+    {"s": "Molte fake news si diffondono attraverso i social.", "tok": [], "r": "", "alt": [], "t": {"en": ["A lot of fake news spreads through social media."], "ru": ["Многие фейки распространяются через соцсети."]}},
+    {"s": "Per accedere devi prima registrarti con la tua email.", "tok": [], "r": "", "alt": [], "t": {"en": ["To log in you first have to sign up with your email."], "ru": ["Чтобы войти, сначала нужно зарегистрироваться по электронной почте."]}},
+    {"s": "Ho dimenticato la password del mio account.", "tok": [], "r": "", "alt": [], "t": {"en": ["I forgot my account password."], "ru": ["Я забыл пароль от своего аккаунта."]}},
+    {"s": "Mi sono disiscritto da tutte le newsletter inutili.", "tok": [], "r": "", "alt": [], "t": {"en": ["I unsubscribed from all the useless newsletters."], "ru": ["Я отписался от всех ненужных рассылок."]}},
+    {"s": "Ti ho inoltrato il link, l'hai ricevuto?", "tok": [], "r": "", "alt": [], "t": {"en": ["I forwarded you the link, did you get it?"], "ru": ["Я переслал тебе ссылку, ты получил?"]}},
+    {"s": "Ha caricato le foto delle vacanze sul suo profilo.", "tok": [], "r": "", "alt": [], "t": {"en": ["She uploaded her holiday photos to her profile."], "ru": ["Она выложила фотографии из отпуска в своём профиле."]}},
+    {"s": "Quando sono stanco faccio zapping senza guardare niente.", "tok": [], "r": "", "alt": [], "t": {"en": ["When I'm tired I channel-hop without watching anything."], "ru": ["Когда я устаю, я щёлкаю каналами и ничего толком не смотрю."]}},
+    {"s": "Secondo l'ultimo sondaggio, i giovani leggono sempre meno giornali.", "tok": [], "r": "", "alt": [], "t": {"en": ["According to the latest poll, young people read fewer and fewer newspapers."], "ru": ["Согласно последнему опросу, молодёжь читает газеты всё реже."]}},
+    {"s": "Ho segnalato quel commento perché era offensivo.", "tok": [], "r": "", "alt": [], "t": {"en": ["I reported that comment because it was offensive."], "ru": ["Я пожаловался на этот комментарий, потому что он был оскорбительным."]}},
+    {"s": "Il conduttore ha intervistato un famoso scrittore.", "tok": [], "r": "", "alt": [], "t": {"en": ["The presenter interviewed a famous writer."], "ru": ["Ведущий взял интервью у известного писателя."]}},
+    {"s": "È difficile trovare un giornalista davvero imparziale.", "tok": [], "r": "", "alt": [], "t": {"en": ["It's hard to find a truly impartial journalist."], "ru": ["Трудно найти по-настоящему беспристрастного журналиста."]}},
+    {"s": "Ascolto un podcast di attualità mentre vado al lavoro.", "tok": [], "r": "", "alt": [], "t": {"en": ["I listen to a current affairs podcast on my way to work."], "ru": ["По дороге на работу я слушаю подкаст о текущих событиях."]}},
+    {"s": "La connessione è lentissima, non riesco a caricare la pagina.", "tok": [], "r": "", "alt": [], "t": {"en": ["The connection is really slow, I can't load the page."], "ru": ["Интернет ужасно медленный, страница не грузится."]}},
+    {"s": "La libertà di stampa è fondamentale in una democrazia.", "tok": [], "r": "", "alt": [], "t": {"en": ["Freedom of the press is essential in a democracy."], "ru": ["Свобода печати – основа демократии."]}},
+    {"s": "Non mi piace che le app raccolgano i miei dati senza rispettare la privacy.", "tok": [], "r": "", "alt": [], "t": {"en": ["I don't like apps collecting my data without respecting privacy."], "ru": ["Мне не нравится, что приложения собирают мои данные, не уважая конфиденциальность."]}},
+    {"s": "Hai visto l'ultima puntata della serie?", "tok": [], "r": "", "alt": [], "t": {"en": ["Have you seen the latest episode of the series?"], "ru": ["Ты смотрел последнюю серию?"]}},
+    {"s": "Mi tengo informato leggendo le ultime notizie sul telefono.", "tok": [], "r": "", "alt": [], "t": {"en": ["I keep informed by reading the latest news on my phone."], "ru": ["Я слежу за новостями, читая их в телефоне."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Is it true?",
+      "ru": "Правда или нет?"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Hai letto? Dicono che il museo chiuderà per sempre!",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Have you seen? They say the museum is closing for good!",
+          "ru": "Ты видел? Говорят, музей закроется навсегда!"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Davvero? Dove l'hai letto?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Really? Where did you read that?",
+          "ru": "Правда? Где ты это прочитала?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Su un sito. L'ha condiviso mia cugina sui social.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "On a website. My cousin shared it on social media.",
+          "ru": "На каком-то сайте. Двоюродная сестра репостнула."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Mm… Che sito è? Sai qual è la fonte?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Hmm… What site is it? Do you know the source?",
+          "ru": "Хм… А что за сайт? Ты знаешь, откуда новость?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "No, ma c'è anche una foto del direttore.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "No, but there's a photo of the director too.",
+          "ru": "Нет, но там даже есть фото директора."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Una foto non basta. Su internet si dice di tutto…",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "A photo isn't enough. People say all sorts online…",
+          "ru": "Фото – ещё не доказательство. Мало ли что пишут в интернете…"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Allora che cosa dovrei fare?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "So what should I do?",
+          "ru": "И что же мне делать?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Controlliamo sul sito del museo o su un giornale serio.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Let's check the museum's website or a serious newspaper.",
+          "ru": "Давай проверим на сайте музея или в серьёзной газете."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Ecco il sito ufficiale… Dice che chiude solo ad agosto, per lavori.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Here's the official site… It says it's only closing in August, for building work.",
+          "ru": "Вот официальный сайт… Тут написано, что он закрывается только в августе, на ремонт."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Vedi? La notizia era vera solo a metà.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "See? The story was only half true.",
+          "ru": "Видишь? Новость оказалась правдой только наполовину."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Hai ragione. Lo scrivo subito a mia cugina.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "You're right. I'll tell my cousin straight away.",
+          "ru": "Ты прав. Сейчас же напишу сестре."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Brava! E prima di condividere, controlla sempre la fonte.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Well done! And before you share anything, always check the source.",
+          "ru": "Молодец! И прежде чем делиться, всегда проверяй источник."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Where did the story come from?",
+          "ru": "Откуда взялась новость?"
+        },
+        "opts": {
+          "en": [
+            "a website her cousin shared",
+            "the TV news",
+            "a newspaper"
+          ],
+          "ru": [
+            "с сайта, который репостнула её сестра",
+            "из выпуска новостей",
+            "из газеты"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What is actually true?",
+          "ru": "Что оказалось правдой?"
+        },
+        "opts": {
+          "en": [
+            "the museum closes in August for building work",
+            "the museum is closing for good",
+            "the director has left"
+          ],
+          "ru": [
+            "музей закрывается в августе на ремонт",
+            "музей закрывается навсегда",
+            "директор ушёл"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "A wolf in town", "ru": "Волк в городе"},
+    "names": ["Aldo", "Bobo"],
+    "lines": [
+      {"who": "text", "s": "Il nonno Aldo ha da poco un profilo sui social, e ne è molto orgoglioso.", "tok": [], "r": "", "t": {"en": "Grandpa Aldo recently got a social media profile, and he's very proud of it.", "ru": "Дедушка Альдо недавно завёл страницу в соцсетях и очень этим гордится."}},
+      {"who": "text", "s": "Una mattina ha visto nel parco un grande animale grigio e ha pubblicato subito una foto: «Un lupo in città!»", "tok": [], "r": "", "t": {"en": "One morning he saw a big grey animal in the park and immediately posted a photo: \"A wolf in town!\"", "ru": "Однажды утром он увидел в парке большого серого зверя и тут же выложил фото: «В городе волк!»"}},
+      {"who": "text", "s": "In un'ora il post è diventato virale: era in tutte le chat, sui siti e anche alla radio.", "tok": [], "r": "", "t": {"en": "Within an hour the post went viral: it was in every chat, on websites and even on the radio.", "ru": "За час пост разлетелся по сети: он был во всех чатах, на сайтах и даже по радио."}},
+      {"who": "text", "s": "Gli utenti scrivevano commenti come «Chiudete i bambini in casa!» e «L'ho visto anch'io!»", "tok": [], "r": "", "t": {"en": "Users wrote comments like \"Keep the children indoors!\" and \"I saw it too!\"", "ru": "Пользователи писали: «Не выпускайте детей из дома!» и «Я тоже его видел!»"}},
+      {"who": "text", "s": "Il pomeriggio è arrivata una giornalista del telegiornale per intervistare il nonno.", "tok": [], "r": "", "t": {"en": "In the afternoon a TV news reporter came to interview Grandpa.", "ru": "Днём приехала журналистка из новостей, чтобы взять у дедушки интервью."}},
+      {"who": "text", "s": "Mentre lui parlava in diretta, dal parco è arrivato il «lupo».", "tok": [], "r": "", "t": {"en": "While he was speaking live on air, the \"wolf\" came running from the park.", "ru": "Пока он говорил в прямом эфире, из парка примчался тот самый «волк»."}},
+      {"who": "text", "s": "Era Bobo, il grande cane grigio della signora del terzo piano.", "tok": [], "r": "", "t": {"en": "It was Bobo, the big grey dog belonging to the lady on the third floor.", "ru": "Это был Бобо, большой серый пёс соседки с третьего этажа."}},
+      {"who": "text", "s": "Bobo ha fatto festa a tutti, e anche la giornalista ha riso.", "tok": [], "r": "", "t": {"en": "Bobo greeted everyone happily, and even the reporter laughed.", "ru": "Бобо радостно бросался ко всем, и даже журналистка рассмеялась."}},
+      {"who": "text", "s": "La sera la notizia era diversa: «Il lupo della città? Un cane molto simpatico.»", "tok": [], "r": "", "t": {"en": "In the evening the news was different: \"The town's wolf? A very friendly dog.\"", "ru": "Вечером новость звучала уже иначе: «Городской волк? Очень дружелюбный пёс»."}},
+      {"who": "text", "s": "Da quel giorno il nonno, prima di pubblicare qualcosa, controlla sempre la fonte... e si mette gli occhiali.", "tok": [], "r": "", "t": {"en": "Since that day, before posting anything, Grandpa always checks the source... and puts on his glasses.", "ru": "С тех пор дедушка, прежде чем что-то выложить, всегда проверяет источник... и надевает очки."}}
+    ],
+    "questions": [
+      {"q": {"en": "What did Grandpa Aldo post?", "ru": "Что выложил дедушка Альдо?"}, "opts": {"en": ["A video of his cat", "A photo of a \"wolf\"", "An article about the park"], "ru": ["Видео со своим котом", "Фото «волка»", "Статью о парке"]}, "a": 1},
+      {"q": {"en": "What was the \"wolf\" really?", "ru": "Кем на самом деле был «волк»?"}, "opts": {"en": ["A neighbour's dog", "A fox", "A big cat"], "ru": ["Соседским псом", "Лисой", "Большой кошкой"]}, "a": 0},
+      {"q": {"en": "What does Grandpa do now before posting?", "ru": "Что дедушка теперь делает, прежде чем что-то выложить?"}, "opts": {"en": ["Asks his grandson", "Checks the source and puts on his glasses", "Calls the TV"], "ru": ["Спрашивает внука", "Проверяет источник и надевает очки", "Звонит на телевидение"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u25s1", "words": ["notizia", "ultime_notizie", "informazione", "articolo", "giornalista", "cronista", "titolo_di_giornale", "quotidiano", "settimanale", "rivista", "stampa", "liberta_di_stampa", "cronaca", "cronaca_nera", "attualita", "fonte", "ntervistare", "annunciare", "riportare", "informarsi", "nformare", "tenersi_informato", "aggiornato", "recente", "commentatore", "abbonato"], "grammar": ["discorso_indiretto"]},
+    {"key": "u25s2", "words": ["televisione", "radio", "telegiornale", "notiziario", "canale", "emittente", "conduttore", "trasmissione", "puntata", "diretta", "n_diretta", "andare_in_onda", "trasmettere", "pubblico", "spettatore", "ascoltatore", "fare_zapping", "podcast", "streaming", "video", "spot"], "grammar": []},
+    {"key": "u25s3", "words": ["internet", "sito", "pagina_web", "link", "motore_di_ricerca", "navigare", "cliccare", "digitare", "accedere", "registrarsi", "account", "utente", "connessione", "online", "portatile", "tablet", "tastiera", "applicazione", "scaricare", "caricare", "salvare", "aggiornare", "gratuito", "disiscriversi", "email", "newsletter", "controllare"], "grammar": ["si_impersonale"]},
+    {"key": "u25s4", "words": ["social", "piattaforma", "profilo", "post", "postare", "pubblicare", "condividere", "commento", "commentare", "mettere_mi_piace", "influencer", "blog", "chat", "messaggio", "noltrare", "bloccare", "diventare_virale", "virale", "nterattivo"], "grammar": []},
+    {"key": "u25s5", "words": ["falso", "fake_news", "disinformazione", "fonte_attendibile", "mparziale", "censura_online", "sondaggio", "diffondere", "criticare", "segnalare", "spam", "virus", "privacy", "privato", "anonimo", "traffico", "inutile", "fondamentale", "la_democrazia"], "grammar": []}
+  ]
+}

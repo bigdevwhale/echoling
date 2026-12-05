@@ -1,0 +1,962 @@
+{
+  "id": "u26",
+  "level": "B1",
+  "place": "park",
+  "title": {
+    "en": "The city and the environment",
+    "ru": "Город и экология"
+  },
+  "words": [
+    {"id": "ambiente", "w": "l'ambiente", "r": "", "k": "", "g": "m", "t": {"en": ["environment"], "ru": ["окружающая среда", "природа"]}, "pic": ""},
+    {"id": "inquinamento", "w": "l'inquinamento", "r": "", "k": "", "g": "m", "t": {"en": ["pollution"], "ru": ["загрязнение"]}, "pic": ""},
+    {"id": "rifiuti", "w": "i rifiuti", "r": "", "k": "", "g": "pl", "t": {"en": ["rubbish", "waste", "trash"], "ru": ["мусор", "отходы"]}, "pic": "rubbish_pile"},
+    {"id": "plastica", "w": "la plastica", "r": "", "k": "", "g": "f", "t": {"en": ["plastic"], "ru": ["пластик"]}, "pic": ""},
+    {"id": "vetro", "w": "il vetro", "r": "", "k": "", "g": "m", "t": {"en": ["glass"], "ru": ["стекло"]}, "pic": "glass"},
+    {"id": "cestino", "w": "il cestino", "r": "", "k": "", "g": "m", "t": {"en": ["bin", "litter bin"], "ru": ["урна", "мусорное ведро"]}, "pic": "trash_bin"},
+    {"id": "raccolta_differenziata", "w": "la raccolta differenziata", "r": "", "k": "", "g": "f", "t": {"en": ["recycling", "sorting rubbish"], "ru": ["раздельный сбор мусора", "сортировка мусора"]}, "pic": "recycling"},
+    {"id": "riciclare", "w": "riciclare", "r": "", "k": "", "g": "", "t": {"en": ["to recycle"], "ru": ["перерабатывать", "сдавать в переработку"]}, "pic": "recycling"},
+    {"id": "buttare", "w": "buttare", "r": "", "k": "", "g": "", "t": {"en": ["to throw away", "to throw"], "ru": ["выбрасывать", "бросать"]}, "pic": "trash_bin"},
+    {"id": "sprecare", "w": "sprecare", "r": "", "k": "", "g": "", "t": {"en": ["to waste"], "ru": ["тратить впустую"]}, "pic": ""},
+    {"id": "risparmiare", "w": "risparmiare", "r": "", "k": "", "g": "", "t": {"en": ["to save"], "ru": ["экономить", "беречь"]}, "pic": ""},
+    {"id": "energia", "w": "l'energia", "r": "", "k": "", "g": "f", "t": {"en": ["energy"], "ru": ["энергия"]}, "pic": ""},
+    {"id": "quartiere", "w": "il quartiere", "r": "", "k": "", "g": "m", "t": {"en": ["neighbourhood", "district"], "ru": ["район", "квартал"]}, "pic": ""},
+    {"id": "pista_ciclabile", "w": "la pista ciclabile", "r": "", "k": "", "g": "f", "t": {"en": ["cycle lane", "bike path"], "ru": ["велодорожка"]}, "pic": ""},
+    {"id": "rumore", "w": "il rumore", "r": "", "k": "", "g": "m", "t": {"en": ["noise"], "ru": ["шум"]}, "pic": ""},
+    {"id": "pulito", "w": "pulito", "r": "", "k": "", "g": "", "t": {"en": ["clean"], "ru": ["чистый"]}, "pic": ""},
+    {"id": "sporco", "w": "sporco", "r": "", "k": "", "g": "", "t": {"en": ["dirty"], "ru": ["грязный"]}, "pic": "dirty"},
+    {"id": "inquinare", "w": "inquinare", "r": "", "k": "", "g": "", "t": {"en": ["to pollute"], "ru": ["загрязнять"]}, "pic": ""},
+    {"id": "spegnere", "w": "spegnere", "r": "", "k": "", "g": "", "t": {"en": ["to switch off", "to turn off"], "ru": ["выключать", "гасить"]}, "pic": "", "f": ["spenga"]},
+    {"id": "ecologia", "w": "l'ecologia", "r": "", "k": "", "g": "f", "t": {"en": ["ecology"], "ru": ["экология"]}, "pic": ""},
+    {"id": "ambientalista", "w": "l'ambientalista", "r": "", "k": "", "g": "m", "t": {"en": ["environmentalist"], "ru": ["эколог", "защитник природы"]}, "pic": ""},
+    {"id": "degrado", "w": "il degrado", "r": "", "k": "", "g": "m", "t": {"en": ["decay", "neglect"], "ru": ["запустение", "упадок"]}, "pic": ""},
+    {"id": "smog", "w": "lo smog", "r": "", "k": "", "g": "m", "t": {"en": ["smog"], "ru": ["смог"]}, "pic": "smog"},
+    {"id": "gas_di_scarico", "w": "i gas di scarico", "r": "", "k": "", "g": "pl", "t": {"en": ["exhaust fumes"], "ru": ["выхлопные газы"]}, "pic": "exhaust_fumes"},
+    {"id": "effetto_serra", "w": "l'effetto serra", "r": "", "k": "", "g": "m", "t": {"en": ["greenhouse effect"], "ru": ["парниковый эффект"]}, "pic": ""},
+    {"id": "immondizia", "w": "l'immondizia", "r": "", "k": "", "g": "f", "t": {"en": ["rubbish", "garbage"], "ru": ["мусор"]}, "pic": "rubbish_pile"},
+    {"id": "spazzatura", "w": "la spazzatura", "r": "", "k": "", "g": "f", "t": {"en": ["rubbish", "trash"], "ru": ["мусор"]}, "pic": "rubbish_pile"},
+    {"id": "bidone", "w": "il bidone", "r": "", "k": "", "g": "m", "t": {"en": ["bin", "dustbin"], "ru": ["мусорный бак", "ведро"]}, "pic": "trash_bin"},
+    {"id": "cassonetto", "w": "il cassonetto", "r": "", "k": "", "g": "m", "t": {"en": ["street bin", "skip"], "ru": ["мусорный контейнер"]}, "pic": "trash_bin"},
+    {"id": "compost", "w": "il compost", "r": "", "k": "", "g": "m", "t": {"en": ["compost"], "ru": ["компост"]}, "pic": "compost"},
+    {"id": "discarica", "w": "la discarica", "r": "", "k": "", "g": "f", "t": {"en": ["landfill", "dump"], "ru": ["свалка"]}, "pic": "landfill"},
+    {"id": "imballaggio", "w": "l'imballaggio", "r": "", "k": "", "g": "m", "t": {"en": ["packaging"], "ru": ["упаковка"]}, "pic": ""},
+    {"id": "consumo", "w": "il consumo", "r": "", "k": "", "g": "m", "t": {"en": ["consumption"], "ru": ["потребление", "расход"]}, "pic": ""},
+    {"id": "spreco", "w": "lo spreco", "r": "", "k": "", "g": "m", "t": {"en": ["waste"], "ru": ["растрата", "расточительство"]}, "pic": ""},
+    {"id": "fonti_rinnovabili", "w": "le fonti rinnovabili", "r": "", "k": "", "g": "pl", "t": {"en": ["renewable sources"], "ru": ["возобновляемые источники"]}, "pic": ""},
+    {"id": "energia_solare", "w": "l'energia solare", "r": "", "k": "", "g": "f", "t": {"en": ["solar energy"], "ru": ["солнечная энергия"]}, "pic": "sun"},
+    {"id": "pannello_solare", "w": "il pannello solare", "r": "", "k": "", "g": "m", "t": {"en": ["solar panel"], "ru": ["солнечная панель"]}, "pic": "solar_panel"},
+    {"id": "pala_eolica", "w": "la pala eolica", "r": "", "k": "", "g": "f", "t": {"en": ["wind turbine"], "ru": ["ветряк", "ветрогенератор"]}, "pic": "wind_turbine"},
+    {"id": "bolletta", "w": "la bolletta", "r": "", "k": "", "g": "f", "t": {"en": ["bill (utility)"], "ru": ["счёт за коммунальные услуги"]}, "pic": "restaurant_bill"},
+    {"id": "mezzi_pubblici", "w": "i mezzi pubblici", "r": "", "k": "", "g": "pl", "t": {"en": ["public transport"], "ru": ["общественный транспорт"]}, "pic": "public_transport"},
+    {"id": "zona_pedonale", "w": "la zona pedonale", "r": "", "k": "", "g": "f", "t": {"en": ["pedestrian zone"], "ru": ["пешеходная зона"]}, "pic": "pedestrian_zone"},
+    {"id": "zona_a_traffico_limitato", "w": "la zona a traffico limitato", "r": "", "k": "", "g": "f", "t": {"en": ["restricted traffic zone"], "ru": ["зона ограниченного движения"]}, "pic": ""},
+    {"id": "car_sharing", "w": "il car sharing", "r": "", "k": "", "g": "m", "t": {"en": ["car sharing"], "ru": ["каршеринг"]}, "pic": ""},
+    {"id": "monopattino", "w": "il monopattino", "r": "", "k": "", "g": "m", "t": {"en": ["scooter", "e-scooter"], "ru": ["самокат"]}, "pic": "scooter"},
+    {"id": "bici_elettrica", "w": "la bici elettrica", "r": "", "k": "", "g": "f", "t": {"en": ["e-bike"], "ru": ["электровелосипед"]}, "pic": "e_bike"},
+    {"id": "auto_elettrica", "w": "l'auto elettrica", "r": "", "k": "", "g": "f", "t": {"en": ["electric car"], "ru": ["электромобиль"]}, "pic": "electric_car"},
+    {"id": "colonnina_di_ricarica", "w": "la colonnina di ricarica", "r": "", "k": "", "g": "f", "t": {"en": ["charging point"], "ru": ["зарядная станция"]}, "pic": ""},
+    {"id": "ingorgo", "w": "l'ingorgo", "r": "", "k": "", "g": "m", "t": {"en": ["traffic jam"], "ru": ["пробка"]}, "pic": "traffic_jam"},
+    {"id": "ora_di_punta", "w": "l'ora di punta", "r": "", "k": "", "g": "f", "t": {"en": ["rush hour"], "ru": ["час пик"]}, "pic": "traffic_jam"},
+    {"id": "verde_pubblico", "w": "il verde pubblico", "r": "", "k": "", "g": "m", "t": {"en": ["public green spaces"], "ru": ["городская зелень", "зелёные зоны"]}, "pic": ""},
+    {"id": "area_verde", "w": "l'area verde", "r": "", "k": "", "g": "f", "t": {"en": ["green area"], "ru": ["зелёная зона"]}, "pic": ""},
+    {"id": "aiuola", "w": "l'aiuola", "r": "", "k": "", "g": "f", "t": {"en": ["flowerbed"], "ru": ["клумба"]}, "pic": "flower_bed"},
+    {"id": "orto", "w": "l'orto", "r": "", "k": "", "g": "m", "t": {"en": ["vegetable garden"], "ru": ["огород"]}, "pic": "vegetable_garden"},
+    {"id": "lampione", "w": "il lampione", "r": "", "k": "", "g": "m", "t": {"en": ["street lamp"], "ru": ["фонарь"]}, "pic": "streetlight"},
+    {"id": "abitante", "w": "l'abitante", "r": "", "k": "", "g": "m", "t": {"en": ["inhabitant", "resident"], "ru": ["житель"]}, "pic": ""},
+    {"id": "amministrazione", "w": "l'amministrazione", "r": "", "k": "", "g": "f", "t": {"en": ["administration", "council"], "ru": ["администрация"]}, "pic": ""},
+    {"id": "qualita_della_vita", "w": "la qualità della vita", "r": "", "k": "", "g": "f", "t": {"en": ["quality of life"], "ru": ["качество жизни"]}, "pic": ""},
+    {"id": "sicurezza", "w": "la sicurezza", "r": "", "k": "", "g": "f", "t": {"en": ["safety", "security"], "ru": ["безопасность"]}, "pic": ""},
+    {"id": "criminalita", "w": "la criminalità", "r": "", "k": "", "g": "f", "t": {"en": ["crime"], "ru": ["преступность"]}, "pic": ""},
+    {"id": "pulizia", "w": "la pulizia", "r": "", "k": "", "g": "f", "t": {"en": ["cleanliness", "cleaning"], "ru": ["чистота", "уборка"]}, "pic": ""},
+    {"id": "inquinamento_acustico", "w": "l'inquinamento acustico", "r": "", "k": "", "g": "m", "t": {"en": ["noise pollution"], "ru": ["шумовое загрязнение"]}, "pic": ""},
+    {"id": "acqua_potabile", "w": "l'acqua potabile", "r": "", "k": "", "g": "f", "t": {"en": ["drinking water"], "ru": ["питьевая вода"]}, "pic": "water"},
+    {"id": "fontanella", "w": "la fontanella", "r": "", "k": "", "g": "f", "t": {"en": ["drinking fountain"], "ru": ["питьевой фонтанчик"]}, "pic": ""},
+    {"id": "rubinetto", "w": "il rubinetto", "r": "", "k": "", "g": "m", "t": {"en": ["tap", "faucet"], "ru": ["кран"]}, "pic": "tap"},
+    {"id": "condominio", "w": "il condominio", "r": "", "k": "", "g": "m", "t": {"en": ["apartment block"], "ru": ["многоквартирный дом"]}, "pic": "apartment_block"},
+    {"id": "cortile", "w": "il cortile", "r": "", "k": "", "g": "m", "t": {"en": ["courtyard"], "ru": ["двор"]}, "pic": "courtyard"},
+    {"id": "spazio_verde", "w": "lo spazio verde", "r": "", "k": "", "g": "m", "t": {"en": ["green space"], "ru": ["зелёное пространство"]}, "pic": "park"},
+    {"id": "proteggere", "w": "proteggere", "r": "", "k": "", "g": "", "t": {"en": ["to protect"], "ru": ["защищать"]}, "pic": "", "f": ["protetti"]},
+    {"id": "salvaguardare", "w": "salvaguardare", "r": "", "k": "", "g": "", "t": {"en": ["to safeguard"], "ru": ["оберегать", "сохранять"]}, "pic": ""},
+    {"id": "differenziare", "w": "differenziare", "r": "", "k": "", "g": "", "t": {"en": ["to sort (waste)"], "ru": ["сортировать"]}, "pic": "recycling"},
+    {"id": "gettare", "w": "gettare", "r": "", "k": "", "g": "", "t": {"en": ["to throw", "to throw away"], "ru": ["бросать", "выбрасывать"]}, "pic": "to_throw"},
+    {"id": "abbandonare", "w": "abbandonare", "r": "", "k": "", "g": "", "t": {"en": ["to abandon", "to dump"], "ru": ["бросать", "оставлять"]}, "pic": ""},
+    {"id": "consumare", "w": "consumare", "r": "", "k": "", "g": "", "t": {"en": ["to consume", "to use"], "ru": ["потреблять", "расходовать"]}, "pic": ""},
+    {"id": "riutilizzare", "w": "riutilizzare", "r": "", "k": "", "g": "", "t": {"en": ["to reuse"], "ru": ["использовать повторно"]}, "pic": ""},
+    {"id": "tutelare", "w": "tutelare", "r": "", "k": "", "g": "", "t": {"en": ["to protect"], "ru": ["охранять", "защищать"]}, "pic": ""},
+    {"id": "spostarsi", "w": "spostarsi", "r": "", "k": "", "g": "", "t": {"en": ["to get around", "to move"], "ru": ["передвигаться"]}, "pic": ""},
+    {"id": "circolare", "w": "circolare", "r": "", "k": "", "g": "", "t": {"en": ["to circulate", "to drive around"], "ru": ["ездить", "циркулировать"]}, "pic": ""},
+    {"id": "vietare", "w": "vietare", "r": "", "k": "", "g": "", "t": {"en": ["to ban", "to forbid"], "ru": ["запрещать"]}, "pic": ""},
+    {"id": "multare", "w": "multare", "r": "", "k": "", "g": "", "t": {"en": ["to fine"], "ru": ["штрафовать"]}, "pic": ""},
+    {"id": "sporcare", "w": "sporcare", "r": "", "k": "", "g": "", "t": {"en": ["to make dirty", "to litter"], "ru": ["пачкать", "мусорить"]}, "pic": ""},
+    {"id": "ricaricare", "w": "ricaricare", "r": "", "k": "", "g": "", "t": {"en": ["to recharge"], "ru": ["заряжать", "подзаряжать"]}, "pic": ""},
+    {"id": "trasformare", "w": "trasformare", "r": "", "k": "", "g": "", "t": {"en": ["to transform"], "ru": ["превращать", "преобразовывать"]}, "pic": ""},
+    {"id": "ristrutturare", "w": "ristrutturare", "r": "", "k": "", "g": "", "t": {"en": ["to renovate"], "ru": ["ремонтировать", "реконструировать"]}, "pic": ""},
+    {"id": "dare_il_buon_esempio", "w": "dare il buon esempio", "r": "", "k": "", "g": "", "t": {"en": ["to set a good example"], "ru": ["подавать хороший пример"]}, "pic": ""},
+    {"id": "fare_la_propria_parte", "w": "fare la propria parte", "r": "", "k": "", "g": "", "t": {"en": ["to do one's part"], "ru": ["вносить свой вклад"]}, "pic": ""},
+    {"id": "ecologico", "w": "ecologico", "r": "", "k": "", "g": "", "t": {"en": ["ecological", "eco-friendly"], "ru": ["экологичный", "экологический"]}, "pic": ""},
+    {"id": "nquinato", "w": "inquinato", "r": "", "k": "", "g": "", "t": {"en": ["polluted"], "ru": ["загрязнённый"]}, "pic": ""},
+    {"id": "vivibile", "w": "vivibile", "r": "", "k": "", "g": "", "t": {"en": ["liveable"], "ru": ["пригодный для жизни", "комфортный"]}, "pic": ""},
+    {"id": "trafficato", "w": "trafficato", "r": "", "k": "", "g": "", "t": {"en": ["busy (with traffic)"], "ru": ["оживлённый", "загруженный"]}, "pic": ""},
+    {"id": "caotico", "w": "caotico", "r": "", "k": "", "g": "", "t": {"en": ["chaotic"], "ru": ["хаотичный", "суматошный"]}, "pic": ""},
+    {"id": "pedonale", "w": "pedonale", "r": "", "k": "", "g": "", "t": {"en": ["pedestrian"], "ru": ["пешеходный"]}, "pic": "pedestrian"},
+    {"id": "rinnovabile", "w": "rinnovabile", "r": "", "k": "", "g": "", "t": {"en": ["renewable"], "ru": ["возобновляемый"]}, "pic": ""},
+    {"id": "usa_e_getta", "w": "usa e getta", "r": "", "k": "", "g": "", "t": {"en": ["disposable"], "ru": ["одноразовый"]}, "pic": "disposable"},
+    {"id": "riciclabile", "w": "riciclabile", "r": "", "k": "", "g": "", "t": {"en": ["recyclable"], "ru": ["перерабатываемый"]}, "pic": ""},
+    {"id": "biodegradabile", "w": "biodegradabile", "r": "", "k": "", "g": "", "t": {"en": ["biodegradable"], "ru": ["биоразлагаемый"]}, "pic": ""},
+    {"id": "elettrico", "w": "elettrico", "r": "", "k": "", "g": "", "t": {"en": ["electric"], "ru": ["электрический"]}, "pic": ""},
+    {"id": "urbano", "w": "urbano", "r": "", "k": "", "g": "", "t": {"en": ["urban"], "ru": ["городской"]}, "pic": ""},
+    {"id": "potabile", "w": "potabile", "r": "", "k": "", "g": "", "t": {"en": ["drinkable"], "ru": ["питьевой"]}, "pic": ""},
+    {"id": "degradato", "w": "degradato", "r": "", "k": "", "g": "", "t": {"en": ["run-down"], "ru": ["запущенный", "обветшалый"]}, "pic": ""},
+    {"id": "a_chilometro_zero", "w": "a chilometro zero", "r": "", "k": "", "g": "", "t": {"en": ["locally produced"], "ru": ["местного производства", "фермерский"]}, "pic": ""},
+    {"id": "ambientale", "w": "ambientale", "r": "", "k": "", "g": "", "t": {"en": ["environmental"], "ru": ["экологический", "природоохранный"]}, "pic": ""},
+    {"id": "riciclo", "w": "il riciclo", "r": "", "k": "", "g": "m", "t": {"en": ["recycling"], "ru": ["переработка"]}, "pic": "recycling"},
+    {"id": "borraccia", "w": "la borraccia", "r": "", "k": "", "g": "f", "t": {"en": ["water bottle", "flask"], "ru": ["бутылка для воды", "фляга"]}, "pic": "water_bottle"},
+    {"id": "sporcizia", "w": "la sporcizia", "r": "", "k": "", "g": "f", "t": {"en": ["dirt", "filth"], "ru": ["грязь"]}, "pic": ""},
+    {"id": "isola_ecologica", "w": "l'isola ecologica", "r": "", "k": "", "g": "f", "t": {"en": ["recycling centre"], "ru": ["пункт приёма отходов"]}, "pic": "recycling"},
+    {"id": "mobilita_sostenibile", "w": "la mobilità sostenibile", "r": "", "k": "", "g": "f", "t": {"en": ["sustainable mobility"], "ru": ["экологичный транспорт"]}, "pic": ""},
+    {"id": "residente", "w": "il / la residente", "r": "", "k": "", "g": "m", "t": {"en": ["resident"], "ru": ["житель"]}, "pic": ""},
+    {"id": "parco_giochi_pubblico", "w": "il parco giochi pubblico", "r": "", "k": "", "g": "m", "t": {"en": ["public playground"], "ru": ["общественная детская площадка"]}, "pic": ""},
+    {"id": "bosco_urbano", "w": "il bosco urbano", "r": "", "k": "", "g": "m", "t": {"en": ["urban forest"], "ru": ["городской лес"]}, "pic": ""},
+    {"id": "aria_pulita", "w": "l'aria pulita", "r": "", "k": "", "g": "f", "t": {"en": ["clean air"], "ru": ["чистый воздух"]}, "pic": ""},
+    {"id": "smettere", "w": "smettere", "r": "", "k": "", "g": "", "t": {"en": ["to stop", "to quit"], "ru": ["бросать", "переставать"]}, "pic": "", "f": ["smesso"]},
+    {"id": "ridurre", "w": "ridurre", "r": "", "k": "", "g": "", "t": {"en": ["to reduce", "to cut"], "ru": ["сокращать", "уменьшать"]}, "pic": "", "f": ["riducendo", "riduciamo"]},
+    {"id": "piuttosto", "w": "piuttosto", "r": "", "k": "", "g": "", "t": {"en": ["rather", "instead"], "ru": ["скорее", "лучше"]}, "pic": ""},
+    {"id": "frutta", "w": "la frutta", "r": "", "k": "", "g": "f", "t": {"en": ["fruit"], "ru": ["фрукты"]}, "pic": ""},
+    {"id": "firmare", "w": "firmare", "r": "", "k": "", "g": "", "t": {"en": ["to sign"], "ru": ["подписывать"]}, "pic": "", "f": ["firmare", "firmiamo"]},
+    {"id": "ognuno", "w": "ognuno", "r": "", "k": "", "g": "", "t": {"en": ["everyone", "each one"], "ru": ["каждый"]}, "pic": ""},
+    {"id": "l_adulto", "w": "l'adulto", "r": "", "k": "", "g": "", "t": {"en": ["adult"], "ru": ["взрослый"]}, "pic": "", "f": ["adulti"]},
+    {"id": "abbastanza", "w": "abbastanza", "r": "", "k": "", "g": "", "t": {"en": ["enough", "quite"], "ru": ["достаточно", "довольно"]}, "pic": ""},
+    {"id": "usare", "w": "usare", "r": "", "k": "", "g": "", "t": {"en": ["to use"], "ru": ["использовать", "пользоваться"]}, "pic": "", "f": ["usare", "usarla", "usata", "usi", "usiamo", "uso"]},
+    {"id": "culturale", "w": "culturale", "r": "", "k": "", "g": "", "t": {"en": ["cultural"], "ru": ["культурный"]}, "pic": ""},
+    {"id": "attento", "w": "attento", "r": "", "k": "", "g": "", "t": {"en": ["careful", "(attento!) watch out"], "ru": ["внимательный", "(attento!) осторожно"]}, "pic": ""},
+    {"id": "scriviamogli", "w": "scriviamogli", "r": "", "k": "", "g": "", "t": {"en": ["let's write to him / them"], "ru": ["давайте напишем ему / им"]}, "pic": ""},
+    {"id": "a_causa_di", "w": "a causa di", "r": "", "k": "", "g": "", "t": {"en": ["because of", "due to"], "ru": ["из-за", "по причине"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "periodo_ipotetico_reale",
+      "title": {
+        "en": "If it rains…: real conditions",
+        "ru": "Если пойдёт дождь…: реальное условие"
+      },
+      "note": {
+        "en": "For real, likely conditions use se + present, and put the result in the present, the future or the imperative: Se piove, prendo l'autobus. Se ricicliamo, ci saranno meno rifiuti. Se vedi un cestino, butta lì la carta. Italian often uses the future in both parts when the condition is in the future: Se verrai, ti farò vedere il parco. Don't use the conditional here – it's for imagined situations.",
+        "ru": "Для реальных, вполне возможных условий берут se + настоящее время, а результат – в настоящем, будущем или повелительном наклонении: Se piove, prendo l'autobus – «Если идёт дождь, я еду на автобусе». Se ricicliamo, ci saranno meno rifiuti. Se vedi un cestino, butta lì la carta. Когда условие относится к будущему, итальянцы часто ставят будущее время в обе части: Se verrai, ti farò vedere il parco. Condizionale здесь не нужен – он для воображаемых ситуаций."
+      },
+      "table": [
+        [
+          "se + presente",
+          "→ presente: Se piove, resto a casa."
+        ],
+        [
+          "se + presente",
+          "→ futuro: Se ricicliamo, ci saranno meno rifiuti."
+        ],
+        [
+          "se + presente",
+          "→ imperativo: Se hai tempo, vieni!"
+        ],
+        [
+          "se + futuro",
+          "→ futuro: Se verrai, sarò contento."
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Se prendi la bici, arrivi prima.",
+          "t": {
+            "en": "If you take the bike, you'll get there sooner.",
+            "ru": "На велосипеде доберёшься быстрее."
+          }
+        },
+        {
+          "s": "Se non ricicliamo, ci saranno sempre più rifiuti.",
+          "t": {
+            "en": "If we don't recycle, there'll be more and more rubbish.",
+            "ru": "Если не сортировать мусор, его будет всё больше."
+          }
+        },
+        {
+          "s": "Se vedi un cestino, butta lì la bottiglia.",
+          "t": {
+            "en": "If you see a bin, throw the bottle in it.",
+            "ru": "Увидишь урну – выброси туда бутылку."
+          }
+        },
+        {
+          "s": "Se domani c'è il sole, andiamo al parco in bici.",
+          "t": {
+            "en": "If it's sunny tomorrow, let's cycle to the park.",
+            "ru": "Если завтра будет солнце, поедем в парк на велосипедах."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Se ___ la luce, risparmi energia. (spegnere)",
+          "a": "spegni",
+          "opts": [
+            "spegni",
+            "spegneresti",
+            "spegnevi"
+          ],
+          "t": {
+            "en": "If you switch off the light, you save energy.",
+            "ru": "Выключаешь свет – экономишь энергию."
+          },
+          "why": {
+            "en": "real condition: se + presente",
+            "ru": "реальное условие: se + presente"
+          }
+        },
+        {
+          "s": "Se piove, ___ a casa. (noi, restare)",
+          "a": "restiamo",
+          "opts": [
+            "restiamo",
+            "resteremmo",
+            "restavamo"
+          ],
+          "t": {
+            "en": "If it rains, we'll stay at home.",
+            "ru": "Если пойдёт дождь, останемся дома."
+          },
+          "why": {
+            "en": "result in the present",
+            "ru": "результат в настоящем времени"
+          }
+        },
+        {
+          "s": "Se hai tempo, ___ a pulire il parco con noi! (venire)",
+          "a": "vieni",
+          "opts": [
+            "vieni",
+            "verresti",
+            "venivi"
+          ],
+          "t": {
+            "en": "If you've got time, come and clean the park with us!",
+            "ru": "Если будет время, приходи с нами убирать парк!"
+          },
+          "why": {
+            "en": "result as an imperative: vieni",
+            "ru": "результат – повеление: vieni"
+          }
+        },
+        {
+          "s": "Se ricicliamo la plastica, l'ambiente ___ più pulito.",
+          "a": "sarà",
+          "opts": [
+            "sarà",
+            "sarebbe",
+            "era"
+          ],
+          "t": {
+            "en": "If we recycle plastic, the environment will be cleaner.",
+            "ru": "Если сдавать пластик в переработку, природа станет чище."
+          },
+          "why": {
+            "en": "result in the future: sarà",
+            "ru": "результат в будущем: sarà"
+          }
+        },
+        {
+          "s": "Se ___ troppo traffico, prendo la metro.",
+          "a": "c'è",
+          "opts": [
+            "c'è",
+            "ci sarebbe",
+            "c'era"
+          ],
+          "t": {
+            "en": "If there's too much traffic, I take the metro.",
+            "ru": "Если пробки, я еду на метро."
+          },
+          "why": {
+            "en": "se + presente",
+            "ru": "se + presente"
+          }
+        },
+        {
+          "s": "Se non ___ l'acqua, ne avremo di più. (sprecare, noi)",
+          "a": "sprechiamo",
+          "opts": [
+            "sprechiamo",
+            "sprecheremmo",
+            "sprecavamo"
+          ],
+          "t": {
+            "en": "If we don't waste water, we'll have more of it.",
+            "ru": "Если не тратить воду впустую, её будет больше."
+          },
+          "why": {
+            "en": "se + presente; -care → -chiamo",
+            "ru": "se + presente; -care → -chiamo"
+          }
+        },
+        {
+          "s": "Se vai in centro, ___ la bici. (prendere)",
+          "a": "prendi",
+          "opts": [
+            "prendi",
+            "prenderesti",
+            "prendevi"
+          ],
+          "t": {
+            "en": "If you're going into town, take the bike.",
+            "ru": "Если едешь в центр, бери велосипед."
+          },
+          "why": {
+            "en": "result as an imperative: prendi",
+            "ru": "результат – повеление: prendi"
+          }
+        }
+      ]
+    },
+    {
+      "id": "imperativo_pronomi",
+      "title": {
+        "en": "Throw it away!: imperative with pronouns",
+        "ru": "Выброси его!: повелительное наклонение с местоимениями"
+      },
+      "note": {
+        "en": "With the tu, noi and voi imperative, pronouns are attached to the end of the verb: Buttalo! Mettiamola qui. Ditemelo. After the short forms da', fa', di', va', sta' the consonant of the pronoun doubles: dammi, fallo, dillo, vacci (but gli doesn't: dagli). In the negative tu form you can say non buttarlo or non lo buttare. With Lei the pronoun stays in front: Lo butti qui, per favore.",
+        "ru": "В повелительном наклонении для tu, noi и voi местоимения пишутся слитно в конце глагола: Buttalo! – «Выброси его!», Mettiamola qui – «Давай положим её сюда», Ditemelo – «Скажите мне это». После коротких форм da', fa', di', va', sta' согласная местоимения удваивается: dammi, fallo, dillo, vacci (кроме gli: dagli). В отрицании для tu можно сказать и non buttarlo, и non lo buttare. С Lei местоимение остаётся впереди: Lo butti qui, per favore."
+      },
+      "table": [
+        [
+          "butta + lo",
+          "buttalo"
+        ],
+        [
+          "metti + la",
+          "mettila"
+        ],
+        [
+          "da' + mi",
+          "dammi"
+        ],
+        [
+          "fa' + lo",
+          "fallo"
+        ],
+        [
+          "di' + mi + lo",
+          "dimmelo"
+        ],
+        [
+          "non buttare + lo",
+          "non buttarlo / non lo buttare"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Questa bottiglia è di vetro: mettila nel cestino giusto.",
+          "t": {
+            "en": "This bottle is glass: put it in the right bin.",
+            "ru": "Бутылка стеклянная – выброси её в нужный бак."
+          }
+        },
+        {
+          "s": "Hai una borsa di plastica? Non buttarla, usala ancora.",
+          "t": {
+            "en": "Got a plastic bag? Don't throw it away, use it again.",
+            "ru": "Есть пластиковый пакет? Не выбрасывай, пользуйся им дальше."
+          }
+        },
+        {
+          "s": "Se sai dov'è la pista ciclabile, dimmelo.",
+          "t": {
+            "en": "If you know where the cycle lane is, tell me.",
+            "ru": "Если знаешь, где велодорожка, подскажи."
+          }
+        },
+        {
+          "s": "Le chiavi della bici? Dammele, per favore.",
+          "t": {
+            "en": "The bike keys? Give them to me, please.",
+            "ru": "Ключи от велосипеда? Дай их мне, пожалуйста."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Questa carta è sporca: ___ nel cestino. (buttare + la)",
+          "a": "buttala",
+          "opts": [
+            "buttala",
+            "la butta",
+            "buttalo"
+          ],
+          "t": {
+            "en": "This paper is dirty: throw it in the bin.",
+            "ru": "Бумага грязная – выброси её в урну."
+          },
+          "why": {
+            "en": "tu imperative + la → buttala",
+            "ru": "повеление для tu + la → buttala"
+          }
+        },
+        {
+          "s": "Il vetro? ___ qui, per favore. (voi, mettere + lo)",
+          "a": "Mettetelo",
+          "opts": [
+            "Mettetelo",
+            "Lo mettete",
+            "Mettetela"
+          ],
+          "t": {
+            "en": "The glass? Put it here, please.",
+            "ru": "Стекло? Кладите сюда, пожалуйста."
+          },
+          "why": {
+            "en": "voi imperative + lo → mettetelo",
+            "ru": "повеление для voi + lo → mettetelo"
+          }
+        },
+        {
+          "s": "Hai la mia bottiglia? ___, per favore. (dare + mi + la)",
+          "a": "Dammela",
+          "opts": [
+            "Dammela",
+            "Damela",
+            "Mi dalla"
+          ],
+          "t": {
+            "en": "Have you got my bottle? Give it to me, please.",
+            "ru": "Моя бутылка у тебя? Дай её, пожалуйста."
+          },
+          "why": {
+            "en": "da' + me la → dammela",
+            "ru": "da' + me la → dammela (двойная m)"
+          }
+        },
+        {
+          "s": "La verità? ___ subito! (dire + mi + la)",
+          "a": "Dimmela",
+          "opts": [
+            "Dimmela",
+            "Dimela",
+            "Dillami"
+          ],
+          "t": {
+            "en": "The truth? Tell me right now!",
+            "ru": "Правду? Говори сейчас же!"
+          },
+          "why": {
+            "en": "di' + me la → dimmela",
+            "ru": "di' + me la → dimmela"
+          }
+        },
+        {
+          "s": "Le bottiglie? Non ___ nel cestino della carta!",
+          "a": "buttarle",
+          "opts": [
+            "buttarle",
+            "buttale",
+            "buttatele"
+          ],
+          "t": {
+            "en": "The bottles? Don't throw them in the paper bin!",
+            "ru": "Бутылки? Не бросай их в бак для бумаги!"
+          },
+          "why": {
+            "en": "negative tu: non + infinitive + pronoun",
+            "ru": "отрицание для tu: non + инфинитив + местоимение"
+          }
+        },
+        {
+          "s": "Signora, il sacchetto ___ lì, grazie. (Lei, mettere)",
+          "a": "lo metta",
+          "opts": [
+            "lo metta",
+            "mettilo",
+            "mettalo"
+          ],
+          "t": {
+            "en": "Madam, put the bag there, thank you.",
+            "ru": "Синьора, поставьте пакет туда, спасибо."
+          },
+          "why": {
+            "en": "Lei: pronoun before the verb",
+            "ru": "для Lei местоимение стоит перед глаголом"
+          }
+        },
+        {
+          "s": "Al parco? ___ insieme domenica! (noi, andare + ci)",
+          "a": "Andiamoci",
+          "opts": [
+            "Andiamoci",
+            "Vacci",
+            "Andateci"
+          ],
+          "t": {
+            "en": "To the park? Let's go there together on Sunday!",
+            "ru": "В парк? Давай сходим туда вместе в воскресенье!"
+          },
+          "why": {
+            "en": "noi imperative + ci → andiamoci",
+            "ru": "повеление для noi + ci → andiamoci"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Nel mio quartiere c'è troppo traffico e troppo rumore.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "There's too much traffic and noise in my neighbourhood."
+        ],
+        "ru": [
+          "У нас в районе слишком много машин и шума."
+        ]
+      }
+    },
+    {
+      "s": "La domenica l'aria in città è più pulita.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "On Sundays the air in town is cleaner."
+        ],
+        "ru": [
+          "По воскресеньям воздух в городе чище."
+        ]
+      }
+    },
+    {
+      "s": "Da noi la raccolta differenziata è obbligatoria.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Where we live, sorting your rubbish is compulsory."
+        ],
+        "ru": [
+          "У нас сортировать мусор обязательно."
+        ]
+      }
+    },
+    {
+      "s": "La plastica va nel cestino giallo, il vetro in quello verde.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Plastic goes in the yellow bin, glass in the green one."
+        ],
+        "ru": [
+          "Пластик – в жёлтый бак, стекло – в зелёный."
+        ]
+      }
+    },
+    {
+      "s": "Spegni la luce quando esci, così risparmiamo energia.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Switch off the light when you go out, so we save energy."
+        ],
+        "ru": [
+          "Выключай свет, когда выходишь, – так мы экономим энергию."
+        ]
+      }
+    },
+    {
+      "s": "Non buttare niente per strada, usa il cestino.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Don't throw anything in the street, use the bin."
+        ],
+        "ru": [
+          "Не бросай ничего на улице, для этого есть урна."
+        ]
+      }
+    },
+    {
+      "s": "Se andiamo in bici, inquiniamo molto meno.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "If we cycle, we pollute much less."
+        ],
+        "ru": [
+          "Если ездить на велосипеде, загрязнения гораздо меньше."
+        ]
+      }
+    },
+    {
+      "s": "Hanno fatto una nuova pista ciclabile lungo il fiume.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "They've built a new cycle lane along the river."
+        ],
+        "ru": [
+          "Вдоль реки сделали новую велодорожку."
+        ]
+      }
+    },
+    {
+      "s": "La sera il parco è sporco e nessuno lo pulisce.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "In the evening the park is dirty and nobody cleans it."
+        ],
+        "ru": [
+          "Вечером в парке грязно, и никто не убирает."
+        ]
+      }
+    },
+    {
+      "s": "Non sprecare l'acqua quando ti lavi i denti.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Don't waste water when you brush your teeth."
+        ],
+        "ru": [
+          "Не лей зря воду, когда чистишь зубы."
+        ]
+      }
+    },
+    {
+      "s": "L'inquinamento è il problema più grande della nostra città.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Pollution is our city's biggest problem."
+        ],
+        "ru": [
+          "Загрязнение – главная беда нашего города."
+        ]
+      }
+    },
+    {
+      "s": "Se ricicliamo il vetro, si risparmia molta energia.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "If we recycle glass, a lot of energy is saved."
+        ],
+        "ru": [
+          "Переработка стекла экономит много энергии."
+        ]
+      }
+    },
+    {
+      "s": "Bisogna che tutti facciano qualcosa per l'ambiente.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Everyone needs to do something for the environment."
+        ],
+        "ru": [
+          "Каждому нужно что-то делать для природы."
+        ]
+      }
+    },
+    {
+      "s": "Sabato puliamo il parco con i vicini, vieni anche tu?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "On Saturday we're cleaning the park with the neighbours – are you coming too?"
+        ],
+        "ru": [
+          "В субботу убираем парк с соседями, придёшь?"
+        ]
+      }
+    },
+    {
+      "s": "Le bottiglie di plastica? Mettile qui, le ricicliamo noi.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Plastic bottles? Put them here, we'll recycle them."
+        ],
+        "ru": [
+          "Пластиковые бутылки? Клади сюда, мы сдадим их в переработку."
+        ]
+      }
+    },
+    {
+      "s": "In centro si va meglio a piedi che in macchina.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "In the centre it's easier to get around on foot than by car."
+        ],
+        "ru": [
+          "По центру лучше ходить пешком, чем ездить на машине."
+        ]
+      }
+    },
+    {
+      "s": "Vorrei vivere in un quartiere con più alberi.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'd like to live in a neighbourhood with more trees."
+        ],
+        "ru": [
+          "Хотелось бы жить в районе, где побольше деревьев."
+        ]
+      }
+    },
+    {"s": "Nel mio quartiere fanno la raccolta differenziata porta a porta.", "tok": [], "r": "", "alt": [], "t": {"en": ["In my neighbourhood they collect sorted waste door to door."], "ru": ["В моём районе раздельный мусор собирают прямо от дверей."]}},
+    {"s": "L'umido va nel bidone marrone, la carta in quello blu.", "tok": [], "r": "", "alt": [], "t": {"en": ["Food waste goes in the brown bin, paper in the blue one."], "ru": ["Пищевые отходы – в коричневый бак, бумага – в синий."]}},
+    {"s": "Durante l'ora di punta il centro è sempre trafficato.", "tok": [], "r": "", "alt": [], "t": {"en": ["At rush hour the centre is always busy."], "ru": ["В час пик в центре всегда пробки."]}},
+    {"s": "Siamo rimasti bloccati in un ingorgo per un'ora.", "tok": [], "r": "", "alt": [], "t": {"en": ["We were stuck in a traffic jam for an hour."], "ru": ["Мы час простояли в пробке."]}},
+    {"s": "In città mi sposto in monopattino o con i mezzi pubblici.", "tok": [], "r": "", "alt": [], "t": {"en": ["In town I get around by scooter or by public transport."], "ru": ["По городу я передвигаюсь на самокате или на общественном транспорте."]}},
+    {"s": "Il comune ha trasformato la piazza in zona pedonale.", "tok": [], "r": "", "alt": [], "t": {"en": ["The council turned the square into a pedestrian zone."], "ru": ["Мэрия превратила площадь в пешеходную зону."]}},
+    {"s": "Chi abbandona i rifiuti per strada dovrebbe essere multato.", "tok": [], "r": "", "alt": [], "t": {"en": ["Anyone who dumps rubbish in the street should be fined."], "ru": ["Тех, кто бросает мусор на улице, нужно штрафовать."]}},
+    {"s": "Da quando ho i pannelli solari la bolletta è molto più bassa.", "tok": [], "r": "", "alt": [], "t": {"en": ["Since I've had solar panels the bill is much lower."], "ru": ["С тех пор как у меня солнечные панели, счета стали намного меньше."]}},
+    {"s": "Ho smesso di comprare bottiglie e uso sempre la borraccia.", "tok": [], "r": "", "alt": [], "t": {"en": ["I've stopped buying bottles and always use a water bottle."], "ru": ["Я перестал покупать бутылки и всегда ношу с собой свою."]}},
+    {"s": "L'acqua del rubinetto qui è potabile e buonissima.", "tok": [], "r": "", "alt": [], "t": {"en": ["The tap water here is drinkable and very good."], "ru": ["Вода из-под крана здесь питьевая и очень вкусная."]}},
+    {"s": "Bisogna ridurre gli imballaggi di plastica usa e getta.", "tok": [], "r": "", "alt": [], "t": {"en": ["We need to cut down on disposable plastic packaging."], "ru": ["Нужно сократить одноразовую пластиковую упаковку."]}},
+    {"s": "Ognuno deve fare la propria parte per proteggere l'ambiente.", "tok": [], "r": "", "alt": [], "t": {"en": ["Everyone has to do their part to protect the environment."], "ru": ["Каждый должен внести свой вклад в защиту природы."]}},
+    {"s": "Gli adulti dovrebbero dare il buon esempio ai bambini.", "tok": [], "r": "", "alt": [], "t": {"en": ["Adults should set a good example for children."], "ru": ["Взрослые должны подавать детям хороший пример."]}},
+    {"s": "Il centro storico è bello, ma la periferia è piuttosto degradata.", "tok": [], "r": "", "alt": [], "t": {"en": ["The historic centre is beautiful, but the outskirts are rather run-down."], "ru": ["Исторический центр красивый, а вот окраины довольно запущенные."]}},
+    {"s": "Nella zona a traffico limitato possono circolare solo i residenti.", "tok": [], "r": "", "alt": [], "t": {"en": ["Only residents can drive in the restricted traffic zone."], "ru": ["В зоне ограниченного движения могут ездить только жители."]}},
+    {"s": "Nel cortile del condominio abbiamo fatto un piccolo orto.", "tok": [], "r": "", "alt": [], "t": {"en": ["We made a small vegetable garden in the courtyard of our block."], "ru": ["Во дворе нашего дома мы разбили маленький огород."]}},
+    {"s": "Questa città è caotica, ma la qualità della vita è alta.", "tok": [], "r": "", "alt": [], "t": {"en": ["This city is chaotic, but the quality of life is high."], "ru": ["Город суматошный, но качество жизни высокое."]}},
+    {"s": "I gas di scarico delle auto sono la causa principale dello smog.", "tok": [], "r": "", "alt": [], "t": {"en": ["Car exhaust fumes are the main cause of smog."], "ru": ["Выхлопные газы машин – главная причина смога."]}},
+    {"s": "Non c'è abbastanza verde pubblico nel nostro quartiere.", "tok": [], "r": "", "alt": [], "t": {"en": ["There aren't enough green spaces in our neighbourhood."], "ru": ["В нашем районе мало зелени."]}},
+    {"s": "Preferisco comprare frutta e verdura a chilometro zero.", "tok": [], "r": "", "alt": [], "t": {"en": ["I prefer buying locally produced fruit and vegetables."], "ru": ["Я предпочитаю покупать фермерские овощи и фрукты."]}},
+    {"s": "Hanno ristrutturato la vecchia fabbrica e ora è un centro culturale.", "tok": [], "r": "", "alt": [], "t": {"en": ["They renovated the old factory and now it's a cultural centre."], "ru": ["Старую фабрику отремонтировали, и теперь там культурный центр."]}},
+    {"s": "Stasera vado a ricaricare l'auto elettrica alla colonnina sotto casa.", "tok": [], "r": "", "alt": [], "t": {"en": ["Tonight I'm going to charge the electric car at the charging point near my house."], "ru": ["Вечером поеду заряжать электромобиль на станции у дома."]}},
+    {"s": "Molti sacchetti oggi sono biodegradabili.", "tok": [], "r": "", "alt": [], "t": {"en": ["Many bags today are biodegradable."], "ru": ["Сегодня многие пакеты биоразлагаемые."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Cleaning up the park",
+      "ru": "Субботник в парке"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Ciao! Sei venuto per pulire il parco?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Hi! Have you come to help clean the park?",
+          "ru": "Привет! Ты пришёл убирать парк?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Sì, ho visto l'annuncio nel quartiere. Che cosa devo fare?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Yes, I saw the notice in the neighbourhood. What should I do?",
+          "ru": "Да, увидел объявление у нас в районе. Что мне делать?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Prendi questi guanti e un sacco. Se trovi della plastica, mettila qui.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Take these gloves and a bag. If you find any plastic, put it in here.",
+          "ru": "Возьми перчатки и мешок. Найдёшь пластик – клади сюда."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "E il vetro?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "And glass?",
+          "ru": "А стекло?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Il vetro mettilo in quel sacco verde. Attento, può tagliare!",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Put glass in that green bag. Careful, it can cut you!",
+          "ru": "Стекло – вон в тот зелёный мешок. Осторожно, можно порезаться!"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Quanti rifiuti… Ma chi butta tutto per terra?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "So much rubbish… Who throws everything on the ground?",
+          "ru": "Сколько мусора… Кто же всё это бросает на землю?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Purtroppo in tanti. La sera qui vengono molti ragazzi.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Lots of people, sadly. Lots of teenagers come here in the evening.",
+          "ru": "К сожалению, многие. Вечером сюда приходит много молодёжи."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Secondo me ci vorrebbero più cestini.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I think there should be more bins.",
+          "ru": "По-моему, здесь нужно больше урн."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Hai ragione. L'abbiamo scritto al comune, ma non ci hanno risposto.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "You're right. We wrote to the council about it, but they haven't replied.",
+          "ru": "Согласна. Мы писали об этом в мэрию, но нам не ответили."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Scriviamogli di nuovo, tutti insieme!",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Let's write to them again, all together!",
+          "ru": "Давайте напишем им ещё раз, все вместе!"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Buona idea! Se firmiamo in tanti, ci ascolteranno.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Good idea! If lots of us sign, they'll listen.",
+          "ru": "Хорошая мысль! Если подпишемся все, нас услышат."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Allora dammi un foglio: comincio io!",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Then give me a sheet of paper – I'll go first!",
+          "ru": "Тогда дай мне листок – я первый!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Where should the glass go?",
+          "ru": "Куда нужно класть стекло?"
+        },
+        "opts": {
+          "en": [
+            "in the green bag",
+            "in the plastic bag",
+            "in the bin by the gate"
+          ],
+          "ru": [
+            "в зелёный мешок",
+            "в мешок для пластика",
+            "в урну у входа"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What do they decide to do?",
+          "ru": "Что они решают сделать?"
+        },
+        "opts": {
+          "en": [
+            "write to the council again, all together",
+            "buy new bins themselves",
+            "close the park at night"
+          ],
+          "ru": [
+            "снова написать в мэрию, все вместе",
+            "самим купить новые урны",
+            "закрывать парк на ночь"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Marta's water bottle", "ru": "Бутылка Марты"},
+    "lines": [
+      {"who": "text", "s": "Nel nostro quartiere c'era un parco molto sporco.", "tok": [], "r": "", "t": {"en": "In our neighbourhood there was a very dirty park.", "ru": "В нашем районе был очень грязный парк."}},
+      {"who": "text", "s": "La gente buttava plastica e vetro sull'erba, anche se il cestino era lì vicino.", "tok": [], "r": "", "t": {"en": "People threw plastic and glass on the grass, even though the bin was right there.", "ru": "Люди бросали пластик и стекло прямо на траву, хотя урна стояла рядом."}},
+      {"who": "text", "s": "Marta, una bambina di dieci anni, ha deciso di fare la propria parte.", "tok": [], "r": "", "t": {"en": "Marta, a ten-year-old girl, decided to do her part.", "ru": "Марта, девочка десяти лет, решила внести свою лепту."}},
+      {"who": "text", "s": "Ogni giorno, dopo la scuola, raccoglieva i rifiuti e faceva la raccolta differenziata.", "tok": [], "r": "", "t": {"en": "Every day after school she picked up the rubbish and sorted it for recycling.", "ru": "Каждый день после школы она собирала мусор и раскладывала его по контейнерам."}},
+      {"who": "text", "s": "All'inizio gli adulti ridevano di lei.", "tok": [], "r": "", "t": {"en": "At first the adults laughed at her.", "ru": "Сначала взрослые над ней смеялись."}},
+      {"who": "text", "s": "Poi un vicino ha smesso di usare la macchina e ha cominciato ad andare in bici sulla pista ciclabile.", "tok": [], "r": "", "t": {"en": "Then a neighbour stopped using his car and started riding his bike on the cycle lane.", "ru": "Потом один сосед перестал ездить на машине и пересел на велосипед."}},
+      {"who": "text", "s": "Un'altra signora ha piantato un orto nel cortile del condominio.", "tok": [], "r": "", "t": {"en": "Another woman planted a vegetable garden in the courtyard of the building.", "ru": "Одна соседка разбила огород во дворе дома."}},
+      {"who": "text", "s": "Oggi il parco è pulito e nel quartiere ci sono meno macchine e meno smog.", "tok": [], "r": "", "t": {"en": "Today the park is clean, and there are fewer cars and less smog in the neighbourhood.", "ru": "Теперь парк чистый, а в районе меньше машин и смога."}},
+      {"who": "text", "s": "Marta, però, non è ancora contenta.", "tok": [], "r": "", "t": {"en": "Marta, however, is not satisfied yet.", "ru": "Но Марта пока не довольна."}},
+      {"who": "text", "s": "«Adesso dobbiamo smettere di comprare bottiglie di plastica», dice, e mostra a tutti la sua borraccia.", "tok": [], "r": "", "t": {"en": "\"Now we have to stop buying plastic bottles,\" she says, and shows everyone her water bottle.", "ru": "«Теперь надо перестать покупать пластиковые бутылки», – говорит она и показывает всем свою флягу."}}
+    ],
+    "questions": [
+      {"q": {"en": "What did Marta do after school?", "ru": "Что Марта делала после школы?"}, "opts": {"en": ["She picked up and sorted rubbish", "She rode her bike", "She planted a garden"], "ru": ["Собирала и сортировала мусор", "Каталась на велосипеде", "Сажала огород"]}, "a": 0},
+      {"q": {"en": "How did the adults react at first?", "ru": "Как сначала отнеслись к этому взрослые?"}, "opts": {"en": ["They helped her", "They laughed at her", "They were angry"], "ru": ["Помогали ей", "Смеялись над ней", "Сердились"]}, "a": 1},
+      {"q": {"en": "What does Marta want now?", "ru": "Чего Марта хочет теперь?"}, "opts": {"en": ["A new bin in the park", "More cycle lanes", "People to stop buying plastic bottles"], "ru": ["Новую урну в парке", "Больше велодорожек", "Чтобы люди перестали покупать пластиковые бутылки"]}, "a": 2}
+    ]
+  },
+  "sections": [
+    {"key": "u26s1", "words": ["quartiere", "condominio", "cortile", "abitante", "residente", "amministrazione", "rumore", "inquinamento_acustico", "lampione", "sicurezza", "criminalita", "pulizia", "sporcizia", "degrado", "degradato", "sporco", "sporcare", "pulito", "qualita_della_vita", "urbano", "caotico", "vivibile", "fontanella", "acqua_potabile", "potabile", "rubinetto", "ristrutturare", "firmare"], "grammar": []},
+    {"key": "u26s2", "words": ["trafficato", "ingorgo", "ora_di_punta", "mezzi_pubblici", "pista_ciclabile", "monopattino", "bici_elettrica", "auto_elettrica", "colonnina_di_ricarica", "ricaricare", "elettrico", "car_sharing", "zona_pedonale", "pedonale", "zona_a_traffico_limitato", "smog", "gas_di_scarico", "spostarsi", "circolare", "vietare", "multare", "mobilita_sostenibile", "scriviamogli"], "grammar": []},
+    {"key": "u26s3", "words": ["ambiente", "ambientale", "inquinamento", "inquinare", "nquinato", "effetto_serra", "ecologia", "ambientalista", "proteggere", "salvaguardare", "tutelare", "aria_pulita", "discarica", "abbandonare", "consumo", "consumare", "sprecare", "spreco"], "grammar": ["periodo_ipotetico_reale"]},
+    {"key": "u26s4", "words": ["rifiuti", "immondizia", "spazzatura", "plastica", "vetro", "imballaggio", "cestino", "bidone", "cassonetto", "isola_ecologica", "raccolta_differenziata", "differenziare", "riciclare", "riciclo", "riciclabile", "riutilizzare", "biodegradabile", "usa_e_getta", "buttare", "gettare", "compost", "borraccia", "energia", "risparmiare", "spegnere", "bolletta", "ridurre"], "grammar": ["imperativo_pronomi"]},
+    {"key": "u26s5", "words": ["verde_pubblico", "area_verde", "spazio_verde", "aiuola", "orto", "bosco_urbano", "parco_giochi_pubblico", "fonti_rinnovabili", "rinnovabile", "energia_solare", "pannello_solare", "pala_eolica", "a_chilometro_zero", "ecologico", "trasformare", "dare_il_buon_esempio", "fare_la_propria_parte", "smettere", "piuttosto", "frutta", "ognuno", "l_adulto", "abbastanza", "usare", "culturale", "attento", "a_causa_di"], "grammar": []}
+  ]
+}

@@ -1,0 +1,941 @@
+{
+  "id": "u44",
+  "level": "C1",
+  "place": "post",
+  "title": {
+    "en": "Politics and public life"
+  },
+  "words": [
+    {"id": "vlast", "w": "власть", "r": "vlast", "k": "", "g": "f", "t": {"en": ["power", "authorities"]}, "pic": ""},
+    {"id": "pravitelstvo", "w": "правительство", "r": "pravitelstvo", "k": "", "g": "n", "t": {"en": ["government"]}, "pic": ""},
+    {"id": "deputat", "w": "депутат", "r": "deputat", "k": "", "g": "m", "t": {"en": ["member of parliament", "deputy", "councillor"]}, "pic": ""},
+    {"id": "vybory", "w": "выборы", "r": "vybory", "k": "", "g": "pl", "t": {"en": ["election", "elections"]}, "pic": ""},
+    {"id": "izbiratel", "w": "избиратель", "r": "izbiratel", "k": "", "g": "m", "t": {"en": ["voter"]}, "pic": ""},
+    {"id": "partiya", "w": "партия", "r": "partiya", "k": "", "g": "f", "t": {"en": ["party (political)"]}, "pic": ""},
+    {"id": "oppozitsiya", "w": "оппозиция", "r": "oppozitsiya", "k": "", "g": "f", "t": {"en": ["opposition"]}, "pic": ""},
+    {"id": "zakonoproekt", "w": "законопроект", "r": "zakonoproekt", "k": "", "g": "m", "t": {"en": ["bill (draft law)"]}, "pic": ""},
+    {"id": "reforma", "w": "реформа", "r": "reforma", "k": "", "g": "f", "t": {"en": ["reform"]}, "pic": ""},
+    {"id": "korruptsiya", "w": "коррупция", "r": "korruptsiya", "k": "", "g": "f", "t": {"en": ["corruption"]}, "pic": ""},
+    {"id": "prozrachnost", "w": "прозрачность", "r": "prozrachnost", "k": "", "g": "f", "t": {"en": ["transparency"]}, "pic": ""},
+    {"id": "miting", "w": "митинг", "r": "miting", "k": "", "g": "m", "t": {"en": ["rally", "demonstration"]}, "pic": ""},
+    {"id": "petitsiya", "w": "петиция", "r": "petitsiya", "k": "", "g": "f", "t": {"en": ["petition"]}, "pic": ""},
+    {"id": "otstavka", "w": "отставка", "r": "otstavka", "k": "", "g": "f", "t": {"en": ["resignation"]}, "pic": ""},
+    {"id": "predvybornyy", "w": "предвыборный", "r": "predvybornyy", "k": "", "g": "", "t": {"en": ["election", "pre-election (campaign)"]}, "pic": ""},
+    {"id": "obshchestvennoe_mnenie", "w": "общественное мнение", "r": "obshchestvennoe mnenie", "k": "", "g": "n", "t": {"en": ["public opinion"]}, "pic": ""},
+    {"id": "grazhdanskoe_obshchestvo", "w": "гражданское общество", "r": "grazhdanskoe obshchestvo", "k": "", "g": "n", "t": {"en": ["civil society"]}, "pic": ""},
+    {"id": "mestnoe_samoupravlenie", "w": "местное самоуправление", "r": "mestnoe samoupravlenie", "k": "", "g": "n", "t": {"en": ["local government"]}, "pic": ""},
+    {"id": "byurokratiya", "w": "бюрократия", "r": "byurokratiya", "k": "", "g": "f", "t": {"en": ["bureaucracy", "red tape"]}, "pic": ""},
+    {"id": "politika", "w": "политика", "r": "politika", "k": "", "g": "f", "t": {"en": ["politics", "policy"]}, "pic": ""},
+    {"id": "politik", "w": "политик", "r": "politik", "k": "", "g": "m", "t": {"en": ["politician"]}, "pic": ""},
+    {"id": "politicheskiy", "w": "политический", "r": "politicheskiy", "k": "", "g": "", "t": {"en": ["political"]}, "pic": ""},
+    {"id": "gosudarstvo", "w": "государство", "r": "gosudarstvo", "k": "", "g": "n", "t": {"en": ["state"]}, "pic": ""},
+    {"id": "prezident", "w": "президент", "r": "prezident", "k": "", "g": "m", "t": {"en": ["president"]}, "pic": ""},
+    {"id": "premer_ministr", "w": "премьер-министр", "r": "premer-ministr", "k": "", "g": "m", "t": {"en": ["prime minister"]}, "pic": ""},
+    {"id": "ministr", "w": "министр", "r": "ministr", "k": "", "g": "m", "t": {"en": ["minister"]}, "pic": ""},
+    {"id": "gosudarstvennaya_duma", "w": "Государственная дума", "r": "Gosudarstvennaya duma", "k": "", "g": "f", "t": {"en": ["the State Duma"]}, "pic": ""},
+    {"id": "senator", "w": "сенатор", "r": "senator", "k": "", "g": "m", "t": {"en": ["senator"]}, "pic": ""},
+    {"id": "gubernator", "w": "губернатор", "r": "gubernator", "k": "", "g": "m", "t": {"en": ["governor"]}, "pic": ""},
+    {"id": "administratsiya", "w": "администрация", "r": "administratsiya", "k": "", "g": "f", "t": {"en": ["administration"]}, "pic": ""},
+    {"id": "vedomstvo", "w": "ведомство", "r": "vedomstvo", "k": "", "g": "n", "t": {"en": ["department", "agency"]}, "pic": ""},
+    {"id": "gossluzhashchiy", "w": "госслужащий", "r": "gossluzhashchiy", "k": "", "g": "m", "t": {"en": ["civil servant"]}, "pic": ""},
+    {"id": "gossluzhba", "w": "госслужба", "r": "gossluzhba", "k": "", "g": "f", "t": {"en": ["civil service"]}, "pic": ""},
+    {"id": "demokratiya", "w": "демократия", "r": "demokratiya", "k": "", "g": "f", "t": {"en": ["democracy"]}, "pic": ""},
+    {"id": "demokraticheskiy", "w": "демократический", "r": "demokraticheskiy", "k": "", "g": "", "t": {"en": ["democratic"]}, "pic": ""},
+    {"id": "avtoritarnyy", "w": "авторитарный", "r": "avtoritarnyy", "k": "", "g": "", "t": {"en": ["authoritarian"]}, "pic": ""},
+    {"id": "konstitutsionnyy", "w": "конституционный", "r": "konstitutsionnyy", "k": "", "g": "", "t": {"en": ["constitutional"]}, "pic": ""},
+    {"id": "razdelenie_vlastey", "w": "разделение властей", "r": "razdelenie vlastey", "k": "", "g": "n", "t": {"en": ["separation of powers"]}, "pic": ""},
+    {"id": "zakonodatelnaya_vlast", "w": "законодательная власть", "r": "zakonodatelnaya vlast", "k": "", "g": "f", "t": {"en": ["legislative power"]}, "pic": ""},
+    {"id": "ispolnitelnaya_vlast", "w": "исполнительная власть", "r": "ispolnitelnaya vlast", "k": "", "g": "f", "t": {"en": ["executive power"]}, "pic": ""},
+    {"id": "sudebnaya_vlast", "w": "судебная власть", "r": "sudebnaya vlast", "k": "", "g": "f", "t": {"en": ["judicial power"]}, "pic": ""},
+    {"id": "referendum", "w": "референдум", "r": "referendum", "k": "", "g": "m", "t": {"en": ["referendum"]}, "pic": ""},
+    {"id": "izbiratelnaya_kampaniya", "w": "избирательная кампания", "r": "izbiratelnaya kampaniya", "k": "", "g": "f", "t": {"en": ["election campaign"]}, "pic": ""},
+    {"id": "izbiratelnyy_uchastok", "w": "избирательный участок", "r": "izbiratelnyy uchastok", "k": "", "g": "m", "t": {"en": ["polling station"]}, "pic": ""},
+    {"id": "byulleten", "w": "бюллетень", "r": "byulleten", "k": "", "g": "m", "t": {"en": ["ballot paper"]}, "pic": ""},
+    {"id": "urna_dlya_golosovaniya", "w": "урна для голосования", "r": "urna dlya golosovaniya", "k": "", "g": "f", "t": {"en": ["ballot box"]}, "pic": "ballot_box"},
+    {"id": "yavka", "w": "явка", "r": "yavka", "k": "", "g": "f", "t": {"en": ["turnout"]}, "pic": ""},
+    {"id": "golos", "w": "голос", "r": "golos", "k": "", "g": "m", "t": {"en": ["vote"]}, "pic": "vote"},
+    {"id": "otdat_golos_za", "w": "отдать голос за", "r": "otdat golos za", "k": "", "g": "", "t": {"en": ["to cast one's vote for"]}, "pic": ""},
+    {"id": "ballotirovatsya", "w": "баллотироваться", "r": "ballotirovatsya", "k": "", "g": "", "t": {"en": ["to run for office", "to stand for election"]}, "pic": ""},
+    {"id": "vydvinut_kandidaturu", "w": "выдвинуть кандидатуру", "r": "vydvinut kandidaturu", "k": "", "g": "", "t": {"en": ["to nominate"]}, "pic": ""},
+    {"id": "kandidatura", "w": "кандидатура", "r": "kandidatura", "k": "", "g": "f", "t": {"en": ["candidacy", "nominee"]}, "pic": ""},
+    {"id": "predvybornaya_programma", "w": "предвыборная программа", "r": "predvybornaya programma", "k": "", "g": "f", "t": {"en": ["election manifesto"]}, "pic": ""},
+    {"id": "agitatsiya", "w": "агитация", "r": "agitatsiya", "k": "", "g": "f", "t": {"en": ["campaigning", "canvassing"]}, "pic": ""},
+    {"id": "agitirovat", "w": "агитировать", "r": "agitirovat", "k": "", "g": "", "t": {"en": ["to campaign", "to canvass"]}, "pic": ""},
+    {"id": "sotsiologicheskiy_opros", "w": "социологический опрос", "r": "sotsiologicheskiy opros", "k": "", "g": "m", "t": {"en": ["opinion poll"]}, "pic": ""},
+    {"id": "pobedit_na_vyborakh", "w": "победить на выборах", "r": "pobedit na vyborakh", "k": "", "g": "", "t": {"en": ["to win an election"]}, "pic": ""},
+    {"id": "nablyudatel", "w": "наблюдатель", "r": "nablyudatel", "k": "", "g": "m", "t": {"en": ["observer"]}, "pic": ""},
+    {"id": "mandat", "w": "мандат", "r": "mandat", "k": "", "g": "m", "t": {"en": ["mandate", "seat"]}, "pic": "seat"},
+    {"id": "koalitsiya", "w": "коалиция", "r": "koalitsiya", "k": "", "g": "f", "t": {"en": ["coalition"]}, "pic": ""},
+    {"id": "fraktsiya", "w": "фракция", "r": "fraktsiya", "k": "", "g": "f", "t": {"en": ["faction", "parliamentary group"]}, "pic": ""},
+    {"id": "pravyashchaya_partiya", "w": "правящая партия", "r": "pravyashchaya partiya", "k": "", "g": "f", "t": {"en": ["ruling party"]}, "pic": ""},
+    {"id": "levye", "w": "левые", "r": "levye", "k": "", "g": "pl", "t": {"en": ["the left"]}, "pic": ""},
+    {"id": "pravye", "w": "правые", "r": "pravye", "k": "", "g": "pl", "t": {"en": ["the right"]}, "pic": ""},
+    {"id": "liberalnyy", "w": "либеральный", "r": "liberalnyy", "k": "", "g": "", "t": {"en": ["liberal"]}, "pic": ""},
+    {"id": "radikalnyy", "w": "радикальный", "r": "radikalnyy", "k": "", "g": "", "t": {"en": ["radical"]}, "pic": ""},
+    {"id": "populist", "w": "популист", "r": "populist", "k": "", "g": "m", "t": {"en": ["populist"]}, "pic": ""},
+    {"id": "ideologiya", "w": "идеология", "r": "ideologiya", "k": "", "g": "f", "t": {"en": ["ideology"]}, "pic": ""},
+    {"id": "lider", "w": "лидер", "r": "lider", "k": "", "g": "m", "t": {"en": ["leader"]}, "pic": ""},
+    {"id": "liderstvo", "w": "лидерство", "r": "liderstvo", "k": "", "g": "n", "t": {"en": ["leadership"]}, "pic": ""},
+    {"id": "edinomyshlennik", "w": "единомышленник", "r": "edinomyshlennik", "k": "", "g": "m", "t": {"en": ["like-minded person"]}, "pic": ""},
+    {"id": "nalozhit_veto", "w": "наложить вето", "r": "nalozhit veto", "k": "", "g": "", "t": {"en": ["to veto"]}, "pic": ""},
+    {"id": "goszakaz", "w": "госзаказ", "r": "goszakaz", "k": "", "g": "m", "t": {"en": ["government contract"]}, "pic": ""},
+    {"id": "subsidiya", "w": "субсидия", "r": "subsidiya", "k": "", "g": "f", "t": {"en": ["subsidy"]}, "pic": ""},
+    {"id": "lgota", "w": "льгота", "r": "lgota", "k": "", "g": "f", "t": {"en": ["benefit", "concession"]}, "pic": ""},
+    {"id": "pensionnaya_reforma", "w": "пенсионная реформа", "r": "pensionnaya reforma", "k": "", "g": "f", "t": {"en": ["pension reform"]}, "pic": ""},
+    {"id": "sotsialnaya_politika", "w": "социальная политика", "r": "sotsialnaya politika", "k": "", "g": "f", "t": {"en": ["social policy"]}, "pic": ""},
+    {"id": "vneshnyaya_politika", "w": "внешняя политика", "r": "vneshnyaya politika", "k": "", "g": "f", "t": {"en": ["foreign policy"]}, "pic": ""},
+    {"id": "vnutrennyaya_politika", "w": "внутренняя политика", "r": "vnutrennyaya politika", "k": "", "g": "f", "t": {"en": ["domestic policy"]}, "pic": ""},
+    {"id": "diplomatiya", "w": "дипломатия", "r": "diplomatiya", "k": "", "g": "f", "t": {"en": ["diplomacy"]}, "pic": ""},
+    {"id": "diplomat", "w": "дипломат", "r": "diplomat", "k": "", "g": "m", "t": {"en": ["diplomat"]}, "pic": ""},
+    {"id": "posol", "w": "посол", "r": "posol", "k": "", "g": "m", "t": {"en": ["ambassador"]}, "pic": ""},
+    {"id": "suverenitet", "w": "суверенитет", "r": "suverenitet", "k": "", "g": "m", "t": {"en": ["sovereignty"]}, "pic": ""},
+    {"id": "grazhdanskiy_dolg", "w": "гражданский долг", "r": "grazhdanskiy dolg", "k": "", "g": "m", "t": {"en": ["civic duty"]}, "pic": ""},
+    {"id": "svoboda_sobraniy", "w": "свобода собраний", "r": "svoboda sobraniy", "k": "", "g": "f", "t": {"en": ["freedom of assembly"]}, "pic": ""},
+    {"id": "protestovat", "w": "протестовать", "r": "protestovat", "k": "", "g": "", "t": {"en": ["to protest"]}, "pic": "protest"},
+    {"id": "bastovat", "w": "бастовать", "r": "bastovat", "k": "", "g": "", "t": {"en": ["to strike", "to be on strike"]}, "pic": ""},
+    {"id": "obshchestvennaya_organizatsiya", "w": "общественная организация", "r": "obshchestvennaya organizatsiya", "k": "", "g": "f", "t": {"en": ["public organisation", "NGO"]}, "pic": ""},
+    {"id": "lobbirovat", "w": "лоббировать", "r": "lobbirovat", "k": "", "g": "", "t": {"en": ["to lobby"]}, "pic": "", "f": ["лоббируют"]},
+    {"id": "lobbist", "w": "лоббист", "r": "lobbist", "k": "", "g": "m", "t": {"en": ["lobbyist"]}, "pic": ""},
+    {"id": "brat_vzyatki", "w": "брать взятки", "r": "brat vzyatki", "k": "", "g": "", "t": {"en": ["to take bribes"]}, "pic": ""},
+    {"id": "zloupotreblenie_vlastyu", "w": "злоупотребление властью", "r": "zloupotreblenie vlastyu", "k": "", "g": "n", "t": {"en": ["abuse of power"]}, "pic": ""},
+    {"id": "podat_v_otstavku", "w": "подать в отставку", "r": "podat v otstavku", "k": "", "g": "", "t": {"en": ["to resign"]}, "pic": ""},
+    {"id": "otpravit_v_otstavku", "w": "отправить в отставку", "r": "otpravit v otstavku", "k": "", "g": "", "t": {"en": ["to dismiss"]}, "pic": ""},
+    {"id": "impichment", "w": "импичмент", "r": "impichment", "k": "", "g": "m", "t": {"en": ["impeachment"]}, "pic": ""},
+    {"id": "stabilnost", "w": "стабильность", "r": "stabilnost", "k": "", "g": "f", "t": {"en": ["stability"]}, "pic": ""},
+    {"id": "nestabilnost", "w": "нестабильность", "r": "nestabilnost", "k": "", "g": "f", "t": {"en": ["instability"]}, "pic": ""},
+    {"id": "reformirovat", "w": "реформировать", "r": "reformirovat", "k": "", "g": "", "t": {"en": ["to reform"]}, "pic": ""},
+    {"id": "detsentralizatsiya", "w": "децентрализация", "r": "detsentralizatsiya", "k": "", "g": "f", "t": {"en": ["decentralisation"]}, "pic": ""},
+    {"id": "gorodskaya_duma", "w": "городская дума", "r": "gorodskaya duma", "k": "", "g": "f", "t": {"en": ["city council"]}, "pic": ""},
+    {"id": "publichnye_slushaniya", "w": "публичные слушания", "r": "publichnye slushaniya", "k": "", "g": "pl", "t": {"en": ["public hearings"]}, "pic": ""},
+    {"id": "obeshchanie", "w": "обещание", "r": "obeshchanie", "k": "", "g": "n", "t": {"en": ["promise"]}, "pic": ""},
+    {"id": "predvybornye_obeshchaniya", "w": "предвыборные обещания", "r": "predvybornye obeshchaniya", "k": "", "g": "pl", "t": {"en": ["campaign promises"]}, "pic": ""},
+    {"id": "izbirateli", "w": "избиратели", "r": "izbirateli", "k": "", "g": "pl", "t": {"en": ["the electorate"]}, "pic": ""},
+    {"id": "elektorat", "w": "электорат", "r": "elektorat", "k": "", "g": "m", "t": {"en": ["electorate"]}, "pic": ""},
+    {"id": "mazhoritarnyy", "w": "мажоритарный", "r": "mazhoritarnyy", "k": "", "g": "", "t": {"en": ["majoritarian", "first-past-the-post"]}, "pic": ""},
+    {"id": "proportsionalnyy", "w": "пропорциональный", "r": "proportsionalnyy", "k": "", "g": "", "t": {"en": ["proportional"]}, "pic": ""},
+    {"id": "porog", "w": "порог", "r": "porog", "k": "", "g": "m", "t": {"en": ["threshold"]}, "pic": ""},
+    {"id": "vtoroy_tur", "w": "второй тур", "r": "vtoroy tur", "k": "", "g": "m", "t": {"en": ["runoff", "second round"]}, "pic": ""},
+    {"id": "inauguratsiya", "w": "инаугурация", "r": "inauguratsiya", "k": "", "g": "f", "t": {"en": ["inauguration"]}, "pic": ""},
+    {"id": "srok_polnomochiy", "w": "срок полномочий", "r": "srok polnomochiy", "k": "", "g": "m", "t": {"en": ["term of office"]}, "pic": ""},
+    {"id": "pereizbranie", "w": "переизбрание", "r": "pereizbranie", "k": "", "g": "n", "t": {"en": ["re-election"]}, "pic": ""},
+    {"id": "preemnik", "w": "преемник", "r": "preemnik", "k": "", "g": "m", "t": {"en": ["successor"]}, "pic": ""},
+    {"id": "politolog", "w": "политолог", "r": "politolog", "k": "", "g": "m", "t": {"en": ["political scientist"]}, "pic": ""},
+    {"id": "polittekhnolog", "w": "политтехнолог", "r": "polittekhnolog", "k": "", "g": "m", "t": {"en": ["spin doctor", "political strategist"]}, "pic": ""},
+    {"id": "obshchestvennyy_deyatel", "w": "общественный деятель", "r": "obshchestvennyy deyatel", "k": "", "g": "m", "t": {"en": ["public figure"]}, "pic": ""},
+    {"id": "publichnyy", "w": "публичный", "r": "publichnyy", "k": "", "g": "", "t": {"en": ["public"]}, "pic": ""},
+    {"id": "publichnaya_politika", "w": "публичная политика", "r": "publichnaya politika", "k": "", "g": "f", "t": {"en": ["public policy"]}, "pic": ""},
+    {"id": "zakonodatel", "w": "законодатель", "r": "zakonodatel", "k": "", "g": "m", "t": {"en": ["legislator", "lawmaker"]}, "pic": ""},
+    {"id": "zakonodatelnyy", "w": "законодательный", "r": "zakonodatelnyy", "k": "", "g": "", "t": {"en": ["legislative"]}, "pic": ""},
+    {"id": "veto", "w": "вето", "r": "veto", "k": "", "g": "n", "t": {"en": ["veto"]}, "pic": ""},
+    {"id": "ratifitsirovat", "w": "ратифицировать", "r": "ratifitsirovat", "k": "", "g": "", "t": {"en": ["to ratify"]}, "pic": ""},
+    {"id": "denonsirovat", "w": "денонсировать", "r": "denonsirovat", "k": "", "g": "", "t": {"en": ["to denounce (a treaty)", "to withdraw from"]}, "pic": ""},
+    {"id": "vnesti_zakonoproekt", "w": "внести законопроект", "r": "vnesti zakonoproekt", "k": "", "g": "", "t": {"en": ["to introduce a bill"]}, "pic": ""},
+    {"id": "chtenie_zakonoproekta", "w": "чтение законопроекта", "r": "chtenie zakonoproekta", "k": "", "g": "n", "t": {"en": ["reading of a bill"]}, "pic": ""},
+    {"id": "prinyat_v_pervom_chtenii", "w": "принять в первом чтении", "r": "prinyat v pervom chtenii", "k": "", "g": "", "t": {"en": ["to pass at first reading"]}, "pic": ""},
+    {"id": "deputatskiy_zapros", "w": "депутатский запрос", "r": "deputatskiy zapros", "k": "", "g": "m", "t": {"en": ["parliamentary inquiry"]}, "pic": ""},
+    {"id": "lishit_neprikosnovennosti", "w": "лишить неприкосновенности", "r": "lishit neprikosnovennosti", "k": "", "g": "", "t": {"en": ["to strip of immunity"]}, "pic": ""},
+    {"id": "politicheskaya_volya", "w": "политическая воля", "r": "politicheskaya volya", "k": "", "g": "f", "t": {"en": ["political will"]}, "pic": ""},
+    {"id": "politicheskiy_kurs", "w": "политический курс", "r": "politicheskiy kurs", "k": "", "g": "m", "t": {"en": ["political course", "policy line"]}, "pic": ""},
+    {"id": "kurs_reform", "w": "курс реформ", "r": "kurs reform", "k": "", "g": "m", "t": {"en": ["reform agenda"]}, "pic": ""},
+    {"id": "vertikal_vlasti", "w": "вертикаль власти", "r": "vertikal vlasti", "k": "", "g": "f", "t": {"en": ["power vertical", "top-down chain of power"]}, "pic": ""},
+    {"id": "nomenklatura", "w": "номенклатура", "r": "nomenklatura", "k": "", "g": "f", "t": {"en": ["the nomenklatura", "party elite"]}, "pic": ""},
+    {"id": "elita", "w": "элита", "r": "elita", "k": "", "g": "f", "t": {"en": ["elite"]}, "pic": ""},
+    {"id": "isteblishment", "w": "истеблишмент", "r": "isteblishment", "k": "", "g": "m", "t": {"en": ["the establishment"]}, "pic": ""},
+    {"id": "oppozitsioner", "w": "оппозиционер", "r": "oppozitsioner", "k": "", "g": "m", "t": {"en": ["opposition activist"]}, "pic": ""},
+    {"id": "inakomyslyashchiy", "w": "инакомыслящий", "r": "inakomyslyashchiy", "k": "", "g": "m", "t": {"en": ["dissident"]}, "pic": ""},
+    {"id": "dissident", "w": "диссидент", "r": "dissident", "k": "", "g": "m", "t": {"en": ["dissident"]}, "pic": ""},
+    {"id": "mitingovat", "w": "митинговать", "r": "mitingovat", "k": "", "g": "", "t": {"en": ["to rally", "to demonstrate"]}, "pic": ""},
+    {"id": "nesanktsionirovannyy", "w": "несанкционированный", "r": "nesanktsionirovannyy", "k": "", "g": "", "t": {"en": ["unauthorised"]}, "pic": ""},
+    {"id": "zaderzhanie", "w": "задержание", "r": "zaderzhanie", "k": "", "g": "n", "t": {"en": ["detention", "arrest"]}, "pic": "arrest"},
+    {"id": "grazhdanskaya_aktivnost", "w": "гражданская активность", "r": "grazhdanskaya aktivnost", "k": "", "g": "f", "t": {"en": ["civic engagement"]}, "pic": ""},
+    {"id": "obshchestvennyy_kontrol", "w": "общественный контроль", "r": "obshchestvennyy kontrol", "k": "", "g": "m", "t": {"en": ["public oversight"]}, "pic": ""},
+    {"id": "podotchyotnost", "w": "подотчётность", "r": "podotchyotnost", "k": "", "g": "f", "t": {"en": ["accountability"]}, "pic": ""},
+    {"id": "podotchyotnyy", "w": "подотчётный", "r": "podotchyotnyy", "k": "", "g": "", "t": {"en": ["accountable"]}, "pic": ""},
+    {"id": "korruptsioner", "w": "коррупционер", "r": "korruptsioner", "k": "", "g": "m", "t": {"en": ["corrupt official"]}, "pic": ""},
+    {"id": "kumovstvo", "w": "кумовство", "r": "kumovstvo", "k": "", "g": "n", "t": {"en": ["nepotism", "cronyism"]}, "pic": ""},
+    {"id": "administrativnyy_resurs", "w": "административный ресурс", "r": "administrativnyy resurs", "k": "", "g": "m", "t": {"en": ["use of state resources in elections"]}, "pic": ""},
+    {"id": "vbros_byulleteney", "w": "вброс бюллетеней", "r": "vbros byulleteney", "k": "", "g": "m", "t": {"en": ["ballot stuffing"]}, "pic": ""},
+    {"id": "dosrochnye_vybory", "w": "досрочные выборы", "r": "dosrochnye vybory", "k": "", "g": "pl", "t": {"en": ["early elections"]}, "pic": ""},
+    {"id": "progolosovat_edinoglasno", "w": "проголосовать единогласно", "r": "progolosovat edinoglasno", "k": "", "g": "", "t": {"en": ["to vote unanimously"]}, "pic": ""},
+    {"id": "vozderzhavshiysya", "w": "воздержавшийся", "r": "vozderzhavshiysya", "k": "", "g": "m", "t": {"en": ["abstainer"]}, "pic": ""},
+    {"id": "kuluary", "w": "кулуары", "r": "kuluary", "k": "", "g": "pl", "t": {"en": ["lobbies", "behind the scenes"]}, "pic": ""},
+    {"id": "v_kuluarakh", "w": "в кулуарах", "r": "v kuluarakh", "k": "", "g": "", "t": {"en": ["behind the scenes", "in the corridors of power"]}, "pic": ""},
+    {"id": "okrug", "w": "округ", "r": "okrug", "k": "", "g": "", "t": {"en": ["district"]}, "pic": ""},
+    {"id": "konkretnyy", "w": "конкретный", "r": "konkretnyy", "k": "", "g": "", "t": {"en": ["specific", "concrete"]}, "pic": "", "f": ["конкретного", "конкретные"]},
+    {"id": "ignorirovat", "w": "игнорировать", "r": "ignorirovat", "k": "", "g": "", "t": {"en": ["to ignore"]}, "pic": ""},
+    {"id": "uchastok", "w": "участок", "r": "uchastok", "k": "", "g": "", "t": {"en": ["plot", "(polling) station"]}, "pic": "", "f": ["участке"]},
+    {"id": "sformirovat", "w": "сформировать", "r": "sformirovat", "k": "", "g": "", "t": {"en": ["to form"]}, "pic": "", "f": ["сформировала"]},
+    {"id": "vnosit", "w": "вносить", "r": "vnosit", "k": "", "g": "", "t": {"en": ["to bring in", "to make (changes)"]}, "pic": ""},
+    {"id": "zakreplyat", "w": "закреплять", "r": "zakreplyat", "k": "", "g": "", "t": {"en": ["to enshrine", "to fix"]}, "pic": "", "f": ["закрепляет"]},
+    {"id": "istekat", "w": "истекать", "r": "istekat", "k": "", "g": "", "t": {"en": ["to expire"]}, "pic": "", "f": ["истекает"]},
+    {"id": "dozhidatsya", "w": "дожидаться", "r": "dozhidatsya", "k": "", "g": "", "t": {"en": ["to wait (for)"]}, "pic": "", "f": ["дожидаясь"]},
+    {"id": "okonchanie", "w": "окончание", "r": "okonchanie", "k": "", "g": "n", "t": {"en": ["ending"]}, "pic": "", "f": ["окончания"]},
+    {"id": "obvinit", "w": "обвинить", "r": "obvinit", "k": "", "g": "", "t": {"en": ["to accuse"]}, "pic": "", "f": ["обвинила", "обвинили"]},
+    {"id": "sokhranenie", "w": "сохранение", "r": "sokhranenie", "k": "", "g": "", "t": {"en": ["preservation"]}, "pic": "", "f": ["сохранении"]},
+    {"id": "gotovnost", "w": "готовность", "r": "gotovnost", "k": "", "g": "", "t": {"en": ["readiness"]}, "pic": ""},
+    {"id": "press_sekretar", "w": "пресс-секретарь", "r": "press-sekretar", "k": "", "g": "m", "t": {"en": ["press secretary"]}, "pic": ""},
+    {"id": "nabrat", "w": "набрать", "r": "nabrat", "k": "", "g": "", "t": {"en": ["to gain", "to dial"]}, "pic": "", "f": ["наберёт"]},
+    {"id": "naznachit", "w": "назначить", "r": "naznachit", "k": "", "g": "", "t": {"en": ["to appoint"]}, "pic": "", "f": ["назначен", "назначил"]},
+    {"id": "sverkhu", "w": "сверху", "r": "sverkhu", "k": "", "g": "", "t": {"en": ["from above"]}, "pic": ""},
+    {"id": "aktivno", "w": "активно", "r": "aktivno", "k": "", "g": "", "t": {"en": ["actively"]}, "pic": ""},
+    {"id": "interes", "w": "интерес", "r": "interes", "k": "", "g": "", "t": {"en": ["interest"]}, "pic": "", "f": ["интерес", "интересы"]},
+    {"id": "nastupit", "w": "наступить", "r": "nastupit", "k": "", "g": "", "t": {"en": ["to come", "to step on"]}, "pic": "", "f": ["наступил"]},
+    {"id": "predskazat", "w": "предсказать", "r": "predskazat", "k": "", "g": "", "t": {"en": ["to predict"]}, "pic": "", "f": ["предсказал"]},
+    {"id": "press_konferentsiya", "w": "пресс-конференция", "r": "press-konferentsiya", "k": "", "g": "f", "t": {"en": ["press conference"]}, "pic": "", "f": ["пресс-конференции"]},
+    {"id": "konchitsya", "w": "кончиться", "r": "konchitsya", "k": "", "g": "", "t": {"en": ["to end"]}, "pic": "", "f": ["кончилось"]},
+    {"id": "pozvat", "w": "позвать", "r": "pozvat", "k": "", "g": "", "t": {"en": ["to call", "to invite"]}, "pic": "", "f": ["позвали"]},
+    {"id": "vospolzovatsya", "w": "воспользоваться", "r": "vospolzovatsya", "k": "", "g": "", "t": {"en": ["to use", "to take advantage of"]}, "pic": ""},
+    {"id": "otrabatyvat", "w": "отрабатывать", "r": "otrabatyvat", "k": "", "g": "", "t": {"en": ["to work off", "to earn (one's keep)"]}, "pic": "", "f": ["отрабатывает"]},
+    {"id": "podoyti", "w": "подойти", "r": "podoyti", "k": "", "g": "", "t": {"en": ["to come up", "to suit"]}, "pic": "", "f": ["подошла"]}
+  ],
+  "grammar": [
+    {
+      "id": "light_verbs",
+      "title": {
+        "en": "Take a decision, exert pressure: verb + noun pairs"
+      },
+      "note": {
+        "en": "Public and official Russian pairs a 'light' verb with a noun, and the pairs are fixed – you can't swap the verb. «Принимать решение / закон / меры» (to take a decision, pass a law, take measures), «оказывать влияние / давление / помощь» (to exert influence, pressure, give help) – note the cases: «оказать помощь пострадавшим» (dative), but «оказать давление / влияние на правительство» (на + accusative). Others: «вносить изменения / предложение» (to make changes, table a proposal), «проводить реформу / выборы» (to carry out, hold), «одержать победу» (to win), «подвергать критике» (to criticise), «выражать недовольство» (to express discontent). They often replace a simple verb: «решить» → «принять решение»."
+      },
+      "table": [
+        [
+          "принимать",
+          "решение, закон, меры"
+        ],
+        [
+          "оказывать",
+          "влияние, давление, помощь"
+        ],
+        [
+          "вносить",
+          "изменения, предложение"
+        ],
+        [
+          "проводить",
+          "реформу, выборы, встречу"
+        ],
+        [
+          "одержать",
+          "победу"
+        ],
+        [
+          "выражать",
+          "недовольство, поддержку"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Правительство приняло решение повысить пенсии с января.",
+          "t": {
+            "en": "The government has decided to raise pensions from January."
+          }
+        },
+        {
+          "s": "Жители оказали серьёзное давление на мэрию, и стройку остановили.",
+          "t": {
+            "en": "Residents put serious pressure on the city hall, and the construction was stopped."
+          }
+        },
+        {
+          "s": "Депутаты внесли в законопроект десятки поправок.",
+          "t": {
+            "en": "The deputies made dozens of amendments to the bill."
+          }
+        },
+        {
+          "s": "На выборах оппозиция впервые одержала победу.",
+          "t": {
+            "en": "The opposition won the election for the first time."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Парламент ___ новый закон о выборах.",
+          "a": "принял",
+          "opts": [
+            "принял",
+            "сделал",
+            "взял"
+          ],
+          "t": {
+            "en": "Parliament passed a new election law."
+          },
+          "why": {
+            "en": "принять закон"
+          }
+        },
+        {
+          "s": "Соседи ___ нам огромную помощь после пожара.",
+          "a": "оказали",
+          "opts": [
+            "оказали",
+            "дали",
+            "сделали"
+          ],
+          "t": {
+            "en": "The neighbours gave us enormous help after the fire."
+          },
+          "why": {
+            "en": "оказать помощь"
+          }
+        },
+        {
+          "s": "Министерство ___ изменения в правила.",
+          "a": "внесло",
+          "opts": [
+            "внесло",
+            "сделало",
+            "поставило"
+          ],
+          "t": {
+            "en": "The ministry made changes to the rules."
+          },
+          "why": {
+            "en": "вносить изменения"
+          }
+        },
+        {
+          "s": "Выборы ___ в сентябре.",
+          "a": "проведут",
+          "opts": [
+            "проведут",
+            "сделают",
+            "примут"
+          ],
+          "t": {
+            "en": "The elections will be held in September."
+          },
+          "why": {
+            "en": "проводить выборы"
+          }
+        },
+        {
+          "s": "Эту реформу ___ резкой критике.",
+          "a": "подвергли",
+          "opts": [
+            "подвергли",
+            "оказали",
+            "приняли"
+          ],
+          "t": {
+            "en": "This reform came in for harsh criticism."
+          },
+          "why": {
+            "en": "подвергать критике"
+          }
+        },
+        {
+          "s": "Жители ___ недовольство новыми тарифами.",
+          "a": "выразили",
+          "opts": [
+            "выразили",
+            "сказали",
+            "приняли"
+          ],
+          "t": {
+            "en": "Residents expressed discontent with the new rates."
+          },
+          "why": {
+            "en": "выражать недовольство"
+          }
+        },
+        {
+          "s": "Кандидат уверенно ___ победу во втором туре.",
+          "a": "одержал",
+          "opts": [
+            "одержал",
+            "сделал",
+            "принял"
+          ],
+          "t": {
+            "en": "The candidate won confidently in the second round."
+          },
+          "why": {
+            "en": "одержать победу"
+          }
+        }
+      ]
+    },
+    {
+      "id": "conditional_imperative",
+      "title": {
+        "en": "Were I mayor…: the imperative as «if»"
+      },
+      "note": {
+        "en": "In bookish and expressive Russian an unreal condition can be put with the imperative instead of «если бы»: «Будь я мэром, я бы начал с дорог» – were I mayor, I'd start with the roads. «Знай я это раньше, я бы не голосовал за него» – had I known. The imperative form doesn't change for person or tense: «будь он умнее», «приди они вовремя». The other half uses «бы» as usual. «Не будь…» means «if it weren't for…»: «Не будь волонтёров, город бы не справился». It sounds a little literary; in speech «если бы» is more common."
+      },
+      "table": [
+        [
+          "если бы я был мэром",
+          "будь я мэром"
+        ],
+        [
+          "если бы я знал",
+          "знай я"
+        ],
+        [
+          "если бы они пришли",
+          "приди они"
+        ],
+        [
+          "если бы не волонтёры",
+          "не будь волонтёров"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Будь у меня такая возможность, я бы баллотировался в депутаты.",
+          "t": {
+            "en": "If I had the chance, I'd run for parliament."
+          }
+        },
+        {
+          "s": "Знай мы о коррупции раньше, мы бы подали в суд.",
+          "t": {
+            "en": "Had we known about the corruption earlier, we'd have gone to court."
+          }
+        },
+        {
+          "s": "Не будь журналистов, этот скандал так бы и остался тайной.",
+          "t": {
+            "en": "If it weren't for the journalists, this scandal would have remained a secret."
+          }
+        },
+        {
+          "s": "Приди на выборы больше молодёжи, результат был бы другим.",
+          "t": {
+            "en": "If more young people had turned out to vote, the result would have been different."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "___ я президентом, я бы первым делом занялся образованием.",
+          "a": "Будь",
+          "opts": [
+            "Будь",
+            "Был",
+            "Буду"
+          ],
+          "t": {
+            "en": "If I were president, the first thing I'd do is deal with education."
+          },
+          "why": {
+            "en": "condition → imperative будь"
+          }
+        },
+        {
+          "s": "___ я об этом раньше, я бы не подписал петицию.",
+          "a": "Знай",
+          "opts": [
+            "Знай",
+            "Знал",
+            "Знаю"
+          ],
+          "t": {
+            "en": "Had I known about it earlier, I wouldn't have signed the petition."
+          },
+          "why": {
+            "en": "знать → знай"
+          }
+        },
+        {
+          "s": "Не ___ волонтёров, город не справился бы с наводнением.",
+          "a": "будь",
+          "opts": [
+            "будь",
+            "было",
+            "был"
+          ],
+          "t": {
+            "en": "If it weren't for the volunteers, the city wouldn't have coped with the flood."
+          },
+          "why": {
+            "en": "не будь + genitive – if it weren't for"
+          }
+        },
+        {
+          "s": "Приди он вовремя, мы ___ успели на поезд.",
+          "a": "бы",
+          "opts": [
+            "бы",
+            "ли",
+            "же"
+          ],
+          "t": {
+            "en": "If he'd come on time, we'd have caught the train."
+          },
+          "why": {
+            "en": "the other half uses бы"
+          }
+        },
+        {
+          "s": "Будь у нас больше времени, мы ___ всё обсудили.",
+          "a": "бы",
+          "opts": [
+            "бы",
+            "же",
+            "ли"
+          ],
+          "t": {
+            "en": "If we had more time, we'd have discussed everything."
+          },
+          "why": {
+            "en": "main clause: past + бы"
+          }
+        },
+        {
+          "s": "___ они вовремя, проблемы бы не было.",
+          "a": "Приди",
+          "opts": [
+            "Приди",
+            "Пришли",
+            "Придут"
+          ],
+          "t": {
+            "en": "If they'd come on time, there wouldn't have been a problem."
+          },
+          "why": {
+            "en": "прийти → приди, same for every person"
+          }
+        },
+        {
+          "s": "___ мэр смелее, он бы давно ушёл в отставку.",
+          "a": "Будь",
+          "opts": [
+            "Будь",
+            "Был бы",
+            "Будет"
+          ],
+          "t": {
+            "en": "If the mayor were braver, he'd have resigned long ago."
+          },
+          "why": {
+            "en": "будь + subject"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Власть в стране давно не менялась, и многие уже не верят в перемены.",
+      "tok": [],
+      "r": "Vlast v strane davno ne menyalas, i mnogie uzhe ne veryat v peremeny.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Power in the country hasn't changed hands for a long time, and many no longer believe in change."
+        ]
+      }
+    },
+    {
+      "s": "Правительство пообещало снизить налоги для малого бизнеса со следующего года.",
+      "tok": [],
+      "r": "Pravitelstvo poobeshchalo snizit nalogi dlya malogo biznesa so sleduyushchego goda.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The government has promised to cut taxes for small businesses from next year."
+        ]
+      }
+    },
+    {
+      "s": "Наш депутат приезжает в округ только перед выборами.",
+      "tok": [],
+      "r": "Nash deputat priezzhaet v okrug tolko pered vyborami.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Our MP only visits the constituency before elections."
+        ]
+      }
+    },
+    {
+      "s": "Я голосую на всех выборах, даже местных, потому что от них многое зависит.",
+      "tok": [],
+      "r": "Ya golosuyu na vsekh vyborakh, dazhe mestnykh, potomu chto ot nikh mnogoe zavisit.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I vote in every election, even local ones, because a lot depends on them."
+        ]
+      }
+    },
+    {
+      "s": "Избиратели устали от громких обещаний и хотят видеть конкретные результаты.",
+      "tok": [],
+      "r": "Izbirateli ustali ot gromkikh obeshchaniy i khotyat videt konkretnye rezultaty.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Voters are tired of grand promises and want to see concrete results."
+        ]
+      }
+    },
+    {
+      "s": "В этом году на пост мэра выдвинулись пять кандидатов от разных партий.",
+      "tok": [],
+      "r": "V etom godu na post mera vydvinulis pyat kandidatov ot raznykh partiy.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This year five candidates from different parties are running for mayor."
+        ]
+      }
+    },
+    {
+      "s": "Оппозиция требует, чтобы бюджет города публиковали полностью и вовремя.",
+      "tok": [],
+      "r": "Oppozitsiya trebuet, chtoby byudzhet goroda publikovali polnostyu i vovremya.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The opposition is demanding that the city budget be published in full and on time."
+        ]
+      }
+    },
+    {
+      "s": "Чиновник три недели не мог найти наше заявление, а потом сказал, что его нет.",
+      "tok": [],
+      "r": "Chinovnik tri nedeli ne mog nayti nashe zayavlenie, a potom skazal, chto ego net.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The official couldn't find our application for three weeks and then said it didn't exist."
+        ]
+      }
+    },
+    {
+      "s": "Законопроект о защите животных обсуждают в парламенте уже второй год.",
+      "tok": [],
+      "r": "Zakonoproekt o zashchite zhivotnykh obsuzhdayut v parlamente uzhe vtoroy god.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The animal protection bill has been debated in parliament for two years now."
+        ]
+      }
+    },
+    {
+      "s": "Без настоящей прозрачности бороться с коррупцией почти невозможно.",
+      "tok": [],
+      "r": "Bez nastoyashchey prozrachnosti borotsya s korruptsiey pochti nevozmozhno.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Without real transparency, fighting corruption is almost impossible."
+        ]
+      }
+    },
+    {
+      "s": "В субботу на площади прошёл митинг против строительства завода у реки.",
+      "tok": [],
+      "r": "V subbotu na ploshchadi proshyol miting protiv stroitelstva zavoda u reki.",
+      "alt": [],
+      "t": {
+        "en": [
+          "On Saturday a rally was held on the square against building a factory by the river."
+        ]
+      }
+    },
+    {
+      "s": "Петицию о новом парке подписали больше десяти тысяч жителей.",
+      "tok": [],
+      "r": "Petitsiyu o novom parke podpisali bolshe desyati tysyach zhiteley.",
+      "alt": [],
+      "t": {
+        "en": [
+          "More than ten thousand residents signed the petition for a new park."
+        ]
+      }
+    },
+    {
+      "s": "После скандала министр подал в отставку, но через год вернулся в политику.",
+      "tok": [],
+      "r": "Posle skandala ministr podal v otstavku, no cherez god vernulsya v politiku.",
+      "alt": [],
+      "t": {
+        "en": [
+          "After the scandal the minister resigned, but a year later he returned to politics."
+        ]
+      }
+    },
+    {
+      "s": "Предвыборная кампания в этот раз была особенно грязной.",
+      "tok": [],
+      "r": "Predvybornaya kampaniya v etot raz byla osobenno gryaznoy.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This time the election campaign was particularly dirty."
+        ]
+      }
+    },
+    {
+      "s": "Общественное мнение меняется медленно, но политики не могут его игнорировать.",
+      "tok": [],
+      "r": "Obshchestvennoe mnenie menyaetsya medlenno, no politiki ne mogut ego ignorirovat.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Public opinion changes slowly, but politicians can't ignore it."
+        ]
+      }
+    },
+    {
+      "s": "Гражданское общество начинается с соседей, которые вместе решают проблемы своего двора.",
+      "tok": [],
+      "r": "Grazhdanskoe obshchestvo nachinaetsya s sosedey, kotorye vmeste reshayut problemy svoego dvora.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Civil society starts with neighbours who solve the problems of their courtyard together."
+        ]
+      }
+    },
+    {
+      "s": "Местное самоуправление в маленьких городах часто зависит от одного человека.",
+      "tok": [],
+      "r": "Mestnoe samoupravlenie v malenkikh gorodakh chasto zavisit ot odnogo cheloveka.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Local government in small towns often depends on a single person."
+        ]
+      }
+    },
+    {
+      "s": "Чтобы получить простую справку, пришлось пройти через все круги бюрократии.",
+      "tok": [],
+      "r": "Chtoby poluchit prostuyu spravku, prishlos proyti cherez vse krugi byurokratii.",
+      "alt": [],
+      "t": {
+        "en": [
+          "To get a simple certificate, I had to go through every circle of bureaucratic hell."
+        ]
+      }
+    },
+    {"s": "Явка на последних выборах оказалась рекордно низкой, особенно среди молодёжи.", "tok": [], "r": "Yavka na poslednikh vyborakh okazalas rekordno nizkoy, osobenno sredi molodyozhi.", "alt": [], "t": {"en": ["Turnout at the last election was a record low, especially among young people."]}},
+    {"s": "Он решил баллотироваться в городскую думу, чтобы добиться ремонта дорог в своём районе.", "tok": [], "r": "On reshil ballotirovatsya v gorodskuyu dumu, chtoby dobitsya remonta dorog v svoyom rayone.", "alt": [], "t": {"en": ["He decided to stand for the city council to get the roads in his district repaired."]}},
+    {"s": "На избирательном участке работали независимые наблюдатели.", "tok": [], "r": "Na izbiratelnom uchastke rabotali nezavisimye nablyudateli.", "alt": [], "t": {"en": ["Independent observers were working at the polling station."]}},
+    {"s": "Партия получила большинство мандатов и сформировала правительство без коалиции.", "tok": [], "r": "Partiya poluchila bolshinstvo mandatov i sformirovala pravitelstvo bez koalitsii.", "alt": [], "t": {"en": ["The party won a majority of seats and formed a government without a coalition."]}},
+    {"s": "По данным социологических опросов, рейтинг мэра упал после скандала.", "tok": [], "r": "Po dannym sotsiologicheskikh oprosov, reyting mera upal posle skandala.", "alt": [], "t": {"en": ["According to opinion polls, the mayor's approval rating fell after the scandal."]}},
+    {"s": "Закон вступит в силу с первого января следующего года.", "tok": [], "r": "Zakon vstupit v silu s pervogo yanvarya sleduyushchego goda.", "alt": [], "t": {"en": ["The law will come into force on the first of January next year."]}},
+    {"s": "Президент наложил вето на законопроект, и депутатам придётся вносить поправки.", "tok": [], "r": "Prezident nalozhil veto na zakonoproekt, i deputatam pridyotsya vnosit popravki.", "alt": [], "t": {"en": ["The president vetoed the bill, and the deputies will have to make amendments."]}},
+    {"s": "Конституция закрепляет принцип разделения властей.", "tok": [], "r": "Konstitutsiya zakreplyaet printsip razdeleniya vlastey.", "alt": [], "t": {"en": ["The constitution enshrines the principle of the separation of powers."]}},
+    {"s": "Срок полномочий губернатора истекает осенью, и о преемнике пока ничего не известно.", "tok": [], "r": "Srok polnomochiy gubernatora istekaet osenyu, i o preemnike poka nichego ne izvestno.", "alt": [], "t": {"en": ["The governor's term of office expires in the autumn, and nothing is known yet about a successor."]}},
+    {"s": "Министр подал в отставку, не дожидаясь окончания расследования.", "tok": [], "r": "Ministr podal v otstavku, ne dozhidayas okonchaniya rassledovaniya.", "alt": [], "t": {"en": ["The minister resigned without waiting for the investigation to end."]}},
+    {"s": "Чиновника обвинили в злоупотреблении властью и получении взятки.", "tok": [], "r": "Chinovnika obvinili v zloupotreblenii vlastyu i poluchenii vzyatki.", "alt": [], "t": {"en": ["The official was accused of abuse of power and taking a bribe."]}},
+    {"s": "Предвыборные обещания часто забываются на следующий день после победы.", "tok": [], "r": "Predvybornye obeshchaniya chasto zabyvayutsya na sleduyushchiy den posle pobedy.", "alt": [], "t": {"en": ["Campaign promises are often forgotten the day after victory."]}},
+    {"s": "Профсоюз объявил забастовку, требуя повышения зарплат.", "tok": [], "r": "Profsoyuz obyavil zabastovku, trebuya povysheniya zarplat.", "alt": [], "t": {"en": ["The union called a strike, demanding higher wages."]}},
+    {"s": "Активисты собрали больше десяти тысяч подписей под петицией о сохранении парка.", "tok": [], "r": "Aktivisty sobrali bolshe desyati tysyach podpisey pod petitsiey o sokhranenii parka.", "alt": [], "t": {"en": ["Activists collected over ten thousand signatures for a petition to save the park."]}},
+    {"s": "Вопрос о строительстве новой дороги вынесли на публичные слушания.", "tok": [], "r": "Vopros o stroitelstve novoy dorogi vynesli na publichnye slushaniya.", "alt": [], "t": {"en": ["The question of building the new road was put to public hearings."]}},
+    {"s": "Обе стороны выразили готовность продолжить переговоры после саммита.", "tok": [], "r": "Obe storony vyrazili gotovnost prodolzhit peregovory posle sammita.", "alt": [], "t": {"en": ["Both sides expressed willingness to continue talks after the summit."]}},
+    {"s": "Посол был вызван в министерство иностранных дел для объяснений.", "tok": [], "r": "Posol byl vyzvan v ministerstvo inostrannykh del dlya obyasneniy.", "alt": [], "t": {"en": ["The ambassador was summoned to the foreign ministry for an explanation."]}},
+    {"s": "Санкции ударили не только по правительству, но и по простым гражданам.", "tok": [], "r": "Sanktsii udarili ne tolko po pravitelstvu, no i po prostym grazhdanam.", "alt": [], "t": {"en": ["The sanctions hit not only the government but also ordinary citizens."]}},
+    {"s": "Свобода слова невозможна там, где существует цензура.", "tok": [], "r": "Svoboda slova nevozmozhna tam, gde sushchestvuet tsenzura.", "alt": [], "t": {"en": ["Freedom of speech is impossible where censorship exists."]}},
+    {"s": "Пресс-секретарь отказался комментировать слухи о пенсионной реформе.", "tok": [], "r": "Press-sekretar otkazalsya kommentirovat slukhi o pensionnoy reforme.", "alt": [], "t": {"en": ["The press secretary declined to comment on rumours about pension reform."]}},
+    {"s": "Голосовать на выборах – не только право, но и гражданский долг.", "tok": [], "r": "Golosovat na vyborakh – ne tolko pravo, no i grazhdanskiy dolg.", "alt": [], "t": {"en": ["Voting in elections is not only a right but also a civic duty."]}},
+    {"s": "Умеренные политики пытаются найти компромисс между левыми и правыми.", "tok": [], "r": "Umerennye politiki pytayutsya nayti kompromiss mezhdu levymi i pravymi.", "alt": [], "t": {"en": ["Moderate politicians are trying to find a compromise between the left and the right."]}},
+    {"s": "Популисты обещают простые решения сложных проблем.", "tok": [], "r": "Populisty obeshchayut prostye resheniya slozhnykh problem.", "alt": [], "t": {"en": ["Populists promise simple solutions to complex problems."]}},
+    {"s": "Оппозиция обвинила власти в фальсификации результатов голосования.", "tok": [], "r": "Oppozitsiya obvinila vlasti v falsifikatsii rezultatov golosovaniya.", "alt": [], "t": {"en": ["The opposition accused the authorities of rigging the vote."]}},
+    {"s": "Если ни один кандидат не наберёт больше половины голосов, будет назначен второй тур.", "tok": [], "r": "Esli ni odin kandidat ne naberyot bolshe poloviny golosov, budet naznachen vtoroy tur.", "alt": [], "t": {"en": ["If no candidate gets more than half the votes, a runoff will be held."]}},
+    {"s": "Местное самоуправление должно решать проблемы двора, а не ждать указаний сверху.", "tok": [], "r": "Mestnoe samoupravlenie dolzhno reshat problemy dvora, a ne zhdat ukazaniy sverkhu.", "alt": [], "t": {"en": ["Local government should solve neighbourhood problems instead of waiting for instructions from above."]}},
+    {"s": "Налогоплательщики имеют право знать, на что тратится городской бюджет.", "tok": [], "r": "Nalogoplatelshchiki imeyut pravo znat, na chto tratitsya gorodskoy byudzhet.", "alt": [], "t": {"en": ["Taxpayers have the right to know what the city budget is spent on."]}},
+    {"s": "Крупные компании активно лоббируют свои интересы в парламенте.", "tok": [], "r": "Krupnye kompanii aktivno lobbiruyut svoi interesy v parlamente.", "alt": [], "t": {"en": ["Large companies actively lobby for their interests in parliament."]}},
+    {"s": "Политтехнологи построили всю кампанию на образе простого человека из народа.", "tok": [], "r": "Polittekhnologi postroili vsyu kampaniyu na obraze prostogo cheloveka iz naroda.", "alt": [], "t": {"en": ["The spin doctors built the whole campaign on the image of an ordinary man of the people."]}},
+    {"s": "На повестке дня заседания стоит вопрос о субсидиях для фермеров.", "tok": [], "r": "Na povestke dnya zasedaniya stoit vopros o subsidiyakh dlya fermerov.", "alt": [], "t": {"en": ["The question of subsidies for farmers is on the meeting's agenda."]}},
+    {"s": "Многие эксперты считают, что децентрализация сделает власть ближе к людям.", "tok": [], "r": "Mnogie eksperty schitayut, chto detsentralizatsiya sdelaet vlast blizhe k lyudyam.", "alt": [], "t": {"en": ["Many experts believe that decentralisation will bring power closer to people."]}},
+    {"s": "После выборов в стране наступил период политической нестабильности.", "tok": [], "r": "Posle vyborov v strane nastupil period politicheskoy nestabilnosti.", "alt": [], "t": {"en": ["After the elections the country entered a period of political instability."]}},
+    {"s": "Депутат заявил, что не станет голосовать за поправку, противоречащую конституции.", "tok": [], "r": "Deputat zayavil, chto ne stanet golosovat za popravku, protivorechashchuyu konstitutsii.", "alt": [], "t": {"en": ["The deputy declared that he would not vote for an amendment that contradicts the constitution."]}},
+    {"s": "Внешняя политика страны в последние годы заметно изменилась.", "tok": [], "r": "Vneshnyaya politika strany v poslednie gody zametno izmenilas.", "alt": [], "t": {"en": ["The country's foreign policy has changed noticeably in recent years."]}},
+    {"s": "Акция протеста прошла мирно, никого не задержали.", "tok": [], "r": "Aktsiya protesta proshla mirno, nikogo ne zaderzhali.", "alt": [], "t": {"en": ["The protest passed peacefully, and nobody was detained."]}},
+    {"s": "Политолог предсказал, что правящая партия потеряет часть мест в парламенте.", "tok": [], "r": "Politolog predskazal, chto pravyashchaya partiya poteryaet chast mest v parlamente.", "alt": [], "t": {"en": ["The political scientist predicted that the ruling party would lose some of its seats in parliament."]}},
+    {"s": "На пресс-конференции губернатор ответил на вопросы журналистов о бюджете.", "tok": [], "r": "Na press-konferentsii gubernator otvetil na voprosy zhurnalistov o byudzhete.", "alt": [], "t": {"en": ["At the press conference the governor answered journalists' questions about the budget."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Queue at the post office: talking politics"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Вы тоже за справкой? Я здесь уже сорок минут стою.",
+        "tok": [],
+        "r": "Vy tozhe za spravkoy? Ya zdes uzhe sorok minut stoyu.",
+        "t": {
+          "en": "Are you here for a certificate too? I've been standing here for forty minutes."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Нет, я письмо в мэрию отправляю. Мы с соседями петицию собрали.",
+        "tok": [],
+        "r": "Net, ya pismo v meriyu otpravlyayu. My s sosedyami petitsiyu sobrali.",
+        "t": {
+          "en": "No, I'm sending a letter to the city hall. My neighbours and I got a petition together."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Петицию? О чём, если не секрет?",
+        "tok": [],
+        "r": "Petitsiyu? O chyom, esli ne sekret?",
+        "t": {
+          "en": "A petition? What about, if you don't mind me asking?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Во дворе хотят построить парковку вместо детской площадки.",
+        "tok": [],
+        "r": "Vo dvore khotyat postroit parkovku vmesto detskoy ploshchadki.",
+        "t": {
+          "en": "They want to build a car park in our courtyard instead of the playground."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Знакомая история. У нас так же было три года назад.",
+        "tok": [],
+        "r": "Znakomaya istoriya. U nas tak zhe bylo tri goda nazad.",
+        "t": {
+          "en": "Sounds familiar. The same thing happened to us three years ago."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "И чем всё кончилось?",
+        "tok": [],
+        "r": "I chem vsyo konchilos?",
+        "t": {
+          "en": "And how did it end?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Устроили митинг, позвали журналистов. Не будь той статьи в газете, никто бы нас не услышал.",
+        "tok": [],
+        "r": "Ustroili miting, pozvali zhurnalistov. Ne bud toy stati v gazete, nikto by nas ne uslyshal.",
+        "t": {
+          "en": "We held a rally and called in journalists. If it hadn't been for that newspaper article, nobody would have listened to us."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Значит, давление всё-таки работает.",
+        "tok": [],
+        "r": "Znachit, davlenie vsyo-taki rabotaet.",
+        "t": {
+          "en": "So pressure does work after all."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Работает, особенно перед выборами. Чиновники очень не любят плохих новостей в предвыборный месяц.",
+        "tok": [],
+        "r": "Rabotaet, osobenno pered vyborami. Chinovniki ochen ne lyubyat plokhikh novostey v predvybornyy mesyats.",
+        "t": {
+          "en": "It does, especially before elections. Officials really hate bad news in the month before an election."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Выборы как раз в сентябре. Надо этим воспользоваться.",
+        "tok": [],
+        "r": "Vybory kak raz v sentyabre. Nado etim vospolzovatsya.",
+        "t": {
+          "en": "The elections are in September, as it happens. We should make use of that."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Вот именно. И пишите не только мэру, но и вашему депутату. Пусть отрабатывает голоса.",
+        "tok": [],
+        "r": "Vot imenno. I pishite ne tolko meru, no i vashemu deputatu. Pust otrabatyvaet golosa.",
+        "t": {
+          "en": "Exactly. And write not just to the mayor but to your MP too. Let him earn his votes."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Спасибо за совет! Кстати, ваша очередь подошла.",
+        "tok": [],
+        "r": "Spasibo za sovet! Kstati, vasha ochered podoshla.",
+        "t": {
+          "en": "Thanks for the advice! By the way, it's your turn."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What is the petition about?"
+        },
+        "opts": {
+          "en": [
+            "a new road",
+            "a car park instead of a playground",
+            "a new school"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "What helped the local woman's neighbours three years ago?"
+        },
+        "opts": {
+          "en": [
+            "a court case",
+            "a newspaper article",
+            "a letter to the president"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "Whom does she advise writing to as well?"
+        },
+        "opts": {
+          "en": [
+            "the MP",
+            "the police",
+            "the president"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "The bench"},
+    "lines": [
+      {"who": "text", "s": "Около нашего дома много лет стояла старая скамейка, на которой отдыхали пенсионеры.", "tok": [], "r": "Okolo nashego doma mnogo let stoyala staraya skameyka, na kotoroy otdykhali pensionery.", "t": {"en": "For many years there was an old bench near our building where pensioners would sit."}},
+      {"who": "text", "s": "Весной администрация района её убрала: она не подходила под новые правила благоустройства.", "tok": [], "r": "Vesnoy administratsiya rayona eyo ubrala: ona ne podkhodila pod novye pravila blagoustroystva.", "t": {"en": "In spring the district administration removed it: it didn't meet the new rules for urban improvement."}},
+      {"who": "text", "s": "Жители написали петицию и собрали триста подписей.", "tok": [], "r": "Zhiteli napisali petitsiyu i sobrali trista podpisey.", "t": {"en": "The residents wrote a petition and collected three hundred signatures."}},
+      {"who": "text", "s": "Через два месяца из ведомства пришёл ответ: вопрос рассматривается.", "tok": [], "r": "Cherez dva mesyatsa iz vedomstva prishyol otvet: vopros rassmatrivaetsya.", "t": {"en": "Two months later a reply came from the department: the matter was under consideration."}},
+      {"who": "text", "s": "Тогда один пенсионер, бывший учитель, записался на приём к депутату.", "tok": [], "r": "Togda odin pensioner, byvshiy uchitel, zapisalsya na priyom k deputatu.", "t": {"en": "Then one pensioner, a former teacher, made an appointment with a member of parliament."}},
+      {"who": "text", "s": "Депутат внимательно выслушал его и пообещал помочь.", "tok": [], "r": "Deputat vnimatelno vyslushal ego i poobeshchal pomoch.", "t": {"en": "The MP listened to him carefully and promised to help."}},
+      {"who": "text", "s": "Через неделю во дворе поставили новую скамейку – с табличкой, на которой было имя депутата.", "tok": [], "r": "Cherez nedelyu vo dvore postavili novuyu skameyku – s tablichkoy, na kotoroy bylo imya deputata.", "t": {"en": "A week later a new bench was put in the courtyard – with a plaque bearing the MP's name."}},
+      {"who": "text", "s": "А ещё через месяц началась избирательная кампания, и фотография скамейки появилась во всех листовках.", "tok": [], "r": "A eshchyo cherez mesyats nachalas izbiratelnaya kampaniya, i fotografiya skameyki poyavilas vo vsekh listovkakh.", "t": {"en": "And a month after that the election campaign began, and a photo of the bench appeared on every leaflet."}},
+      {"who": "text", "s": "Пенсионеры смеются: их скамейка теперь самая известная в городе.", "tok": [], "r": "Pensionery smeyutsya: ikh skameyka teper samaya izvestnaya v gorode.", "t": {"en": "The pensioners laugh: their bench is now the most famous in town."}},
+      {"who": "text", "s": "Но сидеть на ней по-прежнему приятно, а это главное.", "tok": [], "r": "No sidet na ney po-prezhnemu priyatno, a eto glavnoe.", "t": {"en": "But it's still nice to sit on, and that's what matters."}}
+    ],
+    "questions": [
+      {"q": {"en": "What did the residents do first?"}, "opts": {"en": ["Went to a rally", "Wrote a petition", "Built a bench themselves"]}, "a": 1},
+      {"q": {"en": "How was the new bench used later?"}, "opts": {"en": ["In election leaflets", "In a museum", "In a court case"]}, "a": 0}
+    ]
+  },
+  "sections": [
+    {"key": "u44s1", "words": ["vlast", "gosudarstvo", "pravitelstvo", "prezident", "premer_ministr", "ministr", "gosudarstvennaya_duma", "deputat", "senator", "gubernator", "administratsiya", "vedomstvo", "gossluzhashchiy", "gossluzhba", "byurokratiya", "razdelenie_vlastey", "zakonodatelnaya_vlast", "ispolnitelnaya_vlast", "sudebnaya_vlast", "konstitutsionnyy", "suverenitet", "vertikal_vlasti", "vneshnyaya_politika", "vnutrennyaya_politika", "diplomatiya", "diplomat", "posol", "srok_polnomochiy", "inauguratsiya", "preemnik", "zakreplyat", "istekat", "sokhranenie", "gotovnost", "press_sekretar", "konchitsya", "otrabatyvat"], "grammar": []},
+    {"key": "u44s2", "words": ["vybory", "golos", "otdat_golos_za", "izbiratel", "izbirateli", "elektorat", "kandidatura", "ballotirovatsya", "vydvinut_kandidaturu", "izbiratelnaya_kampaniya", "predvybornyy", "predvybornaya_programma", "obeshchanie", "predvybornye_obeshchaniya", "agitatsiya", "agitirovat", "polittekhnolog", "sotsiologicheskiy_opros", "izbiratelnyy_uchastok", "byulleten", "urna_dlya_golosovaniya", "yavka", "nablyudatel", "pobedit_na_vyborakh", "vtoroy_tur", "porog", "mazhoritarnyy", "proportsionalnyy", "mandat", "pereizbranie", "dosrochnye_vybory", "referendum", "konkretnyy", "uchastok", "nabrat", "naznachit", "press_konferentsiya", "podoyti"], "grammar": ["conditional_imperative"]},
+    {"key": "u44s3", "words": ["zakonodatel", "zakonodatelnyy", "zakonoproekt", "vnesti_zakonoproekt", "chtenie_zakonoproekta", "prinyat_v_pervom_chtenii", "progolosovat_edinoglasno", "vozderzhavshiysya", "veto", "nalozhit_veto", "ratifitsirovat", "denonsirovat", "reforma", "reformirovat", "kurs_reform", "pensionnaya_reforma", "sotsialnaya_politika", "publichnaya_politika", "publichnye_slushaniya", "deputatskiy_zapros", "subsidiya", "lgota", "goszakaz", "vnosit"], "grammar": ["light_verbs"]},
+    {"key": "u44s4", "words": ["politika", "politik", "politicheskiy", "politolog", "partiya", "pravyashchaya_partiya", "oppozitsiya", "oppozitsioner", "koalitsiya", "fraktsiya", "levye", "pravye", "liberalnyy", "radikalnyy", "populist", "ideologiya", "lider", "liderstvo", "edinomyshlennik", "demokratiya", "demokraticheskiy", "avtoritarnyy", "politicheskaya_volya", "politicheskiy_kurs", "elita", "isteblishment", "nomenklatura", "stabilnost", "nestabilnost", "sformirovat"], "grammar": []},
+    {"key": "u44s5", "words": ["korruptsiya", "korruptsioner", "brat_vzyatki", "zloupotreblenie_vlastyu", "kumovstvo", "administrativnyy_resurs", "vbros_byulleteney", "lobbirovat", "lobbist", "otstavka", "podat_v_otstavku", "otpravit_v_otstavku", "impichment", "lishit_neprikosnovennosti", "prozrachnost", "podotchyotnost", "podotchyotnyy", "kuluary", "v_kuluarakh", "okrug", "dozhidatsya", "okonchanie", "obvinit", "aktivno", "interes", "nastupit", "predskazat", "vospolzovatsya"], "grammar": []},
+    {"key": "u44s6", "words": ["grazhdanskoe_obshchestvo", "grazhdanskiy_dolg", "grazhdanskaya_aktivnost", "obshchestvennoe_mnenie", "obshchestvennyy_kontrol", "obshchestvennaya_organizatsiya", "obshchestvennyy_deyatel", "publichnyy", "miting", "mitingovat", "protestovat", "bastovat", "svoboda_sobraniy", "petitsiya", "nesanktsionirovannyy", "zaderzhanie", "inakomyslyashchiy", "dissident", "mestnoe_samoupravlenie", "gorodskaya_duma", "detsentralizatsiya", "ignorirovat", "sverkhu", "pozvat"], "grammar": []}
+  ]
+}

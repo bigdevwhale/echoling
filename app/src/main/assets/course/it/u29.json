@@ -1,0 +1,956 @@
+{
+  "id": "u29",
+  "level": "B1",
+  "place": "pharmacy",
+  "title": {
+    "en": "Health and lifestyle",
+    "ru": "Здоровый образ жизни"
+  },
+  "words": [
+    {"id": "salute", "w": "la salute", "r": "", "k": "", "g": "f", "t": {"en": ["health"], "ru": ["здоровье"]}, "pic": ""},
+    {"id": "dieta", "w": "la dieta", "r": "", "k": "", "g": "f", "t": {"en": ["diet"], "ru": ["диета"]}, "pic": ""},
+    {"id": "alimentazione", "w": "l'alimentazione", "r": "", "k": "", "g": "f", "t": {"en": ["diet", "eating habits", "nutrition"], "ru": ["питание"]}, "pic": ""},
+    {"id": "verdura", "w": "la verdura", "r": "", "k": "", "g": "f", "t": {"en": ["vegetables"], "ru": ["овощи"]}, "pic": ""},
+    {"id": "sonno", "w": "il sonno", "r": "", "k": "", "g": "m", "t": {"en": ["sleep", "sleepiness"], "ru": ["сон"]}, "pic": ""},
+    {"id": "stress", "w": "lo stress", "r": "", "k": "", "g": "m", "t": {"en": ["stress"], "ru": ["стресс"]}, "pic": ""},
+    {"id": "abitudine", "w": "l'abitudine", "r": "", "k": "", "g": "f", "t": {"en": ["habit"], "ru": ["привычка"]}, "pic": ""},
+    {"id": "peso", "w": "il peso", "r": "", "k": "", "g": "m", "t": {"en": ["weight"], "ru": ["вес"]}, "pic": ""},
+    {"id": "allergia", "w": "l'allergia", "r": "", "k": "", "g": "f", "t": {"en": ["allergy"], "ru": ["аллергия"]}, "pic": ""},
+    {"id": "farmacista", "w": "il / la farmacista", "r": "", "k": "", "g": "", "t": {"en": ["pharmacist", "chemist"], "ru": ["фармацевт", "аптекарь"]}, "pic": ""},
+    {"id": "sciroppo", "w": "lo sciroppo", "r": "", "k": "", "g": "m", "t": {"en": ["syrup", "cough mixture"], "ru": ["сироп"]}, "pic": ""},
+    {"id": "compressa", "w": "la compressa", "r": "", "k": "", "g": "f", "t": {"en": ["tablet", "pill"], "ru": ["таблетка"]}, "pic": ""},
+    {"id": "pressione", "w": "la pressione", "r": "", "k": "", "g": "f", "t": {"en": ["blood pressure", "pressure"], "ru": ["давление"]}, "pic": ""},
+    {"id": "fumare", "w": "fumare", "r": "", "k": "", "g": "", "t": {"en": ["to smoke"], "ru": ["курить"]}, "pic": ""},
+    {"id": "ingrassare", "w": "ingrassare", "r": "", "k": "", "g": "", "t": {"en": ["to put on weight"], "ru": ["полнеть", "поправляться"]}, "pic": ""},
+    {"id": "dimagrire", "w": "dimagrire", "r": "", "k": "", "g": "", "t": {"en": ["to lose weight"], "ru": ["худеть"]}, "pic": ""},
+    {"id": "evitare", "w": "evitare", "r": "", "k": "", "g": "", "t": {"en": ["to avoid"], "ru": ["избегать"]}, "pic": ""},
+    {"id": "muoversi", "w": "muoversi", "r": "", "k": "", "g": "", "t": {"en": ["to move", "to be active"], "ru": ["двигаться"]}, "pic": ""},
+    {"id": "consigliare", "w": "consigliare", "r": "", "k": "", "g": "", "t": {"en": ["to advise", "to recommend"], "ru": ["советовать", "рекомендовать"]}, "pic": ""},
+    {"id": "sano", "w": "sano", "r": "", "k": "", "g": "", "t": {"en": ["healthy"], "ru": ["здоровый", "полезный"]}, "pic": ""},
+    {"id": "stile_di_vita", "w": "lo stile di vita", "r": "", "k": "", "g": "m", "t": {"en": ["lifestyle"], "ru": ["образ жизни"]}, "pic": ""},
+    {"id": "forma_fisica", "w": "la forma fisica", "r": "", "k": "", "g": "f", "t": {"en": ["physical fitness"], "ru": ["физическая форма"]}, "pic": ""},
+    {"id": "attivita_fisica", "w": "l'attività fisica", "r": "", "k": "", "g": "f", "t": {"en": ["physical activity"], "ru": ["физическая активность"]}, "pic": ""},
+    {"id": "esercizio_fisico", "w": "l'esercizio fisico", "r": "", "k": "", "g": "m", "t": {"en": ["physical exercise"], "ru": ["физические упражнения"]}, "pic": ""},
+    {"id": "sedentarieta", "w": "la sedentarietà", "r": "", "k": "", "g": "f", "t": {"en": ["sedentary lifestyle"], "ru": ["малоподвижный образ жизни"]}, "pic": ""},
+    {"id": "movimento", "w": "il movimento", "r": "", "k": "", "g": "m", "t": {"en": ["movement", "exercise"], "ru": ["движение"]}, "pic": ""},
+    {"id": "caloria", "w": "la caloria", "r": "", "k": "", "g": "f", "t": {"en": ["calorie"], "ru": ["калория"]}, "pic": ""},
+    {"id": "proteine", "w": "le proteine", "r": "", "k": "", "g": "pl", "t": {"en": ["proteins"], "ru": ["белки"]}, "pic": ""},
+    {"id": "carboidrati", "w": "i carboidrati", "r": "", "k": "", "g": "pl", "t": {"en": ["carbohydrates", "carbs"], "ru": ["углеводы"]}, "pic": ""},
+    {"id": "grassi", "w": "i grassi", "r": "", "k": "", "g": "pl", "t": {"en": ["fats"], "ru": ["жиры"]}, "pic": ""},
+    {"id": "vitamine", "w": "le vitamine", "r": "", "k": "", "g": "pl", "t": {"en": ["vitamins"], "ru": ["витамины"]}, "pic": "vitamins"},
+    {"id": "fibre", "w": "le fibre", "r": "", "k": "", "g": "pl", "t": {"en": ["fibre"], "ru": ["клетчатка"]}, "pic": ""},
+    {"id": "cibo_spazzatura", "w": "il cibo spazzatura", "r": "", "k": "", "g": "m", "t": {"en": ["junk food"], "ru": ["вредная еда", "фастфуд"]}, "pic": "fast_food"},
+    {"id": "integratore", "w": "l'integratore", "r": "", "k": "", "g": "m", "t": {"en": ["supplement"], "ru": ["пищевая добавка", "БАД"]}, "pic": ""},
+    {"id": "colesterolo", "w": "il colesterolo", "r": "", "k": "", "g": "m", "t": {"en": ["cholesterol"], "ru": ["холестерин"]}, "pic": ""},
+    {"id": "diabete", "w": "il diabete", "r": "", "k": "", "g": "m", "t": {"en": ["diabetes"], "ru": ["диабет"]}, "pic": ""},
+    {"id": "obesita", "w": "l'obesità", "r": "", "k": "", "g": "f", "t": {"en": ["obesity"], "ru": ["ожирение"]}, "pic": ""},
+    {"id": "sovrappeso", "w": "il sovrappeso", "r": "", "k": "", "g": "m", "t": {"en": ["excess weight"], "ru": ["лишний вес"]}, "pic": ""},
+    {"id": "fumo", "w": "il fumo", "r": "", "k": "", "g": "m", "t": {"en": ["smoking", "smoke"], "ru": ["курение", "дым"]}, "pic": "cigarette"},
+    {"id": "sigaretta", "w": "la sigaretta", "r": "", "k": "", "g": "f", "t": {"en": ["cigarette"], "ru": ["сигарета"]}, "pic": "cigarette"},
+    {"id": "alcol", "w": "l'alcol", "r": "", "k": "", "g": "m", "t": {"en": ["alcohol"], "ru": ["алкоголь"]}, "pic": "alcohol"},
+    {"id": "vizio", "w": "il vizio", "r": "", "k": "", "g": "m", "t": {"en": ["vice", "bad habit"], "ru": ["вредная привычка", "порок"]}, "pic": ""},
+    {"id": "prevenzione", "w": "la prevenzione", "r": "", "k": "", "g": "f", "t": {"en": ["prevention"], "ru": ["профилактика"]}, "pic": ""},
+    {"id": "controllo", "w": "il controllo", "r": "", "k": "", "g": "m", "t": {"en": ["check-up", "check"], "ru": ["осмотр", "проверка"]}, "pic": ""},
+    {"id": "analisi_del_sangue", "w": "le analisi del sangue", "r": "", "k": "", "g": "pl", "t": {"en": ["blood test"], "ru": ["анализ крови"]}, "pic": "blood_test"},
+    {"id": "vaccino", "w": "il vaccino", "r": "", "k": "", "g": "m", "t": {"en": ["vaccine"], "ru": ["вакцина", "прививка"]}, "pic": "syringe"},
+    {"id": "ricetta_medica", "w": "la ricetta medica", "r": "", "k": "", "g": "f", "t": {"en": ["prescription"], "ru": ["рецепт врача"]}, "pic": "prescription"},
+    {"id": "medico_di_base", "w": "il medico di base", "r": "", "k": "", "g": "m", "t": {"en": ["GP", "family doctor"], "ru": ["терапевт", "участковый врач"]}, "pic": "doctor"},
+    {"id": "specialista", "w": "lo specialista", "r": "", "k": "", "g": "m", "t": {"en": ["specialist"], "ru": ["специалист", "узкий врач"]}, "pic": ""},
+    {"id": "ricovero", "w": "il ricovero", "r": "", "k": "", "g": "m", "t": {"en": ["hospital admission"], "ru": ["госпитализация"]}, "pic": ""},
+    {"id": "cura", "w": "la cura", "r": "", "k": "", "g": "f", "t": {"en": ["treatment", "care"], "ru": ["лечение", "забота"]}, "pic": ""},
+    {"id": "farmaco", "w": "il farmaco", "r": "", "k": "", "g": "m", "t": {"en": ["medicine", "drug"], "ru": ["лекарство", "препарат"]}, "pic": "medicine"},
+    {"id": "pomata", "w": "la pomata", "r": "", "k": "", "g": "f", "t": {"en": ["ointment"], "ru": ["мазь"]}, "pic": "ointment"},
+    {"id": "effetto_collaterale", "w": "l'effetto collaterale", "r": "", "k": "", "g": "m", "t": {"en": ["side effect"], "ru": ["побочный эффект"]}, "pic": ""},
+    {"id": "dose", "w": "la dose", "r": "", "k": "", "g": "f", "t": {"en": ["dose"], "ru": ["доза"]}, "pic": "dose"},
+    {"id": "riposo", "w": "il riposo", "r": "", "k": "", "g": "m", "t": {"en": ["rest"], "ru": ["отдых", "покой"]}, "pic": "rest"},
+    {"id": "pisolino", "w": "il pisolino", "r": "", "k": "", "g": "m", "t": {"en": ["nap"], "ru": ["короткий сон", "дневной сон"]}, "pic": "nap"},
+    {"id": "rilassamento", "w": "il rilassamento", "r": "", "k": "", "g": "m", "t": {"en": ["relaxation"], "ru": ["расслабление"]}, "pic": ""},
+    {"id": "camminata", "w": "la camminata", "r": "", "k": "", "g": "f", "t": {"en": ["walk"], "ru": ["прогулка", "ходьба"]}, "pic": "to_walk"},
+    {"id": "corsetta", "w": "la corsetta", "r": "", "k": "", "g": "f", "t": {"en": ["jog", "little run"], "ru": ["пробежка"]}, "pic": "jogging"},
+    {"id": "digiuno", "w": "il digiuno", "r": "", "k": "", "g": "m", "t": {"en": ["fasting"], "ru": ["голодание", "пост"]}, "pic": ""},
+    {"id": "intolleranza", "w": "l'intolleranza", "r": "", "k": "", "g": "f", "t": {"en": ["intolerance"], "ru": ["непереносимость"]}, "pic": ""},
+    {"id": "glutine", "w": "il glutine", "r": "", "k": "", "g": "m", "t": {"en": ["gluten"], "ru": ["глютен"]}, "pic": ""},
+    {"id": "lattosio", "w": "il lattosio", "r": "", "k": "", "g": "m", "t": {"en": ["lactose"], "ru": ["лактоза"]}, "pic": ""},
+    {"id": "nutrizionista", "w": "il / la nutrizionista", "r": "", "k": "", "g": "m", "t": {"en": ["nutritionist"], "ru": ["диетолог", "нутрициолог"]}, "pic": ""},
+    {"id": "bilancia", "w": "la bilancia", "r": "", "k": "", "g": "f", "t": {"en": ["scales"], "ru": ["весы"]}, "pic": "scales"},
+    {"id": "aspettativa_di_vita", "w": "l'aspettativa di vita", "r": "", "k": "", "g": "f", "t": {"en": ["life expectancy"], "ru": ["продолжительность жизни"]}, "pic": ""},
+    {"id": "tenersi_in_forma", "w": "tenersi in forma", "r": "", "k": "", "g": "", "t": {"en": ["to keep fit"], "ru": ["поддерживать форму"]}, "pic": ""},
+    {"id": "fare_movimento", "w": "fare movimento", "r": "", "k": "", "g": "", "t": {"en": ["to get some exercise"], "ru": ["двигаться", "заниматься физкультурой"]}, "pic": ""},
+    {"id": "perdere_peso", "w": "perdere peso", "r": "", "k": "", "g": "", "t": {"en": ["to lose weight"], "ru": ["сбросить вес", "похудеть"]}, "pic": ""},
+    {"id": "prendere_peso", "w": "prendere peso", "r": "", "k": "", "g": "", "t": {"en": ["to put on weight"], "ru": ["набрать вес"]}, "pic": ""},
+    {"id": "mettersi_a_dieta", "w": "mettersi a dieta", "r": "", "k": "", "g": "", "t": {"en": ["to go on a diet"], "ru": ["сесть на диету"]}, "pic": ""},
+    {"id": "seguire_una_dieta", "w": "seguire una dieta", "r": "", "k": "", "g": "", "t": {"en": ["to follow a diet"], "ru": ["соблюдать диету"]}, "pic": ""},
+    {"id": "limitare", "w": "limitare", "r": "", "k": "", "g": "", "t": {"en": ["to limit", "to cut down on"], "ru": ["ограничивать"]}, "pic": ""},
+    {"id": "eliminare", "w": "eliminare", "r": "", "k": "", "g": "", "t": {"en": ["to cut out", "to eliminate"], "ru": ["исключить", "убрать"]}, "pic": ""},
+    {"id": "abusare_di", "w": "abusare di", "r": "", "k": "", "g": "", "t": {"en": ["to overdo", "to abuse"], "ru": ["злоупотреблять"]}, "pic": ""},
+    {"id": "prevenire", "w": "prevenire", "r": "", "k": "", "g": "", "t": {"en": ["to prevent"], "ru": ["предотвращать", "предупреждать"]}, "pic": ""},
+    {"id": "vaccinarsi", "w": "vaccinarsi", "r": "", "k": "", "g": "", "t": {"en": ["to get vaccinated"], "ru": ["сделать прививку", "привиться"]}, "pic": "syringe"},
+    {"id": "ricoverare", "w": "ricoverare", "r": "", "k": "", "g": "", "t": {"en": ["to admit to hospital"], "ru": ["госпитализировать", "положить в больницу"]}, "pic": ""},
+    {"id": "operare", "w": "operare", "r": "", "k": "", "g": "", "t": {"en": ["to operate on"], "ru": ["оперировать"]}, "pic": ""},
+    {"id": "prescrivere", "w": "prescrivere", "r": "", "k": "", "g": "", "t": {"en": ["to prescribe"], "ru": ["прописывать", "назначать"]}, "pic": ""},
+    {"id": "riprendersi", "w": "riprendersi", "r": "", "k": "", "g": "", "t": {"en": ["to recover"], "ru": ["прийти в себя", "поправиться"]}, "pic": ""},
+    {"id": "fare_bene_alla_salute", "w": "fare bene alla salute", "r": "", "k": "", "g": "", "t": {"en": ["to be good for one's health"], "ru": ["быть полезным для здоровья"]}, "pic": ""},
+    {"id": "stare_a_dieta", "w": "stare a dieta", "r": "", "k": "", "g": "", "t": {"en": ["to be on a diet"], "ru": ["сидеть на диете"]}, "pic": ""},
+    {"id": "sedentario", "w": "sedentario", "r": "", "k": "", "g": "", "t": {"en": ["sedentary"], "ru": ["малоподвижный", "сидячий"]}, "pic": ""},
+    {"id": "attivo", "w": "attivo", "r": "", "k": "", "g": "", "t": {"en": ["active"], "ru": ["активный"]}, "pic": ""},
+    {"id": "equilibrato", "w": "equilibrato", "r": "", "k": "", "g": "", "t": {"en": ["balanced"], "ru": ["сбалансированный", "уравновешенный"]}, "pic": ""},
+    {"id": "salutare", "w": "salutare", "r": "", "k": "", "g": "", "t": {"en": ["healthy", "wholesome"], "ru": ["полезный", "здоровый"]}, "pic": ""},
+    {"id": "nocivo", "w": "nocivo", "r": "", "k": "", "g": "", "t": {"en": ["harmful"], "ru": ["вредный"]}, "pic": ""},
+    {"id": "dannoso", "w": "dannoso", "r": "", "k": "", "g": "", "t": {"en": ["harmful", "damaging"], "ru": ["вредный", "пагубный"]}, "pic": ""},
+    {"id": "vegano", "w": "vegano", "r": "", "k": "", "g": "", "t": {"en": ["vegan"], "ru": ["веганский", "веган"]}, "pic": ""},
+    {"id": "biologico", "w": "biologico", "r": "", "k": "", "g": "", "t": {"en": ["organic"], "ru": ["органический", "био"]}, "pic": ""},
+    {"id": "ntegrale", "w": "integrale", "r": "", "k": "", "g": "", "t": {"en": ["wholegrain", "wholemeal"], "ru": ["цельнозерновой"]}, "pic": ""},
+    {"id": "nutriente", "w": "nutriente", "r": "", "k": "", "g": "", "t": {"en": ["nourishing"], "ru": ["питательный"]}, "pic": ""},
+    {"id": "calorico", "w": "calorico", "r": "", "k": "", "g": "", "t": {"en": ["high-calorie", "calorific"], "ru": ["калорийный"]}, "pic": ""},
+    {"id": "allergico", "w": "allergico", "r": "", "k": "", "g": "", "t": {"en": ["allergic"], "ru": ["аллергический", "страдающий аллергией"]}, "pic": "allergic"},
+    {"id": "ntollerante", "w": "intollerante", "r": "", "k": "", "g": "", "t": {"en": ["intolerant"], "ru": ["с непереносимостью"]}, "pic": ""},
+    {"id": "benefico", "w": "benefico", "r": "", "k": "", "g": "", "t": {"en": ["beneficial"], "ru": ["полезный", "благотворный"]}, "pic": ""},
+    {"id": "stressato", "w": "stressato", "r": "", "k": "", "g": "", "t": {"en": ["stressed"], "ru": ["в стрессе", "замотанный"]}, "pic": ""},
+    {"id": "riposato", "w": "riposato", "r": "", "k": "", "g": "", "t": {"en": ["rested"], "ru": ["отдохнувший"]}, "pic": ""},
+    {"id": "esausto", "w": "esausto", "r": "", "k": "", "g": "", "t": {"en": ["exhausted"], "ru": ["измотанный", "обессиленный"]}, "pic": "exhausted"},
+    {"id": "n_sovrappeso", "w": "in sovrappeso", "r": "", "k": "", "g": "", "t": {"en": ["overweight"], "ru": ["с лишним весом"]}, "pic": ""},
+    {"id": "dieta_mediterranea", "w": "la dieta mediterranea", "r": "", "k": "", "g": "f", "t": {"en": ["Mediterranean diet"], "ru": ["средиземноморская диета"]}, "pic": ""},
+    {"id": "acqua_naturale", "w": "l'acqua naturale", "r": "", "k": "", "g": "f", "t": {"en": ["still water"], "ru": ["вода без газа"]}, "pic": ""},
+    {"id": "porzione_abbondante", "w": "la porzione abbondante", "r": "", "k": "", "g": "f", "t": {"en": ["large portion"], "ru": ["большая порция"]}, "pic": ""},
+    {"id": "ritmo_di_vita", "w": "il ritmo di vita", "r": "", "k": "", "g": "m", "t": {"en": ["pace of life"], "ru": ["ритм жизни"]}, "pic": ""},
+    {"id": "pausa_caffe", "w": "la pausa caffè", "r": "", "k": "", "g": "f", "t": {"en": ["coffee break"], "ru": ["перерыв на кофе"]}, "pic": ""},
+    {"id": "contapassi", "w": "il contapassi", "r": "", "k": "", "g": "m", "t": {"en": ["step counter", "pedometer"], "ru": ["шагомер"]}, "pic": "pedometer"},
+    {"id": "routine", "w": "la routine", "r": "", "k": "", "g": "f", "t": {"en": ["routine"], "ru": ["распорядок", "рутина"]}, "pic": ""},
+    {"id": "ricaduta", "w": "la ricaduta", "r": "", "k": "", "g": "f", "t": {"en": ["relapse"], "ru": ["рецидив", "срыв"]}, "pic": ""},
+    {"id": "intervento", "w": "l'intervento", "r": "", "k": "", "g": "m", "t": {"en": ["contribution", "speech"], "ru": ["выступление"]}, "pic": ""},
+    {"id": "il_miracolo", "w": "il miracolo", "r": "", "k": "", "g": "", "t": {"en": ["miracle"], "ru": ["чудо"]}, "pic": "", "f": ["miracoli"]},
+    {"id": "quest_inverno", "w": "quest'inverno", "r": "", "k": "", "g": "", "t": {"en": ["this winter"], "ru": ["этой зимой"]}, "pic": ""},
+    {"id": "considerare", "w": "considerare", "r": "", "k": "", "g": "", "t": {"en": ["to consider"], "ru": ["считать", "рассматривать"]}, "pic": "", "f": ["considerano", "considerare", "considerata", "considerate", "considerato"]},
+    {"id": "la_bibita", "w": "la bibita", "r": "", "k": "", "g": "", "t": {"en": ["soft drink"], "ru": ["напиток (безалкогольный)"]}, "pic": "", "f": ["bibite"]},
+    {"id": "vegetale", "w": "vegetale", "r": "", "k": "", "g": "", "t": {"en": ["plant-based", "vegetable"], "ru": ["растительный"]}, "pic": ""},
+    {"id": "riaddormentarsi", "w": "riaddormentarsi", "r": "", "k": "", "g": "", "t": {"en": ["to fall asleep again"], "ru": ["снова заснуть"]}, "pic": "", "f": ["riaddormento"]}
+  ],
+  "grammar": [
+    {
+      "id": "congiuntivo_imperfetto",
+      "title": {
+        "en": "If only…: the imperfect subjunctive",
+        "ru": "Congiuntivo imperfetto: «чтобы», «как будто»"
+      },
+      "note": {
+        "en": "The congiuntivo imperfetto is used when the main verb is in a past tense or in the conditional: Pensavo che fosse grave. Il medico voleva che smettessi di fumare. Vorrei che tu dormissi di più. It also follows come se (as if). Form: the infinitive stem + -assi, -essi or -issi: mangiassi, prendessi, dormissi; endings -ssi, -ssi, -sse, -ssimo, -ste, -ssero. Irregular: essere → fossi, fare → facessi, dire → dicessi, bere → bevessi, stare → stessi, dare → dessi.",
+        "ru": "Congiuntivo imperfetto нужен, когда главный глагол стоит в прошедшем времени или в condizionale: Pensavo che fosse grave – «Я думал, это серьёзно». Il medico voleva che smettessi di fumare – «Врач хотел, чтобы я бросил курить». Vorrei che tu dormissi di più – «Мне бы хотелось, чтобы ты больше спал». Ставится он и после come se – «как будто». Образование: основа инфинитива + -assi, -essi или -issi: mangiassi, prendessi, dormissi; окончания -ssi, -ssi, -sse, -ssimo, -ste, -ssero. Неправильные: essere → fossi, fare → facessi, dire → dicessi, bere → bevessi, stare → stessi, dare → dessi."
+      },
+      "table": [
+        [
+          "io",
+          "mangiassi / prendessi / fossi"
+        ],
+        [
+          "tu",
+          "mangiassi / prendessi / fossi"
+        ],
+        [
+          "lui / lei",
+          "mangiasse / prendesse / fosse"
+        ],
+        [
+          "noi",
+          "mangiassimo / prendessimo / fossimo"
+        ],
+        [
+          "voi",
+          "mangiaste / prendeste / foste"
+        ],
+        [
+          "loro",
+          "mangiassero / prendessero / fossero"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Il medico voleva che smettessi di fumare.",
+          "t": {
+            "en": "The doctor wanted me to stop smoking.",
+            "ru": "Врач хотел, чтобы я бросил курить."
+          }
+        },
+        {
+          "s": "Pensavo che fosse solo stress.",
+          "t": {
+            "en": "I thought it was just stress.",
+            "ru": "Я думал, это просто стресс."
+          }
+        },
+        {
+          "s": "Vorrei che mio padre mangiasse più verdura.",
+          "t": {
+            "en": "I wish my dad ate more vegetables.",
+            "ru": "Хорошо бы папа ел побольше овощей."
+          }
+        },
+        {
+          "s": "Parla di medicine come se fosse un farmacista.",
+          "t": {
+            "en": "He talks about medicines as if he were a pharmacist.",
+            "ru": "Он рассуждает о лекарствах, как будто он фармацевт."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Pensavo che tu ___ malato. (essere)",
+          "a": "fossi",
+          "opts": [
+            "fossi",
+            "sia",
+            "eri"
+          ],
+          "t": {
+            "en": "I thought you were ill.",
+            "ru": "Я думал, ты заболел."
+          },
+          "why": {
+            "en": "pensavo (past) → congiuntivo imperfetto",
+            "ru": "pensavo (прошедшее) → congiuntivo imperfetto"
+          }
+        },
+        {
+          "s": "Il medico voleva che io ___ più acqua. (bere)",
+          "a": "bevessi",
+          "opts": [
+            "bevessi",
+            "beva",
+            "bevassi"
+          ],
+          "t": {
+            "en": "The doctor wanted me to drink more water.",
+            "ru": "Врач хотел, чтобы я пил больше воды."
+          },
+          "why": {
+            "en": "bere → bevessi",
+            "ru": "bere → bevessi"
+          }
+        },
+        {
+          "s": "Vorrei che voi ___ di più. (muoversi)",
+          "a": "vi muoveste",
+          "opts": [
+            "vi muoveste",
+            "vi muovete",
+            "vi muoviate"
+          ],
+          "t": {
+            "en": "I'd like you to be more active.",
+            "ru": "Мне бы хотелось, чтобы вы больше двигались."
+          },
+          "why": {
+            "en": "vorrei che → congiuntivo imperfetto; voi: -este",
+            "ru": "vorrei che → congiuntivo imperfetto; voi: -este"
+          }
+        },
+        {
+          "s": "Speravo che Marco ___ di fumare. (smettere)",
+          "a": "smettesse",
+          "opts": [
+            "smettesse",
+            "smetta",
+            "smetteva"
+          ],
+          "t": {
+            "en": "I was hoping Marco would stop smoking.",
+            "ru": "Я надеялся, что Марко бросит курить."
+          },
+          "why": {
+            "en": "speravo (past) → smettesse",
+            "ru": "speravo (прошедшее) → smettesse"
+          }
+        },
+        {
+          "s": "Era necessario che loro ___ la dieta. (fare)",
+          "a": "facessero",
+          "opts": [
+            "facessero",
+            "facciano",
+            "fassero"
+          ],
+          "t": {
+            "en": "They needed to go on the diet.",
+            "ru": "Им нужно было сесть на диету."
+          },
+          "why": {
+            "en": "fare → facessi, loro: facessero",
+            "ru": "fare → facessi, loro: facessero"
+          }
+        },
+        {
+          "s": "Mangia come se non ___ fame da giorni. (avere)",
+          "a": "avesse",
+          "opts": [
+            "avesse",
+            "abbia",
+            "aveva"
+          ],
+          "t": {
+            "en": "He eats as if he hadn't eaten for days.",
+            "ru": "Он ест так, будто голодал несколько дней."
+          },
+          "why": {
+            "en": "come se + congiuntivo imperfetto",
+            "ru": "come se + congiuntivo imperfetto"
+          }
+        },
+        {
+          "s": "Mia madre voleva che noi ___ a letto presto. (andare)",
+          "a": "andassimo",
+          "opts": [
+            "andassimo",
+            "andiamo",
+            "andassemo"
+          ],
+          "t": {
+            "en": "My mother wanted us to go to bed early.",
+            "ru": "Мама хотела, чтобы мы рано ложились спать."
+          },
+          "why": {
+            "en": "noi → -assimo",
+            "ru": "noi → -assimo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "periodo_ipotetico_possibile",
+      "title": {
+        "en": "If I were you…: imagined conditions",
+        "ru": "Если бы…: нереальное условие"
+      },
+      "note": {
+        "en": "For situations that are imagined or unlikely right now, use se + congiuntivo imperfetto, and the condizionale presente for the result: Se dormissi di più, starei meglio. Se avessi tempo, andrei in palestra. The classic piece of advice is Se fossi in te… (if I were you…). Never put the conditional right after se: say se avessi, not se avrei.",
+        "ru": "Для воображаемых или маловероятных ситуаций берут se + congiuntivo imperfetto, а для результата – condizionale presente: Se dormissi di più, starei meglio – «Если бы я больше спал, чувствовал бы себя лучше». Se avessi tempo, andrei in palestra – «Будь у меня время, я ходил бы в спортзал». Типичный совет начинается так: Se fossi in te… – «На твоём месте…». Сразу после se condizionale не ставят: se avessi, а не se avrei."
+      },
+      "table": [
+        [
+          "se + congiuntivo imperfetto",
+          "→ condizionale presente"
+        ],
+        [
+          "Se avessi tempo,",
+          "andrei in palestra."
+        ],
+        [
+          "Se fossi in te,",
+          "smetterei di fumare."
+        ],
+        [
+          "Se mangiassimo meglio,",
+          "staremmo meglio."
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Se dormissi otto ore, avrei più energia.",
+          "t": {
+            "en": "If I slept eight hours, I'd have more energy.",
+            "ru": "Если бы я спал восемь часов, у меня было бы больше сил."
+          }
+        },
+        {
+          "s": "Se fossi in te, andrei dal medico.",
+          "t": {
+            "en": "If I were you, I'd see a doctor.",
+            "ru": "На твоём месте я бы сходил к врачу."
+          }
+        },
+        {
+          "s": "Se avessimo un cane, cammineremmo di più.",
+          "t": {
+            "en": "If we had a dog, we'd walk more.",
+            "ru": "Будь у нас собака, мы бы больше гуляли."
+          }
+        },
+        {
+          "s": "Se il farmacista avesse quello sciroppo, lo prenderei subito.",
+          "t": {
+            "en": "If the pharmacist had that syrup, I'd take it right away.",
+            "ru": "Если бы в аптеке был этот сироп, я бы сразу его взял."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Se ___ più tempo, farei sport. (avere)",
+          "a": "avessi",
+          "opts": [
+            "avessi",
+            "avrei",
+            "ho"
+          ],
+          "t": {
+            "en": "If I had more time, I'd do sport.",
+            "ru": "Будь у меня больше времени, я бы занимался спортом."
+          },
+          "why": {
+            "en": "se + congiuntivo imperfetto",
+            "ru": "se + congiuntivo imperfetto"
+          }
+        },
+        {
+          "s": "Se fossi in te, ___ di fumare. (smettere)",
+          "a": "smetterei",
+          "opts": [
+            "smetterei",
+            "smettessi",
+            "smetto"
+          ],
+          "t": {
+            "en": "If I were you, I'd stop smoking.",
+            "ru": "На твоём месте я бы бросил курить."
+          },
+          "why": {
+            "en": "result → condizionale",
+            "ru": "результат → condizionale"
+          }
+        },
+        {
+          "s": "Se mangiassimo meno zucchero, ___ meglio. (stare)",
+          "a": "staremmo",
+          "opts": [
+            "staremmo",
+            "stessimo",
+            "stiamo"
+          ],
+          "t": {
+            "en": "If we ate less sugar, we'd feel better.",
+            "ru": "Если бы мы ели меньше сахара, нам было бы лучше."
+          },
+          "why": {
+            "en": "result → condizionale: staremmo",
+            "ru": "результат → condizionale: staremmo"
+          }
+        },
+        {
+          "s": "Se Luca ___ di più, sarebbe meno stanco. (dormire)",
+          "a": "dormisse",
+          "opts": [
+            "dormisse",
+            "dormirebbe",
+            "dorme"
+          ],
+          "t": {
+            "en": "If Luca slept more, he'd be less tired.",
+            "ru": "Если бы Лука больше спал, он бы меньше уставал."
+          },
+          "why": {
+            "en": "after se → dormisse",
+            "ru": "после se → dormisse"
+          }
+        },
+        {
+          "s": "Se ___ in forma, correrei la maratona. (essere, io)",
+          "a": "fossi",
+          "opts": [
+            "fossi",
+            "sarei",
+            "sono"
+          ],
+          "t": {
+            "en": "If I were fit, I'd run the marathon.",
+            "ru": "Будь я в форме, пробежал бы марафон."
+          },
+          "why": {
+            "en": "essere → fossi",
+            "ru": "essere → fossi"
+          }
+        },
+        {
+          "s": "Che cosa ___ se il medico ti dicesse di dimagrire? (fare)",
+          "a": "faresti",
+          "opts": [
+            "faresti",
+            "facessi",
+            "fai"
+          ],
+          "t": {
+            "en": "What would you do if the doctor told you to lose weight?",
+            "ru": "Что бы ты сделал, если бы врач велел тебе похудеть?"
+          },
+          "why": {
+            "en": "result → condizionale: faresti",
+            "ru": "результат → condizionale: faresti"
+          }
+        },
+        {
+          "s": "Se non ci ___ lo stress, dormirei benissimo. (essere)",
+          "a": "fosse",
+          "opts": [
+            "fosse",
+            "sarebbe",
+            "è"
+          ],
+          "t": {
+            "en": "If there were no stress, I'd sleep perfectly.",
+            "ru": "Если бы не стресс, я бы отлично спал."
+          },
+          "why": {
+            "en": "se + congiuntivo imperfetto: fosse",
+            "ru": "se + congiuntivo imperfetto: fosse"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Per stare bene bisogna dormire almeno sette ore.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "To stay well you need to sleep at least seven hours."
+        ],
+        "ru": [
+          "Чтобы хорошо себя чувствовать, нужно спать хотя бы семь часов."
+        ]
+      }
+    },
+    {
+      "s": "Mio padre ha smesso di fumare dieci anni fa.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "My dad gave up smoking ten years ago."
+        ],
+        "ru": [
+          "Папа бросил курить десять лет назад."
+        ]
+      }
+    },
+    {
+      "s": "Cerco di mangiare più frutta e verdura.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I try to eat more fruit and veg."
+        ],
+        "ru": [
+          "Я стараюсь есть больше фруктов и овощей."
+        ]
+      }
+    },
+    {
+      "s": "Da quando faccio sport, mi sento molto meglio.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Since I started doing sport, I've felt much better."
+        ],
+        "ru": [
+          "С тех пор как я занимаюсь спортом, я чувствую себя гораздо лучше."
+        ]
+      }
+    },
+    {
+      "s": "Il farmacista mi ha consigliato uno sciroppo per la tosse.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The pharmacist recommended a cough syrup."
+        ],
+        "ru": [
+          "Фармацевт посоветовал мне сироп от кашля."
+        ]
+      }
+    },
+    {
+      "s": "Prenda una compressa dopo i pasti, due volte al giorno.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Take one tablet after meals, twice a day."
+        ],
+        "ru": [
+          "Принимайте по одной таблетке после еды два раза в день."
+        ]
+      }
+    },
+    {
+      "s": "Ho un'allergia ai gatti, quindi non posso averne uno.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm allergic to cats, so I can't have one."
+        ],
+        "ru": [
+          "У меня аллергия на кошек, так что кошку мне не завести."
+        ]
+      }
+    },
+    {
+      "s": "Ultimamente ho molto stress e dormo male.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Lately I've been very stressed and sleeping badly."
+        ],
+        "ru": [
+          "В последнее время у меня сильный стресс, и я плохо сплю."
+        ]
+      }
+    },
+    {
+      "s": "Il medico vuole che controlli la pressione ogni mese.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The doctor wants me to check my blood pressure every month."
+        ],
+        "ru": [
+          "Врач велел мне каждый месяц проверять давление."
+        ]
+      }
+    },
+    {
+      "s": "Non è una dieta, è solo un'alimentazione più sana.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "It's not a diet, it's just healthier eating."
+        ],
+        "ru": [
+          "Это не диета, просто более здоровое питание."
+        ]
+      }
+    },
+    {
+      "s": "Quest'inverno sono ingrassato di tre chili.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I put on three kilos this winter."
+        ],
+        "ru": [
+          "За эту зиму я поправился на три килограмма."
+        ]
+      }
+    },
+    {
+      "s": "Se fossi in te, eviterei il caffè la sera.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "If I were you, I'd avoid coffee in the evening."
+        ],
+        "ru": [
+          "На твоём месте я бы не пил кофе по вечерам."
+        ]
+      }
+    },
+    {
+      "s": "Per dimagrire non basta mangiare meno, bisogna anche muoversi.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "To lose weight it's not enough to eat less, you need to move too."
+        ],
+        "ru": [
+          "Чтобы похудеть, мало меньше есть – нужно ещё и двигаться."
+        ]
+      }
+    },
+    {
+      "s": "È difficile cambiare le vecchie abitudini.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "It's hard to change old habits."
+        ],
+        "ru": [
+          "Старые привычки менять трудно."
+        ]
+      }
+    },
+    {
+      "s": "Per me la salute è la cosa più importante.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "For me, health is the most important thing."
+        ],
+        "ru": [
+          "Для меня здоровье – самое главное."
+        ]
+      }
+    },
+    {
+      "s": "Se avessi più tempo, andrei in palestra ogni giorno.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "If I had more time, I'd go to the gym every day."
+        ],
+        "ru": [
+          "Будь у меня больше времени, я бы ходил в спортзал каждый день."
+        ]
+      }
+    },
+    {
+      "s": "Pensavo che fosse un raffreddore, invece era un'allergia.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I thought it was a cold, but it was an allergy."
+        ],
+        "ru": [
+          "Я думал, это простуда, а оказалось – аллергия."
+        ]
+      }
+    },
+    {"s": "Per tenermi in forma faccio una camminata di mezz'ora ogni giorno.", "tok": [], "r": "", "alt": [], "t": {"en": ["To keep fit I go for a half-hour walk every day."], "ru": ["Чтобы держать себя в форме, я каждый день гуляю полчаса."]}},
+    {"s": "Il medico di base mi ha prescritto delle analisi del sangue.", "tok": [], "r": "", "alt": [], "t": {"en": ["My GP prescribed me a blood test."], "ru": ["Терапевт направил меня сдать анализ крови."]}},
+    {"s": "Ho il colesterolo alto, quindi devo limitare i grassi.", "tok": [], "r": "", "alt": [], "t": {"en": ["I have high cholesterol, so I have to cut down on fats."], "ru": ["У меня высокий холестерин, поэтому надо ограничить жиры."]}},
+    {"s": "La dieta mediterranea è considerata una delle più equilibrate.", "tok": [], "r": "", "alt": [], "t": {"en": ["The Mediterranean diet is considered one of the most balanced."], "ru": ["Средиземноморская диета считается одной из самых сбалансированных."]}},
+    {"s": "Faccio un lavoro sedentario e passo otto ore seduto.", "tok": [], "r": "", "alt": [], "t": {"en": ["I have a sedentary job and spend eight hours sitting."], "ru": ["У меня сидячая работа, я провожу восемь часов на стуле."]}},
+    {"s": "Ho deciso di eliminare il cibo spazzatura e le bibite zuccherate.", "tok": [], "r": "", "alt": [], "t": {"en": ["I've decided to cut out junk food and sugary drinks."], "ru": ["Я решил отказаться от вредной еды и сладких напитков."]}},
+    {"s": "Dopo le feste mi metto sempre a dieta.", "tok": [], "r": "", "alt": [], "t": {"en": ["After the holidays I always go on a diet."], "ru": ["После праздников я всегда сажусь на диету."]}},
+    {"s": "Ha smesso di fumare e in pochi mesi ha preso peso.", "tok": [], "r": "", "alt": [], "t": {"en": ["He stopped smoking and put on weight in a few months."], "ru": ["Он бросил курить и за несколько месяцев набрал вес."]}},
+    {"s": "Sono intollerante al lattosio, quindi bevo latte vegetale.", "tok": [], "r": "", "alt": [], "t": {"en": ["I'm lactose intolerant, so I drink plant milk."], "ru": ["У меня непереносимость лактозы, поэтому я пью растительное молоко."]}},
+    {"s": "Questo farmaco può avere effetti collaterali come la sonnolenza.", "tok": [], "r": "", "alt": [], "t": {"en": ["This medicine can have side effects such as drowsiness."], "ru": ["У этого лекарства могут быть побочные эффекты, например сонливость."]}},
+    {"s": "Non abusare degli integratori senza chiedere al medico.", "tok": [], "r": "", "alt": [], "t": {"en": ["Don't overdo supplements without asking your doctor."], "ru": ["Не злоупотребляй добавками, не посоветовавшись с врачом."]}},
+    {"s": "Dopo pranzo mi concedo un pisolino di venti minuti.", "tok": [], "r": "", "alt": [], "t": {"en": ["After lunch I treat myself to a twenty-minute nap."], "ru": ["После обеда я позволяю себе вздремнуть минут двадцать."]}},
+    {"s": "È stato ricoverato per un intervento al ginocchio.", "tok": [], "r": "", "alt": [], "t": {"en": ["He was admitted to hospital for a knee operation."], "ru": ["Его положили в больницу на операцию на колене."]}},
+    {"s": "Ci è voluto un mese per riprendermi completamente.", "tok": [], "r": "", "alt": [], "t": {"en": ["It took me a month to recover completely."], "ru": ["Мне понадобился месяц, чтобы полностью поправиться."]}},
+    {"s": "Camminare all'aria aperta fa bene alla salute e all'umore.", "tok": [], "r": "", "alt": [], "t": {"en": ["Walking in the fresh air is good for your health and your mood."], "ru": ["Прогулки на свежем воздухе полезны для здоровья и настроения."]}},
+    {"s": "La prevenzione è più importante della cura.", "tok": [], "r": "", "alt": [], "t": {"en": ["Prevention is more important than cure."], "ru": ["Профилактика важнее лечения."]}},
+    {"s": "Quest'anno mi sono vaccinato contro l'influenza.", "tok": [], "r": "", "alt": [], "t": {"en": ["This year I got vaccinated against flu."], "ru": ["В этом году я сделал прививку от гриппа."]}},
+    {"s": "Il suo unico vizio è il caffè: ne beve sei al giorno.", "tok": [], "r": "", "alt": [], "t": {"en": ["His only vice is coffee: he drinks six a day."], "ru": ["Его единственная слабость – кофе: он выпивает шесть чашек в день."]}},
+    {"s": "Il ritmo di vita in città è troppo stressante per me.", "tok": [], "r": "", "alt": [], "t": {"en": ["The pace of life in the city is too stressful for me."], "ru": ["Ритм жизни в городе для меня слишком напряжённый."]}},
+    {"s": "Il contapassi dice che oggi ho fatto diecimila passi.", "tok": [], "r": "", "alt": [], "t": {"en": ["The step counter says I did ten thousand steps today."], "ru": ["Шагомер показывает, что сегодня я прошёл десять тысяч шагов."]}},
+    {"s": "Il pane integrale è più nutriente di quello bianco.", "tok": [], "r": "", "alt": [], "t": {"en": ["Wholemeal bread is more nourishing than white bread."], "ru": ["Цельнозерновой хлеб питательнее белого."]}},
+    {"s": "Dopo una settimana di vacanza mi sento finalmente riposato.", "tok": [], "r": "", "alt": [], "t": {"en": ["After a week's holiday I finally feel rested."], "ru": ["После недели отпуска я наконец чувствую себя отдохнувшим."]}},
+    {"s": "Il nutrizionista mi ha consigliato di mangiare più fibre e meno zuccheri.", "tok": [], "r": "", "alt": [], "t": {"en": ["The nutritionist advised me to eat more fibre and less sugar."], "ru": ["Диетолог посоветовал мне есть больше клетчатки и меньше сахара."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Sleepless nights",
+      "ru": "Бессонница"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "Buongiorno. Ho bisogno di qualcosa per dormire meglio.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Good morning. I need something to help me sleep better.",
+          "ru": "Здравствуйте. Мне нужно что-нибудь, чтобы лучше спать."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Da quanto tempo dorme male?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "How long have you been sleeping badly?",
+          "ru": "И давно вы плохо спите?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Da circa un mese. Mi sveglio alle tre e non mi riaddormento più.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "For about a month. I wake up at three and can't get back to sleep.",
+          "ru": "Где-то месяц. Просыпаюсь в три и больше не могу уснуть."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Beve caffè la sera?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Do you drink coffee in the evening?",
+          "ru": "Вы пьёте кофе по вечерам?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Sì, due o tre. Lavoro fino a tardi.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Yes, two or three. I work late.",
+          "ru": "Да, две-три чашки. Я работаю допоздна."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Ecco, forse il problema è questo. Se fossi in lei, lo eviterei dopo le quattro.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Well, maybe that's the problem. If I were you, I'd avoid it after four.",
+          "ru": "Вот, может быть, в этом и дело. На вашем месте я бы не пила кофе после четырёх."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "E una medicina? Non c'è niente di più semplice?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "What about a medicine? Isn't there anything simpler?",
+          "ru": "А лекарство? Нет ничего попроще?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Posso darle una tisana naturale, ma non fa miracoli.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I can give you a herbal tea, but it won't work miracles.",
+          "ru": "Могу дать травяной чай, но чудес от него не ждите."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Capisco. Pensavo che bastasse una compressa…",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I see. I thought a tablet would do the trick…",
+          "ru": "Понятно. Я думал, хватит одной таблетки…"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Le compresse vanno bene per pochi giorni. Lei fa un po' di sport?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Tablets are fine for a few days. Do you do any sport?",
+          "ru": "Таблетки – это на несколько дней. А спортом вы занимаетесь?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Purtroppo no. Se avessi più tempo, correrei la mattina.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Sadly not. If I had more time, I'd go running in the mornings.",
+          "ru": "К сожалению, нет. Будь у меня больше времени, бегал бы по утрам."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Basta una passeggiata dopo cena. Provi per due settimane e poi mi dica!",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "A walk after dinner is enough. Try it for two weeks and then let me know!",
+          "ru": "Хватит и прогулки после ужина. Попробуйте две недели, а потом расскажете!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What does the pharmacist suggest first?",
+          "ru": "Что фармацевт советует в первую очередь?"
+        },
+        "opts": {
+          "en": [
+            "no coffee after four",
+            "a strong sleeping pill",
+            "going to bed at nine"
+          ],
+          "ru": [
+            "не пить кофе после четырёх",
+            "сильное снотворное",
+            "ложиться в девять"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What can she give him?",
+          "ru": "Что она может ему дать?"
+        },
+        "opts": {
+          "en": [
+            "a herbal tea",
+            "a cough syrup",
+            "vitamins"
+          ],
+          "ru": [
+            "травяной чай",
+            "сироп от кашля",
+            "витамины"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Grandpa's step counter", "ru": "Шагомер дедушки"},
+    "lines": [
+      {"who": "text", "s": "Per il suo compleanno, mio nonno ha ricevuto un contapassi.", "tok": [], "r": "", "t": {"en": "For his birthday, my grandfather got a step counter.", "ru": "На день рождения дедушке подарили шагомер."}},
+      {"who": "text", "s": "Il medico di base gli aveva detto che doveva fare più movimento e mangiare meno cibo salato.", "tok": [], "r": "", "t": {"en": "His GP had told him he needed to move more and eat less salty food.", "ru": "Участковый врач велел ему больше двигаться и меньше есть солёного."}},
+      {"who": "text", "s": "All'inizio il nonno non era contento: «Io sto benissimo!»", "tok": [], "r": "", "t": {"en": "At first Grandpa wasn't happy: \"I'm perfectly fine!\"", "ru": "Сначала дедушка был недоволен: «Да я здоров как бык!»"}},
+      {"who": "text", "s": "Poi ha cominciato a fare una camminata ogni mattina, prima di colazione.", "tok": [], "r": "", "t": {"en": "Then he started going for a walk every morning before breakfast.", "ru": "Потом он стал гулять каждое утро перед завтраком."}},
+      {"who": "text", "s": "Ha smesso di fumare, ha eliminato i dolci e ha cominciato a mangiare verdura.", "tok": [], "r": "", "t": {"en": "He quit smoking, cut out sweets and started eating vegetables.", "ru": "Бросил курить, отказался от сладкого и начал есть овощи."}},
+      {"who": "text", "s": "Dopo tre mesi aveva perso cinque chili e dormiva meglio.", "tok": [], "r": "", "t": {"en": "After three months he had lost five kilos and was sleeping better.", "ru": "Через три месяца он похудел на пять килограммов и стал лучше спать."}},
+      {"who": "text", "s": "Ogni sera mi mandava un messaggio: «Oggi dodici chilometri! E tu?»", "tok": [], "r": "", "t": {"en": "Every evening he sent me a message: \"Twelve kilometres today! And you?\"", "ru": "Каждый вечер он присылал мне сообщение: «Сегодня двенадцать километров! А ты?»"}},
+      {"who": "text", "s": "Io, che lavoro seduto al computer tutto il giorno, non sapevo cosa rispondere.", "tok": [], "r": "", "t": {"en": "I sit at a computer all day for work, so I didn't know what to answer.", "ru": "А я весь день сижу за компьютером и не знал, что ответить."}},
+      {"who": "text", "s": "Così ho comprato anch'io un contapassi.", "tok": [], "r": "", "t": {"en": "So I bought a step counter too.", "ru": "Так что я тоже купил шагомер."}},
+      {"who": "text", "s": "Adesso la domenica facciamo la camminata insieme, e lui va sempre più veloce di me.", "tok": [], "r": "", "t": {"en": "Now we go walking together on Sundays, and he's always faster than me.", "ru": "Теперь по воскресеньям мы гуляем вместе, и он всегда идёт быстрее меня."}}
+    ],
+    "questions": [
+      {"q": {"en": "What did the doctor tell Grandpa?", "ru": "Что врач сказал дедушке?"}, "opts": {"en": ["To move more and eat less salt", "To sleep more", "To stop drinking coffee"], "ru": ["Больше двигаться и меньше есть солёного", "Больше спать", "Бросить пить кофе"]}, "a": 0},
+      {"q": {"en": "What changed after three months?", "ru": "Что изменилось через три месяца?"}, "opts": {"en": ["He gained weight", "He lost five kilos and slept better", "He bought a bike"], "ru": ["Он поправился", "Он похудел на пять килограммов и стал лучше спать", "Он купил велосипед"]}, "a": 1},
+      {"q": {"en": "Who walks faster on Sundays?", "ru": "Кто идёт быстрее по воскресеньям?"}, "opts": {"en": ["The narrator", "Nobody, they walk at the same pace", "Grandpa"], "ru": ["Рассказчик", "Никто, они идут вровень", "Дедушка"]}, "a": 2}
+    ]
+  },
+  "sections": [
+    {"key": "u29s1", "words": ["salute", "sano", "salutare", "stile_di_vita", "forma_fisica", "tenersi_in_forma", "attivita_fisica", "esercizio_fisico", "fare_movimento", "movimento", "muoversi", "corsetta", "contapassi", "attivo", "sedentario", "sedentarieta", "fare_bene_alla_salute", "benefico", "aspettativa_di_vita", "intervento", "riaddormentarsi"], "grammar": ["congiuntivo_imperfetto"]},
+    {"key": "u29s2", "words": ["alimentazione", "dieta", "dieta_mediterranea", "verdura", "caloria", "calorico", "proteine", "carboidrati", "grassi", "vitamine", "fibre", "integratore", "nutriente", "cibo_spazzatura", "equilibrato", "biologico", "ntegrale", "vegano", "digiuno", "intolleranza", "ntollerante", "glutine", "lattosio", "allergia", "allergico", "nutrizionista", "mettersi_a_dieta", "seguire_una_dieta", "stare_a_dieta", "acqua_naturale", "porzione_abbondante", "colesterolo", "il_miracolo", "vegetale"], "grammar": []},
+    {"key": "u29s3", "words": ["sonno", "riposo", "riposato", "pisolino", "rilassamento", "camminata", "stress", "stressato", "esausto", "ritmo_di_vita", "pausa_caffe", "routine", "riprendersi"], "grammar": []},
+    {"key": "u29s4", "words": ["diabete", "pressione", "prevenzione", "prevenire", "controllo", "analisi_del_sangue", "vaccino", "vaccinarsi", "medico_di_base", "specialista", "farmacista", "ricetta_medica", "prescrivere", "farmaco", "sciroppo", "compressa", "pomata", "dose", "effetto_collaterale", "cura", "ricovero", "ricoverare", "operare"], "grammar": []},
+    {"key": "u29s5", "words": ["abitudine", "vizio", "fumo", "fumare", "sigaretta", "alcol", "ricaduta", "evitare", "limitare", "eliminare", "abusare_di", "nocivo", "dannoso", "consigliare", "peso", "bilancia", "perdere_peso", "prendere_peso", "ingrassare", "dimagrire", "sovrappeso", "n_sovrappeso", "obesita", "quest_inverno", "considerare", "la_bibita"], "grammar": ["periodo_ipotetico_possibile"]}
+  ]
+}

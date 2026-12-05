@@ -1,0 +1,984 @@
+{
+  "id": "u30",
+  "level": "B1",
+  "place": "museum",
+  "title": {
+    "en": "Stories, films and books",
+    "ru": "Истории, фильмы и книги"
+  },
+  "words": [
+    {"id": "iyagi", "w": "이야기", "r": "iyagi", "k": "", "g": "", "t": {"en": ["story", "talk"], "ru": ["история", "рассказ"]}, "pic": ""},
+    {"id": "soseol", "w": "소설", "r": "soseol", "k": "", "g": "", "t": {"en": ["novel"], "ru": ["роман"]}, "pic": "novel_book"},
+    {"id": "jakga", "w": "작가", "r": "jakga", "k": "", "g": "", "t": {"en": ["writer", "author"], "ru": ["писатель", "автор"]}, "pic": ""},
+    {"id": "juingong", "w": "주인공", "r": "juingong", "k": "", "g": "", "t": {"en": ["main character", "hero"], "ru": ["главный герой"]}, "pic": ""},
+    {"id": "julgeori", "w": "줄거리", "r": "julgeori", "k": "", "g": "", "t": {"en": ["plot", "storyline"], "ru": ["сюжет"]}, "pic": ""},
+    {"id": "jangmyeon", "w": "장면", "r": "jangmyeon", "k": "", "g": "", "t": {"en": ["scene"], "ru": ["сцена", "эпизод"]}, "pic": ""},
+    {"id": "gamdok", "w": "감독", "r": "gamdok", "k": "", "g": "", "t": {"en": ["director"], "ru": ["режиссёр"]}, "pic": ""},
+    {"id": "baeu", "w": "배우", "r": "baeu", "k": "", "g": "", "t": {"en": ["actor", "actress"], "ru": ["актёр", "актриса"]}, "pic": "actor"},
+    {"id": "gyeolmal", "w": "결말", "r": "gyeolmal", "k": "", "g": "", "t": {"en": ["ending"], "ru": ["концовка", "развязка"]}, "pic": ""},
+    {"id": "gamdongjeogida", "w": "감동적이다", "r": "gamdongjeogida", "k": "", "g": "", "t": {"en": ["to be moving", "touching"], "ru": ["трогательный"]}, "pic": ""},
+    {"id": "jiruhada", "w": "지루하다", "r": "jiruhada", "k": "", "g": "", "t": {"en": ["to be boring", "boring"], "ru": ["скучный", "скучно"]}, "pic": ""},
+    {"id": "utgida", "w": "웃기다", "r": "utgida", "k": "", "g": "", "t": {"en": ["to be funny", "funny"], "ru": ["смешной", "смешно"]}, "pic": ""},
+    {"id": "ulda", "w": "울다", "r": "ulda", "k": "", "g": "", "t": {"en": ["to cry"], "ru": ["плакать"]}, "pic": "cry"},
+    {"id": "utda", "w": "웃다", "r": "utda", "k": "", "g": "", "t": {"en": ["to laugh", "to smile"], "ru": ["смеяться", "улыбаться"]}, "pic": "to_laugh"},
+    {"id": "donghwa", "w": "동화", "r": "donghwa", "k": "", "g": "", "t": {"en": ["fairy tale"], "ru": ["сказка"]}, "pic": "fairy_tale_book"},
+    {"id": "chucheonhada", "w": "추천하다", "r": "chucheonhada", "k": "", "g": "", "t": {"en": ["to recommend"], "ru": ["советовать", "рекомендовать"]}, "pic": ""},
+    {"id": "geukjang", "w": "극장", "r": "geukjang", "k": "", "g": "", "t": {"en": ["cinema", "theatre"], "ru": ["кинотеатр", "театр"]}, "pic": "cinema"},
+    {"id": "majimak", "w": "마지막", "r": "majimak", "k": "", "g": "", "t": {"en": ["last", "final"], "ru": ["последний"]}, "pic": ""},
+    {"id": "manhwa", "w": "만화", "r": "manhwa", "k": "", "g": "", "t": {"en": ["comic", "cartoon"], "ru": ["комикс", "мультфильм"]}, "pic": "comic"},
+    {"id": "si_poem", "w": "시", "r": "si", "k": "", "g": "", "t": {"en": ["poem", "poetry"], "ru": ["стихотворение", "стихи"]}, "pic": ""},
+    {"id": "dareuda", "w": "다르다", "r": "dareuda", "k": "", "g": "", "t": {"en": ["to be different", "different"], "ru": ["другой", "отличаться"]}, "pic": ""},
+    {"id": "gaebonghada", "w": "개봉하다", "r": "gaebonghada", "k": "", "g": "", "t": {"en": ["to be released (film)"], "ru": ["выходить в прокат"]}, "pic": ""},
+    {"id": "gaebong", "w": "개봉", "r": "gaebong", "k": "", "g": "", "t": {"en": ["release (of a film)"], "ru": ["премьера", "выход в прокат"]}, "pic": ""},
+    {"id": "sangyeonghada", "w": "상영하다", "r": "sangyeonghada", "k": "", "g": "", "t": {"en": ["to screen", "to show"], "ru": ["показывать (фильм)"]}, "pic": ""},
+    {"id": "sangyeong_sigan", "w": "상영 시간", "r": "sangyeong sigan", "k": "", "g": "", "t": {"en": ["running time", "showtime"], "ru": ["продолжительность", "время сеанса"]}, "pic": ""},
+    {"id": "yeonghwaje", "w": "영화제", "r": "yeonghwaje", "k": "", "g": "", "t": {"en": ["film festival"], "ru": ["кинофестиваль"]}, "pic": ""},
+    {"id": "heunghaeng", "w": "흥행", "r": "heunghaeng", "k": "", "g": "", "t": {"en": ["box-office success"], "ru": ["кассовый успех"]}, "pic": ""},
+    {"id": "mello_yeonghwa", "w": "멜로 영화", "r": "mello yeonghwa", "k": "", "g": "", "t": {"en": ["romance film"], "ru": ["мелодрама"]}, "pic": ""},
+    {"id": "romaenseu", "w": "로맨스", "r": "romaenseu", "k": "", "g": "", "t": {"en": ["romance"], "ru": ["романтика", "любовная история"]}, "pic": ""},
+    {"id": "gongsang_gwahak", "w": "공상 과학", "r": "gongsang gwahak", "k": "", "g": "", "t": {"en": ["science fiction"], "ru": ["научная фантастика"]}, "pic": ""},
+    {"id": "pantaji", "w": "판타지", "r": "pantaji", "k": "", "g": "", "t": {"en": ["fantasy"], "ru": ["фэнтези"]}, "pic": ""},
+    {"id": "churi_soseol", "w": "추리 소설", "r": "churi soseol", "k": "", "g": "", "t": {"en": ["detective novel"], "ru": ["детектив"]}, "pic": ""},
+    {"id": "sirijeu", "w": "시리즈", "r": "sirijeu", "k": "", "g": "", "t": {"en": ["series"], "ru": ["сериал", "серия"]}, "pic": ""},
+    {"id": "sijeun", "w": "시즌", "r": "sijeun", "k": "", "g": "", "t": {"en": ["season (of a series)"], "ru": ["сезон"]}, "pic": "four_seasons"},
+    {"id": "episodeu", "w": "에피소드", "r": "episodeu", "k": "", "g": "", "t": {"en": ["episode"], "ru": ["эпизод", "серия"]}, "pic": ""},
+    {"id": "jamak", "w": "자막", "r": "jamak", "k": "", "g": "", "t": {"en": ["subtitles"], "ru": ["субтитры"]}, "pic": ""},
+    {"id": "deobing", "w": "더빙", "r": "deobing", "k": "", "g": "", "t": {"en": ["dubbing"], "ru": ["дубляж"]}, "pic": ""},
+    {"id": "yeonghwahwadoeda", "w": "영화화되다", "r": "yeonghwahwadoeda", "k": "", "g": "", "t": {"en": ["to be made into a film"], "ru": ["быть экранизированным"]}, "pic": ""},
+    {"id": "agyeok", "w": "악역", "r": "agyeok", "k": "", "g": "", "t": {"en": ["villain role"], "ru": ["роль злодея"]}, "pic": ""},
+    {"id": "joyeon", "w": "조연", "r": "joyeon", "k": "", "g": "", "t": {"en": ["supporting role"], "ru": ["второстепенная роль"]}, "pic": ""},
+    {"id": "juyeon", "w": "주연", "r": "juyeon", "k": "", "g": "", "t": {"en": ["leading role"], "ru": ["главная роль"]}, "pic": ""},
+    {"id": "yeongi", "w": "연기", "r": "yeongi", "k": "", "g": "", "t": {"en": ["acting"], "ru": ["актёрская игра"]}, "pic": ""},
+    {"id": "daesa", "w": "대사", "r": "daesa", "k": "", "g": "", "t": {"en": ["line (of dialogue)"], "ru": ["реплика"]}, "pic": ""},
+    {"id": "seupoilleo", "w": "스포일러", "r": "seupoilleo", "k": "", "g": "", "t": {"en": ["spoiler"], "ru": ["спойлер"]}, "pic": ""},
+    {"id": "seupoilleoreul_hada", "w": "스포일러를 하다", "r": "seupoilleoreul hada", "k": "", "g": "", "t": {"en": ["to give away spoilers"], "ru": ["спойлерить"]}, "pic": ""},
+    {"id": "ginjanggam", "w": "긴장감", "r": "ginjanggam", "k": "", "g": "", "t": {"en": ["suspense", "tension"], "ru": ["напряжение", "саспенс"]}, "pic": ""},
+    {"id": "heungmijinjinhada", "w": "흥미진진하다", "r": "heungmijinjinhada", "k": "", "g": "", "t": {"en": ["to be thrilling"], "ru": ["быть захватывающим"]}, "pic": ""},
+    {"id": "seulpeun_gyeolmal", "w": "슬픈 결말", "r": "seulpeun gyeolmal", "k": "", "g": "", "t": {"en": ["sad ending"], "ru": ["грустный конец"]}, "pic": ""},
+    {"id": "haengbokan_gyeolmal", "w": "행복한 결말", "r": "haengbokan gyeolmal", "k": "", "g": "", "t": {"en": ["happy ending"], "ru": ["счастливый конец"]}, "pic": ""},
+    {"id": "yeollin_gyeolmal", "w": "열린 결말", "r": "yeollin gyeolmal", "k": "", "g": "", "t": {"en": ["open ending"], "ru": ["открытый финал"]}, "pic": ""},
+    {"id": "nunmuri_nada", "w": "눈물이 나다", "r": "nunmuri nada", "k": "", "g": "", "t": {"en": ["tears come"], "ru": ["наворачиваются слёзы"]}, "pic": ""},
+    {"id": "soreumi_dotda", "w": "소름이 돋다", "r": "soreumi dotda", "k": "", "g": "", "t": {"en": ["to get goosebumps"], "ru": ["мурашки по коже"]}, "pic": ""},
+    {"id": "pyeongjeom", "w": "평점", "r": "pyeongjeom", "k": "", "g": "", "t": {"en": ["rating (score)"], "ru": ["оценка", "рейтинг"]}, "pic": ""},
+    {"id": "ribyu", "w": "리뷰", "r": "ribyu", "k": "", "g": "", "t": {"en": ["review"], "ru": ["отзыв", "рецензия"]}, "pic": ""},
+    {"id": "pyeongnonga", "w": "평론가", "r": "pyeongnonga", "k": "", "g": "", "t": {"en": ["critic"], "ru": ["критик"]}, "pic": ""},
+    {"id": "hopyeong", "w": "호평", "r": "hopyeong", "k": "", "g": "", "t": {"en": ["good reviews"], "ru": ["положительные отзывы"]}, "pic": ""},
+    {"id": "hokpyeong", "w": "혹평", "r": "hokpyeong", "k": "", "g": "", "t": {"en": ["harsh criticism"], "ru": ["разгромная критика"]}, "pic": ""},
+    {"id": "chulpandoeda", "w": "출판되다", "r": "chulpandoeda", "k": "", "g": "", "t": {"en": ["to be published"], "ru": ["быть изданным"]}, "pic": ""},
+    {"id": "jeonjachaek", "w": "전자책", "r": "jeonjachaek", "k": "", "g": "", "t": {"en": ["e-book"], "ru": ["электронная книга"]}, "pic": "e_book"},
+    {"id": "doseo", "w": "도서", "r": "doseo", "k": "", "g": "", "t": {"en": ["books"], "ru": ["книги"]}, "pic": "book"},
+    {"id": "julgeorireul_yoyakada", "w": "줄거리를 요약하다", "r": "julgeorireul yoyakada", "k": "", "g": "", "t": {"en": ["to summarise the plot"], "ru": ["кратко пересказать сюжет"]}, "pic": ""},
+    {"id": "jaseojeon", "w": "자서전", "r": "jaseojeon", "k": "", "g": "", "t": {"en": ["autobiography"], "ru": ["автобиография"]}, "pic": ""},
+    {"id": "wiinjeon", "w": "위인전", "r": "wiinjeon", "k": "", "g": "", "t": {"en": ["biography (of a great person)"], "ru": ["биография великого человека"]}, "pic": ""},
+    {"id": "geurimchaek", "w": "그림책", "r": "geurimchaek", "k": "", "g": "", "t": {"en": ["picture book"], "ru": ["книжка с картинками"]}, "pic": "book"},
+    {"id": "peijireul_neomgida", "w": "페이지를 넘기다", "r": "peijireul neomgida", "k": "", "g": "", "t": {"en": ["to turn a page"], "ru": ["перелистывать страницу"]}, "pic": ""},
+    {"id": "soneseo_noeul_su_eopda", "w": "손에서 놓을 수 없다", "r": "soneseo noeul su eopda", "k": "", "g": "", "t": {"en": ["can't put it down"], "ru": ["невозможно оторваться"]}, "pic": ""},
+    {"id": "sangsanghada", "w": "상상하다", "r": "sangsanghada", "k": "", "g": "", "t": {"en": ["to imagine"], "ru": ["представлять", "воображать"]}, "pic": ""},
+    {"id": "silhwa", "w": "실화", "r": "silhwa", "k": "", "g": "", "t": {"en": ["true story"], "ru": ["реальная история"]}, "pic": ""},
+    {"id": "siljero", "w": "실제로", "r": "siljero", "k": "", "g": "", "t": {"en": ["actually", "in reality"], "ru": ["на самом деле", "в действительности"]}, "pic": ""},
+    {"id": "gasang", "w": "가상", "r": "gasang", "k": "", "g": "", "t": {"en": ["imaginary", "virtual"], "ru": ["вымышленный", "виртуальный"]}, "pic": ""},
+    {"id": "yennalliyagi", "w": "옛날이야기", "r": "yennalliyagi", "k": "", "g": "", "t": {"en": ["old tale"], "ru": ["старинная сказка"]}, "pic": ""},
+    {"id": "deungjanghada", "w": "등장하다", "r": "deungjanghada", "k": "", "g": "", "t": {"en": ["to appear"], "ru": ["появляться"]}, "pic": ""},
+    {"id": "beoreojida", "w": "벌어지다", "r": "beoreojida", "k": "", "g": "", "t": {"en": ["to happen", "to unfold"], "ru": ["происходить", "разворачиваться"]}, "pic": ""},
+    {"id": "maeume_wadata", "w": "마음에 와닿다", "r": "maeume wadata", "k": "", "g": "", "t": {"en": ["to touch one's heart"], "ru": ["трогать до глубины души"]}, "pic": ""},
+    {"id": "sokpyeon", "w": "속편", "r": "sokpyeon", "k": "", "g": "", "t": {"en": ["sequel"], "ru": ["продолжение"]}, "pic": ""},
+    {"id": "gamsangmun", "w": "감상문", "r": "gamsangmun", "k": "", "g": "", "t": {"en": ["review (personal essay)"], "ru": ["отзыв", "сочинение-впечатление"]}, "pic": ""},
+    {"id": "dokhugam", "w": "독후감", "r": "dokhugam", "k": "", "g": "", "t": {"en": ["book report"], "ru": ["отзыв о прочитанной книге"]}, "pic": ""},
+    {"id": "iyagireul_deullyeojuda", "w": "이야기를 들려주다", "r": "iyagireul deullyeojuda", "k": "", "g": "", "t": {"en": ["to tell a story"], "ru": ["рассказывать историю"]}, "pic": ""},
+    {"id": "jieonaeda", "w": "지어내다", "r": "jieonaeda", "k": "", "g": "", "t": {"en": ["to make up"], "ru": ["выдумывать", "сочинять"]}, "pic": ""},
+    {"id": "beomin", "w": "범인", "r": "beomin", "k": "", "g": "", "t": {"en": ["culprit"], "ru": ["преступник"]}, "pic": ""},
+    {"id": "tamjeong", "w": "탐정", "r": "tamjeong", "k": "", "g": "", "t": {"en": ["detective"], "ru": ["сыщик", "детектив"]}, "pic": "detective"},
+    {"id": "susukkekki", "w": "수수께끼", "r": "susukkekki", "k": "", "g": "", "t": {"en": ["riddle", "mystery"], "ru": ["загадка"]}, "pic": ""},
+    {"id": "seurilleo", "w": "스릴러", "r": "seurilleo", "k": "", "g": "", "t": {"en": ["thriller"], "ru": ["триллер"]}, "pic": ""},
+    {"id": "sageuk", "w": "사극", "r": "sageuk", "k": "", "g": "", "t": {"en": ["historical drama"], "ru": ["исторический сериал"]}, "pic": ""},
+    {"id": "myujikeol", "w": "뮤지컬", "r": "myujikeol", "k": "", "g": "", "t": {"en": ["musical"], "ru": ["мюзикл"]}, "pic": ""},
+    {"id": "yeongeuk", "w": "연극", "r": "yeongeuk", "k": "", "g": "", "t": {"en": ["play (theatre)"], "ru": ["спектакль", "пьеса"]}, "pic": ""},
+    {"id": "mudae", "w": "무대", "r": "mudae", "k": "", "g": "", "t": {"en": ["stage"], "ru": ["сцена"]}, "pic": "stage"},
+    {"id": "maejindoeda", "w": "매진되다", "r": "maejindoeda", "k": "", "g": "", "t": {"en": ["to be sold out"], "ru": ["быть распроданным"]}, "pic": ""},
+    {"id": "ending_keurediteu", "w": "엔딩 크레디트", "r": "ending keurediteu", "k": "", "g": "", "t": {"en": ["end credits"], "ru": ["финальные титры"]}, "pic": ""},
+    {"id": "yegopyeon", "w": "예고편", "r": "yegopyeon", "k": "", "g": "", "t": {"en": ["trailer"], "ru": ["трейлер"]}, "pic": ""},
+    {"id": "chwaryeonghada", "w": "촬영하다", "r": "chwaryeonghada", "k": "", "g": "", "t": {"en": ["to film", "to shoot"], "ru": ["снимать (кино)"]}, "pic": "video_camera"},
+    {"id": "chwaryeongji", "w": "촬영지", "r": "chwaryeongji", "k": "", "g": "", "t": {"en": ["filming location"], "ru": ["место съёмок"]}, "pic": ""},
+    {"id": "jujega", "w": "주제가", "r": "jujega", "k": "", "g": "", "t": {"en": ["theme song"], "ru": ["заглавная песня"]}, "pic": ""},
+    {"id": "gakbon", "w": "각본", "r": "gakbon", "k": "", "g": "", "t": {"en": ["screenplay"], "ru": ["сценарий"]}, "pic": ""},
+    {"id": "kaerikteo", "w": "캐릭터", "r": "kaerikteo", "k": "", "g": "", "t": {"en": ["character"], "ru": ["персонаж"]}, "pic": ""},
+    {"id": "seongu", "w": "성우", "r": "seongu", "k": "", "g": "", "t": {"en": ["voice actor"], "ru": ["актёр озвучки"]}, "pic": ""},
+    {"id": "tantanhada", "w": "탄탄하다", "r": "tantanhada", "k": "", "g": "", "t": {"en": ["to be solid", "to be well-built"], "ru": ["быть крепким", "продуманным"]}, "pic": ""},
+    {"id": "ppeonhada", "w": "뻔하다", "r": "ppeonhada", "k": "", "g": "", "t": {"en": ["to be predictable"], "ru": ["быть предсказуемым"]}, "pic": ""},
+    {"id": "yuchihada", "w": "유치하다", "r": "yuchihada", "k": "", "g": "", "t": {"en": ["to be childish"], "ru": ["быть детским", "наивным"]}, "pic": ""},
+    {"id": "janinhada", "w": "잔인하다", "r": "janinhada", "k": "", "g": "", "t": {"en": ["to be cruel", "to be violent"], "ru": ["быть жестоким"]}, "pic": ""},
+    {"id": "silgam_nada", "w": "실감 나다", "r": "silgam nada", "k": "", "g": "", "t": {"en": ["to feel real"], "ru": ["выглядеть как настоящий", "казаться реальным"]}, "pic": ""},
+    {"id": "gonggami_gada", "w": "공감이 가다", "r": "gonggami gada", "k": "", "g": "", "t": {"en": ["to be relatable"], "ru": ["вызывать сопереживание", "быть близким"]}, "pic": ""},
+    {"id": "ppajyeodeulda", "w": "빠져들다", "r": "ppajyeodeulda", "k": "", "g": "", "t": {"en": ["to get drawn in"], "ru": ["увлечься", "погрузиться"]}, "pic": ""},
+    {"id": "jeongjuhaenghada", "w": "정주행하다", "r": "jeongjuhaenghada", "k": "", "g": "", "t": {"en": ["to binge-watch from the start"], "ru": ["смотреть подряд с самого начала"]}, "pic": "", "f": ["정주행했어요"]},
+    {"id": "bannapada", "w": "반납하다", "r": "bannapada", "k": "", "g": "", "t": {"en": ["to return (a borrowed item)"], "ru": ["возвращать (книгу)"]}, "pic": ""},
+    {"id": "chaekgalpi", "w": "책갈피", "r": "chaekgalpi", "k": "", "g": "", "t": {"en": ["bookmark"], "ru": ["закладка"]}, "pic": "bookmark"},
+    {"id": "pyoji", "w": "표지", "r": "pyoji", "k": "", "g": "", "t": {"en": ["cover (of a book)"], "ru": ["обложка"]}, "pic": "book_cover"},
+    {"id": "beonyeokdoeda", "w": "번역되다", "r": "beonyeokdoeda", "k": "", "g": "", "t": {"en": ["to be translated"], "ru": ["быть переведённым"]}, "pic": ""},
+    {"id": "mora_boda", "w": "몰아 보다", "r": "mora boda", "k": "", "g": "", "t": {"en": ["to binge-watch"], "ru": ["смотреть запоем"]}, "pic": ""},
+    {"id": "junggan", "w": "중간", "r": "junggan", "k": "", "g": "", "t": {"en": ["middle"], "ru": ["середина"]}, "pic": "", "f": ["중간부터", "중간에"]},
+    {"id": "gwangaek", "w": "관객", "r": "gwangaek", "k": "", "g": "", "t": {"en": ["audience", "spectator"], "ru": ["зритель", "публика"]}, "pic": "", "f": ["관객들의"]},
+    {"id": "jeogeo_duda", "w": "적어 두다", "r": "jeogeo duda", "k": "", "g": "", "t": {"en": ["to write down (for later)"], "ru": ["записать (на будущее)"]}, "pic": "", "f": ["적어"]},
+    {"id": "jongichaek", "w": "종이책", "r": "jongichaek", "k": "", "g": "", "t": {"en": ["paper book"], "ru": ["бумажная книга"]}, "pic": "", "f": ["종이책보다"]},
+    {"id": "insangjeogida", "w": "인상적이다", "r": "insangjeogida", "k": "", "g": "", "t": {"en": ["to be impressive", "striking"], "ru": ["впечатляющий"]}, "pic": "", "f": ["인상적이었어요"]},
+    {"id": "jeulgeoum", "w": "즐거움", "r": "jeulgeoum", "k": "", "g": "", "t": {"en": ["joy", "pleasure"], "ru": ["радость", "удовольствие"]}, "pic": "", "f": ["즐거움이"]},
+    {"id": "sonyeon", "w": "소년", "r": "sonyeon", "k": "", "g": "", "t": {"en": ["boy"], "ru": ["мальчик"]}, "pic": "", "f": ["소년이"]}
+  ],
+  "grammar": [
+    {
+      "id": "daga",
+      "title": {
+        "en": "In the middle of: -다가",
+        "ru": "И тут вдруг: -다가"
+      },
+      "note": {
+        "en": "-다가 means that one action was going on and then stopped or switched to another: 영화를 보다가 잠이 들었어요 – \"I was watching the film and fell asleep\". Add 다가 straight to the stem, with no changes: 보다가, 걷다가. On the way somewhere it means \"on the way\": 집에 가다가 친구를 만났어요. With the past, -았/었다가 means \"did it and then undid it / came back\": 서점에 갔다가 왔어요 – \"I went to the bookshop and came back\".",
+        "ru": "-다가 значит, что одно действие шло, а потом прервалось или сменилось другим: 영화를 보다가 잠이 들었어요 – «Смотрел фильм и уснул». 다가 добавляют прямо к основе, без изменений: 보다가, 걷다가. С глаголами движения это «по дороге»: 집에 가다가 친구를 만났어요 – «По пути домой встретил друга». С прошедшим -았/었다가 значит «сделал и вернулся обратно»: 서점에 갔다가 왔어요 – «Сходил в книжный и вернулся»."
+      },
+      "table": [
+        [
+          "보다",
+          "보다가"
+        ],
+        [
+          "읽다",
+          "읽다가"
+        ],
+        [
+          "걷다",
+          "걷다가"
+        ],
+        [
+          "가다",
+          "가다가"
+        ],
+        [
+          "갔다",
+          "갔다가"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "영화를 보다가 잠이 들었어요.",
+          "t": {
+            "en": "I fell asleep in the middle of the film.",
+            "ru": "Я уснул посреди фильма."
+          }
+        },
+        {
+          "s": "책을 읽다가 울었어요.",
+          "t": {
+            "en": "I was reading the book and burst into tears.",
+            "ru": "Читал книгу – и расплакался."
+          }
+        },
+        {
+          "s": "집에 가다가 옛날 친구를 만났어요.",
+          "t": {
+            "en": "On my way home I ran into an old friend.",
+            "ru": "По дороге домой я встретил старого друга."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "영화를 ___ 잠이 들었어요. (보다)",
+          "a": "보다가",
+          "opts": [
+            "보다가",
+            "봤다가",
+            "보기로"
+          ],
+          "t": {
+            "en": "I fell asleep while watching the film.",
+            "ru": "Я уснул посреди фильма."
+          },
+          "why": {
+            "en": "action interrupted: 보 + 다가",
+            "ru": "действие прервалось: 보 + 다가"
+          }
+        },
+        {
+          "s": "책을 ___ 친구한테 전화했어요. (읽다)",
+          "a": "읽다가",
+          "opts": [
+            "읽다가",
+            "읽었다가",
+            "읽기로"
+          ],
+          "t": {
+            "en": "I was reading a book, then I called a friend.",
+            "ru": "Я читал книгу, а потом позвонил другу."
+          },
+          "why": {
+            "en": "switch to another action: 읽 + 다가",
+            "ru": "переход к другому делу: 읽 + 다가"
+          }
+        },
+        {
+          "s": "길을 ___ 넘어졌어요. (걷다)",
+          "a": "걷다가",
+          "opts": [
+            "걷다가",
+            "걸다가",
+            "걸어다가"
+          ],
+          "t": {
+            "en": "I tripped while walking down the street.",
+            "ru": "Шёл по улице и упал."
+          },
+          "why": {
+            "en": "no change before 다: 걷 + 다가",
+            "ru": "перед 다 основа не меняется: 걷 + 다가"
+          }
+        },
+        {
+          "s": "학교에 ___ 친구를 만났어요. (가다)",
+          "a": "가다가",
+          "opts": [
+            "가다가",
+            "갔다가",
+            "가기로"
+          ],
+          "t": {
+            "en": "I ran into a friend on my way to school.",
+            "ru": "По дороге в школу я встретил друга."
+          },
+          "why": {
+            "en": "on the way: 가 + 다가",
+            "ru": "по дороге: 가 + 다가"
+          }
+        },
+        {
+          "s": "공부하___ 잠깐 쉬었어요.",
+          "a": "다가",
+          "opts": [
+            "다가",
+            "면서",
+            "기로"
+          ],
+          "t": {
+            "en": "I was studying and took a short break.",
+            "ru": "Я занимался, а потом немного передохнул."
+          },
+          "why": {
+            "en": "stop one action for another: 다가",
+            "ru": "одно дело сменяется другим: 다가"
+          }
+        },
+        {
+          "s": "서점에 ___ 왔어요. (가다)",
+          "a": "갔다가",
+          "opts": [
+            "갔다가",
+            "가다가",
+            "가기로"
+          ],
+          "t": {
+            "en": "I went to the bookshop and came back.",
+            "ru": "Я сходил в книжный и вернулся."
+          },
+          "why": {
+            "en": "went and came back: 갔 + 다가",
+            "ru": "сходил и вернулся: 갔 + 다가"
+          }
+        },
+        {
+          "s": "소설을 ___ 갑자기 무서워졌어요. (읽다)",
+          "a": "읽다가",
+          "opts": [
+            "읽다가",
+            "읽기로",
+            "읽던"
+          ],
+          "t": {
+            "en": "I was reading the novel when I suddenly got scared.",
+            "ru": "Читал роман, и вдруг стало страшно."
+          },
+          "why": {
+            "en": "action interrupted: 읽 + 다가",
+            "ru": "действие прервалось: 읽 + 다가"
+          }
+        }
+      ]
+    },
+    {
+      "id": "deon",
+      "title": {
+        "en": "The one I used to…: -던",
+        "ru": "Тот, что раньше: -던"
+      },
+      "note": {
+        "en": "-던 describes a noun with something that used to happen or was going on in the past and is now over or unfinished: 자주 가던 카페 – \"the café I used to go to\", 읽던 책 – \"the book I was reading\". Add 던 straight to the stem. -았/었던 points to something done once and finished, or to a past state: 봤던 영화 – \"a film I saw\", 친했던 친구 – \"a friend I was close to\".",
+        "ru": "-던 описывает существительное через то, что раньше происходило или длилось, а теперь закончилось или не доведено до конца: 자주 가던 카페 – «кафе, куда я часто ходил», 읽던 책 – «книга, которую я читал». 던 добавляют прямо к основе. -았/었던 указывает на то, что случилось однажды и закончилось, или на прошлое состояние: 봤던 영화 – «фильм, который я видел», 친했던 친구 – «друг, с которым мы были близки»."
+      },
+      "table": [
+        [
+          "가다",
+          "자주 가던 카페"
+        ],
+        [
+          "읽다",
+          "읽던 책"
+        ],
+        [
+          "보다",
+          "봤던 영화"
+        ],
+        [
+          "살다",
+          "살던 집"
+        ],
+        [
+          "친하다",
+          "친했던 친구"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "여기는 제가 어렸을 때 자주 가던 극장이에요.",
+          "t": {
+            "en": "This is the cinema I often went to as a child.",
+            "ru": "Это кинотеатр, куда я часто ходил в детстве."
+          }
+        },
+        {
+          "s": "어제 읽던 책을 버스에 두고 내렸어요.",
+          "t": {
+            "en": "I left the book I was reading on the bus.",
+            "ru": "Я забыл в автобусе книгу, которую читал."
+          }
+        },
+        {
+          "s": "작년에 봤던 영화를 다시 봤어요.",
+          "t": {
+            "en": "I watched a film I'd seen last year again.",
+            "ru": "Я пересмотрел фильм, который видел в прошлом году."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "여기는 옛날에 제가 자주 ___ 카페예요. (가다)",
+          "a": "가던",
+          "opts": [
+            "가던",
+            "가는",
+            "갈"
+          ],
+          "t": {
+            "en": "This is the café I used to go to a lot.",
+            "ru": "Это кафе, куда я раньше часто ходил."
+          },
+          "why": {
+            "en": "used to: 가 + 던",
+            "ru": "раньше часто: 가 + 던"
+          }
+        },
+        {
+          "s": "어제 ___ 책이 어디 있어요? (읽다)",
+          "a": "읽던",
+          "opts": [
+            "읽던",
+            "읽을",
+            "읽는"
+          ],
+          "t": {
+            "en": "Where's the book I was reading yesterday?",
+            "ru": "Где книга, которую я вчера читал?"
+          },
+          "why": {
+            "en": "unfinished in the past: 읽 + 던",
+            "ru": "не дочитана: 읽 + 던"
+          }
+        },
+        {
+          "s": "작년에 ___ 영화를 다시 봤어요. (보다)",
+          "a": "봤던",
+          "opts": [
+            "봤던",
+            "볼",
+            "보는"
+          ],
+          "t": {
+            "en": "I watched a film I'd seen last year again.",
+            "ru": "Я пересмотрел фильм, который видел в прошлом году."
+          },
+          "why": {
+            "en": "done once: 봤 + 던",
+            "ru": "один раз в прошлом: 봤 + 던"
+          }
+        },
+        {
+          "s": "이 집은 제가 어렸을 때 ___ 집이에요. (살다)",
+          "a": "살던",
+          "opts": [
+            "살던",
+            "사는",
+            "살"
+          ],
+          "t": {
+            "en": "This is the house I lived in as a child.",
+            "ru": "Это дом, где я жил в детстве."
+          },
+          "why": {
+            "en": "ㄹ stays: 살 + 던",
+            "ru": "ㄹ остаётся: 살 + 던"
+          }
+        },
+        {
+          "s": "그때 ___ 노래를 들으면 옛날 생각이 나요. (듣다)",
+          "a": "듣던",
+          "opts": [
+            "듣던",
+            "들던",
+            "듣는다"
+          ],
+          "t": {
+            "en": "When I hear the songs I listened to back then, I remember the old days.",
+            "ru": "Когда слышу песни, которые слушал тогда, вспоминаю прошлое."
+          },
+          "why": {
+            "en": "no change before 던: 듣 + 던",
+            "ru": "перед 던 основа не меняется: 듣 + 던"
+          }
+        },
+        {
+          "s": "어렸을 때 엄마가 ___ 동화를 아직 기억해요. (읽어 주다)",
+          "a": "읽어 주던",
+          "opts": [
+            "읽어 주던",
+            "읽어 줄",
+            "읽어 주는"
+          ],
+          "t": {
+            "en": "I still remember the fairy tales Mum used to read to me.",
+            "ru": "Я до сих пор помню сказки, которые мне читала мама."
+          },
+          "why": {
+            "en": "used to: 주 + 던",
+            "ru": "раньше часто: 주 + 던"
+          }
+        },
+        {
+          "s": "학생 때 정말 ___ 친구가 오늘 연락했어요. (친하다)",
+          "a": "친했던",
+          "opts": [
+            "친했던",
+            "친한던",
+            "친할"
+          ],
+          "t": {
+            "en": "A friend I was really close to at school got in touch today.",
+            "ru": "Сегодня объявился друг, с которым мы очень дружили в студенчестве."
+          },
+          "why": {
+            "en": "past state: 친했 + 던",
+            "ru": "прошлое состояние: 친했 + 던"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "이 소설의 주인공은 열 살 여자아이예요.",
+      "tok": [],
+      "r": "I soseorui juingongeun yeol sal yeojaaiyeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The main character of this novel is a ten-year-old girl."
+        ],
+        "ru": [
+          "Главная героиня этого романа – десятилетняя девочка."
+        ]
+      }
+    },
+    {
+      "s": "그 작가는 어린 시절 이야기를 많이 써요.",
+      "tok": [],
+      "r": "Geu jakganeun eorin sijeol iyagireul mani sseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "That author writes a lot about childhood."
+        ],
+        "ru": [
+          "Этот писатель много пишет о детстве."
+        ]
+      }
+    },
+    {
+      "s": "영화의 줄거리를 간단하게 말해 주세요.",
+      "tok": [],
+      "r": "Yeonghwaui julgeorireul gandanhage malhae juseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Tell me what the film is about, briefly."
+        ],
+        "ru": [
+          "Расскажи вкратце, о чём фильм."
+        ]
+      }
+    },
+    {
+      "s": "마지막 장면에서 많은 사람들이 울었어요.",
+      "tok": [],
+      "r": "Majimak jangmyeoneseo maneun saramdeuri ureosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Lots of people cried at the last scene."
+        ],
+        "ru": [
+          "На последней сцене многие плакали."
+        ]
+      }
+    },
+    {
+      "s": "저는 이 감독의 영화를 다 봤어요.",
+      "tok": [],
+      "r": "Jeoneun i gamdogui yeonghwareul da bwasseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I've seen all of this director's films."
+        ],
+        "ru": [
+          "Я видел все фильмы этого режиссёра."
+        ]
+      }
+    },
+    {
+      "s": "그 배우는 웃긴 역할을 정말 잘해요.",
+      "tok": [],
+      "r": "Geu baeuneun utgin yeokhareul jeongmal jalhaeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "That actor is brilliant in funny roles."
+        ],
+        "ru": [
+          "Этому актёру прекрасно удаются комедийные роли."
+        ]
+      }
+    },
+    {
+      "s": "결말이 너무 슬퍼서 기분이 안 좋았어요.",
+      "tok": [],
+      "r": "Gyeolmari neomu seulpeoseo gibuni an joasseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The ending was so sad it put me in a bad mood."
+        ],
+        "ru": [
+          "Концовка такая грустная, что настроение испортилось."
+        ]
+      }
+    },
+    {
+      "s": "정말 감동적인 영화였어요. 꼭 보세요!",
+      "tok": [],
+      "r": "Jeongmal gamdongjeogin yeonghwayeosseoyo. Kkok boseyo!",
+      "alt": [],
+      "t": {
+        "en": [
+          "It was a really moving film. You must see it!"
+        ],
+        "ru": [
+          "Очень трогательный фильм. Обязательно посмотри!"
+        ]
+      }
+    },
+    {
+      "s": "처음에는 지루했는데 중간부터 재미있어졌어요.",
+      "tok": [],
+      "r": "Cheoeumeneun jiruhaenneunde jungganbuteo jaemiisseojyeosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "It was boring at first, but it got interesting halfway through."
+        ],
+        "ru": [
+          "Сначала было скучно, но с середины стало интересно."
+        ]
+      }
+    },
+    {
+      "s": "그 만화가 너무 웃겨서 많이 웃었어요.",
+      "tok": [],
+      "r": "Geu manhwaga neomu utgyeoseo mani useosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "That comic was so funny that I laughed a lot."
+        ],
+        "ru": [
+          "Комикс был такой смешной, что я хохотал до слёз."
+        ]
+      }
+    },
+    {
+      "s": "어렸을 때 할머니가 동화를 자주 읽어 주셨어요.",
+      "tok": [],
+      "r": "Eoryeosseul ttae halmeoniga donghwareul jaju ilgeo jusyeosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "When I was little, grandma often read me fairy tales."
+        ],
+        "ru": [
+          "В детстве бабушка часто читала мне сказки."
+        ]
+      }
+    },
+    {
+      "s": "재미있는 책이 있으면 추천해 주세요.",
+      "tok": [],
+      "r": "Jaemiinneun chaegi isseumyeon chucheonhae juseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "If you know a good book, please recommend it."
+        ],
+        "ru": [
+          "Посоветуй, если знаешь интересную книгу."
+        ]
+      }
+    },
+    {
+      "s": "주말에 극장에서 새 영화를 봤어요.",
+      "tok": [],
+      "r": "Jumare geukjangeseo sae yeonghwareul bwasseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "At the weekend I saw a new film at the cinema."
+        ],
+        "ru": [
+          "На выходных я ходил в кино на новый фильм."
+        ]
+      }
+    },
+    {
+      "s": "영화가 끝나고 갑자기 불이 켜졌어요.",
+      "tok": [],
+      "r": "Yeonghwaga kkeunnago gapjagi buri kyeojyeosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The film ended and suddenly the lights came on."
+        ],
+        "ru": [
+          "Фильм кончился, и вдруг зажёгся свет."
+        ]
+      }
+    },
+    {
+      "s": "저는 시를 읽는 것을 좋아해요.",
+      "tok": [],
+      "r": "Jeoneun sireul ingneun geoseul joahaeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I like reading poetry."
+        ],
+        "ru": [
+          "Я люблю читать стихи."
+        ]
+      }
+    },
+    {
+      "s": "영화하고 소설은 결말이 달라요.",
+      "tok": [],
+      "r": "Yeonghwahago soseoreun gyeolmari dallayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The film and the novel have different endings."
+        ],
+        "ru": [
+          "У фильма и романа разные концовки."
+        ]
+      }
+    },
+    {
+      "s": "책을 읽다가 모르는 단어가 나오면 사전을 찾아요.",
+      "tok": [],
+      "r": "Chaegeul ikdaga moreuneun daneoga naomyeon sajeoneul chajayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "When I come across a word I don't know while reading, I look it up."
+        ],
+        "ru": [
+          "Если при чтении попадается незнакомое слово, я смотрю его в словаре."
+        ]
+      }
+    },
+    {
+      "s": "이건 제가 어렸을 때 자주 보던 만화예요.",
+      "tok": [],
+      "r": "Igeon jega eoryeosseul ttae jaju bodeon manhwayeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This is the cartoon I used to watch a lot as a kid."
+        ],
+        "ru": [
+          "Этот мультик я часто смотрел в детстве."
+        ]
+      }
+    },
+    {"s": "그 영화는 다음 달에 개봉하는데 벌써 예고편이 화제가 됐어요.", "tok": [], "r": "Geu yeonghwaneun daeum dare gaebonghaneunde beolsseo yegopyeoni hwajega dwaesseoyo.", "alt": [], "t": {"en": ["That film comes out next month, but the trailer is already a hot topic."], "ru": ["Фильм выходит в прокат в следующем месяце, а о трейлере уже все говорят."]}},
+    {"s": "이 소설은 실화를 바탕으로 해서 더 감동적이에요.", "tok": [], "r": "I soseoreun silhwareul batangeuro haeseo deo gamdongjeogieyo.", "alt": [], "t": {"en": ["This novel is based on a true story, so it's even more moving."], "ru": ["Этот роман основан на реальной истории, поэтому трогает ещё сильнее."]}},
+    {"s": "주말에 드라마 한 시즌을 정주행했어요.", "tok": [], "r": "Jumare deurama han sijeuneul jeongjuhaenghaesseoyo.", "alt": [], "t": {"en": ["At the weekend I binge-watched a whole season of a drama."], "ru": ["В выходные я посмотрел целый сезон сериала подряд."]}},
+    {"s": "친구가 결말을 말해 버려서 너무 화가 났어요. 스포일러는 정말 싫어요!", "tok": [], "r": "Chinguga gyeolmareul malhae beoryeoseo neomu hwaga nasseoyo. Seupoilleoneun jeongmal sireoyo!", "alt": [], "t": {"en": ["My friend gave away the ending, and I was so angry. I really hate spoilers!"], "ru": ["Друг рассказал концовку, и я страшно разозлился. Ненавижу спойлеры!"]}},
+    {"s": "범인이 주인공의 친구라는 반전에 소름이 돋았어요.", "tok": [], "r": "Beomini juingongui chinguraneun banjeone soreumi dodasseoyo.", "alt": [], "t": {"en": ["I got goosebumps at the twist that the culprit was the hero's friend."], "ru": ["Когда оказалось, что преступник – друг главного героя, у меня побежали мурашки."]}},
+    {"s": "줄거리가 너무 뻔해서 중간에 보다가 잠들었어요.", "tok": [], "r": "Julgeoriga neomu ppeonhaeseo junggane bodaga jamdeureosseoyo.", "alt": [], "t": {"en": ["The plot was so predictable that I fell asleep halfway through."], "ru": ["Сюжет был такой предсказуемый, что я уснул посреди фильма."]}},
+    {"s": "어렸을 때 자주 읽던 동화책을 다시 찾았어요.", "tok": [], "r": "Eoryeosseul ttae jaju ikdeon donghwachaegeul dasi chajasseoyo.", "alt": [], "t": {"en": ["I found the fairy-tale book I used to read as a child again."], "ru": ["Я снова нашёл книжку сказок, которую часто читал в детстве."]}},
+    {"s": "이 책은 너무 재미있어서 손에서 놓을 수가 없었어요.", "tok": [], "r": "I chaegeun neomu jaemiisseoseo soneseo noeul suga eopseosseoyo.", "alt": [], "t": {"en": ["This book was so good I couldn't put it down."], "ru": ["Эта книга такая интересная, что от неё невозможно было оторваться."]}},
+    {"s": "자막 없이 외국 영화를 보는 것이 제 목표예요.", "tok": [], "r": "Jamak eopsi oeguk yeonghwareul boneun geosi je mokpyoyeyo.", "alt": [], "t": {"en": ["My goal is to watch foreign films without subtitles."], "ru": ["Моя цель – смотреть иностранные фильмы без субтитров."]}},
+    {"s": "그 배우는 악역을 너무 실감 나게 연기해서 무서웠어요.", "tok": [], "r": "Geu baeuneun agyeogeul neomu silgam nage yeongihaeseo museowosseoyo.", "alt": [], "t": {"en": ["That actor played the villain so convincingly that it was scary."], "ru": ["Этот актёр так убедительно сыграл злодея, что было страшно."]}},
+    {"s": "평론가들의 혹평과 달리 관객들의 평점은 아주 높아요.", "tok": [], "r": "Pyeongnongadeurui hokpyeonggwa dalli gwangaekdeurui pyeongjeomeun aju nopayo.", "alt": [], "t": {"en": ["Unlike the critics' harsh reviews, the audience ratings are very high."], "ru": ["В отличие от разгромных рецензий критиков, зрители ставят фильму высокие оценки."]}},
+    {"s": "그 웹툰은 인기가 많아서 결국 영화화되었어요.", "tok": [], "r": "Geu weptuneun ingiga manaseo gyeolguk yeonghwahwadoeeosseoyo.", "alt": [], "t": {"en": ["That webtoon was so popular that it was eventually made into a film."], "ru": ["Этот вебтун был так популярен, что в итоге его экранизировали."]}},
+    {"s": "첫 상영이 매진돼서 다음 날 표를 샀어요.", "tok": [], "r": "Cheot sangyeongi maejindwaeseo daeum nal pyoreul sasseoyo.", "alt": [], "t": {"en": ["The first screening was sold out, so I bought a ticket for the next day."], "ru": ["Первый сеанс был распродан, и я купил билет на следующий день."]}},
+    {"s": "주인공의 마지막 대사가 마음에 와닿았어요.", "tok": [], "r": "Juingongui majimak daesaga maeume wadaasseoyo.", "alt": [], "t": {"en": ["The hero's last line really touched my heart."], "ru": ["Последняя реплика главного героя тронула меня до глубины души."]}},
+    {"s": "책을 읽다가 모르는 단어가 나오면 책갈피에 적어 둬요.", "tok": [], "r": "Chaegeul ikdaga moreuneun daneoga naomyeon chaekgalpie jeogeo dwoyo.", "alt": [], "t": {"en": ["When I come across an unknown word while reading, I jot it on my bookmark."], "ru": ["Когда во время чтения встречаю незнакомое слово, записываю его на закладке."]}},
+    {"s": "이 영화는 열린 결말이라서 사람마다 해석이 달라요.", "tok": [], "r": "I yeonghwaneun yeollin gyeolmariraseo sarammada haeseogi dallayo.", "alt": [], "t": {"en": ["This film has an open ending, so everyone interprets it differently."], "ru": ["У фильма открытый финал, и каждый понимает его по-своему."]}},
+    {"s": "요즘은 종이책보다 전자책으로 읽는 사람이 많아요.", "tok": [], "r": "Yojeumeun jongichaekboda jeonjachaegeuro ingneun sarami manayo.", "alt": [], "t": {"en": ["These days many people read e-books rather than paper books."], "ru": ["Сейчас многие читают электронные книги, а не бумажные."]}},
+    {"s": "도서관에서 빌린 책을 내일까지 반납해야 해요.", "tok": [], "r": "Doseogwaneseo billin chaegeul naeilkkaji bannapaeya haeyo.", "alt": [], "t": {"en": ["I have to return the library book by tomorrow."], "ru": ["Книгу из библиотеки нужно вернуть до завтра."]}},
+    {"s": "이 이야기는 할머니가 자주 들려주시던 옛날이야기예요.", "tok": [], "r": "I iyagineun halmeoniga jaju deullyeojusideon yennalliyagiyeyo.", "alt": [], "t": {"en": ["This is an old tale my grandmother used to tell me."], "ru": ["Это старинная сказка, которую часто рассказывала мне бабушка."]}},
+    {"s": "조연 배우의 연기가 주연보다 더 인상적이었어요.", "tok": [], "r": "Joyeon baeuui yeongiga juyeonboda deo insangjeogieosseoyo.", "alt": [], "t": {"en": ["The supporting actor's performance was more impressive than the lead's."], "ru": ["Игра актёра второго плана впечатлила больше, чем игра главного героя."]}},
+    {"s": "판타지 소설을 읽으면 상상하는 즐거움이 있어요.", "tok": [], "r": "Pantaji soseoreul ilgeumyeon sangsanghaneun jeulgeoumi isseoyo.", "alt": [], "t": {"en": ["Reading fantasy novels brings the joy of imagining."], "ru": ["Когда читаешь фэнтези, получаешь удовольствие от воображения."]}},
+    {"s": "속편이 나온다는 소식을 듣고 너무 기뻤어요.", "tok": [], "r": "Sokpyeoni naondaneun sosigeul deutgo neomu gippeosseoyo.", "alt": [], "t": {"en": ["I was so happy to hear that a sequel is coming out."], "ru": ["Я очень обрадовался, узнав, что выйдет продолжение."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "At a writer's museum",
+      "ru": "В музее писателя"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "여기가 제가 제일 좋아하는 작가의 박물관이에요.",
+        "tok": [],
+        "r": "Yeogiga jega jeil joahaneun jakgaui bangmulgwanieyo.",
+        "t": {
+          "en": "This is the museum of my favourite writer.",
+          "ru": "Это музей моего любимого писателя."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "와, 이 작가의 소설을 저도 읽어 봤어요.",
+        "tok": [],
+        "r": "Wa, i jakgaui soseoreul jeodo ilgeo bwasseoyo.",
+        "t": {
+          "en": "Wow, I've read one of this writer's novels too.",
+          "ru": "Ого, я тоже читал роман этого писателя."
+        }
+      },
+      {
+        "who": "local",
+        "s": "정말요? 어떤 소설이요?",
+        "tok": [],
+        "r": "Jeongmallyo? Eotteon soseoriyo?",
+        "t": {
+          "en": "Really? Which one?",
+          "ru": "Правда? Какой?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "바다에서 길을 잃은 소년 이야기요.",
+        "tok": [],
+        "r": "Badaeseo gireul ireun sonyeon iyagiyo.",
+        "t": {
+          "en": "The story of a boy lost at sea.",
+          "ru": "Историю про мальчика, который потерялся в море."
+        }
+      },
+      {
+        "who": "local",
+        "s": "아, 그 소설은 영화로도 나왔어요. 저는 극장에서 보다가 울었어요.",
+        "tok": [],
+        "r": "A, geu soseoreun yeonghwarodo nawasseoyo. Jeoneun geukjangeseo bodaga ureosseoyo.",
+        "t": {
+          "en": "Oh, that novel was made into a film too. I cried watching it at the cinema.",
+          "ru": "А, по нему ещё фильм сняли. Я смотрела его в кино и плакала."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "영화는 못 봤어요. 결말이 소설하고 같아요?",
+        "tok": [],
+        "r": "Yeonghwaneun mot bwasseoyo. Gyeolmari soseolhago gatayo?",
+        "t": {
+          "en": "I haven't seen the film. Is the ending the same as in the novel?",
+          "ru": "Фильм я не видел. Концовка такая же, как в книге?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "아니요, 영화는 결말이 달라요. 감독이 결말을 바꿨어요.",
+        "tok": [],
+        "r": "Aniyo, yeonghwaneun gyeolmari dallayo. Gamdogi gyeolmareul bakkwosseoyo.",
+        "t": {
+          "en": "No, the film ends differently. The director changed the ending.",
+          "ru": "Нет, в фильме другая. Режиссёр её поменял."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "저는 소설 결말이 좀 슬펐어요. 마지막 장면에서 소년이 혼자 있었어요.",
+        "tok": [],
+        "r": "Jeoneun soseol gyeolmari jom seulpeosseoyo. Majimak jangmyeoneseo sonyeoni honja isseosseoyo.",
+        "t": {
+          "en": "I found the novel's ending a bit sad. In the last scene the boy was alone.",
+          "ru": "Мне концовка книги показалась грустноватой. В последней сцене мальчик остаётся один."
+        }
+      },
+      {
+        "who": "local",
+        "s": "영화에서는 가족을 다시 만나요. 그래서 더 감동적이에요.",
+        "tok": [],
+        "r": "Yeonghwaeseoneun gajogeul dasi mannayo. Geuraeseo deo gamdongjeogieyo.",
+        "t": {
+          "en": "In the film he meets his family again. So it's even more moving.",
+          "ru": "А в фильме он снова встречает семью. Поэтому всё ещё трогательнее."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "그럼 그 영화를 꼭 보고 싶어요.",
+        "tok": [],
+        "r": "Geureom geu yeonghwareul kkok bogo sipeoyo.",
+        "t": {
+          "en": "Then I really want to see that film.",
+          "ru": "Тогда я обязательно хочу его посмотреть."
+        }
+      },
+      {
+        "who": "local",
+        "s": "저기 보세요. 작가가 그 소설을 쓰던 책상이에요.",
+        "tok": [],
+        "r": "Jeogi boseyo. Jakgaga geu soseoreul sseudeon chaeksangieyo.",
+        "t": {
+          "en": "Look over there. That's the desk where the writer worked on that novel.",
+          "ru": "Смотри, вон стол, за которым писатель работал над этим романом."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "와, 정말 작아요. 여기에서 그렇게 긴 이야기를 썼어요?",
+        "tok": [],
+        "r": "Wa, jeongmal jagayo. Yeogieseo geureoke gin iyagireul sseosseoyo?",
+        "t": {
+          "en": "Wow, it's really small. He wrote such a long story here?",
+          "ru": "Ничего себе, какой маленький. И здесь написана такая длинная история?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "네. 오늘 저녁에 같이 그 영화 볼까요? 제가 추천해요!",
+        "tok": [],
+        "r": "Ne. Oneul jeonyeoge gachi geu yeonghwa bolkkayo? Jega chucheonhaeyo!",
+        "t": {
+          "en": "Yes. Shall we watch that film together tonight? I recommend it!",
+          "ru": "Да. Посмотрим сегодня вечером этот фильм вместе? Очень советую!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What is the novel about?",
+          "ru": "О чём роман?"
+        },
+        "opts": {
+          "en": [
+            "a boy lost at sea",
+            "a girl in the countryside",
+            "a famous singer"
+          ],
+          "ru": [
+            "мальчик потерялся в море",
+            "девочка в деревне",
+            "знаменитый певец"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "How is the film different?",
+          "ru": "Чем отличается фильм?"
+        },
+        "opts": {
+          "en": [
+            "the boy meets his family again",
+            "the boy stays alone",
+            "there is no sea in it"
+          ],
+          "ru": [
+            "мальчик снова встречает семью",
+            "мальчик остаётся один",
+            "в нём нет моря"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What is the desk in the museum?",
+          "ru": "Что за стол стоит в музее?"
+        },
+        "opts": {
+          "en": [
+            "the desk where the writer wrote the novel",
+            "the director's desk",
+            "a school desk"
+          ],
+          "ru": [
+            "стол, за которым писатель писал роман",
+            "стол режиссёра",
+            "школьная парта"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "The missing last page", "ru": "Последней страницы нет"},
+    "lines": [
+      {"who": "text", "s": "열 살 때 저는 도서관에서 추리 소설을 빌렸어요.", "tok": [], "r": "Yeol sal ttae jeoneun doseogwaneseo churi soseoreul billyeosseoyo.", "t": {"en": "When I was ten, I borrowed a detective novel from the library.", "ru": "Когда мне было десять, я взял в библиотеке детектив."}},
+      {"who": "text", "s": "주인공은 저와 나이가 같은 소년 탐정이었어요.", "tok": [], "r": "Juingongeun jeowa naiga gateun sonyeon tamjeongieosseoyo.", "t": {"en": "The hero was a boy detective the same age as me.", "ru": "Главным героем был мальчик-сыщик, мой ровесник."}},
+      {"who": "text", "s": "이야기가 너무 흥미진진해서 손에서 놓을 수 없었어요.", "tok": [], "r": "Iyagiga neomu heungmijinjinhaeseo soneseo noeul su eopseosseoyo.", "t": {"en": "The story was so gripping that I couldn't put it down.", "ru": "История была такой захватывающей, что я не мог оторваться."}},
+      {"who": "text", "s": "그런데 범인이 누구인지 나오기 전에 마지막 페이지를 찾을 수가 없었어요.", "tok": [], "r": "Geureonde beomini nuguinji naogi jeone majimak peijireul chajeul suga eopseosseoyo.", "t": {"en": "But just before the culprit was revealed, the last page was missing.", "ru": "Но прямо перед тем, как должен был выясниться преступник, последней страницы не оказалось."}},
+      {"who": "text", "s": "저는 며칠 동안 결말을 상상해 봤어요.", "tok": [], "r": "Jeoneun myeochil dongan gyeolmareul sangsanghae bwasseoyo.", "t": {"en": "For several days I imagined the ending.", "ru": "Несколько дней я придумывал концовку."}},
+      {"who": "text", "s": "그리고 공책에 저만의 결말을 써서 책 사이에 넣고 반납했어요.", "tok": [], "r": "Geurigo gongchaege jeomanui gyeolmareul sseoseo chaek saie neoko bannaphaesseoyo.", "t": {"en": "Then I wrote my own ending in a notebook, slipped it into the book and returned it.", "ru": "Потом написал в тетради свою концовку, вложил её в книгу и сдал книгу обратно."}},
+      {"who": "text", "s": "이십 년 후, 저는 작가가 되었어요.", "tok": [], "r": "Isip nyeon hu, jeoneun jakgaga doeeosseoyo.", "t": {"en": "Twenty years later I became a writer.", "ru": "Через двадцать лет я стал писателем."}},
+      {"who": "text", "s": "어느 날 모르는 사람에게서 편지가 왔어요.", "tok": [], "r": "Eoneu nal moreuneun saramegeseo pyeonjiga wasseoyo.", "t": {"en": "One day a letter came from someone I didn't know.", "ru": "Однажды мне пришло письмо от незнакомого человека."}},
+      {"who": "text", "s": "\"어렸을 때 도서관 책에서 손으로 쓴 결말을 읽었어요.\"", "tok": [], "r": "\"Eoryeosseul ttae doseogwan chaegeseo soneuro sseun gyeolmareul ilgeosseoyo.\"", "t": {"en": "\"As a child I read a handwritten ending in a library book.\"", "ru": "«В детстве я нашёл в библиотечной книге концовку, написанную от руки»."}},
+      {"who": "text", "s": "\"그 결말이 진짜 결말보다 더 좋았어요.\"", "tok": [], "r": "\"Geu gyeolmari jinjja gyeolmalboda deo joasseoyo.\"", "t": {"en": "\"I liked it better than the real ending.\"", "ru": "«Она понравилась мне больше настоящей»."}},
+      {"who": "text", "s": "편지 끝에는 이렇게 쓰여 있었어요. \"그 결말을 읽고 저도 작가가 되기로 했어요.\"", "tok": [], "r": "Pyeonji kkeuteneun ireoke sseuyeo isseosseoyo. \"Geu gyeolmareul ilgo jeodo jakgaga doegiro haesseoyo.\"", "t": {"en": "At the end of the letter it said: \"After reading that ending, I decided to become a writer too.\"", "ru": "А в конце письма было написано: «Прочитав её, я тоже решил стать писателем»."}}
+    ],
+    "questions": [
+      {"q": {"en": "What was missing from the book?", "ru": "Чего не хватало в книге?"}, "opts": {"en": ["The cover", "The last page", "The first chapter"], "ru": ["Обложки", "Последней страницы", "Первой главы"]}, "a": 1},
+      {"q": {"en": "What did the boy do?", "ru": "Что сделал мальчик?"}, "opts": {"en": ["Bought a new copy", "Wrote his own ending", "Complained to the library"], "ru": ["Купил новую книгу", "Написал свою концовку", "Пожаловался в библиотеку"]}, "a": 1},
+      {"q": {"en": "What did the letter writer become?", "ru": "Кем стал автор письма?"}, "opts": {"en": ["A detective", "A librarian", "A writer"], "ru": ["Сыщиком", "Библиотекарем", "Писателем"]}, "a": 2}
+    ]
+  },
+  "sections": [
+    {"key": "u30s1", "words": ["geukjang", "gamdok", "jangmyeon", "chwaryeonghada", "chwaryeongji", "gakbon", "jujega", "yegopyeon", "ending_keurediteu", "gaebong", "gaebonghada", "sangyeonghada", "sangyeong_sigan", "maejindoeda", "heunghaeng", "yeonghwaje", "jamak", "deobing", "mello_yeonghwa", "seurilleo", "sageuk", "myujikeol", "yeongeuk", "mudae", "sirijeu", "sijeun", "episodeu", "sokpyeon", "junggan", "gwangaek", "jeogeo_duda", "jongichaek", "sonyeon"], "grammar": []},
+    {"key": "u30s2", "words": ["soseol", "jakga", "si_poem", "donghwa", "manhwa", "geurimchaek", "jaseojeon", "wiinjeon", "churi_soseol", "romaenseu", "pantaji", "gongsang_gwahak", "doseo", "jeonjachaek", "chulpandoeda", "beonyeokdoeda", "yeonghwahwadoeda", "pyoji", "chaekgalpi", "peijireul_neomgida", "soneseo_noeul_su_eopda", "bannapada", "dokhugam", "gamsangmun", "jeulgeoum"], "grammar": ["deon"]},
+    {"key": "u30s3", "words": ["iyagi", "yennalliyagi", "iyagireul_deullyeojuda", "jieonaeda", "julgeori", "julgeorireul_yoyakada", "beoreojida", "deungjanghada", "majimak", "gyeolmal", "haengbokan_gyeolmal", "seulpeun_gyeolmal", "yeollin_gyeolmal", "silhwa", "siljero", "gasang", "sangsanghada", "ginjanggam", "susukkekki", "seupoilleo", "seupoilleoreul_hada"], "grammar": ["daga"]},
+    {"key": "u30s4", "words": ["juingong", "kaerikteo", "baeu", "juyeon", "joyeon", "agyeok", "yeongi", "daesa", "seongu", "beomin", "tamjeong", "utda", "ulda", "dareuda", "yuchihada", "janinhada", "insangjeogida"], "grammar": []},
+    {"key": "u30s5", "words": ["ribyu", "pyeongjeom", "pyeongnonga", "hopyeong", "hokpyeong", "chucheonhada", "gamdongjeogida", "jiruhada", "utgida", "heungmijinjinhada", "tantanhada", "ppeonhada", "silgam_nada", "gonggami_gada", "ppajyeodeulda", "maeume_wadata", "nunmuri_nada", "soreumi_dotda", "jeongjuhaenghada", "mora_boda"], "grammar": []}
+  ]
+}

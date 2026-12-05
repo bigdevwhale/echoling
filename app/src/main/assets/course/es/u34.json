@@ -1,0 +1,998 @@
+{
+  "id": "u34",
+  "level": "B2",
+  "place": "shop",
+  "title": {
+    "en": "Money matters",
+    "ru": "Деньги и расходы"
+  },
+  "words": [
+    {"id": "la_economia", "w": "la economía", "r": "", "k": "", "g": "f", "t": {"en": ["economy", "economics"], "ru": ["экономика"]}, "pic": ""},
+    {"id": "el_ahorro", "w": "el ahorro", "r": "", "k": "", "g": "m", "t": {"en": ["saving", "savings"], "ru": ["сбережения", "экономия"]}, "pic": ""},
+    {"id": "el_gasto", "w": "el gasto", "r": "", "k": "", "g": "m", "t": {"en": ["expense", "spending"], "ru": ["расход", "трата"]}, "pic": ""},
+    {"id": "gastar", "w": "gastar", "r": "", "k": "", "g": "", "t": {"en": ["to spend", "to use up"], "ru": ["тратить"]}, "pic": ""},
+    {"id": "el_presupuesto", "w": "el presupuesto", "r": "", "k": "", "g": "m", "t": {"en": ["budget", "quote"], "ru": ["бюджет", "смета"]}, "pic": ""},
+    {"id": "la_cuenta", "w": "la cuenta", "r": "", "k": "", "g": "f", "t": {"en": ["account", "bill"], "ru": ["счёт"]}, "pic": ""},
+    {"id": "la_hipoteca", "w": "la hipoteca", "r": "", "k": "", "g": "f", "t": {"en": ["mortgage"], "ru": ["ипотека"]}, "pic": ""},
+    {"id": "el_prestamo", "w": "el préstamo", "r": "", "k": "", "g": "m", "t": {"en": ["loan"], "ru": ["кредит", "заём"]}, "pic": ""},
+    {"id": "la_deuda", "w": "la deuda", "r": "", "k": "", "g": "f", "t": {"en": ["debt"], "ru": ["долг"]}, "pic": ""},
+    {"id": "el_impuesto", "w": "el impuesto", "r": "", "k": "", "g": "m", "t": {"en": ["tax"], "ru": ["налог"]}, "pic": ""},
+    {"id": "la_factura", "w": "la factura", "r": "", "k": "", "g": "f", "t": {"en": ["bill", "invoice"], "ru": ["счёт", "квитанция"]}, "pic": ""},
+    {"id": "el_consumo", "w": "el consumo", "r": "", "k": "", "g": "m", "t": {"en": ["consumption", "spending"], "ru": ["потребление"]}, "pic": ""},
+    {"id": "el_consumidor", "w": "el consumidor, la consumidora", "r": "", "k": "", "g": "", "t": {"en": ["consumer"], "ru": ["потребитель", "покупатель"]}, "pic": ""},
+    {"id": "la_inflacion", "w": "la inflación", "r": "", "k": "", "g": "f", "t": {"en": ["inflation"], "ru": ["инфляция"]}, "pic": ""},
+    {"id": "derrochar", "w": "derrochar", "r": "", "k": "", "g": "", "t": {"en": ["to squander", "to waste"], "ru": ["транжирить", "тратить попусту"]}, "pic": ""},
+    {"id": "la_ganga", "w": "la ganga", "r": "", "k": "", "g": "f", "t": {"en": ["bargain"], "ru": ["выгодная покупка", "удача"]}, "pic": ""},
+    {"id": "de_segunda_mano", "w": "de segunda mano", "r": "", "k": "", "g": "", "t": {"en": ["second-hand", "used"], "ru": ["подержанный", "с рук", "б/у"]}, "pic": ""},
+    {"id": "a_plazos", "w": "a plazos", "r": "", "k": "", "g": "", "t": {"en": ["in instalments"], "ru": ["в рассрочку"]}, "pic": ""},
+    {"id": "en_efectivo", "w": "en efectivo", "r": "", "k": "", "g": "", "t": {"en": ["in cash"], "ru": ["наличными"]}, "pic": ""},
+    {"id": "costar_un_ojo_de_la_cara", "w": "costar un ojo de la cara", "r": "", "k": "", "g": "", "t": {"en": ["to cost an arm and a leg"], "ru": ["стоить целое состояние", "стоить бешеных денег"]}, "pic": ""},
+    {"id": "ir_justo", "w": "ir justo de dinero", "r": "", "k": "", "g": "", "t": {"en": ["to be short of money", "to be strapped for cash"], "ru": ["сидеть без денег", "с деньгами туго"]}, "pic": ""},
+    {"id": "los_ingresos", "w": "los ingresos", "r": "", "k": "", "g": "pl", "t": {"en": ["income", "earnings"], "ru": ["доходы"]}, "pic": ""},
+    {"id": "la_tarjeta_de_credito", "w": "la tarjeta de crédito", "r": "", "k": "", "g": "f", "t": {"en": ["credit card"], "ru": ["кредитная карта"]}, "pic": "credit_card"},
+    {"id": "la_transferencia", "w": "la transferencia", "r": "", "k": "", "g": "f", "t": {"en": ["bank transfer"], "ru": ["банковский перевод"]}, "pic": ""},
+    {"id": "los_intereses", "w": "los intereses", "r": "", "k": "", "g": "pl", "t": {"en": ["interest"], "ru": ["проценты"]}, "pic": ""},
+    {"id": "el_tipo_de_interes", "w": "el tipo de interés", "r": "", "k": "", "g": "m", "t": {"en": ["interest rate"], "ru": ["процентная ставка"]}, "pic": ""},
+    {"id": "la_cuenta_corriente", "w": "la cuenta corriente", "r": "", "k": "", "g": "f", "t": {"en": ["current account"], "ru": ["текущий счёт"]}, "pic": ""},
+    {"id": "el_saldo", "w": "el saldo", "r": "", "k": "", "g": "m", "t": {"en": ["balance"], "ru": ["остаток на счёте", "баланс"]}, "pic": ""},
+    {"id": "domiciliar", "w": "domiciliar", "r": "", "k": "", "g": "", "t": {"en": ["to set up a direct debit"], "ru": ["оформить автоплатёж"]}, "pic": ""},
+    {"id": "endeudarse", "w": "endeudarse", "r": "", "k": "", "g": "", "t": {"en": ["to get into debt"], "ru": ["влезть в долги"]}, "pic": ""},
+    {"id": "pedir_un_prestamo", "w": "pedir un préstamo", "r": "", "k": "", "g": "", "t": {"en": ["to take out a loan"], "ru": ["взять кредит"]}, "pic": ""},
+    {"id": "las_acciones", "w": "las acciones", "r": "", "k": "", "g": "pl", "t": {"en": ["shares"], "ru": ["акции"]}, "pic": ""},
+    {"id": "la_ganancia", "w": "la ganancia", "r": "", "k": "", "g": "f", "t": {"en": ["gain", "profit"], "ru": ["выигрыш", "прибыль"]}, "pic": ""},
+    {"id": "la_oferta_y_la_demanda", "w": "la oferta y la demanda", "r": "", "k": "", "g": "f", "t": {"en": ["supply and demand"], "ru": ["спрос и предложение"]}, "pic": ""},
+    {"id": "el_coste_de_la_vida", "w": "el coste de la vida", "r": "", "k": "", "g": "m", "t": {"en": ["cost of living"], "ru": ["стоимость жизни"]}, "pic": ""},
+    {"id": "el_poder_adquisitivo", "w": "el poder adquisitivo", "r": "", "k": "", "g": "m", "t": {"en": ["purchasing power"], "ru": ["покупательная способность"]}, "pic": ""},
+    {"id": "el_iva", "w": "el IVA", "r": "", "k": "", "g": "m", "t": {"en": ["VAT"], "ru": ["НДС"]}, "pic": ""},
+    {"id": "la_declaracion_de_la_renta", "w": "la declaración de la renta", "r": "", "k": "", "g": "f", "t": {"en": ["tax return"], "ru": ["налоговая декларация"]}, "pic": ""},
+    {"id": "hacienda", "w": "Hacienda", "r": "", "k": "", "g": "", "t": {"en": ["the tax office"], "ru": ["налоговая (служба)"]}, "pic": ""},
+    {"id": "el_fraude", "w": "el fraude", "r": "", "k": "", "g": "m", "t": {"en": ["fraud"], "ru": ["мошенничество"]}, "pic": ""},
+    {"id": "la_evasion_fiscal", "w": "la evasión fiscal", "r": "", "k": "", "g": "f", "t": {"en": ["tax evasion"], "ru": ["уклонение от налогов"]}, "pic": ""},
+    {"id": "el_dinero_negro", "w": "el dinero negro", "r": "", "k": "", "g": "m", "t": {"en": ["undeclared money", "cash in hand"], "ru": ["чёрные деньги", "зарплата в конверте"]}, "pic": ""},
+    {"id": "el_tipo_de_cambio", "w": "el tipo de cambio", "r": "", "k": "", "g": "m", "t": {"en": ["exchange rate"], "ru": ["обменный курс"]}, "pic": ""},
+    {"id": "la_recesion", "w": "la recesión", "r": "", "k": "", "g": "f", "t": {"en": ["recession"], "ru": ["рецессия", "спад"]}, "pic": ""},
+    {"id": "el_crecimiento_economico", "w": "el crecimiento económico", "r": "", "k": "", "g": "m", "t": {"en": ["economic growth"], "ru": ["экономический рост"]}, "pic": ""},
+    {"id": "el_deficit", "w": "el déficit", "r": "", "k": "", "g": "m", "t": {"en": ["deficit"], "ru": ["дефицит"]}, "pic": ""},
+    {"id": "la_devolucion", "w": "la devolución", "r": "", "k": "", "g": "f", "t": {"en": ["return", "refund"], "ru": ["возврат"]}, "pic": ""},
+    {"id": "el_consumismo", "w": "el consumismo", "r": "", "k": "", "g": "m", "t": {"en": ["consumerism"], "ru": ["потребительство", "культ потребления"]}, "pic": ""},
+    {"id": "consumista", "w": "consumista", "r": "", "k": "", "g": "", "t": {"en": ["consumerist"], "ru": ["потребительский", "склонный к шопингу"]}, "pic": ""},
+    {"id": "el_capricho", "w": "el capricho", "r": "", "k": "", "g": "m", "t": {"en": ["treat", "whim"], "ru": ["прихоть", "каприз"]}, "pic": ""},
+    {"id": "darse_un_capricho", "w": "darse un capricho", "r": "", "k": "", "g": "", "t": {"en": ["to treat oneself"], "ru": ["побаловать себя"]}, "pic": ""},
+    {"id": "la_compra_por_impulso", "w": "la compra por impulso", "r": "", "k": "", "g": "f", "t": {"en": ["impulse buy"], "ru": ["спонтанная покупка"]}, "pic": ""},
+    {"id": "el_comercio_electronico", "w": "el comercio electrónico", "r": "", "k": "", "g": "m", "t": {"en": ["e-commerce"], "ru": ["электронная торговля"]}, "pic": ""},
+    {"id": "el_comercio_justo", "w": "el comercio justo", "r": "", "k": "", "g": "m", "t": {"en": ["fair trade"], "ru": ["справедливая торговля"]}, "pic": ""},
+    {"id": "el_pago", "w": "el pago", "r": "", "k": "", "g": "m", "t": {"en": ["payment"], "ru": ["оплата", "платёж"]}, "pic": ""},
+    {"id": "sin_contacto", "w": "sin contacto", "r": "", "k": "", "g": "", "t": {"en": ["contactless"], "ru": ["бесконтактный"]}, "pic": ""},
+    {"id": "estafar", "w": "estafar", "r": "", "k": "", "g": "", "t": {"en": ["to swindle", "to rip off"], "ru": ["обмануть", "надуть"]}, "pic": ""},
+    {"id": "hacer_un_pedido", "w": "hacer un pedido", "r": "", "k": "", "g": "", "t": {"en": ["to place an order"], "ru": ["сделать заказ"]}, "pic": ""},
+    {"id": "la_cuota", "w": "la cuota", "r": "", "k": "", "g": "f", "t": {"en": ["fee", "instalment"], "ru": ["взнос"]}, "pic": ""},
+    {"id": "el_fondo_de_pensiones", "w": "el fondo de pensiones", "r": "", "k": "", "g": "m", "t": {"en": ["pension fund"], "ru": ["пенсионный фонд"]}, "pic": ""},
+    {"id": "asequible", "w": "asequible", "r": "", "k": "", "g": "", "t": {"en": ["affordable"], "ru": ["доступный (по цене)"]}, "pic": ""},
+    {"id": "el_lujo", "w": "el lujo", "r": "", "k": "", "g": "m", "t": {"en": ["luxury"], "ru": ["роскошь"]}, "pic": ""},
+    {"id": "gratuito", "w": "gratuito", "r": "", "k": "", "g": "", "t": {"en": ["free (of charge)"], "ru": ["бесплатный"]}, "pic": ""},
+    {"id": "arruinarse", "w": "arruinarse", "r": "", "k": "", "g": "", "t": {"en": ["to go broke", "to be ruined"], "ru": ["разориться"]}, "pic": ""},
+    {"id": "estar_sin_blanca", "w": "estar sin blanca", "r": "", "k": "", "g": "", "t": {"en": ["to be broke"], "ru": ["сидеть без гроша"]}, "pic": ""},
+    {"id": "estar_forrado", "w": "estar forrado", "r": "", "k": "", "g": "", "t": {"en": ["to be loaded"], "ru": ["быть при деньгах", "купаться в деньгах"]}, "pic": ""},
+    {"id": "llegar_a_fin_de_mes", "w": "llegar a fin de mes", "r": "", "k": "", "g": "", "t": {"en": ["to make ends meet"], "ru": ["сводить концы с концами"]}, "pic": ""},
+    {"id": "apretarse_el_cinturon", "w": "apretarse el cinturón", "r": "", "k": "", "g": "", "t": {"en": ["to tighten one's belt"], "ru": ["затянуть пояс"]}, "pic": ""},
+    {"id": "tirar_la_casa_por_la_ventana", "w": "tirar la casa por la ventana", "r": "", "k": "", "g": "", "t": {"en": ["to splash out"], "ru": ["шиковать", "не скупиться"]}, "pic": ""},
+    {"id": "salir_caro", "w": "salir caro", "r": "", "k": "", "g": "", "t": {"en": ["to turn out expensive", "to cost dearly"], "ru": ["дорого обойтись"]}, "pic": ""},
+    {"id": "la_relacion_calidad_precio", "w": "la relación calidad-precio", "r": "", "k": "", "g": "f", "t": {"en": ["value for money"], "ru": ["соотношение цены и качества"]}, "pic": ""},
+    {"id": "el_despilfarro", "w": "el despilfarro", "r": "", "k": "", "g": "m", "t": {"en": ["waste", "squandering"], "ru": ["расточительство"]}, "pic": ""},
+    {"id": "la_quiebra", "w": "la quiebra", "r": "", "k": "", "g": "f", "t": {"en": ["bankruptcy"], "ru": ["банкротство"]}, "pic": ""},
+    {"id": "la_austeridad", "w": "la austeridad", "r": "", "k": "", "g": "f", "t": {"en": ["austerity"], "ru": ["жёсткая экономия"]}, "pic": ""},
+    {"id": "el_autonomo_la_autonoma", "w": "el autónomo, la autónoma", "r": "", "k": "", "g": "m", "t": {"en": ["self-employed person", "freelancer"], "ru": ["самозанятый", "индивидуальный предприниматель"]}, "pic": ""},
+    {"id": "el_aumento_de_sueldo", "w": "el aumento de sueldo", "r": "", "k": "", "g": "m", "t": {"en": ["pay rise"], "ru": ["повышение зарплаты"]}, "pic": ""},
+    {"id": "ahorrador", "w": "ahorrador", "r": "", "k": "", "g": "", "t": {"en": ["thrifty", "careful with money"], "ru": ["бережливый", "экономный"]}, "pic": ""},
+    {"id": "tacano", "w": "tacaño", "r": "", "k": "", "g": "", "t": {"en": ["stingy", "mean"], "ru": ["скупой", "жадный"]}, "pic": ""},
+    {"id": "derrochador", "w": "derrochador", "r": "", "k": "", "g": "", "t": {"en": ["spendthrift", "wasteful"], "ru": ["расточительный", "транжира"]}, "pic": ""},
+    {"id": "la_economia_sumergida", "w": "la economía sumergida", "r": "", "k": "", "g": "f", "t": {"en": ["black economy", "shadow economy"], "ru": ["теневая экономика"]}, "pic": ""},
+    {"id": "la_subida_de_precios", "w": "la subida de precios", "r": "", "k": "", "g": "f", "t": {"en": ["price rise"], "ru": ["рост цен", "повышение цен"]}, "pic": ""},
+    {"id": "encarecerse", "w": "encarecerse", "r": "", "k": "", "g": "", "t": {"en": ["to become more expensive"], "ru": ["дорожать"]}, "pic": ""},
+    {"id": "abaratarse", "w": "abaratarse", "r": "", "k": "", "g": "", "t": {"en": ["to become cheaper"], "ru": ["дешеветь"]}, "pic": ""},
+    {"id": "el_chollo", "w": "el chollo", "r": "", "k": "", "g": "m", "t": {"en": ["bargain", "great deal"], "ru": ["выгодная покупка", "находка"]}, "pic": ""},
+    {"id": "la_marca_blanca", "w": "la marca blanca", "r": "", "k": "", "g": "f", "t": {"en": ["own brand", "store brand"], "ru": ["собственная марка магазина"]}, "pic": ""},
+    {"id": "la_cesta_de_la_compra", "w": "la cesta de la compra", "r": "", "k": "", "g": "f", "t": {"en": ["shopping basket", "cost of groceries"], "ru": ["продуктовая корзина"]}, "pic": "basket"},
+    {"id": "el_ticket_regalo", "w": "el ticket regalo", "r": "", "k": "", "g": "m", "t": {"en": ["gift receipt"], "ru": ["подарочный чек"]}, "pic": ""},
+    {"id": "el_prestamo_hipotecario", "w": "el préstamo hipotecario", "r": "", "k": "", "g": "m", "t": {"en": ["mortgage loan"], "ru": ["ипотечный кредит"]}, "pic": ""},
+    {"id": "el_aval", "w": "el aval", "r": "", "k": "", "g": "m", "t": {"en": ["guarantee", "guarantor's backing"], "ru": ["поручительство", "гарантия"]}, "pic": "warranty"},
+    {"id": "la_mensualidad", "w": "la mensualidad", "r": "", "k": "", "g": "f", "t": {"en": ["monthly payment"], "ru": ["ежемесячный платёж"]}, "pic": ""},
+    {"id": "moroso", "w": "moroso", "r": "", "k": "", "g": "", "t": {"en": ["in arrears", "defaulting"], "ru": ["неплатёжеспособный", "должник"]}, "pic": ""},
+    {"id": "el_desahucio", "w": "el desahucio", "r": "", "k": "", "g": "m", "t": {"en": ["eviction"], "ru": ["выселение"]}, "pic": ""},
+    {"id": "la_empresa_emergente", "w": "la empresa emergente", "r": "", "k": "", "g": "f", "t": {"en": ["start-up"], "ru": ["стартап"]}, "pic": ""},
+    {"id": "el_emprendedor_la_emprendedora", "w": "el emprendedor, la emprendedora", "r": "", "k": "", "g": "m", "t": {"en": ["entrepreneur"], "ru": ["предприниматель", "предпринимательница"]}, "pic": ""},
+    {"id": "emprender", "w": "emprender", "r": "", "k": "", "g": "", "t": {"en": ["to undertake", "to start (a business)"], "ru": ["начинать (дело)", "предпринимать"]}, "pic": ""},
+    {"id": "los_gastos_fijos", "w": "los gastos fijos", "r": "", "k": "", "g": "pl", "t": {"en": ["fixed costs", "regular expenses"], "ru": ["постоянные расходы"]}, "pic": ""},
+    {"id": "los_gastos_de_envio", "w": "los gastos de envío", "r": "", "k": "", "g": "pl", "t": {"en": ["shipping costs", "postage"], "ru": ["стоимость доставки"]}, "pic": ""},
+    {"id": "comparar_precios", "w": "comparar precios", "r": "", "k": "", "g": "", "t": {"en": ["to compare prices"], "ru": ["сравнивать цены"]}, "pic": ""},
+    {"id": "la_publicidad_enganosa", "w": "la publicidad engañosa", "r": "", "k": "", "g": "f", "t": {"en": ["misleading advertising"], "ru": ["недобросовестная реклама"]}, "pic": ""},
+    {"id": "el_cliente_habitual_la_clienta_habitual", "w": "el cliente habitual, la clienta habitual", "r": "", "k": "", "g": "m", "t": {"en": ["regular customer"], "ru": ["постоянный клиент", "постоянная клиентка"]}, "pic": ""},
+    {"id": "la_obsolescencia_programada", "w": "la obsolescencia programada", "r": "", "k": "", "g": "f", "t": {"en": ["planned obsolescence"], "ru": ["запланированное устаревание"]}, "pic": ""},
+    {"id": "adquirir", "w": "adquirir", "r": "", "k": "", "g": "", "t": {"en": ["to acquire", "to purchase"], "ru": ["приобретать"]}, "pic": ""},
+    {"id": "los_bienes_de_consumo", "w": "los bienes de consumo", "r": "", "k": "", "g": "pl", "t": {"en": ["consumer goods"], "ru": ["потребительские товары"]}, "pic": ""},
+    {"id": "la_mercancia", "w": "la mercancía", "r": "", "k": "", "g": "f", "t": {"en": ["goods", "merchandise"], "ru": ["товар"]}, "pic": ""},
+    {"id": "el_comerciante_la_comerciante", "w": "el comerciante, la comerciante", "r": "", "k": "", "g": "m", "t": {"en": ["shopkeeper", "trader"], "ru": ["торговец", "торговка"]}, "pic": ""},
+    {"id": "exportar", "w": "exportar", "r": "", "k": "", "g": "", "t": {"en": ["to export"], "ru": ["экспортировать"]}, "pic": ""},
+    {"id": "el_arancel", "w": "el arancel", "r": "", "k": "", "g": "m", "t": {"en": ["tariff"], "ru": ["пошлина", "тариф"]}, "pic": ""},
+    {"id": "el_capitalismo", "w": "el capitalismo", "r": "", "k": "", "g": "m", "t": {"en": ["capitalism"], "ru": ["капитализм"]}, "pic": ""},
+    {"id": "cotizar", "w": "cotizar", "r": "", "k": "", "g": "", "t": {"en": ["to pay social security contributions", "to be quoted (shares)"], "ru": ["платить взносы в соцстрах", "котироваться"]}, "pic": ""},
+    {"id": "el_subsidio", "w": "el subsidio", "r": "", "k": "", "g": "m", "t": {"en": ["benefit", "allowance"], "ru": ["пособие"]}, "pic": ""},
+    {"id": "la_subvencion", "w": "la subvención", "r": "", "k": "", "g": "f", "t": {"en": ["subsidy", "grant"], "ru": ["субсидия", "дотация"]}, "pic": ""},
+    {"id": "al_contado", "w": "al contado", "r": "", "k": "", "g": "", "t": {"en": ["in cash", "paying upfront"], "ru": ["наличными", "сразу всю сумму"]}, "pic": ""},
+    {"id": "por_las_nubes", "w": "por las nubes", "r": "", "k": "", "g": "", "t": {"en": ["sky-high"], "ru": ["заоблачный", "взлетевший до небес"]}, "pic": ""},
+    {"id": "vivir_al_dia", "w": "vivir al día", "r": "", "k": "", "g": "", "t": {"en": ["to live from hand to mouth"], "ru": ["жить одним днём", "от зарплаты до зарплаты"]}, "pic": ""},
+    {"id": "pagar_a_medias", "w": "pagar a medias", "r": "", "k": "", "g": "", "t": {"en": ["to go halves", "to split the bill"], "ru": ["платить пополам"]}, "pic": ""},
+    {"id": "hacer_numeros", "w": "hacer números", "r": "", "k": "", "g": "", "t": {"en": ["to do the maths", "to work out the figures"], "ru": ["посчитать", "прикинуть"]}, "pic": ""},
+    {"id": "sacar_partido", "w": "sacar partido", "r": "", "k": "", "g": "", "t": {"en": ["to make the most of", "to take advantage"], "ru": ["извлечь выгоду", "использовать по максимуму"]}, "pic": ""},
+    {"id": "estar_en_numeros_rojos", "w": "estar en números rojos", "r": "", "k": "", "g": "", "t": {"en": ["to be in the red"], "ru": ["быть в минусе"]}, "pic": ""},
+    {"id": "echar_cuentas", "w": "echar cuentas", "r": "", "k": "", "g": "", "t": {"en": ["to do one's sums", "to work it out"], "ru": ["подсчитывать", "прикидывать"]}, "pic": ""},
+    {"id": "a_fondo_perdido", "w": "a fondo perdido", "r": "", "k": "", "g": "", "t": {"en": ["non-repayable", "with no return"], "ru": ["безвозмездно", "без возврата"]}, "pic": ""},
+    {"id": "la_liquidacion", "w": "la liquidación", "r": "", "k": "", "g": "f", "t": {"en": ["clearance sale", "settlement"], "ru": ["распродажа", "ликвидация"]}, "pic": ""},
+    {"id": "la_tienda_en_linea", "w": "la tienda en línea", "r": "", "k": "", "g": "f", "t": {"en": ["online shop"], "ru": ["интернет-магазин"]}, "pic": ""},
+    {"id": "la_fidelidad", "w": "la fidelidad", "r": "", "k": "", "g": "f", "t": {"en": ["loyalty"], "ru": ["верность", "лояльность"]}, "pic": ""},
+    {"id": "la_jubilacion_anticipada", "w": "la jubilación anticipada", "r": "", "k": "", "g": "f", "t": {"en": ["early retirement"], "ru": ["досрочная пенсия"]}, "pic": ""},
+    {"id": "la_renta_per_capita", "w": "la renta per cápita", "r": "", "k": "", "g": "f", "t": {"en": ["per capita income"], "ru": ["доход на душу населения"]}, "pic": ""},
+    {"id": "el_gasto_publico", "w": "el gasto público", "r": "", "k": "", "g": "m", "t": {"en": ["public spending"], "ru": ["государственные расходы"]}, "pic": ""},
+    {"id": "la_deuda_publica", "w": "la deuda pública", "r": "", "k": "", "g": "f", "t": {"en": ["public debt", "national debt"], "ru": ["государственный долг"]}, "pic": ""},
+    {"id": "especular", "w": "especular", "r": "", "k": "", "g": "", "t": {"en": ["to speculate"], "ru": ["спекулировать"]}, "pic": ""},
+    {"id": "la_burbuja_inmobiliaria", "w": "la burbuja inmobiliaria", "r": "", "k": "", "g": "f", "t": {"en": ["housing bubble"], "ru": ["пузырь на рынке недвижимости"]}, "pic": ""},
+    {"id": "el_margen_de_beneficio", "w": "el margen de beneficio", "r": "", "k": "", "g": "m", "t": {"en": ["profit margin"], "ru": ["норма прибыли", "маржа"]}, "pic": ""},
+    {"id": "en_oferta", "w": "en oferta", "r": "", "k": "", "g": "", "t": {"en": ["on special offer"], "ru": ["по акции", "со скидкой"]}, "pic": ""},
+    {"id": "la_transaccion", "w": "la transacción", "r": "", "k": "", "g": "f", "t": {"en": ["transaction"], "ru": ["сделка", "операция"]}, "pic": ""},
+    {"id": "el_monopolio", "w": "el monopolio", "r": "", "k": "", "g": "m", "t": {"en": ["monopoly"], "ru": ["монополия"]}, "pic": ""},
+    {"id": "la_economia_domestica", "w": "la economía doméstica", "r": "", "k": "", "g": "f", "t": {"en": ["household finances"], "ru": ["домашний бюджет", "домашнее хозяйство"]}, "pic": ""},
+    {"id": "sacar_dinero", "w": "sacar dinero", "r": "", "k": "", "g": "", "t": {"en": ["to withdraw money"], "ru": ["снять деньги"]}, "pic": "cash_machine"},
+    {"id": "la_tarjeta_de_debito", "w": "la tarjeta de débito", "r": "", "k": "", "g": "f", "t": {"en": ["debit card"], "ru": ["дебетовая карта"]}, "pic": "credit_card"},
+    {"id": "ni_siquiera", "w": "ni siquiera", "r": "", "k": "", "g": "", "t": {"en": ["not even"], "ru": ["даже не"]}, "pic": "", "f": ["siquiera"]},
+    {"id": "el_producto", "w": "el producto", "r": "", "k": "", "g": "m", "t": {"en": ["product"], "ru": ["продукт, товар"]}, "pic": "", "f": ["producto"]},
+    {"id": "fiarse_de", "w": "fiarse (de)", "r": "", "k": "", "g": "", "t": {"en": ["to trust"], "ru": ["доверять(ся)"]}, "pic": "", "f": ["fiarse", "fíes"]},
+    {"id": "la_garantia", "w": "la garantía", "r": "", "k": "", "g": "f", "t": {"en": ["guarantee", "warranty"], "ru": ["гарантия"]}, "pic": "warranty"},
+    {"id": "la_perdida", "w": "la pérdida", "r": "", "k": "", "g": "f", "t": {"en": ["loss"], "ru": ["утрата", "потеря"]}, "pic": "", "f": ["pérdidas"]},
+    {"id": "la_mitad", "w": "la mitad", "r": "", "k": "", "g": "f", "t": {"en": ["half"], "ru": ["половина"]}, "pic": "", "f": ["mitad"]},
+    {"id": "mensual", "w": "mensual", "r": "", "k": "", "g": "", "t": {"en": ["monthly"], "ru": ["ежемесячный"]}, "pic": ""},
+    {"id": "el_mantenimiento", "w": "el mantenimiento", "r": "", "k": "", "g": "m", "t": {"en": ["maintenance, upkeep"], "ru": ["обслуживание, содержание"]}, "pic": "", "f": ["mantenimiento"]},
+    {"id": "obligar", "w": "obligar (a)", "r": "", "k": "", "g": "", "t": {"en": ["to force (to)", "to oblige (to)"], "ru": ["обязывать", "заставлять"]}, "pic": "", "f": ["obliga"]},
+    {"id": "atraer", "w": "atraer", "r": "", "k": "", "g": "", "t": {"en": ["to attract"], "ru": ["привлекать"]}, "pic": ""},
+    {"id": "el_inversor", "w": "el inversor, la inversora", "r": "", "k": "", "g": "", "t": {"en": ["investor"], "ru": ["инвестор"]}, "pic": "", "f": ["inversores"]},
+    {"id": "seiscientos", "w": "seiscientos", "r": "", "k": "", "g": "", "t": {"en": ["six hundred"], "ru": ["шестьсот"]}, "pic": ""},
+    {"id": "setecientos", "w": "setecientos", "r": "", "k": "", "g": "", "t": {"en": ["seven hundred"], "ru": ["семьсот"]}, "pic": ""},
+    {"id": "reacondicionado", "w": "reacondicionado", "r": "", "k": "", "g": "", "t": {"en": ["refurbished"], "ru": ["восстановленный (о технике)"]}, "pic": "", "f": ["reacondicionados"]},
+    {"id": "la_funda", "w": "la funda", "r": "", "k": "", "g": "f", "t": {"en": ["case, cover"], "ru": ["чехол"]}, "pic": "", "f": ["funda"]}
+  ],
+  "grammar": [
+    {
+      "id": "relativas_subjuntivo",
+      "title": {
+        "en": "A flat that has… / a flat that might have…: relative clauses",
+        "ru": "Квартира, которая есть / которую ищу: относительные придаточные"
+      },
+      "note": {
+        "en": "After que or donde, use the indicative for something you know exists: Tengo un coche que gasta poco. Use the subjunctive for something unknown, wished for or non-existent: Busco un coche que gaste poco, No hay nada que me guste, ¿Conoces a alguien que venda bicis? The same goes for lo que about the future: Compra lo que quieras.",
+        "ru": "После que или donde ставь индикатив, если речь о чём-то известном и существующем: Tengo un coche que gasta poco – «У меня машина, которая мало расходует». Субхунтив – если предмет неизвестен, желаем или его нет вовсе: Busco un coche que gaste poco – «Ищу машину, которая расходовала бы мало», No hay nada que me guste, ¿Conoces a alguien que venda bicis? Так же с lo que о будущем: Compra lo que quieras – «Покупай что хочешь»."
+      },
+      "table": [
+        [
+          "Tengo un piso que tiene terraza.",
+          "known → indicativo"
+        ],
+        [
+          "Busco un piso que tenga terraza.",
+          "wanted → subjuntivo"
+        ],
+        [
+          "No hay ningún piso que tenga terraza.",
+          "doesn't exist → subjuntivo"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Buscamos un piso que no cueste un ojo de la cara.",
+          "t": {
+            "en": "We're looking for a flat that doesn't cost an arm and a leg.",
+            "ru": "Ищем квартиру, которая не будет стоить целое состояние."
+          }
+        },
+        {
+          "s": "No conozco a nadie que pague la hipoteca sin problemas.",
+          "t": {
+            "en": "I don't know anyone who pays their mortgage without trouble.",
+            "ru": "Не знаю никого, кто платил бы ипотеку без проблем."
+          }
+        },
+        {
+          "s": "Compra lo que necesites, pero no derroches.",
+          "t": {
+            "en": "Buy whatever you need, but don't squander your money.",
+            "ru": "Покупай что нужно, только не транжирь."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Necesito un trabajo que ___ mejor.",
+          "a": "pague",
+          "opts": [
+            "pague",
+            "paga",
+            "pagar"
+          ],
+          "t": {
+            "en": "I need a job that pays better.",
+            "ru": "Мне нужна работа, где платили бы больше."
+          },
+          "why": {
+            "en": "wanted, not known → subjunctive",
+            "ru": "желаемое, неизвестное → субхунтив"
+          }
+        },
+        {
+          "s": "Tengo una amiga que ___ en un banco.",
+          "a": "trabaja",
+          "opts": [
+            "trabaja",
+            "trabaje",
+            "trabajar"
+          ],
+          "t": {
+            "en": "I have a friend who works at a bank.",
+            "ru": "У меня есть подруга, которая работает в банке."
+          },
+          "why": {
+            "en": "she exists → indicative",
+            "ru": "она существует → индикатив"
+          }
+        },
+        {
+          "s": "No hay ninguna tienda que ___ abierta a estas horas.",
+          "a": "esté",
+          "opts": [
+            "esté",
+            "está",
+            "estar"
+          ],
+          "t": {
+            "en": "No shop is open at this hour.",
+            "ru": "В такое время ни один магазин не работает."
+          },
+          "why": {
+            "en": "doesn't exist → subjunctive",
+            "ru": "не существует → субхунтив"
+          }
+        },
+        {
+          "s": "¿Conoces a alguien que ___ un coche de segunda mano?",
+          "a": "venda",
+          "opts": [
+            "venda",
+            "vende",
+            "vender"
+          ],
+          "t": {
+            "en": "Do you know anyone selling a second-hand car?",
+            "ru": "Не знаешь, кто-нибудь продаёт подержанную машину?"
+          },
+          "why": {
+            "en": "unknown person → subjunctive",
+            "ru": "неизвестный человек → субхунтив"
+          }
+        },
+        {
+          "s": "Me compré el móvil que ___ en el escaparate.",
+          "a": "vimos",
+          "opts": [
+            "vimos",
+            "veamos",
+            "viéramos"
+          ],
+          "t": {
+            "en": "I bought the phone we saw in the shop window.",
+            "ru": "Я купил телефон, который мы видели на витрине."
+          },
+          "why": {
+            "en": "a specific phone → indicative",
+            "ru": "конкретный телефон → индикатив"
+          }
+        },
+        {
+          "s": "Busco una cuenta que no ___ comisiones.",
+          "a": "tenga",
+          "opts": [
+            "tenga",
+            "tiene",
+            "tener"
+          ],
+          "t": {
+            "en": "I'm looking for an account with no fees.",
+            "ru": "Ищу счёт без комиссий."
+          },
+          "why": {
+            "en": "wanted → subjunctive",
+            "ru": "желаемое → субхунтив"
+          }
+        },
+        {
+          "s": "Haz lo que ___, pero no te endeudes.",
+          "a": "quieras",
+          "opts": [
+            "quieras",
+            "quieres",
+            "querrás"
+          ],
+          "t": {
+            "en": "Do what you like, but don't get into debt.",
+            "ru": "Делай что хочешь, только не влезай в долги."
+          },
+          "why": {
+            "en": "lo que, open future → subjunctive",
+            "ru": "lo que о будущем → субхунтив"
+          }
+        }
+      ]
+    },
+    {
+      "id": "futuro_perfecto",
+      "title": {
+        "en": "I'll have paid it off: the future perfect",
+        "ru": "Futuro perfecto: «к тому времени уже…» и догадки о прошлом"
+      },
+      "note": {
+        "en": "The future perfect is the future of haber (habré, habrás, habrá, habremos, habréis, habrán) + past participle. It has two uses. First, an action finished before a moment in the future: Para 2030 habremos pagado la hipoteca. Second, a guess about the recent past, like English 'must have': No contesta; habrá salido. You already guess about the present with the simple future (estará cansado); the future perfect does the same for the past.",
+        "ru": "Futuro perfecto – это будущее время haber (habré, habrás, habrá, habremos, habréis, habrán) + причастие. У него два значения. Первое – действие, которое завершится к какому-то моменту в будущем: Para 2030 habremos pagado la hipoteca – «К 2030 году мы выплатим ипотеку». Второе – догадка о недавнем прошлом, как наше «наверное, уже»: No contesta; habrá salido – «Не отвечает – наверное, ушёл». О настоящем ты уже умеешь гадать с простым будущим (estará cansado), а futuro perfecto делает то же для прошлого."
+      },
+      "table": [
+        [
+          "yo",
+          "habré pagado"
+        ],
+        [
+          "tú",
+          "habrás ahorrado"
+        ],
+        [
+          "él / ella / usted",
+          "habrá gastado"
+        ],
+        [
+          "nosotros",
+          "habremos terminado"
+        ],
+        [
+          "vosotros",
+          "habréis cobrado"
+        ],
+        [
+          "ellos / ustedes",
+          "habrán subido"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Para finales de año habré ahorrado lo suficiente para el viaje.",
+          "t": {
+            "en": "By the end of the year I'll have saved enough for the trip.",
+            "ru": "К концу года я накоплю достаточно на поездку."
+          }
+        },
+        {
+          "s": "Dentro de diez años los precios habrán subido muchísimo.",
+          "t": {
+            "en": "In ten years' time prices will have gone up enormously.",
+            "ru": "Через десять лет цены вырастут очень сильно."
+          }
+        },
+        {
+          "s": "Marta no ha llegado todavía; habrá perdido el autobús.",
+          "t": {
+            "en": "Marta hasn't arrived yet; she must have missed the bus.",
+            "ru": "Марты всё ещё нет – наверное, опоздала на автобус."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Para el lunes ya ___ la factura.",
+          "a": "habré pagado",
+          "opts": [
+            "habré pagado",
+            "he pagado",
+            "habría pagado"
+          ],
+          "t": {
+            "en": "By Monday I'll have paid the bill.",
+            "ru": "К понедельнику я уже оплачу счёт."
+          },
+          "why": {
+            "en": "done before a future moment → habré + participle",
+            "ru": "завершится к моменту в будущем → habré + причастие"
+          }
+        },
+        {
+          "s": "¿Dónde está la tarjeta? La ___ en casa.",
+          "a": "habrás dejado",
+          "opts": [
+            "habrás dejado",
+            "dejarás",
+            "habías dejado"
+          ],
+          "t": {
+            "en": "Where's the card? You must have left it at home.",
+            "ru": "Где карта? Наверное, ты оставил её дома."
+          },
+          "why": {
+            "en": "guess about the past → future perfect",
+            "ru": "догадка о прошлом → futuro perfecto"
+          }
+        },
+        {
+          "s": "Cuando cumplamos cincuenta, ___ pagado la hipoteca.",
+          "a": "habremos",
+          "opts": [
+            "habremos",
+            "hemos",
+            "habíamos"
+          ],
+          "t": {
+            "en": "By the time we turn fifty, we'll have paid off the mortgage.",
+            "ru": "К пятидесяти годам мы выплатим ипотеку."
+          },
+          "why": {
+            "en": "nosotros → habremos",
+            "ru": "nosotros → habremos"
+          }
+        },
+        {
+          "s": "Mis padres no contestan; ___ salido a cenar.",
+          "a": "habrán",
+          "opts": [
+            "habrán",
+            "habrá",
+            "habremos"
+          ],
+          "t": {
+            "en": "My parents aren't answering; they must have gone out for dinner.",
+            "ru": "Родители не отвечают – наверное, ушли ужинать."
+          },
+          "why": {
+            "en": "ellos → habrán",
+            "ru": "ellos → habrán"
+          }
+        },
+        {
+          "s": "En 2040 la inflación se ___ comido la mitad de nuestros ahorros.",
+          "a": "habrá",
+          "opts": [
+            "habrá",
+            "habrán",
+            "habré"
+          ],
+          "t": {
+            "en": "By 2040 inflation will have eaten up half our savings.",
+            "ru": "К 2040 году инфляция съест половину наших сбережений."
+          },
+          "why": {
+            "en": "la inflación (ella) → habrá",
+            "ru": "la inflación (она) → habrá"
+          }
+        },
+        {
+          "s": "Pablo tiene un coche nuevo: ___ ganado la lotería.",
+          "a": "habrá",
+          "opts": [
+            "habrá",
+            "habría",
+            "había"
+          ],
+          "t": {
+            "en": "Pablo has a new car: he must have won the lottery.",
+            "ru": "У Пабло новая машина – наверное, выиграл в лотерею."
+          },
+          "why": {
+            "en": "guess about the past → habrá + participle",
+            "ru": "догадка о прошлом → habrá + причастие"
+          }
+        },
+        {
+          "s": "Dentro de un año ya ___ devuelto toda la deuda.",
+          "a": "habrás",
+          "opts": [
+            "habrás",
+            "has",
+            "habías"
+          ],
+          "t": {
+            "en": "In a year's time you'll have paid back the whole debt.",
+            "ru": "Через год ты уже вернёшь весь долг."
+          },
+          "why": {
+            "en": "tú → habrás",
+            "ru": "tú → habrás"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Este mes vamos muy justos de dinero, así que nada de cenas fuera.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "We're very short of money this month, so no eating out."
+        ],
+        "ru": [
+          "В этом месяце с деньгами совсем туго, так что никаких ужинов в ресторане."
+        ]
+      }
+    },
+    {
+      "s": "Busco un abrigo que abrigue bien y que no cueste un ojo de la cara.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm looking for a coat that's really warm and doesn't cost an arm and a leg."
+        ],
+        "ru": [
+          "Ищу пальто, которое хорошо греет и не стоит бешеных денег."
+        ]
+      }
+    },
+    {
+      "s": "Compré la bicicleta de segunda mano y me salió por la mitad de precio.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I bought the bike second-hand and it cost me half the price."
+        ],
+        "ru": [
+          "Я купил велосипед с рук, и он обошёлся мне вдвое дешевле."
+        ]
+      }
+    },
+    {
+      "s": "No conozco a nadie que haga un presupuesto mensual y lo cumpla de verdad.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I don't know anyone who makes a monthly budget and really sticks to it."
+        ],
+        "ru": [
+          "Не знаю никого, кто составлял бы бюджет на месяц и правда его придерживался."
+        ]
+      }
+    },
+    {
+      "s": "Con la inflación, los gastos suben y el sueldo no llega a fin de mes.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "With inflation, expenses go up and my salary doesn't last the month."
+        ],
+        "ru": [
+          "Из-за инфляции расходы растут, а зарплаты не хватает до конца месяца."
+        ]
+      }
+    },
+    {
+      "s": "Cuando terminemos de pagar el préstamo, habremos pagado casi el doble.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "By the time we finish paying off the loan, we'll have paid almost twice as much."
+        ],
+        "ru": [
+          "Когда мы выплатим кредит, окажется, что мы отдали почти вдвое больше."
+        ]
+      }
+    },
+    {
+      "s": "¿Se puede pagar a plazos o hay que pagarlo todo de una vez?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Can you pay in instalments or do you have to pay it all at once?"
+        ],
+        "ru": [
+          "Можно платить в рассрочку или нужно сразу всю сумму?"
+        ]
+      }
+    },
+    {
+      "s": "En esta tienda solo aceptan pagos en efectivo. ¿Hay un cajero cerca?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "This shop only takes cash. Is there a cash machine nearby?"
+        ],
+        "ru": [
+          "В этом магазине принимают только наличные. Тут есть банкомат поблизости?"
+        ]
+      }
+    },
+    {
+      "s": "¡Qué ganga! Esta chaqueta costaba cien euros y ahora cuesta treinta.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "What a bargain! This jacket was a hundred euros and now it's thirty."
+        ],
+        "ru": [
+          "Вот это удача! Куртка стоила сто евро, а теперь тридцать."
+        ]
+      }
+    },
+    {
+      "s": "La factura de la luz ha subido tanto que hemos dejado de poner la calefacción.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The electricity bill has gone up so much that we've stopped putting the heating on."
+        ],
+        "ru": [
+          "Счёт за свет так вырос, что мы перестали включать отопление."
+        ]
+      }
+    },
+    {
+      "s": "Los impuestos sirven para pagar hospitales, colegios y carreteras.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Taxes pay for hospitals, schools and roads."
+        ],
+        "ru": [
+          "На налоги содержат больницы, школы и дороги."
+        ]
+      }
+    },
+    {
+      "s": "Mi hermano derrocha todo lo que gana y luego me pide dinero a mí.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "My brother squanders everything he earns and then asks me for money."
+        ],
+        "ru": [
+          "Брат спускает всё, что зарабатывает, а потом просит денег у меня."
+        ]
+      }
+    },
+    {
+      "s": "Si invirtiera mis ahorros en bolsa, no dormiría tranquilo.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "If I invested my savings in the stock market, I wouldn't sleep easy."
+        ],
+        "ru": [
+          "Если бы я вложил сбережения в акции, то не смог бы спать спокойно."
+        ]
+      }
+    },
+    {
+      "s": "El consumo ha bajado porque la gente tiene miedo a una nueva crisis.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Spending has fallen because people are afraid of another crisis."
+        ],
+        "ru": [
+          "Потребление снизилось: люди боятся нового кризиса."
+        ]
+      }
+    },
+    {
+      "s": "Abrí una cuenta en otro banco que no cobra comisiones.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I opened an account at another bank that doesn't charge fees."
+        ],
+        "ru": [
+          "Я открыл счёт в другом банке, где нет комиссий."
+        ]
+      }
+    },
+    {
+      "s": "Los consumidores pueden devolver cualquier producto durante catorce días.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Consumers can return any product within fourteen days."
+        ],
+        "ru": [
+          "Покупатель может вернуть любой товар в течение четырнадцати дней."
+        ]
+      }
+    },
+    {
+      "s": "Ya habrás oído que la economía va mejor, pero mi bolsillo no lo nota.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "You'll have heard that the economy is doing better, but my wallet hasn't noticed."
+        ],
+        "ru": [
+          "Ты, наверное, слышал, что экономика идёт в гору, но мой кошелёк этого не замечает."
+        ]
+      }
+    },
+    {"s": "Busco una cuenta corriente que no cobre comisiones de mantenimiento.", "tok": [], "r": "", "alt": [], "t": {"en": ["I'm looking for a current account that doesn't charge maintenance fees."], "ru": ["Ищу текущий счёт без платы за обслуживание."]}},
+    {"s": "Para cuando cumpla cincuenta, ya habré terminado de pagar la hipoteca.", "tok": [], "r": "", "alt": [], "t": {"en": ["By the time I turn fifty, I'll have paid off the mortgage."], "ru": ["К пятидесяти годам я уже выплачу ипотеку."]}},
+    {"s": "Con la subida de precios, muchas familias no llegan a fin de mes.", "tok": [], "r": "", "alt": [], "t": {"en": ["With prices going up, many families can't make ends meet."], "ru": ["Из-за роста цен многие семьи не могут свести концы с концами."]}},
+    {"s": "Este mes nos toca apretarnos el cinturón porque estamos en números rojos.", "tok": [], "r": "", "alt": [], "t": {"en": ["This month we have to tighten our belts because we're in the red."], "ru": ["В этом месяце придётся затянуть пояса: мы в минусе."]}},
+    {"s": "Los alquileres en el centro están por las nubes.", "tok": [], "r": "", "alt": [], "t": {"en": ["Rents in the city centre are sky-high."], "ru": ["Аренда в центре стала заоблачной."]}},
+    {"s": "No conozco a nadie que haya ganado dinero especulando en bolsa.", "tok": [], "r": "", "alt": [], "t": {"en": ["I don't know anyone who has made money speculating on the stock market."], "ru": ["Я не знаю никого, кто заработал бы на биржевых спекуляциях."]}},
+    {"s": "Mi abuela era muy ahorradora; en cambio, mi tío es un derrochador.", "tok": [], "r": "", "alt": [], "t": {"en": ["My grandmother was very thrifty; my uncle, on the other hand, is a spendthrift."], "ru": ["Бабушка была очень бережливой, а вот дядя – настоящий транжира."]}},
+    {"s": "Si haces números, verás que comprar a plazos sale caro.", "tok": [], "r": "", "alt": [], "t": {"en": ["If you do the maths, you'll see that buying in instalments costs more."], "ru": ["Если посчитаешь, увидишь, что покупка в рассрочку выходит дороже."]}},
+    {"s": "Para la boda de su hija tiraron la casa por la ventana.", "tok": [], "r": "", "alt": [], "t": {"en": ["They splashed out on their daughter's wedding."], "ru": ["На свадьбу дочери они не поскупились."]}},
+    {"s": "Siempre comparo precios en varias tiendas en línea antes de hacer un pedido.", "tok": [], "r": "", "alt": [], "t": {"en": ["I always compare prices in several online shops before placing an order."], "ru": ["Прежде чем сделать заказ, я всегда сравниваю цены в нескольких интернет-магазинах."]}},
+    {"s": "La obsolescencia programada nos obliga a consumir más de lo necesario.", "tok": [], "r": "", "alt": [], "t": {"en": ["Planned obsolescence forces us to consume more than we need."], "ru": ["Запланированное устаревание вынуждает нас покупать больше, чем нужно."]}},
+    {"s": "Pagué el ordenador al contado para no tener que pagar intereses.", "tok": [], "r": "", "alt": [], "t": {"en": ["I paid for the computer upfront so as not to pay interest."], "ru": ["Я заплатил за компьютер сразу, чтобы не платить проценты."]}},
+    {"s": "¿Hay algún banco que te dé un préstamo sin aval?", "tok": [], "r": "", "alt": [], "t": {"en": ["Is there any bank that will give you a loan without a guarantor?"], "ru": ["Есть ли банк, который даст кредит без поручителя?"]}},
+    {"s": "Cuando lleguen las rebajas, ya me habré gastado toda la paga extra.", "tok": [], "r": "", "alt": [], "t": {"en": ["By the time the sales come, I'll have spent my whole bonus."], "ru": ["К началу распродаж я уже потрачу всю премию."]}},
+    {"s": "Muchos jóvenes viven al día y no tienen ningún ahorro.", "tok": [], "r": "", "alt": [], "t": {"en": ["Many young people live from hand to mouth and have no savings at all."], "ru": ["Многие молодые люди живут от зарплаты до зарплаты и совсем ничего не откладывают."]}},
+    {"s": "La marca blanca suele tener una relación calidad-precio excelente.", "tok": [], "r": "", "alt": [], "t": {"en": ["Store brands usually offer excellent value for money."], "ru": ["У собственных марок магазинов обычно отличное соотношение цены и качества."]}},
+    {"s": "Me di un capricho y me compré unas botas que no necesitaba.", "tok": [], "r": "", "alt": [], "t": {"en": ["I treated myself and bought some boots I didn't need."], "ru": ["Я побаловал себя и купил ботинки, которые были мне не нужны."]}},
+    {"s": "Cuando salimos a cenar, siempre pagamos a medias.", "tok": [], "r": "", "alt": [], "t": {"en": ["When we go out for dinner, we always split the bill."], "ru": ["Когда мы ужинаем в ресторане, всегда платим пополам."]}},
+    {"s": "Una empresa emergente necesita a alguien que sepa atraer inversores.", "tok": [], "r": "", "alt": [], "t": {"en": ["A start-up needs someone who knows how to attract investors."], "ru": ["Стартапу нужен человек, который умеет привлекать инвесторов."]}},
+    {"s": "Si no presentas la declaración de la renta a tiempo, Hacienda te pone un recargo.", "tok": [], "r": "", "alt": [], "t": {"en": ["If you don't file your tax return on time, the tax office adds a surcharge."], "ru": ["Если не подать налоговую декларацию вовремя, налоговая начислит штраф."]}},
+    {"s": "Ese chollo resultó ser un timo: la tienda en línea ni siquiera existía.", "tok": [], "r": "", "alt": [], "t": {"en": ["That bargain turned out to be a scam: the online shop didn't even exist."], "ru": ["Та выгодная покупка оказалась разводом: интернет-магазина даже не существовало."]}},
+    {"s": "Con la inflación, el poder adquisitivo de los pensionistas ha caído mucho.", "tok": [], "r": "", "alt": [], "t": {"en": ["With inflation, pensioners' purchasing power has fallen a lot."], "ru": ["Из-за инфляции покупательная способность пенсионеров сильно упала."]}},
+    {"s": "Mi hermana montó un negocio de ropa de segunda mano y le va muy bien.", "tok": [], "r": "", "alt": [], "t": {"en": ["My sister set up a second-hand clothes business and it's going very well."], "ru": ["Сестра открыла магазин подержанной одежды, и дела у неё идут отлично."]}},
+    {"s": "El gobierno anunció subvenciones a fondo perdido para los autónomos.", "tok": [], "r": "", "alt": [], "t": {"en": ["The government announced non-repayable grants for the self-employed."], "ru": ["Правительство объявило о безвозмездных субсидиях для самозанятых."]}},
+    {"s": "No te fíes de la publicidad engañosa que promete hacerte rico en un mes.", "tok": [], "r": "", "alt": [], "t": {"en": ["Don't trust misleading adverts that promise to make you rich in a month."], "ru": ["Не верь рекламе, которая обещает сделать тебя богатым за месяц."]}},
+    {"s": "Antes de la burbuja inmobiliaria, todo el mundo pedía préstamos hipotecarios enormes.", "tok": [], "r": "", "alt": [], "t": {"en": ["Before the housing bubble, everyone took out huge mortgage loans."], "ru": ["До пузыря на рынке недвижимости все брали огромные ипотечные кредиты."]}},
+    {"s": "El coste de la vida ha subido más que los sueldos en los últimos años.", "tok": [], "r": "", "alt": [], "t": {"en": ["The cost of living has risen faster than wages in recent years."], "ru": ["За последние годы стоимость жизни выросла сильнее, чем зарплаты."]}},
+    {"s": "Quiero un móvil que dure años, no uno que se estropee al terminar la garantía.", "tok": [], "r": "", "alt": [], "t": {"en": ["I want a phone that lasts for years, not one that breaks when the warranty runs out."], "ru": ["Мне нужен телефон, который прослужит годы, а не сломается сразу после окончания гарантии."]}},
+    {"s": "Es tan tacaño que nunca deja propina, ni siquiera cuando está forrado.", "tok": [], "r": "", "alt": [], "t": {"en": ["He's so stingy he never leaves a tip, not even when he's loaded."], "ru": ["Он такой скупой, что никогда не оставляет чаевых, даже когда у него полно денег."]}},
+    {"s": "Si los aranceles suben, las empresas que exportan tendrán pérdidas.", "tok": [], "r": "", "alt": [], "t": {"en": ["If tariffs go up, exporting companies will make losses."], "ru": ["Если пошлины вырастут, экспортёры понесут убытки."]}},
+    {"s": "Para entonces el banco ya nos habrá devuelto el dinero de la transferencia.", "tok": [], "r": "", "alt": [], "t": {"en": ["By then the bank will have returned the money from the transfer."], "ru": ["К тому времени банк уже вернёт нам деньги за перевод."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Buying a laptop",
+      "ru": "Покупаем ноутбук"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Buenas tardes. ¿Busca algo en concreto?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Good afternoon. Are you looking for anything in particular?",
+          "ru": "Добрый день. Ищете что-то конкретное?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Sí, necesito un portátil que sea ligero y que no cueste demasiado.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Yes, I need a laptop that's light and doesn't cost too much.",
+          "ru": "Да, мне нужен ноутбук – лёгкий и не слишком дорогой."
+        }
+      },
+      {
+        "who": "local",
+        "s": "¿Qué presupuesto tiene, más o menos?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Roughly what's your budget?",
+          "ru": "На какую сумму вы рассчитываете?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Unos seiscientos euros. Este mes voy un poco justo.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "About six hundred euros. I'm a bit short this month.",
+          "ru": "Где-то шестьсот евро. В этом месяце с деньгами туговато."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Entonces le recomiendo este. Es del año pasado, pero está en oferta.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Then I'd recommend this one. It's last year's model, but it's on offer.",
+          "ru": "Тогда советую вот этот. Прошлогодняя модель, но сейчас по акции."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "¿Y cuánto cuesta?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "And how much is it?",
+          "ru": "А сколько стоит?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Setecientos, pero puede pagarlo a plazos, sin intereses.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Seven hundred, but you can pay in instalments, interest-free.",
+          "ru": "Семьсот, но можно в рассрочку, без процентов."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "No sé… No quiero endeudarme por un ordenador. ¿No tienen alguno que sea de segunda mano?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I don't know… I don't want to get into debt for a computer. Don't you have any second-hand ones?",
+          "ru": "Не знаю… Не хочу влезать в долги из-за компьютера. А подержанных у вас нет?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Sí, tenemos algunos reacondicionados con un año de garantía. Este cuesta cuatrocientos cincuenta.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Yes, we have some refurbished ones with a one-year guarantee. This one is four hundred and fifty.",
+          "ru": "Есть восстановленные, с годовой гарантией. Вот этот стоит четыреста пятьдесят."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "¡Eso sí que es una ganga! ¿Puedo pagar en efectivo?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Now that's a bargain! Can I pay in cash?",
+          "ru": "Вот это удача! Можно наличными?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Claro. ¿Quiere también una funda? Son de muy buena calidad.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Of course. Would you like a case too? They're very good quality.",
+          "ru": "Конечно. Чехол не желаете? Очень хорошего качества."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "No, gracias. Por hoy ya he gastado bastante.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "No, thanks. I've spent enough for one day.",
+          "ru": "Нет, спасибо. На сегодня трат хватит."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Why doesn't the customer want the 700-euro laptop?",
+          "ru": "Почему покупатель не хочет ноутбук за семьсот евро?"
+        },
+        "opts": {
+          "en": [
+            "it's too heavy",
+            "he doesn't want to get into debt",
+            "it has no guarantee"
+          ],
+          "ru": [
+            "он слишком тяжёлый",
+            "не хочет влезать в долги",
+            "на него нет гарантии"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "How much does the refurbished laptop cost?",
+          "ru": "Сколько стоит восстановленный ноутбук?"
+        },
+        "opts": {
+          "en": [
+            "600 euros",
+            "700 euros",
+            "450 euros"
+          ],
+          "ru": [
+            "600 евро",
+            "700 евро",
+            "450 евро"
+          ]
+        },
+        "a": 2
+      },
+      {
+        "q": {
+          "en": "How does the customer pay?",
+          "ru": "Как покупатель расплачивается?"
+        },
+        "opts": {
+          "en": [
+            "in cash",
+            "in instalments",
+            "by card"
+          ],
+          "ru": [
+            "наличными",
+            "в рассрочку",
+            "картой"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Pablo's year of saving", "ru": "Год экономии Пабло"},
+    "lines": [
+      {"who": "text", "s": "En enero, Pablo decidió hacer números: con su sueldo le costaba llegar a fin de mes.", "tok": [], "r": "", "t": {"en": "In January Pablo decided to do the sums: on his salary it was hard to make ends meet.", "ru": "В январе Пабло решил посчитать расходы: от зарплаты до зарплаты он дотягивал с трудом."}},
+      {"who": "text", "s": "Gastaba demasiado en caprichos: ropa, cenas fuera y compras por impulso en tiendas en línea.", "tok": [], "r": "", "t": {"en": "He spent too much on treats: clothes, dinners out and impulse buys in online shops.", "ru": "Он слишком много тратил на прихоти: одежду, ужины в ресторанах и спонтанные покупки в интернет-магазинах."}},
+      {"who": "text", "s": "Así que hizo un presupuesto y empezó a apretarse el cinturón.", "tok": [], "r": "", "t": {"en": "So he made a budget and started to tighten his belt.", "ru": "Тогда он составил бюджет и начал затягивать пояс."}},
+      {"who": "text", "s": "Compraba marca blanca, cocinaba en casa y pagaba siempre en efectivo.", "tok": [], "r": "", "t": {"en": "He bought own-brand products, cooked at home and always paid in cash.", "ru": "Покупал товары под маркой магазина, готовил дома и всегда платил наличными."}},
+      {"who": "text", "s": "Vendió su bici vieja y compró un móvil reacondicionado.", "tok": [], "r": "", "t": {"en": "He sold his old bike and bought a refurbished phone.", "ru": "Продал старый велосипед и купил восстановленный телефон."}},
+      {"who": "text", "s": "Cada mes pasaba cien euros a su cuenta de ahorro.", "tok": [], "r": "", "t": {"en": "Every month he moved a hundred euros into his savings account.", "ru": "Каждый месяц он переводил сто евро на сберегательный счёт."}},
+      {"who": "text", "s": "En diciembre tenía casi mil euros y pensaba darse un capricho: un viaje a Japón.", "tok": [], "r": "", "t": {"en": "By December he had almost a thousand euros and was planning to treat himself: a trip to Japan.", "ru": "К декабрю у него было почти тысяча евро, и он собирался себя побаловать – съездить в Японию."}},
+      {"who": "text", "s": "Pero entonces se le rompió la lavadora, y una nueva costaba un ojo de la cara.", "tok": [], "r": "", "t": {"en": "But then his washing machine broke, and a new one cost an arm and a leg.", "ru": "Но тут сломалась стиральная машина, а новая стоила бешеных денег."}},
+      {"who": "text", "s": "Pablo no se puso triste: por primera vez pudo pagar al contado, sin pedir un préstamo.", "tok": [], "r": "", "t": {"en": "Pablo didn't get upset: for the first time he could pay in full, without taking out a loan.", "ru": "Пабло не расстроился: впервые он смог заплатить сразу, не беря кредит."}},
+      {"who": "text", "s": "El viaje tendrá que esperar, pero ya no vive al día.", "tok": [], "r": "", "t": {"en": "The trip will have to wait, but he no longer lives from hand to mouth.", "ru": "С поездкой придётся подождать, зато он больше не живёт от зарплаты до зарплаты."}}
+    ],
+    "questions": [
+      {"q": {"en": "What did Pablo want to spend his savings on?", "ru": "На что Пабло хотел потратить сбережения?"}, "opts": {"en": ["A new phone", "A trip to Japan", "A bike"], "ru": ["Новый телефон", "Поездку в Японию", "Велосипед"]}, "a": 1},
+      {"q": {"en": "Why was Pablo not upset about the washing machine?", "ru": "Почему Пабло не расстроился из-за стиральной машины?"}, "opts": {"en": ["It was cheap", "He could pay without a loan", "His parents paid"], "ru": ["Она была дешёвой", "Он смог заплатить без кредита", "Заплатили родители"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u34s1", "words": ["la_economia_domestica", "los_ingresos", "el_gasto", "gastar", "los_gastos_fijos", "el_presupuesto", "el_ahorro", "ahorrador", "derrochar", "derrochador", "el_despilfarro", "tacano", "la_factura", "la_cuota", "la_mensualidad", "el_aumento_de_sueldo", "hacer_numeros", "echar_cuentas", "llegar_a_fin_de_mes", "ir_justo", "apretarse_el_cinturon", "vivir_al_dia", "estar_sin_blanca", "estar_forrado", "estar_en_numeros_rojos", "tirar_la_casa_por_la_ventana", "pagar_a_medias", "el_fondo_de_pensiones", "la_jubilacion_anticipada"], "grammar": ["futuro_perfecto"]},
+    {"key": "u34s2", "words": ["la_cuenta", "la_cuenta_corriente", "el_saldo", "sacar_dinero", "la_transferencia", "domiciliar", "la_tarjeta_de_credito", "la_tarjeta_de_debito", "sin_contacto", "en_efectivo", "al_contado", "el_pago", "el_prestamo", "pedir_un_prestamo", "la_hipoteca", "el_prestamo_hipotecario", "el_aval", "los_intereses", "el_tipo_de_interes", "la_deuda", "endeudarse", "moroso", "el_desahucio", "arruinarse", "las_acciones", "la_ganancia", "especular"], "grammar": []},
+    {"key": "u34s3", "words": ["el_consumo", "el_consumismo", "consumista", "el_capricho", "darse_un_capricho", "la_compra_por_impulso", "la_ganga", "el_chollo", "en_oferta", "la_liquidacion", "la_marca_blanca", "la_cesta_de_la_compra", "comparar_precios", "la_relacion_calidad_precio", "asequible", "el_lujo", "gratuito", "salir_caro", "costar_un_ojo_de_la_cara", "por_las_nubes", "de_segunda_mano", "a_plazos", "el_comercio_electronico", "la_tienda_en_linea", "hacer_un_pedido", "los_gastos_de_envio", "el_cliente_habitual_la_clienta_habitual", "la_fidelidad", "adquirir", "sacar_partido"], "grammar": ["relativas_subjuntivo"]},
+    {"key": "u34s4", "words": ["el_consumidor", "la_devolucion", "el_ticket_regalo", "la_publicidad_enganosa", "la_obsolescencia_programada", "estafar", "el_fraude", "el_comerciante_la_comerciante", "la_mercancia", "los_bienes_de_consumo", "la_transaccion", "el_comercio_justo", "el_monopolio", "el_margen_de_beneficio", "el_impuesto", "el_iva", "la_declaracion_de_la_renta", "hacienda", "la_evasion_fiscal", "el_dinero_negro", "la_economia_sumergida", "el_producto", "la_perdida", "seiscientos"], "grammar": []},
+    {"key": "u34s5", "words": ["la_economia", "la_recesion", "la_quiebra", "la_austeridad", "la_inflacion", "la_subida_de_precios", "encarecerse", "abaratarse", "el_coste_de_la_vida", "el_poder_adquisitivo", "la_oferta_y_la_demanda", "el_crecimiento_economico", "el_deficit", "el_gasto_publico", "la_deuda_publica", "la_renta_per_capita", "la_burbuja_inmobiliaria", "el_capitalismo", "exportar", "el_arancel", "el_tipo_de_cambio", "la_empresa_emergente", "el_emprendedor_la_emprendedora", "emprender", "el_autonomo_la_autonoma", "cotizar", "el_subsidio", "la_subvencion", "a_fondo_perdido", "ni_siquiera", "fiarse_de", "la_garantia", "la_mitad", "mensual", "el_mantenimiento", "obligar", "atraer", "el_inversor", "setecientos", "reacondicionado", "la_funda"], "grammar": []}
+  ]
+}

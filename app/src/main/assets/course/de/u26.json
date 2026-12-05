@@ -1,0 +1,950 @@
+{
+  "id": "u26",
+  "level": "B1",
+  "place": "park",
+  "title": {
+    "en": "The environment and the city",
+    "ru": "Экология и город"
+  },
+  "words": [
+    {"id": "die_umwelt", "w": "die Umwelt", "r": "", "k": "", "g": "f", "t": {"en": ["environment"], "ru": ["окружающая среда", "экология"]}, "pic": ""},
+    {"id": "der_muell", "w": "der Müll", "r": "", "k": "", "g": "m", "t": {"en": ["rubbish", "garbage", "trash"], "ru": ["мусор"]}, "pic": "rubbish_pile"},
+    {"id": "die_luft", "w": "die Luft", "r": "", "k": "", "g": "f", "t": {"en": ["air"], "ru": ["воздух"]}, "pic": ""},
+    {"id": "der_verkehr", "w": "der Verkehr", "r": "", "k": "", "g": "m", "t": {"en": ["traffic"], "ru": ["движение (транспорта)", "транспорт"]}, "pic": "traffic_jam"},
+    {"id": "das_klima", "w": "das Klima", "r": "", "k": "", "g": "n", "t": {"en": ["climate"], "ru": ["климат"]}, "pic": ""},
+    {"id": "die_energie", "w": "die Energie", "r": "", "k": "", "g": "f", "t": {"en": ["energy"], "ru": ["энергия"]}, "pic": ""},
+    {"id": "das_plastik", "w": "das Plastik", "r": "", "k": "", "g": "n", "t": {"en": ["plastic"], "ru": ["пластик"]}, "pic": ""},
+    {"id": "die_flasche", "w": "die Flasche", "r": "", "k": "", "g": "f", "t": {"en": ["bottle"], "ru": ["бутылка"]}, "pic": "bottle"},
+    {"id": "der_muelleimer", "w": "der Mülleimer", "r": "", "k": "", "g": "m", "t": {"en": ["rubbish bin", "trash can"], "ru": ["мусорное ведро", "урна"]}, "pic": "trash_bin"},
+    {"id": "schuetzen", "w": "schützen", "r": "", "k": "", "g": "", "t": {"en": ["to protect"], "ru": ["защищать", "беречь"]}, "pic": "", "f": ["geschützt"]},
+    {"id": "trennen", "w": "trennen", "r": "", "k": "", "g": "", "t": {"en": ["to separate", "to sort (rubbish)"], "ru": ["разделять", "сортировать (мусор)"]}, "pic": "recycling"},
+    {"id": "sparen", "w": "sparen", "r": "", "k": "", "g": "", "t": {"en": ["to save"], "ru": ["экономить", "копить"]}, "pic": ""},
+    {"id": "wegwerfen", "w": "wegwerfen", "r": "", "k": "", "g": "", "t": {"en": ["to throw away"], "ru": ["выбрасывать"]}, "pic": "trash_bin", "f": ["wirf"]},
+    {"id": "verschmutzen", "w": "verschmutzen", "r": "", "k": "", "g": "", "t": {"en": ["to pollute"], "ru": ["загрязнять"]}, "pic": ""},
+    {"id": "schmutzig", "w": "schmutzig", "r": "", "k": "", "g": "", "t": {"en": ["dirty"], "ru": ["грязный"]}, "pic": "dirty"},
+    {"id": "laut", "w": "laut", "r": "", "k": "", "g": "", "t": {"en": ["loud", "noisy"], "ru": ["громкий", "шумный"]}, "pic": "noisy"},
+    {"id": "der_umweltschutz", "w": "der Umweltschutz", "r": "", "k": "", "g": "m", "t": {"en": ["environmental protection"], "ru": ["охрана окружающей среды"]}, "pic": ""},
+    {"id": "die_umweltverschmutzung", "w": "die Umweltverschmutzung", "r": "", "k": "", "g": "f", "t": {"en": ["pollution"], "ru": ["загрязнение окружающей среды"]}, "pic": ""},
+    {"id": "die_erderwaermung", "w": "die Erderwärmung", "r": "", "k": "", "g": "f", "t": {"en": ["global warming"], "ru": ["глобальное потепление"]}, "pic": ""},
+    {"id": "die_abgase", "w": "die Abgase", "r": "", "k": "", "g": "pl", "t": {"en": ["exhaust fumes"], "ru": ["выхлопные газы"]}, "pic": "exhaust_fumes"},
+    {"id": "der_feinstaub", "w": "der Feinstaub", "r": "", "k": "", "g": "m", "t": {"en": ["fine dust", "particulate matter"], "ru": ["мелкодисперсная пыль"]}, "pic": ""},
+    {"id": "der_smog", "w": "der Smog", "r": "", "k": "", "g": "m", "t": {"en": ["smog"], "ru": ["смог"]}, "pic": "smog"},
+    {"id": "das_treibhausgas", "w": "das Treibhausgas", "r": "", "k": "", "g": "n", "t": {"en": ["greenhouse gas"], "ru": ["парниковый газ"]}, "pic": ""},
+    {"id": "der_treibhauseffekt", "w": "der Treibhauseffekt", "r": "", "k": "", "g": "m", "t": {"en": ["greenhouse effect"], "ru": ["парниковый эффект"]}, "pic": ""},
+    {"id": "das_kohlendioxid", "w": "das Kohlendioxid", "r": "", "k": "", "g": "n", "t": {"en": ["carbon dioxide"], "ru": ["углекислый газ"]}, "pic": ""},
+    {"id": "die_ressource", "w": "die Ressource", "r": "", "k": "", "g": "f", "t": {"en": ["resource"], "ru": ["ресурс"]}, "pic": ""},
+    {"id": "der_rohstoff", "w": "der Rohstoff", "r": "", "k": "", "g": "m", "t": {"en": ["raw material"], "ru": ["сырьё"]}, "pic": ""},
+    {"id": "die_muelltrennung", "w": "die Mülltrennung", "r": "", "k": "", "g": "f", "t": {"en": ["waste separation"], "ru": ["раздельный сбор мусора"]}, "pic": ""},
+    {"id": "der_abfall", "w": "der Abfall", "r": "", "k": "", "g": "m", "t": {"en": ["waste", "rubbish"], "ru": ["отходы", "мусор"]}, "pic": "rubbish_pile"},
+    {"id": "der_biomuell", "w": "der Biomüll", "r": "", "k": "", "g": "m", "t": {"en": ["organic waste"], "ru": ["пищевые отходы", "биоотходы"]}, "pic": ""},
+    {"id": "der_restmuell", "w": "der Restmüll", "r": "", "k": "", "g": "m", "t": {"en": ["general waste"], "ru": ["несортируемый мусор"]}, "pic": "trash_bin"},
+    {"id": "das_altpapier", "w": "das Altpapier", "r": "", "k": "", "g": "n", "t": {"en": ["waste paper"], "ru": ["макулатура"]}, "pic": ""},
+    {"id": "das_altglas", "w": "das Altglas", "r": "", "k": "", "g": "n", "t": {"en": ["used glass"], "ru": ["стеклотара", "стеклянные отходы"]}, "pic": ""},
+    {"id": "der_container", "w": "der Container", "r": "", "k": "", "g": "m", "t": {"en": ["container", "bin"], "ru": ["контейнер"]}, "pic": "container"},
+    {"id": "das_pfand", "w": "das Pfand", "r": "", "k": "", "g": "n", "t": {"en": ["deposit (on bottles)"], "ru": ["залог (за тару)"]}, "pic": ""},
+    {"id": "die_pfandflasche", "w": "die Pfandflasche", "r": "", "k": "", "g": "f", "t": {"en": ["returnable bottle"], "ru": ["бутылка с залогом"]}, "pic": "bottle"},
+    {"id": "die_verpackung", "w": "die Verpackung", "r": "", "k": "", "g": "f", "t": {"en": ["packaging"], "ru": ["упаковка"]}, "pic": ""},
+    {"id": "die_plastiktuete", "w": "die Plastiktüte", "r": "", "k": "", "g": "f", "t": {"en": ["plastic bag"], "ru": ["полиэтиленовый пакет"]}, "pic": "plastic_bag"},
+    {"id": "die_einwegflasche", "w": "die Einwegflasche", "r": "", "k": "", "g": "f", "t": {"en": ["disposable bottle"], "ru": ["одноразовая бутылка"]}, "pic": ""},
+    {"id": "die_mehrwegflasche", "w": "die Mehrwegflasche", "r": "", "k": "", "g": "f", "t": {"en": ["reusable bottle"], "ru": ["многоразовая бутылка"]}, "pic": "bottle"},
+    {"id": "das_recycling", "w": "das Recycling", "r": "", "k": "", "g": "n", "t": {"en": ["recycling"], "ru": ["переработка отходов"]}, "pic": "recycling"},
+    {"id": "die_solarenergie", "w": "die Solarenergie", "r": "", "k": "", "g": "f", "t": {"en": ["solar energy"], "ru": ["солнечная энергия"]}, "pic": "sun"},
+    {"id": "die_windenergie", "w": "die Windenergie", "r": "", "k": "", "g": "f", "t": {"en": ["wind power"], "ru": ["энергия ветра"]}, "pic": "wind_turbine"},
+    {"id": "die_atomenergie", "w": "die Atomenergie", "r": "", "k": "", "g": "f", "t": {"en": ["nuclear power"], "ru": ["атомная энергия"]}, "pic": ""},
+    {"id": "das_kraftwerk", "w": "das Kraftwerk", "r": "", "k": "", "g": "n", "t": {"en": ["power station"], "ru": ["электростанция"]}, "pic": "power_station"},
+    {"id": "der_verbrauch", "w": "der Verbrauch", "r": "", "k": "", "g": "m", "t": {"en": ["consumption"], "ru": ["потребление", "расход"]}, "pic": ""},
+    {"id": "die_nachhaltigkeit", "w": "die Nachhaltigkeit", "r": "", "k": "", "g": "f", "t": {"en": ["sustainability"], "ru": ["устойчивое развитие", "экологичность"]}, "pic": ""},
+    {"id": "der_stadtrand", "w": "der Stadtrand", "r": "", "k": "", "g": "m", "t": {"en": ["outskirts"], "ru": ["окраина города"]}, "pic": ""},
+    {"id": "die_gruenflaeche", "w": "die Grünfläche", "r": "", "k": "", "g": "f", "t": {"en": ["green space"], "ru": ["зелёная зона"]}, "pic": "park"},
+    {"id": "der_fussgaenger", "w": "der Fußgänger", "r": "", "k": "", "g": "m", "t": {"en": ["pedestrian"], "ru": ["пешеход"]}, "pic": "pedestrian"},
+    {"id": "der_radweg", "w": "der Radweg", "r": "", "k": "", "g": "m", "t": {"en": ["cycle path"], "ru": ["велодорожка"]}, "pic": "cycle_path"},
+    {"id": "der_oeffentliche_nahverkehr", "w": "der öffentliche Nahverkehr", "r": "", "k": "", "g": "m", "t": {"en": ["public transport"], "ru": ["общественный транспорт"]}, "pic": "public_transport"},
+    {"id": "die_hauptverkehrszeit", "w": "die Hauptverkehrszeit", "r": "", "k": "", "g": "f", "t": {"en": ["rush hour"], "ru": ["час пик"]}, "pic": "traffic_jam"},
+    {"id": "das_tempolimit", "w": "das Tempolimit", "r": "", "k": "", "g": "n", "t": {"en": ["speed limit"], "ru": ["ограничение скорости"]}, "pic": "speed_limit"},
+    {"id": "das_elektroauto", "w": "das Elektroauto", "r": "", "k": "", "g": "n", "t": {"en": ["electric car"], "ru": ["электромобиль"]}, "pic": "electric_car"},
+    {"id": "die_wohnungsnot", "w": "die Wohnungsnot", "r": "", "k": "", "g": "f", "t": {"en": ["housing shortage"], "ru": ["нехватка жилья"]}, "pic": ""},
+    {"id": "die_lebensqualitaet", "w": "die Lebensqualität", "r": "", "k": "", "g": "f", "t": {"en": ["quality of life"], "ru": ["качество жизни"]}, "pic": ""},
+    {"id": "die_vorstadt", "w": "die Vorstadt", "r": "", "k": "", "g": "f", "t": {"en": ["suburb"], "ru": ["пригород"]}, "pic": ""},
+    {"id": "die_hitzewelle", "w": "die Hitzewelle", "r": "", "k": "", "g": "f", "t": {"en": ["heatwave"], "ru": ["волна жары"]}, "pic": "heatwave"},
+    {"id": "die_art", "w": "die Art", "r": "", "k": "", "g": "f", "t": {"en": ["species", "kind"], "ru": ["вид"]}, "pic": "", "f": ["arten"]},
+    {"id": "aussterben", "w": "aussterben", "r": "", "k": "", "g": "", "t": {"en": ["to die out", "to become extinct"], "ru": ["вымирать"]}, "pic": ""},
+    {"id": "recyceln", "w": "recyceln", "r": "", "k": "", "g": "", "t": {"en": ["to recycle"], "ru": ["перерабатывать"]}, "pic": "recycling"},
+    {"id": "verbrauchen", "w": "verbrauchen", "r": "", "k": "", "g": "", "t": {"en": ["to consume", "to use up"], "ru": ["расходовать", "потреблять"]}, "pic": ""},
+    {"id": "verschwenden", "w": "verschwenden", "r": "", "k": "", "g": "", "t": {"en": ["to waste"], "ru": ["тратить впустую", "растрачивать"]}, "pic": ""},
+    {"id": "reduzieren", "w": "reduzieren", "r": "", "k": "", "g": "", "t": {"en": ["to reduce"], "ru": ["сокращать", "уменьшать"]}, "pic": ""},
+    {"id": "belasten", "w": "belasten", "r": "", "k": "", "g": "", "t": {"en": ["to pollute", "to burden"], "ru": ["загрязнять", "наносить вред"]}, "pic": ""},
+    {"id": "sich_engagieren", "w": "sich engagieren (für)", "r": "", "k": "", "g": "", "t": {"en": ["to get involved (in)"], "ru": ["участвовать", "заниматься (чем-то)"]}, "pic": ""},
+    {"id": "demonstrieren", "w": "demonstrieren", "r": "", "k": "", "g": "", "t": {"en": ["to demonstrate", "to protest"], "ru": ["выходить на демонстрацию"]}, "pic": "protest"},
+    {"id": "umweltfreundlich", "w": "umweltfreundlich", "r": "", "k": "", "g": "", "t": {"en": ["environmentally friendly"], "ru": ["экологичный"]}, "pic": ""},
+    {"id": "umweltschaedlich", "w": "umweltschädlich", "r": "", "k": "", "g": "", "t": {"en": ["harmful to the environment"], "ru": ["вредный для окружающей среды"]}, "pic": ""},
+    {"id": "biologisch", "w": "biologisch", "r": "", "k": "", "g": "", "t": {"en": ["organic"], "ru": ["органический", "экологически чистый"]}, "pic": ""},
+    {"id": "ueberfuellt", "w": "überfüllt", "r": "", "k": "", "g": "", "t": {"en": ["overcrowded"], "ru": ["переполненный"]}, "pic": "crowded"},
+    {"id": "lebenswert", "w": "lebenswert", "r": "", "k": "", "g": "", "t": {"en": ["worth living in", "liveable"], "ru": ["пригодный для жизни", "комфортный"]}, "pic": ""},
+    {"id": "klimaneutral", "w": "klimaneutral", "r": "", "k": "", "g": "", "t": {"en": ["carbon-neutral"], "ru": ["климатически нейтральный"]}, "pic": ""},
+    {"id": "in_zukunft", "w": "in Zukunft", "r": "", "k": "", "g": "", "t": {"en": ["in future"], "ru": ["в будущем"]}, "pic": ""},
+    {"id": "der_oekologische_fussabdruck", "w": "der ökologische Fußabdruck", "r": "", "k": "", "g": "m", "t": {"en": ["ecological footprint"], "ru": ["экологический след"]}, "pic": ""},
+    {"id": "energie_sparen", "w": "Energie sparen", "r": "", "k": "", "g": "", "t": {"en": ["to save energy"], "ru": ["экономить энергию"]}, "pic": ""},
+    {"id": "den_muell_trennen", "w": "den Müll trennen", "r": "", "k": "", "g": "", "t": {"en": ["to separate the rubbish"], "ru": ["сортировать мусор"]}, "pic": "recycling"},
+    {"id": "die_stadtverwaltung", "w": "die Stadtverwaltung", "r": "", "k": "", "g": "f", "t": {"en": ["city council", "municipal authorities"], "ru": ["городская администрация"]}, "pic": ""},
+    {"id": "der_buergermeister", "w": "der Bürgermeister", "r": "", "k": "", "g": "m", "t": {"en": ["mayor"], "ru": ["мэр"]}, "pic": "mayor"},
+    {"id": "die_baustelle", "w": "die Baustelle", "r": "", "k": "", "g": "f", "t": {"en": ["construction site"], "ru": ["стройка"]}, "pic": "construction_site"},
+    {"id": "der_laermschutz", "w": "der Lärmschutz", "r": "", "k": "", "g": "m", "t": {"en": ["noise protection"], "ru": ["защита от шума"]}, "pic": ""},
+    {"id": "der_neubau", "w": "der Neubau", "r": "", "k": "", "g": "m", "t": {"en": ["new building"], "ru": ["новостройка"]}, "pic": ""},
+    {"id": "die_energiewende", "w": "die Energiewende", "r": "", "k": "", "g": "f", "t": {"en": ["energy transition"], "ru": ["энергетический переход"]}, "pic": ""},
+    {"id": "der_naturschutz", "w": "der Naturschutz", "r": "", "k": "", "g": "m", "t": {"en": ["nature conservation"], "ru": ["охрана природы"]}, "pic": ""},
+    {"id": "das_naturschutzgebiet", "w": "das Naturschutzgebiet", "r": "", "k": "", "g": "n", "t": {"en": ["nature reserve"], "ru": ["заповедник"]}, "pic": ""},
+    {"id": "der_regenwald", "w": "der Regenwald", "r": "", "k": "", "g": "m", "t": {"en": ["rainforest"], "ru": ["тропический лес"]}, "pic": "rainforest"},
+    {"id": "die_umweltkatastrophe", "w": "die Umweltkatastrophe", "r": "", "k": "", "g": "f", "t": {"en": ["environmental disaster"], "ru": ["экологическая катастрофа"]}, "pic": ""},
+    {"id": "der_waldbrand", "w": "der Waldbrand", "r": "", "k": "", "g": "m", "t": {"en": ["forest fire"], "ru": ["лесной пожар"]}, "pic": "fire"},
+    {"id": "die_luftqualitaet", "w": "die Luftqualität", "r": "", "k": "", "g": "f", "t": {"en": ["air quality"], "ru": ["качество воздуха"]}, "pic": ""},
+    {"id": "die_laermbelaestigung", "w": "die Lärmbelästigung", "r": "", "k": "", "g": "f", "t": {"en": ["noise pollution", "noise nuisance"], "ru": ["шумовое загрязнение", "шум"]}, "pic": ""},
+    {"id": "der_pendler", "w": "der Pendler", "r": "", "k": "", "g": "m", "t": {"en": ["commuter"], "ru": ["человек, ездящий на работу из другого города"]}, "pic": ""},
+    {"id": "das_carsharing", "w": "das Carsharing", "r": "", "k": "", "g": "n", "t": {"en": ["car sharing"], "ru": ["каршеринг"]}, "pic": ""},
+    {"id": "die_stadtplanung", "w": "die Stadtplanung", "r": "", "k": "", "g": "f", "t": {"en": ["urban planning"], "ru": ["градостроительство"]}, "pic": ""},
+    {"id": "die_infrastruktur", "w": "die Infrastruktur", "r": "", "k": "", "g": "f", "t": {"en": ["infrastructure"], "ru": ["инфраструктура"]}, "pic": ""},
+    {"id": "die_wohngegend", "w": "die Wohngegend", "r": "", "k": "", "g": "f", "t": {"en": ["residential area", "neighbourhood"], "ru": ["жилой район", "район"]}, "pic": ""},
+    {"id": "der_plastikmuell", "w": "der Plastikmüll", "r": "", "k": "", "g": "m", "t": {"en": ["plastic waste"], "ru": ["пластиковые отходы"]}, "pic": "trash_bin"},
+    {"id": "das_mikroplastik", "w": "das Mikroplastik", "r": "", "k": "", "g": "n", "t": {"en": ["microplastics"], "ru": ["микропластик"]}, "pic": ""},
+    {"id": "der_kompost", "w": "der Kompost", "r": "", "k": "", "g": "m", "t": {"en": ["compost"], "ru": ["компост"]}, "pic": "compost"},
+    {"id": "wiederverwenden", "w": "wiederverwenden", "r": "", "k": "", "g": "", "t": {"en": ["to reuse"], "ru": ["использовать повторно"]}, "pic": ""},
+    {"id": "die_wegwerfgesellschaft", "w": "die Wegwerfgesellschaft", "r": "", "k": "", "g": "f", "t": {"en": ["throwaway society"], "ru": ["общество потребления", "общество одноразовых вещей"]}, "pic": ""},
+    {"id": "die_muelldeponie", "w": "die Mülldeponie", "r": "", "k": "", "g": "f", "t": {"en": ["landfill site"], "ru": ["свалка", "мусорный полигон"]}, "pic": "landfill"},
+    {"id": "die_energiesparlampe", "w": "die Energiesparlampe", "r": "", "k": "", "g": "f", "t": {"en": ["energy-saving light bulb"], "ru": ["энергосберегающая лампа"]}, "pic": ""},
+    {"id": "die_luftverschmutzung", "w": "die Luftverschmutzung", "r": "", "k": "", "g": "f", "t": {"en": ["air pollution"], "ru": ["загрязнение воздуха"]}, "pic": ""},
+    {"id": "der_fahrradverkehr", "w": "der Fahrradverkehr", "r": "", "k": "", "g": "m", "t": {"en": ["bicycle traffic", "cycling"], "ru": ["велосипедное движение"]}, "pic": "cycling"},
+    {"id": "der_raum", "w": "der Raum", "r": "", "k": "", "g": "", "t": {"en": ["room"], "ru": ["комната, помещение"]}, "pic": "", "f": ["raum", "raumes"]},
+    {"id": "der_strom", "w": "der Strom", "r": "", "k": "", "g": "", "t": {"en": ["electricity"], "ru": ["электричество, ток"]}, "pic": "", "f": ["strom"]},
+    {"id": "liegen", "w": "liegen", "r": "", "k": "", "g": "", "t": {"en": ["lie, be (located)"], "ru": ["лежать, находиться"]}, "pic": "", "f": ["lag"]},
+    {"id": "andern", "w": "ändern", "r": "", "k": "", "g": "", "t": {"en": ["change"], "ru": ["менять, меняться"]}, "pic": "", "f": ["geändert", "ändern", "ändert"]},
+    {"id": "das_papier", "w": "das Papier", "r": "", "k": "", "g": "", "t": {"en": ["paper"], "ru": ["бумага"]}, "pic": "", "f": ["papier"]},
+    {"id": "die_miete", "w": "die Miete", "r": "", "k": "", "g": "", "t": {"en": ["rent"], "ru": ["арендная плата, аренда"]}, "pic": "", "f": ["miete", "mieten"]},
+    {"id": "wild", "w": "wild", "r": "", "k": "", "g": "", "t": {"en": ["wild"], "ru": ["дикий"]}, "pic": "", "f": ["wilde"]},
+    {"id": "die_tonne", "w": "die Tonne", "r": "", "k": "", "g": "", "t": {"en": ["(big) bin"], "ru": ["контейнер, бак"]}, "pic": "", "f": ["tonnen"]},
+    {"id": "verlassen", "w": "verlassen", "r": "", "k": "", "g": "", "t": {"en": ["leave"], "ru": ["покидать, уходить"]}, "pic": "", "f": ["verlässt"]},
+    {"id": "die_umweltgruppe", "w": "die Umweltgruppe", "r": "", "k": "", "g": "", "t": {"en": ["environmental group"], "ru": ["экологическая группа"]}, "pic": "", "f": ["umweltgruppe"]},
+    {"id": "pflanzen", "w": "pflanzen", "r": "", "k": "", "g": "", "t": {"en": ["plant"], "ru": ["сажать"]}, "pic": ""},
+    {"id": "der_sack", "w": "der Sack", "r": "", "k": "", "g": "", "t": {"en": ["sack, bag"], "ru": ["мешок"]}, "pic": "", "f": ["sack"]},
+    {"id": "die_plastikflasche", "w": "die Plastikflasche", "r": "", "k": "", "g": "", "t": {"en": ["plastic bottle"], "ru": ["пластиковая бутылка"]}, "pic": "", "f": ["plastikflaschen"]},
+    {"id": "doppelt", "w": "doppelt", "r": "", "k": "", "g": "", "t": {"en": ["double, twice"], "ru": ["вдвое, двойной"]}, "pic": "", "f": ["doppelte"]},
+    {"id": "voll", "w": "voll", "r": "", "k": "", "g": "", "t": {"en": ["full", "crowded"], "ru": ["полный", "переполненный"]}, "pic": "full_glass"},
+    {"id": "das_obst", "w": "das Obst", "r": "", "k": "", "g": "n", "t": {"en": ["fruit"], "ru": ["фрукты"]}, "pic": "fruit_bowl"},
+    {"id": "bedrohen", "w": "bedrohen", "r": "", "k": "", "g": "", "t": {"en": ["to threaten"], "ru": ["угрожать"]}, "pic": "", "f": ["bedroht"]},
+    {"id": "regional", "w": "regional", "r": "", "k": "", "g": "", "t": {"en": ["regional"], "ru": ["региональный", "местный"]}, "pic": "", "f": ["regionales"]},
+    {"id": "erneuerbar", "w": "erneuerbar", "r": "", "k": "", "g": "", "t": {"en": ["renewable"], "ru": ["возобновляемый"]}, "pic": "", "f": ["erneuerbare"]},
+    {"id": "die_ueberschwemmung", "w": "die Überschwemmung", "r": "", "k": "", "g": "f", "t": {"en": ["flood"], "ru": ["наводнение"]}, "pic": "", "f": ["überschwemmungen"]}
+  ],
+  "grammar": [
+    {
+      "id": "konjunktiv2_irreal",
+      "title": {
+        "en": "If I had …, I would …: Konjunktiv II",
+        "ru": "Если бы …: Konjunktiv II"
+      },
+      "note": {
+        "en": "For things that aren't real – dreams, wishes, imagined situations – German uses Konjunktiv II. sein, haben and the modal verbs have their own forms: wäre, hätte, könnte, müsste. Almost all other verbs use würde + infinitive at the end. A typical sentence: Wenn ich ein Fahrrad hätte, würde ich nicht mit dem Auto fahren. The wenn-clause can also come second.",
+        "ru": "Для того, чего на самом деле нет, – мечты, желания, воображаемые ситуации – в немецком есть Konjunktiv II, по-русски это «бы». У sein, haben и модальных глаголов свои формы: wäre, hätte, könnte, müsste. Почти все остальные глаголы образуют его через würde + инфинитив в конце. Типичная фраза: Wenn ich ein Fahrrad hätte, würde ich nicht mit dem Auto fahren – «Если бы у меня был велосипед, я бы не ездил на машине». Часть с wenn может стоять и второй."
+      },
+      "table": [
+        [
+          "sein",
+          "ich wäre",
+          "wir wären"
+        ],
+        [
+          "haben",
+          "ich hätte",
+          "wir hätten"
+        ],
+        [
+          "können",
+          "ich könnte",
+          "wir könnten"
+        ],
+        [
+          "andere Verben",
+          "ich würde … fahren",
+          "wir würden … fahren"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Wenn ich ein Fahrrad hätte, würde ich nicht mit dem Auto fahren.",
+          "t": {
+            "en": "If I had a bike, I wouldn't go by car.",
+            "ru": "Если бы у меня был велосипед, я бы не ездил на машине."
+          }
+        },
+        {
+          "s": "Ohne Autos wäre die Stadt viel ruhiger.",
+          "t": {
+            "en": "Without cars the city would be much quieter.",
+            "ru": "Без машин в городе было бы намного тише."
+          }
+        },
+        {
+          "s": "Was würdest du machen, wenn du Bürgermeister wärst?",
+          "t": {
+            "en": "What would you do if you were mayor?",
+            "ru": "Что бы ты сделал, если бы был мэром?"
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Wenn ich mehr Zeit ___, würde ich öfter wandern.",
+          "a": "hätte",
+          "opts": [
+            "hätte",
+            "habe",
+            "hatte"
+          ],
+          "t": {
+            "en": "If I had more time, I'd go hiking more often.",
+            "ru": "Если бы у меня было больше времени, я бы чаще ходил в походы."
+          },
+          "why": {
+            "en": "unreal: haben → hätte",
+            "ru": "нереальное условие: haben → hätte"
+          }
+        },
+        {
+          "s": "Wenn die Stadt ruhiger ___, würde ich hier bleiben.",
+          "a": "wäre",
+          "opts": [
+            "wäre",
+            "war",
+            "ist"
+          ],
+          "t": {
+            "en": "If the city were quieter, I'd stay here.",
+            "ru": "Если бы город был тише, я бы здесь остался."
+          },
+          "why": {
+            "en": "unreal: sein → wäre",
+            "ru": "нереальное условие: sein → wäre"
+          }
+        },
+        {
+          "s": "Ich ___ gern auf dem Land wohnen.",
+          "a": "würde",
+          "opts": [
+            "würde",
+            "werde",
+            "wurde"
+          ],
+          "t": {
+            "en": "I'd love to live in the countryside.",
+            "ru": "Я бы с удовольствием жил за городом."
+          },
+          "why": {
+            "en": "a wish: würde + infinitive",
+            "ru": "желание: würde + инфинитив"
+          }
+        },
+        {
+          "s": "Wenn wir weniger Auto fahren ___, wäre die Luft besser.",
+          "a": "würden",
+          "opts": [
+            "würden",
+            "werden",
+            "wurden"
+          ],
+          "t": {
+            "en": "If we drove less, the air would be better.",
+            "ru": "Если бы мы меньше ездили на машине, воздух был бы чище."
+          },
+          "why": {
+            "en": "wir → würden + infinitive",
+            "ru": "wir → würden + инфинитив"
+          }
+        },
+        {
+          "s": "Wenn du ein Fahrrad hättest, ___ du schneller.",
+          "a": "wärst",
+          "opts": [
+            "wärst",
+            "bist",
+            "warst"
+          ],
+          "t": {
+            "en": "If you had a bike, you'd be faster.",
+            "ru": "Будь у тебя велосипед, ты бы добирался быстрее."
+          },
+          "why": {
+            "en": "du → wärst",
+            "ru": "du → wärst"
+          }
+        },
+        {
+          "s": "Wenn alle mitmachen würden, ___ wir viel Energie sparen.",
+          "a": "könnten",
+          "opts": [
+            "könnten",
+            "können",
+            "konnten"
+          ],
+          "t": {
+            "en": "If everyone joined in, we could save a lot of energy.",
+            "ru": "Если бы все участвовали, мы могли бы сэкономить много энергии."
+          },
+          "why": {
+            "en": "unreal: können → könnten",
+            "ru": "нереальное условие: können → könnten"
+          }
+        },
+        {
+          "s": "Was ___ du machen, wenn du Bürgermeister wärst?",
+          "a": "würdest",
+          "opts": [
+            "würdest",
+            "wirst",
+            "wurdest"
+          ],
+          "t": {
+            "en": "What would you do if you were mayor?",
+            "ru": "Что бы ты сделал, если бы был мэром?"
+          },
+          "why": {
+            "en": "du → würdest",
+            "ru": "du → würdest"
+          }
+        }
+      ]
+    },
+    {
+      "id": "adjektiv_bestimmt",
+      "title": {
+        "en": "Adjectives after der, die, das: der alte Park",
+        "ru": "Прилагательные после der, die, das: der alte Park"
+      },
+      "note": {
+        "en": "After der, die, das (and dieser, jeder) the article already shows the case, so the adjective only needs -e or -en. It's -e in the nominative singular (der alte Park, die alte Stadt, das alte Haus) and in the accusative of feminine and neuter (die alte Stadt, das alte Haus). Everywhere else it's -en: the masculine accusative, the whole dative and the whole plural.",
+        "ru": "После der, die, das (а также dieser, jeder) падеж уже виден по артиклю, поэтому прилагательному хватает -e или -en. Окончание -e – в именительном падеже единственного числа (der alte Park, die alte Stadt, das alte Haus) и в винительном у женского и среднего рода (die alte Stadt, das alte Haus). Везде остальное – -en: винительный мужского рода, весь дательный и всё множественное число."
+      },
+      "table": [
+        [
+          "der große Park",
+          "den großen Park",
+          "dem großen Park"
+        ],
+        [
+          "die alte Stadt",
+          "die alte Stadt",
+          "der alten Stadt"
+        ],
+        [
+          "das neue Haus",
+          "das neue Haus",
+          "dem neuen Haus"
+        ],
+        [
+          "die grünen Parks",
+          "die grünen Parks",
+          "den grünen Parks"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Der neue Park ist sehr schön.",
+          "t": {
+            "en": "The new park is very nice.",
+            "ru": "Новый парк очень красивый."
+          }
+        },
+        {
+          "s": "Ich mag die ruhige Straße hinter dem alten Bahnhof.",
+          "t": {
+            "en": "I like the quiet street behind the old station.",
+            "ru": "Мне нравится тихая улица за старым вокзалом."
+          }
+        },
+        {
+          "s": "Wir sitzen gern unter dem großen Baum.",
+          "t": {
+            "en": "We like sitting under the big tree.",
+            "ru": "Мы любим сидеть под большим деревом."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Der ___ Fluss ist jetzt wieder sauber.",
+          "a": "kleine",
+          "opts": [
+            "kleine",
+            "kleinen",
+            "kleiner"
+          ],
+          "t": {
+            "en": "The little river is clean again now.",
+            "ru": "Речка снова чистая."
+          },
+          "why": {
+            "en": "nominative singular → -e",
+            "ru": "именительный, ед. ч. → -e"
+          }
+        },
+        {
+          "s": "Wir wohnen in der ___ Straße.",
+          "a": "ruhigen",
+          "opts": [
+            "ruhigen",
+            "ruhige",
+            "ruhiger"
+          ],
+          "t": {
+            "en": "We live in the quiet street.",
+            "ru": "Мы живём на тихой улице."
+          },
+          "why": {
+            "en": "dative → -en",
+            "ru": "дательный → -en"
+          }
+        },
+        {
+          "s": "Siehst du den ___ Turm dort?",
+          "a": "alten",
+          "opts": [
+            "alten",
+            "alte",
+            "alter"
+          ],
+          "t": {
+            "en": "Do you see the old tower over there?",
+            "ru": "Видишь вон ту старую башню?"
+          },
+          "why": {
+            "en": "accusative masculine → -en",
+            "ru": "винительный, муж. р. → -en"
+          }
+        },
+        {
+          "s": "Die ___ Luft hier ist toll.",
+          "a": "frische",
+          "opts": [
+            "frische",
+            "frischen",
+            "frischer"
+          ],
+          "t": {
+            "en": "The fresh air here is great.",
+            "ru": "Свежий воздух здесь просто чудесный."
+          },
+          "why": {
+            "en": "nominative feminine → -e",
+            "ru": "именительный, жен. р. → -e"
+          }
+        },
+        {
+          "s": "Die ___ Autos machen viel Lärm.",
+          "a": "alten",
+          "opts": [
+            "alten",
+            "alte",
+            "alter"
+          ],
+          "t": {
+            "en": "The old cars make a lot of noise.",
+            "ru": "Старые машины сильно шумят."
+          },
+          "why": {
+            "en": "plural → -en",
+            "ru": "мн. ч. → -en"
+          }
+        },
+        {
+          "s": "Wirf die Flasche in den ___ Mülleimer!",
+          "a": "gelben",
+          "opts": [
+            "gelben",
+            "gelbe",
+            "gelber"
+          ],
+          "t": {
+            "en": "Throw the bottle into the yellow bin!",
+            "ru": "Брось бутылку в жёлтый бак!"
+          },
+          "why": {
+            "en": "accusative masculine → -en",
+            "ru": "винительный, муж. р. → -en"
+          }
+        },
+        {
+          "s": "Ich mag das ___ Café am Fluss.",
+          "a": "kleine",
+          "opts": [
+            "kleine",
+            "kleinen",
+            "kleines"
+          ],
+          "t": {
+            "en": "I like the little café by the river.",
+            "ru": "Мне нравится маленькое кафе у реки."
+          },
+          "why": {
+            "en": "accusative neuter → -e",
+            "ru": "винительный, ср. р. → -e"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "In der Stadt gibt es zu viel Verkehr und Lärm.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "There's too much traffic and noise in the city."
+        ],
+        "ru": [
+          "В городе слишком много машин и шума."
+        ]
+      }
+    },
+    {
+      "s": "Wir müssen die Umwelt besser schützen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "We need to protect the environment better."
+        ],
+        "ru": [
+          "Нам нужно лучше беречь природу.",
+          "Мы должны больше заботиться об окружающей среде."
+        ]
+      }
+    },
+    {
+      "s": "Bei uns wird der Müll getrennt: Papier, Plastik und Glas.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "We sort our rubbish: paper, plastic and glass."
+        ],
+        "ru": [
+          "У нас мусор сортируют: бумага, пластик и стекло."
+        ]
+      }
+    },
+    {
+      "s": "Wirf die Flasche bitte nicht einfach weg!",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Please don't just throw the bottle away!"
+        ],
+        "ru": [
+          "Только не выбрасывай бутылку просто так!"
+        ]
+      }
+    },
+    {
+      "s": "Die Luft im Wald ist viel sauberer als in der Stadt.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The air in the forest is much cleaner than in the city."
+        ],
+        "ru": [
+          "В лесу воздух намного чище, чем в городе."
+        ]
+      }
+    },
+    {
+      "s": "Wenn ich ein Fahrrad hätte, würde ich nicht mit dem Bus fahren.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "If I had a bike, I wouldn't take the bus."
+        ],
+        "ru": [
+          "Если бы у меня был велосипед, я бы не ездил на автобусе."
+        ]
+      }
+    },
+    {
+      "s": "Mach bitte das Licht aus, wir wollen Energie sparen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Please turn off the light, we want to save energy."
+        ],
+        "ru": [
+          "Выключи, пожалуйста, свет – мы экономим электричество."
+        ]
+      }
+    },
+    {
+      "s": "Der kleine Park hinter dem Rathaus ist sehr ruhig.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The little park behind the town hall is very quiet."
+        ],
+        "ru": [
+          "Маленький парк за ратушей очень тихий."
+        ]
+      }
+    },
+    {
+      "s": "Viele wilde Tiere leben inzwischen auch in der Stadt.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Many wild animals now live in the city too."
+        ],
+        "ru": [
+          "Сейчас многие дикие животные живут и в городе."
+        ]
+      }
+    },
+    {
+      "s": "Plastik verschmutzt die Meere und die Strände.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Plastic pollutes the seas and the beaches."
+        ],
+        "ru": [
+          "Пластик загрязняет моря и пляжи."
+        ]
+      }
+    },
+    {
+      "s": "Am Samstag sammeln wir Müll im Park.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "On Saturday we're collecting rubbish in the park."
+        ],
+        "ru": [
+          "В субботу мы собираем мусор в парке."
+        ]
+      }
+    },
+    {
+      "s": "Das Klima ändert sich schneller, als wir denken.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The climate is changing faster than we think."
+        ],
+        "ru": [
+          "Климат меняется быстрее, чем мы думаем."
+        ]
+      }
+    },
+    {
+      "s": "Die Straße vor meinem Haus ist laut und schmutzig.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The street in front of my house is noisy and dirty."
+        ],
+        "ru": [
+          "Улица перед моим домом шумная и грязная."
+        ]
+      }
+    },
+    {
+      "s": "Ich würde gern näher an der Natur wohnen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'd love to live closer to nature."
+        ],
+        "ru": [
+          "Я бы хотел жить ближе к природе."
+        ]
+      }
+    },
+    {
+      "s": "Der Mülleimer ist schon wieder voll.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The bin is full again."
+        ],
+        "ru": [
+          "Мусорное ведро опять полное."
+        ]
+      }
+    },
+    {
+      "s": "Ohne Autos wäre die Stadt viel ruhiger.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Without cars the city would be much quieter."
+        ],
+        "ru": [
+          "Без машин в городе было бы гораздо тише."
+        ]
+      }
+    },
+    {
+      "s": "Wir fahren mit dem Fahrrad, das ist besser für die Umwelt.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "We go by bike, it's better for the environment."
+        ],
+        "ru": [
+          "Мы ездим на велосипеде – так лучше для природы."
+        ]
+      }
+    },
+    {"s": "Bei uns wird der Müll in vier Tonnen getrennt.", "tok": [], "r": "", "alt": [], "t": {"en": ["Our rubbish is separated into four bins."], "ru": ["У нас мусор сортируют по четырём бакам."]}},
+    {"s": "Die leeren Pfandflaschen bringe ich zurück in den Supermarkt.", "tok": [], "r": "", "alt": [], "t": {"en": ["I take the empty returnable bottles back to the supermarket."], "ru": ["Пустые бутылки я сдаю обратно в супермаркет."]}},
+    {"s": "Im Stau verliere ich jeden Tag fast eine Stunde.", "tok": [], "r": "", "alt": [], "t": {"en": ["I lose almost an hour in traffic jams every day."], "ru": ["Каждый день я теряю почти час в пробках."]}},
+    {"s": "Seit letztem Jahr fahre ich nur noch mit dem Rad zur Arbeit.", "tok": [], "r": "", "alt": [], "t": {"en": ["Since last year I've only cycled to work."], "ru": ["С прошлого года я езжу на работу только на велосипеде."]}},
+    {"s": "Wenn mehr Leute den öffentlichen Nahverkehr nutzen würden, gäbe es weniger Abgase.", "tok": [], "r": "", "alt": [], "t": {"en": ["If more people used public transport, there would be fewer exhaust fumes."], "ru": ["Если бы больше людей пользовались общественным транспортом, выхлопов было бы меньше."]}},
+    {"s": "Viele Tierarten sind vom Aussterben bedroht.", "tok": [], "r": "", "alt": [], "t": {"en": ["Many animal species are threatened with extinction."], "ru": ["Многим видам животных грозит вымирание."]}},
+    {"s": "Wir sollten weniger Plastik verbrauchen und mehr recyceln.", "tok": [], "r": "", "alt": [], "t": {"en": ["We should use less plastic and recycle more."], "ru": ["Нам нужно меньше пользоваться пластиком и больше перерабатывать."]}},
+    {"s": "In der Innenstadt sind die Mieten sehr hoch.", "tok": [], "r": "", "alt": [], "t": {"en": ["Rents in the city centre are very high."], "ru": ["В центре города аренда очень дорогая."]}},
+    {"s": "Am Stadtrand gibt es mehr Grünflächen und weniger Lärm.", "tok": [], "r": "", "alt": [], "t": {"en": ["On the outskirts there are more green spaces and less noise."], "ru": ["На окраине больше зелени и меньше шума."]}},
+    {"s": "Ich kaufe am liebsten regionales Obst und Gemüse.", "tok": [], "r": "", "alt": [], "t": {"en": ["I prefer to buy local fruit and vegetables."], "ru": ["Я предпочитаю покупать местные овощи и фрукты."]}},
+    {"s": "Der Klimawandel ist eines der größten Probleme unserer Zeit.", "tok": [], "r": "", "alt": [], "t": {"en": ["Climate change is one of the biggest problems of our time."], "ru": ["Изменение климата – одна из самых больших проблем нашего времени."]}},
+    {"s": "Im Sommer gab es eine lange Hitzewelle und kaum Regen.", "tok": [], "r": "", "alt": [], "t": {"en": ["In summer there was a long heatwave and hardly any rain."], "ru": ["Летом была долгая жара и почти не было дождей."]}},
+    {"s": "Mach bitte das Licht aus, wenn du den Raum verlässt – wir müssen Strom sparen.", "tok": [], "r": "", "alt": [], "t": {"en": ["Please turn off the light when you leave the room – we need to save electricity."], "ru": ["Выключай, пожалуйста, свет, когда выходишь из комнаты, – нам надо экономить электричество."]}},
+    {"s": "Die Stadt plant eine neue Fußgängerzone im Zentrum.", "tok": [], "r": "", "alt": [], "t": {"en": ["The city is planning a new pedestrian zone in the centre."], "ru": ["Город планирует новую пешеходную зону в центре."]}},
+    {"s": "Meine Tochter engagiert sich in einer Umweltgruppe.", "tok": [], "r": "", "alt": [], "t": {"en": ["My daughter is involved in an environmental group."], "ru": ["Моя дочь участвует в экологической группе."]}},
+    {"s": "Zur Hauptverkehrszeit sind die Busse total überfüllt.", "tok": [], "r": "", "alt": [], "t": {"en": ["At rush hour the buses are totally overcrowded."], "ru": ["В час пик автобусы забиты битком."]}},
+    {"s": "Vor unserem Haus ist seit Monaten eine Baustelle.", "tok": [], "r": "", "alt": [], "t": {"en": ["There's been a construction site in front of our house for months."], "ru": ["Перед нашим домом уже несколько месяцев идёт стройка."]}},
+    {"s": "Wer eine Plastiktüte will, muss dafür bezahlen.", "tok": [], "r": "", "alt": [], "t": {"en": ["If you want a plastic bag, you have to pay for it."], "ru": ["Кто хочет пакет, должен за него заплатить."]}},
+    {"s": "Erneuerbare Energien werden immer wichtiger.", "tok": [], "r": "", "alt": [], "t": {"en": ["Renewable energies are becoming more and more important."], "ru": ["Возобновляемые источники энергии становятся всё важнее."]}},
+    {"s": "Ich finde, unsere Stadt ist sehr lebenswert.", "tok": [], "r": "", "alt": [], "t": {"en": ["I think our city is a very good place to live."], "ru": ["По-моему, в нашем городе очень приятно жить."]}},
+    {"s": "Zu viel Verpackung ist schlecht für die Umwelt.", "tok": [], "r": "", "alt": [], "t": {"en": ["Too much packaging is bad for the environment."], "ru": ["Слишком много упаковки вредно для окружающей среды."]}},
+    {"s": "Nach dem starken Regen gab es in vielen Dörfern Überschwemmungen.", "tok": [], "r": "", "alt": [], "t": {"en": ["After the heavy rain many villages were flooded."], "ru": ["После сильных дождей во многих деревнях было наводнение."]}},
+    {"s": "Wenn ich Bürgermeister wäre, würde ich mehr Bäume pflanzen.", "tok": [], "r": "", "alt": [], "t": {"en": ["If I were mayor, I would plant more trees."], "ru": ["Если бы я был мэром, я бы сажал больше деревьев."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Clean-up day in the park",
+      "ru": "Субботник в парке"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Hallo! Machst du auch beim Aufräumen im Park mit?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Hi! Are you joining the park clean-up too?",
+          "ru": "Привет! Ты тоже на субботник?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Ja, klar! Was soll ich machen?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Yes, of course! What should I do?",
+          "ru": "Да, конечно! Что делать?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Hier ist ein Sack. Sammle bitte den Müll unter den großen Bäumen.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Here's a bag. Please collect the rubbish under the big trees.",
+          "ru": "Вот мешок. Собери, пожалуйста, мусор под большими деревьями."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Oh, hier liegen so viele Plastikflaschen!",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Oh, there are so many plastic bottles here!",
+          "ru": "Ой, сколько тут пластиковых бутылок!"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Leider. Viele Leute werfen alles einfach weg.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Sadly. Lots of people just throw everything away.",
+          "ru": "Увы. Многие просто бросают всё где попало."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Das ärgert mich. Der Park ist doch so schön.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "That makes me angry. The park is so beautiful.",
+          "ru": "Меня это злит. Парк ведь такой красивый."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Wenn hier mehr Mülleimer stehen würden, wäre es besser.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "If there were more bins here, it would be better.",
+          "ru": "Если бы здесь было больше урн, было бы лучше."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Vielleicht. Und wenn die Leute mehr an die Natur denken würden!",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Maybe. And if people thought more about nature!",
+          "ru": "Может быть. И если бы люди больше думали о природе!"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Genau. Wir trennen den Müll gleich hier: Plastik links, Papier rechts.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Exactly. We sort the rubbish right here: plastic on the left, paper on the right.",
+          "ru": "Вот именно. Мусор сортируем прямо здесь: пластик налево, бумагу направо."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Gut. Und was machen wir danach?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "OK. And what do we do afterwards?",
+          "ru": "Хорошо. А что потом?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Danach gibt es Kaffee und Kuchen für alle Helfer.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Afterwards there's coffee and cake for all the helpers.",
+          "ru": "Потом всех помощников ждут кофе и пирог."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Super, dann arbeite ich doppelt so schnell!",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Great, then I'll work twice as fast!",
+          "ru": "Отлично, тогда я буду работать в два раза быстрее!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What are they collecting in the park?",
+          "ru": "Что они собирают в парке?"
+        },
+        "opts": {
+          "en": [
+            "rubbish",
+            "leaves",
+            "flowers"
+          ],
+          "ru": [
+            "мусор",
+            "листья",
+            "цветы"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What happens after the work?",
+          "ru": "Что будет после работы?"
+        },
+        "opts": {
+          "en": [
+            "coffee and cake",
+            "a concert",
+            "a film"
+          ],
+          "ru": [
+            "кофе с пирогом",
+            "концерт",
+            "кино"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "A street without cars", "ru": "Улица без машин"},
+    "lines": [
+      {"who": "text", "s": "In unserer Straße war die Luft lange schmutzig und der Verkehr sehr laut.", "tok": [], "r": "", "t": {"en": "For a long time the air in our street was dirty and the traffic very loud.", "ru": "На нашей улице долго был грязный воздух и очень шумное движение."}},
+      {"who": "text", "s": "Im Sommer haben die Nachbarn eine Umweltgruppe gegründet.", "tok": [], "r": "", "t": {"en": "In the summer the neighbours founded an environmental group.", "ru": "Летом соседи создали экологическую группу."}},
+      {"who": "text", "s": "Zuerst sammelten wir den Müll im Park: Plastikflaschen, Papier und viele Tüten.", "tok": [], "r": "", "t": {"en": "First we collected the rubbish in the park: plastic bottles, paper and lots of bags.", "ru": "Сначала мы собрали мусор в парке: пластиковые бутылки, бумагу и кучу пакетов."}},
+      {"who": "text", "s": "Dann pflanzten wir Blumen und kleine Bäume.", "tok": [], "r": "", "t": {"en": "Then we planted flowers and small trees.", "ru": "Потом посадили цветы и маленькие деревья."}},
+      {"who": "text", "s": "Jetzt trennt jede Familie ihren Müll, und wir sparen Energie.", "tok": [], "r": "", "t": {"en": "Now every family sorts its rubbish, and we save energy.", "ru": "Теперь каждая семья сортирует мусор, и мы экономим энергию."}},
+      {"who": "text", "s": "Am Samstag fahren keine Autos in der Straße, und die Kinder spielen draußen.", "tok": [], "r": "", "t": {"en": "On Saturdays no cars drive in the street, and the children play outside.", "ru": "По субботам машины по улице не ездят, и дети играют на улице."}},
+      {"who": "text", "s": "Die Stadtverwaltung fand das zuerst nicht gut.", "tok": [], "r": "", "t": {"en": "At first the city administration didn't like it.", "ru": "Городской администрации это сначала не понравилось."}},
+      {"who": "text", "s": "Aber letzte Woche kam der Bürgermeister zu uns – mit dem Fahrrad.", "tok": [], "r": "", "t": {"en": "But last week the mayor came to see us – by bike.", "ru": "Но на прошлой неделе к нам приехал мэр – на велосипеде."}},
+      {"who": "text", "s": "Er brachte Saft in einer Mehrwegflasche mit und sagte: „So eine Straße ist lebenswert.“", "tok": [], "r": "", "t": {"en": "He brought juice in a returnable bottle and said: \"A street like this is worth living in.\"", "ru": "Он привёз сок в многоразовой бутылке и сказал: «На такой улице хорошо жить»."}},
+      {"who": "text", "s": "Seitdem gibt es in der ganzen Stadt jeden Samstag eine Straße ohne Autos.", "tok": [], "r": "", "t": {"en": "Since then there has been a car-free street every Saturday all over the city.", "ru": "С тех пор по всему городу каждую субботу есть улица без машин."}}
+    ],
+    "questions": [
+      {"q": {"en": "What did the neighbours plant?", "ru": "Что посадили соседи?"}, "opts": {"en": ["Flowers and small trees", "Vegetables", "Only grass"], "ru": ["Цветы и маленькие деревья", "Овощи", "Только траву"]}, "a": 0},
+      {"q": {"en": "How did the mayor come?", "ru": "Как приехал мэр?"}, "opts": {"en": ["By car", "By bike", "On foot"], "ru": ["На машине", "На велосипеде", "Пешком"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u26s1", "words": ["laut", "schmutzig", "die_laermbelaestigung", "der_laermschutz", "die_baustelle", "der_neubau", "die_wohngegend", "die_vorstadt", "der_stadtrand", "ueberfuellt", "die_wohnungsnot", "die_lebensqualitaet", "lebenswert", "die_stadtverwaltung", "der_buergermeister", "die_infrastruktur", "liegen", "pflanzen", "die_plastikflasche", "doppelt", "das_obst", "regional", "erneuerbar"], "grammar": ["adjektiv_bestimmt"]},
+    {"key": "u26s2", "words": ["der_verkehr", "der_oeffentliche_nahverkehr", "die_hauptverkehrszeit", "der_pendler", "das_tempolimit", "das_elektroauto", "das_carsharing", "der_radweg", "der_fahrradverkehr", "der_fussgaenger", "die_luft", "die_abgase", "der_feinstaub", "der_smog", "die_luftverschmutzung", "die_luftqualitaet"], "grammar": []},
+    {"key": "u26s3", "words": ["die_umwelt", "die_umweltverschmutzung", "verschmutzen", "belasten", "umweltschaedlich", "das_klima", "die_erderwaermung", "das_treibhausgas", "der_treibhauseffekt", "das_kohlendioxid", "die_hitzewelle", "die_umweltkatastrophe", "der_waldbrand", "der_regenwald", "die_art", "aussterben", "schuetzen", "der_naturschutz", "das_naturschutzgebiet", "der_plastikmuell", "das_mikroplastik", "bedrohen"], "grammar": []},
+    {"key": "u26s4", "words": ["der_muell", "der_abfall", "der_muelleimer", "trennen", "die_muelltrennung", "den_muell_trennen", "der_biomuell", "der_restmuell", "das_altpapier", "das_altglas", "der_container", "der_kompost", "die_muelldeponie", "das_plastik", "die_flasche", "das_pfand", "die_pfandflasche", "die_einwegflasche", "die_mehrwegflasche", "die_verpackung", "die_plastiktuete", "das_recycling", "recyceln", "wiederverwenden", "wegwerfen", "die_wegwerfgesellschaft", "sparen", "energie_sparen", "die_energiesparlampe", "verschwenden", "der_sack"], "grammar": []},
+    {"key": "u26s5", "words": ["in_zukunft", "die_gruenflaeche", "die_stadtplanung", "die_nachhaltigkeit", "klimaneutral", "umweltfreundlich", "biologisch", "der_umweltschutz", "die_energie", "die_energiewende", "die_solarenergie", "die_windenergie", "die_atomenergie", "das_kraftwerk", "der_verbrauch", "verbrauchen", "reduzieren", "die_ressource", "der_rohstoff", "der_oekologische_fussabdruck", "sich_engagieren", "demonstrieren", "der_raum", "der_strom", "andern", "das_papier", "die_miete", "wild", "die_tonne", "verlassen", "die_umweltgruppe", "voll", "die_ueberschwemmung"], "grammar": ["konjunktiv2_irreal"]}
+  ]
+}

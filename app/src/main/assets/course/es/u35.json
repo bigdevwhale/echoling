@@ -1,0 +1,993 @@
+{
+  "id": "u35",
+  "level": "B2",
+  "place": "post",
+  "title": {
+    "en": "Law and rights",
+    "ru": "Закон и права"
+  },
+  "words": [
+    {"id": "la_ley", "w": "la ley", "r": "", "k": "", "g": "f", "t": {"en": ["law", "act"], "ru": ["закон"]}, "pic": ""},
+    {"id": "el_derecho", "w": "el derecho", "r": "", "k": "", "g": "m", "t": {"en": ["right", "law (as a subject)"], "ru": ["право"]}, "pic": ""},
+    {"id": "el_deber", "w": "el deber", "r": "", "k": "", "g": "m", "t": {"en": ["duty", "obligation"], "ru": ["долг", "обязанность"]}, "pic": ""},
+    {"id": "la_norma", "w": "la norma", "r": "", "k": "", "g": "f", "t": {"en": ["rule", "regulation"], "ru": ["правило", "норма"]}, "pic": ""},
+    {"id": "la_multa", "w": "la multa", "r": "", "k": "", "g": "f", "t": {"en": ["fine", "penalty"], "ru": ["штраф"]}, "pic": ""},
+    {"id": "el_permiso", "w": "el permiso", "r": "", "k": "", "g": "m", "t": {"en": ["permission", "permit", "licence"], "ru": ["разрешение"]}, "pic": ""},
+    {"id": "prohibir", "w": "prohibir", "r": "", "k": "", "g": "", "t": {"en": ["to forbid", "to ban", "to prohibit"], "ru": ["запрещать"]}, "pic": "", "f": ["prohíbe"]},
+    {"id": "permitir", "w": "permitir", "r": "", "k": "", "g": "", "t": {"en": ["to allow", "to permit"], "ru": ["разрешать", "позволять"]}, "pic": ""},
+    {"id": "cumplir", "w": "cumplir", "r": "", "k": "", "g": "", "t": {"en": ["to obey", "to comply with", "to keep (a promise)"], "ru": ["соблюдать", "выполнять"]}, "pic": ""},
+    {"id": "el_juez", "w": "el juez, la jueza", "r": "", "k": "", "g": "", "t": {"en": ["judge"], "ru": ["судья"]}, "pic": ""},
+    {"id": "el_juicio", "w": "el juicio", "r": "", "k": "", "g": "m", "t": {"en": ["trial", "judgement"], "ru": ["суд", "судебный процесс"]}, "pic": ""},
+    {"id": "el_delito", "w": "el delito", "r": "", "k": "", "g": "m", "t": {"en": ["crime", "offence"], "ru": ["преступление", "правонарушение"]}, "pic": ""},
+    {"id": "denunciar", "w": "denunciar", "r": "", "k": "", "g": "", "t": {"en": ["to report (to the police)", "to sue"], "ru": ["заявлять (в полицию)", "подавать жалобу"]}, "pic": ""},
+    {"id": "el_ciudadano", "w": "el ciudadano, la ciudadana", "r": "", "k": "", "g": "", "t": {"en": ["citizen"], "ru": ["гражданин", "гражданка"]}, "pic": ""},
+    {"id": "el_tramite", "w": "el trámite", "r": "", "k": "", "g": "m", "t": {"en": ["formality", "procedure", "paperwork"], "ru": ["формальность", "оформление", "процедура"]}, "pic": ""},
+    {"id": "el_formulario", "w": "el formulario", "r": "", "k": "", "g": "m", "t": {"en": ["form"], "ru": ["бланк", "анкета"]}, "pic": ""},
+    {"id": "rellenar", "w": "rellenar", "r": "", "k": "", "g": "", "t": {"en": ["to fill in", "to fill out"], "ru": ["заполнять"]}, "pic": "", "f": ["rellénelo"]},
+    {"id": "firmar", "w": "firmar", "r": "", "k": "", "g": "", "t": {"en": ["to sign"], "ru": ["подписывать"]}, "pic": "", "f": ["fírmelo"]},
+    {"id": "obligatorio", "w": "obligatorio", "r": "", "k": "", "g": "", "t": {"en": ["compulsory", "mandatory"], "ru": ["обязательный"]}, "pic": ""},
+    {"id": "ilegal", "w": "ilegal", "r": "", "k": "", "g": "", "t": {"en": ["illegal"], "ru": ["незаконный"]}, "pic": ""},
+    {"id": "en_regla", "w": "en regla", "r": "", "k": "", "g": "", "t": {"en": ["in order (documents)"], "ru": ["в порядке (о документах)"]}, "pic": ""},
+    {"id": "el_tribunal", "w": "el tribunal", "r": "", "k": "", "g": "m", "t": {"en": ["court", "tribunal"], "ru": ["суд"]}, "pic": ""},
+    {"id": "el_fiscal_la_fiscal", "w": "el fiscal, la fiscal", "r": "", "k": "", "g": "m", "t": {"en": ["prosecutor"], "ru": ["прокурор"]}, "pic": ""},
+    {"id": "el_acusado_la_acusada", "w": "el acusado, la acusada", "r": "", "k": "", "g": "m", "t": {"en": ["the accused", "defendant"], "ru": ["обвиняемый", "обвиняемая"]}, "pic": ""},
+    {"id": "la_victima", "w": "la víctima", "r": "", "k": "", "g": "f", "t": {"en": ["victim"], "ru": ["жертва", "пострадавший"]}, "pic": ""},
+    {"id": "el_jurado", "w": "el jurado", "r": "", "k": "", "g": "m", "t": {"en": ["jury"], "ru": ["присяжные", "жюри"]}, "pic": ""},
+    {"id": "la_sentencia", "w": "la sentencia", "r": "", "k": "", "g": "f", "t": {"en": ["sentence", "ruling"], "ru": ["приговор", "решение суда"]}, "pic": ""},
+    {"id": "condenar", "w": "condenar", "r": "", "k": "", "g": "", "t": {"en": ["to sentence", "to condemn"], "ru": ["приговорить", "осудить"]}, "pic": ""},
+    {"id": "la_condena", "w": "la condena", "r": "", "k": "", "g": "f", "t": {"en": ["sentence", "conviction"], "ru": ["приговор", "срок"]}, "pic": ""},
+    {"id": "absolver", "w": "absolver", "r": "", "k": "", "g": "", "t": {"en": ["to acquit"], "ru": ["оправдать"]}, "pic": ""},
+    {"id": "inocente", "w": "inocente", "r": "", "k": "", "g": "", "t": {"en": ["innocent"], "ru": ["невиновный"]}, "pic": ""},
+    {"id": "culpable", "w": "culpable", "r": "", "k": "", "g": "", "t": {"en": ["guilty"], "ru": ["виновный"]}, "pic": ""},
+    {"id": "la_carcel", "w": "la cárcel", "r": "", "k": "", "g": "f", "t": {"en": ["prison", "jail"], "ru": ["тюрьма"]}, "pic": "prison"},
+    {"id": "el_preso_la_presa", "w": "el preso, la presa", "r": "", "k": "", "g": "m", "t": {"en": ["prisoner"], "ru": ["заключённый", "заключённая"]}, "pic": "prisoner"},
+    {"id": "demandar", "w": "demandar", "r": "", "k": "", "g": "", "t": {"en": ["to sue"], "ru": ["подать в суд", "предъявить иск"]}, "pic": ""},
+    {"id": "detener", "w": "detener", "r": "", "k": "", "g": "", "t": {"en": ["to arrest", "to detain"], "ru": ["задержать", "арестовать"]}, "pic": "arrest"},
+    {"id": "las_pruebas", "w": "las pruebas", "r": "", "k": "", "g": "pl", "t": {"en": ["evidence"], "ru": ["доказательства", "улики"]}, "pic": ""},
+    {"id": "el_crimen", "w": "el crimen", "r": "", "k": "", "g": "m", "t": {"en": ["crime", "murder"], "ru": ["преступление", "убийство"]}, "pic": ""},
+    {"id": "el_asesinato", "w": "el asesinato", "r": "", "k": "", "g": "m", "t": {"en": ["murder"], "ru": ["убийство"]}, "pic": ""},
+    {"id": "el_soborno", "w": "el soborno", "r": "", "k": "", "g": "m", "t": {"en": ["bribe", "bribery"], "ru": ["взятка", "подкуп"]}, "pic": ""},
+    {"id": "sobornar", "w": "sobornar", "r": "", "k": "", "g": "", "t": {"en": ["to bribe"], "ru": ["подкупить", "дать взятку"]}, "pic": ""},
+    {"id": "la_constitucion", "w": "la Constitución", "r": "", "k": "", "g": "f", "t": {"en": ["the Constitution"], "ru": ["конституция"]}, "pic": ""},
+    {"id": "el_reglamento", "w": "el reglamento", "r": "", "k": "", "g": "m", "t": {"en": ["regulations", "rules"], "ru": ["устав", "правила"]}, "pic": ""},
+    {"id": "la_normativa", "w": "la normativa", "r": "", "k": "", "g": "f", "t": {"en": ["regulations"], "ru": ["нормативы", "правила"]}, "pic": ""},
+    {"id": "entrar_en_vigor", "w": "entrar en vigor", "r": "", "k": "", "g": "", "t": {"en": ["to come into force"], "ru": ["вступить в силу"]}, "pic": ""},
+    {"id": "derogar", "w": "derogar", "r": "", "k": "", "g": "", "t": {"en": ["to repeal"], "ru": ["отменить (закон)"]}, "pic": ""},
+    {"id": "el_codigo_penal", "w": "el código penal", "r": "", "k": "", "g": "m", "t": {"en": ["criminal code"], "ru": ["уголовный кодекс"]}, "pic": ""},
+    {"id": "los_derechos_humanos", "w": "los derechos humanos", "r": "", "k": "", "g": "pl", "t": {"en": ["human rights"], "ru": ["права человека"]}, "pic": ""},
+    {"id": "la_intimidad", "w": "la intimidad", "r": "", "k": "", "g": "f", "t": {"en": ["privacy"], "ru": ["частная жизнь", "неприкосновенность личной жизни"]}, "pic": ""},
+    {"id": "el_documento_de_identidad", "w": "el documento de identidad", "r": "", "k": "", "g": "m", "t": {"en": ["identity document", "ID card"], "ru": ["удостоверение личности"]}, "pic": "id_card"},
+    {"id": "empadronarse", "w": "empadronarse", "r": "", "k": "", "g": "", "t": {"en": ["to register as a resident"], "ru": ["встать на учёт по месту жительства", "прописаться"]}, "pic": ""},
+    {"id": "la_burocracia", "w": "la burocracia", "r": "", "k": "", "g": "f", "t": {"en": ["bureaucracy", "red tape"], "ru": ["бюрократия", "волокита"]}, "pic": ""},
+    {"id": "la_administracion", "w": "la administración", "r": "", "k": "", "g": "f", "t": {"en": ["administration", "authorities"], "ru": ["администрация", "госорганы"]}, "pic": ""},
+    {"id": "la_sancion", "w": "la sanción", "r": "", "k": "", "g": "f", "t": {"en": ["penalty", "sanction"], "ru": ["наказание", "санкция"]}, "pic": "penalty_kick"},
+    {"id": "sancionar", "w": "sancionar", "r": "", "k": "", "g": "", "t": {"en": ["to penalise", "to sanction"], "ru": ["наказывать", "штрафовать"]}, "pic": ""},
+    {"id": "la_infraccion", "w": "la infracción", "r": "", "k": "", "g": "f", "t": {"en": ["offence", "violation"], "ru": ["нарушение"]}, "pic": ""},
+    {"id": "infringir", "w": "infringir", "r": "", "k": "", "g": "", "t": {"en": ["to break (a law)", "to infringe"], "ru": ["нарушать"]}, "pic": ""},
+    {"id": "saltarse_las_normas", "w": "saltarse las normas", "r": "", "k": "", "g": "", "t": {"en": ["to break the rules"], "ru": ["нарушать правила"]}, "pic": ""},
+    {"id": "la_prohibicion", "w": "la prohibición", "r": "", "k": "", "g": "f", "t": {"en": ["ban", "prohibition"], "ru": ["запрет"]}, "pic": ""},
+    {"id": "la_autorizacion", "w": "la autorización", "r": "", "k": "", "g": "f", "t": {"en": ["authorisation", "permission"], "ru": ["разрешение"]}, "pic": ""},
+    {"id": "autorizar", "w": "autorizar", "r": "", "k": "", "g": "", "t": {"en": ["to authorise"], "ru": ["разрешать", "санкционировать"]}, "pic": ""},
+    {"id": "legal", "w": "legal", "r": "", "k": "", "g": "", "t": {"en": ["legal"], "ru": ["законный", "легальный"]}, "pic": ""},
+    {"id": "legalizar", "w": "legalizar", "r": "", "k": "", "g": "", "t": {"en": ["to legalise"], "ru": ["легализовать"]}, "pic": ""},
+    {"id": "vigente", "w": "vigente", "r": "", "k": "", "g": "", "t": {"en": ["in force", "current"], "ru": ["действующий"]}, "pic": ""},
+    {"id": "el_recurso", "w": "el recurso", "r": "", "k": "", "g": "m", "t": {"en": ["appeal", "resource"], "ru": ["обжалование", "апелляция"]}, "pic": ""},
+    {"id": "recurrir", "w": "recurrir", "r": "", "k": "", "g": "", "t": {"en": ["to appeal"], "ru": ["обжаловать"]}, "pic": ""},
+    {"id": "el_defensor_del_pueblo", "w": "el defensor del pueblo", "r": "", "k": "", "g": "m", "t": {"en": ["ombudsman"], "ru": ["уполномоченный по правам человека", "омбудсмен"]}, "pic": ""},
+    {"id": "presentar_una_queja", "w": "presentar una queja", "r": "", "k": "", "g": "", "t": {"en": ["to file a complaint"], "ru": ["подать жалобу"]}, "pic": ""},
+    {"id": "estar_en_su_derecho", "w": "estar en su derecho", "r": "", "k": "", "g": "", "t": {"en": ["to be within one's rights"], "ru": ["быть в своём праве"]}, "pic": ""},
+    {"id": "hacer_valer_sus_derechos", "w": "hacer valer sus derechos", "r": "", "k": "", "g": "", "t": {"en": ["to assert one's rights"], "ru": ["отстаивать свои права"]}, "pic": ""},
+    {"id": "al_pie_de_la_letra", "w": "al pie de la letra", "r": "", "k": "", "g": "", "t": {"en": ["to the letter", "literally"], "ru": ["дословно", "в точности"]}, "pic": ""},
+    {"id": "tomarse_la_justicia_por_su_mano", "w": "tomarse la justicia por su mano", "r": "", "k": "", "g": "", "t": {"en": ["to take the law into one's own hands"], "ru": ["вершить самосуд"]}, "pic": ""},
+    {"id": "conforme_a", "w": "conforme a", "r": "", "k": "", "g": "", "t": {"en": ["in accordance with"], "ru": ["в соответствии с", "согласно"]}, "pic": ""},
+    {"id": "los_danos_y_perjuicios", "w": "los daños y perjuicios", "r": "", "k": "", "g": "pl", "t": {"en": ["damages"], "ru": ["ущерб", "возмещение убытков"]}, "pic": ""},
+    {"id": "indemnizar", "w": "indemnizar", "r": "", "k": "", "g": "", "t": {"en": ["to compensate"], "ru": ["возместить ущерб"]}, "pic": ""},
+    {"id": "la_propiedad_intelectual", "w": "la propiedad intelectual", "r": "", "k": "", "g": "f", "t": {"en": ["intellectual property"], "ru": ["интеллектуальная собственность"]}, "pic": ""},
+    {"id": "los_derechos_de_autor", "w": "los derechos de autor", "r": "", "k": "", "g": "pl", "t": {"en": ["copyright", "royalties"], "ru": ["авторские права"]}, "pic": ""},
+    {"id": "el_plagio", "w": "el plagio", "r": "", "k": "", "g": "m", "t": {"en": ["plagiarism"], "ru": ["плагиат"]}, "pic": ""},
+    {"id": "la_pirateria", "w": "la piratería", "r": "", "k": "", "g": "f", "t": {"en": ["piracy"], "ru": ["пиратство"]}, "pic": ""},
+    {"id": "el_menor_de_edad_la_menor_de_edad", "w": "el menor de edad, la menor de edad", "r": "", "k": "", "g": "m", "t": {"en": ["minor"], "ru": ["несовершеннолетний", "несовершеннолетняя"]}, "pic": ""},
+    {"id": "la_mayoria_de_edad", "w": "la mayoría de edad", "r": "", "k": "", "g": "f", "t": {"en": ["(legal) adulthood", "coming of age"], "ru": ["совершеннолетие"]}, "pic": ""},
+    {"id": "la_custodia", "w": "la custodia", "r": "", "k": "", "g": "f", "t": {"en": ["custody"], "ru": ["опека", "право опеки"]}, "pic": ""},
+    {"id": "el_testamento", "w": "el testamento", "r": "", "k": "", "g": "m", "t": {"en": ["will"], "ru": ["завещание"]}, "pic": ""},
+    {"id": "la_presuncion_de_inocencia", "w": "la presunción de inocencia", "r": "", "k": "", "g": "f", "t": {"en": ["presumption of innocence"], "ru": ["презумпция невиновности"]}, "pic": ""},
+    {"id": "el_veredicto", "w": "el veredicto", "r": "", "k": "", "g": "m", "t": {"en": ["verdict"], "ru": ["вердикт"]}, "pic": ""},
+    {"id": "el_juzgado", "w": "el juzgado", "r": "", "k": "", "g": "m", "t": {"en": ["court (building)"], "ru": ["суд", "здание суда"]}, "pic": ""},
+    {"id": "el_hurto", "w": "el hurto", "r": "", "k": "", "g": "m", "t": {"en": ["theft", "petty theft"], "ru": ["кража"]}, "pic": ""},
+    {"id": "el_delincuente_la_delincuente", "w": "el delincuente, la delincuente", "r": "", "k": "", "g": "m", "t": {"en": ["criminal", "offender"], "ru": ["преступник", "правонарушитель"]}, "pic": "thief"},
+    {"id": "la_delincuencia", "w": "la delincuencia", "r": "", "k": "", "g": "f", "t": {"en": ["crime (in general)"], "ru": ["преступность"]}, "pic": ""},
+    {"id": "cometer_un_delito", "w": "cometer un delito", "r": "", "k": "", "g": "", "t": {"en": ["to commit a crime"], "ru": ["совершить преступление"]}, "pic": ""},
+    {"id": "el_atraco", "w": "el atraco", "r": "", "k": "", "g": "m", "t": {"en": ["robbery", "hold-up"], "ru": ["ограбление", "налёт"]}, "pic": ""},
+    {"id": "la_agresion", "w": "la agresión", "r": "", "k": "", "g": "f", "t": {"en": ["assault", "attack"], "ru": ["нападение"]}, "pic": ""},
+    {"id": "el_sospechoso_la_sospechosa", "w": "el sospechoso, la sospechosa", "r": "", "k": "", "g": "m", "t": {"en": ["suspect"], "ru": ["подозреваемый", "подозреваемая"]}, "pic": ""},
+    {"id": "la_coartada", "w": "la coartada", "r": "", "k": "", "g": "f", "t": {"en": ["alibi"], "ru": ["алиби"]}, "pic": ""},
+    {"id": "el_proceso_judicial", "w": "el proceso judicial", "r": "", "k": "", "g": "m", "t": {"en": ["legal proceedings", "trial"], "ru": ["судебный процесс"]}, "pic": ""},
+    {"id": "el_poder_judicial", "w": "el poder judicial", "r": "", "k": "", "g": "m", "t": {"en": ["the judiciary"], "ru": ["судебная власть"]}, "pic": ""},
+    {"id": "la_legislacion", "w": "la legislación", "r": "", "k": "", "g": "f", "t": {"en": ["legislation"], "ru": ["законодательство"]}, "pic": ""},
+    {"id": "legislar", "w": "legislar", "r": "", "k": "", "g": "", "t": {"en": ["to legislate"], "ru": ["издавать законы"]}, "pic": ""},
+    {"id": "la_regulacion", "w": "la regulación", "r": "", "k": "", "g": "f", "t": {"en": ["regulation"], "ru": ["регулирование"]}, "pic": ""},
+    {"id": "la_libertad_de_prensa", "w": "la libertad de prensa", "r": "", "k": "", "g": "f", "t": {"en": ["freedom of the press"], "ru": ["свобода печати", "свобода прессы"]}, "pic": ""},
+    {"id": "la_orden_judicial", "w": "la orden judicial", "r": "", "k": "", "g": "f", "t": {"en": ["court order", "warrant"], "ru": ["судебное постановление", "ордер"]}, "pic": ""},
+    {"id": "el_exceso_de_velocidad", "w": "el exceso de velocidad", "r": "", "k": "", "g": "m", "t": {"en": ["speeding"], "ru": ["превышение скорости"]}, "pic": ""},
+    {"id": "el_limite_de_velocidad", "w": "el límite de velocidad", "r": "", "k": "", "g": "m", "t": {"en": ["speed limit"], "ru": ["ограничение скорости"]}, "pic": "speed_limit"},
+    {"id": "la_prueba_de_alcoholemia", "w": "la prueba de alcoholemia", "r": "", "k": "", "g": "f", "t": {"en": ["breathalyser test"], "ru": ["проверка на алкоголь"]}, "pic": ""},
+    {"id": "el_codigo_de_circulacion", "w": "el código de circulación", "r": "", "k": "", "g": "m", "t": {"en": ["highway code"], "ru": ["правила дорожного движения"]}, "pic": ""},
+    {"id": "la_ordenanza_municipal", "w": "la ordenanza municipal", "r": "", "k": "", "g": "f", "t": {"en": ["by-law", "local regulation"], "ru": ["муниципальное постановление"]}, "pic": ""},
+    {"id": "la_licencia", "w": "la licencia", "r": "", "k": "", "g": "f", "t": {"en": ["licence", "permit"], "ru": ["лицензия", "разрешение"]}, "pic": ""},
+    {"id": "el_permiso_de_trabajo", "w": "el permiso de trabajo", "r": "", "k": "", "g": "m", "t": {"en": ["work permit"], "ru": ["разрешение на работу"]}, "pic": ""},
+    {"id": "la_nacionalidad", "w": "la nacionalidad", "r": "", "k": "", "g": "f", "t": {"en": ["nationality", "citizenship"], "ru": ["гражданство"]}, "pic": ""},
+    {"id": "tramitar", "w": "tramitar", "r": "", "k": "", "g": "", "t": {"en": ["to process", "to deal with (paperwork)"], "ru": ["оформлять", "заниматься оформлением"]}, "pic": ""},
+    {"id": "la_gestoria", "w": "la gestoría", "r": "", "k": "", "g": "f", "t": {"en": ["agency that handles paperwork"], "ru": ["агентство по оформлению документов"]}, "pic": ""},
+    {"id": "el_impreso", "w": "el impreso", "r": "", "k": "", "g": "m", "t": {"en": ["form"], "ru": ["бланк"]}, "pic": ""},
+    {"id": "por_duplicado", "w": "por duplicado", "r": "", "k": "", "g": "", "t": {"en": ["in duplicate"], "ru": ["в двух экземплярах"]}, "pic": ""},
+    {"id": "el_registro_civil", "w": "el registro civil", "r": "", "k": "", "g": "m", "t": {"en": ["registry office"], "ru": ["ЗАГС", "отдел записи актов гражданского состояния"]}, "pic": ""},
+    {"id": "el_notario_la_notaria", "w": "el notario, la notaria", "r": "", "k": "", "g": "m", "t": {"en": ["notary"], "ru": ["нотариус"]}, "pic": ""},
+    {"id": "la_escritura", "w": "la escritura", "r": "", "k": "", "g": "f", "t": {"en": ["deed (of property)"], "ru": ["нотариальный акт", "купчая"]}, "pic": ""},
+    {"id": "el_consentimiento", "w": "el consentimiento", "r": "", "k": "", "g": "m", "t": {"en": ["consent"], "ru": ["согласие"]}, "pic": ""},
+    {"id": "la_letra_pequena", "w": "la letra pequeña", "r": "", "k": "", "g": "f", "t": {"en": ["the small print"], "ru": ["мелкий шрифт"]}, "pic": ""},
+    {"id": "el_vacio_legal", "w": "el vacío legal", "r": "", "k": "", "g": "m", "t": {"en": ["legal loophole"], "ru": ["пробел в законодательстве", "лазейка в законе"]}, "pic": ""},
+    {"id": "la_injusticia", "w": "la injusticia", "r": "", "k": "", "g": "f", "t": {"en": ["injustice"], "ru": ["несправедливость"]}, "pic": ""},
+    {"id": "arbitrario", "w": "arbitrario", "r": "", "k": "", "g": "", "t": {"en": ["arbitrary"], "ru": ["произвольный", "самоуправный"]}, "pic": ""},
+    {"id": "impune", "w": "impune", "r": "", "k": "", "g": "", "t": {"en": ["unpunished"], "ru": ["безнаказанный"]}, "pic": ""},
+    {"id": "la_impunidad", "w": "la impunidad", "r": "", "k": "", "g": "f", "t": {"en": ["impunity"], "ru": ["безнаказанность"]}, "pic": ""},
+    {"id": "llevar_a_juicio", "w": "llevar a juicio", "r": "", "k": "", "g": "", "t": {"en": ["to take to court"], "ru": ["подать в суд", "довести до суда"]}, "pic": ""},
+    {"id": "poner_una_denuncia", "w": "poner una denuncia", "r": "", "k": "", "g": "", "t": {"en": ["to report to the police", "to file a report"], "ru": ["подать заявление в полицию"]}, "pic": ""},
+    {"id": "cumplir_condena", "w": "cumplir condena", "r": "", "k": "", "g": "", "t": {"en": ["to serve a sentence"], "ru": ["отбывать наказание"]}, "pic": ""},
+    {"id": "la_libertad_condicional", "w": "la libertad condicional", "r": "", "k": "", "g": "f", "t": {"en": ["parole"], "ru": ["условно-досрочное освобождение"]}, "pic": ""},
+    {"id": "hecha_la_ley_hecha_la_trampa", "w": "hecha la ley, hecha la trampa", "r": "", "k": "", "g": "", "t": {"en": ["every law has its loophole"], "ru": ["закон что дышло", "на каждый закон найдётся лазейка"]}, "pic": ""},
+    {"id": "judicial", "w": "judicial", "r": "", "k": "", "g": "", "t": {"en": ["judicial", "legal"], "ru": ["судебный"]}, "pic": ""},
+    {"id": "el_derecho_penal", "w": "el derecho penal", "r": "", "k": "", "g": "m", "t": {"en": ["criminal law"], "ru": ["уголовное право"]}, "pic": ""},
+    {"id": "el_derecho_de_reunion", "w": "el derecho de reunión", "r": "", "k": "", "g": "m", "t": {"en": ["right of assembly"], "ru": ["право на собрания"]}, "pic": ""},
+    {"id": "la_proteccion_de_menores", "w": "la protección de menores", "r": "", "k": "", "g": "f", "t": {"en": ["child protection"], "ru": ["защита несовершеннолетних"]}, "pic": ""},
+    {"id": "ilicito", "w": "ilícito", "r": "", "k": "", "g": "", "t": {"en": ["illicit", "unlawful"], "ru": ["незаконный", "противоправный"]}, "pic": ""},
+    {"id": "estar_entre_rejas", "w": "estar entre rejas", "r": "", "k": "", "g": "", "t": {"en": ["to be behind bars"], "ru": ["сидеть за решёткой"]}, "pic": ""},
+    {"id": "salir_en_libertad", "w": "salir en libertad", "r": "", "k": "", "g": "", "t": {"en": ["to be released (from prison)"], "ru": ["выйти на свободу"]}, "pic": ""},
+    {"id": "el_radar", "w": "el radar", "r": "", "k": "", "g": "m", "t": {"en": ["speed camera", "radar"], "ru": ["камера контроля скорости", "радар"]}, "pic": "speed_camera"},
+    {"id": "incluso", "w": "incluso", "r": "", "k": "", "g": "", "t": {"en": ["even"], "ru": ["даже"]}, "pic": ""},
+    {"id": "ciento", "w": "ciento", "r": "", "k": "", "g": "", "t": {"en": ["hundred (in compound numbers: ciento cuarenta)"], "ru": ["сто (в составных числах: ciento cuarenta)"]}, "pic": ""},
+    {"id": "responder", "w": "responder", "r": "", "k": "", "g": "", "t": {"en": ["to answer, to reply"], "ru": ["отвечать"]}, "pic": "", "f": ["respondieron"]},
+    {"id": "votar", "w": "votar", "r": "", "k": "", "g": "", "t": {"en": ["to vote"], "ru": ["голосовать"]}, "pic": ""},
+    {"id": "doscientos", "w": "doscientos", "r": "", "k": "", "g": "", "t": {"en": ["two hundred"], "ru": ["двести"]}, "pic": ""},
+    {"id": "renovar", "w": "renovar", "r": "", "k": "", "g": "", "t": {"en": ["to renew"], "ru": ["продлевать", "обновлять"]}, "pic": ""},
+    {"id": "corresponder", "w": "corresponder", "r": "", "k": "", "g": "", "t": {"en": ["to be due (to someone)", "to correspond"], "ru": ["полагаться (кому-л.)", "соответствовать"]}, "pic": "", "f": ["correspondían"]},
+    {"id": "adjuntar", "w": "adjuntar", "r": "", "k": "", "g": "", "t": {"en": ["to attach"], "ru": ["прикладывать", "прикреплять"]}, "pic": "", "f": ["adjuntara"]},
+    {"id": "pillar", "w": "pillar", "r": "", "k": "", "g": "", "t": {"en": ["to get (a joke)", "to catch on", "to catch"], "ru": ["понять", "въехать", "уловить", "поймать, застукать"]}, "pic": "", "f": ["pilló"]},
+    {"id": "enganar", "w": "engañar", "r": "", "k": "", "g": "", "t": {"en": ["to deceive, to cheat"], "ru": ["обманывать"]}, "pic": "", "f": ["engañado", "engañados", "engañar"]},
+    {"id": "la_instruccion", "w": "la instrucción", "r": "", "k": "", "g": "f", "t": {"en": ["instruction"], "ru": ["инструкция, указание"]}, "pic": "", "f": ["instrucciones"]},
+    {"id": "el_artista_la_artista", "w": "el artista, la artista", "r": "", "k": "", "g": "m", "t": {"en": ["artist", "performer"], "ru": ["художник", "артист"]}, "pic": "", "f": ["artistas"]},
+    {"id": "el_testigo", "w": "el testigo, la testigo", "r": "", "k": "", "g": "", "t": {"en": ["witness"], "ru": ["свидетель", "свидетельница"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "verbos_influencia",
+      "title": {
+        "en": "They won't let us…: verbs of permission and demand",
+        "ru": "Запрещать, разрешать, требовать: глаголы влияния"
+      },
+      "note": {
+        "en": "Verbs of permission, prohibition and demand (permitir, prohibir, exigir, pedir, dejar) take que + subjunctive when one person makes another do something: La ley exige que los conductores lleven el cinturón. With permitir, prohibir and dejar you can also use a pronoun + infinitive: Nos prohíben fumar = Prohíben que fumemos. Obligar takes a + infinitive: Me obligan a firmar. If the main verb is in the past, use the imperfect subjunctive: Nos exigieron que firmáramos.",
+        "ru": "Глаголы разрешения, запрета и требования (permitir, prohibir, exigir, pedir, dejar) требуют que + субхунтив, когда один человек заставляет или позволяет что-то сделать другому: La ley exige que los conductores lleven el cinturón – «Закон требует, чтобы водители были пристёгнуты». С permitir, prohibir и dejar можно сказать и через местоимение + инфинитив: Nos prohíben fumar = Prohíben que fumemos. Obligar употребляется с a + инфинитив: Me obligan a firmar. Если главный глагол в прошедшем времени, ставь imperfecto de subjuntivo: Nos exigieron que firmáramos."
+      },
+      "table": [
+        [
+          "La ley exige que…",
+          "+ subjuntivo: lleves, firmemos"
+        ],
+        [
+          "Me prohíben / me permiten / me dejan…",
+          "+ infinitivo: fumar, entrar"
+        ],
+        [
+          "Me obligan a…",
+          "+ infinitivo: pagar"
+        ],
+        [
+          "Nos exigieron que…",
+          "+ imperfecto de subjuntivo: pagáramos"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "La ley exige que todos los ciudadanos tengan un documento de identidad.",
+          "t": {
+            "en": "The law requires all citizens to have an identity document.",
+            "ru": "Закон обязывает всех граждан иметь удостоверение личности."
+          }
+        },
+        {
+          "s": "En este edificio no nos dejan aparcar en la entrada.",
+          "t": {
+            "en": "In this building they don't let us park at the entrance.",
+            "ru": "В этом доме нам не разрешают парковаться у входа."
+          }
+        },
+        {
+          "s": "El juez prohibió que los periodistas hicieran fotos durante el juicio.",
+          "t": {
+            "en": "The judge banned journalists from taking photos during the trial.",
+            "ru": "Судья запретил журналистам фотографировать во время процесса."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "La norma prohíbe que los empleados ___ en el edificio.",
+          "a": "fumen",
+          "opts": [
+            "fumen",
+            "fuman",
+            "fumar"
+          ],
+          "t": {
+            "en": "The rules forbid employees to smoke in the building.",
+            "ru": "Правила запрещают сотрудникам курить в здании."
+          },
+          "why": {
+            "en": "prohibir que → subjunctive",
+            "ru": "prohibir que → субхунтив"
+          }
+        },
+        {
+          "s": "Mis padres no me dejaban ___ después de las diez.",
+          "a": "salir",
+          "opts": [
+            "salir",
+            "salga",
+            "saliera"
+          ],
+          "t": {
+            "en": "My parents didn't let me go out after ten.",
+            "ru": "Родители не отпускали меня гулять после десяти."
+          },
+          "why": {
+            "en": "dejar + pronoun → infinitive",
+            "ru": "dejar + местоимение → инфинитив"
+          }
+        },
+        {
+          "s": "El banco nos exigió que ___ todos los documentos.",
+          "a": "firmáramos",
+          "opts": [
+            "firmáramos",
+            "firmemos",
+            "firmamos"
+          ],
+          "t": {
+            "en": "The bank required us to sign all the documents.",
+            "ru": "Банк потребовал, чтобы мы подписали все документы."
+          },
+          "why": {
+            "en": "exigió (past) → imperfect subjunctive",
+            "ru": "exigió (прошлое) → imperfecto de subjuntivo"
+          }
+        },
+        {
+          "s": "¿Permiten que los perros ___ en el restaurante?",
+          "a": "entren",
+          "opts": [
+            "entren",
+            "entran",
+            "entrar"
+          ],
+          "t": {
+            "en": "Are dogs allowed in the restaurant?",
+            "ru": "В ресторан пускают с собаками?"
+          },
+          "why": {
+            "en": "permitir que → subjunctive",
+            "ru": "permitir que → субхунтив"
+          }
+        },
+        {
+          "s": "La ley obliga a las empresas ___ sus impuestos a tiempo.",
+          "a": "a pagar",
+          "opts": [
+            "a pagar",
+            "pagar",
+            "que pagan"
+          ],
+          "t": {
+            "en": "The law obliges companies to pay their taxes on time.",
+            "ru": "Закон обязывает компании платить налоги вовремя."
+          },
+          "why": {
+            "en": "obligar a alguien a + infinitive",
+            "ru": "obligar a alguien a + инфинитив"
+          }
+        },
+        {
+          "s": "El policía me pidió que le ___ el carné.",
+          "a": "enseñara",
+          "opts": [
+            "enseñara",
+            "enseño",
+            "enseñe"
+          ],
+          "t": {
+            "en": "The police officer asked me to show him my licence.",
+            "ru": "Полицейский попросил меня показать права."
+          },
+          "why": {
+            "en": "pidió → imperfect subjunctive",
+            "ru": "pidió → imperfecto de subjuntivo"
+          }
+        },
+        {
+          "s": "Te exijo que me ___ la verdad.",
+          "a": "digas",
+          "opts": [
+            "digas",
+            "dices",
+            "dijeras"
+          ],
+          "t": {
+            "en": "I demand that you tell me the truth.",
+            "ru": "Я требую, чтобы ты сказал мне правду."
+          },
+          "why": {
+            "en": "exijo (present) → present subjunctive",
+            "ru": "exijo (настоящее) → presente de subjuntivo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "conjunciones_subjuntivo",
+      "title": {
+        "en": "So that, unless, as long as: conjunctions with the subjunctive",
+        "ru": "Чтобы, если только не, при условии что: союзы с субхунтивом"
+      },
+      "note": {
+        "en": "Some conjunctions always take the subjunctive, because they talk about purposes and conditions, not facts: para que (so that), sin que (without someone doing), a no ser que and a menos que (unless), siempre que and con tal de que (as long as, provided that). Te lo explico para que lo entiendas. If the subject stays the same, para and sin take the infinitive: Vine para firmar. Careful: siempre que + indicative means 'whenever': Siempre que voy, está cerrado.",
+        "ru": "Некоторые союзы всегда требуют субхунтива, потому что говорят о цели или условии, а не о факте: para que («чтобы»), sin que («без того, чтобы»), a no ser que и a menos que («если только не»), siempre que и con tal de que («при условии, что», «лишь бы»). Te lo explico para que lo entiendas – «Объясняю, чтобы ты понял». Если подлежащее то же самое, после para и sin идёт инфинитив: Vine para firmar – «Я пришёл подписать». Осторожно: siempre que с индикативом значит «всякий раз, когда»: Siempre que voy, está cerrado."
+      },
+      "table": [
+        [
+          "para que",
+          "so that / чтобы"
+        ],
+        [
+          "sin que",
+          "without… / без того, чтобы"
+        ],
+        [
+          "a no ser que, a menos que",
+          "unless / если только не"
+        ],
+        [
+          "siempre que, con tal de que",
+          "as long as / при условии, что"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Te dejo el formulario para que lo rellenes en casa.",
+          "t": {
+            "en": "I'll leave you the form so you can fill it in at home.",
+            "ru": "Оставляю тебе бланк, чтобы ты заполнил его дома."
+          }
+        },
+        {
+          "s": "No te pondrán una multa a no ser que aparques en la acera.",
+          "t": {
+            "en": "They won't fine you unless you park on the pavement.",
+            "ru": "Штраф тебе не выпишут, если только ты не встанешь на тротуаре."
+          }
+        },
+        {
+          "s": "Puedes usar mi coche siempre que lleves los papeles en regla.",
+          "t": {
+            "en": "You can use my car as long as your papers are in order.",
+            "ru": "Можешь брать мою машину, лишь бы документы были в порядке."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Habla más alto para que todos te ___.",
+          "a": "oigan",
+          "opts": [
+            "oigan",
+            "oyen",
+            "oír"
+          ],
+          "t": {
+            "en": "Speak up so everyone can hear you.",
+            "ru": "Говори громче, чтобы тебя все слышали."
+          },
+          "why": {
+            "en": "para que → subjunctive",
+            "ru": "para que → субхунтив"
+          }
+        },
+        {
+          "s": "He venido para ___ el contrato.",
+          "a": "firmar",
+          "opts": [
+            "firmar",
+            "firme",
+            "firmara"
+          ],
+          "t": {
+            "en": "I've come to sign the contract.",
+            "ru": "Я пришёл подписать договор."
+          },
+          "why": {
+            "en": "same subject → para + infinitive",
+            "ru": "то же подлежащее → para + инфинитив"
+          }
+        },
+        {
+          "s": "No puedes votar a no ser que ___ dieciocho años.",
+          "a": "tengas",
+          "opts": [
+            "tengas",
+            "tienes",
+            "tener"
+          ],
+          "t": {
+            "en": "You can't vote unless you're eighteen.",
+            "ru": "Голосовать нельзя, если тебе нет восемнадцати."
+          },
+          "why": {
+            "en": "a no ser que → subjunctive",
+            "ru": "a no ser que → субхунтив"
+          }
+        },
+        {
+          "s": "Te presto el dinero con tal de que me lo ___ el mes que viene.",
+          "a": "devuelvas",
+          "opts": [
+            "devuelvas",
+            "devuelves",
+            "devolver"
+          ],
+          "t": {
+            "en": "I'll lend you the money provided you pay me back next month.",
+            "ru": "Одолжу тебе денег, если вернёшь их в следующем месяце."
+          },
+          "why": {
+            "en": "con tal de que → subjunctive",
+            "ru": "con tal de que → субхунтив"
+          }
+        },
+        {
+          "s": "Salió de la oficina sin que nadie lo ___.",
+          "a": "viera",
+          "opts": [
+            "viera",
+            "vio",
+            "vea"
+          ],
+          "t": {
+            "en": "He left the office without anyone seeing him.",
+            "ru": "Он вышел из офиса незаметно для всех."
+          },
+          "why": {
+            "en": "sin que + past → imperfect subjunctive",
+            "ru": "sin que + прошлое → imperfecto de subjuntivo"
+          }
+        },
+        {
+          "s": "Siempre que ___ a correos, hay una cola enorme.",
+          "a": "voy",
+          "opts": [
+            "voy",
+            "vaya",
+            "fuera"
+          ],
+          "t": {
+            "en": "Whenever I go to the post office, there's a huge queue.",
+            "ru": "Сколько бы я ни ходил на почту, там всегда огромная очередь."
+          },
+          "why": {
+            "en": "siempre que = whenever (a habit) → indicative",
+            "ru": "siempre que = «всякий раз, когда» → индикатив"
+          }
+        },
+        {
+          "s": "El trámite es rápido, a menos que ___ algún documento.",
+          "a": "falte",
+          "opts": [
+            "falte",
+            "falta",
+            "faltar"
+          ],
+          "t": {
+            "en": "The procedure is quick unless a document is missing.",
+            "ru": "Оформление занимает немного времени, если только не окажется, что не хватает какого-то документа."
+          },
+          "why": {
+            "en": "a menos que → subjunctive",
+            "ru": "a menos que → субхунтив"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Todos los ciudadanos tienen derecho a una educación gratuita y de calidad.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "All citizens have the right to a free, good-quality education."
+        ],
+        "ru": [
+          "Каждый гражданин имеет право на бесплатное и качественное образование."
+        ]
+      }
+    },
+    {
+      "s": "Votar es un derecho, pero para mucha gente también es un deber.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Voting is a right, but for many people it's also a duty."
+        ],
+        "ru": [
+          "Голосование – это право, но для многих ещё и долг."
+        ]
+      }
+    },
+    {
+      "s": "Me pusieron una multa de doscientos euros por aparcar donde no debía.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I got a two-hundred-euro fine for parking where I shouldn't have."
+        ],
+        "ru": [
+          "Мне выписали штраф в двести евро за парковку в неположенном месте."
+        ]
+      }
+    },
+    {
+      "s": "Para renovar el pasaporte hay que rellenar un formulario y pedir cita.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "To renew your passport you have to fill in a form and make an appointment."
+        ],
+        "ru": [
+          "Чтобы продлить паспорт, нужно заполнить анкету и записаться на приём."
+        ]
+      }
+    },
+    {
+      "s": "La nueva ley prohíbe que las tiendas regalen bolsas de plástico.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The new law bans shops from giving away plastic bags."
+        ],
+        "ru": [
+          "Новый закон запрещает магазинам раздавать пластиковые пакеты бесплатно."
+        ]
+      }
+    },
+    {
+      "s": "Si no cumples las normas de la comunidad, los vecinos pueden denunciarte.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "If you don't follow the building's rules, the neighbours can report you."
+        ],
+        "ru": [
+          "Если не соблюдаешь правила дома, соседи могут на тебя заявить."
+        ]
+      }
+    },
+    {
+      "s": "El juicio duró tres semanas y al final el juez lo declaró inocente.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The trial lasted three weeks and in the end the judge found him not guilty."
+        ],
+        "ru": [
+          "Процесс длился три недели, и в итоге судья признал его невиновным."
+        ]
+      }
+    },
+    {
+      "s": "Descargar películas sin pagar es ilegal en muchos países, pero mucha gente lo hace.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Downloading films without paying is illegal in many countries, but lots of people do it."
+        ],
+        "ru": [
+          "Скачивать фильмы бесплатно во многих странах незаконно, но многие так делают."
+        ]
+      }
+    },
+    {
+      "s": "Mi jefe me exige que esté disponible incluso los fines de semana.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "My boss demands that I'm available even at weekends."
+        ],
+        "ru": [
+          "Начальник требует, чтобы я был на связи даже по выходным."
+        ]
+      }
+    },
+    {
+      "s": "Firme aquí y aquí, por favor, y no olvide poner la fecha.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Sign here and here, please, and don't forget to put the date."
+        ],
+        "ru": [
+          "Подпишите вот здесь и здесь, пожалуйста, и не забудьте поставить дату."
+        ]
+      }
+    },
+    {
+      "s": "El seguro es obligatorio para todos los coches que circulan por la ciudad.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Insurance is compulsory for all cars driving in the city."
+        ],
+        "ru": [
+          "Страховка обязательна для всех машин, которые ездят по городу."
+        ]
+      }
+    },
+    {
+      "s": "Puedes quedarte en el país siempre que tengas todos los papeles en regla.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "You can stay in the country as long as all your papers are in order."
+        ],
+        "ru": [
+          "Ты можешь оставаться в стране, пока у тебя все документы в порядке."
+        ]
+      }
+    },
+    {
+      "s": "Aquí no se puede hacer ningún trámite sin que te pidan otro papel más.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "You can't do any paperwork here without them asking for one more document."
+        ],
+        "ru": [
+          "Здесь ничего не оформишь без того, чтобы у тебя не попросили ещё какую-нибудь бумажку."
+        ]
+      }
+    },
+    {
+      "s": "La ley obliga a los padres a llevar a sus hijos al colegio hasta los dieciséis años.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The law requires parents to send their children to school until they're sixteen."
+        ],
+        "ru": [
+          "По закону родители обязаны отдавать детей в школу до шестнадцати лет."
+        ]
+      }
+    },
+    {
+      "s": "Nadie puede entrar en tu casa sin permiso, a no ser que tenga una orden judicial.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Nobody can enter your home without permission unless they have a court order."
+        ],
+        "ru": [
+          "Никто не может войти в твой дом без разрешения, если только у него нет судебного ордера."
+        ]
+      }
+    },
+    {
+      "s": "Denunció a la empresa porque no le permitían coger las vacaciones que le correspondían.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "She reported the company because they wouldn't let her take the holiday she was entitled to."
+        ],
+        "ru": [
+          "Она пожаловалась на компанию в инспекцию: ей не давали положенный отпуск."
+        ]
+      }
+    },
+    {
+      "s": "Las normas están para cumplirlas, pero algunas no tienen ningún sentido.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Rules are there to be followed, but some of them make no sense at all."
+        ],
+        "ru": [
+          "Правила существуют, чтобы их соблюдать, но некоторые совершенно бессмысленны."
+        ]
+      }
+    },
+    {"s": "La nueva normativa entrará en vigor el primero de enero.", "tok": [], "r": "", "alt": [], "t": {"en": ["The new regulations will come into force on the first of January."], "ru": ["Новые правила вступят в силу первого января."]}},
+    {"s": "Me exigieron que adjuntara una copia del documento de identidad por duplicado.", "tok": [], "r": "", "alt": [], "t": {"en": ["They demanded that I attach a copy of my ID in duplicate."], "ru": ["От меня потребовали приложить копию удостоверения личности в двух экземплярах."]}},
+    {"s": "Nadie puede ser condenado sin pruebas: existe la presunción de inocencia.", "tok": [], "r": "", "alt": [], "t": {"en": ["Nobody can be convicted without evidence: there is a presumption of innocence."], "ru": ["Никого нельзя осудить без доказательств: действует презумпция невиновности."]}},
+    {"s": "Antes de firmar el contrato, lee bien la letra pequeña.", "tok": [], "r": "", "alt": [], "t": {"en": ["Before signing the contract, read the small print carefully."], "ru": ["Прежде чем подписать договор, внимательно прочитай мелкий шрифт."]}},
+    {"s": "El jurado tardó dos días en llegar a un veredicto.", "tok": [], "r": "", "alt": [], "t": {"en": ["The jury took two days to reach a verdict."], "ru": ["Присяжным понадобилось два дня, чтобы вынести вердикт."]}},
+    {"s": "Te dejarán entrar siempre que lleves la autorización firmada por tus padres.", "tok": [], "r": "", "alt": [], "t": {"en": ["They'll let you in as long as you bring the permission slip signed by your parents."], "ru": ["Тебя пустят, если у тебя будет разрешение, подписанное родителями."]}},
+    {"s": "Si no estás de acuerdo con la sanción, puedes recurrir en un plazo de quince días.", "tok": [], "r": "", "alt": [], "t": {"en": ["If you don't agree with the penalty, you can appeal within fifteen days."], "ru": ["Если ты не согласен с наказанием, можешь обжаловать его в течение пятнадцати дней."]}},
+    {"s": "El acusado tenía una coartada perfecta, así que lo absolvieron.", "tok": [], "r": "", "alt": [], "t": {"en": ["The defendant had a perfect alibi, so he was acquitted."], "ru": ["У обвиняемого было идеальное алиби, поэтому его оправдали."]}},
+    {"s": "Me multaron por exceso de velocidad: el radar me pilló a ciento cuarenta.", "tok": [], "r": "", "alt": [], "t": {"en": ["I was fined for speeding: the speed camera caught me doing a hundred and forty."], "ru": ["Меня оштрафовали за превышение скорости: камера засекла сто сорок."]}},
+    {"s": "No pienso firmar nada a menos que un notario lo revise antes.", "tok": [], "r": "", "alt": [], "t": {"en": ["I'm not signing anything unless a notary checks it first."], "ru": ["Я ничего не подпишу, пока это не проверит нотариус."]}},
+    {"s": "La víctima puso una denuncia en la comisaría esa misma noche.", "tok": [], "r": "", "alt": [], "t": {"en": ["The victim reported it at the police station that same night."], "ru": ["Пострадавшая подала заявление в полицию в тот же вечер."]}},
+    {"s": "Estás en tu derecho de pedir la hoja de reclamaciones si no te atienden bien.", "tok": [], "r": "", "alt": [], "t": {"en": ["You're within your rights to ask for the complaints form if you're not served properly."], "ru": ["Ты имеешь полное право потребовать книгу жалоб, если тебя плохо обслужили."]}},
+    {"s": "Los menores de edad no pueden viajar solos sin el consentimiento de sus padres.", "tok": [], "r": "", "alt": [], "t": {"en": ["Minors can't travel alone without their parents' consent."], "ru": ["Несовершеннолетние не могут путешествовать одни без согласия родителей."]}},
+    {"s": "Hecha la ley, hecha la trampa: siempre hay alguien que encuentra un vacío legal.", "tok": [], "r": "", "alt": [], "t": {"en": ["Every law has its loophole: there's always someone who finds a gap."], "ru": ["Закон что дышло: всегда найдётся кто-то, кто отыщет лазейку."]}},
+    {"s": "La gestoría se encarga de tramitar el permiso de trabajo para que no tengas que hacer cola.", "tok": [], "r": "", "alt": [], "t": {"en": ["The agency handles the work permit so that you don't have to queue."], "ru": ["Агентство оформит разрешение на работу, чтобы тебе не пришлось стоять в очередях."]}},
+    {"s": "El ladrón cumplió condena y salió en libertad condicional al cabo de tres años.", "tok": [], "r": "", "alt": [], "t": {"en": ["The thief served his sentence and was released on parole after three years."], "ru": ["Вор отбыл наказание и через три года вышел по условно-досрочному."]}},
+    {"s": "Es una injusticia que tantos casos de corrupción queden impunes.", "tok": [], "r": "", "alt": [], "t": {"en": ["It's an injustice that so many corruption cases go unpunished."], "ru": ["Несправедливо, что столько дел о коррупции остаются безнаказанными."]}},
+    {"s": "La empresa fue condenada a pagar daños y perjuicios a los vecinos.", "tok": [], "r": "", "alt": [], "t": {"en": ["The company was ordered to pay damages to the neighbours."], "ru": ["Компанию обязали возместить ущерб соседям."]}},
+    {"s": "Mi jefe no me permite que trabaje desde casa más de dos días a la semana.", "tok": [], "r": "", "alt": [], "t": {"en": ["My boss doesn't allow me to work from home more than two days a week."], "ru": ["Начальник не разрешает мне работать из дома больше двух дней в неделю."]}},
+    {"s": "Para empadronarte necesitas el contrato de alquiler y el pasaporte.", "tok": [], "r": "", "alt": [], "t": {"en": ["To register as a resident you need the rental contract and your passport."], "ru": ["Чтобы встать на учёт по месту жительства, нужен договор аренды и паспорт."]}},
+    {"s": "La Constitución garantiza la libertad de prensa y el derecho de reunión.", "tok": [], "r": "", "alt": [], "t": {"en": ["The Constitution guarantees freedom of the press and the right of assembly."], "ru": ["Конституция гарантирует свободу печати и право на собрания."]}},
+    {"s": "Aunque te hayan engañado, no puedes tomarte la justicia por tu mano.", "tok": [], "r": "", "alt": [], "t": {"en": ["Even if you've been cheated, you can't take the law into your own hands."], "ru": ["Даже если тебя обманули, вершить самосуд нельзя."]}},
+    {"s": "El fiscal pidió diez años de cárcel para los autores del atraco.", "tok": [], "r": "", "alt": [], "t": {"en": ["The prosecutor asked for ten years in prison for those behind the robbery."], "ru": ["Прокурор потребовал для грабителей десять лет тюрьмы."]}},
+    {"s": "Los vecinos nos obligaron a quitar la antena porque infringía la ordenanza municipal.", "tok": [], "r": "", "alt": [], "t": {"en": ["The neighbours made us remove the aerial because it broke the local by-law."], "ru": ["Соседи заставили нас снять антенну, потому что она нарушала муниципальное постановление."]}},
+    {"s": "Copiar un trabajo de internet sin citar la fuente es plagio y está sancionado.", "tok": [], "r": "", "alt": [], "t": {"en": ["Copying an essay from the internet without citing the source is plagiarism and is penalised."], "ru": ["Скопировать работу из интернета без ссылки на источник – это плагиат, и за него наказывают."]}},
+    {"s": "Con tanta burocracia, la administración tarda meses en responder a una solicitud.", "tok": [], "r": "", "alt": [], "t": {"en": ["With so much red tape, the authorities take months to answer an application."], "ru": ["Из-за бюрократии госорганы месяцами не отвечают на заявления."]}},
+    {"s": "Le pidieron al sospechoso que no saliera del país hasta el juicio.", "tok": [], "r": "", "alt": [], "t": {"en": ["The suspect was asked not to leave the country until the trial."], "ru": ["Подозреваемого попросили не покидать страну до суда."]}},
+    {"s": "Seguir las instrucciones al pie de la letra no siempre es lo más sensato.", "tok": [], "r": "", "alt": [], "t": {"en": ["Following the instructions to the letter isn't always the most sensible thing."], "ru": ["Следовать инструкциям буквально – не всегда самое разумное."]}},
+    {"s": "La piratería perjudica a los artistas, que viven de sus derechos de autor.", "tok": [], "r": "", "alt": [], "t": {"en": ["Piracy harms artists, who live off their royalties."], "ru": ["Пиратство вредит артистам, которые живут на авторские отчисления."]}},
+    {"s": "Si la ley sigue vigente, el ayuntamiento no puede prohibir la manifestación.", "tok": [], "r": "", "alt": [], "t": {"en": ["If the law is still in force, the council can't ban the demonstration."], "ru": ["Если закон всё ещё действует, мэрия не может запретить демонстрацию."]}},
+    {"s": "El testamento no era válido porque le faltaba la firma de un testigo.", "tok": [], "r": "", "alt": [], "t": {"en": ["The will wasn't valid because it was missing a witness's signature."], "ru": ["Завещание оказалось недействительным: на нём не хватало подписи свидетеля."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "A registered letter",
+      "ru": "Заказное письмо"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "Buenos días. Vengo a recoger una carta certificada. Aquí tengo el aviso.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Good morning. I've come to collect a registered letter. Here's the notice.",
+          "ru": "Здравствуйте. Я за заказным письмом. Вот извещение."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Muy bien. ¿Me deja su documento de identidad, por favor?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Fine. May I see your ID, please?",
+          "ru": "Хорошо. Ваше удостоверение личности, пожалуйста."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Vaya, me lo he dejado en casa. ¿Puedo enseñarle una foto en el móvil?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Oh no, I've left it at home. Can I show you a photo on my phone?",
+          "ru": "Ой, я его дома оставил. Можно показать фото в телефоне?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Lo siento, la norma no permite que entreguemos cartas certificadas sin el documento original.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I'm sorry, the rules don't allow us to hand over registered letters without the original document.",
+          "ru": "Извините, по правилам мы не выдаём заказные письма без оригинала документа."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Pero es urgente. Creo que es una multa y tengo poco tiempo para pagarla.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "But it's urgent. I think it's a fine and I don't have long to pay it.",
+          "ru": "Но это срочно. По-моему, там штраф, а заплатить его нужно быстро."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Entiendo. Puede volver esta tarde, a no ser que prefiera que venga otra persona.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I understand. You can come back this afternoon, unless you'd rather someone else came.",
+          "ru": "Понимаю. Можете вернуться после обеда – или, если хотите, пусть придёт кто-нибудь другой."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "¿Otra persona puede recogerla por mí?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Someone else can collect it for me?",
+          "ru": "А кто-то другой может забрать его за меня?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Sí, siempre que traiga una autorización firmada por usted y una copia de su documento.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Yes, as long as they bring an authorisation signed by you and a copy of your ID.",
+          "ru": "Да, если принесёт доверенность с вашей подписью и копию вашего документа."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Perfecto. Le diré a mi compañero de piso que venga.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Perfect. I'll ask my flatmate to come.",
+          "ru": "Отлично. Попрошу соседа по квартире зайти."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Tenga, este formulario es la autorización. Rellénelo bien para que no haya problemas.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Here, this form is the authorisation. Fill it in carefully so there aren't any problems.",
+          "ru": "Возьмите, вот бланк доверенности. Заполните его внимательно, чтобы не было проблем."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Muchas gracias. ¿Y hasta cuándo se queda aquí la carta?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Thank you. And how long will the letter stay here?",
+          "ru": "Большое спасибо. А сколько письмо будет здесь храниться?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Quince días. Después, la ley nos obliga a devolverla al remitente.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Fifteen days. After that, the law requires us to return it to the sender.",
+          "ru": "Пятнадцать дней. Потом по закону мы обязаны вернуть его отправителю."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Why can't the customer collect the letter?",
+          "ru": "Почему клиенту не отдают письмо?"
+        },
+        "opts": {
+          "en": [
+            "the post office is closing",
+            "the letter has already gone back",
+            "he doesn't have his original ID"
+          ],
+          "ru": [
+            "почта закрывается",
+            "письмо уже вернули",
+            "у него нет оригинала документа"
+          ]
+        },
+        "a": 2
+      },
+      {
+        "q": {
+          "en": "What must the flatmate bring?",
+          "ru": "Что должен принести сосед?"
+        },
+        "opts": {
+          "en": [
+            "a photo on his phone",
+            "a signed authorisation and a copy of the ID",
+            "money for the fine"
+          ],
+          "ru": [
+            "фото в телефоне",
+            "доверенность с подписью и копию документа",
+            "деньги на штраф"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "How long is the letter kept at the post office?",
+          "ru": "Сколько письмо хранится на почте?"
+        },
+        "opts": {
+          "en": [
+            "fifteen days",
+            "a week",
+            "a month"
+          ],
+          "ru": [
+            "пятнадцать дней",
+            "неделю",
+            "месяц"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "The red car", "ru": "Красная машина"},
+    "lines": [
+      {"who": "text", "s": "Un martes, Andrés recibió una carta con una multa de doscientos euros por exceso de velocidad.", "tok": [], "r": "", "t": {"en": "One Tuesday Andrés received a letter with a two-hundred-euro speeding fine.", "ru": "Однажды во вторник Андрес получил письмо со штрафом в двести евро за превышение скорости."}},
+      {"who": "text", "s": "Según el radar, su coche iba a ciento veinte por una calle del centro.", "tok": [], "r": "", "t": {"en": "According to the speed camera, his car had been doing a hundred and twenty along a street in the centre.", "ru": "Судя по камере, его машина ехала по улице в центре со скоростью сто двадцать."}},
+      {"who": "text", "s": "Andrés estaba seguro de que era un error, porque ese día su coche estaba en el taller.", "tok": [], "r": "", "t": {"en": "Andrés was sure it was a mistake, because that day his car was at the garage.", "ru": "Андрес был уверен, что это ошибка: в тот день машина стояла в мастерской."}},
+      {"who": "text", "s": "Decidió no pagar y presentar un recurso.", "tok": [], "r": "", "t": {"en": "He decided not to pay and to lodge an appeal.", "ru": "Он решил не платить и подать жалобу."}},
+      {"who": "text", "s": "Rellenó el impreso por duplicado, adjuntó la factura del taller y lo firmó.", "tok": [], "r": "", "t": {"en": "He filled in the form in duplicate, attached the garage invoice and signed it.", "ru": "Он заполнил бланк в двух экземплярах, приложил счёт из мастерской и подписал."}},
+      {"who": "text", "s": "En la oficina le dijeron que tenía derecho a ver la foto del radar.", "tok": [], "r": "", "t": {"en": "At the office they told him he had the right to see the camera photo.", "ru": "В отделе ему сказали, что он имеет право посмотреть снимок с камеры."}},
+      {"who": "text", "s": "Cuando la vio, Andrés lo entendió todo: el coche de la foto era rojo, y el suyo es blanco.", "tok": [], "r": "", "t": {"en": "When he saw it, Andrés understood everything: the car in the photo was red, and his is white.", "ru": "Увидев его, Андрес сразу всё понял: машина на фото была красная, а у него белая."}},
+      {"who": "text", "s": "Alguien había copiado sus números, y eso es un delito.", "tok": [], "r": "", "t": {"en": "Someone had copied his number plate, and that's a crime.", "ru": "Кто-то подделал его номера, а это уже преступление."}},
+      {"who": "text", "s": "Andrés puso una denuncia, y la policía empezó a buscar el coche rojo.", "tok": [], "r": "", "t": {"en": "Andrés reported it, and the police started looking for the red car.", "ru": "Андрес написал заявление, и полиция начала искать красную машину."}},
+      {"who": "text", "s": "Dos meses después le llegó otra carta: la multa estaba anulada.", "tok": [], "r": "", "t": {"en": "Two months later another letter came: the fine had been cancelled.", "ru": "Через два месяца пришло новое письмо: штраф отменили."}},
+      {"who": "text", "s": "Como dice su abuela, hecha la ley, hecha la trampa, pero la verdad siempre sale.", "tok": [], "r": "", "t": {"en": "As his grandmother says, every law has its loophole, but the truth always comes out.", "ru": "Как говорит его бабушка, закон что дышло, но правда всё равно выходит наружу."}}
+    ],
+    "questions": [
+      {"q": {"en": "Why was Andrés sure the fine was a mistake?", "ru": "Почему Андрес был уверен, что штраф – ошибка?"}, "opts": {"en": ["He never drives fast", "His car was at the garage that day", "He was abroad"], "ru": ["Он никогда не ездит быстро", "В тот день машина была в мастерской", "Он был за границей"]}, "a": 1},
+      {"q": {"en": "What did the photo show?", "ru": "Что было на снимке?"}, "opts": {"en": ["A red car", "A white car", "Nothing"], "ru": ["Красная машина", "Белая машина", "Ничего"]}, "a": 0}
+    ]
+  },
+  "sections": [
+    {"key": "u35s1", "words": ["la_ley", "la_norma", "el_reglamento", "la_normativa", "la_legislacion", "legislar", "la_regulacion", "la_constitucion", "el_codigo_penal", "el_derecho_penal", "entrar_en_vigor", "vigente", "derogar", "legal", "ilegal", "ilicito", "legalizar", "obligatorio", "prohibir", "la_prohibicion", "permitir", "cumplir", "el_deber", "saltarse_las_normas", "al_pie_de_la_letra", "conforme_a", "el_vacio_legal", "hecha_la_ley_hecha_la_trampa", "la_ordenanza_municipal"], "grammar": ["verbos_influencia"]},
+    {"key": "u35s2", "words": ["el_tribunal", "el_juzgado", "el_poder_judicial", "judicial", "el_proceso_judicial", "el_juicio", "llevar_a_juicio", "el_juez", "el_fiscal_la_fiscal", "el_acusado_la_acusada", "el_jurado", "las_pruebas", "la_coartada", "el_veredicto", "la_sentencia", "condenar", "la_condena", "absolver", "inocente", "culpable", "la_presuncion_de_inocencia", "demandar", "el_recurso", "recurrir", "la_orden_judicial", "los_danos_y_perjuicios", "indemnizar"], "grammar": []},
+    {"key": "u35s3", "words": ["el_delito", "el_crimen", "cometer_un_delito", "el_delincuente_la_delincuente", "la_delincuencia", "el_hurto", "el_atraco", "el_asesinato", "la_agresion", "el_soborno", "sobornar", "el_sospechoso_la_sospechosa", "detener", "denunciar", "poner_una_denuncia", "la_carcel", "el_preso_la_presa", "estar_entre_rejas", "cumplir_condena", "la_libertad_condicional", "salir_en_libertad", "la_multa", "la_sancion", "sancionar", "la_infraccion", "infringir", "el_codigo_de_circulacion", "el_limite_de_velocidad", "el_exceso_de_velocidad", "el_radar", "la_prueba_de_alcoholemia"], "grammar": []},
+    {"key": "u35s4", "words": ["el_derecho", "los_derechos_humanos", "el_ciudadano", "la_intimidad", "la_libertad_de_prensa", "el_derecho_de_reunion", "la_proteccion_de_menores", "el_menor_de_edad_la_menor_de_edad", "la_mayoria_de_edad", "la_custodia", "la_victima", "la_injusticia", "arbitrario", "impune", "la_impunidad", "tomarse_la_justicia_por_su_mano", "el_defensor_del_pueblo", "presentar_una_queja", "estar_en_su_derecho", "hacer_valer_sus_derechos", "la_propiedad_intelectual", "los_derechos_de_autor", "el_plagio", "la_pirateria", "el_consentimiento", "votar"], "grammar": []},
+    {"key": "u35s5", "words": ["el_tramite", "tramitar", "la_burocracia", "la_administracion", "la_gestoria", "el_formulario", "el_impreso", "rellenar", "firmar", "por_duplicado", "en_regla", "el_documento_de_identidad", "empadronarse", "el_registro_civil", "la_nacionalidad", "el_permiso", "el_permiso_de_trabajo", "la_licencia", "autorizar", "la_autorizacion", "el_notario_la_notaria", "la_escritura", "el_testamento", "la_letra_pequena", "incluso", "ciento", "responder", "doscientos", "renovar", "corresponder", "adjuntar", "pillar", "enganar", "la_instruccion", "el_artista_la_artista", "el_testigo"], "grammar": ["conjunciones_subjuntivo"]}
+  ]
+}

@@ -1,0 +1,978 @@
+{
+  "id": "u30",
+  "level": "B1",
+  "place": "museum",
+  "title": {
+    "en": "Stories, films and books",
+    "ru": "Истории, фильмы и книги"
+  },
+  "words": [
+    {"id": "storia", "w": "la storia", "r": "", "k": "", "g": "f", "t": {"en": ["story", "history"], "ru": ["история", "рассказ"]}, "pic": ""},
+    {"id": "romanzo", "w": "il romanzo", "r": "", "k": "", "g": "m", "t": {"en": ["novel"], "ru": ["роман"]}, "pic": "novel_book"},
+    {"id": "racconto", "w": "il racconto", "r": "", "k": "", "g": "m", "t": {"en": ["short story", "tale"], "ru": ["рассказ"]}, "pic": "book"},
+    {"id": "fiaba", "w": "la fiaba", "r": "", "k": "", "g": "f", "t": {"en": ["fairy tale"], "ru": ["сказка"]}, "pic": "fairy_tale_book"},
+    {"id": "fumetto", "w": "il fumetto", "r": "", "k": "", "g": "m", "t": {"en": ["comic", "comic book"], "ru": ["комикс"]}, "pic": "comic"},
+    {"id": "scrittore", "w": "lo scrittore", "r": "", "k": "", "g": "m", "t": {"en": ["writer", "author"], "ru": ["писатель"]}, "pic": ""},
+    {"id": "personaggio", "w": "il personaggio", "r": "", "k": "", "g": "m", "t": {"en": ["character"], "ru": ["персонаж", "герой"]}, "pic": ""},
+    {"id": "protagonista", "w": "il / la protagonista", "r": "", "k": "", "g": "", "t": {"en": ["main character", "protagonist"], "ru": ["главный герой", "главная героиня"]}, "pic": ""},
+    {"id": "trama", "w": "la trama", "r": "", "k": "", "g": "f", "t": {"en": ["plot"], "ru": ["сюжет"]}, "pic": ""},
+    {"id": "finale", "w": "il finale", "r": "", "k": "", "g": "m", "t": {"en": ["ending"], "ru": ["концовка", "финал"]}, "pic": ""},
+    {"id": "capitolo", "w": "il capitolo", "r": "", "k": "", "g": "m", "t": {"en": ["chapter"], "ru": ["глава"]}, "pic": ""},
+    {"id": "pagina", "w": "la pagina", "r": "", "k": "", "g": "f", "t": {"en": ["page"], "ru": ["страница"]}, "pic": ""},
+    {"id": "recensione", "w": "la recensione", "r": "", "k": "", "g": "f", "t": {"en": ["review"], "ru": ["рецензия", "отзыв"]}, "pic": ""},
+    {"id": "regista", "w": "il / la regista", "r": "", "k": "", "g": "", "t": {"en": ["film director"], "ru": ["режиссёр"]}, "pic": "film_director"},
+    {"id": "attore", "w": "l'attore", "r": "", "k": "", "g": "m", "t": {"en": ["actor"], "ru": ["актёр"]}, "pic": "actor", "f": ["l'attrice"]},
+    {"id": "scena", "w": "la scena", "r": "", "k": "", "g": "f", "t": {"en": ["scene"], "ru": ["сцена"]}, "pic": ""},
+    {"id": "tradurre", "w": "tradurre", "r": "", "k": "", "g": "", "t": {"en": ["to translate"], "ru": ["переводить"]}, "pic": ""},
+    {"id": "emozionante", "w": "emozionante", "r": "", "k": "", "g": "", "t": {"en": ["moving", "exciting"], "ru": ["трогательный", "захватывающий"]}, "pic": ""},
+    {"id": "noioso", "w": "noioso", "r": "", "k": "", "g": "", "t": {"en": ["boring"], "ru": ["скучный"]}, "pic": ""},
+    {"id": "c_era_una_volta", "w": "c'era una volta", "r": "", "k": "", "g": "", "t": {"en": ["once upon a time"], "ru": ["жил-был", "давным-давно"]}, "pic": ""},
+    {"id": "romanzo_giallo", "w": "il romanzo giallo", "r": "", "k": "", "g": "m", "t": {"en": ["detective novel", "crime novel"], "ru": ["детектив"]}, "pic": ""},
+    {"id": "thriller", "w": "il thriller", "r": "", "k": "", "g": "m", "t": {"en": ["thriller"], "ru": ["триллер"]}, "pic": ""},
+    {"id": "horror", "w": "l'horror", "r": "", "k": "", "g": "m", "t": {"en": ["horror film"], "ru": ["фильм ужасов", "хоррор"]}, "pic": "horror_film"},
+    {"id": "commedia", "w": "la commedia", "r": "", "k": "", "g": "f", "t": {"en": ["comedy"], "ru": ["комедия"]}, "pic": ""},
+    {"id": "dramma", "w": "il dramma", "r": "", "k": "", "g": "m", "t": {"en": ["drama"], "ru": ["драма"]}, "pic": ""},
+    {"id": "fantascienza", "w": "la fantascienza", "r": "", "k": "", "g": "f", "t": {"en": ["science fiction"], "ru": ["научная фантастика"]}, "pic": ""},
+    {"id": "fantasy", "w": "il fantasy", "r": "", "k": "", "g": "m", "t": {"en": ["fantasy"], "ru": ["фэнтези"]}, "pic": ""},
+    {"id": "romanzo_storico", "w": "il romanzo storico", "r": "", "k": "", "g": "m", "t": {"en": ["historical novel"], "ru": ["исторический роман"]}, "pic": ""},
+    {"id": "autobiografia", "w": "l'autobiografia", "r": "", "k": "", "g": "f", "t": {"en": ["autobiography"], "ru": ["автобиография"]}, "pic": ""},
+    {"id": "saga", "w": "la saga", "r": "", "k": "", "g": "f", "t": {"en": ["saga"], "ru": ["сага"]}, "pic": ""},
+    {"id": "sequel", "w": "il sequel", "r": "", "k": "", "g": "m", "t": {"en": ["sequel"], "ru": ["продолжение", "сиквел"]}, "pic": ""},
+    {"id": "copertina", "w": "la copertina", "r": "", "k": "", "g": "f", "t": {"en": ["cover"], "ru": ["обложка"]}, "pic": "book_cover"},
+    {"id": "lieto_fine", "w": "il lieto fine", "r": "", "k": "", "g": "m", "t": {"en": ["happy ending"], "ru": ["счастливый конец"]}, "pic": ""},
+    {"id": "finale_aperto", "w": "il finale aperto", "r": "", "k": "", "g": "m", "t": {"en": ["open ending"], "ru": ["открытый финал"]}, "pic": ""},
+    {"id": "cattivo", "w": "il cattivo", "r": "", "k": "", "g": "m", "t": {"en": ["villain", "bad guy"], "ru": ["злодей"]}, "pic": ""},
+    {"id": "eroina", "w": "l'eroina", "r": "", "k": "", "g": "f", "t": {"en": ["heroine"], "ru": ["героиня"]}, "pic": ""},
+    {"id": "voce_narrante", "w": "la voce narrante", "r": "", "k": "", "g": "f", "t": {"en": ["narrator's voice", "voice-over"], "ru": ["голос за кадром", "голос рассказчика"]}, "pic": ""},
+    {"id": "dialogo", "w": "il dialogo", "r": "", "k": "", "g": "m", "t": {"en": ["dialogue"], "ru": ["диалог"]}, "pic": ""},
+    {"id": "descrizione", "w": "la descrizione", "r": "", "k": "", "g": "f", "t": {"en": ["description"], "ru": ["описание"]}, "pic": ""},
+    {"id": "ritmo", "w": "il ritmo", "r": "", "k": "", "g": "m", "t": {"en": ["pace", "rhythm"], "ru": ["темп", "ритм"]}, "pic": ""},
+    {"id": "suspense", "w": "la suspense", "r": "", "k": "", "g": "f", "t": {"en": ["suspense"], "ru": ["напряжение", "саспенс"]}, "pic": ""},
+    {"id": "mistero", "w": "il mistero", "r": "", "k": "", "g": "m", "t": {"en": ["mystery"], "ru": ["тайна", "загадка"]}, "pic": ""},
+    {"id": "colpevole", "w": "il colpevole", "r": "", "k": "", "g": "m", "t": {"en": ["culprit"], "ru": ["виновный", "преступник"]}, "pic": ""},
+    {"id": "assassino", "w": "l'assassino", "r": "", "k": "", "g": "m", "t": {"en": ["murderer", "killer"], "ru": ["убийца"]}, "pic": ""},
+    {"id": "indagine", "w": "l'indagine", "r": "", "k": "", "g": "f", "t": {"en": ["investigation"], "ru": ["расследование"]}, "pic": ""},
+    {"id": "festival", "w": "il festival", "r": "", "k": "", "g": "m", "t": {"en": ["festival"], "ru": ["фестиваль"]}, "pic": "festival"},
+    {"id": "premio", "w": "il premio", "r": "", "k": "", "g": "m", "t": {"en": ["award", "prize"], "ru": ["премия", "награда"]}, "pic": ""},
+    {"id": "colonna_sonora", "w": "la colonna sonora", "r": "", "k": "", "g": "f", "t": {"en": ["soundtrack"], "ru": ["саундтрек", "музыка к фильму"]}, "pic": ""},
+    {"id": "effetti_speciali", "w": "gli effetti speciali", "r": "", "k": "", "g": "pl", "t": {"en": ["special effects"], "ru": ["спецэффекты"]}, "pic": ""},
+    {"id": "sottotitoli", "w": "i sottotitoli", "r": "", "k": "", "g": "pl", "t": {"en": ["subtitles"], "ru": ["субтитры"]}, "pic": ""},
+    {"id": "versione_originale", "w": "la versione originale", "r": "", "k": "", "g": "f", "t": {"en": ["original version"], "ru": ["оригинальная версия"]}, "pic": ""},
+    {"id": "doppiaggio", "w": "il doppiaggio", "r": "", "k": "", "g": "m", "t": {"en": ["dubbing"], "ru": ["дубляж"]}, "pic": ""},
+    {"id": "trilogia", "w": "la trilogia", "r": "", "k": "", "g": "f", "t": {"en": ["trilogy"], "ru": ["трилогия"]}, "pic": ""},
+    {"id": "cortometraggio", "w": "il cortometraggio", "r": "", "k": "", "g": "m", "t": {"en": ["short film"], "ru": ["короткометражный фильм", "короткометражка"]}, "pic": ""},
+    {"id": "documentario", "w": "il documentario", "r": "", "k": "", "g": "m", "t": {"en": ["documentary"], "ru": ["документальный фильм"]}, "pic": "documentary"},
+    {"id": "cartone_animato", "w": "il cartone animato", "r": "", "k": "", "g": "m", "t": {"en": ["cartoon", "animated film"], "ru": ["мультфильм"]}, "pic": "cartoon"},
+    {"id": "cast", "w": "il cast", "r": "", "k": "", "g": "m", "t": {"en": ["cast"], "ru": ["актёрский состав"]}, "pic": ""},
+    {"id": "sceneggiatore", "w": "lo sceneggiatore", "r": "", "k": "", "g": "m", "t": {"en": ["screenwriter"], "ru": ["сценарист"]}, "pic": ""},
+    {"id": "trailer", "w": "il trailer", "r": "", "k": "", "g": "m", "t": {"en": ["trailer"], "ru": ["трейлер"]}, "pic": ""},
+    {"id": "locandina", "w": "la locandina", "r": "", "k": "", "g": "f", "t": {"en": ["film poster", "playbill"], "ru": ["афиша"]}, "pic": "poster"},
+    {"id": "adattamento", "w": "l'adattamento", "r": "", "k": "", "g": "m", "t": {"en": ["adaptation"], "ru": ["экранизация", "адаптация"]}, "pic": "", "f": ["dell'adattamento"]},
+    {"id": "best_seller", "w": "il best seller", "r": "", "k": "", "g": "m", "t": {"en": ["bestseller"], "ru": ["бестселлер"]}, "pic": "book"},
+    {"id": "audiolibro", "w": "l'audiolibro", "r": "", "k": "", "g": "m", "t": {"en": ["audiobook"], "ru": ["аудиокнига"]}, "pic": "audiobook"},
+    {"id": "segnalibro", "w": "il segnalibro", "r": "", "k": "", "g": "m", "t": {"en": ["bookmark"], "ru": ["закладка"]}, "pic": "bookmark"},
+    {"id": "tascabile", "w": "il tascabile", "r": "", "k": "", "g": "m", "t": {"en": ["paperback"], "ru": ["книга в мягкой обложке", "покетбук"]}, "pic": "book"},
+    {"id": "gruppo_di_lettura", "w": "il gruppo di lettura", "r": "", "k": "", "g": "m", "t": {"en": ["book club"], "ru": ["книжный клуб"]}, "pic": ""},
+    {"id": "essere_ambientato", "w": "essere ambientato", "r": "", "k": "", "g": "", "t": {"en": ["to be set"], "ru": ["происходить (о действии)", "разворачиваться"]}, "pic": ""},
+    {"id": "girare_un_film", "w": "girare un film", "r": "", "k": "", "g": "", "t": {"en": ["to shoot a film"], "ru": ["снимать фильм"]}, "pic": "video_camera"},
+    {"id": "doppiare", "w": "doppiare", "r": "", "k": "", "g": "", "t": {"en": ["to dub"], "ru": ["дублировать"]}, "pic": ""},
+    {"id": "recitare", "w": "recitare", "r": "", "k": "", "g": "", "t": {"en": ["to act", "to recite"], "ru": ["играть (роль)", "декламировать"]}, "pic": ""},
+    {"id": "appassionarsi", "w": "appassionarsi", "r": "", "k": "", "g": "", "t": {"en": ["to get hooked", "to become passionate"], "ru": ["увлечься"]}, "pic": ""},
+    {"id": "divorare_un_libro", "w": "divorare un libro", "r": "", "k": "", "g": "", "t": {"en": ["to devour a book"], "ru": ["проглотить книгу"]}, "pic": ""},
+    {"id": "fare_spoiler", "w": "fare spoiler", "r": "", "k": "", "g": "", "t": {"en": ["to give away the ending", "to spoil"], "ru": ["спойлерить", "рассказать концовку"]}, "pic": ""},
+    {"id": "svelare", "w": "svelare", "r": "", "k": "", "g": "", "t": {"en": ["to reveal"], "ru": ["раскрыть"]}, "pic": ""},
+    {"id": "essere_tratto_da", "w": "essere tratto da", "r": "", "k": "", "g": "", "t": {"en": ["to be based on"], "ru": ["быть снятым по", "быть основанным на"]}, "pic": ""},
+    {"id": "sfogliare", "w": "sfogliare", "r": "", "k": "", "g": "", "t": {"en": ["to leaf through"], "ru": ["листать"]}, "pic": ""},
+    {"id": "prendere_in_prestito", "w": "prendere in prestito", "r": "", "k": "", "g": "", "t": {"en": ["to borrow"], "ru": ["взять почитать", "взять на время"]}, "pic": "borrow"},
+    {"id": "annoiare", "w": "annoiare", "r": "", "k": "", "g": "", "t": {"en": ["to bore"], "ru": ["утомлять", "наскучить"]}, "pic": ""},
+    {"id": "avvincente", "w": "avvincente", "r": "", "k": "", "g": "", "t": {"en": ["gripping"], "ru": ["захватывающий"]}, "pic": ""},
+    {"id": "coinvolgente", "w": "coinvolgente", "r": "", "k": "", "g": "", "t": {"en": ["engaging", "absorbing"], "ru": ["увлекательный"]}, "pic": ""},
+    {"id": "appassionante", "w": "appassionante", "r": "", "k": "", "g": "", "t": {"en": ["exciting", "thrilling"], "ru": ["увлекательный", "захватывающий"]}, "pic": ""},
+    {"id": "deludente", "w": "deludente", "r": "", "k": "", "g": "", "t": {"en": ["disappointing"], "ru": ["разочаровывающий"]}, "pic": ""},
+    {"id": "prevedibile", "w": "prevedibile", "r": "", "k": "", "g": "", "t": {"en": ["predictable"], "ru": ["предсказуемый"]}, "pic": ""},
+    {"id": "realistico", "w": "realistico", "r": "", "k": "", "g": "", "t": {"en": ["realistic"], "ru": ["реалистичный"]}, "pic": ""},
+    {"id": "spaventoso", "w": "spaventoso", "r": "", "k": "", "g": "", "t": {"en": ["scary", "frightening"], "ru": ["страшный", "жуткий"]}, "pic": ""},
+    {"id": "drammatico", "w": "drammatico", "r": "", "k": "", "g": "", "t": {"en": ["dramatic"], "ru": ["драматичный", "драматический"]}, "pic": ""},
+    {"id": "romantico", "w": "romantico", "r": "", "k": "", "g": "", "t": {"en": ["romantic"], "ru": ["романтический", "романтичный"]}, "pic": ""},
+    {"id": "nedito", "w": "inedito", "r": "", "k": "", "g": "", "t": {"en": ["unpublished", "never seen before"], "ru": ["неизданный", "невиданный"]}, "pic": ""},
+    {"id": "sopravvalutato", "w": "sopravvalutato", "r": "", "k": "", "g": "", "t": {"en": ["overrated"], "ru": ["переоценённый"]}, "pic": ""},
+    {"id": "vietato_ai_minori", "w": "vietato ai minori", "r": "", "k": "", "g": "", "t": {"en": ["adults only", "18-rated"], "ru": ["только для взрослых", "18+"]}, "pic": ""},
+    {"id": "tratto_da_una_storia_vera", "w": "tratto da una storia vera", "r": "", "k": "", "g": "", "t": {"en": ["based on a true story"], "ru": ["основанный на реальных событиях"]}, "pic": ""},
+    {"id": "e_vissero_felici_e_contenti", "w": "e vissero felici e contenti", "r": "", "k": "", "g": "", "t": {"en": ["and they lived happily ever after"], "ru": ["и жили они долго и счастливо"]}, "pic": ""},
+    {"id": "da_non_perdere", "w": "da non perdere", "r": "", "k": "", "g": "", "t": {"en": ["not to be missed", "must-see"], "ru": ["обязательно к просмотру", "нельзя пропустить"]}, "pic": ""},
+    {"id": "serie_a_puntate", "w": "la serie a puntate", "r": "", "k": "", "g": "f", "t": {"en": ["serialized story"], "ru": ["сериал", "многосерийная история"]}, "pic": ""},
+    {"id": "personaggio_principale", "w": "il personaggio principale", "r": "", "k": "", "g": "m", "t": {"en": ["main character"], "ru": ["главный герой"]}, "pic": ""},
+    {"id": "favola", "w": "la favola", "r": "", "k": "", "g": "f", "t": {"en": ["fable", "fairy tale"], "ru": ["басня", "сказка"]}, "pic": "fairy_tale_book"},
+    {"id": "romanzo_d_avventura", "w": "il romanzo d'avventura", "r": "", "k": "", "g": "m", "t": {"en": ["adventure novel"], "ru": ["приключенческий роман"]}, "pic": ""},
+    {"id": "romanzo_rosa", "w": "il romanzo rosa", "r": "", "k": "", "g": "m", "t": {"en": ["romance novel"], "ru": ["любовный роман"]}, "pic": ""},
+    {"id": "comparsa", "w": "la comparsa", "r": "", "k": "", "g": "f", "t": {"en": ["extra (in a film)"], "ru": ["статист", "массовка"]}, "pic": ""},
+    {"id": "doppiatore", "w": "il doppiatore", "r": "", "k": "", "g": "m", "t": {"en": ["voice actor", "dubbing actor"], "ru": ["актёр дубляжа"]}, "pic": ""},
+    {"id": "recitazione", "w": "la recitazione", "r": "", "k": "", "g": "f", "t": {"en": ["acting"], "ru": ["актёрская игра"]}, "pic": ""},
+    {"id": "set", "w": "il set", "r": "", "k": "", "g": "m", "t": {"en": ["film set"], "ru": ["съёмочная площадка"]}, "pic": ""},
+    {"id": "riprese", "w": "le riprese", "r": "", "k": "", "g": "pl", "t": {"en": ["filming", "shooting"], "ru": ["съёмки"]}, "pic": "camera"},
+    {"id": "sala_cinematografica", "w": "la sala cinematografica", "r": "", "k": "", "g": "f", "t": {"en": ["cinema hall", "movie theater"], "ru": ["кинозал"]}, "pic": ""},
+    {"id": "botteghino", "w": "il botteghino", "r": "", "k": "", "g": "m", "t": {"en": ["box office"], "ru": ["касса", "кассовые сборы"]}, "pic": ""},
+    {"id": "flop", "w": "il flop", "r": "", "k": "", "g": "m", "t": {"en": ["flop"], "ru": ["провал"]}, "pic": ""},
+    {"id": "remake", "w": "il remake", "r": "", "k": "", "g": "m", "t": {"en": ["remake"], "ru": ["ремейк"]}, "pic": ""},
+    {"id": "anteprima", "w": "l'anteprima", "r": "", "k": "", "g": "f", "t": {"en": ["preview", "sneak preview"], "ru": ["предпремьерный показ", "превью"]}, "pic": ""},
+    {"id": "intervallo", "w": "l'intervallo", "r": "", "k": "", "g": "m", "t": {"en": ["interval", "intermission"], "ru": ["антракт", "перерыв"]}, "pic": ""},
+    {"id": "incasso", "w": "l'incasso", "r": "", "k": "", "g": "m", "t": {"en": ["takings", "box-office receipts"], "ru": ["сборы", "выручка"]}, "pic": ""},
+    {"id": "genere", "w": "il genere", "r": "", "k": "", "g": "m", "t": {"en": ["gender"], "ru": ["гендер", "пол"]}, "pic": ""},
+    {"id": "immedesimarsi", "w": "immedesimarsi", "r": "", "k": "", "g": "", "t": {"en": ["to identify with", "to put oneself in someone's shoes"], "ru": ["сопереживать", "ставить себя на место"]}, "pic": ""},
+    {"id": "omicidio", "w": "l'omicidio", "r": "", "k": "", "g": "m", "t": {"en": ["murder", "homicide"], "ru": ["убийство"]}, "pic": ""},
+    {"id": "interpretare", "w": "interpretare", "r": "", "k": "", "g": "", "t": {"en": ["to interpret"], "ru": ["интерпретировать", "трактовать"]}, "pic": "", "f": ["interpreta"]},
+    {"id": "ndagare", "w": "indagare", "r": "", "k": "", "g": "", "t": {"en": ["to investigate"], "ru": ["расследовать", "вести следствие"]}, "pic": "", "f": ["indaga"]},
+    {"id": "positivo", "w": "positivo", "r": "", "k": "", "g": "", "t": {"en": ["positive"], "ru": ["положительный", "хороший"]}, "pic": "", "f": ["positiva"]},
+    {"id": "deprimere", "w": "deprimere", "r": "", "k": "", "g": "", "t": {"en": ["to depress", "to get (someone) down"], "ru": ["угнетать", "вгонять в тоску"]}, "pic": "", "f": ["deprimono"]},
+    {"id": "immaginare", "w": "immaginare", "r": "", "k": "", "g": "", "t": {"en": ["to imagine"], "ru": ["представлять", "воображать"]}, "pic": "", "f": ["immaginassimo", "immaginava"]},
+    {"id": "ricco", "w": "ricco", "r": "", "k": "", "g": "", "t": {"en": ["rich"], "ru": ["богатый"]}, "pic": "", "f": ["ricca", "ricchi"]},
+    {"id": "uguale", "w": "uguale", "r": "", "k": "", "g": "", "t": {"en": ["equal", "the same"], "ru": ["одинаковый", "такой же"]}, "pic": "", "f": ["uguali"]},
+    {"id": "affare_fatto", "w": "affare fatto", "r": "", "k": "", "g": "", "t": {"en": ["it's a deal!"], "ru": ["договорились!"]}, "pic": "", "f": ["affare"]},
+    {"id": "trecento", "w": "trecento", "r": "", "k": "", "g": "", "t": {"en": ["three hundred"], "ru": ["триста"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "passato_remoto",
+      "title": {
+        "en": "The storytelling past: passato remoto",
+        "ru": "Время для рассказов: passato remoto"
+      },
+      "note": {
+        "en": "The passato remoto is the past tense of novels, fairy tales and history books. In everyday speech most Italians use the passato prossimo, but you will meet the remoto on almost every page of a book, so learn to recognise it, especially the lui and loro forms. Regular endings: parlai, parlasti, parlò, parlammo, parlaste, parlarono; credei (credetti), credé (credette), crederono (credettero); partii, partì, partirono. Many common verbs are irregular: essere → fu, furono; avere → ebbe; fare → fece; dire → disse; vedere → vide; scrivere → scrisse; nascere → nacque.",
+        "ru": "Passato remoto – прошедшее время романов, сказок и учебников истории. В разговоре большинство итальянцев обходится passato prossimo, но в книгах remoto встречается почти на каждой странице, поэтому его нужно узнавать, особенно формы lui и loro. Правильные окончания: parlai, parlasti, parlò, parlammo, parlaste, parlarono; credei (credetti), credé (credette), crederono (credettero); partii, partì, partirono. Многие частые глаголы неправильные: essere → fu, furono; avere → ebbe; fare → fece; dire → disse; vedere → vide; scrivere → scrisse; nascere → nacque."
+      },
+      "table": [
+        [
+          "parlare",
+          "parlai, parlò, parlarono"
+        ],
+        [
+          "credere",
+          "credetti, credette, credettero"
+        ],
+        [
+          "partire",
+          "partii, partì, partirono"
+        ],
+        [
+          "essere",
+          "fui, fu, furono"
+        ],
+        [
+          "avere",
+          "ebbi, ebbe, ebbero"
+        ],
+        [
+          "fare / dire / vedere",
+          "fece, disse, vide"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Il principe vide la ragazza e se ne innamorò.",
+          "t": {
+            "en": "The prince saw the girl and fell in love with her.",
+            "ru": "Принц увидел девушку и влюбился в неё."
+          }
+        },
+        {
+          "s": "Lo scrittore nacque in un piccolo paese, ma visse sempre a Roma.",
+          "t": {
+            "en": "The writer was born in a small village but always lived in Rome.",
+            "ru": "Писатель родился в маленькой деревне, но всю жизнь прожил в Риме."
+          }
+        },
+        {
+          "s": "Quella notte nessuno dormì.",
+          "t": {
+            "en": "That night nobody slept.",
+            "ru": "В ту ночь никто не спал."
+          }
+        },
+        {
+          "s": "Il lupo disse: «Ti mangerò!» e la bambina scappò.",
+          "t": {
+            "en": "The wolf said, \"I'll eat you!\" and the little girl ran away.",
+            "ru": "Волк сказал: «Я тебя съем!» – и девочка убежала."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Il vecchio re ___ tre figli. (avere)",
+          "a": "ebbe",
+          "opts": [
+            "ebbe",
+            "avé",
+            "ebbero"
+          ],
+          "t": {
+            "en": "The old king had three sons.",
+            "ru": "У старого короля было три сына."
+          },
+          "why": {
+            "en": "avere → ebbe",
+            "ru": "avere → ebbe"
+          }
+        },
+        {
+          "s": "La principessa ___ la porta e uscì. (aprire)",
+          "a": "aprì",
+          "opts": [
+            "aprì",
+            "aprò",
+            "aprii"
+          ],
+          "t": {
+            "en": "The princess opened the door and went out.",
+            "ru": "Принцесса открыла дверь и вышла."
+          },
+          "why": {
+            "en": "-ire, lui → -ì",
+            "ru": "-ire, lui → -ì"
+          }
+        },
+        {
+          "s": "I due fratelli ___ per un lungo viaggio. (partire)",
+          "a": "partirono",
+          "opts": [
+            "partirono",
+            "partirano",
+            "partì"
+          ],
+          "t": {
+            "en": "The two brothers set off on a long journey.",
+            "ru": "Два брата отправились в долгое путешествие."
+          },
+          "why": {
+            "en": "-ire, loro → -irono",
+            "ru": "-ire, loro → -irono"
+          }
+        },
+        {
+          "s": "Quell'inverno ___ molto freddo. (fare)",
+          "a": "fece",
+          "opts": [
+            "fece",
+            "facé",
+            "fecero"
+          ],
+          "t": {
+            "en": "That winter it was very cold.",
+            "ru": "Той зимой стояли сильные морозы."
+          },
+          "why": {
+            "en": "fare → fece",
+            "ru": "fare → fece"
+          }
+        },
+        {
+          "s": "Lo scrittore ___ a Napoli e morì a Parigi. (nascere)",
+          "a": "nacque",
+          "opts": [
+            "nacque",
+            "nascò",
+            "nascette"
+          ],
+          "t": {
+            "en": "The writer was born in Naples and died in Paris.",
+            "ru": "Писатель родился в Неаполе, а умер в Париже."
+          },
+          "why": {
+            "en": "nascere → nacque",
+            "ru": "nascere → nacque"
+          }
+        },
+        {
+          "s": "Allora il lupo ___: «Chi sei?» (dire)",
+          "a": "disse",
+          "opts": [
+            "disse",
+            "dicé",
+            "dissi"
+          ],
+          "t": {
+            "en": "Then the wolf said, \"Who are you?\"",
+            "ru": "Тогда волк спросил: «Ты кто?»"
+          },
+          "why": {
+            "en": "dire → disse",
+            "ru": "dire → disse"
+          }
+        },
+        {
+          "s": "Da quel giorno noi ___ amici per sempre. (essere)",
+          "a": "fummo",
+          "opts": [
+            "fummo",
+            "fossimo",
+            "fumo"
+          ],
+          "t": {
+            "en": "From that day on we were friends for ever.",
+            "ru": "С того дня мы стали друзьями навсегда."
+          },
+          "why": {
+            "en": "essere, noi → fummo",
+            "ru": "essere, noi → fummo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "congiuntivo_passato",
+      "title": {
+        "en": "I hope you liked it: congiuntivo passato",
+        "ru": "Congiuntivo passato: надеюсь, тебе понравилось"
+      },
+      "note": {
+        "en": "When the main verb is in the present but the action after che is already past, use the congiuntivo passato: the present subjunctive of avere or essere + past participle. Penso che il film sia uscito l'anno scorso. Mi dispiace che tu non abbia letto il libro. Avere or essere and the agreement follow the same rules as in the passato prossimo: Spero che la storia ti sia piaciuta.",
+        "ru": "Если главный глагол в настоящем времени, а действие после che уже в прошлом, нужен congiuntivo passato: congiuntivo presente глаголов avere или essere + причастие. Penso che il film sia uscito l'anno scorso – «По-моему, фильм вышел в прошлом году». Mi dispiace che tu non abbia letto il libro – «Жаль, что ты не прочитал книгу». Выбор avere или essere и согласование – как в passato prossimo: Spero che la storia ti sia piaciuta – «Надеюсь, история тебе понравилась»."
+      },
+      "table": [
+        [
+          "io",
+          "abbia letto / sia andato(a)"
+        ],
+        [
+          "tu",
+          "abbia letto / sia andato(a)"
+        ],
+        [
+          "lui / lei",
+          "abbia letto / sia andato(a)"
+        ],
+        [
+          "noi",
+          "abbiamo letto / siamo andati(e)"
+        ],
+        [
+          "voi",
+          "abbiate letto / siate andati(e)"
+        ],
+        [
+          "loro",
+          "abbiano letto / siano andati(e)"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Credo che lo scrittore abbia scritto questo romanzo in un anno.",
+          "t": {
+            "en": "I think the writer wrote this novel in a year.",
+            "ru": "По-моему, писатель написал этот роман за год."
+          }
+        },
+        {
+          "s": "Sono contenta che il film ti sia piaciuto.",
+          "t": {
+            "en": "I'm glad you liked the film.",
+            "ru": "Я рада, что тебе понравился фильм."
+          }
+        },
+        {
+          "s": "Non penso che abbiano capito il finale.",
+          "t": {
+            "en": "I don't think they understood the ending.",
+            "ru": "Не думаю, что они поняли концовку."
+          }
+        },
+        {
+          "s": "È strano che non abbiate mai visto questo film.",
+          "t": {
+            "en": "It's strange you've never seen this film.",
+            "ru": "Странно, что вы ни разу не видели этот фильм."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Spero che il libro ti ___ piaciuto.",
+          "a": "sia",
+          "opts": [
+            "sia",
+            "abbia",
+            "è"
+          ],
+          "t": {
+            "en": "I hope you liked the book.",
+            "ru": "Надеюсь, книга тебе понравилась."
+          },
+          "why": {
+            "en": "piacere → essere: sia piaciuto",
+            "ru": "piacere спрягается с essere: sia piaciuto"
+          }
+        },
+        {
+          "s": "Penso che Marco ___ già visto il film.",
+          "a": "abbia",
+          "opts": [
+            "abbia",
+            "sia",
+            "ha"
+          ],
+          "t": {
+            "en": "I think Marco has already seen the film.",
+            "ru": "По-моему, Марко уже видел этот фильм."
+          },
+          "why": {
+            "en": "vedere → avere: abbia visto",
+            "ru": "vedere спрягается с avere: abbia visto"
+          }
+        },
+        {
+          "s": "Mi dispiace che voi non ___ venuti al cinema.",
+          "a": "siate",
+          "opts": [
+            "siate",
+            "abbiate",
+            "siete"
+          ],
+          "t": {
+            "en": "I'm sorry you didn't come to the cinema.",
+            "ru": "Жаль, что вы не пошли в кино."
+          },
+          "why": {
+            "en": "venire → essere; voi: siate",
+            "ru": "venire спрягается с essere; voi: siate"
+          }
+        },
+        {
+          "s": "Credo che lo scrittore ___ tradotto il libro da solo.",
+          "a": "abbia",
+          "opts": [
+            "abbia",
+            "sia",
+            "aveva"
+          ],
+          "t": {
+            "en": "I think the writer translated the book himself.",
+            "ru": "По-моему, писатель сам перевёл свою книгу."
+          },
+          "why": {
+            "en": "tradurre → avere: abbia tradotto",
+            "ru": "tradurre спрягается с avere: abbia tradotto"
+          }
+        },
+        {
+          "s": "Non sono sicuro che Anna ___ arrivata alla fine del libro.",
+          "a": "sia",
+          "opts": [
+            "sia",
+            "abbia",
+            "è"
+          ],
+          "t": {
+            "en": "I'm not sure Anna got to the end of the book.",
+            "ru": "Не уверен, что Анна дочитала книгу до конца."
+          },
+          "why": {
+            "en": "arrivare → essere: sia arrivata",
+            "ru": "arrivare спрягается с essere: sia arrivata"
+          }
+        },
+        {
+          "s": "È possibile che loro non ___ letto la recensione.",
+          "a": "abbiano",
+          "opts": [
+            "abbiano",
+            "siano",
+            "hanno"
+          ],
+          "t": {
+            "en": "They may not have read the review.",
+            "ru": "Возможно, они не читали рецензию."
+          },
+          "why": {
+            "en": "loro → abbiano letto",
+            "ru": "loro → abbiano letto"
+          }
+        },
+        {
+          "s": "Sembra che il regista ___ girato il film in un mese.",
+          "a": "abbia",
+          "opts": [
+            "abbia",
+            "sia",
+            "avrebbe"
+          ],
+          "t": {
+            "en": "It seems the director shot the film in a month.",
+            "ru": "Говорят, режиссёр снял фильм за месяц."
+          },
+          "why": {
+            "en": "girare (a film) → avere: abbia girato",
+            "ru": "girare (снимать фильм) → avere: abbia girato"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Che cosa stai leggendo in questo periodo?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "What are you reading at the moment?"
+        ],
+        "ru": [
+          "Что ты сейчас читаешь?"
+        ]
+      }
+    },
+    {
+      "s": "Ho appena finito un romanzo bellissimo.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I've just finished a wonderful novel."
+        ],
+        "ru": [
+          "Я только что дочитал прекрасный роман."
+        ]
+      }
+    },
+    {
+      "s": "La trama è semplice, ma i personaggi sono indimenticabili.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The plot is simple, but the characters are unforgettable."
+        ],
+        "ru": [
+          "Сюжет простой, зато персонажи незабываемые."
+        ]
+      }
+    },
+    {
+      "s": "Il finale del film mi ha fatto piangere.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The ending of the film made me cry."
+        ],
+        "ru": [
+          "От концовки фильма я расплакался."
+        ]
+      }
+    },
+    {
+      "s": "Preferisci vedere il film o leggere il libro?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Would you rather watch the film or read the book?"
+        ],
+        "ru": [
+          "Что тебе больше нравится – смотреть фильм или читать книгу?"
+        ]
+      }
+    },
+    {
+      "s": "Questo racconto è stato tradotto in venti lingue.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "This short story has been translated into twenty languages."
+        ],
+        "ru": [
+          "Этот рассказ перевели на двадцать языков."
+        ]
+      }
+    },
+    {
+      "s": "Il protagonista è un ragazzo che vive su un'isola.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The main character is a boy who lives on an island."
+        ],
+        "ru": [
+          "Главный герой – мальчик, который живёт на острове."
+        ]
+      }
+    },
+    {
+      "s": "Dopo il terzo capitolo il libro diventa noioso.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "After the third chapter the book gets boring."
+        ],
+        "ru": [
+          "После третьей главы книга становится скучной."
+        ]
+      }
+    },
+    {
+      "s": "Da bambino leggevo fumetti tutto il giorno.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "As a child I read comics all day long."
+        ],
+        "ru": [
+          "В детстве я целыми днями читал комиксы."
+        ]
+      }
+    },
+    {
+      "s": "La nonna mi raccontava sempre la stessa fiaba.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Grandma always told me the same fairy tale."
+        ],
+        "ru": [
+          "Бабушка всегда рассказывала мне одну и ту же сказку."
+        ]
+      }
+    },
+    {
+      "s": "Ho letto una recensione molto positiva di quel film.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I read a very positive review of that film."
+        ],
+        "ru": [
+          "Я читал очень хорошую рецензию на этот фильм."
+        ]
+      }
+    },
+    {
+      "s": "Il regista ha scelto un attore molto giovane.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The director chose a very young actor."
+        ],
+        "ru": [
+          "Режиссёр выбрал совсем молодого актёра."
+        ]
+      }
+    },
+    {
+      "s": "La scena più emozionante è alla fine del film.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The most moving scene is at the end of the film."
+        ],
+        "ru": [
+          "Самая трогательная сцена – в конце фильма."
+        ]
+      }
+    },
+    {
+      "s": "Vorrei scrivere un libro sulla storia della mia famiglia.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'd like to write a book about my family's history."
+        ],
+        "ru": [
+          "Мне хотелось бы написать книгу об истории моей семьи."
+        ]
+      }
+    },
+    {
+      "s": "Non raccontarmi il finale, non l'ho ancora visto!",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Don't tell me the ending, I haven't seen it yet!"
+        ],
+        "ru": [
+          "Не рассказывай концовку, я ещё не смотрел!"
+        ]
+      }
+    },
+    {
+      "s": "C'era una volta un piccolo paese in mezzo al bosco.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Once upon a time there was a little village in the middle of the woods."
+        ],
+        "ru": [
+          "Давным-давно посреди леса стояла маленькая деревня."
+        ]
+      }
+    },
+    {
+      "s": "Spero che il libro ti sia piaciuto quanto a me.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I hope you liked the book as much as I did."
+        ],
+        "ru": [
+          "Надеюсь, книга тебе понравилась так же, как мне."
+        ]
+      }
+    },
+    {"s": "Il mio genere preferito è il romanzo giallo.", "tok": [], "r": "", "alt": [], "t": {"en": ["My favourite genre is the detective novel."], "ru": ["Мой любимый жанр – детектив."]}},
+    {"s": "Il film è tratto da una storia vera.", "tok": [], "r": "", "alt": [], "t": {"en": ["The film is based on a true story."], "ru": ["Фильм основан на реальных событиях."]}},
+    {"s": "Il romanzo è ambientato a Napoli negli anni Cinquanta.", "tok": [], "r": "", "alt": [], "t": {"en": ["The novel is set in Naples in the fifties."], "ru": ["Действие романа происходит в Неаполе в пятидесятые годы."]}},
+    {"s": "Non farmi spoiler, non ho ancora visto l'ultima puntata!", "tok": [], "r": "", "alt": [], "t": {"en": ["Don't give anything away, I haven't seen the last episode yet!"], "ru": ["Не спойлери, я ещё не смотрел последнюю серию!"]}},
+    {"s": "Il colpo di scena finale mi ha lasciato a bocca aperta.", "tok": [], "r": "", "alt": [], "t": {"en": ["The final plot twist left me open-mouthed."], "ru": ["От финального поворота у меня отвисла челюсть."]}},
+    {"s": "Preferisco guardare i film in versione originale con i sottotitoli.", "tok": [], "r": "", "alt": [], "t": {"en": ["I prefer watching films in the original version with subtitles."], "ru": ["Я предпочитаю смотреть фильмы в оригинале с субтитрами."]}},
+    {"s": "In Italia quasi tutti i film stranieri sono doppiati.", "tok": [], "r": "", "alt": [], "t": {"en": ["In Italy almost all foreign films are dubbed."], "ru": ["В Италии почти все иностранные фильмы дублируют."]}},
+    {"s": "Era così avvincente che l'ho divorato in due giorni.", "tok": [], "r": "", "alt": [], "t": {"en": ["It was so gripping that I devoured it in two days."], "ru": ["Он был таким захватывающим, что я проглотил его за два дня."]}},
+    {"s": "La trama è un po' prevedibile, ma i personaggi sono ben costruiti.", "tok": [], "r": "", "alt": [], "t": {"en": ["The plot is a bit predictable, but the characters are well developed."], "ru": ["Сюжет немного предсказуемый, но персонажи хорошо прописаны."]}},
+    {"s": "L'attrice protagonista ha vinto un premio al festival di Venezia.", "tok": [], "r": "", "alt": [], "t": {"en": ["The leading actress won an award at the Venice festival."], "ru": ["Исполнительница главной роли получила премию на Венецианском фестивале."]}},
+    {"s": "Il libro è molto meglio dell'adattamento cinematografico.", "tok": [], "r": "", "alt": [], "t": {"en": ["The book is much better than the film adaptation."], "ru": ["Книга гораздо лучше экранизации."]}},
+    {"s": "È difficile non immedesimarsi nella protagonista.", "tok": [], "r": "", "alt": [], "t": {"en": ["It's hard not to identify with the heroine."], "ru": ["Трудно не сопереживать главной героине."]}},
+    {"s": "Nel film interpreta un poliziotto che indaga su un omicidio.", "tok": [], "r": "", "alt": [], "t": {"en": ["In the film he plays a police officer investigating a murder."], "ru": ["В фильме он играет полицейского, который расследует убийство."]}},
+    {"s": "Il cattivo è il personaggio più interessante della storia.", "tok": [], "r": "", "alt": [], "t": {"en": ["The villain is the most interesting character in the story."], "ru": ["Злодей – самый интересный персонаж в этой истории."]}},
+    {"s": "Ho preso in prestito tre libri in biblioteca.", "tok": [], "r": "", "alt": [], "t": {"en": ["I borrowed three books from the library."], "ru": ["Я взял в библиотеке три книги."]}},
+    {"s": "Mi piacciono i film con il lieto fine, quelli tristi mi deprimono.", "tok": [], "r": "", "alt": [], "t": {"en": ["I like films with a happy ending, sad ones depress me."], "ru": ["Я люблю фильмы со счастливым концом, грустные меня угнетают."]}},
+    {"s": "La colonna sonora di quel film è bellissima.", "tok": [], "r": "", "alt": [], "t": {"en": ["The soundtrack of that film is beautiful."], "ru": ["Музыка в этом фильме прекрасная."]}},
+    {"s": "Hanno girato il film in un piccolo paese della Puglia.", "tok": [], "r": "", "alt": [], "t": {"en": ["They shot the film in a small village in Puglia."], "ru": ["Фильм снимали в маленькой деревне в Апулии."]}},
+    {"s": "Secondo me quel regista è un po' sopravvalutato.", "tok": [], "r": "", "alt": [], "t": {"en": ["In my opinion that director is a bit overrated."], "ru": ["По-моему, этого режиссёра немного переоценивают."]}},
+    {"s": "Nel mio gruppo di lettura leggiamo un romanzo al mese.", "tok": [], "r": "", "alt": [], "t": {"en": ["In my book club we read one novel a month."], "ru": ["В нашем книжном клубе мы читаем по роману в месяц."]}},
+    {"s": "Quando guido ascolto un audiolibro invece della radio.", "tok": [], "r": "", "alt": [], "t": {"en": ["When I drive I listen to an audiobook instead of the radio."], "ru": ["Когда я за рулём, я слушаю аудиокнигу вместо радио."]}},
+    {"s": "Il finale aperto lascia al lettore la libertà di immaginare.", "tok": [], "r": "", "alt": [], "t": {"en": ["The open ending leaves the reader free to imagine."], "ru": ["Открытый финал оставляет читателю простор для воображения."]}},
+    {"s": "È un film da non perdere, te lo consiglio.", "tok": [], "r": "", "alt": [], "t": {"en": ["It's a must-see film, I recommend it."], "ru": ["Этот фильм нельзя пропустить, советую."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "At the cinema exhibition",
+      "ru": "На выставке о кино"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Ti è piaciuta la mostra sul cinema?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Did you enjoy the cinema exhibition?",
+          "ru": "Тебе понравилась выставка о кино?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Moltissimo! Non sapevo che quel film fosse tratto da un romanzo.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Very much! I didn't know that film was based on a novel.",
+          "ru": "Очень! Я не знал, что тот фильм снят по роману."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Sì, lo scrittore lo scrisse più di cinquant'anni fa.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Yes, the writer wrote it more than fifty years ago.",
+          "ru": "Да, писатель написал его больше пятидесяти лет назад."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "L'hai letto? È meglio il libro o il film?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Have you read it? Which is better, the book or the film?",
+          "ru": "Ты его читала? Что лучше – книга или фильм?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Secondo me il libro. La trama è più ricca e i personaggi più veri.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "The book, I think. The plot is richer and the characters more real.",
+          "ru": "По-моему, книга. Сюжет богаче, а герои живее."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Però il film ha delle scene bellissime.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "But the film has some beautiful scenes.",
+          "ru": "Зато в фильме есть потрясающие сцены."
+        }
+      },
+      {
+        "who": "local",
+        "s": "È vero, il regista ha fatto un ottimo lavoro. E gli attori sono bravissimi.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "True, the director did a great job. And the actors are excellent.",
+          "ru": "Это правда, режиссёр отлично поработал. И актёры замечательные."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Il finale del libro è uguale a quello del film?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Is the book's ending the same as the film's?",
+          "ru": "А в книге такая же концовка, как в фильме?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "No, è diverso! Ma non te lo racconto.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "No, it's different! But I'm not telling you.",
+          "ru": "Нет, другая! Но я тебе не расскажу."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Dai, dimmelo!",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Oh, come on, tell me!",
+          "ru": "Ну скажи!"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Assolutamente no. Te lo presto, così lo leggi tu.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Absolutely not. I'll lend it to you, so you can read it yourself.",
+          "ru": "Ни за что. Я дам тебе книгу – прочитаешь сам."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Affare fatto! Spero solo che non sia troppo lungo.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Deal! I just hope it isn't too long.",
+          "ru": "Договорились! Надеюсь только, что она не слишком длинная."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Trecento pagine. In una settimana ce la fai!",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Three hundred pages. You can do it in a week!",
+          "ru": "Триста страниц. За неделю осилишь!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Which does she think is better?",
+          "ru": "Что, по её мнению, лучше?"
+        },
+        "opts": {
+          "en": [
+            "the book",
+            "the film",
+            "both are the same"
+          ],
+          "ru": [
+            "книга",
+            "фильм",
+            "они одинаковые"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "How will he find out the ending?",
+          "ru": "Как он узнает концовку?"
+        },
+        "opts": {
+          "en": [
+            "she'll lend him the book",
+            "he'll watch the film again",
+            "he'll read a review"
+          ],
+          "ru": [
+            "она даст ему почитать книгу",
+            "он пересмотрит фильм",
+            "он прочитает рецензию"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "The reading group", "ru": "Книжный клуб"},
+    "lines": [
+      {"who": "text", "s": "Ogni mese il nostro gruppo di lettura sceglie un romanzo giallo.", "tok": [], "r": "", "t": {"en": "Every month our reading group picks a detective novel.", "ru": "Каждый месяц наш книжный клуб выбирает детектив."}},
+      {"who": "text", "s": "Questo mese abbiamo letto un thriller ambientato in un piccolo paese di montagna.", "tok": [], "r": "", "t": {"en": "This month we read a thriller set in a small mountain village.", "ru": "В этом месяце мы читали триллер, действие которого происходит в горной деревушке."}},
+      {"who": "text", "s": "La trama era avvincente: un omicidio, tanti personaggi e un'indagine piena di mistero.", "tok": [], "r": "", "t": {"en": "The plot was gripping: a murder, lots of characters and an investigation full of mystery.", "ru": "Сюжет захватывал: убийство, куча персонажей и загадочное расследование."}},
+      {"who": "text", "s": "Il nostro amico Paolo, però, ha un brutto vizio: legge sempre il finale per primo.", "tok": [], "r": "", "t": {"en": "Our friend Paolo, however, has a bad habit: he always reads the ending first.", "ru": "Но у нашего друга Паоло есть дурная привычка: он всегда сначала читает концовку."}},
+      {"who": "text", "s": "Alla riunione ha detto subito chi era il colpevole e tutti si sono arrabbiati.", "tok": [], "r": "", "t": {"en": "At the meeting he said straight away who the culprit was, and everyone got angry.", "ru": "На встрече он сразу выдал, кто преступник, и все разозлились."}},
+      {"who": "text", "s": "«Basta fare spoiler!», ha urlato Giulia.", "tok": [], "r": "", "t": {"en": "\"Stop the spoilers!\" Giulia shouted.", "ru": "«Хватит спойлерить!» – закричала Джулия."}},
+      {"who": "text", "s": "Ma Paolo ha riso: «Avete letto bene l'ultimo capitolo?»", "tok": [], "r": "", "t": {"en": "But Paolo laughed: \"Did you read the last chapter carefully?\"", "ru": "Но Паоло засмеялся: «А вы внимательно читали последнюю главу?»"}},
+      {"who": "text", "s": "Il libro aveva un finale aperto: forse il colpevole era un altro.", "tok": [], "r": "", "t": {"en": "The book had an open ending: maybe the culprit was someone else.", "ru": "У книги был открытый финал: возможно, преступником был кто-то другой."}},
+      {"who": "text", "s": "Abbiamo parlato per tre ore, e alla fine ognuno aveva un colpevole diverso.", "tok": [], "r": "", "t": {"en": "We talked for three hours, and in the end everyone had a different culprit.", "ru": "Мы проговорили три часа, и в итоге у каждого оказался свой преступник."}},
+      {"who": "text", "s": "È stata la serata più divertente del nostro gruppo.", "tok": [], "r": "", "t": {"en": "It was the most fun evening our group has ever had.", "ru": "Это был самый весёлый вечер в истории нашего клуба."}}
+    ],
+    "questions": [
+      {"q": {"en": "What is Paolo's bad habit?", "ru": "Какая дурная привычка у Паоло?"}, "opts": {"en": ["He never finishes books", "He reads the ending first", "He is always late"], "ru": ["Никогда не дочитывает книги", "Сначала читает концовку", "Всегда опаздывает"]}, "a": 1},
+      {"q": {"en": "Why didn't Paolo's spoiler matter in the end?", "ru": "Почему спойлер Паоло в итоге ничего не испортил?"}, "opts": {"en": ["The book had an open ending", "Nobody heard him", "He was lying"], "ru": ["У книги был открытый финал", "Его никто не услышал", "Он соврал"]}, "a": 0}
+    ]
+  },
+  "sections": [
+    {"key": "u30s1", "words": ["regista", "attore", "recitare", "recitazione", "scena", "girare_un_film", "riprese", "set", "cast", "comparsa", "sceneggiatore", "doppiaggio", "doppiare", "doppiatore", "sottotitoli", "versione_originale", "colonna_sonora", "effetti_speciali", "trailer", "locandina", "anteprima", "sala_cinematografica", "intervallo", "remake", "sequel", "cortometraggio", "documentario", "cartone_animato", "horror", "commedia", "thriller"], "grammar": []},
+    {"key": "u30s2", "words": ["romanzo", "racconto", "scrittore", "tradurre", "capitolo", "pagina", "copertina", "tascabile", "segnalibro", "audiolibro", "best_seller", "nedito", "sfogliare", "prendere_in_prestito", "gruppo_di_lettura", "divorare_un_libro", "romanzo_giallo", "romanzo_storico", "romanzo_d_avventura", "romanzo_rosa", "fantascienza", "fantasy", "autobiografia", "saga", "trilogia", "fumetto", "omicidio", "interpretare", "ndagare"], "grammar": []},
+    {"key": "u30s3", "words": ["storia", "c_era_una_volta", "e_vissero_felici_e_contenti", "fiaba", "favola", "trama", "finale", "lieto_fine", "finale_aperto", "voce_narrante", "dialogo", "descrizione", "ritmo", "suspense", "essere_ambientato", "essere_tratto_da", "tratto_da_una_storia_vera", "adattamento", "serie_a_puntate", "svelare", "fare_spoiler"], "grammar": ["passato_remoto"]},
+    {"key": "u30s4", "words": ["personaggio", "personaggio_principale", "protagonista", "eroina", "cattivo", "colpevole", "assassino", "indagine", "mistero", "realistico", "romantico", "drammatico", "spaventoso"], "grammar": []},
+    {"key": "u30s5", "words": ["recensione", "emozionante", "noioso", "annoiare", "avvincente", "coinvolgente", "appassionante", "appassionarsi", "deludente", "prevedibile", "sopravvalutato", "vietato_ai_minori", "da_non_perdere", "dramma", "festival", "premio", "botteghino", "incasso", "flop", "genere", "immedesimarsi", "positivo", "deprimere", "immaginare", "ricco", "uguale", "affare_fatto", "trecento"], "grammar": ["congiuntivo_passato"]}
+  ]
+}

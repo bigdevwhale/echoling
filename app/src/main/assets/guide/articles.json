@@ -1,0 +1,1168 @@
+{
+  "articles": [
+    {
+      "id": "spacing",
+      "topic": "memory",
+      "level": "",
+      "min": 3,
+      "title": {
+        "ru": "Кривая забывания: почему слова возвращаются",
+        "en": "The forgetting curve: why words come back"
+      },
+      "lead": {
+        "ru": "Выученное слово начинает таять в тот же вечер. Хорошая новость: забывание можно замедлить, и для этого не нужно сидеть часами.",
+        "en": "A word you learn starts to fade the same evening. The good news: forgetting can be slowed down, and it doesn't take hours of study."
+      },
+      "body": {
+        "ru": [
+          "Больше ста лет назад немецкий психолог Герман Эббингауз учил наизусть бессмысленные слоги и проверял, сколько из них помнит через час, через день, через неделю. Получилась кривая, которую теперь называют кривой забывания: сначала память теряет много и быстро, потом всё медленнее. Опыт с тех пор повторяли много раз, и общий вывод держится: без повторения большая часть нового уходит за первые дни.",
+          "## Что происходит при повторении",
+          "Самое интересное у Эббингауза – не само забывание, а то, что случается потом. Каждый раз, когда ты вспоминаешь слово, оно забывается медленнее, чем в прошлый раз. Первое повторение нужно скоро, второе можно отложить подольше, третье – ещё дальше. Так и получаются растущие промежутки: день, три дня, неделя, месяц.",
+          "Лучше всего повторять, когда слово уже немного подзабылось, но ещё вспоминается с усилием. Слишком рано – трата времени, ты и так помнишь. Слишком поздно – учишь заново.",
+          "## Как это устроено в «Словечках»",
+          "Приложение считает для каждой карточки, когда её пора показать снова. Для этого используется алгоритм FSRS: он смотрит, как ты отвечал раньше, и подбирает срок так, чтобы ты успел чуть-чуть забыть, но не до конца. Если ответил легко, промежуток вырастет сильнее. Если ошибся, слово вернётся быстро.",
+          "Поэтому слова, которые ты знаешь давно, появляются редко, а свежие и трудные – часто. Ничего не надо планировать самому.",
+          "> Короткое повторение каждый день сильнее, чем длинное раз в неделю: память держится на частоте, а не на количестве минут.",
+          "## Почему не раз в неделю",
+          "Если повторять всё одним большим заходом в воскресенье, часть слов к этому дню уже успеет забыться, а другую часть ты повторишь раньше, чем нужно. К тому же час подряд карточек утомляет, и последние ответы даются на автомате. Десять минут в день попадают в нужный момент гораздо чаще.",
+          "## Что делать на практике",
+          "- Загляни в плитку «Повторение» в «Практике». Если там написано «пора», лучше разобрать это сегодня, чем копить.",
+          "- Если карточек накопилось много, не пугайся: разбирай понемногу, по одному заходу в день. Срочное приложение покажет первым.",
+          "- Нет времени на урок – открой «Две минуты». Пять карточек лучше, чем ни одной.",
+          "- Не подглядывай и не отвечай «знаю», если сомневаешься. Честный ответ помогает алгоритму выбрать правильный срок."
+        ],
+        "en": [
+          "More than a hundred years ago the German psychologist Hermann Ebbinghaus memorised nonsense syllables and checked how many he still knew after an hour, a day, a week. The result was what we now call the forgetting curve: memory loses a lot quickly at first, then less and less. The experiment has been repeated many times since, and the general finding holds: without review, most new material is gone within the first few days.",
+          "## What review does",
+          "The most interesting part of Ebbinghaus's work is not the forgetting itself but what comes after. Each time you recall a word, it fades more slowly than the time before. The first review has to come soon, the second can wait longer, the third longer still. That is where growing intervals come from: a day, three days, a week, a month.",
+          "The best moment to review is when a word has slipped a little but can still be recalled with some effort. Too early wastes time, because you remember it anyway. Too late means learning it again.",
+          "## How Echoling handles it",
+          "For every card the app works out when it should come back. It uses an algorithm called FSRS, which looks at how you answered before and picks a date when you will have forgotten a little, but not everything. An easy answer pushes the next review further away. A mistake brings the word back soon.",
+          "So words you have known for a long time appear rarely, while fresh and difficult ones appear often. You don't have to plan anything yourself.",
+          "> A short review every day beats a long one once a week: memory runs on frequency, not on minutes.",
+          "## Why not once a week",
+          "If you review everything in one big Sunday session, some words will already be forgotten by then, and others you will review before they need it. An hour of cards in a row is also tiring, and the last answers become automatic. Ten minutes a day lands at the right moment far more often.",
+          "## In practice",
+          "- Check the «Review» tile in «Practice». If it says something is due, it is better to clear it today than to let it pile up.",
+          "- If many cards have piled up, don't panic: work through them a little at a time, one session a day. The most urgent come first.",
+          "- No time for a lesson? Open «Two minutes». Five cards are better than none.",
+          "- Don't peek, and don't answer «I know it» when you're unsure. An honest answer helps the algorithm pick the right date."
+        ]
+      },
+      "try": {
+        "ru": "Открой «Повторение» и разбери всё, что сегодня пора повторить. Если карточек больше двадцати, сделай двадцать и остановись.",
+        "en": "Open «Review» and clear what is due today. If there are more than twenty cards, do twenty and stop."
+      }
+    },
+    {
+      "id": "recall",
+      "topic": "memory",
+      "level": "",
+      "min": 3,
+      "title": {
+        "ru": "Вспомнить, а не перечитать",
+        "en": "Recall, don't reread"
+      },
+      "lead": {
+        "ru": "Перечитывать приятно и спокойно, но запоминается от этого мало. Вспоминать труднее – и именно поэтому работает.",
+        "en": "Rereading feels pleasant and safe, but little of it sticks. Recalling is harder, and that is exactly why it works."
+      },
+      "body": {
+        "ru": [
+          "Когда мы перечитываем список слов, нам кажется, что мы их знаем: всё узнаётся, всё понятно. Но узнавать и вспоминать – разные вещи. На улице слово никто не подскажет, его придётся достать из памяти самому.",
+          "## Эффект тестирования",
+          "Психологи давно заметили простую вещь: попытка вспомнить укрепляет память сильнее, чем повторное чтение того же материала. Это называют эффектом тестирования, и он один из самых надёжных в исследованиях памяти. Важно, что работает именно усилие. Даже неудачная попытка, после которой ты видишь правильный ответ, помогает больше, чем спокойный взгляд на готовое.",
+          "Отсюда неприятный, но полезный вывод: учёба, которая кажется лёгкой, часто даёт меньше, чем та, где приходится напрягаться.",
+          "## Сначала угадай, потом смотри",
+          "Хорошая привычка – делать ставку до того, как увидишь ответ.",
+          "- Видишь карточку – скажи перевод про себя или вслух, и только потом переворачивай.",
+          "- Встретил незнакомое слово в тексте – попробуй догадаться по смыслу, а потом проверь в словаре.",
+          "- Перед диалогом в уроке подумай, как бы ты сам сказал первую фразу.",
+          "- После урока закрой его и вспомни три новых слова, не заглядывая.",
+          "Если угадал – отлично. Если нет – правильный ответ ляжет в память крепче, потому что ты успел его ждать.",
+          "> Каждый раз, когда ты достаёшь слово из памяти сам, ты прокладываешь к нему дорожку. Когда смотришь на готовый ответ, дорожки не остаётся.",
+          "## Как это выглядит в приложении",
+          "Почти все упражнения в «Словечках» построены на вспоминании: перевести, собрать фразу, выбрать на слух, сказать вслух. Карточки в «Повторении» сначала показывают вопрос, а ответ прячут. Не торопись открывать его: дай себе две-три секунды подумать.",
+          "Ошибки не стоит бояться. Слово, на котором ты споткнулся, попадёт в плитку «Ошибки» и вернётся скоро. Это не наказание, а самое полезное место для тренировки: там лежит то, что ещё не держится.",
+          "## Чего избегать",
+          "- Перечитывать конспект урока вместо того, чтобы проверить себя.",
+          "- Нажимать «знаю», не вспомнив слово целиком.",
+          "- Сразу лезть в словарь, не дав себе даже секунды на догадку."
+        ],
+        "en": [
+          "When we reread a list of words, it feels as if we know them: everything is familiar, everything makes sense. But recognising and recalling are different things. Out in the street nobody will prompt you; you will have to pull the word out of memory yourself.",
+          "## The testing effect",
+          "Psychologists noticed long ago that trying to remember strengthens memory more than reading the same material again. This is called the testing effect, and it is one of the most reliable findings in memory research. What matters is the effort. Even a failed attempt, followed by the right answer, helps more than calmly looking at the answer from the start.",
+          "That leads to an uncomfortable but useful conclusion: study that feels easy often gives less than study where you have to strain a little.",
+          "## Guess first, then look",
+          "A good habit is to place a bet before you see the answer.",
+          "- When a card appears, say the translation to yourself or aloud, and only then turn it over.",
+          "- When you meet an unknown word in a text, try to guess it from the context, then check the dictionary.",
+          "- Before a dialog in a lesson, think how you would say the first line yourself.",
+          "- After a lesson, close it and recall three new words without looking.",
+          "If you guessed right, good. If not, the right answer will stick better, because you were already waiting for it.",
+          "> Every time you pull a word out of memory yourself, you wear a path to it. Looking at a ready answer leaves no path.",
+          "## How it looks in the app",
+          "Almost every exercise in Echoling is built on recall: translate, build a sentence, pick by ear, say it aloud. Cards in «Review» show the question first and hide the answer. Don't rush to reveal it: give yourself two or three seconds to think.",
+          "Don't be afraid of mistakes. A word you stumbled on goes to the «Mistakes» tile and comes back soon. That is not a punishment but the most useful place to train: it holds exactly what hasn't settled yet.",
+          "## What to avoid",
+          "- Rereading lesson notes instead of testing yourself.",
+          "- Tapping «I know it» without recalling the whole word.",
+          "- Reaching for the dictionary without giving yourself even a second to guess."
+        ]
+      },
+      "try": {
+        "ru": "Вспомни пять слов, которые ты учил на этой неделе, не открывая приложение. Запиши их, а потом проверь в «Повторении».",
+        "en": "Recall five words you learned this week without opening the app. Write them down, then check them in «Review»."
+      }
+    },
+    {
+      "id": "hooks",
+      "topic": "memory",
+      "level": "",
+      "min": 3,
+      "title": {
+        "ru": "Зацепки: как привязать трудное слово",
+        "en": "Hooks: how to tie down a hard word"
+      },
+      "lead": {
+        "ru": "Некоторые слова отскакивают, сколько их ни повторяй. Для таких есть старый приём – придумать к слову яркую картинку или связать его с чем-то своим.",
+        "en": "Some words bounce off no matter how often you review them. For those there is an old trick: give the word a vivid picture or tie it to something of your own."
+      },
+      "body": {
+        "ru": [
+          "Мнемоника звучит как что-то сложное, но суть простая: новое легче удержать, если зацепить его за то, что уже есть в голове. Память любит образы, истории и всё, что касается нас самих. Сухую пару «слово – перевод» запомнить труднее, чем смешную сцену.",
+          "## Метод ключевого слова",
+          "Самый известный приём для иностранных слов устроен в два шага. Сначала найди в звучании нового слова что-то похожее на знакомое слово родного языка. Потом придумай картинку, где это знакомое слово встречается со значением нового.",
+          "Например, испанское «caballo» (лошадь) немного похоже на «кобыла» – тут и придумывать почти нечего. Итальянское «cane» (собака) звучит почти как «канат»: представь пса, который тащит в зубах огромный корабельный канат. Чем нелепее и подробнее картинка, тем лучше она держится.",
+          "## Своя жизнь – лучшая зацепка",
+          "Ещё сильнее работают связи с собственным опытом. Не «яблоко – manzana», а «manzana – яблоко, которое бабушка резала дольками на даче». Слово, связанное с твоим воспоминанием, человеком или местом, перестаёт быть чужим.",
+          "- Свяжи слово с конкретным человеком, местом или случаем.",
+          "- Представь сцену с цветом, звуком, запахом.",
+          "- Придумай короткую фразу о себе с этим словом.",
+          "> Хорошая зацепка – твоя собственная. Чужие ассоциации забываются, свои остаются.",
+          "## Когда это помогает, а когда нет",
+          "Зацепки хороши для отдельных упрямых слов: конкретных существительных, странных на слух, похожих друг на друга. Для каждого слова подряд придумывать картинку не нужно – это долго, и большинство слов отлично запоминаются и так, через повторение и встречи в текстах.",
+          "Помни ещё, что зацепка – это костыль на первое время. Цель в том, чтобы со временем слово вспоминалось сразу, без обходной дороги. Обычно так и бывает: через несколько повторений картинка отпадает сама.",
+          "С грамматикой и абстрактными словами мнемоника работает хуже. Там полезнее примеры и живые фразы.",
+          "## Как это сделать в «Словечках»",
+          "Если слово снова и снова попадает в «Ошибки», открой его карточку и напиши свою зацепку. Пара слов достаточно: «кобыла», «пёс с канатом», «бабушкин сад». Когда слово вернётся на повторении, приложение покажет рядом твою зацепку."
+        ],
+        "en": [
+          "Mnemonics sounds like something complicated, but the idea is simple: new things are easier to hold if you hook them onto something already in your head. Memory likes images, stories and anything that concerns us personally. A dry pair of «word – translation» is harder to remember than a funny scene.",
+          "## The keyword method",
+          "The best known trick for foreign words has two steps. First, find something in the sound of the new word that resembles a word you already know. Then make up a picture in which that familiar word meets the meaning of the new one.",
+          "For example, the Spanish «caballo» (horse) has a «cab» in it: picture a horse squeezed into the back of a taxi. The Italian «cane» (dog) looks just like the English «cane»: picture a dog proudly limping along with a walking stick. The sillier and more detailed the picture, the better it holds.",
+          "## Your own life is the best hook",
+          "Links to your own experience work even better. Not «apple – manzana», but «manzana – the apple my grandmother used to slice at the summer house». A word tied to your memory, a person or a place stops being foreign.",
+          "- Link the word to a specific person, place or event.",
+          "- Imagine a scene with colour, sound and smell.",
+          "- Make up a short sentence about yourself with the word.",
+          "> A good hook is your own. Other people's associations fade; yours stay.",
+          "## When it helps and when it doesn't",
+          "Hooks are good for individual stubborn words: concrete nouns, words that sound strange, words that look like each other. There is no need to invent a picture for every word: it takes time, and most words stick perfectly well through review and meeting them in texts.",
+          "Remember too that a hook is a crutch for the early days. The goal is for the word to come straight away, without the detour. That is usually what happens: after a few reviews the picture falls away on its own.",
+          "Mnemonics work less well for grammar and abstract words. There, examples and real sentences help more.",
+          "## How to do it in Echoling",
+          "If a word keeps landing in «Mistakes», open its card and write your own hook. A couple of words is enough: «horse in a cab», «dog with a stick», «grandma's garden». When the word comes back in review, the app will show your hook next to it."
+        ]
+      },
+      "try": {
+        "ru": "Найди в «Ошибках» одно слово, которое ты путаешь чаще других, и напиши к нему зацепку на карточке – картинку или случай из своей жизни.",
+        "en": "Find the one word in «Mistakes» you mix up most often and write a hook on its card: a picture or something from your own life."
+      }
+    },
+    {
+      "id": "context",
+      "topic": "memory",
+      "level": "",
+      "min": 3,
+      "title": {
+        "ru": "Слова живут во фразах",
+        "en": "Words live in phrases"
+      },
+      "lead": {
+        "ru": "Знать перевод слова – ещё не значит уметь им пользоваться. Слова приходят в язык не поодиночке, а с привычными соседями.",
+        "en": "Knowing a word's translation isn't the same as being able to use it. Words come into a language not alone but with their usual neighbours."
+      },
+      "body": {
+        "ru": [
+          "По-русски мы «принимаем решение», а по-английски его «делают»: make a decision. По-испански решение «берут»: tomar una decisión. Если учить слово «решение» отдельно, ты знаешь его перевод, но всё равно скажешь неправильно. Такие устойчивые пары лингвисты называют коллокациями, и их в любом языке тысячи.",
+          "## Учи куски, а не кирпичики",
+          "Носители языка говорят быстро не потому, что быстро собирают фразы из слов. Большую часть они достают из памяти готовыми кусками: «как дела», «не за что», «по-моему», «я бы с удовольствием». Если ты учишь такие куски целиком, речь сразу звучит естественнее, а грамматика входит незаметно, вместе с ними.",
+          "- Вместо «погода» запомни «какая сегодня погода?».",
+          "- Вместо глагола в начальной форме – короткую фразу, где он уже работает.",
+          "- Обращай внимание, с каким предлогом и падежом слово ходит.",
+          "> Слово, которое ты встретил в живой фразе, запоминается вместе с местом, где ему положено стоять.",
+          "## Охота за предложениями",
+          "Есть простая привычка: когда в сериале, книге или песне попадается фраза, которая тебе понравилась или пригодилась бы, сохрани её целиком. Не слово, а всё предложение, лучше с ситуацией, где оно прозвучало. Это иногда называют добычей предложений.",
+          "Пара правил, чтобы это не превратилось в бесконечный список:",
+          "- Бери фразы, где новое только одно, а остальное уже понятно.",
+          "- Бери то, что ты сам мог бы сказать в своей жизни.",
+          "- Не больше трёх-пяти фраз за раз, иначе их некогда будет повторять.",
+          "## Как это сделать в «Словечках»",
+          "В уроках новые слова почти всегда показываются в предложениях и диалогах – читай их, а не только сам перевод. Понравившуюся фразу из жизни можно добавить в колоду «Мои слова»: выдели текст в любом приложении и нажми «Поделиться», а потом выбери «Словечки». Фраза попадёт в повторение, как и обычные слова.",
+          "Если хочешь пополнять колоду с компьютера, сохраняй фразы в таблицу и импортируй её как CSV в разделе «Свои колоды».",
+          "## Маленькая проверка",
+          "Возьми слово, которое ты знаешь давно, и попробуй вспомнить три фразы с ним. Если ни одной не приходит в голову, значит, ты знаешь перевод, но ещё не знаешь слово. Это нормально, просто следующий шаг – встретить его в контексте."
+        ],
+        "en": [
+          "In English you «make» a decision, in Spanish you «take» one: tomar una decisión. In German you «meet» one: eine Entscheidung treffen. If you learn the word «decision» on its own, you know its translation but will still say it wrong. Linguists call such fixed pairs collocations, and every language has thousands of them.",
+          "## Learn chunks, not bricks",
+          "Native speakers don't talk fast because they assemble sentences quickly out of words. Most of what they say comes out of memory in ready-made chunks: «how's it going», «no worries», «I think so», «I'd love to». If you learn such chunks whole, your speech sounds natural right away, and grammar comes in quietly along with them.",
+          "- Instead of «weather», remember «what's the weather like today?».",
+          "- Instead of a bare verb, learn a short phrase where it is already doing its job.",
+          "- Notice which preposition and case a word travels with.",
+          "> A word you met in a real sentence is remembered together with the place where it belongs.",
+          "## Hunting for sentences",
+          "Here is a simple habit: when a series, a book or a song gives you a sentence you like or could use, save it whole. Not the word, the whole sentence, ideally with the situation where you heard it. This is sometimes called sentence mining.",
+          "A couple of rules to stop it from turning into an endless list:",
+          "- Pick sentences where only one thing is new and the rest is already clear.",
+          "- Pick things you could say yourself in your own life.",
+          "- No more than three to five sentences at a time, or there will be no time to review them.",
+          "## How to do it in Echoling",
+          "In lessons, new words are almost always shown in sentences and dialogs: read those, not just the translation. A sentence you liked out in the world can go into the «My words» deck: select the text in any app, tap «Share» and choose Echoling. The sentence then enters review like any other word.",
+          "If you prefer to collect them on a computer, keep them in a table and import it as CSV under «Own decks».",
+          "## A small check",
+          "Take a word you have known for a long time and try to recall three sentences with it. If none comes to mind, you know the translation but don't yet know the word. That's normal; the next step is simply to meet it in context."
+        ]
+      },
+      "try": {
+        "ru": "Выпиши сегодня одну целую фразу из того, что ты читаешь или смотришь на изучаемом языке, и добавь её в «Мои слова» через «Поделиться».",
+        "en": "Copy out one whole sentence today from something you read or watch in your language, and add it to «My words» with «Share»."
+      }
+    },
+    {
+      "id": "sleep",
+      "topic": "memory",
+      "level": "",
+      "min": 3,
+      "title": {
+        "ru": "Сон, перерывы и короткие заходы",
+        "en": "Sleep, breaks and short sessions"
+      },
+      "lead": {
+        "ru": "Учёба не заканчивается, когда ты закрываешь урок. Многое в памяти складывается потом – в перерывах и ночью.",
+        "en": "Learning doesn't stop when you close a lesson. A lot of it settles afterwards, in the breaks and at night."
+      },
+      "body": {
+        "ru": [
+          "Учёные, которые изучают память, сходятся в одном: сон для неё не пауза, а рабочее время. Во время сна мозг перебирает то, что было днём, и часть свежего укрепляется. Это называют консолидацией памяти. Подробности ещё исследуют, но сам факт давно надёжен: после хорошего сна выученное держится лучше, чем после бессонной ночи.",
+          "## Повторение перед сном",
+          "Отсюда простой приём: короткое повторение незадолго до сна. Не новый большой урок, а пять-десять минут того, что ты уже начал учить. Утром проверь себя: многие замечают, что слова, которые вечером путались, утром вспоминаются легче.",
+          "- Повторяй вечером, но не в последнюю минуту перед тем, как закрыть глаза, если экран мешает тебе уснуть.",
+          "- Не учи вечером много нового: лучше закрепить то, что было днём.",
+          "- Утром – короткая проверка, хотя бы «Две минуты».",
+          "## Почему недосып мешает",
+          "Уставший мозг хуже запоминает. Если выбирать между лишним часом учёбы ночью и лишним часом сна, сон почти всегда выгоднее. Язык – долгая дорога, и выигрывает тот, кто идёт ровно, а не тот, кто бежит через силу.",
+          "> Лучше несколько коротких заходов в течение дня и нормальный сон, чем один длинный марафон до полуночи.",
+          "## Перерывы работают",
+          "Внимание держится недолго. После двадцати-тридцати минут подряд ответы становятся механическими, а ошибки – случайными. Короткий перерыв возвращает свежесть, а заодно даёт памяти немного времени разложить новое.",
+          "Удобнее всего разбить занятия на кусочки:",
+          "- урок утром за кофе;",
+          "- пять карточек в транспорте или в очереди;",
+          "- немного слушания на прогулке;",
+          "- повторение вечером.",
+          "Каждый заход короткий, но вместе они дают больше, чем один длинный. И каждый раз, возвращаясь к словам после перерыва, ты заново их вспоминаешь – а вспоминание, как мы знаем, само по себе тренирует память.",
+          "## Как это сделать в «Словечках»",
+          "Урок в приложении рассчитан на несколько минут – это не случайно. Пройди один утром, а вечером открой «Повторение» или «Две минуты». Огонёк недели зажигается за пять дней занятий из семи, и для него вполне хватит таких коротких заходов.",
+          "## Без фанатизма",
+          "Если ты устал, лучше сделать совсем чуть-чуть или пропустить вечер. Один пропуск ничего не ломает. Ломает только привычка заниматься через силу, после которой учёба начинает раздражать."
+        ],
+        "en": [
+          "People who study memory agree on one thing: sleep is not a pause for memory but working time. During sleep the brain goes over what happened in the day, and some of the fresh material gets stronger. This is called memory consolidation. The details are still being studied, but the basic fact is long established: after a good night's sleep, what you learned holds better than after a sleepless one.",
+          "## Review before bed",
+          "Hence a simple trick: a short review not long before sleep. Not a big new lesson, but five or ten minutes of what you have already started to learn. In the morning, test yourself: many people notice that words they mixed up in the evening come more easily the next day.",
+          "- Review in the evening, but not in the last minute before you close your eyes if screens keep you awake.",
+          "- Don't learn a lot of new material at night; it is better to settle what you met during the day.",
+          "- In the morning, a quick check, even just «Two minutes».",
+          "## Why short sleep gets in the way",
+          "A tired brain remembers worse. If you have to choose between an extra hour of study late at night and an extra hour of sleep, sleep almost always wins. A language is a long road, and the one who walks steadily gets further than the one who runs on empty.",
+          "> A few short sessions through the day and a proper night's sleep beat one long marathon until midnight.",
+          "## Breaks work",
+          "Attention doesn't last long. After twenty or thirty minutes in a row, answers become mechanical and mistakes random. A short break brings back freshness and gives memory a little time to sort the new material.",
+          "It is easiest to split your study into pieces:",
+          "- a lesson in the morning over coffee;",
+          "- five cards on the bus or in a queue;",
+          "- some listening on a walk;",
+          "- review in the evening.",
+          "Each session is short, but together they give more than one long one. And each time you come back to the words after a break you recall them again, and recalling, as we know, trains memory in itself.",
+          "## How to do it in Echoling",
+          "A lesson in the app takes a few minutes, and that is on purpose. Do one in the morning, then open «Review» or «Two minutes» in the evening. The week's flame needs five days of study out of seven, and short sessions like these are plenty for it.",
+          "## No heroics",
+          "If you're tired, do very little or skip the evening. One missed evening breaks nothing. What breaks things is the habit of studying through exhaustion, after which learning starts to feel like a chore."
+        ]
+      },
+      "try": {
+        "ru": "Сегодня вечером, за час до сна, повтори пять-десять минут уже знакомых слов, а утром проверь себя «Двумя минутами».",
+        "en": "Tonight, an hour before bed, review five to ten minutes of words you already know, and check yourself with «Two minutes» in the morning."
+      }
+    },
+    {
+      "id": "input",
+      "topic": "input",
+      "level": "",
+      "min": 3,
+      "title": {
+        "ru": "Понятный ввод: много языка, чуть выше твоего уровня",
+        "en": "Comprehensible input: lots of language, just above your level"
+      },
+      "lead": {
+        "ru": "Уроки дают основу, но язык растёт от встречи с ним. Чем больше ты слушаешь и читаешь понятного, тем больше в голове остаётся само.",
+        "en": "Lessons give you a base, but a language grows from meeting it. The more understandable listening and reading you do, the more stays in your head by itself."
+      },
+      "body": {
+        "ru": [
+          "Лингвист Стивен Крашен в конце семидесятых предложил идею, которая с тех пор сильно повлияла на преподавание языков. Он считал, что язык усваивается прежде всего тогда, когда мы понимаем сообщения на нём – слушаем и читаем то, что нам почти полностью понятно, с небольшой долей нового. Это назвали гипотезой понятного ввода.",
+          "Слово «гипотеза» тут важно. Крашена много критиковали: многие исследователи считают, что одного ввода мало, а говорение, письмо и разбор грамматики тоже нужны. Но с главным согласны почти все: без большого количества живого языка далеко не уйдёшь.",
+          "## Что значит «понятный»",
+          "Понятный – не значит лёгкий до скуки. Это текст или запись, где ты понимаешь общий смысл и большую часть слов, а несколько незнакомых угадываются по ситуации. Если ты понимаешь меньше половины, это шум: мозг устаёт, а запоминается почти ничего. Если понятно всё до последнего слова, ты отдыхаешь, но мало растёшь.",
+          "> Ищи материал, где ты понимаешь почти всё, но иногда чуть-чуть напрягаешься. Это и есть зона роста.",
+          "## Где его взять",
+          "- Для начинающих: детские книжки и мультфильмы, которые ты уже знаешь на родном языке, адаптированные книги для изучающих, подкасты с медленной речью.",
+          "- Дальше: сериалы с субтитрами, блоги на интересные тебе темы, книги, которые ты уже читал в переводе.",
+          "- Всегда: то, что тебе по-настоящему интересно. Скучный правильный материал проигрывает интересному чуть более трудному.",
+          "## Количество важнее идеальности",
+          "Один разобранный до запятой текст полезен, но десять прочитанных для удовольствия дают больше. Слово, встреченное в разных местах двадцать раз, запоминается без всяких карточек, вместе с тем, как его на самом деле используют.",
+          "Не жди, пока «будешь готов». Даже после первых уроков можно слушать простые вещи и радоваться знакомым словам.",
+          "## Как это сочетается с «Словечками»",
+          "Уроки и повторение дают тебе слова и грамматику, а понятный ввод даёт им жизнь. Одно без другого работает хуже: слова из карточек без встреч в живом языке остаются сухими, а слушание без основы долго остаётся шумом.",
+          "В «Практике» есть раздел «Вне приложения» с советами под твой уровень: что посмотреть, послушать, почитать. Каждый день там новый совет. А за настоящие дела на языке – посмотрел серию, прочитал главу – можно получить марку в «Паспорт»."
+        ],
+        "en": [
+          "In the late seventies the linguist Stephen Krashen put forward an idea that has shaped language teaching ever since. He argued that we acquire a language mainly when we understand messages in it: when we listen to and read things we understand almost completely, with a small share of something new. This became known as the comprehensible input hypothesis.",
+          "The word «hypothesis» matters here. Krashen has been criticised a lot: many researchers think input alone isn't enough, and that speaking, writing and attention to grammar are needed too. But nearly everyone agrees on the main point: without a large amount of real language you won't get far.",
+          "## What «comprehensible» means",
+          "Comprehensible doesn't mean boringly easy. It means a text or recording where you get the general meaning and most of the words, and the few unknown ones can be guessed from the situation. If you understand less than half, it is noise: your brain gets tired and very little sticks. If you understand every last word, you're resting, but not growing much.",
+          "> Look for material where you understand almost everything but sometimes have to strain a little. That is where you grow.",
+          "## Where to find it",
+          "- For beginners: children's books and cartoons you already know in your own language, graded readers for learners, podcasts with slow speech.",
+          "- Later: series with subtitles, blogs on topics you care about, books you have already read in translation.",
+          "- Always: things that genuinely interest you. A dull, correct resource loses to an interesting one that is a bit harder.",
+          "## Quantity over perfection",
+          "One text taken apart down to the last comma is useful, but ten read for pleasure give more. A word you meet twenty times in different places sticks without any flashcards, together with the way people really use it.",
+          "Don't wait until you feel «ready». Even after the first lessons you can listen to simple things and enjoy the words you recognise.",
+          "## How it fits with Echoling",
+          "Lessons and review give you words and grammar; comprehensible input brings them to life. Each works worse alone: words from cards that you never meet in real language stay dry, and listening without a base stays noise for a long time.",
+          "In «Practice» there is an «Outside the app» section with tips for your level: what to watch, listen to and read. There is a new tip every day. And real things done in the language, such as watching an episode or reading a chapter, can earn a stamp in your «Passport»."
+        ]
+      },
+      "try": {
+        "ru": "Найди сегодня одну короткую запись или текст на изучаемом языке, где ты понимаешь больше половины, и послушай или прочитай его до конца, не останавливаясь на каждом слове.",
+        "en": "Find one short recording or text in your language today where you understand more than half, and listen to it or read it to the end without stopping at every word."
+      }
+    },
+    {
+      "id": "series",
+      "topic": "input",
+      "level": "A2",
+      "min": 3,
+      "title": {
+        "ru": "Как смотреть сериалы с пользой",
+        "en": "How to watch series and actually learn"
+      },
+      "lead": {
+        "ru": "Сериал на изучаемом языке – один из самых приятных способов учиться. Но смотреть его можно так, что язык почти не прибавится. Вот как этого избежать.",
+        "en": "A series in the language you're learning is one of the most pleasant ways to study. But you can watch it in a way that adds almost nothing. Here is how to avoid that."
+      },
+      "body": {
+        "ru": [
+          "Сериал хорош тем, что даёт живую речь в ситуации: ты видишь, кто говорит, кому, с каким лицом. Слова приходят вместе с интонацией и жестом, а персонажи повторяют одни и те же выражения из серии в серию. Но если включить сериал с родными субтитрами и просто следить за сюжетом, глаза будут читать перевод, а уши отдыхать.",
+          "## Субтитры по уровню",
+          "Нет одного правильного ответа, есть то, что подходит сейчас.",
+          "- Начало пути (A1–A2): родные субтитры допустимы, но выбирай то, что уже видел. Знакомый сюжет освобождает внимание для языка. Можно пересматривать любимые мультфильмы в озвучке на изучаемом языке.",
+          "- Средний уровень (A2–B1): субтитры на изучаемом языке. Ты слышишь и одновременно видишь, как пишется, и начинаешь различать слова в потоке.",
+          "- Дальше (B1–B2): сначала с субтитрами на языке, потом пробуй без них. Если теряешь нить, включай на трудный кусок и снова выключай.",
+          "## Одна серия много раз",
+          "Это самый недооценённый приём. Вместо того чтобы смотреть десять новых серий, посмотри одну три-четыре раза:",
+          "- первый раз – для удовольствия и сюжета, с удобными субтитрами;",
+          "- второй – с субтитрами на языке, останавливаясь на интересных фразах;",
+          "- третий – без субтитров, проверить, сколько теперь понимаешь.",
+          "С каждым разом понятного становится больше, и это очень приятное чувство. А фразы, которые ты слышал четыре раза, остаются в голове надолго.",
+          "> Лучше одна серия, понятая до конца, чем целый сезон, просмотренный глазами по родным субтитрам.",
+          "## Что выбирать",
+          "- Сериалы о повседневной жизни: семья, работа, друзья. Там язык, который пригодится.",
+          "- Не слишком быстрые и без большого количества жаргона – детективы и комедии о быте обычно легче, чем исторические драмы и фантастика.",
+          "- Короткие серии по двадцать минут удобнее часовых.",
+          "- То, что тебе интересно. Если скучно, не мучай себя: найди другое.",
+          "## Маленькие приёмы",
+          "- Остановись, когда персонаж говорит что-то полезное, и повтори фразу вслух. Это уже почти «Тень».",
+          "- Выпиши одну-две фразы за серию и добавь их в «Мои слова».",
+          "- Смотри короткими кусками, если целая серия утомляет.",
+          "## Как это связано с «Словечками»",
+          "Посмотрел серию на изучаемом языке – отметь это в «Паспорте», там есть марки за настоящие дела на языке. В разделе «Вне приложения» встречаются советы, что посмотреть на твоём уровне."
+        ],
+        "en": [
+          "A series is good because it gives you real speech in a situation: you see who is talking, to whom and with what face. Words come with intonation and gesture, and characters repeat the same expressions from episode to episode. But if you switch on a series with subtitles in your own language and just follow the plot, your eyes read the translation while your ears take a rest.",
+          "## Subtitles by level",
+          "There is no single right answer, only what suits you now.",
+          "- Early days (A1–A2): subtitles in your own language are fine, but pick something you have already seen. A familiar plot frees your attention for the language. You can rewatch favourite cartoons dubbed into the language you're learning.",
+          "- Middle (A2–B1): subtitles in the target language. You hear and see the spelling at the same time and start to pick words out of the stream.",
+          "- Further on (B1–B2): first with target-language subtitles, then try without. If you lose the thread, turn them on for the hard bit and off again.",
+          "## One episode many times",
+          "This is the most underrated trick. Instead of watching ten new episodes, watch one three or four times:",
+          "- first for pleasure and the plot, with whatever subtitles are comfortable;",
+          "- second with target-language subtitles, pausing on interesting lines;",
+          "- third with no subtitles, to see how much you understand now.",
+          "Each time more becomes clear, and that is a very pleasant feeling. Lines you have heard four times stay with you for a long time.",
+          "> One episode understood to the end beats a whole season watched through subtitles in your own language.",
+          "## What to choose",
+          "- Series about everyday life: family, work, friends. That is the language you will need.",
+          "- Not too fast and without much slang. Crime and comedies about daily life are usually easier than historical dramas and science fiction.",
+          "- Short twenty-minute episodes are easier than hour-long ones.",
+          "- Something you enjoy. If it's boring, don't torture yourself: find something else.",
+          "## Small tricks",
+          "- Pause when a character says something useful and repeat the line aloud. That is already close to shadowing.",
+          "- Copy out one or two lines per episode and add them to «My words».",
+          "- Watch in short pieces if a whole episode tires you out.",
+          "## How it links to Echoling",
+          "Watched an episode in your language? Note it in your «Passport», which gives stamps for real things done in the language. The «Outside the app» section often has tips on what to watch at your level."
+        ]
+      },
+      "try": {
+        "ru": "Выбери одну короткую серию, которую ты уже видел, и посмотри её с субтитрами на изучаемом языке. Выпиши одну фразу, которую хочется запомнить.",
+        "en": "Pick one short episode you have already seen and watch it with subtitles in the language you're learning. Copy out one line you want to remember."
+      }
+    },
+    {
+      "id": "reading",
+      "topic": "input",
+      "level": "A2",
+      "min": 3,
+      "title": {
+        "ru": "Читать много и читать внимательно",
+        "en": "Reading wide and reading close"
+      },
+      "lead": {
+        "ru": "Есть два способа читать на чужом языке, и оба нужны. Один даёт глубину, другой – объём. Рассказываем, как их сочетать и когда лезть в словарь.",
+        "en": "There are two ways to read in another language, and you need both. One gives depth, the other gives volume. Here is how to combine them and when to reach for a dictionary."
+      },
+      "body": {
+        "ru": [
+          "Когда мы читаем на изучаемом языке, рука сама тянется к словарю на каждом незнакомом слове. В итоге страница превращается в упражнение на перевод, а удовольствие пропадает. При этом медленный разбор тоже полезен. Всё дело в том, чтобы понимать, каким чтением ты сейчас занят.",
+          "## Внимательное чтение",
+          "Это когда ты берёшь короткий текст и разбираешь его подробно: каждое слово, каждую конструкцию. Так ты замечаешь, как устроен язык, учишь новые слова и грамматику. Это полезно, но утомительно, и много так не прочитаешь. Одной-двух страниц в день вполне достаточно.",
+          "## Чтение для удовольствия",
+          "Это когда ты читаешь много и легко, не останавливаясь на каждом слове, просто ради истории. Текст должен быть достаточно простым: на странице не больше нескольких незнакомых слов. Тогда ты читаешь быстро, встречаешь одни и те же слова снова и снова, и они запоминаются сами, без карточек.",
+          "> Внимательное чтение учит тебя языку, а лёгкое и много – приучает к нему. Нужно и то и другое, но второго обычно не хватает.",
+          "## Адаптированные книги",
+          "Для изучающих язык выпускают книги, где лексика и грамматика ограничены по уровням. Сюжеты бывают и оригинальные, и пересказы известных романов. Это лучший вход в чтение для удовольствия: ты читаешь целую книгу и понимаешь её, а это совсем другое чувство, чем продираться через страницу настоящего романа.",
+          "Ищи серии адаптированных книг с пометкой уровня (A1, A2, B1 и так далее) и начинай чуть ниже своего: лёгкое чтение и должно быть лёгким.",
+          "## Когда лезть в словарь",
+          "Простое правило для лёгкого чтения:",
+          "- слово встретилось один раз и смысл понятен без него – читай дальше;",
+          "- слово повторяется третий раз или без него теряется смысл – посмотри;",
+          "- слово кажется полезным для твоей жизни – выпиши его вместе с фразой.",
+          "При внимательном чтении правила другие: там можно смотреть всё, но сначала попробуй догадаться по контексту.",
+          "## Что ещё читать",
+          "- Книги, которые ты уже читал на родном языке, – сюжет поможет.",
+          "- Детские книги и комиксы, если они тебе не скучны.",
+          "- Короткие новости для изучающих язык.",
+          "- Тексты о твоём хобби: ты знаешь тему, и половина слов угадывается.",
+          "## Как это связано с «Словечками»",
+          "Понравившуюся фразу из книги можно отправить в «Мои слова» через «Поделиться», если читаешь с телефона. Прочитанная глава или книга – хороший повод поставить марку в «Паспорт»."
+        ],
+        "en": [
+          "When we read in a language we're learning, our hand reaches for the dictionary at every unknown word. The page turns into a translation exercise and the pleasure is gone. Yet slow, careful reading is useful too. The point is to know which kind of reading you are doing right now.",
+          "## Close reading",
+          "This is when you take a short text and go through it in detail: every word, every construction. You notice how the language works and learn new words and grammar. It's useful but tiring, and you can't read much this way. One or two pages a day is plenty.",
+          "## Reading for pleasure",
+          "This is when you read a lot and easily, without stopping at every word, just for the story. The text should be simple enough: no more than a few unknown words on a page. Then you read quickly, meet the same words again and again, and they stick by themselves, without flashcards.",
+          "> Close reading teaches you the language; reading a lot and easily gets you used to it. You need both, but the second is usually the one missing.",
+          "## Graded readers",
+          "There are books for learners where vocabulary and grammar are limited by level. Some have original stories, some retell famous novels. They are the best way into reading for pleasure: you read a whole book and understand it, which feels very different from fighting through one page of a real novel.",
+          "Look for series of graded readers marked by level (A1, A2, B1 and so on) and start a little below your level: easy reading should be easy.",
+          "## When to look a word up",
+          "A simple rule for easy reading:",
+          "- the word appears once and the meaning is clear without it: keep reading;",
+          "- it turns up for the third time, or the sentence makes no sense without it: look it up;",
+          "- it seems useful for your own life: copy it out together with its sentence.",
+          "In close reading the rules are different: you can look up everything, but first try to guess from context.",
+          "## What else to read",
+          "- Books you have already read in your own language; the plot will help.",
+          "- Children's books and comics, if they don't bore you.",
+          "- Short news written for learners.",
+          "- Texts about your hobby: you know the subject, and half the words can be guessed.",
+          "## How it links to Echoling",
+          "If you read on your phone, a sentence you liked can go to «My words» with «Share». A chapter or a book finished is a good reason to put a stamp in your «Passport»."
+        ]
+      },
+      "try": {
+        "ru": "Прочитай сегодня одну страницу чего-нибудь лёгкого на изучаемом языке, не открывая словарь. Потом посмотри только одно слово – то, которое мешало сильнее всего.",
+        "en": "Read one page of something easy in your language today without opening a dictionary. Then look up just one word: the one that got in the way most."
+      }
+    },
+    {
+      "id": "podcasts",
+      "topic": "input",
+      "level": "A1",
+      "min": 3,
+      "title": {
+        "ru": "Слушать на ходу",
+        "en": "Listening on the go"
+      },
+      "lead": {
+        "ru": "Дорога, прогулка, мытьё посуды – это часы, которые можно отдать языку, ничего не отнимая у остальной жизни. Нужно только понимать, когда слушать внимательно, а когда фоном.",
+        "en": "The commute, a walk, washing up: these are hours you can give to a language without taking anything from the rest of your life. You just need to know when to listen closely and when to let it run in the background."
+      },
+      "body": {
+        "ru": [
+          "Ухо привыкает к языку медленнее, чем глаз. Можно знать слово в лицо и не узнать его в быстрой речи. Единственный способ это исправить – слушать много. Хорошая новость в том, что слушать можно, когда руки и глаза заняты другим.",
+          "## Подкасты для изучающих",
+          "Для всех популярных языков есть подкасты, сделанные специально для учеников: дикторы говорят медленнее и чётче, используют простые слова, иногда объясняют трудное. С них удобно начинать уже на уровне A1, когда обычная речь кажется сплошным потоком.",
+          "Ищи по словам вроде «медленный» или «для начинающих» на изучаемом языке, или загляни в раздел «Вне приложения»: там есть подсказки по уровню. Подойдут и короткие сказки, и простые новости, и разговоры на бытовые темы.",
+          "## Активное и фоновое слушание",
+          "Это два разных занятия, и путать их не стоит.",
+          "- Активное: ты слушаешь внимательно, стараешься понять, останавливаешь и переслушиваешь трудное место. Это настоящая тренировка, но долго так не получится, обычно хватает пяти-пятнадцати минут.",
+          "- Фоновое: запись звучит, пока ты делаешь что-то другое. Понимаешь ты немного, но ухо привыкает к мелодии языка, к ритму, к звукам. Это полезно, но заменить активное слушание не может.",
+          "> Фоновое слушание приучает ухо к языку, а внимательное учит его понимать. Начинай день с пяти минут внимания, а потом пусть звучит фоном.",
+          "## Как слушать на ходу",
+          "- Выбери запись чуть проще, чем тебе кажется нужным: на улице шумно и внимание рассеивается.",
+          "- Слушай одну и ту же короткую запись несколько дней подряд. С каждым разом понятного будет больше.",
+          "- Повторяй вслух или шёпотом короткие фразы, если можно. Это уже шаг к «Тени».",
+          "- Не расстраивайся, если понимаешь мало. Привыкание идёт, даже когда ты этого не замечаешь.",
+          "## Что ещё подходит",
+          "- Песни: их можно слушать много раз, и слова запоминаются вместе с мелодией.",
+          "- Аудиокниги для изучающих, особенно если есть текст, чтобы потом проверить себя.",
+          "- Знакомые мультфильмы, только звук.",
+          "## Как это связано с «Словечками»",
+          "В «Практике» есть плитка «На слух»: там ты слушаешь и выбираешь, что прозвучало. Это активное слушание в маленьких порциях. А плитка «Тень» учит не только слышать, но и повторять за диктором."
+        ],
+        "en": [
+          "The ear gets used to a language more slowly than the eye. You can know a word by sight and still miss it in fast speech. The only cure is to listen a lot. The good news is that you can listen while your hands and eyes are busy with something else.",
+          "## Podcasts for learners",
+          "For every popular language there are podcasts made for learners: the hosts speak more slowly and clearly, use simple words and sometimes explain the hard bits. They are a good place to start, even at A1, when ordinary speech sounds like one continuous stream.",
+          "Search for words like «slow» or «for beginners» in the language you're learning, or look at the «Outside the app» tips, which are sorted by level. Short fairy tales, simple news and conversations about everyday things all work.",
+          "## Active and background listening",
+          "These are two different activities, and it's worth keeping them apart.",
+          "- Active: you listen closely, try to understand, pause and replay the hard bits. This is real training, but you can't keep it up for long; five to fifteen minutes is usually enough.",
+          "- Background: a recording plays while you do something else. You understand little, but your ear gets used to the melody of the language, its rhythm and sounds. It helps, but it can't replace active listening.",
+          "> Background listening gets your ear used to the language; attentive listening teaches it to understand. Start the day with five minutes of attention, then let it play in the background.",
+          "## How to listen on the go",
+          "- Choose something a bit easier than you think you need: streets are noisy and attention wanders.",
+          "- Listen to the same short recording for several days in a row. Each time more will make sense.",
+          "- Repeat short phrases aloud or under your breath if you can. That is already a step towards shadowing.",
+          "- Don't be upset if you understand little. Your ear is adjusting even when you don't notice it.",
+          "## What else works",
+          "- Songs: you can listen many times, and words stick together with the tune.",
+          "- Audiobooks for learners, especially with a text to check yourself afterwards.",
+          "- Familiar cartoons, sound only.",
+          "## How it links to Echoling",
+          "In «Practice» there is a «Listening» tile: you hear something and pick what was said. That is active listening in small portions. The «Shadow» tile goes further: it teaches you not only to hear but to repeat after the speaker."
+        ]
+      },
+      "try": {
+        "ru": "Найди один короткий подкаст или запись для начинающих на изучаемом языке и послушай пять минут внимательно, без других дел. Завтра послушай ту же запись ещё раз.",
+        "en": "Find one short podcast episode or recording for beginners in your language and listen for five minutes with full attention, doing nothing else. Tomorrow, listen to the same recording again."
+      }
+    },
+    {
+      "id": "speak_early",
+      "topic": "output",
+      "level": "",
+      "min": 3,
+      "title": {
+        "ru": "Говорить с первого дня",
+        "en": "Speak from day one"
+      },
+      "lead": {
+        "ru": "Многие ждут, когда будут «достаточно знать», чтобы заговорить. Этот день сам не приходит. Говорить можно и нужно с самых первых слов.",
+        "en": "Many people wait until they «know enough» to start speaking. That day never arrives on its own. You can and should speak from your very first words."
+      },
+      "body": {
+        "ru": [
+          "Понимать и говорить – разные умения. Можно прочитать сотню текстов и всё равно растеряться, когда нужно сказать простую фразу. Рот и язык должны привыкнуть к новым звукам, а голова – к тому, чтобы быстро находить слова. Это тренируется только одним способом: говорением.",
+          "## Говори с собой",
+          "Для начала не нужен собеседник. Самый безопасный слушатель – ты сам.",
+          "- Читай вслух всё, что учишь: слова, фразы, диалоги из уроков.",
+          "- Называй вслух предметы вокруг: «стол», «окно», «чай».",
+          "- Описывай, что делаешь: «я пью кофе», «я иду домой». Даже три слова уже речь.",
+          "- Повторяй за записью, стараясь попасть в ритм и интонацию.",
+          "Да, со стороны это выглядит странно. Делай это дома, в машине, на прогулке, шёпотом в очереди. Через неделю это станет привычным.",
+          "## Страх ошибок",
+          "Почти все боятся говорить, потому что боятся ошибиться и выглядеть глупо. Это нормально, но давай честно:",
+          "- ошибаются все, кто учит язык, даже очень продвинутые;",
+          "- носители обычно рады любой попытке заговорить на их языке и прощают почти всё;",
+          "- ошибка, которую ты сделал и заметил, учит больше, чем фраза, которую ты не решился сказать.",
+          "> Ты учишь язык не для того, чтобы не делать ошибок, а для того, чтобы тебя поняли. Понятная фраза с ошибкой лучше идеальной, которая осталась в голове.",
+          "## Произношение без перфекционизма",
+          "Акцент останется у большинства взрослых учеников, и это нормально. Важно, чтобы тебя понимали, а не чтобы тебя принимали за местного. Обращай внимание на звуки, которые меняют смысл слова, а остальное придёт со временем.",
+          "## Маленькими шагами",
+          "Если говорить страшно, начни с очень маленького:",
+          "- одна фраза вслух в день;",
+          "- одно короткое голосовое сообщение самому себе;",
+          "- одно слово, сказанное продавцу или официанту в поездке.",
+          "Каждый раз становится чуть легче.",
+          "## Как это сделать в «Словечках»",
+          "Плитка «Говорение» в «Практике» просит сказать фразу вслух, а распознавание речи в телефоне проверяет, поняло ли оно тебя. Это хороший тренажёр: если телефон понял, скорее всего, поймёт и человек. Если нет – не переживай, распознавание тоже ошибается, особенно в шумной комнате. Новая плитка «Тень» помогает повторять за диктором целые предложения. А первая настоящая фраза, сказанная живому человеку, заслуживает марки в «Паспорте»."
+        ],
+        "en": [
+          "Understanding and speaking are different skills. You can read a hundred texts and still freeze when you need to say a simple sentence. Your mouth has to get used to new sounds, and your head to finding words quickly. There is only one way to train that: speaking.",
+          "## Talk to yourself",
+          "You don't need a partner to start. The safest listener is you.",
+          "- Read aloud everything you learn: words, sentences, dialogs from lessons.",
+          "- Name things around you aloud: «table», «window», «tea».",
+          "- Describe what you're doing: «I'm drinking coffee», «I'm going home». Even three words are speech.",
+          "- Repeat after a recording, trying to match its rhythm and intonation.",
+          "Yes, it looks odd from the outside. Do it at home, in the car, on a walk, under your breath in a queue. In a week it will feel normal.",
+          "## The fear of mistakes",
+          "Almost everyone is afraid to speak because they're afraid of getting it wrong and looking silly. That's natural, but let's be honest:",
+          "- everyone learning a language makes mistakes, even very advanced learners;",
+          "- native speakers are usually glad you're trying their language and forgive almost anything;",
+          "- a mistake you made and noticed teaches more than a sentence you never dared to say.",
+          "> You aren't learning a language in order to make no mistakes, but in order to be understood. A clear sentence with a mistake beats a perfect one that stays in your head.",
+          "## Pronunciation without perfectionism",
+          "Most adult learners keep an accent, and that's fine. What matters is being understood, not being taken for a local. Pay attention to the sounds that change a word's meaning; the rest will come with time.",
+          "## Small steps",
+          "If speaking feels scary, start very small:",
+          "- one sentence aloud a day;",
+          "- one short voice message to yourself;",
+          "- one word said to a shop assistant or a waiter on a trip.",
+          "Each time it gets a little easier.",
+          "## How to do it in Echoling",
+          "The «Speaking» tile in «Practice» asks you to say a sentence aloud, and your phone's speech recogniser checks whether it understood you. It's a good trainer: if the phone understood, a person probably will too. If not, don't worry: recognisers make mistakes too, especially in a noisy room. The new «Shadow» tile helps you repeat whole sentences after a speaker. And your first real sentence said to a living person deserves a stamp in your «Passport»."
+        ]
+      },
+      "try": {
+        "ru": "Пять минут сегодня описывай вслух на изучаемом языке, что ты делаешь или видишь вокруг. Хватит простых фраз из двух-трёх слов.",
+        "en": "For five minutes today, describe aloud in your language what you're doing or what you see around you. Simple two- or three-word sentences are enough."
+      }
+    },
+    {
+      "id": "shadowing",
+      "topic": "output",
+      "level": "",
+      "min": 3,
+      "title": {
+        "ru": "Тень: повторять за диктором",
+        "en": "Shadowing: repeating after the speaker"
+      },
+      "lead": {
+        "ru": "Простое упражнение, после которого речь звучит естественнее: слушаешь фразу и сразу повторяешь её вслух, как тень. Рассказываем, как делать это правильно.",
+        "en": "A simple exercise that makes your speech sound more natural: you hear a sentence and repeat it aloud straight away, like a shadow. Here is how to do it well."
+      },
+      "body": {
+        "ru": [
+          "Шэдоуинг (от английского «shadow» – тень) пришёл из подготовки устных переводчиков. Суть в том, чтобы повторять за записью вслух, стараясь попасть не только в слова, но и в мелодию: где голос поднимается, где ускоряется, где делает паузу. Ты как будто следуешь тенью за диктором.",
+          "## Почему это работает",
+          "Когда мы учим слова по отдельности, мы произносим их каждое само по себе. А живая речь – это поток: слова сливаются, звуки на стыках меняются, ударные слоги тянутся, безударные проглатываются. Шэдоуинг заставляет рот привыкнуть к этому потоку. Заодно ты лучше начинаешь слышать: то, что сам повторил, потом легче узнать на слух.",
+          "Ещё одна польза – уверенность. Ты много раз произносишь правильные фразы целиком, и они становятся твоими.",
+          "## Как делать, шаг за шагом",
+          "- Выбери короткую запись, где есть текст: предложение, кусок диалога, абзац из подкаста для изучающих.",
+          "- Послушай один раз, просто чтобы понять смысл.",
+          "- Прочитай текст глазами, разберись с незнакомыми словами.",
+          "- Послушай ещё раз и повтори вслух после каждой фразы, ставя запись на паузу.",
+          "- Когда станет легко, попробуй говорить почти одновременно с диктором, отставая на полсекунды.",
+          "- Последний шаг – без текста, только на слух.",
+          "> В шэдоуинге важнее мелодия, чем отдельные звуки. Сначала попади в ритм и интонацию, а точность придёт следом.",
+          "## Запиши себя",
+          "Это неприятно, но очень полезно. Запиши, как ты повторяешь фразу, и сравни с оригиналом. Со стороны слышно то, что изнутри незаметно: где ты делаешь лишнюю паузу, где ставишь ударение не туда, где интонация плоская. Не надо исправлять всё сразу. Выбери одну вещь и поработай над ней.",
+          "## Типичные ошибки",
+          "- Брать слишком длинный или быстрый кусок. Начинай с фраз в пять-восемь слов.",
+          "- Повторять шёпотом. Говори в полный голос, иначе рот не привыкнет.",
+          "- Гнаться за количеством. Пять фраз, повторённых хорошо, лучше двадцати повторённых кое-как.",
+          "## Как это сделать в «Словечках»",
+          "В «Практике» есть плитка «Тень». Приложение произносит предложение из уже пройденных уроков, ты повторяешь вслух, и распознавание речи в телефоне проверяет, что получилось. Можно послушать фразу ещё раз, сколько нужно. Пять-десять минут «Тени» в день – хорошая привычка для любого уровня."
+        ],
+        "en": [
+          "Shadowing comes from the training of interpreters. The idea is to repeat after a recording aloud, trying to match not just the words but the melody: where the voice rises, where it speeds up, where it pauses. You follow the speaker like a shadow.",
+          "## Why it works",
+          "When we learn words one by one, we pronounce each of them on its own. Real speech is a stream: words run together, sounds change where they meet, stressed syllables stretch and unstressed ones get swallowed. Shadowing gets your mouth used to that stream. Your ear improves too: something you have repeated yourself is easier to recognise later.",
+          "Another benefit is confidence. You say correct sentences whole, many times, and they become yours.",
+          "## How to do it, step by step",
+          "- Choose a short recording that comes with a text: a sentence, a bit of dialog, a paragraph from a learners' podcast.",
+          "- Listen once, just to get the meaning.",
+          "- Read the text, sort out unknown words.",
+          "- Listen again and repeat aloud after each sentence, pausing the recording.",
+          "- When that's easy, try speaking almost together with the speaker, half a second behind.",
+          "- The last step is without the text, by ear only.",
+          "> In shadowing the melody matters more than single sounds. Get the rhythm and intonation first; accuracy will follow.",
+          "## Record yourself",
+          "It's uncomfortable but very useful. Record yourself repeating a sentence and compare it with the original. From outside you hear what you can't notice from inside: an extra pause, stress in the wrong place, flat intonation. Don't fix everything at once. Pick one thing and work on that.",
+          "## Common mistakes",
+          "- Taking a piece that's too long or too fast. Start with sentences of five to eight words.",
+          "- Whispering. Speak in your full voice, or your mouth won't get used to it.",
+          "- Chasing quantity. Five sentences repeated well beat twenty repeated carelessly.",
+          "## How to do it in Echoling",
+          "In «Practice» there is a «Shadow» tile. The app says a sentence from lessons you have already done, you repeat it aloud, and your phone's speech recogniser checks how it went. You can replay the sentence as many times as you need. Five to ten minutes of shadowing a day is a good habit at any level."
+        ]
+      },
+      "try": {
+        "ru": "Открой «Тень» и повтори вслух пять предложений, каждое по три раза. Последнее запиши на диктофон и сравни с оригиналом.",
+        "en": "Open «Shadow» and repeat five sentences aloud, three times each. Record the last one on your phone and compare it with the original."
+      }
+    },
+    {
+      "id": "writing",
+      "topic": "output",
+      "level": "A2",
+      "min": 3,
+      "title": {
+        "ru": "Дневник на чужом языке",
+        "en": "A diary in another language"
+      },
+      "lead": {
+        "ru": "Письмо – самый спокойный способ заговорить: можно подумать, подобрать слово, исправить. Несколько строк в день быстро превращают пассивные слова в активные.",
+        "en": "Writing is the calmest way to start producing the language: you can think, choose a word, correct yourself. A few lines a day quickly turn words you recognise into words you use."
+      },
+      "body": {
+        "ru": [
+          "Есть слова, которые ты узнаёшь, когда видишь, и слова, которые можешь сам использовать. Вторых всегда гораздо меньше. Письмо – хороший мост между ними: когда пишешь, приходится искать слова самому, но никто не торопит.",
+          "## Короткий дневник",
+          "Не надо писать сочинения. Хватит трёх-пяти предложений в день о том, что было:",
+          "- что ты делал сегодня;",
+          "- что ел, где был, с кем говорил;",
+          "- что понравилось или раздражало;",
+          "- что собираешься делать завтра.",
+          "Это темы, которые нужны в любом разговоре, и о них ты знаешь всё, кроме слов. На уровне A2 вполне можно писать «Сегодня я работал. Вечером я гулял в парке. Было холодно». Простые фразы – это нормально, со временем они станут сложнее сами.",
+          "## Вплетай новые слова",
+          "Хороший приём – использовать в дневнике одно-два слова из сегодняшнего урока. Выученное слово, которое ты сам вставил в фразу о своей жизни, держится гораздо крепче. Это одна из лучших проверок: если не получается построить фразу, ты пока знаешь слово только наполовину.",
+          "> Слово становится твоим, когда ты сам употребил его в предложении о своей жизни.",
+          "## Когда не знаешь, как сказать",
+          "Это будет происходить постоянно. Вот что можно сделать:",
+          "- сказать проще, обойти: вместо «я был раздосадован» – «мне было грустно и немного зло»;",
+          "- оставить слово на родном языке в скобках и посмотреть его потом;",
+          "- не застревать: главное – написать мысль, а не идеальную фразу.",
+          "Пометки на родном языке – хороший список того, что стоит выучить дальше.",
+          "## Где взять исправления",
+          "Без обратной связи ошибки могут закрепиться. Варианты:",
+          "- партнёр по языковому обмену или репетитор;",
+          "- сообщества, где носители исправляют тексты учеников в обмен на помощь с твоим языком;",
+          "- перечитать свой текст через неделю – многие ошибки станут заметны самому.",
+          "Исправления не обязательно получать на каждую запись. Раз в неделю – уже очень хорошо.",
+          "## Как это сделать в «Словечках»",
+          "Пиши дневник там, где тебе удобно: в заметках, в бумажной тетради. Перед этим открой последний урок и выбери одно-два слова, которые хочешь использовать. Если какое-то слово так и не встало в фразу, добавь к его карточке свою зацепку. Неделя записей подряд – хороший повод отметить это в «Паспорте»."
+        ],
+        "en": [
+          "There are words you recognise when you see them and words you can use yourself. The second group is always much smaller. Writing is a good bridge between them: you have to find words yourself, but nobody is rushing you.",
+          "## A short diary",
+          "You don't need to write essays. Three to five sentences a day about what happened is enough:",
+          "- what you did today;",
+          "- what you ate, where you went, who you talked to;",
+          "- what you liked or what annoyed you;",
+          "- what you're going to do tomorrow.",
+          "These are topics every conversation needs, and you know everything about them except the words. At A2 it's perfectly fine to write «Today I worked. In the evening I walked in the park. It was cold.» Simple sentences are normal; they will grow more complex by themselves.",
+          "## Weave in new words",
+          "A good trick is to use one or two words from today's lesson in your diary. A word you put into a sentence about your own life holds much better. It's also one of the best tests: if you can't build a sentence with it, you only half know the word.",
+          "> A word becomes yours when you have used it yourself in a sentence about your own life.",
+          "## When you don't know how to say it",
+          "This will happen all the time. Here's what you can do:",
+          "- say it more simply, go around it: instead of «I was frustrated», «I was sad and a bit angry»;",
+          "- leave the word in your own language in brackets and look it up later;",
+          "- don't get stuck: what matters is getting the thought down, not a perfect sentence.",
+          "Notes in your own language make a good list of what to learn next.",
+          "## Where to get corrections",
+          "Without feedback, mistakes can set in. Options:",
+          "- a language exchange partner or a tutor;",
+          "- communities where native speakers correct learners' texts in exchange for help with your language;",
+          "- rereading your own text a week later: many mistakes become visible to you.",
+          "You don't need corrections on every entry. Once a week is already very good.",
+          "## How to do it in Echoling",
+          "Keep the diary wherever suits you: in a notes app, in a paper notebook. Before writing, open your latest lesson and pick one or two words you want to use. If a word just won't fit into a sentence, add your own hook to its card. A week of entries in a row is a good reason to mark it in your «Passport»."
+        ]
+      },
+      "try": {
+        "ru": "Напиши сегодня три предложения о своём дне на изучаемом языке и используй в них хотя бы одно слово из последнего урока.",
+        "en": "Write three sentences about your day in the language you're learning, using at least one word from your latest lesson."
+      }
+    },
+    {
+      "id": "partner",
+      "topic": "output",
+      "level": "B1",
+      "min": 3,
+      "title": {
+        "ru": "Собеседник: партнёр по обмену и репетитор",
+        "en": "Someone to talk to: exchange partners and tutors"
+      },
+      "lead": {
+        "ru": "Рано или поздно нужен живой человек, с которым можно поговорить. Как его найти и как сделать так, чтобы встреча не превратилась в неловкое молчание.",
+        "en": "Sooner or later you need a real person to talk to. How to find one, and how to keep a meeting from turning into awkward silence."
+      },
+      "body": {
+        "ru": [
+          "Приложение, книги и сериалы дают много, но разговор с человеком – особая тренировка. Нужно понимать сразу, отвечать быстро, выкручиваться, когда не хватает слова. К уровню B1 у тебя уже достаточно слов, чтобы такой разговор приносил пользу, а не только стресс.",
+          "## Языковой обмен",
+          "Это когда двое учат языки друг друга: полчаса говорите на твоём изучаемом, полчаса – на его. Это бесплатно, и обычно обе стороны одинаково заинтересованы.",
+          "Где искать:",
+          "- приложения и сайты для языкового обмена – их немало, выбирай те, где есть отзывы и профили;",
+          "- разговорные клубы в твоём городе, при библиотеках, культурных центрах, университетах;",
+          "- знакомые знакомых: часто в окружении есть кто-то, кто давно хотел подтянуть твой язык.",
+          "С незнакомыми людьми в сети соблюдай обычную осторожность: начинай с переписки или звонка, не делись лишним.",
+          "## Репетитор",
+          "Это платно, но у репетитора другая работа: он знает, как объяснять, исправляет ошибки и ведёт разговор сам. Хорошо, если ты знаешь, чего хочешь: разговорная практика, подготовка к поездке, разбор ошибок. Попробуй двух-трёх людей на пробных занятиях, прежде чем выбрать.",
+          "> Лучший собеседник – не самый опытный, а тот, с кем тебе легко и о чём хочется говорить.",
+          "## Как устроить встречу",
+          "Без плана такие встречи часто скатываются в «Как дела? – Хорошо» и молчание. Помогает простая структура:",
+          "- договорись заранее о времени на каждый язык и следи за ним;",
+          "- принеси тему или вопрос: что-то из новостей, фильм, планы на выходные;",
+          "- договорись, как исправлять: сразу или в конце, в чате или голосом;",
+          "- в конце запиши три новых слова или фразы, которые услышал.",
+          "## О чём говорить",
+          "- О себе: работа, город, семья, хобби – на первых встречах это бесконечные темы.",
+          "- О различиях: как у вас празднуют, что едят, как здороваются.",
+          "- О том, что вы оба посмотрели или прочитали.",
+          "- Задай собеседнику вопрос, на который сам хочешь знать ответ. Живой интерес держит разговор лучше любого списка тем.",
+          "## Если страшно",
+          "Первая встреча почти всегда неловкая, и это нормально. Подготовь пару фраз заранее: как представиться, как переспросить, как попросить говорить медленнее. Повтори их вслух или в «Тени». Вторая встреча будет легче.",
+          "## Как это связано с «Словечками»",
+          "Перед разговором освежи слова по теме в «Повторении». Новые слова, услышанные от собеседника, добавь в «Мои слова». А каждая встреча – законная марка в «Паспорте»."
+        ],
+        "en": [
+          "The app, books and series give you a lot, but talking to a person is a special kind of training. You have to understand on the spot, answer quickly, find a way around a missing word. By B1 you know enough to make such a conversation useful rather than just stressful.",
+          "## Language exchange",
+          "This is when two people learn each other's languages: half an hour in the language you're learning, half an hour in theirs. It's free, and both sides are usually equally keen.",
+          "Where to look:",
+          "- language exchange apps and websites; there are plenty, so choose ones with reviews and profiles;",
+          "- conversation clubs in your town, at libraries, cultural centres and universities;",
+          "- friends of friends: there is often someone nearby who has long wanted to brush up your language.",
+          "With strangers online, use ordinary caution: start with messages or a call, and don't share more than you need to.",
+          "## A tutor",
+          "This costs money, but a tutor does a different job: they know how to explain, they correct mistakes and they lead the conversation. It helps if you know what you want: conversation practice, getting ready for a trip, working through your mistakes. Try two or three people in trial lessons before you choose.",
+          "> The best partner isn't the most experienced one, but the one you feel at ease with and want to talk to.",
+          "## How to run a meeting",
+          "Without a plan these meetings often slide into «How are you? – Fine» and silence. A simple structure helps:",
+          "- agree in advance how long each language gets, and keep to it;",
+          "- bring a topic or a question: something from the news, a film, weekend plans;",
+          "- agree how to correct: straight away or at the end, in the chat or out loud;",
+          "- at the end, write down three new words or phrases you heard.",
+          "## What to talk about",
+          "- Yourselves: work, town, family, hobbies; in the first meetings these topics never run out.",
+          "- Differences: how holidays are celebrated, what people eat, how they greet each other.",
+          "- Something you have both watched or read.",
+          "- Ask your partner a question you genuinely want answered. Real curiosity keeps a conversation going better than any list of topics.",
+          "## If it feels scary",
+          "The first meeting is almost always awkward, and that's normal. Prepare a few phrases in advance: how to introduce yourself, how to ask someone to repeat, how to ask them to speak more slowly. Say them aloud, or practise them in «Shadow». The second meeting will be easier.",
+          "## How it links to Echoling",
+          "Before a conversation, refresh words on the topic in «Review». New words you heard from your partner go into «My words». And every meeting is a fair stamp in your «Passport»."
+        ]
+      },
+      "try": {
+        "ru": "Подготовь три фразы для первого разговора: как представиться, как переспросить и как попросить говорить медленнее. Произнеси каждую вслух пять раз.",
+        "en": "Prepare three phrases for a first conversation: how to introduce yourself, how to ask someone to repeat, and how to ask them to speak more slowly. Say each one aloud five times."
+      }
+    },
+    {
+      "id": "habit",
+      "topic": "habit",
+      "level": "",
+      "min": 3,
+      "title": {
+        "ru": "Маленькая привычка вместо большой решимости",
+        "en": "A small habit instead of big resolve"
+      },
+      "lead": {
+        "ru": "Язык учат годами, и решимости на годы не хватает никому. Хватает привычки – маленькой, удобной и привязанной к тому, что ты и так делаешь каждый день.",
+        "en": "A language takes years, and nobody's resolve lasts that long. What lasts is a habit: a small, easy one, tied to something you already do every day."
+      },
+      "body": {
+        "ru": [
+          "Почти все начинают учить язык с подъёмом: час в день, новые тетради, большие планы. Через пару недель подъём проходит, и учёба становится обязанностью, которую легко отложить. Дело не в слабой воле, а в том, что план был рассчитан на настроение, а настроение меняется.",
+          "## Привяжи к тому, что уже есть",
+          "Самый надёжный способ – прикрепить занятие к действию, которое ты делаешь каждый день без раздумий:",
+          "- урок, пока заваривается утренний чай;",
+          "- карточки в транспорте по дороге на работу;",
+          "- подкаст во время прогулки с собакой;",
+          "- повторение перед тем, как поставить телефон на зарядку на ночь.",
+          "Формула простая: «после того как я…, я…». Чем конкретнее, тем лучше. «Буду учить по вечерам» не работает. «После ужина, пока не встал из-за стола, открываю урок» – работает.",
+          "## Минимальная версия",
+          "У каждого бывают плохие дни: болезнь, завал на работе, просто нет сил. На такие дни нужна версия занятия, которую можно сделать даже в худшем состоянии. Например, пять карточек. Или одна фраза вслух. Главное – не разорвать связь с языком.",
+          "> Привычку держит не количество минут, а то, что ты не бросаешь. Две минуты в плохой день весят больше, чем кажется.",
+          "## Почему огонёк – пять из семи",
+          "Во многих приложениях есть ежедневная серия: пропустил один день – и всё обнулилось. Это давит, и в какой-то момент люди учатся не ради языка, а ради цифры. А когда серия всё-таки рвётся, часто бросают совсем: «всё равно уже потерял».",
+          "В «Словечках» огонёк недели зажигается за пять дней занятий из семи. Два дня можно пропустить без всяких последствий – на болезнь, поездку, день рождения, просто отдых. Пропущенный день ничего не сжигает, и питомцы не голодают. Так честнее: язык учат живые люди с живой жизнью.",
+          "## Ещё несколько советов",
+          "- Начинай с меньшего, чем хочется. Лучше пять минут, которые ты точно сделаешь, чем час, который будешь откладывать.",
+          "- Держи приложение на видном месте на главном экране.",
+          "- Отмечай сделанное. Видеть, что ты занимаешься неделю за неделей, приятно и поддерживает.",
+          "- Если пропустил несколько дней, просто вернись. Без наказаний и без «начну с понедельника».",
+          "## Как это сделать в «Словечках»",
+          "Плитка «Две минуты» в «Практике» – готовая минимальная версия: пять быстрых карточек. Сделай её в самый трудный день, и огонёк недели приблизится. А в дневнике прогресса видно, сколько повторений ждёт тебя в ближайшие дни, так что можно заранее рассчитать силы."
+        ],
+        "en": [
+          "Almost everyone starts a language full of energy: an hour a day, new notebooks, big plans. A couple of weeks later the energy fades, and study becomes a duty that's easy to put off. It isn't weak willpower. The plan simply relied on mood, and moods change.",
+          "## Tie it to something you already do",
+          "The most reliable way is to attach study to something you do every day without thinking:",
+          "- a lesson while your morning tea brews;",
+          "- cards on the bus on the way to work;",
+          "- a podcast while walking the dog;",
+          "- review before you put your phone on the charger for the night.",
+          "The formula is simple: «after I…, I…». The more specific, the better. «I'll study in the evenings» doesn't work. «After dinner, before I get up from the table, I open a lesson» does.",
+          "## A minimum version",
+          "Everyone has bad days: illness, a flood of work, no energy at all. For those days you need a version of your study that you can do even in the worst state. Five cards, say. Or one sentence aloud. What matters is not breaking the link with the language.",
+          "> A habit is held up not by minutes but by not giving up. Two minutes on a bad day weigh more than they seem.",
+          "## Why the flame is five out of seven",
+          "Many apps have a daily streak: miss one day and it's back to zero. That creates pressure, and at some point people study for the number rather than the language. And when the streak does break, many quit altogether: «I've lost it anyway».",
+          "In Echoling the week's flame is lit by five days of study out of seven. You can skip two days with no consequences at all: for illness, a trip, a birthday or just a rest. A missed day burns nothing, and the pets don't go hungry. That's fairer: languages are learned by real people with real lives.",
+          "## A few more tips",
+          "- Start smaller than you'd like. Five minutes you'll definitely do beat an hour you'll keep postponing.",
+          "- Keep the app somewhere visible on your home screen.",
+          "- Mark what you've done. Seeing week after week of study is pleasant and keeps you going.",
+          "- If you've missed a few days, just come back. No punishments and no «I'll start on Monday».",
+          "## How to do it in Echoling",
+          "The «Two minutes» tile in «Practice» is a ready-made minimum version: five quick cards. Do it on your hardest day and the week's flame gets closer. The progress diary shows how many reviews are waiting for you over the next few days, so you can plan your energy in advance."
+        ]
+      },
+      "try": {
+        "ru": "Допиши фразу «После того как я ___, я открываю «Словечки»» и выбери свою минимальную версию на плохие дни. Сделай её сегодня.",
+        "en": "Finish the sentence «After I ___, I open Echoling» and choose your minimum version for bad days. Do it today."
+      }
+    },
+    {
+      "id": "plateau",
+      "topic": "habit",
+      "level": "B1",
+      "min": 3,
+      "title": {
+        "ru": "Плато среднего уровня",
+        "en": "The intermediate plateau"
+      },
+      "lead": {
+        "ru": "Сначала прогресс виден каждый день, а потом вдруг кажется, что ты месяцами стоишь на месте. Это плато, через него проходят почти все. Вот что помогает его пересечь.",
+        "en": "At first you see progress every day, then suddenly it feels as if you've been standing still for months. That's the plateau, and almost everyone goes through it. Here's what helps you cross it."
+      },
+      "body": {
+        "ru": [
+          "На первых уровнях всё растёт на глазах: вчера ты не знал ни слова, сегодня заказываешь кофе. Каждое новое слово – из самых частых, и оно сразу пригождается. Где-то в районе B1 картина меняется. Ты уже можешь объясниться почти в любой бытовой ситуации, а новые слова встречаются всё реже и пригождаются не сразу. Прогресс никуда не делся, просто его стало хуже видно.",
+          "## Почему так происходит",
+          "- Самые частые слова ты уже знаешь, а каждое следующее встречается реже. Чтобы его запомнить, нужно больше чтения и слушания.",
+          "- Ты научился обходиться тем, что есть. Можно годами говорить одними и теми же простыми фразами, и тебя будут понимать. Это удобно, но не развивает.",
+          "- Учебники для среднего уровня часто повторяют уже знакомое, и становится скучно.",
+          "> Плато – это не остановка, а момент, когда старые способы учиться перестают работать. Нужны новые.",
+          "## Что помогает",
+          "- Больше настоящего языка. На этом этапе основной рост идёт от большого количества чтения и слушания. Переходи от материалов для изучающих к тому, что сделано для носителей: сериалы, книги, подкасты о том, что тебе интересно.",
+          "- Выход из зоны комфорта в речи. Замечай, где ты упрощаешь, и пробуй сказать точнее. Вместо «хороший» – «уютный», «надёжный», «щедрый». Пиши дневник, говори с собеседником, проси исправлять.",
+          "- Работа над ошибками. К среднему уровню у каждого накапливаются свои привычные ошибки. Выпиши три, которые повторяются чаще всего, и следи только за ними неделю.",
+          "- Новая цель. «Выучить язык» – слишком расплывчато. «Прочитать эту книгу», «посмотреть сериал без субтитров», «съездить и поговорить с людьми» – цели, которые тянут вперёд.",
+          "- Смена занятий. Если месяцами делаешь одно и то же, попробуй другое: шэдоуинг, письмо, разговорный клуб, чтение вслух.",
+          "## Как увидеть прогресс",
+          "Иногда помогает просто оглянуться. Вернись к тексту или серии, которые полгода назад казались трудными, – скорее всего, сейчас они почти понятны. Запиши себя на минуту сегодня и через три месяца сравни.",
+          "## Как это связано с «Словечками»",
+          "Уровни B1 и выше в приложении построены на более длинных фразах и диалогах – не пропускай их, это мостик к настоящей речи. Сложные слова, которые не держатся, отмечай своими зацепками. Загляни в дневник прогресса: там видно, сколько ты уже прошёл, даже когда кажется, что стоишь на месте. А советы «Вне приложения» на твоём уровне подскажут, куда двигаться дальше."
+        ],
+        "en": [
+          "At the early levels you can watch yourself grow: yesterday you knew no words, today you're ordering coffee. Each new word is among the most common, and it's useful straight away. Somewhere around B1 the picture changes. You can manage almost any everyday situation, and new words come up less often and aren't useful straight away. Progress hasn't gone anywhere; it has just become harder to see.",
+          "## Why it happens",
+          "- You already know the most common words, and each next one is rarer. To learn it you need more reading and listening.",
+          "- You've learned to get by with what you have. You can talk for years in the same simple sentences and still be understood. It's comfortable, but it doesn't take you further.",
+          "- Intermediate textbooks often repeat what you already know, and it gets boring.",
+          "> The plateau isn't a stop. It's the point where your old ways of learning stop working, and you need new ones.",
+          "## What helps",
+          "- More real language. At this stage most growth comes from lots of reading and listening. Move from learner materials to things made for native speakers: series, books, podcasts about things you care about.",
+          "- Stepping out of your comfort zone when you speak. Notice where you simplify and try to say it more precisely. Instead of «good»: «cosy», «reliable», «generous». Keep a diary, talk to a partner, ask to be corrected.",
+          "- Working on mistakes. By the intermediate stage everyone has a set of habitual mistakes. Write down the three that come up most and watch only those for a week.",
+          "- A new goal. «Learn the language» is too vague. «Read this book», «watch a series without subtitles», «go there and talk to people» are goals that pull you forward.",
+          "- Changing activities. If you've done the same thing for months, try something different: shadowing, writing, a conversation club, reading aloud.",
+          "## How to see your progress",
+          "Sometimes it helps just to look back. Return to a text or an episode that felt hard six months ago: most likely it's almost clear now. Record yourself for a minute today and compare in three months.",
+          "## How it links to Echoling",
+          "From B1 up, the app's levels are built on longer sentences and dialogs; don't skip them, they're a bridge to real speech. Hard words that won't stick deserve your own hooks. Look at the progress diary: it shows how far you've come, even when it feels like you're standing still. And the «Outside the app» tips for your level suggest where to go next."
+        ]
+      },
+      "try": {
+        "ru": "Запиши на телефон, как ты минуту рассказываешь о своей неделе на изучаемом языке. Не слушай сразу – вернись к записи через три месяца.",
+        "en": "Record yourself talking for one minute about your week in the language you're learning. Don't listen to it now; come back to it in three months."
+      }
+    },
+    {
+      "id": "two_langs",
+      "topic": "habit",
+      "level": "",
+      "min": 3,
+      "title": {
+        "ru": "Два языка сразу",
+        "en": "Two languages at once"
+      },
+      "lead": {
+        "ru": "Учить два языка одновременно можно, но не всегда разумно. Разбираемся, когда это работает и как не путать одно с другим.",
+        "en": "You can learn two languages at once, but it isn't always wise. Let's look at when it works and how to keep them apart."
+      },
+      "body": {
+        "ru": [
+          "Многие хотят учить сразу два языка: один нужен для работы, другой для души, или просто оба интересны. Ничего невозможного в этом нет, люди так делают. Но у этого пути есть цена: время делится пополам, и каждый язык движется медленнее.",
+          "## Когда это работает",
+          "- Один из языков уже на уровне B1 или выше, а второй ты только начинаешь. Устойчивый язык не рассыплется, а новый не будет с ним конкурировать.",
+          "- Языки сильно отличаются: например, испанский и японский. Их трудно перепутать – разные звуки, письмо, грамматика.",
+          "- У тебя есть время на оба. Если на язык уходит пятнадцать минут в день, делить их пополам – значит топтаться на месте с обоими.",
+          "- Ты уже учил иностранный язык раньше и знаешь, как это для тебя устроено.",
+          "## Когда лучше подождать",
+          "- Оба языка с нуля. Начало – самая трудная часть, и вдвоём она даётся особенно тяжело.",
+          "- Языки близкие родственники: испанский и итальянский, португальский и испанский, немецкий и нидерландский. Слова и формы будут лезть друг в друга постоянно.",
+          "- Тебе трудно найти время даже на один.",
+          "> Два языка с нуля одновременно – это два медленных старта. Довести один до уверенного уровня и потом начать второй часто быстрее для обоих.",
+          "## Как разделить их в голове",
+          "Если ты всё-таки учишь два языка, помогают простые границы:",
+          "- разное время: один утром, другой вечером, или разные дни недели;",
+          "- разные места и занятия: один в дороге с подкастами, другой дома с уроками;",
+          "- разный «голос»: представь себе разных людей или разные города для каждого языка;",
+          "- не учи похожие темы обоих языков в один день – слова одной темы путаются особенно легко.",
+          "## Если всё-таки путаются",
+          "Это нормально и почти неизбежно, особенно поначалу. Слово из одного языка выскакивает в другом, окончания путаются. Каждый раз, когда замечаешь такое, проговори правильный вариант вслух. Со временем языки разойдутся по своим полкам.",
+          "## Как это сделать в «Словечках»",
+          "В приложении можно учить несколько языков, у каждого свой курс, своё повторение и свои колоды. Огонёк недели общий: занятие любым языком засчитывается. Если хочешь развести языки, учи их в разное время дня – например, один утром в уроках, другой вечером в «Повторении»."
+        ],
+        "en": [
+          "Many people want to learn two languages at once: one for work, one for the soul, or simply both are interesting. It's not impossible; people do it. But it has a price: your time is split in half, and each language moves more slowly.",
+          "## When it works",
+          "- One of the languages is already at B1 or above and you're just starting the other. The stable one won't fall apart, and the new one won't compete with it.",
+          "- The languages are very different, say Spanish and Japanese. They're hard to mix up: different sounds, writing and grammar.",
+          "- You have time for both. If you spend fifteen minutes a day on languages, splitting that in half means treading water in both.",
+          "- You've learned a foreign language before and know how it works for you.",
+          "## When it's better to wait",
+          "- Both languages from scratch. The beginning is the hardest part, and it's especially hard twice over.",
+          "- The languages are close relatives: Spanish and Italian, Portuguese and Spanish, German and Dutch. Words and forms will keep creeping into each other.",
+          "- You struggle to find time even for one.",
+          "> Two languages from zero at once means two slow starts. Bringing one to a confident level and then starting the second is often faster for both.",
+          "## How to keep them apart in your head",
+          "If you do learn two, simple boundaries help:",
+          "- different times: one in the morning, the other in the evening, or on different days of the week;",
+          "- different places and activities: one on the road with podcasts, the other at home with lessons;",
+          "- a different «voice»: imagine a different person or a different city for each language;",
+          "- don't study similar topics in both languages on the same day; words from the same topic mix up most easily.",
+          "## If they mix anyway",
+          "It's normal and almost unavoidable, especially at first. A word from one language jumps into the other, endings get confused. Each time you notice it, say the correct version aloud. Over time the languages settle onto their own shelves.",
+          "## How to do it in Echoling",
+          "The app lets you learn several languages, each with its own course, review and decks. The week's flame is shared: study in any language counts. If you want to keep them apart, study them at different times of day, for example one in morning lessons and the other in evening «Review»."
+        ]
+      },
+      "try": {
+        "ru": "Если учишь два языка, назначь каждому своё время дня и запиши это. Если пока один – назови себе уровень, на котором разрешишь себе начать второй.",
+        "en": "If you're learning two languages, give each its own time of day and write it down. If you have one for now, name the level at which you'll allow yourself to start a second."
+      }
+    },
+    {
+      "id": "levels",
+      "topic": "level",
+      "level": "",
+      "min": 3,
+      "title": {
+        "ru": "Что значат A1, A2, B1, B2, C1",
+        "en": "What A1, A2, B1, B2 and C1 mean"
+      },
+      "lead": {
+        "ru": "Буквы и цифры уровней встречаются везде: в учебниках, вакансиях, на экзаменах. Объясняем, что за ними стоит в обычной жизни.",
+        "en": "Level codes are everywhere: in textbooks, job ads, exams. Here's what they mean in everyday life."
+      },
+      "body": {
+        "ru": [
+          "Уровни A1–C2 взяты из Общеевропейской шкалы языковых компетенций (CEFR). Её придумали, чтобы одинаково описывать владение любым языком. Каждый уровень – это не набор правил, а то, что ты можешь делать на языке. В «Словечках» курс идёт от A1 до C1, по десять глав на уровень.",
+          "## A1 – первые шаги",
+          "Ты знаешь простые фразы о себе и самом нужном: поздороваться, представиться, заказать еду, спросить дорогу, назвать цену. Понимаешь медленную и чёткую речь, если собеседник старается помочь. Этого хватит, чтобы не потеряться в поездке.",
+          "## A2 – бытовое общение",
+          "Ты справляешься с обычными ситуациями: магазин, врач, транспорт, разговор о семье и работе. Можешь рассказать, что делал на выходных, и написать короткое сообщение. Понимаешь главное в простых объявлениях и коротких текстах.",
+          "## B1 – самостоятельность",
+          "Это порог, после которого язык начинает работать на тебя. Ты можешь поддержать разговор на знакомую тему, рассказать историю, объяснить своё мнение, хоть и простыми словами. Справляешься почти с любой ситуацией в поездке. Понимаешь основное в сериалах и статьях о знакомых вещах, хотя многое ускользает.",
+          "## B2 – свободнее",
+          "Ты говоришь довольно бегло, и разговор с носителем не мучителен ни для кого. Можешь спорить, приводить доводы, обсуждать новости. Смотришь фильмы и читаешь книги, пропуская незнакомое без большой потери смысла. Многие работодатели считают B2 уровнем рабочего владения.",
+          "## C1 – уверенное владение",
+          "Ты понимаешь длинные сложные тексты, улавливаешь скрытый смысл и иронию. Говоришь свободно, не подбирая слова, выбираешь тон под ситуацию. Ошибки ещё бывают, но редко мешают. Можно учиться и работать на этом языке.",
+          "> Уровень – это не то, сколько правил ты знаешь, а то, что ты можешь сделать на языке в жизни.",
+          "## Сколько это времени",
+          "Точного ответа нет: многое зависит от того, насколько язык далёк от родного, сколько ты слушаешь и говоришь вне уроков и как давно учишь. Языковые школы и экзаменационные центры дают примерные ориентиры в часах занятий с преподавателем, и для близкого языка они выглядят примерно так (накопительно):",
+          "- A1 – около 100 часов;",
+          "- A2 – около 200;",
+          "- B1 – около 350–400;",
+          "- B2 – около 500–600;",
+          "- C1 – около 700–800.",
+          "Для далёких языков, например японского, китайского или корейского для носителя русского или английского, времени нужно заметно больше. Считай эти числа ориентиром, а не обещанием.",
+          "## Умения растут неравномерно",
+          "Часто чтение уже на B1, а разговор ещё на A2. Это нормально. Если хочешь подтянуть отстающее умение, больше времени уделяй именно ему."
+        ],
+        "en": [
+          "The levels A1 to C2 come from the Common European Framework of Reference for Languages (CEFR). It was created to describe ability in any language in the same way. Each level isn't a set of rules but what you can do in the language. In Echoling the course goes from A1 to C1, with ten chapters per level.",
+          "## A1 – first steps",
+          "You know simple phrases about yourself and the basics: greet people, introduce yourself, order food, ask the way, say a price. You understand slow, clear speech if the other person is trying to help. It's enough not to get lost on a trip.",
+          "## A2 – everyday situations",
+          "You can handle ordinary situations: a shop, a doctor, transport, talking about family and work. You can tell someone what you did at the weekend and write a short message. You get the main point of simple notices and short texts.",
+          "## B1 – independence",
+          "This is the threshold after which the language starts working for you. You can keep up a conversation on a familiar topic, tell a story and explain your opinion, if in simple words. You can deal with almost any situation on a trip. You understand the gist of series and articles on familiar subjects, though a lot slips by.",
+          "## B2 – more freely",
+          "You speak fairly fluently, and talking to a native speaker isn't a strain for either side. You can argue, give reasons, discuss the news. You watch films and read books, skipping unknown bits without losing much. Many employers treat B2 as a working level.",
+          "## C1 – confident command",
+          "You understand long, complex texts and catch hidden meaning and irony. You speak freely without searching for words and pick the right tone for the situation. Mistakes still happen but rarely get in the way. You can study and work in the language.",
+          "> A level isn't how many rules you know but what you can actually do in the language.",
+          "## How long it takes",
+          "There is no exact answer: a lot depends on how far the language is from your own, how much you listen and speak outside lessons, and how long you've been at it. Language schools and exam boards give rough guides in hours of study with a teacher, and for a closely related language they look roughly like this (cumulative):",
+          "- A1 – about 100 hours;",
+          "- A2 – about 200;",
+          "- B1 – about 350–400;",
+          "- B2 – about 500–600;",
+          "- C1 – about 700–800.",
+          "For distant languages, such as Japanese, Chinese or Korean for an English or Russian speaker, it takes noticeably longer. Treat these numbers as a guide, not a promise.",
+          "## Skills grow unevenly",
+          "Often your reading is already at B1 while your speaking is still at A2. That's normal. If you want to bring a lagging skill up, give that one more of your time."
+        ]
+      },
+      "try": {
+        "ru": "Перечитай описание своего уровня и выбери одну вещь из следующего, которую хочешь научиться делать. Запиши её как цель на месяц.",
+        "en": "Reread the description of your level and choose one thing from the next level you'd like to be able to do. Write it down as your goal for the month."
+      }
+    },
+    {
+      "id": "think",
+      "topic": "output",
+      "level": "A2",
+      "min": 3,
+      "title": {
+        "ru": "Думать на чужом языке",
+        "en": "Thinking in the language"
+      },
+      "lead": {
+        "ru": "Пока каждая фраза проходит через перевод с родного, речь будет медленной. Научиться думать на изучаемом языке можно, и начинать стоит с простого внутреннего голоса.",
+        "en": "As long as every sentence goes through a translation from your own language, speech will stay slow. You can learn to think in the language you're learning, and it starts with a simple inner voice."
+      },
+      "body": {
+        "ru": [
+          "Поначалу мы все говорим через перевод: придумываем фразу на родном языке и перекладываем её слово за словом. Это медленно, и получаются неестественные конструкции. Со временем часть фраз начинает приходить сразу на изучаемом языке. Этот процесс можно ускорить, если тренировать его специально.",
+          "## Внутренний монолог",
+          "Мы все постоянно говорим сами с собой мысленно: «так, надо купить хлеба», «опять дождь», «где ключи?». Попробуй часть этого монолога вести на изучаемом языке. Не всё время, а несколько минут: по дороге, пока готовишь, пока ждёшь.",
+          "На уровне A2 хватит самых простых фраз. «Я голоден. Что приготовить? Есть яйца и хлеб». Если не знаешь слова – обойди его или отметь в голове, чтобы потом посмотреть.",
+          "## Описывай, что видишь",
+          "Ещё один простой способ – описывать окружающее:",
+          "- называй предметы: «красная машина», «высокое дерево», «старый дом»;",
+          "- описывай людей: «женщина в синем пальто идёт быстро»;",
+          "- описывай действия: «он открывает дверь», «собака бежит в парк»;",
+          "- описывай погоду и время: «холодно», «скоро вечер».",
+          "Это хорошая тренировка, потому что ты выбираешь, что сказать, но тема всегда под рукой.",
+          "> Не переводи, а называй. Чем больше простых мыслей приходит сразу на языке, тем меньше нужен перевод.",
+          "## Пробелы – это подарок",
+          "Очень быстро ты заметишь, что не знаешь, как сказать самые обычные вещи: «выключатель», «очередь», «опаздываю». Это не повод расстраиваться, а готовый список самых нужных слов, подобранных под твою жизнь. Записывай их и потом смотри.",
+          "## Как облегчить начало",
+          "- Выбери одно ежедневное дело, например дорогу до работы или мытьё посуды, и думай на языке только в это время.",
+          "- Начинай с пары минут. Если устал, это нормально: мозг правда работает.",
+          "- Повторяй вслух, если можно. Внутренняя речь вслух превращается в обычную тренировку говорения.",
+          "- Не стремись к правильности. Цель – скорость и привычка, а не идеальная грамматика.",
+          "## Как это связано с «Словечками»",
+          "Слова, которых не хватило в монологе, добавь в «Мои слова» – их будет приятно учить, потому что они нужны именно тебе. Перед прогулкой можно пройти «Тень»: готовые фразы из уроков потом сами всплывают в голове. А на трудное слово стоит написать свою зацепку на карточке."
+        ],
+        "en": [
+          "At first we all speak through translation: we build a sentence in our own language and shift it across word by word. It's slow, and the result often sounds unnatural. Over time some sentences start arriving directly in the new language. You can speed that up by training it on purpose.",
+          "## The inner monologue",
+          "We all talk to ourselves in our heads all the time: «right, need to buy bread», «rain again», «where are my keys?». Try running part of that monologue in the language you're learning. Not all the time, just a few minutes: on the way somewhere, while cooking, while waiting.",
+          "At A2 the simplest sentences are enough. «I'm hungry. What can I cook? There are eggs and bread.» If you don't know a word, go around it or make a mental note to look it up later.",
+          "## Describe what you see",
+          "Another simple way is to describe what's around you:",
+          "- name things: «a red car», «a tall tree», «an old house»;",
+          "- describe people: «a woman in a blue coat is walking fast»;",
+          "- describe actions: «he's opening the door», «the dog is running to the park»;",
+          "- describe the weather and time: «it's cold», «it'll be evening soon».",
+          "It's good training because you choose what to say, but the subject is always at hand.",
+          "> Don't translate; name things. The more simple thoughts arrive straight in the language, the less you need translation.",
+          "## Gaps are a gift",
+          "You'll quickly notice that you don't know how to say the most ordinary things: «light switch», «queue», «I'm running late». That's no reason to be upset. It's a ready list of the most useful words, chosen for your own life. Write them down and look them up later.",
+          "## How to make the start easier",
+          "- Pick one daily activity, such as the walk to work or washing up, and think in the language only then.",
+          "- Start with a couple of minutes. If it tires you, that's normal: your brain really is working.",
+          "- Say it aloud if you can. Inner speech said aloud becomes ordinary speaking practice.",
+          "- Don't aim for correctness. The goal is speed and habit, not perfect grammar.",
+          "## How it links to Echoling",
+          "Words you missed in your monologue can go into «My words»; they're pleasant to learn because you actually need them. Before a walk, try a round of «Shadow»: ready-made sentences from lessons will later pop into your head by themselves. And a hard word deserves your own hook on its card."
+        ]
+      },
+      "try": {
+        "ru": "По дороге куда-нибудь сегодня три минуты описывай про себя на изучаемом языке всё, что видишь. Запиши слова, которых не хватило.",
+        "en": "On your way somewhere today, spend three minutes silently describing everything you see in your language. Write down the words you were missing."
+      }
+    }
+  ]
+}

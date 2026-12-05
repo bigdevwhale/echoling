@@ -1,0 +1,979 @@
+{
+  "id": "u37",
+  "level": "B2",
+  "place": "museum",
+  "title": {
+    "en": "History and memory",
+    "ru": "История и память"
+  },
+  "words": [
+    {"id": "epoca", "w": "l'epoca", "r": "", "k": "", "g": "f", "t": {"en": ["era", "age", "period"], "ru": ["эпоха", "время"]}, "pic": ""},
+    {"id": "pace", "w": "la pace", "r": "", "k": "", "g": "f", "t": {"en": ["peace"], "ru": ["мир"]}, "pic": ""},
+    {"id": "re", "w": "il re", "r": "", "k": "", "g": "m", "t": {"en": ["king"], "ru": ["король"]}, "pic": ""},
+    {"id": "impero", "w": "l'impero", "r": "", "k": "", "g": "m", "t": {"en": ["empire"], "ru": ["империя"]}, "pic": ""},
+    {"id": "rivoluzione", "w": "la rivoluzione", "r": "", "k": "", "g": "f", "t": {"en": ["revolution"], "ru": ["революция"]}, "pic": ""},
+    {"id": "battaglia", "w": "la battaglia", "r": "", "k": "", "g": "f", "t": {"en": ["battle"], "ru": ["битва", "сражение"]}, "pic": ""},
+    {"id": "monumento", "w": "il monumento", "r": "", "k": "", "g": "m", "t": {"en": ["monument"], "ru": ["памятник"]}, "pic": ""},
+    {"id": "rovine", "w": "le rovine", "r": "", "k": "", "g": "pl", "t": {"en": ["ruins"], "ru": ["руины", "развалины"]}, "pic": ""},
+    {"id": "memoria", "w": "la memoria", "r": "", "k": "", "g": "f", "t": {"en": ["memory"], "ru": ["память"]}, "pic": ""},
+    {"id": "testimonianza", "w": "la testimonianza", "r": "", "k": "", "g": "f", "t": {"en": ["testimony", "account", "evidence"], "ru": ["свидетельство", "показания"]}, "pic": ""},
+    {"id": "testimone", "w": "il testimone", "r": "", "k": "", "g": "m", "t": {"en": ["witness"], "ru": ["свидетель"]}, "pic": ""},
+    {"id": "dittatura", "w": "la dittatura", "r": "", "k": "", "g": "f", "t": {"en": ["dictatorship"], "ru": ["диктатура"]}, "pic": ""},
+    {"id": "repubblica", "w": "la repubblica", "r": "", "k": "", "g": "f", "t": {"en": ["republic"], "ru": ["республика"]}, "pic": ""},
+    {"id": "dopoguerra", "w": "il dopoguerra", "r": "", "k": "", "g": "m", "t": {"en": ["post-war period"], "ru": ["послевоенное время"]}, "pic": ""},
+    {"id": "archivio", "w": "l'archivio", "r": "", "k": "", "g": "m", "t": {"en": ["archive", "records"], "ru": ["архив"]}, "pic": "", "f": ["dall'archivio"]},
+    {"id": "combattere", "w": "combattere", "r": "", "k": "", "g": "", "t": {"en": ["to fight"], "ru": ["сражаться", "бороться"]}, "pic": ""},
+    {"id": "conquistare", "w": "conquistare", "r": "", "k": "", "g": "", "t": {"en": ["to conquer", "to win"], "ru": ["завоёвывать"]}, "pic": ""},
+    {"id": "sopravvivere", "w": "sopravvivere", "r": "", "k": "", "g": "", "t": {"en": ["to survive"], "ru": ["выжить", "пережить"]}, "pic": "", "f": ["sopravvissero"]},
+    {"id": "liberare", "w": "liberare", "r": "", "k": "", "g": "", "t": {"en": ["to free", "to liberate"], "ru": ["освобождать"]}, "pic": ""},
+    {"id": "storico", "w": "storico", "r": "", "k": "", "g": "", "t": {"en": ["historical", "historic"], "ru": ["исторический"]}, "pic": ""},
+    {"id": "medievale", "w": "medievale", "r": "", "k": "", "g": "", "t": {"en": ["medieval"], "ru": ["средневековый"]}, "pic": ""},
+    {"id": "antichita", "w": "l'antichità", "r": "", "k": "", "g": "f", "t": {"en": ["antiquity"], "ru": ["античность", "древность"]}, "pic": ""},
+    {"id": "medioevo", "w": "il Medioevo", "r": "", "k": "", "g": "m", "t": {"en": ["the Middle Ages"], "ru": ["Средневековье"]}, "pic": ""},
+    {"id": "civilta", "w": "la civiltà", "r": "", "k": "", "g": "f", "t": {"en": ["civilization", "civilisation"], "ru": ["цивилизация"]}, "pic": ""},
+    {"id": "imperatore", "w": "l'imperatore", "r": "", "k": "", "g": "m", "t": {"en": ["emperor"], "ru": ["император"]}, "pic": "emperor"},
+    {"id": "sovrano", "w": "il sovrano", "r": "", "k": "", "g": "m", "t": {"en": ["sovereign", "monarch"], "ru": ["монарх", "правитель"]}, "pic": "king"},
+    {"id": "monarchia", "w": "la monarchia", "r": "", "k": "", "g": "f", "t": {"en": ["monarchy"], "ru": ["монархия"]}, "pic": ""},
+    {"id": "dinastia", "w": "la dinastia", "r": "", "k": "", "g": "f", "t": {"en": ["dynasty"], "ru": ["династия"]}, "pic": ""},
+    {"id": "regno", "w": "il regno", "r": "", "k": "", "g": "m", "t": {"en": ["kingdom", "reign"], "ru": ["королевство", "царствование"]}, "pic": ""},
+    {"id": "trono", "w": "il trono", "r": "", "k": "", "g": "m", "t": {"en": ["throne"], "ru": ["трон", "престол"]}, "pic": "throne"},
+    {"id": "nobilta", "w": "la nobiltà", "r": "", "k": "", "g": "f", "t": {"en": ["nobility"], "ru": ["знать", "дворянство"]}, "pic": ""},
+    {"id": "popolo", "w": "il popolo", "r": "", "k": "", "g": "m", "t": {"en": ["people", "the people"], "ru": ["народ"]}, "pic": ""},
+    {"id": "schiavitu", "w": "la schiavitù", "r": "", "k": "", "g": "f", "t": {"en": ["slavery"], "ru": ["рабство"]}, "pic": ""},
+    {"id": "schiavo", "w": "lo schiavo", "r": "", "k": "", "g": "m", "t": {"en": ["slave"], "ru": ["раб"]}, "pic": ""},
+    {"id": "colonialismo", "w": "il colonialismo", "r": "", "k": "", "g": "m", "t": {"en": ["colonialism"], "ru": ["колониализм"]}, "pic": ""},
+    {"id": "colonia", "w": "la colonia", "r": "", "k": "", "g": "f", "t": {"en": ["colony"], "ru": ["колония"]}, "pic": ""},
+    {"id": "indipendenza", "w": "l'indipendenza", "r": "", "k": "", "g": "f", "t": {"en": ["independence"], "ru": ["независимость"]}, "pic": ""},
+    {"id": "unificazione", "w": "l'unificazione", "r": "", "k": "", "g": "f", "t": {"en": ["unification"], "ru": ["объединение"]}, "pic": ""},
+    {"id": "risorgimento", "w": "il Risorgimento", "r": "", "k": "", "g": "m", "t": {"en": ["the Risorgimento", "Italian unification"], "ru": ["Рисорджименто"]}, "pic": ""},
+    {"id": "fascismo", "w": "il fascismo", "r": "", "k": "", "g": "m", "t": {"en": ["fascism"], "ru": ["фашизм"]}, "pic": ""},
+    {"id": "resistenza", "w": "la Resistenza", "r": "", "k": "", "g": "f", "t": {"en": ["the Resistance"], "ru": ["Сопротивление"]}, "pic": ""},
+    {"id": "partigiano", "w": "il partigiano", "r": "", "k": "", "g": "m", "t": {"en": ["partisan", "resistance fighter"], "ru": ["партизан"]}, "pic": ""},
+    {"id": "occupazione", "w": "l'occupazione", "r": "", "k": "", "g": "f", "t": {"en": ["occupation"], "ru": ["оккупация"]}, "pic": ""},
+    {"id": "deportazione", "w": "la deportazione", "r": "", "k": "", "g": "f", "t": {"en": ["deportation"], "ru": ["депортация"]}, "pic": ""},
+    {"id": "persecuzione", "w": "la persecuzione", "r": "", "k": "", "g": "f", "t": {"en": ["persecution"], "ru": ["преследование", "гонения"]}, "pic": ""},
+    {"id": "sterminio", "w": "lo sterminio", "r": "", "k": "", "g": "m", "t": {"en": ["extermination"], "ru": ["истребление"]}, "pic": ""},
+    {"id": "olocausto", "w": "l'Olocausto", "r": "", "k": "", "g": "m", "t": {"en": ["the Holocaust"], "ru": ["Холокост"]}, "pic": "", "f": ["dell'olocausto"]},
+    {"id": "genocidio", "w": "il genocidio", "r": "", "k": "", "g": "m", "t": {"en": ["genocide"], "ru": ["геноцид"]}, "pic": ""},
+    {"id": "vittima", "w": "la vittima", "r": "", "k": "", "g": "f", "t": {"en": ["victim"], "ru": ["жертва"]}, "pic": ""},
+    {"id": "caduto", "w": "il caduto", "r": "", "k": "", "g": "m", "t": {"en": ["fallen soldier", "the fallen"], "ru": ["павший"]}, "pic": ""},
+    {"id": "esercito", "w": "l'esercito", "r": "", "k": "", "g": "m", "t": {"en": ["army"], "ru": ["армия"]}, "pic": "soldier"},
+    {"id": "soldato", "w": "il soldato", "r": "", "k": "", "g": "m", "t": {"en": ["soldier"], "ru": ["солдат"]}, "pic": "soldier"},
+    {"id": "alleato", "w": "l'alleato", "r": "", "k": "", "g": "m", "t": {"en": ["ally"], "ru": ["союзник"]}, "pic": ""},
+    {"id": "nemico", "w": "il nemico", "r": "", "k": "", "g": "m", "t": {"en": ["enemy"], "ru": ["враг"]}, "pic": ""},
+    {"id": "armistizio", "w": "l'armistizio", "r": "", "k": "", "g": "m", "t": {"en": ["armistice"], "ru": ["перемирие"]}, "pic": ""},
+    {"id": "trattato", "w": "il trattato", "r": "", "k": "", "g": "m", "t": {"en": ["treaty"], "ru": ["договор"]}, "pic": ""},
+    {"id": "resa", "w": "la resa", "r": "", "k": "", "g": "f", "t": {"en": ["surrender"], "ru": ["капитуляция", "сдача"]}, "pic": ""},
+    {"id": "assedio", "w": "l'assedio", "r": "", "k": "", "g": "m", "t": {"en": ["siege"], "ru": ["осада"]}, "pic": ""},
+    {"id": "invasione", "w": "l'invasione", "r": "", "k": "", "g": "f", "t": {"en": ["invasion"], "ru": ["вторжение"]}, "pic": ""},
+    {"id": "conquista", "w": "la conquista", "r": "", "k": "", "g": "f", "t": {"en": ["conquest"], "ru": ["завоевание"]}, "pic": ""},
+    {"id": "crociata", "w": "la crociata", "r": "", "k": "", "g": "f", "t": {"en": ["crusade"], "ru": ["крестовый поход"]}, "pic": ""},
+    {"id": "caduta", "w": "la caduta", "r": "", "k": "", "g": "f", "t": {"en": ["fall"], "ru": ["падение"]}, "pic": ""},
+    {"id": "crollo", "w": "il crollo", "r": "", "k": "", "g": "m", "t": {"en": ["collapse"], "ru": ["крах", "крушение"]}, "pic": ""},
+    {"id": "rivolta", "w": "la rivolta", "r": "", "k": "", "g": "f", "t": {"en": ["revolt", "uprising"], "ru": ["восстание", "бунт"]}, "pic": ""},
+    {"id": "colpo_di_stato", "w": "il colpo di stato", "r": "", "k": "", "g": "m", "t": {"en": ["coup", "coup d'état"], "ru": ["государственный переворот"]}, "pic": ""},
+    {"id": "regime", "w": "il regime", "r": "", "k": "", "g": "m", "t": {"en": ["regime"], "ru": ["режим"]}, "pic": ""},
+    {"id": "suffragio_universale", "w": "il suffragio universale", "r": "", "k": "", "g": "m", "t": {"en": ["universal suffrage"], "ru": ["всеобщее избирательное право"]}, "pic": ""},
+    {"id": "costituzione", "w": "la costituzione", "r": "", "k": "", "g": "f", "t": {"en": ["constitution"], "ru": ["конституция"]}, "pic": ""},
+    {"id": "esploratore", "w": "l'esploratore", "r": "", "k": "", "g": "m", "t": {"en": ["explorer"], "ru": ["исследователь", "первооткрыватель"]}, "pic": "explorer"},
+    {"id": "spedizione", "w": "la spedizione", "r": "", "k": "", "g": "f", "t": {"en": ["expedition"], "ru": ["экспедиция"]}, "pic": ""},
+    {"id": "fonti", "w": "le fonti", "r": "", "k": "", "g": "pl", "t": {"en": ["sources"], "ru": ["источники"]}, "pic": ""},
+    {"id": "storiografia", "w": "la storiografia", "r": "", "k": "", "g": "f", "t": {"en": ["historiography"], "ru": ["историография"]}, "pic": ""},
+    {"id": "archeologia", "w": "l'archeologia", "r": "", "k": "", "g": "f", "t": {"en": ["archaeology"], "ru": ["археология"]}, "pic": ""},
+    {"id": "archeologo", "w": "l'archeologo", "r": "", "k": "", "g": "m", "t": {"en": ["archaeologist"], "ru": ["археолог"]}, "pic": "archaeologist"},
+    {"id": "scavo", "w": "lo scavo", "r": "", "k": "", "g": "m", "t": {"en": ["excavation", "dig"], "ru": ["раскопки"]}, "pic": "dig"},
+    {"id": "reperto", "w": "il reperto", "r": "", "k": "", "g": "m", "t": {"en": ["find", "artefact", "artifact"], "ru": ["находка", "экспонат"]}, "pic": ""},
+    {"id": "lapide", "w": "la lapide", "r": "", "k": "", "g": "f", "t": {"en": ["memorial plaque", "gravestone"], "ru": ["мемориальная доска", "надгробие"]}, "pic": ""},
+    {"id": "commemorazione", "w": "la commemorazione", "r": "", "k": "", "g": "f", "t": {"en": ["commemoration"], "ru": ["памятная церемония", "поминовение"]}, "pic": ""},
+    {"id": "commemorare", "w": "commemorare", "r": "", "k": "", "g": "", "t": {"en": ["to commemorate"], "ru": ["почтить память", "отмечать память"]}, "pic": ""},
+    {"id": "giornata_della_memoria", "w": "la Giornata della Memoria", "r": "", "k": "", "g": "f", "t": {"en": ["Holocaust Remembrance Day", "Day of Remembrance"], "ru": ["День памяти жертв Холокоста"]}, "pic": ""},
+    {"id": "memoria_collettiva", "w": "la memoria collettiva", "r": "", "k": "", "g": "f", "t": {"en": ["collective memory"], "ru": ["коллективная память"]}, "pic": ""},
+    {"id": "eredita", "w": "l'eredità", "r": "", "k": "", "g": "f", "t": {"en": ["legacy", "heritage"], "ru": ["наследие", "наследство"]}, "pic": ""},
+    {"id": "antenato", "w": "l'antenato", "r": "", "k": "", "g": "m", "t": {"en": ["ancestor"], "ru": ["предок"]}, "pic": ""},
+    {"id": "posteri", "w": "i posteri", "r": "", "k": "", "g": "pl", "t": {"en": ["posterity", "future generations"], "ru": ["потомки"]}, "pic": ""},
+    {"id": "oblio", "w": "l'oblio", "r": "", "k": "", "g": "m", "t": {"en": ["oblivion"], "ru": ["забвение"]}, "pic": ""},
+    {"id": "rievocare", "w": "rievocare", "r": "", "k": "", "g": "", "t": {"en": ["to recall", "to re-enact"], "ru": ["воскрешать в памяти", "воссоздавать"]}, "pic": ""},
+    {"id": "ricostruire", "w": "ricostruire", "r": "", "k": "", "g": "", "t": {"en": ["to rebuild", "to reconstruct"], "ru": ["восстанавливать", "реконструировать"]}, "pic": ""},
+    {"id": "ricostruzione", "w": "la ricostruzione", "r": "", "k": "", "g": "f", "t": {"en": ["reconstruction", "rebuilding"], "ru": ["восстановление", "реконструкция"]}, "pic": ""},
+    {"id": "rimuovere", "w": "rimuovere", "r": "", "k": "", "g": "", "t": {"en": ["to repress", "to remove"], "ru": ["вытеснять из памяти", "удалять"]}, "pic": ""},
+    {"id": "fondare", "w": "fondare", "r": "", "k": "", "g": "", "t": {"en": ["to found"], "ru": ["основывать"]}, "pic": ""},
+    {"id": "fondazione", "w": "la fondazione", "r": "", "k": "", "g": "f", "t": {"en": ["founding", "foundation"], "ru": ["основание"]}, "pic": ""},
+    {"id": "regnare", "w": "regnare", "r": "", "k": "", "g": "", "t": {"en": ["to reign"], "ru": ["царствовать", "править"]}, "pic": ""},
+    {"id": "governare", "w": "governare", "r": "", "k": "", "g": "", "t": {"en": ["to govern", "to rule"], "ru": ["управлять", "править"]}, "pic": ""},
+    {"id": "sconfiggere", "w": "sconfiggere", "r": "", "k": "", "g": "", "t": {"en": ["to defeat"], "ru": ["разгромить", "одержать победу"]}, "pic": ""},
+    {"id": "invadere", "w": "invadere", "r": "", "k": "", "g": "", "t": {"en": ["to invade"], "ru": ["вторгаться"]}, "pic": ""},
+    {"id": "assediare", "w": "assediare", "r": "", "k": "", "g": "", "t": {"en": ["to besiege"], "ru": ["осаждать"]}, "pic": ""},
+    {"id": "arrendersi", "w": "arrendersi", "r": "", "k": "", "g": "", "t": {"en": ["to surrender"], "ru": ["сдаваться"]}, "pic": ""},
+    {"id": "ribellarsi", "w": "ribellarsi", "r": "", "k": "", "g": "", "t": {"en": ["to rebel"], "ru": ["восставать", "бунтовать"]}, "pic": ""},
+    {"id": "deportare", "w": "deportare", "r": "", "k": "", "g": "", "t": {"en": ["to deport"], "ru": ["депортировать"]}, "pic": ""},
+    {"id": "perseguitare", "w": "perseguitare", "r": "", "k": "", "g": "", "t": {"en": ["to persecute"], "ru": ["преследовать"]}, "pic": ""},
+    {"id": "risalire_a", "w": "risalire a", "r": "", "k": "", "g": "", "t": {"en": ["to date back to"], "ru": ["восходить к", "относиться к"]}, "pic": ""},
+    {"id": "testimoniare", "w": "testimoniare", "r": "", "k": "", "g": "", "t": {"en": ["to testify", "to bear witness"], "ru": ["свидетельствовать"]}, "pic": ""},
+    {"id": "documentare", "w": "documentare", "r": "", "k": "", "g": "", "t": {"en": ["to document"], "ru": ["документировать"]}, "pic": ""},
+    {"id": "preistorico", "w": "preistorico", "r": "", "k": "", "g": "", "t": {"en": ["prehistoric"], "ru": ["доисторический"]}, "pic": ""},
+    {"id": "rinascimentale", "w": "rinascimentale", "r": "", "k": "", "g": "", "t": {"en": ["Renaissance"], "ru": ["ренессансный", "эпохи Возрождения"]}, "pic": ""},
+    {"id": "ottocentesco", "w": "ottocentesco", "r": "", "k": "", "g": "", "t": {"en": ["nineteenth-century"], "ru": ["девятнадцатого века"]}, "pic": ""},
+    {"id": "coloniale", "w": "coloniale", "r": "", "k": "", "g": "", "t": {"en": ["colonial"], "ru": ["колониальный"]}, "pic": ""},
+    {"id": "bellico", "w": "bellico", "r": "", "k": "", "g": "", "t": {"en": ["war", "wartime"], "ru": ["военный"]}, "pic": ""},
+    {"id": "epocale", "w": "epocale", "r": "", "k": "", "g": "", "t": {"en": ["epoch-making", "momentous"], "ru": ["эпохальный"]}, "pic": ""},
+    {"id": "leggendario", "w": "leggendario", "r": "", "k": "", "g": "", "t": {"en": ["legendary"], "ru": ["легендарный"]}, "pic": ""},
+    {"id": "eroico", "w": "eroico", "r": "", "k": "", "g": "", "t": {"en": ["heroic"], "ru": ["героический"]}, "pic": ""},
+    {"id": "eroe", "w": "l'eroe", "r": "", "k": "", "g": "m", "t": {"en": ["hero"], "ru": ["герой"]}, "pic": ""},
+    {"id": "leggenda", "w": "la leggenda", "r": "", "k": "", "g": "f", "t": {"en": ["legend"], "ru": ["легенда"]}, "pic": ""},
+    {"id": "fare_la_storia", "w": "fare la storia", "r": "", "k": "", "g": "", "t": {"en": ["to make history"], "ru": ["творить историю", "войти в историю"]}, "pic": ""},
+    {"id": "passare_alla_storia", "w": "passare alla storia", "r": "", "k": "", "g": "", "t": {"en": ["to go down in history"], "ru": ["войти в историю"]}, "pic": ""},
+    {"id": "avanti_cristo", "w": "avanti Cristo", "r": "", "k": "", "g": "", "t": {"en": ["BC", "before Christ"], "ru": ["до нашей эры", "до Рождества Христова"]}, "pic": ""},
+    {"id": "dopo_cristo", "w": "dopo Cristo", "r": "", "k": "", "g": "", "t": {"en": ["AD"], "ru": ["нашей эры", "от Рождества Христова"]}, "pic": ""},
+    {"id": "ai_tempi_di", "w": "ai tempi di", "r": "", "k": "", "g": "", "t": {"en": ["in the days of", "in the time of"], "ru": ["во времена"]}, "pic": ""},
+    {"id": "guerra_fredda", "w": "la Guerra Fredda", "r": "", "k": "", "g": "f", "t": {"en": ["the Cold War"], "ru": ["холодная война"]}, "pic": ""},
+    {"id": "guerra_mondiale", "w": "la guerra mondiale", "r": "", "k": "", "g": "f", "t": {"en": ["world war"], "ru": ["мировая война"]}, "pic": ""},
+    {"id": "guerra_civile", "w": "la guerra civile", "r": "", "k": "", "g": "f", "t": {"en": ["civil war"], "ru": ["гражданская война"]}, "pic": ""},
+    {"id": "cortina_di_ferro", "w": "la cortina di ferro", "r": "", "k": "", "g": "f", "t": {"en": ["the Iron Curtain"], "ru": ["железный занавес"]}, "pic": ""},
+    {"id": "fare_i_conti_con_il_passato", "w": "fare i conti con il passato", "r": "", "k": "", "g": "", "t": {"en": ["to come to terms with the past"], "ru": ["разобраться со своим прошлым", "примириться с прошлым"]}, "pic": ""},
+    {"id": "riconciliazione", "w": "la riconciliazione", "r": "", "k": "", "g": "f", "t": {"en": ["reconciliation"], "ru": ["примирение"]}, "pic": ""},
+    {"id": "perdono", "w": "il perdono", "r": "", "k": "", "g": "m", "t": {"en": ["forgiveness"], "ru": ["прощение"]}, "pic": ""},
+    {"id": "negazionismo", "w": "il negazionismo", "r": "", "k": "", "g": "m", "t": {"en": ["denialism"], "ru": ["отрицание исторических фактов"]}, "pic": ""},
+    {"id": "sopravvissuto", "w": "il sopravvissuto", "r": "", "k": "", "g": "m", "t": {"en": ["survivor"], "ru": ["выживший"]}, "pic": ""},
+    {"id": "fortezza", "w": "la fortezza", "r": "", "k": "", "g": "f", "t": {"en": ["fortress"], "ru": ["крепость"]}, "pic": "castle"},
+    {"id": "mura", "w": "le mura", "r": "", "k": "", "g": "pl", "t": {"en": ["city walls", "walls"], "ru": ["городские стены"]}, "pic": ""},
+    {"id": "cavaliere", "w": "il cavaliere", "r": "", "k": "", "g": "m", "t": {"en": ["knight"], "ru": ["рыцарь"]}, "pic": "knight"},
+    {"id": "peste", "w": "la peste", "r": "", "k": "", "g": "f", "t": {"en": ["plague"], "ru": ["чума"]}, "pic": ""},
+    {"id": "carestia", "w": "la carestia", "r": "", "k": "", "g": "f", "t": {"en": ["famine"], "ru": ["голод"]}, "pic": "hunger"},
+    {"id": "dominio", "w": "il dominio", "r": "", "k": "", "g": "m", "t": {"en": ["rule", "domination"], "ru": ["господство", "владычество"]}, "pic": ""},
+    {"id": "decadenza", "w": "la decadenza", "r": "", "k": "", "g": "f", "t": {"en": ["decline", "decadence"], "ru": ["упадок"]}, "pic": ""},
+    {"id": "declino", "w": "il declino", "r": "", "k": "", "g": "m", "t": {"en": ["decline"], "ru": ["упадок", "закат"]}, "pic": ""},
+    {"id": "feudalesimo", "w": "il feudalesimo", "r": "", "k": "", "g": "m", "t": {"en": ["feudalism"], "ru": ["феодализм"]}, "pic": ""},
+    {"id": "statista", "w": "lo statista", "r": "", "k": "", "g": "m", "t": {"en": ["statesman"], "ru": ["государственный деятель"]}, "pic": ""},
+    {"id": "patriota", "w": "il patriota", "r": "", "k": "", "g": "m", "t": {"en": ["patriot"], "ru": ["патриот"]}, "pic": ""},
+    {"id": "insurrezione", "w": "l'insurrezione", "r": "", "k": "", "g": "f", "t": {"en": ["insurrection", "uprising"], "ru": ["вооружённое восстание"]}, "pic": ""},
+    {"id": "fu", "w": "fu", "r": "", "k": "", "g": "", "t": {"en": ["was (essere, past historic)"], "ru": ["был (essere, книжное прошедшее)"]}, "pic": ""},
+    {"id": "le_decine", "w": "le decine", "r": "", "k": "", "g": "", "t": {"en": ["dozens", "tens"], "ru": ["десятки"]}, "pic": "", "f": ["decine"]},
+    {"id": "ovunque", "w": "ovunque", "r": "", "k": "", "g": "", "t": {"en": ["everywhere", "wherever"], "ru": ["повсюду", "где угодно"]}, "pic": ""},
+    {"id": "il_bisnonno", "w": "il bisnonno", "r": "", "k": "", "g": "", "t": {"en": ["great-grandfather", "(pl.) great-grandparents"], "ru": ["прадед", "(мн.) прабабушки и прадедушки"]}, "pic": "", "f": ["bisnonni", "bisnonno"]},
+    {"id": "l_arco", "w": "l'arco", "r": "", "k": "", "g": "", "t": {"en": ["arch"], "ru": ["арка"]}, "pic": "", "f": ["arco"]},
+    {"id": "ne_2", "w": "né", "r": "", "k": "", "g": "", "t": {"en": ["nor", "(né… né) neither… nor"], "ru": ["ни (né… né – ни… ни)"]}, "pic": ""},
+    {"id": "aprile", "w": "aprile", "r": "", "k": "", "g": "", "t": {"en": ["April"], "ru": ["апрель"]}, "pic": "", "f": ["nell'aprile"]},
+    {"id": "l_altare", "w": "l'altare", "r": "", "k": "", "g": "", "t": {"en": ["altar"], "ru": ["алтарь"]}, "pic": "", "f": ["sull'altare"]},
+    {"id": "quinto", "w": "quinto", "r": "", "k": "", "g": "", "t": {"en": ["fifth"], "ru": ["пятый"]}, "pic": ""},
+    {"id": "greco", "w": "greco", "r": "", "k": "", "g": "", "t": {"en": ["Greek"], "ru": ["греческий", "грек"]}, "pic": "", "f": ["greci"]},
+    {"id": "resistere", "w": "resistere", "r": "", "k": "", "g": "", "t": {"en": ["to resist", "to hold out"], "ru": ["сопротивляться", "выстоять"]}, "pic": "", "f": ["resistette"]},
+    {"id": "uccidere", "w": "uccidere", "r": "", "k": "", "g": "", "t": {"en": ["to kill"], "ru": ["убивать"]}, "pic": "", "f": ["uccise"]},
+    {"id": "tedesco", "w": "tedesco", "r": "", "k": "", "g": "", "t": {"en": ["German"], "ru": ["немецкий", "немец"]}, "pic": "", "f": ["tedesca"]},
+    {"id": "ridisegnare", "w": "ridisegnare", "r": "", "k": "", "g": "", "t": {"en": ["to redraw"], "ru": ["перекраивать", "перерисовывать"]}, "pic": "", "f": ["ridisegnò"]},
+    {"id": "militare", "w": "militare", "r": "", "k": "", "g": "", "t": {"en": ["military"], "ru": ["военный"]}, "pic": ""},
+    {"id": "emigrare", "w": "emigrare", "r": "", "k": "", "g": "", "t": {"en": ["to emigrate"], "ru": ["эмигрировать"]}, "pic": ""},
+    {"id": "il_decennio", "w": "il decennio", "r": "", "k": "", "g": "", "t": {"en": ["decade"], "ru": ["десятилетие"]}, "pic": "", "f": ["decenni"]},
+    {"id": "intatto", "w": "intatto", "r": "", "k": "", "g": "", "t": {"en": ["intact"], "ru": ["нетронутый", "целый"]}, "pic": "", "f": ["intatte"]}
+  ],
+  "grammar": [
+    {
+      "id": "trapassato_remoto",
+      "title": {
+        "en": "Had done, in books: the trapassato remoto",
+        "ru": "Trapassato remoto: «книжное» предпрошедшее"
+      },
+      "note": {
+        "en": "The trapassato remoto is the passato remoto of avere or essere + past participle: ebbe finito, furono partiti. You'll meet it only in writing – novels, history books – after dopo che, appena, non appena, quando, when the main verb is in the passato remoto: Dopo che ebbe firmato la pace, il re tornò a Roma. It marks the action that came just before. Learn to recognise it; in speech Italians say dopo aver firmato or use the trapassato prossimo.",
+        "ru": "Trapassato remoto – это passato remoto от avere или essere + причастие: ebbe finito, furono partiti. Встретишь его только в письменных текстах – в романах, учебниках истории – после dopo che, appena, non appena, quando, когда в главной части стоит passato remoto: Dopo che ebbe firmato la pace, il re tornò a Roma – «Подписав мир, король вернулся в Рим». Оно обозначает действие, случившееся непосредственно перед другим. Его достаточно узнавать; в устной речи говорят dopo aver firmato или используют trapassato prossimo."
+      },
+      "table": [
+        [
+          "io",
+          "ebbi finito / fui partito(a)"
+        ],
+        [
+          "tu",
+          "avesti finito / fosti partito(a)"
+        ],
+        [
+          "lui / lei",
+          "ebbe finito / fu partito(a)"
+        ],
+        [
+          "noi",
+          "avemmo finito / fummo partiti(e)"
+        ],
+        [
+          "voi",
+          "aveste finito / foste partiti(e)"
+        ],
+        [
+          "loro",
+          "ebbero finito / furono partiti(e)"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Dopo che ebbe vinto la battaglia, il generale entrò in città.",
+          "t": {
+            "en": "After he had won the battle, the general entered the city.",
+            "ru": "Выиграв битву, генерал вошёл в город."
+          }
+        },
+        {
+          "s": "Appena furono arrivati a Roma, i soldati cercarono un rifugio.",
+          "t": {
+            "en": "As soon as they had arrived in Rome, the soldiers looked for shelter.",
+            "ru": "Едва прибыв в Рим, солдаты стали искать укрытие."
+          }
+        },
+        {
+          "s": "Quando ebbe finito di parlare, nessuno disse una parola.",
+          "t": {
+            "en": "When he had finished speaking, nobody said a word.",
+            "ru": "Когда он договорил, все молчали."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Dopo che il re ___ firmato la pace, la guerra finì.",
+          "a": "ebbe",
+          "opts": [
+            "ebbe",
+            "ha",
+            "avrà"
+          ],
+          "t": {
+            "en": "After the king had signed the peace, the war ended.",
+            "ru": "После того как король подписал мир, война закончилась."
+          },
+          "why": {
+            "en": "dopo che + passato remoto in the main clause → trapassato remoto",
+            "ru": "dopo che при passato remoto в главной части → trapassato remoto"
+          }
+        },
+        {
+          "s": "Appena ___ partiti, cominciò a piovere.",
+          "a": "furono",
+          "opts": [
+            "furono",
+            "ebbero",
+            "sono"
+          ],
+          "t": {
+            "en": "As soon as they had left, it started to rain.",
+            "ru": "Едва они уехали, пошёл дождь."
+          },
+          "why": {
+            "en": "partire takes essere: furono partiti",
+            "ru": "partire спрягается с essere: furono partiti"
+          }
+        },
+        {
+          "s": "Quando ebbe letto la lettera, la regina ___.",
+          "a": "pianse",
+          "opts": [
+            "pianse",
+            "ebbe pianto",
+            "piange"
+          ],
+          "t": {
+            "en": "When she had read the letter, the queen wept.",
+            "ru": "Прочитав письмо, королева заплакала."
+          },
+          "why": {
+            "en": "the main clause → passato remoto",
+            "ru": "в главной части → passato remoto"
+          }
+        },
+        {
+          "s": "Non appena l'esercito ___ entrato in città, la gente scese in strada.",
+          "a": "fu",
+          "opts": [
+            "fu",
+            "ebbe",
+            "era stato"
+          ],
+          "t": {
+            "en": "As soon as the army had entered the city, people poured into the streets.",
+            "ru": "Как только войска вошли в город, люди высыпали на улицы."
+          },
+          "why": {
+            "en": "entrare takes essere: fu entrato",
+            "ru": "entrare спрягается с essere: fu entrato"
+          }
+        },
+        {
+          "s": "Dopo che ___ mangiato, i soldati ripresero la marcia.",
+          "a": "ebbero",
+          "opts": [
+            "ebbero",
+            "ebbe",
+            "furono"
+          ],
+          "t": {
+            "en": "When they had eaten, the soldiers resumed their march.",
+            "ru": "Поев, солдаты двинулись дальше."
+          },
+          "why": {
+            "en": "loro → ebbero",
+            "ru": "loro → ebbero"
+          }
+        },
+        {
+          "s": "Dopo che ebbe vinto le elezioni, il nuovo presidente ___ un discorso.",
+          "a": "fece",
+          "opts": [
+            "fece",
+            "ha fatto",
+            "faceva"
+          ],
+          "t": {
+            "en": "After he had won the election, the new president gave a speech.",
+            "ru": "Победив на выборах, новый президент выступил с речью."
+          },
+          "why": {
+            "en": "trapassato remoto goes with the passato remoto",
+            "ru": "trapassato remoto сочетается с passato remoto"
+          }
+        }
+      ]
+    },
+    {
+      "id": "discorso_indiretto_avanzato",
+      "title": {
+        "en": "He said he would…: reported speech in the past",
+        "ru": "Косвенная речь в прошлом: будущее, приказы, вопросы"
+      },
+      "note": {
+        "en": "After a past reporting verb more things move back. The future becomes the condizionale passato: Disse: «Tornerò» → Disse che sarebbe tornato. An order becomes di + infinitive: Gli disse: «Scappa!» → Gli disse di scappare. A question becomes chiedere se / dove / quando…, in careful style with the subjunctive: Mi chiese dove fossi nato. Words of place and time change too: questo → quello, domani → il giorno dopo, qui → lì.",
+        "ru": "После глагола речи в прошедшем времени сдвигается ещё больше форм. Будущее превращается в condizionale passato: Disse: «Tornerò» → Disse che sarebbe tornato – «Он сказал, что вернётся». Приказ – в di + инфинитив: Gli disse: «Scappa!» → Gli disse di scappare – «Он велел ему бежать». Вопрос – в chiedere se / dove / quando…, а в аккуратной речи с congiuntivo: Mi chiese dove fossi nato – «Он спросил, где я родился». Меняются и слова места и времени: questo → quello, domani → il giorno dopo, qui → lì."
+      },
+      "table": [
+        [
+          "«Tornerò.»",
+          "Disse che sarebbe tornato."
+        ],
+        [
+          "«Scappa!»",
+          "Gli disse di scappare."
+        ],
+        [
+          "«Dove abiti?»",
+          "Mi chiese dove abitassi."
+        ],
+        [
+          "domani / questo / qui",
+          "il giorno dopo / quello / lì"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Il soldato scrisse che sarebbe tornato a casa prima di Natale.",
+          "t": {
+            "en": "The soldier wrote that he would be home before Christmas.",
+            "ru": "Солдат написал, что вернётся домой до Рождества."
+          }
+        },
+        {
+          "s": "Mia nonna mi disse di non dimenticare mai quei giorni.",
+          "t": {
+            "en": "My grandmother told me never to forget those days.",
+            "ru": "Бабушка наказала мне никогда не забывать те дни."
+          }
+        },
+        {
+          "s": "Il giornalista gli chiese dove fosse durante la guerra.",
+          "t": {
+            "en": "The journalist asked him where he had been during the war.",
+            "ru": "Журналист спросил его, где он был во время войны."
+          }
+        },
+        {
+          "s": "Ci promise che il giorno dopo ci avrebbe mostrato l'archivio.",
+          "t": {
+            "en": "He promised us that the next day he would show us the archive.",
+            "ru": "Он пообещал, что на следующий день покажет нам архив."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "«Tornerò presto.» → Disse che ___ presto.",
+          "a": "sarebbe tornato",
+          "opts": [
+            "sarebbe tornato",
+            "tornerà",
+            "tornerebbe"
+          ],
+          "t": {
+            "en": "He said he would be back soon.",
+            "ru": "Он сказал, что скоро вернётся."
+          },
+          "why": {
+            "en": "future → condizionale passato after a past verb",
+            "ru": "будущее → condizionale passato после глагола в прошедшем"
+          }
+        },
+        {
+          "s": "«Scrivimi!» → Mi chiese di ___.",
+          "a": "scrivergli",
+          "opts": [
+            "scrivergli",
+            "scrivimi",
+            "che scrivo"
+          ],
+          "t": {
+            "en": "He asked me to write to him.",
+            "ru": "Он попросил меня ему написать."
+          },
+          "why": {
+            "en": "imperative → di + infinitive",
+            "ru": "повелительное → di + инфинитив"
+          }
+        },
+        {
+          "s": "«Dove abiti?» → Mi chiese dove ___.",
+          "a": "abitassi",
+          "opts": [
+            "abitassi",
+            "abiti",
+            "abiterò"
+          ],
+          "t": {
+            "en": "She asked me where I lived.",
+            "ru": "Она спросила, где я живу."
+          },
+          "why": {
+            "en": "indirect question after a past verb → congiuntivo imperfetto",
+            "ru": "косвенный вопрос после прошедшего → congiuntivo imperfetto"
+          }
+        },
+        {
+          "s": "«Partiremo domani.» → Dissero che sarebbero partiti ___.",
+          "a": "il giorno dopo",
+          "opts": [
+            "il giorno dopo",
+            "domani",
+            "ieri"
+          ],
+          "t": {
+            "en": "They said they would leave the next day.",
+            "ru": "Они сказали, что уедут на следующий день."
+          },
+          "why": {
+            "en": "domani → il giorno dopo",
+            "ru": "domani → il giorno dopo"
+          }
+        },
+        {
+          "s": "«Non abbiate paura!» → Ci disse di non ___ paura.",
+          "a": "avere",
+          "opts": [
+            "avere",
+            "abbiate",
+            "avessimo"
+          ],
+          "t": {
+            "en": "He told us not to be afraid.",
+            "ru": "Он сказал нам не бояться."
+          },
+          "why": {
+            "en": "negative order → di non + infinitive",
+            "ru": "запрет → di non + инфинитив"
+          }
+        },
+        {
+          "s": "«Hai visto mio figlio?» → Mi chiese se ___ suo figlio.",
+          "a": "avessi visto",
+          "opts": [
+            "avessi visto",
+            "hai visto",
+            "vedrò"
+          ],
+          "t": {
+            "en": "She asked me whether I had seen her son.",
+            "ru": "Она спросила, не видел ли я её сына."
+          },
+          "why": {
+            "en": "passato prossimo → congiuntivo trapassato",
+            "ru": "passato prossimo → congiuntivo trapassato"
+          }
+        },
+        {
+          "s": "«Questa casa è nostra.» → Disse che ___ casa era loro.",
+          "a": "quella",
+          "opts": [
+            "quella",
+            "questa",
+            "quale"
+          ],
+          "t": {
+            "en": "He said that house was theirs.",
+            "ru": "Он сказал, что тот дом принадлежит им."
+          },
+          "why": {
+            "en": "questo → quello",
+            "ru": "questo → quello"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Questo ponte fu costruito nel dodicesimo secolo e non è mai crollato.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "This bridge was built in the twelfth century and has never collapsed."
+        ],
+        "ru": [
+          "Этот мост построили в двенадцатом веке, и он ни разу не обрушился."
+        ]
+      }
+    },
+    {
+      "s": "Mio nonno non parlava mai della guerra, ma conservava tutte le lettere.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "My grandfather never talked about the war, but he kept all the letters."
+        ],
+        "ru": [
+          "Дедушка никогда не рассказывал о войне, но хранил все письма."
+        ]
+      }
+    },
+    {
+      "s": "Dopo che ebbe conquistato la città, l'imperatore fece costruire un grande arco.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "After he had conquered the city, the emperor had a great arch built."
+        ],
+        "ru": [
+          "Завоевав город, император велел возвести большую арку."
+        ]
+      }
+    },
+    {
+      "s": "In quell'epoca le donne non potevano votare né studiare all'università.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "In that era women couldn't vote or study at university."
+        ],
+        "ru": [
+          "В ту эпоху женщины не могли ни голосовать, ни учиться в университете."
+        ]
+      }
+    },
+    {
+      "s": "La memoria di un popolo vive anche nelle storie delle famiglie.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "A people's memory also lives on in family stories."
+        ],
+        "ru": [
+          "Память народа живёт и в семейных историях."
+        ]
+      }
+    },
+    {
+      "s": "Il dopoguerra fu un periodo difficile, ma pieno di speranza.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The post-war years were hard, but full of hope."
+        ],
+        "ru": [
+          "Послевоенные годы были трудными, но полными надежды."
+        ]
+      }
+    },
+    {
+      "s": "Le rovine del teatro romano si possono visitare gratis la prima domenica del mese.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The ruins of the Roman theatre can be visited for free on the first Sunday of the month."
+        ],
+        "ru": [
+          "Руины римского театра можно осмотреть бесплатно в первое воскресенье месяца."
+        ]
+      }
+    },
+    {
+      "s": "Mia nonna mi disse che durante la guerra avevano mangiato solo patate per mesi.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "My grandmother told me that during the war they'd eaten nothing but potatoes for months."
+        ],
+        "ru": [
+          "Бабушка рассказывала, что во время войны они месяцами ели одну картошку."
+        ]
+      }
+    },
+    {
+      "s": "Pochi sopravvissero alla battaglia, e quasi nessuno volle mai raccontarla.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Few survived the battle, and almost none of them ever wanted to talk about it."
+        ],
+        "ru": [
+          "Мало кто пережил ту битву, и почти никто не хотел о ней рассказывать."
+        ]
+      }
+    },
+    {
+      "s": "Nel 1946 gli italiani scelsero la repubblica e il re dovette lasciare il paese.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "In 1946 the Italians chose the republic and the king had to leave the country."
+        ],
+        "ru": [
+          "В 1946 году итальянцы выбрали республику, и королю пришлось покинуть страну."
+        ]
+      }
+    },
+    {
+      "s": "Le testimonianze dei sopravvissuti sono conservate in un archivio aperto a tutti.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The survivors' accounts are kept in an archive that's open to everyone."
+        ],
+        "ru": [
+          "Свидетельства выживших хранятся в архиве, открытом для всех."
+        ]
+      }
+    },
+    {
+      "s": "La rivoluzione cambiò per sempre il modo di pensare degli europei.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The revolution changed the way Europeans thought forever."
+        ],
+        "ru": [
+          "Революция навсегда изменила мировоззрение европейцев."
+        ]
+      }
+    },
+    {
+      "s": "Il testimone raccontò ai giudici che cosa aveva visto quella notte.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The witness told the judges what he had seen that night."
+        ],
+        "ru": [
+          "Свидетель рассказал судьям, что видел той ночью."
+        ]
+      }
+    },
+    {
+      "s": "Questo monumento ricorda i ragazzi del paese morti nella Prima guerra mondiale.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "This monument commemorates the village boys who died in the First World War."
+        ],
+        "ru": [
+          "Этот памятник посвящён парням из деревни, погибшим в Первую мировую."
+        ]
+      }
+    },
+    {
+      "s": "Durante la dittatura molti libri furono vietati e bruciati in piazza.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "During the dictatorship many books were banned and burned in the square."
+        ],
+        "ru": [
+          "Во времена диктатуры многие книги запрещали и сжигали на площади."
+        ]
+      }
+    },
+    {
+      "s": "La città fu liberata nell'aprile del 1945, dopo mesi di combattimenti.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The city was liberated in April 1945, after months of fighting."
+        ],
+        "ru": [
+          "Город освободили в апреле 1945 года, после нескольких месяцев боёв."
+        ]
+      }
+    },
+    {
+      "s": "Il centro medievale della città è rimasto quasi uguale per otto secoli.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The town's medieval centre has stayed almost the same for eight centuries."
+        ],
+        "ru": [
+          "Средневековый центр города почти не изменился за восемь веков."
+        ]
+      }
+    },
+    {"s": "Questa chiesa risale al Medioevo, ma l'affresco sull'altare è rinascimentale.", "tok": [], "r": "", "alt": [], "t": {"en": ["This church dates back to the Middle Ages, but the fresco above the altar is from the Renaissance."], "ru": ["Эта церковь относится к Средневековью, а фреска над алтарём – эпохи Возрождения."]}},
+    {"s": "La città fu fondata nel quinto secolo avanti Cristo da un gruppo di coloni greci.", "tok": [], "r": "", "alt": [], "t": {"en": ["The city was founded in the fifth century BC by a group of Greek settlers."], "ru": ["Город основала в пятом веке до нашей эры группа греческих колонистов."]}},
+    {"s": "Durante gli scavi gli archeologi hanno trovato reperti di una civiltà preistorica.", "tok": [], "r": "", "alt": [], "t": {"en": ["During the dig the archaeologists found artefacts from a prehistoric civilisation."], "ru": ["Во время раскопок археологи нашли следы доисторической цивилизации."]}},
+    {"s": "L'imperatore regnò per quarant'anni, ma alla sua morte l'impero cominciò a crollare.", "tok": [], "r": "", "alt": [], "t": {"en": ["The emperor reigned for forty years, but after his death the empire began to collapse."], "ru": ["Император правил сорок лет, но после его смерти империя начала рушиться."]}},
+    {"s": "La città resistette all'assedio per mesi, poi la fame costrinse gli abitanti ad arrendersi.", "tok": [], "r": "", "alt": [], "t": {"en": ["The city held out against the siege for months, then hunger forced the inhabitants to surrender."], "ru": ["Город месяцами выдерживал осаду, но в конце концов голод заставил жителей сдаться."]}},
+    {"s": "Nel Trecento la peste uccise quasi metà della popolazione europea.", "tok": [], "r": "", "alt": [], "t": {"en": ["In the fourteenth century the plague killed almost half of Europe's population."], "ru": ["В четырнадцатом веке чума унесла почти половину населения Европы."]}},
+    {"s": "Con l'unificazione del paese la monarchia ottenne finalmente un unico trono.", "tok": [], "r": "", "alt": [], "t": {"en": ["With the unification of the country the monarchy finally obtained a single throne."], "ru": ["С объединением страны монархия наконец получила единый престол."]}},
+    {"s": "Durante il fascismo la censura controllava i giornali e la propaganda era ovunque.", "tok": [], "r": "", "alt": [], "t": {"en": ["Under fascism censorship controlled the newspapers and propaganda was everywhere."], "ru": ["При фашизме цензура контролировала газеты, а пропаганда была повсюду."]}},
+    {"s": "Mio nonno era un partigiano e combatté nella Resistenza contro l'occupazione tedesca.", "tok": [], "r": "", "alt": [], "t": {"en": ["My grandfather was a partisan and fought in the Resistance against the German occupation."], "ru": ["Мой дед был партизаном и сражался в Сопротивлении против немецкой оккупации."]}},
+    {"s": "I sopravvissuti ai campi raccontano la deportazione nelle scuole perché nessuno dimentichi.", "tok": [], "r": "", "alt": [], "t": {"en": ["Survivors of the camps talk about the deportation in schools so that no one forgets."], "ru": ["Выжившие узники лагерей рассказывают в школах о депортации, чтобы никто не забыл."]}},
+    {"s": "Il ventisette gennaio si celebra la Giornata della Memoria per ricordare le vittime dell'Olocausto.", "tok": [], "r": "", "alt": [], "t": {"en": ["On the twenty-seventh of January the Day of Remembrance is held to remember the victims of the Holocaust."], "ru": ["Двадцать седьмого января отмечают День памяти, чтобы почтить жертв Холокоста."]}},
+    {"s": "Sulla lapide della piazza sono scritti i nomi dei caduti del paese.", "tok": [], "r": "", "alt": [], "t": {"en": ["The names of the village's fallen are written on the plaque in the square."], "ru": ["На мемориальной доске на площади выбиты имена павших земляков."]}},
+    {"s": "Dopo la sconfitta l'esercito firmò l'armistizio e gli alleati entrarono in città.", "tok": [], "r": "", "alt": [], "t": {"en": ["After the defeat the army signed the armistice and the Allies entered the city."], "ru": ["После поражения армия подписала перемирие, и союзники вошли в город."]}},
+    {"s": "Il trattato di pace ridisegnò i confini di mezza Europa.", "tok": [], "r": "", "alt": [], "t": {"en": ["The peace treaty redrew the borders of half of Europe."], "ru": ["Мирный договор перекроил границы половины Европы."]}},
+    {"s": "La caduta del muro di Berlino segnò la fine della Guerra Fredda.", "tok": [], "r": "", "alt": [], "t": {"en": ["The fall of the Berlin Wall marked the end of the Cold War."], "ru": ["Падение Берлинской стены ознаменовало конец холодной войны."]}},
+    {"s": "Il colpo di stato portò al potere un regime militare che durò vent'anni.", "tok": [], "r": "", "alt": [], "t": {"en": ["The coup brought to power a military regime that lasted twenty years."], "ru": ["В результате переворота к власти пришёл военный режим, продержавшийся двадцать лет."]}},
+    {"s": "Il popolo si ribellò quando il re cercò di abolire la costituzione.", "tok": [], "r": "", "alt": [], "t": {"en": ["The people rebelled when the king tried to abolish the constitution."], "ru": ["Народ восстал, когда король попытался отменить конституцию."]}},
+    {"s": "In Italia le donne votarono per la prima volta nel 1946, con il suffragio universale.", "tok": [], "r": "", "alt": [], "t": {"en": ["In Italy women voted for the first time in 1946, with universal suffrage."], "ru": ["В Италии женщины впервые проголосовали в 1946 году, когда ввели всеобщее избирательное право."]}},
+    {"s": "Molte colonie ottennero l'indipendenza solo dopo la seconda guerra mondiale.", "tok": [], "r": "", "alt": [], "t": {"en": ["Many colonies only gained independence after the Second World War."], "ru": ["Многие колонии обрели независимость лишь после Второй мировой войны."]}},
+    {"s": "Quella battaglia fu una svolta: da lì in poi il nemico non vinse più.", "tok": [], "r": "", "alt": [], "t": {"en": ["That battle was a turning point: from then on the enemy never won again."], "ru": ["Та битва стала переломной: с тех пор враг больше не одерживал побед."]}},
+    {"s": "Lo storico ha confrontato decine di fonti prima di scrivere il suo libro.", "tok": [], "r": "", "alt": [], "t": {"en": ["The historian compared dozens of sources before writing his book."], "ru": ["Прежде чем написать книгу, историк сверил десятки источников."]}},
+    {"s": "All'epoca nessuno immaginava che quella scoperta sarebbe passata alla storia.", "tok": [], "r": "", "alt": [], "t": {"en": ["At the time nobody imagined that discovery would go down in history."], "ru": ["Тогда никто и представить не мог, что это открытие войдёт в историю."]}},
+    {"s": "Ai tempi dei miei bisnonni la carestia costrinse mezzo paese a emigrare.", "tok": [], "r": "", "alt": [], "t": {"en": ["In my great-grandparents' day the famine forced half the village to emigrate."], "ru": ["Во времена моих прадедов голод вынудил полдеревни эмигрировать."]}},
+    {"s": "Le storie di famiglia si tramandano di generazione in generazione, spesso un po' abbellite.", "tok": [], "r": "", "alt": [], "t": {"en": ["Family stories are handed down from generation to generation, often slightly embellished."], "ru": ["Семейные истории передаются из поколения в поколение, нередко слегка приукрашенными."]}},
+    {"s": "Conoscere i propri antenati aiuta a capire le proprie radici e la propria identità.", "tok": [], "r": "", "alt": [], "t": {"en": ["Knowing your ancestors helps you understand your roots and your identity."], "ru": ["Знать своих предков – значит лучше понимать свои корни и себя самого."]}},
+    {"s": "Un paese che non fa i conti con il passato rischia di ripetere gli stessi errori.", "tok": [], "r": "", "alt": [], "t": {"en": ["A country that doesn't come to terms with its past risks repeating the same mistakes."], "ru": ["Страна, которая не разобралась со своим прошлым, рискует повторить те же ошибки."]}},
+    {"s": "Il negazionismo è pericoloso perché offende la memoria delle vittime.", "tok": [], "r": "", "alt": [], "t": {"en": ["Denialism is dangerous because it insults the memory of the victims."], "ru": ["Отрицание исторических фактов опасно, потому что оскорбляет память жертв."]}},
+    {"s": "Dopo la guerra civile ci vollero decenni per arrivare a una vera riconciliazione.", "tok": [], "r": "", "alt": [], "t": {"en": ["After the civil war it took decades to reach real reconciliation."], "ru": ["После гражданской войны понадобились десятилетия, чтобы прийти к настоящему примирению."]}},
+    {"s": "Ogni anno in paese rievocano l'antica battaglia con costumi e cavalieri.", "tok": [], "r": "", "alt": [], "t": {"en": ["Every year the town re-enacts the ancient battle with costumes and knights."], "ru": ["Каждый год в городке воссоздают старинную битву – с костюмами и рыцарями."]}},
+    {"s": "Le mura della fortezza sono ancora intatte dopo otto secoli.", "tok": [], "r": "", "alt": [], "t": {"en": ["The fortress walls are still intact after eight centuries."], "ru": ["Стены крепости стоят невредимыми уже восемь веков."]}},
+    {"s": "Tanti eroi leggendari sono finiti nell'oblio, mentre altri sono diventati un mito.", "tok": [], "r": "", "alt": [], "t": {"en": ["Many legendary heroes have fallen into oblivion, while others have become a myth."], "ru": ["Многие легендарные герои преданы забвению, а другие превратились в миф."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "A photo from the archive",
+      "ru": "Фотография из архива"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Questa sala è dedicata alla Resistenza. Le foto vengono tutte dall'archivio della città.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "This room is dedicated to the Resistance. All the photos come from the city archive.",
+          "ru": "Этот зал посвящён Сопротивлению. Все фотографии – из городского архива."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Chi è il ragazzo in questa foto? Sembra giovanissimo.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Who's the boy in this photo? He looks so young.",
+          "ru": "Кто этот парень на фото? Совсем молоденький."
+        }
+      },
+      {
+        "who": "local",
+        "s": "È mio padre. Aveva diciassette anni quando andò in montagna con i partigiani.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "That's my father. He was seventeen when he went up into the mountains with the partisans.",
+          "ru": "Это мой отец. Ему было семнадцать, когда он ушёл в горы к партизанам."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Davvero? E i suoi genitori erano d'accordo?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Really? And were his parents all right with that?",
+          "ru": "Правда? А его родители не возражали?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "No. Sua madre lo pregò di restare a casa, ma lui rispose che non poteva.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "No. His mother begged him to stay at home, but he answered that he couldn't.",
+          "ru": "Ещё как. Мать умоляла его остаться дома, но он ответил, что не может."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Che coraggio. È sopravvissuto alla guerra?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "What courage. Did he survive the war?",
+          "ru": "Какое мужество. Он пережил войну?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Sì, per fortuna. Appena la città fu liberata, tornò a piedi dalla montagna.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Yes, luckily. As soon as the city was liberated, he walked back down from the mountains.",
+          "ru": "Да, к счастью. Как только город освободили, он пешком вернулся с гор."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Le raccontava spesso quei giorni?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Did he often tell you about those days?",
+          "ru": "Он часто рассказывал вам о тех днях?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Quasi mai. Solo da vecchio mi disse che aveva avuto paura ogni singolo giorno.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Hardly ever. Only when he was old did he tell me he'd been afraid every single day.",
+          "ru": "Почти никогда. Только в старости признался, что боялся каждый божий день."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Forse è per questo che lei fa il volontario qui.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Maybe that's why you volunteer here.",
+          "ru": "Наверное, поэтому вы и работаете здесь волонтёром."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Esatto. Mi chiese di non lasciare che la gente dimenticasse. E io gliel'ho promesso.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Exactly. He asked me not to let people forget. And I promised him.",
+          "ru": "Именно. Он попросил меня не дать людям забыть. И я ему это пообещал."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Grazie per avermi raccontato la sua storia. Non la dimenticherò.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Thank you for telling me his story. I won't forget it.",
+          "ru": "Спасибо, что рассказали мне его историю. Я её не забуду."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "How old was his father when he joined the partisans?",
+          "ru": "Сколько лет было его отцу, когда он ушёл к партизанам?"
+        },
+        "opts": {
+          "en": [
+            "17",
+            "20",
+            "15"
+          ],
+          "ru": [
+            "17",
+            "20",
+            "15"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What did his father ask him to do?",
+          "ru": "О чём его попросил отец?"
+        },
+        "opts": {
+          "en": [
+            "not to let people forget",
+            "to become a teacher",
+            "to stay in the mountains"
+          ],
+          "ru": [
+            "не дать людям забыть",
+            "стать учителем",
+            "остаться в горах"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "The soldier in the square", "ru": "Солдат на площади"},
+    "lines": [
+      {"who": "text", "s": "Nella piazza del mio paese c'è un monumento dedicato a un soldato della prima guerra mondiale.", "tok": [], "r": "", "t": {"en": "In the square of my town there is a monument to a soldier of the First World War.", "ru": "На площади моего городка стоит памятник солдату Первой мировой войны."}},
+      {"who": "text", "s": "Per cento anni tutti hanno creduto che fosse il ritratto di Giovanni Rossi, un eroe del paese.", "tok": [], "r": "", "t": {"en": "For a hundred years everyone believed it was a portrait of Giovanni Rossi, a local hero.", "ru": "Сто лет все считали, что это Джованни Росси, местный герой."}},
+      {"who": "text", "s": "L'anno scorso, però, una giovane storica ha studiato i documenti in archivio.", "tok": [], "r": "", "t": {"en": "Last year, however, a young historian studied the documents in the archive.", "ru": "Но в прошлом году молодая историк изучила документы в архиве."}},
+      {"who": "text", "s": "Ha scoperto che lo scultore non aveva mai visto Giovanni.", "tok": [], "r": "", "t": {"en": "She discovered that the sculptor had never seen Giovanni.", "ru": "Оказалось, что скульптор ни разу не видел Джованни."}},
+      {"who": "text", "s": "Per la statua aveva usato la faccia di suo fratello, un contadino che non era mai andato in guerra.", "tok": [], "r": "", "t": {"en": "For the statue he had used the face of his own brother, a farmer who had never gone to war.", "ru": "Для статуи он взял лицо своего брата – крестьянина, который никогда не был на войне."}},
+      {"who": "text", "s": "All'inizio molti non volevano crederci.", "tok": [], "r": "", "t": {"en": "At first many people didn't want to believe it.", "ru": "Сначала многие не хотели в это верить."}},
+      {"who": "text", "s": "Alcuni anziani erano arrabbiati: «Volete cambiare la nostra storia!»", "tok": [], "r": "", "t": {"en": "Some old people were angry: \"You want to change our history!\"", "ru": "Кое-кто из стариков возмущался: «Вы хотите переписать нашу историю!»"}},
+      {"who": "text", "s": "Alla fine si è deciso di lasciare il monumento com'era.", "tok": [], "r": "", "t": {"en": "In the end it was decided to leave the monument as it was.", "ru": "В итоге памятник решили оставить как есть."}},
+      {"who": "text", "s": "Sotto la statua, però, adesso c'è una nuova lapide con tutti e due i nomi.", "tok": [], "r": "", "t": {"en": "Under the statue, though, there is now a new plaque with both names.", "ru": "Но под статуей теперь новая табличка, и на ней оба имени."}},
+      {"who": "text", "s": "«La memoria non è solo quello che ricordiamo», ha detto la storica, «ma anche quello che dimentichiamo.»", "tok": [], "r": "", "t": {"en": "\"Memory isn't only what we remember,\" said the historian, \"but also what we forget.\"", "ru": "«Память – это не только то, что мы помним, – сказала историк, – но и то, что мы забываем»."}}
+    ],
+    "questions": [
+      {"q": {"en": "Whose face does the statue really have?", "ru": "Чьё лицо на самом деле у статуи?"}, "opts": {"en": ["Giovanni Rossi's", "The sculptor's brother's", "The sculptor's own"], "ru": ["Джованни Росси", "Брата скульптора", "Самого скульптора"]}, "a": 1},
+      {"q": {"en": "What did the town decide?", "ru": "Что решили в городке?"}, "opts": {"en": ["To remove the statue", "To build a new monument", "To keep the statue and add a plaque with both names"], "ru": ["Убрать статую", "Поставить новый памятник", "Оставить статую и добавить табличку с обоими именами"]}, "a": 2}
+    ]
+  },
+  "sections": [
+    {"key": "u37s1", "words": ["epoca", "antichita", "medioevo", "medievale", "preistorico", "rinascimentale", "ottocentesco", "civilta", "impero", "imperatore", "re", "sovrano", "monarchia", "dinastia", "regno", "trono", "regnare", "governare", "dominio", "nobilta", "cavaliere", "feudalesimo", "popolo", "repubblica", "regime", "dittatura", "decadenza", "declino", "avanti_cristo", "dopo_cristo", "ai_tempi_di", "fortezza", "mura", "statista", "peste", "carestia", "fu"], "grammar": []},
+    {"key": "u37s2", "words": ["guerra_mondiale", "guerra_civile", "guerra_fredda", "cortina_di_ferro", "pace", "battaglia", "combattere", "esercito", "soldato", "alleato", "nemico", "conquista", "conquistare", "invasione", "invadere", "assedio", "assediare", "resa", "arrendersi", "armistizio", "trattato", "sconfiggere", "crociata", "rivoluzione", "rivolta", "insurrezione", "ribellarsi", "colpo_di_stato", "caduta", "crollo", "liberare", "indipendenza", "unificazione", "risorgimento", "bellico", "esploratore", "spedizione", "fondare", "fondazione"], "grammar": ["trapassato_remoto"]},
+    {"key": "u37s3", "words": ["memoria", "memoria_collettiva", "monumento", "lapide", "commemorazione", "commemorare", "giornata_della_memoria", "rievocare", "oblio", "eredita", "antenato", "posteri", "caduto", "vittima", "sopravvissuto", "sopravvivere", "eroe", "eroico", "fascismo", "resistenza", "partigiano", "occupazione"], "grammar": []},
+    {"key": "u37s4", "words": ["fonti", "storiografia", "storico", "archivio", "documentare", "testimonianza", "testimone", "testimoniare", "archeologia", "archeologo", "scavo", "reperto", "rovine", "risalire_a", "ricostruire", "ricostruzione", "dopoguerra", "leggenda", "leggendario", "ne_2", "intatto"], "grammar": ["discorso_indiretto_avanzato"]},
+    {"key": "u37s5", "words": ["fare_la_storia", "passare_alla_storia", "epocale", "fare_i_conti_con_il_passato", "riconciliazione", "perdono", "negazionismo", "rimuovere", "patriota", "deportazione", "deportare", "persecuzione", "perseguitare", "sterminio", "olocausto", "genocidio", "colonialismo", "colonia", "coloniale", "schiavitu", "schiavo", "suffragio_universale", "costituzione", "le_decine", "ovunque", "il_bisnonno", "l_arco", "aprile", "l_altare", "quinto", "greco", "resistere", "uccidere", "tedesco", "ridisegnare", "militare", "emigrare", "il_decennio"], "grammar": []}
+  ]
+}

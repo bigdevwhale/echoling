@@ -1,0 +1,203 @@
+{
+  "id": "u18",
+  "level": "A2",
+  "place": "park",
+  "title": {"en": "Weather and seasons", "ru": "Погода и времена года"},
+  "words": [
+    {"id": "kisetsu", "w": "季節", "r": "kisetsu", "k": "きせつ", "g": "", "t": {"en": ["season"], "ru": ["время года", "сезон"]}, "pic": "four_seasons"},
+    {"id": "haru", "w": "春", "r": "haru", "k": "はる", "g": "", "t": {"en": ["spring"], "ru": ["весна"]}, "pic": "flower"},
+    {"id": "natsu", "w": "夏", "r": "natsu", "k": "なつ", "g": "", "t": {"en": ["summer"], "ru": ["лето"]}, "pic": "sun"},
+    {"id": "aki", "w": "秋", "r": "aki", "k": "あき", "g": "", "t": {"en": ["autumn", "fall"], "ru": ["осень"]}, "pic": "leaf"},
+    {"id": "fuyu", "w": "冬", "r": "fuyu", "k": "ふゆ", "g": "", "t": {"en": ["winter"], "ru": ["зима"]}, "pic": "snow"},
+    {"id": "hare", "w": "晴れ", "r": "hare", "k": "はれ", "g": "", "t": {"en": ["sunny, clear weather"], "ru": ["ясно", "ясная погода"]}, "pic": "sun"},
+    {"id": "kumori", "w": "曇り", "r": "kumori", "k": "くもり", "g": "", "t": {"en": ["cloudy weather"], "ru": ["облачно", "пасмурно"]}, "pic": "cloud"},
+    {"id": "yuki", "w": "雪", "r": "yuki", "k": "ゆき", "g": "", "t": {"en": ["snow"], "ru": ["снег"]}, "pic": "snow"},
+    {"id": "kaze_wind", "w": "風", "r": "kaze", "k": "かぜ", "g": "", "t": {"en": ["wind"], "ru": ["ветер"]}, "pic": "kite"},
+    {"id": "sora", "w": "空", "r": "sora", "k": "そら", "g": "", "t": {"en": ["sky"], "ru": ["небо"]}, "pic": "sky"},
+    {"id": "ki", "w": "木", "r": "ki", "k": "き", "g": "", "t": {"en": ["tree", "wood"], "ru": ["дерево"]}, "pic": "tree"},
+    {"id": "mori", "w": "森", "r": "mori", "k": "もり", "g": "", "t": {"en": ["forest", "woods"], "ru": ["лес"]}, "pic": "forest"},
+    {"id": "kawa", "w": "川", "r": "kawa", "k": "かわ", "g": "", "t": {"en": ["river"], "ru": ["река"]}, "pic": "river"},
+    {"id": "sakura", "w": "桜", "r": "sakura", "k": "さくら", "g": "", "t": {"en": ["cherry blossom", "cherry tree"], "ru": ["сакура", "вишня в цвету"]}, "pic": "flower"},
+    {"id": "kouyou", "w": "紅葉", "r": "kōyō", "k": "こうよう", "g": "", "t": {"en": ["autumn leaves", "autumn colours"], "ru": ["осенняя листва", "багряные листья"]}, "pic": "leaf"},
+    {"id": "suzushii", "w": "涼しい", "r": "suzushii", "k": "すずしい", "g": "", "t": {"en": ["cool", "refreshing"], "ru": ["прохладный", "свежий"]}, "pic": ""},
+    {"id": "tenkiyohou", "w": "天気予報", "r": "tenki yohō", "k": "てんきよほう", "g": "", "t": {"en": ["weather forecast"], "ru": ["прогноз погоды"]}, "pic": "weather_forecast_map"},
+    {"id": "furu", "w": "降る", "r": "furu", "k": "ふる", "g": "", "t": {"en": ["to fall (rain, snow)"], "ru": ["идти (о дожде, снеге)", "падать"]}, "pic": "rain"},
+    {"id": "ichiban", "w": "一番", "r": "ichiban", "k": "いちばん", "g": "", "t": {"en": ["the most", "best", "number one"], "ru": ["самый", "больше всего", "первый"]}, "pic": ""},
+    {"id": "hareru", "w": "晴れる", "r": "hareru", "k": "はれる", "g": "", "t": {"en": ["to clear up", "to be sunny"], "ru": ["проясняться", "быть ясным"]}, "pic": ""},
+    {"id": "kumoru", "w": "曇る", "r": "kumoru", "k": "くもる", "g": "", "t": {"en": ["to cloud over", "to get cloudy"], "ru": ["хмуриться", "затягиваться облаками"]}, "pic": "cloud"},
+    {"id": "yamu", "w": "止む", "r": "yamu", "k": "やむ", "g": "", "t": {"en": ["to stop (rain, wind)"], "ru": ["прекращаться", "переставать (о дожде, ветре)"]}, "pic": "stop"},
+    {"id": "fuku_blow", "w": "吹く", "r": "fuku", "k": "ふく", "g": "", "t": {"en": ["to blow (wind)"], "ru": ["дуть"]}, "pic": "to_blow"},
+    {"id": "taifuu", "w": "台風", "r": "taifū", "k": "たいふう", "g": "", "t": {"en": ["typhoon"], "ru": ["тайфун"]}, "pic": "hurricane"},
+    {"id": "tsuyu", "w": "梅雨", "r": "tsuyu", "k": "つゆ", "g": "", "t": {"en": ["rainy season"], "ru": ["сезон дождей"]}, "pic": ""},
+    {"id": "kaminari", "w": "雷", "r": "kaminari", "k": "かみなり", "g": "", "t": {"en": ["thunder", "lightning"], "ru": ["гром", "молния"]}, "pic": "lightning"},
+    {"id": "niji", "w": "虹", "r": "niji", "k": "にじ", "g": "", "t": {"en": ["rainbow"], "ru": ["радуга"]}, "pic": "rainbow"},
+    {"id": "kiri", "w": "霧", "r": "kiri", "k": "きり", "g": "", "t": {"en": ["fog", "mist"], "ru": ["туман"]}, "pic": "fog"},
+    {"id": "arashi", "w": "嵐", "r": "arashi", "k": "あらし", "g": "", "t": {"en": ["storm"], "ru": ["буря", "шторм"]}, "pic": "storm"},
+    {"id": "shitsudo", "w": "湿度", "r": "shitsudo", "k": "しつど", "g": "", "t": {"en": ["humidity"], "ru": ["влажность"]}, "pic": ""},
+    {"id": "do_degree", "w": "度", "r": "do", "k": "ど", "g": "", "t": {"en": ["degree(s)", "times"], "ru": ["градус", "раз"]}, "pic": "thermometer"},
+    {"id": "mushiatsui", "w": "蒸し暑い", "r": "mushiatsui", "k": "むしあつい", "g": "", "t": {"en": ["hot and humid", "muggy"], "ru": ["душный", "жаркий и влажный"]}, "pic": ""},
+    {"id": "danbou", "w": "暖房", "r": "danbō", "k": "だんぼう", "g": "", "t": {"en": ["heating", "heater"], "ru": ["отопление", "обогреватель"]}, "pic": "radiator"},
+    {"id": "reibou", "w": "冷房", "r": "reibō", "k": "れいぼう", "g": "", "t": {"en": ["air conditioning (cooling)"], "ru": ["охлаждение", "кондиционер"]}, "pic": "air_conditioner"},
+    {"id": "kasa", "w": "傘", "r": "kasa", "k": "かさ", "g": "", "t": {"en": ["umbrella"], "ru": ["зонт", "зонтик"]}, "pic": "umbrella"},
+    {"id": "kumo", "w": "雲", "r": "kumo", "k": "くも", "g": "", "t": {"en": ["cloud"], "ru": ["облако", "туча"]}, "pic": "cloud"},
+    {"id": "taiyou", "w": "太陽", "r": "taiyō", "k": "たいよう", "g": "", "t": {"en": ["sun"], "ru": ["солнце"]}, "pic": "sun"},
+    {"id": "tsuki", "w": "月", "r": "tsuki", "k": "つき", "g": "", "t": {"en": ["moon", "month"], "ru": ["луна", "месяц"]}, "pic": "moon"},
+    {"id": "hoshi", "w": "星", "r": "hoshi", "k": "ほし", "g": "", "t": {"en": ["star"], "ru": ["звезда"]}, "pic": "star"},
+    {"id": "kusa", "w": "草", "r": "kusa", "k": "くさ", "g": "", "t": {"en": ["grass", "weeds"], "ru": ["трава"]}, "pic": "grass"},
+    {"id": "ha_leaf", "w": "葉", "r": "ha", "k": "は", "g": "", "t": {"en": ["leaf", "leaves"], "ru": ["лист", "листья"]}, "pic": "leaf"},
+    {"id": "ishi", "w": "石", "r": "ishi", "k": "いし", "g": "", "t": {"en": ["stone", "rock"], "ru": ["камень"]}, "pic": "stone"},
+    {"id": "ike", "w": "池", "r": "ike", "k": "いけ", "g": "", "t": {"en": ["pond"], "ru": ["пруд"]}, "pic": "pond"},
+    {"id": "doubutsu", "w": "動物", "r": "dōbutsu", "k": "どうぶつ", "g": "", "t": {"en": ["animal"], "ru": ["животное", "зверь"]}, "pic": ""},
+    {"id": "tori", "w": "鳥", "r": "tori", "k": "とり", "g": "", "t": {"en": ["bird"], "ru": ["птица"]}, "pic": "bird"},
+    {"id": "mushi", "w": "虫", "r": "mushi", "k": "むし", "g": "", "t": {"en": ["insect", "bug"], "ru": ["насекомое", "жук"]}, "pic": "insect"},
+    {"id": "tanbo", "w": "田んぼ", "r": "tanbo", "k": "たんぼ", "g": "", "t": {"en": ["rice paddy", "rice field"], "ru": ["рисовое поле"]}, "pic": "rice_paddy"},
+    {"id": "hatake", "w": "畑", "r": "hatake", "k": "はたけ", "g": "", "t": {"en": ["field (for vegetables)", "vegetable garden"], "ru": ["поле", "огород"]}, "pic": "field"},
+    {"id": "ooame", "w": "大雨", "r": "ōame", "k": "おおあめ", "g": "", "t": {"en": ["heavy rain"], "ru": ["ливень", "сильный дождь"]}, "pic": "rain"},
+    {"id": "ooyuki", "w": "大雪", "r": "ōyuki", "k": "おおゆき", "g": "", "t": {"en": ["heavy snow", "snowstorm"], "ru": ["сильный снегопад"]}, "pic": ""},
+    {"id": "hanami", "w": "花見", "r": "hanami", "k": "はなみ", "g": "", "t": {"en": ["cherry blossom viewing"], "ru": ["любование сакурой", "ханами"]}, "pic": ""},
+    {"id": "yukidaruma", "w": "雪だるま", "r": "yukidaruma", "k": "ゆきだるま", "g": "", "t": {"en": ["snowman"], "ru": ["снеговик"]}, "pic": "snowman"},
+    {"id": "saku", "w": "咲く", "r": "saku", "k": "さく", "g": "", "t": {"en": ["to bloom", "to blossom"], "ru": ["цвести", "расцветать"]}, "pic": "to_bloom"},
+    {"id": "chiru", "w": "散る", "r": "chiru", "k": "ちる", "g": "", "t": {"en": ["to fall (petals, leaves)", "to scatter"], "ru": ["опадать", "облетать"]}, "pic": "fall_down"},
+    {"id": "kooru", "w": "凍る", "r": "kōru", "k": "こおる", "g": "", "t": {"en": ["to freeze"], "ru": ["замерзать", "покрываться льдом"]}, "pic": "freeze"},
+    {"id": "tokeru", "w": "溶ける", "r": "tokeru", "k": "とける", "g": "", "t": {"en": ["to melt"], "ru": ["таять"]}, "pic": "to_melt"},
+    {"id": "nureru", "w": "濡れる", "r": "nureru", "k": "ぬれる", "g": "", "t": {"en": ["to get wet"], "ru": ["промокать", "намокать"]}, "pic": "get_wet"},
+    {"id": "kawaku", "w": "乾く", "r": "kawaku", "k": "かわく", "g": "", "t": {"en": ["to dry", "to get dry"], "ru": ["сохнуть", "высыхать"]}, "pic": "dry_laundry"},
+    {"id": "tsuyoi", "w": "強い", "r": "tsuyoi", "k": "つよい", "g": "", "t": {"en": ["strong"], "ru": ["сильный"]}, "pic": ""},
+    {"id": "yowai", "w": "弱い", "r": "yowai", "k": "よわい", "g": "", "t": {"en": ["weak"], "ru": ["слабый"]}, "pic": ""},
+    {"id": "kimochi_ii", "w": "気持ちいい", "r": "kimochi ii", "k": "きもちいい", "g": "", "t": {"en": ["pleasant", "feels good", "nice"], "ru": ["приятный", "приятно"]}, "pic": ""},
+    {"id": "sugoshiyasui", "w": "過ごしやすい", "r": "sugoshiyasui", "k": "すごしやすい", "g": "", "t": {"en": ["pleasant (weather)", "comfortable to live in"], "ru": ["комфортный (о погоде)", "приятный"]}, "pic": ""},
+    {"id": "dandan", "w": "だんだん", "r": "dandan", "k": "だんだん", "g": "", "t": {"en": ["gradually", "little by little"], "ru": ["постепенно", "понемногу"]}, "pic": ""},
+    {"id": "yuuhi", "w": "夕日", "r": "yūhi", "k": "ゆうひ", "g": "", "t": {"en": ["setting sun", "sunset"], "ru": ["закат", "заходящее солнце"]}, "pic": "sunset"},
+    {"id": "nami", "w": "波", "r": "nami", "k": "なみ", "g": "", "t": {"en": ["wave"], "ru": ["волна"]}, "pic": "wave"},
+    {"id": "suna", "w": "砂", "r": "suna", "k": "すな", "g": "", "t": {"en": ["sand"], "ru": ["песок"]}, "pic": "sand"},
+    {"id": "kikou", "w": "気候", "r": "kikō", "k": "きこう", "g": "", "t": {"en": ["climate"], "ru": ["климат"]}, "pic": ""},
+    {"id": "shokubutsu", "w": "植物", "r": "shokubutsu", "k": "しょくぶつ", "g": "", "t": {"en": ["plant", "plants"], "ru": ["растение", "растения"]}, "pic": "plant"},
+    {"id": "wasuremasu", "w": "忘れます", "r": "wasuremasu", "k": "わすれます", "g": "", "t": {"en": ["forget", "leave behind (polite)"], "ru": ["забывать (вежл.)"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "comparison",
+      "title": {"en": "Comparing: より, 〜のほうが, 一番", "ru": "Сравнение: より, 〜のほうが, 一番"},
+      "note": {
+        "en": "A は B より〜 means “A is more … than B”: 夏は春より暑いです – “Summer is hotter than spring.” To ask which of two, say AとBとどちらが〜ですか and answer with Aのほうが〜です. For “the most” in a group use 一番: 季節の中で秋が一番好きです – “Of all the seasons I like autumn best.” The adjective itself never changes – Japanese has no “-er” or “-est” ending.",
+        "ru": "A は B より〜 значит «A более…, чем B»: 夏は春より暑いです – «Летом жарче, чем весной». Чтобы спросить, что из двух, говорят AとBとどちらが〜ですか, а отвечают Aのほうが〜です. «Самый» среди многих – 一番: 季節の中で秋が一番好きです – «Из всех времён года я больше всего люблю осень». Само прилагательное при этом не меняется – сравнительной и превосходной степени в японском нет."
+      },
+      "table": [["AはBより", "暑いです"], ["AとBとどちらが", "好きですか"], ["Aのほうが", "好きです"], ["〜の中でAが一番", "好きです"]],
+      "examples": [
+        {"s": "夏は春より暑いです。", "t": {"en": "Summer is hotter than spring.", "ru": "Летом жарче, чем весной."}},
+        {"s": "海と山とどちらが好きですか。", "t": {"en": "Which do you like better, the sea or the mountains?", "ru": "Что ты больше любишь – море или горы?"}},
+        {"s": "山のほうが好きです。", "t": {"en": "I prefer the mountains.", "ru": "Горы мне нравятся больше."}},
+        {"s": "季節の中で秋が一番好きです。", "t": {"en": "Of all the seasons I like autumn best.", "ru": "Из всех времён года я больше всего люблю осень."}}
+      ],
+      "drills": [
+        {"s": "夏は春___暑いです。", "a": "より", "opts": ["より", "ほう", "一番"], "t": {"en": "Summer is hotter than spring.", "ru": "Летом жарче, чем весной."}, "why": {"en": "“Than” is より, after the thing you compare with.", "ru": "«Чем» – より, после того, с чем сравнивают."}},
+        {"s": "海と山と___が好きですか。", "a": "どちら", "opts": ["どちら", "どこ", "何"], "t": {"en": "Which do you like better, the sea or the mountains?", "ru": "Что ты больше любишь – море или горы?"}, "why": {"en": "Which of two: どちら.", "ru": "Что из двух – どちら."}},
+        {"s": "山の___が好きです。", "a": "ほう", "opts": ["ほう", "より", "一番"], "t": {"en": "I prefer the mountains.", "ru": "Горы мне нравятся больше."}, "why": {"en": "The winner of two: 〜のほうが.", "ru": "Победитель из двух: 〜のほうが."}},
+        {"s": "季節の中で冬が___寒いです。", "a": "一番", "opts": ["一番", "より", "ほう"], "t": {"en": "Winter is the coldest season.", "ru": "Зима – самое холодное время года."}, "why": {"en": "The most in a group: 一番.", "ru": "Самый среди многих – 一番."}},
+        {"s": "今日は昨日___暖かいです。", "a": "より", "opts": ["より", "から", "ほう"], "t": {"en": "Today is warmer than yesterday.", "ru": "Сегодня теплее, чем вчера."}, "why": {"en": "B より – “than B”.", "ru": "B より – «чем B»."}},
+        {"s": "___季節が一番好きですか。", "a": "どの", "opts": ["どの", "どちら", "どれ"], "t": {"en": "Which season do you like best?", "ru": "Какое время года ты любишь больше всего?"}, "why": {"en": "Which (of many) + noun: どの. どちら is for two.", "ru": "Какой (из многих) + существительное: どの. どちら – когда выбор из двух."}}
+      ]
+    },
+    {
+      "id": "deshou",
+      "title": {"en": "〜でしょう – “probably”, weather forecasts", "ru": "〜でしょう – «вероятно», прогноз погоды"},
+      "note": {
+        "en": "Plain form + でしょう means “probably, I expect”: 明日は雨が降るでしょう – “It will probably rain tomorrow.” It's the classic phrase of weather forecasts. Nouns and な-adjectives go straight before でしょう, without だ: 明日は晴れでしょう. Said with a rising tone, でしょう？ (casually でしょ？) checks that the other person agrees: 寒いでしょう？ – “It's cold, isn't it?”",
+        "ru": "Простая форма + でしょう значит «вероятно, скорее всего»: 明日は雨が降るでしょう – «Завтра, вероятно, пойдёт дождь». Это главная фраза прогнозов погоды. Существительные и な-прилагательные ставят прямо перед でしょう, без だ: 明日は晴れでしょう. С вопросительной интонацией でしょう？ (в разговоре でしょ？) ищет согласия собеседника: 寒いでしょう？ – «Холодно ведь, правда?»"
+      },
+      "table": [["降る", "降るでしょう"], ["降らない", "降らないでしょう"], ["寒い", "寒いでしょう"], ["晴れ", "晴れでしょう"]],
+      "examples": [
+        {"s": "明日は雨が降るでしょう。", "t": {"en": "It will probably rain tomorrow.", "ru": "Завтра, вероятно, пойдёт дождь."}},
+        {"s": "明日は晴れでしょう。", "t": {"en": "Tomorrow will probably be sunny.", "ru": "Завтра, скорее всего, будет ясно."}},
+        {"s": "週末は雪が降らないでしょう。", "t": {"en": "It probably won't snow at the weekend.", "ru": "В выходные снега, скорее всего, не будет."}}
+      ],
+      "drills": [
+        {"s": "明日は雨が降る___。", "a": "でしょう", "opts": ["でしょう", "ましょう", "ください"], "t": {"en": "It will probably rain tomorrow.", "ru": "Завтра, вероятно, пойдёт дождь."}, "why": {"en": "A forecast: plain form + でしょう.", "ru": "Прогноз: простая форма + でしょう."}},
+        {"s": "明日は晴れ___。", "a": "でしょう", "opts": ["でしょう", "だでしょう", "なでしょう"], "t": {"en": "Tomorrow will probably be sunny.", "ru": "Завтра, скорее всего, будет ясно."}, "why": {"en": "Nouns: no だ before でしょう.", "ru": "У существительных перед でしょう нет だ."}},
+        {"s": "週末は雪が降ら___でしょう。", "a": "ない", "opts": ["ない", "ません", "なく"], "t": {"en": "It probably won't snow at the weekend.", "ru": "В выходные снега, скорее всего, не будет."}, "why": {"en": "Negative: ない-form + でしょう.", "ru": "Отрицание: ない-форма + でしょう."}},
+        {"s": "夕方から雨が___でしょう。", "a": "降る", "opts": ["降る", "降ります", "降って"], "t": {"en": "It will probably rain from the evening.", "ru": "К вечеру, вероятно, пойдёт дождь."}, "why": {"en": "Before でしょう – the plain form.", "ru": "Перед でしょう – простая форма."}},
+        {"s": "夜は涼しい___。", "a": "でしょう", "opts": ["でしょう", "だでしょう", "ですでしょう"], "t": {"en": "It will probably be cool at night.", "ru": "Ночью, вероятно, будет прохладно."}, "why": {"en": "い-adjective + でしょう directly.", "ru": "い-прилагательное + でしょう напрямую."}},
+        {"s": "明日は暖かく___でしょう。", "a": "なる", "opts": ["なる", "なります", "なって"], "t": {"en": "It will probably get warmer tomorrow.", "ru": "Завтра, вероятно, потеплеет."}, "why": {"en": "Plain form before でしょう: なる.", "ru": "Перед でしょう – простая форма: なる."}}
+      ]
+    }
+  ],
+  "sentences": [
+    {"s": "日本には四つの季節があります。", "tok": ["日本", "に", "は", "四つ", "の", "季節", "が", "あります。"], "r": "Nihon ni wa yottsu no kisetsu ga arimasu.", "alt": [], "t": {"en": ["Japan has four seasons.", "There are four seasons in Japan."], "ru": ["В Японии четыре времени года."]}},
+    {"s": "春は暖かいです。桜がきれいです。", "tok": ["春", "は", "暖かい", "です。", "桜", "が", "きれい", "です。"], "r": "Haru wa atatakai desu. Sakura ga kirei desu.", "alt": [], "t": {"en": ["Spring is warm. The cherry blossoms are beautiful.", "It's warm in spring, and the cherry blossoms are lovely."], "ru": ["Весной тепло. Сакура очень красивая."]}},
+    {"s": "夏は春より暑いです。", "tok": ["夏", "は", "春", "より", "暑い", "です。"], "r": "Natsu wa haru yori atsui desu.", "alt": [], "t": {"en": ["Summer is hotter than spring.", "It's hotter in summer than in spring."], "ru": ["Летом жарче, чем весной."]}},
+    {"s": "秋の紅葉はとてもきれいです。", "tok": ["秋", "の", "紅葉", "は", "とても", "きれい", "です。"], "r": "Aki no kōyō wa totemo kirei desu.", "alt": [], "t": {"en": ["The autumn leaves are very beautiful.", "Autumn colours are gorgeous."], "ru": ["Осенняя листва очень красивая."]}},
+    {"s": "冬は雪がたくさん降ります。", "tok": ["冬", "は", "雪", "が", "たくさん", "降ります。"], "r": "Fuyu wa yuki ga takusan furimasu.", "alt": [], "t": {"en": ["It snows a lot in winter.", "In winter there's a lot of snow."], "ru": ["Зимой много снега.", "Зимой часто идёт снег."]}},
+    {"s": "海と山とどちらが好きですか。", "tok": ["海", "と", "山", "と", "どちら", "が", "好き", "です", "か。"], "r": "Umi to yama to dochira ga suki desu ka.", "alt": [], "t": {"en": ["Which do you like better, the sea or the mountains?", "Do you prefer the sea or the mountains?"], "ru": ["Что ты больше любишь – море или горы?"]}},
+    {"s": "私は山のほうが好きです。", "tok": ["私", "は", "山", "の", "ほう", "が", "好き", "です。"], "r": "Watashi wa yama no hō ga suki desu.", "alt": [], "t": {"en": ["I prefer the mountains.", "I like the mountains better."], "ru": ["Мне больше нравятся горы."]}},
+    {"s": "季節の中で秋が一番好きです。", "tok": ["季節", "の", "中", "で", "秋", "が", "一番", "好き", "です。"], "r": "Kisetsu no naka de aki ga ichiban suki desu.", "alt": [], "t": {"en": ["Of all the seasons I like autumn best.", "Autumn is my favourite season."], "ru": ["Из всех времён года я больше всего люблю осень.", "Осень – моё любимое время года."]}},
+    {"s": "天気予報を見ましたか。", "tok": ["天気予報", "を", "見ました", "か。"], "r": "Tenki yohō o mimashita ka.", "alt": [], "t": {"en": ["Did you see the weather forecast?", "Have you checked the forecast?"], "ru": ["Ты смотрел прогноз погоды?"]}},
+    {"s": "明日は雨が降るでしょう。", "tok": ["明日", "は", "雨", "が", "降る", "でしょう。"], "r": "Ashita wa ame ga furu deshō.", "alt": [], "t": {"en": ["It will probably rain tomorrow.", "Tomorrow there'll likely be rain."], "ru": ["Завтра, вероятно, пойдёт дождь."]}},
+    {"s": "今日は晴れです。空が青いです。", "tok": ["今日", "は", "晴れ", "です。", "空", "が", "青い", "です。"], "r": "Kyō wa hare desu. Sora ga aoi desu.", "alt": [], "t": {"en": ["It's sunny today. The sky is blue.", "Clear skies today – the sky is so blue."], "ru": ["Сегодня ясно. Небо голубое."]}},
+    {"s": "午後から曇りでしょう。", "tok": ["午後", "から", "曇り", "でしょう。"], "r": "Gogo kara kumori deshō.", "alt": [], "t": {"en": ["It will probably cloud over in the afternoon.", "Expect clouds from the afternoon."], "ru": ["Во второй половине дня, вероятно, будет облачно."]}},
+    {"s": "今日は風が強いです。", "tok": ["今日", "は", "風", "が", "強い", "です。"], "r": "Kyō wa kaze ga tsuyoi desu.", "alt": [], "t": {"en": ["It's windy today.", "The wind is strong today."], "ru": ["Сегодня сильный ветер."]}},
+    {"s": "川の近くは涼しいです。", "tok": ["川", "の", "近く", "は", "涼しい", "です。"], "r": "Kawa no chikaku wa suzushii desu.", "alt": [], "t": {"en": ["It's cool near the river.", "By the river it's nice and cool."], "ru": ["У реки прохладно."]}},
+    {"s": "森の中を散歩しましょう。", "tok": ["森", "の", "中", "を", "散歩しましょう。"], "r": "Mori no naka o sanpo shimashō.", "alt": [], "t": {"en": ["Let's take a walk in the forest.", "Let's go for a walk through the woods."], "ru": ["Давай погуляем по лесу."]}},
+    {"s": "公園の木の下で休みました。", "tok": ["公園", "の", "木", "の", "下", "で", "休みました。"], "r": "Kōen no ki no shita de yasumimashita.", "alt": [], "t": {"en": ["We rested under a tree in the park.", "I had a rest under a tree in the park."], "ru": ["Мы отдохнули в парке под деревом."]}},
+    {"s": "週末は雪が降らないでしょう。", "tok": ["週末", "は", "雪", "が", "降らない", "でしょう。"], "r": "Shūmatsu wa yuki ga furanai deshō.", "alt": [], "t": {"en": ["It probably won't snow at the weekend.", "No snow expected this weekend."], "ru": ["В выходные снега, скорее всего, не будет."]}},
+    {"s": "明日は雨が降るでしょう。", "tok": ["明日", "は", "雨", "が", "降る", "でしょう。"], "r": "Ashita wa ame ga furu deshō.", "alt": [], "t": {"en": ["It will probably rain tomorrow."], "ru": ["Завтра, вероятно, будет дождь.", "Завтра, скорее всего, пойдёт дождь."]}},
+    {"s": "午後から晴れるでしょう。", "tok": ["午後", "から", "晴れる", "でしょう。"], "r": "Gogo kara hareru deshō.", "alt": [], "t": {"en": ["It will probably clear up in the afternoon.", "It should be sunny from the afternoon."], "ru": ["После обеда, скорее всего, прояснится."]}},
+    {"s": "雨が止んだから、散歩に行きましょう。", "tok": ["雨", "が", "止んだ", "から、", "散歩", "に", "行きましょう。"], "r": "Ame ga yanda kara, sanpo ni ikimashō.", "alt": [], "t": {"en": ["The rain has stopped, so let's go for a walk."], "ru": ["Дождь кончился, пойдём погуляем.", "Дождь перестал – давай прогуляемся."]}},
+    {"s": "日本の夏は蒸し暑いです。", "tok": ["日本", "の", "夏", "は", "蒸し暑い", "です。"], "r": "Nihon no natsu wa mushiatsui desu.", "alt": [], "t": {"en": ["Summer in Japan is hot and humid."], "ru": ["Лето в Японии жаркое и влажное.", "Летом в Японии душно."]}},
+    {"s": "六月は梅雨で、毎日雨が降ります。", "tok": ["六月", "は", "梅雨", "で、", "毎日", "雨", "が", "降ります。"], "r": "Rokugatsu wa tsuyu de, mainichi ame ga furimasu.", "alt": [], "t": {"en": ["June is the rainy season, and it rains every day."], "ru": ["В июне сезон дождей, и дождь идёт каждый день."]}},
+    {"s": "台風が来るから、今日は家にいます。", "tok": ["台風", "が", "来る", "から、", "今日", "は", "家", "に", "います。"], "r": "Taifū ga kuru kara, kyō wa ie ni imasu.", "alt": [], "t": {"en": ["A typhoon is coming, so I'm staying at home today."], "ru": ["Идёт тайфун, так что сегодня я сижу дома.", "Приближается тайфун, поэтому сегодня я дома."]}},
+    {"s": "傘を忘れて、濡れてしまいました。", "tok": ["傘", "を", "忘れて、", "濡れて", "しまいました。"], "r": "Kasa o wasurete, nurete shimaimashita.", "alt": [], "t": {"en": ["I forgot my umbrella and got wet.", "I left my umbrella behind and got soaked."], "ru": ["Я забыл зонт и промок.", "Я забыла зонтик и промокла."]}},
+    {"s": "今日は三十五度もあります。", "tok": ["今日", "は", "三十五度", "も", "あります。"], "r": "Kyō wa sanjūgo do mo arimasu.", "alt": [], "t": {"en": ["It's as hot as 35 degrees today.", "It's a whole 35 degrees today."], "ru": ["Сегодня целых тридцать пять градусов."]}},
+    {"s": "暑いから、エアコンをつけてもいいですか。", "tok": ["暑い", "から、", "エアコン", "を", "つけても", "いい", "です", "か。"], "r": "Atsui kara, eakon o tsuketemo ii desu ka.", "alt": [], "t": {"en": ["It's hot, so may I turn on the air conditioner?"], "ru": ["Жарко, можно включить кондиционер?"]}},
+    {"s": "春と秋と、どちらが好きですか。", "tok": ["春", "と", "秋", "と、", "どちら", "が", "好き", "です", "か。"], "r": "Haru to aki to, dochira ga suki desu ka.", "alt": [], "t": {"en": ["Which do you like better, spring or autumn?"], "ru": ["Что вам больше нравится – весна или осень?", "Ты больше любишь весну или осень?"]}},
+    {"s": "春は冬より暖かいです。", "tok": ["春", "は", "冬", "より", "暖かい", "です。"], "r": "Haru wa fuyu yori atatakai desu.", "alt": [], "t": {"en": ["Spring is warmer than winter."], "ru": ["Весна теплее зимы.", "Весной теплее, чем зимой."]}},
+    {"s": "四月に公園で花見をしました。", "tok": ["四月", "に", "公園", "で", "花見", "を", "しました。"], "r": "Shigatsu ni kōen de hanami o shimashita.", "alt": [], "t": {"en": ["In April we went cherry blossom viewing in the park."], "ru": ["В апреле мы любовались сакурой в парке."]}},
+    {"s": "桜が咲いて、だんだん暖かくなりました。", "tok": ["桜", "が", "咲いて、", "だんだん", "暖かく", "なりました。"], "r": "Sakura ga saite, dandan atatakaku narimashita.", "alt": [], "t": {"en": ["The cherry trees blossomed and it gradually got warmer."], "ru": ["Зацвела сакура, и постепенно потеплело."]}},
+    {"s": "夜、空にたくさん星が見えました。", "tok": ["夜、", "空", "に", "たくさん", "星", "が", "見えました。"], "r": "Yoru, sora ni takusan hoshi ga miemashita.", "alt": [], "t": {"en": ["At night we could see lots of stars in the sky."], "ru": ["Ночью на небе было видно много звёзд."]}},
+    {"s": "雨の後で、きれいな虹が出ました。", "tok": ["雨", "の", "後", "で、", "きれいな", "虹", "が", "出ました。"], "r": "Ame no ato de, kirei na niji ga demashita.", "alt": [], "t": {"en": ["After the rain a beautiful rainbow appeared."], "ru": ["После дождя появилась красивая радуга."]}},
+    {"s": "今日は風が強いですね。", "tok": ["今日", "は", "風", "が", "強い", "です", "ね。"], "r": "Kyō wa kaze ga tsuyoi desu ne.", "alt": [], "t": {"en": ["The wind is strong today, isn't it?", "It's really windy today."], "ru": ["Сегодня сильный ветер, правда?", "Ну и ветер сегодня!"]}},
+    {"s": "子どもたちは雪だるまを作りました。", "tok": ["子どもたち", "は", "雪だるま", "を", "作りました。"], "r": "Kodomotachi wa yukidaruma o tsukurimashita.", "alt": [], "t": {"en": ["The children made a snowman.", "The kids built a snowman."], "ru": ["Дети слепили снеговика."]}},
+    {"s": "秋は涼しくて、過ごしやすいです。", "tok": ["秋", "は", "涼しくて、", "過ごしやすい", "です。"], "r": "Aki wa suzushikute, sugoshiyasui desu.", "alt": [], "t": {"en": ["Autumn is cool and pleasant.", "In autumn it's cool and comfortable."], "ru": ["Осенью прохладно и приятно.", "Осень прохладная и комфортная."]}}
+  ],
+  "dialog": {
+    "title": {"en": "A chat on a park bench", "ru": "Разговор на скамейке в парке"},
+    "lines": [
+      {"who": "local", "s": "いい天気ですね。", "tok": ["いい", "天気", "です", "ね。"], "r": "Ii tenki desu ne.", "t": {"en": "Lovely weather, isn't it?", "ru": "Хорошая погода, правда?"}},
+      {"who": "pet", "s": "そうですね。今日は昨日より暖かいです。", "tok": ["そう", "です", "ね。", "今日", "は", "昨日", "より", "暖かい", "です。"], "r": "Sō desu ne. Kyō wa kinō yori atatakai desu.", "t": {"en": "It is. Today is warmer than yesterday.", "ru": "Да. Сегодня теплее, чем вчера."}},
+      {"who": "local", "s": "もうすぐ桜の季節ですね。", "tok": ["もうすぐ", "桜", "の", "季節", "です", "ね。"], "r": "Mōsugu sakura no kisetsu desu ne.", "t": {"en": "Cherry blossom season is almost here.", "ru": "Скоро зацветёт сакура."}},
+      {"who": "pet", "s": "春と秋とどちらが好きですか。", "tok": ["春", "と", "秋", "と", "どちら", "が", "好き", "です", "か。"], "r": "Haru to aki to dochira ga suki desu ka.", "t": {"en": "Which do you like better, spring or autumn?", "ru": "А вам что больше нравится – весна или осень?"}},
+      {"who": "local", "s": "秋のほうが好きです。山の紅葉が一番きれいだと思います。", "tok": ["秋", "の", "ほう", "が", "好き", "です。", "山", "の", "紅葉", "が", "一番", "きれい", "だ", "と", "思います。"], "r": "Aki no hō ga suki desu. Yama no kōyō ga ichiban kirei da to omoimasu.", "t": {"en": "I prefer autumn. I think the mountains in autumn colours are the most beautiful thing.", "ru": "Осень. По-моему, нет ничего красивее гор в осенней листве."}},
+      {"who": "pet", "s": "私は春が一番好きです。", "tok": ["私", "は", "春", "が", "一番", "好き", "です。"], "r": "Watashi wa haru ga ichiban suki desu.", "t": {"en": "I like spring best.", "ru": "А я больше всего люблю весну."}},
+      {"who": "local", "s": "明日も晴れでしょうか。", "tok": ["明日", "も", "晴れ", "でしょう", "か。"], "r": "Ashita mo hare deshō ka.", "t": {"en": "I wonder if it'll be sunny tomorrow too.", "ru": "Интересно, завтра тоже будет ясно?"}},
+      {"who": "pet", "s": "天気予報を見ました。明日は雨でしょう。", "tok": ["天気予報", "を", "見ました。", "明日", "は", "雨", "でしょう。"], "r": "Tenki yohō o mimashita. Ashita wa ame deshō.", "t": {"en": "I saw the forecast. It'll probably rain tomorrow.", "ru": "Я смотрел прогноз. Завтра, похоже, будет дождь."}},
+      {"who": "local", "s": "そうですか。じゃ、今日はたくさん散歩しましょう！", "tok": ["そう", "です", "か。", "じゃ、", "今日", "は", "たくさん", "散歩しましょう！"], "r": "Sō desu ka. Ja, kyō wa takusan sanpo shimashō!", "t": {"en": "Really? Then let's walk as much as we can today!", "ru": "Вот как? Тогда сегодня нагуляемся вдоволь!"}}
+    ],
+    "questions": [
+      {"q": {"en": "Which season does the local prefer?", "ru": "Какое время года больше нравится собеседнику?"}, "opts": {"en": ["spring", "autumn", "winter"], "ru": ["весна", "осень", "зима"]}, "a": 1},
+      {"q": {"en": "What is the weather forecast for tomorrow?", "ru": "Какой прогноз на завтра?"}, "opts": {"en": ["rain", "sunshine", "snow"], "ru": ["дождь", "ясно", "снег"]}, "a": 0}
+    ]
+  },
+  "reading": {
+    "title": {"en": "Snow on the cherry blossoms", "ru": "Снег на сакуре"},
+    "lines": [
+      {"who": "text", "s": "「夏が一番楽しい季節です！」とはなさん。", "tok": ["「夏", "が", "一番", "楽しい", "季節", "です！」", "と", "はな", "さん。"], "r": "\"Natsu ga ichiban tanoshii kisetsu desu!\" to Hana-san.", "t": {"en": "\"Summer is the most fun season!\" says Hana.", "ru": "«Лето – самое весёлое время года!» – говорит Хана."}},
+      {"who": "text", "s": "弟のけんたさんは冬のほうが好きです。雪だるまを作りたいです。", "tok": ["弟", "の", "けんた", "さん", "は", "冬", "の", "ほう", "が", "好き", "です。", "雪だるま", "を", "作りたい", "です。"], "r": "Otōto no Kenta-san wa fuyu no hō ga suki desu. Yukidaruma o tsukuritai desu.", "t": {"en": "Her younger brother Kenta prefers winter. He wants to build a snowman.", "ru": "А её младший брат Кэнта больше любит зиму. Ему хочется слепить снеговика."}},
+      {"who": "text", "s": "「春が一番です。桜はどの花よりもきれいです。」とお母さん。", "tok": ["「春", "が", "一番", "です。", "桜", "は", "どの", "花", "より", "も", "きれい", "です。」", "と", "お母さん。"], "r": "\"Haru ga ichiban desu. Sakura wa dono hana yori mo kirei desu.\" to okāsan.", "t": {"en": "\"Spring is the best. Cherry blossoms are prettier than any other flower,\" says Mum.", "ru": "«Весна лучше всего. Сакура красивее любых цветов», – говорит мама."}},
+      {"who": "text", "s": "三月の終わりです。公園の桜が咲きました。", "tok": ["三月", "の", "終わり", "です。", "公園", "の", "桜", "が", "咲きました。"], "r": "Sangatsu no owari desu. Kōen no sakura ga sakimashita.", "t": {"en": "It's the end of March. The cherry trees in the park are in bloom.", "ru": "Конец марта. В парке зацвела сакура."}},
+      {"who": "text", "s": "天気予報は「明日は晴れるでしょう。でも、夜は寒くなるでしょう。」", "tok": ["天気予報", "は", "「明日", "は", "晴れる", "でしょう。", "でも、", "夜", "は", "寒く", "なる", "でしょう。」"], "r": "Tenki yohō wa \"Ashita wa hareru deshō. Demo, yoru wa samuku naru deshō.\"", "t": {"en": "The weather forecast says: \"Tomorrow it will probably be sunny. But at night it will probably get cold.\"", "ru": "Прогноз погоды: «Завтра, вероятно, будет ясно. Но ночью похолодает»."}},
+      {"who": "text", "s": "次の朝、窓の外は雪でした！", "tok": ["次", "の", "朝、", "窓", "の", "外", "は", "雪", "でした！"], "r": "Tsugi no asa, mado no soto wa yuki deshita!", "t": {"en": "The next morning, there was snow outside the window!", "ru": "А наутро за окном лежал снег!"}},
+      {"who": "text", "s": "桜の木の上に、白い雪があります。", "tok": ["桜", "の", "木", "の", "上", "に、", "白い", "雪", "が", "あります。"], "r": "Sakura no ki no ue ni, shiroi yuki ga arimasu.", "t": {"en": "There is white snow on the cherry trees.", "ru": "На цветущей сакуре – белый снег."}},
+      {"who": "text", "s": "けんたさんは雪だるまを作りました。お母さんは花見をしました。", "tok": ["けんた", "さん", "は", "雪だるま", "を", "作りました。", "お母さん", "は", "花見", "を", "しました。"], "r": "Kenta-san wa yukidaruma o tsukurimashita. Okāsan wa hanami o shimashita.", "t": {"en": "Kenta built a snowman. Mum went cherry-blossom viewing.", "ru": "Кэнта слепил снеговика. Мама любовалась сакурой."}},
+      {"who": "text", "s": "「春と冬、どちらが好き？」「今日は、どちらも好き！」", "tok": ["「春", "と", "冬、", "どちら", "が", "好き？」", "「今日", "は、", "どちら", "も", "好き！」"], "r": "\"Haru to fuyu, dochira ga suki?\" \"Kyō wa, dochira mo suki!\"", "t": {"en": "\"Spring or winter – which do you like better?\" \"Today I like both!\"", "ru": "«Что тебе больше нравится – весна или зима?» – «Сегодня – и то и другое!»"}}
+    ],
+    "questions": [
+      {"q": {"en": "Which season does Kenta like better?", "ru": "Какое время года больше любит Кэнта?"}, "opts": {"en": ["Summer", "Winter", "Spring"], "ru": ["Лето", "Зиму", "Весну"]}, "a": 1},
+      {"q": {"en": "What surprise was there in the morning?", "ru": "Какой сюрприз был утром?"}, "opts": {"en": ["Rain", "Snow on the cherry blossoms", "A rainbow"], "ru": ["Дождь", "Снег на сакуре", "Радуга"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u18s1", "words": ["kisetsu", "haru", "natsu", "aki", "fuyu", "tsuyu", "hanami", "yuki", "yukidaruma", "kooru", "tokeru", "suzushii", "mushiatsui", "sugoshiyasui", "danbou", "reibou", "tsuki", "dandan", "wasuremasu"], "grammar": ["comparison"]},
+    {"key": "u18s2", "words": ["sora", "taiyou", "kumo", "hoshi", "yuuhi", "niji", "mori", "kawa", "ike", "ishi", "nami", "suna", "tanbo", "hatake"], "grammar": []},
+    {"key": "u18s3", "words": ["doubutsu", "tori", "mushi", "ki", "kusa", "ha_leaf", "shokubutsu", "sakura", "kouyou", "saku", "chiru"], "grammar": []},
+    {"key": "u18s4", "words": ["tenkiyohou", "hare", "hareru", "kumori", "kumoru", "furu", "yamu", "ooame", "ooyuki", "kaze_wind", "fuku_blow", "taifuu", "kaminari", "kiri", "arashi", "shitsudo", "do_degree", "kasa", "nureru", "kawaku", "tsuyoi", "yowai", "kimochi_ii", "kikou", "ichiban"], "grammar": ["deshou"]}
+  ]
+}

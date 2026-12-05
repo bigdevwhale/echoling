@@ -1,0 +1,780 @@
+{
+  "id": "u18",
+  "level": "A2",
+  "place": "park",
+  "title": {
+    "en": "Seasons and nature"
+  },
+  "words": [
+    {"id": "vesna", "w": "весна", "r": "vesna", "k": "", "g": "f", "t": {"en": ["spring"]}, "pic": "spring"},
+    {"id": "leto", "w": "лето", "r": "leto", "k": "", "g": "n", "t": {"en": ["summer"]}, "pic": "sun"},
+    {"id": "osen", "w": "осень", "r": "osen", "k": "", "g": "f", "t": {"en": ["autumn", "fall"]}, "pic": "autumn_scene"},
+    {"id": "yanvar", "w": "январь", "r": "yanvar", "k": "", "g": "m", "t": {"en": ["January"]}, "pic": ""},
+    {"id": "iyul", "w": "июль", "r": "iyul", "k": "", "g": "m", "t": {"en": ["July"]}, "pic": ""},
+    {"id": "solntse", "w": "солнце", "r": "solntse", "k": "", "g": "n", "t": {"en": ["sun"]}, "pic": "sun"},
+    {"id": "veter", "w": "ветер", "r": "veter", "k": "", "g": "m", "t": {"en": ["wind"]}, "pic": "wind"},
+    {"id": "oblako", "w": "облако", "r": "oblako", "k": "", "g": "n", "t": {"en": ["cloud"]}, "pic": "cloud"},
+    {"id": "nebo", "w": "небо", "r": "nebo", "k": "", "g": "n", "t": {"en": ["sky"]}, "pic": "sky"},
+    {"id": "derevo", "w": "дерево", "r": "derevo", "k": "", "g": "n", "t": {"en": ["tree"]}, "pic": "tree"},
+    {"id": "list", "w": "лист", "r": "list", "k": "", "g": "m", "t": {"en": ["leaf"]}, "pic": "leaf"},
+    {"id": "tsvetok", "w": "цветок", "r": "tsvetok", "k": "", "g": "m", "t": {"en": ["flower"]}, "pic": "flower"},
+    {"id": "les", "w": "лес", "r": "les", "k": "", "g": "m", "t": {"en": ["forest", "woods"]}, "pic": "forest", "f": ["леса", "лесу"]},
+    {"id": "reka", "w": "река", "r": "reka", "k": "", "g": "f", "t": {"en": ["river"]}, "pic": "river"},
+    {"id": "ptitsa", "w": "птица", "r": "ptitsa", "k": "", "g": "f", "t": {"en": ["bird"]}, "pic": "bird"},
+    {"id": "zharko", "w": "жарко", "r": "zharko", "k": "", "g": "", "t": {"en": ["hot"]}, "pic": "hot_weather"},
+    {"id": "solnechno", "w": "солнечно", "r": "solnechno", "k": "", "g": "", "t": {"en": ["sunny"]}, "pic": "sunny"},
+    {"id": "gradus", "w": "градус", "r": "gradus", "k": "", "g": "m", "t": {"en": ["degree"]}, "pic": "thermometer"},
+    {"id": "chem", "w": "чем", "r": "chem", "k": "", "g": "", "t": {"en": ["than"]}, "pic": ""},
+    {"id": "fevral", "w": "февраль", "r": "fevral", "k": "", "g": "m", "t": {"en": ["February"]}, "pic": ""},
+    {"id": "mart", "w": "март", "r": "mart", "k": "", "g": "m", "t": {"en": ["March"]}, "pic": ""},
+    {"id": "aprel", "w": "апрель", "r": "aprel", "k": "", "g": "m", "t": {"en": ["April"]}, "pic": ""},
+    {"id": "may", "w": "май", "r": "may", "k": "", "g": "m", "t": {"en": ["May"]}, "pic": "", "f": ["мае"]},
+    {"id": "iyun", "w": "июнь", "r": "iyun", "k": "", "g": "m", "t": {"en": ["June"]}, "pic": ""},
+    {"id": "avgust", "w": "август", "r": "avgust", "k": "", "g": "m", "t": {"en": ["August"]}, "pic": ""},
+    {"id": "sentyabr", "w": "сентябрь", "r": "sentyabr", "k": "", "g": "m", "t": {"en": ["September"]}, "pic": ""},
+    {"id": "oktyabr", "w": "октябрь", "r": "oktyabr", "k": "", "g": "m", "t": {"en": ["October"]}, "pic": ""},
+    {"id": "noyabr", "w": "ноябрь", "r": "noyabr", "k": "", "g": "m", "t": {"en": ["November"]}, "pic": ""},
+    {"id": "dekabr", "w": "декабрь", "r": "dekabr", "k": "", "g": "m", "t": {"en": ["December"]}, "pic": ""},
+    {"id": "zimoy", "w": "зимой", "r": "zimoy", "k": "", "g": "", "t": {"en": ["in winter"]}, "pic": ""},
+    {"id": "vesnoy", "w": "весной", "r": "vesnoy", "k": "", "g": "", "t": {"en": ["in spring"]}, "pic": ""},
+    {"id": "osenyu", "w": "осенью", "r": "osenyu", "k": "", "g": "", "t": {"en": ["in autumn", "in the fall"]}, "pic": ""},
+    {"id": "prognoz_pogody", "w": "прогноз погоды", "r": "prognoz pogody", "k": "", "g": "m", "t": {"en": ["weather forecast"]}, "pic": "weather_forecast_map"},
+    {"id": "groza", "w": "гроза", "r": "groza", "k": "", "g": "f", "t": {"en": ["thunderstorm", "storm"]}, "pic": "storm"},
+    {"id": "tuman", "w": "туман", "r": "tuman", "k": "", "g": "m", "t": {"en": ["fog", "mist"]}, "pic": "fog"},
+    {"id": "lyod", "w": "лёд", "r": "lyod", "k": "", "g": "m", "t": {"en": ["ice"]}, "pic": "ice", "f": ["льду"]},
+    {"id": "raduga", "w": "радуга", "r": "raduga", "k": "", "g": "f", "t": {"en": ["rainbow"]}, "pic": "rainbow"},
+    {"id": "oblachno", "w": "облачно", "r": "oblachno", "k": "", "g": "", "t": {"en": ["cloudy"]}, "pic": "overcast"},
+    {"id": "vetreno", "w": "ветрено", "r": "vetreno", "k": "", "g": "", "t": {"en": ["windy"]}, "pic": "windy"},
+    {"id": "yasno", "w": "ясно", "r": "yasno", "k": "", "g": "", "t": {"en": ["clear", "fine"]}, "pic": ""},
+    {"id": "mokryy", "w": "мокрый", "r": "mokryy", "k": "", "g": "", "t": {"en": ["wet"]}, "pic": "wet"},
+    {"id": "sukhoy", "w": "сухой", "r": "sukhoy", "k": "", "g": "", "t": {"en": ["dry"]}, "pic": "dry"},
+    {"id": "svetit", "w": "светить", "r": "svetit", "k": "", "g": "", "t": {"en": ["to shine"]}, "pic": "shine"},
+    {"id": "dut", "w": "дуть", "r": "dut", "k": "", "g": "", "t": {"en": ["to blow"]}, "pic": "to_blow", "f": ["дует"]},
+    {"id": "tayat", "w": "таять", "r": "tayat", "k": "", "g": "", "t": {"en": ["to melt", "to thaw"]}, "pic": "to_melt", "f": ["тает", "тают"]},
+    {"id": "zamyorznut", "w": "замёрзнуть", "r": "zamyorznut", "k": "", "g": "", "t": {"en": ["to get cold", "to freeze"]}, "pic": "freeze", "f": ["замёрз"]},
+    {"id": "trava", "w": "трава", "r": "trava", "k": "", "g": "f", "t": {"en": ["grass"]}, "pic": "grass"},
+    {"id": "pole", "w": "поле", "r": "pole", "k": "", "g": "n", "t": {"en": ["field"]}, "pic": "field"},
+    {"id": "zemlya", "w": "земля", "r": "zemlya", "k": "", "g": "f", "t": {"en": ["earth", "ground", "land"]}, "pic": "earth"},
+    {"id": "kamen", "w": "камень", "r": "kamen", "k": "", "g": "m", "t": {"en": ["stone", "rock"]}, "pic": "stone", "f": ["камней"]},
+    {"id": "luna", "w": "луна", "r": "luna", "k": "", "g": "f", "t": {"en": ["moon"]}, "pic": "moon"},
+    {"id": "zvezda", "w": "звезда", "r": "zvezda", "k": "", "g": "f", "t": {"en": ["star"]}, "pic": "star", "f": ["звёзд", "звёздами"]},
+    {"id": "beryoza", "w": "берёза", "r": "beryoza", "k": "", "g": "f", "t": {"en": ["birch"]}, "pic": "birch"},
+    {"id": "yagoda", "w": "ягода", "r": "yagoda", "k": "", "g": "f", "t": {"en": ["berry"]}, "pic": "berry"},
+    {"id": "medved", "w": "медведь", "r": "medved", "k": "", "g": "m", "t": {"en": ["bear"]}, "pic": "bear"},
+    {"id": "volk", "w": "волк", "r": "volk", "k": "", "g": "m", "t": {"en": ["wolf"]}, "pic": "wolf"},
+    {"id": "lisa", "w": "лиса", "r": "lisa", "k": "", "g": "f", "t": {"en": ["fox"]}, "pic": "fox"},
+    {"id": "belka", "w": "белка", "r": "belka", "k": "", "g": "f", "t": {"en": ["squirrel"]}, "pic": "squirrel"},
+    {"id": "minus", "w": "минус", "r": "minus", "k": "", "g": "m", "t": {"en": ["minus"]}, "pic": ""},
+    {"id": "plyus", "w": "плюс", "r": "plyus", "k": "", "g": "m", "t": {"en": ["plus"]}, "pic": ""},
+    {"id": "kholodnyy", "w": "холодный", "r": "kholodnyy", "k": "", "g": "", "t": {"en": ["cold"]}, "pic": "cold_person"},
+    {"id": "zharkiy", "w": "жаркий", "r": "zharkiy", "k": "", "g": "", "t": {"en": ["hot"]}, "pic": "hot_weather"},
+    {"id": "dozhdlivyy", "w": "дождливый", "r": "dozhdlivyy", "k": "", "g": "", "t": {"en": ["rainy"]}, "pic": ""},
+    {"id": "snezhnyy", "w": "снежный", "r": "snezhnyy", "k": "", "g": "", "t": {"en": ["snowy"]}, "pic": "snowy"},
+    {"id": "lyubimyy", "w": "любимый", "r": "lyubimyy", "k": "", "g": "", "t": {"en": ["favourite", "favorite", "beloved"]}, "pic": ""},
+    {"id": "silnyy", "w": "сильный", "r": "silnyy", "k": "", "g": "", "t": {"en": ["strong"]}, "pic": ""},
+    {"id": "byvat", "w": "бывать", "r": "byvat", "k": "", "g": "", "t": {"en": ["to happen", "to be (now and then)"]}, "pic": "", "f": ["бывает", "бывают"]},
+    {"id": "poyavitsya", "w": "появиться", "r": "poyavitsya", "k": "", "g": "", "t": {"en": ["to appear"]}, "pic": "", "f": ["появилась"]},
+    {"id": "rasti", "w": "расти", "r": "rasti", "k": "", "g": "", "t": {"en": ["to grow", "to rise"]}, "pic": "", "f": ["расти", "растут", "растёт"]},
+    {"id": "ni", "w": "ни", "r": "ni", "k": "", "g": "", "t": {"en": ["not a (single)", "neither… nor"]}, "pic": ""},
+    {"id": "tonkiy", "w": "тонкий", "r": "tonkiy", "k": "", "g": "", "t": {"en": ["thin"]}, "pic": ""},
+    {"id": "davay", "w": "давай", "r": "davay", "k": "", "g": "", "t": {"en": ["let's", "come on"]}, "pic": ""},
+    {"id": "poyti", "w": "пойти", "r": "poyti", "k": "", "g": "", "t": {"en": ["to go (set off on foot)", "to go"]}, "pic": "", "f": ["пойдём", "пошли", "пошло"]}
+  ],
+  "grammar": [
+    {
+      "id": "seasons_months",
+      "title": {
+        "en": "In winter, in January: зимой, в январе"
+      },
+      "note": {
+        "en": "Seasons work like adverbs, with no preposition: зимой (in winter), весной (in spring), летом (in summer), осенью (in autumn). For months use «в» plus the prepositional case: в январе, в марте, в июле. Months are masculine and are written with a small letter: январь, февраль, март, апрель, май, июнь, июль, август, сентябрь, октябрь, ноябрь, декабрь. The question is «Когда?» – when?"
+      },
+      "table": [
+        [
+          "зима",
+          "зимой"
+        ],
+        [
+          "весна",
+          "весной"
+        ],
+        [
+          "лето",
+          "летом"
+        ],
+        [
+          "осень",
+          "осенью"
+        ],
+        [
+          "январь",
+          "в январе"
+        ],
+        [
+          "июль",
+          "в июле"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Зимой здесь очень холодно.",
+          "t": {
+            "en": "It's very cold here in winter."
+          }
+        },
+        {
+          "s": "Летом мы ездим на море.",
+          "t": {
+            "en": "In summer we go to the seaside."
+          }
+        },
+        {
+          "s": "В январе часто идёт снег.",
+          "t": {
+            "en": "It often snows in January."
+          }
+        },
+        {
+          "s": "Осенью в лесу очень красиво.",
+          "t": {
+            "en": "The forest is beautiful in autumn."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "___ часто идёт снег.",
+          "a": "Зимой",
+          "opts": [
+            "Зимой",
+            "Зима",
+            "Зиме"
+          ],
+          "t": {
+            "en": "It often snows in winter."
+          },
+          "why": {
+            "en": "in winter → зимой"
+          }
+        },
+        {
+          "s": "___ мы ездим на море.",
+          "a": "Летом",
+          "opts": [
+            "Летом",
+            "Лето",
+            "Лете"
+          ],
+          "t": {
+            "en": "In summer we go to the seaside."
+          },
+          "why": {
+            "en": "in summer → летом"
+          }
+        },
+        {
+          "s": "В ___ очень холодно.",
+          "a": "январе",
+          "opts": [
+            "январь",
+            "январе",
+            "января"
+          ],
+          "t": {
+            "en": "It's very cold in January."
+          },
+          "why": {
+            "en": "в + month → в январе"
+          }
+        },
+        {
+          "s": "___ листья жёлтые и красные.",
+          "a": "Осенью",
+          "opts": [
+            "Осенью",
+            "Осень",
+            "Осени"
+          ],
+          "t": {
+            "en": "In autumn the leaves are yellow and red."
+          },
+          "why": {
+            "en": "in autumn → осенью"
+          }
+        },
+        {
+          "s": "Мой день рождения в ___.",
+          "a": "июле",
+          "opts": [
+            "июль",
+            "июле",
+            "июля"
+          ],
+          "t": {
+            "en": "My birthday is in July."
+          },
+          "why": {
+            "en": "в + month → в июле"
+          }
+        },
+        {
+          "s": "___ всё зелёное.",
+          "a": "Весной",
+          "opts": [
+            "Весной",
+            "Весна",
+            "Весне"
+          ],
+          "t": {
+            "en": "In spring everything is green."
+          },
+          "why": {
+            "en": "in spring → весной"
+          }
+        }
+      ]
+    },
+    {
+      "id": "comparative",
+      "title": {
+        "en": "Warmer, colder: the comparative"
+      },
+      "note": {
+        "en": "To compare, add -ее to the adjective's stem: тёплый → теплее, холодный → холоднее, интересный → интереснее. Some very common ones are irregular: хороший → лучше, плохой → хуже, большой → больше, маленький → меньше, дорогой → дороже, жаркий → жарче. \"Than\" is «чем», after a comma: «Сегодня теплее, чем вчера». The comparative never changes for gender or number."
+      },
+      "table": [
+        [
+          "тепло",
+          "теплее"
+        ],
+        [
+          "холодно",
+          "холоднее"
+        ],
+        [
+          "хорошо",
+          "лучше"
+        ],
+        [
+          "плохо",
+          "хуже"
+        ],
+        [
+          "жарко",
+          "жарче"
+        ],
+        [
+          "большой",
+          "больше"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Сегодня теплее, чем вчера.",
+          "t": {
+            "en": "It's warmer today than yesterday."
+          }
+        },
+        {
+          "s": "В горах холоднее, чем на море.",
+          "t": {
+            "en": "It's colder in the mountains than at the seaside."
+          }
+        },
+        {
+          "s": "Осень лучше, чем лето.",
+          "t": {
+            "en": "Autumn is better than summer."
+          }
+        },
+        {
+          "s": "Этот лес больше, чем парк.",
+          "t": {
+            "en": "This forest is bigger than the park."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Сегодня ___, чем вчера.",
+          "a": "теплее",
+          "opts": [
+            "теплее",
+            "тепло",
+            "тёплый"
+          ],
+          "t": {
+            "en": "It's warmer today than yesterday."
+          },
+          "why": {
+            "en": "comparing → теплее"
+          }
+        },
+        {
+          "s": "В горах ___, чем на море.",
+          "a": "холоднее",
+          "opts": [
+            "холоднее",
+            "холодно",
+            "холодный"
+          ],
+          "t": {
+            "en": "It's colder in the mountains than at the seaside."
+          },
+          "why": {
+            "en": "comparing → холоднее"
+          }
+        },
+        {
+          "s": "Весна ___, чем зима!",
+          "a": "лучше",
+          "opts": [
+            "лучше",
+            "хорошо",
+            "хороший"
+          ],
+          "t": {
+            "en": "Spring is better than winter!"
+          },
+          "why": {
+            "en": "хороший → лучше (irregular)"
+          }
+        },
+        {
+          "s": "Эта река больше, ___ наша.",
+          "a": "чем",
+          "opts": [
+            "чем",
+            "как",
+            "что"
+          ],
+          "t": {
+            "en": "This river is bigger than ours."
+          },
+          "why": {
+            "en": "than → чем"
+          }
+        },
+        {
+          "s": "Сегодня ветер, погода ___, чем вчера.",
+          "a": "хуже",
+          "opts": [
+            "хуже",
+            "плохо",
+            "плохой"
+          ],
+          "t": {
+            "en": "It's windy today, the weather is worse than yesterday."
+          },
+          "why": {
+            "en": "плохой → хуже (irregular)"
+          }
+        },
+        {
+          "s": "Летом здесь ___, чем весной.",
+          "a": "жарче",
+          "opts": [
+            "жарче",
+            "жарко",
+            "жарее"
+          ],
+          "t": {
+            "en": "It's hotter here in summer than in spring."
+          },
+          "why": {
+            "en": "жаркий → жарче (irregular)"
+          }
+        },
+        {
+          "s": "Этот лес ___, чем парк.",
+          "a": "больше",
+          "opts": [
+            "больше",
+            "большой",
+            "большее"
+          ],
+          "t": {
+            "en": "This forest is bigger than the park."
+          },
+          "why": {
+            "en": "большой → больше (irregular)"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Какая у вас погода зимой?",
+      "tok": [],
+      "r": "Kakaya u vas pogoda zimoy?",
+      "alt": [],
+      "t": {
+        "en": [
+          "What's the weather like where you are in winter?"
+        ]
+      }
+    },
+    {
+      "s": "Зимой у нас очень холодно и идёт снег.",
+      "tok": [],
+      "r": "Zimoy u nas ochen kholodno i idyot sneg.",
+      "alt": [],
+      "t": {
+        "en": [
+          "In winter it's very cold here and it snows."
+        ]
+      }
+    },
+    {
+      "s": "Сегодня солнечно и тепло.",
+      "tok": [],
+      "r": "Segodnya solnechno i teplo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "It's sunny and warm today."
+        ]
+      }
+    },
+    {
+      "s": "Летом бывает очень жарко.",
+      "tok": [],
+      "r": "Letom byvaet ochen zharko.",
+      "alt": [],
+      "t": {
+        "en": [
+          "It can get really hot in summer."
+        ]
+      }
+    },
+    {
+      "s": "Сегодня теплее, чем вчера.",
+      "tok": [],
+      "r": "Segodnya teplee, chem vchera.",
+      "alt": [],
+      "t": {
+        "en": [
+          "It's warmer today than yesterday."
+        ]
+      }
+    },
+    {
+      "s": "На улице двадцать градусов.",
+      "tok": [],
+      "r": "Na ulitse dvadtsat gradusov.",
+      "alt": [],
+      "t": {
+        "en": [
+          "It's twenty degrees outside."
+        ]
+      }
+    },
+    {
+      "s": "Осенью в лесу очень красиво.",
+      "tok": [],
+      "r": "Osenyu v lesu ochen krasivo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The forest is beautiful in autumn.",
+          "It's very pretty in the woods in autumn."
+        ]
+      }
+    },
+    {
+      "s": "В январе было минус десять.",
+      "tok": [],
+      "r": "V yanvare bylo minus desyat.",
+      "alt": [],
+      "t": {
+        "en": [
+          "In January it was minus ten."
+        ]
+      }
+    },
+    {
+      "s": "Весной я люблю гулять в парке.",
+      "tok": [],
+      "r": "Vesnoy ya lyublyu gulyat v parke.",
+      "alt": [],
+      "t": {
+        "en": [
+          "In spring I love walking in the park."
+        ]
+      }
+    },
+    {
+      "s": "Какое голубое небо!",
+      "tok": [],
+      "r": "Kakoe goluboe nebo!",
+      "alt": [],
+      "t": {
+        "en": [
+          "What a blue sky!"
+        ]
+      }
+    },
+    {
+      "s": "Завтра будет сильный ветер.",
+      "tok": [],
+      "r": "Zavtra budet silnyy veter.",
+      "alt": [],
+      "t": {
+        "en": [
+          "There'll be a strong wind tomorrow.",
+          "It will be very windy tomorrow."
+        ]
+      }
+    },
+    {
+      "s": "Утром в лесу поют птицы.",
+      "tok": [],
+      "r": "Utrom v lesu poyut ptitsy.",
+      "alt": [],
+      "t": {
+        "en": [
+          "In the morning birds sing in the forest."
+        ]
+      }
+    },
+    {
+      "s": "На дереве уже жёлтые листья.",
+      "tok": [],
+      "r": "Na dereve uzhe zhyoltye listya.",
+      "alt": [],
+      "t": {
+        "en": [
+          "There are already yellow leaves on the tree."
+        ]
+      }
+    },
+    {
+      "s": "Летом мы плаваем в реке.",
+      "tok": [],
+      "r": "Letom my plavaem v reke.",
+      "alt": [],
+      "t": {
+        "en": [
+          "In summer we swim in the river."
+        ]
+      }
+    },
+    {
+      "s": "Какое время года ты любишь?",
+      "tok": [],
+      "r": "Kakoe vremya goda ty lyubish?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Which season do you like?",
+          "What's your favourite season?"
+        ]
+      }
+    },
+    {
+      "s": "В горах холоднее, чем у моря.",
+      "tok": [],
+      "r": "V gorakh kholodnee, chem u morya.",
+      "alt": [],
+      "t": {
+        "en": [
+          "It's colder in the mountains than by the sea."
+        ]
+      }
+    },
+    {
+      "s": "На небе ни облака.",
+      "tok": [],
+      "r": "Na nebe ni oblaka.",
+      "alt": [],
+      "t": {
+        "en": [
+          "There isn't a cloud in the sky."
+        ]
+      }
+    },
+    {
+      "s": "В июле солнце встаёт очень рано.",
+      "tok": [],
+      "r": "V iyule solntse vstayot ochen rano.",
+      "alt": [],
+      "t": {
+        "en": [
+          "In July the sun rises very early."
+        ]
+      }
+    },
+    {"s": "Какая завтра погода? Ты смотрел прогноз?", "tok": [], "r": "Kakaya zavtra pogoda? Ty smotrel prognoz?", "alt": [], "t": {"en": ["What's the weather like tomorrow? Have you seen the forecast?", "What will the weather be tomorrow? Did you check the forecast?"]}},
+    {"s": "Зимой у нас бывает мороз минус двадцать.", "tok": [], "r": "Zimoy u nas byvaet moroz minus dvadtsat.", "alt": [], "t": {"en": ["In winter we get frosts of minus twenty.", "In winter it can get down to minus twenty here."]}},
+    {"s": "Весной снег тает, и прилетают птицы.", "tok": [], "r": "Vesnoy sneg taet, i priletayut ptitsy.", "alt": [], "t": {"en": ["In spring the snow melts and the birds come back."]}},
+    {"s": "В июле обычно жарко и солнечно.", "tok": [], "r": "V iyule obychno zharko i solnechno.", "alt": [], "t": {"en": ["In July it's usually hot and sunny."]}},
+    {"s": "Осенью часто идёт дождь и дует ветер.", "tok": [], "r": "Osenyu chasto idyot dozhd i duet veter.", "alt": [], "t": {"en": ["In autumn it often rains and the wind blows.", "In the fall it's often rainy and windy."]}},
+    {"s": "Сегодня пасмурно, но тепло.", "tok": [], "r": "Segodnya pasmurno, no teplo.", "alt": [], "t": {"en": ["It's overcast today, but warm.", "It's cloudy today, but warm."]}},
+    {"s": "Утром был туман, а днём светило солнце.", "tok": [], "r": "Utrom byl tuman, a dnyom svetilo solntse.", "alt": [], "t": {"en": ["There was fog in the morning, and in the afternoon the sun was shining."]}},
+    {"s": "После грозы на небе появилась радуга.", "tok": [], "r": "Posle grozy na nebe poyavilas raduga.", "alt": [], "t": {"en": ["After the storm a rainbow appeared in the sky."]}},
+    {"s": "В лесу растут грибы и ягоды.", "tok": [], "r": "V lesu rastut griby i yagody.", "alt": [], "t": {"en": ["Mushrooms and berries grow in the forest."]}},
+    {"s": "Ночью на небе много звёзд.", "tok": [], "r": "Nochyu na nebe mnogo zvyozd.", "alt": [], "t": {"en": ["At night there are lots of stars in the sky."]}},
+    {"s": "Не ходи по льду, он тонкий!", "tok": [], "r": "Ne khodi po ldu, on tonkiy!", "alt": [], "t": {"en": ["Don't walk on the ice, it's thin!"]}},
+    {"s": "Я замёрз, давай пойдём домой.", "tok": [], "r": "Ya zamyorz, davay poydyom domoy.", "alt": [], "t": {"en": ["I'm cold, let's go home.", "I'm freezing, let's go home."]}},
+    {"s": "Сегодня теплее, чем вчера.", "tok": [], "r": "Segodnya teplee, chem vchera.", "alt": [], "t": {"en": ["It's warmer today than yesterday."]}},
+    {"s": "Мой любимый месяц – май.", "tok": [], "r": "Moy lyubimyy mesyats – may.", "alt": [], "t": {"en": ["My favourite month is May.", "My favorite month is May."]}},
+    {"s": "В парке мы видели белку.", "tok": [], "r": "V parke my videli belku.", "alt": [], "t": {"en": ["We saw a squirrel in the park."]}},
+    {"s": "Дети сидят на траве у реки.", "tok": [], "r": "Deti sidyat na trave u reki.", "alt": [], "t": {"en": ["The children are sitting on the grass by the river."]}},
+    {"s": "Ноябрь – холодный и дождливый месяц.", "tok": [], "r": "Noyabr – kholodnyy i dozhdlivyy mesyats.", "alt": [], "t": {"en": ["November is a cold and rainy month."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "A walk in the park"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "Какая хорошая погода! Солнечно и тепло.",
+        "tok": [],
+        "r": "Kakaya khoroshaya pogoda! Solnechno i teplo.",
+        "t": {
+          "en": "What lovely weather! Sunny and warm."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Да, сегодня теплее, чем вчера. Вчера был сильный ветер.",
+        "tok": [],
+        "r": "Da, segodnya teplee, chem vchera. Vchera byl silnyy veter.",
+        "t": {
+          "en": "Yes, it's warmer than yesterday. Yesterday there was a strong wind."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Весной здесь всегда так?",
+        "tok": [],
+        "r": "Vesnoy zdes vsegda tak?",
+        "t": {
+          "en": "Is it always like this here in spring?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Нет, в марте ещё холодно, иногда идёт снег.",
+        "tok": [],
+        "r": "Net, v marte eshchyo kholodno, inogda idyot sneg.",
+        "t": {
+          "en": "No, in March it's still cold, and sometimes it snows."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "А летом?",
+        "tok": [],
+        "r": "A letom?",
+        "t": {
+          "en": "And in summer?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Летом жарко – тридцать градусов. Мы плаваем в реке.",
+        "tok": [],
+        "r": "Letom zharko – tridtsat gradusov. My plavaem v reke.",
+        "t": {
+          "en": "In summer it's hot – thirty degrees. We swim in the river."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "А какое время года ты любишь?",
+        "tok": [],
+        "r": "A kakoe vremya goda ty lyubish?",
+        "t": {
+          "en": "And which season do you like?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Осень. Осенью в лесу очень красиво.",
+        "tok": [],
+        "r": "Osen. Osenyu v lesu ochen krasivo.",
+        "t": {
+          "en": "Autumn. The forest is beautiful in autumn."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "А я люблю зиму – снег и солнце!",
+        "tok": [],
+        "r": "A ya lyublyu zimu – sneg i solntse!",
+        "t": {
+          "en": "And I love winter – snow and sunshine!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What was the weather like yesterday?"
+        },
+        "opts": {
+          "en": [
+            "windy",
+            "sunny",
+            "snowy"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What is March like?"
+        },
+        "opts": {
+          "en": [
+            "hot",
+            "still cold",
+            "rainy and warm"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "Which season does the local like?"
+        },
+        "opts": {
+          "en": [
+            "spring",
+            "summer",
+            "autumn"
+          ]
+        },
+        "a": 2
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "A snowman in the fridge"},
+    "lines": [
+      {"who": "text", "s": "В феврале Маша сделала у дома снеговика.", "tok": [], "r": "V fevrale Masha sdelala u doma snegovika.", "t": {"en": "In February Masha made a snowman outside the house."}},
+      {"who": "text", "s": "У него были глаза из камней и нос из морковки.", "tok": [], "r": "U nego byli glaza iz kamney i nos iz morkovki.", "t": {"en": "He had eyes made of stones and a carrot nose."}},
+      {"who": "text", "s": "Каждый день Маша говорила ему «доброе утро».", "tok": [], "r": "Kazhdyy den Masha govorila emu «dobroe utro».", "t": {"en": "Every day Masha said \"good morning\" to him."}},
+      {"who": "text", "s": "В марте стало тепло, и снеговик таял.", "tok": [], "r": "V marte stalo teplo, i snegovik tayal.", "t": {"en": "In March it got warm, and the snowman was melting."}},
+      {"who": "text", "s": "Маша взяла снеговика и положила его в холодильник.", "tok": [], "r": "Masha vzyala snegovika i polozhila ego v kholodilnik.", "t": {"en": "Masha took the snowman and put him in the fridge."}},
+      {"who": "text", "s": "Мама открыла холодильник: – Что это?!", "tok": [], "r": "Mama otkryla kholodilnik: – Chto eto?!", "t": {"en": "Mum opened the fridge: \"What's this?!\""}},
+      {"who": "text", "s": "– Это мой друг. Ему жарко!", "tok": [], "r": "– Eto moy drug. Emu zharko!", "t": {"en": "\"It's my friend. He's too hot!\""}},
+      {"who": "text", "s": "Снеговик жил в холодильнике до декабря.", "tok": [], "r": "Snegovik zhil v kholodilnike do dekabrya.", "t": {"en": "The snowman lived in the fridge until December."}},
+      {"who": "text", "s": "В декабре был мороз, и снеговик вернулся на улицу.", "tok": [], "r": "V dekabre byl moroz, i snegovik vernulsya na ulitsu.", "t": {"en": "In December it was frosty, and the snowman went back outside."}},
+      {"who": "text", "s": "Сейчас у дома два снеговика: старый и новый.", "tok": [], "r": "Seychas u doma dva snegovika: staryy i novyy.", "t": {"en": "Now there are two snowmen outside the house: an old one and a new one."}}
+    ],
+    "questions": [
+      {"q": {"en": "Where did Masha put the snowman?"}, "opts": {"en": ["In the forest", "In the fridge", "On the balcony"]}, "a": 1},
+      {"q": {"en": "When did he go back outside?"}, "opts": {"en": ["In March", "In December", "In July"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u18s1", "words": ["vesna", "leto", "osen", "zimoy", "vesnoy", "osenyu", "yanvar", "fevral", "mart", "aprel", "may", "iyun", "iyul", "avgust", "sentyabr", "oktyabr", "noyabr", "dekabr", "lyubimyy", "rasti", "ni", "tonkiy", "davay", "poyti"], "grammar": ["seasons_months"]},
+    {"key": "u18s2", "words": ["les", "reka", "pole", "zemlya", "kamen", "nebo", "solntse", "svetit", "luna", "zvezda", "oblako", "raduga", "poyavitsya"], "grammar": []},
+    {"key": "u18s3", "words": ["derevo", "beryoza", "list", "trava", "tsvetok", "yagoda", "ptitsa", "medved", "volk", "lisa", "belka"], "grammar": []},
+    {"key": "u18s4", "words": ["prognoz_pogody", "gradus", "plyus", "minus", "zharko", "solnechno", "oblachno", "vetreno", "yasno", "veter", "dut", "groza", "tuman", "lyod", "tayat", "zamyorznut", "mokryy", "sukhoy", "kholodnyy", "zharkiy", "dozhdlivyy", "snezhnyy", "silnyy", "chem", "byvat"], "grammar": ["comparative"]}
+  ]
+}

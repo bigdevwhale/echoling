@@ -1,0 +1,195 @@
+{
+  "id": "u7",
+  "level": "A1",
+  "place": "school",
+  "title": {"en": "My day", "ru": "Мой день"},
+  "words": [
+    {"id": "gakkou", "w": "学校", "r": "gakkō", "k": "がっこう", "g": "", "t": {"en": ["school"], "ru": ["школа"]}, "pic": "school"},
+    {"id": "jugyou", "w": "授業", "r": "jugyō", "k": "じゅぎょう", "g": "", "t": {"en": ["class", "lesson"], "ru": ["урок", "занятие"]}, "pic": ""},
+    {"id": "shukudai", "w": "宿題", "r": "shukudai", "k": "しゅくだい", "g": "", "t": {"en": ["homework"], "ru": ["домашнее задание", "домашка"]}, "pic": "homework"},
+    {"id": "nihongo", "w": "日本語", "r": "nihongo", "k": "にほんご", "g": "", "t": {"en": ["Japanese (language)"], "ru": ["японский язык"]}, "pic": ""},
+    {"id": "ji", "w": "時", "r": "-ji", "k": "じ", "g": "", "t": {"en": ["o'clock"], "ru": ["час (при указании времени)"]}, "pic": ""},
+    {"id": "fun", "w": "分", "r": "-fun / -pun", "k": "ふん", "g": "", "t": {"en": ["minute(s)"], "ru": ["минута"]}, "pic": ""},
+    {"id": "han", "w": "半", "r": "han", "k": "はん", "g": "", "t": {"en": ["half", "half past"], "ru": ["половина", "полчаса"]}, "pic": ""},
+    {"id": "nanji", "w": "何時", "r": "nanji", "k": "なんじ", "g": "", "t": {"en": ["what time"], "ru": ["который час", "во сколько"]}, "pic": ""},
+    {"id": "ima", "w": "今", "r": "ima", "k": "いま", "g": "", "t": {"en": ["now"], "ru": ["сейчас"]}, "pic": ""},
+    {"id": "asa", "w": "朝", "r": "asa", "k": "あさ", "g": "", "t": {"en": ["morning"], "ru": ["утро"]}, "pic": ""},
+    {"id": "yoru", "w": "夜", "r": "yoru", "k": "よる", "g": "", "t": {"en": ["night", "evening"], "ru": ["ночь", "вечер"]}, "pic": ""},
+    {"id": "kinou", "w": "昨日", "r": "kinō", "k": "きのう", "g": "", "t": {"en": ["yesterday"], "ru": ["вчера"]}, "pic": ""},
+    {"id": "getsuyoubi", "w": "月曜日", "r": "getsuyōbi", "k": "げつようび", "g": "", "t": {"en": ["Monday"], "ru": ["понедельник"]}, "pic": ""},
+    {"id": "nichiyoubi", "w": "日曜日", "r": "nichiyōbi", "k": "にちようび", "g": "", "t": {"en": ["Sunday"], "ru": ["воскресенье"]}, "pic": ""},
+    {"id": "okiru", "w": "起きる", "r": "okiru", "k": "おきる", "g": "", "t": {"en": ["to get up", "to wake up"], "ru": ["вставать", "просыпаться"]}, "pic": "get_out_of_bed"},
+    {"id": "neru", "w": "寝る", "r": "neru", "k": "ねる", "g": "", "t": {"en": ["to go to bed", "to sleep"], "ru": ["ложиться спать", "спать"]}, "pic": "to_sleep"},
+    {"id": "benkyou_suru", "w": "勉強する", "r": "benkyō suru", "k": "べんきょうする", "g": "", "t": {"en": ["to study"], "ru": ["учиться", "заниматься", "учить"]}, "pic": "to_study"},
+    {"id": "hataraku", "w": "働く", "r": "hataraku", "k": "はたらく", "g": "", "t": {"en": ["to work"], "ru": ["работать"]}, "pic": ""},
+    {"id": "kayoubi", "w": "火曜日", "r": "kayōbi", "k": "かようび", "g": "", "t": {"en": ["Tuesday"], "ru": ["вторник"]}, "pic": ""},
+    {"id": "suiyoubi", "w": "水曜日", "r": "suiyōbi", "k": "すいようび", "g": "", "t": {"en": ["Wednesday"], "ru": ["среда"]}, "pic": ""},
+    {"id": "mokuyoubi", "w": "木曜日", "r": "mokuyōbi", "k": "もくようび", "g": "", "t": {"en": ["Thursday"], "ru": ["четверг"]}, "pic": ""},
+    {"id": "kinyoubi", "w": "金曜日", "r": "kin'yōbi", "k": "きんようび", "g": "", "t": {"en": ["Friday"], "ru": ["пятница"]}, "pic": ""},
+    {"id": "doyoubi", "w": "土曜日", "r": "doyōbi", "k": "どようび", "g": "", "t": {"en": ["Saturday"], "ru": ["суббота"]}, "pic": ""},
+    {"id": "nanyoubi", "w": "何曜日", "r": "nan'yōbi", "k": "なんようび", "g": "", "t": {"en": ["what day of the week"], "ru": ["какой день недели"]}, "pic": ""},
+    {"id": "ban", "w": "晩", "r": "ban", "k": "ばん", "g": "", "t": {"en": ["evening"], "ru": ["вечер"]}, "pic": ""},
+    {"id": "maiasa", "w": "毎朝", "r": "maiasa", "k": "まいあさ", "g": "", "t": {"en": ["every morning"], "ru": ["каждое утро"]}, "pic": ""},
+    {"id": "maiban", "w": "毎晩", "r": "maiban", "k": "まいばん", "g": "", "t": {"en": ["every evening", "every night"], "ru": ["каждый вечер"]}, "pic": ""},
+    {"id": "itsu", "w": "いつ", "r": "itsu", "k": "いつ", "g": "", "t": {"en": ["when"], "ru": ["когда"]}, "pic": ""},
+    {"id": "itsumo", "w": "いつも", "r": "itsumo", "k": "いつも", "g": "", "t": {"en": ["always", "usually"], "ru": ["всегда", "обычно"]}, "pic": ""},
+    {"id": "tokidoki", "w": "時々", "r": "tokidoki", "k": "ときどき", "g": "", "t": {"en": ["sometimes"], "ru": ["иногда"]}, "pic": ""},
+    {"id": "asatte", "w": "あさって", "r": "asatte", "k": "あさって", "g": "", "t": {"en": ["the day after tomorrow"], "ru": ["послезавтра"]}, "pic": ""},
+    {"id": "konshuu", "w": "今週", "r": "konshū", "k": "こんしゅう", "g": "", "t": {"en": ["this week"], "ru": ["на этой неделе", "эта неделя"]}, "pic": ""},
+    {"id": "shawaa", "w": "シャワー", "r": "shawā", "k": "シャワー", "g": "", "t": {"en": ["shower"], "ru": ["душ"]}, "pic": "shower"},
+    {"id": "abiru", "w": "浴びる", "r": "abiru", "k": "あびる", "g": "", "t": {"en": ["to take (a shower)"], "ru": ["принимать (душ)"]}, "pic": ""},
+    {"id": "hajimaru", "w": "始まる", "r": "hajimaru", "k": "はじまる", "g": "", "t": {"en": ["to begin", "to start"], "ru": ["начинаться"]}, "pic": ""},
+    {"id": "goro", "w": "ごろ", "r": "goro", "k": "ごろ", "g": "", "t": {"en": ["about (a time)"], "ru": ["около", "примерно в"]}, "pic": ""},
+    {"id": "tokei", "w": "時計", "r": "tokei", "k": "とけい", "g": "", "t": {"en": ["clock", "watch"], "ru": ["часы"]}, "pic": "clock"},
+    {"id": "pen", "w": "ペン", "r": "pen", "k": "ペン", "g": "", "t": {"en": ["pen"], "ru": ["ручка"]}, "pic": "pen"},
+    {"id": "konban", "w": "今晩", "r": "konban", "k": "こんばん", "g": "", "t": {"en": ["this evening", "tonight"], "ru": ["сегодня вечером"]}, "pic": ""},
+    {"id": "kesa", "w": "今朝", "r": "kesa", "k": "けさ", "g": "", "t": {"en": ["this morning"], "ru": ["сегодня утром"]}, "pic": ""},
+    {"id": "ichinichi", "w": "一日", "r": "ichinichi", "k": "いちにち", "g": "", "t": {"en": ["a day", "all day"], "ru": ["день", "весь день"]}, "pic": ""},
+    {"id": "youbi", "w": "曜日", "r": "yōbi", "k": "ようび", "g": "", "t": {"en": ["day of the week"], "ru": ["день недели"]}, "pic": ""},
+    {"id": "shuu", "w": "週", "r": "shū", "k": "しゅう", "g": "", "t": {"en": ["week"], "ru": ["неделя"]}, "pic": ""},
+    {"id": "toshi", "w": "年", "r": "toshi", "k": "とし", "g": "", "t": {"en": ["year", "age"], "ru": ["год", "возраст"]}, "pic": ""},
+    {"id": "maitsuki", "w": "毎月", "r": "maitsuki", "k": "まいつき", "g": "", "t": {"en": ["every month"], "ru": ["каждый месяц"]}, "pic": ""},
+    {"id": "maitoshi", "w": "毎年", "r": "maitoshi", "k": "まいとし", "g": "", "t": {"en": ["every year"], "ru": ["каждый год"]}, "pic": ""},
+    {"id": "sugi", "w": "過ぎ", "r": "sugi", "k": "すぎ", "g": "", "t": {"en": ["past (the hour)"], "ru": ["после", "с небольшим"]}, "pic": ""},
+    {"id": "migaku", "w": "磨く", "r": "migaku", "k": "みがく", "g": "", "t": {"en": ["to brush", "to polish"], "ru": ["чистить", "натирать"]}, "pic": ""},
+    {"id": "kayou", "w": "通う", "r": "kayou", "k": "かよう", "g": "", "t": {"en": ["to go regularly", "to commute"], "ru": ["ходить (регулярно)", "ездить"]}, "pic": ""},
+    {"id": "hiruyasumi", "w": "昼休み", "r": "hiruyasumi", "k": "ひるやすみ", "g": "", "t": {"en": ["lunch break"], "ru": ["обеденный перерыв", "большая перемена"]}, "pic": ""},
+    {"id": "enpitsu", "w": "鉛筆", "r": "enpitsu", "k": "えんぴつ", "g": "", "t": {"en": ["pencil"], "ru": ["карандаш"]}, "pic": "pencil"},
+    {"id": "keshigomu", "w": "消しゴム", "r": "keshigomu", "k": "けしゴム", "g": "", "t": {"en": ["eraser", "rubber"], "ru": ["ластик", "стёрка"]}, "pic": "eraser"},
+    {"id": "kokuban", "w": "黒板", "r": "kokuban", "k": "こくばん", "g": "", "t": {"en": ["blackboard"], "ru": ["доска"]}, "pic": "blackboard"},
+    {"id": "kyoushitsu", "w": "教室", "r": "kyōshitsu", "k": "きょうしつ", "g": "", "t": {"en": ["classroom"], "ru": ["класс", "аудитория"]}, "pic": "classroom"},
+    {"id": "kotaeru", "w": "答える", "r": "kotaeru", "k": "こたえる", "g": "", "t": {"en": ["to answer"], "ru": ["отвечать"]}, "pic": ""},
+    {"id": "seito", "w": "生徒", "r": "seito", "k": "せいと", "g": "", "t": {"en": ["pupil", "student"], "ru": ["ученик", "ученица"]}, "pic": "student"},
+    {"id": "kurasu", "w": "クラス", "r": "kurasu", "k": "クラス", "g": "", "t": {"en": ["class"], "ru": ["класс", "группа"]}, "pic": ""},
+    {"id": "hi", "w": "日", "r": "hi", "k": "ひ", "g": "", "t": {"en": ["day", "sun"], "ru": ["день", "солнце"]}, "pic": "sun"},
+    {"id": "nannichi", "w": "何日", "r": "nannichi", "k": "なんにち", "g": "", "t": {"en": ["what date", "how many days"], "ru": ["какое число", "сколько дней"]}, "pic": ""},
+    {"id": "nanpun", "w": "何分", "r": "nanpun", "k": "なんぷん", "g": "", "t": {"en": ["how many minutes", "what minute"], "ru": ["сколько минут"]}, "pic": ""},
+    {"id": "raishuu", "w": "来週", "r": "raishū", "k": "らいしゅう", "g": "", "t": {"en": ["next week"], "ru": ["на следующей неделе", "следующая неделя"]}, "pic": ""},
+    {"id": "yasumi", "w": "休み", "r": "yasumi", "k": "やすみ", "g": "", "t": {"en": ["day off", "holiday", "closed"], "ru": ["выходной", "перерыв", "не работает"]}, "pic": "closed"},
+    {"id": "isogashii", "w": "忙しい", "r": "isogashii", "k": "いそがしい", "g": "", "t": {"en": ["busy"], "ru": ["занятой", "хлопотный"]}, "pic": ""},
+    {"id": "gogo", "w": "午後", "r": "gogo", "k": "ごご", "g": "", "t": {"en": ["afternoon", "p.m."], "ru": ["после полудня", "днём", "во второй половине дня"]}, "pic": ""},
+    {"id": "tesuto", "w": "テスト", "r": "tesuto", "k": "テスト", "g": "", "t": {"en": ["test", "quiz"], "ru": ["контрольная", "тест"]}, "pic": ""},
+    {"id": "hima_desu", "w": "暇です", "r": "hima desu", "k": "ひまです", "g": "", "t": {"en": ["be free (have time)"], "ru": ["быть свободным"]}, "pic": ""},
+    {"id": "daijobu_desu", "w": "大丈夫です", "r": "daijōbu desu", "k": "だいじょうぶです", "g": "", "t": {"en": ["it's all right", "I'm fine"], "ru": ["всё в порядке", "ничего страшного"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "time_ni",
+      "title": {"en": "Telling the time: 〜時, 〜分, 半 and に", "ru": "Время: 〜時, 〜分, 半 и частица に"},
+      "note": {
+        "en": "Hours end in 時 (じ), minutes in 分 (ふん or ぷん): 七時十分 is 7:10, 七時半 is 7:30. Ask the time with 今、何時ですか。 To say “at” a time, add に: 六時に起きます。 Days of the week take に too: 月曜日に. Words like 毎日, 今日, 明日 and 昨日 take no に. Watch the readings: 4 o'clock is よじ, 7 is しちじ, 9 is くじ, and 10 minutes is じゅっぷん.",
+        "ru": "Часы обозначают словом 時 (じ), минуты – 分 (ふん или ぷん): 七時十分 – 7:10, 七時半 – 7:30 («семь с половиной»). Время спрашивают так: 今、何時ですか。 «Во столько-то» – с частицей に: 六時に起きます。 – «Встаю в шесть». С днями недели тоже に: 月曜日に – «в понедельник». А вот 毎日, 今日, 明日 и 昨日 обходятся без に. Обратите внимание на чтения: 4 часа – よじ, 7 – しちじ, 9 – くじ, 10 минут – じゅっぷん."
+      },
+      "table": [["一時", "いちじ", "1:00"], ["四時", "よじ", "4:00"], ["七時", "しちじ", "7:00"], ["九時", "くじ", "9:00"], ["七時半", "しちじはん", "7:30"], ["十分", "じゅっぷん", "10 min"]],
+      "examples": [
+        {"s": "今、何時ですか。", "t": {"en": "What time is it now?", "ru": "Который сейчас час?"}},
+        {"s": "七時半です。", "t": {"en": "It's half past seven.", "ru": "Половина восьмого."}},
+        {"s": "毎朝六時に起きます。", "t": {"en": "I get up at six every morning.", "ru": "Каждое утро я встаю в шесть."}},
+        {"s": "月曜日に学校へ行きます。", "t": {"en": "I go to school on Monday.", "ru": "В понедельник я иду в школу."}}
+      ],
+      "drills": [
+        {"s": "今、___ですか。", "a": "何時", "opts": ["何時", "何", "いくら"], "t": {"en": "What time is it now?", "ru": "Который сейчас час?"}, "why": {"en": "何時 = what time.", "ru": "何時 – «который час»."}},
+        {"s": "六時___起きます。", "a": "に", "opts": ["に", "を", "で"], "t": {"en": "I get up at six.", "ru": "Я встаю в шесть."}, "why": {"en": "At a clock time – に.", "ru": "«Во столько-то» – に."}},
+        {"s": "七時___です。", "a": "半", "opts": ["半", "分", "円"], "t": {"en": "It's half past seven.", "ru": "Половина восьмого."}, "why": {"en": "半 = half past.", "ru": "半 – «с половиной»."}},
+        {"s": "四時十___です。", "a": "分", "opts": ["分", "時", "半"], "t": {"en": "It's ten past four.", "ru": "Десять минут пятого."}, "why": {"en": "Minutes – 分.", "ru": "Минуты – 分."}},
+        {"s": "月曜日___学校へ行きます。", "a": "に", "opts": ["に", "を", "が"], "t": {"en": "I go to school on Monday.", "ru": "В понедельник я иду в школу."}, "why": {"en": "Days of the week take に.", "ru": "С днями недели ставят に."}},
+        {"s": "___日本語を勉強します。", "a": "毎日", "opts": ["毎日", "毎日に", "何時"], "t": {"en": "I study Japanese every day.", "ru": "Я каждый день учу японский."}, "why": {"en": "毎日 takes no に.", "ru": "毎日 употребляется без に."}}
+      ]
+    },
+    {
+      "id": "mashita",
+      "title": {"en": "The past: 〜ました and 〜ませんでした", "ru": "Прошедшее время: 〜ました и 〜ませんでした"},
+      "note": {
+        "en": "For the past, change ます to ました: 食べます → 食べました (ate). The past negative is ませんでした: 行きませんでした – “didn't go”. Questions take か as usual: 朝ご飯を食べましたか。 Verbs with する work the same way: 勉強します → 勉強しました.",
+        "ru": "Прошедшее время образуется заменой ます на ました: 食べます → 食べました («съел, поел»). Отрицание в прошедшем – ませんでした: 行きませんでした – «не ходил, не ездил». Вопрос, как обычно, с か: 朝ご飯を食べましたか。 Глаголы на する изменяются так же: 勉強します → 勉強しました."
+      },
+      "table": [["起きます", "起きました", "起きませんでした"], ["寝ます", "寝ました", "寝ませんでした"], ["勉強します", "勉強しました", "勉強しませんでした"]],
+      "examples": [
+        {"s": "昨日、宿題をしました。", "t": {"en": "I did my homework yesterday.", "ru": "Вчера я сделал домашнее задание."}},
+        {"s": "昨日は働きませんでした。", "t": {"en": "I didn't work yesterday.", "ru": "Вчера я не работал."}},
+        {"s": "朝ご飯を食べましたか。", "t": {"en": "Have you had breakfast?", "ru": "Вы завтракали?"}}
+      ],
+      "drills": [
+        {"s": "昨日、宿題をし___。", "a": "ました", "opts": ["ました", "ます", "ません"], "t": {"en": "I did my homework yesterday.", "ru": "Вчера я сделал домашнее задание."}, "why": {"en": "Past – ました.", "ru": "Прошедшее время – ました."}},
+        {"s": "昨日は働き___。", "a": "ませんでした", "opts": ["ませんでした", "ません", "ました"], "t": {"en": "I didn't work yesterday.", "ru": "Вчера я не работал."}, "why": {"en": "Past negative – ませんでした.", "ru": "Отрицание в прошлом – ませんでした."}},
+        {"s": "朝ご飯を食べました___。", "a": "か", "opts": ["か", "を", "に"], "t": {"en": "Have you had breakfast?", "ru": "Вы завтракали?"}, "why": {"en": "Question – か at the end.", "ru": "Вопрос – か в конце."}},
+        {"s": "昨日、十二時に___。", "a": "寝ました", "opts": ["寝ました", "寝ます", "起きます"], "t": {"en": "I went to bed at twelve yesterday.", "ru": "Вчера я лёг спать в двенадцать."}, "why": {"en": "昨日 → past tense.", "ru": "昨日 – значит, прошедшее время."}},
+        {"s": "毎日、六時に___。", "a": "起きます", "opts": ["起きます", "起きました", "起きませんでした"], "t": {"en": "I get up at six every day.", "ru": "Я каждый день встаю в шесть."}, "why": {"en": "A habit → ます.", "ru": "Привычное действие – ます."}},
+        {"s": "昨日は学校へ___。", "a": "行きませんでした", "opts": ["行きませんでした", "行きません", "行きます"], "t": {"en": "I didn't go to school yesterday.", "ru": "Вчера я не ходил в школу."}, "why": {"en": "Yesterday + “didn't” – ませんでした.", "ru": "Вчера + «не» – ませんでした."}}
+      ]
+    }
+  ],
+  "sentences": [
+    {"s": "今、何時ですか。", "tok": ["今、", "何時", "です", "か。"], "r": "Ima, nanji desu ka.", "alt": [], "t": {"en": ["What time is it now?", "What time is it?"], "ru": ["Который сейчас час?", "Сколько сейчас времени?"]}},
+    {"s": "七時半です。", "tok": ["七時", "半", "です。"], "r": "Shichiji han desu.", "alt": [], "t": {"en": ["It's half past seven.", "It's seven thirty."], "ru": ["Половина восьмого.", "Семь тридцать."]}},
+    {"s": "四時十分です。", "tok": ["四時", "十分", "です。"], "r": "Yoji juppun desu.", "alt": [], "t": {"en": ["It's ten past four.", "It's four ten."], "ru": ["Десять минут пятого.", "Четыре десять."]}},
+    {"s": "毎朝六時に起きます。", "tok": ["毎朝", "六時", "に", "起きます。"], "r": "Maiasa rokuji ni okimasu.", "alt": [], "t": {"en": ["I get up at six every morning."], "ru": ["Каждое утро я встаю в шесть."]}},
+    {"s": "夜十一時に寝ます。", "tok": ["夜", "十一時", "に", "寝ます。"], "r": "Yoru jūichiji ni nemasu.", "alt": [], "t": {"en": ["I go to bed at eleven at night.", "I go to bed at 11 p.m."], "ru": ["Я ложусь спать в одиннадцать вечера."]}},
+    {"s": "月曜日に学校へ行きます。", "tok": ["月曜日", "に", "学校", "へ", "行きます。"], "r": "Getsuyōbi ni gakkō e ikimasu.", "alt": ["月曜日に学校に行きます。"], "t": {"en": ["I go to school on Monday.", "On Monday I'll go to school."], "ru": ["В понедельник я иду в школу."]}},
+    {"s": "日曜日は働きません。", "tok": ["日曜日", "は", "働きません。"], "r": "Nichiyōbi wa hatarakimasen.", "alt": [], "t": {"en": ["I don't work on Sundays."], "ru": ["По воскресеньям я не работаю."]}},
+    {"s": "毎日日本語を勉強します。", "tok": ["毎日", "日本語", "を", "勉強します。"], "r": "Mainichi nihongo o benkyō shimasu.", "alt": [], "t": {"en": ["I study Japanese every day."], "ru": ["Я каждый день учу японский.", "Я каждый день занимаюсь японским."]}},
+    {"s": "昨日、宿題をしました。", "tok": ["昨日、", "宿題", "を", "しました。"], "r": "Kinō, shukudai o shimashita.", "alt": [], "t": {"en": ["I did my homework yesterday."], "ru": ["Вчера я сделал домашнее задание.", "Вчера я сделала домашнее задание."]}},
+    {"s": "昨日は働きませんでした。", "tok": ["昨日", "は", "働きませんでした。"], "r": "Kinō wa hatarakimasen deshita.", "alt": [], "t": {"en": ["I didn't work yesterday."], "ru": ["Вчера я не работал.", "Вчера я не работала."]}},
+    {"s": "学校は八時半からです。", "tok": ["学校", "は", "八時", "半", "から", "です。"], "r": "Gakkō wa hachiji han kara desu.", "alt": [], "t": {"en": ["School starts at half past eight.", "School is from 8:30."], "ru": ["Занятия в школе начинаются в половине девятого."]}},
+    {"s": "授業は三時までです。", "tok": ["授業", "は", "三時", "まで", "です。"], "r": "Jugyō wa sanji made desu.", "alt": [], "t": {"en": ["Classes are until three.", "Lessons finish at three."], "ru": ["Уроки до трёх.", "Занятия заканчиваются в три."]}},
+    {"s": "兄は九時から五時まで働きます。", "tok": ["兄", "は", "九時", "から", "五時", "まで", "働きます。"], "r": "Ani wa kuji kara goji made hatarakimasu.", "alt": [], "t": {"en": ["My older brother works from nine to five."], "ru": ["Старший брат работает с девяти до пяти."]}},
+    {"s": "朝ご飯を食べましたか。", "tok": ["朝ご飯", "を", "食べました", "か。"], "r": "Asagohan o tabemashita ka.", "alt": [], "t": {"en": ["Have you had breakfast?", "Did you have breakfast?"], "ru": ["Вы завтракали?", "Ты позавтракал?"]}},
+    {"s": "はい、七時に食べました。", "tok": ["はい、", "七時", "に", "食べました。"], "r": "Hai, shichiji ni tabemashita.", "alt": [], "t": {"en": ["Yes, I ate at seven."], "ru": ["Да, в семь часов.", "Да, я поел в семь."]}},
+    {"s": "昨日、何時に寝ましたか。", "tok": ["昨日、", "何時", "に", "寝ました", "か。"], "r": "Kinō, nanji ni nemashita ka.", "alt": [], "t": {"en": ["What time did you go to bed yesterday?"], "ru": ["Во сколько вы вчера легли спать?", "Во сколько ты вчера лёг?"]}},
+    {"s": "十二時に寝ました。", "tok": ["十二時", "に", "寝ました。"], "r": "Jūniji ni nemashita.", "alt": [], "t": {"en": ["I went to bed at twelve.", "At midnight."], "ru": ["Я лёг спать в двенадцать.", "Я легла спать в двенадцать."]}},
+    {"s": "今日は月曜日です。", "tok": ["今日", "は", "月曜日", "です。"], "r": "Kyō wa getsuyōbi desu.", "alt": [], "t": {"en": ["Today is Monday.", "It's Monday today."], "ru": ["Сегодня понедельник."]}},
+    {"s": "毎朝六時に起きます。", "tok": ["毎朝", "六時", "に", "起きます。"], "r": "Maiasa rokuji ni okimasu.", "alt": [], "t": {"en": ["I get up at six every morning."], "ru": ["Я каждое утро встаю в шесть."]}},
+    {"s": "今日は何曜日ですか。", "tok": ["今日", "は", "何曜日", "です", "か。"], "r": "Kyō wa nan'yōbi desu ka.", "alt": [], "t": {"en": ["What day is it today?"], "ru": ["Какой сегодня день недели?"]}},
+    {"s": "金曜日にテストがあります。", "tok": ["金曜日", "に", "テスト", "が", "あります。"], "r": "Kin'yōbi ni tesuto ga arimasu.", "alt": [], "t": {"en": ["There's a test on Friday.", "We have a test on Friday."], "ru": ["В пятницу контрольная."]}},
+    {"s": "午後三時に授業が終わります。", "tok": ["午後", "三時", "に", "授業", "が", "終わります。"], "r": "Gogo sanji ni jugyō ga owarimasu.", "alt": [], "t": {"en": ["Classes finish at three in the afternoon."], "ru": ["Уроки заканчиваются в три часа дня."]}},
+    {"s": "毎晩シャワーを浴びます。", "tok": ["毎晩", "シャワー", "を", "浴びます。"], "r": "Maiban shawā o abimasu.", "alt": [], "t": {"en": ["I take a shower every evening."], "ru": ["Я принимаю душ каждый вечер."]}},
+    {"s": "八時ごろ出かけます。", "tok": ["八時", "ごろ", "出かけます。"], "r": "Hachiji goro dekakemasu.", "alt": [], "t": {"en": ["I go out at about eight.", "I leave around eight."], "ru": ["Я выхожу из дома около восьми."]}},
+    {"s": "土曜日は休みです。", "tok": ["土曜日", "は", "休み", "です。"], "r": "Doyōbi wa yasumi desu.", "alt": [], "t": {"en": ["Saturday is my day off.", "I'm off on Saturday."], "ru": ["В субботу у меня выходной."]}},
+    {"s": "今週は忙しいです。", "tok": ["今週", "は", "忙しい", "です。"], "r": "Konshū wa isogashii desu.", "alt": [], "t": {"en": ["I'm busy this week."], "ru": ["На этой неделе я занят.", "На этой неделе я занята."]}},
+    {"s": "時々会社を休みます。", "tok": ["時々", "会社", "を", "休みます。"], "r": "Tokidoki kaisha o yasumimasu.", "alt": [], "t": {"en": ["Sometimes I take a day off work."], "ru": ["Иногда я беру выходной."]}},
+    {"s": "来週は暇ですか。", "tok": ["来週", "は", "暇", "です", "か。"], "r": "Raishū wa hima desu ka.", "alt": [], "t": {"en": ["Are you free next week?"], "ru": ["Ты свободен на следующей неделе?", "Вы свободны на следующей неделе?"]}},
+    {"s": "今朝コーヒーを飲みました。", "tok": ["今朝", "コーヒー", "を", "飲みました。"], "r": "Kesa kōhī o nomimashita.", "alt": [], "t": {"en": ["I had coffee this morning.", "I drank coffee this morning."], "ru": ["Сегодня утром я пил кофе.", "Сегодня утром я выпила кофе."]}},
+    {"s": "授業は九時に始まります。", "tok": ["授業", "は", "九時", "に", "始まります。"], "r": "Jugyō wa kuji ni hajimarimasu.", "alt": [], "t": {"en": ["Classes start at nine."], "ru": ["Уроки начинаются в девять."]}}
+  ],
+  "dialog": {
+    "title": {"en": "Before class", "ru": "Перед уроком"},
+    "lines": [
+      {"who": "local", "s": "おはようございます。", "tok": ["おはよう", "ございます。"], "r": "Ohayō gozaimasu.", "t": {"en": "Good morning.", "ru": "Доброе утро."}},
+      {"who": "pet", "s": "おはようございます。今、何時ですか。", "tok": ["おはよう", "ございます。", "今、", "何時", "です", "か。"], "r": "Ohayō gozaimasu. Ima, nanji desu ka.", "t": {"en": "Good morning. What time is it now?", "ru": "Доброе утро. Который сейчас час?"}},
+      {"who": "local", "s": "八時二十分です。", "tok": ["八時", "二十分", "です。"], "r": "Hachiji nijuppun desu.", "t": {"en": "It's twenty past eight.", "ru": "Восемь двадцать."}},
+      {"who": "pet", "s": "授業は何時からですか。", "tok": ["授業", "は", "何時", "から", "です", "か。"], "r": "Jugyō wa nanji kara desu ka.", "t": {"en": "What time does class start?", "ru": "Во сколько начинается урок?"}},
+      {"who": "local", "s": "八時半からです。", "tok": ["八時", "半", "から", "です。"], "r": "Hachiji han kara desu.", "t": {"en": "At half past eight.", "ru": "В половине девятого."}},
+      {"who": "pet", "s": "あ、昨日、宿題をしませんでした！", "tok": ["あ、", "昨日、", "宿題", "を", "しませんでした！"], "r": "A, kinō, shukudai o shimasen deshita!", "t": {"en": "Oh, I didn't do my homework yesterday!", "ru": "Ой, я вчера не сделал домашнее задание!"}},
+      {"who": "local", "s": "大丈夫です。宿題は明日までです。", "tok": ["大丈夫", "です。", "宿題", "は", "明日", "まで", "です。"], "r": "Daijōbu desu. Shukudai wa ashita made desu.", "t": {"en": "It's fine. The homework is due tomorrow.", "ru": "Ничего страшного. Домашнее задание – к завтрашнему дню."}},
+      {"who": "pet", "s": "ありがとうございます！", "tok": ["ありがとう", "ございます！"], "r": "Arigatō gozaimasu!", "t": {"en": "Thank you!", "ru": "Спасибо!"}}
+    ],
+    "questions": [
+      {"q": {"en": "What time is it?", "ru": "Который час?"}, "opts": {"en": ["8:20", "8:30", "7:20"], "ru": ["8:20", "8:30", "7:20"]}, "a": 0},
+      {"q": {"en": "When is the homework due?", "ru": "К какому дню нужно сдать домашнее задание?"}, "opts": {"en": ["today", "tomorrow", "on Monday"], "ru": ["к сегодняшнему", "к завтрашнему", "к понедельнику"]}, "a": 1}
+    ]
+  },
+  "reading": {
+    "title": {"en": "Late for school?", "ru": "Опоздал?"},
+    "lines": [
+      {"who": "text", "s": "ケンさんは毎朝七時に起きます。", "tok": ["ケン", "さん", "は", "毎朝", "七時", "に", "起きます。"], "r": "Ken-san wa maiasa shichiji ni okimasu.", "t": {"en": "Ken gets up at seven every morning.", "ru": "Кэн каждое утро встаёт в семь."}},
+      {"who": "text", "s": "今朝は八時半に起きました。", "tok": ["今朝", "は", "八時半", "に", "起きました。"], "r": "Kesa wa hachiji han ni okimashita.", "t": {"en": "This morning he got up at half past eight.", "ru": "А сегодня проснулся в половине девятого."}},
+      {"who": "text", "s": "シャワーを浴びませんでした。朝ご飯も食べませんでした。", "tok": ["シャワー", "を", "浴びませんでした。", "朝ご飯", "も", "食べませんでした。"], "r": "Shawā o abimasen deshita. Asagohan mo tabemasen deshita.", "t": {"en": "He didn't take a shower. He didn't eat breakfast either.", "ru": "Ни душ не принял, ни позавтракал."}},
+      {"who": "text", "s": "授業は九時に始まります。", "tok": ["授業", "は", "九時", "に", "始まります。"], "r": "Jugyō wa kuji ni hajimarimasu.", "t": {"en": "Class begins at nine.", "ru": "Уроки начинаются в девять."}},
+      {"who": "text", "s": "ケンさんは学校へ急ぎました。", "tok": ["ケン", "さん", "は", "学校", "へ", "急ぎました。"], "r": "Ken-san wa gakkō e isogimashita.", "t": {"en": "Ken hurried to school.", "ru": "Кэн со всех ног помчался в школу."}},
+      {"who": "text", "s": "九時に教室に入りました。", "tok": ["九時", "に", "教室", "に", "入りました。"], "r": "Kuji ni kyōshitsu ni hairimashita.", "t": {"en": "At nine he went into the classroom.", "ru": "Ровно в девять он вошёл в класс."}},
+      {"who": "text", "s": "教室にはだれもいませんでした。", "tok": ["教室", "に", "は", "だれ", "も", "いませんでした。"], "r": "Kyōshitsu ni wa dare mo imasen deshita.", "t": {"en": "There was nobody in the classroom.", "ru": "В классе никого не было."}},
+      {"who": "text", "s": "「あ、今日は日曜日です！」", "tok": ["「あ、", "今日", "は", "日曜日", "です！」"], "r": "\"A, kyō wa nichiyōbi desu!\"", "t": {"en": "\"Oh, today is Sunday!\"", "ru": "«Ой, сегодня же воскресенье!»"}},
+      {"who": "text", "s": "ケンさんはうちへ帰りました。十時に寝ました。", "tok": ["ケン", "さん", "は", "うち", "へ", "帰りました。", "十時", "に", "寝ました。"], "r": "Ken-san wa uchi e kaerimashita. Jūji ni nemashita.", "t": {"en": "Ken went home. At ten he went to bed.", "ru": "Кэн пошёл домой. В десять он снова лёг спать."}}
+    ],
+    "questions": [
+      {"q": {"en": "What time does Ken usually get up?", "ru": "Во сколько Кэн обычно встаёт?"}, "opts": {"en": ["At seven", "At half past eight", "At nine"], "ru": ["В семь", "В половине девятого", "В девять"]}, "a": 0},
+      {"q": {"en": "Why was the classroom empty?", "ru": "Почему в классе никого не было?"}, "opts": {"en": ["Ken was too early", "It was Sunday", "The class was in the park"], "ru": ["Кэн пришёл слишком рано", "Было воскресенье", "Урок проходил в парке"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u7s1", "words": ["getsuyoubi", "kayoubi", "suiyoubi", "mokuyoubi", "kinyoubi", "doyoubi", "nichiyoubi", "youbi", "nanyoubi", "shuu", "konshuu", "raishuu", "kinou", "asatte", "hi", "nannichi", "yasumi", "hima_desu", "daijobu_desu"], "grammar": []},
+    {"key": "u7s2", "words": ["ima", "nanji", "ji", "fun", "nanpun", "han", "sugi", "goro", "tokei", "asa", "gogo", "ban", "yoru", "kesa", "konban", "ichinichi"], "grammar": ["time_ni"]},
+    {"key": "u7s3", "words": ["okiru", "neru", "shawaa", "abiru", "migaku", "maiasa", "maiban", "hataraku", "benkyou_suru", "kayou", "hajimaru", "hiruyasumi", "isogashii"], "grammar": ["mashita"]},
+    {"key": "u7s4", "words": ["itsumo", "tokidoki", "itsu", "maitsuki", "maitoshi", "toshi", "gakkou", "kyoushitsu", "jugyou", "kurasu", "seito", "shukudai", "tesuto", "nihongo", "kotaeru", "kokuban", "enpitsu", "keshigomu", "pen"], "grammar": []}
+  ]
+}

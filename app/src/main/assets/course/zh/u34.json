@@ -1,0 +1,564 @@
+{
+  "id": "u34",
+  "level": "B2",
+  "place": "shop",
+  "title": {"en": "Where the money goes", "ru": "Куда уходят деньги"},
+  "words": [
+    {"id": "jingji", "w": "经济", "r": "jīngjì", "k": "", "g": "", "t": {"en": ["economy", "economic"], "ru": ["экономика", "экономический"]}, "pic": ""},
+    {"id": "xiaofei", "w": "消费", "r": "xiāofèi", "k": "", "g": "", "t": {"en": ["consumption", "to consume", "spending"], "ru": ["потребление", "траты", "потреблять"]}, "pic": ""},
+    {"id": "shouru", "w": "收入", "r": "shōurù", "k": "", "g": "", "t": {"en": ["income"], "ru": ["доход"]}, "pic": ""},
+    {"id": "hua_qian", "w": "花钱", "r": "huā qián", "k": "", "g": "", "t": {"en": ["to spend money"], "ru": ["тратить деньги"]}, "pic": ""},
+    {"id": "cun_qian", "w": "存钱", "r": "cún qián", "k": "", "g": "", "t": {"en": ["to save money"], "ru": ["копить деньги", "откладывать"]}, "pic": ""},
+    {"id": "sheng_qian", "w": "省钱", "r": "shěng qián", "k": "", "g": "", "t": {"en": ["to save money", "to economise"], "ru": ["экономить"]}, "pic": ""},
+    {"id": "jiage", "w": "价格", "r": "jiàgé", "k": "", "g": "", "t": {"en": ["price"], "ru": ["цена"]}, "pic": ""},
+    {"id": "dazhe", "w": "打折", "r": "dǎzhé", "k": "", "g": "", "t": {"en": ["to give a discount", "on sale"], "ru": ["делать скидку", "со скидкой"]}, "pic": ""},
+    {"id": "zhide", "w": "值得", "r": "zhíde", "k": "", "g": "", "t": {"en": ["to be worth", "worthwhile"], "ru": ["стоить (того)", "иметь смысл"]}, "pic": ""},
+    {"id": "langfei", "w": "浪费", "r": "làngfèi", "k": "", "g": "", "t": {"en": ["to waste", "wasteful"], "ru": ["тратить впустую", "расточительно"]}, "pic": ""},
+    {"id": "gouwu", "w": "购物", "r": "gòuwù", "k": "", "g": "", "t": {"en": ["shopping", "to shop"], "ru": ["покупки", "шопинг"]}, "pic": ""},
+    {"id": "xinyongka", "w": "信用卡", "r": "xìnyòngkǎ", "k": "", "g": "", "t": {"en": ["credit card"], "ru": ["кредитная карта"]}, "pic": "credit_card"},
+    {"id": "xianjin", "w": "现金", "r": "xiànjīn", "k": "", "g": "", "t": {"en": ["cash"], "ru": ["наличные"]}, "pic": "money"},
+    {"id": "fu_pay", "w": "付", "r": "fù", "k": "", "g": "", "t": {"en": ["to pay"], "ru": ["платить"]}, "pic": "pay"},
+    {"id": "daikuan", "w": "贷款", "r": "dàikuǎn", "k": "", "g": "", "t": {"en": ["loan", "to take out a loan"], "ru": ["кредит", "ссуда", "брать в кредит"]}, "pic": ""},
+    {"id": "zhang_rise", "w": "涨", "r": "zhǎng", "k": "", "g": "", "t": {"en": ["to rise (prices, water)"], "ru": ["расти (о ценах)", "подниматься"]}, "pic": ""},
+    {"id": "ji_both", "w": "既", "r": "jì", "k": "", "g": "", "t": {"en": ["both… (and)"], "ru": ["и… (и)", "как…, так и…"]}, "pic": ""},
+    {"id": "yuqi", "w": "与其", "r": "yǔqí", "k": "", "g": "", "t": {"en": ["rather than"], "ru": ["чем"]}, "pic": ""},
+    {"id": "buru", "w": "不如", "r": "bùrú", "k": "", "g": "", "t": {"en": ["not as good as", "would be better to"], "ru": ["не так хорош, как", "лучше уж"]}, "pic": ""},
+    {"id": "zhiliang", "w": "质量", "r": "zhìliàng", "k": "", "g": "", "t": {"en": ["quality"], "ru": ["качество"]}, "pic": ""},
+    {"id": "pinpai", "w": "品牌", "r": "pǐnpái", "k": "", "g": "", "t": {"en": ["brand"], "ru": ["бренд", "марка"]}, "pic": ""},
+    {"id": "chongdong", "w": "冲动", "r": "chōngdòng", "k": "", "g": "", "t": {"en": ["impulse", "impulsive"], "ru": ["порыв", "импульсивный"]}, "pic": ""},
+    {"id": "wu_mei_jia_lian", "w": "物美价廉", "r": "wù měi jià lián", "k": "", "g": "", "t": {"en": ["good and cheap", "great value"], "ru": ["дёшево и сердито", "хорошо и недорого"]}, "pic": ""},
+    {"id": "jing_da_xi_suan", "w": "精打细算", "r": "jīng dǎ xì suàn", "k": "", "g": "", "t": {"en": ["to budget carefully", "to count every penny"], "ru": ["считать каждую копейку", "тщательно рассчитывать"]}, "pic": ""},
+    {"id": "zhichu_2", "w": "支出", "r": "zhīchū", "k": "", "g": "", "t": {"en": ["expenditure", "spending"], "ru": ["расходы"]}, "pic": ""},
+    {"id": "zhangdan", "w": "账单", "r": "zhàngdān", "k": "", "g": "", "t": {"en": ["bill"], "ru": ["счёт (к оплате)"]}, "pic": "restaurant_bill"},
+    {"id": "cunkuan", "w": "存款", "r": "cúnkuǎn", "k": "", "g": "", "t": {"en": ["savings", "deposit"], "ru": ["сбережения", "вклад"]}, "pic": ""},
+    {"id": "lixi", "w": "利息", "r": "lìxī", "k": "", "g": "", "t": {"en": ["interest (on money)"], "ru": ["проценты (по вкладу, кредиту)"]}, "pic": ""},
+    {"id": "lilu", "w": "利率", "r": "lìlǜ", "k": "", "g": "", "t": {"en": ["interest rate"], "ru": ["процентная ставка"]}, "pic": ""},
+    {"id": "chuxu", "w": "储蓄", "r": "chǔxù", "k": "", "g": "", "t": {"en": ["savings", "to save"], "ru": ["сбережения", "копить"]}, "pic": ""},
+    {"id": "licai", "w": "理财", "r": "lǐcái", "k": "", "g": "", "t": {"en": ["to manage one's money"], "ru": ["управлять финансами"]}, "pic": ""},
+    {"id": "caiwu", "w": "财务", "r": "cáiwù", "k": "", "g": "", "t": {"en": ["finances", "financial affairs"], "ru": ["финансы", "финансовый"]}, "pic": ""},
+    {"id": "caifu", "w": "财富", "r": "cáifù", "k": "", "g": "", "t": {"en": ["wealth"], "ru": ["богатство"]}, "pic": ""},
+    {"id": "zhai", "w": "债", "r": "zhài", "k": "", "g": "", "t": {"en": ["debt"], "ru": ["долг"]}, "pic": ""},
+    {"id": "qian_2", "w": "欠", "r": "qiàn", "k": "", "g": "", "t": {"en": ["to owe"], "ru": ["быть должным"]}, "pic": ""},
+    {"id": "huanqian_2", "w": "还钱", "r": "huánqián", "k": "", "g": "", "t": {"en": ["to pay back money"], "ru": ["возвращать долг"]}, "pic": ""},
+    {"id": "jieqian", "w": "借钱", "r": "jièqián", "k": "", "g": "", "t": {"en": ["to borrow money", "to lend money"], "ru": ["занимать деньги", "одалживать"]}, "pic": ""},
+    {"id": "fangdai", "w": "房贷", "r": "fángdài", "k": "", "g": "", "t": {"en": ["mortgage"], "ru": ["ипотека"]}, "pic": ""},
+    {"id": "fenqi_fukuan", "w": "分期付款", "r": "fēnqī fùkuǎn", "k": "", "g": "", "t": {"en": ["to pay in instalments"], "ru": ["платить в рассрочку"]}, "pic": ""},
+    {"id": "shoufu", "w": "首付", "r": "shǒufù", "k": "", "g": "", "t": {"en": ["down payment"], "ru": ["первый взнос"]}, "pic": ""},
+    {"id": "fangzu", "w": "房租", "r": "fángzū", "k": "", "g": "", "t": {"en": ["rent"], "ru": ["квартплата", "арендная плата"]}, "pic": ""},
+    {"id": "shuidianfei", "w": "水电费", "r": "shuǐdiànfèi", "k": "", "g": "", "t": {"en": ["utility bills"], "ru": ["коммунальные платежи"]}, "pic": ""},
+    {"id": "feiyong", "w": "费用", "r": "fèiyòng", "k": "", "g": "", "t": {"en": ["cost", "fee"], "ru": ["расходы", "плата"]}, "pic": ""},
+    {"id": "waibi", "w": "外币", "r": "wàibì", "k": "", "g": "", "t": {"en": ["foreign currency"], "ru": ["иностранная валюта"]}, "pic": ""},
+    {"id": "huobi", "w": "货币", "r": "huòbì", "k": "", "g": "", "t": {"en": ["currency"], "ru": ["валюта", "деньги"]}, "pic": ""},
+    {"id": "shangzhang", "w": "上涨", "r": "shàngzhǎng", "k": "", "g": "", "t": {"en": ["to rise (of prices)"], "ru": ["расти (о ценах)"]}, "pic": ""},
+    {"id": "xiadie", "w": "下跌", "r": "xiàdiē", "k": "", "g": "", "t": {"en": ["to fall (of prices)"], "ru": ["падать (о ценах)"]}, "pic": "fall_down"},
+    {"id": "jiangjia", "w": "降价", "r": "jiàngjià", "k": "", "g": "", "t": {"en": ["to cut prices"], "ru": ["снижать цены", "дешеветь"]}, "pic": ""},
+    {"id": "cuxiao", "w": "促销", "r": "cùxiāo", "k": "", "g": "", "t": {"en": ["sales promotion"], "ru": ["распродажа", "акция"]}, "pic": ""},
+    {"id": "youhui", "w": "优惠", "r": "yōuhuì", "k": "", "g": "", "t": {"en": ["discount", "special offer"], "ru": ["скидка", "льготный"]}, "pic": ""},
+    {"id": "youhuiquan", "w": "优惠券", "r": "yōuhuìquàn", "k": "", "g": "", "t": {"en": ["coupon"], "ru": ["купон на скидку"]}, "pic": "coupon"},
+    {"id": "manjian", "w": "满减", "r": "mǎnjiǎn", "k": "", "g": "", "t": {"en": ["money off above a set spend"], "ru": ["скидка при покупке от определённой суммы"]}, "pic": ""},
+    {"id": "baoyou", "w": "包邮", "r": "bāoyóu", "k": "", "g": "", "t": {"en": ["free shipping"], "ru": ["бесплатная доставка"]}, "pic": ""},
+    {"id": "xiadan", "w": "下单", "r": "xiàdān", "k": "", "g": "", "t": {"en": ["to place an order"], "ru": ["оформить заказ"]}, "pic": ""},
+    {"id": "baoxiu", "w": "保修", "r": "bǎoxiū", "k": "", "g": "", "t": {"en": ["warranty"], "ru": ["гарантия"]}, "pic": "warranty"},
+    {"id": "shouhou", "w": "售后", "r": "shòuhòu", "k": "", "g": "", "t": {"en": ["after-sales service"], "ru": ["послепродажное обслуживание"]}, "pic": ""},
+    {"id": "xingjiabi", "w": "性价比", "r": "xìngjiàbǐ", "k": "", "g": "", "t": {"en": ["value for money"], "ru": ["соотношение цены и качества"]}, "pic": ""},
+    {"id": "huasuan", "w": "划算", "r": "huásuàn", "k": "", "g": "", "t": {"en": ["worth it", "a good deal"], "ru": ["выгодный"]}, "pic": ""},
+    {"id": "shihui", "w": "实惠", "r": "shíhuì", "k": "", "g": "", "t": {"en": ["good value", "affordable"], "ru": ["выгодный", "недорогой"]}, "pic": ""},
+    {"id": "anggui", "w": "昂贵", "r": "ángguì", "k": "", "g": "", "t": {"en": ["expensive", "costly"], "ru": ["дорогостоящий"]}, "pic": ""},
+    {"id": "lianjia", "w": "廉价", "r": "liánjià", "k": "", "g": "", "t": {"en": ["cheap", "low-priced"], "ru": ["дешёвый"]}, "pic": ""},
+    {"id": "shechi", "w": "奢侈", "r": "shēchǐ", "k": "", "g": "", "t": {"en": ["luxurious", "extravagant"], "ru": ["роскошный", "расточительный"]}, "pic": ""},
+    {"id": "shechipin", "w": "奢侈品", "r": "shēchǐpǐn", "k": "", "g": "", "t": {"en": ["luxury goods"], "ru": ["предметы роскоши"]}, "pic": ""},
+    {"id": "bixupin", "w": "必需品", "r": "bìxūpǐn", "k": "", "g": "", "t": {"en": ["necessities"], "ru": ["предметы первой необходимости"]}, "pic": ""},
+    {"id": "riyongpin", "w": "日用品", "r": "rìyòngpǐn", "k": "", "g": "", "t": {"en": ["everyday goods"], "ru": ["товары повседневного спроса"]}, "pic": ""},
+    {"id": "shangpin", "w": "商品", "r": "shāngpǐn", "k": "", "g": "", "t": {"en": ["goods", "merchandise"], "ru": ["товар"]}, "pic": ""},
+    {"id": "xiaofeizhe", "w": "消费者", "r": "xiāofèizhě", "k": "", "g": "", "t": {"en": ["consumer"], "ru": ["потребитель"]}, "pic": ""},
+    {"id": "shangjia", "w": "商家", "r": "shāngjiā", "k": "", "g": "", "t": {"en": ["merchant", "seller"], "ru": ["продавец", "магазин"]}, "pic": ""},
+    {"id": "tuixiao", "w": "推销", "r": "tuīxiāo", "k": "", "g": "", "t": {"en": ["to promote", "to push (goods)"], "ru": ["продвигать (товар)", "навязывать"]}, "pic": ""},
+    {"id": "youhuo", "w": "诱惑", "r": "yòuhuò", "k": "", "g": "", "t": {"en": ["temptation", "to tempt"], "ru": ["соблазн", "соблазнять"]}, "pic": ""},
+    {"id": "chongdong_xiaofei", "w": "冲动消费", "r": "chōngdòng xiāofèi", "k": "", "g": "", "t": {"en": ["impulse buying"], "ru": ["импульсивные покупки"]}, "pic": ""},
+    {"id": "panbi", "w": "攀比", "r": "pānbǐ", "k": "", "g": "", "t": {"en": ["to keep up with the Joneses"], "ru": ["тягаться с другими", "равняться на других"]}, "pic": ""},
+    {"id": "xurong", "w": "虚荣", "r": "xūróng", "k": "", "g": "", "t": {"en": ["vanity"], "ru": ["тщеславие"]}, "pic": ""},
+    {"id": "jiejian", "w": "节俭", "r": "jiéjiǎn", "k": "", "g": "", "t": {"en": ["thrifty", "frugal"], "ru": ["бережливый", "экономный"]}, "pic": ""},
+    {"id": "qinjian", "w": "勤俭", "r": "qínjiǎn", "k": "", "g": "", "t": {"en": ["hard-working and thrifty"], "ru": ["трудолюбивый и бережливый"]}, "pic": ""},
+    {"id": "jizhang", "w": "记账", "r": "jìzhàng", "k": "", "g": "", "t": {"en": ["to keep accounts"], "ru": ["вести учёт расходов"]}, "pic": ""},
+    {"id": "linghuaqian", "w": "零花钱", "r": "línghuāqián", "k": "", "g": "", "t": {"en": ["pocket money"], "ru": ["карманные деньги"]}, "pic": ""},
+    {"id": "caichan", "w": "财产", "r": "cáichǎn", "k": "", "g": "", "t": {"en": ["property", "assets"], "ru": ["имущество"]}, "pic": ""},
+    {"id": "jijin", "w": "基金", "r": "jījīn", "k": "", "g": "", "t": {"en": ["fund"], "ru": ["фонд"]}, "pic": ""},
+    {"id": "zhuan", "w": "赚", "r": "zhuàn", "k": "", "g": "", "t": {"en": ["to earn", "to make (money)"], "ru": ["зарабатывать"]}, "pic": ""},
+    {"id": "pei", "w": "赔", "r": "péi", "k": "", "g": "", "t": {"en": ["to lose (money)", "to compensate"], "ru": ["терять деньги", "возмещать"]}, "pic": ""},
+    {"id": "kui", "w": "亏", "r": "kuī", "k": "", "g": "", "t": {"en": ["to lose money"], "ru": ["быть в убытке", "прогадать"]}, "pic": ""},
+    {"id": "fudan", "w": "负担", "r": "fùdān", "k": "", "g": "", "t": {"en": ["burden"], "ru": ["бремя", "нагрузка"]}, "pic": ""},
+    {"id": "bodong", "w": "波动", "r": "bōdòng", "k": "", "g": "", "t": {"en": ["to fluctuate"], "ru": ["колебаться"]}, "pic": ""},
+    {"id": "zonge", "w": "总额", "r": "zǒng'é", "k": "", "g": "", "t": {"en": ["total amount"], "ru": ["общая сумма"]}, "pic": ""},
+    {"id": "yue_2", "w": "余额", "r": "yú'é", "k": "", "g": "", "t": {"en": ["balance (on an account)"], "ru": ["остаток (на счёте)"]}, "pic": ""},
+    {"id": "zhifu", "w": "支付", "r": "zhīfù", "k": "", "g": "", "t": {"en": ["to pay", "payment"], "ru": ["платить", "оплата"]}, "pic": "pay"},
+    {"id": "zhuanzhang", "w": "转账", "r": "zhuǎnzhàng", "k": "", "g": "", "t": {"en": ["to transfer money"], "ru": ["переводить деньги"]}, "pic": ""},
+    {"id": "qukuanji", "w": "取款机", "r": "qǔkuǎnjī", "k": "", "g": "", "t": {"en": ["ATM", "cash machine"], "ru": ["банкомат"]}, "pic": "cash_machine"},
+    {"id": "huaxiao", "w": "花销", "r": "huāxiao", "k": "", "g": "", "t": {"en": ["expenses"], "ru": ["траты"]}, "pic": ""},
+    {"id": "shede", "w": "舍得", "r": "shěde", "k": "", "g": "", "t": {"en": ["to be willing to spend"], "ru": ["не жалеть (денег)"]}, "pic": ""},
+    {"id": "linse", "w": "吝啬", "r": "lìnsè", "k": "", "g": "", "t": {"en": ["stingy", "miserly"], "ru": ["скупой"]}, "pic": ""},
+    {"id": "koumen", "w": "抠门", "r": "kōumén", "k": "", "g": "", "t": {"en": ["stingy (colloquial)"], "ru": ["жадный", "жмот"]}, "pic": ""},
+    {"id": "da_shou_da_jiao", "w": "大手大脚", "r": "dà shǒu dà jiǎo", "k": "", "g": "", "t": {"en": ["to spend money like water"], "ru": ["сорить деньгами"]}, "pic": ""},
+    {"id": "yueguangzu", "w": "月光族", "r": "yuèguāngzú", "k": "", "g": "", "t": {"en": ["people who spend their whole salary each month"], "ru": ["те, кто тратит всю зарплату до копейки"]}, "pic": ""},
+    {"id": "yi_fen_qian_yi_fen_huo", "w": "一分钱一分货", "r": "yì fēn qián yì fēn huò", "k": "", "g": "", "t": {"en": ["you get what you pay for"], "ru": ["какова цена, таков и товар"]}, "pic": ""},
+    {"id": "de_bu_chang_shi", "w": "得不偿失", "r": "dé bù cháng shī", "k": "", "g": "", "t": {"en": ["the loss outweighs the gain"], "ru": ["овчинка выделки не стоит"]}, "pic": ""},
+    {"id": "ru_bu_fu_chu", "w": "入不敷出", "r": "rù bù fū chū", "k": "", "g": "", "t": {"en": ["to spend more than one earns"], "ru": ["жить не по средствам"]}, "pic": ""},
+    {"id": "liang_ru_wei_chu", "w": "量入为出", "r": "liàng rù wéi chū", "k": "", "g": "", "t": {"en": ["to live within one's means"], "ru": ["жить по средствам"]}, "pic": ""},
+    {"id": "kai_yuan_jie_liu", "w": "开源节流", "r": "kāi yuán jié liú", "k": "", "g": "", "t": {"en": ["to earn more and spend less"], "ru": ["больше зарабатывать и меньше тратить"]}, "pic": ""},
+    {"id": "gouwuche", "w": "购物车", "r": "gòuwùchē", "k": "", "g": "", "t": {"en": ["shopping cart"], "ru": ["тележка", "корзина (в интернет-магазине)"]}, "pic": "shopping_cart"},
+    {"id": "qingdan_2", "w": "清单", "r": "qīngdān", "k": "", "g": "", "t": {"en": ["list"], "ru": ["список"]}, "pic": ""},
+    {"id": "tunhuo", "w": "囤货", "r": "túnhuò", "k": "", "g": "", "t": {"en": ["to stock up"], "ru": ["запасаться"]}, "pic": ""},
+    {"id": "qianggou", "w": "抢购", "r": "qiǎnggòu", "k": "", "g": "", "t": {"en": ["to rush to buy"], "ru": ["раскупать", "ажиотажный спрос"]}, "pic": ""},
+    {"id": "quehuo", "w": "缺货", "r": "quēhuò", "k": "", "g": "", "t": {"en": ["out of stock"], "ru": ["нет в наличии"]}, "pic": ""},
+    {"id": "pifa", "w": "批发", "r": "pīfā", "k": "", "g": "", "t": {"en": ["wholesale"], "ru": ["оптовый", "опт"]}, "pic": ""},
+    {"id": "lingshou", "w": "零售", "r": "língshòu", "k": "", "g": "", "t": {"en": ["retail"], "ru": ["розница", "розничный"]}, "pic": ""},
+    {"id": "zhuanmaidian", "w": "专卖店", "r": "zhuānmàidiàn", "k": "", "g": "", "t": {"en": ["brand store"], "ru": ["фирменный магазин"]}, "pic": ""},
+    {"id": "ershou", "w": "二手", "r": "èrshǒu", "k": "", "g": "", "t": {"en": ["second-hand"], "ru": ["подержанный", "б/у"]}, "pic": ""},
+    {"id": "xianzhi_2", "w": "闲置", "r": "xiánzhì", "k": "", "g": "", "t": {"en": ["unused", "lying idle"], "ru": ["без дела", "ненужный (о вещах)"]}, "pic": ""},
+    {"id": "zhengpin", "w": "正品", "r": "zhèngpǐn", "k": "", "g": "", "t": {"en": ["genuine product"], "ru": ["оригинальный товар"]}, "pic": ""},
+    {"id": "jiahuo", "w": "假货", "r": "jiǎhuò", "k": "", "g": "", "t": {"en": ["fake goods"], "ru": ["подделка"]}, "pic": ""},
+    {"id": "shanzhai", "w": "山寨", "r": "shānzhài", "k": "", "g": "", "t": {"en": ["knock-off"], "ru": ["подделка", "копия (товара)"]}, "pic": ""},
+    {"id": "xianjing", "w": "陷阱", "r": "xiànjǐng", "k": "", "g": "", "t": {"en": ["trap"], "ru": ["ловушка"]}, "pic": ""},
+    {"id": "biaojia", "w": "标价", "r": "biāojià", "k": "", "g": "", "t": {"en": ["marked price"], "ru": ["цена на ценнике"]}, "pic": ""},
+    {"id": "yuanjia", "w": "原价", "r": "yuánjià", "k": "", "g": "", "t": {"en": ["original price"], "ru": ["первоначальная цена"]}, "pic": ""},
+    {"id": "tejia", "w": "特价", "r": "tèjià", "k": "", "g": "", "t": {"en": ["special price"], "ru": ["спеццена", "по акции"]}, "pic": ""},
+    {"id": "qingcang", "w": "清仓", "r": "qīngcāng", "k": "", "g": "", "t": {"en": ["clearance sale"], "ru": ["распродажа остатков"]}, "pic": ""},
+    {"id": "huiyuanka", "w": "会员卡", "r": "huìyuánkǎ", "k": "", "g": "", "t": {"en": ["loyalty card"], "ru": ["карта постоянного покупателя"]}, "pic": ""},
+    {"id": "jifen", "w": "积分", "r": "jīfēn", "k": "", "g": "", "t": {"en": ["points (loyalty)"], "ru": ["баллы", "бонусы"]}, "pic": ""},
+    {"id": "fanxian", "w": "返现", "r": "fǎnxiàn", "k": "", "g": "", "t": {"en": ["cashback"], "ru": ["кэшбэк"]}, "pic": ""},
+    {"id": "zidong_xufei", "w": "自动续费", "r": "zìdòng xùfèi", "k": "", "g": "", "t": {"en": ["auto-renewal"], "ru": ["автопродление"]}, "pic": ""},
+    {"id": "waimai", "w": "外卖", "r": "wàimài", "k": "", "g": "", "t": {"en": ["food delivery", "takeaway"], "ru": ["доставка еды", "еда на вынос"]}, "pic": ""},
+    {"id": "shenghuofei", "w": "生活费", "r": "shēnghuófèi", "k": "", "g": "", "t": {"en": ["living expenses"], "ru": ["деньги на жизнь"]}, "pic": ""},
+    {"id": "bu_biyao", "w": "不必要", "r": "bú bìyào", "k": "", "g": "", "t": {"en": ["unnecessary"], "ru": ["ненужный", "лишний"]}, "pic": ""},
+    {"id": "ke_you_ke_wu", "w": "可有可无", "r": "kě yǒu kě wú", "k": "", "g": "", "t": {"en": ["nonessential"], "ru": ["без чего можно обойтись"]}, "pic": ""},
+    {"id": "wu_you_suo_zhi", "w": "物有所值", "r": "wù yǒu suǒ zhí", "k": "", "g": "", "t": {"en": ["worth the money"], "ru": ["стоит своих денег"]}, "pic": ""},
+    {"id": "sheng_chi_jian_yong", "w": "省吃俭用", "r": "shěng chī jiǎn yòng", "k": "", "g": "", "t": {"en": ["to scrimp and save"], "ru": ["экономить на всём"]}, "pic": ""},
+    {"id": "huihuo", "w": "挥霍", "r": "huīhuò", "k": "", "g": "", "t": {"en": ["to squander"], "ru": ["транжирить", "растрачивать"]}, "pic": ""},
+    {"id": "jixu_2", "w": "积蓄", "r": "jīxù", "k": "", "g": "", "t": {"en": ["savings"], "ru": ["сбережения"]}, "pic": ""},
+    {"id": "zanqian", "w": "攒钱", "r": "zǎnqián", "k": "", "g": "", "t": {"en": ["to save up money"], "ru": ["копить деньги"]}, "pic": ""},
+    {"id": "fuyou", "w": "富有", "r": "fùyǒu", "k": "", "g": "", "t": {"en": ["wealthy"], "ru": ["богатый", "состоятельный"]}, "pic": ""},
+    {"id": "jingji_tiaojian", "w": "经济条件", "r": "jīngjì tiáojiàn", "k": "", "g": "", "t": {"en": ["financial situation"], "ru": ["материальное положение"]}, "pic": ""},
+    {"id": "shoutou_jin", "w": "手头紧", "r": "shǒutóu jǐn", "k": "", "g": "", "t": {"en": ["short of money"], "ru": ["туго с деньгами"]}, "pic": ""},
+    {"id": "kuanyu", "w": "宽裕", "r": "kuānyù", "k": "", "g": "", "t": {"en": ["well-off", "comfortably off"], "ru": ["обеспеченный", "не нуждаться"]}, "pic": ""},
+    {"id": "xiaofei_2", "w": "小费", "r": "xiǎofèi", "k": "", "g": "", "t": {"en": ["tip"], "ru": ["чаевые"]}, "pic": ""},
+    {"id": "ge_fu_ge_de", "w": "各付各的", "r": "gè fù gè de", "k": "", "g": "", "t": {"en": ["to go Dutch"], "ru": ["каждый платит за себя"]}, "pic": ""},
+    {"id": "fentan", "w": "分摊", "r": "fēntān", "k": "", "g": "", "t": {"en": ["to share (costs)"], "ru": ["делить (расходы)"]}, "pic": ""},
+    {"id": "jine", "w": "金额", "r": "jīn'é", "k": "", "g": "", "t": {"en": ["amount (of money)"], "ru": ["сумма"]}, "pic": ""},
+    {"id": "huankuan", "w": "还款", "r": "huánkuǎn", "k": "", "g": "", "t": {"en": ["repayment", "to repay"], "ru": ["погашение (кредита)", "гасить"]}, "pic": ""},
+    {"id": "shouyi_2", "w": "收益", "r": "shōuyì", "k": "", "g": "", "t": {"en": ["earnings", "return"], "ru": ["доход", "прибыль"]}, "pic": ""},
+    {"id": "huibao_2", "w": "回报", "r": "huíbào", "k": "", "g": "", "t": {"en": ["return", "payoff"], "ru": ["отдача", "вознаграждение"]}, "pic": ""},
+    {"id": "mai_gupiao", "w": "买股票", "r": "mǎi gǔpiào", "k": "", "g": "", "t": {"en": ["buy shares"], "ru": ["покупать акции"]}, "pic": ""},
+    {"id": "renbuzhu", "w": "忍不住", "r": "rěnbuzhù", "k": "", "g": "", "t": {"en": ["can't help (doing)"], "ru": ["не удержаться"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "ji_you",
+      "title": {
+        "en": "Both… and…: 既…又…",
+        "ru": "И…, и…: 既…又…"
+      },
+      "note": {
+        "en": "既 A 又 B says that two things are true at the same time: 网上购物既方便又便宜 – \"online shopping is both convenient and cheap\". It's like 又…又… from B1, only more formal, and the two parts can be longer: 这个办法既能省钱，也能保护环境. With 也 in the second part it sounds like \"and also\". Both halves should share the same subject – or the second can bring in a new one: 这台电脑既便宜，质量又好.",
+        "ru": "既 A 又 B говорит, что верно и то и другое сразу: 网上购物既方便又便宜 – «покупать в интернете и удобно, и дёшево». Это как 又…又… из B1, только официальнее, и части могут быть длиннее: 这个办法既能省钱，也能保护环境. Со 也 во второй части выходит «а также». Подлежащее у обеих половин обычно одно, но во второй может появиться и новое: 这台电脑既便宜，质量又好."
+      },
+      "table": [
+        [
+          "既 + A + 又 + B",
+          "и A, и B"
+        ],
+        [
+          "既 + A，也 + B",
+          "как A, так и B"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "这家店的衣服既便宜又好看。",
+          "t": {
+            "en": "The clothes in this shop are both cheap and nice.",
+            "ru": "Одежда в этом магазине и недорогая, и красивая."
+          }
+        },
+        {
+          "s": "他既想买房子，又不想贷款。",
+          "t": {
+            "en": "He wants to buy a flat, but he doesn't want a loan either.",
+            "ru": "Он и квартиру купить хочет, и в кредит влезать не хочет."
+          }
+        },
+        {
+          "s": "这个办法既能省钱，也能保护环境。",
+          "t": {
+            "en": "This way you both save money and protect the environment.",
+            "ru": "Так можно и деньги сэкономить, и природу поберечь."
+          }
+        },
+        {
+          "s": "这台电脑既便宜，质量又好。",
+          "t": {
+            "en": "This computer is cheap, and the quality is good too.",
+            "ru": "Этот компьютер и недорогой, и качественный."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "这家店的衣服___便宜又好看。",
+          "a": "既",
+          "opts": [
+            "既",
+            "即使",
+            "随着"
+          ],
+          "t": {
+            "en": "The clothes in this shop are cheap and nice.",
+            "ru": "Одежда тут и недорогая, и красивая."
+          },
+          "why": {
+            "en": "both… and → 既…又…",
+            "ru": "«и…, и…» → 既…又…"
+          }
+        },
+        {
+          "s": "网上购物既方便___便宜。",
+          "a": "又",
+          "opts": [
+            "又",
+            "就",
+            "才"
+          ],
+          "t": {
+            "en": "Online shopping is both convenient and cheap.",
+            "ru": "Покупать в интернете и удобно, и дёшево."
+          },
+          "why": {
+            "en": "既 pairs with 又",
+            "ru": "既 – в паре с 又"
+          }
+        },
+        {
+          "s": "他既想买房子，___不想贷款。",
+          "a": "又",
+          "opts": [
+            "又",
+            "而是",
+            "所以"
+          ],
+          "t": {
+            "en": "He wants a flat but doesn't want a loan either.",
+            "ru": "Он и квартиру хочет, и кредит брать не хочет."
+          },
+          "why": {
+            "en": "既…，又…",
+            "ru": "既…，又…"
+          }
+        },
+        {
+          "s": "这个办法既能省钱，___能保护环境。",
+          "a": "也",
+          "opts": [
+            "也",
+            "才",
+            "被"
+          ],
+          "t": {
+            "en": "This way saves money and protects the environment.",
+            "ru": "Так и деньги экономишь, и природу бережёшь."
+          },
+          "why": {
+            "en": "既…，也… – and also",
+            "ru": "既…，也… – а также"
+          }
+        },
+        {
+          "s": "这台电脑既便宜，质量又___。",
+          "a": "好",
+          "opts": [
+            "好",
+            "贵",
+            "坏"
+          ],
+          "t": {
+            "en": "This computer is cheap and good quality.",
+            "ru": "Этот компьютер и недорогой, и качественный."
+          },
+          "why": {
+            "en": "two pluses → 便宜, 好",
+            "ru": "два плюса → 便宜, 好"
+          }
+        },
+        {
+          "s": "这种手机___贵又不好用，别买了。",
+          "a": "既",
+          "opts": [
+            "既",
+            "不但",
+            "虽然"
+          ],
+          "t": {
+            "en": "This phone is both expensive and awkward to use – don't buy it.",
+            "ru": "Этот телефон и дорогой, и неудобный – не бери."
+          },
+          "why": {
+            "en": "既…又… (不但 needs 而且)",
+            "ru": "既…又… (不但 требует 而且)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "yuqi_buru",
+      "title": {
+        "en": "Rather than…, better…: 与其…不如…",
+        "ru": "Чем…, лучше…: 与其…不如…"
+      },
+      "note": {
+        "en": "与其 A，不如 B weighs two options and picks the second: 与其在家生气，不如出去走走 – \"rather than sulk at home, you'd do better to go out for a walk\". A is what someone is doing or thinking of doing; B is the better idea. 不如 on its own means \"not as good as\": 这家店的东西不如那家的好 – \"this shop's things aren't as good as that one's\".",
+        "ru": "与其 A，不如 B сравнивает два варианта и выбирает второй: 与其在家生气，不如出去走走 – «чем дуться дома, лучше пойти прогуляться». A – то, что делают или собираются делать, B – вариант получше. Само 不如 значит «хуже, чем; не такой, как»: 这家店的东西不如那家的好 – «здесь товары хуже, чем в том магазине»."
+      },
+      "table": [
+        [
+          "与其 + A，不如 + B",
+          "чем A, лучше B"
+        ],
+        [
+          "X 不如 Y + adj.",
+          "X хуже, чем Y"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "与其花钱买新的，不如把旧的修一修。",
+          "t": {
+            "en": "Rather than spend money on a new one, better to fix the old one.",
+            "ru": "Чем тратиться на новое, лучше починить старое."
+          }
+        },
+        {
+          "s": "与其在家生气，不如出去走走。",
+          "t": {
+            "en": "Rather than sulk at home, you'd better go out for a walk.",
+            "ru": "Чем злиться дома, лучше пойти прогуляться."
+          }
+        },
+        {
+          "s": "与其每天在外面吃饭，不如自己做饭。",
+          "t": {
+            "en": "Rather than eat out every day, it's better to cook for yourself.",
+            "ru": "Чем каждый день есть в кафе, лучше готовить самому."
+          }
+        },
+        {
+          "s": "这家店的东西不如那家的好，我们去那家吧。",
+          "t": {
+            "en": "This shop's stuff isn't as good as the other one's – let's go there.",
+            "ru": "Здесь товары хуже, чем там, пойдём лучше туда."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "___花钱买新的，不如把旧的修一修。",
+          "a": "与其",
+          "opts": [
+            "与其",
+            "即使",
+            "既"
+          ],
+          "t": {
+            "en": "Rather than buy a new one, better fix the old one.",
+            "ru": "Чем покупать новое, лучше починить старое."
+          },
+          "why": {
+            "en": "rather than → 与其",
+            "ru": "«чем…» → 与其"
+          }
+        },
+        {
+          "s": "与其花钱买新的，___把旧的修一修。",
+          "a": "不如",
+          "opts": [
+            "不如",
+            "不但",
+            "不管"
+          ],
+          "t": {
+            "en": "Rather than buy a new one, better fix the old one.",
+            "ru": "Чем покупать новое, лучше починить старое."
+          },
+          "why": {
+            "en": "与其 pairs with 不如",
+            "ru": "与其 – в паре с 不如"
+          }
+        },
+        {
+          "s": "与其每天在外面吃饭，不如自己___。",
+          "a": "做饭",
+          "opts": [
+            "做饭",
+            "打折",
+            "付"
+          ],
+          "t": {
+            "en": "Rather than eat out every day, better to cook yourself.",
+            "ru": "Чем каждый день есть в кафе, лучше готовить самому."
+          },
+          "why": {
+            "en": "cook → 做饭",
+            "ru": "готовить → 做饭"
+          }
+        },
+        {
+          "s": "这家店的东西___那家的好，我们去那家吧。",
+          "a": "不如",
+          "opts": [
+            "不如",
+            "比",
+            "跟"
+          ],
+          "t": {
+            "en": "This shop isn't as good as that one – let's go there.",
+            "ru": "Здесь хуже, чем там, пойдём туда."
+          },
+          "why": {
+            "en": "not as good as → 不如",
+            "ru": "«хуже, чем» → 不如"
+          }
+        },
+        {
+          "s": "与其等打折，不如现在___买。",
+          "a": "就",
+          "opts": [
+            "就",
+            "才",
+            "都"
+          ],
+          "t": {
+            "en": "Rather than wait for a sale, better to buy it right now.",
+            "ru": "Чем ждать скидок, лучше купить прямо сейчас."
+          },
+          "why": {
+            "en": "right now → 现在就",
+            "ru": "прямо сейчас → 现在就"
+          }
+        },
+        {
+          "s": "与其用信用卡，不如用___，这样不会花太多。",
+          "a": "现金",
+          "opts": [
+            "现金",
+            "贷款",
+            "品牌"
+          ],
+          "t": {
+            "en": "Rather than a credit card, use cash – that way you won't overspend.",
+            "ru": "Чем платить картой, лучше наличными – так меньше потратишь."
+          },
+          "why": {
+            "en": "card vs cash → 现金",
+            "ru": "карта или наличные → 现金"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {"s": "最近经济不太好，大家都开始精打细算了。", "tok": ["最近", "经济", "不", "太", "好，", "大家", "都", "开始", "精打细算", "了。"], "r": "Zuìjìn jīngjì bú tài hǎo, dàjiā dōu kāishǐ jīng dǎ xì suàn le.", "alt": [], "t": {"en": ["The economy isn't great lately – everyone has started counting every penny."], "ru": ["С экономикой сейчас неважно, все начали считать каждую копейку."]}},
+    {"s": "他的收入不高，可是每个月都会存一点儿钱。", "tok": ["他", "的", "收入", "不", "高，", "可是", "每", "个", "月", "都", "会", "存", "一点儿", "钱。"], "r": "Tā de shōurù bù gāo, kěshì měi ge yuè dōu huì cún yìdiǎnr qián.", "alt": [], "t": {"en": ["His income isn't high, but he puts a little money aside every month."], "ru": ["Зарабатывает он немного, но каждый месяц понемногу откладывает."]}},
+    {"s": "这家店的东西物美价廉，所以总是有很多人。", "tok": ["这", "家", "店", "的", "东西", "物美价廉，", "所以", "总是", "有", "很", "多", "人。"], "r": "Zhè jiā diàn de dōngxi wù měi jià lián, suǒyǐ zǒngshì yǒu hěn duō rén.", "alt": [], "t": {"en": ["Things in this shop are good and cheap, so it's always busy."], "ru": ["В этом магазине всё хорошее и недорогое, поэтому там всегда много народу."]}},
+    {"s": "现在的年轻人花钱比以前多，存钱比以前少。", "tok": ["现在", "的", "年轻人", "花钱", "比", "以前", "多，", "存钱", "比", "以前", "少。"], "r": "Xiànzài de niánqīngrén huā qián bǐ yǐqián duō, cún qián bǐ yǐqián shǎo.", "alt": [], "t": {"en": ["Young people today spend more and save less than before."], "ru": ["Нынешняя молодёжь тратит больше, а откладывает меньше, чем раньше."]}},
+    {"s": "打折的时候买东西，常常会买很多不需要的。", "tok": ["打折", "的", "时候", "买", "东西，", "常常", "会", "买", "很", "多", "不", "需要", "的。"], "r": "Dǎzhé de shíhou mǎi dōngxi, chángcháng huì mǎi hěn duō bù xūyào de.", "alt": [], "t": {"en": ["When you shop in the sales, you often buy lots of things you don't need."], "ru": ["На распродажах часто покупаешь много ненужного."]}},
+    {"s": "这件大衣虽然有点儿贵，但是质量很好，值得买。", "tok": ["这", "件", "大衣", "虽然", "有点儿", "贵，", "但是", "质量", "很", "好，", "值得", "买。"], "r": "Zhè jiàn dàyī suīrán yǒudiǎnr guì, dànshì zhìliàng hěn hǎo, zhíde mǎi.", "alt": [], "t": {"en": ["This coat is a bit pricey, but it's good quality and worth buying."], "ru": ["Пальто дороговато, но качественное, его стоит купить."]}},
+    {"s": "我觉得为了品牌多花那么多钱，真的不值得。", "tok": ["我", "觉得", "为了", "品牌", "多", "花", "那么", "多", "钱，", "真", "的", "不", "值得。"], "r": "Wǒ juéde wèile pǐnpái duō huā nàme duō qián, zhēn de bù zhíde.", "alt": [], "t": {"en": ["I don't think it's worth paying so much more just for the brand."], "ru": ["По-моему, переплачивать столько за бренд совсем не стоит."]}},
+    {"s": "别冲动，回家想想再决定买不买。", "tok": ["别", "冲动，", "回", "家", "想想", "再", "决定", "买", "不", "买。"], "r": "Bié chōngdòng, huí jiā xiǎngxiang zài juédìng mǎi bu mǎi.", "alt": [], "t": {"en": ["Don't be impulsive – go home, think it over, then decide whether to buy it."], "ru": ["Не поддавайся порыву: дома подумай, а потом решишь, брать или нет."]}},
+    {"s": "与其每天在外面吃饭，不如自己做饭，既健康又省钱。", "tok": ["与其", "每天", "在", "外面", "吃饭，", "不如", "自己", "做饭，", "既", "健康", "又", "省钱。"], "r": "Yǔqí měitiān zài wàimiàn chīfàn, bùrú zìjǐ zuòfàn, jì jiànkāng yòu shěng qián.", "alt": [], "t": {"en": ["Rather than eat out every day, cook for yourself – it's healthier and cheaper."], "ru": ["Чем каждый день есть в кафе, лучше готовить самому: и полезнее, и дешевле."]}},
+    {"s": "房子的价格又涨了，很多年轻人只能贷款买房。", "tok": ["房子", "的", "价格", "又", "涨", "了，", "很", "多", "年轻人", "只", "能", "贷款", "买", "房。"], "r": "Fángzi de jiàgé yòu zhǎng le, hěn duō niánqīngrén zhǐ néng dàikuǎn mǎi fáng.", "alt": [], "t": {"en": ["Housing prices have gone up again – many young people can only buy with a loan."], "ru": ["Цены на жильё опять выросли, многим молодым остаётся только ипотека."]}},
+    {"s": "你可以用信用卡付钱，也可以付现金。", "tok": ["你", "可以", "用", "信用卡", "付", "钱，", "也", "可以", "付", "现金。"], "r": "Nǐ kěyǐ yòng xìnyòngkǎ fù qián, yě kěyǐ fù xiànjīn.", "alt": [], "t": {"en": ["You can pay by credit card or in cash."], "ru": ["Можно расплатиться картой, а можно наличными."]}},
+    {"s": "吃不完的菜别扔，太浪费了，我们带回家吧。", "tok": ["吃", "不", "完", "的", "菜", "别", "扔，", "太", "浪费", "了，", "我们", "带", "回", "家", "吧。"], "r": "Chī bu wán de cài bié rēng, tài làngfèi le, wǒmen dài huí jiā ba.", "alt": [], "t": {"en": ["Don't throw away the food we can't finish – it's such a waste. Let's take it home."], "ru": ["Не выбрасывай то, что не доели, – жалко же. Заберём домой."]}},
+    {"s": "随着收入的增加，人们的消费观念也在改变。", "tok": ["随着", "收入", "的", "增加，", "人们", "的", "消费", "观念", "也", "在", "改变。"], "r": "Suízhe shōurù de zēngjiā, rénmen de xiāofèi guānniàn yě zài gǎibiàn.", "alt": [], "t": {"en": ["As incomes grow, people's attitudes to spending are changing too."], "ru": ["С ростом доходов меняется и отношение людей к тратам."]}},
+    {"s": "很多人购物不是因为需要，而是因为心情不好。", "tok": ["很", "多", "人", "购物", "不", "是", "因为", "需要，", "而", "是", "因为", "心情", "不", "好。"], "r": "Hěn duō rén gòuwù bú shì yīnwèi xūyào, ér shì yīnwèi xīnqíng bù hǎo.", "alt": [], "t": {"en": ["Many people shop not because they need things, but because they're in a bad mood."], "ru": ["Многие ходят по магазинам не от нужды, а от плохого настроения."]}},
+    {"s": "网上购物既方便又便宜，可是质量不一定好。", "tok": ["网上", "购物", "既", "方便", "又", "便宜，", "可是", "质量", "不", "一定", "好。"], "r": "Wǎngshang gòuwù jì fāngbiàn yòu piányi, kěshì zhìliàng bù yídìng hǎo.", "alt": [], "t": {"en": ["Online shopping is convenient and cheap, but the quality isn't always good."], "ru": ["В интернете покупать удобно и дёшево, но качество бывает так себе."]}},
+    {"s": "很多人认为，明年东西的价格还会涨。", "tok": ["很", "多", "人", "认为，", "明年", "东西", "的", "价格", "还", "会", "涨。"], "r": "Hěn duō rén rènwéi, míngnián dōngxi de jiàgé hái huì zhǎng.", "alt": [], "t": {"en": ["Many people think prices will keep rising next year."], "ru": ["Многие считают, что в следующем году цены вырастут ещё."]}},
+    {"s": "这个月的工资才发了一个星期，钱都花在哪儿了？", "tok": ["这个", "月", "的", "工资", "才", "发", "了", "一", "个", "星期，", "钱", "都", "花", "在", "哪儿", "了？"], "r": "Zhège yuè de gōngzī cái fā le yí ge xīngqī, qián dōu huā zài nǎr le?", "alt": [], "t": {"en": ["I only got paid a week ago – where has all the money gone?"], "ru": ["Зарплату дали всего неделю назад – куда же ушли все деньги?"]}},
+    {"s": "与其买便宜的，不如买质量好的，一分钱一分货。", "tok": ["与其", "买", "便宜", "的，", "不如", "买", "质量", "好", "的，", "一分钱一分货。"], "r": "Yǔqí mǎi piányi de, bùrú mǎi zhìliàng hǎo de, yì fēn qián yì fēn huò.", "alt": [], "t": {"en": ["Better to buy quality than something cheap – you get what you pay for."], "ru": ["Лучше купить качественное, чем дешёвое: какова цена, таков и товар."]}},
+    {"s": "我每个月都记账，看看钱花到哪儿去了。", "tok": ["我", "每个月", "都", "记账，", "看看", "钱", "花", "到", "哪儿", "去", "了。"], "r": "Wǒ měi ge yuè dōu jìzhàng, kànkan qián huā dào nǎr qù le.", "alt": [], "t": {"en": ["I write down my spending every month to see where the money goes."], "ru": ["Каждый месяц я записываю расходы, чтобы понять, куда уходят деньги."]}},
+    {"s": "物价上涨得太快，工资却没怎么涨。", "tok": ["物价", "上涨", "得", "太", "快，", "工资", "却", "没", "怎么", "涨。"], "r": "Wùjià shàngzhǎng de tài kuài, gōngzī què méi zěnme zhǎng.", "alt": [], "t": {"en": ["Prices are rising too fast, but wages have hardly gone up."], "ru": ["Цены растут слишком быстро, а зарплата почти не растёт."]}},
+    {"s": "这件衣服打五折，太划算了！", "tok": ["这", "件", "衣服", "打", "五", "折，", "太", "划算", "了！"], "r": "Zhè jiàn yīfu dǎ wǔ zhé, tài huásuàn le!", "alt": [], "t": {"en": ["This is half price – what a bargain!"], "ru": ["На эту вещь скидка пятьдесят процентов – очень выгодно!"]}},
+    {"s": "他是个月光族，每个月的工资都花得一分不剩。", "tok": ["他", "是", "个", "月光族，", "每个月", "的", "工资", "都", "花", "得", "一", "分", "不", "剩。"], "r": "Tā shì ge yuèguāngzú, měi ge yuè de gōngzī dōu huā de yì fēn bú shèng.", "alt": [], "t": {"en": ["He spends his whole salary every month, down to the last cent."], "ru": ["Он каждый месяц спускает всю зарплату до копейки."]}},
+    {"s": "买房的时候，首付要付百分之三十。", "tok": ["买房", "的", "时候，", "首付", "要", "付", "百分之", "三十。"], "r": "Mǎifáng de shíhou, shǒufù yào fù bǎi fēn zhī sānshí.", "alt": [], "t": {"en": ["When you buy a flat, the down payment is thirty percent."], "ru": ["При покупке квартиры первый взнос составляет тридцать процентов."]}},
+    {"s": "房贷是我们家最大的负担。", "tok": ["房贷", "是", "我们", "家", "最", "大", "的", "负担。"], "r": "Fángdài shì wǒmen jiā zuì dà de fùdān.", "alt": [], "t": {"en": ["The mortgage is our family's biggest burden."], "ru": ["Ипотека – самая тяжёлая статья расходов нашей семьи."]}},
+    {"s": "网购的东西不满意，七天内可以退货。", "tok": ["网购", "的", "东西", "不", "满意，", "七", "天", "内", "可以", "退货。"], "r": "Wǎnggòu de dōngxi bù mǎnyì, qī tiān nèi kěyǐ tuìhuò.", "alt": [], "t": {"en": ["If you're not happy with something bought online, you can return it within seven days."], "ru": ["Если покупка из интернета не понравилась, её можно вернуть в течение семи дней."]}},
+    {"s": "这台电脑性价比很高，大家都说实惠。", "tok": ["这", "台", "电脑", "性价比", "很", "高，", "大家", "都", "说", "实惠。"], "r": "Zhè tái diànnǎo xìngjiàbǐ hěn gāo, dàjiā dōu shuō shíhuì.", "alt": [], "t": {"en": ["This computer is great value for money – everyone says it's a good deal."], "ru": ["У этого компьютера отличное соотношение цены и качества, все говорят, что выгодно."]}},
+    {"s": "别大手大脚的，要学会节俭。", "tok": ["别", "大手大脚", "的，", "要", "学会", "节俭。"], "r": "Bié dà shǒu dà jiǎo de, yào xuéhuì jiéjiǎn.", "alt": [], "t": {"en": ["Don't throw money around – learn to be thrifty."], "ru": ["Не сори деньгами, учись экономить."]}},
+    {"s": "我的银行卡余额不够了。", "tok": ["我", "的", "银行卡", "余额", "不", "够", "了。"], "r": "Wǒ de yínhángkǎ yú'é bú gòu le.", "alt": [], "t": {"en": ["There isn't enough money left on my bank card."], "ru": ["На моей карте не хватает денег."]}},
+    {"s": "现在买东西扫码支付就行，很少用现金。", "tok": ["现在", "买", "东西", "扫码", "支付", "就", "行，", "很少", "用", "现金。"], "r": "Xiànzài mǎi dōngxi sǎomǎ zhīfù jiù xíng, hěn shǎo yòng xiànjīn.", "alt": [], "t": {"en": ["Now you just scan a code to pay", "people rarely use cash."], "ru": ["Сейчас достаточно отсканировать код, наличными почти не платят."]}},
+    {"s": "商家用各种促销活动来吸引消费者。", "tok": ["商家", "用", "各种", "促销", "活动", "来", "吸引", "消费者。"], "r": "Shāngjiā yòng gèzhǒng cùxiāo huódòng lái xīyǐn xiāofèizhě.", "alt": [], "t": {"en": ["Shops use all kinds of promotions to attract customers."], "ru": ["Магазины привлекают покупателей всевозможными акциями."]}},
+    {"s": "小孩子之间的攀比让父母很头疼。", "tok": ["小", "孩子", "之间", "的", "攀比", "让", "父母", "很", "头疼。"], "r": "Xiǎo háizi zhījiān de pānbǐ ràng fùmǔ hěn tóuténg.", "alt": [], "t": {"en": ["Kids trying to outdo each other is a real headache for parents."], "ru": ["Когда дети меряются, у кого что круче, у родителей голова идёт кругом."]}},
+    {"s": "我跟朋友借钱，下个月一定还钱。", "tok": ["我", "跟", "朋友", "借钱，", "下个月", "一定", "还钱。"], "r": "Wǒ gēn péngyou jièqián, xià ge yuè yídìng huánqián.", "alt": [], "t": {"en": ["I'm borrowing money from a friend and will pay it back next month for sure."], "ru": ["Я беру в долг у друга и обязательно верну в следующем месяце."]}},
+    {"s": "因为一时冲动，我买了很多用不上的东西。", "tok": ["因为", "一时", "冲动，", "我", "买", "了", "很多", "用不上", "的", "东西。"], "r": "Yīnwèi yìshí chōngdòng, wǒ mǎi le hěn duō yòngbushàng de dōngxi.", "alt": [], "t": {"en": ["On impulse, I bought lots of things I don't need."], "ru": ["Поддавшись порыву, я накупил кучу ненужных вещей."]}},
+    {"s": "他很抠门，连一杯咖啡都舍不得买。", "tok": ["他", "很", "抠门，", "连", "一", "杯", "咖啡", "都", "舍不得", "买。"], "r": "Tā hěn kōumén, lián yì bēi kāfēi dōu shěbude mǎi.", "alt": [], "t": {"en": ["He's so stingy he won't even buy a cup of coffee."], "ru": ["Он такой жмот, что даже на чашку кофе денег жалеет."]}},
+    {"s": "在菜市场买菜可以砍价。", "tok": ["在", "菜市场", "买", "菜", "可以", "砍价。"], "r": "Zài càishìchǎng mǎi cài kěyǐ kǎnjià.", "alt": [], "t": {"en": ["You can haggle when you buy vegetables at the market."], "ru": ["На рынке, покупая овощи, можно поторговаться."]}},
+    {"s": "换钱之前先看看今天的汇率。", "tok": ["换钱", "之前", "先", "看看", "今天", "的", "汇率。"], "r": "Huànqián zhīqián xiān kànkan jīntiān de huìlǜ.", "alt": [], "t": {"en": ["Check today's exchange rate before changing money."], "ru": ["Прежде чем менять деньги, посмотри сегодняшний курс."]}},
+    {"s": "这家银行的存款利息比较高。", "tok": ["这", "家", "银行", "的", "存款", "利息", "比较", "高。"], "r": "Zhè jiā yínháng de cúnkuǎn lìxī bǐjiào gāo.", "alt": [], "t": {"en": ["This bank pays fairly high interest on deposits."], "ru": ["В этом банке довольно высокие проценты по вкладам."]}},
+    {"s": "为了省时间多花那么多钱，真是得不偿失。", "tok": ["为了", "省", "时间", "多", "花", "那么", "多", "钱，", "真", "是", "得不偿失。"], "r": "Wèile shěng shíjiān duō huā nàme duō qián, zhēn shì dé bù cháng shī.", "alt": [], "t": {"en": ["Paying that much extra just to save time really isn't worth it."], "ru": ["Переплачивать столько ради экономии времени – овчинка выделки не стоит."]}},
+    {"s": "他们家入不敷出，只好每个月刷信用卡。", "tok": ["他们", "家", "入不敷出，", "只好", "每个月", "刷", "信用卡。"], "r": "Tāmen jiā rù bù fū chū, zhǐhǎo měi ge yuè shuā xìnyòngkǎ.", "alt": [], "t": {"en": ["Their family spends more than it earns, so they have to use the credit card every month."], "ru": ["Их семья живёт не по средствам, и каждый месяц приходится платить кредиткой."]}},
+    {"s": "这个月的水电费和房租一共三千块。", "tok": ["这个", "月", "的", "水电费", "和", "房租", "一共", "三千", "块。"], "r": "Zhège yuè de shuǐdiànfèi hé fángzū yígòng sānqiān kuài.", "alt": [], "t": {"en": ["This month's rent and utilities come to three thousand yuan altogether."], "ru": ["Квартплата и коммуналка в этом месяце вместе – три тысячи юаней."]}},
+    {"s": "买电器要保留发票，保修的时候要用。", "tok": ["买", "电器", "要", "保留", "发票，", "保修", "的", "时候", "要", "用。"], "r": "Mǎi diànqì yào bǎoliú fāpiào, bǎoxiū de shíhou yào yòng.", "alt": [], "t": {"en": ["Keep the receipt when you buy appliances – you'll need it for the warranty."], "ru": ["При покупке техники сохраняйте чек – он понадобится по гарантии."]}},
+    {"s": "去年他买股票亏了不少钱。", "tok": ["去年", "他", "买", "股票", "亏", "了", "不少", "钱。"], "r": "Qùnián tā mǎi gǔpiào kuī le bù shǎo qián.", "alt": [], "t": {"en": ["Last year he lost a lot of money on stocks."], "ru": ["В прошлом году он потерял немало денег на акциях."]}},
+    {"s": "经济危机的时候，很多公司都裁员了。", "tok": ["经济", "危机", "的", "时候，", "很多", "公司", "都", "裁员", "了。"], "r": "Jīngjì wēijī de shíhou, hěn duō gōngsī dōu cáiyuán le.", "alt": [], "t": {"en": ["During the economic crisis, many companies cut jobs."], "ru": ["Во время экономического кризиса многие компании сокращали сотрудников."]}},
+    {"s": "我们得量入为出，不能乱花钱。", "tok": ["我们", "得", "量入为出，", "不能", "乱", "花钱。"], "r": "Wǒmen děi liàng rù wéi chū, bù néng luàn huāqián.", "alt": [], "t": {"en": ["We have to live within our means and not waste money."], "ru": ["Нам нужно жить по средствам и не тратить деньги как попало."]}},
+    {"s": "父母每周给孩子一些零花钱。", "tok": ["父母", "每", "周", "给", "孩子", "一些", "零花钱。"], "r": "Fùmǔ měi zhōu gěi háizi yìxiē línghuāqián.", "alt": [], "t": {"en": ["The parents give their child some pocket money every week."], "ru": ["Родители каждую неделю дают ребёнку немного карманных денег."]}},
+    {"s": "用优惠券可以便宜二十块。", "tok": ["用", "优惠券", "可以", "便宜", "二十", "块。"], "r": "Yòng yōuhuìquàn kěyǐ piányi èrshí kuài.", "alt": [], "t": {"en": ["With a coupon you get twenty yuan off."], "ru": ["С купоном выйдет на двадцать юаней дешевле."]}},
+    {"s": "这家网店满一百包邮。", "tok": ["这", "家", "网店", "满", "一百", "包邮。"], "r": "Zhè jiā wǎngdiàn mǎn yìbǎi bāoyóu.", "alt": [], "t": {"en": ["This online shop has free shipping on orders over a hundred."], "ru": ["В этом интернет-магазине доставка бесплатная при заказе от ста юаней."]}},
+    {"s": "奢侈品再好，也不是生活必需品。", "tok": ["奢侈品", "再", "好，", "也", "不", "是", "生活", "必需品。"], "r": "Shēchǐpǐn zài hǎo, yě bú shì shēnghuó bìxūpǐn.", "alt": [], "t": {"en": ["However nice luxury goods are, they're not necessities."], "ru": ["Какими бы хорошими ни были предметы роскоши, без них вполне можно прожить."]}},
+    {"s": "我转账给你吧，这样更方便。", "tok": ["我", "转账", "给", "你", "吧，", "这样", "更", "方便。"], "r": "Wǒ zhuǎnzhàng gěi nǐ ba, zhèyàng gèng fāngbiàn.", "alt": [], "t": {"en": ["Let me transfer it to you – that's easier."], "ru": ["Давай я тебе переведу, так удобнее."]}}
+  ],
+  "dialog": {
+    "title": {"en": "Trainers on sale", "ru": "Кроссовки со скидкой"},
+    "lines": [
+      {"who": "local", "s": "快看，这双运动鞋在打折，才五百块！", "tok": ["快", "看，", "这", "双", "运动鞋", "在", "打折，", "才", "五百", "块！"], "r": "Kuài kàn, zhè shuāng yùndòngxié zài dǎzhé, cái wǔbǎi kuài!", "t": {"en": "Look, these trainers are on sale – only five hundred yuan!", "ru": "Смотри, эти кроссовки со скидкой – всего пятьсот юаней!"}},
+      {"who": "pet", "s": "五百块还贵啊！你上个月刚买了一双。", "tok": ["五百", "块", "还", "贵", "啊！", "你", "上", "个", "月", "刚", "买", "了", "一", "双。"], "r": "Wǔbǎi kuài hái guì a! Nǐ shàng ge yuè gāng mǎi le yì shuāng.", "t": {"en": "Five hundred is still expensive! You only bought a pair last month.", "ru": "Пятьсот – это всё равно дорого! Ты же в прошлом месяце купила пару."}},
+      {"who": "local", "s": "可是这个品牌的鞋质量特别好，值得买。", "tok": ["可是", "这个", "品牌", "的", "鞋", "质量", "特别", "好，", "值得", "买。"], "r": "Kěshì zhège pǐnpái de xié zhìliàng tèbié hǎo, zhíde mǎi.", "t": {"en": "But this brand's shoes are really good quality – they're worth it.", "ru": "Но у этой марки очень хорошее качество, их стоит купить."}},
+      {"who": "pet", "s": "我觉得与其花五百块买鞋，不如存起来去旅游。", "tok": ["我", "觉得", "与其", "花", "五百", "块", "买", "鞋，", "不如", "存", "起来", "去", "旅游。"], "r": "Wǒ juéde yǔqí huā wǔbǎi kuài mǎi xié, bùrú cún qǐlai qù lǚyóu.", "t": {"en": "I think rather than spend five hundred on shoes, you'd better save it for a trip.", "ru": "По-моему, чем тратить пятьсот на обувь, лучше отложить на поездку."}},
+      {"who": "local", "s": "你说得有道理。不过一看到打折，我就忍不住。", "tok": ["你", "说", "得", "有", "道理。", "不过", "一", "看到", "打折，", "我", "就", "忍不住。"], "r": "Nǐ shuō de yǒu dàoli. Búguò yí kàndào dǎzhé, wǒ jiù rěnbuzhù.", "t": {"en": "You've got a point. But as soon as I see a sale, I can't help myself.", "ru": "Ты прав. Но как только вижу скидки, удержаться не могу."}},
+      {"who": "pet", "s": "商店就是希望你冲动消费。", "tok": ["商店", "就是", "希望", "你", "冲动", "消费。"], "r": "Shāngdiàn jiùshì xīwàng nǐ chōngdòng xiāofèi.", "t": {"en": "That's exactly what shops want – impulse buying.", "ru": "Магазины только этого и ждут – чтобы ты покупала сгоряча."}},
+      {"who": "local", "s": "那我回家想想，明天再来。", "tok": ["那", "我", "回", "家", "想想，", "明天", "再", "来。"], "r": "Nà wǒ huí jiā xiǎngxiang, míngtiān zài lái.", "t": {"en": "Then I'll go home and think about it, and come back tomorrow.", "ru": "Ладно, подумаю дома и приду завтра."}},
+      {"who": "pet", "s": "好办法。如果明天你还想要，就说明你真的需要。", "tok": ["好", "办法。", "如果", "明天", "你", "还", "想", "要，", "就", "说明", "你", "真", "的", "需要。"], "r": "Hǎo bànfǎ. Rúguǒ míngtiān nǐ hái xiǎng yào, jiù shuōmíng nǐ zhēn de xūyào.", "t": {"en": "Good idea. If you still want them tomorrow, it means you really need them.", "ru": "Правильно. Если завтра всё ещё захочешь – значит, они тебе правда нужны."}},
+      {"who": "local", "s": "你说话像我妈妈一样。", "tok": ["你", "说话", "像", "我", "妈妈", "一样。"], "r": "Nǐ shuōhuà xiàng wǒ māma yíyàng.", "t": {"en": "You sound just like my mum.", "ru": "Ты говоришь прямо как моя мама."}},
+      {"who": "pet", "s": "哈哈，你妈妈既聪明又会省钱，像她不好吗？", "tok": ["哈哈，", "你", "妈妈", "既", "聪明", "又", "会", "省钱，", "像", "她", "不", "好", "吗？"], "r": "Hāha, nǐ māma jì cōngming yòu huì shěng qián, xiàng tā bù hǎo ma?", "t": {"en": "Ha! Your mum is smart and knows how to save – what's wrong with being like her?", "ru": "Ха-ха, твоя мама и умная, и экономная – чем плохо быть на неё похожей?"}},
+      {"who": "local", "s": "好吧好吧。走，我请你喝杯奶茶，这个钱值得花！", "tok": ["好", "吧", "好", "吧。", "走，", "我", "请", "你", "喝", "杯", "奶茶，", "这个", "钱", "值得", "花！"], "r": "Hǎo ba hǎo ba. Zǒu, wǒ qǐng nǐ hē bēi nǎichá, zhège qián zhíde huā!", "t": {"en": "All right, all right. Come on, I'll buy you a milk tea – that money's worth spending!", "ru": "Ладно, ладно. Пошли, угощу тебя чаем с молоком – на это денег не жалко!"}},
+      {"who": "pet", "s": "这个我同意！", "tok": ["这个", "我", "同意！"], "r": "Zhège wǒ tóngyì!", "t": {"en": "That I agree with!", "ru": "Вот с этим я согласен!"}}
+    ],
+    "questions": [
+      {"q": {"en": "How much do the trainers cost?", "ru": "Сколько стоят кроссовки?"}, "opts": {"en": ["fifty yuan", "five hundred yuan", "five thousand yuan"], "ru": ["пятьдесят юаней", "пятьсот юаней", "пять тысяч юаней"]}, "a": 1},
+      {"q": {"en": "What does the local decide to do?", "ru": "Что решает подруга?"}, "opts": {"en": ["buy the trainers at once", "go home and think it over", "buy two pairs"], "ru": ["сразу купить кроссовки", "подумать дома", "купить две пары"]}, "a": 1},
+      {"q": {"en": "What does the pet suggest doing with the money?", "ru": "Что питомец советует сделать с деньгами?"}, "opts": {"en": ["saving it for a trip", "buying a coat", "lending it to him"], "ru": ["отложить на поездку", "купить пальто", "дать ему в долг"]}, "a": 0}
+    ]
+  },
+  "reading": {
+    "title": {"en": "Where did my salary go?", "ru": "Куда делась зарплата?"},
+    "lines": [
+      {"who": "text", "s": "每个月发工资以后，我的钱总是很快就没有了。", "tok": ["每个", "月", "发", "工资", "以后，", "我", "的", "钱", "总是", "很", "快", "就", "没有", "了。"], "r": "Měi ge yuè fā gōngzī yǐhòu, wǒ de qián zǒngshì hěn kuài jiù méiyǒu le.", "t": {"en": "Every month after payday my money always disappears very quickly.", "ru": "Каждый месяц после зарплаты деньги у меня быстро заканчиваются."}},
+      {"who": "text", "s": "我不买名牌，也不常出去吃饭，钱都花到哪儿去了？", "tok": ["我", "不", "买", "名牌，", "也", "不", "常", "出去", "吃饭，", "钱", "都", "花到", "哪儿", "去", "了？"], "r": "Wǒ bù mǎi míngpái, yě bù cháng chūqu chīfàn, qián dōu huādào nǎr qù le?", "t": {"en": "I don't buy brands and I don't often eat out, so where did the money go?", "ru": "Брендовые вещи я не покупаю, в кафе хожу редко – куда же уходят деньги?"}},
+      {"who": "text", "s": "上个月，我决定把每一笔支出都记下来。", "tok": ["上个", "月，", "我", "决定", "把", "每", "一", "笔", "支出", "都", "记", "下来。"], "r": "Shàng ge yuè, wǒ juédìng bǎ měi yì bǐ zhīchū dōu jì xiàlai.", "t": {"en": "Last month I decided to write down every single expense.", "ru": "В прошлом месяце я решила записывать каждую трату."}},
+      {"who": "text", "s": "一个月以后，我看着账单，吓了一跳。", "tok": ["一个", "月", "以后，", "我", "看着", "账单，", "吓了", "一", "跳。"], "r": "Yí ge yuè yǐhòu, wǒ kànzhe zhàngdān, xiàle yí tiào.", "t": {"en": "A month later I looked at the list and got a fright.", "ru": "Через месяц я посмотрела на список и ахнула."}},
+      {"who": "text", "s": "花钱最多的不是房租，而是打折的东西和每天的咖啡。", "tok": ["花钱", "最", "多", "的", "不是", "房租，", "而是", "打折", "的", "东西", "和", "每天", "的", "咖啡。"], "r": "Huāqián zuì duō de bú shì fángzū, ér shì dǎzhé de dōngxi hé měi tiān de kāfēi.", "t": {"en": "The biggest spending wasn't rent, but discounted stuff and my daily coffee.", "ru": "Больше всего ушло не на квартиру, а на вещи со скидкой и ежедневный кофе."}},
+      {"who": "text", "s": "很多打折的东西我根本不需要，只是觉得便宜，一冲动就买了。", "tok": ["很多", "打折", "的", "东西", "我", "根本", "不", "需要，", "只是", "觉得", "便宜，", "一", "冲动", "就", "买", "了。"], "r": "Hěn duō dǎzhé de dōngxi wǒ gēnběn bù xūyào, zhǐshì juéde piányi, yì chōngdòng jiù mǎi le.", "t": {"en": "Lots of the discounted things I didn't need at all; they just seemed cheap and I bought them on impulse.", "ru": "Многие вещи со скидкой мне вообще не были нужны – просто казались дешёвыми, и я покупала их сгоряча."}},
+      {"who": "text", "s": "我想：与其每天花三十块买咖啡，不如在家自己做。", "tok": ["我", "想：", "与其", "每天", "花", "三十", "块", "买", "咖啡，", "不如", "在", "家", "自己", "做。"], "r": "Wǒ xiǎng: yǔqí měi tiān huā sānshí kuài mǎi kāfēi, bùrú zài jiā zìjǐ zuò.", "t": {"en": "I thought: rather than spending thirty yuan a day on coffee, I'd better make it at home.", "ru": "Я подумала: чем каждый день отдавать тридцать юаней за кофе, лучше варить его дома."}},
+      {"who": "text", "s": "所以我马上去买了一台咖啡机。", "tok": ["所以", "我", "马上", "去", "买了", "一", "台", "咖啡机。"], "r": "Suǒyǐ wǒ mǎshàng qù mǎile yì tái kāfēijī.", "t": {"en": "So I went straight out and bought a coffee machine.", "ru": "Поэтому я тут же пошла и купила кофемашину."}},
+      {"who": "text", "s": "它质量很好，而且正在打折，只要三千块。", "tok": ["它", "质量", "很", "好，", "而且", "正在", "打折，", "只要", "三千", "块。"], "r": "Tā zhìliàng hěn hǎo, érqiě zhèngzài dǎzhé, zhǐ yào sānqiān kuài.", "t": {"en": "It's good quality, and it was on sale, only three thousand yuan.", "ru": "Качество отличное, к тому же была скидка – всего три тысячи юаней."}},
+      {"who": "text", "s": "我算了算，只要用一百天，就能省回来。", "tok": ["我", "算了算，", "只要", "用", "一百", "天，", "就", "能", "省回来。"], "r": "Wǒ suànlesuàn, zhǐyào yòng yìbǎi tiān, jiù néng shěng huílai.", "t": {"en": "I worked it out: if I use it for a hundred days, it will pay for itself.", "ru": "Я прикинула: если пользоваться ею сто дней, она окупится."}},
+      {"who": "text", "s": "这是我这个月第一笔支出。", "tok": ["这", "是", "我", "这个", "月", "第一", "笔", "支出。"], "r": "Zhè shì wǒ zhège yuè dì yī bǐ zhīchū.", "t": {"en": "That was my first expense this month.", "ru": "Это была моя первая трата в этом месяце."}}
+    ],
+    "questions": [
+      {"q": {"en": "What did the writer spend the most on?", "ru": "На что автор тратила больше всего?"}, "opts": {"en": ["Rent", "Brand-name clothes", "Discounted things and coffee"], "ru": ["На квартиру", "На брендовую одежду", "На вещи со скидкой и кофе"]}, "a": 2},
+      {"q": {"en": "What is funny about the ending?", "ru": "Что смешного в конце истории?"}, "opts": {"en": ["She again bought something because it was on sale", "She stopped drinking coffee", "She lost her job"], "ru": ["Она снова купила вещь, потому что была скидка", "Она бросила пить кофе", "Она потеряла работу"]}, "a": 0}
+    ]
+  },
+  "sections": [
+    {"key": "u34s1", "words": ["shouru", "zhichu_2", "huaxiao", "feiyong", "shenghuofei", "fangzu", "shuidianfei", "zhangdan", "hua_qian", "cun_qian", "sheng_qian", "zanqian", "jixu_2", "chuxu", "jizhang", "linghuaqian", "licai", "langfei", "jiejian", "qinjian", "shede", "linse", "koumen", "da_shou_da_jiao", "huihuo", "yueguangzu", "sheng_chi_jian_yong", "jing_da_xi_suan", "liang_ru_wei_chu", "ru_bu_fu_chu", "kai_yuan_jie_liu", "yuqi", "buru", "mai_gupiao", "renbuzhu"], "grammar": ["yuqi_buru"]},
+    {"key": "u34s2", "words": ["xianjin", "xinyongka", "fu_pay", "zhifu", "zhuanzhang", "qukuanji", "yue_2", "zonge", "jine", "cunkuan", "lixi", "lilu", "daikuan", "fangdai", "shoufu", "fenqi_fukuan", "zhai", "qian_2", "jieqian", "huanqian_2", "huankuan", "waibi", "huobi", "caiwu", "zidong_xufei", "xiaofei_2", "ge_fu_ge_de", "fentan"], "grammar": []},
+    {"key": "u34s3", "words": ["gouwu", "gouwuche", "qingdan_2", "xiadan", "baoyou", "waimai", "dazhe", "youhui", "youhuiquan", "manjian", "cuxiao", "tejia", "qingcang", "yuanjia", "biaojia", "huiyuanka", "jifen", "fanxian", "tunhuo", "qianggou", "quehuo", "chongdong", "chongdong_xiaofei", "youhuo", "panbi", "xurong", "shechi", "bu_biyao", "ke_you_ke_wu", "ershou", "xianzhi_2"], "grammar": []},
+    {"key": "u34s4", "words": ["xiaofeizhe", "shangjia", "tuixiao", "pinpai", "zhuanmaidian", "zhiliang", "zhengpin", "jiahuo", "shanzhai", "xianjing", "baoxiu", "shouhou", "zhide", "xingjiabi", "huasuan", "shihui", "anggui", "lianjia", "wu_mei_jia_lian", "wu_you_suo_zhi", "yi_fen_qian_yi_fen_huo", "de_bu_chang_shi", "ji_both"], "grammar": ["ji_you"]},
+    {"key": "u34s5", "words": ["jingji", "xiaofei", "jiage", "zhang_rise", "shangzhang", "xiadie", "jiangjia", "bodong", "shangpin", "shechipin", "bixupin", "riyongpin", "pifa", "lingshou", "zhuan", "pei", "kui", "caifu", "caichan", "jijin", "shouyi_2", "huibao_2", "fuyou", "kuanyu", "shoutou_jin", "jingji_tiaojian", "fudan"], "grammar": []}
+  ]
+}

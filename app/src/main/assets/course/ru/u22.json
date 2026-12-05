@@ -1,0 +1,870 @@
+{
+  "id": "u22",
+  "level": "B1",
+  "place": "cafe",
+  "title": {
+    "en": "Feelings and relationships"
+  },
+  "words": [
+    {"id": "chuvstvovat", "w": "чувствовать", "r": "chuvstvovat", "k": "", "g": "", "t": {"en": ["to feel"]}, "pic": ""},
+    {"id": "chuvstvo", "w": "чувство", "r": "chuvstvo", "k": "", "g": "n", "t": {"en": ["feeling", "emotion"]}, "pic": ""},
+    {"id": "schastlivyy", "w": "счастливый", "r": "schastlivyy", "k": "", "g": "", "t": {"en": ["happy", "lucky"]}, "pic": ""},
+    {"id": "grustno", "w": "грустно", "r": "grustno", "k": "", "g": "", "t": {"en": ["sad (it's sad)", "sadly"]}, "pic": ""},
+    {"id": "skuchat", "w": "скучать", "r": "skuchat", "k": "", "g": "", "t": {"en": ["to miss", "to be bored"]}, "pic": ""},
+    {"id": "boyatsya", "w": "бояться", "r": "boyatsya", "k": "", "g": "", "t": {"en": ["to be afraid", "to be scared", "to fear"]}, "pic": "", "f": ["боится", "бойся", "боюсь"]},
+    {"id": "zlitsya", "w": "злиться", "r": "zlitsya", "k": "", "g": "", "t": {"en": ["to be angry", "to be cross"]}, "pic": ""},
+    {"id": "obidetsya", "w": "обидеться", "r": "obidetsya", "k": "", "g": "", "t": {"en": ["to be offended", "to take offence", "to be hurt"]}, "pic": "", "f": ["обижусь"]},
+    {"id": "poznakomitsya", "w": "познакомиться", "r": "poznakomitsya", "k": "", "g": "", "t": {"en": ["to get to know", "to meet (for the first time)"]}, "pic": ""},
+    {"id": "possoritsya", "w": "поссориться", "r": "possoritsya", "k": "", "g": "", "t": {"en": ["to quarrel", "to fall out", "to have a fight"]}, "pic": ""},
+    {"id": "pomiritsya", "w": "помириться", "r": "pomiritsya", "k": "", "g": "", "t": {"en": ["to make up", "to make peace"]}, "pic": ""},
+    {"id": "lyubov", "w": "любовь", "r": "lyubov", "k": "", "g": "f", "t": {"en": ["love"]}, "pic": "heart", "f": ["любви"]},
+    {"id": "druzhba", "w": "дружба", "r": "druzhba", "k": "", "g": "f", "t": {"en": ["friendship"]}, "pic": ""},
+    {"id": "otnosheniya", "w": "отношения", "r": "otnosheniya", "k": "", "g": "pl", "t": {"en": ["relationship", "relations"]}, "pic": ""},
+    {"id": "podruga", "w": "подруга", "r": "podruga", "k": "", "g": "f", "t": {"en": ["friend (female)", "girlfriend (a friend)"]}, "pic": ""},
+    {"id": "paren", "w": "парень", "r": "paren", "k": "", "g": "m", "t": {"en": ["boyfriend", "guy", "young man"]}, "pic": ""},
+    {"id": "devushka", "w": "девушка", "r": "devushka", "k": "", "g": "f", "t": {"en": ["girlfriend", "girl", "young woman"]}, "pic": ""},
+    {"id": "doveryat", "w": "доверять", "r": "doveryat", "k": "", "g": "", "t": {"en": ["to trust"]}, "pic": ""},
+    {"id": "stydno", "w": "стыдно", "r": "stydno", "k": "", "g": "", "t": {"en": ["ashamed", "embarrassed (it's shameful)"]}, "pic": ""},
+    {"id": "drug_druga", "w": "друг друга", "r": "drug druga", "k": "", "g": "", "t": {"en": ["each other", "one another"]}, "pic": ""},
+    {"id": "emotsiya", "w": "эмоция", "r": "emotsiya", "k": "", "g": "f", "t": {"en": ["emotion"]}, "pic": ""},
+    {"id": "radovatsya", "w": "радоваться", "r": "radovatsya", "k": "", "g": "", "t": {"en": ["to be glad", "to rejoice"]}, "pic": "", "f": ["радуюсь"]},
+    {"id": "radost", "w": "радость", "r": "radost", "k": "", "g": "f", "t": {"en": ["joy"]}, "pic": ""},
+    {"id": "gordost", "w": "гордость", "r": "gordost", "k": "", "g": "f", "t": {"en": ["pride"]}, "pic": ""},
+    {"id": "revnovat", "w": "ревновать", "r": "revnovat", "k": "", "g": "", "t": {"en": ["to be jealous"]}, "pic": "", "f": ["ревнует"]},
+    {"id": "revnivyy", "w": "ревнивый", "r": "revnivyy", "k": "", "g": "", "t": {"en": ["jealous"]}, "pic": ""},
+    {"id": "zavidovat", "w": "завидовать", "r": "zavidovat", "k": "", "g": "", "t": {"en": ["to envy", "to be envious"]}, "pic": "", "f": ["завидую"]},
+    {"id": "odinokiy", "w": "одинокий", "r": "odinokiy", "k": "", "g": "", "t": {"en": ["lonely"]}, "pic": "lonely_person"},
+    {"id": "razocharovatsya", "w": "разочароваться", "r": "razocharovatsya", "k": "", "g": "", "t": {"en": ["to be disappointed"]}, "pic": ""},
+    {"id": "razocharovanie", "w": "разочарование", "r": "razocharovanie", "k": "", "g": "n", "t": {"en": ["disappointment"]}, "pic": ""},
+    {"id": "udivlyatsya", "w": "удивляться", "r": "udivlyatsya", "k": "", "g": "", "t": {"en": ["to be surprised"]}, "pic": ""},
+    {"id": "uspokoitsya", "w": "успокоиться", "r": "uspokoitsya", "k": "", "g": "", "t": {"en": ["to calm down"]}, "pic": ""},
+    {"id": "nervnichat", "w": "нервничать", "r": "nervnichat", "k": "", "g": "", "t": {"en": ["to be nervous"]}, "pic": ""},
+    {"id": "razdrazhat", "w": "раздражать", "r": "razdrazhat", "k": "", "g": "", "t": {"en": ["to irritate", "to annoy"]}, "pic": ""},
+    {"id": "besit", "w": "бесить", "r": "besit", "k": "", "g": "", "t": {"en": ["to drive mad (colloq.)", "to really annoy"]}, "pic": ""},
+    {"id": "obizhat", "w": "обижать", "r": "obizhat", "k": "", "g": "", "t": {"en": ["to hurt (someone's feelings)", "to offend"]}, "pic": "to_hurt"},
+    {"id": "prostit", "w": "простить", "r": "prostit", "k": "", "g": "", "t": {"en": ["to forgive"]}, "pic": ""},
+    {"id": "izvinitsya", "w": "извиниться", "r": "izvinitsya", "k": "", "g": "", "t": {"en": ["to apologise"]}, "pic": ""},
+    {"id": "uvazhenie", "w": "уважение", "r": "uvazhenie", "k": "", "g": "n", "t": {"en": ["respect"]}, "pic": ""},
+    {"id": "tsenit", "w": "ценить", "r": "tsenit", "k": "", "g": "", "t": {"en": ["to value", "to appreciate"]}, "pic": "", "f": ["ценю"]},
+    {"id": "zabotitsya", "w": "заботиться", "r": "zabotitsya", "k": "", "g": "", "t": {"en": ["to take care of", "to look after"]}, "pic": ""},
+    {"id": "zabota", "w": "забота", "r": "zabota", "k": "", "g": "f", "t": {"en": ["care"]}, "pic": ""},
+    {"id": "podderzhivat", "w": "поддерживать", "r": "podderzhivat", "k": "", "g": "", "t": {"en": ["to support"]}, "pic": ""},
+    {"id": "ponimanie", "w": "понимание", "r": "ponimanie", "k": "", "g": "n", "t": {"en": ["understanding"]}, "pic": ""},
+    {"id": "doverie", "w": "доверие", "r": "doverie", "k": "", "g": "n", "t": {"en": ["trust"]}, "pic": ""},
+    {"id": "vernyy", "w": "верный", "r": "vernyy", "k": "", "g": "", "t": {"en": ["faithful", "loyal"]}, "pic": ""},
+    {"id": "izmenyat", "w": "изменять", "r": "izmenyat", "k": "", "g": "", "t": {"en": ["to cheat on", "to be unfaithful"]}, "pic": ""},
+    {"id": "predat", "w": "предать", "r": "predat", "k": "", "g": "", "t": {"en": ["to betray"]}, "pic": ""},
+    {"id": "rasstatsya", "w": "расстаться", "r": "rasstatsya", "k": "", "g": "", "t": {"en": ["to break up", "to part"]}, "pic": ""},
+    {"id": "vlyubitsya", "w": "влюбиться", "r": "vlyubitsya", "k": "", "g": "", "t": {"en": ["to fall in love"]}, "pic": ""},
+    {"id": "vlyublyonnyy", "w": "влюблённый", "r": "vlyublyonnyy", "k": "", "g": "", "t": {"en": ["in love"]}, "pic": "heart"},
+    {"id": "svidanie", "w": "свидание", "r": "svidanie", "k": "", "g": "n", "t": {"en": ["date"]}, "pic": ""},
+    {"id": "para", "w": "пара", "r": "para", "k": "", "g": "f", "t": {"en": ["couple", "pair"]}, "pic": ""},
+    {"id": "brak", "w": "брак", "r": "brak", "k": "", "g": "m", "t": {"en": ["marriage"]}, "pic": ""},
+    {"id": "ssora", "w": "ссора", "r": "ssora", "k": "", "g": "f", "t": {"en": ["quarrel", "row"]}, "pic": "quarrel"},
+    {"id": "obshchatsya", "w": "общаться", "r": "obshchatsya", "k": "", "g": "", "t": {"en": ["to communicate", "to keep in touch"]}, "pic": ""},
+    {"id": "obshchenie", "w": "общение", "r": "obshchenie", "k": "", "g": "n", "t": {"en": ["communication", "contact"]}, "pic": ""},
+    {"id": "blizkiy", "w": "близкий", "r": "blizkiy", "k": "", "g": "", "t": {"en": ["close"]}, "pic": "", "f": ["ближе"]},
+    {"id": "znakomyy", "w": "знакомый", "r": "znakomyy", "k": "", "g": "m", "t": {"en": ["acquaintance"]}, "pic": ""},
+    {"id": "chestnyy", "w": "честный", "r": "chestnyy", "k": "", "g": "", "t": {"en": ["honest"]}, "pic": ""},
+    {"id": "iskrenniy", "w": "искренний", "r": "iskrenniy", "k": "", "g": "", "t": {"en": ["sincere"]}, "pic": ""},
+    {"id": "laskovyy", "w": "ласковый", "r": "laskovyy", "k": "", "g": "", "t": {"en": ["affectionate", "gentle"]}, "pic": ""},
+    {"id": "nezhnyy", "w": "нежный", "r": "nezhnyy", "k": "", "g": "", "t": {"en": ["tender", "gentle"]}, "pic": ""},
+    {"id": "terpelivyy", "w": "терпеливый", "r": "terpelivyy", "k": "", "g": "", "t": {"en": ["patient"]}, "pic": "patient"},
+    {"id": "terpenie", "w": "терпение", "r": "terpenie", "k": "", "g": "n", "t": {"en": ["patience"]}, "pic": ""},
+    {"id": "zabotlivyy", "w": "заботливый", "r": "zabotlivyy", "k": "", "g": "", "t": {"en": ["caring", "thoughtful"]}, "pic": ""},
+    {"id": "obshchitelnyy", "w": "общительный", "r": "obshchitelnyy", "k": "", "g": "", "t": {"en": ["sociable", "outgoing"]}, "pic": ""},
+    {"id": "nadyozhnyy", "w": "надёжный", "r": "nadyozhnyy", "k": "", "g": "", "t": {"en": ["reliable", "dependable"]}, "pic": ""},
+    {"id": "obnyat", "w": "обнять", "r": "obnyat", "k": "", "g": "", "t": {"en": ["to hug", "to embrace"]}, "pic": "hug"},
+    {"id": "potselovat", "w": "поцеловать", "r": "potselovat", "k": "", "g": "", "t": {"en": ["to kiss"]}, "pic": "kiss"},
+    {"id": "ispugatsya", "w": "испугаться", "r": "ispugatsya", "k": "", "g": "", "t": {"en": ["to get scared", "to take fright"]}, "pic": ""},
+    {"id": "strakh", "w": "страх", "r": "strakh", "k": "", "g": "m", "t": {"en": ["fear"]}, "pic": ""},
+    {"id": "vina", "w": "вина", "r": "vina", "k": "", "g": "f", "t": {"en": ["guilt", "fault"]}, "pic": ""},
+    {"id": "vinovat", "w": "виноват", "r": "vinovat", "k": "", "g": "", "t": {"en": ["guilty", "to blame"]}, "pic": ""},
+    {"id": "stesnyatsya", "w": "стесняться", "r": "stesnyatsya", "k": "", "g": "", "t": {"en": ["to be shy", "to be embarrassed"]}, "pic": ""},
+    {"id": "perezhivat", "w": "переживать", "r": "perezhivat", "k": "", "g": "", "t": {"en": ["to worry", "to be upset"]}, "pic": ""},
+    {"id": "toskovat", "w": "тосковать", "r": "toskovat", "k": "", "g": "", "t": {"en": ["to long for", "to pine"]}, "pic": ""},
+    {"id": "priznatsya", "w": "признаться", "r": "priznatsya", "k": "", "g": "", "t": {"en": ["to confess", "to admit"]}, "pic": ""},
+    {"id": "sochuvstvovat", "w": "сочувствовать", "r": "sochuvstvovat", "k": "", "g": "", "t": {"en": ["to sympathise"]}, "pic": ""},
+    {"id": "dorozhit", "w": "дорожить", "r": "dorozhit", "k": "", "g": "", "t": {"en": ["to cherish", "to value"]}, "pic": ""},
+    {"id": "polozhitsya", "w": "положиться", "r": "polozhitsya", "k": "", "g": "", "t": {"en": ["to rely on"]}, "pic": ""},
+    {"id": "vzaimnyy", "w": "взаимный", "r": "vzaimnyy", "k": "", "g": "", "t": {"en": ["mutual"]}, "pic": ""},
+    {"id": "vzaimoponimanie", "w": "взаимопонимание", "r": "vzaimoponimanie", "k": "", "g": "n", "t": {"en": ["mutual understanding"]}, "pic": ""},
+    {"id": "nayti_obshchiy_yazyk", "w": "найти общий язык", "r": "nayti obshchiy yazyk", "k": "", "g": "", "t": {"en": ["to find common ground", "to get along"]}, "pic": "", "f": ["нашли"]},
+    {"id": "s_pervogo_vzglyada", "w": "с первого взгляда", "r": "s pervogo vzglyada", "k": "", "g": "", "t": {"en": ["at first sight"]}, "pic": ""},
+    {"id": "mne_vsyo_ravno", "w": "мне всё равно", "r": "mne vsyo ravno", "k": "", "g": "", "t": {"en": ["I don't care", "it's all the same to me"]}, "pic": ""},
+    {"id": "nadoest", "w": "надоесть", "r": "nadoest", "k": "", "g": "", "t": {"en": ["to get fed up", "to bore"]}, "pic": ""},
+    {"id": "ravnodushnyy", "w": "равнодушный", "r": "ravnodushnyy", "k": "", "g": "", "t": {"en": ["indifferent"]}, "pic": ""},
+    {"id": "blagodarnyy", "w": "благодарный", "r": "blagodarnyy", "k": "", "g": "", "t": {"en": ["grateful"]}, "pic": ""},
+    {"id": "blagodarnost", "w": "благодарность", "r": "blagodarnost", "k": "", "g": "f", "t": {"en": ["gratitude"]}, "pic": ""},
+    {"id": "neschastnyy", "w": "несчастный", "r": "neschastnyy", "k": "", "g": "", "t": {"en": ["unhappy", "miserable"]}, "pic": ""},
+    {"id": "serditsya", "w": "сердиться", "r": "serditsya", "k": "", "g": "", "t": {"en": ["to be cross", "to be angry"]}, "pic": ""},
+    {"id": "voskhishchatsya", "w": "восхищаться", "r": "voskhishchatsya", "k": "", "g": "", "t": {"en": ["to admire"]}, "pic": ""},
+    {"id": "v_vostorge", "w": "в восторге", "r": "v vostorge", "k": "", "g": "", "t": {"en": ["thrilled", "delighted"]}, "pic": ""},
+    {"id": "nenavidet", "w": "ненавидеть", "r": "nenavidet", "k": "", "g": "", "t": {"en": ["to hate"]}, "pic": ""},
+    {"id": "egoist", "w": "эгоист", "r": "egoist", "k": "", "g": "m", "t": {"en": ["selfish person", "egoist"]}, "pic": ""},
+    {"id": "porugatsya", "w": "поругаться", "r": "porugatsya", "k": "", "g": "", "t": {"en": ["to have a row", "to fall out"]}, "pic": ""},
+    {"id": "razlyubit", "w": "разлюбить", "r": "razlyubit", "k": "", "g": "", "t": {"en": ["to fall out of love"]}, "pic": ""},
+    {"id": "ranimyy", "w": "ранимый", "r": "ranimyy", "k": "", "g": "", "t": {"en": ["sensitive", "easily hurt"]}, "pic": ""},
+    {"id": "simpatiya", "w": "симпатия", "r": "simpatiya", "k": "", "g": "f", "t": {"en": ["liking", "affection"]}, "pic": ""},
+    {"id": "kompliment", "w": "комплимент", "r": "kompliment", "k": "", "g": "m", "t": {"en": ["compliment"]}, "pic": ""},
+    {"id": "flirtovat", "w": "флиртовать", "r": "flirtovat", "k": "", "g": "", "t": {"en": ["to flirt"]}, "pic": ""},
+    {"id": "razbit_serdtse", "w": "разбить сердце", "r": "razbit serdtse", "k": "", "g": "", "t": {"en": ["to break someone's heart"]}, "pic": ""},
+    {"id": "upryamyy", "w": "упрямый", "r": "upryamyy", "k": "", "g": "", "t": {"en": ["stubborn"]}, "pic": ""},
+    {"id": "zastenchivyy", "w": "застенчивый", "r": "zastenchivyy", "k": "", "g": "", "t": {"en": ["shy"]}, "pic": "shy"},
+    {"id": "obidchivyy", "w": "обидчивый", "r": "obidchivyy", "k": "", "g": "", "t": {"en": ["touchy", "easily offended"]}, "pic": ""},
+    {"id": "gordyy", "w": "гордый", "r": "gordyy", "k": "", "g": "", "t": {"en": ["proud"]}, "pic": ""},
+    {"id": "srazu", "w": "сразу", "r": "srazu", "k": "", "g": "", "t": {"en": ["at once", "straight away"]}, "pic": ""},
+    {"id": "pro", "w": "про", "r": "pro", "k": "", "g": "", "t": {"en": ["about"]}, "pic": ""},
+    {"id": "redko", "w": "редко", "r": "redko", "k": "", "g": "", "t": {"en": ["rarely"]}, "pic": "", "f": ["реже"]},
+    {"id": "ponyatno", "w": "понятно", "r": "ponyatno", "k": "", "g": "", "t": {"en": ["clear", "I see"]}, "pic": "", "f": ["понятен", "понятнее"]},
+    {"id": "nazad", "w": "назад", "r": "nazad", "k": "", "g": "", "t": {"en": ["ago", "back"]}, "pic": ""},
+    {"id": "opyat", "w": "опять", "r": "opyat", "k": "", "g": "", "t": {"en": ["again"]}, "pic": ""},
+    {"id": "videtsya", "w": "видеться", "r": "videtsya", "k": "", "g": "", "t": {"en": ["to see each other"]}, "pic": "", "f": ["видимся"]},
+    {"id": "zasluzhit", "w": "заслужить", "r": "zasluzhit", "k": "", "g": "", "t": {"en": ["to deserve", "to earn"]}, "pic": "", "f": ["заслужила"]},
+    {"id": "podderzhka", "w": "поддержка", "r": "podderzhka", "k": "", "g": "f", "t": {"en": ["support"]}, "pic": "", "f": ["поддержку"]},
+    {"id": "sporit", "w": "спорить", "r": "sporit", "k": "", "g": "", "t": {"en": ["to argue", "to debate"]}, "pic": "", "f": ["спорим"]},
+    {"id": "miritsya", "w": "мириться", "r": "miritsya", "k": "", "g": "", "t": {"en": ["to make up (after a quarrel)"]}, "pic": "", "f": ["миримся"]},
+    {"id": "podvesti", "w": "подвести", "r": "podvesti", "k": "", "g": "", "t": {"en": ["to let down"]}, "pic": "", "f": ["подведу"]},
+    {"id": "grubyy", "w": "грубый", "r": "grubyy", "k": "", "g": "", "t": {"en": ["rude", "rough"]}, "pic": "", "f": ["грубо"]},
+    {"id": "razgovarivat", "w": "разговаривать", "r": "razgovarivat", "k": "", "g": "", "t": {"en": ["to talk", "to speak"]}, "pic": "", "f": ["разговаривал", "разговаривать", "разговариваю"]},
+    {"id": "stroitsya", "w": "строиться", "r": "stroitsya", "k": "", "g": "", "t": {"en": ["to be built"]}, "pic": "", "f": ["строятся"]},
+    {"id": "chuzhoy", "w": "чужой", "r": "chuzhoy", "k": "", "g": "", "t": {"en": ["someone else's", "strange"]}, "pic": "", "f": ["чужому"]},
+    {"id": "zhalovatsya", "w": "жаловаться", "r": "zhalovatsya", "k": "", "g": "", "t": {"en": ["to complain"]}, "pic": ""},
+    {"id": "odinochestvo", "w": "одиночество", "r": "odinochestvo", "k": "", "g": "n", "t": {"en": ["loneliness", "solitude"]}, "pic": ""},
+    {"id": "stanovitsya", "w": "становиться", "r": "stanovitsya", "k": "", "g": "", "t": {"en": ["to become", "to get"]}, "pic": "", "f": ["становится", "становятся"]}
+  ],
+  "grammar": [
+    {
+      "id": "reciprocal_sya",
+      "title": {
+        "en": "Each other: познакомиться, поссориться"
+      },
+      "note": {
+        "en": "Many verbs about relationships end in -ся, and here -ся means «each other»: «Мы познакомились в кафе» – we met in a café. Others like it: встретиться (to meet), поссориться (to fall out), помириться (to make up), видеться (to see each other). The other person comes after «с» plus the instrumental: «Я поссорился с братом» – I fell out with my brother. With verbs that have no -ся, say «друг друга»: «Они любят друг друга» – they love each other. Only the second word changes: звонить друг другу, думать друг о друге."
+      },
+      "table": [
+        [
+          "познакомиться",
+          "Мы познакомились.",
+          "Я познакомился с Олей."
+        ],
+        [
+          "поссориться",
+          "Мы поссорились.",
+          "Она поссорилась с братом."
+        ],
+        [
+          "помириться",
+          "Мы помирились.",
+          "Он помирился с другом."
+        ],
+        [
+          "любить",
+          "Они любят друг друга.",
+          "Они звонят друг другу."
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Мы познакомились пять лет назад в кафе.",
+          "t": {
+            "en": "We met five years ago in a café."
+          }
+        },
+        {
+          "s": "Вчера я поссорилась с подругой.",
+          "t": {
+            "en": "Yesterday I fell out with my friend."
+          }
+        },
+        {
+          "s": "Они давно знают друг друга.",
+          "t": {
+            "en": "They've known each other for a long time."
+          }
+        },
+        {
+          "s": "Не волнуйся, мы уже помирились.",
+          "t": {
+            "en": "Don't worry, we've already made up."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Где вы ___?",
+          "a": "познакомились",
+          "opts": [
+            "познакомились",
+            "познакомили",
+            "познакомиться"
+          ],
+          "t": {
+            "en": "Where did you meet?"
+          },
+          "why": {
+            "en": "meet each other → -ся: познакомились"
+          }
+        },
+        {
+          "s": "Я поссорился ___ братом.",
+          "a": "с",
+          "opts": [
+            "с",
+            "и",
+            "на"
+          ],
+          "t": {
+            "en": "I fell out with my brother."
+          },
+          "why": {
+            "en": "with someone → с + instrumental"
+          }
+        },
+        {
+          "s": "Маша и Петя любят ___.",
+          "a": "друг друга",
+          "opts": [
+            "друг друга",
+            "друга",
+            "друзья"
+          ],
+          "t": {
+            "en": "Masha and Petya love each other."
+          },
+          "why": {
+            "en": "each other = друг друга"
+          }
+        },
+        {
+          "s": "Мы поссорились, но потом ___.",
+          "a": "помирились",
+          "opts": [
+            "помирились",
+            "помирили",
+            "помириться"
+          ],
+          "t": {
+            "en": "We had a fight, but then we made up."
+          },
+          "why": {
+            "en": "made up (with each other) → помирились"
+          }
+        },
+        {
+          "s": "Они часто звонят друг ___.",
+          "a": "другу",
+          "opts": [
+            "друг",
+            "друга",
+            "другу"
+          ],
+          "t": {
+            "en": "They often call each other."
+          },
+          "why": {
+            "en": "звонить кому? → друг другу (dative)"
+          }
+        },
+        {
+          "s": "Я хочу познакомиться с ___ подругой.",
+          "a": "твоей",
+          "opts": [
+            "твоей",
+            "твоя",
+            "твою"
+          ],
+          "t": {
+            "en": "I want to meet your friend."
+          },
+          "why": {
+            "en": "с + instrumental: твоей подругой"
+          }
+        },
+        {
+          "s": "Давай ___ завтра у кафе.",
+          "a": "встретимся",
+          "opts": [
+            "встретимся",
+            "встретим",
+            "встречаем"
+          ],
+          "t": {
+            "en": "Let's meet outside the café tomorrow."
+          },
+          "why": {
+            "en": "meet each other → встретимся (-ся)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dative_state",
+      "title": {
+        "en": "I'm sad, I'm ashamed: мне грустно"
+      },
+      "note": {
+        "en": "Many feelings are said with the person in the dative plus a word ending in -о: «Мне грустно» – I'm sad, «Ему стыдно» – he's ashamed, «Нам скучно» – we're bored, «Тебе не холодно?». There's no subject and no «am». In the past add «было», in the future «будет»: «Мне было грустно», «Нам будет весело». Names go into the dative too: Маше грустно, Олегу стыдно. «Жаль» works the same way: «Мне жаль» – I'm sorry. «Скучать» (to miss) takes по + dative: «Я скучаю по тебе», «скучаю по маме»."
+      },
+      "table": [
+        [
+          "Мне грустно.",
+          "Мне было грустно.",
+          "Мне будет грустно."
+        ],
+        [
+          "Ему стыдно.",
+          "Ему было стыдно.",
+          "Ему будет стыдно."
+        ],
+        [
+          "Нам скучно.",
+          "Нам было скучно.",
+          "Нам будет скучно."
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Мне грустно без тебя.",
+          "t": {
+            "en": "I feel sad without you."
+          }
+        },
+        {
+          "s": "Ей было стыдно, и она извинилась.",
+          "t": {
+            "en": "She felt ashamed and apologised."
+          }
+        },
+        {
+          "s": "Брату скучно дома одному.",
+          "t": {
+            "en": "My brother is bored at home on his own."
+          }
+        },
+        {
+          "s": "Мне очень жаль, что так получилось.",
+          "t": {
+            "en": "I'm really sorry it turned out like this."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "___ грустно, когда идёт дождь.",
+          "a": "Мне",
+          "opts": [
+            "Мне",
+            "Я",
+            "Меня"
+          ],
+          "t": {
+            "en": "I feel sad when it rains."
+          },
+          "why": {
+            "en": "feelings in -о → the dative: мне"
+          }
+        },
+        {
+          "s": "Вчера ему ___ стыдно.",
+          "a": "было",
+          "opts": [
+            "было",
+            "был",
+            "была"
+          ],
+          "t": {
+            "en": "Yesterday he felt ashamed."
+          },
+          "why": {
+            "en": "past → было (it never changes)"
+          }
+        },
+        {
+          "s": "___ скучно на этой вечеринке.",
+          "a": "Нам",
+          "opts": [
+            "Нам",
+            "Мы",
+            "Нас"
+          ],
+          "t": {
+            "en": "We're bored at this party."
+          },
+          "why": {
+            "en": "мы → нам"
+          }
+        },
+        {
+          "s": "___ грустно, она скучает по маме.",
+          "a": "Маше",
+          "opts": [
+            "Маше",
+            "Маша",
+            "Машу"
+          ],
+          "t": {
+            "en": "Masha is sad – she misses her mum."
+          },
+          "why": {
+            "en": "Маша → dative Маше"
+          }
+        },
+        {
+          "s": "Я очень скучаю по ___.",
+          "a": "тебе",
+          "opts": [
+            "тебе",
+            "тебя",
+            "ты"
+          ],
+          "t": {
+            "en": "I miss you so much."
+          },
+          "why": {
+            "en": "скучать по + dative: по тебе"
+          }
+        },
+        {
+          "s": "Завтра нам ___ весело!",
+          "a": "будет",
+          "opts": [
+            "будет",
+            "было",
+            "будем"
+          ],
+          "t": {
+            "en": "We'll have fun tomorrow!"
+          },
+          "why": {
+            "en": "future → будет"
+          }
+        },
+        {
+          "s": "Тебе не ___? Возьми мой свитер.",
+          "a": "холодно",
+          "opts": [
+            "холодно",
+            "холодный",
+            "холод"
+          ],
+          "t": {
+            "en": "Aren't you cold? Take my sweater."
+          },
+          "why": {
+            "en": "a state → the -о form: холодно"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Мы познакомились три года назад в этом кафе.",
+      "tok": [],
+      "r": "My poznakomilis tri goda nazad v etom kafe.",
+      "alt": [],
+      "t": {
+        "en": [
+          "We met three years ago in this café."
+        ]
+      }
+    },
+    {
+      "s": "Как ты себя чувствуешь после вчерашнего?",
+      "tok": [],
+      "r": "Kak ty sebya chuvstvuesh posle vcherashnego?",
+      "alt": [],
+      "t": {
+        "en": [
+          "How are you feeling after yesterday?"
+        ]
+      }
+    },
+    {
+      "s": "Мне немного грустно, я скучаю по дому.",
+      "tok": [],
+      "r": "Mne nemnogo grustno, ya skuchayu po domu.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm a bit sad – I miss home.",
+          "I feel a little sad, I'm homesick."
+        ]
+      }
+    },
+    {
+      "s": "Не волнуйся, всё будет хорошо, я обещаю.",
+      "tok": [],
+      "r": "Ne volnuysya, vsyo budet khorosho, ya obeshchayu.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Don't worry, everything will be fine, I promise."
+        ]
+      }
+    },
+    {
+      "s": "Я поссорился с лучшим другом и не знаю, что делать.",
+      "tok": [],
+      "r": "Ya possorilsya s luchshim drugom i ne znayu, chto delat.",
+      "alt": [
+        "Я поссорилась с лучшей подругой и не знаю, что делать."
+      ],
+      "t": {
+        "en": [
+          "I fell out with my best friend and don't know what to do."
+        ]
+      }
+    },
+    {
+      "s": "Позвони ему первой, и вы обязательно помиритесь.",
+      "tok": [],
+      "r": "Pozvoni emu pervoy, i vy obyazatelno pomirites.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Call him first, and you'll definitely make up."
+        ]
+      }
+    },
+    {
+      "s": "Она обиделась, потому что я забыл про её день рождения.",
+      "tok": [],
+      "r": "Ona obidelas, potomu chto ya zabyl pro eyo den rozhdeniya.",
+      "alt": [
+        "Она обиделась, потому что я забыла про её день рождения."
+      ],
+      "t": {
+        "en": [
+          "She was hurt because I forgot her birthday.",
+          "She took offence because I forgot her birthday."
+        ]
+      }
+    },
+    {
+      "s": "Мне очень стыдно, извини меня, пожалуйста.",
+      "tok": [],
+      "r": "Mne ochen stydno, izvini menya, pozhaluysta.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm really ashamed – please forgive me.",
+          "I'm so embarrassed, I'm sorry."
+        ]
+      }
+    },
+    {
+      "s": "Они любят друг друга уже десять лет.",
+      "tok": [],
+      "r": "Oni lyubyat drug druga uzhe desyat let.",
+      "alt": [],
+      "t": {
+        "en": [
+          "They've loved each other for ten years now."
+        ]
+      }
+    },
+    {
+      "s": "Я тебе доверяю, ты мой самый близкий друг.",
+      "tok": [],
+      "r": "Ya tebe doveryayu, ty moy samyy blizkiy drug.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I trust you – you're my closest friend."
+        ]
+      }
+    },
+    {
+      "s": "Для меня дружба важнее, чем деньги.",
+      "tok": [],
+      "r": "Dlya menya druzhba vazhnee, chem dengi.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Friendship matters more to me than money."
+        ]
+      }
+    },
+    {
+      "s": "Скажи честно, у тебя есть девушка?",
+      "tok": [],
+      "r": "Skazhi chestno, u tebya est devushka?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Be honest – have you got a girlfriend?",
+          "Tell me honestly, do you have a girlfriend?"
+        ]
+      }
+    },
+    {
+      "s": "Её парень работает поваром в ресторане.",
+      "tok": [],
+      "r": "Eyo paren rabotaet povarom v restorane.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Her boyfriend works as a chef in a restaurant."
+        ]
+      }
+    },
+    {
+      "s": "Не злись на меня, пожалуйста, я не хотел.",
+      "tok": [],
+      "r": "Ne zlis na menya, pozhaluysta, ya ne khotel.",
+      "alt": [
+        "Не злись на меня, пожалуйста, я не хотела."
+      ],
+      "t": {
+        "en": [
+          "Please don't be angry with me – I didn't mean to."
+        ]
+      }
+    },
+    {
+      "s": "Я боюсь, что она больше не позвонит.",
+      "tok": [],
+      "r": "Ya boyus, chto ona bolshe ne pozvonit.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm afraid she won't call again.",
+          "I'm scared she won't ring any more."
+        ]
+      }
+    },
+    {
+      "s": "Жаль, что мы так редко видимся.",
+      "tok": [],
+      "r": "Zhal, chto my tak redko vidimsya.",
+      "alt": [],
+      "t": {
+        "en": [
+          "It's a pity we see each other so rarely.",
+          "Shame we hardly ever see each other."
+        ]
+      }
+    },
+    {
+      "s": "С тобой мне никогда не бывает скучно.",
+      "tok": [],
+      "r": "S toboy mne nikogda ne byvaet skuchno.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm never bored with you.",
+          "I never get bored when I'm with you."
+        ]
+      }
+    },
+    {"s": "Я так рада за тебя, ты это заслужила!", "tok": [], "r": "Ya tak rada za tebya, ty eto zasluzhila!", "alt": ["Я так рад за тебя, ты это заслужил!"], "t": {"en": ["I'm so happy for you, you deserved it!"]}},
+    {"s": "Мы расстались, но остались хорошими друзьями.", "tok": [], "r": "My rasstalis, no ostalis khoroshimi druzyami.", "alt": [], "t": {"en": ["We broke up but stayed good friends."]}},
+    {"s": "Они влюбились друг в друга с первого взгляда.", "tok": [], "r": "Oni vlyubilis drug v druga s pervogo vzglyada.", "alt": [], "t": {"en": ["They fell in love with each other at first sight."]}},
+    {"s": "Прости меня, я не хотел тебя обидеть.", "tok": [], "r": "Prosti menya, ya ne khotel tebya obidet.", "alt": ["Прости меня, я не хотела тебя обидеть."], "t": {"en": ["I'm sorry, I didn't mean to hurt you.", "Forgive me, I didn't mean to offend you."]}},
+    {"s": "Мне всё равно, что о нас думают другие.", "tok": [], "r": "Mne vsyo ravno, chto o nas dumayut drugie.", "alt": [], "t": {"en": ["I don't care what other people think of us."]}},
+    {"s": "С ним легко общаться, он очень открытый человек.", "tok": [], "r": "S nim legko obshchatsya, on ochen otkrytyy chelovek.", "alt": [], "t": {"en": ["He's easy to talk to – he's a very open person."]}},
+    {"s": "Она ревнует его ко всем подругам.", "tok": [], "r": "Ona revnuet ego ko vsem podrugam.", "alt": [], "t": {"en": ["She's jealous of him with all her friends.", "She gets jealous whenever he's around any of her friends."]}},
+    {"s": "Не нервничай, всё пройдёт хорошо.", "tok": [], "r": "Ne nervnichay, vsyo proydyot khorosho.", "alt": [], "t": {"en": ["Don't be nervous, it'll all go well."]}},
+    {"s": "Меня ужасно раздражает, когда люди опаздывают.", "tok": [], "r": "Menya uzhasno razdrazhaet, kogda lyudi opazdyvayut.", "alt": [], "t": {"en": ["It really annoys me when people are late."]}},
+    {"s": "Я очень ценю твою поддержку.", "tok": [], "r": "Ya ochen tsenyu tvoyu podderzhku.", "alt": [], "t": {"en": ["I really appreciate your support."]}},
+    {"s": "Мы с сестрой часто спорим, но быстро миримся.", "tok": [], "r": "My s sestroy chasto sporim, no bystro mirimsya.", "alt": [], "t": {"en": ["My sister and I often argue, but we make up quickly."]}},
+    {"s": "После переезда я долго тосковал по старым друзьям.", "tok": [], "r": "Posle pereezda ya dolgo toskoval po starym druzyam.", "alt": ["После переезда я долго тосковала по старым друзьям."], "t": {"en": ["After the move I missed my old friends for a long time."]}},
+    {"s": "Он признался ей в любви на первом свидании.", "tok": [], "r": "On priznalsya ey v lyubvi na pervom svidanii.", "alt": [], "t": {"en": ["He told her he loved her on their first date.", "He declared his love on their first date."]}},
+    {"s": "Ты можешь на меня положиться, я тебя не подведу.", "tok": [], "r": "Ty mozhesh na menya polozhitsya, ya tebya ne podvedu.", "alt": [], "t": {"en": ["You can rely on me – I won't let you down."]}},
+    {"s": "Мне стыдно, что я так грубо с тобой разговаривал.", "tok": [], "r": "Mne stydno, chto ya tak grubo s toboy razgovarival.", "alt": ["Мне стыдно, что я так грубо с тобой разговаривала."], "t": {"en": ["I'm ashamed that I spoke to you so rudely."]}},
+    {"s": "Мы сразу нашли общий язык.", "tok": [], "r": "My srazu nashli obshchiy yazyk.", "alt": [], "t": {"en": ["We hit it off straight away.", "We found common ground at once."]}},
+    {"s": "Хорошие отношения строятся на доверии и уважении.", "tok": [], "r": "Khoroshie otnosheniya stroyatsya na doverii i uvazhenii.", "alt": [], "t": {"en": ["Good relationships are built on trust and respect."]}},
+    {"s": "Я не завидую чужому успеху, я радуюсь за друзей.", "tok": [], "r": "Ya ne zaviduyu chuzhomu uspekhu, ya raduyus za druzey.", "alt": [], "t": {"en": ["I don't envy other people's success – I'm happy for my friends."]}},
+    {"s": "Тебе не надоело всё время жаловаться?", "tok": [], "r": "Tebe ne nadoelo vsyo vremya zhalovatsya?", "alt": [], "t": {"en": ["Aren't you tired of complaining all the time?", "Aren't you fed up with complaining all the time?"]}},
+    {"s": "Она очень ранимая, с ней нужно говорить мягко.", "tok": [], "r": "Ona ochen ranimaya, s ney nuzhno govorit myagko.", "alt": [], "t": {"en": ["She's very sensitive – you have to talk to her gently."]}},
+    {"s": "В большом городе тоже можно чувствовать одиночество.", "tok": [], "r": "V bolshom gorode tozhe mozhno chuvstvovat odinochestvo.", "alt": [], "t": {"en": ["You can feel lonely in a big city too."]}},
+    {"s": "Я был в восторге от этого вечера.", "tok": [], "r": "Ya byl v vostorge ot etogo vechera.", "alt": ["Я была в восторге от этого вечера."], "t": {"en": ["I was thrilled with that evening.", "I loved that evening."]}},
+    {"s": "Кто виноват в вашей ссоре?", "tok": [], "r": "Kto vinovat v vashey ssore?", "alt": [], "t": {"en": ["Who's to blame for your quarrel?", "Whose fault was your row?"]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "A talk over coffee"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "Лена, привет! Ты какая-то грустная. Что случилось?",
+        "tok": [],
+        "r": "Lena, privet! Ty kakaya-to grustnaya. Chto sluchilos?",
+        "t": {
+          "en": "Lena, hi! You look a bit down. What's happened?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Привет. Я поссорилась с Димой.",
+        "tok": [],
+        "r": "Privet. Ya possorilas s Dimoy.",
+        "t": {
+          "en": "Hi. I've had a fight with Dima."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Ой… А из-за чего?",
+        "tok": [],
+        "r": "Oy… A iz-za chego?",
+        "t": {
+          "en": "Oh… What about?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Он опять забыл, что мы договорились встретиться.",
+        "tok": [],
+        "r": "On opyat zabyl, chto my dogovorilis vstretitsya.",
+        "t": {
+          "en": "He forgot again that we'd agreed to meet."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Понятно. Ты на него очень обиделась?",
+        "tok": [],
+        "r": "Ponyatno. Ty na nego ochen obidelas?",
+        "t": {
+          "en": "I see. Are you very hurt?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Да. Я ждала его в кафе целый час!",
+        "tok": [],
+        "r": "Da. Ya zhdala ego v kafe tselyy chas!",
+        "t": {
+          "en": "Yes. I waited for him in the café for a whole hour!"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "А он извинился?",
+        "tok": [],
+        "r": "A on izvinilsya?",
+        "t": {
+          "en": "And did he apologise?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Звонил три раза, но я не ответила.",
+        "tok": [],
+        "r": "Zvonil tri raza, no ya ne otvetila.",
+        "t": {
+          "en": "He called three times, but I didn't answer."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Мне кажется, тебе стоит с ним поговорить.",
+        "tok": [],
+        "r": "Mne kazhetsya, tebe stoit s nim pogovorit.",
+        "t": {
+          "en": "I think you should talk to him."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Наверное, так и сделаю. Я по нему уже скучаю.",
+        "tok": [],
+        "r": "Navernoe, tak i sdelayu. Ya po nemu uzhe skuchayu.",
+        "t": {
+          "en": "I suppose I will. I already miss him."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Вот видишь! Позвони ему, и вы помиритесь.",
+        "tok": [],
+        "r": "Vot vidish! Pozvoni emu, i vy pomirites.",
+        "t": {
+          "en": "There you go! Call him and you'll make up."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Спасибо. С тобой мне всегда становится легче.",
+        "tok": [],
+        "r": "Spasibo. S toboy mne vsegda stanovitsya legche.",
+        "t": {
+          "en": "Thanks. I always feel better after talking to you."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Why is Lena sad?"
+        },
+        "opts": {
+          "en": [
+            "she fell out with Dima",
+            "she lost her job",
+            "she's ill"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "How long did Lena wait in the café?"
+        },
+        "opts": {
+          "en": [
+            "ten minutes",
+            "a whole hour",
+            "three hours"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "What does the pet advise?"
+        },
+        "opts": {
+          "en": [
+            "to forget Dima",
+            "to talk to Dima",
+            "to wait for a letter"
+          ]
+        },
+        "a": 1
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Ten years of silence"},
+    "lines": [
+      {"who": "text", "s": "Борис и Пётр были друзьями с детства.", "tok": [], "r": "Boris i Pyotr byli druzyami s detstva.", "t": {"en": "Boris and Pyotr had been friends since childhood."}},
+      {"who": "text", "s": "Они жили на одной улице, вместе ходили на рыбалку и всегда доверяли друг другу.", "tok": [], "r": "Oni zhili na odnoy ulitse, vmeste khodili na rybalku i vsegda doveryali drug drugu.", "t": {"en": "They lived on the same street, went fishing together and always trusted each other."}},
+      {"who": "text", "s": "Но десять лет назад они поругались.", "tok": [], "r": "No desyat let nazad oni porugalis.", "t": {"en": "But ten years ago they fell out."}},
+      {"who": "text", "s": "С тех пор они не разговаривали: если Борис видел Петра на улице, он сразу уходил домой.", "tok": [], "r": "S tekh por oni ne razgovarivali: esli Boris videl Petra na ulitse, on srazu ukhodil domoy.", "t": {"en": "Since then they hadn't spoken: if Boris saw Pyotr in the street, he went straight home."}},
+      {"who": "text", "s": "Им было грустно, но никто не хотел первым извиниться.", "tok": [], "r": "Im bylo grustno, no nikto ne khotel pervym izvinitsya.", "t": {"en": "They were both sad, but neither wanted to be the first to apologise."}},
+      {"who": "text", "s": "Прошлой весной Борис заболел.", "tok": [], "r": "Proshloy vesnoy Boris zabolel.", "t": {"en": "Last spring Boris fell ill."}},
+      {"who": "text", "s": "Пётр узнал об этом и целую неделю носил ему суп и лекарства.", "tok": [], "r": "Pyotr uznal ob etom i tseluyu nedelyu nosil emu sup i lekarstva.", "t": {"en": "Pyotr found out and brought him soup and medicine for a whole week."}},
+      {"who": "text", "s": "Вечером они сидели на кухне с чашкой чая и вспоминали молодость.", "tok": [], "r": "Vecherom oni sideli na kukhne s chashkoy chaya i vspominali molodost.", "t": {"en": "In the evening they sat in the kitchen over a cup of tea and remembered their youth."}},
+      {"who": "text", "s": "– Слушай, а из-за чего мы тогда поссорились? – сказал Борис.", "tok": [], "r": "– Slushay, a iz-za chego my togda possorilis? – skazal Boris.", "t": {"en": "\"Listen, what did we fall out over back then?\" said Boris."}},
+      {"who": "text", "s": "Пётр долго думал. – Не помню. А ты?", "tok": [], "r": "Pyotr dolgo dumal. – Ne pomnyu. A ty?", "t": {"en": "Pyotr thought for a long time. \"I don't remember. Do you?\""}},
+      {"who": "text", "s": "– Я тоже. Десять лет – и ни одного слова! А почему – не помню.", "tok": [], "r": "– Ya tozhe. Desyat let – i ni odnogo slova! A pochemu – ne pomnyu.", "t": {"en": "\"Me neither. Ten years without a single word! And I don't remember why.\""}},
+      {"who": "text", "s": "Сейчас каждую субботу они вместе на рыбалке – как в детстве.", "tok": [], "r": "Seychas kazhduyu subbotu oni vmeste na rybalke – kak v detstve.", "t": {"en": "Now every Saturday they go fishing together – just like when they were boys."}}
+    ],
+    "questions": [
+      {"q": {"en": "Why did Boris and Pyotr fall out?"}, "opts": {"en": ["Because of a dog", "Neither of them remembers", "Because of money"]}, "a": 1},
+      {"q": {"en": "What did Pyotr do when Boris fell ill?"}, "opts": {"en": ["He phoned him once", "He brought him soup and medicine", "Nothing"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u22s1", "words": ["chuvstvovat", "chuvstvo", "emotsiya", "schastlivyy", "neschastnyy", "radovatsya", "radost", "v_vostorge", "grustno", "skuchat", "toskovat", "boyatsya", "ispugatsya", "strakh", "perezhivat", "nervnichat", "uspokoitsya", "udivlyatsya", "stydno", "razocharovatsya", "razocharovanie", "mne_vsyo_ravno", "nadoest", "pro", "redko", "ponyatno", "nazad", "opyat", "videtsya", "zasluzhit", "podderzhka", "chuzhoy", "zhalovatsya", "odinochestvo"], "grammar": ["dative_state"]},
+    {"key": "u22s2", "words": ["druzhba", "podruga", "drug_druga", "znakomyy", "blizkiy", "obshchatsya", "obshchenie", "nayti_obshchiy_yazyk", "doveryat", "doverie", "polozhitsya", "podderzhivat", "zabotitsya", "zabota", "ponimanie", "vzaimoponimanie", "vzaimnyy", "uvazhenie", "tsenit", "dorozhit", "sochuvstvovat", "blagodarnyy", "blagodarnost", "predat", "srazu", "podvesti"], "grammar": []},
+    {"key": "u22s3", "words": ["lyubov", "poznakomitsya", "otnosheniya", "paren", "devushka", "svidanie", "simpatiya", "kompliment", "flirtovat", "vlyubitsya", "vlyublyonnyy", "s_pervogo_vzglyada", "obnyat", "potselovat", "para", "brak", "revnovat", "revnivyy", "izmenyat", "razlyubit", "rasstatsya", "razbit_serdtse", "priznatsya", "sporit", "miritsya", "grubyy", "razgovarivat", "stroitsya", "stanovitsya"], "grammar": []},
+    {"key": "u22s4", "words": ["ssora", "possoritsya", "porugatsya", "zlitsya", "serditsya", "razdrazhat", "besit", "obizhat", "obidetsya", "nenavidet", "vina", "vinovat", "izvinitsya", "prostit", "pomiritsya"], "grammar": ["reciprocal_sya"]},
+    {"key": "u22s5", "words": ["chestnyy", "iskrenniy", "vernyy", "nadyozhnyy", "laskovyy", "nezhnyy", "zabotlivyy", "terpelivyy", "terpenie", "obshchitelnyy", "odinokiy", "ravnodushnyy", "egoist", "upryamyy", "zastenchivyy", "stesnyatsya", "ranimyy", "obidchivyy", "gordyy", "gordost", "zavidovat", "voskhishchatsya"], "grammar": []}
+  ]
+}

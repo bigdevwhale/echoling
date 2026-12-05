@@ -1,0 +1,980 @@
+{
+  "id": "u22",
+  "level": "B1",
+  "place": "cafe",
+  "title": {
+    "en": "Feelings and relationships",
+    "ru": "Чувства и отношения"
+  },
+  "words": [
+    {"id": "felice", "w": "felice", "r": "", "k": "", "g": "", "t": {"en": ["happy"], "ru": ["счастливый"]}, "pic": "happy"},
+    {"id": "contento", "w": "contento", "r": "", "k": "", "g": "", "t": {"en": ["glad", "pleased"], "ru": ["довольный", "рад"]}, "pic": ""},
+    {"id": "triste", "w": "triste", "r": "", "k": "", "g": "", "t": {"en": ["sad"], "ru": ["грустный"]}, "pic": "sad_face"},
+    {"id": "arrabbiato", "w": "arrabbiato", "r": "", "k": "", "g": "", "t": {"en": ["angry"], "ru": ["сердитый", "злой"]}, "pic": "angry"},
+    {"id": "preoccupato", "w": "preoccupato", "r": "", "k": "", "g": "", "t": {"en": ["worried"], "ru": ["обеспокоенный", "встревоженный"]}, "pic": ""},
+    {"id": "deluso", "w": "deluso", "r": "", "k": "", "g": "", "t": {"en": ["disappointed"], "ru": ["разочарованный"]}, "pic": ""},
+    {"id": "geloso", "w": "geloso", "r": "", "k": "", "g": "", "t": {"en": ["jealous"], "ru": ["ревнивый"]}, "pic": ""},
+    {"id": "sentimento", "w": "il sentimento", "r": "", "k": "", "g": "m", "t": {"en": ["feeling"], "ru": ["чувство"]}, "pic": ""},
+    {"id": "amore", "w": "l'amore", "r": "", "k": "", "g": "m", "t": {"en": ["love"], "ru": ["любовь"]}, "pic": ""},
+    {"id": "amicizia", "w": "l'amicizia", "r": "", "k": "", "g": "f", "t": {"en": ["friendship"], "ru": ["дружба"]}, "pic": ""},
+    {"id": "rapporto", "w": "il rapporto", "r": "", "k": "", "g": "m", "t": {"en": ["relationship"], "ru": ["отношения"]}, "pic": ""},
+    {"id": "ragazza", "w": "la ragazza", "r": "", "k": "", "g": "f", "t": {"en": ["girlfriend", "girl", "young woman"], "ru": ["девушка"]}, "pic": "girl"},
+    {"id": "coppia", "w": "la coppia", "r": "", "k": "", "g": "f", "t": {"en": ["couple"], "ru": ["пара"]}, "pic": ""},
+    {"id": "paura", "w": "la paura", "r": "", "k": "", "g": "f", "t": {"en": ["fear"], "ru": ["страх"]}, "pic": ""},
+    {"id": "fidarsi", "w": "fidarsi", "r": "", "k": "", "g": "", "t": {"en": ["to trust"], "ru": ["доверять"]}, "pic": "", "f": ["fido"]},
+    {"id": "innamorarsi", "w": "innamorarsi", "r": "", "k": "", "g": "", "t": {"en": ["to fall in love"], "ru": ["влюбляться"]}, "pic": ""},
+    {"id": "lasciarsi", "w": "lasciarsi", "r": "", "k": "", "g": "", "t": {"en": ["to break up", "to split up"], "ru": ["расставаться", "расходиться"]}, "pic": ""},
+    {"id": "litigare", "w": "litigare", "r": "", "k": "", "g": "", "t": {"en": ["to argue", "to quarrel"], "ru": ["ссориться"]}, "pic": "argue"},
+    {"id": "sentirsi", "w": "sentirsi", "r": "", "k": "", "g": "", "t": {"en": ["to feel"], "ru": ["чувствовать себя"]}, "pic": ""},
+    {"id": "abbracciare", "w": "abbracciare", "r": "", "k": "", "g": "", "t": {"en": ["to hug"], "ru": ["обнимать"]}, "pic": "hug"},
+    {"id": "gioia", "w": "la gioia", "r": "", "k": "", "g": "f", "t": {"en": ["joy"], "ru": ["радость"]}, "pic": ""},
+    {"id": "tristezza", "w": "la tristezza", "r": "", "k": "", "g": "f", "t": {"en": ["sadness"], "ru": ["грусть", "печаль"]}, "pic": ""},
+    {"id": "rabbia", "w": "la rabbia", "r": "", "k": "", "g": "f", "t": {"en": ["anger"], "ru": ["злость", "гнев"]}, "pic": ""},
+    {"id": "gelosia", "w": "la gelosia", "r": "", "k": "", "g": "f", "t": {"en": ["jealousy"], "ru": ["ревность"]}, "pic": ""},
+    {"id": "invidia", "w": "l'invidia", "r": "", "k": "", "g": "f", "t": {"en": ["envy"], "ru": ["зависть"]}, "pic": ""},
+    {"id": "delusione", "w": "la delusione", "r": "", "k": "", "g": "f", "t": {"en": ["disappointment"], "ru": ["разочарование"]}, "pic": ""},
+    {"id": "imbarazzo", "w": "l'imbarazzo", "r": "", "k": "", "g": "m", "t": {"en": ["embarrassment"], "ru": ["смущение", "неловкость"]}, "pic": ""},
+    {"id": "solitudine", "w": "la solitudine", "r": "", "k": "", "g": "f", "t": {"en": ["loneliness", "solitude"], "ru": ["одиночество"]}, "pic": ""},
+    {"id": "tenerezza", "w": "la tenerezza", "r": "", "k": "", "g": "f", "t": {"en": ["tenderness"], "ru": ["нежность"]}, "pic": ""},
+    {"id": "affetto", "w": "l'affetto", "r": "", "k": "", "g": "m", "t": {"en": ["affection"], "ru": ["привязанность", "нежность"]}, "pic": ""},
+    {"id": "stima", "w": "la stima", "r": "", "k": "", "g": "f", "t": {"en": ["esteem", "respect"], "ru": ["уважение"]}, "pic": ""},
+    {"id": "rispetto", "w": "il rispetto", "r": "", "k": "", "g": "m", "t": {"en": ["respect"], "ru": ["уважение"]}, "pic": ""},
+    {"id": "sincerita", "w": "la sincerità", "r": "", "k": "", "g": "f", "t": {"en": ["sincerity"], "ru": ["искренность"]}, "pic": ""},
+    {"id": "onesta", "w": "l'onestà", "r": "", "k": "", "g": "f", "t": {"en": ["honesty"], "ru": ["честность"]}, "pic": ""},
+    {"id": "dispiacere", "w": "il dispiacere", "r": "", "k": "", "g": "m", "t": {"en": ["sorrow", "regret"], "ru": ["огорчение", "сожаление"]}, "pic": ""},
+    {"id": "entusiasmo", "w": "l'entusiasmo", "r": "", "k": "", "g": "m", "t": {"en": ["enthusiasm"], "ru": ["энтузиазм", "воодушевление"]}, "pic": ""},
+    {"id": "speranza", "w": "la speranza", "r": "", "k": "", "g": "f", "t": {"en": ["hope"], "ru": ["надежда"]}, "pic": ""},
+    {"id": "passione", "w": "la passione", "r": "", "k": "", "g": "f", "t": {"en": ["passion"], "ru": ["страсть"]}, "pic": ""},
+    {"id": "attrazione", "w": "l'attrazione", "r": "", "k": "", "g": "f", "t": {"en": ["attraction"], "ru": ["влечение", "притяжение"]}, "pic": ""},
+    {"id": "legame", "w": "il legame", "r": "", "k": "", "g": "m", "t": {"en": ["bond", "tie"], "ru": ["связь", "узы"]}, "pic": "tie"},
+    {"id": "relazione", "w": "la relazione", "r": "", "k": "", "g": "f", "t": {"en": ["relationship"], "ru": ["отношения", "роман"]}, "pic": ""},
+    {"id": "fidanzamento", "w": "il fidanzamento", "r": "", "k": "", "g": "m", "t": {"en": ["engagement"], "ru": ["помолвка"]}, "pic": "ring"},
+    {"id": "separazione", "w": "la separazione", "r": "", "k": "", "g": "f", "t": {"en": ["separation"], "ru": ["расставание", "разрыв"]}, "pic": ""},
+    {"id": "partner", "w": "il / la partner", "r": "", "k": "", "g": "m", "t": {"en": ["partner"], "ru": ["партнёр", "вторая половинка"]}, "pic": ""},
+    {"id": "ex", "w": "l'ex", "r": "", "k": "", "g": "m", "t": {"en": ["ex"], "ru": ["бывший", "бывшая"]}, "pic": ""},
+    {"id": "anima_gemella", "w": "l'anima gemella", "r": "", "k": "", "g": "f", "t": {"en": ["soulmate"], "ru": ["родственная душа", "вторая половинка"]}, "pic": ""},
+    {"id": "colpo_di_fulmine", "w": "il colpo di fulmine", "r": "", "k": "", "g": "m", "t": {"en": ["love at first sight"], "ru": ["любовь с первого взгляда"]}, "pic": ""},
+    {"id": "tradimento", "w": "il tradimento", "r": "", "k": "", "g": "m", "t": {"en": ["betrayal", "cheating"], "ru": ["измена", "предательство"]}, "pic": ""},
+    {"id": "lite", "w": "la lite", "r": "", "k": "", "g": "f", "t": {"en": ["quarrel", "fight"], "ru": ["ссора"]}, "pic": "quarrel"},
+    {"id": "malinteso", "w": "il malinteso", "r": "", "k": "", "g": "m", "t": {"en": ["misunderstanding"], "ru": ["недоразумение"]}, "pic": ""},
+    {"id": "chiarimento", "w": "il chiarimento", "r": "", "k": "", "g": "m", "t": {"en": ["clarification", "talk to clear things up"], "ru": ["объяснение", "выяснение отношений"]}, "pic": ""},
+    {"id": "conoscente", "w": "il / la conoscente", "r": "", "k": "", "g": "m", "t": {"en": ["acquaintance"], "ru": ["знакомый", "знакомая"]}, "pic": ""},
+    {"id": "amico_del_cuore", "w": "l'amico del cuore", "r": "", "k": "", "g": "m", "t": {"en": ["best friend"], "ru": ["лучший друг", "близкий друг"]}, "pic": ""},
+    {"id": "compagno", "w": "il compagno", "r": "", "k": "", "g": "m", "t": {"en": ["partner", "companion"], "ru": ["спутник жизни", "партнёр"]}, "pic": ""},
+    {"id": "difetto", "w": "il difetto", "r": "", "k": "", "g": "m", "t": {"en": ["flaw", "fault"], "ru": ["недостаток"]}, "pic": ""},
+    {"id": "pregio", "w": "il pregio", "r": "", "k": "", "g": "m", "t": {"en": ["good quality", "strength"], "ru": ["достоинство"]}, "pic": ""},
+    {"id": "cuore_spezzato", "w": "il cuore spezzato", "r": "", "k": "", "g": "m", "t": {"en": ["broken heart"], "ru": ["разбитое сердце"]}, "pic": ""},
+    {"id": "arrabbiarsi", "w": "arrabbiarsi", "r": "", "k": "", "g": "", "t": {"en": ["to get angry"], "ru": ["рассердиться", "разозлиться"]}, "pic": ""},
+    {"id": "offendersi", "w": "offendersi", "r": "", "k": "", "g": "", "t": {"en": ["to take offence"], "ru": ["обижаться"]}, "pic": ""},
+    {"id": "vergognarsi", "w": "vergognarsi", "r": "", "k": "", "g": "", "t": {"en": ["to be ashamed", "to be embarrassed"], "ru": ["стыдиться", "стесняться"]}, "pic": "", "f": ["vergognato"]},
+    {"id": "stupirsi", "w": "stupirsi", "r": "", "k": "", "g": "", "t": {"en": ["to be amazed"], "ru": ["удивляться"]}, "pic": "", "f": ["stupisce"]},
+    {"id": "mancare", "w": "mancare", "r": "", "k": "", "g": "", "t": {"en": ["to miss", "to be missing"], "ru": ["не хватать", "скучать (mi manchi – я скучаю по тебе)"]}, "pic": ""},
+    {"id": "voler_bene", "w": "voler bene", "r": "", "k": "", "g": "", "t": {"en": ["to love", "to care about"], "ru": ["любить", "очень любить"]}, "pic": ""},
+    {"id": "tenere_a", "w": "tenere a", "r": "", "k": "", "g": "", "t": {"en": ["to care about"], "ru": ["дорожить", "быть важным"]}, "pic": ""},
+    {"id": "stimare", "w": "stimare", "r": "", "k": "", "g": "", "t": {"en": ["to respect", "to think highly of"], "ru": ["уважать", "ценить"]}, "pic": ""},
+    {"id": "tradire", "w": "tradire", "r": "", "k": "", "g": "", "t": {"en": ["to betray", "to cheat on"], "ru": ["изменять", "предавать"]}, "pic": ""},
+    {"id": "perdonare", "w": "perdonare", "r": "", "k": "", "g": "", "t": {"en": ["to forgive"], "ru": ["прощать"]}, "pic": ""},
+    {"id": "fidanzarsi", "w": "fidanzarsi", "r": "", "k": "", "g": "", "t": {"en": ["to get engaged"], "ru": ["обручиться"]}, "pic": "ring"},
+    {"id": "separarsi", "w": "separarsi", "r": "", "k": "", "g": "", "t": {"en": ["to separate", "to split up"], "ru": ["расстаться", "разойтись"]}, "pic": ""},
+    {"id": "divorziare", "w": "divorziare", "r": "", "k": "", "g": "", "t": {"en": ["to divorce"], "ru": ["развестись"]}, "pic": ""},
+    {"id": "mollare", "w": "mollare", "r": "", "k": "", "g": "", "t": {"en": ["to dump", "to give up"], "ru": ["бросить"]}, "pic": ""},
+    {"id": "corteggiare", "w": "corteggiare", "r": "", "k": "", "g": "", "t": {"en": ["to court", "to woo"], "ru": ["ухаживать"]}, "pic": ""},
+    {"id": "frequentarsi", "w": "frequentarsi", "r": "", "k": "", "g": "", "t": {"en": ["to see each other", "to date"], "ru": ["встречаться"]}, "pic": "", "f": ["frequentiamo"]},
+    {"id": "andare_d_accordo", "w": "andare d'accordo", "r": "", "k": "", "g": "", "t": {"en": ["to get along"], "ru": ["ладить"]}, "pic": ""},
+    {"id": "fare_pace", "w": "fare pace", "r": "", "k": "", "g": "", "t": {"en": ["to make up"], "ru": ["помириться"]}, "pic": ""},
+    {"id": "chiarire", "w": "chiarire", "r": "", "k": "", "g": "", "t": {"en": ["to clear up"], "ru": ["прояснить", "выяснить"]}, "pic": ""},
+    {"id": "scusarsi", "w": "scusarsi", "r": "", "k": "", "g": "", "t": {"en": ["to apologize"], "ru": ["извиняться"]}, "pic": "apologize"},
+    {"id": "deludere", "w": "deludere", "r": "", "k": "", "g": "", "t": {"en": ["to disappoint"], "ru": ["разочаровать", "подвести"]}, "pic": ""},
+    {"id": "ferire", "w": "ferire", "r": "", "k": "", "g": "", "t": {"en": ["to hurt", "to wound"], "ru": ["ранить", "обидеть"]}, "pic": "to_hurt"},
+    {"id": "sopportare", "w": "sopportare", "r": "", "k": "", "g": "", "t": {"en": ["to stand", "to put up with"], "ru": ["терпеть", "выносить"]}, "pic": ""},
+    {"id": "confidarsi", "w": "confidarsi", "r": "", "k": "", "g": "", "t": {"en": ["to confide"], "ru": ["откровенничать", "поделиться"]}, "pic": ""},
+    {"id": "consolare", "w": "consolare", "r": "", "k": "", "g": "", "t": {"en": ["to comfort"], "ru": ["утешать"]}, "pic": ""},
+    {"id": "prendersela", "w": "prendersela", "r": "", "k": "", "g": "", "t": {"en": ["to take it badly", "to get upset"], "ru": ["обижаться", "принимать близко к сердцу"]}, "pic": ""},
+    {"id": "dare_fastidio", "w": "dare fastidio", "r": "", "k": "", "g": "", "t": {"en": ["to bother", "to annoy"], "ru": ["мешать", "раздражать"]}, "pic": ""},
+    {"id": "avere_un_debole_per", "w": "avere un debole per", "r": "", "k": "", "g": "", "t": {"en": ["to have a soft spot for"], "ru": ["питать слабость к"]}, "pic": ""},
+    {"id": "stare_insieme", "w": "stare insieme", "r": "", "k": "", "g": "", "t": {"en": ["to be together"], "ru": ["быть вместе", "встречаться"]}, "pic": ""},
+    {"id": "perdersi_di_vista", "w": "perdersi di vista", "r": "", "k": "", "g": "", "t": {"en": ["to lose touch"], "ru": ["потерять друг друга из виду"]}, "pic": ""},
+    {"id": "restare_in_contatto", "w": "restare in contatto", "r": "", "k": "", "g": "", "t": {"en": ["to keep in touch"], "ru": ["оставаться на связи"]}, "pic": ""},
+    {"id": "nnamorato", "w": "innamorato", "r": "", "k": "", "g": "", "t": {"en": ["in love"], "ru": ["влюблённый"]}, "pic": "heart"},
+    {"id": "affettuoso", "w": "affettuoso", "r": "", "k": "", "g": "", "t": {"en": ["affectionate"], "ru": ["ласковый", "нежный"]}, "pic": ""},
+    {"id": "sincero", "w": "sincero", "r": "", "k": "", "g": "", "t": {"en": ["sincere"], "ru": ["искренний"]}, "pic": ""},
+    {"id": "onesto", "w": "onesto", "r": "", "k": "", "g": "", "t": {"en": ["honest"], "ru": ["честный"]}, "pic": ""},
+    {"id": "fedele", "w": "fedele", "r": "", "k": "", "g": "", "t": {"en": ["faithful", "loyal"], "ru": ["верный"]}, "pic": ""},
+    {"id": "egoista", "w": "egoista", "r": "", "k": "", "g": "", "t": {"en": ["selfish"], "ru": ["эгоистичный", "эгоист"]}, "pic": ""},
+    {"id": "generoso", "w": "generoso", "r": "", "k": "", "g": "", "t": {"en": ["generous"], "ru": ["щедрый"]}, "pic": ""},
+    {"id": "sensibile", "w": "sensibile", "r": "", "k": "", "g": "", "t": {"en": ["sensitive"], "ru": ["чувствительный", "ранимый"]}, "pic": ""},
+    {"id": "emozionato", "w": "emozionato", "r": "", "k": "", "g": "", "t": {"en": ["excited", "nervous"], "ru": ["взволнованный"]}, "pic": "excited"},
+    {"id": "commosso", "w": "commosso", "r": "", "k": "", "g": "", "t": {"en": ["moved", "touched"], "ru": ["растроганный"]}, "pic": ""},
+    {"id": "sorpreso", "w": "sorpreso", "r": "", "k": "", "g": "", "t": {"en": ["surprised"], "ru": ["удивлённый"]}, "pic": ""},
+    {"id": "offeso", "w": "offeso", "r": "", "k": "", "g": "", "t": {"en": ["offended"], "ru": ["обиженный"]}, "pic": ""},
+    {"id": "mbarazzato", "w": "imbarazzato", "r": "", "k": "", "g": "", "t": {"en": ["embarrassed"], "ru": ["смущённый"]}, "pic": "embarrassed"},
+    {"id": "orgoglioso", "w": "orgoglioso", "r": "", "k": "", "g": "", "t": {"en": ["proud"], "ru": ["гордый"]}, "pic": ""},
+    {"id": "nvidioso", "w": "invidioso", "r": "", "k": "", "g": "", "t": {"en": ["envious"], "ru": ["завистливый"]}, "pic": ""},
+    {"id": "sollevato", "w": "sollevato", "r": "", "k": "", "g": "", "t": {"en": ["relieved"], "ru": ["с облегчением", "успокоенный"]}, "pic": ""},
+    {"id": "grato", "w": "grato", "r": "", "k": "", "g": "", "t": {"en": ["grateful"], "ru": ["благодарный"]}, "pic": ""},
+    {"id": "dispiaciuto", "w": "dispiaciuto", "r": "", "k": "", "g": "", "t": {"en": ["sorry", "sad"], "ru": ["огорчённый"]}, "pic": "sad_face"},
+    {"id": "agitato", "w": "agitato", "r": "", "k": "", "g": "", "t": {"en": ["upset", "agitated"], "ru": ["взволнованный", "встревоженный"]}, "pic": ""},
+    {"id": "disperato", "w": "disperato", "r": "", "k": "", "g": "", "t": {"en": ["desperate"], "ru": ["отчаявшийся"]}, "pic": ""},
+    {"id": "entusiasta", "w": "entusiasta", "r": "", "k": "", "g": "", "t": {"en": ["enthusiastic"], "ru": ["полный энтузиазма", "в восторге"]}, "pic": ""},
+    {"id": "affidabile", "w": "affidabile", "r": "", "k": "", "g": "", "t": {"en": ["reliable"], "ru": ["надёжный"]}, "pic": ""},
+    {"id": "premuroso", "w": "premuroso", "r": "", "k": "", "g": "", "t": {"en": ["caring", "thoughtful"], "ru": ["заботливый"]}, "pic": ""},
+    {"id": "mi_fa_piacere", "w": "mi fa piacere", "r": "", "k": "", "g": "", "t": {"en": ["I'm glad"], "ru": ["я рад", "мне приятно"]}, "pic": ""},
+    {"id": "a_prima_vista", "w": "a prima vista", "r": "", "k": "", "g": "", "t": {"en": ["at first sight"], "ru": ["с первого взгляда"]}, "pic": ""},
+    {"id": "soffrire", "w": "soffrire", "r": "", "k": "", "g": "", "t": {"en": ["to suffer"], "ru": ["страдать"]}, "pic": "", "f": ["sofferto"]},
+    {"id": "scherzare", "w": "scherzare", "r": "", "k": "", "g": "", "t": {"en": ["to joke", "to kid"], "ru": ["шутить"]}, "pic": "", "f": ["scherzando"]},
+    {"id": "avere_ragione", "w": "avere ragione", "r": "", "k": "", "g": "", "t": {"en": ["to be right"], "ru": ["быть правым"]}, "pic": ""},
+    {"id": "sia", "w": "sia", "r": "", "k": "", "g": "", "t": {"en": ["be (subjunctive of essere)"], "ru": ["был бы", "будь (сослагательное от essere)"]}, "pic": "", "f": ["siano", "siate"]},
+    {"id": "importante", "w": "importante", "r": "", "k": "", "g": "", "t": {"en": ["important"], "ru": ["важный"]}, "pic": "", "f": ["importanti"]},
+    {"id": "cui", "w": "cui", "r": "", "k": "", "g": "", "t": {"en": ["which", "whom (after prepositions)"], "ru": ["который (после предлогов)"]}, "pic": ""},
+    {"id": "fosse", "w": "fosse", "r": "", "k": "", "g": "", "t": {"en": ["were", "was (subjunctive of essere)"], "ru": ["был бы (сослагательное от essere)"]}, "pic": ""},
+    {"id": "promettere", "w": "promettere", "r": "", "k": "", "g": "", "t": {"en": ["to promise"], "ru": ["обещать"]}, "pic": "", "f": ["promesso", "promette", "promettiamo", "prometto"]},
+    {"id": "la_faccia", "w": "la faccia", "r": "", "k": "", "g": "", "t": {"en": ["face"], "ru": ["лицо"]}, "pic": "", "f": ["faccia"]},
+    {"id": "offrire", "w": "offrire", "r": "", "k": "", "g": "", "t": {"en": ["to offer", "to treat (someone)"], "ru": ["предлагать", "угощать"]}, "pic": "", "f": ["offre", "offriamo", "offrire", "offro", "offrono"]},
+    {"id": "tranne", "w": "tranne", "r": "", "k": "", "g": "", "t": {"en": ["except"], "ru": ["кроме"]}, "pic": ""},
+    {"id": "il_cognato", "w": "il cognato", "r": "", "k": "", "g": "", "t": {"en": ["brother-in-law"], "ru": ["зять", "шурин", "деверь"]}, "pic": "", "f": ["cognato"]},
+    {"id": "ufficialmente", "w": "ufficialmente", "r": "", "k": "", "g": "", "t": {"en": ["officially"], "ru": ["официально"]}, "pic": ""},
+    {"id": "unico", "w": "unico", "r": "", "k": "", "g": "", "t": {"en": ["only", "unique"], "ru": ["единственный"]}, "pic": "", "f": ["l'unica", "unico"]},
+    {"id": "il_segreto", "w": "il segreto", "r": "", "k": "", "g": "", "t": {"en": ["secret"], "ru": ["секрет", "тайна"]}, "pic": "", "f": ["segreto"]},
+    {"id": "glielo", "w": "glielo", "r": "", "k": "", "g": "", "t": {"en": ["it to him", "it to her"], "ru": ["это ему", "это ей (glielo, gliela, gliel')"]}, "pic": "", "f": ["gliel'hai", "gliel'ho", "gliela", "gliele", "glielo"]}
+  ],
+  "grammar": [
+    {
+      "id": "pronomi_combinati",
+      "title": {
+        "en": "Me lo, te la, glielo: double pronouns",
+        "ru": "Me lo, te la, glielo: сдвоенные местоимения"
+      },
+      "note": {
+        "en": "When an indirect pronoun (mi, ti, gli, le, ci, vi) meets a direct one (lo, la, li, le) or ne, they join and the indirect one changes its vowel: mi + lo → me lo, ti + la → te la, ci + li → ce li, vi + ne → ve ne. Gli and le both become glie- and are written as one word: glielo, gliela, glieli, gliele, gliene. In the passato prossimo the participle agrees with lo, la, li, le: Gliel'ho detta (la verità).",
+        "ru": "Когда косвенное местоимение (mi, ti, gli, le, ci, vi) встречается с прямым (lo, la, li, le) или с ne, они идут парой, и у первого меняется гласная: mi + lo → me lo, ti + la → te la, ci + li → ce li, vi + ne → ve ne. И gli, и le превращаются в glie- и пишутся слитно: glielo, gliela, glieli, gliele, gliene. В passato prossimo причастие согласуется с lo, la, li, le: Gliel'ho detta – «Я сказал ему её» (правду)."
+      },
+      "table": [
+        [
+          "mi + lo / la / li / le",
+          "me lo, me la, me li, me le"
+        ],
+        [
+          "ti + …",
+          "te lo, te la, te li, te le"
+        ],
+        [
+          "gli / le + …",
+          "glielo, gliela, glieli, gliele"
+        ],
+        [
+          "ci + …",
+          "ce lo, ce la, ce li, ce le"
+        ],
+        [
+          "vi + …",
+          "ve lo, ve la, ve li, ve le"
+        ],
+        [
+          "+ ne",
+          "me ne, te ne, gliene, ce ne"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Ti piace questa foto? Te la mando stasera.",
+          "t": {
+            "en": "Do you like this photo? I'll send it to you tonight.",
+            "ru": "Нравится фотография? Вечером тебе её пришлю."
+          }
+        },
+        {
+          "s": "Marco voleva sapere la verità e gliel'ho detta.",
+          "t": {
+            "en": "Marco wanted to know the truth, and I told him.",
+            "ru": "Марко хотел знать правду, и я ему её сказал."
+          }
+        },
+        {
+          "s": "Hai bisogno della macchina? Te la presto volentieri.",
+          "t": {
+            "en": "Do you need the car? I'm happy to lend it to you.",
+            "ru": "Нужна машина? Охотно тебе её одолжу."
+          }
+        },
+        {
+          "s": "«Chi ti ha dato questi fiori?» «Me li ha dati Luca.»",
+          "t": {
+            "en": "\"Who gave you these flowers?\" \"Luca gave them to me.\"",
+            "ru": "«Кто подарил тебе эти цветы?» – «Лука»."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Questo libro è bellissimo, ___ presto domani.",
+          "a": "te lo",
+          "opts": [
+            "te lo",
+            "ti lo",
+            "te la"
+          ],
+          "t": {
+            "en": "This book is wonderful, I'll lend it to you tomorrow.",
+            "ru": "Отличная книга, завтра тебе её дам."
+          },
+          "why": {
+            "en": "ti + lo → te lo (il libro)",
+            "ru": "ti + lo → te lo (il libro – мужской род)"
+          }
+        },
+        {
+          "s": "Hai detto la notizia a Paola? Sì, ___ detta ieri.",
+          "a": "gliel'ho",
+          "opts": [
+            "gliel'ho",
+            "le l'ho",
+            "glielo ho"
+          ],
+          "t": {
+            "en": "Did you tell Paola the news? Yes, I told her yesterday.",
+            "ru": "Ты сказал Паоле новость? Да, вчера."
+          },
+          "why": {
+            "en": "le + la → gliela → gliel'ho",
+            "ru": "le + la → gliela, перед ho → gliel'ho"
+          }
+        },
+        {
+          "s": "Mi presti la bicicletta? Sì, ___ presto.",
+          "a": "te la",
+          "opts": [
+            "te la",
+            "te lo",
+            "ti la"
+          ],
+          "t": {
+            "en": "Will you lend me your bike? Yes, I'll lend it to you.",
+            "ru": "Одолжишь велосипед? Да, бери."
+          },
+          "why": {
+            "en": "ti + la → te la",
+            "ru": "ti + la → te la"
+          }
+        },
+        {
+          "s": "Ci prendi i biglietti? Sì, ___ prendo io.",
+          "a": "ve li",
+          "opts": [
+            "ve li",
+            "vi li",
+            "ce li"
+          ],
+          "t": {
+            "en": "Will you get us the tickets? Yes, I'll get them for you.",
+            "ru": "Возьмёшь нам билеты? Да, я вам их возьму."
+          },
+          "why": {
+            "en": "vi + li → ve li",
+            "ru": "vi + li → ve li"
+          }
+        },
+        {
+          "s": "Quando è il compleanno di Luca? Non ___ ricordo.",
+          "a": "me lo",
+          "opts": [
+            "me lo",
+            "mi lo",
+            "me la"
+          ],
+          "t": {
+            "en": "When is Luca's birthday? I don't remember.",
+            "ru": "Когда у Луки день рождения? Не помню."
+          },
+          "why": {
+            "en": "mi + lo → me lo",
+            "ru": "mi + lo → me lo"
+          }
+        },
+        {
+          "s": "Lucia non ha le chiavi: ___ do io.",
+          "a": "gliele",
+          "opts": [
+            "gliele",
+            "le le",
+            "glieli"
+          ],
+          "t": {
+            "en": "Lucia hasn't got the keys: I'll give them to her.",
+            "ru": "У Лучии нет ключей – я ей их дам."
+          },
+          "why": {
+            "en": "le + le → gliele",
+            "ru": "le + le → gliele"
+          }
+        },
+        {
+          "s": "Quante foto ti ha mandato? ___ ha mandate dieci.",
+          "a": "Me ne",
+          "opts": [
+            "Me ne",
+            "Mi ne",
+            "Me le"
+          ],
+          "t": {
+            "en": "How many photos did he send you? He sent me ten.",
+            "ru": "Сколько фотографий он тебе прислал? Десять."
+          },
+          "why": {
+            "en": "mi + ne → me ne",
+            "ru": "mi + ne → me ne"
+          }
+        }
+      ]
+    },
+    {
+      "id": "congiuntivo_presente",
+      "title": {
+        "en": "I think that…: the present subjunctive",
+        "ru": "Penso che…: сослагательное наклонение (congiuntivo)"
+      },
+      "note": {
+        "en": "After verbs of opinion, feeling, wish and fear followed by che, Italian uses the congiuntivo: penso che, credo che, spero che, voglio che, ho paura che, sono contento che. Regular forms: -are verbs take -i, -i, -i, -iamo, -iate, -ino (parli); -ere and -ire verbs take -a, -a, -a, -iamo, -iate, -ano (prenda, parta); -isc verbs keep -isc: capisca. Essere → sia, avere → abbia. The io, tu and lui forms are the same, so add the pronoun if needed: Spero che tu abbia ragione.",
+        "ru": "После глаголов мнения, чувства, желания и страха с che итальянцы ставят congiuntivo: penso che, credo che, spero che, voglio che, ho paura che, sono contento che. Правильные формы: у глаголов на -are окончания -i, -i, -i, -iamo, -iate, -ino (parli), у глаголов на -ere и -ire – -a, -a, -a, -iamo, -iate, -ano (prenda, parta); глаголы с -isc его сохраняют: capisca. Essere → sia, avere → abbia. Формы io, tu и lui совпадают, поэтому местоимение часто называют: Spero che tu abbia ragione – «Надеюсь, ты прав»."
+      },
+      "table": [
+        [
+          "parlare",
+          "parli, parliamo, parlino"
+        ],
+        [
+          "prendere",
+          "prenda, prendiamo, prendano"
+        ],
+        [
+          "partire",
+          "parta, partiamo, partano"
+        ],
+        [
+          "capire",
+          "capisca, capiamo, capiscano"
+        ],
+        [
+          "essere",
+          "sia, siamo, siate, siano"
+        ],
+        [
+          "avere",
+          "abbia, abbiamo, abbiate, abbiano"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Penso che Marta sia innamorata di te.",
+          "t": {
+            "en": "I think Marta's in love with you.",
+            "ru": "По-моему, Марта в тебя влюблена."
+          }
+        },
+        {
+          "s": "Sono contenta che tu abbia un nuovo lavoro.",
+          "t": {
+            "en": "I'm glad you've got a new job.",
+            "ru": "Я рада, что у тебя новая работа."
+          }
+        },
+        {
+          "s": "Ho paura che i miei genitori non capiscano.",
+          "t": {
+            "en": "I'm afraid my parents won't understand.",
+            "ru": "Боюсь, родители не поймут."
+          }
+        },
+        {
+          "s": "Spero che vi divertiate stasera.",
+          "t": {
+            "en": "I hope you have fun tonight.",
+            "ru": "Надеюсь, вечером вам будет весело."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Penso che Luca ___ geloso.",
+          "a": "sia",
+          "opts": [
+            "sia",
+            "è",
+            "essere"
+          ],
+          "t": {
+            "en": "I think Luca is jealous.",
+            "ru": "По-моему, Лука ревнует."
+          },
+          "why": {
+            "en": "penso che + congiuntivo: sia",
+            "ru": "penso che + congiuntivo: sia"
+          }
+        },
+        {
+          "s": "Spero che tu ___ ragione.",
+          "a": "abbia",
+          "opts": [
+            "abbia",
+            "hai",
+            "avrai"
+          ],
+          "t": {
+            "en": "I hope you're right.",
+            "ru": "Надеюсь, ты прав."
+          },
+          "why": {
+            "en": "spero che + congiuntivo: abbia",
+            "ru": "spero che + congiuntivo: abbia"
+          }
+        },
+        {
+          "s": "Credo che loro ___ troppo. (lavorare)",
+          "a": "lavorino",
+          "opts": [
+            "lavorino",
+            "lavorano",
+            "lavorini"
+          ],
+          "t": {
+            "en": "I think they work too much.",
+            "ru": "По-моему, они слишком много работают."
+          },
+          "why": {
+            "en": "-are → -ino for loro",
+            "ru": "-are → loro: -ino"
+          }
+        },
+        {
+          "s": "Voglio che tu ___ questa lettera. (leggere)",
+          "a": "legga",
+          "opts": [
+            "legga",
+            "leggi",
+            "leggerai"
+          ],
+          "t": {
+            "en": "I want you to read this letter.",
+            "ru": "Я хочу, чтобы ты прочитал это письмо."
+          },
+          "why": {
+            "en": "voglio che + congiuntivo; -ere → -a",
+            "ru": "voglio che + congiuntivo; -ere → -a"
+          }
+        },
+        {
+          "s": "Ho paura che Anna ___ domani. (partire)",
+          "a": "parta",
+          "opts": [
+            "parta",
+            "parte",
+            "parti"
+          ],
+          "t": {
+            "en": "I'm afraid Anna is leaving tomorrow.",
+            "ru": "Боюсь, Анна завтра уедет."
+          },
+          "why": {
+            "en": "ho paura che + congiuntivo: parta",
+            "ru": "ho paura che + congiuntivo: parta"
+          }
+        },
+        {
+          "s": "Mi dispiace che tu ___ triste.",
+          "a": "sia",
+          "opts": [
+            "sia",
+            "sei",
+            "essere"
+          ],
+          "t": {
+            "en": "I'm sorry you're sad.",
+            "ru": "Мне жаль, что тебе грустно."
+          },
+          "why": {
+            "en": "feeling + che → congiuntivo",
+            "ru": "чувство + che → congiuntivo"
+          }
+        },
+        {
+          "s": "Non credo che Paolo ___ stasera. (chiamare)",
+          "a": "chiami",
+          "opts": [
+            "chiami",
+            "chiama",
+            "chiamo"
+          ],
+          "t": {
+            "en": "I don't think Paolo will call tonight.",
+            "ru": "Не думаю, что Паоло сегодня позвонит."
+          },
+          "why": {
+            "en": "-are → -i: chiami",
+            "ru": "-are → -i: chiami"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Mi sento un po' triste oggi, non so perché.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I feel a bit sad today, I don't know why."
+        ],
+        "ru": [
+          "Мне сегодня как-то грустно, сам не знаю почему.",
+          "Мне сегодня немного грустно, не знаю почему."
+        ]
+      }
+    },
+    {
+      "s": "Sono felice che tu sia qui con me.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm happy you're here with me."
+        ],
+        "ru": [
+          "Я так рад, что ты здесь, со мной."
+        ]
+      }
+    },
+    {
+      "s": "Quando ti sei innamorato per la prima volta?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "When did you first fall in love?"
+        ],
+        "ru": [
+          "Когда ты влюбился в первый раз?"
+        ]
+      }
+    },
+    {
+      "s": "Paolo e Giulia si sono lasciati dopo tre anni.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Paolo and Giulia broke up after three years."
+        ],
+        "ru": [
+          "Паоло и Джулия расстались через три года."
+        ]
+      }
+    },
+    {
+      "s": "Litighiamo spesso, ma ci vogliamo bene.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "We often argue, but we love each other."
+        ],
+        "ru": [
+          "Мы часто ссоримся, но любим друг друга."
+        ]
+      }
+    },
+    {
+      "s": "Perché sei arrabbiata con me adesso?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Why are you angry with me now?"
+        ],
+        "ru": [
+          "Почему ты теперь на меня сердишься?"
+        ]
+      }
+    },
+    {
+      "s": "Mi fido di lei come di una sorella.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I trust her like a sister."
+        ],
+        "ru": [
+          "Я доверяю ей как сестре."
+        ]
+      }
+    },
+    {
+      "s": "Ho paura che lui non mi creda.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm afraid he won't believe me."
+        ],
+        "ru": [
+          "Боюсь, он мне не поверит."
+        ]
+      }
+    },
+    {
+      "s": "La nostra amicizia è più importante di tutto.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Our friendship matters more than anything."
+        ],
+        "ru": [
+          "Наша дружба важнее всего."
+        ]
+      }
+    },
+    {
+      "s": "Penso che siano una bella coppia, no?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I think they make a lovely couple, don't you?"
+        ],
+        "ru": [
+          "По-моему, они прекрасная пара, правда?"
+        ]
+      }
+    },
+    {
+      "s": "Era preoccupata perché non avevi risposto.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "She was worried because you hadn't answered."
+        ],
+        "ru": [
+          "Она волновалась, потому что ты не отвечал."
+        ]
+      }
+    },
+    {
+      "s": "Il mio ragazzo è un po' geloso dei miei amici.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "My boyfriend is a bit jealous of my friends."
+        ],
+        "ru": [
+          "Мой парень немного ревнует меня к друзьям."
+        ]
+      }
+    },
+    {
+      "s": "Quando l'ho vista, l'ho abbracciata forte.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "When I saw her, I gave her a big hug."
+        ],
+        "ru": [
+          "Когда я её увидел, крепко её обнял."
+        ]
+      }
+    },
+    {
+      "s": "Sono un po' deluso: non mi ha neanche chiamato.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm a bit disappointed: he didn't even call me."
+        ],
+        "ru": [
+          "Я немного разочарован: он мне даже не позвонил."
+        ]
+      }
+    },
+    {
+      "s": "Spero che siate felici insieme per tanti anni.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I hope you'll be happy together for many years."
+        ],
+        "ru": [
+          "Надеюсь, вы будете счастливы вместе долгие годы."
+        ]
+      }
+    },
+    {
+      "s": "Me l'hai promesso tu, te lo ricordi?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "You promised me, remember?"
+        ],
+        "ru": [
+          "Ты же мне обещал, помнишь?"
+        ]
+      }
+    },
+    {
+      "s": "Mia sorella ha un nuovo ragazzo, ma non me l'ha ancora presentato.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "My sister has a new boyfriend, but she hasn't introduced him to me yet."
+        ],
+        "ru": [
+          "У сестры новый парень, но она меня с ним ещё не познакомила."
+        ]
+      }
+    },
+    {"s": "Tra Marco e Giulia è stato un colpo di fulmine.", "tok": [], "r": "", "alt": [], "t": {"en": ["For Marco and Giulia it was love at first sight."], "ru": ["У Марко и Джулии была любовь с первого взгляда."]}},
+    {"s": "Mi manchi tantissimo, quando torni?", "tok": [], "r": "", "alt": [], "t": {"en": ["I miss you so much, when are you coming back?"], "ru": ["Я ужасно по тебе скучаю, когда ты вернёшься?"]}},
+    {"s": "Ti voglio bene, anche se a volte litighiamo.", "tok": [], "r": "", "alt": [], "t": {"en": ["I love you, even if we sometimes argue."], "ru": ["Я тебя люблю, хоть мы иногда и ссоримся."]}},
+    {"s": "Non te la prendere, stava solo scherzando.", "tok": [], "r": "", "alt": [], "t": {"en": ["Don't take it badly, he was only joking.", "Don't be upset, he was just joking."], "ru": ["Не обижайся, он просто шутил."]}},
+    {"s": "Dopo la lite abbiamo parlato e abbiamo fatto pace.", "tok": [], "r": "", "alt": [], "t": {"en": ["After the fight we talked and made up."], "ru": ["После ссоры мы поговорили и помирились."]}},
+    {"s": "Era solo un malinteso, ora abbiamo chiarito tutto.", "tok": [], "r": "", "alt": [], "t": {"en": ["It was just a misunderstanding, now we have cleared everything up."], "ru": ["Это было просто недоразумение, теперь мы всё выяснили."]}},
+    {"s": "Vado d'accordo con tutti tranne che con mio cognato.", "tok": [], "r": "", "alt": [], "t": {"en": ["I get along with everyone except my brother-in-law."], "ru": ["Я лажу со всеми, кроме шурина.", "Я со всеми лажу, кроме мужа сестры."]}},
+    {"s": "Ci frequentiamo da sei mesi, ma non stiamo ancora insieme ufficialmente.", "tok": [], "r": "", "alt": [], "t": {"en": ["We have been seeing each other for six months, but we are not officially together yet."], "ru": ["Мы встречаемся полгода, но официально ещё не пара."]}},
+    {"s": "Mi ha tradito con la sua collega e non riesco a perdonarlo.", "tok": [], "r": "", "alt": [], "t": {"en": ["He cheated on me with his colleague and I can't forgive him."], "ru": ["Он изменил мне с коллегой, и я не могу его простить."]}},
+    {"s": "Mi sono vergognato tanto quando ho sbagliato il suo nome.", "tok": [], "r": "", "alt": [], "t": {"en": ["I was so embarrassed when I got her name wrong."], "ru": ["Мне было так стыдно, когда я перепутал её имя."]}},
+    {"s": "Dopo la separazione ha sofferto molto la solitudine.", "tok": [], "r": "", "alt": [], "t": {"en": ["After the separation she suffered a lot from loneliness."], "ru": ["После расставания она очень страдала от одиночества."]}},
+    {"s": "Il suo difetto più grande è che è un po' egoista.", "tok": [], "r": "", "alt": [], "t": {"en": ["His biggest flaw is that he is a bit selfish."], "ru": ["Его главный недостаток в том, что он немного эгоистичен."]}},
+    {"s": "Mi fa piacere che tu sia venuto.", "tok": [], "r": "", "alt": [], "t": {"en": ["I'm glad you came."], "ru": ["Я рад, что ты пришёл."]}},
+    {"s": "Non lo sopporto quando fa il geloso.", "tok": [], "r": "", "alt": [], "t": {"en": ["I can't stand it when he acts jealous."], "ru": ["Терпеть не могу, когда он ревнует."]}},
+    {"s": "Con gli anni ci siamo persi di vista.", "tok": [], "r": "", "alt": [], "t": {"en": ["Over the years we lost touch."], "ru": ["С годами мы потеряли друг друга из виду."]}},
+    {"s": "Promettiamo di restare in contatto anche dopo l'estate.", "tok": [], "r": "", "alt": [], "t": {"en": ["Let's promise to keep in touch even after the summer."], "ru": ["Давай пообещаем не терять связь и после лета."]}},
+    {"s": "Ho sempre avuto un debole per le persone sincere.", "tok": [], "r": "", "alt": [], "t": {"en": ["I've always had a soft spot for sincere people."], "ru": ["Я всегда питал слабость к искренним людям."]}},
+    {"s": "Quando ho saputo che stava bene mi sono sentito sollevato.", "tok": [], "r": "", "alt": [], "t": {"en": ["When I found out he was fine I felt relieved."], "ru": ["Когда я узнал, что с ним всё в порядке, у меня отлегло от сердца."]}},
+    {"s": "Mia sorella è l'unica persona con cui mi confido.", "tok": [], "r": "", "alt": [], "t": {"en": ["My sister is the only person I confide in."], "ru": ["Моя сестра – единственный человек, с которым я откровенничаю."]}},
+    {"s": "Sono molto orgoglioso di te.", "tok": [], "r": "", "alt": [], "t": {"en": ["I'm very proud of you."], "ru": ["Я очень тобой горжусь."]}},
+    {"s": "Mi ha deluso, pensavo fosse un amico affidabile.", "tok": [], "r": "", "alt": [], "t": {"en": ["He disappointed me, I thought he was a reliable friend."], "ru": ["Он меня подвёл, я думал, что он надёжный друг."]}},
+    {"s": "Si sono fidanzati a Natale e si sposano a giugno.", "tok": [], "r": "", "alt": [], "t": {"en": ["They got engaged at Christmas and are getting married in June."], "ru": ["Они обручились на Рождество и поженятся в июне."]}},
+    {"s": "Mi dà fastidio quando la gente arriva in ritardo.", "tok": [], "r": "", "alt": [], "t": {"en": ["It annoys me when people arrive late."], "ru": ["Меня раздражает, когда люди опаздывают."]}},
+    {"s": "Era così commossa che non riusciva a parlare.", "tok": [], "r": "", "alt": [], "t": {"en": ["She was so moved that she couldn't speak."], "ru": ["Она была так растрогана, что не могла говорить."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "A quarrel between friends",
+      "ru": "Ссора подруг"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "Ciao Chiara! Che faccia triste… Cosa c'è?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Hi Chiara! Why the long face? What's up?",
+          "ru": "Привет, Кьяра! Ты чего такая грустная? Что случилось?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Ho litigato con Sara, la mia migliore amica.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I've fallen out with Sara, my best friend.",
+          "ru": "Поссорилась с Сарой, моей лучшей подругой."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Davvero? Ma siete sempre insieme! Cos'è successo?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Really? But you two are always together! What happened?",
+          "ru": "Правда? Вы же всегда вместе! Что произошло?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Le avevo detto un segreto e lei l'ha raccontato a tutti.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I'd told her a secret and she told everyone.",
+          "ru": "Я рассказала ей секрет, а она разболтала всем."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Ah, capisco. Sei arrabbiata o delusa?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Ah, I see. Are you angry or disappointed?",
+          "ru": "Понятно. Ты злишься или тебе обидно?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Tutte e due. Non so se posso ancora fidarmi di lei.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Both. I don't know if I can still trust her.",
+          "ru": "И то и другое. Не знаю, можно ли ей теперь доверять."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "E gliel'hai detto?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "And have you told her that?",
+          "ru": "А ты ей это сказала?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "No, non ancora. Ho paura che non mi capisca.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "No, not yet. I'm afraid she won't understand.",
+          "ru": "Нет ещё. Боюсь, она меня не поймёт."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Secondo me è importante che tu le parli.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I think it's important that you talk to her.",
+          "ru": "По-моему, тебе обязательно надо с ней поговорить."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Forse hai ragione. Le scrivo un messaggio?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Maybe you're right. Shall I text her?",
+          "ru": "Может, ты и прав. Написать ей сообщение?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Meglio di no. Invitala qui per un caffè, te lo offro io!",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Better not. Invite her here for a coffee – it's on me!",
+          "ru": "Лучше не надо. Позови её сюда на кофе – я угощаю!"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Grazie, sei un vero amico.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Thanks, you're a true friend.",
+          "ru": "Спасибо, ты настоящий друг."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Why did Chiara and Sara fall out?",
+          "ru": "Почему Кьяра и Сара поссорились?"
+        },
+        "opts": {
+          "en": [
+            "Sara told everyone Chiara's secret",
+            "Sara forgot Chiara's birthday",
+            "Sara didn't come to a party"
+          ],
+          "ru": [
+            "Сара всем разболтала её секрет",
+            "Сара забыла про её день рождения",
+            "Сара не пришла на праздник"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What does the friend advise?",
+          "ru": "Что советует друг?"
+        },
+        "opts": {
+          "en": [
+            "to talk to Sara over a coffee",
+            "to send Sara a message",
+            "to forget about Sara"
+          ],
+          "ru": [
+            "поговорить с Сарой за чашкой кофе",
+            "написать Саре сообщение",
+            "забыть про Сару"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "The girl at the café", "ru": "Девушка в кафе"},
+    "names": ["Giulia", "Luca", "Marta"],
+    "lines": [
+      {"who": "text", "s": "Sabato pomeriggio Giulia passava davanti al bar quando ha visto il suo ragazzo, Luca, seduto con una ragazza dai capelli rossi.", "tok": [], "r": "", "t": {"en": "On Saturday afternoon Giulia was walking past the café when she saw her boyfriend, Luca, sitting with a red-haired girl.", "ru": "В субботу днём Джулия проходила мимо кафе и увидела своего парня Луку с какой-то рыжей девушкой."}},
+      {"who": "text", "s": "Ridevano, stavano vicino vicino e guardavano qualcosa sul cellulare.", "tok": [], "r": "", "t": {"en": "They were laughing, sitting very close and looking at something on a phone.", "ru": "Они смеялись, сидели совсем близко и что-то смотрели в телефоне."}},
+      {"who": "text", "s": "Giulia si è sentita male: era triste, arrabbiata e anche un po' gelosa.", "tok": [], "r": "", "t": {"en": "Giulia felt awful: she was sad, angry and a little jealous too.", "ru": "Джулии стало нехорошо: ей было грустно, обидно и, чего уж там, немного ревниво."}},
+      {"who": "text", "s": "La sera Luca l'ha chiamata, felice come sempre.", "tok": [], "r": "", "t": {"en": "In the evening Luca called her, as cheerful as ever.", "ru": "Вечером Лука позвонил ей, весёлый, как всегда."}},
+      {"who": "text", "s": "«Chi era quella ragazza al bar?» ha chiesto lei, offesa.", "tok": [], "r": "", "t": {"en": "\"Who was that girl at the café?\" she asked, hurt.", "ru": "«Кто была та девушка в кафе?» – обиженно спросила она."}},
+      {"who": "text", "s": "Luca prima è rimasto sorpreso, poi ha cominciato a ridere.", "tok": [], "r": "", "t": {"en": "At first Luca was surprised, then he started to laugh.", "ru": "Лука сначала опешил, а потом рассмеялся."}},
+      {"who": "text", "s": "«Ma è mia cugina Marta! Mi aiutava a scegliere una sorpresa per il tuo compleanno.»", "tok": [], "r": "", "t": {"en": "\"But that's my cousin Marta! She was helping me choose a surprise for your birthday.\"", "ru": "«Да это же моя двоюродная сестра Марта! Она помогала мне выбрать тебе сюрприз на день рождения»."}},
+      {"who": "text", "s": "«Volevo che fosse un segreto, e invece...»", "tok": [], "r": "", "t": {"en": "\"I wanted it to be a secret, but instead...\"", "ru": "«Я хотел, чтобы это был секрет, а теперь...»"}},
+      {"who": "text", "s": "Giulia era imbarazzata, ma anche sollevata.", "tok": [], "r": "", "t": {"en": "Giulia was embarrassed, but relieved too.", "ru": "Джулии стало неловко, но и от сердца отлегло."}},
+      {"who": "text", "s": "«Scusa, ho pensato male. È stato un malinteso.»", "tok": [], "r": "", "t": {"en": "\"Sorry, I got the wrong idea. It was a misunderstanding.\"", "ru": "«Прости, я плохо о тебе подумала. Это было недоразумение»."}},
+      {"who": "text", "s": "Il giorno del compleanno Luca le ha dato una collana con un piccolo cuore e un biglietto: «Per la mia ragazza gelosa.»", "tok": [], "r": "", "t": {"en": "On her birthday Luca gave her a necklace with a little heart and a note: \"For my jealous girlfriend.\"", "ru": "В день рождения Лука подарил ей цепочку с маленьким сердечком и записку: «Моей ревнивой девушке»."}}
+    ],
+    "questions": [
+      {"q": {"en": "Why was Giulia upset?", "ru": "Почему Джулия расстроилась?"}, "opts": {"en": ["She saw Luca with another girl", "Luca forgot her birthday", "She lost her phone"], "ru": ["Она увидела Луку с другой девушкой", "Лука забыл про её день рождения", "Она потеряла телефон"]}, "a": 0},
+      {"q": {"en": "Who was the red-haired girl?", "ru": "Кто была рыжая девушка?"}, "opts": {"en": ["Luca's new girlfriend", "Luca's cousin", "Giulia's friend"], "ru": ["Новая девушка Луки", "Двоюродная сестра Луки", "Подруга Джулии"]}, "a": 1},
+      {"q": {"en": "What did Luca give Giulia?", "ru": "Что Лука подарил Джулии?"}, "opts": {"en": ["A necklace", "A phone", "Flowers"], "ru": ["Цепочку", "Телефон", "Цветы"]}, "a": 0}
+    ]
+  },
+  "sections": [
+    {"key": "u22s1", "words": ["sentimento", "sentirsi", "felice", "contento", "triste", "arrabbiato", "arrabbiarsi", "preoccupato", "deluso", "paura", "gioia", "tristezza", "rabbia", "delusione", "imbarazzo", "mbarazzato", "solitudine", "speranza", "entusiasmo", "entusiasta", "dispiacere", "dispiaciuto", "emozionato", "commosso", "sorpreso", "stupirsi", "sollevato", "grato", "agitato", "disperato", "vergognarsi", "mi_fa_piacere", "sia", "la_faccia", "glielo"], "grammar": ["congiuntivo_presente"]},
+    {"key": "u22s2", "words": ["amicizia", "amico_del_cuore", "conoscente", "fidarsi", "stima", "stimare", "rispetto", "sincerita", "onesta", "confidarsi", "consolare", "tenere_a", "mancare", "restare_in_contatto", "perdersi_di_vista", "andare_d_accordo", "legame", "rapporto", "voler_bene", "affetto", "tranne", "il_cognato"], "grammar": ["pronomi_combinati"]},
+    {"key": "u22s3", "words": ["amore", "ragazza", "coppia", "partner", "compagno", "relazione", "innamorarsi", "nnamorato", "colpo_di_fulmine", "a_prima_vista", "anima_gemella", "attrazione", "passione", "tenerezza", "abbracciare", "corteggiare", "frequentarsi", "stare_insieme", "fidanzarsi", "fidanzamento", "avere_un_debole_per", "avere_ragione", "offrire", "ufficialmente"], "grammar": []},
+    {"key": "u22s4", "words": ["litigare", "lite", "malinteso", "chiarimento", "chiarire", "fare_pace", "scusarsi", "perdonare", "offendersi", "offeso", "prendersela", "dare_fastidio", "deludere", "ferire", "sopportare", "lasciarsi", "mollare", "separarsi", "separazione", "divorziare", "ex", "cuore_spezzato", "tradire", "tradimento"], "grammar": []},
+    {"key": "u22s5", "words": ["difetto", "pregio", "sincero", "onesto", "fedele", "affidabile", "affettuoso", "premuroso", "generoso", "sensibile", "egoista", "orgoglioso", "geloso", "gelosia", "invidia", "nvidioso", "soffrire", "scherzare", "importante", "cui", "fosse", "promettere", "unico", "il_segreto"], "grammar": []}
+  ]
+}

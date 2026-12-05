@@ -1,0 +1,195 @@
+{
+  "id": "u10",
+  "level": "A1",
+  "place": "hotel",
+  "title": {"en": "At the hotel", "ru": "В отеле"},
+  "words": [
+    {"id": "o_hotel", "w": "o hotel", "r": "", "k": "", "g": "m", "t": {"en": ["hotel"], "ru": ["отель", "гостиница"]}, "pic": "hotel", "f": ["hotéis"]},
+    {"id": "o_quarto", "w": "o quarto", "r": "", "k": "", "g": "m", "t": {"en": ["room", "bedroom"], "ru": ["номер", "комната", "спальня"]}, "pic": "bedroom"},
+    {"id": "a_reserva", "w": "a reserva", "r": "", "k": "", "g": "f", "t": {"en": ["reservation", "booking"], "ru": ["бронь", "бронирование"]}, "pic": ""},
+    {"id": "a_rececao", "w": "a receção", "r": "", "k": "", "g": "f", "t": {"en": ["reception", "front desk"], "ru": ["ресепшен", "стойка регистрации"]}, "pic": ""},
+    {"id": "a_chave", "w": "a chave", "r": "", "k": "", "g": "f", "t": {"en": ["key"], "ru": ["ключ"]}, "pic": "key"},
+    {"id": "a_cama", "w": "a cama", "r": "", "k": "", "g": "f", "t": {"en": ["bed"], "ru": ["кровать"]}, "pic": "bed"},
+    {"id": "o_chuveiro", "w": "o chuveiro", "r": "", "k": "", "g": "m", "t": {"en": ["shower"], "ru": ["душ"]}, "pic": "shower"},
+    {"id": "a_toalha", "w": "a toalha", "r": "", "k": "", "g": "f", "t": {"en": ["towel"], "ru": ["полотенце"]}, "pic": "towel"},
+    {"id": "a_janela", "w": "a janela", "r": "", "k": "", "g": "f", "t": {"en": ["window"], "ru": ["окно"]}, "pic": "window"},
+    {"id": "o_elevador", "w": "o elevador", "r": "", "k": "", "g": "m", "t": {"en": ["lift", "elevator"], "ru": ["лифт"]}, "pic": "lift"},
+    {"id": "o_pequeno_almoco", "w": "o pequeno-almoço", "r": "", "k": "", "g": "m", "t": {"en": ["breakfast"], "ru": ["завтрак"]}, "pic": "breakfast"},
+    {"id": "o_problema", "w": "o problema", "r": "", "k": "", "g": "m", "t": {"en": ["problem"], "ru": ["проблема"]}, "pic": ""},
+    {"id": "abrir", "w": "abrir", "r": "", "k": "", "g": "", "t": {"en": ["to open"], "ru": ["открывать", "открыть"]}, "pic": ""},
+    {"id": "sair", "w": "sair", "r": "", "k": "", "g": "", "t": {"en": ["to leave", "to go out", "to check out"], "ru": ["выходить", "уходить", "выезжать"]}, "pic": "", "f": ["saí", "saía", "saímos", "saíram"]},
+    {"id": "funcionar", "w": "funcionar", "r": "", "k": "", "g": "", "t": {"en": ["to work (of things)"], "ru": ["работать (о технике)"]}, "pic": ""},
+    {"id": "ate", "w": "até", "r": "", "k": "", "g": "", "t": {"en": ["until", "by", "up to"], "ru": ["до"]}, "pic": ""},
+    {"id": "o_quarto_duplo", "w": "o quarto duplo", "r": "", "k": "", "g": "m", "t": {"en": ["double room"], "ru": ["двухместный номер"]}, "pic": "double_room"},
+    {"id": "o_quarto_individual", "w": "o quarto individual", "r": "", "k": "", "g": "m", "t": {"en": ["single room"], "ru": ["одноместный номер"]}, "pic": "single_room"},
+    {"id": "a_noite_hotel", "w": "a noite", "r": "", "k": "", "g": "f", "t": {"en": ["night"], "ru": ["ночь"]}, "pic": ""},
+    {"id": "o_ar_condicionado", "w": "o ar condicionado", "r": "", "k": "", "g": "m", "t": {"en": ["air conditioning"], "ru": ["кондиционер"]}, "pic": "air_conditioner"},
+    {"id": "o_aquecimento", "w": "o aquecimento", "r": "", "k": "", "g": "m", "t": {"en": ["heating"], "ru": ["отопление"]}, "pic": "radiator"},
+    {"id": "a_almofada", "w": "a almofada", "r": "", "k": "", "g": "f", "t": {"en": ["pillow", "cushion"], "ru": ["подушка"]}, "pic": "pillow"},
+    {"id": "o_cobertor", "w": "o cobertor", "r": "", "k": "", "g": "m", "t": {"en": ["blanket"], "ru": ["одеяло"]}, "pic": "blanket"},
+    {"id": "o_lencol", "w": "o lençol", "r": "", "k": "", "g": "m", "t": {"en": ["sheet"], "ru": ["простыня"]}, "pic": "sheet"},
+    {"id": "o_sabonete", "w": "o sabonete", "r": "", "k": "", "g": "m", "t": {"en": ["soap"], "ru": ["мыло"]}, "pic": "soap"},
+    {"id": "o_champo", "w": "o champô", "r": "", "k": "", "g": "m", "t": {"en": ["shampoo"], "ru": ["шампунь"]}, "pic": "shampoo"},
+    {"id": "o_papel_higienico", "w": "o papel higiénico", "r": "", "k": "", "g": "m", "t": {"en": ["toilet paper"], "ru": ["туалетная бумага"]}, "pic": "toilet_paper"},
+    {"id": "o_secador", "w": "o secador", "r": "", "k": "", "g": "m", "t": {"en": ["hairdryer"], "ru": ["фен"]}, "pic": "hairdryer"},
+    {"id": "o_wi_fi", "w": "o wi-fi", "r": "", "k": "", "g": "m", "t": {"en": ["wi-fi"], "ru": ["вайфай", "Wi-Fi"]}, "pic": "wifi"},
+    {"id": "a_palavra_passe", "w": "a palavra-passe", "r": "", "k": "", "g": "f", "t": {"en": ["password"], "ru": ["пароль"]}, "pic": "", "f": ["palavras-passe"]},
+    {"id": "o_cofre", "w": "o cofre", "r": "", "k": "", "g": "m", "t": {"en": ["safe"], "ru": ["сейф"]}, "pic": "safe"},
+    {"id": "o_documento", "w": "o documento", "r": "", "k": "", "g": "m", "t": {"en": ["document", "ID"], "ru": ["документ"]}, "pic": ""},
+    {"id": "ligar", "w": "ligar", "r": "", "k": "", "g": "", "t": {"en": ["to switch on", "to call"], "ru": ["включать", "звонить"]}, "pic": "switch_on"},
+    {"id": "deixar", "w": "deixar", "r": "", "k": "", "g": "", "t": {"en": ["to leave", "to let"], "ru": ["оставлять", "позволять"]}, "pic": "", "f": ["deixaram-me"]},
+    {"id": "chamar", "w": "chamar", "r": "", "k": "", "g": "", "t": {"en": ["to call"], "ru": ["звать", "вызывать"]}, "pic": ""},
+    {"id": "a_ajuda", "w": "a ajuda", "r": "", "k": "", "g": "f", "t": {"en": ["help"], "ru": ["помощь"]}, "pic": ""},
+    {"id": "socorro", "w": "socorro!", "r": "", "k": "", "g": "", "t": {"en": ["help!"], "ru": ["помогите!"]}, "pic": ""},
+    {"id": "a_varanda", "w": "a varanda", "r": "", "k": "", "g": "f", "t": {"en": ["balcony"], "ru": ["балкон"]}, "pic": "balcony"},
+    {"id": "incluido", "w": "incluído / incluída", "r": "", "k": "", "g": "", "t": {"en": ["included"], "ru": ["включён / включена"]}, "pic": ""},
+    {"id": "silencioso", "w": "silencioso / silenciosa", "r": "", "k": "", "g": "", "t": {"en": ["quiet"], "ru": ["тихий / тихая"]}, "pic": ""},
+    {"id": "barulhento", "w": "barulhento / barulhenta", "r": "", "k": "", "g": "", "t": {"en": ["noisy"], "ru": ["шумный / шумная"]}, "pic": "noisy"},
+    {"id": "o_servico_de_quartos", "w": "o serviço de quartos", "r": "", "k": "", "g": "m", "t": {"en": ["room service"], "ru": ["обслуживание номеров"]}, "pic": ""},
+    {"id": "a_lampada", "w": "a lâmpada", "r": "", "k": "", "g": "f", "t": {"en": ["lamp", "light bulb"], "ru": ["лампа", "лампочка"]}, "pic": "lamp"},
+    {"id": "a_luz", "w": "a luz", "r": "", "k": "", "g": "f", "t": {"en": ["light"], "ru": ["свет"]}, "pic": ""},
+    {"id": "a_tomada", "w": "a tomada", "r": "", "k": "", "g": "f", "t": {"en": ["socket", "plug"], "ru": ["розетка"]}, "pic": "socket"},
+    {"id": "a_escada", "w": "a escada", "r": "", "k": "", "g": "f", "t": {"en": ["stairs", "ladder"], "ru": ["лестница"]}, "pic": "stairs"},
+    {"id": "urgente", "w": "urgente", "r": "", "k": "", "g": "", "t": {"en": ["urgent"], "ru": ["срочный"]}, "pic": ""},
+    {"id": "devagar", "w": "devagar", "r": "", "k": "", "g": "", "t": {"en": ["slowly"], "ru": ["медленно"]}, "pic": "slowly"},
+    {"id": "a_emergencia", "w": "a emergência", "r": "", "k": "", "g": "f", "t": {"en": ["emergency"], "ru": ["чрезвычайная ситуация", "экстренный случай"]}, "pic": ""},
+    {"id": "a_cadeira", "w": "a cadeira", "r": "", "k": "", "g": "f", "t": {"en": ["chair"], "ru": ["стул"]}, "pic": "chair"},
+    {"id": "o_recibo", "w": "o recibo", "r": "", "k": "", "g": "m", "t": {"en": ["receipt"], "ru": ["квитанция", "чек"]}, "pic": "receipt"},
+    {"id": "o_cartao_de_credito", "w": "o cartão de crédito", "r": "", "k": "", "g": "m", "t": {"en": ["credit card"], "ru": ["кредитная карта"]}, "pic": "credit_card"},
+    {"id": "a_identificacao", "w": "a identificação", "r": "", "k": "", "g": "f", "t": {"en": ["ID", "identification"], "ru": ["удостоверение личности"]}, "pic": ""},
+    {"id": "o_cabide", "w": "o cabide", "r": "", "k": "", "g": "m", "t": {"en": ["coat hanger"], "ru": ["вешалка", "плечики"]}, "pic": "hanger"},
+    {"id": "o_armario", "w": "o armário", "r": "", "k": "", "g": "m", "t": {"en": ["wardrobe", "cupboard"], "ru": ["шкаф"]}, "pic": "wardrobe"},
+    {"id": "a_gaveta", "w": "a gaveta", "r": "", "k": "", "g": "f", "t": {"en": ["drawer"], "ru": ["ящик (стола, комода)"]}, "pic": "drawer"},
+    {"id": "o_comando", "w": "o comando", "r": "", "k": "", "g": "m", "t": {"en": ["remote control"], "ru": ["пульт"]}, "pic": "remote_control"},
+    {"id": "a_fechadura", "w": "a fechadura", "r": "", "k": "", "g": "f", "t": {"en": ["lock"], "ru": ["замок (дверной)"]}, "pic": "lock"},
+    {"id": "a_casa_de_banho", "w": "a casa de banho", "r": "", "k": "", "g": "f", "t": {"en": ["toilet", "bathroom"], "ru": ["туалет", "ванная"]}, "pic": "toilet"},
+    {"id": "o_papel", "w": "o papel", "r": "", "k": "", "g": "m", "t": {"en": ["paper"], "ru": ["бумага"]}, "pic": "paper"},
+    {"id": "otimo", "w": "ótimo / ótima", "r": "", "k": "", "g": "", "t": {"en": ["great", "excellent"], "ru": ["отличный", "прекрасный"]}, "pic": ""},
+    {"id": "dar_me", "w": "dar-me", "r": "", "k": "", "g": "", "t": {"en": ["give me (dar + me)"], "ru": ["дать мне (dar + me)"]}, "pic": ""},
+    {"id": "pela", "w": "pela", "r": "", "k": "", "g": "", "t": {"en": ["by the, through the, for the (por + a)"], "ru": ["за, через, по (por + a)"]}, "pic": ""},
+    {"id": "o_res_do_chao", "w": "o rés-do-chão", "r": "", "k": "", "g": "", "t": {"en": ["ground floor"], "ru": ["первый этаж"]}, "pic": "", "f": ["rés-do-chão"]}
+  ],
+  "grammar": [
+    {
+      "id": "polite_requests",
+      "title": {"en": "Polite requests: Podia…?", "ru": "Вежливые просьбы: Podia…?"},
+      "note": {
+        "en": "To ask a stranger for something politely, Portuguese people say Podia…? ('Could you…?') plus the dictionary form of a verb: Podia ajudar-me? For things you'd like to have, use Queria… ('I'd like…'): Queria um quarto. Pode repetir, por favor? is a lifesaver when you don't understand.",
+        "ru": "Чтобы вежливо попросить незнакомого человека о чём-то, говорят Podia…? – «Не могли бы вы…?» и глагол в начальной форме: Podia ajudar-me? – «Не могли бы вы мне помочь?». Если хотите что-то получить, говорите Queria… – «Я бы хотел(а)…»: Queria um quarto. А фраза Pode repetir, por favor? – «Повторите, пожалуйста» – выручит, когда вы чего-то не поняли."
+      },
+      "table": [["Queria…", "um quarto, por favor."], ["Podia…", "ajudar-me?"], ["Pode…", "repetir, por favor?"]],
+      "examples": [
+        {"s": "Podia ajudar-me, por favor?", "t": {"en": "Could you help me, please?", "ru": "Не могли бы вы мне помочь?"}},
+        {"s": "Queria um quarto para duas noites.", "t": {"en": "I'd like a room for two nights.", "ru": "Мне нужен номер на две ночи."}},
+        {"s": "Pode repetir, por favor?", "t": {"en": "Could you say that again, please?", "ru": "Повторите, пожалуйста."}}
+      ],
+      "drills": [
+        {"s": "___ ajudar-me, por favor?", "a": "Podia", "opts": ["Podia", "Posso", "Podemos"], "t": {"en": "Could you help me, please?", "ru": "Не могли бы вы мне помочь?"}, "why": {"en": "polite 'could you' → podia", "ru": "вежливое «не могли бы вы» → podia"}},
+        {"s": "Queria um quarto ___ duas noites.", "a": "para", "opts": ["para", "de", "em"], "t": {"en": "I'd like a room for two nights.", "ru": "Мне нужен номер на две ночи."}, "why": {"en": "for (a time) → para", "ru": "на (какой-то срок) → para"}},
+        {"s": "___ um quarto, por favor.", "a": "Queria", "opts": ["Queria", "Queres", "Querem"], "t": {"en": "I'd like a room, please.", "ru": "Мне нужен номер, пожалуйста."}, "why": {"en": "polite 'I'd like' → queria", "ru": "вежливое «я бы хотел» → queria"}},
+        {"s": "Podia ___ a janela?", "a": "abrir", "opts": ["abrir", "abre", "abro"], "t": {"en": "Could you open the window?", "ru": "Не могли бы вы открыть окно?"}, "why": {"en": "after podia → dictionary form", "ru": "после podia → начальная форма"}},
+        {"s": "___ fazer uma reserva?", "a": "Posso", "opts": ["Posso", "Podes", "Podem"], "t": {"en": "Can I make a reservation?", "ru": "Можно забронировать номер?"}, "why": {"en": "can I…? → posso", "ru": "можно мне…? → posso"}},
+        {"s": "Pode repetir, ___ favor?", "a": "por", "opts": ["por", "para", "de"], "t": {"en": "Could you repeat that, please?", "ru": "Повторите, пожалуйста."}, "why": {"en": "please = por favor", "ru": "пожалуйста = por favor"}}
+      ]
+    },
+    {
+      "id": "ter_de_precisar",
+      "title": {"en": "Must and need: ter de, precisar de", "ru": "Нужно и надо: ter de, precisar de"},
+      "note": {
+        "en": "Ter de + a verb means 'to have to': Tenho de sair às dez. (You will also hear ter que.) Precisar de means 'to need' and is followed by de too: Preciso de uma toalha. Don't forget the de – it joins the article as usual: Preciso do passaporte.",
+        "ru": "Ter de + глагол значит «быть должным, надо»: Tenho de sair às dez – «Мне надо выехать в десять» (также говорят ter que). Precisar de – «нуждаться, нужно» – тоже требует de: Preciso de uma toalha – «Мне нужно полотенце». Не забывайте de; с артиклем оно сливается как обычно: Preciso do passaporte."
+      },
+      "table": [["eu", "tenho de", "preciso de"], ["tu", "tens de", "precisas de"], ["você, ele, ela", "tem de", "precisa de"], ["nós", "temos de", "precisamos de"], ["vocês, eles, elas", "têm de", "precisam de"]],
+      "examples": [
+        {"s": "Tenho de sair às onze.", "t": {"en": "I have to check out at eleven.", "ru": "Мне надо выехать в одиннадцать."}},
+        {"s": "Preciso de uma toalha.", "t": {"en": "I need a towel.", "ru": "Мне нужно полотенце."}},
+        {"s": "Temos de sair até ao meio-dia.", "t": {"en": "We have to leave by noon.", "ru": "Нам надо выехать до полудня."}}
+      ],
+      "drills": [
+        {"s": "Tenho ___ sair às dez.", "a": "de", "opts": ["de", "a", "em"], "t": {"en": "I have to leave at ten.", "ru": "Мне надо уйти в десять."}, "why": {"en": "ter de + verb", "ru": "ter de + глагол"}},
+        {"s": "Preciso ___ uma chave.", "a": "de", "opts": ["de", "a", "para"], "t": {"en": "I need a key.", "ru": "Мне нужен ключ."}, "why": {"en": "precisar de", "ru": "precisar de"}},
+        {"s": "Nós ___ de sair amanhã.", "a": "temos", "opts": ["tenho", "temos", "têm"], "t": {"en": "We have to leave tomorrow.", "ru": "Нам надо выехать завтра."}, "why": {"en": "nós → temos", "ru": "nós → temos"}},
+        {"s": "Ela ___ de uma toalha.", "a": "precisa", "opts": ["preciso", "precisa", "precisam"], "t": {"en": "She needs a towel.", "ru": "Ей нужно полотенце."}, "why": {"en": "ela → precisa", "ru": "ela → precisa"}},
+        {"s": "Tu ___ de ir à receção.", "a": "tens", "opts": ["tenho", "tens", "tem"], "t": {"en": "You have to go to reception.", "ru": "Тебе надо сходить на ресепшен."}, "why": {"en": "tu → tens", "ru": "tu → tens"}},
+        {"s": "Eles ___ de ajuda.", "a": "precisam", "opts": ["precisa", "precisamos", "precisam"], "t": {"en": "They need help.", "ru": "Им нужна помощь."}, "why": {"en": "eles → precisam", "ru": "eles → precisam"}}
+      ]
+    }
+  ],
+  "sentences": [
+    {"s": "Boa noite, tenho uma reserva.", "tok": [], "r": "", "alt": [], "t": {"en": ["Good evening, I have a reservation.", "Good evening, I have a booking."], "ru": ["Добрый вечер, у меня бронь.", "Добрый вечер, у меня забронирован номер."]}},
+    {"s": "Queria um quarto para duas noites.", "tok": [], "r": "", "alt": [], "t": {"en": ["I'd like a room for two nights."], "ru": ["Мне нужен номер на две ночи.", "Я бы хотел номер на две ночи."]}},
+    {"s": "A que horas é o pequeno-almoço?", "tok": [], "r": "", "alt": ["A que horas é o café da manhã?"], "t": {"en": ["What time is breakfast?"], "ru": ["Во сколько завтрак?"]}},
+    {"s": "O pequeno-almoço é das sete às dez.", "tok": [], "r": "", "alt": [], "t": {"en": ["Breakfast is from seven to ten."], "ru": ["Завтрак с семи до десяти."]}},
+    {"s": "Aqui tem a chave do quarto.", "tok": [], "r": "", "alt": ["Aqui está a chave do quarto."], "t": {"en": ["Here's the room key.", "Here is your room key."], "ru": ["Вот ключ от номера."]}},
+    {"s": "O elevador fica à esquerda.", "tok": [], "r": "", "alt": ["O elevador é à esquerda."], "t": {"en": ["The lift is on the left.", "The elevator is on the left."], "ru": ["Лифт слева."]}},
+    {"s": "Podia ajudar-me, por favor?", "tok": [], "r": "", "alt": ["Pode ajudar-me, por favor?", "Pode me ajudar, por favor?"], "t": {"en": ["Could you help me, please?"], "ru": ["Не могли бы вы мне помочь?", "Помогите мне, пожалуйста."]}},
+    {"s": "O chuveiro não funciona.", "tok": [], "r": "", "alt": [], "t": {"en": ["The shower doesn't work.", "The shower isn't working."], "ru": ["Душ не работает."]}},
+    {"s": "Preciso de mais uma toalha.", "tok": [], "r": "", "alt": ["Eu preciso de mais uma toalha."], "t": {"en": ["I need another towel.", "I need one more towel."], "ru": ["Мне нужно ещё одно полотенце."]}},
+    {"s": "Podia abrir a janela?", "tok": [], "r": "", "alt": ["Pode abrir a janela?"], "t": {"en": ["Could you open the window?"], "ru": ["Не могли бы вы открыть окно?", "Откройте, пожалуйста, окно."]}},
+    {"s": "Tenho de sair às onze.", "tok": [], "r": "", "alt": ["Tenho que sair às onze."], "t": {"en": ["I have to check out at eleven.", "I have to leave at eleven."], "ru": ["Мне надо выехать в одиннадцать.", "Мне нужно уйти в одиннадцать."]}},
+    {"s": "Há um problema com a cama.", "tok": [], "r": "", "alt": ["Tem um problema com a cama."], "t": {"en": ["There's a problem with the bed."], "ru": ["С кроватью какая-то проблема.", "Проблема с кроватью."]}},
+    {"s": "O quarto é muito pequeno.", "tok": [], "r": "", "alt": [], "t": {"en": ["The room is very small.", "The room is too small."], "ru": ["Номер очень маленький.", "Номер слишком маленький."]}},
+    {"s": "Desculpe, onde fica a receção?", "tok": [], "r": "", "alt": ["Desculpe, onde é a receção?", "Desculpe, onde fica a recepção?"], "t": {"en": ["Excuse me, where is reception?", "Sorry, where's the front desk?"], "ru": ["Простите, где ресепшен?", "Извините, где стойка регистрации?"]}},
+    {"s": "Podemos sair até ao meio-dia?", "tok": [], "r": "", "alt": ["Podemos sair até meio-dia?"], "t": {"en": ["Can we check out by noon?", "Can we leave by noon?"], "ru": ["Можно выехать до полудня?", "Нам можно выехать до двенадцати?"]}},
+    {"s": "Precisamos de um quarto com duas camas.", "tok": [], "r": "", "alt": [], "t": {"en": ["We need a room with two beds.", "We need a twin room."], "ru": ["Нам нужен номер с двумя кроватями."]}},
+    {"s": "Muito obrigado pela ajuda!", "tok": [], "r": "", "alt": ["Muito obrigada pela ajuda!"], "t": {"en": ["Thank you very much for your help!", "Thanks a lot for the help!"], "ru": ["Большое спасибо за помощь!"]}},
+    {"s": "Queria um quarto duplo para duas noites.", "tok": [], "r": "", "alt": [], "t": {"en": ["I'd like a double room for two nights."], "ru": ["Мне нужен двухместный номер на две ночи."]}},
+    {"s": "O pequeno-almoço está incluído?", "tok": [], "r": "", "alt": [], "t": {"en": ["Is breakfast included?"], "ru": ["Завтрак включён?"]}},
+    {"s": "Qual é a palavra-passe do wi-fi?", "tok": [], "r": "", "alt": [], "t": {"en": ["What's the wi-fi password?"], "ru": ["Какой пароль от вайфая?"]}},
+    {"s": "O ar condicionado não funciona.", "tok": [], "r": "", "alt": [], "t": {"en": ["The air conditioning doesn't work."], "ru": ["Кондиционер не работает."]}},
+    {"s": "Podia dar-me mais uma almofada?", "tok": [], "r": "", "alt": [], "t": {"en": ["Could you give me another pillow?"], "ru": ["Можно мне ещё одну подушку?"]}},
+    {"s": "Preciso de outro cobertor.", "tok": [], "r": "", "alt": [], "t": {"en": ["I need another blanket."], "ru": ["Мне нужно ещё одно одеяло."]}},
+    {"s": "Pode falar mais devagar, por favor?", "tok": [], "r": "", "alt": [], "t": {"en": ["Can you speak more slowly, please?"], "ru": ["Говорите, пожалуйста, помедленнее."]}},
+    {"s": "Podia chamar um táxi?", "tok": [], "r": "", "alt": [], "t": {"en": ["Could you call a taxi?"], "ru": ["Не могли бы вы вызвать такси?"]}},
+    {"s": "Posso deixar a mala aqui?", "tok": [], "r": "", "alt": [], "t": {"en": ["Can I leave my suitcase here?"], "ru": ["Можно оставить чемодан здесь?"]}},
+    {"s": "O quarto tem varanda?", "tok": [], "r": "", "alt": [], "t": {"en": ["Does the room have a balcony?"], "ru": ["В номере есть балкон?"]}},
+    {"s": "A luz da casa de banho não funciona.", "tok": [], "r": "", "alt": [], "t": {"en": ["The bathroom light doesn't work."], "ru": ["В ванной не работает свет."]}},
+    {"s": "Não há papel higiénico.", "tok": [], "r": "", "alt": [], "t": {"en": ["There's no toilet paper."], "ru": ["Нет туалетной бумаги."]}},
+    {"s": "Socorro! Preciso de ajuda!", "tok": [], "r": "", "alt": [], "t": {"en": ["Help! I need help!"], "ru": ["Помогите! Мне нужна помощь!"]}},
+    {"s": "O quarto é muito barulhento.", "tok": [], "r": "", "alt": [], "t": {"en": ["The room is very noisy."], "ru": ["В номере очень шумно."]}},
+    {"s": "Queria um quarto mais silencioso.", "tok": [], "r": "", "alt": [], "t": {"en": ["I'd like a quieter room."], "ru": ["Я бы хотел номер потише.", "Можно номер потише?"]}}
+  ],
+  "dialog": {
+    "title": {"en": "Checking in", "ru": "Заселение"},
+    "lines": [
+      {"who": "pet", "s": "Boa noite! Tenho uma reserva em nome de Silva.", "tok": [], "r": "", "t": {"en": "Good evening! I have a reservation under the name Silva.", "ru": "Добрый вечер! У меня бронь на имя Силва."}},
+      {"who": "local", "s": "Boa noite! Sim, um quarto para três noites.", "tok": [], "r": "", "t": {"en": "Good evening! Yes, a room for three nights.", "ru": "Добрый вечер! Да, номер на три ночи."}},
+      {"who": "pet", "s": "A que horas é o pequeno-almoço?", "tok": [], "r": "", "t": {"en": "What time is breakfast?", "ru": "Во сколько завтрак?"}},
+      {"who": "local", "s": "Das sete às dez, no rés-do-chão.", "tok": [], "r": "", "t": {"en": "From seven to ten, on the ground floor.", "ru": "С семи до десяти, на первом этаже."}},
+      {"who": "pet", "s": "Ótimo. E onde fica o elevador?", "tok": [], "r": "", "t": {"en": "Great. And where is the lift?", "ru": "Отлично. А где лифт?"}},
+      {"who": "local", "s": "Ali, à direita. Aqui tem a chave.", "tok": [], "r": "", "t": {"en": "Over there, on the right. Here's your key.", "ru": "Вон там, справа. Вот ваш ключ."}},
+      {"who": "pet", "s": "Desculpe, podia dar-me mais uma toalha?", "tok": [], "r": "", "t": {"en": "Sorry, could I have another towel?", "ru": "Простите, можно мне ещё одно полотенце?"}},
+      {"who": "local", "s": "Claro! Mais alguma coisa?", "tok": [], "r": "", "t": {"en": "Of course! Anything else?", "ru": "Конечно! Что-нибудь ещё?"}},
+      {"who": "pet", "s": "Não, é tudo. Muito obrigado!", "tok": [], "r": "", "t": {"en": "No, that's all. Thank you very much!", "ru": "Нет, это всё. Большое спасибо!"}}
+    ],
+    "questions": [
+      {"q": {"en": "How many nights is the pet staying?", "ru": "На сколько ночей питомец остаётся в отеле?"}, "opts": {"en": ["two", "three", "four"], "ru": ["на две", "на три", "на четыре"]}, "a": 1},
+      {"q": {"en": "Where is breakfast?", "ru": "Где проходит завтрак?"}, "opts": {"en": ["on the ground floor", "in the room", "at reception"], "ru": ["на первом этаже", "в номере", "на ресепшене"]}, "a": 0}
+    ]
+  },
+  "reading": {
+    "title": {"en": "Nothing works!", "ru": "Ничего не работает!"},
+    "lines": [
+      {"who": "text", "s": "O senhor Silva chega ao hotel à noite.", "tok": [], "r": "", "t": {"en": "Mr Silva arrives at the hotel in the evening.", "ru": "Сеньор Силва приезжает в гостиницу вечером."}},
+      {"who": "text", "s": "«Boa noite! Tenho uma reserva, um quarto individual.»", "tok": [], "r": "", "t": {"en": "“Good evening! I have a booking, a single room.”", "ru": "«Добрый вечер! У меня бронь, одноместный номер»."}},
+      {"who": "text", "s": "«Aqui tem a chave, senhor Silva.»", "tok": [], "r": "", "t": {"en": "“Here's your key, Mr Silva.”", "ru": "«Вот ваш ключ, сеньор Силва»."}},
+      {"who": "text", "s": "Ele sobe de elevador e abre a porta do quarto doze.", "tok": [], "r": "", "t": {"en": "He takes the lift up and opens the door of room twelve.", "ru": "Он поднимается на лифте и открывает двенадцатый номер."}},
+      {"who": "text", "s": "Mas a luz não funciona.", "tok": [], "r": "", "t": {"en": "But the light doesn't work.", "ru": "Но свет не включается."}},
+      {"who": "text", "s": "O chuveiro e o ar condicionado também não funcionam!", "tok": [], "r": "", "t": {"en": "The shower and the air conditioning don't work either!", "ru": "Душ и кондиционер тоже не работают!"}},
+      {"who": "text", "s": "Ele liga para a receção: «Socorro! Aqui nada funciona!»", "tok": [], "r": "", "t": {"en": "He calls reception: “Help! Nothing works here!”", "ru": "Он звонит на ресепшен: «Помогите! Тут ничего не работает!»"}},
+      {"who": "text", "s": "«Que quarto, senhor Silva?» – «O doze.»", "tok": [], "r": "", "t": {"en": "“Which room, Mr Silva?” – “Twelve.”", "ru": "«Какой у вас номер, сеньор Силва?» – «Двенадцатый»."}},
+      {"who": "text", "s": "«Doze? Mas o seu quarto é o vinte e um!»", "tok": [], "r": "", "t": {"en": "“Twelve? But your room is twenty-one!”", "ru": "«Двенадцатый? Но ваш номер – двадцать первый!»"}},
+      {"who": "text", "s": "No quarto vinte e um, tudo funciona. Ótimo!", "tok": [], "r": "", "t": {"en": "In room twenty-one, everything works. Great!", "ru": "В двадцать первом всё работает. Отлично!"}}
+    ],
+    "questions": [
+      {"q": {"en": "Which room is Mr Silva's?", "ru": "Какой номер у сеньора Силвы?"}, "opts": {"en": ["Twelve", "Twenty-one", "Two"], "ru": ["Двенадцатый", "Двадцать первый", "Второй"]}, "a": 1},
+      {"q": {"en": "What doesn't work in room twelve?", "ru": "Что не работает в двенадцатом номере?"}, "opts": {"en": ["Only the lift", "The light, the shower and the air conditioning", "The key"], "ru": ["Только лифт", "Свет, душ и кондиционер", "Ключ"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u10s1", "words": ["o_hotel", "a_reserva", "o_quarto", "o_quarto_individual", "o_quarto_duplo", "a_noite_hotel", "ate", "o_pequeno_almoco", "incluido", "a_varanda", "silencioso", "barulhento", "o_ar_condicionado", "o_aquecimento", "o_res_do_chao"], "grammar": ["ter_de_precisar"]},
+    {"key": "u10s2", "words": ["a_rececao", "a_chave", "o_documento", "a_identificacao", "o_cartao_de_credito", "o_recibo", "o_papel", "sair", "deixar", "o_elevador", "a_escada", "o_wi_fi", "a_palavra_passe", "o_servico_de_quartos", "o_cofre"], "grammar": []},
+    {"key": "u10s3", "words": ["a_cama", "a_almofada", "o_cobertor", "o_lencol", "o_armario", "a_gaveta", "o_cabide", "a_cadeira", "a_janela", "a_luz", "a_tomada", "o_comando", "a_casa_de_banho", "o_chuveiro", "a_toalha", "o_sabonete", "o_champo", "o_papel_higienico", "o_secador", "dar_me"], "grammar": []},
+    {"key": "u10s4", "words": ["a_ajuda", "abrir", "ligar", "chamar", "funcionar", "o_problema", "a_lampada", "a_fechadura", "devagar", "urgente", "a_emergencia", "socorro", "otimo", "pela"], "grammar": ["polite_requests"]}
+  ]
+}

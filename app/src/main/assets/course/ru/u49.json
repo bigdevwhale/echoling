@@ -1,0 +1,973 @@
+{
+  "id": "u49",
+  "level": "C1",
+  "place": "pharmacy",
+  "title": {
+    "en": "Psychology and human behaviour"
+  },
+  "words": [
+    {"id": "motivatsiya", "w": "мотивация", "r": "motivatsiya", "k": "", "g": "f", "t": {"en": ["motivation"]}, "pic": ""},
+    {"id": "empatiya", "w": "эмпатия", "r": "empatiya", "k": "", "g": "f", "t": {"en": ["empathy"]}, "pic": ""},
+    {"id": "travma", "w": "травма", "r": "travma", "k": "", "g": "f", "t": {"en": ["trauma", "injury"]}, "pic": ""},
+    {"id": "podsoznanie", "w": "подсознание", "r": "podsoznanie", "k": "", "g": "n", "t": {"en": ["the subconscious"]}, "pic": ""},
+    {"id": "samoobman", "w": "самообман", "r": "samoobman", "k": "", "g": "m", "t": {"en": ["self-deception"]}, "pic": ""},
+    {"id": "sila_voli", "w": "сила воли", "r": "sila voli", "k": "", "g": "f", "t": {"en": ["willpower"]}, "pic": ""},
+    {"id": "agressiya", "w": "агрессия", "r": "agressiya", "k": "", "g": "f", "t": {"en": ["aggression"]}, "pic": ""},
+    {"id": "revnost", "w": "ревность", "r": "revnost", "k": "", "g": "f", "t": {"en": ["jealousy (in love)"]}, "pic": ""},
+    {"id": "zavist", "w": "зависть", "r": "zavist", "k": "", "g": "f", "t": {"en": ["envy"]}, "pic": ""},
+    {"id": "chuvstvo_viny", "w": "чувство вины", "r": "chuvstvo viny", "k": "", "g": "n", "t": {"en": ["guilt", "feeling of guilt"]}, "pic": ""},
+    {"id": "privyazannost", "w": "привязанность", "r": "privyazannost", "k": "", "g": "f", "t": {"en": ["attachment", "affection"]}, "pic": ""},
+    {"id": "sklonnost", "w": "склонность", "r": "sklonnost", "k": "", "g": "f", "t": {"en": ["tendency", "inclination"]}, "pic": ""},
+    {"id": "trevozhnyy", "w": "тревожный", "r": "trevozhnyy", "k": "", "g": "", "t": {"en": ["anxious", "worrying"]}, "pic": ""},
+    {"id": "otkladyvat", "w": "откладывать", "r": "otkladyvat", "k": "", "g": "", "t": {"en": ["to put off", "to postpone"]}, "pic": ""},
+    {"id": "soperezhivat", "w": "сопереживать", "r": "soperezhivat", "k": "", "g": "", "t": {"en": ["to empathise", "to feel for someone"]}, "pic": ""},
+    {"id": "sryvatsya", "w": "срываться", "r": "sryvatsya", "k": "", "g": "", "t": {"en": ["to snap (at someone)", "to lose it"]}, "pic": ""},
+    {"id": "vyvodit_iz_sebya", "w": "выводить из себя", "r": "vyvodit iz sebya", "k": "", "g": "", "t": {"en": ["to drive someone mad", "to get on someone's nerves"]}, "pic": ""},
+    {"id": "zashchitnaya_reaktsiya", "w": "защитная реакция", "r": "zashchitnaya reaktsiya", "k": "", "g": "f", "t": {"en": ["defence mechanism", "defensive reaction"]}, "pic": ""},
+    {"id": "psikhika", "w": "психика", "r": "psikhika", "k": "", "g": "f", "t": {"en": ["psyche", "mind"]}, "pic": ""},
+    {"id": "temperament", "w": "темперамент", "r": "temperament", "k": "", "g": "m", "t": {"en": ["temperament"]}, "pic": ""},
+    {"id": "cherta_kharaktera", "w": "черта характера", "r": "cherta kharaktera", "k": "", "g": "f", "t": {"en": ["character trait"]}, "pic": ""},
+    {"id": "kholerik", "w": "холерик", "r": "kholerik", "k": "", "g": "m", "t": {"en": ["choleric person"]}, "pic": ""},
+    {"id": "sangvinik", "w": "сангвиник", "r": "sangvinik", "k": "", "g": "m", "t": {"en": ["sanguine person"]}, "pic": ""},
+    {"id": "flegmatik", "w": "флегматик", "r": "flegmatik", "k": "", "g": "m", "t": {"en": ["phlegmatic person"]}, "pic": ""},
+    {"id": "melankholik", "w": "меланхолик", "r": "melankholik", "k": "", "g": "m", "t": {"en": ["melancholic person"]}, "pic": ""},
+    {"id": "introvert", "w": "интроверт", "r": "introvert", "k": "", "g": "m", "t": {"en": ["introvert"]}, "pic": ""},
+    {"id": "ekstravert", "w": "экстраверт", "r": "ekstravert", "k": "", "g": "m", "t": {"en": ["extrovert"]}, "pic": ""},
+    {"id": "vospriyatie", "w": "восприятие", "r": "vospriyatie", "k": "", "g": "n", "t": {"en": ["perception"]}, "pic": ""},
+    {"id": "mirovospriyatie", "w": "мировосприятие", "r": "mirovospriyatie", "k": "", "g": "n", "t": {"en": ["outlook", "perception of the world"]}, "pic": ""},
+    {"id": "kognitivnyy", "w": "когнитивный", "r": "kognitivnyy", "k": "", "g": "", "t": {"en": ["cognitive"]}, "pic": ""},
+    {"id": "kognitivnoe_iskazhenie", "w": "когнитивное искажение", "r": "kognitivnoe iskazhenie", "k": "", "g": "n", "t": {"en": ["cognitive bias"]}, "pic": ""},
+    {"id": "predvzyatoe_mnenie", "w": "предвзятое мнение", "r": "predvzyatoe mnenie", "k": "", "g": "n", "t": {"en": ["preconception", "bias"]}, "pic": ""},
+    {"id": "stereotipnyy", "w": "стереотипный", "r": "stereotipnyy", "k": "", "g": "", "t": {"en": ["stereotypical"]}, "pic": ""},
+    {"id": "ustanovka_na_rost", "w": "установка на рост", "r": "ustanovka na rost", "k": "", "g": "f", "t": {"en": ["growth mindset"]}, "pic": ""},
+    {"id": "ubezhdyonnost", "w": "убеждённость", "r": "ubezhdyonnost", "k": "", "g": "f", "t": {"en": ["conviction"]}, "pic": ""},
+    {"id": "illyuziya_kontrolya", "w": "иллюзия контроля", "r": "illyuziya kontrolya", "k": "", "g": "f", "t": {"en": ["illusion of control"]}, "pic": ""},
+    {"id": "effekt_platsebo", "w": "эффект плацебо", "r": "effekt platsebo", "k": "", "g": "m", "t": {"en": ["placebo effect"]}, "pic": ""},
+    {"id": "effekt_tolpy", "w": "эффект толпы", "r": "effekt tolpy", "k": "", "g": "m", "t": {"en": ["bandwagon effect", "herd effect"]}, "pic": ""},
+    {"id": "stadnyy_instinkt", "w": "стадный инстинкт", "r": "stadnyy instinkt", "k": "", "g": "m", "t": {"en": ["herd instinct"]}, "pic": ""},
+    {"id": "konformizm", "w": "конформизм", "r": "konformizm", "k": "", "g": "m", "t": {"en": ["conformism"]}, "pic": ""},
+    {"id": "konformist", "w": "конформист", "r": "konformist", "k": "", "g": "m", "t": {"en": ["conformist"]}, "pic": ""},
+    {"id": "davlenie_gruppy", "w": "давление группы", "r": "davlenie gruppy", "k": "", "g": "n", "t": {"en": ["peer pressure"]}, "pic": ""},
+    {"id": "sotsialnoe_odobrenie", "w": "социальное одобрение", "r": "sotsialnoe odobrenie", "k": "", "g": "n", "t": {"en": ["social approval"]}, "pic": ""},
+    {"id": "samoutverzhdenie", "w": "самоутверждение", "r": "samoutverzhdenie", "k": "", "g": "n", "t": {"en": ["self-assertion"]}, "pic": ""},
+    {"id": "samoutverzhdatsya", "w": "самоутверждаться", "r": "samoutverzhdatsya", "k": "", "g": "", "t": {"en": ["to assert oneself"]}, "pic": ""},
+    {"id": "samovospriyatie", "w": "самовосприятие", "r": "samovospriyatie", "k": "", "g": "n", "t": {"en": ["self-perception"]}, "pic": ""},
+    {"id": "ya_kontseptsiya", "w": "я-концепция", "r": "ya-kontseptsiya", "k": "", "g": "f", "t": {"en": ["self-concept"]}, "pic": ""},
+    {"id": "samoidentifikatsiya", "w": "самоидентификация", "r": "samoidentifikatsiya", "k": "", "g": "f", "t": {"en": ["self-identification"]}, "pic": ""},
+    {"id": "identichnost", "w": "идентичность", "r": "identichnost", "k": "", "g": "f", "t": {"en": ["identity"]}, "pic": ""},
+    {"id": "bessoznatelnoe", "w": "бессознательное", "r": "bessoznatelnoe", "k": "", "g": "n", "t": {"en": ["the unconscious"]}, "pic": ""},
+    {"id": "vytesnenie", "w": "вытеснение", "r": "vytesnenie", "k": "", "g": "n", "t": {"en": ["repression"]}, "pic": ""},
+    {"id": "vytesnyat", "w": "вытеснять", "r": "vytesnyat", "k": "", "g": "", "t": {"en": ["to repress", "to push out"]}, "pic": ""},
+    {"id": "proektsiya", "w": "проекция", "r": "proektsiya", "k": "", "g": "f", "t": {"en": ["projection"]}, "pic": ""},
+    {"id": "ratsionalizatsiya", "w": "рационализация", "r": "ratsionalizatsiya", "k": "", "g": "f", "t": {"en": ["rationalisation"]}, "pic": ""},
+    {"id": "otritsanie", "w": "отрицание", "r": "otritsanie", "k": "", "g": "n", "t": {"en": ["denial"]}, "pic": ""},
+    {"id": "sublimatsiya", "w": "сублимация", "r": "sublimatsiya", "k": "", "g": "f", "t": {"en": ["sublimation"]}, "pic": ""},
+    {"id": "mekhanizm_zashchity", "w": "механизм защиты", "r": "mekhanizm zashchity", "k": "", "g": "m", "t": {"en": ["defence mechanism"]}, "pic": ""},
+    {"id": "vnutrennyaya_motivatsiya", "w": "внутренняя мотивация", "r": "vnutrennyaya motivatsiya", "k": "", "g": "f", "t": {"en": ["intrinsic motivation"]}, "pic": ""},
+    {"id": "vneshnyaya_motivatsiya", "w": "внешняя мотивация", "r": "vneshnyaya motivatsiya", "k": "", "g": "f", "t": {"en": ["extrinsic motivation"]}, "pic": ""},
+    {"id": "voznagrazhdenie", "w": "вознаграждение", "r": "voznagrazhdenie", "k": "", "g": "n", "t": {"en": ["reward"]}, "pic": ""},
+    {"id": "podkreplenie", "w": "подкрепление", "r": "podkreplenie", "k": "", "g": "n", "t": {"en": ["reinforcement"]}, "pic": ""},
+    {"id": "pooshchrenie", "w": "поощрение", "r": "pooshchrenie", "k": "", "g": "n", "t": {"en": ["encouragement", "reward"]}, "pic": ""},
+    {"id": "refleks", "w": "рефлекс", "r": "refleks", "k": "", "g": "m", "t": {"en": ["reflex"]}, "pic": ""},
+    {"id": "uslovnyy_refleks", "w": "условный рефлекс", "r": "uslovnyy refleks", "k": "", "g": "m", "t": {"en": ["conditioned reflex"]}, "pic": ""},
+    {"id": "instinkt", "w": "инстинкт", "r": "instinkt", "k": "", "g": "m", "t": {"en": ["instinct"]}, "pic": ""},
+    {"id": "vlechenie", "w": "влечение", "r": "vlechenie", "k": "", "g": "n", "t": {"en": ["drive", "attraction"]}, "pic": "usb_stick"},
+    {"id": "potrebnost", "w": "потребность", "r": "potrebnost", "k": "", "g": "f", "t": {"en": ["need"]}, "pic": ""},
+    {"id": "piramida_potrebnostey", "w": "пирамида потребностей", "r": "piramida potrebnostey", "k": "", "g": "f", "t": {"en": ["hierarchy of needs"]}, "pic": ""},
+    {"id": "emotsionalnyy_intellekt", "w": "эмоциональный интеллект", "r": "emotsionalnyy intellekt", "k": "", "g": "m", "t": {"en": ["emotional intelligence"]}, "pic": ""},
+    {"id": "samoregulyatsiya", "w": "саморегуляция", "r": "samoregulyatsiya", "k": "", "g": "f", "t": {"en": ["self-regulation"]}, "pic": ""},
+    {"id": "impulsivnyy", "w": "импульсивный", "r": "impulsivnyy", "k": "", "g": "", "t": {"en": ["impulsive"]}, "pic": ""},
+    {"id": "impulsivnost", "w": "импульсивность", "r": "impulsivnost", "k": "", "g": "f", "t": {"en": ["impulsiveness"]}, "pic": ""},
+    {"id": "sderzhannyy", "w": "сдержанный", "r": "sderzhannyy", "k": "", "g": "", "t": {"en": ["reserved", "restrained"]}, "pic": ""},
+    {"id": "sderzhannost", "w": "сдержанность", "r": "sderzhannost", "k": "", "g": "f", "t": {"en": ["restraint", "reserve"]}, "pic": ""},
+    {"id": "zamknutyy", "w": "замкнутый", "r": "zamknutyy", "k": "", "g": "", "t": {"en": ["withdrawn", "reserved"]}, "pic": ""},
+    {"id": "zastenchivost", "w": "застенчивость", "r": "zastenchivost", "k": "", "g": "f", "t": {"en": ["shyness"]}, "pic": ""},
+    {"id": "robkiy", "w": "робкий", "r": "robkiy", "k": "", "g": "", "t": {"en": ["timid"]}, "pic": ""},
+    {"id": "uverennost_v_sebe", "w": "уверенность в себе", "r": "uverennost v sebe", "k": "", "g": "f", "t": {"en": ["self-confidence"]}, "pic": ""},
+    {"id": "samouverennyy", "w": "самоуверенный", "r": "samouverennyy", "k": "", "g": "", "t": {"en": ["overconfident", "self-assured"]}, "pic": ""},
+    {"id": "kompleks_nepolnotsennosti", "w": "комплекс неполноценности", "r": "kompleks nepolnotsennosti", "k": "", "g": "m", "t": {"en": ["inferiority complex"]}, "pic": ""},
+    {"id": "kompleksovat", "w": "комплексовать", "r": "kompleksovat", "k": "", "g": "", "t": {"en": ["to feel insecure", "to be hung up (colloq.)"]}, "pic": ""},
+    {"id": "tshcheslavnyy", "w": "тщеславный", "r": "tshcheslavnyy", "k": "", "g": "", "t": {"en": ["vain"]}, "pic": ""},
+    {"id": "nartsissizm", "w": "нарциссизм", "r": "nartsissizm", "k": "", "g": "m", "t": {"en": ["narcissism"]}, "pic": ""},
+    {"id": "samolyubie", "w": "самолюбие", "r": "samolyubie", "k": "", "g": "n", "t": {"en": ["self-esteem", "pride"]}, "pic": ""},
+    {"id": "chuvstvitelnost", "w": "чувствительность", "r": "chuvstvitelnost", "k": "", "g": "f", "t": {"en": ["sensitivity"]}, "pic": ""},
+    {"id": "razdrazhitel", "w": "раздражитель", "r": "razdrazhitel", "k": "", "g": "m", "t": {"en": ["stimulus", "irritant"]}, "pic": ""},
+    {"id": "stressoustoychivost", "w": "стрессоустойчивость", "r": "stressoustoychivost", "k": "", "g": "f", "t": {"en": ["resilience to stress"]}, "pic": ""},
+    {"id": "zhiznestoykost", "w": "жизнестойкость", "r": "zhiznestoykost", "k": "", "g": "f", "t": {"en": ["resilience"]}, "pic": ""},
+    {"id": "vyuchennaya_bespomoshchnost", "w": "выученная беспомощность", "r": "vyuchennaya bespomoshchnost", "k": "", "g": "f", "t": {"en": ["learned helplessness"]}, "pic": ""},
+    {"id": "samosbyvayushcheesya_prorochestvo", "w": "самосбывающееся пророчество", "r": "samosbyvayushcheesya prorochestvo", "k": "", "g": "n", "t": {"en": ["self-fulfilling prophecy"]}, "pic": "", "f": ["самосбывающимся"]},
+    {"id": "kognitivnyy_dissonans", "w": "когнитивный диссонанс", "r": "kognitivnyy dissonans", "k": "", "g": "m", "t": {"en": ["cognitive dissonance"]}, "pic": ""},
+    {"id": "vnushaemyy", "w": "внушаемый", "r": "vnushaemyy", "k": "", "g": "", "t": {"en": ["suggestible"]}, "pic": ""},
+    {"id": "vnushaemost", "w": "внушаемость", "r": "vnushaemost", "k": "", "g": "f", "t": {"en": ["suggestibility"]}, "pic": ""},
+    {"id": "manipulyativnyy", "w": "манипулятивный", "r": "manipulyativnyy", "k": "", "g": "", "t": {"en": ["manipulative"]}, "pic": ""},
+    {"id": "gazlayting", "w": "газлайтинг", "r": "gazlayting", "k": "", "g": "m", "t": {"en": ["gaslighting"]}, "pic": ""},
+    {"id": "passivnaya_agressiya", "w": "пассивная агрессия", "r": "passivnaya agressiya", "k": "", "g": "f", "t": {"en": ["passive aggression"]}, "pic": ""},
+    {"id": "passivno_agressivnyy", "w": "пассивно-агрессивный", "r": "passivno-agressivnyy", "k": "", "g": "", "t": {"en": ["passive-aggressive"]}, "pic": ""},
+    {"id": "abyuz", "w": "абьюз", "r": "abyuz", "k": "", "g": "m", "t": {"en": ["abuse (in relationships)"]}, "pic": ""},
+    {"id": "sozavisimost", "w": "созависимость", "r": "sozavisimost", "k": "", "g": "f", "t": {"en": ["codependency"]}, "pic": ""},
+    {"id": "toksichnyy", "w": "токсичный", "r": "toksichnyy", "k": "", "g": "", "t": {"en": ["toxic"]}, "pic": ""},
+    {"id": "granitsy_dopustimogo", "w": "границы допустимого", "r": "granitsy dopustimogo", "k": "", "g": "pl", "t": {"en": ["limits of what is acceptable"]}, "pic": ""},
+    {"id": "konfliktnyy", "w": "конфликтный", "r": "konfliktnyy", "k": "", "g": "", "t": {"en": ["quarrelsome", "confrontational"]}, "pic": ""},
+    {"id": "konfliktologiya", "w": "конфликтология", "r": "konfliktologiya", "k": "", "g": "f", "t": {"en": ["conflict studies"]}, "pic": ""},
+    {"id": "empatichnyy", "w": "эмпатичный", "r": "empatichnyy", "k": "", "g": "", "t": {"en": ["empathetic"]}, "pic": ""},
+    {"id": "model_povedeniya", "w": "модель поведения", "r": "model povedeniya", "k": "", "g": "f", "t": {"en": ["behaviour pattern"]}, "pic": ""},
+    {"id": "povedencheskiy", "w": "поведенческий", "r": "povedencheskiy", "k": "", "g": "", "t": {"en": ["behavioural"]}, "pic": ""},
+    {"id": "deviantnyy", "w": "девиантный", "r": "deviantnyy", "k": "", "g": "", "t": {"en": ["deviant"]}, "pic": ""},
+    {"id": "oderzhimost", "w": "одержимость", "r": "oderzhimost", "k": "", "g": "f", "t": {"en": ["obsession"]}, "pic": ""},
+    {"id": "maniya", "w": "мания", "r": "maniya", "k": "", "g": "f", "t": {"en": ["mania"]}, "pic": ""},
+    {"id": "rasstroystvo", "w": "расстройство", "r": "rasstroystvo", "k": "", "g": "n", "t": {"en": ["disorder"]}, "pic": ""},
+    {"id": "rasstroystvo_lichnosti", "w": "расстройство личности", "r": "rasstroystvo lichnosti", "k": "", "g": "n", "t": {"en": ["personality disorder"]}, "pic": ""},
+    {"id": "psikhiatr", "w": "психиатр", "r": "psikhiatr", "k": "", "g": "m", "t": {"en": ["psychiatrist"]}, "pic": ""},
+    {"id": "konsultatsiya_psikhologa", "w": "консультация психолога", "r": "konsultatsiya psikhologa", "k": "", "g": "f", "t": {"en": ["session with a psychologist"]}, "pic": ""},
+    {"id": "psikhoanaliz", "w": "психоанализ", "r": "psikhoanaliz", "k": "", "g": "m", "t": {"en": ["psychoanalysis"]}, "pic": ""},
+    {"id": "kognitivno_povedencheskaya_terapiya", "w": "когнитивно-поведенческая терапия", "r": "kognitivno-povedencheskaya terapiya", "k": "", "g": "f", "t": {"en": ["cognitive behavioural therapy"]}, "pic": ""},
+    {"id": "detskaya_travma", "w": "детская травма", "r": "detskaya travma", "k": "", "g": "f", "t": {"en": ["childhood trauma"]}, "pic": ""},
+    {"id": "perezhivanie", "w": "переживание", "r": "perezhivanie", "k": "", "g": "n", "t": {"en": ["experience (emotional)", "worry"]}, "pic": ""},
+    {"id": "vytesnennye_vospominaniya", "w": "вытесненные воспоминания", "r": "vytesnennye vospominaniya", "k": "", "g": "pl", "t": {"en": ["repressed memories"]}, "pic": ""},
+    {"id": "podsoznatelnyy", "w": "подсознательный", "r": "podsoznatelnyy", "k": "", "g": "", "t": {"en": ["subconscious"]}, "pic": ""},
+    {"id": "intuitsiya", "w": "интуиция", "r": "intuitsiya", "k": "", "g": "f", "t": {"en": ["intuition"]}, "pic": ""},
+    {"id": "intuitivnyy", "w": "интуитивный", "r": "intuitivnyy", "k": "", "g": "", "t": {"en": ["intuitive"]}, "pic": ""},
+    {"id": "prinyatie_resheniy", "w": "принятие решений", "r": "prinyatie resheniy", "k": "", "g": "n", "t": {"en": ["decision-making"]}, "pic": ""},
+    {"id": "kolebatsya", "w": "колебаться", "r": "kolebatsya", "k": "", "g": "", "t": {"en": ["to hesitate", "to waver"]}, "pic": ""},
+    {"id": "nereshitelnost", "w": "нерешительность", "r": "nereshitelnost", "k": "", "g": "f", "t": {"en": ["indecisiveness"]}, "pic": ""},
+    {"id": "nereshitelnyy", "w": "нерешительный", "r": "nereshitelnyy", "k": "", "g": "", "t": {"en": ["indecisive"]}, "pic": ""},
+    {"id": "somnevatsya_v_sebe", "w": "сомневаться в себе", "r": "somnevatsya v sebe", "k": "", "g": "", "t": {"en": ["to doubt oneself"]}, "pic": ""},
+    {"id": "sindrom_samozvantsa", "w": "синдром самозванца", "r": "sindrom samozvantsa", "k": "", "g": "m", "t": {"en": ["impostor syndrome"]}, "pic": ""},
+    {"id": "zona_blizhayshego_razvitiya", "w": "зона ближайшего развития", "r": "zona blizhayshego razvitiya", "k": "", "g": "f", "t": {"en": ["zone of proximal development"]}, "pic": ""},
+    {"id": "samosoznanie", "w": "самосознание", "r": "samosoznanie", "k": "", "g": "n", "t": {"en": ["self-awareness"]}, "pic": ""},
+    {"id": "refleksiya", "w": "рефлексия", "r": "refleksiya", "k": "", "g": "f", "t": {"en": ["reflection", "introspection"]}, "pic": ""},
+    {"id": "refleksirovat", "w": "рефлексировать", "r": "refleksirovat", "k": "", "g": "", "t": {"en": ["to reflect", "to overthink"]}, "pic": ""},
+    {"id": "emotsionalnaya_zrelost", "w": "эмоциональная зрелость", "r": "emotsionalnaya zrelost", "k": "", "g": "f", "t": {"en": ["emotional maturity"]}, "pic": ""},
+    {"id": "infantilnyy", "w": "инфантильный", "r": "infantilnyy", "k": "", "g": "", "t": {"en": ["immature", "infantile"]}, "pic": ""},
+    {"id": "infantilnost", "w": "инфантильность", "r": "infantilnost", "k": "", "g": "f", "t": {"en": ["immaturity"]}, "pic": ""},
+    {"id": "krizis_identichnosti", "w": "кризис идентичности", "r": "krizis identichnosti", "k": "", "g": "m", "t": {"en": ["identity crisis"]}, "pic": ""},
+    {"id": "privyazyvatsya", "w": "привязываться", "r": "privyazyvatsya", "k": "", "g": "", "t": {"en": ["to become attached"]}, "pic": ""},
+    {"id": "otchuzhdenie", "w": "отчуждение", "r": "otchuzhdenie", "k": "", "g": "n", "t": {"en": ["alienation"]}, "pic": ""},
+    {"id": "otstranyatsya", "w": "отстраняться", "r": "otstranyatsya", "k": "", "g": "", "t": {"en": ["to distance oneself"]}, "pic": ""},
+    {"id": "vykhodit_iz_sebya", "w": "выходить из себя", "r": "vykhodit iz sebya", "k": "", "g": "", "t": {"en": ["to lose one's temper"]}, "pic": ""},
+    {"id": "derzhat_v_sebe", "w": "держать в себе", "r": "derzhat v sebe", "k": "", "g": "", "t": {"en": ["to bottle up"]}, "pic": "", "f": ["держи"]},
+    {"id": "vymeshchat_zlost", "w": "вымещать злость", "r": "vymeshchat zlost", "k": "", "g": "", "t": {"en": ["to take out one's anger"]}, "pic": ""},
+    {"id": "svalivat_vinu", "w": "сваливать вину", "r": "svalivat vinu", "k": "", "g": "", "t": {"en": ["to shift the blame"]}, "pic": ""},
+    {"id": "vkhodit_v_polozhenie", "w": "входить в положение", "r": "vkhodit v polozhenie", "k": "", "g": "", "t": {"en": ["to put oneself in someone's shoes", "to be understanding"]}, "pic": ""},
+    {"id": "chuzhaya_dusha_potyomki", "w": "чужая душа – потёмки", "r": "chuzhaya dusha – potyomki", "k": "", "g": "", "t": {"en": ["another person's soul is a mystery"]}, "pic": ""},
+    {"id": "effekt_oreola", "w": "эффект ореола", "r": "effekt oreola", "k": "", "g": "m", "t": {"en": ["halo effect"]}, "pic": ""},
+    {"id": "predvzyatost_podtverzhdeniya", "w": "предвзятость подтверждения", "r": "predvzyatost podtverzhdeniya", "k": "", "g": "f", "t": {"en": ["confirmation bias"]}, "pic": ""},
+    {"id": "oshibka_vyzhivshego", "w": "ошибка выжившего", "r": "oshibka vyzhivshego", "k": "", "g": "f", "t": {"en": ["survivorship bias"]}, "pic": ""},
+    {"id": "nepriyatie_poter", "w": "неприятие потерь", "r": "nepriyatie poter", "k": "", "g": "n", "t": {"en": ["loss aversion"]}, "pic": ""},
+    {"id": "otlozhennoe_voznagrazhdenie", "w": "отложенное вознаграждение", "r": "otlozhennoe voznagrazhdenie", "k": "", "g": "n", "t": {"en": ["delayed gratification"]}, "pic": ""},
+    {"id": "giperopeka", "w": "гиперопека", "r": "giperopeka", "k": "", "g": "f", "t": {"en": ["overprotectiveness"]}, "pic": ""},
+    {"id": "samoprezentatsiya", "w": "самопрезентация", "r": "samoprezentatsiya", "k": "", "g": "f", "t": {"en": ["self-presentation"]}, "pic": ""},
+    {"id": "assertivnost", "w": "ассертивность", "r": "assertivnost", "k": "", "g": "f", "t": {"en": ["assertiveness"]}, "pic": ""},
+    {"id": "kharizma", "w": "харизма", "r": "kharizma", "k": "", "g": "f", "t": {"en": ["charisma"]}, "pic": ""},
+    {"id": "kharizmatichnyy", "w": "харизматичный", "r": "kharizmatichnyy", "k": "", "g": "", "t": {"en": ["charismatic"]}, "pic": ""},
+    {"id": "podrazhanie", "w": "подражание", "r": "podrazhanie", "k": "", "g": "n", "t": {"en": ["imitation"]}, "pic": ""},
+    {"id": "podrazhat", "w": "подражать", "r": "podrazhat", "k": "", "g": "", "t": {"en": ["to imitate"]}, "pic": ""},
+    {"id": "sklonnost_k_risku", "w": "склонность к риску", "r": "sklonnost k risku", "k": "", "g": "f", "t": {"en": ["risk appetite", "propensity for risk"]}, "pic": ""},
+    {"id": "vygorazhivat", "w": "выгораживать", "r": "vygorazhivat", "k": "", "g": "", "t": {"en": ["to cover for", "to shield"]}, "pic": ""},
+    {"id": "naedine", "w": "наедине", "r": "naedine", "k": "", "g": "", "t": {"en": ["alone", "in private"]}, "pic": ""},
+    {"id": "obdumat", "w": "обдумать", "r": "obdumat", "k": "", "g": "", "t": {"en": ["to think over"]}, "pic": ""},
+    {"id": "len", "w": "лень", "r": "len", "k": "", "g": "", "t": {"en": ["laziness"]}, "pic": ""},
+    {"id": "formirovatsya", "w": "формироваться", "r": "formirovatsya", "k": "", "g": "", "t": {"en": ["to form", "to develop"]}, "pic": "", "f": ["формируется", "формируются"]},
+    {"id": "proverka", "w": "проверка", "r": "proverka", "k": "", "g": "", "t": {"en": ["check"]}, "pic": "", "f": ["проверок"]},
+    {"id": "myshtsa", "w": "мышца", "r": "myshtsa", "k": "", "g": "", "t": {"en": ["muscle"]}, "pic": "", "f": ["мышцу"]},
+    {"id": "skryvatsya", "w": "скрываться", "r": "skryvatsya", "k": "", "g": "", "t": {"en": ["to hide", "to lie behind"]}, "pic": "", "f": ["скрывается"]},
+    {"id": "opredelyat", "w": "определять", "r": "opredelyat", "k": "", "g": "", "t": {"en": ["to determine", "to define"]}, "pic": "", "f": ["определяет"]},
+    {"id": "vspykhivat", "w": "вспыхивать", "r": "vspykhivat", "k": "", "g": "", "t": {"en": ["to flare up"]}, "pic": "", "f": ["вспыхивает"]},
+    {"id": "mgnovenno", "w": "мгновенно", "r": "mgnovenno", "k": "", "g": "", "t": {"en": ["instantly"]}, "pic": ""},
+    {"id": "pobyt", "w": "побыть", "r": "pobyt", "k": "", "g": "", "t": {"en": ["to stay", "to be (for a while)"]}, "pic": ""},
+    {"id": "izbavlyatsya", "w": "избавляться", "r": "izbavlyatsya", "k": "", "g": "", "t": {"en": ["to get rid of"]}, "pic": ""},
+    {"id": "chuvstvitelnyy", "w": "чувствительный", "r": "chuvstvitelnyy", "k": "", "g": "", "t": {"en": ["sensitive"]}, "pic": "", "f": ["чувствительны"]},
+    {"id": "pripisyvat", "w": "приписывать", "r": "pripisyvat", "k": "", "g": "", "t": {"en": ["to attribute", "to ascribe"]}, "pic": "", "f": ["приписываем"]},
+    {"id": "glupyy", "w": "глупый", "r": "glupyy", "k": "", "g": "", "t": {"en": ["stupid", "silly"]}, "pic": "", "f": ["глупому"]},
+    {"id": "rasprostranyonnyy", "w": "распространённый", "r": "rasprostranyonnyy", "k": "", "g": "", "t": {"en": ["common", "widespread"]}, "pic": "", "f": ["распространённых"]},
+    {"id": "vneshniy", "w": "внешний", "r": "vneshniy", "k": "", "g": "", "t": {"en": ["external", "outer"]}, "pic": "", "f": ["внешней"]},
+    {"id": "ischezat", "w": "исчезать", "r": "ischezat", "k": "", "g": "", "t": {"en": ["to disappear"]}, "pic": "", "f": ["исчезает"]},
+    {"id": "vydelyat", "w": "выделять", "r": "vydelyat", "k": "", "g": "", "t": {"en": ["to secrete", "to single out"]}, "pic": "", "f": ["выделяли"]},
+    {"id": "slyuna", "w": "слюна", "r": "slyuna", "k": "", "g": "", "t": {"en": ["saliva"]}, "pic": "", "f": ["слюну"]},
+    {"id": "zvuk", "w": "звук", "r": "zvuk", "k": "", "g": "", "t": {"en": ["sound"]}, "pic": "", "f": ["звуке"]},
+    {"id": "dogovarivatsya", "w": "договариваться", "r": "dogovarivatsya", "k": "", "g": "", "t": {"en": ["to negotiate", "to come to an agreement"]}, "pic": ""},
+    {"id": "oskorblenie", "w": "оскорбление", "r": "oskorblenie", "k": "", "g": "", "t": {"en": ["insult"]}, "pic": ""},
+    {"id": "tverdit", "w": "твердить", "r": "tverdit", "k": "", "g": "", "t": {"en": ["to keep saying"]}, "pic": ""},
+    {"id": "nesposobnyy", "w": "неспособный", "r": "nesposobnyy", "k": "", "g": "", "t": {"en": ["incapable"]}, "pic": ""},
+    {"id": "tabak", "w": "табак", "r": "tabak", "k": "", "g": "", "t": {"en": ["tobacco"]}, "pic": "", "f": ["табака"]},
+    {"id": "ispytyvat", "w": "испытывать", "r": "ispytyvat", "k": "", "g": "", "t": {"en": ["to feel", "to experience", "to test"]}, "pic": "", "f": ["испытывает"]},
+    {"id": "element", "w": "элемент", "r": "element", "k": "", "g": "", "t": {"en": ["element"]}, "pic": ""},
+    {"id": "izbavitsya", "w": "избавиться", "r": "izbavitsya", "k": "", "g": "", "t": {"en": ["to get rid of (perfective)"]}, "pic": ""},
+    {"id": "udovletvoryat", "w": "удовлетворять", "r": "udovletvoryat", "k": "", "g": "", "t": {"en": ["to satisfy"]}, "pic": "", "f": ["удовлетворяет"]},
+    {"id": "diagnoz", "w": "диагноз", "r": "diagnoz", "k": "", "g": "", "t": {"en": ["diagnosis"]}, "pic": ""},
+    {"id": "prochnost", "w": "прочность", "r": "prochnost", "k": "", "g": "", "t": {"en": ["strength", "durability"]}, "pic": ""},
+    {"id": "koren", "w": "корень", "r": "koren", "k": "", "g": "m", "t": {"en": ["root (of a word)"]}, "pic": "", "f": ["корни", "корнями"]},
+    {"id": "volshebstvo", "w": "волшебство", "r": "volshebstvo", "k": "", "g": "", "t": {"en": ["magic"]}, "pic": ""},
+    {"id": "dostatsya", "w": "достаться", "r": "dostatsya", "k": "", "g": "", "t": {"en": ["to go to", "to fall to (one's lot)"]}, "pic": "", "f": ["досталось"]},
+    {"id": "vyrvatsya", "w": "вырваться", "r": "vyrvatsya", "k": "", "g": "", "t": {"en": ["to break out", "to escape"]}, "pic": "", "f": ["вырвется"]},
+    {"id": "skromnyy", "w": "скромный", "r": "skromnyy", "k": "", "g": "", "t": {"en": ["modest", "shy"]}, "pic": "", "f": ["скромная"]},
+    {"id": "ogryzatsya", "w": "огрызаться", "r": "ogryzatsya", "k": "", "g": "", "t": {"en": ["to snap (at)"]}, "pic": "", "f": ["огрызаешься"]},
+    {"id": "tyaga", "w": "тяга", "r": "tyaga", "k": "", "g": "", "t": {"en": ["craving", "pull"]}, "pic": "", "f": ["тягу"]},
+    {"id": "rugat", "w": "ругать", "r": "rugat", "k": "", "g": "", "t": {"en": ["to scold"]}, "pic": ""},
+    {"id": "tolkat", "w": "толкать", "r": "tolkat", "k": "", "g": "", "t": {"en": ["to push"]}, "pic": "", "f": ["толкает"]}
+  ],
+  "grammar": [
+    {
+      "id": "impersonal_sya",
+      "title": {
+        "en": "Мне не спится: when things just happen to you"
+      },
+      "note": {
+        "en": "Russian can describe a state as something that happens to you rather than something you do. Take a verb, add -ся, make it third-person singular (or neuter past), and put the person in the dative: «Мне не спится» – I can't get to sleep, «Ему не работается» – he can't get down to work, «Мне не верится» – I can hardly believe it, «Хорошо тебе живётся» – you've got it good. It's mostly used with «не» or adverbs like «хорошо, легко». Compare «Я не сплю» (I'm not sleeping – a fact) with «Мне не спится» (sleep won't come, for no clear reason). «Хочется» works the same way and is softer than «хочу»."
+      },
+      "table": [
+        [
+          "спать",
+          "мне не спится"
+        ],
+        [
+          "работать",
+          "ему не работается"
+        ],
+        [
+          "верить",
+          "не верится"
+        ],
+        [
+          "жить",
+          "как вам живётся?"
+        ],
+        [
+          "хотеть",
+          "мне хочется"
+        ],
+        [
+          "сидеть",
+          "ей не сидится"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Мне что-то не спится, наверное, кофе был лишним.",
+          "t": {
+            "en": "I somehow can't sleep – I suppose the coffee was a bad idea."
+          }
+        },
+        {
+          "s": "В такую жару совсем не работается.",
+          "t": {
+            "en": "In this heat it's impossible to get any work done."
+          }
+        },
+        {
+          "s": "Даже не верится, что прошло десять лет.",
+          "t": {
+            "en": "I can hardly believe ten years have gone by."
+          }
+        },
+        {
+          "s": "Ребёнку не сидится на месте, ему хочется бегать.",
+          "t": {
+            "en": "The child can't sit still – he wants to run about."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Мне сегодня не ___, лежу и думаю.",
+          "a": "спится",
+          "opts": [
+            "спится",
+            "сплю",
+            "спит"
+          ],
+          "t": {
+            "en": "I can't sleep tonight – I'm lying here thinking."
+          },
+          "why": {
+            "en": "dative + не + -ся verb"
+          }
+        },
+        {
+          "s": "___ не работается в понедельник утром.",
+          "a": "Ему",
+          "opts": [
+            "Ему",
+            "Он",
+            "Его"
+          ],
+          "t": {
+            "en": "He can never get any work done on a Monday morning."
+          },
+          "why": {
+            "en": "the person goes into the dative"
+          }
+        },
+        {
+          "s": "Даже не ___, что мы наконец в отпуске.",
+          "a": "верится",
+          "opts": [
+            "верится",
+            "верю",
+            "верит"
+          ],
+          "t": {
+            "en": "I can hardly believe we're finally on holiday."
+          },
+          "why": {
+            "en": "не верится – can't believe"
+          }
+        },
+        {
+          "s": "Как вам ___ на новом месте?",
+          "a": "живётся",
+          "opts": [
+            "живётся",
+            "живёте",
+            "жить"
+          ],
+          "t": {
+            "en": "How are you finding life in the new place?"
+          },
+          "why": {
+            "en": "как живётся? – how's life?"
+          }
+        },
+        {
+          "s": "Мне так ___ к морю!",
+          "a": "хочется",
+          "opts": [
+            "хочется",
+            "хочу",
+            "хотеться"
+          ],
+          "t": {
+            "en": "I'd so love to go to the seaside!"
+          },
+          "why": {
+            "en": "мне хочется – softer than хочу"
+          }
+        },
+        {
+          "s": "Детям не ___ дома в такую погоду.",
+          "a": "сидится",
+          "opts": [
+            "сидится",
+            "сидят",
+            "сидеть"
+          ],
+          "t": {
+            "en": "The children can't stay indoors in weather like this."
+          },
+          "why": {
+            "en": "dative + не сидится"
+          }
+        },
+        {
+          "s": "Вчера мне совсем не ___.",
+          "a": "работалось",
+          "opts": [
+            "работалось",
+            "работался",
+            "работала"
+          ],
+          "t": {
+            "en": "Yesterday I just couldn't get any work done."
+          },
+          "why": {
+            "en": "past: neuter -лось"
+          }
+        }
+      ]
+    },
+    {
+      "id": "aspect_nuance",
+      "title": {
+        "en": "Who opened the window? Fine points of aspect"
+      },
+      "note": {
+        "en": "At this level aspect carries hidden meanings. The imperfective past can mean an action that happened but whose result is gone: «Кто открывал окно?» – someone opened it and it's closed again; «Ко мне приходила сестра» – she came and has left. The perfective «Кто открыл окно?» means it is open now. The imperfective also asks about experience: «Вы читали Достоевского?» – have you ever read him? With «не» before an infinitive the aspect changes the meaning: «Не надо звонить» (don't call, there's no need – imperfective), «Не стоит об этом думать»; but «Отсюда не позвонить» means it's impossible to call from here (perfective)."
+      },
+      "table": [
+        [
+          "Кто открывал окно?",
+          "it's closed again"
+        ],
+        [
+          "Кто открыл окно?",
+          "it's open now"
+        ],
+        [
+          "Вы читали…?",
+          "ever, experience"
+        ],
+        [
+          "Не надо звонить.",
+          "there's no need"
+        ],
+        [
+          "Не дозвониться.",
+          "it's impossible"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Кто-то брал мои ключи? Они лежат не на своём месте.",
+          "t": {
+            "en": "Has someone had my keys? They're not where I left them."
+          }
+        },
+        {
+          "s": "Ко мне вчера приходил брат, мы проговорили до ночи.",
+          "t": {
+            "en": "My brother came round yesterday, and we talked till late."
+          }
+        },
+        {
+          "s": "Вы когда-нибудь обращались к психотерапевту?",
+          "t": {
+            "en": "Have you ever seen a psychotherapist?"
+          }
+        },
+        {
+          "s": "Не надо оправдываться, я тебя ни в чём не обвиняю.",
+          "t": {
+            "en": "There's no need to justify yourself – I'm not accusing you of anything."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Кто ___ окно? В комнате холодно, хотя оно закрыто.",
+          "a": "открывал",
+          "opts": [
+            "открывал",
+            "открыл",
+            "откроет"
+          ],
+          "t": {
+            "en": "Who opened the window? It's cold in here, even though it's closed now."
+          },
+          "why": {
+            "en": "result is gone → imperfective"
+          }
+        },
+        {
+          "s": "Кто ___ окно? Закрой, пожалуйста!",
+          "a": "открыл",
+          "opts": [
+            "открыл",
+            "открывал",
+            "открывает"
+          ],
+          "t": {
+            "en": "Who opened the window? Close it, please!"
+          },
+          "why": {
+            "en": "it's still open → perfective"
+          }
+        },
+        {
+          "s": "Вы когда-нибудь ___ эту книгу?",
+          "a": "читали",
+          "opts": [
+            "читали",
+            "прочитаете",
+            "прочтёте"
+          ],
+          "t": {
+            "en": "Have you ever read this book?"
+          },
+          "why": {
+            "en": "experience → imperfective"
+          }
+        },
+        {
+          "s": "Не надо ___ мне, я сам перезвоню.",
+          "a": "звонить",
+          "opts": [
+            "звонить",
+            "позвонить",
+            "позвонил"
+          ],
+          "t": {
+            "en": "Don't call me – I'll call back myself."
+          },
+          "why": {
+            "en": "не надо + imperfective"
+          }
+        },
+        {
+          "s": "Здесь нет связи, отсюда никому не ___.",
+          "a": "дозвониться",
+          "opts": [
+            "дозвониться",
+            "дозваниваться",
+            "звонить"
+          ],
+          "t": {
+            "en": "There's no signal here – you can't get through to anyone from here."
+          },
+          "why": {
+            "en": "impossibility → не + perfective"
+          }
+        },
+        {
+          "s": "Ко мне утром ___ соседка, но уже ушла.",
+          "a": "заходила",
+          "opts": [
+            "заходила",
+            "зашла",
+            "зайдёт"
+          ],
+          "t": {
+            "en": "My neighbour dropped in this morning, but she's gone now."
+          },
+          "why": {
+            "en": "came and left → imperfective"
+          }
+        },
+        {
+          "s": "Не стоит ___ об этом всю ночь.",
+          "a": "думать",
+          "opts": [
+            "думать",
+            "подумать",
+            "подумал"
+          ],
+          "t": {
+            "en": "It's not worth thinking about it all night."
+          },
+          "why": {
+            "en": "не стоит + imperfective"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Поведение человека в толпе может сильно отличаться от его поведения наедине с собой.",
+      "tok": [],
+      "r": "Povedenie cheloveka v tolpe mozhet silno otlichatsya ot ego povedeniya naedine s soboy.",
+      "alt": [],
+      "t": {
+        "en": [
+          "A person's behaviour in a crowd can be very different from how they behave on their own."
+        ]
+      }
+    },
+    {
+      "s": "Мотивация быстро заканчивается, а привычки остаются, поэтому начинать нужно с маленьких шагов.",
+      "tok": [],
+      "r": "Motivatsiya bystro zakanchivaetsya, a privychki ostayutsya, poetomu nachinat nuzhno s malenkikh shagov.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Motivation soon runs out, but habits stay, so you need to start with small steps."
+        ]
+      }
+    },
+    {
+      "s": "Эмпатия – это не жалость, а умение посмотреть на мир глазами другого.",
+      "tok": [],
+      "r": "Empatiya – eto ne zhalost, a umenie posmotret na mir glazami drugogo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Empathy isn't pity – it's the ability to see the world through someone else's eyes."
+        ]
+      }
+    },
+    {
+      "s": "Детская травма может влиять на отношения с людьми всю жизнь.",
+      "tok": [],
+      "r": "Detskaya travma mozhet vliyat na otnosheniya s lyudmi vsyu zhizn.",
+      "alt": [],
+      "t": {
+        "en": [
+          "A childhood trauma can affect your relationships with people all your life."
+        ]
+      }
+    },
+    {
+      "s": "Иногда подсознание подсказывает решение раньше, чем мы успеваем его обдумать.",
+      "tok": [],
+      "r": "Inogda podsoznanie podskazyvaet reshenie ranshe, chem my uspevaem ego obdumat.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Sometimes the subconscious suggests a solution before we have time to think it through."
+        ]
+      }
+    },
+    {
+      "s": "Сказать себе «я брошу курить с понедельника» – классический самообман.",
+      "tok": [],
+      "r": "Skazat sebe «ya broshu kurit s ponedelnika» – klassicheskiy samoobman.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Telling yourself «I'll quit smoking on Monday» is classic self-deception."
+        ]
+      }
+    },
+    {
+      "s": "Прокрастинация – это не лень, а способ избежать неприятных эмоций.",
+      "tok": [],
+      "r": "Prokrastinatsiya – eto ne len, a sposob izbezhat nepriyatnykh emotsiy.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Procrastination isn't laziness, it's a way of avoiding unpleasant emotions."
+        ]
+      }
+    },
+    {
+      "s": "Зависимость от телефона формируется незаметно, через тысячи маленьких проверок.",
+      "tok": [],
+      "r": "Zavisimost ot telefona formiruetsya nezametno, cherez tysyachi malenkikh proverok.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Phone addiction develops without you noticing, through thousands of little checks."
+        ]
+      }
+    },
+    {
+      "s": "Сила воли похожа на мышцу: к вечеру она устаёт.",
+      "tok": [],
+      "r": "Sila voli pokhozha na myshtsu: k vecheru ona ustayot.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Willpower is like a muscle: by the evening it gets tired."
+        ]
+      }
+    },
+    {
+      "s": "За его агрессией, как это часто бывает, скрывается обычный страх.",
+      "tok": [],
+      "r": "Za ego agressiey, kak eto chasto byvaet, skryvaetsya obychnyy strakh.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Behind his aggression, as is often the case, lies plain fear."
+        ]
+      }
+    },
+    {
+      "s": "Она двадцать лет носила в себе обиду на отца и только недавно смогла её отпустить.",
+      "tok": [],
+      "r": "Ona dvadtsat let nosila v sebe obidu na ottsa i tolko nedavno smogla eyo otpustit.",
+      "alt": [],
+      "t": {
+        "en": [
+          "For twenty years she carried resentment towards her father and only recently managed to let it go."
+        ]
+      }
+    },
+    {
+      "s": "Ревность и зависть – разные чувства, хотя их часто путают.",
+      "tok": [],
+      "r": "Revnost i zavist – raznye chuvstva, khotya ikh chasto putayut.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Jealousy and envy are different feelings, though people often confuse them."
+        ]
+      }
+    },
+    {
+      "s": "Чувство вины мешало ему спокойно отдыхать, даже когда работа была закончена.",
+      "tok": [],
+      "r": "Chuvstvo viny meshalo emu spokoyno otdykhat, dazhe kogda rabota byla zakonchena.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Guilt kept him from relaxing, even when the work was finished."
+        ]
+      }
+    },
+    {
+      "s": "Привязанность к матери в первые годы жизни определяет очень многое.",
+      "tok": [],
+      "r": "Privyazannost k materi v pervye gody zhizni opredelyaet ochen mnogoe.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Attachment to the mother in the first years of life determines a great deal."
+        ]
+      }
+    },
+    {
+      "s": "У меня есть склонность всё откладывать на последний момент.",
+      "tok": [],
+      "r": "U menya est sklonnost vsyo otkladyvat na posledniy moment.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I tend to put everything off until the last moment."
+        ]
+      }
+    },
+    {
+      "s": "Тревожному человеку трудно сопереживать другим: все силы уходят на собственные страхи.",
+      "tok": [],
+      "r": "Trevozhnomu cheloveku trudno soperezhivat drugim: vse sily ukhodyat na sobstvennye strakhi.",
+      "alt": [],
+      "t": {
+        "en": [
+          "An anxious person finds it hard to empathise with others: all their strength goes on their own fears."
+        ]
+      }
+    },
+    {
+      "s": "Когда я устаю, я начинаю срываться на близких, и мне потом стыдно.",
+      "tok": [],
+      "r": "Kogda ya ustayu, ya nachinayu sryvatsya na blizkikh, i mne potom stydno.",
+      "alt": [],
+      "t": {
+        "en": [
+          "When I'm tired I start snapping at the people closest to me, and afterwards I feel ashamed."
+        ]
+      }
+    },
+    {
+      "s": "Его вечные опоздания меня просто выводят из себя.",
+      "tok": [],
+      "r": "Ego vechnye opozdaniya menya prosto vyvodyat iz sebya.",
+      "alt": [],
+      "t": {
+        "en": [
+          "His constant lateness just drives me up the wall."
+        ]
+      }
+    },
+    {"s": "У каждого свой темперамент: холерик вспыхивает мгновенно, а флегматик даже не заметит, что его задели.", "tok": [], "r": "U kazhdogo svoy temperament: kholerik vspykhivaet mgnovenno, a flegmatik dazhe ne zametit, chto ego zadeli.", "alt": [], "t": {"en": ["Everyone has their own temperament: a choleric person flares up instantly, while a phlegmatic one won't even notice he's been hurt."]}},
+    {"s": "Интроверт не обязательно застенчив – просто после шумной компании ему нужно побыть одному.", "tok": [], "r": "Introvert ne obyazatelno zastenchiv – prosto posle shumnoy kompanii emu nuzhno pobyt odnomu.", "alt": [], "t": {"en": ["An introvert isn't necessarily shy – he just needs time alone after noisy company."]}},
+    {"s": "Когнитивные искажения заставляют нас видеть мир не таким, какой он есть, а таким, каким мы ожидаем его увидеть.", "tok": [], "r": "Kognitivnye iskazheniya zastavlyayut nas videt mir ne takim, kakoy on est, a takim, kakim my ozhidaem ego uvidet.", "alt": [], "t": {"en": ["Cognitive biases make us see the world not as it is but as we expect to see it."]}},
+    {"s": "Предубеждения формируются в детстве, а избавляться от них приходится всю жизнь.", "tok": [], "r": "Predubezhdeniya formiruyutsya v detstve, a izbavlyatsya ot nikh prikhoditsya vsyu zhizn.", "alt": [], "t": {"en": ["Prejudices form in childhood, and you have to get rid of them throughout your life."]}},
+    {"s": "Из-за эффекта толпы люди покупают то, что покупают все, даже если им это не нужно.", "tok": [], "r": "Iz-za effekta tolpy lyudi pokupayut to, chto pokupayut vse, dazhe esli im eto ne nuzhno.", "alt": [], "t": {"en": ["Because of the bandwagon effect, people buy what everyone else buys, even if they don't need it."]}},
+    {"s": "Подростки особенно чувствительны к давлению группы и к социальному одобрению.", "tok": [], "r": "Podrostki osobenno chuvstvitelny k davleniyu gruppy i k sotsialnomu odobreniyu.", "alt": [], "t": {"en": ["Teenagers are especially sensitive to peer pressure and social approval."]}},
+    {"s": "Он самоутверждается за счёт тех, кто слабее, и это говорит о глубоком комплексе неполноценности.", "tok": [], "r": "On samoutverzhdaetsya za schyot tekh, kto slabee, i eto govorit o glubokom komplekse nepolnotsennosti.", "alt": [], "t": {"en": ["He asserts himself at the expense of those who are weaker, and that points to a deep inferiority complex."]}},
+    {"s": "Проекция – это когда мы приписываем другим собственные чувства, которые не хотим признавать.", "tok": [], "r": "Proektsiya – eto kogda my pripisyvaem drugim sobstvennye chuvstva, kotorye ne khotim priznavat.", "alt": [], "t": {"en": ["Projection is when we attribute to others our own feelings that we don't want to admit."]}},
+    {"s": "Рационализация помогает нам найти разумное объяснение даже самому глупому поступку.", "tok": [], "r": "Ratsionalizatsiya pomogaet nam nayti razumnoe obyasnenie dazhe samomu glupomu postupku.", "alt": [], "t": {"en": ["Rationalisation helps us find a reasonable explanation even for the silliest act."]}},
+    {"s": "Отрицание – один из самых распространённых механизмов защиты психики.", "tok": [], "r": "Otritsanie – odin iz samykh rasprostranyonnykh mekhanizmov zashchity psikhiki.", "alt": [], "t": {"en": ["Denial is one of the most common defence mechanisms of the psyche."]}},
+    {"s": "Внутренняя мотивация гораздо устойчивее внешней: интерес не исчезает, когда заканчивается вознаграждение.", "tok": [], "r": "Vnutrennyaya motivatsiya gorazdo ustoychivee vneshney: interes ne ischezaet, kogda zakanchivaetsya voznagrazhdenie.", "alt": [], "t": {"en": ["Intrinsic motivation is much more stable than extrinsic: interest doesn't disappear when the reward ends."]}},
+    {"s": "Собаки Павлова выделяли слюну при звуке звонка – так был открыт условный рефлекс.", "tok": [], "r": "Sobaki Pavlova vydelyali slyunu pri zvuke zvonka – tak byl otkryt uslovnyy refleks.", "alt": [], "t": {"en": ["Pavlov's dogs salivated at the sound of a bell – that is how the conditioned reflex was discovered."]}},
+    {"s": "Людям с высоким эмоциональным интеллектом легче договариваться и работать в команде.", "tok": [], "r": "Lyudyam s vysokim emotsionalnym intellektom legche dogovarivatsya i rabotat v komande.", "alt": [], "t": {"en": ["People with high emotional intelligence find it easier to reach agreements and work in a team."]}},
+    {"s": "Она очень ранимая и обидчивая, поэтому каждое замечание воспринимает как личное оскорбление.", "tok": [], "r": "Ona ochen ranimaya i obidchivaya, poetomu kazhdoe zamechanie vosprinimaet kak lichnoe oskorblenie.", "alt": [], "t": {"en": ["She is very vulnerable and touchy, so she takes every remark as a personal insult."]}},
+    {"s": "После нескольких неудач подряд у него развилась выученная беспомощность: он перестал даже пытаться.", "tok": [], "r": "Posle neskolkikh neudach podryad u nego razvilas vyuchennaya bespomoshchnost: on perestal dazhe pytatsya.", "alt": [], "t": {"en": ["After several failures in a row he developed learned helplessness: he stopped even trying."]}},
+    {"s": "Если постоянно твердить ребёнку, что он неспособный, это может стать самосбывающимся пророчеством.", "tok": [], "r": "Esli postoyanno tverdit rebyonku, chto on nesposobnyy, eto mozhet stat samosbyvayushchimsya prorochestvom.", "alt": [], "t": {"en": ["If you keep telling a child that he is incapable, it may become a self-fulfilling prophecy."]}},
+    {"s": "Курильщик, который знает о вреде табака, испытывает когнитивный диссонанс и ищет себе оправдания.", "tok": [], "r": "Kurilshchik, kotoryy znaet o vrede tabaka, ispytyvaet kognitivnyy dissonans i ishchet sebe opravdaniya.", "alt": [], "t": {"en": ["A smoker who knows about the harm of tobacco experiences cognitive dissonance and looks for excuses."]}},
+    {"s": "Газлайтинг – это когда человека постепенно убеждают, что он не может доверять собственной памяти.", "tok": [], "r": "Gazlayting – eto kogda cheloveka postepenno ubezhdayut, chto on ne mozhet doveryat sobstvennoy pamyati.", "alt": [], "t": {"en": ["Gaslighting is when a person is gradually convinced that they can't trust their own memory."]}},
+    {"s": "Вместо того чтобы прямо сказать, что обиделась, она весь вечер вела себя пассивно-агрессивно.", "tok": [], "r": "Vmesto togo chtoby pryamo skazat, chto obidelas, ona ves vecher vela sebya passivno-agressivno.", "alt": [], "t": {"en": ["Instead of saying straight out that she was offended, she behaved passive-aggressively all evening."]}},
+    {"s": "Токсичные отношения трудно разорвать, особенно если в них есть элемент созависимости.", "tok": [], "r": "Toksichnye otnosheniya trudno razorvat, osobenno esli v nikh est element sozavisimosti.", "alt": [], "t": {"en": ["Toxic relationships are hard to break off, especially if there is an element of codependency."]}},
+    {"s": "Чтобы избавиться от вредной привычки, полезно понять, какую потребность она удовлетворяет.", "tok": [], "r": "Chtoby izbavitsya ot vrednoy privychki, polezno ponyat, kakuyu potrebnost ona udovletvoryaet.", "alt": [], "t": {"en": ["To get rid of a bad habit, it helps to understand which need it satisfies."]}},
+    {"s": "Психиатр поставил диагноз и назначил лечение, а психолог помогает ей разобраться в переживаниях.", "tok": [], "r": "Psikhiatr postavil diagnoz i naznachil lechenie, a psikholog pomogaet ey razobratsya v perezhivaniyakh.", "alt": [], "t": {"en": ["The psychiatrist made a diagnosis and prescribed treatment, and the psychologist helps her sort out her feelings."]}},
+    {"s": "Когнитивно-поведенческая терапия учит замечать автоматические мысли и проверять их на прочность.", "tok": [], "r": "Kognitivno-povedencheskaya terapiya uchit zamechat avtomaticheskie mysli i proveryat ikh na prochnost.", "alt": [], "t": {"en": ["Cognitive behavioural therapy teaches you to notice automatic thoughts and test them."]}},
+    {"s": "Многие проблемы взрослых уходят корнями в детские травмы.", "tok": [], "r": "Mnogie problemy vzroslykh ukhodyat kornyami v detskie travmy.", "alt": [], "t": {"en": ["Many adult problems are rooted in childhood traumas."]}},
+    {"s": "Интуиция – это не волшебство, а опыт, который работает быстрее сознания.", "tok": [], "r": "Intuitsiya – eto ne volshebstvo, a opyt, kotoryy rabotaet bystree soznaniya.", "alt": [], "t": {"en": ["Intuition is not magic but experience that works faster than conscious thought."]}},
+    {"s": "Он так долго колебался, что выгодное предложение досталось другому.", "tok": [], "r": "On tak dolgo kolebalsya, chto vygodnoe predlozhenie dostalos drugomu.", "alt": [], "t": {"en": ["He hesitated so long that the attractive offer went to someone else."]}},
+    {"s": "Даже успешные профессионалы страдают синдромом самозванца и боятся, что их вот-вот разоблачат.", "tok": [], "r": "Dazhe uspeshnye professionaly stradayut sindromom samozvantsa i boyatsya, chto ikh vot-vot razoblachat.", "alt": [], "t": {"en": ["Even successful professionals suffer from impostor syndrome and fear being found out at any moment."]}},
+    {"s": "Рефлексия полезна, но если слишком много рефлексировать, можно так и не начать действовать.", "tok": [], "r": "Refleksiya polezna, no esli slishkom mnogo refleksirovat, mozhno tak i ne nachat deystvovat.", "alt": [], "t": {"en": ["Reflection is useful, but if you overthink too much you may never start acting."]}},
+    {"s": "Инфантильный человек ждёт, что кто-то другой решит его проблемы.", "tok": [], "r": "Infantilnyy chelovek zhdyot, chto kto-to drugoy reshit ego problemy.", "alt": [], "t": {"en": ["An immature person expects someone else to solve his problems."]}},
+    {"s": "В тридцать лет он пережил настоящий кризис идентичности и сменил профессию.", "tok": [], "r": "V tridtsat let on perezhil nastoyashchiy krizis identichnosti i smenil professiyu.", "alt": [], "t": {"en": ["At thirty he went through a real identity crisis and changed profession."]}},
+    {"s": "Не держи всё в себе – рано или поздно это вырвется наружу.", "tok": [], "r": "Ne derzhi vsyo v sebe – rano ili pozdno eto vyrvetsya naruzhu.", "alt": [], "t": {"en": ["Don't bottle everything up – sooner or later it will burst out."]}},
+    {"s": "Вымещать злость на близких – последнее дело, они ни в чём не виноваты.", "tok": [], "r": "Vymeshchat zlost na blizkikh – poslednee delo, oni ni v chyom ne vinovaty.", "alt": [], "t": {"en": ["Taking out your anger on your loved ones is the worst thing to do", "they're not to blame."]}},
+    {"s": "Начальник вошёл в моё положение и разрешил работать из дома, пока болеет ребёнок.", "tok": [], "r": "Nachalnik voshyol v moyo polozhenie i razreshil rabotat iz doma, poka boleet rebyonok.", "alt": [], "t": {"en": ["My boss was understanding and let me work from home while my child is ill."]}},
+    {"s": "Она всегда тихая и скромная, но в тихом омуте черти водятся.", "tok": [], "r": "Ona vsegda tikhaya i skromnaya, no v tikhom omute cherti vodyatsya.", "alt": [], "t": {"en": ["She's always quiet and modest, but still waters run deep."]}},
+    {"s": "Почему он так поступил, не знает никто: чужая душа – потёмки.", "tok": [], "r": "Pochemu on tak postupil, ne znaet nikto: chuzhaya dusha – potyomki.", "alt": [], "t": {"en": ["Nobody knows why he did it: another person's soul is a mystery."]}},
+    {"s": "Ты что, встал не с той ноги? С утра на всех огрызаешься.", "tok": [], "r": "Ty chto, vstal ne s toy nogi? S utra na vsekh ogryzaeshsya.", "alt": [], "t": {"en": ["Did you get out of bed on the wrong side? You've been snapping at everyone since morning."]}},
+    {"s": "Сваливать вину на других проще, чем признать собственную ошибку.", "tok": [], "r": "Svalivat vinu na drugikh proshche, chem priznat sobstvennuyu oshibku.", "alt": [], "t": {"en": ["Shifting the blame onto others is easier than admitting your own mistake."]}},
+    {"s": "Эффект плацебо показывает, насколько сильно ожидания влияют на самочувствие.", "tok": [], "r": "Effekt platsebo pokazyvaet, naskolko silno ozhidaniya vliyayut na samochuvstvie.", "alt": [], "t": {"en": ["The placebo effect shows how strongly expectations affect how we feel."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Nicotine patches and Monday promises"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "Здравствуйте. Мне нужны никотиновые пластыри. Хочу бросить курить.",
+        "tok": [],
+        "r": "Zdravstvuyte. Mne nuzhny nikotinovye plastyri. Khochu brosit kurit.",
+        "t": {
+          "en": "Hello. I need nicotine patches. I want to quit smoking."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Хорошее решение. Вы уже пробовали бросать?",
+        "tok": [],
+        "r": "Khoroshee reshenie. Vy uzhe probovali brosat?",
+        "t": {
+          "en": "Good decision. Have you tried quitting before?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Раза три. Всегда начинаю с понедельника, а к среде срываюсь.",
+        "tok": [],
+        "r": "Raza tri. Vsegda nachinayu s ponedelnika, a k srede sryvayus.",
+        "t": {
+          "en": "About three times. I always start on a Monday, and by Wednesday I've given in."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Понедельник – любимый день самообмана. А почему срываетесь, как вы думаете?",
+        "tok": [],
+        "r": "Ponedelnik – lyubimyy den samoobmana. A pochemu sryvaetes, kak vy dumaete?",
+        "t": {
+          "en": "Monday is everyone's favourite day for self-deception. And why do you think you give in?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Не знаю. Наверное, силы воли не хватает.",
+        "tok": [],
+        "r": "Ne znayu. Navernoe, sily voli ne khvataet.",
+        "t": {
+          "en": "I don't know. Not enough willpower, I suppose."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Сила воли тут не главное. Когда вам больше всего хочется курить?",
+        "tok": [],
+        "r": "Sila voli tut ne glavnoe. Kogda vam bolshe vsego khochetsya kurit?",
+        "t": {
+          "en": "Willpower isn't the main thing. When do you want to smoke most?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Когда начальник выводит меня из себя. Или когда работа не идёт.",
+        "tok": [],
+        "r": "Kogda nachalnik vyvodit menya iz sebya. Ili kogda rabota ne idyot.",
+        "t": {
+          "en": "When my boss drives me up the wall. Or when work isn't going well."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Вот видите. Сигарета для вас – защитная реакция на стресс, а не просто зависимость.",
+        "tok": [],
+        "r": "Vot vidite. Sigareta dlya vas – zashchitnaya reaktsiya na stress, a ne prosto zavisimost.",
+        "t": {
+          "en": "There you are. For you a cigarette is a defence mechanism against stress, not just an addiction."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Интересно. И что же делать?",
+        "tok": [],
+        "r": "Interesno. I chto zhe delat?",
+        "t": {
+          "en": "Interesting. So what should I do?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Пластыри снимут физическую тягу. А со стрессом придётся искать другой способ справляться: прогулка, дыхание, спорт.",
+        "tok": [],
+        "r": "Plastyri snimut fizicheskuyu tyagu. A so stressom pridyotsya iskat drugoy sposob spravlyatsya: progulka, dykhanie, sport.",
+        "t": {
+          "en": "The patches will deal with the physical craving. But you'll have to find another way to cope with stress: a walk, breathing, sport."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "А если всё равно сорвусь?",
+        "tok": [],
+        "r": "A esli vsyo ravno sorvus?",
+        "t": {
+          "en": "And if I give in anyway?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Не надо ругать себя. Чувство вины только толкает к новой сигарете. Просто начните снова – хоть в четверг.",
+        "tok": [],
+        "r": "Ne nado rugat sebya. Chuvstvo viny tolko tolkaet k novoy sigarete. Prosto nachnite snova – khot v chetverg.",
+        "t": {
+          "en": "Don't beat yourself up. Guilt only pushes you towards another cigarette. Just start again – even on a Thursday."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Договорились. Начну прямо сегодня, а не с понедельника.",
+        "tok": [],
+        "r": "Dogovorilis. Nachnu pryamo segodnya, a ne s ponedelnika.",
+        "t": {
+          "en": "Deal. I'll start today, not on Monday."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What does the customer want to do?"
+        },
+        "opts": {
+          "en": [
+            "quit smoking",
+            "sleep better",
+            "lose weight"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "When does he most want to smoke?"
+        },
+        "opts": {
+          "en": [
+            "in the morning",
+            "when he's stressed at work",
+            "after meals"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "Why does the pharmacist say not to feel guilty?"
+        },
+        "opts": {
+          "en": [
+            "guilt pushes you towards smoking again",
+            "it's bad for the heart",
+            "the patches don't work then"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Five minutes"},
+    "lines": [
+      {"who": "text", "s": "Всю жизнь я откладывал важные дела на потом.", "tok": [], "r": "Vsyu zhizn ya otkladyval vazhnye dela na potom.", "t": {"en": "All my life I put off important things until later."}},
+      {"who": "text", "s": "Я убеждал себя, что лучше работаю под давлением, но это был обычный самообман.", "tok": [], "r": "Ya ubezhdal sebya, chto luchshe rabotayu pod davleniem, no eto byl obychnyy samoobman.", "t": {"en": "I convinced myself that I work better under pressure, but it was plain self-deception."}},
+      {"who": "text", "s": "Психолог объяснила мне, что дело не в лени и не в слабой силе воли.", "tok": [], "r": "Psikholog obyasnila mne, chto delo ne v leni i ne v slaboy sile voli.", "t": {"en": "The psychologist explained to me that it wasn't about laziness or weak willpower."}},
+      {"who": "text", "s": "Мы откладываем то, что вызывает тревогу или страх неудачи.", "tok": [], "r": "My otkladyvaem to, chto vyzyvaet trevogu ili strakh neudachi.", "t": {"en": "We put off whatever makes us anxious or afraid of failure."}},
+      {"who": "text", "s": "По сути, это защитная реакция психики.", "tok": [], "r": "Po suti, eto zashchitnaya reaktsiya psikhiki.", "t": {"en": "In essence, it's a defence reaction of the psyche."}},
+      {"who": "text", "s": "Она предложила простой эксперимент: каждый день заниматься трудным делом всего пять минут.", "tok": [], "r": "Ona predlozhila prostoy eksperiment: kazhdyy den zanimatsya trudnym delom vsego pyat minut.", "t": {"en": "She suggested a simple experiment: work on the hard task for just five minutes a day."}},
+      {"who": "text", "s": "Сначала это выглядело смешно – что можно успеть за пять минут?", "tok": [], "r": "Snachala eto vyglyadelo smeshno – chto mozhno uspet za pyat minut?", "t": {"en": "At first it seemed ridiculous – what can you get done in five minutes?"}},
+      {"who": "text", "s": "Но почти всегда пять минут превращались в час.", "tok": [], "r": "No pochti vsegda pyat minut prevrashchalis v chas.", "t": {"en": "But almost always the five minutes turned into an hour."}},
+      {"who": "text", "s": "Оказалось, что самое трудное – не сделать дело, а начать его.", "tok": [], "r": "Okazalos, chto samoe trudnoe – ne sdelat delo, a nachat ego.", "t": {"en": "It turned out that the hardest part is not doing the task but starting it."}},
+      {"who": "text", "s": "Этот текст я, кстати, тоже начал писать «всего на пять минут».", "tok": [], "r": "Etot tekst ya, kstati, tozhe nachal pisat «vsego na pyat minut».", "t": {"en": "By the way, I also started writing this text \"just for five minutes\"."}}
+    ],
+    "questions": [
+      {"q": {"en": "Why do we put things off, according to the psychologist?"}, "opts": {"en": ["Because of laziness", "Because of weak willpower", "Because of anxiety or fear of failure"]}, "a": 2},
+      {"q": {"en": "What usually happened to the five minutes?"}, "opts": {"en": ["They were too short to do anything", "They turned into an hour", "He forgot about them"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u49s1", "words": ["vospriyatie", "mirovospriyatie", "kognitivnyy", "kognitivnoe_iskazhenie", "kognitivnyy_dissonans", "predvzyatoe_mnenie", "predvzyatost_podtverzhdeniya", "effekt_oreola", "oshibka_vyzhivshego", "nepriyatie_poter", "illyuziya_kontrolya", "effekt_platsebo", "samosbyvayushcheesya_prorochestvo", "stereotipnyy", "ubezhdyonnost", "ustanovka_na_rost", "intuitsiya", "intuitivnyy", "prinyatie_resheniy", "kolebatsya", "nereshitelnost", "nereshitelnyy", "psikhika", "podsoznanie", "podsoznatelnyy", "bessoznatelnoe", "samosoznanie", "refleksiya", "refleksirovat", "obdumat", "len", "formirovatsya", "proverka", "skryvatsya", "oskorblenie", "tverdit", "nesposobnyy", "volshebstvo", "dostatsya", "ogryzatsya", "tyaga"], "grammar": []},
+    {"key": "u49s2", "words": ["model_povedeniya", "povedencheskiy", "motivatsiya", "vnutrennyaya_motivatsiya", "vneshnyaya_motivatsiya", "voznagrazhdenie", "otlozhennoe_voznagrazhdenie", "podkreplenie", "pooshchrenie", "refleks", "uslovnyy_refleks", "instinkt", "vlechenie", "potrebnost", "piramida_potrebnostey", "impulsivnyy", "impulsivnost", "sila_voli", "samoregulyatsiya", "otkladyvat", "sklonnost", "sklonnost_k_risku", "oderzhimost", "maniya", "agressiya", "sryvatsya", "vykhodit_iz_sebya", "vyvodit_iz_sebya", "vymeshchat_zlost", "razdrazhitel", "emotsionalnyy_intellekt", "myshtsa", "vneshniy", "ischezat", "vydelyat", "slyuna", "zvuk", "izbavitsya", "udovletvoryat"], "grammar": ["impersonal_sya"]},
+    {"key": "u49s3", "words": ["konformizm", "konformist", "effekt_tolpy", "stadnyy_instinkt", "davlenie_gruppy", "sotsialnoe_odobrenie", "podrazhanie", "podrazhat", "vnushaemyy", "vnushaemost", "samoutverzhdenie", "samoutverzhdatsya", "samoprezentatsiya", "kharizma", "kharizmatichnyy", "assertivnost", "identichnost", "samoidentifikatsiya", "ya_kontseptsiya", "samovospriyatie", "krizis_identichnosti", "otchuzhdenie", "deviantnyy", "chuvstvitelnyy"], "grammar": []},
+    {"key": "u49s4", "words": ["temperament", "cherta_kharaktera", "kholerik", "sangvinik", "flegmatik", "melankholik", "introvert", "ekstravert", "sderzhannyy", "sderzhannost", "zamknutyy", "zastenchivost", "robkiy", "uverennost_v_sebe", "samouverennyy", "kompleks_nepolnotsennosti", "kompleksovat", "sindrom_samozvantsa", "somnevatsya_v_sebe", "tshcheslavnyy", "nartsissizm", "samolyubie", "chuvstvitelnost", "empatiya", "empatichnyy", "konfliktnyy", "infantilnyy", "infantilnost", "emotsionalnaya_zrelost", "vspykhivat", "mgnovenno", "pobyt"], "grammar": []},
+    {"key": "u49s5", "words": ["zashchitnaya_reaktsiya", "mekhanizm_zashchity", "vytesnenie", "vytesnyat", "vytesnennye_vospominaniya", "proektsiya", "ratsionalizatsiya", "otritsanie", "sublimatsiya", "samoobman", "derzhat_v_sebe", "svalivat_vinu", "vygorazhivat", "travma", "detskaya_travma", "perezhivanie", "trevozhnyy", "stressoustoychivost", "zhiznestoykost", "vyuchennaya_bespomoshchnost", "rasstroystvo", "rasstroystvo_lichnosti", "psikhiatr", "psikhoanaliz", "konsultatsiya_psikhologa", "kognitivno_povedencheskaya_terapiya", "zona_blizhayshego_razvitiya", "pripisyvat", "glupyy", "rasprostranyonnyy", "tabak", "ispytyvat", "prochnost"], "grammar": []},
+    {"key": "u49s6", "words": ["privyazannost", "privyazyvatsya", "otstranyatsya", "soperezhivat", "vkhodit_v_polozhenie", "revnost", "zavist", "chuvstvo_viny", "manipulyativnyy", "gazlayting", "passivnaya_agressiya", "passivno_agressivnyy", "abyuz", "sozavisimost", "toksichnyy", "giperopeka", "granitsy_dopustimogo", "konfliktologiya", "chuzhaya_dusha_potyomki", "naedine", "opredelyat", "izbavlyatsya", "dogovarivatsya", "element", "diagnoz", "koren", "vyrvatsya", "skromnyy", "rugat", "tolkat"], "grammar": ["aspect_nuance"]}
+  ]
+}

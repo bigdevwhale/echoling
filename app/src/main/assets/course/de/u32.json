@@ -1,0 +1,986 @@
+{
+  "id": "u32",
+  "level": "B2",
+  "place": "school",
+  "title": {
+    "en": "Society and change",
+    "ru": "Общество и перемены"
+  },
+  "words": [
+    {"id": "die_gesellschaft", "w": "die Gesellschaft", "r": "", "k": "", "g": "f", "t": {"en": ["society"], "ru": ["общество"]}, "pic": ""},
+    {"id": "die_veraenderung", "w": "die Veränderung", "r": "", "k": "", "g": "f", "t": {"en": ["change"], "ru": ["изменение", "перемена"]}, "pic": ""},
+    {"id": "die_entwicklung", "w": "die Entwicklung", "r": "", "k": "", "g": "f", "t": {"en": ["development", "trend"], "ru": ["развитие", "тенденция"]}, "pic": ""},
+    {"id": "die_bevoelkerung", "w": "die Bevölkerung", "r": "", "k": "", "g": "f", "t": {"en": ["population"], "ru": ["население"]}, "pic": ""},
+    {"id": "die_mehrheit", "w": "die Mehrheit", "r": "", "k": "", "g": "f", "t": {"en": ["majority"], "ru": ["большинство"]}, "pic": ""},
+    {"id": "die_gleichberechtigung", "w": "die Gleichberechtigung", "r": "", "k": "", "g": "f", "t": {"en": ["equality", "equal rights"], "ru": ["равноправие"]}, "pic": ""},
+    {"id": "die_bildung", "w": "die Bildung", "r": "", "k": "", "g": "f", "t": {"en": ["education"], "ru": ["образование"]}, "pic": ""},
+    {"id": "die_armut", "w": "die Armut", "r": "", "k": "", "g": "f", "t": {"en": ["poverty"], "ru": ["бедность"]}, "pic": ""},
+    {"id": "der_wohlstand", "w": "der Wohlstand", "r": "", "k": "", "g": "m", "t": {"en": ["prosperity", "wealth"], "ru": ["благосостояние", "достаток"]}, "pic": ""},
+    {"id": "die_rente", "w": "die Rente", "r": "", "k": "", "g": "f", "t": {"en": ["pension"], "ru": ["пенсия"]}, "pic": ""},
+    {"id": "die_lebenserwartung", "w": "die Lebenserwartung", "r": "", "k": "", "g": "f", "t": {"en": ["life expectancy"], "ru": ["продолжительность жизни"]}, "pic": ""},
+    {"id": "die_einstellung", "w": "die Einstellung", "r": "", "k": "", "g": "f", "t": {"en": ["attitude"], "ru": ["отношение", "взгляды"]}, "pic": ""},
+    {"id": "die_gerechtigkeit", "w": "die Gerechtigkeit", "r": "", "k": "", "g": "f", "t": {"en": ["justice", "fairness"], "ru": ["справедливость"]}, "pic": ""},
+    {"id": "gesellschaftlich", "w": "gesellschaftlich", "r": "", "k": "", "g": "", "t": {"en": ["social", "societal"], "ru": ["общественный"]}, "pic": ""},
+    {"id": "sozial", "w": "sozial", "r": "", "k": "", "g": "", "t": {"en": ["social"], "ru": ["социальный"]}, "pic": ""},
+    {"id": "benachteiligt", "w": "benachteiligt", "r": "", "k": "", "g": "", "t": {"en": ["disadvantaged"], "ru": ["обделённый", "в невыгодном положении"]}, "pic": ""},
+    {"id": "einfuehren", "w": "einführen", "r": "", "k": "", "g": "", "t": {"en": ["to introduce"], "ru": ["вводить", "вводить в действие"]}, "pic": "", "f": ["eingeführt"]},
+    {"id": "abschaffen", "w": "abschaffen", "r": "", "k": "", "g": "", "t": {"en": ["to abolish", "to do away with"], "ru": ["отменять", "упразднять"]}, "pic": "", "f": ["abgeschafft"]},
+    {"id": "steigen", "w": "steigen", "r": "", "k": "", "g": "", "t": {"en": ["to rise", "to go up"], "ru": ["расти", "повышаться"]}, "pic": "", "f": ["gestiegen"]},
+    {"id": "sinken", "w": "sinken", "r": "", "k": "", "g": "", "t": {"en": ["to fall", "to drop"], "ru": ["снижаться", "падать"]}, "pic": ""},
+    {"id": "im_laufe_der_zeit", "w": "im Laufe der Zeit", "r": "", "k": "", "g": "", "t": {"en": ["over time", "in the course of time"], "ru": ["со временем", "с годами"]}, "pic": ""},
+    {"id": "die_minderheit", "w": "die Minderheit", "r": "", "k": "", "g": "f", "t": {"en": ["minority"], "ru": ["меньшинство"]}, "pic": ""},
+    {"id": "die_gleichheit", "w": "die Gleichheit", "r": "", "k": "", "g": "f", "t": {"en": ["equality"], "ru": ["равенство"]}, "pic": ""},
+    {"id": "die_chancengleichheit", "w": "die Chancengleichheit", "r": "", "k": "", "g": "f", "t": {"en": ["equal opportunities"], "ru": ["равенство возможностей"]}, "pic": ""},
+    {"id": "die_diskriminierung", "w": "die Diskriminierung", "r": "", "k": "", "g": "f", "t": {"en": ["discrimination"], "ru": ["дискриминация"]}, "pic": ""},
+    {"id": "diskriminieren", "w": "diskriminieren", "r": "", "k": "", "g": "", "t": {"en": ["to discriminate against"], "ru": ["дискриминировать"]}, "pic": ""},
+    {"id": "vielfaeltig", "w": "vielfältig", "r": "", "k": "", "g": "", "t": {"en": ["diverse", "varied"], "ru": ["разнообразный"]}, "pic": ""},
+    {"id": "die_teilhabe", "w": "die Teilhabe", "r": "", "k": "", "g": "f", "t": {"en": ["participation", "inclusion"], "ru": ["участие", "причастность"]}, "pic": ""},
+    {"id": "die_inklusion", "w": "die Inklusion", "r": "", "k": "", "g": "f", "t": {"en": ["inclusion"], "ru": ["инклюзия"]}, "pic": ""},
+    {"id": "der_zusammenhalt", "w": "der Zusammenhalt", "r": "", "k": "", "g": "m", "t": {"en": ["cohesion", "solidarity"], "ru": ["сплочённость"]}, "pic": ""},
+    {"id": "die_solidaritaet", "w": "die Solidarität", "r": "", "k": "", "g": "f", "t": {"en": ["solidarity"], "ru": ["солидарность"]}, "pic": ""},
+    {"id": "solidarisch", "w": "solidarisch", "r": "", "k": "", "g": "", "t": {"en": ["showing solidarity"], "ru": ["солидарный"]}, "pic": ""},
+    {"id": "die_rolle", "w": "die Rolle", "r": "", "k": "", "g": "f", "t": {"en": ["role"], "ru": ["роль"]}, "pic": ""},
+    {"id": "das_rollenbild", "w": "das Rollenbild", "r": "", "k": "", "g": "n", "t": {"en": ["role model", "gender role image"], "ru": ["ролевая модель", "представление о ролях"]}, "pic": ""},
+    {"id": "das_geschlecht", "w": "das Geschlecht", "r": "", "k": "", "g": "n", "t": {"en": ["gender", "sex"], "ru": ["пол"]}, "pic": ""},
+    {"id": "die_emanzipation", "w": "die Emanzipation", "r": "", "k": "", "g": "f", "t": {"en": ["emancipation"], "ru": ["эмансипация"]}, "pic": ""},
+    {"id": "die_frauenquote", "w": "die Frauenquote", "r": "", "k": "", "g": "f", "t": {"en": ["quota for women"], "ru": ["квота для женщин"]}, "pic": ""},
+    {"id": "die_wertvorstellung", "w": "die Wertvorstellung", "r": "", "k": "", "g": "f", "t": {"en": ["values", "moral concept"], "ru": ["ценностные представления", "ценности"]}, "pic": ""},
+    {"id": "der_wandel", "w": "der Wandel", "r": "", "k": "", "g": "m", "t": {"en": ["change", "transformation"], "ru": ["перемены", "изменение"]}, "pic": "coins_change"},
+    {"id": "der_wertewandel", "w": "der Wertewandel", "r": "", "k": "", "g": "m", "t": {"en": ["change in values"], "ru": ["смена ценностей"]}, "pic": ""},
+    {"id": "reformieren", "w": "reformieren", "r": "", "k": "", "g": "", "t": {"en": ["to reform"], "ru": ["реформировать"]}, "pic": ""},
+    {"id": "fortschrittlich", "w": "fortschrittlich", "r": "", "k": "", "g": "", "t": {"en": ["progressive"], "ru": ["прогрессивный"]}, "pic": ""},
+    {"id": "konservativ", "w": "konservativ", "r": "", "k": "", "g": "", "t": {"en": ["conservative"], "ru": ["консервативный"]}, "pic": ""},
+    {"id": "sich_anpassen", "w": "sich anpassen", "r": "", "k": "", "g": "", "t": {"en": ["to adapt"], "ru": ["приспосабливаться"]}, "pic": ""},
+    {"id": "die_anpassung", "w": "die Anpassung", "r": "", "k": "", "g": "f", "t": {"en": ["adaptation"], "ru": ["приспособление", "адаптация"]}, "pic": ""},
+    {"id": "die_tendenz", "w": "die Tendenz", "r": "", "k": "", "g": "f", "t": {"en": ["tendency"], "ru": ["тенденция"]}, "pic": ""},
+    {"id": "die_zunahme", "w": "die Zunahme", "r": "", "k": "", "g": "f", "t": {"en": ["increase"], "ru": ["рост", "увеличение"]}, "pic": ""},
+    {"id": "der_rueckgang", "w": "der Rückgang", "r": "", "k": "", "g": "m", "t": {"en": ["decline", "fall"], "ru": ["спад", "сокращение"]}, "pic": ""},
+    {"id": "deutlich", "w": "deutlich", "r": "", "k": "", "g": "", "t": {"en": ["clearly", "significant"], "ru": ["заметно", "явно"]}, "pic": ""},
+    {"id": "drastisch", "w": "drastisch", "r": "", "k": "", "g": "", "t": {"en": ["drastic"], "ru": ["резкий", "радикальный"]}, "pic": ""},
+    {"id": "allmaehlich", "w": "allmählich", "r": "", "k": "", "g": "", "t": {"en": ["gradually"], "ru": ["постепенно"]}, "pic": ""},
+    {"id": "der_demografische_wandel", "w": "der demografische Wandel", "r": "", "k": "", "g": "m", "t": {"en": ["demographic change"], "ru": ["демографические изменения"]}, "pic": ""},
+    {"id": "die_alterung", "w": "die Alterung", "r": "", "k": "", "g": "f", "t": {"en": ["ageing"], "ru": ["старение"]}, "pic": ""},
+    {"id": "die_geburtenrate", "w": "die Geburtenrate", "r": "", "k": "", "g": "f", "t": {"en": ["birth rate"], "ru": ["рождаемость"]}, "pic": ""},
+    {"id": "in_rente_gehen", "w": "in Rente gehen", "r": "", "k": "", "g": "", "t": {"en": ["to retire"], "ru": ["выходить на пенсию"]}, "pic": ""},
+    {"id": "das_rentenalter", "w": "das Rentenalter", "r": "", "k": "", "g": "n", "t": {"en": ["retirement age"], "ru": ["пенсионный возраст"]}, "pic": ""},
+    {"id": "die_altersarmut", "w": "die Altersarmut", "r": "", "k": "", "g": "f", "t": {"en": ["poverty in old age"], "ru": ["бедность в старости"]}, "pic": ""},
+    {"id": "der_sozialstaat", "w": "der Sozialstaat", "r": "", "k": "", "g": "m", "t": {"en": ["welfare state"], "ru": ["социальное государство"]}, "pic": ""},
+    {"id": "die_sozialhilfe", "w": "die Sozialhilfe", "r": "", "k": "", "g": "f", "t": {"en": ["social welfare benefit"], "ru": ["социальное пособие"]}, "pic": ""},
+    {"id": "das_arbeitslosengeld", "w": "das Arbeitslosengeld", "r": "", "k": "", "g": "n", "t": {"en": ["unemployment benefit"], "ru": ["пособие по безработице"]}, "pic": ""},
+    {"id": "die_mittelschicht", "w": "die Mittelschicht", "r": "", "k": "", "g": "f", "t": {"en": ["middle class"], "ru": ["средний класс"]}, "pic": ""},
+    {"id": "die_oberschicht", "w": "die Oberschicht", "r": "", "k": "", "g": "f", "t": {"en": ["upper class"], "ru": ["высший слой общества"]}, "pic": ""},
+    {"id": "die_unterschicht", "w": "die Unterschicht", "r": "", "k": "", "g": "f", "t": {"en": ["lower class"], "ru": ["низший слой общества"]}, "pic": ""},
+    {"id": "die_kluft", "w": "die Kluft", "r": "", "k": "", "g": "f", "t": {"en": ["gap", "divide"], "ru": ["пропасть", "разрыв"]}, "pic": ""},
+    {"id": "wohlhabend", "w": "wohlhabend", "r": "", "k": "", "g": "", "t": {"en": ["well-off", "affluent"], "ru": ["состоятельный", "зажиточный"]}, "pic": ""},
+    {"id": "obdachlos", "w": "obdachlos", "r": "", "k": "", "g": "", "t": {"en": ["homeless"], "ru": ["бездомный"]}, "pic": "homeless_person"},
+    {"id": "die_obdachlosigkeit", "w": "die Obdachlosigkeit", "r": "", "k": "", "g": "f", "t": {"en": ["homelessness"], "ru": ["бездомность"]}, "pic": ""},
+    {"id": "der_bildungsweg", "w": "der Bildungsweg", "r": "", "k": "", "g": "m", "t": {"en": ["educational path"], "ru": ["образовательный путь"]}, "pic": ""},
+    {"id": "die_bildungschance", "w": "die Bildungschance", "r": "", "k": "", "g": "f", "t": {"en": ["educational opportunity"], "ru": ["шанс на образование"]}, "pic": ""},
+    {"id": "der_schulabschluss", "w": "der Schulabschluss", "r": "", "k": "", "g": "m", "t": {"en": ["school-leaving qualification"], "ru": ["аттестат", "окончание школы"]}, "pic": ""},
+    {"id": "das_bildungssystem", "w": "das Bildungssystem", "r": "", "k": "", "g": "n", "t": {"en": ["education system"], "ru": ["система образования"]}, "pic": ""},
+    {"id": "der_soziale_aufstieg", "w": "der soziale Aufstieg", "r": "", "k": "", "g": "m", "t": {"en": ["social mobility", "upward mobility"], "ru": ["социальный рост", "восходящая мобильность"]}, "pic": ""},
+    {"id": "aufsteigen", "w": "aufsteigen", "r": "", "k": "", "g": "", "t": {"en": ["to rise", "to move up"], "ru": ["подниматься", "продвигаться"]}, "pic": ""},
+    {"id": "die_familienpolitik", "w": "die Familienpolitik", "r": "", "k": "", "g": "f", "t": {"en": ["family policy"], "ru": ["семейная политика"]}, "pic": ""},
+    {"id": "das_elterngeld", "w": "das Elterngeld", "r": "", "k": "", "g": "n", "t": {"en": ["parental allowance"], "ru": ["родительское пособие"]}, "pic": ""},
+    {"id": "die_kinderbetreuung", "w": "die Kinderbetreuung", "r": "", "k": "", "g": "f", "t": {"en": ["childcare"], "ru": ["присмотр за детьми"]}, "pic": ""},
+    {"id": "alleinerziehend", "w": "alleinerziehend", "r": "", "k": "", "g": "", "t": {"en": ["single (parent)"], "ru": ["одинокий (о родителе)", "воспитывающий ребёнка в одиночку"]}, "pic": ""},
+    {"id": "die_vereinbarkeit_von_familie_und_beruf", "w": "die Vereinbarkeit von Familie und Beruf", "r": "", "k": "", "g": "f", "t": {"en": ["work-life balance for parents"], "ru": ["совмещение семьи и работы"]}, "pic": ""},
+    {"id": "die_lebensform", "w": "die Lebensform", "r": "", "k": "", "g": "f", "t": {"en": ["way of life", "living arrangement"], "ru": ["форма совместной жизни", "уклад жизни"]}, "pic": ""},
+    {"id": "die_ehe_fuer_alle", "w": "die Ehe für alle", "r": "", "k": "", "g": "f", "t": {"en": ["same-sex marriage", "marriage equality"], "ru": ["однополый брак", "брак для всех"]}, "pic": ""},
+    {"id": "die_patchworkfamilie", "w": "die Patchworkfamilie", "r": "", "k": "", "g": "f", "t": {"en": ["blended family"], "ru": ["смешанная семья"]}, "pic": ""},
+    {"id": "die_wohngemeinschaft", "w": "die Wohngemeinschaft", "r": "", "k": "", "g": "f", "t": {"en": ["flat share"], "ru": ["квартира, которую снимают вместе"]}, "pic": ""},
+    {"id": "ehrenamtlich", "w": "ehrenamtlich", "r": "", "k": "", "g": "", "t": {"en": ["voluntary", "unpaid"], "ru": ["на общественных началах", "добровольный"]}, "pic": ""},
+    {"id": "das_engagement", "w": "das Engagement", "r": "", "k": "", "g": "n", "t": {"en": ["commitment", "involvement"], "ru": ["вовлечённость", "активное участие"]}, "pic": ""},
+    {"id": "die_demonstration", "w": "die Demonstration", "r": "", "k": "", "g": "f", "t": {"en": ["demonstration"], "ru": ["демонстрация"]}, "pic": "protest"},
+    {"id": "der_protest", "w": "der Protest", "r": "", "k": "", "g": "m", "t": {"en": ["protest"], "ru": ["протест"]}, "pic": "protest"},
+    {"id": "protestieren", "w": "protestieren", "r": "", "k": "", "g": "", "t": {"en": ["to protest"], "ru": ["протестовать"]}, "pic": "protest"},
+    {"id": "fordern", "w": "fordern", "r": "", "k": "", "g": "", "t": {"en": ["to demand"], "ru": ["требовать"]}, "pic": "", "f": ["gefordert"]},
+    {"id": "die_forderung", "w": "die Forderung", "r": "", "k": "", "g": "f", "t": {"en": ["demand"], "ru": ["требование"]}, "pic": ""},
+    {"id": "sich_einsetzen_fuer", "w": "sich einsetzen für", "r": "", "k": "", "g": "", "t": {"en": ["to stand up for", "to campaign for"], "ru": ["выступать за", "бороться за"]}, "pic": "", "f": ["setzt"]},
+    {"id": "bewirken", "w": "bewirken", "r": "", "k": "", "g": "", "t": {"en": ["to bring about"], "ru": ["добиваться", "вызывать"]}, "pic": ""},
+    {"id": "sich_verschlechtern", "w": "sich verschlechtern", "r": "", "k": "", "g": "", "t": {"en": ["to get worse"], "ru": ["ухудшаться"]}, "pic": ""},
+    {"id": "die_verbesserung", "w": "die Verbesserung", "r": "", "k": "", "g": "f", "t": {"en": ["improvement"], "ru": ["улучшение"]}, "pic": ""},
+    {"id": "die_ursache", "w": "die Ursache", "r": "", "k": "", "g": "f", "t": {"en": ["cause"], "ru": ["причина"]}, "pic": ""},
+    {"id": "fuehren_zu", "w": "führen zu", "r": "", "k": "", "g": "", "t": {"en": ["to lead to"], "ru": ["приводить к"]}, "pic": ""},
+    {"id": "die_auswirkung", "w": "die Auswirkung", "r": "", "k": "", "g": "f", "t": {"en": ["effect", "impact"], "ru": ["влияние", "последствие"]}, "pic": ""},
+    {"id": "sich_auswirken_auf", "w": "sich auswirken auf", "r": "", "k": "", "g": "", "t": {"en": ["to have an effect on"], "ru": ["сказываться на"]}, "pic": "", "f": ["wirkt"]},
+    {"id": "betreffen", "w": "betreffen", "r": "", "k": "", "g": "", "t": {"en": ["to affect", "to concern"], "ru": ["касаться", "затрагивать"]}, "pic": ""},
+    {"id": "betroffen", "w": "betroffen", "r": "", "k": "", "g": "", "t": {"en": ["affected"], "ru": ["затронутый", "пострадавший"]}, "pic": ""},
+    {"id": "die_digitalisierung", "w": "die Digitalisierung", "r": "", "k": "", "g": "f", "t": {"en": ["digitalisation"], "ru": ["цифровизация"]}, "pic": ""},
+    {"id": "die_globalisierung", "w": "die Globalisierung", "r": "", "k": "", "g": "f", "t": {"en": ["globalisation"], "ru": ["глобализация"]}, "pic": ""},
+    {"id": "die_individualisierung", "w": "die Individualisierung", "r": "", "k": "", "g": "f", "t": {"en": ["individualisation"], "ru": ["индивидуализация"]}, "pic": ""},
+    {"id": "die_vereinsamung", "w": "die Vereinsamung", "r": "", "k": "", "g": "f", "t": {"en": ["growing isolation", "loneliness"], "ru": ["одиночество", "социальная изоляция"]}, "pic": ""},
+    {"id": "das_klischee", "w": "das Klischee", "r": "", "k": "", "g": "n", "t": {"en": ["cliché", "stereotype"], "ru": ["клише", "стереотип"]}, "pic": ""},
+    {"id": "das_tabu", "w": "das Tabu", "r": "", "k": "", "g": "n", "t": {"en": ["taboo"], "ru": ["табу"]}, "pic": ""},
+    {"id": "der_generationenkonflikt", "w": "der Generationenkonflikt", "r": "", "k": "", "g": "m", "t": {"en": ["generation gap", "conflict between generations"], "ru": ["конфликт поколений"]}, "pic": ""},
+    {"id": "die_akzeptanz", "w": "die Akzeptanz", "r": "", "k": "", "g": "f", "t": {"en": ["acceptance"], "ru": ["принятие", "одобрение"]}, "pic": ""},
+    {"id": "der_lebensstandard", "w": "der Lebensstandard", "r": "", "k": "", "g": "m", "t": {"en": ["standard of living"], "ru": ["уровень жизни"]}, "pic": ""},
+    {"id": "auf_dem_vormarsch_sein", "w": "auf dem Vormarsch sein", "r": "", "k": "", "g": "", "t": {"en": ["to be on the rise"], "ru": ["набирать силу", "распространяться"]}, "pic": ""},
+    {"id": "mit_der_zeit_gehen", "w": "mit der Zeit gehen", "r": "", "k": "", "g": "", "t": {"en": ["to move with the times"], "ru": ["идти в ногу со временем"]}, "pic": ""},
+    {"id": "die_gleichstellung", "w": "die Gleichstellung", "r": "", "k": "", "g": "f", "t": {"en": ["equality", "equal status"], "ru": ["равноправие", "уравнивание в правах"]}, "pic": ""},
+    {"id": "die_benachteiligung", "w": "die Benachteiligung", "r": "", "k": "", "g": "f", "t": {"en": ["disadvantage", "discrimination"], "ru": ["ущемление", "неравные условия"]}, "pic": ""},
+    {"id": "die_ausgrenzung", "w": "die Ausgrenzung", "r": "", "k": "", "g": "f", "t": {"en": ["exclusion", "marginalisation"], "ru": ["изоляция", "отторжение"]}, "pic": ""},
+    {"id": "ausgrenzen", "w": "ausgrenzen", "r": "", "k": "", "g": "", "t": {"en": ["to exclude", "to marginalise"], "ru": ["исключать", "отторгать"]}, "pic": ""},
+    {"id": "die_randgruppe", "w": "die Randgruppe", "r": "", "k": "", "g": "f", "t": {"en": ["marginal group"], "ru": ["маргинальная группа"]}, "pic": ""},
+    {"id": "die_barrierefreiheit", "w": "die Barrierefreiheit", "r": "", "k": "", "g": "f", "t": {"en": ["accessibility"], "ru": ["доступная среда"]}, "pic": ""},
+    {"id": "barrierefrei", "w": "barrierefrei", "r": "", "k": "", "g": "", "t": {"en": ["accessible", "barrier-free"], "ru": ["доступный", "без барьеров"]}, "pic": ""},
+    {"id": "die_behinderung", "w": "die Behinderung", "r": "", "k": "", "g": "f", "t": {"en": ["disability"], "ru": ["инвалидность"]}, "pic": ""},
+    {"id": "die_mobilitaet", "w": "die Mobilität", "r": "", "k": "", "g": "f", "t": {"en": ["mobility"], "ru": ["мобильность"]}, "pic": ""},
+    {"id": "die_urbanisierung", "w": "die Urbanisierung", "r": "", "k": "", "g": "f", "t": {"en": ["urbanisation"], "ru": ["урбанизация"]}, "pic": ""},
+    {"id": "die_landflucht", "w": "die Landflucht", "r": "", "k": "", "g": "f", "t": {"en": ["rural exodus"], "ru": ["отток из деревни"]}, "pic": ""},
+    {"id": "die_verteilung", "w": "die Verteilung", "r": "", "k": "", "g": "f", "t": {"en": ["distribution"], "ru": ["распределение"]}, "pic": ""},
+    {"id": "umverteilen", "w": "umverteilen", "r": "", "k": "", "g": "", "t": {"en": ["to redistribute"], "ru": ["перераспределять"]}, "pic": ""},
+    {"id": "das_grundeinkommen", "w": "das Grundeinkommen", "r": "", "k": "", "g": "n", "t": {"en": ["basic income"], "ru": ["базовый доход"]}, "pic": ""},
+    {"id": "streiken", "w": "streiken", "r": "", "k": "", "g": "", "t": {"en": ["to go on strike"], "ru": ["бастовать"]}, "pic": ""},
+    {"id": "die_bewegung", "w": "die Bewegung", "r": "", "k": "", "g": "f", "t": {"en": ["movement"], "ru": ["движение"]}, "pic": ""},
+    {"id": "die_frauenbewegung", "w": "die Frauenbewegung", "r": "", "k": "", "g": "f", "t": {"en": ["women's movement"], "ru": ["женское движение"]}, "pic": ""},
+    {"id": "die_mitbestimmung", "w": "die Mitbestimmung", "r": "", "k": "", "g": "f", "t": {"en": ["co-determination", "having a say"], "ru": ["право голоса", "участие в принятии решений"]}, "pic": ""},
+    {"id": "das_wertesystem", "w": "das Wertesystem", "r": "", "k": "", "g": "n", "t": {"en": ["value system"], "ru": ["система ценностей"]}, "pic": ""},
+    {"id": "ueberholt", "w": "überholt", "r": "", "k": "", "g": "", "t": {"en": ["outdated"], "ru": ["устаревший"]}, "pic": ""},
+    {"id": "zeitgemaess", "w": "zeitgemäß", "r": "", "k": "", "g": "", "t": {"en": ["contemporary", "up to date"], "ru": ["современный", "отвечающий времени"]}, "pic": ""},
+    {"id": "der_lebensentwurf", "w": "der Lebensentwurf", "r": "", "k": "", "g": "m", "t": {"en": ["life plan", "vision of one's life"], "ru": ["жизненный план", "представление о своей жизни"]}, "pic": ""},
+    {"id": "die_selbstverwirklichung", "w": "die Selbstverwirklichung", "r": "", "k": "", "g": "f", "t": {"en": ["self-fulfilment"], "ru": ["самореализация"]}, "pic": ""},
+    {"id": "die_abwanderung", "w": "die Abwanderung", "r": "", "k": "", "g": "f", "t": {"en": ["exodus", "migration away"], "ru": ["отток населения"]}, "pic": ""},
+    {"id": "der_ballungsraum", "w": "der Ballungsraum", "r": "", "k": "", "g": "m", "t": {"en": ["conurbation", "metropolitan area"], "ru": ["агломерация"]}, "pic": ""},
+    {"id": "pflegebeduerftig", "w": "pflegebedürftig", "r": "", "k": "", "g": "", "t": {"en": ["in need of care"], "ru": ["нуждающийся в уходе"]}, "pic": ""},
+    {"id": "die_pflegekraft", "w": "die Pflegekraft", "r": "", "k": "", "g": "f", "t": {"en": ["care worker", "nurse"], "ru": ["сиделка", "работник по уходу"]}, "pic": "nurse"},
+    {"id": "das_altenheim", "w": "das Altenheim", "r": "", "k": "", "g": "n", "t": {"en": ["care home", "old people's home"], "ru": ["дом престарелых"]}, "pic": ""},
+    {"id": "die_vorsorge", "w": "die Vorsorge", "r": "", "k": "", "g": "f", "t": {"en": ["provision for the future", "precaution"], "ru": ["обеспечение на будущее", "предусмотрительность"]}, "pic": ""},
+    {"id": "gespalten", "w": "gespalten", "r": "", "k": "", "g": "", "t": {"en": ["divided"], "ru": ["расколотый"]}, "pic": ""},
+    {"id": "die_erwerbstaetigkeit", "w": "die Erwerbstätigkeit", "r": "", "k": "", "g": "f", "t": {"en": ["employment", "gainful work"], "ru": ["трудовая деятельность", "занятость"]}, "pic": ""},
+    {"id": "der_wohlfahrtsverband", "w": "der Wohlfahrtsverband", "r": "", "k": "", "g": "m", "t": {"en": ["welfare organisation"], "ru": ["благотворительная организация"]}, "pic": ""},
+    {"id": "wohl", "w": "wohl", "r": "", "k": "", "g": "", "t": {"en": ["probably", "well"], "ru": ["наверное, пожалуй"]}, "pic": ""},
+    {"id": "tausende", "w": "Tausende", "r": "", "k": "", "g": "", "t": {"en": ["thousands"], "ru": ["тысячи"]}, "pic": ""},
+    {"id": "das_projekt", "w": "das Projekt", "r": "", "k": "", "g": "", "t": {"en": ["project"], "ru": ["проект"]}, "pic": "", "f": ["projekt"]},
+    {"id": "langst", "w": "längst", "r": "", "k": "", "g": "", "t": {"en": ["long since, long ago"], "ru": ["давно"]}, "pic": ""},
+    {"id": "reich_reicher", "w": "reich, reicher", "r": "", "k": "", "g": "", "t": {"en": ["rich"], "ru": ["богатый"]}, "pic": "", "f": ["reich"]},
+    {"id": "die_krankheit", "w": "die Krankheit", "r": "", "k": "", "g": "", "t": {"en": ["illness, disease"], "ru": ["болезнь"]}, "pic": "", "f": ["krankheiten"]},
+    {"id": "stoppen", "w": "stoppen", "r": "", "k": "", "g": "", "t": {"en": ["stop"], "ru": ["останавливать"]}, "pic": "", "f": ["gestoppt"]},
+    {"id": "der_wahler", "w": "der Wähler", "r": "", "k": "", "g": "", "t": {"en": ["voter"], "ru": ["избиратель"]}, "pic": "", "f": ["wähler"]},
+    {"id": "die_wehrpflicht", "w": "die Wehrpflicht", "r": "", "k": "", "g": "", "t": {"en": ["compulsory military service"], "ru": ["воинская обязанность"]}, "pic": "", "f": ["wehrpflicht"]},
+    {"id": "aussetzen", "w": "aussetzen", "r": "", "k": "", "g": "", "t": {"en": ["suspend"], "ru": ["приостанавливать"]}, "pic": "", "f": ["ausgesetzt"]},
+    {"id": "die_fuhrungsposition", "w": "die Führungsposition", "r": "", "k": "", "g": "", "t": {"en": ["leadership position"], "ru": ["руководящая должность"]}, "pic": "", "f": ["führungspositionen"]},
+    {"id": "die_chance", "w": "die Chance", "r": "", "k": "", "g": "", "t": {"en": ["chance"], "ru": ["шанс"]}, "pic": "", "f": ["chancen"]},
+    {"id": "der_kindergarten", "w": "der Kindergarten", "r": "", "k": "", "g": "", "t": {"en": ["kindergarten"], "ru": ["детский сад"]}, "pic": "", "f": ["kindergarten"]},
+    {"id": "die_siebzigerjahre", "w": "die Siebzigerjahre", "r": "", "k": "", "g": "", "t": {"en": ["the seventies"], "ru": ["семидесятые годы"]}, "pic": "", "f": ["siebzigerjahren"]},
+    {"id": "einige", "w": "einige", "r": "", "k": "", "g": "", "t": {"en": ["some, a few"], "ru": ["несколько, некоторые"]}, "pic": "", "f": ["einigen", "einiges"]},
+    {"id": "bebauen", "w": "bebauen", "r": "", "k": "", "g": "", "t": {"en": ["build on"], "ru": ["застраивать"]}, "pic": "", "f": ["bebaut"]},
+    {"id": "der_bereich", "w": "der Bereich", "r": "", "k": "", "g": "", "t": {"en": ["area, field"], "ru": ["область, сфера"]}, "pic": "", "f": ["bereiche"]},
+    {"id": "die_kreide", "w": "die Kreide", "r": "", "k": "", "g": "", "t": {"en": ["chalk"], "ru": ["мел"]}, "pic": "", "f": ["kreide"]},
+    {"id": "tun", "w": "tun", "r": "", "k": "", "g": "", "t": {"en": ["do"], "ru": ["делать"]}, "pic": "", "f": ["getan"]},
+    {"id": "die_klimapolitik", "w": "die Klimapolitik", "r": "", "k": "", "g": "f", "t": {"en": ["climate policy"], "ru": ["климатическая политика"]}, "pic": ""},
+    {"id": "psychisch", "w": "psychisch", "r": "", "k": "", "g": "", "t": {"en": ["mental", "psychological"], "ru": ["психический", "душевный"]}, "pic": "", "f": ["psychische"]},
+    {"id": "umsetzen", "w": "umsetzen", "r": "", "k": "", "g": "", "t": {"en": ["to implement", "to put into practice"], "ru": ["реализовать", "воплотить"]}, "pic": "", "f": ["umgesetzt"]},
+    {"id": "inwiefern", "w": "inwiefern", "r": "", "k": "", "g": "", "t": {"en": ["to what extent"], "ru": ["в какой мере"]}, "pic": ""},
+    {"id": "die_folge", "w": "die Folge", "r": "", "k": "", "g": "f", "t": {"en": ["consequence"], "ru": ["последствие"]}, "pic": "", "f": ["folgen"]},
+    {"id": "die_herkunft", "w": "die Herkunft", "r": "", "k": "", "g": "f", "t": {"en": ["origin"], "ru": ["происхождение"]}, "pic": ""},
+    {"id": "das_gesetz", "w": "das Gesetz", "r": "", "k": "", "g": "n", "t": {"en": ["law"], "ru": ["закон"]}, "pic": ""},
+    {"id": "die_buergerinitiative", "w": "die Bürgerinitiative", "r": "", "k": "", "g": "f", "t": {"en": ["citizens' action group"], "ru": ["гражданская инициатива"]}, "pic": ""},
+    {"id": "das_vorbild", "w": "das Vorbild", "r": "", "k": "", "g": "n", "t": {"en": ["role model"], "ru": ["пример для подражания"]}, "pic": ""},
+    {"id": "digital", "w": "digital", "r": "", "k": "", "g": "", "t": {"en": ["digital"], "ru": ["цифровой"]}, "pic": "", "f": ["digitale"]},
+    {"id": "die_technik", "w": "die Technik", "r": "", "k": "", "g": "f", "t": {"en": ["technology", "technique"], "ru": ["техника", "технологии"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "passiv_zeiten",
+      "title": {
+        "en": "The passive in the past: wurde gebaut, ist gebaut worden",
+        "ru": "Пассив в прошедшем: wurde gebaut, ist gebaut worden"
+      },
+      "note": {
+        "en": "You already know the present passive: werden + Partizip II. In the past, werden changes its form. Präteritum: Die Schule wurde 1990 gebaut. Perfekt: Die Schule ist 1990 gebaut worden – note worden, not geworden, and the helper is always sein. The person who does it comes with von + dative; a cause or means often with durch + accusative.",
+        "ru": "Пассив в настоящем ты уже знаешь: werden + Partizip II. В прошедшем меняется форма werden. Präteritum: Die Schule wurde 1990 gebaut. Perfekt: Die Schule ist 1990 gebaut worden – обрати внимание: worden, а не geworden, и вспомогательный глагол всегда sein. Кто совершает действие – von + дательный, причина или средство – часто durch + винительный."
+      },
+      "table": [
+        [
+          "Präsens",
+          "Das Gesetz wird eingeführt."
+        ],
+        [
+          "Präteritum",
+          "Das Gesetz wurde eingeführt."
+        ],
+        [
+          "Perfekt",
+          "Das Gesetz ist eingeführt worden."
+        ],
+        [
+          "Plusquamperfekt",
+          "Das Gesetz war eingeführt worden."
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Das Frauenwahlrecht wurde in Deutschland 1918 eingeführt.",
+          "t": {
+            "en": "Women's suffrage was introduced in Germany in 1918.",
+            "ru": "Избирательное право для женщин ввели в Германии в 1918 году."
+          }
+        },
+        {
+          "s": "Die alte Regel ist letztes Jahr endlich abgeschafft worden.",
+          "t": {
+            "en": "The old rule was finally abolished last year.",
+            "ru": "Старое правило наконец отменили в прошлом году."
+          }
+        },
+        {
+          "s": "Viele Dörfer wurden durch die neue Autobahn verändert.",
+          "t": {
+            "en": "Many villages were changed by the new motorway.",
+            "ru": "Новая автострада изменила многие деревни."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Das Rathaus ___ im 19. Jahrhundert gebaut.",
+          "a": "wurde",
+          "opts": [
+            "wurde",
+            "wird",
+            "hat"
+          ],
+          "t": {
+            "en": "The town hall was built in the 19th century.",
+            "ru": "Ратушу построили в XIX веке."
+          },
+          "why": {
+            "en": "Präteritum passive → wurde",
+            "ru": "пассив в Präteritum → wurde"
+          }
+        },
+        {
+          "s": "Die Schule ist letztes Jahr renoviert ___.",
+          "a": "worden",
+          "opts": [
+            "worden",
+            "geworden",
+            "gewesen"
+          ],
+          "t": {
+            "en": "The school was renovated last year.",
+            "ru": "Школу отремонтировали в прошлом году."
+          },
+          "why": {
+            "en": "passive Perfekt → worden",
+            "ru": "пассив в Perfekt → worden"
+          }
+        },
+        {
+          "s": "Das Gesetz ___ schon 2005 eingeführt worden.",
+          "a": "ist",
+          "opts": [
+            "ist",
+            "hat",
+            "wird"
+          ],
+          "t": {
+            "en": "The law was already introduced in 2005.",
+            "ru": "Этот закон ввели ещё в 2005 году."
+          },
+          "why": {
+            "en": "passive Perfekt always with sein",
+            "ru": "пассив в Perfekt – всегда с sein"
+          }
+        },
+        {
+          "s": "Die Entscheidung wurde ___ der Mehrheit getroffen.",
+          "a": "von",
+          "opts": [
+            "von",
+            "durch",
+            "mit"
+          ],
+          "t": {
+            "en": "The decision was made by the majority.",
+            "ru": "Решение приняло большинство."
+          },
+          "why": {
+            "en": "the doer → von",
+            "ru": "кто действует → von"
+          }
+        },
+        {
+          "s": "Die Stadt wurde ___ den Krieg fast völlig zerstört.",
+          "a": "durch",
+          "opts": [
+            "durch",
+            "von",
+            "mit"
+          ],
+          "t": {
+            "en": "The city was almost completely destroyed by the war.",
+            "ru": "Город был почти полностью разрушен войной."
+          },
+          "why": {
+            "en": "a cause → durch",
+            "ru": "причина → durch"
+          }
+        },
+        {
+          "s": "Früher ___ Kinder oft geschlagen, heute ist das verboten.",
+          "a": "wurden",
+          "opts": [
+            "wurden",
+            "wurde",
+            "werden"
+          ],
+          "t": {
+            "en": "In the past children were often hit; today that's forbidden.",
+            "ru": "Раньше детей часто били, сегодня это запрещено."
+          },
+          "why": {
+            "en": "plural, past → wurden",
+            "ru": "мн. ч., прошлое → wurden"
+          }
+        },
+        {
+          "s": "Bevor die Rente eingeführt ___, mussten alte Menschen arbeiten.",
+          "a": "wurde",
+          "opts": [
+            "wurde",
+            "worden",
+            "hat"
+          ],
+          "t": {
+            "en": "Before pensions were introduced, old people had to work.",
+            "ru": "Пока не ввели пенсии, старикам приходилось работать."
+          },
+          "why": {
+            "en": "subordinate clause: wurde at the end",
+            "ru": "придаточное: wurde в конце"
+          }
+        }
+      ]
+    },
+    {
+      "id": "passiv_modal",
+      "title": {
+        "en": "Passive with modal verbs: muss gelöst werden",
+        "ru": "Пассив с модальными глаголами: muss gelöst werden"
+      },
+      "note": {
+        "en": "To say what must, can or should be done, use a modal verb + Partizip II + werden at the end: Das Problem muss gelöst werden. In the past the modal changes: Das Problem musste gelöst werden. In a subordinate clause the modal goes to the very end: Ich finde, dass mehr getan werden sollte.",
+        "ru": "Чтобы сказать, что должно, может или следует быть сделано, бери модальный глагол + Partizip II + werden в конце: Das Problem muss gelöst werden. В прошедшем меняется сам модальный глагол: Das Problem musste gelöst werden. В придаточном модальный глагол уходит в самый конец: Ich finde, dass mehr getan werden sollte."
+      },
+      "table": [
+        [
+          "müssen",
+          "Es muss etwas getan werden."
+        ],
+        [
+          "können",
+          "Das kann nicht bewiesen werden."
+        ],
+        [
+          "sollen",
+          "Die Rente soll erhöht werden."
+        ],
+        [
+          "dürfen",
+          "Hier darf nicht geraucht werden."
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Gegen die Armut muss endlich mehr getan werden.",
+          "t": {
+            "en": "More finally has to be done against poverty.",
+            "ru": "С бедностью пора наконец бороться всерьёз."
+          }
+        },
+        {
+          "s": "Diese Frage kann nicht in fünf Minuten beantwortet werden.",
+          "t": {
+            "en": "This question can't be answered in five minutes.",
+            "ru": "На этот вопрос за пять минут не ответишь."
+          }
+        },
+        {
+          "s": "Viele meinen, dass die Schulen besser ausgestattet werden sollten.",
+          "t": {
+            "en": "Many think the schools should be better equipped.",
+            "ru": "Многие считают, что школы нужно лучше оснащать."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Der Müll muss jeden Tag weggebracht ___.",
+          "a": "werden",
+          "opts": [
+            "werden",
+            "worden",
+            "wird"
+          ],
+          "t": {
+            "en": "The rubbish has to be taken out every day.",
+            "ru": "Мусор нужно выносить каждый день."
+          },
+          "why": {
+            "en": "modal + Partizip II + werden",
+            "ru": "модальный + Partizip II + werden"
+          }
+        },
+        {
+          "s": "Das Problem ___ nicht so schnell gelöst werden.",
+          "a": "kann",
+          "opts": [
+            "kann",
+            "wird",
+            "ist"
+          ],
+          "t": {
+            "en": "The problem can't be solved that quickly.",
+            "ru": "Эту проблему так быстро не решить."
+          },
+          "why": {
+            "en": "können → kann",
+            "ru": "können → kann"
+          }
+        },
+        {
+          "s": "Früher ___ die Briefe mit der Hand geschrieben werden.",
+          "a": "mussten",
+          "opts": [
+            "mussten",
+            "musste",
+            "müssen"
+          ],
+          "t": {
+            "en": "In the past letters had to be written by hand.",
+            "ru": "Раньше письма приходилось писать от руки."
+          },
+          "why": {
+            "en": "past, plural → mussten",
+            "ru": "прошлое, мн. ч. → mussten"
+          }
+        },
+        {
+          "s": "Ich finde, dass die Rente erhöht werden ___.",
+          "a": "sollte",
+          "opts": [
+            "sollte",
+            "werden",
+            "wird"
+          ],
+          "t": {
+            "en": "I think pensions should be raised.",
+            "ru": "Я считаю, что пенсии надо повысить."
+          },
+          "why": {
+            "en": "subordinate clause: modal at the very end",
+            "ru": "придаточное: модальный в самом конце"
+          }
+        },
+        {
+          "s": "In der Schule darf nicht ___ werden.",
+          "a": "geraucht",
+          "opts": [
+            "geraucht",
+            "rauchen",
+            "raucht"
+          ],
+          "t": {
+            "en": "Smoking is not allowed at school.",
+            "ru": "В школе курить нельзя."
+          },
+          "why": {
+            "en": "Partizip II before werden",
+            "ru": "Partizip II перед werden"
+          }
+        },
+        {
+          "s": "Diese Entwicklung ___ man nicht mehr stoppen.",
+          "a": "kann",
+          "opts": [
+            "kann",
+            "wird",
+            "muss werden"
+          ],
+          "t": {
+            "en": "This trend can't be stopped any more.",
+            "ru": "Эту тенденцию уже не остановить."
+          },
+          "why": {
+            "en": "active with man: modal + infinitive",
+            "ru": "актив с man: модальный + инфинитив"
+          }
+        },
+        {
+          "s": "Das alte Gesetz sollte schon lange ___ werden.",
+          "a": "abgeschafft",
+          "opts": [
+            "abgeschafft",
+            "abschaffen",
+            "geabschafft"
+          ],
+          "t": {
+            "en": "The old law should have been abolished long ago.",
+            "ru": "Старый закон давно пора было отменить."
+          },
+          "why": {
+            "en": "separable: ab-ge-schafft",
+            "ru": "отделяемая приставка: ab-ge-schafft"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Unsere Gesellschaft hat sich in den letzten dreißig Jahren stark verändert.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Our society has changed a lot in the last thirty years."
+        ],
+        "ru": [
+          "За последние тридцать лет наше общество сильно изменилось."
+        ]
+      }
+    },
+    {
+      "s": "Die Lebenserwartung steigt, aber die Zahl der Kinder sinkt.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Life expectancy is rising, but the number of children is falling."
+        ],
+        "ru": [
+          "Продолжительность жизни растёт, а детей рождается всё меньше."
+        ]
+      }
+    },
+    {
+      "s": "Wer soll in zwanzig Jahren eigentlich unsere Renten bezahlen?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Who's actually supposed to pay our pensions in twenty years?"
+        ],
+        "ru": [
+          "Кто, интересно, будет платить нам пенсии через двадцать лет?"
+        ]
+      }
+    },
+    {
+      "s": "Meine Großmutter durfte nach der Schule nicht studieren, weil sie ein Mädchen war.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "My grandmother wasn't allowed to go to university after school because she was a girl."
+        ],
+        "ru": [
+          "Бабушке не разрешили учиться в университете, потому что она была девочкой."
+        ]
+      }
+    },
+    {
+      "s": "Gleichberechtigung steht zwar im Gesetz, aber im Alltag fehlt sie oft noch.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Equality is in the law, admittedly, but it's often still missing in everyday life."
+        ],
+        "ru": [
+          "Равноправие закреплено в законе, но в жизни его часто всё ещё нет."
+        ]
+      }
+    },
+    {
+      "s": "Gute Bildung sollte nicht vom Geld der Eltern abhängen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Good education shouldn't depend on the parents' money."
+        ],
+        "ru": [
+          "Хорошее образование не должно зависеть от денег родителей."
+        ]
+      }
+    },
+    {
+      "s": "Kinder aus armen Familien sind in der Schule oft benachteiligt.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Children from poor families are often disadvantaged at school."
+        ],
+        "ru": [
+          "Дети из бедных семей часто оказываются в школе в невыгодном положении."
+        ]
+      }
+    },
+    {
+      "s": "Die junge Generation hat eine ganz andere Einstellung zur Arbeit.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The young generation has a completely different attitude to work."
+        ],
+        "ru": [
+          "У молодого поколения совсем другое отношение к работе."
+        ]
+      }
+    },
+    {
+      "s": "Im Laufe der Zeit gewöhnen sich die meisten Menschen an Veränderungen.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Over time most people get used to change."
+        ],
+        "ru": [
+          "Со временем большинство людей привыкают к переменам."
+        ]
+      }
+    },
+    {
+      "s": "Obwohl das Land reich ist, leben viele Menschen hier in Armut.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Although the country is rich, many people here live in poverty."
+        ],
+        "ru": [
+          "Страна богатая, но многие здесь живут в бедности."
+        ]
+      }
+    },
+    {
+      "s": "Die Mehrheit der Bevölkerung wohnt heute in Städten und nicht mehr auf dem Land.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Today the majority of the population lives in cities, not in the countryside."
+        ],
+        "ru": [
+          "Сегодня большинство населения живёт в городах, а не в деревне."
+        ]
+      }
+    },
+    {
+      "s": "Diese Entwicklung kann nicht von heute auf morgen gestoppt werden.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "This trend can't be stopped overnight."
+        ],
+        "ru": [
+          "Эту тенденцию не остановить за один день."
+        ]
+      }
+    },
+    {
+      "s": "Soziale Gerechtigkeit ist für viele Wähler das wichtigste Thema.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Social justice is the most important issue for many voters."
+        ],
+        "ru": [
+          "Для многих избирателей социальная справедливость – главная тема."
+        ]
+      }
+    },
+    {
+      "s": "Die Wehrpflicht wurde in Deutschland 2011 ausgesetzt, aber nicht abgeschafft.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Compulsory military service in Germany was suspended in 2011, but not abolished."
+        ],
+        "ru": [
+          "Обязательную военную службу в Германии приостановили в 2011 году, но не отменили."
+        ]
+      }
+    },
+    {
+      "s": "Das Thema wird gesellschaftlich viel diskutiert, aber es passiert wenig.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The topic is widely discussed in society, but little happens."
+        ],
+        "ru": [
+          "Эту тему много обсуждают в обществе, но мало что меняется."
+        ]
+      }
+    },
+    {
+      "s": "Als das Handy eingeführt wurde, hat niemand an solche Folgen gedacht.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "When the mobile phone was introduced, nobody thought of such consequences."
+        ],
+        "ru": [
+          "Когда появились мобильные телефоны, никто не думал о таких последствиях."
+        ]
+      }
+    },
+    {
+      "s": "Was müsste deiner Meinung nach zuerst verändert werden?",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "In your opinion, what would have to be changed first?"
+        ],
+        "ru": [
+          "Что, по-твоему, нужно было бы изменить в первую очередь?"
+        ]
+      }
+    },
+    {"s": "In unserer Gesellschaft sind Frauen in Führungspositionen immer noch eine Minderheit.", "tok": [], "r": "", "alt": [], "t": {"en": ["In our society women in leadership positions are still a minority."], "ru": ["В нашем обществе женщины на руководящих постах всё ещё в меньшинстве."]}},
+    {"s": "Die Kluft zwischen Arm und Reich ist in den letzten Jahren deutlich größer geworden.", "tok": [], "r": "", "alt": [], "t": {"en": ["The gap between rich and poor has grown significantly in recent years."], "ru": ["За последние годы пропасть между бедными и богатыми заметно выросла."]}},
+    {"s": "Wer wegen seiner Herkunft diskriminiert wird, hat schlechtere Chancen auf dem Arbeitsmarkt.", "tok": [], "r": "", "alt": [], "t": {"en": ["Anyone who is discriminated against because of their background has poorer chances on the job market."], "ru": ["Тот, кого дискриминируют из-за происхождения, имеет меньше шансов на рынке труда."]}},
+    {"s": "Chancengleichheit beginnt schon im Kindergarten und nicht erst in der Schule.", "tok": [], "r": "", "alt": [], "t": {"en": ["Equal opportunities start in kindergarten, not just at school."], "ru": ["Равенство возможностей начинается уже в детском саду, а не только в школе."]}},
+    {"s": "Durch den demografischen Wandel wird die Gesellschaft immer älter.", "tok": [], "r": "", "alt": [], "t": {"en": ["Due to demographic change, society is getting older and older."], "ru": ["Из-за демографических изменений общество становится всё старше."]}},
+    {"s": "Die Geburtenrate ist seit den Siebzigerjahren stark zurückgegangen.", "tok": [], "r": "", "alt": [], "t": {"en": ["The birth rate has fallen sharply since the seventies."], "ru": ["С семидесятых годов рождаемость сильно снизилась."]}},
+    {"s": "Meine Großmutter ist mit sechzig in Rente gegangen, ich werde wohl bis siebzig arbeiten müssen.", "tok": [], "r": "", "alt": [], "t": {"en": ["My grandmother retired at sixty, I'll probably have to work until seventy."], "ru": ["Бабушка вышла на пенсию в шестьдесят, а мне, наверное, придётся работать до семидесяти."]}},
+    {"s": "Altersarmut betrifft vor allem Frauen, die lange Teilzeit gearbeitet haben.", "tok": [], "r": "", "alt": [], "t": {"en": ["Poverty in old age mainly affects women who worked part-time for a long time."], "ru": ["Бедность в старости касается прежде всего женщин, которые долго работали неполный день."]}},
+    {"s": "Die Einführung des Mindestlohns hat das Einkommen vieler Menschen verbessert.", "tok": [], "r": "", "alt": [], "t": {"en": ["The introduction of the minimum wage has improved many people's income."], "ru": ["Введение минимальной зарплаты повысило доходы многих людей."]}},
+    {"s": "In vielen Großstädten herrscht Wohnungsnot, und die Mieten steigen weiter.", "tok": [], "r": "", "alt": [], "t": {"en": ["There is a housing shortage in many big cities, and rents keep rising."], "ru": ["Во многих крупных городах не хватает жилья, а аренда продолжает расти."]}},
+    {"s": "Für Alleinerziehende ist die Vereinbarkeit von Familie und Beruf eine große Herausforderung.", "tok": [], "r": "", "alt": [], "t": {"en": ["For single parents, balancing family and work is a big challenge."], "ru": ["Для родителей-одиночек совмещать семью и работу очень непросто."]}},
+    {"s": "Seit einigen Jahren nehmen immer mehr Väter Elternzeit.", "tok": [], "r": "", "alt": [], "t": {"en": ["For some years now, more and more fathers have been taking parental leave."], "ru": ["Уже несколько лет всё больше отцов берут отпуск по уходу за ребёнком."]}},
+    {"s": "Das traditionelle Rollenbild – der Mann arbeitet, die Frau bleibt zu Hause – hat sich stark verändert.", "tok": [], "r": "", "alt": [], "t": {"en": ["The traditional role model – the man works, the woman stays at home – has changed a lot."], "ru": ["Традиционное распределение ролей – муж работает, жена сидит дома – сильно изменилось."]}},
+    {"s": "Patchworkfamilien und Wohngemeinschaften sind heute ganz normale Lebensformen.", "tok": [], "r": "", "alt": [], "t": {"en": ["Blended families and flat shares are perfectly normal ways of living today."], "ru": ["Смешанные семьи и совместное съёмное жильё сегодня – обычное дело."]}},
+    {"s": "Fast ein Drittel der Deutschen engagiert sich ehrenamtlich, zum Beispiel in einem Verein.", "tok": [], "r": "", "alt": [], "t": {"en": ["Almost a third of Germans do voluntary work, for example in a club."], "ru": ["Почти треть немцев занимается волонтёрством, например, в каком-нибудь клубе."]}},
+    {"s": "Ohne das Engagement der Bürgerinitiative wäre der Park längst bebaut worden.", "tok": [], "r": "", "alt": [], "t": {"en": ["Without the commitment of the citizens' group, the park would have been built on long ago."], "ru": ["Если бы не гражданская инициатива, парк давно бы застроили."]}},
+    {"s": "Tausende Schüler demonstrierten am Freitag für eine bessere Klimapolitik.", "tok": [], "r": "", "alt": [], "t": {"en": ["Thousands of students demonstrated on Friday for better climate policy."], "ru": ["В пятницу тысячи школьников вышли на демонстрацию за более решительную климатическую политику."]}},
+    {"s": "Die Gewerkschaften fordern höhere Löhne und kürzere Arbeitszeiten.", "tok": [], "r": "", "alt": [], "t": {"en": ["The unions are demanding higher wages and shorter working hours."], "ru": ["Профсоюзы требуют повышения зарплат и сокращения рабочего дня."]}},
+    {"s": "Sie setzt sich seit Jahren für die Rechte von Menschen mit Behinderung ein.", "tok": [], "r": "", "alt": [], "t": {"en": ["She has been campaigning for the rights of people with disabilities for years."], "ru": ["Она уже много лет борется за права людей с инвалидностью."]}},
+    {"s": "Die Digitalisierung wirkt sich auf fast alle Bereiche unseres Lebens aus.", "tok": [], "r": "", "alt": [], "t": {"en": ["Digitalisation affects almost all areas of our lives."], "ru": ["Цифровизация сказывается почти на всех сферах нашей жизни."]}},
+    {"s": "Eine der Folgen der Individualisierung ist die zunehmende Vereinsamung älterer Menschen.", "tok": [], "r": "", "alt": [], "t": {"en": ["One consequence of individualisation is the growing isolation of older people."], "ru": ["Одно из последствий индивидуализации – растущее одиночество пожилых людей."]}},
+    {"s": "Was sind die Ursachen dafür, dass so viele junge Leute vom Land in die Stadt ziehen?", "tok": [], "r": "", "alt": [], "t": {"en": ["What are the reasons why so many young people move from the countryside to the city?"], "ru": ["Почему так много молодых людей переезжает из деревни в город?"]}},
+    {"s": "Über psychische Krankheiten zu sprechen, war lange ein Tabu.", "tok": [], "r": "", "alt": [], "t": {"en": ["Talking about mental illness was a taboo for a long time."], "ru": ["Говорить о психических болезнях долго было не принято."]}},
+    {"s": "Mein Opa hält das für einen Generationenkonflikt, ich halte es für ganz normalen Wandel.", "tok": [], "r": "", "alt": [], "t": {"en": ["My grandad thinks it's a generation conflict, I think it's perfectly normal change."], "ru": ["Дедушка считает это конфликтом поколений, а я – обычными переменами."]}},
+    {"s": "Lehrer sind für viele Jugendliche ein wichtiges Vorbild.", "tok": [], "r": "", "alt": [], "t": {"en": ["Teachers are an important role model for many teenagers."], "ru": ["Для многих подростков учителя – важный пример для подражания."]}},
+    {"s": "Der Lebensstandard ist gestiegen, aber ob auch die Lebensqualität besser geworden ist, bezweifle ich.", "tok": [], "r": "", "alt": [], "t": {"en": ["The standard of living has risen, but I doubt whether the quality of life has improved too."], "ru": ["Уровень жизни вырос, но стало ли жить лучше – сомневаюсь."]}},
+    {"s": "Die Arbeitslosigkeit ist im letzten Jahr allmählich gesunken.", "tok": [], "r": "", "alt": [], "t": {"en": ["Unemployment gradually fell last year."], "ru": ["В прошлом году безработица постепенно снизилась."]}},
+    {"s": "Wer im Alter nicht allein sein will, muss sich rechtzeitig um Gemeinschaft kümmern.", "tok": [], "r": "", "alt": [], "t": {"en": ["Anyone who doesn't want to be alone in old age has to look for community in good time."], "ru": ["Кто не хочет остаться в старости одиноким, должен вовремя позаботиться о кругу общения."]}},
+    {"s": "Unsere Schule hat sich angepasst und bietet jetzt Unterricht für Kinder aus vielen Ländern an.", "tok": [], "r": "", "alt": [], "t": {"en": ["Our school has adapted and now offers lessons for children from many countries."], "ru": ["Наша школа приспособилась и теперь ведёт занятия для детей из многих стран."]}},
+    {"s": "Die Reform des Bildungssystems wird seit Jahren gefordert, aber kaum umgesetzt.", "tok": [], "r": "", "alt": [], "t": {"en": ["Reform of the education system has been demanded for years but hardly implemented."], "ru": ["Реформу системы образования требуют уже много лет, но почти ничего не делается."]}},
+    {"s": "Auch meine Eltern gehen mit der Zeit – sie bezahlen inzwischen alles mit dem Handy.", "tok": [], "r": "", "alt": [], "t": {"en": ["My parents are moving with the times too – they now pay for everything with their phone."], "ru": ["Мои родители тоже идут в ногу со временем – теперь они за всё платят телефоном."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Then and now",
+      "ru": "Тогда и сейчас"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "Herr Becker, haben Sie kurz Zeit? Wir machen ein Projekt darüber, wie sich die Schule verändert hat.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Mr Becker, do you have a moment? We're doing a project on how school has changed.",
+          "ru": "Господин Беккер, у вас найдётся минутка? Мы делаем проект о том, как изменилась школа."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Gern. Ich unterrichte hier seit vierzig Jahren, da habe ich einiges erlebt.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Sure. I've been teaching here for forty years, I've seen a thing or two.",
+          "ru": "Конечно. Я преподаю здесь сорок лет, повидал немало."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Was war früher anders?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "What was different in the past?",
+          "ru": "Что раньше было по-другому?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Fast alles. Als ich anfing, wurde noch an der Tafel mit Kreide geschrieben.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Almost everything. When I started, things were still written on the blackboard in chalk.",
+          "ru": "Почти всё. Когда я начинал, писали ещё мелом на доске."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Und heute hat jede Klasse eine digitale Tafel.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "And today every class has a digital board.",
+          "ru": "А сейчас в каждом классе интерактивная доска."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Genau. Aber nicht nur die Technik, sondern auch die Einstellung der Schüler hat sich verändert.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Exactly. But not only the technology, the pupils' attitude has changed too.",
+          "ru": "Именно. Но изменилась не только техника, но и отношение учеников."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Inwiefern?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "In what way?",
+          "ru": "В каком смысле?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Früher wurde dem Lehrer selten widersprochen. Heute diskutieren die Schüler viel mehr – und das ist gut so.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "In the past teachers were rarely contradicted. Today pupils discuss much more – and that's a good thing.",
+          "ru": "Раньше учителю почти не возражали. Сейчас ученики гораздо больше спорят – и это правильно."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Gibt es etwas, was Ihrer Meinung nach noch verbessert werden muss?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Is there anything that, in your opinion, still needs to be improved?",
+          "ru": "Есть ли что-то, что, по-вашему, ещё нужно улучшить?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Ja. Kinder aus ärmeren Familien sind immer noch benachteiligt. Da muss mehr getan werden.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Yes. Children from poorer families are still disadvantaged. More has to be done there.",
+          "ru": "Да. Дети из бедных семей до сих пор в невыгодном положении. Тут нужно делать больше."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Vielen Dank, das war sehr interessant für unser Projekt.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Thank you very much, that was very interesting for our project.",
+          "ru": "Большое спасибо, для нашего проекта это очень интересно."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "How long has Mr Becker been teaching at the school?",
+          "ru": "Сколько лет господин Беккер преподаёт в этой школе?"
+        },
+        "opts": {
+          "en": [
+            "forty years",
+            "ten years",
+            "twenty years"
+          ],
+          "ru": [
+            "сорок лет",
+            "десять лет",
+            "двадцать лет"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What does Mr Becker think still has to change?",
+          "ru": "Что, по мнению господина Беккера, ещё нужно изменить?"
+        },
+        "opts": {
+          "en": [
+            "children from poorer families are disadvantaged",
+            "there is too much technology",
+            "pupils discuss too much"
+          ],
+          "ru": [
+            "дети из бедных семей в невыгодном положении",
+            "слишком много техники",
+            "ученики слишком много спорят"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "The village comes back", "ru": "Деревня возвращается"},
+    "lines": [
+      {"who": "text", "s": "Als meine Oma jung war, lebten in ihrem Dorf viele Familien.", "tok": [], "r": "", "t": {"en": "When my grandma was young, lots of families lived in her village.", "ru": "Когда бабушка была молодой, в её деревне жило много семей."}},
+      {"who": "text", "s": "Es gab eine Schule, eine Bäckerei und jeden Samstag einen Markt.", "tok": [], "r": "", "t": {"en": "There was a school, a bakery and a market every Saturday.", "ru": "Там была школа, пекарня, а по субботам – рынок."}},
+      {"who": "text", "s": "Im Laufe der Zeit zogen die jungen Leute in die Städte, denn dort gab es Arbeit.", "tok": [], "r": "", "t": {"en": "Over time the young people moved to the cities, because there was work there.", "ru": "Со временем молодёжь переехала в города, потому что там была работа."}},
+      {"who": "text", "s": "Die Schule wurde geschlossen, und die Bevölkerung wurde immer älter.", "tok": [], "r": "", "t": {"en": "The school was closed, and the population got older and older.", "ru": "Школу закрыли, а население становилось всё старше."}},
+      {"who": "text", "s": "Viele sagten: „Das Dorf stirbt.“", "tok": [], "r": "", "t": {"en": "Many people said: \"The village is dying.\"", "ru": "Многие говорили: «Деревня умирает»."}},
+      {"who": "text", "s": "Doch die Digitalisierung hat vieles verändert.", "tok": [], "r": "", "t": {"en": "But digitalisation has changed a lot.", "ru": "Но цифровизация многое изменила."}},
+      {"who": "text", "s": "Heute arbeiten einige junge Familien im Homeoffice und ziehen wieder ins Dorf.", "tok": [], "r": "", "t": {"en": "Today some young families work from home and are moving back to the village.", "ru": "Сегодня некоторые молодые семьи работают из дома и снова переезжают в деревню."}},
+      {"who": "text", "s": "Es gibt wieder einen Kindergarten, und alte und junge Nachbarn helfen sich gegenseitig.", "tok": [], "r": "", "t": {"en": "There's a nursery again, and old and young neighbours help each other.", "ru": "Снова открылся детский сад, а старые и молодые соседи помогают друг другу."}},
+      {"who": "text", "s": "Meine Oma findet diesen Wandel wunderbar.", "tok": [], "r": "", "t": {"en": "My grandma thinks this change is wonderful.", "ru": "Бабушке эти перемены очень нравятся."}},
+      {"who": "text", "s": "Mit 78 Jahren gibt sie jetzt selbst online Nachhilfe in Mathe.", "tok": [], "r": "", "t": {"en": "At 78 she now gives online maths tutoring herself.", "ru": "В свои 78 она и сама теперь даёт онлайн-уроки по математике."}}
+    ],
+    "questions": [
+      {"q": {"en": "Why did the young people leave the village?", "ru": "Почему молодёжь уехала из деревни?"}, "opts": {"en": ["There was work in the cities", "The school was too strict", "The village was too loud"], "ru": ["В городах была работа", "Школа была слишком строгой", "В деревне было слишком шумно"]}, "a": 0},
+      {"q": {"en": "What does the grandma do now?", "ru": "Чем бабушка занимается теперь?"}, "opts": {"en": ["She runs the bakery", "She gives online maths tutoring", "She works in the nursery"], "ru": ["Держит пекарню", "Даёт онлайн-уроки по математике", "Работает в детском саду"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u32s1", "words": ["der_generationenkonflikt", "die_einstellung", "die_wertvorstellung", "das_wertesystem", "der_wertewandel", "die_lebenserwartung", "die_rente", "in_rente_gehen", "das_rentenalter", "die_altersarmut", "pflegebeduerftig", "die_pflegekraft", "das_altenheim", "die_vorsorge", "der_sozialstaat", "die_sozialhilfe", "das_arbeitslosengeld", "der_wohlfahrtsverband", "die_erwerbstaetigkeit", "konservativ", "fortschrittlich", "ueberholt", "zeitgemaess", "mit_der_zeit_gehen", "der_lebensentwurf", "die_selbstverwirklichung", "die_individualisierung", "wohl", "einige", "inwiefern"], "grammar": []},
+    {"key": "u32s2", "words": ["die_gesellschaft", "gesellschaftlich", "sozial", "die_mehrheit", "die_minderheit", "die_mittelschicht", "die_oberschicht", "die_unterschicht", "die_armut", "der_wohlstand", "wohlhabend", "benachteiligt", "die_benachteiligung", "die_diskriminierung", "diskriminieren", "die_ausgrenzung", "ausgrenzen", "die_randgruppe", "die_gerechtigkeit", "die_verteilung", "umverteilen", "das_grundeinkommen", "die_teilhabe", "die_inklusion", "die_barrierefreiheit", "barrierefrei", "die_behinderung", "der_zusammenhalt", "die_solidaritaet", "solidarisch", "ehrenamtlich", "das_engagement", "die_fuhrungsposition", "tun"], "grammar": []},
+    {"key": "u32s3", "words": ["die_veraenderung", "der_wandel", "die_entwicklung", "die_tendenz", "die_zunahme", "der_rueckgang", "steigen", "sinken", "deutlich", "drastisch", "allmaehlich", "im_laufe_der_zeit", "auf_dem_vormarsch_sein", "einfuehren", "abschaffen", "reformieren", "sich_anpassen", "die_anpassung", "die_verbesserung", "sich_verschlechtern", "die_ursache", "fuehren_zu", "die_auswirkung", "sich_auswirken_auf", "betreffen", "betroffen", "bewirken", "die_bewegung", "die_demonstration", "der_protest", "protestieren", "streiken", "fordern", "die_forderung", "sich_einsetzen_fuer", "die_mitbestimmung", "das_klischee", "das_tabu", "die_akzeptanz", "die_krankheit", "die_chance", "psychisch", "die_herkunft"], "grammar": ["passiv_zeiten"]},
+    {"key": "u32s4", "words": ["die_familienpolitik", "das_elterngeld", "die_kinderbetreuung", "alleinerziehend", "die_vereinbarkeit_von_familie_und_beruf", "die_lebensform", "die_ehe_fuer_alle", "die_patchworkfamilie", "die_wohngemeinschaft", "die_rolle", "das_rollenbild", "das_geschlecht", "die_emanzipation", "die_frauenquote", "die_frauenbewegung", "die_gleichberechtigung", "die_gleichheit", "die_gleichstellung", "vielfaeltig", "die_bildung", "das_bildungssystem", "der_bildungsweg", "die_bildungschance", "der_schulabschluss", "die_chancengleichheit", "der_soziale_aufstieg", "aufsteigen", "tausende", "reich_reicher", "stoppen", "der_wahler", "die_klimapolitik", "das_gesetz", "das_vorbild", "digital"], "grammar": ["passiv_modal"]},
+    {"key": "u32s5", "words": ["die_urbanisierung", "die_landflucht", "die_abwanderung", "der_ballungsraum", "die_mobilitaet", "die_bevoelkerung", "die_geburtenrate", "die_alterung", "der_demografische_wandel", "die_vereinsamung", "die_kluft", "gespalten", "der_lebensstandard", "obdachlos", "die_obdachlosigkeit", "die_digitalisierung", "die_globalisierung", "das_projekt", "langst", "die_wehrpflicht", "aussetzen", "der_kindergarten", "die_siebzigerjahre", "bebauen", "der_bereich", "die_kreide", "umsetzen", "die_folge", "die_buergerinitiative", "die_technik"], "grammar": []}
+  ]
+}

@@ -1,0 +1,564 @@
+{
+  "id": "u35",
+  "level": "B2",
+  "place": "post",
+  "title": {"en": "Rules are rules", "ru": "Правила есть правила"},
+  "words": [
+    {"id": "falv", "w": "法律", "r": "fǎlǜ", "k": "", "g": "", "t": {"en": ["law"], "ru": ["закон", "право"]}, "pic": ""},
+    {"id": "guiding", "w": "规定", "r": "guīdìng", "k": "", "g": "", "t": {"en": ["rule", "regulation", "to stipulate"], "ru": ["правило", "положение", "устанавливать"]}, "pic": ""},
+    {"id": "zunshou", "w": "遵守", "r": "zūnshǒu", "k": "", "g": "", "t": {"en": ["to obey", "to observe (rules)"], "ru": ["соблюдать"]}, "pic": ""},
+    {"id": "weifan", "w": "违反", "r": "wéifǎn", "k": "", "g": "", "t": {"en": ["to break (a rule)", "to violate"], "ru": ["нарушать"]}, "pic": ""},
+    {"id": "quanli", "w": "权利", "r": "quánlì", "k": "", "g": "", "t": {"en": ["right"], "ru": ["право"]}, "pic": ""},
+    {"id": "yiwu", "w": "义务", "r": "yìwù", "k": "", "g": "", "t": {"en": ["duty", "obligation"], "ru": ["обязанность", "долг"]}, "pic": ""},
+    {"id": "fakuan", "w": "罚款", "r": "fákuǎn", "k": "", "g": "", "t": {"en": ["fine", "to fine"], "ru": ["штраф", "штрафовать"]}, "pic": ""},
+    {"id": "yunxu", "w": "允许", "r": "yǔnxǔ", "k": "", "g": "", "t": {"en": ["to allow", "to permit"], "ru": ["разрешать", "позволять"]}, "pic": ""},
+    {"id": "jinzhi", "w": "禁止", "r": "jìnzhǐ", "k": "", "g": "", "t": {"en": ["to forbid", "to prohibit"], "ru": ["запрещать", "запрещено"]}, "pic": ""},
+    {"id": "hefa", "w": "合法", "r": "héfǎ", "k": "", "g": "", "t": {"en": ["legal", "lawful"], "ru": ["законный", "легальный"]}, "pic": ""},
+    {"id": "lvshi", "w": "律师", "r": "lǜshī", "k": "", "g": "", "t": {"en": ["lawyer"], "ru": ["адвокат", "юрист"]}, "pic": "lawyer"},
+    {"id": "jingcha", "w": "警察", "r": "jǐngchá", "k": "", "g": "", "t": {"en": ["police", "police officer"], "ru": ["полиция", "полицейский"]}, "pic": "police_officer"},
+    {"id": "fayuan", "w": "法院", "r": "fǎyuàn", "k": "", "g": "", "t": {"en": ["court (of law)"], "ru": ["суд"]}, "pic": ""},
+    {"id": "qianzi", "w": "签字", "r": "qiānzì", "k": "", "g": "", "t": {"en": ["to sign", "signature"], "ru": ["подписать", "подпись"]}, "pic": "sign_document"},
+    {"id": "hetong", "w": "合同", "r": "hétong", "k": "", "g": "", "t": {"en": ["contract"], "ru": ["договор", "контракт"]}, "pic": ""},
+    {"id": "zhengjian", "w": "证件", "r": "zhèngjiàn", "k": "", "g": "", "t": {"en": ["ID", "papers", "documents"], "ru": ["документ (удостоверение)", "документы"]}, "pic": ""},
+    {"id": "you_agent", "w": "由", "r": "yóu", "k": "", "g": "", "t": {"en": ["by", "up to (someone)"], "ru": ["(кем-то)", "на усмотрение", "за (чей-то) счёт"]}, "pic": ""},
+    {"id": "fouze", "w": "否则", "r": "fǒuzé", "k": "", "g": "", "t": {"en": ["otherwise", "or else"], "ru": ["иначе", "а то"]}, "pic": ""},
+    {"id": "bude", "w": "不得", "r": "bùdé", "k": "", "g": "", "t": {"en": ["must not", "may not"], "ru": ["нельзя", "не разрешается", "запрещается"]}, "pic": ""},
+    {"id": "shenqing", "w": "申请", "r": "shēnqǐng", "k": "", "g": "", "t": {"en": ["to apply", "application"], "ru": ["подать заявление", "заявка"]}, "pic": ""},
+    {"id": "shouxu", "w": "手续", "r": "shǒuxù", "k": "", "g": "", "t": {"en": ["formalities", "procedure", "paperwork"], "ru": ["формальности", "оформление", "процедура"]}, "pic": ""},
+    {"id": "gongping", "w": "公平", "r": "gōngpíng", "k": "", "g": "", "t": {"en": ["fair", "just"], "ru": ["справедливый", "честный"]}, "pic": ""},
+    {"id": "li_suo_dang_ran", "w": "理所当然", "r": "lǐ suǒ dāng rán", "k": "", "g": "", "t": {"en": ["naturally", "a matter of course"], "ru": ["само собой разумеется", "как и положено"]}, "pic": ""},
+    {"id": "ru_xiang_sui_su", "w": "入乡随俗", "r": "rù xiāng suí sú", "k": "", "g": "", "t": {"en": ["when in Rome, do as the Romans do"], "ru": ["в чужой монастырь со своим уставом не ходят"]}, "pic": ""},
+    {"id": "weifa", "w": "违法", "r": "wéifǎ", "k": "", "g": "", "t": {"en": ["illegal", "to break the law"], "ru": ["незаконный", "нарушать закон"]}, "pic": ""},
+    {"id": "fanfa", "w": "犯法", "r": "fànfǎ", "k": "", "g": "", "t": {"en": ["to break the law"], "ru": ["нарушать закон"]}, "pic": ""},
+    {"id": "zuifan", "w": "罪犯", "r": "zuìfàn", "k": "", "g": "", "t": {"en": ["criminal"], "ru": ["преступник"]}, "pic": "thief"},
+    {"id": "qiangjie", "w": "抢劫", "r": "qiǎngjié", "k": "", "g": "", "t": {"en": ["robbery", "to rob"], "ru": ["грабёж", "грабить"]}, "pic": "robber"},
+    {"id": "daibu", "w": "逮捕", "r": "dàibǔ", "k": "", "g": "", "t": {"en": ["to arrest"], "ru": ["арестовать", "задержать"]}, "pic": "arrest"},
+    {"id": "pan", "w": "判", "r": "pàn", "k": "", "g": "", "t": {"en": ["to sentence", "to judge"], "ru": ["приговаривать", "выносить решение"]}, "pic": ""},
+    {"id": "panjue", "w": "判决", "r": "pànjué", "k": "", "g": "", "t": {"en": ["verdict", "ruling"], "ru": ["приговор", "решение суда"]}, "pic": ""},
+    {"id": "zuolao", "w": "坐牢", "r": "zuòláo", "k": "", "g": "", "t": {"en": ["to be in prison"], "ru": ["сидеть в тюрьме"]}, "pic": ""},
+    {"id": "jianyu_2", "w": "监狱", "r": "jiānyù", "k": "", "g": "", "t": {"en": ["prison"], "ru": ["тюрьма"]}, "pic": "prison"},
+    {"id": "faguan", "w": "法官", "r": "fǎguān", "k": "", "g": "", "t": {"en": ["judge"], "ru": ["судья"]}, "pic": "judge"},
+    {"id": "qisu", "w": "起诉", "r": "qǐsù", "k": "", "g": "", "t": {"en": ["to sue", "to prosecute"], "ru": ["подать в суд", "предъявить обвинение"]}, "pic": ""},
+    {"id": "da_guansi", "w": "打官司", "r": "dǎ guānsi", "k": "", "g": "", "t": {"en": ["to go to court"], "ru": ["судиться"]}, "pic": ""},
+    {"id": "zhengren", "w": "证人", "r": "zhèngrén", "k": "", "g": "", "t": {"en": ["witness"], "ru": ["свидетель"]}, "pic": ""},
+    {"id": "chufa_2", "w": "处罚", "r": "chǔfá", "k": "", "g": "", "t": {"en": ["to punish", "penalty"], "ru": ["наказывать", "наказание"]}, "pic": "penalty_kick"},
+    {"id": "chengfa", "w": "惩罚", "r": "chéngfá", "k": "", "g": "", "t": {"en": ["punishment", "to punish"], "ru": ["наказание", "карать"]}, "pic": ""},
+    {"id": "jinggao", "w": "警告", "r": "jǐnggào", "k": "", "g": "", "t": {"en": ["warning", "to warn"], "ru": ["предупреждение", "предупреждать"]}, "pic": ""},
+    {"id": "tiaoli", "w": "条例", "r": "tiáolì", "k": "", "g": "", "t": {"en": ["regulations"], "ru": ["положение", "правила"]}, "pic": ""},
+    {"id": "shouze", "w": "守则", "r": "shǒuzé", "k": "", "g": "", "t": {"en": ["code of conduct"], "ru": ["правила поведения"]}, "pic": ""},
+    {"id": "jilu_2", "w": "纪律", "r": "jìlǜ", "k": "", "g": "", "t": {"en": ["discipline"], "ru": ["дисциплина"]}, "pic": ""},
+    {"id": "zhixu", "w": "秩序", "r": "zhìxù", "k": "", "g": "", "t": {"en": ["order"], "ru": ["порядок"]}, "pic": ""},
+    {"id": "guiju", "w": "规矩", "r": "guīju", "k": "", "g": "", "t": {"en": ["rules", "manners"], "ru": ["правила", "порядки"]}, "pic": ""},
+    {"id": "xiansu", "w": "限速", "r": "xiànsù", "k": "", "g": "", "t": {"en": ["speed limit"], "ru": ["ограничение скорости"]}, "pic": "speed_limit"},
+    {"id": "chaosu", "w": "超速", "r": "chāosù", "k": "", "g": "", "t": {"en": ["to speed"], "ru": ["превышать скорость"]}, "pic": ""},
+    {"id": "chuang_hongdeng", "w": "闯红灯", "r": "chuǎng hóngdēng", "k": "", "g": "", "t": {"en": ["to run a red light"], "ru": ["проехать на красный"]}, "pic": ""},
+    {"id": "jiujia", "w": "酒驾", "r": "jiǔjià", "k": "", "g": "", "t": {"en": ["drink-driving"], "ru": ["вождение в нетрезвом виде"]}, "pic": ""},
+    {"id": "jiazhao", "w": "驾照", "r": "jiàzhào", "k": "", "g": "", "t": {"en": ["driving licence"], "ru": ["водительские права"]}, "pic": ""},
+    {"id": "jiaojing", "w": "交警", "r": "jiāojǐng", "k": "", "g": "", "t": {"en": ["traffic police"], "ru": ["дорожная полиция"]}, "pic": ""},
+    {"id": "weizhang", "w": "违章", "r": "wéizhāng", "k": "", "g": "", "t": {"en": ["to break (traffic) regulations"], "ru": ["нарушение (правил дорожного движения)"]}, "pic": ""},
+    {"id": "koufen", "w": "扣分", "r": "kòufēn", "k": "", "g": "", "t": {"en": ["to deduct points"], "ru": ["снимать баллы"]}, "pic": ""},
+    {"id": "wuxiao", "w": "无效", "r": "wúxiào", "k": "", "g": "", "t": {"en": ["invalid"], "ru": ["недействительный"]}, "pic": ""},
+    {"id": "jiezhi_2", "w": "截止", "r": "jiézhǐ", "k": "", "g": "", "t": {"en": ["to close (of a deadline)"], "ru": ["заканчиваться (о приёме)"]}, "pic": "to_close"},
+    {"id": "banli", "w": "办理", "r": "bànlǐ", "k": "", "g": "", "t": {"en": ["to handle", "to process"], "ru": ["оформлять"]}, "pic": ""},
+    {"id": "dengji_2", "w": "登记", "r": "dēngjì", "k": "", "g": "", "t": {"en": ["to register"], "ru": ["регистрировать", "записываться"]}, "pic": ""},
+    {"id": "tianxie", "w": "填写", "r": "tiánxiě", "k": "", "g": "", "t": {"en": ["to fill in"], "ru": ["заполнять"]}, "pic": "fill_in_form"},
+    {"id": "cailiao", "w": "材料", "r": "cáiliào", "k": "", "g": "", "t": {"en": ["documents", "materials"], "ru": ["документы", "материалы"]}, "pic": ""},
+    {"id": "fuyinjian", "w": "复印件", "r": "fùyìnjiàn", "k": "", "g": "", "t": {"en": ["photocopy"], "ru": ["копия"]}, "pic": "photocopier"},
+    {"id": "yuanjian", "w": "原件", "r": "yuánjiàn", "k": "", "g": "", "t": {"en": ["original (document)"], "ru": ["оригинал"]}, "pic": ""},
+    {"id": "hukou", "w": "户口", "r": "hùkǒu", "k": "", "g": "", "t": {"en": ["household registration"], "ru": ["прописка"]}, "pic": ""},
+    {"id": "juliuzheng", "w": "居留证", "r": "jūliúzhèng", "k": "", "g": "", "t": {"en": ["residence permit"], "ru": ["вид на жительство"]}, "pic": ""},
+    {"id": "shenpi", "w": "审批", "r": "shěnpī", "k": "", "g": "", "t": {"en": ["to examine and approve"], "ru": ["рассматривать и утверждать"]}, "pic": ""},
+    {"id": "paihao", "w": "排号", "r": "páihào", "k": "", "g": "", "t": {"en": ["to take a queue number"], "ru": ["брать номерок"]}, "pic": ""},
+    {"id": "guanfang", "w": "官方", "r": "guānfāng", "k": "", "g": "", "t": {"en": ["official"], "ru": ["официальный"]}, "pic": ""},
+    {"id": "gonggao", "w": "公告", "r": "gōnggào", "k": "", "g": "", "t": {"en": ["announcement", "notice"], "ru": ["объявление"]}, "pic": ""},
+    {"id": "xuzhi", "w": "须知", "r": "xūzhī", "k": "", "g": "", "t": {"en": ["notes", "instructions"], "ru": ["памятка", "что нужно знать"]}, "pic": ""},
+    {"id": "zhuyi_shixiang", "w": "注意事项", "r": "zhùyì shìxiàng", "k": "", "g": "", "t": {"en": ["things to note"], "ru": ["на что обратить внимание"]}, "pic": ""},
+    {"id": "yanjin", "w": "严禁", "r": "yánjìn", "k": "", "g": "", "t": {"en": ["strictly forbidden"], "ru": ["строго запрещено"]}, "pic": ""},
+    {"id": "xiyan", "w": "吸烟", "r": "xīyān", "k": "", "g": "", "t": {"en": ["to smoke"], "ru": ["курить"]}, "pic": "cigarette"},
+    {"id": "qing_wu", "w": "请勿", "r": "qǐng wù", "k": "", "g": "", "t": {"en": ["please do not"], "ru": ["просьба не"]}, "pic": ""},
+    {"id": "yingdang", "w": "应当", "r": "yīngdāng", "k": "", "g": "", "t": {"en": ["should", "ought to"], "ru": ["следует", "должен"]}, "pic": ""},
+    {"id": "youquan", "w": "有权", "r": "yǒuquán", "k": "", "g": "", "t": {"en": ["to have the right to"], "ru": ["иметь право"]}, "pic": ""},
+    {"id": "wuquan", "w": "无权", "r": "wúquán", "k": "", "g": "", "t": {"en": ["to have no right to"], "ru": ["не иметь права"]}, "pic": ""},
+    {"id": "anzhao", "w": "按照", "r": "ànzhào", "k": "", "g": "", "t": {"en": ["according to"], "ru": ["согласно", "в соответствии с"]}, "pic": ""},
+    {"id": "genju", "w": "根据", "r": "gēnjù", "k": "", "g": "", "t": {"en": ["according to", "basis"], "ru": ["согласно", "на основании"]}, "pic": ""},
+    {"id": "yifa", "w": "依法", "r": "yīfǎ", "k": "", "g": "", "t": {"en": ["in accordance with the law"], "ru": ["по закону"]}, "pic": ""},
+    {"id": "liwai", "w": "例外", "r": "lìwài", "k": "", "g": "", "t": {"en": ["exception"], "ru": ["исключение"]}, "pic": ""},
+    {"id": "biantong", "w": "变通", "r": "biàntōng", "k": "", "g": "", "t": {"en": ["to be flexible", "to bend the rules"], "ru": ["проявлять гибкость", "обойти правило"]}, "pic": ""},
+    {"id": "loudong", "w": "漏洞", "r": "lòudòng", "k": "", "g": "", "t": {"en": ["loophole"], "ru": ["лазейка"]}, "pic": ""},
+    {"id": "zuan_kongzi", "w": "钻空子", "r": "zuān kòngzi", "k": "", "g": "", "t": {"en": ["to exploit a loophole"], "ru": ["воспользоваться лазейкой"]}, "pic": ""},
+    {"id": "quanyi", "w": "权益", "r": "quányì", "k": "", "g": "", "t": {"en": ["rights and interests"], "ru": ["права и интересы"]}, "pic": ""},
+    {"id": "zhengyi_2", "w": "正义", "r": "zhèngyì", "k": "", "g": "", "t": {"en": ["justice"], "ru": ["справедливость"]}, "pic": ""},
+    {"id": "xianyiren", "w": "嫌疑人", "r": "xiányírén", "k": "", "g": "", "t": {"en": ["suspect"], "ru": ["подозреваемый"]}, "pic": ""},
+    {"id": "jubao", "w": "举报", "r": "jǔbào", "k": "", "g": "", "t": {"en": ["to report (to the authorities)"], "ru": ["сообщить (в органы)"]}, "pic": ""},
+    {"id": "weiquan", "w": "维权", "r": "wéiquán", "k": "", "g": "", "t": {"en": ["to defend one's rights"], "ru": ["отстаивать свои права"]}, "pic": ""},
+    {"id": "jiufen", "w": "纠纷", "r": "jiūfēn", "k": "", "g": "", "t": {"en": ["dispute"], "ru": ["спор", "конфликт"]}, "pic": ""},
+    {"id": "tiaojie_2", "w": "调解", "r": "tiáojiě", "k": "", "g": "", "t": {"en": ["to mediate"], "ru": ["улаживать", "посредничать"]}, "pic": ""},
+    {"id": "yizhu", "w": "遗嘱", "r": "yízhǔ", "k": "", "g": "", "t": {"en": ["will (testament)"], "ru": ["завещание"]}, "pic": ""},
+    {"id": "fangdong", "w": "房东", "r": "fángdōng", "k": "", "g": "", "t": {"en": ["landlord"], "ru": ["хозяин квартиры", "арендодатель"]}, "pic": ""},
+    {"id": "fangke", "w": "房客", "r": "fángkè", "k": "", "g": "", "t": {"en": ["tenant"], "ru": ["жилец", "квартирант"]}, "pic": ""},
+    {"id": "qianming", "w": "签名", "r": "qiānmíng", "k": "", "g": "", "t": {"en": ["signature", "to sign"], "ru": ["подпись", "расписаться"]}, "pic": "signature"},
+    {"id": "guahaoxin", "w": "挂号信", "r": "guàhàoxìn", "k": "", "g": "", "t": {"en": ["registered letter"], "ru": ["заказное письмо"]}, "pic": ""},
+    {"id": "haiguan", "w": "海关", "r": "hǎiguān", "k": "", "g": "", "t": {"en": ["customs"], "ru": ["таможня"]}, "pic": "customs"},
+    {"id": "shenbao", "w": "申报", "r": "shēnbào", "k": "", "g": "", "t": {"en": ["to declare"], "ru": ["декларировать"]}, "pic": ""},
+    {"id": "weijinpin", "w": "违禁品", "r": "wéijìnpǐn", "k": "", "g": "", "t": {"en": ["prohibited items"], "ru": ["запрещённые предметы"]}, "pic": ""},
+    {"id": "moshou", "w": "没收", "r": "mòshōu", "k": "", "g": "", "t": {"en": ["to confiscate"], "ru": ["конфисковать"]}, "pic": ""},
+    {"id": "tuihui", "w": "退回", "r": "tuìhuí", "k": "", "g": "", "t": {"en": ["to send back", "to return"], "ru": ["вернуть", "отправить обратно"]}, "pic": ""},
+    {"id": "shoujianren", "w": "收件人", "r": "shōujiànrén", "k": "", "g": "", "t": {"en": ["recipient"], "ru": ["получатель"]}, "pic": ""},
+    {"id": "jijianren", "w": "寄件人", "r": "jìjiànrén", "k": "", "g": "", "t": {"en": ["sender"], "ru": ["отправитель"]}, "pic": ""},
+    {"id": "feng_gong_shou_fa", "w": "奉公守法", "r": "fèng gōng shǒu fǎ", "k": "", "g": "", "t": {"en": ["law-abiding"], "ru": ["законопослушный"]}, "pic": ""},
+    {"id": "zhi_fa_fan_fa", "w": "知法犯法", "r": "zhī fǎ fàn fǎ", "k": "", "g": "", "t": {"en": ["to knowingly break the law"], "ru": ["сознательно нарушать закон"]}, "pic": ""},
+    {"id": "yi_shi_tong_ren", "w": "一视同仁", "r": "yí shì tóng rén", "k": "", "g": "", "t": {"en": ["to treat everyone equally"], "ru": ["относиться ко всем одинаково"]}, "pic": ""},
+    {"id": "weifa_luanji", "w": "违法乱纪", "r": "wéifǎ luànjì", "k": "", "g": "", "t": {"en": ["to break the law and discipline"], "ru": ["нарушать закон и порядок"]}, "pic": ""},
+    {"id": "tian_wang_hui_hui", "w": "天网恢恢", "r": "tiān wǎng huī huī", "k": "", "g": "", "t": {"en": ["justice will catch up with you"], "ru": ["возмездие неотвратимо"]}, "pic": ""},
+    {"id": "zhao_zhang_ban_shi", "w": "照章办事", "r": "zhào zhāng bàn shì", "k": "", "g": "", "t": {"en": ["to go by the book"], "ru": ["действовать по правилам"]}, "pic": ""},
+    {"id": "wang_kai_yi_mian", "w": "网开一面", "r": "wǎng kāi yí miàn", "k": "", "g": "", "t": {"en": ["to be lenient"], "ru": ["проявить снисхождение"]}, "pic": ""},
+    {"id": "he_qing_he_li", "w": "合情合理", "r": "hé qíng hé lǐ", "k": "", "g": "", "t": {"en": ["fair and reasonable"], "ru": ["разумно и справедливо"]}, "pic": ""},
+    {"id": "fagui", "w": "法规", "r": "fǎguī", "k": "", "g": "", "t": {"en": ["laws and regulations"], "ru": ["законы и постановления"]}, "pic": ""},
+    {"id": "fazhi", "w": "法治", "r": "fǎzhì", "k": "", "g": "", "t": {"en": ["rule of law"], "ru": ["верховенство закона"]}, "pic": ""},
+    {"id": "wuzui", "w": "无罪", "r": "wúzuì", "k": "", "g": "", "t": {"en": ["innocent", "not guilty"], "ru": ["невиновный"]}, "pic": ""},
+    {"id": "beigao", "w": "被告", "r": "bèigào", "k": "", "g": "", "t": {"en": ["defendant"], "ru": ["ответчик", "обвиняемый"]}, "pic": ""},
+    {"id": "bianhu", "w": "辩护", "r": "biànhù", "k": "", "g": "", "t": {"en": ["to defend (in court)"], "ru": ["защищать (в суде)"]}, "pic": ""},
+    {"id": "shangsu", "w": "上诉", "r": "shàngsù", "k": "", "g": "", "t": {"en": ["to appeal"], "ru": ["подать апелляцию"]}, "pic": ""},
+    {"id": "fadan", "w": "罚单", "r": "fádān", "k": "", "g": "", "t": {"en": ["ticket (for a fine)"], "ru": ["штрафная квитанция"]}, "pic": "ticket"},
+    {"id": "juliu", "w": "拘留", "r": "jūliú", "k": "", "g": "", "t": {"en": ["to detain"], "ru": ["задержать (под арест)"]}, "pic": ""},
+    {"id": "jiankong", "w": "监控", "r": "jiānkòng", "k": "", "g": "", "t": {"en": ["surveillance", "CCTV"], "ru": ["видеонаблюдение"]}, "pic": "cctv"},
+    {"id": "shexiangtou", "w": "摄像头", "r": "shèxiàngtóu", "k": "", "g": "", "t": {"en": ["(security) camera"], "ru": ["камера (наблюдения)"]}, "pic": "camera"},
+    {"id": "menwei", "w": "门卫", "r": "ménwèi", "k": "", "g": "", "t": {"en": ["doorman", "gatekeeper"], "ru": ["вахтёр", "охранник на входе"]}, "pic": "doorman"},
+    {"id": "tongxingzheng", "w": "通行证", "r": "tōngxíngzhèng", "k": "", "g": "", "t": {"en": ["pass", "permit"], "ru": ["пропуск"]}, "pic": ""},
+    {"id": "xukezheng", "w": "许可证", "r": "xǔkězhèng", "k": "", "g": "", "t": {"en": ["licence", "permit"], "ru": ["лицензия", "разрешение"]}, "pic": ""},
+    {"id": "biaozhi", "w": "标志", "r": "biāozhì", "k": "", "g": "", "t": {"en": ["sign", "symbol"], "ru": ["знак", "символ"]}, "pic": "signpost"},
+    {"id": "bu_zhun", "w": "不准", "r": "bù zhǔn", "k": "", "g": "", "t": {"en": ["not allowed"], "ru": ["нельзя", "не разрешается"]}, "pic": ""},
+    {"id": "zhunxu", "w": "准许", "r": "zhǔnxǔ", "k": "", "g": "", "t": {"en": ["to permit"], "ru": ["разрешать", "допускать"]}, "pic": ""},
+    {"id": "chadui", "w": "插队", "r": "chāduì", "k": "", "g": "", "t": {"en": ["to jump the queue"], "ru": ["лезть без очереди"]}, "pic": ""},
+    {"id": "maochong", "w": "冒充", "r": "màochōng", "k": "", "g": "", "t": {"en": ["to pass oneself off as"], "ru": ["выдавать себя за"]}, "pic": ""},
+    {"id": "weizao", "w": "伪造", "r": "wěizào", "k": "", "g": "", "t": {"en": ["to forge"], "ru": ["подделывать"]}, "pic": ""},
+    {"id": "rushi", "w": "如实", "r": "rúshí", "k": "", "g": "", "t": {"en": ["truthfully"], "ru": ["правдиво", "как есть"]}, "pic": ""},
+    {"id": "yinman", "w": "隐瞒", "r": "yǐnmán", "k": "", "g": "", "t": {"en": ["to conceal"], "ru": ["скрывать", "утаивать"]}, "pic": ""},
+    {"id": "baomi", "w": "保密", "r": "bǎomì", "k": "", "g": "", "t": {"en": ["to keep secret"], "ru": ["хранить тайну", "конфиденциальный"]}, "pic": ""},
+    {"id": "shengxiao_2", "w": "生效", "r": "shēngxiào", "k": "", "g": "", "t": {"en": ["to take effect"], "ru": ["вступать в силу"]}, "pic": ""},
+    {"id": "jiechu", "w": "解除", "r": "jiěchú", "k": "", "g": "", "t": {"en": ["to terminate", "to lift"], "ru": ["расторгать", "снимать (запрет)"]}, "pic": ""},
+    {"id": "gongzheng_2", "w": "公证", "r": "gōngzhèng", "k": "", "g": "", "t": {"en": ["notarization", "to notarize"], "ru": ["нотариальное заверение", "заверить у нотариуса"]}, "pic": ""},
+    {"id": "gongzhengchu", "w": "公证处", "r": "gōngzhèngchù", "k": "", "g": "", "t": {"en": ["notary office"], "ru": ["нотариальная контора"]}, "pic": ""},
+    {"id": "youzheng", "w": "邮政", "r": "yóuzhèng", "k": "", "g": "", "t": {"en": ["postal service"], "ru": ["почта", "почтовая служба"]}, "pic": ""},
+    {"id": "youbian_2", "w": "邮编", "r": "yóubiān", "k": "", "g": "", "t": {"en": ["postcode"], "ru": ["почтовый индекс"]}, "pic": ""},
+    {"id": "youfei", "w": "邮费", "r": "yóufèi", "k": "", "g": "", "t": {"en": ["postage"], "ru": ["стоимость пересылки"]}, "pic": ""},
+    {"id": "qianshou_2", "w": "签收", "r": "qiānshōu", "k": "", "g": "", "t": {"en": ["to sign for (a delivery)"], "ru": ["расписаться в получении"]}, "pic": ""},
+    {"id": "qujian", "w": "取件", "r": "qǔjiàn", "k": "", "g": "", "t": {"en": ["to pick up a parcel"], "ru": ["забрать посылку"]}, "pic": "parcel"},
+    {"id": "yisui", "w": "易碎", "r": "yìsuì", "k": "", "g": "", "t": {"en": ["fragile"], "ru": ["хрупкий"]}, "pic": ""},
+    {"id": "chicun", "w": "尺寸", "r": "chǐcùn", "k": "", "g": "", "t": {"en": ["size", "dimensions"], "ru": ["размер", "габариты"]}, "pic": ""},
+    {"id": "gai", "w": "盖", "r": "gài", "k": "", "g": "", "t": {"en": ["put (a stamp)", "cover", "build"], "ru": ["ставить (печать)", "накрывать", "строить"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "you_agent",
+      "title": {
+        "en": "Up to, done by: 由",
+        "ru": "Кем решается, за кем: 由"
+      },
+      "note": {
+        "en": "由 + person + verb says who is responsible for doing something – the language of rules, contracts and notices: 这件事由经理决定 – \"this is for the manager to decide\". Unlike 被, 由 has no feeling of something unpleasant happening to you; it just names who does the job. Typical verbs: 负责, 决定, 付, 签字, 组成 (由…组成 – \"consist of\").",
+        "ru": "由 + человек + глагол говорит, кто за что отвечает, – это язык правил, договоров и объявлений: 这件事由经理决定 – «это решает директор». В отличие от 被, в 由 нет оттенка неприятности – оно просто называет, кто делает дело. Типичные глаголы: 负责, 决定, 付, 签字, 组成 (由…组成 – «состоять из»)."
+      },
+      "table": [
+        [
+          "X 由 + person + 决定/负责/付",
+          "X решает / ведёт / оплачивает такой-то"
+        ],
+        [
+          "X 由 + parts + 组成",
+          "X состоит из…"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "这件事由经理决定。",
+          "t": {
+            "en": "This is for the manager to decide.",
+            "ru": "Это решает начальник."
+          }
+        },
+        {
+          "s": "你的申请由王先生负责。",
+          "t": {
+            "en": "Mr Wang is in charge of your application.",
+            "ru": "Вашим заявлением занимается господин Ван."
+          }
+        },
+        {
+          "s": "合同要由双方签字。",
+          "t": {
+            "en": "The contract must be signed by both parties.",
+            "ru": "Договор должны подписать обе стороны."
+          }
+        },
+        {
+          "s": "我们的队由十二个人组成。",
+          "t": {
+            "en": "Our team is made up of twelve people.",
+            "ru": "Наша команда состоит из двенадцати человек."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "这件事___经理决定。",
+          "a": "由",
+          "opts": [
+            "由",
+            "被",
+            "把"
+          ],
+          "t": {
+            "en": "This is for the manager to decide.",
+            "ru": "Это решает начальник."
+          },
+          "why": {
+            "en": "who decides → 由 + person",
+            "ru": "кто решает → 由 + человек"
+          }
+        },
+        {
+          "s": "你的申请由王先生___。",
+          "a": "负责",
+          "opts": [
+            "负责",
+            "禁止",
+            "遵守"
+          ],
+          "t": {
+            "en": "Mr Wang is in charge of your application.",
+            "ru": "Вашим заявлением занимается господин Ван."
+          },
+          "why": {
+            "en": "be in charge → 由…负责",
+            "ru": "отвечать за → 由…负责"
+          }
+        },
+        {
+          "s": "合同要由双方___。",
+          "a": "签字",
+          "opts": [
+            "签字",
+            "罚款",
+            "违反"
+          ],
+          "t": {
+            "en": "The contract must be signed by both parties.",
+            "ru": "Договор должны подписать обе стороны."
+          },
+          "why": {
+            "en": "sign → 签字",
+            "ru": "подписать → 签字"
+          }
+        },
+        {
+          "s": "我们的队由十二个人___。",
+          "a": "组成",
+          "opts": [
+            "组成",
+            "允许",
+            "申请"
+          ],
+          "t": {
+            "en": "Our team consists of twelve people.",
+            "ru": "Наша команда состоит из двенадцати человек."
+          },
+          "why": {
+            "en": "consist of → 由…组成",
+            "ru": "состоять из → 由…组成"
+          }
+        },
+        {
+          "s": "包裹太重的话，多出来的钱___你自己付。",
+          "a": "由",
+          "opts": [
+            "由",
+            "把",
+            "被"
+          ],
+          "t": {
+            "en": "If the parcel is too heavy, you pay the extra yourself.",
+            "ru": "Если посылка слишком тяжёлая, доплату вносишь сам."
+          },
+          "why": {
+            "en": "who pays → 由 + person + 付",
+            "ru": "кто платит → 由 + человек + 付"
+          }
+        },
+        {
+          "s": "具体时间___你们自己决定。",
+          "a": "由",
+          "opts": [
+            "由",
+            "从",
+            "往"
+          ],
+          "t": {
+            "en": "The exact time is up to you.",
+            "ru": "Точное время выбирайте сами."
+          },
+          "why": {
+            "en": "up to you → 由你们决定",
+            "ru": "на ваше усмотрение → 由你们决定"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fouze",
+      "title": {
+        "en": "Otherwise: 否则",
+        "ru": "Иначе: 否则"
+      },
+      "note": {
+        "en": "否则 links what you must do with what happens if you don't: 你必须带证件，否则不能取包裹 – \"you must bring ID, otherwise you can't collect the parcel\". The first part often has 必须, 一定要, 得 or 最好; the part after 否则 is the unpleasant result, often with 会 or 就. In speech people say 不然 or 要不然; 否则 is neutral to formal and common in notices and rules.",
+        "ru": "否则 связывает то, что нужно сделать, с тем, что будет, если этого не сделать: 你必须带证件，否则不能取包裹 – «обязательно возьми документ, иначе посылку не выдадут». В первой части часто стоят 必须, 一定要, 得 или 最好; после 否则 идёт неприятное последствие, часто с 会 или 就. В разговоре говорят 不然 или 要不然, а 否则 звучит нейтрально или официально – его много в правилах и объявлениях."
+      },
+      "table": [
+        [
+          "必须/一定要 + A，否则 + B",
+          "обязательно A, иначе B"
+        ],
+        [
+          "否则 ≈ 不然 (spoken)",
+          "否则 ≈ 不然 (разг.)"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "你必须带证件，否则不能取包裹。",
+          "t": {
+            "en": "You must bring ID, otherwise you can't collect the parcel.",
+            "ru": "Обязательно возьми документ, иначе посылку не выдадут."
+          }
+        },
+        {
+          "s": "开车一定要遵守交通规定，否则会被罚款。",
+          "t": {
+            "en": "You must follow the traffic rules when you drive, or you'll be fined.",
+            "ru": "За рулём надо соблюдать правила, иначе оштрафуют."
+          }
+        },
+        {
+          "s": "签字以前要看清楚合同，否则以后会后悔。",
+          "t": {
+            "en": "Read the contract carefully before you sign, or you'll regret it later.",
+            "ru": "Прежде чем подписывать, внимательно прочитай договор, а то потом пожалеешь."
+          }
+        },
+        {
+          "s": "我们得快点儿走，否则会错过火车。",
+          "t": {
+            "en": "We need to hurry, or we'll miss the train.",
+            "ru": "Надо поторопиться, иначе опоздаем на поезд."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "你必须带证件，___不能取包裹。",
+          "a": "否则",
+          "opts": [
+            "否则",
+            "所以",
+            "而且"
+          ],
+          "t": {
+            "en": "You must bring ID, otherwise you can't collect the parcel.",
+            "ru": "Возьми документ, иначе посылку не выдадут."
+          },
+          "why": {
+            "en": "otherwise → 否则",
+            "ru": "«иначе» → 否则"
+          }
+        },
+        {
+          "s": "开车一定要遵守交通规定，否则会被___。",
+          "a": "罚款",
+          "opts": [
+            "罚款",
+            "允许",
+            "合法"
+          ],
+          "t": {
+            "en": "Follow the traffic rules or you'll be fined.",
+            "ru": "Соблюдай правила, иначе оштрафуют."
+          },
+          "why": {
+            "en": "be fined → 被罚款",
+            "ru": "получить штраф → 被罚款"
+          }
+        },
+        {
+          "s": "签字以前要看清楚合同，___以后会后悔。",
+          "a": "否则",
+          "opts": [
+            "否则",
+            "因为",
+            "即使"
+          ],
+          "t": {
+            "en": "Read the contract carefully before you sign, or you'll regret it.",
+            "ru": "Прочитай договор перед подписью, а то пожалеешь."
+          },
+          "why": {
+            "en": "or else → 否则",
+            "ru": "«а то» → 否则"
+          }
+        },
+        {
+          "s": "你最好今天就申请，否则就___了。",
+          "a": "晚",
+          "opts": [
+            "晚",
+            "早",
+            "快"
+          ],
+          "t": {
+            "en": "You'd better apply today, otherwise it'll be too late.",
+            "ru": "Лучше подай заявление сегодня, иначе будет поздно."
+          },
+          "why": {
+            "en": "too late → 晚了",
+            "ru": "поздно → 晚了"
+          }
+        },
+        {
+          "s": "___遵守规定，否则要罚款。",
+          "a": "必须",
+          "opts": [
+            "必须",
+            "否则",
+            "不得"
+          ],
+          "t": {
+            "en": "You must follow the rules, otherwise there's a fine.",
+            "ru": "Правила нужно соблюдать, иначе штраф."
+          },
+          "why": {
+            "en": "must… otherwise → 必须…否则…",
+            "ru": "обязательно…, иначе → 必须…否则…"
+          }
+        },
+        {
+          "s": "我们得快点儿走，___会错过火车。",
+          "a": "否则",
+          "opts": [
+            "否则",
+            "而是",
+            "由"
+          ],
+          "t": {
+            "en": "We need to hurry or we'll miss the train.",
+            "ru": "Надо спешить, иначе опоздаем на поезд."
+          },
+          "why": {
+            "en": "否则 + bad result",
+            "ru": "否则 + неприятное последствие"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {"s": "每个人都应该遵守法律，这是理所当然的。", "tok": ["每", "个", "人", "都", "应该", "遵守", "法律，", "这", "是", "理所当然", "的。"], "r": "Měi ge rén dōu yīnggāi zūnshǒu fǎlǜ, zhè shì lǐ suǒ dāng rán de.", "alt": [], "t": {"en": ["Everyone should obey the law – that goes without saying."], "ru": ["Каждый должен соблюдать закон – это само собой разумеется."]}},
+    {"s": "这里禁止停车，否则会被警察罚款两百块。", "tok": ["这里", "禁止", "停车，", "否则", "会", "被", "警察", "罚款", "两百", "块。"], "r": "Zhèlǐ jìnzhǐ tíngchē, fǒuzé huì bèi jǐngchá fákuǎn liǎngbǎi kuài.", "alt": [], "t": {"en": ["Parking is forbidden here – otherwise the police will fine you two hundred yuan."], "ru": ["Здесь стоянка запрещена, иначе полиция оштрафует на двести юаней."]}},
+    {"s": "寄包裹的时候必须带证件，否则不能寄。", "tok": ["寄", "包裹", "的", "时候", "必须", "带", "证件，", "否则", "不", "能", "寄。"], "r": "Jì bāoguǒ de shíhou bìxū dài zhèngjiàn, fǒuzé bù néng jì.", "alt": [], "t": {"en": ["You have to bring ID when you send a parcel, otherwise you can't send it."], "ru": ["Чтобы отправить посылку, нужен документ, иначе не примут."]}},
+    {"s": "法律规定，十八岁以下的人不得买酒。", "tok": ["法律", "规定，", "十八", "岁", "以下", "的", "人", "不得", "买", "酒。"], "r": "Fǎlǜ guīdìng, shíbā suì yǐxià de rén bùdé mǎi jiǔ.", "alt": [], "t": {"en": ["By law, people under eighteen may not buy alcohol."], "ru": ["По закону лицам младше восемнадцати лет покупать алкоголь запрещено."]}},
+    {"s": "我们有权利知道自己的数据被谁用了。", "tok": ["我们", "有", "权利", "知道", "自己", "的", "数据", "被", "谁", "用", "了。"], "r": "Wǒmen yǒu quánlì zhīdào zìjǐ de shùjù bèi shéi yòng le.", "alt": [], "t": {"en": ["We have the right to know who has used our data."], "ru": ["Мы имеем право знать, кто пользовался нашими данными."]}},
+    {"s": "我们都有自己的权利，也有自己的义务。", "tok": ["我们", "都", "有", "自己", "的", "权利，", "也", "有", "自己", "的", "义务。"], "r": "Wǒmen dōu yǒu zìjǐ de quánlì, yě yǒu zìjǐ de yìwù.", "alt": [], "t": {"en": ["We all have our rights, and our duties too."], "ru": ["У каждого из нас есть права, но есть и обязанности."]}},
+    {"s": "签字以前，最好请律师看一看合同。", "tok": ["签字", "以前，", "最好", "请", "律师", "看", "一", "看", "合同。"], "r": "Qiānzì yǐqián, zuìhǎo qǐng lǜshī kàn yí kàn hétong.", "alt": [], "t": {"en": ["Before you sign, it's best to have a lawyer look over the contract."], "ru": ["Прежде чем подписывать, лучше показать договор юристу."]}},
+    {"s": "他违反了交通规定，被警察罚了两百块。", "tok": ["他", "违反", "了", "交通", "规定，", "被", "警察", "罚", "了", "两百", "块。"], "r": "Tā wéifǎn le jiāotōng guīdìng, bèi jǐngchá fá le liǎngbǎi kuài.", "alt": [], "t": {"en": ["He broke the traffic rules and the police fined him two hundred yuan."], "ru": ["Он нарушил правила движения, и полиция оштрафовала его на двести юаней."]}},
+    {"s": "这件事由法院决定，我们只能等。", "tok": ["这", "件", "事", "由", "法院", "决定，", "我们", "只", "能", "等。"], "r": "Zhè jiàn shì yóu fǎyuàn juédìng, wǒmen zhǐ néng děng.", "alt": [], "t": {"en": ["This is for the court to decide – all we can do is wait."], "ru": ["Это решает суд, нам остаётся только ждать."]}},
+    {"s": "法律允许你在这里工作，可是你需要先申请。", "tok": ["法律", "允许", "你", "在", "这里", "工作，", "可是", "你", "需要", "先", "申请。"], "r": "Fǎlǜ yǔnxǔ nǐ zài zhèlǐ gōngzuò, kěshì nǐ xūyào xiān shēnqǐng.", "alt": [], "t": {"en": ["The law allows you to work here, but you need to apply first."], "ru": ["Закон разрешает тебе здесь работать, но сначала нужно подать заявление."]}},
+    {"s": "办这个手续需要带护照和两张照片。", "tok": ["办", "这个", "手续", "需要", "带", "护照", "和", "两", "张", "照片。"], "r": "Bàn zhège shǒuxù xūyào dài hùzhào hé liǎng zhāng zhàopiàn.", "alt": [], "t": {"en": ["For this paperwork you need to bring your passport and two photos."], "ru": ["Для оформления нужны паспорт и две фотографии."]}},
+    {"s": "到了别的国家要入乡随俗，遵守那里的规定。", "tok": ["到", "了", "别", "的", "国家", "要", "入乡随俗，", "遵守", "那里", "的", "规定。"], "r": "Dào le bié de guójiā yào rù xiāng suí sú, zūnshǒu nàlǐ de guīdìng.", "alt": [], "t": {"en": ["When you're in another country, do as the locals do and follow their rules."], "ru": ["В другой стране живи по её правилам – в чужой монастырь со своим уставом не ходят."]}},
+    {"s": "公司每天让我们加班，可是工资一点儿也没多，这不公平。", "tok": ["公司", "每天", "让", "我们", "加班，", "可是", "工资", "一点儿", "也", "没", "多，", "这", "不", "公平。"], "r": "Gōngsī měitiān ràng wǒmen jiābān, kěshì gōngzī yìdiǎnr yě méi duō, zhè bù gōngpíng.", "alt": [], "t": {"en": ["The company makes us work overtime every day, but our pay hasn't gone up at all – it's not fair."], "ru": ["Компания каждый день оставляет нас сверхурочно, а зарплата ни на копейку не выросла – это несправедливо."]}},
+    {"s": "包裹里不得放危险的东西，这是规定。", "tok": ["包裹", "里", "不得", "放", "危险", "的", "东西，", "这", "是", "规定。"], "r": "Bāoguǒ li bùdé fàng wēixiǎn de dōngxi, zhè shì guīdìng.", "alt": [], "t": {"en": ["Nothing dangerous may be put in parcels – that's the rule."], "ru": ["В посылки нельзя класть ничего опасного – таковы правила."]}},
+    {"s": "你可以给律师打电话，他会告诉你你有什么权利。", "tok": ["你", "可以", "给", "律师", "打电话，", "他", "会", "告诉", "你", "你", "有", "什么", "权利。"], "r": "Nǐ kěyǐ gěi lǜshī dǎ diànhuà, tā huì gàosu nǐ nǐ yǒu shénme quánlì.", "alt": [], "t": {"en": ["You can call a lawyer – he'll tell you what your rights are."], "ru": ["Можешь позвонить юристу, он объяснит, какие у тебя права."]}},
+    {"s": "这种合同是合法的吗？我觉得有点儿奇怪。", "tok": ["这", "种", "合同", "是", "合法", "的", "吗？", "我", "觉得", "有点儿", "奇怪。"], "r": "Zhè zhǒng hétong shì héfǎ de ma? Wǒ juéde yǒudiǎnr qíguài.", "alt": [], "t": {"en": ["Is this kind of contract legal? It seems a bit odd to me."], "ru": ["А такой договор вообще законный? Мне он кажется странным."]}},
+    {"s": "警察说，即使是晚上，开车也必须遵守规定。", "tok": ["警察", "说，", "即使", "是", "晚上，", "开车", "也", "必须", "遵守", "规定。"], "r": "Jǐngchá shuō, jíshǐ shì wǎnshang, kāichē yě bìxū zūnshǒu guīdìng.", "alt": [], "t": {"en": ["The police officer said you have to follow the rules when you drive, even at night."], "ru": ["Полицейский сказал, что правила надо соблюдать даже ночью."]}},
+    {"s": "按照规定，这里严禁吸烟。", "tok": ["按照", "规定，", "这里", "严禁", "吸烟。"], "r": "Ànzhào guīdìng, zhèlǐ yánjìn xīyān.", "alt": [], "t": {"en": ["According to the rules, smoking is strictly forbidden here."], "ru": ["По правилам здесь строго запрещено курить."]}},
+    {"s": "你的签证下个月就过期了，得赶快办理延期。", "tok": ["你", "的", "签证", "下个月", "就", "过期", "了，", "得", "赶快", "办理", "延期。"], "r": "Nǐ de qiānzhèng xià ge yuè jiù guòqī le, děi gǎnkuài bànlǐ yánqī.", "alt": [], "t": {"en": ["Your visa expires next month", "you need to get it extended soon."], "ru": ["Твоя виза истекает в следующем месяце, надо скорее её продлить."]}},
+    {"s": "申请材料要交原件和复印件。", "tok": ["申请", "材料", "要", "交", "原件", "和", "复印件。"], "r": "Shēnqǐng cáiliào yào jiāo yuánjiàn hé fùyìnjiàn.", "alt": [], "t": {"en": ["For the application you have to hand in originals and photocopies."], "ru": ["Для заявления нужно сдать оригиналы и копии документов."]}},
+    {"s": "这张表格请用中文填写。", "tok": ["这", "张", "表格", "请", "用", "中文", "填写。"], "r": "Zhè zhāng biǎogé qǐng yòng Zhōngwén tiánxiě.", "alt": [], "t": {"en": ["Please fill in this form in Chinese."], "ru": ["Заполните, пожалуйста, этот бланк на китайском."]}},
+    {"s": "他因为酒驾被交警罚款了。", "tok": ["他", "因为", "酒驾", "被", "交警", "罚款", "了。"], "r": "Tā yīnwèi jiǔjià bèi jiāojǐng fákuǎn le.", "alt": [], "t": {"en": ["He was fined by the traffic police for drink-driving."], "ru": ["Его оштрафовали за вождение в нетрезвом виде."]}},
+    {"s": "闯红灯不但危险，而且违法。", "tok": ["闯红灯", "不但", "危险，", "而且", "违法。"], "r": "Chuǎng hóngdēng búdàn wēixiǎn, érqiě wéifǎ.", "alt": [], "t": {"en": ["Running a red light is not only dangerous but illegal."], "ru": ["Проезд на красный не только опасен, но и незаконен."]}},
+    {"s": "这个合同没有盖章，所以是无效的。", "tok": ["这个", "合同", "没有", "盖章，", "所以", "是", "无效", "的。"], "r": "Zhège hétong méiyǒu gàizhāng, suǒyǐ shì wúxiào de.", "alt": [], "t": {"en": ["This contract isn't stamped, so it's invalid."], "ru": ["На этом договоре нет печати, поэтому он недействителен."]}},
+    {"s": "规定就是规定，对谁都一视同仁。", "tok": ["规定", "就是", "规定，", "对", "谁", "都", "一视同仁。"], "r": "Guīdìng jiùshì guīdìng, duì shéi dōu yí shì tóng rén.", "alt": [], "t": {"en": ["Rules are rules – they apply to everyone equally."], "ru": ["Правила есть правила, для всех одинаковые."]}},
+    {"s": "申请截止日期是下周五。", "tok": ["申请", "截止", "日期", "是", "下", "周五。"], "r": "Shēnqǐng jiézhǐ rìqī shì xià zhōuwǔ.", "alt": [], "t": {"en": ["The application deadline is next Friday."], "ru": ["Приём заявок заканчивается в следующую пятницу."]}},
+    {"s": "寄包裹到国外要先填写海关申报单。", "tok": ["寄", "包裹", "到", "国外", "要", "先", "填写", "海关", "申报", "单。"], "r": "Jì bāoguǒ dào guówài yào xiān tiánxiě hǎiguān shēnbào dān.", "alt": [], "t": {"en": ["To send a parcel abroad, you first fill in a customs declaration."], "ru": ["Чтобы отправить посылку за границу, сначала нужно заполнить таможенную декларацию."]}},
+    {"s": "这些是违禁品，不能寄。", "tok": ["这些", "是", "违禁品，", "不", "能", "寄。"], "r": "Zhèxiē shì wéijìnpǐn, bù néng jì.", "alt": [], "t": {"en": ["These are prohibited items and can't be sent."], "ru": ["Это запрещённые предметы, их нельзя отправлять."]}},
+    {"s": "地址写错了，包裹被退回来了。", "tok": ["地址", "写", "错", "了，", "包裹", "被", "退回", "来", "了。"], "r": "Dìzhǐ xiě cuò le, bāoguǒ bèi tuìhuí lái le.", "alt": [], "t": {"en": ["The address was wrong, so the parcel came back."], "ru": ["Адрес был написан неправильно, и посылку вернули."]}},
+    {"s": "请收件人在这里签名。", "tok": ["请", "收件人", "在", "这里", "签名。"], "r": "Qǐng shōujiànrén zài zhèlǐ qiānmíng.", "alt": [], "t": {"en": ["Would the recipient please sign here."], "ru": ["Получатель, распишитесь, пожалуйста, здесь."]}},
+    {"s": "房东不退押金，我只好去维权。", "tok": ["房东", "不", "退", "押金，", "我", "只好", "去", "维权。"], "r": "Fángdōng bú tuì yājīn, wǒ zhǐhǎo qù wéiquán.", "alt": [], "t": {"en": ["The landlord won't return my deposit, so I have to stand up for my rights."], "ru": ["Хозяин квартиры не возвращает залог, придётся отстаивать свои права."]}},
+    {"s": "如果你违约，就要赔偿对方的损失。", "tok": ["如果", "你", "违约，", "就", "要", "赔偿", "对方", "的", "损失。"], "r": "Rúguǒ nǐ wéiyuē, jiù yào péicháng duìfāng de sǔnshī.", "alt": [], "t": {"en": ["If you break the contract, you'll have to compensate the other side for their losses."], "ru": ["Если нарушишь договор, придётся возместить другой стороне убытки."]}},
+    {"s": "他知法犯法，应该受到处罚。", "tok": ["他", "知法犯法，", "应该", "受到", "处罚。"], "r": "Tā zhī fǎ fàn fǎ, yīnggāi shòudào chǔfá.", "alt": [], "t": {"en": ["He knowingly broke the law and should be punished."], "ru": ["Он сознательно нарушил закон и должен понести наказание."]}},
+    {"s": "警察很快就逮捕了嫌疑人。", "tok": ["警察", "很", "快", "就", "逮捕", "了", "嫌疑人。"], "r": "Jǐngchá hěn kuài jiù dàibǔ le xiányírén.", "alt": [], "t": {"en": ["The police quickly arrested the suspect."], "ru": ["Полиция быстро задержала подозреваемого."]}},
+    {"s": "遇到诈骗一定要马上报警。", "tok": ["遇到", "诈骗", "一定", "要", "马上", "报警。"], "r": "Yùdào zhàpiàn yídìng yào mǎshàng bàojǐng.", "alt": [], "t": {"en": ["If you run into a scam, call the police right away."], "ru": ["Если столкнулись с мошенничеством, сразу звоните в полицию."]}},
+    {"s": "两家公司因为合同纠纷打起了官司。", "tok": ["两", "家", "公司", "因为", "合同", "纠纷", "打", "起", "了", "官司。"], "r": "Liǎng jiā gōngsī yīnwèi hétong jiūfēn dǎ qǐ le guānsi.", "alt": [], "t": {"en": ["The two companies went to court over a contract dispute."], "ru": ["Две компании начали судиться из-за спора по договору."]}},
+    {"s": "法官的判决合情合理，双方都接受了。", "tok": ["法官", "的", "判决", "合情合理，", "双方", "都", "接受", "了。"], "r": "Fǎguān de pànjué hé qíng hé lǐ, shuāngfāng dōu jiēshòu le.", "alt": [], "t": {"en": ["The judge's ruling was fair and reasonable, and both sides accepted it."], "ru": ["Решение судьи было разумным и справедливым, обе стороны его приняли."]}},
+    {"s": "每个人都有权保护自己的权益。", "tok": ["每个", "人", "都", "有权", "保护", "自己", "的", "权益。"], "r": "Měi ge rén dōu yǒuquán bǎohù zìjǐ de quányì.", "alt": [], "t": {"en": ["Everyone has the right to protect their own interests."], "ru": ["Каждый имеет право защищать свои права и интересы."]}},
+    {"s": "他总是想钻空子，可这次没成功。", "tok": ["他", "总是", "想", "钻空子，", "可", "这次", "没", "成功。"], "r": "Tā zǒngshì xiǎng zuān kòngzi, kě zhè cì méi chénggōng.", "alt": [], "t": {"en": ["He's always looking for loopholes, but this time it didn't work."], "ru": ["Он вечно ищет лазейки, но на этот раз не вышло."]}},
+    {"s": "学校有严格的纪律，迟到三次就会被警告。", "tok": ["学校", "有", "严格", "的", "纪律，", "迟到", "三", "次", "就", "会", "被", "警告。"], "r": "Xuéxiào yǒu yángé de jìlǜ, chídào sān cì jiù huì bèi jǐnggào.", "alt": [], "t": {"en": ["The school has strict discipline: be late three times and you get a warning."], "ru": ["В школе строгая дисциплина: опоздаешь три раза – получишь предупреждение."]}},
+    {"s": "这条路限速六十公里，你超速了。", "tok": ["这", "条", "路", "限速", "六十", "公里，", "你", "超速", "了。"], "r": "Zhè tiáo lù xiànsù liùshí gōnglǐ, nǐ chāosù le.", "alt": [], "t": {"en": ["The speed limit on this road is sixty, and you were speeding."], "ru": ["На этой дороге ограничение шестьдесят километров в час, а вы превысили скорость."]}},
+    {"s": "去办手续的时候，先在门口排号。", "tok": ["去", "办", "手续", "的", "时候，", "先", "在", "门口", "排号。"], "r": "Qù bàn shǒuxù de shíhou, xiān zài ménkǒu páihào.", "alt": [], "t": {"en": ["When you go to do the paperwork, first take a queue number at the entrance."], "ru": ["Когда идёшь оформлять документы, сначала возьми номерок у входа."]}},
+    {"s": "工作人员说我的材料还不齐全。", "tok": ["工作人员", "说", "我", "的", "材料", "还", "不", "齐全。"], "r": "Gōngzuò rényuán shuō wǒ de cáiliào hái bù qíquán.", "alt": [], "t": {"en": ["The clerk said my documents weren't complete yet."], "ru": ["Сотрудник сказал, что у меня собраны не все документы."]}},
+    {"s": "没有例外，所有人都必须遵守这个规定。", "tok": ["没有", "例外，", "所有", "人", "都", "必须", "遵守", "这个", "规定。"], "r": "Méiyǒu lìwài, suǒyǒu rén dōu bìxū zūnshǒu zhège guīdìng.", "alt": [], "t": {"en": ["No exceptions – everyone must follow this rule."], "ru": ["Без исключений: все обязаны соблюдать это правило."]}},
+    {"s": "看在你是第一次，这次就网开一面吧。", "tok": ["看", "在", "你", "是", "第一次，", "这次", "就", "网开一面", "吧。"], "r": "Kàn zài nǐ shì dì yī cì, zhè cì jiù wǎng kāi yí miàn ba.", "alt": [], "t": {"en": ["Since it's your first time, we'll let it go this once."], "ru": ["Раз уж ты впервые, на этот раз сделаем поблажку."]}},
+    {"s": "在这里，一切都要照章办事。", "tok": ["在", "这里，", "一切", "都", "要", "照章办事。"], "r": "Zài zhèlǐ, yíqiè dōu yào zhào zhāng bàn shì.", "alt": [], "t": {"en": ["Here everything has to go by the book."], "ru": ["Здесь всё делается строго по правилам."]}},
+    {"s": "去银行办卡要带身份证。", "tok": ["去", "银行", "办", "卡", "要", "带", "身份证。"], "r": "Qù yínháng bàn kǎ yào dài shēnfènzhèng.", "alt": [], "t": {"en": ["Bring your ID when you go to the bank to get a card."], "ru": ["Чтобы оформить карту в банке, возьмите с собой удостоверение личности."]}},
+    {"s": "他去世前立了遗嘱，房子由女儿继承。", "tok": ["他", "去世", "前", "立", "了", "遗嘱，", "房子", "由", "女儿", "继承。"], "r": "Tā qùshì qián lì le yízhǔ, fángzi yóu nǚ'ér jìchéng.", "alt": [], "t": {"en": ["Before he died he made a will: his daughter inherits the house."], "ru": ["Перед смертью он составил завещание: дом наследует дочь."]}},
+    {"s": "这是寄挂号信的窗口吗？", "tok": ["这", "是", "寄", "挂号信", "的", "窗口", "吗？"], "r": "Zhè shì jì guàhàoxìn de chuāngkǒu ma?", "alt": [], "t": {"en": ["Is this the window for registered letters?"], "ru": ["Здесь принимают заказные письма?"]}}
+  ],
+  "dialog": {
+    "title": {"en": "A parcel abroad", "ru": "Посылка за границу"},
+    "lines": [
+      {"who": "local", "s": "您好，您要寄什么？", "tok": ["您好，", "您", "要", "寄", "什么？"], "r": "Nín hǎo, nín yào jì shénme?", "t": {"en": "Hello, what would you like to send?", "ru": "Здравствуйте, что отправляем?"}},
+      {"who": "pet", "s": "我想把这个包裹寄到国外，寄给我姐姐。", "tok": ["我", "想", "把", "这个", "包裹", "寄", "到", "国外，", "寄", "给", "我", "姐姐。"], "r": "Wǒ xiǎng bǎ zhège bāoguǒ jì dào guówài, jì gěi wǒ jiějie.", "t": {"en": "I'd like to send this parcel abroad, to my sister.", "ru": "Хочу отправить эту посылку за границу, сестре."}},
+      {"who": "local", "s": "好的，请给我看一下您的证件。", "tok": ["好", "的，", "请", "给", "我", "看", "一下", "您", "的", "证件。"], "r": "Hǎo de, qǐng gěi wǒ kàn yíxià nín de zhèngjiàn.", "t": {"en": "All right, may I see your ID, please?", "ru": "Хорошо, покажите, пожалуйста, ваш документ."}},
+      {"who": "pet", "s": "啊，我没带护照，可以用手机里的照片吗？", "tok": ["啊，", "我", "没", "带", "护照，", "可以", "用", "手机", "里", "的", "照片", "吗？"], "r": "A, wǒ méi dài hùzhào, kěyǐ yòng shǒujī li de zhàopiàn ma?", "t": {"en": "Oh, I didn't bring my passport. Can I use a photo of it on my phone?", "ru": "Ой, я паспорт не взял. Можно фотографию в телефоне?"}},
+      {"who": "local", "s": "对不起，规定是必须看护照，否则不能寄国外。", "tok": ["对不起，", "规定", "是", "必须", "看", "护照，", "否则", "不", "能", "寄", "国外。"], "r": "Duìbuqǐ, guīdìng shì bìxū kàn hùzhào, fǒuzé bù néng jì guówài.", "t": {"en": "I'm sorry, the rule is we have to see the passport, otherwise we can't send it abroad.", "ru": "Извините, по правилам нужен сам паспорт, иначе за границу отправить нельзя."}},
+      {"who": "pet", "s": "好吧。包裹里有一瓶酒，可以寄吗？", "tok": ["好", "吧。", "包裹", "里", "有", "一", "瓶", "酒，", "可以", "寄", "吗？"], "r": "Hǎo ba. Bāoguǒ li yǒu yì píng jiǔ, kěyǐ jì ma?", "t": {"en": "All right. There's a bottle of wine in the parcel – can I send that?", "ru": "Ладно. А в посылке бутылка вина – её можно отправить?"}},
+      {"who": "local", "s": "酒不行。法律规定，寄到国外的包裹里不得放酒。", "tok": ["酒", "不", "行。", "法律", "规定，", "寄", "到", "国外", "的", "包裹", "里", "不得", "放", "酒。"], "r": "Jiǔ bù xíng. Fǎlǜ guīdìng, jì dào guówài de bāoguǒ li bùdé fàng jiǔ.", "t": {"en": "No alcohol. By law, parcels going abroad may not contain alcohol.", "ru": "Алкоголь нельзя. По закону в международные посылки его класть запрещено."}},
+      {"who": "pet", "s": "真麻烦！那我还能放什么？", "tok": ["真", "麻烦！", "那", "我", "还", "能", "放", "什么？"], "r": "Zhēn máfan! Nà wǒ hái néng fàng shénme?", "t": {"en": "What a hassle! So what can I put in?", "ru": "Вот морока! А что тогда можно положить?"}},
+      {"who": "local", "s": "衣服和书都可以。吃的东西要看那个国家的规定。", "tok": ["衣服", "和", "书", "都", "可以。", "吃", "的", "东西", "要", "看", "那", "个", "国家", "的", "规定。"], "r": "Yīfu hé shū dōu kěyǐ. Chī de dōngxi yào kàn nà ge guójiā de guīdìng.", "t": {"en": "Clothes and books are fine. For food, it depends on that country's rules.", "ru": "Одежду и книги – пожалуйста. С едой – смотря какие правила в той стране."}},
+      {"who": "pet", "s": "明白了。邮费由谁付？我还是我姐姐？", "tok": ["明白", "了。", "邮费", "由", "谁", "付？", "我", "还是", "我", "姐姐？"], "r": "Míngbai le. Yóufèi yóu shéi fù? Wǒ háishi wǒ jiějie?", "t": {"en": "I see. Who pays the postage – me or my sister?", "ru": "Понятно. А кто платит за пересылку – я или сестра?"}},
+      {"who": "local", "s": "一般由寄的人付。", "tok": ["一般", "由", "寄", "的", "人", "付。"], "r": "Yìbān yóu jì de rén fù.", "t": {"en": "Usually the sender pays.", "ru": "Обычно платит отправитель."}},
+      {"who": "pet", "s": "好，那我明天带着护照再来。", "tok": ["好，", "那", "我", "明天", "带", "着", "护照", "再", "来。"], "r": "Hǎo, nà wǒ míngtiān dài zhe hùzhào zài lái.", "t": {"en": "OK, then I'll come back tomorrow with my passport.", "ru": "Хорошо, тогда приду завтра с паспортом."}},
+      {"who": "local", "s": "好的。记得早点儿来，否则下午人很多。", "tok": ["好", "的。", "记得", "早", "点儿", "来，", "否则", "下午", "人", "很", "多。"], "r": "Hǎo de. Jìde zǎo diǎnr lái, fǒuzé xiàwǔ rén hěn duō.", "t": {"en": "Fine. Remember to come early, otherwise it gets very busy in the afternoon.", "ru": "Договорились. Только приходите пораньше, а то после обеда очередь."}},
+      {"who": "pet", "s": "谢谢您！", "tok": ["谢谢", "您！"], "r": "Xièxie nín!", "t": {"en": "Thank you!", "ru": "Спасибо!"}}
+    ],
+    "questions": [
+      {"q": {"en": "Why can't the parcel be sent today?", "ru": "Почему посылку нельзя отправить сегодня?"}, "opts": {"en": ["it's too heavy", "the post office is closing", "he hasn't brought his passport"], "ru": ["она слишком тяжёлая", "почта закрывается", "он не взял паспорт"]}, "a": 2},
+      {"q": {"en": "What may not go into the parcel?", "ru": "Что нельзя класть в посылку?"}, "opts": {"en": ["wine", "books", "clothes"], "ru": ["вино", "книги", "одежду"]}, "a": 0},
+      {"q": {"en": "Who usually pays the postage?", "ru": "Кто обычно платит за пересылку?"}, "opts": {"en": ["the sender", "the person who receives it", "the post office"], "ru": ["отправитель", "получатель", "почта"]}, "a": 0}
+    ]
+  },
+  "reading": {
+    "title": {"en": "Rule number seven", "ru": "Пункт седьмой"},
+    "lines": [
+      {"who": "text", "s": "去年我租了一套新房子，房东是一位很严格的老先生。", "tok": ["去年", "我", "租了", "一", "套", "新", "房子，", "房东", "是", "一位", "很", "严格", "的", "老先生。"], "r": "Qùnián wǒ zūle yí tào xīn fángzi, fángdōng shì yí wèi hěn yángé de lǎo xiānsheng.", "t": {"en": "Last year I rented a new flat; the landlord was a very strict old gentleman.", "ru": "В прошлом году я снял новую квартиру; хозяином оказался очень строгий пожилой господин."}},
+      {"who": "text", "s": "合同上有二十条规定，第七条写着：禁止养动物。", "tok": ["合同", "上", "有", "二十", "条", "规定，", "第七", "条", "写着：", "禁止", "养", "动物。"], "r": "Hétong shang yǒu èrshí tiáo guīdìng, dì qī tiáo xiězhe: jìnzhǐ yǎng dòngwù.", "t": {"en": "The contract had twenty rules, and rule seven said: no pets allowed.", "ru": "В договоре было двадцать пунктов, и седьмой гласил: держать домашних животных запрещено."}},
+      {"who": "text", "s": "如果违反规定，要罚款一千块，否则就得搬走。", "tok": ["如果", "违反", "规定，", "要", "罚款", "一千", "块，", "否则", "就", "得", "搬走。"], "r": "Rúguǒ wéifǎn guīdìng, yào fákuǎn yìqiān kuài, fǒuzé jiù děi bānzǒu.", "t": {"en": "Anyone who broke the rules would pay a fine of a thousand yuan, or else have to move out.", "ru": "За нарушение – штраф тысяча юаней, а иначе придётся съехать."}},
+      {"who": "text", "s": "我有一只猫，可是我太喜欢那套房子了，还是签了字。", "tok": ["我", "有", "一", "只", "猫，", "可是", "我", "太", "喜欢", "那", "套", "房子", "了，", "还是", "签了", "字。"], "r": "Wǒ yǒu yì zhī māo, kěshì wǒ tài xǐhuan nà tào fángzi le, háishi qiānle zì.", "t": {"en": "I had a cat, but I liked that flat so much that I signed anyway.", "ru": "У меня была кошка, но квартира мне так понравилась, что я всё равно подписал."}},
+      {"who": "text", "s": "半年来，每次房东来，我都把猫藏在衣柜里。", "tok": ["半年", "来，", "每次", "房东", "来，", "我", "都", "把", "猫", "藏", "在", "衣柜", "里。"], "r": "Bànnián lái, měi cì fángdōng lái, wǒ dōu bǎ māo cáng zài yīguì li.", "t": {"en": "For half a year, every time the landlord came, I hid the cat in the wardrobe.", "ru": "Полгода, каждый раз, когда приходил хозяин, я прятал кошку в шкаф."}},
+      {"who": "text", "s": "有一天，房东来修灯，猫突然从衣柜里跳了出来。", "tok": ["有", "一", "天，", "房东", "来", "修", "灯，", "猫", "突然", "从", "衣柜", "里", "跳了", "出来。"], "r": "Yǒu yì tiān, fángdōng lái xiū dēng, māo tūrán cóng yīguì li tiàole chūlai.", "t": {"en": "One day the landlord came to fix the light, and the cat suddenly jumped out of the wardrobe.", "ru": "Однажды хозяин пришёл чинить лампу, и тут кошка выпрыгнула из шкафа."}},
+      {"who": "text", "s": "我想：完了，要罚款了。", "tok": ["我", "想：", "完了，", "要", "罚款", "了。"], "r": "Wǒ xiǎng: wán le, yào fákuǎn le.", "t": {"en": "I thought: that's it, I'm going to be fined.", "ru": "Я подумал: всё, сейчас оштрафуют."}},
+      {"who": "text", "s": "房东看了猫很久，问：“它叫什么名字？”", "tok": ["房东", "看了", "猫", "很", "久，", "问：", "“它", "叫", "什么", "名字？”"], "r": "Fángdōng kànle māo hěn jiǔ, wèn: \"Tā jiào shénme míngzi?\"", "t": {"en": "The landlord looked at the cat for a long time and asked: \"What's its name?\"", "ru": "Хозяин долго смотрел на кошку, а потом спросил: «Как её зовут?»"}},
+      {"who": "text", "s": "后来我才知道，他的太太以前也养过一只一模一样的猫。", "tok": ["后来", "我", "才", "知道，", "他", "的", "太太", "以前", "也", "养过", "一", "只", "一模一样", "的", "猫。"], "r": "Hòulái wǒ cái zhīdào, tā de tàitai yǐqián yě yǎngguo yì zhī yìmú-yíyàng de māo.", "t": {"en": "Only later did I learn that his wife used to have a cat exactly like it.", "ru": "Только потом я узнал, что у его жены когда-то была точно такая же кошка."}},
+      {"who": "text", "s": "现在合同还是那个合同，不过房东每个星期都来“检查”一次。", "tok": ["现在", "合同", "还", "是", "那个", "合同，", "不过", "房东", "每个", "星期", "都", "来", "“检查”", "一", "次。"], "r": "Xiànzài hétong hái shì nàge hétong, búguò fángdōng měi ge xīngqī dōu lái \"jiǎnchá\" yí cì.", "t": {"en": "The contract is still the same, but now the landlord comes to \"inspect\" once a week.", "ru": "Договор всё тот же, только теперь хозяин раз в неделю приходит «проверять»."}}
+    ],
+    "questions": [
+      {"q": {"en": "What did rule seven say?", "ru": "Что говорилось в седьмом пункте?"}, "opts": {"en": ["No smoking", "No pets", "No guests after ten"], "ru": ["Не курить", "Не держать животных", "Никаких гостей после десяти"]}, "a": 1},
+      {"q": {"en": "Why does the landlord come every week now?", "ru": "Зачем хозяин теперь приходит каждую неделю?"}, "opts": {"en": ["To collect the fine", "To fix the light", "To see the cat"], "ru": ["За штрафом", "Чинить лампу", "Повидать кошку"]}, "a": 2}
+    ]
+  },
+  "sections": [
+    {"key": "u35s1", "words": ["falv", "fagui", "guiding", "tiaoli", "shouze", "jilu_2", "zhixu", "guiju", "zunshou", "weifan", "jinzhi", "yanjin", "bude", "bu_zhun", "qing_wu", "xiyan", "chadui", "biaozhi", "xuzhi", "zhuyi_shixiang", "yingdang", "hefa", "anzhao", "genju", "yifa", "liwai", "biantong", "loudong", "zuan_kongzi", "fouze", "feng_gong_shou_fa", "zhao_zhang_ban_shi", "gai"], "grammar": ["fouze"]},
+    {"key": "u35s2", "words": ["fayuan", "faguan", "lvshi", "qisu", "da_guansi", "zhengren", "beigao", "bianhu", "shangsu", "pan", "panjue", "wuzui", "jiufen", "tiaojie_2", "chengfa", "chufa_2", "tian_wang_hui_hui", "wang_kai_yi_mian"], "grammar": []},
+    {"key": "u35s3", "words": ["weifa", "fanfa", "zuifan", "xianyiren", "qiangjie", "maochong", "weizao", "jingcha", "jubao", "daibu", "juliu", "zuolao", "jianyu_2", "fakuan", "fadan", "jinggao", "jiankong", "shexiangtou", "jiaojing", "xiansu", "chaosu", "chuang_hongdeng", "jiujia", "jiazhao", "weizhang", "koufen", "zhi_fa_fan_fa", "weifa_luanji", "haiguan", "shenbao", "weijinpin", "moshou"], "grammar": []},
+    {"key": "u35s4", "words": ["quanli", "yiwu", "quanyi", "weiquan", "youquan", "wuquan", "yunxu", "zhunxu", "gongping", "zhengyi_2", "fazhi", "yi_shi_tong_ren", "li_suo_dang_ran", "ru_xiang_sui_su", "he_qing_he_li", "baomi", "rushi", "yinman", "zhengjian", "hukou", "juliuzheng", "tongxingzheng", "xukezheng", "menwei"], "grammar": []},
+    {"key": "u35s5", "words": ["hetong", "qianzi", "qianming", "you_agent", "shengxiao_2", "jiechu", "wuxiao", "shenqing", "shouxu", "banli", "dengji_2", "tianxie", "cailiao", "fuyinjian", "yuanjian", "shenpi", "paihao", "guanfang", "gonggao", "jiezhi_2", "yizhu", "fangdong", "fangke", "gongzheng_2", "gongzhengchu", "youzheng", "guahaoxin", "shoujianren", "jijianren", "youbian_2", "youfei", "chicun", "yisui", "qianshou_2", "qujian", "tuihui"], "grammar": ["you_agent"]}
+  ]
+}

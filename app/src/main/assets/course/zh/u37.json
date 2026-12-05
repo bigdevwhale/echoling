@@ -1,0 +1,572 @@
+{
+  "id": "u37",
+  "level": "B2",
+  "place": "museum",
+  "title": {"en": "Traces of the past", "ru": "Следы прошлого"},
+  "words": [
+    {"id": "lishi", "w": "历史", "r": "lìshǐ", "k": "", "g": "", "t": {"en": ["history"], "ru": ["история"]}, "pic": ""},
+    {"id": "gudai", "w": "古代", "r": "gǔdài", "k": "", "g": "", "t": {"en": ["ancient times", "ancient"], "ru": ["древность", "древний"]}, "pic": ""},
+    {"id": "chaodai", "w": "朝代", "r": "cháodài", "k": "", "g": "", "t": {"en": ["dynasty"], "ru": ["династия"]}, "pic": ""},
+    {"id": "huangdi", "w": "皇帝", "r": "huángdì", "k": "", "g": "", "t": {"en": ["emperor"], "ru": ["император"]}, "pic": "emperor"},
+    {"id": "zhanzheng", "w": "战争", "r": "zhànzhēng", "k": "", "g": "", "t": {"en": ["war"], "ru": ["война"]}, "pic": ""},
+    {"id": "heping", "w": "和平", "r": "hépíng", "k": "", "g": "", "t": {"en": ["peace", "peaceful"], "ru": ["мир", "мирный"]}, "pic": ""},
+    {"id": "shiji", "w": "世纪", "r": "shìjì", "k": "", "g": "", "t": {"en": ["century"], "ru": ["век", "столетие"]}, "pic": ""},
+    {"id": "jian_build", "w": "建", "r": "jiàn", "k": "", "g": "", "t": {"en": ["to build"], "ru": ["строить"]}, "pic": "to_build"},
+    {"id": "weiyu", "w": "位于", "r": "wèiyú", "k": "", "g": "", "t": {"en": ["to be located (in)"], "ru": ["находиться", "располагаться"]}, "pic": ""},
+    {"id": "yu_at", "w": "于", "r": "yú", "k": "", "g": "", "t": {"en": ["in", "at", "on (formal)"], "ru": ["в", "на (книжн.)"]}, "pic": ""},
+    {"id": "zicong", "w": "自从", "r": "zìcóng", "k": "", "g": "", "t": {"en": ["since", "ever since"], "ru": ["с тех пор как", "с (какого-то времени)"]}, "pic": ""},
+    {"id": "yilai", "w": "以来", "r": "yǐlái", "k": "", "g": "", "t": {"en": ["since (then)", "up to now"], "ru": ["с тех пор", "за (последние…)"]}, "pic": ""},
+    {"id": "baocun", "w": "保存", "r": "bǎocún", "k": "", "g": "", "t": {"en": ["to preserve", "to keep"], "ru": ["сохранять", "хранить"]}, "pic": ""},
+    {"id": "zhengui", "w": "珍贵", "r": "zhēnguì", "k": "", "g": "", "t": {"en": ["precious", "valuable"], "ru": ["ценный", "драгоценный"]}, "pic": ""},
+    {"id": "gulao", "w": "古老", "r": "gǔlǎo", "k": "", "g": "", "t": {"en": ["ancient", "age-old"], "ru": ["старинный", "древний"]}, "pic": ""},
+    {"id": "jinian", "w": "纪念", "r": "jìniàn", "k": "", "g": "", "t": {"en": ["to commemorate", "memorial", "in memory of"], "ru": ["отмечать память", "памятный", "в память о"]}, "pic": ""},
+    {"id": "yihan", "w": "遗憾", "r": "yíhàn", "k": "", "g": "", "t": {"en": ["regret", "a pity"], "ru": ["сожаление", "жаль"]}, "pic": ""},
+    {"id": "zuxian", "w": "祖先", "r": "zǔxiān", "k": "", "g": "", "t": {"en": ["ancestors"], "ru": ["предки"]}, "pic": ""},
+    {"id": "fasheng", "w": "发生", "r": "fāshēng", "k": "", "g": "", "t": {"en": ["to happen", "to take place"], "ru": ["происходить", "случаться"]}, "pic": ""},
+    {"id": "jilu", "w": "记录", "r": "jìlù", "k": "", "g": "", "t": {"en": ["to record", "record"], "ru": ["записывать", "запечатлеть", "запись"]}, "pic": ""},
+    {"id": "lishi_youjiu", "w": "历史悠久", "r": "lìshǐ yōujiǔ", "k": "", "g": "", "t": {"en": ["with a long history", "time-honoured"], "ru": ["с давней историей", "многовековой"]}, "pic": ""},
+    {"id": "yin_shui_si_yuan", "w": "饮水思源", "r": "yǐn shuǐ sī yuán", "k": "", "g": "", "t": {"en": ["remember where you come from", "don't forget your roots"], "ru": ["помни, кому обязан", "не забывай свои корни"]}, "pic": ""},
+    {"id": "jiyi_youxin", "w": "记忆犹新", "r": "jìyì yóu xīn", "k": "", "g": "", "t": {"en": ["still fresh in one's memory"], "ru": ["помнить как вчера", "свежо в памяти"]}, "pic": ""},
+    {"id": "wenwu", "w": "文物", "r": "wénwù", "k": "", "g": "", "t": {"en": ["cultural relic", "artefact"], "ru": ["памятник старины", "артефакт"]}, "pic": ""},
+    {"id": "yichan", "w": "遗产", "r": "yíchǎn", "k": "", "g": "", "t": {"en": ["heritage", "inheritance"], "ru": ["наследие", "наследство"]}, "pic": ""},
+    {"id": "wenhua_yichan", "w": "文化遗产", "r": "wénhuà yíchǎn", "k": "", "g": "", "t": {"en": ["cultural heritage"], "ru": ["культурное наследие"]}, "pic": ""},
+    {"id": "kaogu", "w": "考古", "r": "kǎogǔ", "k": "", "g": "", "t": {"en": ["archaeology"], "ru": ["археология"]}, "pic": ""},
+    {"id": "kaoguxuejia", "w": "考古学家", "r": "kǎogǔxuéjiā", "k": "", "g": "", "t": {"en": ["archaeologist"], "ru": ["археолог"]}, "pic": "archaeologist"},
+    {"id": "chutu", "w": "出土", "r": "chūtǔ", "k": "", "g": "", "t": {"en": ["to be unearthed"], "ru": ["быть найденным при раскопках"]}, "pic": ""},
+    {"id": "fajue", "w": "发掘", "r": "fājué", "k": "", "g": "", "t": {"en": ["to excavate"], "ru": ["раскапывать", "вести раскопки"]}, "pic": "dig"},
+    {"id": "huashi", "w": "化石", "r": "huàshí", "k": "", "g": "", "t": {"en": ["fossil"], "ru": ["окаменелость", "ископаемое"]}, "pic": "fossil"},
+    {"id": "wangchao", "w": "王朝", "r": "wángcháo", "k": "", "g": "", "t": {"en": ["dynasty"], "ru": ["династия"]}, "pic": ""},
+    {"id": "huanggong", "w": "皇宫", "r": "huánggōng", "k": "", "g": "", "t": {"en": ["imperial palace"], "ru": ["императорский дворец"]}, "pic": ""},
+    {"id": "gongdian", "w": "宫殿", "r": "gōngdiàn", "k": "", "g": "", "t": {"en": ["palace"], "ru": ["дворец"]}, "pic": "palace"},
+    {"id": "huanghou", "w": "皇后", "r": "huánghòu", "k": "", "g": "", "t": {"en": ["empress"], "ru": ["императрица"]}, "pic": ""},
+    {"id": "guowang", "w": "国王", "r": "guówáng", "k": "", "g": "", "t": {"en": ["king"], "ru": ["король"]}, "pic": "king"},
+    {"id": "guizu", "w": "贵族", "r": "guìzú", "k": "", "g": "", "t": {"en": ["aristocracy", "noble"], "ru": ["знать", "аристократ"]}, "pic": ""},
+    {"id": "shibing", "w": "士兵", "r": "shìbīng", "k": "", "g": "", "t": {"en": ["soldier"], "ru": ["солдат"]}, "pic": "soldier"},
+    {"id": "jundui", "w": "军队", "r": "jūnduì", "k": "", "g": "", "t": {"en": ["army", "troops"], "ru": ["армия", "войска"]}, "pic": "soldier"},
+    {"id": "jiangjun", "w": "将军", "r": "jiāngjūn", "k": "", "g": "", "t": {"en": ["general"], "ru": ["генерал", "полководец"]}, "pic": ""},
+    {"id": "yingxiong", "w": "英雄", "r": "yīngxióng", "k": "", "g": "", "t": {"en": ["hero"], "ru": ["герой"]}, "pic": ""},
+    {"id": "geming", "w": "革命", "r": "gémìng", "k": "", "g": "", "t": {"en": ["revolution"], "ru": ["революция"]}, "pic": ""},
+    {"id": "qiyi", "w": "起义", "r": "qǐyì", "k": "", "g": "", "t": {"en": ["uprising"], "ru": ["восстание"]}, "pic": ""},
+    {"id": "miewang", "w": "灭亡", "r": "mièwáng", "k": "", "g": "", "t": {"en": ["to perish", "downfall"], "ru": ["гибель", "погибнуть"]}, "pic": ""},
+    {"id": "shuailuo", "w": "衰落", "r": "shuāiluò", "k": "", "g": "", "t": {"en": ["to decline", "decline"], "ru": ["приходить в упадок", "упадок"]}, "pic": ""},
+    {"id": "fanrong", "w": "繁荣", "r": "fánróng", "k": "", "g": "", "t": {"en": ["prosperous", "prosperity"], "ru": ["процветание", "процветающий"]}, "pic": ""},
+    {"id": "diguo", "w": "帝国", "r": "dìguó", "k": "", "g": "", "t": {"en": ["empire"], "ru": ["империя"]}, "pic": ""},
+    {"id": "qinlve", "w": "侵略", "r": "qīnlüè", "k": "", "g": "", "t": {"en": ["invasion", "aggression"], "ru": ["вторжение", "агрессия"]}, "pic": ""},
+    {"id": "zhanling", "w": "占领", "r": "zhànlǐng", "k": "", "g": "", "t": {"en": ["to occupy"], "ru": ["оккупировать", "занять"]}, "pic": ""},
+    {"id": "shengli", "w": "胜利", "r": "shènglì", "k": "", "g": "", "t": {"en": ["victory"], "ru": ["победа"]}, "pic": "trophy"},
+    {"id": "xisheng", "w": "牺牲", "r": "xīshēng", "k": "", "g": "", "t": {"en": ["to sacrifice", "to die (for a cause)"], "ru": ["пожертвовать", "погибнуть"]}, "pic": ""},
+    {"id": "zhanyi", "w": "战役", "r": "zhànyì", "k": "", "g": "", "t": {"en": ["battle", "campaign"], "ru": ["сражение", "кампания"]}, "pic": ""},
+    {"id": "wuqi", "w": "武器", "r": "wǔqì", "k": "", "g": "", "t": {"en": ["weapon"], "ru": ["оружие"]}, "pic": ""},
+    {"id": "chengqiang", "w": "城墙", "r": "chéngqiáng", "k": "", "g": "", "t": {"en": ["city wall"], "ru": ["городская стена"]}, "pic": "city_wall"},
+    {"id": "sichou_zhi_lu", "w": "丝绸之路", "r": "Sīchóu zhī Lù", "k": "", "g": "", "t": {"en": ["the Silk Road"], "ru": ["Великий шёлковый путь"]}, "pic": ""},
+    {"id": "yinshua", "w": "印刷", "r": "yìnshuā", "k": "", "g": "", "t": {"en": ["printing", "to print"], "ru": ["книгопечатание", "печатать"]}, "pic": "printer"},
+    {"id": "zhinanzhen", "w": "指南针", "r": "zhǐnánzhēn", "k": "", "g": "", "t": {"en": ["compass"], "ru": ["компас"]}, "pic": "compass"},
+    {"id": "huoyao", "w": "火药", "r": "huǒyào", "k": "", "g": "", "t": {"en": ["gunpowder"], "ru": ["порох"]}, "pic": ""},
+    {"id": "shiqi", "w": "时期", "r": "shíqī", "k": "", "g": "", "t": {"en": ["period"], "ru": ["период"]}, "pic": ""},
+    {"id": "jieduan", "w": "阶段", "r": "jiēduàn", "k": "", "g": "", "t": {"en": ["stage", "phase"], "ru": ["этап", "стадия"]}, "pic": "stage"},
+    {"id": "gongyuanqian", "w": "公元前", "r": "gōngyuánqián", "k": "", "g": "", "t": {"en": ["BC"], "ru": ["до нашей эры"]}, "pic": ""},
+    {"id": "yuanshi", "w": "原始", "r": "yuánshǐ", "k": "", "g": "", "t": {"en": ["primitive", "original"], "ru": ["первобытный", "исходный"]}, "pic": ""},
+    {"id": "bianqian", "w": "变迁", "r": "biànqiān", "k": "", "g": "", "t": {"en": ["changes", "vicissitudes"], "ru": ["перемены"]}, "pic": ""},
+    {"id": "jianzheng", "w": "见证", "r": "jiànzhèng", "k": "", "g": "", "t": {"en": ["to witness", "testimony"], "ru": ["быть свидетелем", "свидетельство"]}, "pic": ""},
+    {"id": "huigu", "w": "回顾", "r": "huígù", "k": "", "g": "", "t": {"en": ["to look back on", "review"], "ru": ["оглядываться назад", "обзор"]}, "pic": ""},
+    {"id": "zhuisu", "w": "追溯", "r": "zhuīsù", "k": "", "g": "", "t": {"en": ["to trace back"], "ru": ["восходить к", "прослеживать"]}, "pic": ""},
+    {"id": "liuchuan", "w": "流传", "r": "liúchuán", "k": "", "g": "", "t": {"en": ["to be handed down", "to spread"], "ru": ["передаваться из поколения в поколение"]}, "pic": ""},
+    {"id": "jicheng", "w": "继承", "r": "jìchéng", "k": "", "g": "", "t": {"en": ["to inherit", "to carry on"], "ru": ["унаследовать", "продолжать"]}, "pic": ""},
+    {"id": "xiufu", "w": "修复", "r": "xiūfù", "k": "", "g": "", "t": {"en": ["to restore"], "ru": ["реставрировать"]}, "pic": ""},
+    {"id": "cuihui", "w": "摧毁", "r": "cuīhuǐ", "k": "", "g": "", "t": {"en": ["to destroy", "to wreck"], "ru": ["уничтожить", "разрушить"]}, "pic": ""},
+    {"id": "feixu", "w": "废墟", "r": "fèixū", "k": "", "g": "", "t": {"en": ["ruins"], "ru": ["развалины"]}, "pic": "ruins"},
+    {"id": "lingmu", "w": "陵墓", "r": "língmù", "k": "", "g": "", "t": {"en": ["tomb", "mausoleum"], "ru": ["гробница", "мавзолей"]}, "pic": "tomb"},
+    {"id": "jinianbei", "w": "纪念碑", "r": "jìniànbēi", "k": "", "g": "", "t": {"en": ["monument"], "ru": ["памятник", "монумент"]}, "pic": "statue"},
+    {"id": "diaoxiang", "w": "雕像", "r": "diāoxiàng", "k": "", "g": "", "t": {"en": ["statue"], "ru": ["статуя"]}, "pic": "statue"},
+    {"id": "qingtongqi", "w": "青铜器", "r": "qīngtóngqì", "k": "", "g": "", "t": {"en": ["bronze ware"], "ru": ["бронзовые изделия"]}, "pic": "bronze"},
+    {"id": "ciqi", "w": "瓷器", "r": "cíqì", "k": "", "g": "", "t": {"en": ["porcelain"], "ru": ["фарфор"]}, "pic": "porcelain"},
+    {"id": "sichou", "w": "丝绸", "r": "sīchóu", "k": "", "g": "", "t": {"en": ["silk"], "ru": ["шёлк"]}, "pic": "silk"},
+    {"id": "guji_books", "w": "古籍", "r": "gǔjí", "k": "", "g": "", "t": {"en": ["ancient books"], "ru": ["древние книги"]}, "pic": ""},
+    {"id": "jizai", "w": "记载", "r": "jìzǎi", "k": "", "g": "", "t": {"en": ["to record", "record"], "ru": ["записывать", "письменное свидетельство"]}, "pic": ""},
+    {"id": "xiangchuan", "w": "相传", "r": "xiāngchuán", "k": "", "g": "", "t": {"en": ["according to legend"], "ru": ["по преданию", "гласит легенда"]}, "pic": ""},
+    {"id": "houdai", "w": "后代", "r": "hòudài", "k": "", "g": "", "t": {"en": ["descendants", "later generations"], "ru": ["потомки"]}, "pic": ""},
+    {"id": "gu_ren", "w": "古人", "r": "gǔrén", "k": "", "g": "", "t": {"en": ["the ancients"], "ru": ["древние люди", "предки"]}, "pic": ""},
+    {"id": "qianren", "w": "前人", "r": "qiánrén", "k": "", "g": "", "t": {"en": ["predecessors"], "ru": ["предшественники"]}, "pic": ""},
+    {"id": "kaichuang", "w": "开创", "r": "kāichuàng", "k": "", "g": "", "t": {"en": ["to pioneer", "to found"], "ru": ["положить начало", "основать"]}, "pic": ""},
+    {"id": "diandian", "w": "奠定", "r": "diàndìng", "k": "", "g": "", "t": {"en": ["to lay (a foundation)"], "ru": ["заложить (основу)"]}, "pic": ""},
+    {"id": "jueqi", "w": "崛起", "r": "juéqǐ", "k": "", "g": "", "t": {"en": ["to rise", "rise"], "ru": ["подъём", "возвышаться"]}, "pic": ""},
+    {"id": "lichengbei", "w": "里程碑", "r": "lǐchéngbēi", "k": "", "g": "", "t": {"en": ["milestone"], "ru": ["веха"]}, "pic": ""},
+    {"id": "zhuanzhedian", "w": "转折点", "r": "zhuǎnzhédiǎn", "k": "", "g": "", "t": {"en": ["turning point"], "ru": ["поворотный момент"]}, "pic": ""},
+    {"id": "fengjian", "w": "封建", "r": "fēngjiàn", "k": "", "g": "", "t": {"en": ["feudal", "feudalism"], "ru": ["феодальный", "феодализм"]}, "pic": ""},
+    {"id": "zhidu", "w": "制度", "r": "zhìdù", "k": "", "g": "", "t": {"en": ["system", "institution"], "ru": ["строй", "система"]}, "pic": ""},
+    {"id": "keju", "w": "科举", "r": "kējǔ", "k": "", "g": "", "t": {"en": ["imperial examinations"], "ru": ["государственные экзамены (в старом Китае)"]}, "pic": ""},
+    {"id": "waijiao", "w": "外交", "r": "wàijiāo", "k": "", "g": "", "t": {"en": ["diplomacy"], "ru": ["дипломатия"]}, "pic": ""},
+    {"id": "tiaoyue", "w": "条约", "r": "tiáoyuē", "k": "", "g": "", "t": {"en": ["treaty"], "ru": ["договор"]}, "pic": ""},
+    {"id": "qianding", "w": "签订", "r": "qiāndìng", "k": "", "g": "", "t": {"en": ["to sign (a treaty)"], "ru": ["заключать", "подписывать"]}, "pic": "sign_document"},
+    {"id": "yiliu", "w": "遗留", "r": "yíliú", "k": "", "g": "", "t": {"en": ["to leave behind", "remaining"], "ru": ["оставшийся от прошлого"]}, "pic": ""},
+    {"id": "huaijiu", "w": "怀旧", "r": "huáijiù", "k": "", "g": "", "t": {"en": ["nostalgic", "nostalgia"], "ru": ["ностальгия", "ностальгический"]}, "pic": ""},
+    {"id": "bowuguan_guancang", "w": "馆藏", "r": "guǎncáng", "k": "", "g": "", "t": {"en": ["museum collection"], "ru": ["фонды музея"]}, "pic": ""},
+    {"id": "zhanguan_jieshao", "w": "说明牌", "r": "shuōmíngpái", "k": "", "g": "", "t": {"en": ["information plaque"], "ru": ["табличка с описанием"]}, "pic": ""},
+    {"id": "qiansuoweiyou", "w": "前所未有", "r": "qián suǒ wèi yǒu", "k": "", "g": "", "t": {"en": ["unprecedented"], "ru": ["беспрецедентный", "небывалый"]}, "pic": ""},
+    {"id": "yuanyuanliuchang", "w": "源远流长", "r": "yuán yuǎn liú cháng", "k": "", "g": "", "t": {"en": ["having a long history"], "ru": ["уходящий корнями в глубь веков"]}, "pic": ""},
+    {"id": "jushiwenming", "w": "举世闻名", "r": "jǔ shì wén míng", "k": "", "g": "", "t": {"en": ["world-famous"], "ru": ["всемирно известный"]}, "pic": ""},
+    {"id": "wushirenfei", "w": "物是人非", "r": "wù shì rén fēi", "k": "", "g": "", "t": {"en": ["things remain but people are gone"], "ru": ["всё по-прежнему, а людей уже нет"]}, "pic": ""},
+    {"id": "canghaisangtian", "w": "沧海桑田", "r": "cāng hǎi sāng tián", "k": "", "g": "", "t": {"en": ["great changes over time"], "ru": ["всё течёт, всё меняется"]}, "pic": ""},
+    {"id": "wenguzhixin", "w": "温故知新", "r": "wēn gù zhī xīn", "k": "", "g": "", "t": {"en": ["learn the new by revisiting the old"], "ru": ["повторяя старое, узнавать новое"]}, "pic": ""},
+    {"id": "yishiweijian", "w": "以史为鉴", "r": "yǐ shǐ wéi jiàn", "k": "", "g": "", "t": {"en": ["take history as a mirror"], "ru": ["учиться на уроках истории"]}, "pic": ""},
+    {"id": "youshiyilai", "w": "有史以来", "r": "yǒu shǐ yǐlái", "k": "", "g": "", "t": {"en": ["in all recorded history"], "ru": ["за всю историю"]}, "pic": ""},
+    {"id": "shidai_generations", "w": "世代", "r": "shìdài", "k": "", "g": "", "t": {"en": ["for generations"], "ru": ["из поколения в поколение", "поколения"]}, "pic": ""},
+    {"id": "gujin", "w": "古今", "r": "gǔjīn", "k": "", "g": "", "t": {"en": ["past and present"], "ru": ["прошлое и настоящее"]}, "pic": ""},
+    {"id": "chuantong_wenhua", "w": "传统文化", "r": "chuántǒng wénhuà", "k": "", "g": "", "t": {"en": ["traditional culture"], "ru": ["традиционная культура"]}, "pic": ""},
+    {"id": "zhimin", "w": "殖民", "r": "zhímín", "k": "", "g": "", "t": {"en": ["colonial", "to colonize"], "ru": ["колониальный", "колонизировать"]}, "pic": ""},
+    {"id": "gongyi_craft", "w": "工艺", "r": "gōngyì", "k": "", "g": "", "t": {"en": ["craftsmanship", "technique"], "ru": ["мастерство", "технология"]}, "pic": ""},
+    {"id": "yu_jade", "w": "玉", "r": "yù", "k": "", "g": "", "t": {"en": ["jade"], "ru": ["нефрит"]}, "pic": ""},
+    {"id": "gudong", "w": "古董", "r": "gǔdǒng", "k": "", "g": "", "t": {"en": ["antique"], "ru": ["антиквариат", "старинная вещь"]}, "pic": "antique"},
+    {"id": "chaoting", "w": "朝廷", "r": "cháotíng", "k": "", "g": "", "t": {"en": ["imperial court"], "ru": ["императорский двор"]}, "pic": ""},
+    {"id": "dachen", "w": "大臣", "r": "dàchén", "k": "", "g": "", "t": {"en": ["minister (of a monarch)"], "ru": ["сановник", "министр"]}, "pic": ""},
+    {"id": "zhanluan", "w": "战乱", "r": "zhànluàn", "k": "", "g": "", "t": {"en": ["chaos of war"], "ru": ["военная смута"]}, "pic": ""},
+    {"id": "dongdang", "w": "动荡", "r": "dòngdàng", "k": "", "g": "", "t": {"en": ["turbulent", "unrest"], "ru": ["неспокойный", "смута"]}, "pic": ""},
+    {"id": "tongzhizhe", "w": "统治者", "r": "tǒngzhìzhě", "k": "", "g": "", "t": {"en": ["ruler"], "ru": ["правитель"]}, "pic": "ruler"},
+    {"id": "hanghai", "w": "航海", "r": "hánghǎi", "k": "", "g": "", "t": {"en": ["navigation", "seafaring"], "ru": ["мореплавание"]}, "pic": ""},
+    {"id": "tanxian", "w": "探险", "r": "tànxiǎn", "k": "", "g": "", "t": {"en": ["to explore", "expedition"], "ru": ["исследовать", "экспедиция"]}, "pic": ""},
+    {"id": "qianyi", "w": "迁移", "r": "qiānyí", "k": "", "g": "", "t": {"en": ["to migrate", "migration"], "ru": ["переселяться", "переселение"]}, "pic": ""},
+    {"id": "buluo", "w": "部落", "r": "bùluò", "k": "", "g": "", "t": {"en": ["tribe"], "ru": ["племя"]}, "pic": ""},
+    {"id": "gucheng", "w": "古城", "r": "gǔchéng", "k": "", "g": "", "t": {"en": ["ancient city"], "ru": ["древний город"]}, "pic": ""},
+    {"id": "guzhen", "w": "古镇", "r": "gǔzhèn", "k": "", "g": "", "t": {"en": ["old town (historic village)"], "ru": ["старинный городок"]}, "pic": ""},
+    {"id": "guju", "w": "故居", "r": "gùjū", "k": "", "g": "", "t": {"en": ["former residence"], "ru": ["дом-музей", "бывшее жилище"]}, "pic": ""},
+    {"id": "gugong", "w": "故宫", "r": "Gùgōng", "k": "", "g": "", "t": {"en": ["the Forbidden City"], "ru": ["Запретный город"]}, "pic": ""},
+    {"id": "bingmayong", "w": "兵马俑", "r": "bīngmǎyǒng", "k": "", "g": "", "t": {"en": ["terracotta warriors"], "ru": ["терракотовая армия"]}, "pic": "terracotta_warriors"},
+    {"id": "beiwen", "w": "碑文", "r": "bēiwén", "k": "", "g": "", "t": {"en": ["inscription (on a stele)"], "ru": ["надпись на стеле"]}, "pic": ""},
+    {"id": "shishu", "w": "史书", "r": "shǐshū", "k": "", "g": "", "t": {"en": ["history book", "chronicle"], "ru": ["летопись", "исторический труд"]}, "pic": ""},
+    {"id": "lishixuejia", "w": "历史学家", "r": "lìshǐxuéjiā", "k": "", "g": "", "t": {"en": ["historian"], "ru": ["историк"]}, "pic": ""},
+    {"id": "shishi_epic", "w": "史诗", "r": "shǐshī", "k": "", "g": "", "t": {"en": ["epic"], "ru": ["эпос", "эпопея"]}, "pic": ""},
+    {"id": "zhongshiji", "w": "中世纪", "r": "zhōngshìjì", "k": "", "g": "", "t": {"en": ["Middle Ages"], "ru": ["Средние века"]}, "pic": ""},
+    {"id": "wenyifuxing", "w": "文艺复兴", "r": "Wényì Fùxīng", "k": "", "g": "", "t": {"en": ["the Renaissance"], "ru": ["Возрождение", "Ренессанс"]}, "pic": ""},
+    {"id": "jindai", "w": "近代", "r": "jìndài", "k": "", "g": "", "t": {"en": ["modern times (19th–early 20th c.)"], "ru": ["новое время"]}, "pic": ""},
+    {"id": "lijing", "w": "历经", "r": "lìjīng", "k": "", "g": "", "t": {"en": ["to go through", "to experience"], "ru": ["пережить", "пройти через"]}, "pic": ""},
+    {"id": "wanhao", "w": "完好", "r": "wánhǎo", "k": "", "g": "", "t": {"en": ["intact", "in good condition"], "ru": ["в целости", "хорошо сохранившийся"]}, "pic": ""},
+    {"id": "wanzheng", "w": "完整", "r": "wánzhěng", "k": "", "g": "", "t": {"en": ["complete", "whole"], "ru": ["полный", "целый"]}, "pic": ""},
+    {"id": "zhencang", "w": "珍藏", "r": "zhēncáng", "k": "", "g": "", "t": {"en": ["to treasure", "treasured collection"], "ru": ["бережно хранить", "сокровище коллекции"]}, "pic": ""},
+    {"id": "wujiazhibao", "w": "无价之宝", "r": "wú jià zhī bǎo", "k": "", "g": "", "t": {"en": ["priceless treasure"], "ru": ["бесценное сокровище"]}, "pic": ""},
+    {"id": "shengshi", "w": "盛世", "r": "shèngshì", "k": "", "g": "", "t": {"en": ["golden age"], "ru": ["золотой век", "эпоха расцвета"]}, "pic": ""},
+    {"id": "ouzhou", "w": "欧洲", "r": "Ōuzhōu", "k": "", "g": "", "t": {"en": ["Europe"], "ru": ["Европа"]}, "pic": "", "f": ["洲"]},
+    {"id": "wuzi_2", "w": "屋子", "r": "wūzi", "k": "", "g": "", "t": {"en": ["room"], "ru": ["комната"]}, "pic": ""},
+    {"id": "diren", "w": "敌人", "r": "dírén", "k": "", "g": "", "t": {"en": ["enemy"], "ru": ["враг"]}, "pic": ""},
+    {"id": "wa", "w": "挖", "r": "wā", "k": "", "g": "", "t": {"en": ["dig"], "ru": ["копать"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "zicong_yilai",
+      "title": {
+        "en": "Ever since: 自从…以来",
+        "ru": "С тех пор как: 自从…以来"
+      },
+      "note": {
+        "en": "自从 + an event or moment marks the starting point: 自从…以来 – \"ever since… (and up to now)\", 自从…以后 – \"after… (from then on)\". The main clause often has 就, 一直 or 已经: 自从搬到这里以来，我对历史越来越感兴趣 – \"ever since I moved here I've been more and more interested in history\". 以来 also works on its own after a period: 一百多年以来 – \"for over a hundred years\". Don't mix up 自从 (since) with 从来 (ever, never).",
+        "ru": "自从 + событие или момент задаёт точку отсчёта: 自从…以来 – «с тех пор как… (и до сих пор)», 自从…以后 – «после того как… (и дальше)». В главной части часто стоят 就, 一直 или 已经: 自从搬到这里以来，我对历史越来越感兴趣 – «с тех пор как я сюда переехал, мне всё интереснее история». 以来 бывает и само по себе после отрезка времени: 一百多年以来 – «вот уже больше ста лет». Не путай 自从 («с тех пор как») и 从来 («никогда, всегда»)."
+      },
+      "table": [
+        [
+          "自从 + event + 以来，…",
+          "с тех пор как… (до сих пор)"
+        ],
+        [
+          "自从 + event + 以后，…",
+          "после того как… (и дальше)"
+        ],
+        [
+          "period + 以来",
+          "за последние…, вот уже…"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "自从搬到这个城市以来，我已经去过三次这个博物馆。",
+          "t": {
+            "en": "Since I moved to this city, I've been to this museum three times.",
+            "ru": "С тех пор как я переехал в этот город, я был в этом музее уже три раза."
+          }
+        },
+        {
+          "s": "自从爷爷去世以后，奶奶一直一个人住。",
+          "t": {
+            "en": "Since grandpa died, grandma has lived on her own.",
+            "ru": "После смерти дедушки бабушка так и живёт одна."
+          }
+        },
+        {
+          "s": "一百多年以来，这座房子一直保存得很好。",
+          "t": {
+            "en": "For over a hundred years the house has been kept in good condition.",
+            "ru": "Больше ста лет этот дом хорошо сохраняется."
+          }
+        },
+        {
+          "s": "自从这座桥建好以来，两个村子的交通方便多了。",
+          "t": {
+            "en": "Since the bridge was built, getting between the two villages has been much easier.",
+            "ru": "С тех пор как построили мост, ездить между деревнями стало куда удобнее."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "___搬到这个城市以来，我已经去过三次这个博物馆。",
+          "a": "自从",
+          "opts": [
+            "自从",
+            "随着",
+            "通过"
+          ],
+          "t": {
+            "en": "Since I moved to this city, I've been to this museum three times.",
+            "ru": "С тех пор как я переехал сюда, я был в этом музее трижды."
+          },
+          "why": {
+            "en": "ever since → 自从…以来",
+            "ru": "«с тех пор как» → 自从…以来"
+          }
+        },
+        {
+          "s": "自从搬到这个城市___，我已经去过三次这个博物馆。",
+          "a": "以来",
+          "opts": [
+            "以来",
+            "以外",
+            "以前"
+          ],
+          "t": {
+            "en": "Since I moved here, I've been to the museum three times.",
+            "ru": "С тех пор как я переехал сюда, был в музее трижды."
+          },
+          "why": {
+            "en": "自从 pairs with 以来 or 以后",
+            "ru": "自从 – в паре с 以来 или 以后"
+          }
+        },
+        {
+          "s": "自从爷爷去世以后，奶奶___一个人住。",
+          "a": "一直",
+          "opts": [
+            "一直",
+            "马上",
+            "刚"
+          ],
+          "t": {
+            "en": "Since grandpa died, grandma has lived alone.",
+            "ru": "После смерти дедушки бабушка живёт одна."
+          },
+          "why": {
+            "en": "all along since then → 一直",
+            "ru": "всё это время → 一直"
+          }
+        },
+        {
+          "s": "一百多年___，这座房子一直保存得很好。",
+          "a": "以来",
+          "opts": [
+            "以来",
+            "以前",
+            "以下"
+          ],
+          "t": {
+            "en": "For over a hundred years the house has been well preserved.",
+            "ru": "Больше ста лет дом хорошо сохраняется."
+          },
+          "why": {
+            "en": "period + 以来 – up to now",
+            "ru": "срок + 以来 – до сих пор"
+          }
+        },
+        {
+          "s": "___那次旅行以后，我就爱上了历史。",
+          "a": "自从",
+          "opts": [
+            "自从",
+            "从来",
+            "自己"
+          ],
+          "t": {
+            "en": "Ever since that trip I've loved history.",
+            "ru": "После той поездки я полюбил историю."
+          },
+          "why": {
+            "en": "since (an event) → 自从, not 从来",
+            "ru": "«с тех пор как» → 自从, а не 从来"
+          }
+        },
+        {
+          "s": "自从战争结束以来，这里一直很___。",
+          "a": "和平",
+          "opts": [
+            "和平",
+            "战争",
+            "遗憾"
+          ],
+          "t": {
+            "en": "Since the war ended, it has been peaceful here.",
+            "ru": "С окончания войны здесь всё время мирно."
+          },
+          "why": {
+            "en": "after the war → peace: 和平",
+            "ru": "после войны – мир: 和平"
+          }
+        }
+      ]
+    },
+    {
+      "id": "yu_at",
+      "title": {
+        "en": "Formal \"in, at\": 于",
+        "ru": "Книжное «в, на»: 于"
+      },
+      "note": {
+        "en": "In written style 于 comes right after a verb to give the time or place: 建于十五世纪 – \"built in the fifteenth century\", 生于一个小村子 – \"born in a small village\", 发生于一百年前 – \"took place a hundred years ago\". Spoken Chinese would put 在 before the verb or use 是…的 instead (是十五世纪建的). 位于 – \"is located in\" – is a fixed word: 博物馆位于老城的中心. You'll see 于 on museum labels, signs and in guidebooks.",
+        "ru": "В книжном стиле 于 ставится сразу после глагола и вводит время или место: 建于十五世纪 – «построен в XV веке», 生于一个小村子 – «родился в маленькой деревне», 发生于一百年前 – «произошло сто лет назад». В разговоре сказали бы с 在 перед глаголом или с 是…的 (是十五世纪建的). 位于 – «находится в» – готовое слово: 博物馆位于老城的中心. 于 постоянно встречается на табличках в музеях, указателях и в путеводителях."
+      },
+      "table": [
+        [
+          "V + 于 + time/place",
+          "(глагол) в такое-то время / в таком-то месте"
+        ],
+        [
+          "建于 / 生于 / 发生于",
+          "построен / родился / произошло"
+        ],
+        [
+          "位于 + place",
+          "находится в…"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "这座桥建于十五世纪。",
+          "t": {
+            "en": "This bridge was built in the fifteenth century.",
+            "ru": "Этот мост построен в XV веке."
+          }
+        },
+        {
+          "s": "这位诗人生于一个小村子。",
+          "t": {
+            "en": "This poet was born in a small village.",
+            "ru": "Этот поэт родился в маленькой деревне."
+          }
+        },
+        {
+          "s": "博物馆位于老城的中心。",
+          "t": {
+            "en": "The museum is in the centre of the old town.",
+            "ru": "Музей находится в центре старого города."
+          }
+        },
+        {
+          "s": "这场战争发生于一百多年前。",
+          "t": {
+            "en": "This war took place over a hundred years ago.",
+            "ru": "Эта война была больше ста лет назад."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "这座桥建___十五世纪。",
+          "a": "于",
+          "opts": [
+            "于",
+            "从",
+            "到"
+          ],
+          "t": {
+            "en": "This bridge was built in the fifteenth century.",
+            "ru": "Этот мост построен в XV веке."
+          },
+          "why": {
+            "en": "built in… → 建于",
+            "ru": "построен в… → 建于"
+          }
+        },
+        {
+          "s": "博物馆___老城的中心。",
+          "a": "位于",
+          "opts": [
+            "位于",
+            "自从",
+            "以来"
+          ],
+          "t": {
+            "en": "The museum is in the centre of the old town.",
+            "ru": "Музей находится в центре старого города."
+          },
+          "why": {
+            "en": "is located in → 位于",
+            "ru": "находится в → 位于"
+          }
+        },
+        {
+          "s": "这位诗人生___一个小村子。",
+          "a": "于",
+          "opts": [
+            "于",
+            "给",
+            "被"
+          ],
+          "t": {
+            "en": "This poet was born in a small village.",
+            "ru": "Этот поэт родился в маленькой деревне."
+          },
+          "why": {
+            "en": "born in → 生于",
+            "ru": "родился в → 生于"
+          }
+        },
+        {
+          "s": "这场战争发生于一百多年___。",
+          "a": "前",
+          "opts": [
+            "前",
+            "以来",
+            "自从"
+          ],
+          "t": {
+            "en": "This war happened over a hundred years ago.",
+            "ru": "Эта война была больше ста лет назад."
+          },
+          "why": {
+            "en": "… ago → …前",
+            "ru": "…назад → …前"
+          }
+        },
+        {
+          "s": "这座房子建于一八九零年，已经有一百多年的___了。",
+          "a": "历史",
+          "opts": [
+            "历史",
+            "世纪",
+            "祖先"
+          ],
+          "t": {
+            "en": "This house was built in 1890 – it's over a hundred years old.",
+            "ru": "Этот дом построен в 1890 году, ему уже больше ста лет."
+          },
+          "why": {
+            "en": "has a history of… → 有…的历史",
+            "ru": "«существует уже…» → 有…的历史"
+          }
+        },
+        {
+          "s": "这些照片拍___上个世纪三十年代。",
+          "a": "于",
+          "opts": [
+            "于",
+            "过",
+            "着"
+          ],
+          "t": {
+            "en": "These photos were taken in the 1930s.",
+            "ru": "Эти фотографии сделаны в 1930-е годы."
+          },
+          "why": {
+            "en": "taken in → 拍于",
+            "ru": "сделаны в → 拍于"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {"s": "这座城市历史悠久，有很多古老的房子。", "tok": ["这", "座", "城市", "历史悠久，", "有", "很", "多", "古老", "的", "房子。"], "r": "Zhè zuò chéngshì lìshǐ yōujiǔ, yǒu hěn duō gǔlǎo de fángzi.", "alt": [], "t": {"en": ["This city has a long history and lots of old houses."], "ru": ["У этого города многовековая история и много старинных домов."]}},
+    {"s": "这个博物馆位于老城的中心，是一百年前建的。", "tok": ["这个", "博物馆", "位于", "老", "城", "的", "中心，", "是", "一百", "年", "前", "建", "的。"], "r": "Zhège bówùguǎn wèiyú lǎo chéng de zhōngxīn, shì yìbǎi nián qián jiàn de.", "alt": [], "t": {"en": ["The museum is in the centre of the old town; it was built a hundred years ago."], "ru": ["Музей находится в центре старого города, его построили сто лет назад."]}},
+    {"s": "这些珍贵的照片记录了这个城市一百年的变化。", "tok": ["这些", "珍贵", "的", "照片", "记录", "了", "这个", "城市", "一百", "年", "的", "变化。"], "r": "Zhèxiē zhēnguì de zhàopiàn jìlù le zhège chéngshì yìbǎi nián de biànhuà.", "alt": [], "t": {"en": ["These precious photos record a hundred years of change in this city."], "ru": ["Эти ценные фотографии запечатлели, как менялся город за сто лет."]}},
+    {"s": "自从搬到这里以来，我对这里的历史越来越感兴趣。", "tok": ["自从", "搬", "到", "这里", "以来，", "我", "对", "这里", "的", "历史", "越来越", "感兴趣。"], "r": "Zìcóng bān dào zhèlǐ yǐlái, wǒ duì zhèlǐ de lìshǐ yuèláiyuè gǎn xìngqù.", "alt": [], "t": {"en": ["Ever since I moved here, I've been more and more interested in the local history."], "ru": ["С тех пор как я сюда переехал, мне всё интереснее здешняя история."]}},
+    {"s": "我们不能忘记战争，所以更要保护和平。", "tok": ["我们", "不", "能", "忘记", "战争，", "所以", "更", "要", "保护", "和平。"], "r": "Wǒmen bù néng wàngjì zhànzhēng, suǒyǐ gèng yào bǎohù hépíng.", "alt": [], "t": {"en": ["We mustn't forget war – that's all the more reason to protect peace."], "ru": ["Нельзя забывать о войне – тем более надо беречь мир."]}},
+    {"s": "这位皇帝在历史上很有名，大家都听过他的故事。", "tok": ["这", "位", "皇帝", "在", "历史", "上", "很", "有名，", "大家", "都", "听", "过", "他", "的", "故事。"], "r": "Zhè wèi huángdì zài lìshǐ shang hěn yǒumíng, dàjiā dōu tīng guo tā de gùshi.", "alt": [], "t": {"en": ["This emperor is famous in history – everyone has heard stories about him."], "ru": ["Этот император известен в истории, о нём все слышали."]}},
+    {"s": "这些东西是古代人用过的，已经保存了两千多年。", "tok": ["这些", "东西", "是", "古代", "人", "用", "过", "的，", "已经", "保存", "了", "两千", "多", "年。"], "r": "Zhèxiē dōngxi shì gǔdài rén yòng guo de, yǐjīng bǎocún le liǎngqiān duō nián.", "alt": [], "t": {"en": ["These things were used by people in ancient times and have been kept for over two thousand years."], "ru": ["Этими вещами пользовались в древности, они хранятся уже больше двух тысяч лет."]}},
+    {"s": "虽然过去了五十年，爷爷对那一天还记忆犹新。", "tok": ["虽然", "过去", "了", "五十", "年，", "爷爷", "对", "那", "一", "天", "还", "记忆犹新。"], "r": "Suīrán guòqù le wǔshí nián, yéye duì nà yì tiān hái jìyì yóu xīn.", "alt": [], "t": {"en": ["Fifty years have passed, but grandpa still remembers that day as if it were yesterday."], "ru": ["Прошло пятьдесят лет, а дедушка помнит тот день как вчера."]}},
+    {"s": "每年这个时候，人们都会来这里纪念战争中去世的人。", "tok": ["每年", "这个", "时候，", "人们", "都", "会", "来", "这里", "纪念", "战争", "中", "去世", "的", "人。"], "r": "Měinián zhège shíhou, rénmen dōu huì lái zhèlǐ jìniàn zhànzhēng zhōng qùshì de rén.", "alt": [], "t": {"en": ["Every year at this time people come here to remember those who died in the war."], "ru": ["Каждый год в это время люди приходят сюда почтить память погибших на войне."]}},
+    {"s": "这个节日是为了纪念一位古代的诗人。", "tok": ["这个", "节日", "是", "为了", "纪念", "一", "位", "古代", "的", "诗人。"], "r": "Zhège jiérì shì wèile jìniàn yí wèi gǔdài de shīrén.", "alt": [], "t": {"en": ["This festival is held in memory of an ancient poet."], "ru": ["Этот праздник отмечают в память об одном древнем поэте."]}},
+    {"s": "饮水思源，我们应该记得父母和祖先为我们做过的事。", "tok": ["饮水思源，", "我们", "应该", "记得", "父母", "和", "祖先", "为", "我们", "做", "过", "的", "事。"], "r": "Yǐn shuǐ sī yuán, wǒmen yīnggāi jìde fùmǔ hé zǔxiān wèi wǒmen zuò guo de shì.", "alt": [], "t": {"en": ["Remember your roots – we should remember what our parents and ancestors did for us."], "ru": ["Помни, кому обязан: надо помнить, что сделали для нас родители и предки."]}},
+    {"s": "这个村子里发生过什么事？为什么大家都搬家了？", "tok": ["这个", "村子", "里", "发生", "过", "什么", "事？", "为什么", "大家", "都", "搬家", "了？"], "r": "Zhège cūnzi li fāshēng guo shénme shì? Wèi shénme dàjiā dōu bānjiā le?", "alt": [], "t": {"en": ["What happened in this village? Why did everyone move away?"], "ru": ["Что случилось в этой деревне? Почему все уехали?"]}},
+    {"s": "那次没有去看那个展览，我到现在还觉得很遗憾。", "tok": ["那", "次", "没有", "去", "看", "那", "个", "展览，", "我", "到", "现在", "还", "觉得", "很", "遗憾。"], "r": "Nà cì méiyǒu qù kàn nà ge zhǎnlǎn, wǒ dào xiànzài hái juéde hěn yíhàn.", "alt": [], "t": {"en": ["I didn't go to that exhibition, and I still regret it to this day."], "ru": ["Я тогда не сходил на ту выставку и до сих пор жалею."]}},
+    {"s": "这个朝代只有几十年，可是留下了很多珍贵的东西。", "tok": ["这个", "朝代", "只", "有", "几", "十", "年，", "可是", "留下", "了", "很", "多", "珍贵", "的", "东西。"], "r": "Zhège cháodài zhǐ yǒu jǐ shí nián, kěshì liúxià le hěn duō zhēnguì de dōngxi.", "alt": [], "t": {"en": ["This dynasty lasted only a few decades, but it left behind many precious things."], "ru": ["Эта династия правила всего несколько десятилетий, но оставила много ценного."]}},
+    {"s": "自从那次旅行以后，我就爱上了历史。", "tok": ["自从", "那", "次", "旅行", "以后，", "我", "就", "爱", "上", "了", "历史。"], "r": "Zìcóng nà cì lǚxíng yǐhòu, wǒ jiù ài shàng le lìshǐ.", "alt": [], "t": {"en": ["Ever since that trip, I've loved history."], "ru": ["После той поездки я полюбил историю."]}},
+    {"s": "他每天写日记，记录自己的生活和心情。", "tok": ["他", "每天", "写", "日记，", "记录", "自己", "的", "生活", "和", "心情。"], "r": "Tā měitiān xiě rìjì, jìlù zìjǐ de shēnghuó hé xīnqíng.", "alt": [], "t": {"en": ["He keeps a diary every day, recording his life and his moods."], "ru": ["Он каждый день ведёт дневник, записывает, как прошёл день и что на душе."]}},
+    {"s": "上个世纪这个国家发生过一场很大的战争。", "tok": ["上", "个", "世纪", "这个", "国家", "发生", "过", "一", "场", "很", "大", "的", "战争。"], "r": "Shàng ge shìjì zhège guójiā fāshēng guo yì chǎng hěn dà de zhànzhēng.", "alt": [], "t": {"en": ["Last century a great war took place in this country."], "ru": ["В прошлом веке в этой стране была большая война."]}},
+    {"s": "这些文物是去年在城外出土的。", "tok": ["这些", "文物", "是", "去年", "在", "城外", "出土", "的。"], "r": "Zhèxiē wénwù shì qùnián zài chéng wài chūtǔ de.", "alt": [], "t": {"en": ["These artefacts were unearthed outside the city last year."], "ru": ["Эти древности нашли при раскопках за городом в прошлом году."]}},
+    {"s": "考古学家在这里发掘了一座两千年前的陵墓。", "tok": ["考古学家", "在", "这里", "发掘", "了", "一", "座", "两千", "年", "前", "的", "陵墓。"], "r": "Kǎogǔxuéjiā zài zhèlǐ fājué le yí zuò liǎngqiān nián qián de língmù.", "alt": [], "t": {"en": ["Archaeologists excavated a two-thousand-year-old tomb here."], "ru": ["Археологи раскопали здесь гробницу, которой две тысячи лет."]}},
+    {"s": "兵马俑举世闻名，每年吸引几百万游客。", "tok": ["兵马俑", "举世闻名，", "每年", "吸引", "几百万", "游客。"], "r": "Bīngmǎyǒng jǔ shì wén míng, měi nián xīyǐn jǐ bǎi wàn yóukè.", "alt": [], "t": {"en": ["The terracotta warriors are world-famous and draw millions of visitors a year."], "ru": ["Терракотовая армия известна на весь мир и каждый год привлекает миллионы туристов."]}},
+    {"s": "故宫是明清两个王朝的皇宫。", "tok": ["故宫", "是", "明", "清", "两", "个", "王朝", "的", "皇宫。"], "r": "Gùgōng shì Míng Qīng liǎng ge wángcháo de huánggōng.", "alt": [], "t": {"en": ["The Forbidden City was the imperial palace of the Ming and Qing dynasties."], "ru": ["Запретный город был императорским дворцом двух династий – Мин и Цин."]}},
+    {"s": "自从这座宫殿修复以来，游客越来越多。", "tok": ["自从", "这", "座", "宫殿", "修复", "以来，", "游客", "越来越", "多。"], "r": "Zìcóng zhè zuò gōngdiàn xiūfù yǐlái, yóukè yuèláiyuè duō.", "alt": [], "t": {"en": ["Ever since the palace was restored, there have been more and more visitors."], "ru": ["С тех пор как дворец отреставрировали, туристов становится всё больше."]}},
+    {"s": "丝绸之路把中国的丝绸和瓷器带到了欧洲。", "tok": ["丝绸之路", "把", "中国", "的", "丝绸", "和", "瓷器", "带", "到", "了", "欧洲。"], "r": "Sīchóu zhī Lù bǎ Zhōngguó de sīchóu hé cíqì dài dào le Ōuzhōu.", "alt": [], "t": {"en": ["The Silk Road carried Chinese silk and porcelain to Europe."], "ru": ["По Шёлковому пути китайский шёлк и фарфор попадали в Европу."]}},
+    {"s": "指南针和火药都是古代中国的发明。", "tok": ["指南针", "和", "火药", "都", "是", "古代", "中国", "的", "发明。"], "r": "Zhǐnánzhēn hé huǒyào dōu shì gǔdài Zhōngguó de fāmíng.", "alt": [], "t": {"en": ["The compass and gunpowder are both inventions of ancient China."], "ru": ["Компас и порох – изобретения древнего Китая."]}},
+    {"s": "印刷的发明让知识流传得更快更广。", "tok": ["印刷", "的", "发明", "让", "知识", "流传", "得", "更", "快", "更", "广。"], "r": "Yìnshuā de fāmíng ràng zhīshi liúchuán de gèng kuài gèng guǎng.", "alt": [], "t": {"en": ["The invention of printing let knowledge spread faster and wider."], "ru": ["Изобретение книгопечатания позволило знаниям распространяться быстрее и шире."]}},
+    {"s": "这场战役是战争的转折点。", "tok": ["这", "场", "战役", "是", "战争", "的", "转折点。"], "r": "Zhè chǎng zhànyì shì zhànzhēng de zhuǎnzhédiǎn.", "alt": [], "t": {"en": ["This battle was the turning point of the war."], "ru": ["Это сражение стало переломным моментом войны."]}},
+    {"s": "敌人的军队占领了这座城，可是城墙没有被摧毁。", "tok": ["敌人", "的", "军队", "占领", "了", "这", "座", "城，", "可是", "城墙", "没有", "被", "摧毁。"], "r": "Dírén de jūnduì zhànlǐng le zhè zuò chéng, kěshì chéngqiáng méiyǒu bèi cuīhuǐ.", "alt": [], "t": {"en": ["The enemy army took the city, but its walls were not destroyed."], "ru": ["Вражеская армия заняла город, но городские стены не были разрушены."]}},
+    {"s": "很多士兵在战争中牺牲了，人们为他们建了纪念碑。", "tok": ["很", "多", "士兵", "在", "战争", "中", "牺牲", "了，", "人们", "为", "他们", "建", "了", "纪念碑。"], "r": "Hěn duō shìbīng zài zhànzhēng zhōng xīshēng le, rénmen wèi tāmen jiàn le jìniànbēi.", "alt": [], "t": {"en": ["Many soldiers died in the war, and people built a monument to them."], "ru": ["Много солдат погибло на войне, и в их честь поставили памятник."]}},
+    {"s": "农民起义最后导致了这个王朝的灭亡。", "tok": ["农民", "起义", "最后", "导致", "了", "这个", "王朝", "的", "灭亡。"], "r": "Nóngmín qǐyì zuìhòu dǎozhì le zhège wángcháo de mièwáng.", "alt": [], "t": {"en": ["A peasant uprising eventually brought about the fall of the dynasty."], "ru": ["Крестьянское восстание в конце концов привело к гибели династии."]}},
+    {"s": "这个帝国盛世时非常繁荣，后来慢慢衰落了。", "tok": ["这个", "帝国", "盛世", "时", "非常", "繁荣，", "后来", "慢慢", "衰落", "了。"], "r": "Zhège dìguó shèngshì shí fēicháng fánróng, hòulái mànmàn shuāiluò le.", "alt": [], "t": {"en": ["In its golden age the empire flourished, then it slowly declined."], "ru": ["В золотой век империя процветала, а потом постепенно пришла в упадок."]}},
+    {"s": "了解一个国家的兴衰，可以以史为鉴。", "tok": ["了解", "一", "个", "国家", "的", "兴衰，", "可以", "以史为鉴。"], "r": "Liǎojiě yí ge guójiā de xīngshuāi, kěyǐ yǐ shǐ wéi jiàn.", "alt": [], "t": {"en": ["Studying a country's rise and fall lets us learn from history."], "ru": ["Изучая взлёты и падения страны, можно учиться на уроках истории."]}},
+    {"s": "这座古城位于河边，有三千多年的历史。", "tok": ["这", "座", "古城", "位于", "河", "边，", "有", "三千", "多", "年", "的", "历史。"], "r": "Zhè zuò gǔchéng wèiyú hé biān, yǒu sānqiān duō nián de lìshǐ.", "alt": [], "t": {"en": ["This ancient city lies on a river and is over three thousand years old."], "ru": ["Этот древний город стоит на реке, ему больше трёх тысяч лет."]}},
+    {"s": "相传这口井是一位皇后让人挖的。", "tok": ["相传", "这", "口", "井", "是", "一", "位", "皇后", "让", "人", "挖", "的。"], "r": "Xiāngchuán zhè kǒu jǐng shì yí wèi huánghòu ràng rén wā de.", "alt": [], "t": {"en": ["Legend has it that an empress had this well dug."], "ru": ["По преданию, этот колодец велела выкопать одна императрица."]}},
+    {"s": "史书里记载，这里当年是一个很大的市场。", "tok": ["史书", "里", "记载，", "这里", "当年", "是", "一个", "很", "大", "的", "市场。"], "r": "Shǐshū lǐ jìzǎi, zhèlǐ dāngnián shì yí ge hěn dà de shìchǎng.", "alt": [], "t": {"en": ["The chronicles record that there was a large market here back then."], "ru": ["В летописях сказано, что когда-то здесь был большой рынок."]}},
+    {"s": "这些青铜器保存得很完好，真是无价之宝。", "tok": ["这", "些", "青铜器", "保存", "得", "很", "完好，", "真", "是", "无价之宝。"], "r": "Zhèxiē qīngtóngqì bǎocún de hěn wánhǎo, zhēn shì wú jià zhī bǎo.", "alt": [], "t": {"en": ["These bronzes are perfectly preserved – truly priceless treasures."], "ru": ["Эти бронзовые изделия прекрасно сохранились – настоящее бесценное сокровище."]}},
+    {"s": "两国在一八四二年签订了条约。", "tok": ["两", "国", "在", "一八四二", "年", "签订", "了", "条约。"], "r": "Liǎng guó zài yī bā sì èr nián qiāndìng le tiáoyuē.", "alt": [], "t": {"en": ["The two countries signed a treaty in 1842."], "ru": ["В 1842 году две страны заключили договор."]}},
+    {"s": "科举制度在中国存在了一千多年。", "tok": ["科举", "制度", "在", "中国", "存在", "了", "一千", "多", "年。"], "r": "Kējǔ zhìdù zài Zhōngguó cúnzài le yìqiān duō nián.", "alt": [], "t": {"en": ["The imperial examination system existed in China for over a thousand years."], "ru": ["Система государственных экзаменов просуществовала в Китае больше тысячи лет."]}},
+    {"s": "这位皇帝统一了文字，为后代奠定了基础。", "tok": ["这", "位", "皇帝", "统一", "了", "文字，", "为", "后代", "奠定", "了", "基础。"], "r": "Zhè wèi huángdì tǒngyī le wénzì, wèi hòudài diàndìng le jīchǔ.", "alt": [], "t": {"en": ["This emperor unified the script and laid the foundation for later generations."], "ru": ["Этот император унифицировал письменность и заложил основу для потомков."]}},
+    {"s": "文艺复兴是欧洲历史上的一个里程碑。", "tok": ["文艺复兴", "是", "欧洲", "历史", "上", "的", "一", "个", "里程碑。"], "r": "Wényì Fùxīng shì Ōuzhōu lìshǐ shang de yí ge lǐchéngbēi.", "alt": [], "t": {"en": ["The Renaissance is a milestone in European history."], "ru": ["Возрождение – важная веха в истории Европы."]}},
+    {"s": "我们去参观了作家的故居，屋子里的东西都很完整。", "tok": ["我们", "去", "参观", "了", "作家", "的", "故居，", "屋子", "里", "的", "东西", "都", "很", "完整。"], "r": "Wǒmen qù cānguān le zuòjiā de gùjū, wūzi lǐ de dōngxi dōu hěn wánzhěng.", "alt": [], "t": {"en": ["We visited the writer's former home", " everything inside is intact."], "ru": ["Мы побывали в доме-музее писателя – обстановка сохранилась полностью."]}},
+    {"s": "这个古镇历经几百年的变迁，还是保留着老样子。", "tok": ["这", "个", "古镇", "历经", "几百", "年", "的", "变迁，", "还是", "保留", "着", "老", "样子。"], "r": "Zhège gǔzhèn lìjīng jǐ bǎi nián de biànqiān, háishi bǎoliú zhe lǎo yàngzi.", "alt": [], "t": {"en": ["After centuries of change, this old town still looks as it used to."], "ru": ["Этот старинный городок пережил века перемен, но выглядит по-прежнему."]}},
+    {"s": "回到老家，物是人非，我心里很难过。", "tok": ["回到", "老家，", "物是人非，", "我", "心", "里", "很", "难过。"], "r": "Huídào lǎojiā, wù shì rén fēi, wǒ xīn lǐ hěn nánguò.", "alt": [], "t": {"en": ["Back in my home town, everything was the same but the people were gone, and I felt sad."], "ru": ["Вернулся в родные места: всё как прежде, а людей уже нет, и на душе тяжело."]}},
+    {"s": "很多古籍在战乱中被毁了。", "tok": ["很", "多", "古籍", "在", "战乱", "中", "被", "毁", "了。"], "r": "Hěn duō gǔjí zài zhànluàn zhōng bèi huǐ le.", "alt": [], "t": {"en": ["Many ancient books were destroyed in the chaos of war."], "ru": ["Много древних книг погибло в годы военной смуты."]}},
+    {"s": "这个地方是中华文明的发源地之一。", "tok": ["这个", "地方", "是", "中华", "文明", "的", "发源地", "之一。"], "r": "Zhège dìfang shì Zhōnghuá wénmíng de fāyuándì zhī yī.", "alt": [], "t": {"en": ["This place is one of the cradles of Chinese civilization."], "ru": ["Это место – одна из колыбелей китайской цивилизации."]}},
+    {"s": "这些化石见证了地球几百万年的历史。", "tok": ["这些", "化石", "见证", "了", "地球", "几百万", "年", "的", "历史。"], "r": "Zhèxiē huàshí jiànzhèng le dìqiú jǐ bǎi wàn nián de lìshǐ.", "alt": [], "t": {"en": ["These fossils bear witness to millions of years of the Earth's history."], "ru": ["Эти окаменелости – свидетели миллионов лет истории Земли."]}},
+    {"s": "老人喜欢回顾往事，有点儿怀旧。", "tok": ["老", "人", "喜欢", "回顾", "往事，", "有点儿", "怀旧。"], "r": "Lǎo rén xǐhuan huígù wǎngshì, yǒudiǎnr huáijiù.", "alt": [], "t": {"en": ["Old people like looking back on the past", " they're a bit nostalgic."], "ru": ["Старики любят вспоминать былое, немного ностальгируют."]}},
+    {"s": "这种工艺已经传承了好几代人。", "tok": ["这", "种", "工艺", "已经", "传承", "了", "好", "几", "代", "人。"], "r": "Zhè zhǒng gōngyì yǐjīng chuánchéng le hǎo jǐ dài rén.", "alt": [], "t": {"en": ["This craft has been handed down for several generations."], "ru": ["Это ремесло передаётся уже не одно поколение."]}},
+    {"s": "中国的茶文化源远流长，可以追溯到几千年前。", "tok": ["中国", "的", "茶", "文化", "源远流长，", "可以", "追溯", "到", "几千", "年", "前。"], "r": "Zhōngguó de chá wénhuà yuán yuǎn liú cháng, kěyǐ zhuīsù dào jǐ qiān nián qián.", "alt": [], "t": {"en": ["China's tea culture goes back a long way – it can be traced back thousands of years."], "ru": ["Чайная культура Китая уходит корнями в глубь веков – её история насчитывает тысячи лет."]}}
+  ],
+  "dialog": {
+    "title": {"en": "Old photos of the city", "ru": "Старые фотографии города"},
+    "lines": [
+      {"who": "local", "s": "你看，这张照片拍于一九二零年，那时候这里还是一个小村子。", "tok": ["你", "看，", "这", "张", "照片", "拍", "于", "一九二零", "年，", "那", "时候", "这里", "还是", "一", "个", "小", "村子。"], "r": "Nǐ kàn, zhè zhāng zhàopiàn pāi yú yījiǔ'èrlíng nián, nà shíhou zhèlǐ háishi yí ge xiǎo cūnzi.", "t": {"en": "Look, this photo was taken in 1920 – back then this was still a little village.", "ru": "Смотрите, этот снимок сделан в 1920 году, тогда здесь была маленькая деревня."}},
+      {"who": "pet", "s": "真的吗？现在这里已经是城市中心了！", "tok": ["真", "的", "吗？", "现在", "这里", "已经", "是", "城市", "中心", "了！"], "r": "Zhēn de ma? Xiànzài zhèlǐ yǐjīng shì chéngshì zhōngxīn le!", "t": {"en": "Really? Now it's the city centre!", "ru": "Правда? А теперь здесь центр города!"}},
+      {"who": "local", "s": "是啊。自从修了火车站以来，这里的变化就特别大。", "tok": ["是", "啊。", "自从", "修", "了", "火车站", "以来，", "这里", "的", "变化", "就", "特别", "大。"], "r": "Shì a. Zìcóng xiū le huǒchēzhàn yǐlái, zhèlǐ de biànhuà jiù tèbié dà.", "t": {"en": "Yes. Ever since the station was built, it's changed enormously.", "ru": "Да. С тех пор как построили вокзал, здесь всё сильно изменилось."}},
+      {"who": "pet", "s": "这座桥我认识！它还在吗？", "tok": ["这", "座", "桥", "我", "认识！", "它", "还", "在", "吗？"], "r": "Zhè zuò qiáo wǒ rènshi! Tā hái zài ma?", "t": {"en": "I know this bridge! Is it still there?", "ru": "Этот мост я знаю! Он ещё стоит?"}},
+      {"who": "local", "s": "还在。它建于十八世纪，是我们城市最古老的桥。", "tok": ["还", "在。", "它", "建", "于", "十八", "世纪，", "是", "我们", "城市", "最", "古老", "的", "桥。"], "r": "Hái zài. Tā jiàn yú shíbā shìjì, shì wǒmen chéngshì zuì gǔlǎo de qiáo.", "t": {"en": "It is. It was built in the eighteenth century – it's the oldest bridge in our city.", "ru": "Стоит. Его построили в XVIII веке, это самый старый мост в городе."}},
+      {"who": "pet", "s": "两百多年了，还保存得这么好！", "tok": ["两百", "多", "年", "了，", "还", "保存", "得", "这么", "好！"], "r": "Liǎngbǎi duō nián le, hái bǎocún de zhème hǎo!", "t": {"en": "Over two hundred years old and still in such good shape!", "ru": "Больше двухсот лет, а так хорошо сохранился!"}},
+      {"who": "local", "s": "战争的时候，它差点儿就没了。", "tok": ["战争", "的", "时候，", "它", "差点儿", "就", "没", "了。"], "r": "Zhànzhēng de shíhou, tā chàdiǎnr jiù méi le.", "t": {"en": "During the war it was very nearly lost.", "ru": "Во время войны его чуть не уничтожили."}},
+      {"who": "pet", "s": "还好它还在。", "tok": ["还好", "它", "还", "在。"], "r": "Háihǎo tā hái zài.", "t": {"en": "Thank goodness it's still here.", "ru": "Хорошо, что он уцелел."}},
+      {"who": "local", "s": "这张是我爷爷年轻的时候，他就住在桥旁边。", "tok": ["这", "张", "是", "我", "爷爷", "年轻", "的", "时候，", "他", "就", "住", "在", "桥", "旁边。"], "r": "Zhè zhāng shì wǒ yéye niánqīng de shíhou, tā jiù zhù zài qiáo pángbiān.", "t": {"en": "This one is my grandfather as a young man – he lived right by the bridge.", "ru": "А это мой дедушка в молодости, он жил у самого моста."}},
+      {"who": "pet", "s": "您爷爷还记得那个时候的事吗？", "tok": ["您", "爷爷", "还", "记得", "那", "个", "时候", "的", "事", "吗？"], "r": "Nín yéye hái jìde nà ge shíhou de shì ma?", "t": {"en": "Does your grandfather still remember those days?", "ru": "А ваш дедушка помнит те времена?"}},
+      {"who": "local", "s": "他已经去世了。不过他以前常常跟我讲那座桥的故事。", "tok": ["他", "已经", "去世", "了。", "不过", "他", "以前", "常常", "跟", "我", "讲", "那", "座", "桥", "的", "故事。"], "r": "Tā yǐjīng qùshì le. Búguò tā yǐqián chángcháng gēn wǒ jiǎng nà zuò qiáo de gùshi.", "t": {"en": "He's passed away. But he used to tell me stories about that bridge all the time.", "ru": "Его уже нет. Но он часто рассказывал мне истории про этот мост."}},
+      {"who": "pet", "s": "这些照片真珍贵，应该好好保存。", "tok": ["这些", "照片", "真", "珍贵，", "应该", "好好", "保存。"], "r": "Zhèxiē zhàopiàn zhēn zhēnguì, yīnggāi hǎohāo bǎocún.", "t": {"en": "These photos are really precious – they should be looked after properly.", "ru": "Эти фотографии очень ценные, их надо беречь."}},
+      {"who": "local", "s": "所以我把它们都送给了博物馆。", "tok": ["所以", "我", "把", "它们", "都", "送", "给", "了", "博物馆。"], "r": "Suǒyǐ wǒ bǎ tāmen dōu sòng gěi le bówùguǎn.", "t": {"en": "That's why I gave them all to the museum.", "ru": "Поэтому я и отдал их все в музей."}}
+    ],
+    "questions": [
+      {"q": {"en": "When was the first photo taken?", "ru": "Когда сделан первый снимок?"}, "opts": {"en": ["in 1820", "in 1920", "in 2002"], "ru": ["в 1820 году", "в 1920 году", "в 2002 году"]}, "a": 1},
+      {"q": {"en": "When was the bridge built?", "ru": "Когда построили мост?"}, "opts": {"en": ["in the fifteenth century", "in the nineteenth century", "in the eighteenth century"], "ru": ["в XV веке", "в XIX веке", "в XVIII веке"]}, "a": 2},
+      {"q": {"en": "Where are the old photos now?", "ru": "Где теперь старые фотографии?"}, "opts": {"en": ["in the museum", "at the guide's home", "on the internet"], "ru": ["в музее", "дома у экскурсовода", "в интернете"]}, "a": 0}
+    ]
+  },
+  "reading": {
+    "title": {"en": "A find in the garden", "ru": "Находка в огороде"},
+    "lines": [
+      {"who": "text", "s": "去年秋天，我在爷爷老家的院子里种树。", "tok": ["去年", "秋天，", "我", "在", "爷爷", "老家", "的", "院子", "里", "种", "树。"], "r": "Qùnián qiūtiān, wǒ zài yéye lǎojiā de yuànzi li zhòng shù.", "t": {"en": "Last autumn I was planting a tree in the yard of grandpa's old home.", "ru": "Прошлой осенью я сажал дерево во дворе дедушкиного дома в деревне."}},
+      {"who": "text", "s": "挖到一米深的时候，我发现了一个古老的铁箱子。", "tok": ["挖", "到", "一", "米", "深", "的", "时候，", "我", "发现", "了", "一个", "古老", "的", "铁", "箱子。"], "r": "Wādào yì mǐ shēn de shíhou, wǒ fāxiàn le yí ge gǔlǎo de tiě xiāngzi.", "t": {"en": "When I had dug a metre deep, I found an old iron chest.", "ru": "Выкопав яму в метр глубиной, я нашёл старинный железный ящик."}},
+      {"who": "text", "s": "我非常激动：难道是祖先留下的文物？", "tok": ["我", "非常", "激动：", "难道", "是", "祖先", "留下", "的", "文物？"], "r": "Wǒ fēicháng jīdòng: nándào shì zǔxiān liúxià de wénwù?", "t": {"en": "I was very excited: could it be a relic left by our ancestors?", "ru": "Я страшно разволновался: неужели это древность, оставленная предками?"}},
+      {"who": "text", "s": "我们村历史悠久，听说一千年前这里就有人住。", "tok": ["我们", "村", "历史悠久，", "听说", "一千", "年", "前", "这里", "就", "有", "人", "住。"], "r": "Wǒmen cūn lìshǐ yōujiǔ, tīngshuō yìqiān nián qián zhèli jiù yǒu rén zhù.", "t": {"en": "Our village has a long history; they say people lived here a thousand years ago.", "ru": "История у нашей деревни долгая: говорят, люди жили здесь ещё тысячу лет назад."}},
+      {"who": "text", "s": "我小心地打开箱子，里面保存得很好。", "tok": ["我", "小心", "地", "打开", "箱子，", "里面", "保存", "得", "很", "好。"], "r": "Wǒ xiǎoxīn de dǎkāi xiāngzi, lǐmiàn bǎocún de hěn hǎo.", "t": {"en": "I carefully opened the chest; everything inside was well preserved.", "ru": "Я осторожно открыл ящик – внутри всё хорошо сохранилось."}},
+      {"who": "text", "s": "可是里面没有金子，只有一张照片和一封信。", "tok": ["可是", "里面", "没有", "金子，", "只有", "一", "张", "照片", "和", "一", "封", "信。"], "r": "Kěshì lǐmiàn méiyǒu jīnzi, zhǐyǒu yì zhāng zhàopiàn hé yì fēng xìn.", "t": {"en": "But there was no gold inside, just a photo and a letter.", "ru": "Но золота там не было – только фотография и письмо."}},
+      {"who": "text", "s": "信写于一九七零年：“找到这封信的人，你好！我今年十岁。”", "tok": ["信", "写", "于", "一九七零", "年：", "“找到", "这", "封", "信", "的", "人，", "你", "好！", "我", "今年", "十", "岁。”"], "r": "Xìn xiě yú yī jiǔ qī líng nián: \"Zhǎodào zhè fēng xìn de rén, nǐ hǎo! Wǒ jīnnián shí suì.\"", "t": {"en": "The letter was written in 1970: \"Hello, whoever finds this letter! I am ten years old.\"", "ru": "Письмо было написано в 1970 году: «Здравствуй, тот, кто найдёт это письмо! Мне десять лет»."}},
+      {"who": "text", "s": "“我希望将来的世界没有战争，每个人都能吃饱。”", "tok": ["“我", "希望", "将来", "的", "世界", "没有", "战争，", "每个", "人", "都", "能", "吃饱。”"], "r": "\"Wǒ xīwàng jiānglái de shìjiè méiyǒu zhànzhēng, měi ge rén dōu néng chībǎo.\"", "t": {"en": "\"I hope the world of the future has no war and everyone has enough to eat.\"", "ru": "«Я хочу, чтобы в будущем не было войны и все были сыты»."}},
+      {"who": "text", "s": "照片上是一个瘦瘦的小男孩，他的笑我很熟悉。", "tok": ["照片", "上", "是", "一个", "瘦瘦", "的", "小", "男孩，", "他", "的", "笑", "我", "很", "熟悉。"], "r": "Zhàopiàn shang shì yí ge shòushòu de xiǎo nánhái, tā de xiào wǒ hěn shúxi.", "t": {"en": "The photo showed a skinny little boy, and his smile looked very familiar to me.", "ru": "На фотографии был худенький мальчик, и улыбка его показалась мне очень знакомой."}},
+      {"who": "text", "s": "我把信拿给爷爷看，他看了很久，眼睛都红了。", "tok": ["我", "把", "信", "拿给", "爷爷", "看，", "他", "看了", "很", "久，", "眼睛", "都", "红", "了。"], "r": "Wǒ bǎ xìn nágěi yéye kàn, tā kànle hěn jiǔ, yǎnjing dōu hóng le.", "t": {"en": "I showed the letter to grandpa; he looked at it for a long time, and his eyes went red.", "ru": "Я показал письмо дедушке, он долго смотрел на него, и глаза у него покраснели."}},
+      {"who": "text", "s": "“这箱子我找了五十年，自从搬家以来，就再也没找到过。”", "tok": ["“这", "箱子", "我", "找了", "五十", "年，", "自从", "搬家", "以来，", "就", "再", "也", "没", "找到", "过。”"], "r": "\"Zhè xiāngzi wǒ zhǎole wǔshí nián, zìcóng bānjiā yǐlái, jiù zài yě méi zhǎodào guo.\"", "t": {"en": "\"I've been looking for this chest for fifty years; ever since we moved, I never found it again.\"", "ru": "«Я этот ящик пятьдесят лет искал – как переехали, так больше и не нашёл»."}}
+    ],
+    "questions": [
+      {"q": {"en": "What did the writer hope the chest was?", "ru": "Чем, как надеялся автор, окажется ящик?"}, "opts": {"en": ["A toy", "An ancient relic", "A gift from his parents"], "ru": ["Игрушкой", "Древней реликвией", "Подарком от родителей"]}, "a": 1},
+      {"q": {"en": "Who wrote the letter?", "ru": "Кто написал письмо?"}, "opts": {"en": ["An emperor", "The writer's father", "The writer's grandpa as a boy"], "ru": ["Император", "Отец автора", "Дедушка автора, когда был мальчиком"]}, "a": 2}
+    ]
+  },
+  "sections": [
+    {"key": "u37s1", "words": ["lishi", "gudai", "jindai", "zhongshiji", "wenyifuxing", "shiji", "shiqi", "jieduan", "gongyuanqian", "yuanshi", "buluo", "chaodai", "wangchao", "chaoting", "huangdi", "huanghou", "guowang", "guizu", "dachen", "tongzhizhe", "diguo", "fengjian", "zhidu", "keju", "huanggong", "gongdian", "gugong", "shengshi", "fanrong", "shuailuo", "miewang", "jueqi", "ouzhou", "wuzi_2", "diren", "wa"], "grammar": []},
+    {"key": "u37s2", "words": ["fasheng", "zhanzheng", "heping", "zhanyi", "zhanluan", "dongdang", "jundui", "shibing", "jiangjun", "wuqi", "yingxiong", "xisheng", "shengli", "geming", "qiyi", "qinlve", "zhanling", "zhimin", "waijiao", "tiaoyue", "qianding", "sichou_zhi_lu", "hanghai", "tanxian", "qianyi", "yinshua", "zhinanzhen", "huoyao", "kaichuang", "diandian", "chengqiang"], "grammar": []},
+    {"key": "u37s3", "words": ["jinian", "jinianbei", "diaoxiang", "lingmu", "guju", "gucheng", "guzhen", "feixu", "jian_build", "yu_at", "weiyu", "bingmayong", "jushiwenming", "wenhua_yichan", "yichan", "chuantong_wenhua", "baocun", "xiufu", "cuihui", "wanhao", "wanzheng", "huaijiu", "jiyi_youxin", "wushirenfei", "zuxian", "houdai", "shidai_generations", "yin_shui_si_yuan"], "grammar": ["yu_at"]},
+    {"key": "u37s4", "words": ["lishixuejia", "kaogu", "kaoguxuejia", "fajue", "chutu", "huashi", "wenwu", "gudong", "qingtongqi", "ciqi", "sichou", "yu_jade", "gongyi_craft", "guji_books", "shishu", "shishi_epic", "beiwen", "jilu", "jizai", "xiangchuan", "liuchuan", "bowuguan_guancang", "zhanguan_jieshao", "zhencang", "zhengui", "wujiazhibao", "yiliu"], "grammar": []},
+    {"key": "u37s5", "words": ["huigu", "zicong", "yilai", "youshiyilai", "gujin", "gu_ren", "qianren", "jicheng", "lijing", "bianqian", "jianzheng", "zhuisu", "lichengbei", "zhuanzhedian", "qiansuoweiyou", "gulao", "lishi_youjiu", "yuanyuanliuchang", "canghaisangtian", "yihan", "yishiweijian", "wenguzhixin"], "grammar": ["zicong_yilai"]}
+  ]
+}

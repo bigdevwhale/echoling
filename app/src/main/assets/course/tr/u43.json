@@ -1,0 +1,978 @@
+{
+  "id": "u43",
+  "level": "C1",
+  "place": "school",
+  "title": {
+    "en": "Making an argument",
+    "ru": "Научный стиль и аргументация"
+  },
+  "words": [
+    {"id": "varsayim", "w": "varsayım", "r": "", "k": "", "g": "", "t": {"en": ["assumption", "hypothesis"], "ru": ["допущение", "гипотеза"]}, "pic": "", "f": ["varsayımlarımızı"]},
+    {"id": "cikarim", "w": "çıkarım", "r": "", "k": "", "g": "", "t": {"en": ["inference", "conclusion"], "ru": ["вывод", "умозаключение"]}, "pic": ""},
+    {"id": "olgu", "w": "olgu", "r": "", "k": "", "g": "", "t": {"en": ["phenomenon", "fact"], "ru": ["явление", "факт"]}, "pic": ""},
+    {"id": "kuram", "w": "kuram", "r": "", "k": "", "g": "", "t": {"en": ["theory"], "ru": ["теория"]}, "pic": ""},
+    {"id": "ileri_surmek", "w": "ileri sürmek", "r": "", "k": "", "g": "", "t": {"en": ["to put forward", "to claim"], "ru": ["выдвигать", "утверждать"]}, "pic": ""},
+    {"id": "ele_almak", "w": "ele almak", "r": "", "k": "", "g": "", "t": {"en": ["to deal with", "to examine (a topic)"], "ru": ["рассматривать", "затрагивать (тему)"]}, "pic": ""},
+    {"id": "nitekim", "w": "nitekim", "r": "", "k": "", "g": "", "t": {"en": ["indeed", "and in fact"], "ru": ["и действительно", "что и подтверждается"]}, "pic": ""},
+    {"id": "kaldi_ki", "w": "kaldı ki", "r": "", "k": "", "g": "", "t": {"en": ["besides", "moreover"], "ru": ["к тому же", "тем более что"]}, "pic": ""},
+    {"id": "yadsimak", "w": "yadsımak", "r": "", "k": "", "g": "", "t": {"en": ["to deny", "to reject"], "ru": ["отрицать"]}, "pic": ""},
+    {"id": "irdelemek", "w": "irdelemek", "r": "", "k": "", "g": "", "t": {"en": ["to scrutinise", "to examine closely"], "ru": ["тщательно разбирать", "исследовать"]}, "pic": ""},
+    {"id": "tutarli", "w": "tutarlı", "r": "", "k": "", "g": "", "t": {"en": ["consistent", "coherent"], "ru": ["последовательный", "логичный"]}, "pic": ""},
+    {"id": "altini_cizmek", "w": "altını çizmek", "r": "", "k": "", "g": "", "t": {"en": ["to underline", "to stress"], "ru": ["подчёркивать"]}, "pic": ""},
+    {"id": "kapsaminda", "w": "kapsamında", "r": "", "k": "", "g": "", "t": {"en": ["within the scope of", "as part of"], "ru": ["в рамках"]}, "pic": ""},
+    {"id": "atif", "w": "atıf", "r": "", "k": "", "g": "", "t": {"en": ["citation", "reference"], "ru": ["ссылка (на источник)"]}, "pic": ""},
+    {"id": "kaynakca", "w": "kaynakça", "r": "", "k": "", "g": "", "t": {"en": ["bibliography", "list of references"], "ru": ["список литературы"]}, "pic": ""},
+    {"id": "ozgun", "w": "özgün", "r": "", "k": "", "g": "", "t": {"en": ["original"], "ru": ["оригинальный", "самобытный"]}, "pic": ""},
+    {"id": "sav", "w": "sav", "r": "", "k": "", "g": "", "t": {"en": ["thesis", "claim"], "ru": ["тезис", "утверждение"]}, "pic": "", "f": ["savını"]},
+    {"id": "karsit_gorus", "w": "karşıt görüş", "r": "", "k": "", "g": "", "t": {"en": ["opposing view"], "ru": ["противоположная точка зрения"]}, "pic": ""},
+    {"id": "bu_baglamda", "w": "bu bağlamda", "r": "", "k": "", "g": "", "t": {"en": ["in this context"], "ru": ["в этом контексте", "в связи с этим"]}, "pic": ""},
+    {"id": "arastirma_sorusu", "w": "araştırma sorusu", "r": "", "k": "", "g": "", "t": {"en": ["research question"], "ru": ["исследовательский вопрос"]}, "pic": ""},
+    {"id": "yontembilim", "w": "yöntembilim", "r": "", "k": "", "g": "", "t": {"en": ["methodology"], "ru": ["методология"]}, "pic": ""},
+    {"id": "veri_toplamak", "w": "veri toplamak", "r": "", "k": "", "g": "", "t": {"en": ["to collect data"], "ru": ["собирать данные"]}, "pic": ""},
+    {"id": "veri_seti", "w": "veri seti", "r": "", "k": "", "g": "", "t": {"en": ["data set"], "ru": ["набор данных"]}, "pic": ""},
+    {"id": "derinlemesine_gorusme", "w": "derinlemesine görüşme", "r": "", "k": "", "g": "", "t": {"en": ["in-depth interview"], "ru": ["глубинное интервью"]}, "pic": ""},
+    {"id": "bagimli_degisken", "w": "bağımlı değişken", "r": "", "k": "", "g": "", "t": {"en": ["dependent variable"], "ru": ["зависимая переменная"]}, "pic": ""},
+    {"id": "bagimsiz_degisken", "w": "bağımsız değişken", "r": "", "k": "", "g": "", "t": {"en": ["independent variable"], "ru": ["независимая переменная"]}, "pic": ""},
+    {"id": "iliskilendirmek", "w": "ilişkilendirmek", "r": "", "k": "", "g": "", "t": {"en": ["to relate", "to associate"], "ru": ["связывать", "соотносить"]}, "pic": ""},
+    {"id": "nedensellik", "w": "nedensellik", "r": "", "k": "", "g": "", "t": {"en": ["causality"], "ru": ["причинность"]}, "pic": ""},
+    {"id": "anlamli_fark", "w": "anlamlı fark", "r": "", "k": "", "g": "", "t": {"en": ["significant difference"], "ru": ["значимое различие"]}, "pic": ""},
+    {"id": "istatistiksel_olarak", "w": "istatistiksel olarak", "r": "", "k": "", "g": "", "t": {"en": ["statistically"], "ru": ["статистически"]}, "pic": ""},
+    {"id": "gecerlilik", "w": "geçerlilik", "r": "", "k": "", "g": "", "t": {"en": ["validity"], "ru": ["валидность", "обоснованность"]}, "pic": ""},
+    {"id": "sinirlilik", "w": "sınırlılık", "r": "", "k": "", "g": "", "t": {"en": ["limitation"], "ru": ["ограничение"]}, "pic": ""},
+    {"id": "yanlilik", "w": "yanlılık", "r": "", "k": "", "g": "", "t": {"en": ["bias"], "ru": ["предвзятость", "систематическая ошибка"]}, "pic": ""},
+    {"id": "kanitlanmis", "w": "kanıtlanmış", "r": "", "k": "", "g": "", "t": {"en": ["proven"], "ru": ["доказанный"]}, "pic": ""},
+    {"id": "destekleyici_kanit", "w": "destekleyici kanıt", "r": "", "k": "", "g": "", "t": {"en": ["supporting evidence"], "ru": ["подтверждающие данные"]}, "pic": ""},
+    {"id": "dayanak", "w": "dayanak", "r": "", "k": "", "g": "", "t": {"en": ["basis", "grounds"], "ru": ["основание", "опора"]}, "pic": ""},
+    {"id": "elestiri_getirmek", "w": "eleştiri getirmek", "r": "", "k": "", "g": "", "t": {"en": ["to level criticism"], "ru": ["выдвигать критику"]}, "pic": ""},
+    {"id": "cozumleme", "w": "çözümleme", "r": "", "k": "", "g": "", "t": {"en": ["analysis"], "ru": ["анализ", "разбор"]}, "pic": ""},
+    {"id": "kavramsal", "w": "kavramsal", "r": "", "k": "", "g": "", "t": {"en": ["conceptual"], "ru": ["концептуальный"]}, "pic": ""},
+    {"id": "kuramsal_cerceve", "w": "kuramsal çerçeve", "r": "", "k": "", "g": "", "t": {"en": ["theoretical framework"], "ru": ["теоретическая основа"]}, "pic": ""},
+    {"id": "alinti", "w": "alıntı", "r": "", "k": "", "g": "", "t": {"en": ["quotation"], "ru": ["цитата"]}, "pic": ""},
+    {"id": "alintilamak", "w": "alıntılamak", "r": "", "k": "", "g": "", "t": {"en": ["to quote"], "ru": ["цитировать"]}, "pic": ""},
+    {"id": "intihal", "w": "intihal", "r": "", "k": "", "g": "", "t": {"en": ["plagiarism"], "ru": ["плагиат"]}, "pic": ""},
+    {"id": "dipnot", "w": "dipnot", "r": "", "k": "", "g": "", "t": {"en": ["footnote"], "ru": ["сноска"]}, "pic": ""},
+    {"id": "anahtar_kelimeler", "w": "anahtar kelimeler", "r": "", "k": "", "g": "", "t": {"en": ["keywords"], "ru": ["ключевые слова"]}, "pic": ""},
+    {"id": "tez_danismani", "w": "tez danışmanı", "r": "", "k": "", "g": "", "t": {"en": ["thesis supervisor"], "ru": ["научный руководитель"]}, "pic": ""},
+    {"id": "savunma", "w": "savunma", "r": "", "k": "", "g": "", "t": {"en": ["defence (of a thesis)"], "ru": ["защита (диссертации)"]}, "pic": ""},
+    {"id": "lisansustu", "w": "lisansüstü", "r": "", "k": "", "g": "", "t": {"en": ["postgraduate"], "ru": ["послевузовский", "магистратура и аспирантура"]}, "pic": ""},
+    {"id": "ampirik", "w": "ampirik", "r": "", "k": "", "g": "", "t": {"en": ["empirical"], "ru": ["эмпирический"]}, "pic": ""},
+    {"id": "kesinlik", "w": "kesinlik", "r": "", "k": "", "g": "", "t": {"en": ["certainty", "precision"], "ru": ["точность", "определённость"]}, "pic": ""},
+    {"id": "onem_arz_etmek", "w": "önem arz etmek", "r": "", "k": "", "g": "", "t": {"en": ["to be of importance"], "ru": ["иметь важное значение"]}, "pic": ""},
+    {"id": "isaret_etmek", "w": "işaret etmek", "r": "", "k": "", "g": "", "t": {"en": ["to point to", "to indicate"], "ru": ["указывать на"]}, "pic": ""},
+    {"id": "ima_etmek", "w": "ima etmek", "r": "", "k": "", "g": "", "t": {"en": ["to imply"], "ru": ["подразумевать", "намекать"]}, "pic": ""},
+    {"id": "cikarsamak", "w": "çıkarsamak", "r": "", "k": "", "g": "", "t": {"en": ["to infer"], "ru": ["выводить", "заключать"]}, "pic": ""},
+    {"id": "cikarsama", "w": "çıkarsama", "r": "", "k": "", "g": "", "t": {"en": ["inference"], "ru": ["умозаключение", "вывод"]}, "pic": ""},
+    {"id": "gecersiz_kilmak", "w": "geçersiz kılmak", "r": "", "k": "", "g": "", "t": {"en": ["to invalidate"], "ru": ["лишить силы", "опровергнуть"]}, "pic": ""},
+    {"id": "diger_bir_deyisle", "w": "diğer bir deyişle", "r": "", "k": "", "g": "", "t": {"en": ["in other words"], "ru": ["другими словами"]}, "pic": ""},
+    {"id": "bunun_yani_sira", "w": "bunun yanı sıra", "r": "", "k": "", "g": "", "t": {"en": ["in addition to this"], "ru": ["помимо этого"]}, "pic": ""},
+    {"id": "buyuk_olcude", "w": "büyük ölçüde", "r": "", "k": "", "g": "", "t": {"en": ["to a large extent"], "ru": ["в значительной мере"]}, "pic": ""},
+    {"id": "kismen", "w": "kısmen", "r": "", "k": "", "g": "", "t": {"en": ["partly"], "ru": ["частично"]}, "pic": ""},
+    {"id": "bilhassa", "w": "bilhassa", "r": "", "k": "", "g": "", "t": {"en": ["particularly"], "ru": ["особенно"]}, "pic": ""},
+    {"id": "tartismasiz", "w": "tartışmasız", "r": "", "k": "", "g": "", "t": {"en": ["indisputably"], "ru": ["бесспорно"]}, "pic": ""},
+    {"id": "kabaca", "w": "kabaca", "r": "", "k": "", "g": "", "t": {"en": ["roughly"], "ru": ["приблизительно", "в общих чертах"]}, "pic": ""},
+    {"id": "tutarsizlik", "w": "tutarsızlık", "r": "", "k": "", "g": "", "t": {"en": ["inconsistency"], "ru": ["непоследовательность", "несоответствие"]}, "pic": ""},
+    {"id": "yinelemek", "w": "yinelemek", "r": "", "k": "", "g": "", "t": {"en": ["to replicate", "to reiterate"], "ru": ["повторять", "воспроизводить"]}, "pic": ""},
+    {"id": "tekrarlanabilirlik", "w": "tekrarlanabilirlik", "r": "", "k": "", "g": "", "t": {"en": ["replicability"], "ru": ["воспроизводимость"]}, "pic": ""},
+    {"id": "orneklem_buyuklugu", "w": "örneklem büyüklüğü", "r": "", "k": "", "g": "", "t": {"en": ["sample size"], "ru": ["размер выборки"]}, "pic": ""},
+    {"id": "temsili", "w": "temsili", "r": "", "k": "", "g": "", "t": {"en": ["representative"], "ru": ["репрезентативный"]}, "pic": ""},
+    {"id": "egilim_gostermek", "w": "eğilim göstermek", "r": "", "k": "", "g": "", "t": {"en": ["to tend to"], "ru": ["проявлять тенденцию", "иметь склонность"]}, "pic": ""},
+    {"id": "kapsam", "w": "kapsam", "r": "", "k": "", "g": "", "t": {"en": ["scope"], "ru": ["охват", "рамки"]}, "pic": ""},
+    {"id": "onam", "w": "onam", "r": "", "k": "", "g": "", "t": {"en": ["informed consent"], "ru": ["информированное согласие"]}, "pic": ""},
+    {"id": "alan_yazin", "w": "alan yazın", "r": "", "k": "", "g": "", "t": {"en": ["literature (in a field)"], "ru": ["научная литература по теме"]}, "pic": ""},
+    {"id": "disiplinlerarasi", "w": "disiplinlerarası", "r": "", "k": "", "g": "", "t": {"en": ["interdisciplinary"], "ru": ["междисциплинарный"]}, "pic": ""},
+    {"id": "akademik_durustluk", "w": "akademik dürüstlük", "r": "", "k": "", "g": "", "t": {"en": ["academic integrity"], "ru": ["академическая честность"]}, "pic": ""},
+    {"id": "bildiri", "w": "bildiri", "r": "", "k": "", "g": "", "t": {"en": ["conference paper"], "ru": ["доклад (на конференции)", "тезисы"]}, "pic": ""},
+    {"id": "sempozyum", "w": "sempozyum", "r": "", "k": "", "g": "", "t": {"en": ["symposium"], "ru": ["симпозиум"]}, "pic": ""},
+    {"id": "kursu", "w": "kürsü", "r": "", "k": "", "g": "", "t": {"en": ["lectern", "academic chair"], "ru": ["кафедра", "трибуна"]}, "pic": "lectern"},
+    {"id": "seminer", "w": "seminer", "r": "", "k": "", "g": "", "t": {"en": ["seminar"], "ru": ["семинар"]}, "pic": ""},
+    {"id": "son_teslim_tarihi", "w": "son teslim tarihi", "r": "", "k": "", "g": "", "t": {"en": ["deadline"], "ru": ["крайний срок", "дедлайн"]}, "pic": ""},
+    {"id": "yeniden_ele_almak", "w": "yeniden ele almak", "r": "", "k": "", "g": "", "t": {"en": ["to reconsider", "to revisit"], "ru": ["пересмотреть", "вернуться к вопросу"]}, "pic": ""},
+    {"id": "yaklasim", "w": "yaklaşım", "r": "", "k": "", "g": "", "t": {"en": ["approach"], "ru": ["подход"]}, "pic": ""},
+    {"id": "cikis_noktasi", "w": "çıkış noktası", "r": "", "k": "", "g": "", "t": {"en": ["starting point"], "ru": ["отправная точка"]}, "pic": ""},
+    {"id": "temel_alinmak", "w": "temel alınmak", "r": "", "k": "", "g": "", "t": {"en": ["to be taken as a basis"], "ru": ["браться за основу"]}, "pic": ""},
+    {"id": "yola_cikarak", "w": "yola çıkarak", "r": "", "k": "", "g": "", "t": {"en": ["proceeding from", "based on"], "ru": ["исходя из", "отталкиваясь от"]}, "pic": ""},
+    {"id": "isiginda", "w": "ışığında", "r": "", "k": "", "g": "", "t": {"en": ["in the light of"], "ru": ["в свете"]}, "pic": ""},
+    {"id": "acisindan", "w": "açısından", "r": "", "k": "", "g": "", "t": {"en": ["in terms of"], "ru": ["с точки зрения"]}, "pic": ""},
+    {"id": "yonunde", "w": "yönünde", "r": "", "k": "", "g": "", "t": {"en": ["in the direction of", "in favour of"], "ru": ["в пользу", "в направлении"]}, "pic": ""},
+    {"id": "olcut", "w": "ölçüt", "r": "", "k": "", "g": "", "t": {"en": ["criterion"], "ru": ["критерий"]}, "pic": ""},
+    {"id": "nitelendirmek", "w": "nitelendirmek", "r": "", "k": "", "g": "", "t": {"en": ["to characterise", "to describe"], "ru": ["характеризовать", "квалифицировать"]}, "pic": ""},
+    {"id": "tanimlamak", "w": "tanımlamak", "r": "", "k": "", "g": "", "t": {"en": ["to define"], "ru": ["определять", "давать определение"]}, "pic": ""},
+    {"id": "siniflandirmak", "w": "sınıflandırmak", "r": "", "k": "", "g": "", "t": {"en": ["to classify"], "ru": ["классифицировать"]}, "pic": ""},
+    {"id": "karsilastirmali", "w": "karşılaştırmalı", "r": "", "k": "", "g": "", "t": {"en": ["comparative"], "ru": ["сравнительный"]}, "pic": ""},
+    {"id": "ayrintilandirmak", "w": "ayrıntılandırmak", "r": "", "k": "", "g": "", "t": {"en": ["to elaborate"], "ru": ["детализировать", "подробно излагать"]}, "pic": ""},
+    {"id": "kaniksanmis", "w": "kanıksanmış", "r": "", "k": "", "g": "", "t": {"en": ["taken for granted"], "ru": ["привычный", "само собой разумеющийся"]}, "pic": ""},
+    {"id": "temkinli", "w": "temkinli", "r": "", "k": "", "g": "", "t": {"en": ["cautious"], "ru": ["осторожный"]}, "pic": ""},
+    {"id": "ihtiyatli", "w": "ihtiyatlı", "r": "", "k": "", "g": "", "t": {"en": ["prudent", "guarded"], "ru": ["осмотрительный", "осторожный"]}, "pic": ""},
+    {"id": "cikarim_yapmak", "w": "çıkarım yapmak", "r": "", "k": "", "g": "", "t": {"en": ["to make an inference"], "ru": ["делать вывод"]}, "pic": ""},
+    {"id": "bulgulara_gore", "w": "bulgulara göre", "r": "", "k": "", "g": "", "t": {"en": ["according to the findings"], "ru": ["согласно полученным данным"]}, "pic": ""},
+    {"id": "sonuclar_gostermektedir_ki", "w": "sonuçlar göstermektedir ki", "r": "", "k": "", "g": "", "t": {"en": ["the results show that"], "ru": ["результаты показывают, что"]}, "pic": ""},
+    {"id": "ileride_yapilacak_calismalar", "w": "ileride yapılacak çalışmalar", "r": "", "k": "", "g": "", "t": {"en": ["future research"], "ru": ["дальнейшие исследования"]}, "pic": ""},
+    {"id": "katki_saglamak", "w": "katkı sağlamak", "r": "", "k": "", "g": "", "t": {"en": ["to contribute"], "ru": ["вносить вклад"]}, "pic": ""},
+    {"id": "bilimsel_katki", "w": "bilimsel katkı", "r": "", "k": "", "g": "", "t": {"en": ["scholarly contribution"], "ru": ["научный вклад"]}, "pic": ""},
+    {"id": "kavram_karmasasi", "w": "kavram karmaşası", "r": "", "k": "", "g": "", "t": {"en": ["conceptual confusion"], "ru": ["путаница в понятиях"]}, "pic": ""},
+    {"id": "terim", "w": "terim", "r": "", "k": "", "g": "", "t": {"en": ["term"], "ru": ["термин"]}, "pic": ""},
+    {"id": "terminoloji", "w": "terminoloji", "r": "", "k": "", "g": "", "t": {"en": ["terminology"], "ru": ["терминология"]}, "pic": ""},
+    {"id": "paragraf_gecisi", "w": "paragraf geçişi", "r": "", "k": "", "g": "", "t": {"en": ["paragraph transition"], "ru": ["переход между абзацами"]}, "pic": ""},
+    {"id": "baglac", "w": "bağlaç", "r": "", "k": "", "g": "", "t": {"en": ["conjunction"], "ru": ["союз"]}, "pic": ""},
+    {"id": "giris_paragrafi", "w": "giriş paragrafı", "r": "", "k": "", "g": "", "t": {"en": ["introductory paragraph"], "ru": ["вступительный абзац"]}, "pic": ""},
+    {"id": "sonuc_paragrafi", "w": "sonuç paragrafı", "r": "", "k": "", "g": "", "t": {"en": ["concluding paragraph"], "ru": ["заключительный абзац"]}, "pic": ""},
+    {"id": "yardimci_fikir", "w": "yardımcı fikir", "r": "", "k": "", "g": "", "t": {"en": ["supporting idea"], "ru": ["второстепенная мысль"]}, "pic": ""},
+    {"id": "tez_cumlesi", "w": "tez cümlesi", "r": "", "k": "", "g": "", "t": {"en": ["thesis statement"], "ru": ["тезисное предложение"]}, "pic": ""},
+    {"id": "goreli", "w": "göreli", "r": "", "k": "", "g": "", "t": {"en": ["relative"], "ru": ["относительный"]}, "pic": ""},
+    {"id": "indirgemek", "w": "indirgemek", "r": "", "k": "", "g": "", "t": {"en": ["to reduce (to)", "to boil down"], "ru": ["сводить к", "упрощать"]}, "pic": ""},
+    {"id": "indirgemecilik", "w": "indirgemecilik", "r": "", "k": "", "g": "", "t": {"en": ["reductionism"], "ru": ["редукционизм"]}, "pic": ""},
+    {"id": "butuncul", "w": "bütüncül", "r": "", "k": "", "g": "", "t": {"en": ["holistic"], "ru": ["целостный", "комплексный"]}, "pic": ""},
+    {"id": "bagdastirmak", "w": "bağdaştırmak", "r": "", "k": "", "g": "", "t": {"en": ["to reconcile", "to square with"], "ru": ["совмещать", "согласовывать"]}, "pic": ""},
+    {"id": "bagdasmamak", "w": "bağdaşmamak", "r": "", "k": "", "g": "", "t": {"en": ["to be incompatible"], "ru": ["не вязаться", "быть несовместимым"]}, "pic": ""},
+    {"id": "ortusmek", "w": "örtüşmek", "r": "", "k": "", "g": "", "t": {"en": ["to coincide", "to overlap"], "ru": ["совпадать", "согласовываться"]}, "pic": "", "f": ["örtüşmektedir"]},
+    {"id": "ayrismak", "w": "ayrışmak", "r": "", "k": "", "g": "", "t": {"en": ["to diverge"], "ru": ["расходиться", "различаться"]}, "pic": ""},
+    {"id": "bilimsel_uzlasi", "w": "bilimsel uzlaşı", "r": "", "k": "", "g": "", "t": {"en": ["scientific consensus"], "ru": ["научный консенсус"]}, "pic": ""},
+    {"id": "tartisma_goturmez", "w": "tartışma götürmez", "r": "", "k": "", "g": "", "t": {"en": ["beyond dispute"], "ru": ["не вызывает сомнений", "бесспорно"]}, "pic": ""},
+    {"id": "yerinde_bir_tespit", "w": "yerinde bir tespit", "r": "", "k": "", "g": "", "t": {"en": ["an apt observation"], "ru": ["меткое наблюдение", "верное замечание"]}, "pic": ""},
+    {"id": "saptama", "w": "saptama", "r": "", "k": "", "g": "", "t": {"en": ["finding", "observation"], "ru": ["констатация", "наблюдение"]}, "pic": ""},
+    {"id": "belirleyici", "w": "belirleyici", "r": "", "k": "", "g": "", "t": {"en": ["decisive", "determining"], "ru": ["определяющий", "решающий"]}, "pic": ""},
+    {"id": "etken", "w": "etken", "r": "", "k": "", "g": "", "t": {"en": ["factor"], "ru": ["фактор"]}, "pic": ""},
+    {"id": "baginti", "w": "bağıntı", "r": "", "k": "", "g": "", "t": {"en": ["relation", "correlation"], "ru": ["взаимосвязь", "соотношение"]}, "pic": ""},
+    {"id": "orantili", "w": "orantılı", "r": "", "k": "", "g": "", "t": {"en": ["proportional"], "ru": ["пропорциональный"]}, "pic": ""},
+    {"id": "ters_orantili", "w": "ters orantılı", "r": "", "k": "", "g": "", "t": {"en": ["inversely proportional"], "ru": ["обратно пропорциональный"]}, "pic": ""},
+    {"id": "kayda_deger", "w": "kayda değer", "r": "", "k": "", "g": "", "t": {"en": ["noteworthy"], "ru": ["заслуживающий внимания", "примечательный"]}, "pic": ""},
+    {"id": "ihmal_edilebilir", "w": "ihmal edilebilir", "r": "", "k": "", "g": "", "t": {"en": ["negligible"], "ru": ["пренебрежимо малый", "незначительный"]}, "pic": ""},
+    {"id": "sapma", "w": "sapma", "r": "", "k": "", "g": "", "t": {"en": ["deviation"], "ru": ["отклонение"]}, "pic": ""},
+    {"id": "ortalama", "w": "ortalama", "r": "", "k": "", "g": "", "t": {"en": ["mean", "average"], "ru": ["среднее значение"]}, "pic": ""},
+    {"id": "dagilim", "w": "dağılım", "r": "", "k": "", "g": "", "t": {"en": ["distribution"], "ru": ["распределение"]}, "pic": ""},
+    {"id": "egri", "w": "eğri", "r": "", "k": "", "g": "", "t": {"en": ["curve"], "ru": ["кривая"]}, "pic": ""},
+    {"id": "model_kurmak", "w": "model kurmak", "r": "", "k": "", "g": "", "t": {"en": ["to build a model"], "ru": ["строить модель"]}, "pic": ""},
+    {"id": "sinanabilir", "w": "sınanabilir", "r": "", "k": "", "g": "", "t": {"en": ["testable"], "ru": ["проверяемый"]}, "pic": ""},
+    {"id": "kuram_gelistirmek", "w": "kuram geliştirmek", "r": "", "k": "", "g": "", "t": {"en": ["to develop a theory"], "ru": ["разрабатывать теорию"]}, "pic": ""},
+    {"id": "paradigma", "w": "paradigma", "r": "", "k": "", "g": "", "t": {"en": ["paradigm"], "ru": ["парадигма"]}, "pic": ""},
+    {"id": "paradigma_degisimi", "w": "paradigma değişimi", "r": "", "k": "", "g": "", "t": {"en": ["paradigm shift"], "ru": ["смена парадигмы"]}, "pic": ""},
+    {"id": "soylem_cozumlemesi", "w": "söylem çözümlemesi", "r": "", "k": "", "g": "", "t": {"en": ["discourse analysis"], "ru": ["дискурс-анализ"]}, "pic": ""},
+    {"id": "yeniden_uretmek", "w": "yeniden üretmek", "r": "", "k": "", "g": "", "t": {"en": ["to reproduce"], "ru": ["воспроизводить"]}, "pic": ""},
+    {"id": "on_kabul", "w": "ön kabul", "r": "", "k": "", "g": "", "t": {"en": ["presupposition"], "ru": ["исходное допущение", "предпосылка"]}, "pic": ""},
+    {"id": "dayanaksiz", "w": "dayanaksız", "r": "", "k": "", "g": "", "t": {"en": ["unfounded"], "ru": ["необоснованный", "беспочвенный"]}, "pic": ""},
+    {"id": "spekulatif", "w": "spekülatif", "r": "", "k": "", "g": "", "t": {"en": ["speculative"], "ru": ["спекулятивный", "умозрительный"]}, "pic": ""},
+    {"id": "cikarimsal", "w": "çıkarımsal", "r": "", "k": "", "g": "", "t": {"en": ["inferential"], "ru": ["выводной", "инференциальный"]}, "pic": ""},
+    {"id": "betimsel", "w": "betimsel", "r": "", "k": "", "g": "", "t": {"en": ["descriptive"], "ru": ["описательный"]}, "pic": ""},
+    {"id": "yeterince_irdelenmemis", "w": "yeterince irdelenmemiş", "r": "", "k": "", "g": "", "t": {"en": ["under-researched"], "ru": ["недостаточно изученный"]}, "pic": ""},
+    {"id": "bosluk_doldurmak", "w": "boşluk doldurmak", "r": "", "k": "", "g": "", "t": {"en": ["to fill a gap"], "ru": ["восполнить пробел"]}, "pic": ""},
+    {"id": "alandaki_bosluk", "w": "alandaki boşluk", "r": "", "k": "", "g": "", "t": {"en": ["gap in the literature"], "ru": ["пробел в исследованиях"]}, "pic": ""},
+    {"id": "curutulemez", "w": "çürütülemez", "r": "", "k": "", "g": "", "t": {"en": ["irrefutable"], "ru": ["неопровержимый"]}, "pic": ""},
+    {"id": "savunulabilir", "w": "savunulabilir", "r": "", "k": "", "g": "", "t": {"en": ["defensible", "tenable"], "ru": ["обоснованный", "состоятельный"]}, "pic": ""},
+    {"id": "cok_boyutlu", "w": "çok boyutlu", "r": "", "k": "", "g": "", "t": {"en": ["multidimensional"], "ru": ["многомерный", "многоплановый"]}, "pic": ""},
+    {"id": "kesisim", "w": "kesişim", "r": "", "k": "", "g": "", "t": {"en": ["intersection"], "ru": ["пересечение"]}, "pic": ""},
+    {"id": "tipik", "w": "tipik", "r": "", "k": "", "g": "", "t": {"en": ["typical"], "ru": ["типичный"]}, "pic": ""},
+    {"id": "art_rmak", "w": "artırmak", "r": "", "k": "", "g": "", "t": {"en": ["to increase (something)"], "ru": ["увеличивать", "повышать"]}, "pic": "", "f": ["artırdığıdır"]},
+    {"id": "bicimlendirmek", "w": "biçimlendirmek", "r": "", "k": "", "g": "", "t": {"en": ["to shape"], "ru": ["формировать", "оформлять"]}, "pic": "", "f": ["biçimlendirdiğini"]},
+    {"id": "zay_flatmak", "w": "zayıflatmak", "r": "", "k": "", "g": "", "t": {"en": ["to weaken"], "ru": ["ослаблять"]}, "pic": "", "f": ["zayıflatabilir", "zayıflatmaz"]},
+    {"id": "politika", "w": "politika", "r": "", "k": "", "g": "", "t": {"en": ["policy", "politics"], "ru": ["политика"]}, "pic": "", "f": ["politikalarının"]},
+    {"id": "kullanmak", "w": "kullanmak", "r": "", "k": "", "g": "", "t": {"en": ["to use"], "ru": ["использовать", "пользоваться"]}, "pic": "", "f": ["kullanmalıyız", "kullanılmıştır"]},
+    {"id": "grup", "w": "grup", "r": "", "k": "", "g": "", "t": {"en": ["group"], "ru": ["группа"]}, "pic": "", "f": ["gruplar"]},
+    {"id": "nesnellik", "w": "nesnellik", "r": "", "k": "", "g": "", "t": {"en": ["objectivity"], "ru": ["объективность"]}, "pic": "", "f": ["nesnelliğini"]},
+    {"id": "zedelemek", "w": "zedelemek", "r": "", "k": "", "g": "", "t": {"en": ["to damage", "to harm"], "ru": ["подрывать", "наносить ущерб"]}, "pic": "", "f": ["zedeleyebilir"]},
+    {"id": "temellendirmek", "w": "temellendirmek", "r": "", "k": "", "g": "", "t": {"en": ["to ground", "to substantiate"], "ru": ["обосновывать"]}, "pic": "", "f": ["temellendirememiştir"]},
+    {"id": "oncul", "w": "öncül", "r": "", "k": "", "g": "", "t": {"en": ["premise"], "ru": ["посылка"]}, "pic": "", "f": ["öncüllerden"]},
+    {"id": "bulunmak", "w": "bulunmak", "r": "", "k": "", "g": "", "t": {"en": ["to be found", "to be located"], "ru": ["находиться", "иметься"]}, "pic": "", "f": ["bulunmamaktadır"]},
+    {"id": "pekistirmek", "w": "pekiştirmek", "r": "", "k": "", "g": "", "t": {"en": ["to reinforce", "to consolidate"], "ru": ["закреплять", "подкреплять"]}, "pic": "", "f": ["pekiştirmektedir"]},
+    {"id": "belirtmek", "w": "belirtmek", "r": "", "k": "", "g": "", "t": {"en": ["to state", "to point out"], "ru": ["указывать", "отмечать"]}, "pic": "", "f": ["belirtilmemesi", "belirtirim"]}
+  ],
+  "grammar": [
+    {
+      "id": "written_mektedir",
+      "title": {
+        "en": "Written style: -mAktAdIr, -DIr, -mIştIr",
+        "ru": "Письменный стиль: -mAktAdIr, -DIr, -mIştIr"
+      },
+      "note": {
+        "en": "Academic and official Turkish swaps the spoken endings for heavier ones. Where speech says artıyor, writing says artmaktadır (is increasing; a state that holds now). The suffix -DIr marks a general, confident statement: Bu sonuç önemlidir. -mIştIr presents a past result as an established fact: Bu yöntem 1990'larda geliştirilmiştir. These forms sound stiff in conversation, but in an essay, report or news article they are the norm.",
+        "ru": "Научный и официальный турецкий заменяет разговорные окончания более весомыми. Там, где в речи говорят artıyor, на письме пишут artmaktadır («растёт» – состояние, которое длится сейчас). Аффикс -DIr придаёт высказыванию общий, уверенный характер: Bu sonuç önemlidir – «Этот результат важен». -mIştIr подаёт прошлое как установленный факт: Bu yöntem 1990'larda geliştirilmiştir – «Метод был разработан в 1990-е». В разговоре такие формы звучат натянуто, а в эссе, отчёте или газетной статье – это норма."
+      },
+      "table": [
+        [
+          "speech · речь",
+          "writing · письмо"
+        ],
+        [
+          "artıyor",
+          "artmaktadır"
+        ],
+        [
+          "bulunuyor",
+          "bulunmaktadır"
+        ],
+        [
+          "gerekiyor",
+          "gerekmektedir"
+        ],
+        [
+          "önemli",
+          "önemlidir"
+        ],
+        [
+          "kanıtlandı",
+          "kanıtlanmıştır"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Kentlerde yaşayan nüfus her yıl artmaktadır.",
+          "t": {
+            "en": "The urban population is growing every year.",
+            "ru": "Городское население растёт с каждым годом."
+          }
+        },
+        {
+          "s": "Bu yöntemin etkili olduğu birçok çalışmada kanıtlanmıştır.",
+          "t": {
+            "en": "The effectiveness of this method has been proven in many studies.",
+            "ru": "Эффективность этого метода доказана во многих исследованиях."
+          }
+        },
+        {
+          "s": "Konunun tarihsel arka planı da en az bugünkü durumu kadar önemlidir.",
+          "t": {
+            "en": "The historical background of the issue is at least as important as its present state.",
+            "ru": "Историческая подоплёка вопроса не менее важна, чем нынешнее положение дел."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Araştırmaya katılan öğrencilerin sayısı her yıl ___.",
+          "a": "artmaktadır",
+          "opts": [
+            "artmaktadır",
+            "artmaktayız",
+            "artmaktasın"
+          ],
+          "t": {
+            "en": "The number of students taking part in the study rises every year.",
+            "ru": "Число студентов, участвующих в исследовании, растёт с каждым годом."
+          },
+          "why": {
+            "en": "third person, written → -mAktAdIr",
+            "ru": "3-е лицо, письменный стиль → -mAktAdIr"
+          }
+        },
+        {
+          "s": "(makale) Bu sonuç, önceki çalışmalarla büyük ölçüde ___.",
+          "a": "örtüşmektedir",
+          "opts": [
+            "örtüşmektedir",
+            "örtüşüyor ya",
+            "örtüşsün"
+          ],
+          "t": {
+            "en": "(article) This result largely agrees with earlier studies.",
+            "ru": "(статья) Этот результат в целом согласуется с предыдущими исследованиями."
+          },
+          "why": {
+            "en": "article → written -mAktAdIr",
+            "ru": "статья → письменная форма -mAktAdIr"
+          }
+        },
+        {
+          "s": "Bu ilaç ilk kez 1950'lerde ___.",
+          "a": "kullanılmıştır",
+          "opts": [
+            "kullanılmıştır",
+            "kullanılmaktadır",
+            "kullanılacaktır"
+          ],
+          "t": {
+            "en": "This drug was first used in the 1950s.",
+            "ru": "Этот препарат впервые применили в 1950-е годы."
+          },
+          "why": {
+            "en": "established past fact → -mIştIr",
+            "ru": "установленный факт прошлого → -mIştIr"
+          }
+        },
+        {
+          "s": "Sonuçların güvenilir olması son derece ___.",
+          "a": "önemlidir",
+          "opts": [
+            "önemlidir",
+            "önemliyiz",
+            "önemlisin"
+          ],
+          "t": {
+            "en": "It is extremely important that the results are reliable.",
+            "ru": "Крайне важно, чтобы результаты были надёжными."
+          },
+          "why": {
+            "en": "general statement → -DIr",
+            "ru": "общее утверждение → -DIr"
+          }
+        },
+        {
+          "s": "(rapor) Bu konunun daha ayrıntılı incelenmesi ___.",
+          "a": "gerekmektedir",
+          "opts": [
+            "gerekmektedir",
+            "gerekiyormuş",
+            "gerekse"
+          ],
+          "t": {
+            "en": "(report) This issue needs to be examined in more detail.",
+            "ru": "(отчёт) Этот вопрос требует более детального изучения."
+          },
+          "why": {
+            "en": "written → gerekmektedir",
+            "ru": "письменный стиль → gerekmektedir"
+          }
+        },
+        {
+          "s": "Günümüzde Türkiye'de yaklaşık seksen beş milyon kişi ___.",
+          "a": "yaşamaktadır",
+          "opts": [
+            "yaşamaktadır",
+            "yaşamıştır",
+            "yaşamaktayım"
+          ],
+          "t": {
+            "en": "Today about eighty-five million people live in Turkey.",
+            "ru": "Сегодня в Турции живёт около восьмидесяти пяти миллионов человек."
+          },
+          "why": {
+            "en": "a present state in writing → -mAktAdIr",
+            "ru": "нынешнее состояние на письме → -mAktAdIr"
+          }
+        }
+      ]
+    },
+    {
+      "id": "impersonal_academic",
+      "title": {
+        "en": "It is observed that…: -DIğI görülmektedir",
+        "ru": "Отмечается, что…: -DIğI görülmektedir"
+      },
+      "note": {
+        "en": "Academic writing avoids 'I think'. Instead, a clause with -DIK (past and present) or -AcAK (future) plus a possessive becomes the subject of a passive verb: Sonuçların olumlu olduğu görülmektedir (it is observed that the results are positive). Common frames: -DIğI düşünülmektedir (it is believed), -DIğI söylenebilir (it may be said), -DIğI ileri sürülmektedir (it is claimed), -AcAğI tahmin edilmektedir (it is expected). Inside the clause the subject takes the genitive: öğrencilerin … bildiği. For necessity use -mAsI gerekmektedir.",
+        "ru": "В научном тексте избегают «я думаю». Вместо этого придаточное с -DIK (прошедшее и настоящее) или -AcAK (будущее) и притяжательным аффиксом становится подлежащим при страдательном глаголе: Sonuçların olumlu olduğu görülmektedir – «Отмечается, что результаты положительные». Частые рамки: -DIğI düşünülmektedir («считается»), -DIğI söylenebilir («можно сказать»), -DIğI ileri sürülmektedir («утверждается»), -AcAğI tahmin edilmektedir («ожидается»). Подлежащее внутри такого придаточного стоит в родительном падеже: öğrencilerin … bildiği. Для необходимости – -mAsI gerekmektedir."
+      },
+      "table": [
+        [
+          "-DIğI görülmektedir",
+          "it is observed that · отмечается, что"
+        ],
+        [
+          "-DIğI düşünülmektedir",
+          "it is believed that · считается, что"
+        ],
+        [
+          "-DIğI söylenebilir",
+          "it may be said that · можно сказать, что"
+        ],
+        [
+          "-AcAğI tahmin edilmektedir",
+          "it is expected that · ожидается, что"
+        ],
+        [
+          "-mAsI gerekmektedir",
+          "it is necessary to · необходимо"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Katılımcıların çoğunun sabah saatlerinde daha verimli olduğu görülmektedir.",
+          "t": {
+            "en": "It is observed that most participants are more productive in the morning.",
+            "ru": "Отмечается, что большинство участников продуктивнее в утренние часы."
+          }
+        },
+        {
+          "s": "Bu farkın örneklemin küçüklüğünden kaynaklandığı düşünülmektedir.",
+          "t": {
+            "en": "This difference is believed to stem from the small size of the sample.",
+            "ru": "Считается, что это различие объясняется малым объёмом выборки."
+          }
+        },
+        {
+          "s": "Sıcaklıkların önümüzdeki yıllarda da artacağı tahmin edilmektedir.",
+          "t": {
+            "en": "Temperatures are expected to keep rising in the coming years.",
+            "ru": "Ожидается, что температура будет расти и в ближайшие годы."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Sonuçların beklentilerle örtüş___ görülmektedir.",
+          "a": "tüğü",
+          "opts": [
+            "tüğü",
+            "tü",
+            "mektedir"
+          ],
+          "t": {
+            "en": "It is observed that the results match expectations.",
+            "ru": "Отмечается, что результаты совпадают с ожиданиями."
+          },
+          "why": {
+            "en": "-DIğI görülmektedir",
+            "ru": "-DIğI görülmektedir"
+          }
+        },
+        {
+          "s": "Bu yöntemin diğerlerinden daha ucuz olduğu ___.",
+          "a": "söylenebilir",
+          "opts": [
+            "söylenebilir",
+            "söyledim",
+            "söylesene"
+          ],
+          "t": {
+            "en": "It may be said that this method is cheaper than the others.",
+            "ru": "Можно сказать, что этот метод дешевле остальных."
+          },
+          "why": {
+            "en": "impersonal hedge → söylenebilir",
+            "ru": "безличная осторожная формулировка → söylenebilir"
+          }
+        },
+        {
+          "s": "Projenin iki yıl içinde tamamlan___ tahmin edilmektedir.",
+          "a": "acağı",
+          "opts": [
+            "acağı",
+            "dığı",
+            "mış"
+          ],
+          "t": {
+            "en": "The project is expected to be completed within two years.",
+            "ru": "Ожидается, что проект будет завершён в течение двух лет."
+          },
+          "why": {
+            "en": "future → -AcAğI",
+            "ru": "будущее → -AcAğI"
+          }
+        },
+        {
+          "s": "Öğrenci___ çoğunun bu konuyu zaten bildiği görülmektedir.",
+          "a": "lerin",
+          "opts": [
+            "lerin",
+            "ler",
+            "leri"
+          ],
+          "t": {
+            "en": "It appears that most of the students already know this topic.",
+            "ru": "Отмечается, что большинство студентов уже знакомы с этой темой."
+          },
+          "why": {
+            "en": "subject of a -DIK clause → genitive",
+            "ru": "подлежащее придаточного с -DIK → родительный падеж"
+          }
+        },
+        {
+          "s": "Konunun daha geniş bir örneklemle incelen___ gerekmektedir.",
+          "a": "mesi",
+          "opts": [
+            "mesi",
+            "diği",
+            "ecek"
+          ],
+          "t": {
+            "en": "The topic needs to be studied with a larger sample.",
+            "ru": "Тему необходимо изучить на более широкой выборке."
+          },
+          "why": {
+            "en": "-mAsI gerekmektedir",
+            "ru": "-mAsI gerekmektedir"
+          }
+        },
+        {
+          "s": "Bu farkın yaş etkeninden kaynaklandığı ___.",
+          "a": "düşünülmektedir",
+          "opts": [
+            "düşünülmektedir",
+            "düşündüm",
+            "düşünelim"
+          ],
+          "t": {
+            "en": "This difference is believed to be due to age.",
+            "ru": "Считается, что это различие связано с возрастом."
+          },
+          "why": {
+            "en": "impersonal → düşünülmektedir",
+            "ru": "безлично → düşünülmektedir"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Bu çalışmada sosyal medya kullanımının uyku düzeni üzerindeki etkisi ele alınmaktadır.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "This study examines the effect of social media use on sleep patterns."
+        ],
+        "ru": [
+          "В данной работе рассматривается влияние социальных сетей на режим сна."
+        ]
+      }
+    },
+    {
+      "s": "Araştırmanın temel varsayımı, düzenli okumanın kelime bilgisini artırdığıdır.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The study's main hypothesis is that regular reading increases vocabulary."
+        ],
+        "ru": [
+          "Основная гипотеза исследования – регулярное чтение расширяет словарный запас."
+        ]
+      }
+    },
+    {
+      "s": "Elde edilen bulgular, önceki araştırmaların sonuçlarıyla büyük ölçüde örtüşmektedir.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The findings largely agree with the results of earlier studies."
+        ],
+        "ru": [
+          "Полученные данные в значительной мере согласуются с результатами предыдущих исследований."
+        ]
+      }
+    },
+    {
+      "s": "Örneklem yalnızca üniversite öğrencilerinden oluştuğu için sonuçları genellemek zordur.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Since the sample consists only of university students, it is hard to generalise the results."
+        ],
+        "ru": [
+          "Поскольку выборка состоит только из студентов, обобщать результаты трудно."
+        ]
+      }
+    },
+    {
+      "s": "Yazar, dilin düşünceyi biçimlendirdiğini ileri sürüyor ama yeterli kanıt sunmuyor.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The author claims that language shapes thought, but doesn't provide enough evidence."
+        ],
+        "ru": [
+          "Автор утверждает, что язык формирует мышление, но не приводит достаточных доказательств."
+        ]
+      }
+    },
+    {
+      "s": "Bu kuram, ekonomik etkenleri tamamen göz ardı ettiği için eleştirilmektedir.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "This theory is criticised for completely overlooking economic factors."
+        ],
+        "ru": [
+          "Эту теорию критикуют за то, что она полностью упускает из виду экономические факторы."
+        ]
+      }
+    },
+    {
+      "s": "Pek çok uzman bu olguyu iklim değişikliğiyle açıklamaktadır; nitekim son veriler de bunu desteklemektedir.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Many experts explain this phenomenon by climate change, and indeed the latest data support this."
+        ],
+        "ru": [
+          "Многие специалисты объясняют это явление изменением климата, и последние данные действительно это подтверждают."
+        ]
+      }
+    },
+    {
+      "s": "Bu sav pek tutarlı görünmüyor; kaldı ki yazar kendi verileriyle de çelişiyor.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "This claim doesn't look very coherent; besides, the author contradicts his own data."
+        ],
+        "ru": [
+          "Этот тезис не выглядит логичным – к тому же автор противоречит собственным данным."
+        ]
+      }
+    },
+    {
+      "s": "Kimse bu sorunun varlığını yadsıyamaz, ancak çözüm yolları hâlâ tartışmaya açıktır.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "No one can deny that this problem exists, but how to solve it is still open to debate."
+        ],
+        "ru": [
+          "Никто не станет отрицать, что проблема существует, но пути её решения по-прежнему спорны."
+        ]
+      }
+    },
+    {
+      "s": "Tezde her iddianın bir gerekçesi olmalı ve kaynaklara doğru atıf yapılmalıdır.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "In a thesis every claim needs a justification, and sources must be cited correctly."
+        ],
+        "ru": [
+          "В диссертации каждое утверждение должно быть обосновано, а на источники нужно правильно ссылаться."
+        ]
+      }
+    },
+    {
+      "s": "Kaynakçada yer alan her eserin metinde de kullanılmış olması gerekir.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Every work listed in the bibliography must also be used in the text."
+        ],
+        "ru": [
+          "Каждая работа из списка литературы должна быть использована и в самом тексте."
+        ]
+      }
+    },
+    {
+      "s": "Danışmanım, makalemin alana özgün bir katkı sunduğunun altını çizdi.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "My supervisor stressed that my paper makes an original contribution to the field."
+        ],
+        "ru": [
+          "Мой научный руководитель подчеркнул, что моя статья вносит оригинальный вклад в область."
+        ]
+      }
+    },
+    {
+      "s": "Proje kapsamında üç farklı şehirde toplam dört yüz kişiyle görüşme yapılmıştır.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "As part of the project, interviews were held with a total of four hundred people in three cities."
+        ],
+        "ru": [
+          "В рамках проекта было опрошено в общей сложности четыреста человек в трёх разных городах."
+        ]
+      }
+    },
+    {
+      "s": "Karşıt görüşleri de irdelemek argümanınızı zayıflatmaz, aksine güçlendirir.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Examining opposing views doesn't weaken your argument, it strengthens it."
+        ],
+        "ru": [
+          "Разбор противоположных точек зрения не ослабляет вашу аргументацию, а, наоборот, усиливает её."
+        ]
+      }
+    },
+    {
+      "s": "Bu bağlamda, eğitim politikalarının da yeniden gözden geçirilmesi gerekmektedir.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "In this context, education policies also need to be reconsidered."
+        ],
+        "ru": [
+          "В этой связи необходимо пересмотреть и образовательную политику."
+        ]
+      }
+    },
+    {
+      "s": "Yeni yönetmelik, sınavda kopya çeken öğrenciler için ağır cezalar öngörmektedir.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The new regulations provide for severe penalties for students who cheat in exams."
+        ],
+        "ru": [
+          "Новое положение предусматривает суровые наказания для студентов, списывающих на экзаменах."
+        ]
+      }
+    },
+    {
+      "s": "Verilerden çıkarım yaparken iki olgunun birlikte görülmesinin neden-sonuç ilişkisi anlamına gelmediğini unutmayın.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "When drawing inferences from data, remember that two things occurring together doesn't imply cause and effect."
+        ],
+        "ru": [
+          "Делая выводы из данных, помните: если два явления наблюдаются вместе, это ещё не значит, что одно вызывает другое."
+        ]
+      }
+    },
+    {"s": "Araştırmada nicel ve nitel yöntemler birlikte kullanılmıştır.", "tok": [], "r": "", "alt": [], "t": {"en": ["The study used both quantitative and qualitative methods."], "ru": ["В исследовании использовались как количественные, так и качественные методы."]}},
+    {"s": "Veriler, iki yüz katılımcıyla yapılan derinlemesine görüşmelerle toplanmıştır.", "tok": [], "r": "", "alt": [], "t": {"en": ["The data were collected through in-depth interviews with two hundred participants."], "ru": ["Данные собраны в ходе глубинных интервью с двумястами участниками."]}},
+    {"s": "Deney grubundaki öğrenciler, kontrol grubuna göre daha yüksek puan almıştır.", "tok": [], "r": "", "alt": [], "t": {"en": ["Students in the experimental group scored higher than the control group."], "ru": ["Студенты экспериментальной группы набрали больше баллов, чем контрольная группа."]}},
+    {"s": "İki değişken arasında güçlü bir korelasyon bulunması nedensellik anlamına gelmez.", "tok": [], "r": "", "alt": [], "t": {"en": ["A strong correlation between two variables does not mean causality."], "ru": ["Сильная корреляция между двумя переменными ещё не означает причинности."]}},
+    {"s": "Gruplar arasında istatistiksel olarak anlamlı bir fark saptanmamıştır.", "tok": [], "r": "", "alt": [], "t": {"en": ["No statistically significant difference was found between the groups."], "ru": ["Статистически значимых различий между группами не выявлено."]}},
+    {"s": "Örneklem küçük olduğu için bu sonuçları genellemek doğru olmaz.", "tok": [], "r": "", "alt": [], "t": {"en": ["Since the sample is small, it would be wrong to generalise these results."], "ru": ["Поскольку выборка небольшая, обобщать эти результаты было бы неверно."]}},
+    {"s": "Çalışmanın en önemli sınırlılığı, katılımcıların tek bir şehirden seçilmiş olmasıdır.", "tok": [], "r": "", "alt": [], "t": {"en": ["The study's main limitation is that the participants were selected from a single city."], "ru": ["Главное ограничение работы в том, что все участники из одного города."]}},
+    {"s": "Araştırmacının yanlılığı, sonuçların nesnelliğini zedeleyebilir.", "tok": [], "r": "", "alt": [], "t": {"en": ["The researcher's bias may undermine the objectivity of the results."], "ru": ["Предвзятость исследователя может подорвать объективность результатов."]}},
+    {"s": "Yeni veriler, uzun süredir kabul gören bu kuramı çürütmektedir.", "tok": [], "r": "", "alt": [], "t": {"en": ["The new data refute this long-accepted theory."], "ru": ["Новые данные опровергают эту давно общепринятую теорию."]}},
+    {"s": "Yazar, iddiasını yeterince temellendirememiştir.", "tok": [], "r": "", "alt": [], "t": {"en": ["The author has failed to substantiate the claim sufficiently."], "ru": ["Автору не удалось достаточно обосновать своё утверждение."]}},
+    {"s": "Öncüllerden biri yanlışsa, akıl yürütme ne kadar tutarlı olursa olsun sonuç da yanlış olur.", "tok": [], "r": "", "alt": [], "t": {"en": ["If one of the premises is false, the conclusion is false too, however consistent the reasoning."], "ru": ["Если одна из посылок ложна, вывод тоже ложен, каким бы последовательным ни было рассуждение."]}},
+    {"s": "Bu argüman tipik bir mantık hatası içeriyor: herkes yapıyor diye doğru olmaz.", "tok": [], "r": "", "alt": [], "t": {"en": ["This argument contains a typical fallacy: something isn't right just because everyone does it."], "ru": ["В этом аргументе типичная логическая ошибка: если все так делают, это ещё не значит, что так правильно."]}},
+    {"s": "Yazarın ikinci bölümdeki görüşleri, birinci bölümdekilerle çelişiyor.", "tok": [], "r": "", "alt": [], "t": {"en": ["The author's views in the second chapter contradict those in the first."], "ru": ["Взгляды автора во второй главе противоречат тому, что сказано в первой."]}},
+    {"s": "İyi bir deneme, karşı argümanları da ele alıp çürütmelidir.", "tok": [], "r": "", "alt": [], "t": {"en": ["A good essay should also address and refute the counterarguments."], "ru": ["Хорошее эссе должно также рассматривать и опровергать контраргументы."]}},
+    {"s": "Üniversitelerde eleştirel düşünme becerisi her şeyden önemli sayılıyor.", "tok": [], "r": "", "alt": [], "t": {"en": ["At universities, critical thinking skills are considered more important than anything."], "ru": ["В университетах навык критического мышления считается важнее всего."]}},
+    {"s": "Literatür taraması, konunun daha önce yeterince araştırılmadığını gösteriyor.", "tok": [], "r": "", "alt": [], "t": {"en": ["The literature review shows that the topic has not been sufficiently studied before."], "ru": ["Обзор литературы показывает, что тема ранее изучена недостаточно."]}},
+    {"s": "Başkasının cümlelerini kaynak göstermeden kullanmak intihaldir.", "tok": [], "r": "", "alt": [], "t": {"en": ["Using someone else's sentences without citing the source is plagiarism."], "ru": ["Использовать чужие фразы без ссылки на источник – это плагиат."]}},
+    {"s": "Makalesi sonunda hakemli bir dergide yayımlandı.", "tok": [], "r": "", "alt": [], "t": {"en": ["His article was finally published in a peer-reviewed journal."], "ru": ["Его статья наконец вышла в рецензируемом журнале."]}},
+    {"s": "Tez danışmanım her bölümü ince eleyip sık dokuyor.", "tok": [], "r": "", "alt": [], "t": {"en": ["My thesis supervisor goes over every chapter with a fine-tooth comb."], "ru": ["Мой научный руководитель разбирает каждую главу до мелочей."]}},
+    {"s": "Doktora tezinin savunması önümüzdeki ay yapılacak.", "tok": [], "r": "", "alt": [], "t": {"en": ["Her doctoral thesis defence will take place next month."], "ru": ["Защита её докторской диссертации состоится в следующем месяце."]}},
+    {"s": "Yüksek lisansı bitirdikten sonra akademisyen olmaya karar verdi.", "tok": [], "r": "", "alt": [], "t": {"en": ["After finishing his master's degree, he decided to become an academic."], "ru": ["После магистратуры он решил заняться наукой."]}},
+    {"s": "Bu konuda henüz yeterli ampirik veri bulunmamaktadır.", "tok": [], "r": "", "alt": [], "t": {"en": ["There is not yet enough empirical data on this subject."], "ru": ["Эмпирических данных по этой теме пока недостаточно."]}},
+    {"s": "Sonuçlar, uyku süresinin başarıyı büyük ölçüde etkilediğine işaret etmektedir.", "tok": [], "r": "", "alt": [], "t": {"en": ["The results indicate that sleep duration largely affects achievement."], "ru": ["Результаты указывают на то, что продолжительность сна в значительной мере влияет на успеваемость."]}},
+    {"s": "Yazar bunu açıkça söylemiyor ama eğitim sisteminin başarısız olduğunu ima ediyor.", "tok": [], "r": "", "alt": [], "t": {"en": ["The author doesn't say it openly but implies that the education system has failed."], "ru": ["Автор не говорит этого прямо, но намекает, что система образования провалилась."]}},
+    {"s": "Bulgular, önceki çalışmalarda öne sürülen görüşü pekiştirmektedir.", "tok": [], "r": "", "alt": [], "t": {"en": ["The findings reinforce the view put forward in earlier studies."], "ru": ["Полученные данные подкрепляют точку зрения, высказанную в предыдущих работах."]}},
+    {"s": "Söz konusu yöntem, küçük örneklemlerde güvenilir sonuç vermemektedir.", "tok": [], "r": "", "alt": [], "t": {"en": ["The method in question does not give reliable results with small samples."], "ru": ["Данный метод не даёт надёжных результатов на малых выборках."]}},
+    {"s": "Her ne kadar sonuçlar umut verici olsa da daha fazla araştırmaya ihtiyaç vardır.", "tok": [], "r": "", "alt": [], "t": {"en": ["Although the results are promising, more research is needed."], "ru": ["Хотя результаты обнадёживают, необходимы дальнейшие исследования."]}},
+    {"s": "Beklenenin aksine, ödev süresi arttıkça başarı azalmıştır.", "tok": [], "r": "", "alt": [], "t": {"en": ["Contrary to expectations, achievement fell as homework time increased."], "ru": ["Вопреки ожиданиям, с увеличением времени на домашние задания успеваемость снизилась."]}},
+    {"s": "Yazarın görüşleri görece yenidir ve henüz tartışmaya açıktır.", "tok": [], "r": "", "alt": [], "t": {"en": ["The author's views are relatively new and still debatable."], "ru": ["Взгляды автора сравнительно новы и пока спорны."]}},
+    {"s": "Önceki deneyi yinelemek isteyen araştırmacılar aynı sonuçları elde edemedi.", "tok": [], "r": "", "alt": [], "t": {"en": ["Researchers who tried to replicate the earlier experiment could not obtain the same results."], "ru": ["Исследователям, попытавшимся воспроизвести прежний эксперимент, не удалось получить те же результаты."]}},
+    {"s": "Katılımcıların hepsinden yazılı onam alınmış ve etik kurul onayı sağlanmıştır.", "tok": [], "r": "", "alt": [], "t": {"en": ["Written consent was obtained from all participants, and ethics committee approval was secured."], "ru": ["От всех участников получено письменное согласие, работа одобрена этическим комитетом."]}},
+    {"s": "Bu disiplinlerarası çalışma, dilbilim ile psikolojiyi bir araya getiriyor.", "tok": [], "r": "", "alt": [], "t": {"en": ["This interdisciplinary study brings linguistics and psychology together."], "ru": ["Это междисциплинарное исследование объединяет лингвистику и психологию."]}},
+    {"s": "Bildirimi gelecek ay İstanbul'daki sempozyumda sunacağım.", "tok": [], "r": "", "alt": [], "t": {"en": ["I'll present my paper at the symposium in Istanbul next month."], "ru": ["В следующем месяце я выступлю с докладом на симпозиуме в Стамбуле."]}},
+    {"s": "Son teslim tarihine iki gün kala taslağı hocama gönderdim.", "tok": [], "r": "", "alt": [], "t": {"en": ["Two days before the deadline I sent the draft to my professor."], "ru": ["За два дня до дедлайна я отправил черновик преподавателю."]}},
+    {"s": "Bu kuramdan yola çıkarak kendi modelimizi geliştirdik.", "tok": [], "r": "", "alt": [], "t": {"en": ["Proceeding from this theory, we developed our own model."], "ru": ["Исходя из этой теории, мы разработали собственную модель."]}},
+    {"s": "Yeni bulgular ışığında eski varsayımlarımızı yeniden ele almamız gerekiyor.", "tok": [], "r": "", "alt": [], "t": {"en": ["In the light of the new findings, we need to reconsider our old assumptions."], "ru": ["В свете новых данных нам нужно пересмотреть прежние допущения."]}},
+    {"s": "İyi bir akademisyen kanıksanmış bilgileri de sorgulamaktan çekinmez.", "tok": [], "r": "", "alt": [], "t": {"en": ["A good scholar doesn't hesitate to question what is taken for granted."], "ru": ["Хороший учёный не боится подвергать сомнению и то, что считается само собой разумеющимся."]}},
+    {"s": "Her paragrafın tek bir ana fikri olmalı ve tez cümlesini desteklemelidir.", "tok": [], "r": "", "alt": [], "t": {"en": ["Each paragraph should have one main idea and support the thesis statement."], "ru": ["В каждом абзаце должна быть одна основная мысль, подкрепляющая главный тезис."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Feedback on a draft",
+      "ru": "Разбор черновика"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "Hocam, tez taslağımı okuma fırsatınız oldu mu?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Professor, did you get a chance to read my thesis draft?",
+          "ru": "Профессор, вы успели прочитать черновик моей диссертации?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Okudum, Elif. Konu çok ilginç ama bazı noktaları birlikte irdelememiz gerekiyor.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I did, Elif. The topic is very interesting, but we need to go over some points together.",
+          "ru": "Прочитал, Элиф. Тема очень интересная, но кое-что нам нужно разобрать вместе."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Tabii. En çok hangi bölüm sizi rahatsız etti?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Of course. Which section bothered you most?",
+          "ru": "Конечно. Какой раздел вызвал у вас больше всего вопросов?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Giriş bölümünde savını çok iddialı kurmuşsun ama gerekçesini yeterince açıklamamışsın.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "In the introduction you state your thesis very boldly, but you don't explain the rationale well enough.",
+          "ru": "Во введении ты очень смело формулируешь тезис, но толком его не обосновываешь."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Ama bulgular varsayımımı destekliyor, değil mi?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "But the findings support my hypothesis, don't they?",
+          "ru": "Но ведь результаты подтверждают мою гипотезу?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Kısmen. Örneklemin sadece kırk kişi; kaldı ki hepsi aynı şehirden.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Partly. Your sample is only forty people; besides, they're all from the same city.",
+          "ru": "Отчасти. В выборке всего сорок человек, к тому же все из одного города."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Haklısınız, bu sınırlılığı tartışma bölümünde açıkça belirtirim.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "You're right, I'll state this limitation clearly in the discussion.",
+          "ru": "Вы правы, я чётко оговорю это ограничение в обсуждении."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Güzel. Bir de karşıt görüşleri neredeyse tamamen göz ardı etmişsin.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Good. Also, you've almost completely ignored opposing views.",
+          "ru": "Хорошо. И ещё: ты почти полностью обошла противоположные точки зрения."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Onları eklersem argümanım zayıflamaz mı?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Won't my argument be weaker if I add them?",
+          "ru": "А если я их добавлю, аргументация не ослабнет?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Tam tersine. Onları çürütebilirsen tezin çok daha tutarlı görünür.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Quite the opposite. If you can refute them, your thesis will look far more coherent.",
+          "ru": "Как раз наоборот. Если сумеешь их опровергнуть, работа будет выглядеть куда убедительнее."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Anladım. Kaynakçayı da baştan kontrol edeyim, bazı atıflar eksik olabilir.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "I see. I'll check the bibliography from scratch too, some references may be missing.",
+          "ru": "Поняла. Заново проверю и список литературы – возможно, каких-то ссылок не хватает."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Çok iyi olur. Gelecek hafta yeni taslağı bekliyorum.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "That would be great. I'll expect the new draft next week.",
+          "ru": "Отлично. Жду новый вариант на следующей неделе."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What is wrong with the sample?",
+          "ru": "Что не так с выборкой?"
+        },
+        "opts": {
+          "en": [
+            "it is small and from one city",
+            "it is out of date",
+            "it is too big to analyse"
+          ],
+          "ru": [
+            "она маленькая и из одного города",
+            "она устарела",
+            "она слишком большая для анализа"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What does the professor advise about opposing views?",
+          "ru": "Что профессор советует насчёт противоположных мнений?"
+        },
+        "opts": {
+          "en": [
+            "to add and refute them",
+            "to leave them out",
+            "to move them to the end"
+          ],
+          "ru": [
+            "добавить и опровергнуть их",
+            "не упоминать их",
+            "перенести их в конец"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Does coffee make you a better student?", "ru": "Помогает ли кофе учиться?"},
+    "lines": [
+      {"who": "text", "s": "Bu çalışmada kahve tüketimi ile sınav başarısı arasındaki ilişki ele alınmaktadır.", "tok": [], "r": "", "t": {"en": "This study examines the relationship between coffee consumption and exam success.", "ru": "В данной работе рассматривается связь между потреблением кофе и успехами на экзаменах."}},
+      {"who": "text", "s": "Yaygın varsayıma göre kahve dikkati artırır ve başarıyı yükseltir.", "tok": [], "r": "", "t": {"en": "According to a common assumption, coffee improves attention and raises achievement.", "ru": "Принято считать, что кофе улучшает внимание и повышает успеваемость."}},
+      {"who": "text", "s": "Araştırmada 400 öğrencilik bir örneklemden veri toplamak için anket kullanılmıştır.", "tok": [], "r": "", "t": {"en": "In the research, a survey was used to collect data from a sample of 400 students.", "ru": "Данные собраны с помощью анкеты на выборке из 400 студентов."}},
+      {"who": "text", "s": "Bulgulara göre kahveyi çok seven öğrencilerin not ortalaması daha yüksektir.", "tok": [], "r": "", "t": {"en": "According to the findings, students who love coffee have a higher grade average.", "ru": "Согласно результатам, у студентов, которые любят кофе, средний балл выше."}},
+      {"who": "text", "s": "Ancak bu bağıntı bir nedensellik kanıtı değildir.", "tok": [], "r": "", "t": {"en": "However, this correlation is not proof of causation.", "ru": "Однако эта корреляция не доказывает причинно-следственной связи."}},
+      {"who": "text", "s": "Nitekim derinlemesine görüşmeler, bu öğrencilerin gece daha uzun süre ders çalıştığına işaret etmektedir.", "tok": [], "r": "", "t": {"en": "Indeed, in-depth interviews indicate that these students study longer at night.", "ru": "Действительно, глубинные интервью показывают, что эти студенты дольше занимаются по ночам."}},
+      {"who": "text", "s": "Kısacası başarıyı artıran kahvenin kendisi değil, uzun çalışma saatleri olabilir.", "tok": [], "r": "", "t": {"en": "In short, what raises achievement may not be the coffee itself but the long hours of study.", "ru": "Иными словами, успеваемость, возможно, повышает не сам кофе, а долгие часы занятий."}},
+      {"who": "text", "s": "Çalışmanın bazı sınırlılıkları da vardır: örneklem tek bir üniversiteden seçilmiştir.", "tok": [], "r": "", "t": {"en": "The study also has some limitations: the sample was drawn from a single university.", "ru": "У исследования есть и ограничения: выборка взята из одного университета."}},
+      {"who": "text", "s": "Kaldı ki uykusuzluğun etkisi de yeterince irdelenmemiştir.", "tok": [], "r": "", "t": {"en": "Moreover, the effect of lack of sleep has not been examined sufficiently either.", "ru": "К тому же влияние недосыпа изучено недостаточно."}},
+      {"who": "text", "s": "Not: Bu araştırmanın bütçesini bir kahve firması vermiştir.", "tok": [], "r": "", "t": {"en": "Note: the budget for this research was provided by a coffee company.", "ru": "Примечание: исследование финансировала кофейная компания."}}
+    ],
+    "questions": [
+      {"q": {"en": "What did the findings show?", "ru": "Что показали результаты?"}, "opts": {"en": ["Coffee lovers have a higher grade average", "Coffee harms memory", "Students drink less coffee than before"], "ru": ["У любителей кофе средний балл выше", "Кофе вредит памяти", "Студенты пьют меньше кофе, чем раньше"]}, "a": 0},
+      {"q": {"en": "What might really explain the better grades?", "ru": "Чем на самом деле могут объясняться хорошие оценки?"}, "opts": {"en": ["Good teachers", "Longer hours of study at night", "More sleep"], "ru": ["Хорошими преподавателями", "Долгими ночными занятиями", "Большим количеством сна"]}, "a": 1},
+      {"q": {"en": "Why might the note at the end make readers suspicious?", "ru": "Почему примечание в конце может насторожить читателя?"}, "opts": {"en": ["The sample was too large", "The study was never published", "A coffee company paid for the study"], "ru": ["Выборка была слишком большой", "Исследование так и не опубликовали", "Исследование оплатила кофейная компания"]}, "a": 2}
+    ]
+  },
+  "sections": [
+    {"key": "u43s1", "words": ["arastirma_sorusu", "kapsam", "yontembilim", "yaklasim", "veri_toplamak", "veri_seti", "orneklem_buyuklugu", "temsili", "derinlemesine_gorusme", "onam", "bagimli_degisken", "bagimsiz_degisken", "nedensellik", "baginti", "etken", "istatistiksel_olarak", "anlamli_fark", "ortalama", "dagilim", "egri", "sapma", "orantili", "ters_orantili", "ihmal_edilebilir", "kayda_deger", "gecerlilik", "yanlilik", "sinirlilik", "yinelemek", "tekrarlanabilirlik", "sinanabilir", "model_kurmak", "ampirik", "betimsel", "karsilastirmali", "kullanmak", "nesnellik", "zedelemek", "pekistirmek"], "grammar": ["impersonal_academic"]},
+    {"key": "u43s2", "words": ["sav", "ileri_surmek", "varsayim", "on_kabul", "dayanak", "destekleyici_kanit", "kanitlanmis", "bulgulara_gore", "sonuclar_gostermektedir_ki", "olgu", "saptama", "yerinde_bir_tespit", "karsit_gorus", "elestiri_getirmek", "yadsimak", "irdelemek", "ele_almak", "yeniden_ele_almak", "altini_cizmek", "isaret_etmek", "ima_etmek", "onem_arz_etmek", "egilim_gostermek", "savunulabilir", "curutulemez", "tartismasiz", "tartisma_goturmez", "bilimsel_uzlasi", "temkinli", "ihtiyatli", "bicimlendirmek", "zay_flatmak"], "grammar": []},
+    {"key": "u43s3", "words": ["nitekim", "kaldi_ki", "bu_baglamda", "diger_bir_deyisle", "bunun_yani_sira", "buyuk_olcude", "kismen", "bilhassa", "kabaca", "kapsaminda", "isiginda", "acisindan", "yonunde", "yola_cikarak", "temel_alinmak", "cikis_noktasi", "baglac", "paragraf_gecisi", "tipik", "art_rmak", "grup", "bulunmak", "belirtmek"], "grammar": []},
+    {"key": "u43s4", "words": ["cikarim", "cikarim_yapmak", "cikarsamak", "cikarsama", "cikarimsal", "iliskilendirmek", "tutarli", "tutarsizlik", "bagdastirmak", "bagdasmamak", "ortusmek", "ayrismak", "gecersiz_kilmak", "dayanaksiz", "spekulatif", "kaniksanmis", "indirgemek", "indirgemecilik", "butuncul", "goreli", "kavram_karmasasi", "kesinlik", "belirleyici", "cok_boyutlu", "kesisim", "kuram", "kuram_gelistirmek", "paradigma", "paradigma_degisimi"], "grammar": []},
+    {"key": "u43s5", "words": ["tez_cumlesi", "giris_paragrafi", "sonuc_paragrafi", "yardimci_fikir", "ayrintilandirmak", "tanimlamak", "siniflandirmak", "nitelendirmek", "olcut", "terim", "terminoloji", "kavramsal", "kuramsal_cerceve", "soylem_cozumlemesi", "yeniden_uretmek", "cozumleme", "alinti", "alintilamak", "atif", "kaynakca", "dipnot", "anahtar_kelimeler", "ozgun", "alandaki_bosluk", "bosluk_doldurmak", "yeterince_irdelenmemis", "politika", "temellendirmek", "oncul"], "grammar": ["written_mektedir"]},
+    {"key": "u43s6", "words": ["lisansustu", "tez_danismani", "savunma", "seminer", "sempozyum", "bildiri", "kursu", "son_teslim_tarihi", "disiplinlerarasi", "alan_yazin", "ileride_yapilacak_calismalar", "katki_saglamak", "bilimsel_katki", "akademik_durustluk", "intihal"], "grammar": []}
+  ]
+}

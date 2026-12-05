@@ -1,0 +1,985 @@
+{
+  "id": "u28",
+  "level": "B1",
+  "place": "station",
+  "title": {
+    "en": "Trouble on the road",
+    "ru": "Неприятности в дороге"
+  },
+  "words": [
+    {"id": "yeonchakdoeda", "w": "연착되다", "r": "yeonchakdoeda", "k": "", "g": "", "t": {"en": ["to be delayed", "to run late"], "ru": ["задерживаться", "опаздывать (о транспорте)"]}, "pic": "", "f": ["연착됐습니다"]},
+    {"id": "nochida", "w": "놓치다", "r": "nochida", "k": "", "g": "", "t": {"en": ["to miss"], "ru": ["опоздать на", "упустить"]}, "pic": "", "f": ["놓쳤어요"]},
+    {"id": "garatada", "w": "갈아타다", "r": "garatada", "k": "", "g": "", "t": {"en": ["to change", "to transfer"], "ru": ["пересаживаться", "делать пересадку"]}, "pic": ""},
+    {"id": "hwanbul", "w": "환불", "r": "hwanbul", "k": "", "g": "", "t": {"en": ["refund"], "ru": ["возврат денег"]}, "pic": ""},
+    {"id": "bulman", "w": "불만", "r": "bulman", "k": "", "g": "", "t": {"en": ["complaint", "dissatisfaction"], "ru": ["недовольство", "жалоба"]}, "pic": ""},
+    {"id": "bunsilmul", "w": "분실물", "r": "bunsilmul", "k": "", "g": "", "t": {"en": ["lost property", "lost item"], "ru": ["потерянная вещь", "бюро находок"]}, "pic": ""},
+    {"id": "dodungmatda", "w": "도둑맞다", "r": "dodungmatda", "k": "", "g": "", "t": {"en": ["to be stolen", "to get robbed"], "ru": ["быть украденным", "обокрасть"]}, "pic": ""},
+    {"id": "annae", "w": "안내", "r": "annae", "k": "", "g": "", "t": {"en": ["information", "guidance"], "ru": ["справка", "информация"]}, "pic": ""},
+    {"id": "seunggangjang", "w": "승강장", "r": "seunggangjang", "k": "", "g": "", "t": {"en": ["platform"], "ru": ["платформа", "перрон"]}, "pic": ""},
+    {"id": "jwaseok", "w": "좌석", "r": "jwaseok", "k": "", "g": "", "t": {"en": ["seat"], "ru": ["место", "сиденье"]}, "pic": ""},
+    {"id": "jari", "w": "자리", "r": "jari", "k": "", "g": "", "t": {"en": ["seat", "place", "spot"], "ru": ["место"]}, "pic": ""},
+    {"id": "jamgida", "w": "잠기다", "r": "jamgida", "k": "", "g": "", "t": {"en": ["to be locked"], "ru": ["быть запертым", "запираться"]}, "pic": "", "f": ["잠겨"]},
+    {"id": "sikkeureopda", "w": "시끄럽다", "r": "sikkeureopda", "k": "", "g": "", "t": {"en": ["to be noisy", "noisy"], "ru": ["шумный", "шумно"]}, "pic": ""},
+    {"id": "bulpyeonhada", "w": "불편하다", "r": "bulpyeonhada", "k": "", "g": "", "t": {"en": ["to be uncomfortable", "inconvenient"], "ru": ["неудобный", "неудобно"]}, "pic": ""},
+    {"id": "sago", "w": "사고", "r": "sago", "k": "", "g": "", "t": {"en": ["accident"], "ru": ["авария", "несчастный случай"]}, "pic": ""},
+    {"id": "jigwon", "w": "직원", "r": "jigwon", "k": "", "g": "", "t": {"en": ["member of staff", "employee"], "ru": ["сотрудник", "служащий"]}, "pic": ""},
+    {"id": "haegyeolhada", "w": "해결하다", "r": "haegyeolhada", "k": "", "g": "", "t": {"en": ["to solve", "to sort out"], "ru": ["решать", "улаживать"]}, "pic": ""},
+    {"id": "hanguihada", "w": "항의하다", "r": "hanguihada", "k": "", "g": "", "t": {"en": ["to complain", "to protest"], "ru": ["жаловаться", "возмущаться"]}, "pic": "", "f": ["항의했어요"]},
+    {"id": "jigap", "w": "지갑", "r": "jigap", "k": "", "g": "", "t": {"en": ["wallet", "purse"], "ru": ["кошелёк"]}, "pic": ""},
+    {"id": "jiyeondoeda", "w": "지연되다", "r": "jiyeondoeda", "k": "", "g": "", "t": {"en": ["to be delayed"], "ru": ["задерживаться"]}, "pic": ""},
+    {"id": "chwisodoeda", "w": "취소되다", "r": "chwisodoeda", "k": "", "g": "", "t": {"en": ["to be cancelled"], "ru": ["отменяться"]}, "pic": ""},
+    {"id": "gyeolhang", "w": "결항", "r": "gyeolhang", "k": "", "g": "", "t": {"en": ["flight cancellation"], "ru": ["отмена рейса"]}, "pic": ""},
+    {"id": "unhaeng", "w": "운행", "r": "unhaeng", "k": "", "g": "", "t": {"en": ["service (of trains, buses)"], "ru": ["движение", "рейсы"]}, "pic": ""},
+    {"id": "unhaengi_jungdandoeda", "w": "운행이 중단되다", "r": "unhaengi jungdandoeda", "k": "", "g": "", "t": {"en": ["service is suspended"], "ru": ["движение приостановлено"]}, "pic": ""},
+    {"id": "paeop", "w": "파업", "r": "paeop", "k": "", "g": "", "t": {"en": ["strike"], "ru": ["забастовка"]}, "pic": "strike_picket"},
+    {"id": "yeyageul_chwisohada", "w": "예약을 취소하다", "r": "yeyageul chwisohada", "k": "", "g": "", "t": {"en": ["to cancel a booking"], "ru": ["отменить бронь"]}, "pic": ""},
+    {"id": "yeyageul_byeongyeonghada", "w": "예약을 변경하다", "r": "yeyageul byeongyeonghada", "k": "", "g": "", "t": {"en": ["to change a booking"], "ru": ["изменить бронь"]}, "pic": ""},
+    {"id": "yeyak_hwagin", "w": "예약 확인", "r": "yeyak hwagin", "k": "", "g": "", "t": {"en": ["booking confirmation"], "ru": ["подтверждение брони"]}, "pic": ""},
+    {"id": "jungbok_yeyak", "w": "중복 예약", "r": "jungbok yeyak", "k": "", "g": "", "t": {"en": ["double booking"], "ru": ["двойное бронирование"]}, "pic": ""},
+    {"id": "chogwa_yeyak", "w": "초과 예약", "r": "chogwa yeyak", "k": "", "g": "", "t": {"en": ["overbooking"], "ru": ["овербукинг"]}, "pic": ""},
+    {"id": "hwanbulbatda", "w": "환불받다", "r": "hwanbulbatda", "k": "", "g": "", "t": {"en": ["to get a refund"], "ru": ["получить возврат денег"]}, "pic": ""},
+    {"id": "bosangbatda", "w": "보상받다", "r": "bosangbatda", "k": "", "g": "", "t": {"en": ["to be compensated"], "ru": ["получить компенсацию"]}, "pic": ""},
+    {"id": "baesanghada", "w": "배상하다", "r": "baesanghada", "k": "", "g": "", "t": {"en": ["to pay damages"], "ru": ["возмещать ущерб"]}, "pic": ""},
+    {"id": "bulmaneul_jegihada", "w": "불만을 제기하다", "r": "bulmaneul jegihada", "k": "", "g": "", "t": {"en": ["to make a complaint"], "ru": ["подать жалобу"]}, "pic": ""},
+    {"id": "minwon", "w": "민원", "r": "minwon", "k": "", "g": "", "t": {"en": ["complaint (official)"], "ru": ["жалоба", "обращение"]}, "pic": ""},
+    {"id": "gogaek_senteo", "w": "고객 센터", "r": "gogaek senteo", "k": "", "g": "", "t": {"en": ["customer service centre"], "ru": ["служба поддержки клиентов"]}, "pic": ""},
+    {"id": "chaegimja", "w": "책임자", "r": "chaegimja", "k": "", "g": "", "t": {"en": ["person responsible", "manager"], "ru": ["ответственный", "старший"]}, "pic": ""},
+    {"id": "sagwareul_batda", "w": "사과를 받다", "r": "sagwareul batda", "k": "", "g": "", "t": {"en": ["to receive an apology"], "ru": ["получить извинения"]}, "pic": ""},
+    {"id": "jeongjunghada", "w": "정중하다", "r": "jeongjunghada", "k": "", "g": "", "t": {"en": ["to be courteous"], "ru": ["быть вежливым", "учтивым"]}, "pic": ""},
+    {"id": "bulchinjeolhada", "w": "불친절하다", "r": "bulchinjeolhada", "k": "", "g": "", "t": {"en": ["to be unfriendly"], "ru": ["быть невежливым"]}, "pic": ""},
+    {"id": "taedo", "w": "태도", "r": "taedo", "k": "", "g": "", "t": {"en": ["attitude"], "ru": ["отношение", "поведение"]}, "pic": ""},
+    {"id": "eongmang", "w": "엉망", "r": "eongmang", "k": "", "g": "", "t": {"en": ["mess"], "ru": ["бардак", "полный беспорядок"]}, "pic": ""},
+    {"id": "choeak", "w": "최악", "r": "choeak", "k": "", "g": "", "t": {"en": ["the worst"], "ru": ["худший", "хуже некуда"]}, "pic": ""},
+    {"id": "silmangseureopda", "w": "실망스럽다", "r": "silmangseureopda", "k": "", "g": "", "t": {"en": ["to be disappointing"], "ru": ["разочаровывать"]}, "pic": ""},
+    {"id": "jjajeungseureopda", "w": "짜증스럽다", "r": "jjajeungseureopda", "k": "", "g": "", "t": {"en": ["to be irritating"], "ru": ["раздражать"]}, "pic": ""},
+    {"id": "jimeul_buchida", "w": "짐을 부치다", "r": "jimeul buchida", "k": "", "g": "", "t": {"en": ["to check in luggage"], "ru": ["сдать багаж"]}, "pic": ""},
+    {"id": "witak_suhamul", "w": "위탁 수하물", "r": "witak suhamul", "k": "", "g": "", "t": {"en": ["checked baggage"], "ru": ["сдаваемый багаж"]}, "pic": "suitcase"},
+    {"id": "ginae_banip", "w": "기내 반입", "r": "ginae banip", "k": "", "g": "", "t": {"en": ["carry-on (bringing on board)"], "ru": ["провоз в салоне"]}, "pic": ""},
+    {"id": "bunsilhada", "w": "분실하다", "r": "bunsilhada", "k": "", "g": "", "t": {"en": ["to lose"], "ru": ["потерять"]}, "pic": ""},
+    {"id": "bunsil_singo", "w": "분실 신고", "r": "bunsil singo", "k": "", "g": "", "t": {"en": ["report of a loss"], "ru": ["заявление о пропаже"]}, "pic": ""},
+    {"id": "somaechigi", "w": "소매치기", "r": "somaechigi", "k": "", "g": "", "t": {"en": ["pickpocket"], "ru": ["карманник"]}, "pic": "thief"},
+    {"id": "sagi", "w": "사기", "r": "sagi", "k": "", "g": "", "t": {"en": ["fraud", "scam"], "ru": ["мошенничество"]}, "pic": ""},
+    {"id": "bagajiyogeum", "w": "바가지요금", "r": "bagajiyogeum", "k": "", "g": "", "t": {"en": ["rip-off price"], "ru": ["завышенная цена"]}, "pic": ""},
+    {"id": "chuga_yogeum", "w": "추가 요금", "r": "chuga yogeum", "k": "", "g": "", "t": {"en": ["extra charge"], "ru": ["доплата"]}, "pic": ""},
+    {"id": "churipguk_simsa", "w": "출입국 심사", "r": "churipguk simsa", "k": "", "g": "", "t": {"en": ["immigration control"], "ru": ["паспортный контроль"]}, "pic": ""},
+    {"id": "segwan", "w": "세관", "r": "segwan", "k": "", "g": "", "t": {"en": ["customs"], "ru": ["таможня"]}, "pic": "customs"},
+    {"id": "tapseunggu", "w": "탑승구", "r": "tapseunggu", "k": "", "g": "", "t": {"en": ["boarding gate"], "ru": ["выход на посадку"]}, "pic": ""},
+    {"id": "tapseunghada", "w": "탑승하다", "r": "tapseunghada", "k": "", "g": "", "t": {"en": ["to board"], "ru": ["садиться (на борт)"]}, "pic": ""},
+    {"id": "gyeongyu", "w": "경유", "r": "gyeongyu", "k": "", "g": "", "t": {"en": ["stopover", "via"], "ru": ["транзит", "через"]}, "pic": ""},
+    {"id": "jikhang", "w": "직항", "r": "jikhang", "k": "", "g": "", "t": {"en": ["direct flight"], "ru": ["прямой рейс"]}, "pic": ""},
+    {"id": "bihaenggireul_notchida", "w": "비행기를 놓치다", "r": "bihaenggireul notchida", "k": "", "g": "", "t": {"en": ["to miss a flight"], "ru": ["опоздать на самолёт"]}, "pic": ""},
+    {"id": "hemaeda", "w": "헤매다", "r": "hemaeda", "k": "", "g": "", "t": {"en": ["to wander around (lost)"], "ru": ["плутать", "блуждать"]}, "pic": ""},
+    {"id": "bandae_banghyang", "w": "반대 방향", "r": "bandae banghyang", "k": "", "g": "", "t": {"en": ["opposite direction"], "ru": ["противоположное направление"]}, "pic": ""},
+    {"id": "jalmot_tada", "w": "잘못 타다", "r": "jalmot tada", "k": "", "g": "", "t": {"en": ["to take the wrong (bus, train)"], "ru": ["сесть не на тот транспорт"]}, "pic": ""},
+    {"id": "annae_bangsong", "w": "안내 방송", "r": "annae bangsong", "k": "", "g": "", "t": {"en": ["announcement"], "ru": ["объявление (по громкой связи)"]}, "pic": ""},
+    {"id": "daegihada", "w": "대기하다", "r": "daegihada", "k": "", "g": "", "t": {"en": ["to wait", "to be on standby"], "ru": ["ждать", "находиться в ожидании"]}, "pic": "wait"},
+    {"id": "daegisil", "w": "대기실", "r": "daegisil", "k": "", "g": "", "t": {"en": ["waiting room"], "ru": ["зал ожидания"]}, "pic": "waiting_room"},
+    {"id": "daeche_gyotongpyeon", "w": "대체 교통편", "r": "daeche gyotongpyeon", "k": "", "g": "", "t": {"en": ["alternative transport"], "ru": ["альтернативный транспорт"]}, "pic": ""},
+    {"id": "deoreowojida", "w": "더러워지다", "r": "deoreowojida", "k": "", "g": "", "t": {"en": ["to get dirty"], "ru": ["запачкаться"]}, "pic": ""},
+    {"id": "yeopjari", "w": "옆자리", "r": "yeopjari", "k": "", "g": "", "t": {"en": ["seat next to one"], "ru": ["соседнее место"]}, "pic": ""},
+    {"id": "meolmi", "w": "멀미", "r": "meolmi", "k": "", "g": "", "t": {"en": ["motion sickness"], "ru": ["укачивание"]}, "pic": ""},
+    {"id": "meolmihada", "w": "멀미하다", "r": "meolmihada", "k": "", "g": "", "t": {"en": ["to get travel sick"], "ru": ["укачивать"]}, "pic": ""},
+    {"id": "sicha", "w": "시차", "r": "sicha", "k": "", "g": "", "t": {"en": ["time difference", "jet lag"], "ru": ["разница во времени"]}, "pic": ""},
+    {"id": "sicha_jeogeung", "w": "시차 적응", "r": "sicha jeogeung", "k": "", "g": "", "t": {"en": ["getting over jet lag"], "ru": ["акклиматизация к смене часовых поясов"]}, "pic": ""},
+    {"id": "yeohaengja_boheom", "w": "여행자 보험", "r": "yeohaengja boheom", "k": "", "g": "", "t": {"en": ["travel insurance"], "ru": ["туристическая страховка"]}, "pic": ""},
+    {"id": "eunggeup_sanghwang", "w": "응급 상황", "r": "eunggeup sanghwang", "k": "", "g": "", "t": {"en": ["emergency"], "ru": ["экстренная ситуация"]}, "pic": ""},
+    {"id": "munuihada", "w": "문의하다", "r": "munuihada", "k": "", "g": "", "t": {"en": ["to inquire"], "ru": ["обращаться с вопросом", "уточнять"]}, "pic": ""},
+    {"id": "yanghae", "w": "양해", "r": "yanghae", "k": "", "g": "", "t": {"en": ["understanding (forgiveness)"], "ru": ["понимание", "снисхождение"]}, "pic": ""},
+    {"id": "yanghaereul_guhada", "w": "양해를 구하다", "r": "yanghaereul guhada", "k": "", "g": "", "t": {"en": ["to ask for understanding"], "ru": ["просить понимания"]}, "pic": ""},
+    {"id": "hanggongsa", "w": "항공사", "r": "hanggongsa", "k": "", "g": "", "t": {"en": ["airline"], "ru": ["авиакомпания"]}, "pic": ""},
+    {"id": "seungmuwon", "w": "승무원", "r": "seungmuwon", "k": "", "g": "", "t": {"en": ["flight attendant", "crew member"], "ru": ["бортпроводник", "член экипажа"]}, "pic": "flight_attendant"},
+    {"id": "iryukada", "w": "이륙하다", "r": "iryukada", "k": "", "g": "", "t": {"en": ["to take off"], "ru": ["взлетать"]}, "pic": "take_off_coat"},
+    {"id": "changnyukada", "w": "착륙하다", "r": "changnyukada", "k": "", "g": "", "t": {"en": ["to land"], "ru": ["приземляться"]}, "pic": "to_land"},
+    {"id": "nangiryu", "w": "난기류", "r": "nangiryu", "k": "", "g": "", "t": {"en": ["turbulence"], "ru": ["турбулентность"]}, "pic": ""},
+    {"id": "bisanggu", "w": "비상구", "r": "bisanggu", "k": "", "g": "", "t": {"en": ["emergency exit"], "ru": ["запасной выход"]}, "pic": "emergency_exit"},
+    {"id": "suhamul_channeun_got", "w": "수하물 찾는 곳", "r": "suhamul channeun got", "k": "", "g": "", "t": {"en": ["baggage claim"], "ru": ["выдача багажа"]}, "pic": ""},
+    {"id": "pasondoeda", "w": "파손되다", "r": "pasondoeda", "k": "", "g": "", "t": {"en": ["to be damaged"], "ru": ["повредиться", "разбиться"]}, "pic": ""},
+    {"id": "pason", "w": "파손", "r": "pason", "k": "", "g": "", "t": {"en": ["damage"], "ru": ["повреждение"]}, "pic": ""},
+    {"id": "bulpyeoneul_deurida", "w": "불편을 드리다", "r": "bulpyeoneul deurida", "k": "", "g": "", "t": {"en": ["to cause inconvenience (polite)"], "ru": ["доставлять неудобства"]}, "pic": ""},
+    {"id": "bulpyeoneul_kkichida", "w": "불편을 끼치다", "r": "bulpyeoneul kkichida", "k": "", "g": "", "t": {"en": ["to cause inconvenience"], "ru": ["причинять неудобства"]}, "pic": ""},
+    {"id": "yoguhada", "w": "요구하다", "r": "yoguhada", "k": "", "g": "", "t": {"en": ["to demand"], "ru": ["требовать"]}, "pic": "", "f": ["요구했어요"]},
+    {"id": "gyujeong", "w": "규정", "r": "gyujeong", "k": "", "g": "", "t": {"en": ["regulations", "rules"], "ru": ["правила", "положение"]}, "pic": ""},
+    {"id": "yeoe", "w": "예외", "r": "yeoe", "k": "", "g": "", "t": {"en": ["exception"], "ru": ["исключение"]}, "pic": ""},
+    {"id": "iljeongi_kkoida", "w": "일정이 꼬이다", "r": "iljeongi kkoida", "k": "", "g": "", "t": {"en": ["plans get messed up"], "ru": ["планы спутались"]}, "pic": "", "f": ["꼬였어요"]},
+    {"id": "munjega_saenggida", "w": "문제가 생기다", "r": "munjega saenggida", "k": "", "g": "", "t": {"en": ["a problem comes up"], "ru": ["возникает проблема"]}, "pic": ""},
+    {"id": "dangil", "w": "당일", "r": "dangil", "k": "", "g": "", "t": {"en": ["the same day"], "ru": ["в тот же день"]}, "pic": ""},
+    {"id": "yeongyeolpyeon", "w": "연결편", "r": "yeongyeolpyeon", "k": "", "g": "", "t": {"en": ["connecting flight"], "ru": ["стыковочный рейс"]}, "pic": ""},
+    {"id": "taeksi_gisa", "w": "택시 기사", "r": "taeksi gisa", "k": "", "g": "", "t": {"en": ["taxi driver"], "ru": ["таксист"]}, "pic": "taxi_driver"},
+    {"id": "miteogi", "w": "미터기", "r": "miteogi", "k": "", "g": "", "t": {"en": ["taxi meter"], "ru": ["счётчик (в такси)"]}, "pic": ""},
+    {"id": "uhoehada", "w": "우회하다", "r": "uhoehada", "k": "", "g": "", "t": {"en": ["to make a detour"], "ru": ["ехать в объезд"]}, "pic": ""},
+    {"id": "tongjedoeda", "w": "통제되다", "r": "tongjedoeda", "k": "", "g": "", "t": {"en": ["to be closed off"], "ru": ["быть перекрытым"]}, "pic": "", "f": ["통제돼서"]},
+    {"id": "pokseol", "w": "폭설", "r": "pokseol", "k": "", "g": "", "t": {"en": ["heavy snowfall"], "ru": ["сильный снегопад"]}, "pic": ""},
+    {"id": "neujeojida", "w": "늦어지다", "r": "neujeojida", "k": "", "g": "", "t": {"en": ["to be running late"], "ru": ["задерживаться", "запаздывать"]}, "pic": ""},
+    {"id": "iljeongeul_jojeonghada", "w": "일정을 조정하다", "r": "iljeongeul jojeonghada", "k": "", "g": "", "t": {"en": ["to adjust the schedule"], "ru": ["скорректировать расписание"]}, "pic": ""},
+    {"id": "seolmyeongeul_yoguhada", "w": "설명을 요구하다", "r": "seolmyeongeul yoguhada", "k": "", "g": "", "t": {"en": ["to demand an explanation"], "ru": ["требовать объяснений"]}, "pic": ""},
+    {"id": "noko_naerida", "w": "놓고 내리다", "r": "noko naerida", "k": "", "g": "", "t": {"en": ["to leave something behind (when getting off)"], "ru": ["забыть (в транспорте)"]}, "pic": ""},
+    {"id": "jeongsi", "w": "정시", "r": "jeongsi", "k": "", "g": "", "t": {"en": ["on time", "on schedule"], "ru": ["вовремя", "по расписанию"]}, "pic": ""},
+    {"id": "wanjeonhi", "w": "완전히", "r": "wanjeonhi", "k": "", "g": "", "t": {"en": ["completely"], "ru": ["полностью", "совсем"]}, "pic": ""},
+    {"id": "jam", "w": "잠", "r": "jam", "k": "", "g": "", "t": {"en": ["sleep"], "ru": ["сон"]}, "pic": "", "f": ["잠을"]},
+    {"id": "hancham", "w": "한참", "r": "hancham", "k": "", "g": "", "t": {"en": ["for a long while"], "ru": ["долго", "довольно долго"]}, "pic": ""},
+    {"id": "deseukeu", "w": "데스크", "r": "deseukeu", "k": "", "g": "", "t": {"en": ["desk (information, front)"], "ru": ["стойка (справочная)"]}, "pic": "", "f": ["데스크에"]},
+    {"id": "jolda", "w": "졸다", "r": "jolda", "k": "", "g": "", "t": {"en": ["to doze"], "ru": ["дремать"]}, "pic": "", "f": ["졸다가"]},
+    {"id": "jungdandoeda", "w": "중단되다", "r": "jungdandoeda", "k": "", "g": "", "t": {"en": ["to be suspended", "to stop"], "ru": ["прекращаться", "приостанавливаться"]}, "pic": "", "f": ["중단됐다는"]},
+    {"id": "hwangdanghada", "w": "황당하다", "r": "hwangdanghada", "k": "", "g": "", "t": {"en": ["to be preposterous", "bizarre"], "ru": ["абсурдный", "дикий"]}, "pic": "", "f": ["황당했어요"]},
+    {"id": "duda", "w": "두다", "r": "duda", "k": "", "g": "", "t": {"en": ["to put", "to keep (-아/어 두다 – do in advance)"], "ru": ["класть", "оставлять (-아/어 두다 – сделать впрок)"]}, "pic": "", "f": ["두겠습니다", "두면", "둬요"]}
+  ],
+  "grammar": [
+    {
+      "id": "neun_dongan",
+      "title": {
+        "en": "While, during: -는 동안",
+        "ru": "Пока, в то время как: -는 동안"
+      },
+      "note": {
+        "en": "You already know 동안 after a time word: 삼 년 동안. After a verb, -는 동안 means \"while, for as long as\": 기차를 기다리는 동안 – \"while waiting for the train\". Add 는 동안 to any verb stem; stems in ㄹ drop it: 놀다 → 노는 동안. Unlike -(으)면서, the two parts can have different people: 제가 자는 동안 친구가 짐을 봐 줬어요.",
+        "ru": "동안 после слов времени ты уже знаешь: 삼 년 동안 – «три года». После глагола -는 동안 значит «пока, всё то время, что»: 기차를 기다리는 동안 – «пока ждёшь поезд». К любой основе глагола добавляем 는 동안; у основ на ㄹ она выпадает: 놀다 → 노는 동안. В отличие от -(으)면서, действия могут совершать разные люди: 제가 자는 동안 친구가 짐을 봐 줬어요 – «Пока я спал, друг присматривал за вещами»."
+      },
+      "table": [
+        [
+          "자다",
+          "자는 동안"
+        ],
+        [
+          "기다리다",
+          "기다리는 동안"
+        ],
+        [
+          "먹다",
+          "먹는 동안"
+        ],
+        [
+          "놀다",
+          "노는 동안"
+        ],
+        [
+          "여행하다",
+          "여행하는 동안"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "기차에서 자는 동안 가방을 도둑맞았어요.",
+          "t": {
+            "en": "My bag was stolen while I was asleep on the train.",
+            "ru": "Пока я спал в поезде, у меня украли сумку."
+          }
+        },
+        {
+          "s": "기차를 기다리는 동안 커피를 마셨어요.",
+          "t": {
+            "en": "I had a coffee while waiting for the train.",
+            "ru": "В ожидании поезда я выпил кофе."
+          }
+        },
+        {
+          "s": "여행하는 동안 날씨가 계속 나빴어요.",
+          "t": {
+            "en": "The weather was bad the whole time we were travelling.",
+            "ru": "Всю поездку погода была плохая."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "제가 ___ 동안 친구가 짐을 봐 줬어요. (자다)",
+          "a": "자는",
+          "opts": [
+            "자는",
+            "잔",
+            "잘"
+          ],
+          "t": {
+            "en": "My friend watched my luggage while I slept.",
+            "ru": "Пока я спал, друг присматривал за вещами."
+          },
+          "why": {
+            "en": "verb stem + 는 동안",
+            "ru": "основа глагола + 는 동안"
+          }
+        },
+        {
+          "s": "기차를 ___ 동안 책을 읽었어요. (기다리다)",
+          "a": "기다리는",
+          "opts": [
+            "기다리는",
+            "기다린",
+            "기다릴"
+          ],
+          "t": {
+            "en": "I read a book while waiting for the train.",
+            "ru": "Пока ждал поезд, я читал книгу."
+          },
+          "why": {
+            "en": "verb stem + 는 동안",
+            "ru": "основа глагола + 는 동안"
+          }
+        },
+        {
+          "s": "아이들이 ___ 동안 엄마는 쉬었어요. (놀다)",
+          "a": "노는",
+          "opts": [
+            "노는",
+            "놀는",
+            "논"
+          ],
+          "t": {
+            "en": "The mother rested while the children played.",
+            "ru": "Пока дети играли, мама отдыхала."
+          },
+          "why": {
+            "en": "ㄹ drops before 는: 노는",
+            "ru": "ㄹ выпадает перед 는: 노는"
+          }
+        },
+        {
+          "s": "점심을 ___ 동안 뉴스를 봤어요. (먹다)",
+          "a": "먹는",
+          "opts": [
+            "먹는",
+            "먹은",
+            "먹을"
+          ],
+          "t": {
+            "en": "I watched the news while having lunch.",
+            "ru": "За обедом я смотрел новости."
+          },
+          "why": {
+            "en": "verb stem + 는 동안",
+            "ru": "основа глагола + 는 동안"
+          }
+        },
+        {
+          "s": "한국에서 ___ 동안 사진을 많이 찍었어요. (여행하다)",
+          "a": "여행하는",
+          "opts": [
+            "여행하는",
+            "여행한",
+            "여행할"
+          ],
+          "t": {
+            "en": "I took lots of photos while travelling in Korea.",
+            "ru": "Пока путешествовал по Корее, я сделал много фотографий."
+          },
+          "why": {
+            "en": "verb stem + 는 동안",
+            "ru": "основа глагола + 는 동안"
+          }
+        },
+        {
+          "s": "제가 표를 ___ 동안 여기에서 기다려 주세요. (사다)",
+          "a": "사는",
+          "opts": [
+            "사는",
+            "산",
+            "살"
+          ],
+          "t": {
+            "en": "Please wait here while I buy the tickets.",
+            "ru": "Подожди здесь, пока я покупаю билеты."
+          },
+          "why": {
+            "en": "verb stem + 는 동안",
+            "ru": "основа глагола + 는 동안"
+          }
+        },
+        {
+          "s": "방학 ___ 시골에서 지냈어요.",
+          "a": "동안",
+          "opts": [
+            "동안",
+            "는 동안",
+            "면서"
+          ],
+          "t": {
+            "en": "I spent the holidays in the countryside.",
+            "ru": "Каникулы я провёл в деревне."
+          },
+          "why": {
+            "en": "after a noun: just 동안",
+            "ru": "после существительного – просто 동안"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a_itda_state",
+      "title": {
+        "en": "Is locked, is sitting: -아/어 있다",
+        "ru": "Заперто, сидит: -아/어 있다"
+      },
+      "note": {
+        "en": "-아/어 있다 describes a state that remains after something has happened: 문이 잠겨 있어요 – \"the door is locked\", 앉아 있어요 – \"is sitting\". It is used with verbs that have no object, such as 앉다, 서다, 열리다, 잠기다, 남다. The -아/-어 choice is as in -아요/-어요: 앉아 있다, 열려 있다, 서 있다.",
+        "ru": "-아/어 있다 описывает состояние, которое осталось после действия: 문이 잠겨 있어요 – «дверь заперта», 앉아 있어요 – «сидит». Так говорят с глаголами без дополнения: 앉다, 서다, 열리다, 잠기다, 남다. -아 или -어 выбираем как в -아요/-어요: 앉아 있다, 열려 있다, 서 있다."
+      },
+      "table": [
+        [
+          "앉다",
+          "앉아 있어요"
+        ],
+        [
+          "서다",
+          "서 있어요"
+        ],
+        [
+          "열리다",
+          "열려 있어요"
+        ],
+        [
+          "잠기다",
+          "잠겨 있어요"
+        ],
+        [
+          "남다",
+          "남아 있어요"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "화장실 문이 잠겨 있어요.",
+          "t": {
+            "en": "The toilet door is locked.",
+            "ru": "Дверь в туалет заперта."
+          }
+        },
+        {
+          "s": "제 자리에 다른 사람이 앉아 있어요.",
+          "t": {
+            "en": "Someone else is sitting in my seat.",
+            "ru": "На моём месте сидит кто-то другой."
+          }
+        },
+        {
+          "s": "기차 안에 사람들이 많이 서 있었어요.",
+          "t": {
+            "en": "Lots of people were standing on the train.",
+            "ru": "В поезде многие ехали стоя."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "화장실 문이 ___ 있어요. (잠기다)",
+          "a": "잠겨",
+          "opts": [
+            "잠겨",
+            "잠기어서",
+            "잠기고"
+          ],
+          "t": {
+            "en": "The toilet door is locked.",
+            "ru": "Туалет заперт."
+          },
+          "why": {
+            "en": "잠기 + 어 → 잠겨 있다",
+            "ru": "잠기 + 어 → 잠겨 있다"
+          }
+        },
+        {
+          "s": "제 자리에 누가 ___ 있어요. (앉다)",
+          "a": "앉아",
+          "opts": [
+            "앉아",
+            "앉고",
+            "앉어"
+          ],
+          "t": {
+            "en": "Someone is sitting in my seat.",
+            "ru": "На моём месте кто-то сидит."
+          },
+          "why": {
+            "en": "앉 + 아 → 앉아 있다",
+            "ru": "앉 + 아 → 앉아 있다"
+          }
+        },
+        {
+          "s": "창문이 ___ 있어서 추워요. (열리다)",
+          "a": "열려",
+          "opts": [
+            "열려",
+            "열리고",
+            "열어"
+          ],
+          "t": {
+            "en": "The window is open, so it's cold.",
+            "ru": "Окно открыто, поэтому холодно."
+          },
+          "why": {
+            "en": "no object: 열리다 → 열려 있다",
+            "ru": "без дополнения: 열리다 → 열려 있다"
+          }
+        },
+        {
+          "s": "버스에 사람이 많아서 계속 ___ 있었어요. (서다)",
+          "a": "서",
+          "opts": [
+            "서",
+            "서어",
+            "서고"
+          ],
+          "t": {
+            "en": "The bus was packed, so I had to stand the whole way.",
+            "ru": "Автобус был битком, всю дорогу пришлось стоять."
+          },
+          "why": {
+            "en": "서 + 어 → 서 있다",
+            "ru": "서 + 어 → 서 있다"
+          }
+        },
+        {
+          "s": "기차에 자리가 아직 ___ 있어요? (남다)",
+          "a": "남아",
+          "opts": [
+            "남아",
+            "남고",
+            "남어"
+          ],
+          "t": {
+            "en": "Are there still seats left on the train?",
+            "ru": "В поезде ещё остались места?"
+          },
+          "why": {
+            "en": "남 + 아 → 남아 있다",
+            "ru": "남 + 아 → 남아 있다"
+          }
+        },
+        {
+          "s": "에어컨이 ___ 있는데 너무 더워요. (켜지다)",
+          "a": "켜져",
+          "opts": [
+            "켜져",
+            "켜고",
+            "켜"
+          ],
+          "t": {
+            "en": "The air conditioning is on, but it's still too hot.",
+            "ru": "Кондиционер включён, а всё равно жарко."
+          },
+          "why": {
+            "en": "켜지 + 어 → 켜져 있다",
+            "ru": "켜지 + 어 → 켜져 있다"
+          }
+        },
+        {
+          "s": "지갑에 돈이 조금 ___ 있어요. (들다)",
+          "a": "들어",
+          "opts": [
+            "들어",
+            "들고",
+            "드는"
+          ],
+          "t": {
+            "en": "There's a little money in the wallet.",
+            "ru": "В кошельке немного денег."
+          },
+          "why": {
+            "en": "들 + 어 → 들어 있다",
+            "ru": "들 + 어 → 들어 있다"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "죄송합니다. 부산에 가는 기차가 삼십 분 연착됐습니다.",
+      "tok": [],
+      "r": "Joesonghamnida. Busane ganeun gichaga samsip bun yeonchakdwaetseumnida.",
+      "alt": [],
+      "t": {
+        "en": [
+          "We apologise: the train to Busan is running thirty minutes late."
+        ],
+        "ru": [
+          "Приносим извинения: поезд до Пусана задерживается на тридцать минут."
+        ]
+      }
+    },
+    {
+      "s": "길이 막혀서 기차를 놓쳤어요.",
+      "tok": [],
+      "r": "Giri makhyeoseo gichareul nochyeosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The roads were jammed, so I missed the train."
+        ],
+        "ru": [
+          "Были пробки, и я опоздал на поезд."
+        ]
+      }
+    },
+    {
+      "s": "서울역에서 지하철로 갈아타세요.",
+      "tok": [],
+      "r": "Seoullyeogeseo jihacheollo garataseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Change to the metro at Seoul Station."
+        ],
+        "ru": [
+          "На Сеульском вокзале пересядь на метро."
+        ]
+      }
+    },
+    {
+      "s": "표를 환불하고 싶은데 어떻게 해야 해요?",
+      "tok": [],
+      "r": "Pyoreul hwanbulhago sipeunde eotteoke haeya haeyo?",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'd like a refund on my ticket – what do I need to do?"
+        ],
+        "ru": [
+          "Хочу сдать билет – что для этого нужно?"
+        ]
+      }
+    },
+    {
+      "s": "지갑을 잃어버렸는데 분실물 센터가 어디예요?",
+      "tok": [],
+      "r": "Jigabeul ireobeoryeonneunde bunsilmul senteoga eodiyeyo?",
+      "alt": [],
+      "t": {
+        "en": [
+          "I've lost my wallet – where's the lost property office?"
+        ],
+        "ru": [
+          "У меня пропал кошелёк – где бюро находок?"
+        ]
+      }
+    },
+    {
+      "s": "지하철에서 휴대폰을 도둑맞았어요.",
+      "tok": [],
+      "r": "Jihacheoreseo hyudaeponeul dodungmajasseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My phone was stolen on the metro."
+        ],
+        "ru": [
+          "В метро у меня украли телефон."
+        ]
+      }
+    },
+    {
+      "s": "몇 번 승강장에서 타야 해요?",
+      "tok": [],
+      "r": "Myeot beon seunggangjangeseo taya haeyo?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Which platform do I need?",
+          "Which platform does it leave from?"
+        ],
+        "ru": [
+          "С какой платформы мне садиться?"
+        ]
+      }
+    },
+    {
+      "s": "실례지만 여기는 제 좌석인데요.",
+      "tok": [],
+      "r": "Sillyejiman yeogineun je jwaseogindeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Excuse me, but this is my seat."
+        ],
+        "ru": [
+          "Простите, но это моё место."
+        ]
+      }
+    },
+    {
+      "s": "옆 사람이 너무 시끄러워서 잠을 못 잤어요.",
+      "tok": [],
+      "r": "Yeop sarami neomu sikkeureowoseo jameul mot jasseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The person next to me was so noisy I couldn't sleep."
+        ],
+        "ru": [
+          "Сосед так шумел, что уснуть было невозможно."
+        ]
+      }
+    },
+    {
+      "s": "버스 좌석이 좁고 불편했어요.",
+      "tok": [],
+      "r": "Beoseu jwaseogi jopgo bulpyeonhaesseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The bus seats were narrow and uncomfortable."
+        ],
+        "ru": [
+          "Сиденья в автобусе были узкие и неудобные."
+        ]
+      }
+    },
+    {
+      "s": "고속도로에서 사고가 나서 길이 많이 막혀요.",
+      "tok": [],
+      "r": "Gosokdoroeseo sagoga naseo giri mani makhyeoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "There's been an accident on the motorway, so the traffic is terrible."
+        ],
+        "ru": [
+          "На трассе авария, поэтому огромная пробка."
+        ]
+      }
+    },
+    {
+      "s": "역 직원한테 물어보니까 친절하게 설명해 줬어요.",
+      "tok": [],
+      "r": "Yeok jigwonhante mureobonikka chinjeolhage seolmyeonghae jwosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I asked a member of station staff and they explained everything kindly."
+        ],
+        "ru": [
+          "Сотрудник вокзала очень любезно всё объяснил."
+        ]
+      }
+    },
+    {
+      "s": "이 문제를 빨리 해결해 주세요.",
+      "tok": [],
+      "r": "I munjereul ppalli haegyeolhae juseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Please sort this problem out quickly."
+        ],
+        "ru": [
+          "Пожалуйста, решите эту проблему поскорее."
+        ]
+      }
+    },
+    {
+      "s": "출발하기 전에 기차 시간을 다시 확인하세요.",
+      "tok": [],
+      "r": "Chulbalhagi jeone gicha siganeul dasi hwaginhaseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Check the train time again before you set off."
+        ],
+        "ru": [
+          "Перед выходом ещё раз проверь время поезда."
+        ]
+      }
+    },
+    {
+      "s": "호텔 방이 너무 더러워서 직원한테 항의했어요.",
+      "tok": [],
+      "r": "Hotel bangi neomu deoreowoseo jigwonhante hanguihaesseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The hotel room was so dirty that I complained to the staff."
+        ],
+        "ru": [
+          "Номер был такой грязный, что пришлось жаловаться персоналу."
+        ]
+      }
+    },
+    {
+      "s": "화장실 문이 잠겨 있어서 들어갈 수 없어요.",
+      "tok": [],
+      "r": "Hwajangsil muni jamgyeo isseoseo deureogal su eopseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The toilet door is locked, so I can't get in."
+        ],
+        "ru": [
+          "Туалет заперт, не попасть."
+        ]
+      }
+    },
+    {
+      "s": "기차를 기다리는 동안 안내 방송을 잘 들으세요.",
+      "tok": [],
+      "r": "Gichareul gidarineun dongan annae bangsongeul jal deureuseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Listen carefully to the announcements while you wait for the train."
+        ],
+        "ru": [
+          "Пока ждёшь поезд, внимательно слушай объявления."
+        ]
+      }
+    },
+    {
+      "s": "불만이 있으면 안내 데스크에 말씀하세요.",
+      "tok": [],
+      "r": "Bulmani isseumyeon annae deseukeue malsseumhaseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "If you have a complaint, please speak to the information desk."
+        ],
+        "ru": [
+          "С жалобами обращайтесь в справочное бюро."
+        ]
+      }
+    },
+    {"s": "태풍 때문에 비행기가 결항돼서 공항에서 하룻밤을 보냈어요.", "tok": [], "r": "Taepung ttaemune bihaenggiga gyeolhangdwaeseo gonghangeseo harutbameul bonaesseoyo.", "alt": [], "t": {"en": ["The flight was cancelled because of the typhoon, so I spent the night at the airport."], "ru": ["Из-за тайфуна рейс отменили, и я провёл ночь в аэропорту."]}},
+    {"s": "기차가 한 시간이나 지연돼서 연결편을 놓쳤어요.", "tok": [], "r": "Gichaga han siganina jiyeondwaeseo yeongyeolpyeoneul notchyeosseoyo.", "alt": [], "t": {"en": ["The train was an hour late, so I missed my connection."], "ru": ["Поезд опоздал на целый час, и я пропустил стыковку."]}},
+    {"s": "호텔에 도착했는데 중복 예약이 돼 있어서 방이 없었어요.", "tok": [], "r": "Hotere dochakaenneunde jungbok yeyagi dwae isseoseo bangi eopseosseoyo.", "alt": [], "t": {"en": ["When I arrived at the hotel, there was a double booking and no room."], "ru": ["Когда я приехал в отель, оказалось, что номер забронирован дважды, и мест не было."]}},
+    {"s": "직원의 태도가 너무 불친절해서 고객 센터에 불만을 제기했어요.", "tok": [], "r": "Jigwonui taedoga neomu bulchinjeolhaeseo gogaek senteoe bulmaneul jegihaesseoyo.", "alt": [], "t": {"en": ["The staff were so rude that I complained to customer service."], "ru": ["Сотрудник был так груб, что я пожаловался в службу поддержки."]}},
+    {"s": "책임자와 이야기하고 싶은데요.", "tok": [], "r": "Chaegimjawa iyagihago sipeundeyo.", "alt": [], "t": {"en": ["I'd like to speak to the person in charge."], "ru": ["Я хотел бы поговорить с ответственным.", "Позовите, пожалуйста, старшего."]}},
+    {"s": "가방이 파손돼서 항공사에 보상을 요구했어요.", "tok": [], "r": "Gabangi pasondwaeseo hanggongsae bosangeul yoguhaesseoyo.", "alt": [], "t": {"en": ["My bag was damaged, so I asked the airline for compensation."], "ru": ["Мою сумку повредили, и я потребовал у авиакомпании компенсацию."]}},
+    {"s": "수하물 찾는 곳에서 한 시간을 기다렸는데 제 짐이 안 나왔어요.", "tok": [], "r": "Suhamul channeun goseseo han siganeul gidaryeonneunde je jimi an nawasseoyo.", "alt": [], "t": {"en": ["I waited an hour at baggage claim, but my luggage never came out."], "ru": ["Я час ждал у ленты выдачи багажа, но мой чемодан так и не появился."]}},
+    {"s": "지하철에 우산을 놓고 내려서 분실물 센터에 문의했어요.", "tok": [], "r": "Jihacheore usaneul noko naeryeoseo bunsilmul senteoe munuihaesseoyo.", "alt": [], "t": {"en": ["I left my umbrella on the subway, so I asked at lost property."], "ru": ["Я забыл зонт в метро и обратился в бюро находок."]}},
+    {"s": "여행하는 동안 소매치기를 조심하세요.", "tok": [], "r": "Yeohaenghaneun dongan somaechigireul josimhaseyo.", "alt": [], "t": {"en": ["Watch out for pickpockets while you're travelling."], "ru": ["Пока путешествуете, остерегайтесь карманников."]}},
+    {"s": "택시 기사가 일부러 돌아가서 바가지요금을 냈어요.", "tok": [], "r": "Taeksi gisaga ilbureo doragaseo bagajiyogeumeul naesseoyo.", "alt": [], "t": {"en": ["The taxi driver took a detour on purpose, and I paid a rip-off fare."], "ru": ["Таксист нарочно поехал кружным путём, и мне пришлось переплатить."]}},
+    {"s": "버스를 잘못 타서 반대 방향으로 한참 갔어요.", "tok": [], "r": "Beoseureul jalmot taseo bandae banghyangeuro hancham gasseoyo.", "alt": [], "t": {"en": ["I took the wrong bus and went a long way in the opposite direction."], "ru": ["Я сел не на тот автобус и долго ехал в обратную сторону."]}},
+    {"s": "졸다가 내릴 역을 지나쳤어요.", "tok": [], "r": "Joldaga naeril yeogeul jinachyeosseoyo.", "alt": [], "t": {"en": ["I dozed off and missed my stop."], "ru": ["Я задремал и проехал свою станцию."]}},
+    {"s": "파업 때문에 기차 운행이 중단됐다는 안내 방송이 나왔어요.", "tok": [], "r": "Paeop ttaemune gicha unhaengi jungdandwaetdaneun annae bangsongi nawasseoyo.", "alt": [], "t": {"en": ["There was an announcement that train services were suspended because of a strike."], "ru": ["Объявили, что из-за забастовки движение поездов приостановлено."]}},
+    {"s": "비행기가 이륙하는 동안 계속 난기류가 있어서 무서웠어요.", "tok": [], "r": "Bihaenggiga iryukaneun dongan gyesok nangiryuga isseoseo museowosseoyo.", "alt": [], "t": {"en": ["There was turbulence the whole time the plane was taking off, and I was scared."], "ru": ["Пока самолёт взлетал, всё время трясло, и мне было страшно."]}},
+    {"s": "도착해 보니 방 창문이 깨져 있고 에어컨도 고장 나 있었어요.", "tok": [], "r": "Dochakae boni bang changmuni kkaejyeo itgo eeokeondo gojang na isseosseoyo.", "alt": [], "t": {"en": ["When I arrived, the room's window was broken and the air conditioner was out of order too."], "ru": ["Когда я приехал, окно в номере было разбито, а кондиционер не работал."]}},
+    {"s": "예약을 취소하려면 수수료를 내야 한다고 해서 황당했어요.", "tok": [], "r": "Yeyageul chwisoharyeomyeon susuryoreul naeya handago haeseo hwangdanghaesseoyo.", "alt": [], "t": {"en": ["I was dumbfounded when they said I had to pay a fee to cancel the booking."], "ru": ["Я растерялся, когда мне сказали, что за отмену брони нужно заплатить сбор."]}},
+    {"s": "불편을 드려서 정말 죄송합니다.", "tok": [], "r": "Bulpyeoneul deuryeoseo jeongmal joesonghamnida.", "alt": [], "t": {"en": ["We're very sorry for the inconvenience."], "ru": ["Приносим извинения за доставленные неудобства."]}},
+    {"s": "폭설로 도로가 통제돼서 일정이 완전히 꼬였어요.", "tok": [], "r": "Pokseollo doroga tongjedwaeseo iljeongi wanjeonhi kkoyeosseoyo.", "alt": [], "t": {"en": ["Heavy snow closed the roads, and my plans got completely messed up."], "ru": ["Из-за снегопада дороги перекрыли, и все мои планы спутались."]}},
+    {"s": "배를 타면 멀미를 해서 항상 약을 먹어요.", "tok": [], "r": "Baereul tamyeon meolmireul haeseo hangsang yageul meogeoyo.", "alt": [], "t": {"en": ["I get seasick on boats, so I always take medicine."], "ru": ["На корабле меня укачивает, поэтому я всегда пью таблетки."]}},
+    {"s": "시차 적응이 안 돼서 며칠 동안 밤에 잠을 못 잤어요.", "tok": [], "r": "Sicha jeogeungi an dwaeseo myeochil dongan bame jameul mot jasseoyo.", "alt": [], "t": {"en": ["I couldn't get over the jet lag and didn't sleep at night for days."], "ru": ["Я никак не мог привыкнуть к смене часовых поясов и несколько ночей не спал."]}},
+    {"s": "여권을 잃어버려서 대사관에 가서 분실 신고를 했어요.", "tok": [], "r": "Yeogwoneul ireobeoryeoseo daesagwane gaseo bunsil singoreul haesseoyo.", "alt": [], "t": {"en": ["I lost my passport, so I went to the embassy and reported it."], "ru": ["Я потерял паспорт, пошёл в посольство и заявил о пропаже."]}},
+    {"s": "여행자 보험에 가입해 두면 이런 일이 생겨도 안심이에요.", "tok": [], "r": "Yeohaengja boheome gaipae dumyeon ireon iri saenggyeodo ansimieyo.", "alt": [], "t": {"en": ["If you take out travel insurance, you can relax even if something like this happens."], "ru": ["Если оформить туристическую страховку, можно не переживать, даже если такое случится."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "A missed train",
+      "ru": "Опоздал на поезд"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "실례합니다. 부산에 가는 기차를 놓쳤어요.",
+        "tok": [],
+        "r": "Sillyehamnida. Busane ganeun gichareul nochyeosseoyo.",
+        "t": {
+          "en": "Excuse me. I've missed the train to Busan.",
+          "ru": "Простите, я опоздал на поезд до Пусана."
+        }
+      },
+      {
+        "who": "local",
+        "s": "표를 좀 보여 주세요.",
+        "tok": [],
+        "r": "Pyoreul jom boyeo juseyo.",
+        "t": {
+          "en": "Could I see your ticket, please?",
+          "ru": "Покажите, пожалуйста, билет."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "여기 있어요. 지하철이 이십 분 연착돼서 늦었어요.",
+        "tok": [],
+        "r": "Yeogi isseoyo. Jihacheori isip bun yeonchakdwaeseo neujeosseoyo.",
+        "t": {
+          "en": "Here it is. The metro was twenty minutes late, so I didn't make it.",
+          "ru": "Вот. Метро задержалось на двадцать минут, вот я и опоздал."
+        }
+      },
+      {
+        "who": "local",
+        "s": "그러셨군요. 다음 기차는 세 시 반에 있어요.",
+        "tok": [],
+        "r": "Geureosyeotgunyo. Daeum gichaneun se si bane isseoyo.",
+        "t": {
+          "en": "I see. The next train is at half past three.",
+          "ru": "Понятно. Следующий поезд в половине четвёртого."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "이 표로 탈 수 있어요?",
+        "tok": [],
+        "r": "I pyoro tal su isseoyo?",
+        "t": {
+          "en": "Can I take it with this ticket?",
+          "ru": "А по этому билету на него можно сесть?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "네, 그런데 좌석은 없어요. 서서 가셔야 해요.",
+        "tok": [],
+        "r": "Ne, geureonde jwaseogeun eopseoyo. Seoseo gasyeoya haeyo.",
+        "t": {
+          "en": "Yes, but there are no seats. You'd have to stand.",
+          "ru": "Да, но мест нет. Придётся ехать стоя."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "세 시간 동안 서 있어야 해요? 너무 불편해요.",
+        "tok": [],
+        "r": "Se sigan dongan seo isseoya haeyo? Neomu bulpyeonhaeyo.",
+        "t": {
+          "en": "Stand for three hours? That's really uncomfortable.",
+          "ru": "Три часа стоять? Это же очень неудобно."
+        }
+      },
+      {
+        "who": "local",
+        "s": "그럼 표를 환불하고 네 시 기차를 예약하세요. 그 기차에는 자리가 남아 있어요.",
+        "tok": [],
+        "r": "Geureom pyoreul hwanbulhago ne si gichareul yeyakhaseyo. Geu gichaeneun jariga nama isseoyo.",
+        "t": {
+          "en": "Then get a refund and book the four o'clock train. It still has seats left.",
+          "ru": "Тогда сдайте билет и возьмите на поезд в четыре. Там ещё есть места."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "환불할 때 돈을 내야 해요?",
+        "tok": [],
+        "r": "Hwanbulhal ttae doneul naeya haeyo?",
+        "t": {
+          "en": "Do I have to pay anything for the refund?",
+          "ru": "За возврат нужно что-то платить?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "아니요, 돈은 안 내셔도 돼요.",
+        "tok": [],
+        "r": "Aniyo, doneun an naesyeodo dwaeyo.",
+        "t": {
+          "en": "No, you don't need to pay anything.",
+          "ru": "Нет, платить ничего не нужно."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "감사합니다. 그럼 기다리는 동안 뭘 할 수 있어요?",
+        "tok": [],
+        "r": "Gamsahamnida. Geureom gidarineun dongan mwol hal su isseoyo?",
+        "t": {
+          "en": "Thank you. So what can I do while I wait?",
+          "ru": "Спасибо. А чем можно заняться, пока жду?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "역 이 층에 카페하고 식당이 있어요. 승강장은 칠 번이에요.",
+        "tok": [],
+        "r": "Yeok i cheunge kapehago sikdangi isseoyo. Seunggangjangeun chil beonieyo.",
+        "t": {
+          "en": "There are cafés and restaurants on the second floor. Your platform is number seven.",
+          "ru": "На втором этаже есть кафе и рестораны. Ваша платформа – седьмая."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "칠 번 승강장이요. 고맙습니다!",
+        "tok": [],
+        "r": "Chil beon seunggangjangiyo. Gomapseumnida!",
+        "t": {
+          "en": "Platform seven. Thank you!",
+          "ru": "Седьмая платформа. Спасибо!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Why did the pet miss the train?",
+          "ru": "Почему питомец опоздал на поезд?"
+        },
+        "opts": {
+          "en": [
+            "the metro was delayed",
+            "he overslept",
+            "he lost his ticket"
+          ],
+          "ru": [
+            "задержалось метро",
+            "проспал",
+            "потерял билет"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "Why doesn't the pet take the 3:30 train?",
+          "ru": "Почему питомец не едет на поезде в половине четвёртого?"
+        },
+        "opts": {
+          "en": [
+            "there are no seats",
+            "it's too expensive",
+            "it doesn't go to Busan"
+          ],
+          "ru": [
+            "там нет мест",
+            "это слишком дорого",
+            "он не идёт в Пусан"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "Which platform does he need?",
+          "ru": "С какой платформы ему ехать?"
+        },
+        "opts": {
+          "en": [
+            "seven",
+            "three",
+            "four"
+          ],
+          "ru": [
+            "с седьмой",
+            "с третьей",
+            "с четвёртой"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "The black suitcase", "ru": "Чёрный чемодан"},
+    "lines": [
+      {"who": "text", "s": "지난겨울 저는 출장에서 돌아오는 길이었어요.", "tok": [], "r": "Jinangyeoul jeoneun chuljangeseo doraoneun girieosseoyo.", "t": {"en": "Last winter I was on my way back from a business trip.", "ru": "Прошлой зимой я возвращался из командировки."}},
+      {"who": "text", "s": "폭설 때문에 비행기가 세 시간이나 지연됐어요.", "tok": [], "r": "Pokseol ttaemune bihaenggiga se siganina jiyeondwaesseoyo.", "t": {"en": "Because of heavy snow the plane was delayed by three whole hours.", "ru": "Из-за снегопада рейс задержали на целых три часа."}},
+      {"who": "text", "s": "밤늦게 도착했는데 수하물 찾는 곳에서 제 가방이 나오지 않았어요.", "tok": [], "r": "Bamneutge dochakhaenneunde suhamul channeun goseseo je gabangi naoji anasseoyo.", "t": {"en": "I arrived late at night, and my suitcase didn't come out at baggage claim.", "ru": "Прилетел я поздно ночью, а на выдаче багажа мой чемодан так и не появился."}},
+      {"who": "text", "s": "저는 화가 나서 데스크에 가서 항의했어요.", "tok": [], "r": "Jeoneun hwaga naseo deseukeue gaseo hanguihaesseoyo.", "t": {"en": "I was angry, so I went to the desk and complained.", "ru": "Я разозлился, пошёл к стойке и стал возмущаться."}},
+      {"who": "text", "s": "직원은 정중하게 사과하고 분실 신고를 받아 주었어요.", "tok": [], "r": "Jigwoneun jeongjunghage sagwahago bunsil singoreul bada jueosseoyo.", "t": {"en": "The staff member apologised politely and took my lost-luggage report.", "ru": "Сотрудница вежливо извинилась и приняла заявление о потере."}},
+      {"who": "text", "s": "집에 돌아와서 저는 항공사에 긴 불만 이메일을 썼어요.", "tok": [], "r": "Jibe dorawaseo jeoneun hanggongsae gin bulman imeireul sseosseoyo.", "t": {"en": "Back home, I wrote the airline a long letter of complaint.", "ru": "Дома я написал авиакомпании длинную жалобу."}},
+      {"who": "text", "s": "다음 날 아침 항공사에서 전화가 왔어요.", "tok": [], "r": "Daeum nal achim hanggongsaeseo jeonhwaga wasseoyo.", "t": {"en": "The next morning the airline called.", "ru": "На следующее утро из авиакомпании позвонили."}},
+      {"who": "text", "s": "\"손님, 가방을 찾았습니다. 그런데 손님 집에 다른 손님의 가방이 있는 것 같습니다.\"", "tok": [], "r": "\"Sonnim, gabangeul chajatseumnida. Geureonde sonnim jibe dareun sonnimui gabangi inneun geot gatseumnida.\"", "t": {"en": "\"Sir, we've found your suitcase. But it seems another passenger's suitcase is at your home.\"", "ru": "«Мы нашли ваш чемодан. Но, похоже, у вас дома чемодан другого пассажира»."}},
+      {"who": "text", "s": "저는 방에 있는 검은색 가방을 열어 보았어요.", "tok": [], "r": "Jeoneun bange inneun geomeunsaek gabangeul yeoreo boasseoyo.", "t": {"en": "I opened the black suitcase in my room.", "ru": "Я открыл чёрный чемодан, стоявший в комнате."}},
+      {"who": "text", "s": "안에는 제 옷이 아니라 낯선 사람의 책과 옷이 있었어요.", "tok": [], "r": "Aneneun je osi anira natseon saramui chaekgwa osi isseosseoyo.", "t": {"en": "Inside were not my clothes but a stranger's books and clothes.", "ru": "Внутри была не моя одежда, а чужие книги и вещи."}},
+      {"who": "text", "s": "공항에서 똑같은 가방을 잘못 가져온 거예요.", "tok": [], "r": "Gonghangeseo ttokgateun gabangeul jalmot gajyeoon geoyeyo.", "t": {"en": "At the airport I had taken an identical suitcase by mistake.", "ru": "В аэропорту я по ошибке забрал точно такой же чемодан."}},
+      {"who": "text", "s": "저는 너무 창피해서 그 이메일을 삭제하고 싶었어요.", "tok": [], "r": "Jeoneun neomu changpihaeseo geu imeireul sakjehago sipeosseoyo.", "t": {"en": "I was so embarrassed I wanted to delete that email.", "ru": "Мне было так стыдно, что хотелось удалить то письмо."}}
+    ],
+    "questions": [
+      {"q": {"en": "Why was the flight delayed?", "ru": "Почему задержали рейс?"}, "opts": {"en": ["Heavy snow", "A strike", "A broken engine"], "ru": ["Снегопад", "Забастовка", "Поломка двигателя"]}, "a": 0},
+      {"q": {"en": "Whose suitcase was in his room?", "ru": "Чей чемодан стоял у него в комнате?"}, "opts": {"en": ["His own", "A stranger's", "His colleague's"], "ru": ["Его собственный", "Чужой", "Коллеги"]}, "a": 1},
+      {"q": {"en": "How did he feel at the end?", "ru": "Что он почувствовал в конце?"}, "opts": {"en": ["Angry", "Proud", "Embarrassed"], "ru": ["Злость", "Гордость", "Стыд"]}, "a": 2}
+    ]
+  },
+  "sections": [
+    {"key": "u28s1", "words": ["yeonchakdoeda", "jiyeondoeda", "neujeojida", "chwisodoeda", "gyeolhang", "unhaeng", "unhaengi_jungdandoeda", "paeop", "pokseol", "sago", "tongjedoeda", "uhoehada", "jeongsi", "dangil", "annae_bangsong", "seunggangjang", "daegihada", "daegisil", "nochida", "bihaenggireul_notchida", "yeongyeolpyeon", "garatada", "daeche_gyotongpyeon", "jalmot_tada", "bandae_banghyang", "hemaeda", "iljeongi_kkoida", "wanjeonhi", "jam", "hancham", "jolda"], "grammar": ["neun_dongan"]},
+    {"key": "u28s2", "words": ["jimeul_buchida", "witak_suhamul", "ginae_banip", "tapseunggu", "tapseunghada", "gyeongyu", "jikhang", "churipguk_simsa", "segwan", "suhamul_channeun_got", "bunsilmul", "bunsilhada", "bunsil_singo", "pason", "pasondoeda", "jigap", "dodungmatda", "somaechigi", "noko_naerida", "yeohaengja_boheom", "duda"], "grammar": []},
+    {"key": "u28s3", "words": ["yeyak_hwagin", "jungbok_yeyak", "chogwa_yeyak", "yeyageul_chwisohada", "yeyageul_byeongyeonghada", "jari", "jwaseok", "yeopjari", "jamgida", "sikkeureopda", "bulpyeonhada", "deoreowojida", "eongmang", "hwangdanghada"], "grammar": ["a_itda_state"]},
+    {"key": "u28s4", "words": ["bulman", "bulmaneul_jegihada", "hanguihada", "minwon", "yoguhada", "seolmyeongeul_yoguhada", "hwanbul", "hwanbulbatda", "bosangbatda", "baesanghada", "chuga_yogeum", "bagajiyogeum", "sagi", "taeksi_gisa", "miteogi", "bulchinjeolhada", "taedo", "choeak", "silmangseureopda", "jjajeungseureopda", "gyujeong", "yeoe"], "grammar": []},
+    {"key": "u28s5", "words": ["munjega_saenggida", "haegyeolhada", "annae", "munuihada", "jigwon", "gogaek_senteo", "chaegimja", "sagwareul_batda", "jeongjunghada", "yanghae", "yanghaereul_guhada", "bulpyeoneul_deurida", "bulpyeoneul_kkichida", "iljeongeul_jojeonghada", "eunggeup_sanghwang", "hanggongsa", "seungmuwon", "iryukada", "changnyukada", "nangiryu", "bisanggu", "meolmi", "meolmihada", "sicha", "sicha_jeogeung", "deseukeu", "jungdandoeda"], "grammar": []}
+  ]
+}

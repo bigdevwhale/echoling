@@ -1,0 +1,796 @@
+{
+  "id": "u12",
+  "level": "A2",
+  "place": "market",
+  "title": {
+    "en": "Cooking at home"
+  },
+  "words": [
+    {"id": "retsept", "w": "рецепт", "r": "retsept", "k": "", "g": "m", "t": {"en": ["recipe", "prescription"]}, "pic": "recipe_book"},
+    {"id": "sup", "w": "суп", "r": "sup", "k": "", "g": "m", "t": {"en": ["soup"]}, "pic": "soup", "f": ["супе"]},
+    {"id": "myaso", "w": "мясо", "r": "myaso", "k": "", "g": "n", "t": {"en": ["meat"]}, "pic": "meat"},
+    {"id": "ryba", "w": "рыба", "r": "ryba", "k": "", "g": "f", "t": {"en": ["fish"]}, "pic": "fish"},
+    {"id": "kuritsa", "w": "курица", "r": "kuritsa", "k": "", "g": "f", "t": {"en": ["chicken"]}, "pic": "chicken"},
+    {"id": "yaytso", "w": "яйцо", "r": "yaytso", "k": "", "g": "n", "t": {"en": ["egg"]}, "pic": "egg", "f": ["яиц"]},
+    {"id": "luk", "w": "лук", "r": "luk", "k": "", "g": "m", "t": {"en": ["onion", "onions"]}, "pic": "onion"},
+    {"id": "morkov", "w": "морковь", "r": "morkov", "k": "", "g": "f", "t": {"en": ["carrot", "carrots"]}, "pic": "carrot"},
+    {"id": "maslo", "w": "масло", "r": "maslo", "k": "", "g": "n", "t": {"en": ["butter", "oil"]}, "pic": "butter"},
+    {"id": "sol", "w": "соль", "r": "sol", "k": "", "g": "f", "t": {"en": ["salt"]}, "pic": "salt"},
+    {"id": "kilogramm", "w": "килограмм", "r": "kilogramm", "k": "", "g": "m", "t": {"en": ["kilogram", "kilo"]}, "pic": ""},
+    {"id": "mnogo", "w": "много", "r": "mnogo", "k": "", "g": "", "t": {"en": ["a lot of", "many", "much"]}, "pic": ""},
+    {"id": "malo", "w": "мало", "r": "malo", "k": "", "g": "", "t": {"en": ["not much", "not many", "little", "few"]}, "pic": ""},
+    {"id": "gotovit", "w": "готовить", "r": "gotovit", "k": "", "g": "", "t": {"en": ["to cook", "to make (food)"]}, "pic": "to_cook", "f": ["готовлю"]},
+    {"id": "narezat", "w": "нарезать", "r": "narezat", "k": "", "g": "", "t": {"en": ["to slice", "to chop", "to cut up"]}, "pic": "to_slice", "f": ["нарежь", "нарежьте"]},
+    {"id": "varit", "w": "варить", "r": "varit", "k": "", "g": "", "t": {"en": ["to boil", "to cook (in water)"]}, "pic": "to_boil", "f": ["варят"]},
+    {"id": "polozhit", "w": "положить", "r": "polozhit", "k": "", "g": "", "t": {"en": ["to put", "to place"]}, "pic": ""},
+    {"id": "dobavit", "w": "добавить", "r": "dobavit", "k": "", "g": "", "t": {"en": ["to add"]}, "pic": "", "f": ["добавь", "добавьте"]},
+    {"id": "vkusnyy", "w": "вкусный", "r": "vkusnyy", "k": "", "g": "", "t": {"en": ["tasty", "delicious"]}, "pic": "delicious_food"},
+    {"id": "plita", "w": "плита", "r": "plita", "k": "", "g": "f", "t": {"en": ["cooker", "stove"]}, "pic": "oven"},
+    {"id": "dukhovka", "w": "духовка", "r": "dukhovka", "k": "", "g": "f", "t": {"en": ["oven"]}, "pic": "oven"},
+    {"id": "kastryulya", "w": "кастрюля", "r": "kastryulya", "k": "", "g": "f", "t": {"en": ["saucepan", "pot"]}, "pic": "saucepan"},
+    {"id": "skovoroda", "w": "сковорода", "r": "skovoroda", "k": "", "g": "f", "t": {"en": ["frying pan", "pan"]}, "pic": "frying_pan"},
+    {"id": "nozh", "w": "нож", "r": "nozh", "k": "", "g": "m", "t": {"en": ["knife"]}, "pic": "knife", "f": ["ножи"]},
+    {"id": "lozhka", "w": "ложка", "r": "lozhka", "k": "", "g": "f", "t": {"en": ["spoon"]}, "pic": "spoon", "f": ["ложек"]},
+    {"id": "vilka", "w": "вилка", "r": "vilka", "k": "", "g": "f", "t": {"en": ["fork"]}, "pic": "fork"},
+    {"id": "tarelka", "w": "тарелка", "r": "tarelka", "k": "", "g": "f", "t": {"en": ["plate"]}, "pic": "plate"},
+    {"id": "miska", "w": "миска", "r": "miska", "k": "", "g": "f", "t": {"en": ["bowl"]}, "pic": "bowl"},
+    {"id": "stakan", "w": "стакан", "r": "stakan", "k": "", "g": "m", "t": {"en": ["glass"]}, "pic": "glass"},
+    {"id": "kholodilnik", "w": "холодильник", "r": "kholodilnik", "k": "", "g": "m", "t": {"en": ["fridge", "refrigerator"]}, "pic": "fridge"},
+    {"id": "muka", "w": "мука", "r": "muka", "k": "", "g": "f", "t": {"en": ["flour"]}, "pic": "flour"},
+    {"id": "ris", "w": "рис", "r": "ris", "k": "", "g": "m", "t": {"en": ["rice"]}, "pic": "rice"},
+    {"id": "makarony", "w": "макароны", "r": "makarony", "k": "", "g": "pl", "t": {"en": ["pasta"]}, "pic": "pasta"},
+    {"id": "perets", "w": "перец", "r": "perets", "k": "", "g": "m", "t": {"en": ["pepper"]}, "pic": "pepper", "f": ["перца"]},
+    {"id": "chesnok", "w": "чеснок", "r": "chesnok", "k": "", "g": "m", "t": {"en": ["garlic"]}, "pic": "garlic"},
+    {"id": "kapusta", "w": "капуста", "r": "kapusta", "k": "", "g": "f", "t": {"en": ["cabbage"]}, "pic": "cabbage"},
+    {"id": "grib", "w": "гриб", "r": "grib", "k": "", "g": "m", "t": {"en": ["mushroom"]}, "pic": "mushroom"},
+    {"id": "svyokla", "w": "свёкла", "r": "svyokla", "k": "", "g": "f", "t": {"en": ["beetroot", "beet"]}, "pic": "beetroot"},
+    {"id": "smetana", "w": "сметана", "r": "smetana", "k": "", "g": "f", "t": {"en": ["sour cream"]}, "pic": "sour_cream"},
+    {"id": "tvorog", "w": "творог", "r": "tvorog", "k": "", "g": "m", "t": {"en": ["cottage cheese", "curd cheese"]}, "pic": "cottage_cheese"},
+    {"id": "govyadina", "w": "говядина", "r": "govyadina", "k": "", "g": "f", "t": {"en": ["beef"]}, "pic": "beef"},
+    {"id": "svinina", "w": "свинина", "r": "svinina", "k": "", "g": "f", "t": {"en": ["pork"]}, "pic": "meat"},
+    {"id": "kolbasa", "w": "колбаса", "r": "kolbasa", "k": "", "g": "f", "t": {"en": ["sausage", "salami"]}, "pic": "sausage"},
+    {"id": "produkty", "w": "продукты", "r": "produkty", "k": "", "g": "pl", "t": {"en": ["groceries", "food"]}, "pic": "food"},
+    {"id": "blyudo", "w": "блюдо", "r": "blyudo", "k": "", "g": "n", "t": {"en": ["dish"]}, "pic": ""},
+    {"id": "salat", "w": "салат", "r": "salat", "k": "", "g": "m", "t": {"en": ["salad"]}, "pic": "salad"},
+    {"id": "zharit", "w": "жарить", "r": "zharit", "k": "", "g": "", "t": {"en": ["to fry", "to roast"]}, "pic": "to_fry"},
+    {"id": "pech", "w": "печь", "r": "pech", "k": "", "g": "", "t": {"en": ["to bake"]}, "pic": "bake", "f": ["пекут"]},
+    {"id": "rezat", "w": "резать", "r": "rezat", "k": "", "g": "", "t": {"en": ["to cut", "to slice"]}, "pic": "cut"},
+    {"id": "myt", "w": "мыть", "r": "myt", "k": "", "g": "", "t": {"en": ["to wash"]}, "pic": "to_wash"},
+    {"id": "smeshat", "w": "смешать", "r": "smeshat", "k": "", "g": "", "t": {"en": ["to mix"]}, "pic": "mix"},
+    {"id": "pochistit", "w": "почистить", "r": "pochistit", "k": "", "g": "", "t": {"en": ["to peel", "to clean"]}, "pic": "peel"},
+    {"id": "posolit", "w": "посолить", "r": "posolit", "k": "", "g": "", "t": {"en": ["to salt", "to add salt"]}, "pic": "to_salt"},
+    {"id": "poprobovat", "w": "попробовать", "r": "poprobovat", "k": "", "g": "", "t": {"en": ["to taste", "to try"]}, "pic": "taste", "f": ["попробуем", "попробуй", "попробуйте"]},
+    {"id": "obed", "w": "обед", "r": "obed", "k": "", "g": "m", "t": {"en": ["lunch"]}, "pic": ""},
+    {"id": "uzhin", "w": "ужин", "r": "uzhin", "k": "", "g": "m", "t": {"en": ["dinner", "supper"]}, "pic": ""},
+    {"id": "sladkiy", "w": "сладкий", "r": "sladkiy", "k": "", "g": "", "t": {"en": ["sweet"]}, "pic": ""},
+    {"id": "solyonyy", "w": "солёный", "r": "solyonyy", "k": "", "g": "", "t": {"en": ["salty"]}, "pic": ""},
+    {"id": "ostryy", "w": "острый", "r": "ostryy", "k": "", "g": "", "t": {"en": ["spicy", "hot", "sharp"]}, "pic": "spicy_food"},
+    {"id": "kislyy", "w": "кислый", "r": "kislyy", "k": "", "g": "", "t": {"en": ["sour"]}, "pic": ""},
+    {"id": "snachala", "w": "сначала", "r": "snachala", "k": "", "g": "", "t": {"en": ["first", "at first"]}, "pic": ""},
+    {"id": "potom", "w": "потом", "r": "potom", "k": "", "g": "", "t": {"en": ["then", "later"]}, "pic": ""},
+    {"id": "ovoshchi", "w": "овощи", "r": "ovoshchi", "k": "", "g": "pl", "t": {"en": ["vegetables", "veg"]}, "pic": ""},
+    {"id": "prosto", "w": "просто", "r": "prosto", "k": "", "g": "", "t": {"en": ["simply", "just", "easy"]}, "pic": ""},
+    {"id": "dlya", "w": "для", "r": "dlya", "k": "", "g": "", "t": {"en": ["for"]}, "pic": ""},
+    {"id": "prostoy", "w": "простой", "r": "prostoy", "k": "", "g": "", "t": {"en": ["simple", "easy"]}, "pic": "", "f": ["проста", "простая", "простого", "простую", "простые", "простым", "простыми", "проще"]},
+    {"id": "pit", "w": "пить", "r": "pit", "k": "", "g": "", "t": {"en": ["to drink"]}, "pic": "to_drink", "f": ["пейте", "пью"]},
+    {"id": "lezhat", "w": "лежать", "r": "lezhat", "k": "", "g": "", "t": {"en": ["to lie", "to stay in bed"]}, "pic": "", "f": ["лежит", "лежу", "лёжа"]},
+    {"id": "blin", "w": "блин", "r": "blin", "k": "", "g": "", "t": {"en": ["pancake"]}, "pic": "", "f": ["блинов"]},
+    {"id": "pomyt", "w": "помыть", "r": "pomyt", "k": "", "g": "", "t": {"en": ["to wash"]}, "pic": "to_wash", "f": ["помой"]},
+    {"id": "ostorozhno", "w": "осторожно", "r": "ostorozhno", "k": "", "g": "", "t": {"en": ["carefully", "careful!"]}, "pic": ""},
+    {"id": "nevkusno", "w": "невкусно", "r": "nevkusno", "k": "", "g": "", "t": {"en": ["not tasty", "tastes bad"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "gen_quantity",
+      "title": {
+        "en": "How much: много, килограмм + genitive"
+      },
+      "note": {
+        "en": "After words of quantity – много (a lot), мало (not much), сколько (how much, how many), килограмм – the noun goes into the genitive. Things you can't count stay singular: много соли, килограмм мяса, мало молока. Things you count go into the genitive plural: masculine nouns usually add -ов (помидоров, бананов), while many feminine and neuter nouns simply lose their ending (яблоко → яблок, яйцо → яиц)."
+      },
+      "table": [
+        [
+          "соль",
+          "много соли"
+        ],
+        [
+          "мясо",
+          "килограмм мяса"
+        ],
+        [
+          "молоко",
+          "мало молока"
+        ],
+        [
+          "помидор",
+          "килограмм помидоров"
+        ],
+        [
+          "яблоко",
+          "килограмм яблок"
+        ],
+        [
+          "яйцо",
+          "сколько яиц?"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Сколько яиц ты хочешь?",
+          "t": {
+            "en": "How many eggs do you want?"
+          }
+        },
+        {
+          "s": "Килограмм мяса, пожалуйста.",
+          "t": {
+            "en": "A kilo of meat, please."
+          }
+        },
+        {
+          "s": "В супе много соли.",
+          "t": {
+            "en": "There's a lot of salt in the soup."
+          }
+        },
+        {
+          "s": "У нас мало молока.",
+          "t": {
+            "en": "We don't have much milk."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Килограмм ___, пожалуйста.",
+          "a": "мяса",
+          "opts": [
+            "мясо",
+            "мяса",
+            "мясом"
+          ],
+          "t": {
+            "en": "A kilo of meat, please."
+          },
+          "why": {
+            "en": "килограмм + genitive: мясо → мяса"
+          }
+        },
+        {
+          "s": "В супе много ___.",
+          "a": "соли",
+          "opts": [
+            "соль",
+            "соли",
+            "солью"
+          ],
+          "t": {
+            "en": "There's a lot of salt in the soup."
+          },
+          "why": {
+            "en": "много + genitive: соль → соли"
+          }
+        },
+        {
+          "s": "Сколько ___ ты хочешь?",
+          "a": "яиц",
+          "opts": [
+            "яйцо",
+            "яйца",
+            "яиц"
+          ],
+          "t": {
+            "en": "How many eggs do you want?"
+          },
+          "why": {
+            "en": "сколько + genitive plural: яиц"
+          }
+        },
+        {
+          "s": "Килограмм ___, пожалуйста.",
+          "a": "помидоров",
+          "opts": [
+            "помидор",
+            "помидоры",
+            "помидоров"
+          ],
+          "t": {
+            "en": "A kilo of tomatoes, please."
+          },
+          "why": {
+            "en": "masculine, counted → -ов"
+          }
+        },
+        {
+          "s": "У нас мало ___.",
+          "a": "молока",
+          "opts": [
+            "молоко",
+            "молока",
+            "молоку"
+          ],
+          "t": {
+            "en": "We don't have much milk."
+          },
+          "why": {
+            "en": "мало + genitive: молоко → молока"
+          }
+        },
+        {
+          "s": "Дайте, пожалуйста, килограмм ___.",
+          "a": "яблок",
+          "opts": [
+            "яблоко",
+            "яблоки",
+            "яблок"
+          ],
+          "t": {
+            "en": "A kilo of apples, please."
+          },
+          "why": {
+            "en": "яблоко → яблок (no ending)"
+          }
+        },
+        {
+          "s": "В супе мало ___.",
+          "a": "лука",
+          "opts": [
+            "лук",
+            "лука",
+            "луке"
+          ],
+          "t": {
+            "en": "There isn't much onion in the soup."
+          },
+          "why": {
+            "en": "мало + genitive: лук → лука"
+          }
+        }
+      ]
+    },
+    {
+      "id": "imperative",
+      "title": {
+        "en": "Recipe steps: возьми, возьмите"
+      },
+      "note": {
+        "en": "Recipes and instructions use the command form. For one friend (ты) it usually ends in -и, -й or -ь: возьми, положи, добавь, нарежь. For вы – several people, or anyone you speak to politely – add -те: возьмите, положите, добавьте, нарежьте. You already know some polite ones from Unit 10: скажите, дайте, помогите. Cookbooks normally use the вы form."
+      },
+      "table": [
+        [
+          "взять",
+          "возьми",
+          "возьмите"
+        ],
+        [
+          "положить",
+          "положи",
+          "положите"
+        ],
+        [
+          "добавить",
+          "добавь",
+          "добавьте"
+        ],
+        [
+          "нарезать",
+          "нарежь",
+          "нарежьте"
+        ],
+        [
+          "варить",
+          "вари",
+          "варите"
+        ],
+        [
+          "дать",
+          "дай",
+          "дайте"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Возьмите три яйца.",
+          "t": {
+            "en": "Take three eggs."
+          }
+        },
+        {
+          "s": "Нарежьте лук и морковь.",
+          "t": {
+            "en": "Chop the onion and the carrot."
+          }
+        },
+        {
+          "s": "Добавь немного соли.",
+          "t": {
+            "en": "Add a little salt."
+          }
+        },
+        {
+          "s": "Варите суп час.",
+          "t": {
+            "en": "Boil the soup for an hour."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "___ лук и морковь.",
+          "a": "Нарежьте",
+          "opts": [
+            "Нарежьте",
+            "Нарезать",
+            "Варите"
+          ],
+          "t": {
+            "en": "Chop the onion and the carrot."
+          },
+          "why": {
+            "en": "an instruction → нарежьте"
+          }
+        },
+        {
+          "s": "___ немного соли.",
+          "a": "Добавьте",
+          "opts": [
+            "Добавьте",
+            "Добавить",
+            "Нарежьте"
+          ],
+          "t": {
+            "en": "Add a little salt."
+          },
+          "why": {
+            "en": "an instruction → добавьте"
+          }
+        },
+        {
+          "s": "Саша, ___ масло, пожалуйста!",
+          "a": "дай",
+          "opts": [
+            "дай",
+            "дайте",
+            "дать"
+          ],
+          "t": {
+            "en": "Sasha, pass the butter, please!"
+          },
+          "why": {
+            "en": "one friend (ты) → дай"
+          }
+        },
+        {
+          "s": "___ курицу в суп.",
+          "a": "Положите",
+          "opts": [
+            "Положите",
+            "Положить",
+            "Добавить"
+          ],
+          "t": {
+            "en": "Put the chicken into the soup."
+          },
+          "why": {
+            "en": "an instruction → положите"
+          }
+        },
+        {
+          "s": "___ суп двадцать минут.",
+          "a": "Варите",
+          "opts": [
+            "Варите",
+            "Варить",
+            "Возьмите"
+          ],
+          "t": {
+            "en": "Boil the soup for twenty minutes."
+          },
+          "why": {
+            "en": "boil → варите"
+          }
+        },
+        {
+          "s": "Мама, ___ мне, пожалуйста!",
+          "a": "помоги",
+          "opts": [
+            "помоги",
+            "помогите",
+            "помочь"
+          ],
+          "t": {
+            "en": "Mum, help me, please!"
+          },
+          "why": {
+            "en": "mum is ты → помоги"
+          }
+        },
+        {
+          "s": "___ три яйца.",
+          "a": "Возьмите",
+          "opts": [
+            "Возьмите",
+            "Взять",
+            "Варите"
+          ],
+          "t": {
+            "en": "Take three eggs."
+          },
+          "why": {
+            "en": "take → возьмите"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Я очень люблю готовить дома.",
+      "tok": [],
+      "r": "Ya ochen lyublyu gotovit doma.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I really love cooking at home."
+        ]
+      }
+    },
+    {
+      "s": "Это мой любимый рецепт.",
+      "tok": [],
+      "r": "Eto moy lyubimyy retsept.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This is my favourite recipe.",
+          "It's my favorite recipe."
+        ]
+      }
+    },
+    {
+      "s": "Сначала нарежьте лук и морковь.",
+      "tok": [],
+      "r": "Snachala narezhte luk i morkov.",
+      "alt": [],
+      "t": {
+        "en": [
+          "First, chop the onion and the carrot.",
+          "First chop the onions and carrots."
+        ]
+      }
+    },
+    {
+      "s": "Возьмите килограмм мяса и немного соли.",
+      "tok": [],
+      "r": "Vozmite kilogramm myasa i nemnogo soli.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Take a kilo of meat and a little salt."
+        ]
+      }
+    },
+    {
+      "s": "Варите суп час, потом добавьте соль.",
+      "tok": [],
+      "r": "Varite sup chas, potom dobavte sol.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Boil the soup for an hour, then add salt."
+        ]
+      }
+    },
+    {
+      "s": "Сколько яиц ты хочешь?",
+      "tok": [],
+      "r": "Skolko yaits ty khochesh?",
+      "alt": [],
+      "t": {
+        "en": [
+          "How many eggs do you want?"
+        ]
+      }
+    },
+    {
+      "s": "В этом супе очень много соли.",
+      "tok": [],
+      "r": "V etom supe ochen mnogo soli.",
+      "alt": [],
+      "t": {
+        "en": [
+          "There's far too much salt in this soup.",
+          "This soup has a lot of salt in it."
+        ]
+      }
+    },
+    {
+      "s": "У нас мало молока и масла.",
+      "tok": [],
+      "r": "U nas malo moloka i masla.",
+      "alt": [],
+      "t": {
+        "en": [
+          "We're low on milk and butter.",
+          "We don't have much milk or butter."
+        ]
+      }
+    },
+    {
+      "s": "Килограмм помидоров, пожалуйста.",
+      "tok": [],
+      "r": "Kilogramm pomidorov, pozhaluysta.",
+      "alt": [],
+      "t": {
+        "en": [
+          "A kilo of tomatoes, please."
+        ]
+      }
+    },
+    {
+      "s": "Мама готовит очень вкусную рыбу.",
+      "tok": [],
+      "r": "Mama gotovit ochen vkusnuyu rybu.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Mum cooks really tasty fish.",
+          "My mom makes delicious fish."
+        ]
+      }
+    },
+    {
+      "s": "Положи курицу в холодильник.",
+      "tok": [],
+      "r": "Polozhi kuritsu v kholodilnik.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Put the chicken in the fridge."
+        ]
+      }
+    },
+    {
+      "s": "Сегодня вечером я готовлю суп.",
+      "tok": [],
+      "r": "Segodnya vecherom ya gotovlyu sup.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm making soup tonight.",
+          "I'm cooking soup this evening."
+        ]
+      }
+    },
+    {
+      "s": "Какой вкусный пирог!",
+      "tok": [],
+      "r": "Kakoy vkusnyy pirog!",
+      "alt": [],
+      "t": {
+        "en": [
+          "What a tasty pie!",
+          "This pie is delicious!"
+        ]
+      }
+    },
+    {
+      "s": "Ты любишь рыбу или мясо?",
+      "tok": [],
+      "r": "Ty lyubish rybu ili myaso?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Do you like fish or meat?",
+          "Do you prefer fish or meat?"
+        ]
+      }
+    },
+    {
+      "s": "Добавь, пожалуйста, немного масла.",
+      "tok": [],
+      "r": "Dobav, pozhaluysta, nemnogo masla.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Add a little butter, please.",
+          "Please add a bit of oil."
+        ]
+      }
+    },
+    {
+      "s": "Сегодня на рынке много рыбы.",
+      "tok": [],
+      "r": "Segodnya na rynke mnogo ryby.",
+      "alt": [],
+      "t": {
+        "en": [
+          "There's a lot of fish at the market today."
+        ]
+      }
+    },
+    {
+      "s": "Это очень простой рецепт.",
+      "tok": [],
+      "r": "Eto ochen prostoy retsept.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This is a really simple recipe.",
+          "It's a very easy recipe."
+        ]
+      }
+    },
+    {"s": "Сначала нарежьте лук и морковь.", "tok": [], "r": "Snachala narezhte luk i morkov.", "alt": [], "t": {"en": ["First chop the onion and the carrot.", "First cut up the onion and carrots."]}},
+    {"s": "Потом положите всё в кастрюлю.", "tok": [], "r": "Potom polozhite vsyo v kastryulyu.", "alt": [], "t": {"en": ["Then put everything into the saucepan.", "Then put it all in the pot."]}},
+    {"s": "Жарьте мясо на сковороде пять минут.", "tok": [], "r": "Zharte myaso na skovorode pyat minut.", "alt": [], "t": {"en": ["Fry the meat in the pan for five minutes."]}},
+    {"s": "Добавьте немного соли и перца.", "tok": [], "r": "Dobavte nemnogo soli i pertsa.", "alt": [], "t": {"en": ["Add a little salt and pepper.", "Add some salt and pepper."]}},
+    {"s": "Попробуй, какой вкусный суп!", "tok": [], "r": "Poprobuy, kakoy vkusnyy sup!", "alt": [], "t": {"en": ["Try it – the soup is so tasty!", "Taste this, what a delicious soup!"]}},
+    {"s": "Мясо лежит в холодильнике.", "tok": [], "r": "Myaso lezhit v kholodilnike.", "alt": [], "t": {"en": ["The meat is in the fridge."]}},
+    {"s": "Для блинов нужны мука, молоко и яйца.", "tok": [], "r": "Dlya blinov nuzhny muka, moloko i yaytsa.", "alt": [], "t": {"en": ["For pancakes you need flour, milk and eggs."]}},
+    {"s": "Я не люблю острую еду.", "tok": [], "r": "Ya ne lyublyu ostruyu edu.", "alt": [], "t": {"en": ["I don't like spicy food."]}},
+    {"s": "Помой, пожалуйста, овощи и почисти картошку.", "tok": [], "r": "Pomoy, pozhaluysta, ovoshchi i pochisti kartoshku.", "alt": [], "t": {"en": ["Please wash the vegetables and peel the potatoes."]}},
+    {"s": "Что у нас на ужин?", "tok": [], "r": "Chto u nas na uzhin?", "alt": [], "t": {"en": ["What's for dinner?", "What are we having for dinner?"]}},
+    {"s": "Мама печёт пирог в духовке.", "tok": [], "r": "Mama pechyot pirog v dukhovke.", "alt": [], "t": {"en": ["Mum is baking a pie in the oven.", "Mom is baking a pie in the oven."]}},
+    {"s": "Смешайте сметану с чесноком.", "tok": [], "r": "Smeshayte smetanu s chesnokom.", "alt": [], "t": {"en": ["Mix the sour cream with the garlic.", "Mix sour cream with garlic."]}},
+    {"s": "Положи вилки и ножи на стол.", "tok": [], "r": "Polozhi vilki i nozhi na stol.", "alt": [], "t": {"en": ["Put the forks and knives on the table."]}},
+    {"s": "Этот салат из свежих огурцов и помидоров.", "tok": [], "r": "Etot salat iz svezhikh ogurtsov i pomidorov.", "alt": [], "t": {"en": ["This salad is made of fresh cucumbers and tomatoes."]}},
+    {"s": "На завтрак я ем кашу с мёдом.", "tok": [], "r": "Na zavtrak ya em kashu s myodom.", "alt": [], "t": {"en": ["I have porridge with honey for breakfast.", "For breakfast I eat porridge with honey."]}},
+    {"s": "Борщ варят из свёклы и капусты.", "tok": [], "r": "Borshch varyat iz svyokly i kapusty.", "alt": [], "t": {"en": ["Borscht is made from beetroot and cabbage.", "Borscht is cooked with beets and cabbage."]}},
+    {"s": "Осторожно, тарелка горячая!", "tok": [], "r": "Ostorozhno, tarelka goryachaya!", "alt": [], "t": {"en": ["Careful, the plate is hot!"]}},
+    {"s": "Я пью чай с лимоном и мёдом.", "tok": [], "r": "Ya pyu chay s limonom i myodom.", "alt": [], "t": {"en": ["I drink tea with lemon and honey."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Olya's soup"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "Оля, какой вкусный суп! Как ты его готовишь?",
+        "tok": [],
+        "r": "Olya, kakoy vkusnyy sup! Kak ty ego gotovish?",
+        "t": {
+          "en": "Olya, what a tasty soup! How do you make it?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Это просто! Возьми курицу и килограмм картошки.",
+        "tok": [],
+        "r": "Eto prosto! Vozmi kuritsu i kilogramm kartoshki.",
+        "t": {
+          "en": "It's easy! Take a chicken and a kilo of potatoes."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "А лук и морковь?",
+        "tok": [],
+        "r": "A luk i morkov?",
+        "t": {
+          "en": "What about onion and carrot?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Да, конечно. Нарежь лук и морковь.",
+        "tok": [],
+        "r": "Da, konechno. Narezh luk i morkov.",
+        "t": {
+          "en": "Yes, of course. Chop the onion and the carrot."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "А сколько соли?",
+        "tok": [],
+        "r": "A skolko soli?",
+        "t": {
+          "en": "And how much salt?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Немного. Много соли – это невкусно.",
+        "tok": [],
+        "r": "Nemnogo. Mnogo soli – eto nevkusno.",
+        "t": {
+          "en": "Just a little. Too much salt doesn't taste good."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "И сколько варить суп?",
+        "tok": [],
+        "r": "I skolko varit sup?",
+        "t": {
+          "en": "And how long do you boil the soup?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Час. Потом добавь немного масла.",
+        "tok": [],
+        "r": "Chas. Potom dobav nemnogo masla.",
+        "t": {
+          "en": "An hour. Then add a little butter."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Спасибо! Сегодня вечером я тоже готовлю суп!",
+        "tok": [],
+        "r": "Spasibo! Segodnya vecherom ya tozhe gotovlyu sup!",
+        "t": {
+          "en": "Thanks! I'm making soup tonight too!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What do you take first?"
+        },
+        "opts": {
+          "en": [
+            "chicken and potatoes",
+            "fish and rice",
+            "meat and eggs"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What does Olya add at the end?"
+        },
+        "opts": {
+          "en": [
+            "salt",
+            "butter",
+            "milk"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "How long does the soup boil?"
+        },
+        "opts": {
+          "en": [
+            "twenty minutes",
+            "two hours",
+            "an hour"
+          ]
+        },
+        "a": 2
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Pancakes for Mum"},
+    "lines": [
+      {"who": "text", "s": "Сегодня я готовлю блины для мамы. Рецепт простой.", "tok": [], "r": "Segodnya ya gotovlyu bliny dlya mamy. Retsept prostoy.", "t": {"en": "Today I'm making pancakes for Mum. The recipe is simple."}},
+      {"who": "text", "s": "Сначала в миску нужно положить муку, два яйца и сахар.", "tok": [], "r": "Snachala v misku nuzhno polozhit muku, dva yaytsa i sakhar.", "t": {"en": "First you put flour, two eggs and sugar into a bowl."}},
+      {"who": "text", "s": "Потом добавить молоко и немного соли.", "tok": [], "r": "Potom dobavit moloko i nemnogo soli.", "t": {"en": "Then you add milk and a little salt."}},
+      {"who": "text", "s": "Всё смешать – и можно жарить.", "tok": [], "r": "Vsyo smeshat – i mozhno zharit.", "t": {"en": "Mix it all up – and you can start frying."}},
+      {"who": "text", "s": "Первый блин чёрный: сковорода слишком горячая.", "tok": [], "r": "Pervyy blin chyornyy: skovoroda slishkom goryachaya.", "t": {"en": "The first pancake is black: the pan is too hot."}},
+      {"who": "text", "s": "Второй блин очень красивый!", "tok": [], "r": "Vtoroy blin ochen krasivyy!", "t": {"en": "The second pancake is really beautiful!"}},
+      {"who": "text", "s": "Нужно попробовать… Ой, он солёный!", "tok": [], "r": "Nuzhno poprobovat… Oy, on solyonyy!", "t": {"en": "Time to taste it… Oh no, it's salty!"}},
+      {"who": "text", "s": "Где сахар? Вот он, рядом с плитой. А в миске – соль!", "tok": [], "r": "Gde sakhar? Vot on, ryadom s plitoy. A v miske – sol!", "t": {"en": "Where's the sugar? There it is, next to the cooker. And in the bowl – salt!"}},
+      {"who": "text", "s": "Мама смотрит на блин и говорит: – Блины с сыром – это тоже очень вкусно!", "tok": [], "r": "Mama smotrit na blin i govorit: – Bliny s syrom – eto tozhe ochen vkusno!", "t": {"en": "Mum looks at the pancake and says, \"Pancakes with cheese are very tasty too!\""}}
+    ],
+    "questions": [
+      {"q": {"en": "Why is the first pancake black?"}, "opts": {"en": ["Too much salt", "The pan is too hot", "There are no eggs"]}, "a": 1},
+      {"q": {"en": "What went wrong with the second pancake?"}, "opts": {"en": ["It is salty", "It is black", "It is too sweet"]}, "a": 0}
+    ]
+  },
+  "sections": [
+    {"key": "u12s1", "words": ["produkty", "ovoshchi", "myaso", "kuritsa", "govyadina", "svinina", "kolbasa", "ryba", "yaytso", "muka", "ris", "makarony", "maslo", "sol", "perets", "luk", "chesnok", "morkov", "kapusta", "svyokla", "grib", "smetana", "tvorog", "dlya", "pit", "lezhat", "blin", "pomyt"], "grammar": []},
+    {"key": "u12s2", "words": ["plita", "dukhovka", "kholodilnik", "kastryulya", "skovoroda", "nozh", "lozhka", "vilka", "tarelka", "miska", "stakan", "ostorozhno"], "grammar": []},
+    {"key": "u12s3", "words": ["gotovit", "myt", "pochistit", "rezat", "narezat", "varit", "zharit", "pech", "smeshat", "dobavit", "posolit", "polozhit", "poprobovat"], "grammar": ["imperative"]},
+    {"key": "u12s4", "words": ["retsept", "blyudo", "sup", "salat", "obed", "uzhin", "kilogramm", "mnogo", "malo", "snachala", "potom", "vkusnyy", "sladkiy", "solyonyy", "ostryy", "kislyy", "prosto", "prostoy", "nevkusno"], "grammar": ["gen_quantity"]}
+  ]
+}

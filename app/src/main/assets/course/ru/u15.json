@@ -1,0 +1,769 @@
+{
+  "id": "u15",
+  "level": "A2",
+  "place": "post",
+  "title": {
+    "en": "Around town"
+  },
+  "words": [
+    {"id": "pryamo", "w": "прямо", "r": "pryamo", "k": "", "g": "", "t": {"en": ["straight on", "straight ahead"]}, "pic": ""},
+    {"id": "napravo", "w": "направо", "r": "napravo", "k": "", "g": "", "t": {"en": ["right", "to the right"]}, "pic": ""},
+    {"id": "nalevo", "w": "налево", "r": "nalevo", "k": "", "g": "", "t": {"en": ["left", "to the left"]}, "pic": ""},
+    {"id": "ugol", "w": "угол", "r": "ugol", "k": "", "g": "m", "t": {"en": ["corner"]}, "pic": "", "f": ["углом", "углу"]},
+    {"id": "svetofor", "w": "светофор", "r": "svetofor", "k": "", "g": "m", "t": {"en": ["traffic lights"]}, "pic": "traffic_lights"},
+    {"id": "perekryostok", "w": "перекрёсток", "r": "perekryostok", "k": "", "g": "m", "t": {"en": ["crossroads", "junction", "intersection"]}, "pic": "crossroads", "f": ["перекрёстке"]},
+    {"id": "ploshchad", "w": "площадь", "r": "ploshchad", "k": "", "g": "f", "t": {"en": ["square"]}, "pic": ""},
+    {"id": "most", "w": "мост", "r": "most", "k": "", "g": "m", "t": {"en": ["bridge"]}, "pic": "bridge"},
+    {"id": "bolnitsa", "w": "больница", "r": "bolnitsa", "k": "", "g": "f", "t": {"en": ["hospital"]}, "pic": "hospital"},
+    {"id": "biblioteka", "w": "библиотека", "r": "biblioteka", "k": "", "g": "f", "t": {"en": ["library"]}, "pic": "library"},
+    {"id": "tserkov", "w": "церковь", "r": "tserkov", "k": "", "g": "f", "t": {"en": ["church"]}, "pic": "church", "f": ["церкви"]},
+    {"id": "ostanovka", "w": "остановка", "r": "ostanovka", "k": "", "g": "f", "t": {"en": ["stop (bus, tram)", "bus stop"]}, "pic": "stop"},
+    {"id": "daleko", "w": "далеко", "r": "daleko", "k": "", "g": "", "t": {"en": ["far", "far away"]}, "pic": ""},
+    {"id": "blizko", "w": "близко", "r": "blizko", "k": "", "g": "", "t": {"en": ["near", "close"]}, "pic": ""},
+    {"id": "povernut", "w": "повернуть", "r": "povernut", "k": "", "g": "", "t": {"en": ["to turn"]}, "pic": "", "f": ["поверните"]},
+    {"id": "pismo", "w": "письмо", "r": "pismo", "k": "", "g": "n", "t": {"en": ["letter"]}, "pic": "letter"},
+    {"id": "posylka", "w": "посылка", "r": "posylka", "k": "", "g": "f", "t": {"en": ["parcel", "package"]}, "pic": "box"},
+    {"id": "otpravit", "w": "отправить", "r": "otpravit", "k": "", "g": "", "t": {"en": ["to send"]}, "pic": "to_send", "f": ["отправьте"]},
+    {"id": "mezhdu", "w": "между", "r": "mezhdu", "k": "", "g": "", "t": {"en": ["between"]}, "pic": ""},
+    {"id": "prospekt", "w": "проспект", "r": "prospekt", "k": "", "g": "m", "t": {"en": ["avenue"]}, "pic": ""},
+    {"id": "pereulok", "w": "переулок", "r": "pereulok", "k": "", "g": "m", "t": {"en": ["lane", "side street"]}, "pic": ""},
+    {"id": "zdanie", "w": "здание", "r": "zdanie", "k": "", "g": "n", "t": {"en": ["building"]}, "pic": "office_building"},
+    {"id": "stadion", "w": "стадион", "r": "stadion", "k": "", "g": "m", "t": {"en": ["stadium"]}, "pic": "stadium"},
+    {"id": "supermarket", "w": "супермаркет", "r": "supermarket", "k": "", "g": "m", "t": {"en": ["supermarket"]}, "pic": "supermarket"},
+    {"id": "parikmakherskaya", "w": "парикмахерская", "r": "parikmakherskaya", "k": "", "g": "f", "t": {"en": ["hairdresser's", "barber's"]}, "pic": "hairdresser"},
+    {"id": "khimchistka", "w": "химчистка", "r": "khimchistka", "k": "", "g": "f", "t": {"en": ["dry cleaner's"]}, "pic": "dry_cleaner"},
+    {"id": "otdelenie", "w": "отделение", "r": "otdelenie", "k": "", "g": "n", "t": {"en": ["branch", "office", "department"]}, "pic": "branch"},
+    {"id": "pochtovyy_yashchik", "w": "почтовый ящик", "r": "pochtovyy yashchik", "k": "", "g": "m", "t": {"en": ["postbox", "mailbox"]}, "pic": "letterbox"},
+    {"id": "indeks", "w": "индекс", "r": "indeks", "k": "", "g": "m", "t": {"en": ["postcode", "zip code"]}, "pic": ""},
+    {"id": "blank", "w": "бланк", "r": "blank", "k": "", "g": "m", "t": {"en": ["form"]}, "pic": ""},
+    {"id": "okoshko", "w": "окошко", "r": "okoshko", "k": "", "g": "n", "t": {"en": ["counter", "window"]}, "pic": "window"},
+    {"id": "doyti", "w": "дойти", "r": "doyti", "k": "", "g": "", "t": {"en": ["to get to (on foot)", "to reach"]}, "pic": ""},
+    {"id": "mimo", "w": "мимо", "r": "mimo", "k": "", "g": "", "t": {"en": ["past", "by"]}, "pic": ""},
+    {"id": "za", "w": "за", "r": "za", "k": "", "g": "", "t": {"en": ["behind", "beyond", "for"]}, "pic": ""},
+    {"id": "pered", "w": "перед", "r": "pered", "k": "", "g": "", "t": {"en": ["in front of", "before"]}, "pic": ""},
+    {"id": "zabluditsya", "w": "заблудиться", "r": "zabluditsya", "k": "", "g": "", "t": {"en": ["to get lost"]}, "pic": "get_lost"},
+    {"id": "podzemnyy_perekhod", "w": "подземный переход", "r": "podzemnyy perekhod", "k": "", "g": "m", "t": {"en": ["underpass", "subway"]}, "pic": ""},
+    {"id": "trotuar", "w": "тротуар", "r": "trotuar", "k": "", "g": "m", "t": {"en": ["pavement", "sidewalk"]}, "pic": "pavement"},
+    {"id": "kvartal", "w": "квартал", "r": "kvartal", "k": "", "g": "m", "t": {"en": ["block", "quarter", "neighbourhood"]}, "pic": "quarter"},
+    {"id": "zapravka", "w": "заправка", "r": "zapravka", "k": "", "g": "f", "t": {"en": ["petrol station", "gas station"]}, "pic": "petrol_station"},
+    {"id": "chasy_raboty", "w": "часы работы", "r": "chasy raboty", "k": "", "g": "pl", "t": {"en": ["opening hours", "business hours"]}, "pic": ""},
+    {"id": "pereryv", "w": "перерыв", "r": "pereryv", "k": "", "g": "m", "t": {"en": ["break"]}, "pic": ""},
+    {"id": "zakryto", "w": "закрыто", "r": "zakryto", "k": "", "g": "", "t": {"en": ["closed"]}, "pic": "closed"},
+    {"id": "otkryto", "w": "открыто", "r": "otkryto", "k": "", "g": "", "t": {"en": ["open"]}, "pic": ""},
+    {"id": "dalshe", "w": "дальше", "r": "dalshe", "k": "", "g": "", "t": {"en": ["further", "farther", "next"]}, "pic": ""},
+    {"id": "posledniy", "w": "последний", "r": "posledniy", "k": "", "g": "", "t": {"en": ["last"]}, "pic": ""},
+    {"id": "vokrug", "w": "вокруг", "r": "vokrug", "k": "", "g": "", "t": {"en": ["around"]}, "pic": ""},
+    {"id": "oplatit", "w": "оплатить", "r": "oplatit", "k": "", "g": "", "t": {"en": ["to pay (for)"]}, "pic": "pay"},
+    {"id": "kvitantsiya", "w": "квитанция", "r": "kvitantsiya", "k": "", "g": "f", "t": {"en": ["receipt", "bill"]}, "pic": "receipt"},
+    {"id": "dostavka", "w": "доставка", "r": "dostavka", "k": "", "g": "f", "t": {"en": ["delivery"]}, "pic": "delivery"},
+    {"id": "besplatnyy", "w": "бесплатный", "r": "besplatnyy", "k": "", "g": "", "t": {"en": ["free", "free of charge"]}, "pic": ""},
+    {"id": "speshit", "w": "спешить", "r": "speshit", "k": "", "g": "", "t": {"en": ["to hurry", "to be in a hurry"]}, "pic": "hurry", "f": ["спешу"]},
+    {"id": "blizhayshiy", "w": "ближайший", "r": "blizhayshiy", "k": "", "g": "", "t": {"en": ["nearest", "closest"]}, "pic": ""},
+    {"id": "sovsem", "w": "совсем", "r": "sovsem", "k": "", "g": "", "t": {"en": ["quite", "completely", "at all"]}, "pic": ""},
+    {"id": "pereyti", "w": "перейти", "r": "pereyti", "k": "", "g": "", "t": {"en": ["to cross", "to go across"]}, "pic": "to_cross", "f": ["перейдите"]},
+    {"id": "napisat", "w": "написать", "r": "napisat", "k": "", "g": "", "t": {"en": ["to write", "to text"]}, "pic": "to_write", "f": ["напишите", "напишу"]},
+    {"id": "zapolnit", "w": "заполнить", "r": "zapolnit", "k": "", "g": "", "t": {"en": ["to fill in"]}, "pic": "fill_in_form", "f": ["заполните"]},
+    {"id": "krome", "w": "кроме", "r": "krome", "k": "", "g": "", "t": {"en": ["except"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "idti_khodit",
+      "title": {
+        "en": "On foot: идти or ходить"
+      },
+      "note": {
+        "en": "Walking has a pair of verbs too, just like ехать/ездить. «Идти» is one trip in one direction, now or right now planned: «Я иду на почту» – I'm on my way to the post office. «Ходить» is for going regularly, often, or there and back: «Я часто хожу в библиотеку». When giving directions people use «идите»: «Идите прямо» – go straight on."
+      },
+      "table": [
+        [
+          "я",
+          "иду",
+          "хожу"
+        ],
+        [
+          "ты",
+          "идёшь",
+          "ходишь"
+        ],
+        [
+          "он, она",
+          "идёт",
+          "ходит"
+        ],
+        [
+          "мы",
+          "идём",
+          "ходим"
+        ],
+        [
+          "вы",
+          "идёте",
+          "ходите"
+        ],
+        [
+          "они",
+          "идут",
+          "ходят"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Я иду на почту.",
+          "t": {
+            "en": "I'm on my way to the post office."
+          }
+        },
+        {
+          "s": "Каждый день я хожу в парк.",
+          "t": {
+            "en": "I go to the park every day."
+          }
+        },
+        {
+          "s": "Идите прямо, потом направо.",
+          "t": {
+            "en": "Go straight on, then right."
+          }
+        },
+        {
+          "s": "Куда ты идёшь?",
+          "t": {
+            "en": "Where are you going?"
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Сейчас я ___ в банк.",
+          "a": "иду",
+          "opts": [
+            "иду",
+            "хожу",
+            "ходит"
+          ],
+          "t": {
+            "en": "I'm on my way to the bank now."
+          },
+          "why": {
+            "en": "now, one direction → идти: иду"
+          }
+        },
+        {
+          "s": "Я часто ___ в библиотеку.",
+          "a": "хожу",
+          "opts": [
+            "иду",
+            "хожу",
+            "идут"
+          ],
+          "t": {
+            "en": "I often go to the library."
+          },
+          "why": {
+            "en": "часто → ходить: хожу"
+          }
+        },
+        {
+          "s": "Куда ты ___ сейчас?",
+          "a": "идёшь",
+          "opts": [
+            "идёшь",
+            "ходишь",
+            "иду"
+          ],
+          "t": {
+            "en": "Where are you going now?"
+          },
+          "why": {
+            "en": "сейчас → идти: идёшь"
+          }
+        },
+        {
+          "s": "Мы каждое воскресенье ___ в парк.",
+          "a": "ходим",
+          "opts": [
+            "идём",
+            "ходим",
+            "ходят"
+          ],
+          "t": {
+            "en": "We go to the park every Sunday."
+          },
+          "why": {
+            "en": "every Sunday → ходить: ходим"
+          }
+        },
+        {
+          "s": "___ прямо, потом налево.",
+          "a": "Идите",
+          "opts": [
+            "Идите",
+            "Ходите",
+            "Идти"
+          ],
+          "t": {
+            "en": "Go straight on, then left."
+          },
+          "why": {
+            "en": "directions, one route → идите"
+          }
+        },
+        {
+          "s": "Дети ___ в школу каждый день.",
+          "a": "ходят",
+          "opts": [
+            "идут",
+            "ходят",
+            "хожу"
+          ],
+          "t": {
+            "en": "The children go to school every day."
+          },
+          "why": {
+            "en": "every day → ходить: ходят"
+          }
+        }
+      ]
+    },
+    {
+      "id": "instr_place",
+      "title": {
+        "en": "Next to, behind, between: + instrumental"
+      },
+      "note": {
+        "en": "After «рядом с» (next to), «за» (behind, past), «перед» (in front of) and «между» (between) the noun goes into the instrumental case. Masculine and neuter nouns add -ом: банк → за банком, дом → перед домом. Feminine -а becomes -ой (-ей after ц, ж, ш, ч, щ when unstressed): почта → рядом с почтой, больница → перед больницей. Feminine nouns in -ь add -ю: площадь → за площадью, церковь → перед церковью."
+      },
+      "table": [
+        [
+          "банк",
+          "за банком"
+        ],
+        [
+          "мост",
+          "за мостом"
+        ],
+        [
+          "почта",
+          "рядом с почтой"
+        ],
+        [
+          "больница",
+          "перед больницей"
+        ],
+        [
+          "площадь",
+          "за площадью"
+        ],
+        [
+          "аптека, банк",
+          "между аптекой и банком"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Аптека рядом с почтой.",
+          "t": {
+            "en": "The pharmacy is next to the post office."
+          }
+        },
+        {
+          "s": "Остановка за мостом.",
+          "t": {
+            "en": "The stop is just past the bridge."
+          }
+        },
+        {
+          "s": "Банк между библиотекой и больницей.",
+          "t": {
+            "en": "The bank is between the library and the hospital."
+          }
+        },
+        {
+          "s": "Кафе перед церковью.",
+          "t": {
+            "en": "The café is in front of the church."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Аптека рядом с ___.",
+          "a": "почтой",
+          "opts": [
+            "почта",
+            "почтой",
+            "почту"
+          ],
+          "t": {
+            "en": "The pharmacy is next to the post office."
+          },
+          "why": {
+            "en": "рядом с + instrumental: -а → -ой"
+          }
+        },
+        {
+          "s": "Остановка за ___.",
+          "a": "мостом",
+          "opts": [
+            "мост",
+            "моста",
+            "мостом"
+          ],
+          "t": {
+            "en": "The stop is just past the bridge."
+          },
+          "why": {
+            "en": "за + instrumental: мост → мостом"
+          }
+        },
+        {
+          "s": "Банк между ___ и библиотекой.",
+          "a": "аптекой",
+          "opts": [
+            "аптека",
+            "аптекой",
+            "аптеки"
+          ],
+          "t": {
+            "en": "The bank is between the pharmacy and the library."
+          },
+          "why": {
+            "en": "между + instrumental: аптекой"
+          }
+        },
+        {
+          "s": "Кафе перед ___.",
+          "a": "церковью",
+          "opts": [
+            "церковь",
+            "церкви",
+            "церковью"
+          ],
+          "t": {
+            "en": "The café is in front of the church."
+          },
+          "why": {
+            "en": "feminine -ь → -ью"
+          }
+        },
+        {
+          "s": "Почта ___ банком и больницей.",
+          "a": "между",
+          "opts": [
+            "между",
+            "рядом",
+            "перед"
+          ],
+          "t": {
+            "en": "The post office is between the bank and the hospital."
+          },
+          "why": {
+            "en": "two places → между … и …"
+          }
+        },
+        {
+          "s": "Машина стоит перед ___.",
+          "a": "домом",
+          "opts": [
+            "дом",
+            "домом",
+            "дома"
+          ],
+          "t": {
+            "en": "The car is parked in front of the house."
+          },
+          "why": {
+            "en": "перед + instrumental: домом"
+          }
+        },
+        {
+          "s": "Остановка рядом ___ площадью.",
+          "a": "с",
+          "opts": [
+            "с",
+            "в",
+            "на"
+          ],
+          "t": {
+            "en": "The stop is next to the square."
+          },
+          "why": {
+            "en": "next to → рядом с"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Скажите, пожалуйста, как пройти на почту?",
+      "tok": [],
+      "r": "Skazhite, pozhaluysta, kak proyti na pochtu?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Excuse me, how do I get to the post office?",
+          "Could you tell me the way to the post office?"
+        ]
+      }
+    },
+    {
+      "s": "Идите прямо, потом направо.",
+      "tok": [],
+      "r": "Idite pryamo, potom napravo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Go straight on, then turn right."
+        ]
+      }
+    },
+    {
+      "s": "На углу поверните налево.",
+      "tok": [],
+      "r": "Na uglu povernite nalevo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Turn left at the corner."
+        ]
+      }
+    },
+    {
+      "s": "Почта рядом с банком.",
+      "tok": [],
+      "r": "Pochta ryadom s bankom.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The post office is next to the bank."
+        ]
+      }
+    },
+    {
+      "s": "Остановка автобуса за мостом.",
+      "tok": [],
+      "r": "Ostanovka avtobusa za mostom.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The bus stop is just past the bridge."
+        ]
+      }
+    },
+    {
+      "s": "Больница далеко? – Нет, совсем близко.",
+      "tok": [],
+      "r": "Bolnitsa daleko? – Net, sovsem blizko.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Is the hospital far? – No, it's really close."
+        ]
+      }
+    },
+    {
+      "s": "Я каждый день хожу в библиотеку.",
+      "tok": [],
+      "r": "Ya kazhdyy den khozhu v biblioteku.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I go to the library every day."
+        ]
+      }
+    },
+    {
+      "s": "Сейчас я иду на почту.",
+      "tok": [],
+      "r": "Seychas ya idu na pochtu.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm on my way to the post office now.",
+          "I'm going to the post office now."
+        ]
+      }
+    },
+    {
+      "s": "Мне нужно отправить посылку.",
+      "tok": [],
+      "r": "Mne nuzhno otpravit posylku.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I need to send a parcel."
+        ]
+      }
+    },
+    {
+      "s": "Сколько стоит отправить письмо?",
+      "tok": [],
+      "r": "Skolko stoit otpravit pismo?",
+      "alt": [],
+      "t": {
+        "en": [
+          "How much does it cost to send a letter?"
+        ]
+      }
+    },
+    {
+      "s": "На перекрёстке поверните направо.",
+      "tok": [],
+      "r": "Na perekryostke povernite napravo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Turn right at the crossroads.",
+          "At the intersection, turn right."
+        ]
+      }
+    },
+    {
+      "s": "Банк между аптекой и кафе.",
+      "tok": [],
+      "r": "Bank mezhdu aptekoy i kafe.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The bank is between the pharmacy and the café."
+        ]
+      }
+    },
+    {
+      "s": "Перед церковью большая площадь.",
+      "tok": [],
+      "r": "Pered tserkovyu bolshaya ploshchad.",
+      "alt": [],
+      "t": {
+        "en": [
+          "There's a big square in front of the church."
+        ]
+      }
+    },
+    {
+      "s": "После светофора идите прямо.",
+      "tok": [],
+      "r": "Posle svetofora idite pryamo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "After the traffic lights, go straight on."
+        ]
+      }
+    },
+    {
+      "s": "Ты часто ходишь на почту?",
+      "tok": [],
+      "r": "Ty chasto khodish na pochtu?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Do you often go to the post office?"
+        ]
+      }
+    },
+    {
+      "s": "Библиотека работает в субботу?",
+      "tok": [],
+      "r": "Biblioteka rabotaet v subbotu?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Is the library open on Saturday?"
+        ]
+      }
+    },
+    {
+      "s": "Я не знаю, где эта улица.",
+      "tok": [],
+      "r": "Ya ne znayu, gde eta ulitsa.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I don't know where this street is."
+        ]
+      }
+    },
+    {"s": "Как дойти до вокзала?", "tok": [], "r": "Kak doyti do vokzala?", "alt": [], "t": {"en": ["How do I get to the station?", "How can I walk to the station?"]}},
+    {"s": "Идите прямо, потом поверните налево.", "tok": [], "r": "Idite pryamo, potom povernite nalevo.", "alt": [], "t": {"en": ["Go straight, then turn left.", "Go straight ahead, then turn left."]}},
+    {"s": "Музей напротив библиотеки.", "tok": [], "r": "Muzey naprotiv biblioteki.", "alt": [], "t": {"en": ["The museum is opposite the library.", "The museum is across from the library."]}},
+    {"s": "Банкомат за углом, около аптеки.", "tok": [], "r": "Bankomat za uglom, okolo apteki.", "alt": [], "t": {"en": ["The cash machine is round the corner, near the pharmacy.", "The ATM is around the corner, near the pharmacy."]}},
+    {"s": "Это далеко? Можно дойти пешком?", "tok": [], "r": "Eto daleko? Mozhno doyti peshkom?", "alt": [], "t": {"en": ["Is it far? Can I walk there?", "Is it far? Can I get there on foot?"]}},
+    {"s": "Перейдите улицу через подземный переход.", "tok": [], "r": "Pereydite ulitsu cherez podzemnyy perekhod.", "alt": [], "t": {"en": ["Cross the street using the underpass.", "Cross the street through the underpass."]}},
+    {"s": "Извините, я заблудился. Где центр?", "tok": [], "r": "Izvinite, ya zabludilsya. Gde tsentr?", "alt": [], "t": {"en": ["Excuse me, I'm lost. Where is the centre?", "Sorry, I'm lost. Where's the city centre?"]}},
+    {"s": "Мне нужно отправить посылку и купить марки.", "tok": [], "r": "Mne nuzhno otpravit posylku i kupit marki.", "alt": [], "t": {"en": ["I need to send a parcel and buy some stamps.", "I need to send a package and buy stamps."]}},
+    {"s": "Напишите адрес и индекс на конверте.", "tok": [], "r": "Napishite adres i indeks na konverte.", "alt": [], "t": {"en": ["Write the address and postcode on the envelope.", "Write the address and zip code on the envelope."]}},
+    {"s": "Заполните этот бланк, пожалуйста.", "tok": [], "r": "Zapolnite etot blank, pozhaluysta.", "alt": [], "t": {"en": ["Please fill in this form.", "Fill out this form, please."]}},
+    {"s": "Почта закрыта, у них перерыв до двух.", "tok": [], "r": "Pochta zakryta, u nikh pereryv do dvukh.", "alt": [], "t": {"en": ["The post office is closed, they're on a break until two."]}},
+    {"s": "Пройдите мимо церкви и идите дальше.", "tok": [], "r": "Proydite mimo tserkvi i idite dalshe.", "alt": [], "t": {"en": ["Walk past the church and keep going."]}},
+    {"s": "Какие часы работы у банка?", "tok": [], "r": "Kakie chasy raboty u banka?", "alt": [], "t": {"en": ["What are the bank's opening hours?"]}},
+    {"s": "Остановка перед стадионом.", "tok": [], "r": "Ostanovka pered stadionom.", "alt": [], "t": {"en": ["The stop is in front of the stadium."]}},
+    {"s": "Где здесь ближайший туалет?", "tok": [], "r": "Gde zdes blizhayshiy tualet?", "alt": [], "t": {"en": ["Where's the nearest toilet?", "Where is the nearest restroom?"]}},
+    {"s": "Рынок открыт каждый день, кроме понедельника.", "tok": [], "r": "Rynok otkryt kazhdyy den, krome ponedelnika.", "alt": [], "t": {"en": ["The market is open every day except Monday."]}},
+    {"s": "Я иду в парикмахерскую на углу.", "tok": [], "r": "Ya idu v parikmakherskuyu na uglu.", "alt": [], "t": {"en": ["I'm going to the hairdresser's on the corner."]}},
+    {"s": "Извините, я очень спешу.", "tok": [], "r": "Izvinite, ya ochen speshu.", "alt": [], "t": {"en": ["Sorry, I'm in a real hurry.", "Excuse me, I'm in a big hurry."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "The way to the post office"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "Извините, как пройти на почту?",
+        "tok": [],
+        "r": "Izvinite, kak proyti na pochtu?",
+        "t": {
+          "en": "Excuse me, how do I get to the post office?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "На почту? Это недалеко. Идите прямо до светофора.",
+        "tok": [],
+        "r": "Na pochtu? Eto nedaleko. Idite pryamo do svetofora.",
+        "t": {
+          "en": "The post office? It's not far. Go straight on to the traffic lights."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Прямо до светофора, а потом?",
+        "tok": [],
+        "r": "Pryamo do svetofora, a potom?",
+        "t": {
+          "en": "Straight on to the lights, and then?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Потом поверните налево. Почта рядом с банком.",
+        "tok": [],
+        "r": "Potom povernite nalevo. Pochta ryadom s bankom.",
+        "t": {
+          "en": "Then turn left. The post office is next to the bank."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Спасибо! А библиотека тоже там?",
+        "tok": [],
+        "r": "Spasibo! A biblioteka tozhe tam?",
+        "t": {
+          "en": "Thank you! Is the library there too?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Нет, библиотека за мостом, рядом с больницей.",
+        "tok": [],
+        "r": "Net, biblioteka za mostom, ryadom s bolnitsey.",
+        "t": {
+          "en": "No, the library is past the bridge, next to the hospital."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Это далеко?",
+        "tok": [],
+        "r": "Eto daleko?",
+        "t": {
+          "en": "Is that far?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Нет, десять минут пешком.",
+        "tok": [],
+        "r": "Net, desyat minut peshkom.",
+        "t": {
+          "en": "No, it's a ten-minute walk."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Большое спасибо!",
+        "tok": [],
+        "r": "Bolshoe spasibo!",
+        "t": {
+          "en": "Thank you very much!"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Не за что!",
+        "tok": [],
+        "r": "Ne za chto!",
+        "t": {
+          "en": "You're welcome!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Where is the post office?"
+        },
+        "opts": {
+          "en": [
+            "next to the bank",
+            "past the bridge",
+            "next to the hospital"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "Which way do you turn at the lights?"
+        },
+        "opts": {
+          "en": [
+            "right",
+            "left",
+            "you go straight on"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "How far is the library?"
+        },
+        "opts": {
+          "en": [
+            "two minutes on foot",
+            "an hour by bus",
+            "ten minutes on foot"
+          ]
+        },
+        "a": 2
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "A parcel for Grandma"},
+    "lines": [
+      {"who": "text", "s": "Мне нужно отправить посылку бабушке.", "tok": [], "r": "Mne nuzhno otpravit posylku babushke.", "t": {"en": "I need to send a parcel to Grandma."}},
+      {"who": "text", "s": "Мужчина на остановке говорит: «Идите прямо до светофора, потом направо».", "tok": [], "r": "Muzhchina na ostanovke govorit: «Idite pryamo do svetofora, potom napravo».", "t": {"en": "A man at the bus stop says, \"Go straight on to the traffic lights, then turn right.\""}},
+      {"who": "text", "s": "Я иду прямо, мимо банка и аптеки, а на светофоре – направо.", "tok": [], "r": "Ya idu pryamo, mimo banka i apteki, a na svetofore – napravo.", "t": {"en": "I go straight on, past the bank and the pharmacy, and at the lights I turn right."}},
+      {"who": "text", "s": "Потом через мост и налево, на площадь.", "tok": [], "r": "Potom cherez most i nalevo, na ploshchad.", "t": {"en": "Then over the bridge and left, onto the square."}},
+      {"who": "text", "s": "Вот и почта – между библиотекой и церковью.", "tok": [], "r": "Vot i pochta – mezhdu bibliotekoy i tserkovyu.", "t": {"en": "And there's the post office – between the library and the church."}},
+      {"who": "text", "s": "А на двери: «Перерыв до трёх».", "tok": [], "r": "A na dveri: «Pereryv do tryokh».", "t": {"en": "But the sign on the door says, \"Closed for a break until three.\""}},
+      {"who": "text", "s": "Я жду сорок минут.", "tok": [], "r": "Ya zhdu sorok minut.", "t": {"en": "I wait forty minutes."}},
+      {"who": "text", "s": "Женщина в окошке смотрит на адрес: – Ваша бабушка живёт здесь, за углом!", "tok": [], "r": "Zhenshchina v okoshke smotrit na adres: – Vasha babushka zhivyot zdes, za uglom!", "t": {"en": "The woman at the counter looks at the address: \"Your grandma lives right here, round the corner!\""}},
+      {"who": "text", "s": "Я иду за угол, а бабушка уже в окне: «Привет!»", "tok": [], "r": "Ya idu za ugol, a babushka uzhe v okne: «Privet!»", "t": {"en": "I go round the corner, and Grandma is already at the window: \"Hello!\""}}
+    ],
+    "questions": [
+      {"q": {"en": "What does the narrator want to send?"}, "opts": {"en": ["A letter", "A parcel", "A postcard"]}, "a": 1},
+      {"q": {"en": "Where does Grandma live?"}, "opts": {"en": ["Far away", "Round the corner from the post office", "Next to the bridge"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u15s1", "words": ["zdanie", "ploshchad", "prospekt", "pereulok", "kvartal", "most", "ostanovka", "bolnitsa", "biblioteka", "tserkov", "pochtovyy_yashchik", "krome"], "grammar": ["instr_place"]},
+    {"key": "u15s2", "words": ["pryamo", "napravo", "nalevo", "povernut", "ugol", "svetofor", "perekryostok", "podzemnyy_perekhod", "trotuar", "mezhdu", "za", "pered", "mimo", "vokrug", "doyti", "zabluditsya", "pereyti"], "grammar": ["idti_khodit"]},
+    {"key": "u15s3", "words": ["otdelenie", "pismo", "posylka", "indeks", "otpravit", "blank", "okoshko", "oplatit", "kvitantsiya", "dostavka", "parikmakherskaya", "khimchistka", "zapravka", "chasy_raboty", "pereryv", "otkryto", "zakryto", "napisat", "zapolnit"], "grammar": []},
+    {"key": "u15s4", "words": ["daleko", "blizko", "dalshe", "blizhayshiy", "supermarket", "stadion", "besplatnyy", "posledniy", "speshit", "sovsem"], "grammar": []}
+  ]
+}

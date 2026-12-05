@@ -1,0 +1,999 @@
+{
+  "id": "u36",
+  "level": "B2",
+  "place": "museum",
+  "title": {
+    "en": "The art of seeing",
+    "ru": "Искусство видеть"
+  },
+  "words": [
+    {"id": "eser", "w": "eser", "r": "", "k": "", "g": "", "t": {"en": ["work (of art)", "piece"], "ru": ["произведение", "работа"]}, "pic": ""},
+    {"id": "tuval", "w": "tuval", "r": "", "k": "", "g": "", "t": {"en": ["canvas"], "ru": ["холст"]}, "pic": ""},
+    {"id": "heykel", "w": "heykel", "r": "", "k": "", "g": "", "t": {"en": ["sculpture", "statue"], "ru": ["скульптура", "статуя"]}, "pic": ""},
+    {"id": "sergilemek", "w": "sergilemek", "r": "", "k": "", "g": "", "t": {"en": ["to exhibit", "to display"], "ru": ["выставлять", "экспонировать"]}, "pic": ""},
+    {"id": "firca_darbesi", "w": "fırça darbesi", "r": "", "k": "", "g": "", "t": {"en": ["brushstroke"], "ru": ["мазок"]}, "pic": "", "f": ["darbelerinden"]},
+    {"id": "dize", "w": "dize", "r": "", "k": "", "g": "", "t": {"en": ["line (of a poem)"], "ru": ["строка (стихотворения)"]}, "pic": ""},
+    {"id": "kurgu", "w": "kurgu", "r": "", "k": "", "g": "", "t": {"en": ["fiction", "plot structure"], "ru": ["художественный вымысел", "сюжетное построение"]}, "pic": ""},
+    {"id": "betimlemek", "w": "betimlemek", "r": "", "k": "", "g": "", "t": {"en": ["to describe", "to depict"], "ru": ["описывать", "изображать"]}, "pic": ""},
+    {"id": "esinlenmek", "w": "esinlenmek", "r": "", "k": "", "g": "", "t": {"en": ["to be inspired (by)"], "ru": ["вдохновляться"]}, "pic": ""},
+    {"id": "yaraticilik", "w": "yaratıcılık", "r": "", "k": "", "g": "", "t": {"en": ["creativity"], "ru": ["творчество", "креативность"]}, "pic": ""},
+    {"id": "elestirmen", "w": "eleştirmen", "r": "", "k": "", "g": "", "t": {"en": ["critic"], "ru": ["критик"]}, "pic": ""},
+    {"id": "basyapit", "w": "başyapıt", "r": "", "k": "", "g": "", "t": {"en": ["masterpiece"], "ru": ["шедевр"]}, "pic": ""},
+    {"id": "soyut", "w": "soyut", "r": "", "k": "", "g": "", "t": {"en": ["abstract"], "ru": ["абстрактный"]}, "pic": ""},
+    {"id": "gercekci", "w": "gerçekçi", "r": "", "k": "", "g": "", "t": {"en": ["realistic"], "ru": ["реалистичный"]}, "pic": ""},
+    {"id": "akim", "w": "akım", "r": "", "k": "", "g": "", "t": {"en": ["movement (in art)", "trend"], "ru": ["течение", "направление"]}, "pic": ""},
+    {"id": "yorumlamak", "w": "yorumlamak", "r": "", "k": "", "g": "", "t": {"en": ["to interpret"], "ru": ["истолковывать", "интерпретировать"]}, "pic": "", "f": ["yorumlayabilir"]},
+    {"id": "uslup", "w": "üslup", "r": "", "k": "", "g": "", "t": {"en": ["style (of writing or painting)"], "ru": ["стиль", "манера"]}, "pic": ""},
+    {"id": "imge", "w": "imge", "r": "", "k": "", "g": "", "t": {"en": ["image", "imagery"], "ru": ["образ"]}, "pic": ""},
+    {"id": "dokunakli", "w": "dokunaklı", "r": "", "k": "", "g": "", "t": {"en": ["moving", "touching"], "ru": ["трогательный"]}, "pic": ""},
+    {"id": "yayinevi", "w": "yayınevi", "r": "", "k": "", "g": "", "t": {"en": ["publisher", "publishing house"], "ru": ["издательство"]}, "pic": ""},
+    {"id": "goze_carpmak", "w": "göze çarpmak", "r": "", "k": "", "g": "", "t": {"en": ["to catch the eye", "to stand out"], "ru": ["бросаться в глаза"]}, "pic": ""},
+    {"id": "iz_birakmak", "w": "iz bırakmak", "r": "", "k": "", "g": "", "t": {"en": ["to leave a mark"], "ru": ["оставить след"]}, "pic": ""},
+    {"id": "zamaninin_otesinde", "w": "zamanının ötesinde", "r": "", "k": "", "g": "", "t": {"en": ["ahead of its time"], "ru": ["опередивший своё время"]}, "pic": ""},
+    {"id": "heykeltiras", "w": "heykeltıraş", "r": "", "k": "", "g": "", "t": {"en": ["sculptor"], "ru": ["скульптор"]}, "pic": "sculptor"},
+    {"id": "yagli_boya", "w": "yağlı boya", "r": "", "k": "", "g": "", "t": {"en": ["oil paint", "oil painting"], "ru": ["масляная живопись", "масло"]}, "pic": "picture"},
+    {"id": "suluboya", "w": "suluboya", "r": "", "k": "", "g": "", "t": {"en": ["watercolour", "watercolor"], "ru": ["акварель"]}, "pic": "paints"},
+    {"id": "karakalem", "w": "karakalem", "r": "", "k": "", "g": "", "t": {"en": ["charcoal drawing", "pencil drawing"], "ru": ["рисунок углём", "рисунок карандашом"]}, "pic": ""},
+    {"id": "eskiz", "w": "eskiz", "r": "", "k": "", "g": "", "t": {"en": ["sketch"], "ru": ["эскиз", "набросок"]}, "pic": ""},
+    {"id": "portre", "w": "portre", "r": "", "k": "", "g": "", "t": {"en": ["portrait"], "ru": ["портрет"]}, "pic": "portrait"},
+    {"id": "otoportre", "w": "otoportre", "r": "", "k": "", "g": "", "t": {"en": ["self-portrait"], "ru": ["автопортрет"]}, "pic": "", "f": ["otoportrelerinde"]},
+    {"id": "naturmort", "w": "natürmort", "r": "", "k": "", "g": "", "t": {"en": ["still life"], "ru": ["натюрморт"]}, "pic": ""},
+    {"id": "peyzaj", "w": "peyzaj", "r": "", "k": "", "g": "", "t": {"en": ["landscape (painting)"], "ru": ["пейзаж"]}, "pic": "landscape_view"},
+    {"id": "fresk", "w": "fresk", "r": "", "k": "", "g": "", "t": {"en": ["fresco"], "ru": ["фреска"]}, "pic": "fresco_wall"},
+    {"id": "mozaik", "w": "mozaik", "r": "", "k": "", "g": "", "t": {"en": ["mosaic"], "ru": ["мозаика"]}, "pic": "mosaic"},
+    {"id": "minyatur", "w": "minyatür", "r": "", "k": "", "g": "", "t": {"en": ["miniature"], "ru": ["миниатюра"]}, "pic": ""},
+    {"id": "hat_sanati", "w": "hat sanatı", "r": "", "k": "", "g": "", "t": {"en": ["calligraphy"], "ru": ["каллиграфия"]}, "pic": "calligraphy"},
+    {"id": "kompozisyon", "w": "kompozisyon", "r": "", "k": "", "g": "", "t": {"en": ["composition"], "ru": ["композиция"]}, "pic": ""},
+    {"id": "perspektif", "w": "perspektif", "r": "", "k": "", "g": "", "t": {"en": ["perspective"], "ru": ["перспектива"]}, "pic": ""},
+    {"id": "isik_golge", "w": "ışık gölge", "r": "", "k": "", "g": "", "t": {"en": ["light and shade", "chiaroscuro"], "ru": ["светотень"]}, "pic": ""},
+    {"id": "palet", "w": "palet", "r": "", "k": "", "g": "", "t": {"en": ["palette"], "ru": ["палитра"]}, "pic": "palette"},
+    {"id": "kontrast", "w": "kontrast", "r": "", "k": "", "g": "", "t": {"en": ["contrast"], "ru": ["контраст"]}, "pic": ""},
+    {"id": "doku", "w": "doku", "r": "", "k": "", "g": "", "t": {"en": ["texture"], "ru": ["фактура", "текстура"]}, "pic": ""},
+    {"id": "figur", "w": "figür", "r": "", "k": "", "g": "", "t": {"en": ["figure"], "ru": ["фигура"]}, "pic": ""},
+    {"id": "simge", "w": "simge", "r": "", "k": "", "g": "", "t": {"en": ["symbol"], "ru": ["символ"]}, "pic": ""},
+    {"id": "simgelemek", "w": "simgelemek", "r": "", "k": "", "g": "", "t": {"en": ["to symbolise", "to symbolize"], "ru": ["символизировать"]}, "pic": ""},
+    {"id": "temsil_etmek", "w": "temsil etmek", "r": "", "k": "", "g": "", "t": {"en": ["to represent"], "ru": ["изображать", "представлять"]}, "pic": ""},
+    {"id": "tasvir_etmek", "w": "tasvir etmek", "r": "", "k": "", "g": "", "t": {"en": ["to depict", "to portray"], "ru": ["изображать"]}, "pic": ""},
+    {"id": "resmetmek", "w": "resmetmek", "r": "", "k": "", "g": "", "t": {"en": ["to paint", "to portray"], "ru": ["изображать", "писать (картину)"]}, "pic": "to_paint"},
+    {"id": "cagdas_sanat", "w": "çağdaş sanat", "r": "", "k": "", "g": "", "t": {"en": ["contemporary art"], "ru": ["современное искусство"]}, "pic": ""},
+    {"id": "izlenimcilik", "w": "izlenimcilik", "r": "", "k": "", "g": "", "t": {"en": ["impressionism"], "ru": ["импрессионизм"]}, "pic": ""},
+    {"id": "gercekustuculuk", "w": "gerçeküstücülük", "r": "", "k": "", "g": "", "t": {"en": ["surrealism"], "ru": ["сюрреализм"]}, "pic": ""},
+    {"id": "ronesans", "w": "Rönesans", "r": "", "k": "", "g": "", "t": {"en": ["the Renaissance"], "ru": ["Возрождение", "Ренессанс"]}, "pic": ""},
+    {"id": "avangart", "w": "avangart", "r": "", "k": "", "g": "", "t": {"en": ["avant-garde"], "ru": ["авангардный", "авангард"]}, "pic": ""},
+    {"id": "kurator", "w": "küratör", "r": "", "k": "", "g": "", "t": {"en": ["curator"], "ru": ["куратор"]}, "pic": ""},
+    {"id": "koleksiyoner", "w": "koleksiyoner", "r": "", "k": "", "g": "", "t": {"en": ["collector"], "ru": ["коллекционер"]}, "pic": ""},
+    {"id": "kisisel_sergi", "w": "kişisel sergi", "r": "", "k": "", "g": "", "t": {"en": ["solo exhibition"], "ru": ["персональная выставка"]}, "pic": ""},
+    {"id": "karma_sergi", "w": "karma sergi", "r": "", "k": "", "g": "", "t": {"en": ["group exhibition"], "ru": ["групповая выставка"]}, "pic": ""},
+    {"id": "muzayede", "w": "müzayede", "r": "", "k": "", "g": "", "t": {"en": ["auction"], "ru": ["аукцион"]}, "pic": "auction"},
+    {"id": "acik_artirmaya_cikarmak", "w": "açık artırmaya çıkarmak", "r": "", "k": "", "g": "", "t": {"en": ["to put up for auction"], "ru": ["выставить на аукцион"]}, "pic": ""},
+    {"id": "reproduksiyon", "w": "reprodüksiyon", "r": "", "k": "", "g": "", "t": {"en": ["reproduction"], "ru": ["репродукция"]}, "pic": ""},
+    {"id": "taklit", "w": "taklit", "r": "", "k": "", "g": "", "t": {"en": ["imitation", "fake"], "ru": ["подделка", "имитация"]}, "pic": ""},
+    {"id": "restorasyon", "w": "restorasyon", "r": "", "k": "", "g": "", "t": {"en": ["restoration"], "ru": ["реставрация"]}, "pic": ""},
+    {"id": "restore_etmek", "w": "restore etmek", "r": "", "k": "", "g": "", "t": {"en": ["to restore"], "ru": ["реставрировать"]}, "pic": ""},
+    {"id": "estetik", "w": "estetik", "r": "", "k": "", "g": "", "t": {"en": ["aesthetics", "aesthetic"], "ru": ["эстетика", "эстетичный"]}, "pic": ""},
+    {"id": "zevkli", "w": "zevkli", "r": "", "k": "", "g": "", "t": {"en": ["tasteful"], "ru": ["со вкусом"]}, "pic": ""},
+    {"id": "zevksiz", "w": "zevksiz", "r": "", "k": "", "g": "", "t": {"en": ["tasteless"], "ru": ["безвкусный"]}, "pic": ""},
+    {"id": "ilham_kaynagi", "w": "ilham kaynağı", "r": "", "k": "", "g": "", "t": {"en": ["source of inspiration"], "ru": ["источник вдохновения"]}, "pic": ""},
+    {"id": "deha", "w": "deha", "r": "", "k": "", "g": "", "t": {"en": ["genius"], "ru": ["гений", "гениальность"]}, "pic": ""},
+    {"id": "ustalik", "w": "ustalık", "r": "", "k": "", "g": "", "t": {"en": ["mastery", "skill"], "ru": ["мастерство"]}, "pic": ""},
+    {"id": "teknik", "w": "teknik", "r": "", "k": "", "g": "", "t": {"en": ["technique"], "ru": ["техника"]}, "pic": ""},
+    {"id": "degerlendirmek", "w": "değerlendirmek", "r": "", "k": "", "g": "", "t": {"en": ["to assess", "to evaluate"], "ru": ["оценивать"]}, "pic": ""},
+    {"id": "anlam_yuklemek", "w": "anlam yüklemek", "r": "", "k": "", "g": "", "t": {"en": ["to attach meaning"], "ru": ["придавать смысл"]}, "pic": ""},
+    {"id": "cagristirmak", "w": "çağrıştırmak", "r": "", "k": "", "g": "", "t": {"en": ["to evoke", "to call to mind"], "ru": ["вызывать ассоциации", "напоминать"]}, "pic": ""},
+    {"id": "cagrisim", "w": "çağrışım", "r": "", "k": "", "g": "", "t": {"en": ["association"], "ru": ["ассоциация"]}, "pic": "", "f": ["çağrışımlarımı"]},
+    {"id": "duygu_uyandirmak", "w": "duygu uyandırmak", "r": "", "k": "", "g": "", "t": {"en": ["to evoke a feeling"], "ru": ["вызывать чувство"]}, "pic": ""},
+    {"id": "carpici", "w": "çarpıcı", "r": "", "k": "", "g": "", "t": {"en": ["striking"], "ru": ["поразительный", "яркий"]}, "pic": ""},
+    {"id": "siradan", "w": "sıradan", "r": "", "k": "", "g": "", "t": {"en": ["ordinary", "commonplace"], "ru": ["заурядный", "обычный"]}, "pic": ""},
+    {"id": "ozgunluk", "w": "özgünlük", "r": "", "k": "", "g": "", "t": {"en": ["originality"], "ru": ["оригинальность", "самобытность"]}, "pic": ""},
+    {"id": "vasat", "w": "vasat", "r": "", "k": "", "g": "", "t": {"en": ["mediocre"], "ru": ["посредственный"]}, "pic": ""},
+    {"id": "incelikli", "w": "incelikli", "r": "", "k": "", "g": "", "t": {"en": ["subtle", "refined"], "ru": ["тонкий", "изящный"]}, "pic": ""},
+    {"id": "yalin", "w": "yalın", "r": "", "k": "", "g": "", "t": {"en": ["plain", "simple"], "ru": ["простой", "лаконичный"]}, "pic": ""},
+    {"id": "suslu", "w": "süslü", "r": "", "k": "", "g": "", "t": {"en": ["ornate"], "ru": ["вычурный", "нарядный"]}, "pic": ""},
+    {"id": "anlasilmasi_guc", "w": "anlaşılması güç", "r": "", "k": "", "g": "", "t": {"en": ["hard to grasp"], "ru": ["трудный для понимания"]}, "pic": ""},
+    {"id": "ilgi_uyandirmak", "w": "ilgi uyandırmak", "r": "", "k": "", "g": "", "t": {"en": ["to arouse interest"], "ru": ["вызывать интерес"]}, "pic": "", "f": ["uyandırabilir"]},
+    {"id": "hayranlik", "w": "hayranlık", "r": "", "k": "", "g": "", "t": {"en": ["admiration"], "ru": ["восхищение"]}, "pic": ""},
+    {"id": "hayran_kalmak", "w": "hayran kalmak", "r": "", "k": "", "g": "", "t": {"en": ["to be fascinated", "to be in awe"], "ru": ["восхититься", "быть в восторге"]}, "pic": ""},
+    {"id": "ovgu", "w": "övgü", "r": "", "k": "", "g": "", "t": {"en": ["praise"], "ru": ["похвала"]}, "pic": ""},
+    {"id": "ovgu_toplamak", "w": "övgü toplamak", "r": "", "k": "", "g": "", "t": {"en": ["to win praise"], "ru": ["получать похвалы"]}, "pic": ""},
+    {"id": "yerden_yere_vurmak", "w": "yerden yere vurmak", "r": "", "k": "", "g": "", "t": {"en": ["to slam", "to tear to pieces"], "ru": ["разнести в пух и прах"]}, "pic": ""},
+    {"id": "duzyazi", "w": "düzyazı", "r": "", "k": "", "g": "", "t": {"en": ["prose"], "ru": ["проза"]}, "pic": ""},
+    {"id": "deneme", "w": "deneme", "r": "", "k": "", "g": "", "t": {"en": ["essay"], "ru": ["эссе"]}, "pic": ""},
+    {"id": "betimleme", "w": "betimleme", "r": "", "k": "", "g": "", "t": {"en": ["description"], "ru": ["описание"]}, "pic": ""},
+    {"id": "metafor", "w": "metafor", "r": "", "k": "", "g": "", "t": {"en": ["metaphor"], "ru": ["метафора"]}, "pic": ""},
+    {"id": "alt_metin", "w": "alt metin", "r": "", "k": "", "g": "", "t": {"en": ["subtext"], "ru": ["подтекст"]}, "pic": ""},
+    {"id": "yazim_tarzi", "w": "yazım tarzı", "r": "", "k": "", "g": "", "t": {"en": ["writing style"], "ru": ["стиль письма", "манера письма"]}, "pic": ""},
+    {"id": "edebi", "w": "edebi", "r": "", "k": "", "g": "", "t": {"en": ["literary"], "ru": ["литературный"]}, "pic": ""},
+    {"id": "basilmak", "w": "basılmak", "r": "", "k": "", "g": "", "t": {"en": ["to be printed", "to be published"], "ru": ["выходить из печати", "печататься"]}, "pic": ""},
+    {"id": "cok_satan", "w": "çok satan", "r": "", "k": "", "g": "", "t": {"en": ["bestseller", "best-selling"], "ru": ["бестселлер"]}, "pic": "book"},
+    {"id": "beste", "w": "beste", "r": "", "k": "", "g": "", "t": {"en": ["composition (music)"], "ru": ["музыкальное произведение", "композиция"]}, "pic": ""},
+    {"id": "bestekar", "w": "bestekâr", "r": "", "k": "", "g": "", "t": {"en": ["composer"], "ru": ["композитор"]}, "pic": "composer"},
+    {"id": "melodi", "w": "melodi", "r": "", "k": "", "g": "", "t": {"en": ["melody"], "ru": ["мелодия"]}, "pic": ""},
+    {"id": "ritim", "w": "ritim", "r": "", "k": "", "g": "", "t": {"en": ["rhythm"], "ru": ["ритм"]}, "pic": ""},
+    {"id": "ahenk", "w": "ahenk", "r": "", "k": "", "g": "", "t": {"en": ["harmony"], "ru": ["гармония", "благозвучие"]}, "pic": ""},
+    {"id": "yorumcu", "w": "yorumcu", "r": "", "k": "", "g": "", "t": {"en": ["performer", "interpreter"], "ru": ["исполнитель"]}, "pic": ""},
+    {"id": "seslendirmek", "w": "seslendirmek", "r": "", "k": "", "g": "", "t": {"en": ["to perform", "to voice"], "ru": ["исполнять", "озвучивать"]}, "pic": ""},
+    {"id": "ayakta_alkislamak", "w": "ayakta alkışlamak", "r": "", "k": "", "g": "", "t": {"en": ["to give a standing ovation"], "ru": ["аплодировать стоя"]}, "pic": ""},
+    {"id": "kadraj", "w": "kadraj", "r": "", "k": "", "g": "", "t": {"en": ["frame", "framing"], "ru": ["кадр", "кадрирование"]}, "pic": "frame"},
+    {"id": "objektif", "w": "objektif", "r": "", "k": "", "g": "", "t": {"en": ["lens"], "ru": ["объектив"]}, "pic": ""},
+    {"id": "mimari", "w": "mimari", "r": "", "k": "", "g": "", "t": {"en": ["architecture", "architectural"], "ru": ["архитектура", "архитектурный"]}, "pic": ""},
+    {"id": "cephe", "w": "cephe", "r": "", "k": "", "g": "", "t": {"en": ["facade"], "ru": ["фасад"]}, "pic": ""},
+    {"id": "kubbe", "w": "kubbe", "r": "", "k": "", "g": "", "t": {"en": ["dome"], "ru": ["купол"]}, "pic": "dome"},
+    {"id": "susleme", "w": "süsleme", "r": "", "k": "", "g": "", "t": {"en": ["ornament", "decoration"], "ru": ["украшение", "орнамент"]}, "pic": ""},
+    {"id": "motif", "w": "motif", "r": "", "k": "", "g": "", "t": {"en": ["motif", "pattern"], "ru": ["мотив", "узор"]}, "pic": ""},
+    {"id": "oran", "w": "oran", "r": "", "k": "", "g": "", "t": {"en": ["proportion"], "ru": ["пропорция", "соотношение"]}, "pic": ""},
+    {"id": "simetri", "w": "simetri", "r": "", "k": "", "g": "", "t": {"en": ["symmetry"], "ru": ["симметрия"]}, "pic": ""},
+    {"id": "sanat_tarihi", "w": "sanat tarihi", "r": "", "k": "", "g": "", "t": {"en": ["art history"], "ru": ["история искусства"]}, "pic": ""},
+    {"id": "sanatsever", "w": "sanatsever", "r": "", "k": "", "g": "", "t": {"en": ["art lover"], "ru": ["любитель искусства"]}, "pic": ""},
+    {"id": "guzel_sanatlar", "w": "güzel sanatlar", "r": "", "k": "", "g": "", "t": {"en": ["fine arts"], "ru": ["изобразительное искусство", "изящные искусства"]}, "pic": ""},
+    {"id": "atolye", "w": "atölye", "r": "", "k": "", "g": "", "t": {"en": ["studio", "workshop"], "ru": ["мастерская", "студия"]}, "pic": ""},
+    {"id": "poz_vermek", "w": "poz vermek", "r": "", "k": "", "g": "", "t": {"en": ["to pose"], "ru": ["позировать"]}, "pic": ""},
+    {"id": "sergilenmek", "w": "sergilenmek", "r": "", "k": "", "g": "", "t": {"en": ["to be exhibited"], "ru": ["выставляться", "экспонироваться"]}, "pic": ""},
+    {"id": "kalici_koleksiyon", "w": "kalıcı koleksiyon", "r": "", "k": "", "g": "", "t": {"en": ["permanent collection"], "ru": ["постоянная коллекция"]}, "pic": ""},
+    {"id": "sesli_rehber", "w": "sesli rehber", "r": "", "k": "", "g": "", "t": {"en": ["audio guide"], "ru": ["аудиогид"]}, "pic": ""},
+    {"id": "sanatsal", "w": "sanatsal", "r": "", "k": "", "g": "", "t": {"en": ["artistic"], "ru": ["художественный"]}, "pic": ""},
+    {"id": "yaratici", "w": "yaratıcı", "r": "", "k": "", "g": "", "t": {"en": ["creative"], "ru": ["творческий", "креативный"]}, "pic": ""},
+    {"id": "kendini_ifade_etmek", "w": "kendini ifade etmek", "r": "", "k": "", "g": "", "t": {"en": ["to express oneself"], "ru": ["выражать себя"]}, "pic": ""},
+    {"id": "donemin_ruhu", "w": "dönemin ruhu", "r": "", "k": "", "g": "", "t": {"en": ["spirit of the age"], "ru": ["дух эпохи"]}, "pic": ""},
+    {"id": "oncu", "w": "öncü", "r": "", "k": "", "g": "", "t": {"en": ["pioneer", "pioneering"], "ru": ["первопроходец", "новаторский"]}, "pic": ""},
+    {"id": "etkisinde_kalmak", "w": "etkisinde kalmak", "r": "", "k": "", "g": "", "t": {"en": ["to be influenced by"], "ru": ["находиться под влиянием"]}, "pic": ""},
+    {"id": "ekol", "w": "ekol", "r": "", "k": "", "g": "", "t": {"en": ["school (of art)"], "ru": ["школа (направление)"]}, "pic": "school"},
+    {"id": "zanaat", "w": "zanaat", "r": "", "k": "", "g": "", "t": {"en": ["craft"], "ru": ["ремесло"]}, "pic": ""},
+    {"id": "zanaatkar", "w": "zanaatkâr", "r": "", "k": "", "g": "", "t": {"en": ["craftsman", "artisan"], "ru": ["ремесленник", "мастер"]}, "pic": "", "f": ["zanaatkârlarının"]},
+    {"id": "ince_iscilik", "w": "ince işçilik", "r": "", "k": "", "g": "", "t": {"en": ["fine workmanship"], "ru": ["тонкая работа"]}, "pic": ""},
+    {"id": "goz_alici", "w": "göz alıcı", "r": "", "k": "", "g": "", "t": {"en": ["eye-catching", "dazzling"], "ru": ["броский", "ослепительный"]}, "pic": ""},
+    {"id": "yansitmak", "w": "yansıtmak", "r": "", "k": "", "g": "", "t": {"en": ["to reflect"], "ru": ["отражать"]}, "pic": ""},
+    {"id": "kusursuz", "w": "kusursuz", "r": "", "k": "", "g": "", "t": {"en": ["flawless"], "ru": ["безупречный"]}, "pic": ""},
+    {"id": "sanat_icin_sanat", "w": "sanat için sanat", "r": "", "k": "", "g": "", "t": {"en": ["art for art's sake"], "ru": ["искусство ради искусства"]}, "pic": ""},
+    {"id": "zevkler_ve_renkler_tartisilmaz", "w": "zevkler ve renkler tartışılmaz", "r": "", "k": "", "g": "", "t": {"en": ["there's no accounting for taste"], "ru": ["о вкусах не спорят"]}, "pic": ""},
+    {"id": "hakkini_vermek", "w": "hakkını vermek", "r": "", "k": "", "g": "", "t": {"en": ["to do justice to"], "ru": ["отдать должное"]}, "pic": ""},
+    {"id": "ilk_bakista", "w": "ilk bakışta", "r": "", "k": "", "g": "", "t": {"en": ["at first glance"], "ru": ["на первый взгляд"]}, "pic": ""},
+    {"id": "icine_islemek", "w": "içine işlemek", "r": "", "k": "", "g": "", "t": {"en": ["to touch deeply"], "ru": ["проникать в душу", "трогать до глубины души"]}, "pic": "", "f": ["içime"]},
+    {"id": "tuylerini_diken_diken_etmek", "w": "tüylerini diken diken etmek", "r": "", "k": "", "g": "", "t": {"en": ["to give goosebumps"], "ru": ["вызывать мурашки"]}, "pic": ""},
+    {"id": "telif_hakki", "w": "telif hakkı", "r": "", "k": "", "g": "", "t": {"en": ["copyright"], "ru": ["авторское право"]}, "pic": ""},
+    {"id": "taninmak", "w": "tanınmak", "r": "", "k": "", "g": "", "t": {"en": ["to gain recognition", "to become known"], "ru": ["получить признание"]}, "pic": ""},
+    {"id": "olumunden_sonra", "w": "ölümünden sonra", "r": "", "k": "", "g": "", "t": {"en": ["after one's death", "posthumously"], "ru": ["после смерти", "посмертно"]}, "pic": ""},
+    {"id": "tutku", "w": "tutku", "r": "", "k": "", "g": "", "t": {"en": ["passion"], "ru": ["страсть"]}, "pic": ""},
+    {"id": "tutkulu", "w": "tutkulu", "r": "", "k": "", "g": "", "t": {"en": ["passionate"], "ru": ["страстный"]}, "pic": ""},
+    {"id": "aynen", "w": "Aynen.", "r": "", "k": "", "g": "", "t": {"en": ["Exactly."], "ru": ["Точно", "именно так."]}, "pic": ""},
+    {"id": "belirgin", "w": "belirgin", "r": "", "k": "", "g": "", "t": {"en": ["distinct", "noticeable"], "ru": ["заметный", "отчётливый"]}, "pic": ""},
+    {"id": "hitap_etmek", "w": "hitap etmek", "r": "", "k": "", "g": "", "t": {"en": ["to address (someone)"], "ru": ["обращаться (к кому-то)"]}, "pic": ""},
+    {"id": "antik", "w": "antik", "r": "", "k": "", "g": "", "t": {"en": ["ancient"], "ru": ["античный", "древний"]}, "pic": ""},
+    {"id": "ciddiye_almak", "w": "ciddiye almak", "r": "", "k": "", "g": "", "t": {"en": ["to take seriously"], "ru": ["воспринимать всерьёз"]}, "pic": "", "f": ["ciddiye"]},
+    {"id": "kendiliginden", "w": "kendiliğinden", "r": "", "k": "", "g": "", "t": {"en": ["by itself"], "ru": ["само собой", "само по себе"]}, "pic": ""},
+    {"id": "lise", "w": "lise", "r": "", "k": "", "g": "", "t": {"en": ["high school"], "ru": ["старшая школа", "лицей"]}, "pic": "", "f": ["lisede"]},
+    {"id": "pes_etmek", "w": "pes etmek", "r": "", "k": "", "g": "", "t": {"en": ["to give up"], "ru": ["сдаваться"]}, "pic": "", "f": ["pes"]},
+    {"id": "kutsal", "w": "kutsal", "r": "", "k": "", "g": "", "t": {"en": ["sacred"], "ru": ["священный"]}, "pic": ""},
+    {"id": "mekan", "w": "mekân", "r": "", "k": "", "g": "", "t": {"en": ["place", "space"], "ru": ["пространство", "место"]}, "pic": "", "f": ["mekâna"]},
+    {"id": "yerlestirmek", "w": "yerleştirmek", "r": "", "k": "", "g": "", "t": {"en": ["to place", "to put"], "ru": ["размещать", "ставить"]}, "pic": "", "f": ["yerleştirirsen"]},
+    {"id": "tamamlamak", "w": "tamamlamak", "r": "", "k": "", "g": "", "t": {"en": ["to complete"], "ru": ["завершать", "заканчивать"]}, "pic": "", "f": ["tamamlanınca"]},
+    {"id": "parlakl_k", "w": "parlaklık", "r": "", "k": "", "g": "", "t": {"en": ["brightness", "shine"], "ru": ["яркость", "блеск"]}, "pic": "", "f": ["parlaklığına"]},
+    {"id": "k_lmak", "w": "kılmak", "r": "", "k": "", "g": "", "t": {"en": ["to make, to render (bookish)"], "ru": ["делать (каким-либо", "книжн.)"]}, "pic": "", "f": ["kılıyor"]},
+    {"id": "ac_2", "w": "açı", "r": "", "k": "", "g": "", "t": {"en": ["angle", "point of view"], "ru": ["угол", "точка зрения"]}, "pic": "", "f": ["açıdan"]},
+    {"id": "harf", "w": "harf", "r": "", "k": "", "g": "", "t": {"en": ["letter (of the alphabet)"], "ru": ["буква"]}, "pic": "", "f": ["harfleri"]},
+    {"id": "atmosfer", "w": "atmosfer", "r": "", "k": "", "g": "", "t": {"en": ["atmosphere"], "ru": ["атмосфера"]}, "pic": "", "f": ["atmosferden"]},
+    {"id": "ignelenmek", "w": "iğnelenmek", "r": "", "k": "", "g": "", "t": {"en": ["to be pinned"], "ru": ["быть приколотым"]}, "pic": "", "f": ["iğnelenmişti"]},
+    {"id": "sona_ermek", "w": "sona ermek", "r": "", "k": "", "g": "", "t": {"en": ["to come to an end", "to expire"], "ru": ["заканчиваться", "истекать"]}, "pic": "", "f": ["erdiği", "sona"]},
+    {"id": "icsel", "w": "içsel", "r": "", "k": "", "g": "", "t": {"en": ["inner", "internal"], "ru": ["внутренний"]}, "pic": ""},
+    {"id": "rastgele", "w": "rastgele", "r": "", "k": "", "g": "", "t": {"en": ["random", "at random"], "ru": ["наугад", "случайный"]}, "pic": ""},
+    {"id": "y_k_nt", "w": "yıkıntı", "r": "", "k": "", "g": "", "t": {"en": ["ruins"], "ru": ["развалины", "руины"]}, "pic": "", "f": ["yıkıntılarını"]}
+  ],
+  "grammar": [
+    {
+      "id": "whatever_sa_sin",
+      "title": {
+        "en": "Whatever, no matter: ne … -sA -sIn",
+        "ru": "«Что бы ни…»: ne … -sA -sIn"
+      },
+      "note": {
+        "en": "To say 'whatever, whoever, wherever, no matter how', Turkish repeats the verb: first with the aorist + -sA, then with the imperative: Kim ne derse desin – whatever anyone says; Ne olursa olsun – whatever happens; Ne kadar pahalı olursa olsun – no matter how expensive it is. With a person other than 'he/she', both verbs change: Ne yaparsam yapayım – whatever I do; Nereye gidersen git – wherever you go.",
+        "ru": "Чтобы сказать «что бы ни», «кто бы ни», «куда бы ни», «как бы ни», турецкий повторяет глагол: сначала в широком времени с -sA, потом в повелительном наклонении: Kim ne derse desin – «кто бы что ни говорил»; Ne olursa olsun – «что бы ни случилось»; Ne kadar pahalı olursa olsun – «как бы дорого это ни стоило». Если лицо не третье, меняются оба глагола: Ne yaparsam yapayım – «что бы я ни делал»; Nereye gidersen git – «куда бы ты ни пошёл»."
+      },
+      "table": [
+        [
+          "kim ne derse desin",
+          "whatever anyone says"
+        ],
+        [
+          "ne olursa olsun",
+          "whatever happens"
+        ],
+        [
+          "ne kadar çalışırsa çalışsın",
+          "however hard he works"
+        ],
+        [
+          "ne yaparsam yapayım",
+          "whatever I do"
+        ],
+        [
+          "nereye gidersen git",
+          "wherever you go"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Eleştirmenler ne derse desin, bu roman benim için bir başyapıt.",
+          "t": {
+            "en": "Whatever the critics say, this novel is a masterpiece to me.",
+            "ru": "Что бы ни говорили критики, для меня этот роман – шедевр."
+          }
+        },
+        {
+          "s": "Ne kadar soyut olursa olsun, her eserde bir duygu vardır.",
+          "t": {
+            "en": "No matter how abstract a work is, there's always a feeling in it.",
+            "ru": "Каким бы абстрактным ни было произведение, в нём всегда есть чувство."
+          }
+        },
+        {
+          "s": "Nereye gidersen git, bu şairin dizeleri seninle gelir.",
+          "t": {
+            "en": "Wherever you go, this poet's lines go with you.",
+            "ru": "Куда бы ты ни поехал, строки этого поэта будут с тобой."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Kim ne derse ___, ben bu tabloyu seviyorum.",
+          "a": "desin",
+          "opts": [
+            "desin",
+            "der",
+            "dese"
+          ],
+          "t": {
+            "en": "Whatever anyone says, I love this painting.",
+            "ru": "Кто бы что ни говорил, мне эта картина нравится."
+          },
+          "why": {
+            "en": "-sA + -sIn: derse desin",
+            "ru": "-sA + -sIn: derse desin"
+          }
+        },
+        {
+          "s": "Ne ___ olsun, sergiye gideceğiz.",
+          "a": "olursa",
+          "opts": [
+            "olursa",
+            "olsa",
+            "olur"
+          ],
+          "t": {
+            "en": "Whatever happens, we're going to the exhibition.",
+            "ru": "Что бы ни случилось, мы пойдём на выставку."
+          },
+          "why": {
+            "en": "aorist + -sA: olursa olsun",
+            "ru": "широкое время + -sA: olursa olsun"
+          }
+        },
+        {
+          "s": "Ne kadar ___ çalışsın, ilk romanı kadar iyisini yazamadı.",
+          "a": "çalışırsa",
+          "opts": [
+            "çalışırsa",
+            "çalışsa",
+            "çalıştı"
+          ],
+          "t": {
+            "en": "However hard he worked, he never wrote anything as good as his first novel.",
+            "ru": "Как он ни старался, ничего лучше своего первого романа написать не смог."
+          },
+          "why": {
+            "en": "ne kadar + -(I)rsA + -sIn",
+            "ru": "ne kadar + -(I)rsA + -sIn"
+          }
+        },
+        {
+          "s": "Ne yaparsam ___, bu şiiri ezberleyemiyorum.",
+          "a": "yapayım",
+          "opts": [
+            "yapayım",
+            "yapsın",
+            "yaparım"
+          ],
+          "t": {
+            "en": "Whatever I do, I can't learn this poem by heart.",
+            "ru": "Что я ни делаю, не могу выучить это стихотворение наизусть."
+          },
+          "why": {
+            "en": "ben → yaparsam yapayım",
+            "ru": "ben → yaparsam yapayım"
+          }
+        },
+        {
+          "s": "Bilet ne kadar pahalı ___ olsun, bu konseri kaçırmam.",
+          "a": "olursa",
+          "opts": [
+            "olursa",
+            "olsa",
+            "oldu"
+          ],
+          "t": {
+            "en": "No matter how expensive the ticket is, I won't miss this concert.",
+            "ru": "Каким бы дорогим ни был билет, этот концерт я не пропущу."
+          },
+          "why": {
+            "en": "olursa olsun",
+            "ru": "olursa olsun"
+          }
+        },
+        {
+          "s": "Hangi kitabı ___ al, sonunu bana anlatma!",
+          "a": "alırsan",
+          "opts": [
+            "alırsan",
+            "alsan",
+            "alıyorsun"
+          ],
+          "t": {
+            "en": "Whichever book you take, don't tell me the ending!",
+            "ru": "Какую бы книгу ты ни взял, не рассказывай мне концовку!"
+          },
+          "why": {
+            "en": "sen → alırsan al",
+            "ru": "sen → alırsan al"
+          }
+        },
+        {
+          "s": "Kim ___ gelsin, kapıyı açma.",
+          "a": "gelirse",
+          "opts": [
+            "gelirse",
+            "gelse",
+            "gelir"
+          ],
+          "t": {
+            "en": "Whoever comes, don't open the door.",
+            "ru": "Кто бы ни пришёл, дверь не открывай."
+          },
+          "why": {
+            "en": "gelirse gelsin",
+            "ru": "gelirse gelsin"
+          }
+        }
+      ]
+    },
+    {
+      "id": "instead_acagina",
+      "title": {
+        "en": "Instead of, rather than: -mAk yerine, -(y)AcAğInA, -mAktAnsA",
+        "ru": "«Вместо того чтобы», «чем»: -mAk yerine, -(y)AcAğInA, -mAktAnsA"
+      },
+      "note": {
+        "en": "-mAk yerine is the neutral 'instead of doing': Okumak yerine film izledi. -(y)AcAğInA means the same but often sounds reproachful: Çalışacağına bütün gün telefona bakıyor – Instead of working, he stares at his phone all day. -mAktAnsA means 'rather than' and goes with preferences: Bu filmi izlemektense kitabını okurum – I'd rather read the book than watch this film. With a noun use the genitive + yerine: aslının yerine – instead of the original.",
+        "ru": "-mAk yerine – нейтральное «вместо того чтобы»: Okumak yerine film izledi – «Вместо того чтобы читать, он посмотрел фильм». -(y)AcAğInA значит то же, но часто с упрёком: Çalışacağına bütün gün telefona bakıyor – «Чем работать, весь день сидит в телефоне». -mAktAnsA – «чем», когда выбираешь, что лучше: Bu filmi izlemektense kitabını okurum – «Чем смотреть этот фильм, лучше прочитаю книгу». С существительным – родительный падеж + yerine: aslının yerine – «вместо оригинала»."
+      },
+      "table": [
+        [
+          "okumak",
+          "okumak yerine"
+        ],
+        [
+          "çalışmak",
+          "çalışacağına"
+        ],
+        [
+          "izlemek",
+          "izlemektense"
+        ],
+        [
+          "asıl",
+          "aslının yerine"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Müzeye gitmek yerine bütün gün otelde oturduk.",
+          "t": {
+            "en": "Instead of going to the museum, we sat in the hotel all day.",
+            "ru": "Вместо того чтобы пойти в музей, мы весь день просидели в отеле."
+          }
+        },
+        {
+          "s": "Romanı okuyacağına özetini ezberlemiş.",
+          "t": {
+            "en": "Instead of reading the novel, he learned the summary by heart.",
+            "ru": "Вместо того чтобы прочитать роман, он вызубрил краткое содержание."
+          }
+        },
+        {
+          "s": "Kötü bir film izlemektense evde şiir okumayı tercih ederim.",
+          "t": {
+            "en": "I'd rather read poetry at home than watch a bad film.",
+            "ru": "Чем смотреть плохой фильм, я лучше почитаю дома стихи."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Ressam, portre ___ yerine manzara resimleri yapmaya başladı.",
+          "a": "yapmak",
+          "opts": [
+            "yapmak",
+            "yapması",
+            "yapacak"
+          ],
+          "t": {
+            "en": "Instead of painting portraits, the artist began painting landscapes.",
+            "ru": "Вместо портретов художник начал писать пейзажи."
+          },
+          "why": {
+            "en": "neutral → -mAk yerine",
+            "ru": "нейтрально → -mAk yerine"
+          }
+        },
+        {
+          "s": "Ders ___ bütün gün oyun oynuyor!",
+          "a": "çalışacağına",
+          "opts": [
+            "çalışacağına",
+            "çalışmaktansa",
+            "çalışırken"
+          ],
+          "t": {
+            "en": "Instead of studying, he plays games all day!",
+            "ru": "Вместо того чтобы заниматься, он целый день играет!"
+          },
+          "why": {
+            "en": "reproach → -(y)AcAğInA",
+            "ru": "упрёк → -(y)AcAğInA"
+          }
+        },
+        {
+          "s": "Kalabalık bir sergiyi ___ sakin bir galeriyi gezmeyi tercih ederim.",
+          "a": "gezmektense",
+          "opts": [
+            "gezmektense",
+            "gezeceğine",
+            "gezerken"
+          ],
+          "t": {
+            "en": "I'd rather visit a quiet gallery than a crowded exhibition.",
+            "ru": "Чем ходить по многолюдной выставке, лучше схожу в тихую галерею."
+          },
+          "why": {
+            "en": "preference → -mAktAnsA",
+            "ru": "предпочтение → -mAktAnsA"
+          }
+        },
+        {
+          "s": "Şiiri ___ yerine kendi duygularını anlatmaya çalış.",
+          "a": "ezberlemek",
+          "opts": [
+            "ezberlemek",
+            "ezberleyeceğine",
+            "ezberledin"
+          ],
+          "t": {
+            "en": "Instead of memorising the poem, try to express your own feelings.",
+            "ru": "Вместо того чтобы зубрить стихотворение, попробуй рассказать о своих чувствах."
+          },
+          "why": {
+            "en": "neutral → -mAk yerine",
+            "ru": "нейтрально → -mAk yerine"
+          }
+        },
+        {
+          "s": "Eleştirmen, eseri ___ yazarla uğraştı.",
+          "a": "yorumlayacağına",
+          "opts": [
+            "yorumlayacağına",
+            "yorumlamaktansa",
+            "yorumlayınca"
+          ],
+          "t": {
+            "en": "Instead of interpreting the work, the critic went after the author.",
+            "ru": "Вместо того чтобы разобрать произведение, критик взялся за автора."
+          },
+          "why": {
+            "en": "reproach → -(y)AcAğInA",
+            "ru": "упрёк → -(y)AcAğInA"
+          }
+        },
+        {
+          "s": "Yarım ___ hiç başlamamak daha iyi.",
+          "a": "bırakmaktansa",
+          "opts": [
+            "bırakmaktansa",
+            "bırakırken",
+            "bıraktıkça"
+          ],
+          "t": {
+            "en": "It's better not to start at all than to leave it half-done.",
+            "ru": "Лучше вообще не начинать, чем бросить на полпути."
+          },
+          "why": {
+            "en": "rather than → -mAktAnsA",
+            "ru": "чем → -mAktAnsA"
+          }
+        },
+        {
+          "s": "Orijinal tablonun ___ müzede bir kopyası sergileniyor.",
+          "a": "yerine",
+          "opts": [
+            "yerine",
+            "için",
+            "gibi"
+          ],
+          "t": {
+            "en": "Instead of the original painting, a copy is on display in the museum.",
+            "ru": "Вместо оригинала в музее выставлена копия."
+          },
+          "why": {
+            "en": "noun + genitive + yerine",
+            "ru": "существительное в родительном + yerine"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Bu eser, yazıldığı dönemde zamanının ötesinde kabul ediliyordu.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "When it was written, this work was considered ahead of its time."
+        ],
+        "ru": [
+          "В эпоху своего создания это произведение считалось опередившим время."
+        ]
+      }
+    },
+    {
+      "s": "Ressamın fırça darbeleri yakından bakınca çok daha belirgin oluyor.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The painter's brushstrokes become much clearer when you look up close."
+        ],
+        "ru": [
+          "Если смотреть вблизи, мазки художника видны куда отчётливее."
+        ]
+      }
+    },
+    {
+      "s": "Soyut resimleri anlamakta zorlanıyorum; gerçekçi eserler bana daha çok hitap ediyor.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "I find abstract paintings hard to understand; realistic works appeal to me more."
+        ],
+        "ru": [
+          "Абстрактную живопись мне понимать трудно – реалистичные работы мне ближе."
+        ]
+      }
+    },
+    {
+      "s": "Şair, denizi betimlemek için birbirinden şaşırtıcı imgeler kullanmış.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The poet used one surprising image after another to describe the sea."
+        ],
+        "ru": [
+          "Чтобы описать море, поэт нашёл один неожиданный образ за другим."
+        ]
+      }
+    },
+    {
+      "s": "Romanın anlatıcısı bütün olayları küçük bir çocuğun gözünden anlatıyor.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The novel's narrator tells all the events through the eyes of a small child."
+        ],
+        "ru": [
+          "Рассказчик в романе описывает все события глазами маленького ребёнка."
+        ]
+      }
+    },
+    {
+      "s": "Heykeltıraş bu heykeli yaparken müzedeki antik eserlerden esinlenmiş.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The sculptor was inspired by the ancient works in the museum when making this statue."
+        ],
+        "ru": [
+          "Создавая эту статую, скульптор вдохновлялся античными работами из музея."
+        ]
+      }
+    },
+    {
+      "s": "Eleştirmenler, ilk başta bu yeni akımı neredeyse hiç ciddiye almamıştı.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "At first the critics hardly took this new movement seriously at all."
+        ],
+        "ru": [
+          "Поначалу критики почти не воспринимали это новое течение всерьёз."
+        ]
+      }
+    },
+    {
+      "s": "Sergide en çok göze çarpan şey, ressamın ışığı kullanış biçimiydi.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "What stood out most at the exhibition was the way the painter used light."
+        ],
+        "ru": [
+          "На выставке больше всего бросалось в глаза то, как художник работает со светом."
+        ]
+      }
+    },
+    {
+      "s": "Her okur aynı şiiri kendi hayatına göre farklı bir şekilde yorumlayabilir.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "Every reader can interpret the same poem differently, according to their own life."
+        ],
+        "ru": [
+          "Каждый читатель может по-своему истолковать одно и то же стихотворение – исходя из своей жизни."
+        ]
+      }
+    },
+    {
+      "s": "Yazarın üslubu o kadar sade ki her cümle sanki kendiliğinden akıyor.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The writer's style is so simple that every sentence seems to flow by itself."
+        ],
+        "ru": [
+          "Стиль у автора такой простой, что каждое предложение будто льётся само собой."
+        ]
+      }
+    },
+    {
+      "s": "Filmin son sahnesi o kadar dokunaklıydı ki salondaki herkes ağladı.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The last scene of the film was so moving that everyone in the cinema cried."
+        ],
+        "ru": [
+          "Последняя сцена фильма была такой трогательной, что плакал весь зал."
+        ]
+      }
+    },
+    {
+      "s": "Bu küçük kasabanın müzesinde gerçek bir başyapıt sergileniyor.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "A real masterpiece is on display in this small town's museum."
+        ],
+        "ru": [
+          "В музее этого городка выставлен настоящий шедевр."
+        ]
+      }
+    },
+    {
+      "s": "Bu roman tamamen kurgu, ama yazar her ayrıntıyı gerçek hayattan almış.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "This novel is pure fiction, but the author took every detail from real life."
+        ],
+        "ru": [
+          "Этот роман – чистый вымысел, но каждую деталь автор взял из жизни."
+        ]
+      }
+    },
+    {
+      "s": "Babaannem gençken birkaç şiir yayımlamıştı, ama bunu kimseye söylememişti.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "My grandmother had published a few poems when she was young, but she'd never told anyone."
+        ],
+        "ru": [
+          "Бабушка в молодости опубликовала несколько стихотворений, но никому об этом не рассказывала."
+        ]
+      }
+    },
+    {
+      "s": "Lisede okuduğum bu dizeler, aklımda silinmez bir iz bırakmıştı.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "These lines I read at school had left an indelible mark on me."
+        ],
+        "ru": [
+          "Эти строки, прочитанные в школе, оставили во мне неизгладимый след."
+        ]
+      }
+    },
+    {
+      "s": "Yayınevleri romanı reddetmişti; yazar pes etmek yerine kitabı kendisi bastırdı.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "The publishers had turned the novel down; instead of giving up, the author had the book printed himself."
+        ],
+        "ru": [
+          "Издательства отвергли роман, но писатель не сдался и сам заказал печать книги."
+        ]
+      }
+    },
+    {
+      "s": "Rehber ne kadar yorgun olursa olsun, her tabloyu büyük bir heyecanla anlatıyordu.",
+      "tok": [],
+      "r": "",
+      "alt": [],
+      "t": {
+        "en": [
+          "However tired the guide was, he talked about every painting with great enthusiasm."
+        ],
+        "ru": [
+          "Как бы ни устал экскурсовод, о каждой картине он рассказывал с огромным воодушевлением."
+        ]
+      }
+    },
+    {"s": "Ne kadar uğraşsam da bu soyut tablonun ne anlatmak istediğini çözemedim.", "tok": [], "r": "", "alt": [], "t": {"en": ["However hard I tried, I couldn't work out what this abstract painting is trying to say."], "ru": ["Как я ни старался, я так и не понял, что хочет сказать эта абстрактная картина."]}},
+    {"s": "Küratör, sergiyi kronolojik sıraya koymak yerine temalara göre düzenlemiş.", "tok": [], "r": "", "alt": [], "t": {"en": ["Instead of arranging the exhibition chronologically, the curator organised it by theme."], "ru": ["Куратор выстроил выставку не в хронологическом порядке, а по темам."]}},
+    {"s": "Ressam ışık gölge oyunlarıyla sıradan bir mutfağı neredeyse kutsal bir mekâna dönüştürmüş.", "tok": [], "r": "", "alt": [], "t": {"en": ["With the play of light and shade, the painter turned an ordinary kitchen into an almost sacred place."], "ru": ["Игрой светотени художник превратил обычную кухню почти в святое место."]}},
+    {"s": "Bu natürmortta her meyve, geçip giden zamanı simgeliyor.", "tok": [], "r": "", "alt": [], "t": {"en": ["In this still life, every fruit symbolises the passing of time."], "ru": ["В этом натюрморте каждый фрукт символизирует уходящее время."]}},
+    {"s": "Müzenin kalıcı koleksiyonunda Rönesans dönemine ait fresklerin reprodüksiyonları da var.", "tok": [], "r": "", "alt": [], "t": {"en": ["The museum's permanent collection also includes reproductions of Renaissance frescoes."], "ru": ["В постоянной коллекции музея есть и репродукции фресок эпохи Возрождения."]}},
+    {"s": "Eleştirmenler ilk romanını yerden yere vurdu, ama okurlar onu bir solukta okudu.", "tok": [], "r": "", "alt": [], "t": {"en": ["The critics tore her first novel to pieces, but readers read it in one sitting."], "ru": ["Критики разнесли её первый роман в пух и прах, а читатели проглотили его на одном дыхании."]}},
+    {"s": "Ne söylersen söyle, zevkler ve renkler tartışılmaz.", "tok": [], "r": "", "alt": [], "t": {"en": ["Whatever you say, there's no accounting for taste."], "ru": ["Что ни говори, о вкусах не спорят."]}},
+    {"s": "Bu heykeltıraşın eserleri ancak ölümünden sonra hak ettiği değeri gördü.", "tok": [], "r": "", "alt": [], "t": {"en": ["This sculptor's works only received the recognition they deserved after his death."], "ru": ["Работы этого скульптора получили заслуженное признание только после его смерти."]}},
+    {"s": "Fotoğrafı ortalamak yerine konuyu kadrajın kenarına yerleştirirsen kompozisyon daha canlı olur.", "tok": [], "r": "", "alt": [], "t": {"en": ["If you place the subject at the edge of the frame instead of centring it, the composition will be livelier."], "ru": ["Если поставить объект не в центр, а к краю кадра, композиция станет живее."]}},
+    {"s": "Müzayedede açık artırmaya çıkarılan portre, tahmin edilenin iki katına satıldı.", "tok": [], "r": "", "alt": [], "t": {"en": ["The portrait put up for auction sold for twice the estimated price."], "ru": ["Портрет, выставленный на аукцион, ушёл вдвое дороже, чем ожидалось."]}},
+    {"s": "Uzmanlar tablonun bir taklit olduğunu fırça darbelerinden anladı.", "tok": [], "r": "", "alt": [], "t": {"en": ["The experts realised from the brushstrokes that the painting was a fake."], "ru": ["Эксперты поняли по мазкам, что картина – подделка."]}},
+    {"s": "Restorasyon tamamlanınca kubbedeki süslemeler yüzyıllar sonra ilk kez eski parlaklığına kavuştu.", "tok": [], "r": "", "alt": [], "t": {"en": ["When the restoration was finished, the ornaments in the dome regained their old brilliance for the first time in centuries."], "ru": ["После реставрации орнаменты в куполе впервые за века вновь засияли."]}},
+    {"s": "Yazarın yalın anlatımı, alt metindeki acıyı daha da çarpıcı kılıyor.", "tok": [], "r": "", "alt": [], "t": {"en": ["The writer's plain style makes the pain in the subtext even more striking."], "ru": ["Простота изложения делает боль в подтексте ещё пронзительнее."]}},
+    {"s": "İlk bakışta vasat bir peyzaj gibi görünüyor, ama ayrıntılara bakınca ustalığı fark ediliyor.", "tok": [], "r": "", "alt": [], "t": {"en": ["At first glance it looks like a mediocre landscape, but when you look at the details, the mastery shows."], "ru": ["На первый взгляд – посредственный пейзаж, но в деталях видно мастерство."]}},
+    {"s": "Bestekârın son eseri konser salonunda ayakta alkışlandı.", "tok": [], "r": "", "alt": [], "t": {"en": ["The composer's latest work received a standing ovation in the concert hall."], "ru": ["Последнее произведение композитора зал приветствовал стоя."]}},
+    {"s": "Bu melodiyi her duyduğumda tüylerim diken diken oluyor.", "tok": [], "r": "", "alt": [], "t": {"en": ["Every time I hear this melody, I get goosebumps."], "ru": ["Каждый раз, когда я слышу эту мелодию, у меня бегут мурашки."]}},
+    {"s": "Sesli rehberi dinlemek yerine eserlerin karşısında durup kendi çağrışımlarımı yakalamayı tercih ediyorum.", "tok": [], "r": "", "alt": [], "t": {"en": ["Instead of listening to the audio guide, I prefer to stand in front of the works and catch my own associations."], "ru": ["Вместо аудиогида я предпочитаю постоять перед работами и уловить собственные ассоциации."]}},
+    {"s": "Hangi esere bakarsan bak, sanatçının dünya görüşünü hissediyorsun.", "tok": [], "r": "", "alt": [], "t": {"en": ["Whichever work you look at, you can feel the artist's worldview."], "ru": ["На какую работу ни посмотри, чувствуешь мировоззрение художника."]}},
+    {"s": "Genç ressam, izlenimcilerin etkisinde kalmış olsa da kendine özgü bir palet geliştirmiş.", "tok": [], "r": "", "alt": [], "t": {"en": ["Although the young painter was influenced by the Impressionists, she developed a palette of her own."], "ru": ["Молодая художница хоть и находилась под влиянием импрессионистов, выработала собственную палитру."]}},
+    {"s": "Bu mozaik, Bizans zanaatkârlarının ince işçiliğini çok iyi yansıtıyor.", "tok": [], "r": "", "alt": [], "t": {"en": ["This mosaic reflects the fine workmanship of Byzantine craftsmen very well."], "ru": ["Эта мозаика прекрасно передаёт тонкую работу византийских мастеров."]}},
+    {"s": "Kitabı elimden bırakamadım; sabaha kadar okudum.", "tok": [], "r": "", "alt": [], "t": {"en": ["I couldn't put the book down; I read until morning."], "ru": ["Я не мог оторваться от книги и читал до утра."]}},
+    {"s": "Çok satan kitaplar her zaman edebi açıdan değerli olmuyor.", "tok": [], "r": "", "alt": [], "t": {"en": ["Bestsellers are not always valuable from a literary point of view."], "ru": ["Бестселлеры не всегда ценны с литературной точки зрения."]}},
+    {"s": "Rehberimiz, cephedeki simetrinin ve oranların tesadüf olmadığını vurguladı.", "tok": [], "r": "", "alt": [], "t": {"en": ["Our guide stressed that the symmetry and proportions of the facade were no accident."], "ru": ["Экскурсовод подчеркнул, что симметрия и пропорции фасада не случайны."]}},
+    {"s": "Otoportrelerinde kendini kusursuz göstermek yerine yorgunluğunu ve yaşını saklamadan resmetmiş.", "tok": [], "r": "", "alt": [], "t": {"en": ["Instead of showing herself as flawless in her self-portraits, she painted her tiredness and her age without hiding them."], "ru": ["В автопортретах она не стремилась к безупречности, а писала себя усталой и не скрывала возраст."]}},
+    {"s": "Hat sanatı, harfleri birer süsleme motifine dönüştüren eski bir zanaat.", "tok": [], "r": "", "alt": [], "t": {"en": ["Calligraphy is an old craft that turns letters into ornamental motifs."], "ru": ["Каллиграфия – древнее ремесло, превращающее буквы в орнамент."]}},
+    {"s": "Bu sergi, çağdaş sanata önyargıyla yaklaşanların bile ilgisini uyandırabilir.", "tok": [], "r": "", "alt": [], "t": {"en": ["This exhibition can arouse the interest even of those who approach contemporary art with prejudice."], "ru": ["Эта выставка может заинтересовать даже тех, кто относится к современному искусству с предубеждением."]}},
+    {"s": "Film, romanın hakkını veremedi; o incelikli atmosferden geriye pek bir şey kalmamış.", "tok": [], "r": "", "alt": [], "t": {"en": ["The film didn't do the novel justice; little is left of that subtle atmosphere."], "ru": ["Фильм не отдал должного роману – от той тонкой атмосферы почти ничего не осталось."]}},
+    {"s": "Atölyesine gittiğimizde yarım kalmış eskizler duvarlara iğnelenmişti.", "tok": [], "r": "", "alt": [], "t": {"en": ["When we went to her studio, unfinished sketches were pinned to the walls."], "ru": ["Когда мы пришли в её мастерскую, на стенах висели приколотые незаконченные эскизы."]}},
+    {"s": "Ne kadar süslü olursa olsun, ruhu olmayan bir eser içime işlemiyor.", "tok": [], "r": "", "alt": [], "t": {"en": ["However ornate it is, a work without soul doesn't touch me."], "ru": ["Каким бы вычурным ни было произведение, без души оно меня не трогает."]}},
+    {"s": "Telif hakkı sona erdiği için romanın yeni baskıları birçok yayınevinden çıktı.", "tok": [], "r": "", "alt": [], "t": {"en": ["Because the copyright has expired, new editions of the novel have come out from many publishers."], "ru": ["Поскольку авторское право истекло, новые издания романа вышли во многих издательствах."]}},
+    {"s": "Onun için sanat, kendini ifade etmenin ve içsel dünyasını paylaşmanın tek yoluydu.", "tok": [], "r": "", "alt": [], "t": {"en": ["For him, art was the only way to express himself and share his inner world."], "ru": ["Для него искусство было единственным способом выразить себя и поделиться своим внутренним миром."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "In front of an abstract painting",
+      "ru": "Перед абстрактной картиной"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "Şu tabloya bak. Sence bu gerçekten bir sanat eseri mi?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Look at that painting. Do you think it's really a work of art?",
+          "ru": "Посмотри на эту картину. По-твоему, это правда произведение искусства?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Tabii ki! Soyut resim böyle bir şey. Renklere ve fırça darbelerine odaklanman lazım.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Of course! That's what abstract painting is like. You need to focus on the colours and the brushstrokes.",
+          "ru": "Конечно! Абстрактная живопись – она такая. Смотри на цвета и мазки."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Bana sanki bir çocuk boyaları tuvale rastgele atmış gibi geliyor.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "To me it looks as if a child had thrown paint at the canvas at random.",
+          "ru": "А мне кажется, будто ребёнок наугад плеснул краской на холст."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Eleştirmenler de ilk başta aynı şeyi söylemişti. Şimdi ise kim ne derse desin, başyapıt sayılıyor.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "The critics said the same thing at first. Now, whatever anyone says, it's considered a masterpiece.",
+          "ru": "Критики поначалу говорили то же самое. А теперь, кто бы что ни говорил, это считается шедевром."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Peki ressam neyden esinlenmiş?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "So what inspired the painter?",
+          "ru": "И чем же вдохновлялся художник?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Açıklamaya göre, savaştan sonra şehrin yıkıntılarını betimlemek istemiş.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "According to the label, he wanted to depict the ruins of the city after the war.",
+          "ru": "Если верить табличке, он хотел изобразить руины города после войны."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Hmm, şimdi bakınca o kırmızı lekeler gerçekten yangın gibi görünüyor.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Hmm, looking at it now, those red patches really do look like fire.",
+          "ru": "Хм, теперь, когда присмотрелся, эти красные пятна и правда похожи на пожар."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Gördün mü? Her eser biraz da bakanın yorumuna bağlı.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "See? Every work depends a little on how the viewer interprets it.",
+          "ru": "Видишь? Любое произведение отчасти зависит от того, как его поймёт зритель."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Yine de ben gerçekçi resimleri tercih ederim. Üst kattaki portreler çok dokunaklıydı.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Still, I prefer realistic paintings. The portraits upstairs were very moving.",
+          "ru": "И всё-таки мне ближе реализм. Портреты наверху были очень трогательными."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Şu yaşlı kadının portresi mi? Sanki bize bakıyormuş gibiydi, değil mi?",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "You mean the portrait of the old woman? It was as if she was looking at us, wasn't it?",
+          "ru": "Ты про портрет пожилой женщины? Будто смотрела прямо на нас, правда?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Aynen! Bir an onunla konuşacakmışım gibi hissettim.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "Exactly! For a moment I felt as if I was about to talk to her.",
+          "ru": "Точно! На секунду мне показалось, что я сейчас с ней заговорю."
+        }
+      },
+      {
+        "who": "local",
+        "s": "İşte sanat bu: insanda iz bırakan şey.",
+        "tok": [],
+        "r": "",
+        "t": {
+          "en": "That's what art is: something that leaves a mark on you.",
+          "ru": "Вот это и есть искусство – то, что оставляет в тебе след."
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What did the painter want to depict?",
+          "ru": "Что хотел изобразить художник?"
+        },
+        "opts": {
+          "en": [
+            "the city's ruins after the war",
+            "a child playing",
+            "a forest fire"
+          ],
+          "ru": [
+            "руины города после войны",
+            "играющего ребёнка",
+            "лесной пожар"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What kind of paintings does the first speaker prefer?",
+          "ru": "Какую живопись предпочитает первый собеседник?"
+        },
+        "opts": {
+          "en": [
+            "abstract paintings",
+            "realistic paintings",
+            "sculptures"
+          ],
+          "ru": [
+            "абстрактную",
+            "реалистичную",
+            "скульптуру"
+          ]
+        },
+        "a": 1
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "The forgotten chair", "ru": "Забытый стул"},
+    "lines": [
+      {"who": "text", "s": "Otuz yıldır bir çağdaş sanat müzesinde güvenlik görevlisiyim.", "tok": [], "r": "", "t": {"en": "I've been a security guard at a contemporary art museum for thirty years.", "ru": "Я уже тридцать лет работаю охранником в музее современного искусства."}},
+      {"who": "text", "s": "Her gün birçok ziyaretçi soyut eserlerin önünde durup anlam arıyor.", "tok": [], "r": "", "t": {"en": "Every day many visitors stop in front of the abstract works, looking for meaning.", "ru": "Каждый день множество посетителей останавливаются перед абстрактными работами и ищут в них смысл."}},
+      {"who": "text", "s": "Geçen hafta temizlikçi kadın eski bir sandalyeyi salonun ortasında unuttu.", "tok": [], "r": "", "t": {"en": "Last week the cleaning lady forgot an old chair in the middle of the hall.", "ru": "На прошлой неделе уборщица забыла старый стул посреди зала."}},
+      {"who": "text", "s": "Sandalyenin üstünde bir fırça ve yarım bir elma vardı.", "tok": [], "r": "", "t": {"en": "On the chair there was a brush and half an apple.", "ru": "На стуле лежали щётка и половинка яблока."}},
+      {"who": "text", "s": "Bir saat içinde sandalyenin önünde kalabalık toplandı.", "tok": [], "r": "", "t": {"en": "Within an hour a crowd had gathered in front of the chair.", "ru": "Через час перед стулом собралась толпа."}},
+      {"who": "text", "s": "Genç bir eleştirmen not aldı: \"Çarpıcı bir eser! Hayatın yalnızlığını simgeliyor.\"", "tok": [], "r": "", "t": {"en": "A young critic took notes: \"A striking work! It symbolises the loneliness of life.\"", "ru": "Молодой критик записывал: «Поразительная работа! Символ одиночества в жизни»."}},
+      {"who": "text", "s": "Bir kadına göre yarım elma, kaybın simgesiydi.", "tok": [], "r": "", "t": {"en": "According to one woman, the half apple was a symbol of loss.", "ru": "А одна дама решила, что половинка яблока – символ утраты."}},
+      {"who": "text", "s": "Sonunda küratör geldi ve uzun uzun sandalyeye baktı.", "tok": [], "r": "", "t": {"en": "In the end the curator came and looked at the chair for a long time.", "ru": "Наконец пришёл куратор и долго разглядывал стул."}},
+      {"who": "text", "s": "Ona gerçeği anlattım.", "tok": [], "r": "", "t": {"en": "I told him the truth.", "ru": "Я рассказал ему правду."}},
+      {"who": "text", "s": "Küratör bir an sessiz kaldı, sonra karar verdi: sandalye gelecek ay yeni sergide sergilenecek.", "tok": [], "r": "", "t": {"en": "The curator was silent for a moment, then decided: the chair will be shown in the new exhibition next month.", "ru": "Куратор на миг замолчал, а потом решил: в следующем месяце стул покажут на новой выставке."}},
+      {"who": "text", "s": "Temizlikçi kadın ise hâlâ sandalyesini geri istiyor.", "tok": [], "r": "", "t": {"en": "The cleaning lady, meanwhile, still wants her chair back.", "ru": "А уборщица до сих пор требует вернуть ей стул."}}
+    ],
+    "questions": [
+      {"q": {"en": "How did the chair end up in the hall?", "ru": "Как стул оказался в зале?"}, "opts": {"en": ["An artist brought it", "The cleaning lady forgot it there", "The curator ordered it"], "ru": ["Его принёс художник", "Его там забыла уборщица", "Его заказал куратор"]}, "a": 1},
+      {"q": {"en": "What did the young critic think?", "ru": "Что подумал молодой критик?"}, "opts": {"en": ["It was a striking work about loneliness", "It was just rubbish", "It was a copy of a famous work"], "ru": ["Что это поразительная работа об одиночестве", "Что это просто мусор", "Что это копия известной работы"]}, "a": 0},
+      {"q": {"en": "What did the curator decide?", "ru": "Что решил куратор?"}, "opts": {"en": ["To give the chair back", "To throw the chair away", "To show the chair in the new exhibition"], "ru": ["Вернуть стул", "Выбросить стул", "Показать стул на новой выставке"]}, "a": 2}
+    ]
+  },
+  "sections": [
+    {"key": "u36s1", "words": ["eser", "tuval", "yagli_boya", "suluboya", "karakalem", "eskiz", "firca_darbesi", "palet", "portre", "otoportre", "naturmort", "peyzaj", "fresk", "mozaik", "minyatur", "hat_sanati", "heykel", "heykeltiras", "poz_vermek", "atolye", "resmetmek", "kurator", "koleksiyoner", "kisisel_sergi", "karma_sergi", "sergilemek", "sergilenmek", "kalici_koleksiyon", "sesli_rehber", "muzayede", "acik_artirmaya_cikarmak", "reproduksiyon", "taklit", "restorasyon", "restore_etmek", "aynen", "antik", "kendiliginden", "ignelenmek", "rastgele"], "grammar": []},
+    {"key": "u36s2", "words": ["duzyazi", "deneme", "kurgu", "dize", "imge", "metafor", "alt_metin", "betimleme", "betimlemek", "yazim_tarzi", "uslup", "edebi", "yayinevi", "basilmak", "cok_satan", "telif_hakki", "esinlenmek", "ilham_kaynagi", "etkisinde_kalmak", "oncu", "zamaninin_otesinde", "taninmak", "olumunden_sonra", "belirgin", "ac_2", "y_k_nt"], "grammar": []},
+    {"key": "u36s3", "words": ["beste", "bestekar", "melodi", "ritim", "ahenk", "yorumcu", "seslendirmek", "ayakta_alkislamak", "mimari", "cephe", "kubbe", "guzel_sanatlar", "sanat_tarihi", "sanatsever", "sanatsal", "yaratici", "yaraticilik", "kendini_ifade_etmek", "deha", "tutku", "tutkulu"], "grammar": ["whatever_sa_sin"]},
+    {"key": "u36s4", "words": ["kompozisyon", "perspektif", "isik_golge", "kontrast", "doku", "figur", "kadraj", "objektif", "susleme", "motif", "oran", "simetri", "simge", "simgelemek", "temsil_etmek", "tasvir_etmek", "teknik", "ustalik", "zanaat", "zanaatkar", "ince_iscilik", "yorumlamak", "anlam_yuklemek", "akim", "ekol", "izlenimcilik", "gercekustuculuk", "ronesans", "avangart", "cagdas_sanat", "soyut", "gercekci", "donemin_ruhu", "hitap_etmek", "yerlestirmek", "harf"], "grammar": ["instead_acagina"]},
+    {"key": "u36s5", "words": ["estetik", "zevkli", "zevksiz", "zevkler_ve_renkler_tartisilmaz", "elestirmen", "degerlendirmek", "cagristirmak", "cagrisim", "duygu_uyandirmak", "ilgi_uyandirmak", "carpici", "goze_carpmak", "goz_alici", "dokunakli", "icine_islemek", "tuylerini_diken_diken_etmek", "hayranlik", "hayran_kalmak", "ovgu", "ovgu_toplamak", "yerden_yere_vurmak", "siradan", "vasat", "ozgunluk", "incelikli", "yalin", "suslu", "anlasilmasi_guc", "kusursuz", "basyapit", "iz_birakmak", "ilk_bakista", "hakkini_vermek", "yansitmak", "sanat_icin_sanat", "ciddiye_almak", "lise", "pes_etmek", "kutsal", "mekan", "tamamlamak", "parlakl_k", "k_lmak", "atmosfer", "sona_ermek", "icsel"], "grammar": []}
+  ]
+}

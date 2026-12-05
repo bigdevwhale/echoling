@@ -1,0 +1,963 @@
+{
+  "id": "u46",
+  "level": "C1",
+  "place": "museum",
+  "title": {
+    "en": "Philosophy and values"
+  },
+  "words": [
+    {"id": "filosof", "w": "философ", "r": "filosof", "k": "", "g": "m", "t": {"en": ["philosopher"]}, "pic": ""},
+    {"id": "smysl_zhizni", "w": "смысл жизни", "r": "smysl zhizni", "k": "", "g": "m", "t": {"en": ["the meaning of life"]}, "pic": ""},
+    {"id": "tsennost", "w": "ценность", "r": "tsennost", "k": "", "g": "f", "t": {"en": ["value"]}, "pic": ""},
+    {"id": "sovest", "w": "совесть", "r": "sovest", "k": "", "g": "f", "t": {"en": ["conscience"]}, "pic": ""},
+    {"id": "svoboda_voli", "w": "свобода воли", "r": "svoboda voli", "k": "", "g": "f", "t": {"en": ["free will"]}, "pic": ""},
+    {"id": "istina", "w": "истина", "r": "istina", "k": "", "g": "f", "t": {"en": ["truth (deep, philosophical)"]}, "pic": ""},
+    {"id": "dobro_i_zlo", "w": "добро и зло", "r": "dobro i zlo", "k": "", "g": "", "t": {"en": ["good and evil"]}, "pic": ""},
+    {"id": "spravedlivost", "w": "справедливость", "r": "spravedlivost", "k": "", "g": "f", "t": {"en": ["justice", "fairness"]}, "pic": ""},
+    {"id": "moral", "w": "мораль", "r": "moral", "k": "", "g": "f", "t": {"en": ["morality", "the moral (of a story)"]}, "pic": ""},
+    {"id": "nravstvennyy", "w": "нравственный", "r": "nravstvennyy", "k": "", "g": "", "t": {"en": ["moral", "ethical"]}, "pic": ""},
+    {"id": "bytie", "w": "бытие", "r": "bytie", "k": "", "g": "n", "t": {"en": ["being", "existence"]}, "pic": ""},
+    {"id": "soznanie", "w": "сознание", "r": "soznanie", "k": "", "g": "n", "t": {"en": ["consciousness"]}, "pic": ""},
+    {"id": "sudba", "w": "судьба", "r": "sudba", "k": "", "g": "f", "t": {"en": ["fate", "destiny"]}, "pic": ""},
+    {"id": "vechnost", "w": "вечность", "r": "vechnost", "k": "", "g": "f", "t": {"en": ["eternity"]}, "pic": ""},
+    {"id": "smertnyy", "w": "смертный", "r": "smertnyy", "k": "", "g": "", "t": {"en": ["mortal"]}, "pic": ""},
+    {"id": "dostoinstvo", "w": "достоинство", "r": "dostoinstvo", "k": "", "g": "n", "t": {"en": ["dignity"]}, "pic": ""},
+    {"id": "somnenie", "w": "сомнение", "r": "somnenie", "k": "", "g": "n", "t": {"en": ["doubt"]}, "pic": ""},
+    {"id": "razum", "w": "разум", "r": "razum", "k": "", "g": "m", "t": {"en": ["reason", "mind"]}, "pic": ""},
+    {"id": "mirovozzrenie", "w": "мировоззрение", "r": "mirovozzrenie", "k": "", "g": "n", "t": {"en": ["worldview", "outlook"]}, "pic": ""},
+    {"id": "ubezhdenie", "w": "убеждение", "r": "ubezhdenie", "k": "", "g": "n", "t": {"en": ["conviction", "belief"]}, "pic": ""},
+    {"id": "razmyshlyat", "w": "размышлять", "r": "razmyshlyat", "k": "", "g": "", "t": {"en": ["to reflect", "to ponder"]}, "pic": ""},
+    {"id": "poznanie", "w": "познание", "r": "poznanie", "k": "", "g": "n", "t": {"en": ["knowledge", "cognition"]}, "pic": ""},
+    {"id": "tsel_opravdyvaet_sredstva", "w": "цель оправдывает средства", "r": "tsel opravdyvaet sredstva", "k": "", "g": "", "t": {"en": ["the end justifies the means"]}, "pic": ""},
+    {"id": "estetika", "w": "эстетика", "r": "estetika", "k": "", "g": "f", "t": {"en": ["aesthetics"]}, "pic": ""},
+    {"id": "metafizika", "w": "метафизика", "r": "metafizika", "k": "", "g": "f", "t": {"en": ["metaphysics"]}, "pic": ""},
+    {"id": "ontologiya", "w": "онтология", "r": "ontologiya", "k": "", "g": "f", "t": {"en": ["ontology"]}, "pic": ""},
+    {"id": "gnoseologiya", "w": "гносеология", "r": "gnoseologiya", "k": "", "g": "f", "t": {"en": ["epistemology", "theory of knowledge"]}, "pic": ""},
+    {"id": "dialektika", "w": "диалектика", "r": "dialektika", "k": "", "g": "f", "t": {"en": ["dialectics"]}, "pic": ""},
+    {"id": "myslitel", "w": "мыслитель", "r": "myslitel", "k": "", "g": "m", "t": {"en": ["thinker"]}, "pic": ""},
+    {"id": "mudrets", "w": "мудрец", "r": "mudrets", "k": "", "g": "m", "t": {"en": ["sage", "wise man"]}, "pic": ""},
+    {"id": "mudrost", "w": "мудрость", "r": "mudrost", "k": "", "g": "f", "t": {"en": ["wisdom"]}, "pic": ""},
+    {"id": "filosofskiy", "w": "философский", "r": "filosofskiy", "k": "", "g": "", "t": {"en": ["philosophical"]}, "pic": ""},
+    {"id": "traktat", "w": "трактат", "r": "traktat", "k": "", "g": "m", "t": {"en": ["treatise"]}, "pic": ""},
+    {"id": "uchenie", "w": "учение", "r": "uchenie", "k": "", "g": "n", "t": {"en": ["teaching", "doctrine"]}, "pic": ""},
+    {"id": "shkola_mysli", "w": "школа мысли", "r": "shkola mysli", "k": "", "g": "f", "t": {"en": ["school of thought"]}, "pic": ""},
+    {"id": "kontseptsiya", "w": "концепция", "r": "kontseptsiya", "k": "", "g": "f", "t": {"en": ["concept", "conception"]}, "pic": ""},
+    {"id": "kategoriya", "w": "категория", "r": "kategoriya", "k": "", "g": "f", "t": {"en": ["category"]}, "pic": ""},
+    {"id": "antitezis", "w": "антитезис", "r": "antitezis", "k": "", "g": "m", "t": {"en": ["antithesis"]}, "pic": ""},
+    {"id": "sintez", "w": "синтез", "r": "sintez", "k": "", "g": "m", "t": {"en": ["synthesis"]}, "pic": ""},
+    {"id": "postulat", "w": "постулат", "r": "postulat", "k": "", "g": "m", "t": {"en": ["postulate"]}, "pic": ""},
+    {"id": "aksioma", "w": "аксиома", "r": "aksioma", "k": "", "g": "f", "t": {"en": ["axiom"]}, "pic": ""},
+    {"id": "paradoks", "w": "парадокс", "r": "paradoks", "k": "", "g": "m", "t": {"en": ["paradox"]}, "pic": ""},
+    {"id": "dilemma", "w": "дилемма", "r": "dilemma", "k": "", "g": "f", "t": {"en": ["dilemma"]}, "pic": ""},
+    {"id": "myslennyy_eksperiment", "w": "мысленный эксперимент", "r": "myslennyy eksperiment", "k": "", "g": "m", "t": {"en": ["thought experiment"]}, "pic": ""},
+    {"id": "umozaklyuchenie", "w": "умозаключение", "r": "umozaklyuchenie", "k": "", "g": "n", "t": {"en": ["inference", "conclusion"]}, "pic": ""},
+    {"id": "obosnovanie", "w": "обоснование", "r": "obosnovanie", "k": "", "g": "n", "t": {"en": ["justification", "grounds"]}, "pic": ""},
+    {"id": "obosnovyvat", "w": "обосновывать", "r": "obosnovyvat", "k": "", "g": "", "t": {"en": ["to justify", "to substantiate"]}, "pic": ""},
+    {"id": "oprovergat", "w": "опровергать", "r": "oprovergat", "k": "", "g": "", "t": {"en": ["to refute"]}, "pic": ""},
+    {"id": "postigat", "w": "постигать", "r": "postigat", "k": "", "g": "", "t": {"en": ["to comprehend", "to grasp"]}, "pic": ""},
+    {"id": "osmyslyat", "w": "осмыслять", "r": "osmyslyat", "k": "", "g": "", "t": {"en": ["to make sense of", "to reflect on"]}, "pic": ""},
+    {"id": "osmyslenie", "w": "осмысление", "r": "osmyslenie", "k": "", "g": "n", "t": {"en": ["making sense of", "interpretation"]}, "pic": ""},
+    {"id": "otvlechyonnyy", "w": "отвлечённый", "r": "otvlechyonnyy", "k": "", "g": "", "t": {"en": ["abstract", "theoretical"]}, "pic": ""},
+    {"id": "umozritelnyy", "w": "умозрительный", "r": "umozritelnyy", "k": "", "g": "", "t": {"en": ["speculative"]}, "pic": ""},
+    {"id": "ratsionalnyy", "w": "рациональный", "r": "ratsionalnyy", "k": "", "g": "", "t": {"en": ["rational"]}, "pic": ""},
+    {"id": "irratsionalnyy", "w": "иррациональный", "r": "irratsionalnyy", "k": "", "g": "", "t": {"en": ["irrational"]}, "pic": ""},
+    {"id": "otnositelnyy", "w": "относительный", "r": "otnositelnyy", "k": "", "g": "", "t": {"en": ["relative"]}, "pic": ""},
+    {"id": "relyativizm", "w": "релятивизм", "r": "relyativizm", "k": "", "g": "m", "t": {"en": ["relativism"]}, "pic": ""},
+    {"id": "determinizm", "w": "детерминизм", "r": "determinizm", "k": "", "g": "m", "t": {"en": ["determinism"]}, "pic": ""},
+    {"id": "predopredelenie", "w": "предопределение", "r": "predopredelenie", "k": "", "g": "n", "t": {"en": ["predestination"]}, "pic": ""},
+    {"id": "prichinnost", "w": "причинность", "r": "prichinnost", "k": "", "g": "f", "t": {"en": ["causality"]}, "pic": ""},
+    {"id": "pervoprichina", "w": "первопричина", "r": "pervoprichina", "k": "", "g": "f", "t": {"en": ["first cause", "root cause"]}, "pic": ""},
+    {"id": "sushchnost", "w": "сущность", "r": "sushchnost", "k": "", "g": "f", "t": {"en": ["essence"]}, "pic": ""},
+    {"id": "sut", "w": "суть", "r": "sut", "k": "", "g": "f", "t": {"en": ["essence", "gist"]}, "pic": ""},
+    {"id": "materiya", "w": "материя", "r": "materiya", "k": "", "g": "f", "t": {"en": ["matter"]}, "pic": ""},
+    {"id": "dukh", "w": "дух", "r": "dukh", "k": "", "g": "m", "t": {"en": ["spirit"]}, "pic": ""},
+    {"id": "telesnyy", "w": "телесный", "r": "telesnyy", "k": "", "g": "", "t": {"en": ["bodily", "physical"]}, "pic": ""},
+    {"id": "dukhovnyy", "w": "духовный", "r": "dukhovnyy", "k": "", "g": "", "t": {"en": ["spiritual"]}, "pic": ""},
+    {"id": "materialnyy", "w": "материальный", "r": "materialnyy", "k": "", "g": "", "t": {"en": ["material"]}, "pic": ""},
+    {"id": "bessmertie", "w": "бессмертие", "r": "bessmertie", "k": "", "g": "n", "t": {"en": ["immortality"]}, "pic": ""},
+    {"id": "brennost", "w": "бренность", "r": "brennost", "k": "", "g": "f", "t": {"en": ["transience", "frailty (of life)"]}, "pic": ""},
+    {"id": "tlennyy", "w": "тленный", "r": "tlennyy", "k": "", "g": "", "t": {"en": ["perishable", "mortal"]}, "pic": ""},
+    {"id": "konechnost", "w": "конечность", "r": "konechnost", "k": "", "g": "f", "t": {"en": ["finitude"]}, "pic": ""},
+    {"id": "beskonechnost", "w": "бесконечность", "r": "beskonechnost", "k": "", "g": "f", "t": {"en": ["infinity"]}, "pic": ""},
+    {"id": "mirozdanie", "w": "мироздание", "r": "mirozdanie", "k": "", "g": "n", "t": {"en": ["the universe", "the order of things"]}, "pic": ""},
+    {"id": "ekzistentsialnyy", "w": "экзистенциальный", "r": "ekzistentsialnyy", "k": "", "g": "", "t": {"en": ["existential"]}, "pic": ""},
+    {"id": "absurd", "w": "абсурд", "r": "absurd", "k": "", "g": "m", "t": {"en": ["the absurd", "absurdity"]}, "pic": ""},
+    {"id": "tshcheta", "w": "тщета", "r": "tshcheta", "k": "", "g": "f", "t": {"en": ["futility", "vanity"]}, "pic": ""},
+    {"id": "svoboda_vybora", "w": "свобода выбора", "r": "svoboda vybora", "k": "", "g": "f", "t": {"en": ["freedom of choice"]}, "pic": ""},
+    {"id": "nravstvennyy_dolg", "w": "нравственный долг", "r": "nravstvennyy dolg", "k": "", "g": "m", "t": {"en": ["moral duty"]}, "pic": ""},
+    {"id": "dobrodetel", "w": "добродетель", "r": "dobrodetel", "k": "", "g": "f", "t": {"en": ["virtue"]}, "pic": ""},
+    {"id": "porok", "w": "порок", "r": "porok", "k": "", "g": "m", "t": {"en": ["vice"]}, "pic": ""},
+    {"id": "grekh", "w": "грех", "r": "grekh", "k": "", "g": "m", "t": {"en": ["sin"]}, "pic": ""},
+    {"id": "iskuplenie", "w": "искупление", "r": "iskuplenie", "k": "", "g": "n", "t": {"en": ["atonement", "redemption"]}, "pic": ""},
+    {"id": "raskayanie", "w": "раскаяние", "r": "raskayanie", "k": "", "g": "n", "t": {"en": ["remorse", "repentance"]}, "pic": ""},
+    {"id": "ugryzeniya_sovesti", "w": "угрызения совести", "r": "ugryzeniya sovesti", "k": "", "g": "pl", "t": {"en": ["pangs of conscience"]}, "pic": ""},
+    {"id": "pravednyy", "w": "праведный", "r": "pravednyy", "k": "", "g": "", "t": {"en": ["righteous"]}, "pic": ""},
+    {"id": "blago", "w": "благо", "r": "blago", "k": "", "g": "n", "t": {"en": ["good", "benefit"]}, "pic": ""},
+    {"id": "obshchee_blago", "w": "общее благо", "r": "obshchee blago", "k": "", "g": "n", "t": {"en": ["the common good"]}, "pic": ""},
+    {"id": "vseobshchiy", "w": "всеобщий", "r": "vseobshchiy", "k": "", "g": "", "t": {"en": ["universal", "general"]}, "pic": ""},
+    {"id": "altruizm", "w": "альтруизм", "r": "altruizm", "k": "", "g": "m", "t": {"en": ["altruism"]}, "pic": ""},
+    {"id": "samopozhertvovanie", "w": "самопожертвование", "r": "samopozhertvovanie", "k": "", "g": "n", "t": {"en": ["self-sacrifice"]}, "pic": ""},
+    {"id": "sostradanie", "w": "сострадание", "r": "sostradanie", "k": "", "g": "n", "t": {"en": ["compassion"]}, "pic": ""},
+    {"id": "miloserdie", "w": "милосердие", "r": "miloserdie", "k": "", "g": "n", "t": {"en": ["mercy", "charity"]}, "pic": ""},
+    {"id": "velikodushie", "w": "великодушие", "r": "velikodushie", "k": "", "g": "n", "t": {"en": ["generosity", "magnanimity"]}, "pic": ""},
+    {"id": "smirenie", "w": "смирение", "r": "smirenie", "k": "", "g": "n", "t": {"en": ["humility", "resignation"]}, "pic": ""},
+    {"id": "gordynya", "w": "гордыня", "r": "gordynya", "k": "", "g": "f", "t": {"en": ["pride (as a sin)", "hubris"]}, "pic": ""},
+    {"id": "poryadochnost", "w": "порядочность", "r": "poryadochnost", "k": "", "g": "f", "t": {"en": ["decency", "integrity"]}, "pic": ""},
+    {"id": "poryadochnyy", "w": "порядочный", "r": "poryadochnyy", "k": "", "g": "", "t": {"en": ["decent", "honourable"]}, "pic": ""},
+    {"id": "printsipialnyy", "w": "принципиальный", "r": "printsipialnyy", "k": "", "g": "", "t": {"en": ["principled"]}, "pic": ""},
+    {"id": "besprintsipnyy", "w": "беспринципный", "r": "besprintsipnyy", "k": "", "g": "", "t": {"en": ["unprincipled"]}, "pic": ""},
+    {"id": "litsemerie", "w": "лицемерие", "r": "litsemerie", "k": "", "g": "n", "t": {"en": ["hypocrisy"]}, "pic": ""},
+    {"id": "litsemernyy", "w": "лицемерный", "r": "litsemernyy", "k": "", "g": "", "t": {"en": ["hypocritical"]}, "pic": ""},
+    {"id": "tsinizm", "w": "цинизм", "r": "tsinizm", "k": "", "g": "m", "t": {"en": ["cynicism"]}, "pic": ""},
+    {"id": "tsinichnyy", "w": "циничный", "r": "tsinichnyy", "k": "", "g": "", "t": {"en": ["cynical"]}, "pic": ""},
+    {"id": "idealizm", "w": "идеализм", "r": "idealizm", "k": "", "g": "m", "t": {"en": ["idealism"]}, "pic": ""},
+    {"id": "materializm", "w": "материализм", "r": "materializm", "k": "", "g": "m", "t": {"en": ["materialism"]}, "pic": ""},
+    {"id": "pragmatizm", "w": "прагматизм", "r": "pragmatizm", "k": "", "g": "m", "t": {"en": ["pragmatism"]}, "pic": ""},
+    {"id": "nigilizm", "w": "нигилизм", "r": "nigilizm", "k": "", "g": "m", "t": {"en": ["nihilism"]}, "pic": ""},
+    {"id": "stoitsizm", "w": "стоицизм", "r": "stoitsizm", "k": "", "g": "m", "t": {"en": ["stoicism"]}, "pic": ""},
+    {"id": "gumanizm", "w": "гуманизм", "r": "gumanizm", "k": "", "g": "m", "t": {"en": ["humanism"]}, "pic": ""},
+    {"id": "utilitarizm", "w": "утилитаризм", "r": "utilitarizm", "k": "", "g": "m", "t": {"en": ["utilitarianism"]}, "pic": ""},
+    {"id": "skeptitsizm", "w": "скептицизм", "r": "skeptitsizm", "k": "", "g": "m", "t": {"en": ["scepticism"]}, "pic": ""},
+    {"id": "skeptik", "w": "скептик", "r": "skeptik", "k": "", "g": "m", "t": {"en": ["sceptic"]}, "pic": ""},
+    {"id": "ateizm", "w": "атеизм", "r": "ateizm", "k": "", "g": "m", "t": {"en": ["atheism"]}, "pic": ""},
+    {"id": "neverie", "w": "неверие", "r": "neverie", "k": "", "g": "n", "t": {"en": ["disbelief", "unbelief"]}, "pic": ""},
+    {"id": "blagogovenie", "w": "благоговение", "r": "blagogovenie", "k": "", "g": "n", "t": {"en": ["reverence", "awe"]}, "pic": ""},
+    {"id": "svyashchennyy", "w": "священный", "r": "svyashchennyy", "k": "", "g": "", "t": {"en": ["sacred", "holy"]}, "pic": ""},
+    {"id": "koshchunstvo", "w": "кощунство", "r": "koshchunstvo", "k": "", "g": "n", "t": {"en": ["blasphemy", "sacrilege"]}, "pic": ""},
+    {"id": "tabu", "w": "табу", "r": "tabu", "k": "", "g": "n", "t": {"en": ["taboo"]}, "pic": ""},
+    {"id": "normy_morali", "w": "нормы морали", "r": "normy morali", "k": "", "g": "pl", "t": {"en": ["moral standards"]}, "pic": ""},
+    {"id": "tsennostnyy", "w": "ценностный", "r": "tsennostnyy", "k": "", "g": "", "t": {"en": ["value (adj.)", "value-based"]}, "pic": ""},
+    {"id": "sistema_tsennostey", "w": "система ценностей", "r": "sistema tsennostey", "k": "", "g": "f", "t": {"en": ["value system"]}, "pic": ""},
+    {"id": "zhiznennye_printsipy", "w": "жизненные принципы", "r": "zhiznennye printsipy", "k": "", "g": "pl", "t": {"en": ["principles one lives by"]}, "pic": ""},
+    {"id": "ideal", "w": "идеал", "r": "ideal", "k": "", "g": "m", "t": {"en": ["ideal"]}, "pic": ""},
+    {"id": "stremlenie", "w": "стремление", "r": "stremlenie", "k": "", "g": "n", "t": {"en": ["aspiration", "striving"]}, "pic": ""},
+    {"id": "prednaznachenie", "w": "предназначение", "r": "prednaznachenie", "k": "", "g": "n", "t": {"en": ["purpose", "calling"]}, "pic": ""},
+    {"id": "prizvanie", "w": "призвание", "r": "prizvanie", "k": "", "g": "n", "t": {"en": ["vocation", "calling"]}, "pic": ""},
+    {"id": "samorealizatsiya", "w": "самореализация", "r": "samorealizatsiya", "k": "", "g": "f", "t": {"en": ["self-fulfilment"]}, "pic": ""},
+    {"id": "blazhenstvo", "w": "блаженство", "r": "blazhenstvo", "k": "", "g": "n", "t": {"en": ["bliss"]}, "pic": ""},
+    {"id": "naslazhdenie", "w": "наслаждение", "r": "naslazhdenie", "k": "", "g": "n", "t": {"en": ["pleasure", "enjoyment"]}, "pic": ""},
+    {"id": "umerennost", "w": "умеренность", "r": "umerennost", "k": "", "g": "f", "t": {"en": ["moderation"]}, "pic": ""},
+    {"id": "vozderzhanie", "w": "воздержание", "r": "vozderzhanie", "k": "", "g": "n", "t": {"en": ["abstinence", "restraint"]}, "pic": ""},
+    {"id": "soblazn", "w": "соблазн", "r": "soblazn", "k": "", "g": "m", "t": {"en": ["temptation"]}, "pic": ""},
+    {"id": "pobuzhdenie", "w": "побуждение", "r": "pobuzhdenie", "k": "", "g": "n", "t": {"en": ["motive", "impulse"]}, "pic": ""},
+    {"id": "namerenie", "w": "намерение", "r": "namerenie", "k": "", "g": "n", "t": {"en": ["intention"]}, "pic": ""},
+    {"id": "opravdyvat", "w": "оправдывать", "r": "opravdyvat", "k": "", "g": "", "t": {"en": ["to justify", "to excuse"]}, "pic": ""},
+    {"id": "osuzhdat", "w": "осуждать", "r": "osuzhdat", "k": "", "g": "", "t": {"en": ["to condemn"]}, "pic": ""},
+    {"id": "poritsanie", "w": "порицание", "r": "poritsanie", "k": "", "g": "n", "t": {"en": ["censure", "reproach"]}, "pic": ""},
+    {"id": "beznravstvennyy", "w": "безнравственный", "r": "beznravstvennyy", "k": "", "g": "", "t": {"en": ["immoral"]}, "pic": ""},
+    {"id": "dopustimyy", "w": "допустимый", "r": "dopustimyy", "k": "", "g": "", "t": {"en": ["permissible", "acceptable"]}, "pic": ""},
+    {"id": "nedopustimyy", "w": "недопустимый", "r": "nedopustimyy", "k": "", "g": "", "t": {"en": ["unacceptable", "impermissible"]}, "pic": ""},
+    {"id": "neprelozhnyy", "w": "непреложный", "r": "neprelozhnyy", "k": "", "g": "", "t": {"en": ["immutable", "indisputable"]}, "pic": ""},
+    {"id": "neotemlemyy", "w": "неотъемлемый", "r": "neotemlemyy", "k": "", "g": "", "t": {"en": ["inalienable", "integral"]}, "pic": ""},
+    {"id": "sam_po_sebe", "w": "сам по себе", "r": "sam po sebe", "k": "", "g": "", "t": {"en": ["in itself", "by itself"]}, "pic": ""},
+    {"id": "v_sushchnosti", "w": "в сущности", "r": "v sushchnosti", "k": "", "g": "", "t": {"en": ["in essence", "essentially"]}, "pic": ""},
+    {"id": "po_bolshomu_schyotu", "w": "по большому счёту", "r": "po bolshomu schyotu", "k": "", "g": "", "t": {"en": ["by and large", "ultimately"]}, "pic": ""},
+    {"id": "s_tochki_zreniya_morali", "w": "с точки зрения морали", "r": "s tochki zreniya morali", "k": "", "g": "", "t": {"en": ["from a moral point of view"]}, "pic": ""},
+    {"id": "vechnyy_vopros", "w": "вечный вопрос", "r": "vechnyy vopros", "k": "", "g": "m", "t": {"en": ["eternal question"]}, "pic": ""},
+    {"id": "stavit_pod_somnenie", "w": "ставить под сомнение", "r": "stavit pod somnenie", "k": "", "g": "", "t": {"en": ["to call into question"]}, "pic": ""},
+    {"id": "zhit_po_sovesti", "w": "жить по совести", "r": "zhit po sovesti", "k": "", "g": "", "t": {"en": ["to live according to one's conscience"]}, "pic": ""},
+    {"id": "zolotaya_seredina", "w": "золотая середина", "r": "zolotaya seredina", "k": "", "g": "f", "t": {"en": ["the golden mean", "happy medium"]}, "pic": ""},
+    {"id": "ne_khlebom_edinym", "w": "не хлебом единым", "r": "ne khlebom edinym", "k": "", "g": "", "t": {"en": ["man does not live by bread alone"]}, "pic": ""},
+    {"id": "blagorodstvo", "w": "благородство", "r": "blagorodstvo", "k": "", "g": "n", "t": {"en": ["nobility", "noble-mindedness"]}, "pic": ""},
+    {"id": "beskorystnyy", "w": "бескорыстный", "r": "beskorystnyy", "k": "", "g": "", "t": {"en": ["selfless", "disinterested"]}, "pic": ""},
+    {"id": "koryst", "w": "корысть", "r": "koryst", "k": "", "g": "f", "t": {"en": ["self-interest", "greed for gain"]}, "pic": ""},
+    {"id": "tshcheslavie", "w": "тщеславие", "r": "tshcheslavie", "k": "", "g": "n", "t": {"en": ["vanity"]}, "pic": ""},
+    {"id": "mirovaya_skorb", "w": "мировая скорбь", "r": "mirovaya skorb", "k": "", "g": "f", "t": {"en": ["world-weariness", "Weltschmerz"]}, "pic": ""},
+    {"id": "rozhdatsya", "w": "рождаться", "r": "rozhdatsya", "k": "", "g": "", "t": {"en": ["to be born"]}, "pic": "", "f": ["рождается"]},
+    {"id": "chelovecheskiy", "w": "человеческий", "r": "chelovecheskiy", "k": "", "g": "", "t": {"en": ["human"]}, "pic": "", "f": ["человеческое"]},
+    {"id": "chyotko", "w": "чётко", "r": "chyotko", "k": "", "g": "", "t": {"en": ["clearly"]}, "pic": ""},
+    {"id": "sovpadat", "w": "совпадать", "r": "sovpadat", "k": "", "g": "", "t": {"en": ["to coincide"]}, "pic": "", "f": ["совпадает"]},
+    {"id": "neprostoy", "w": "непростой", "r": "neprostoy", "k": "", "g": "", "t": {"en": ["difficult", "not simple"]}, "pic": ""},
+    {"id": "drevnegrecheskiy", "w": "древнегреческий", "r": "drevnegrecheskiy", "k": "", "g": "", "t": {"en": ["ancient Greek"]}, "pic": "", "f": ["древнегреческой"]},
+    {"id": "ekskursovod", "w": "экскурсовод", "r": "ekskursovod", "k": "", "g": "", "t": {"en": ["tour guide"]}, "pic": ""},
+    {"id": "melkiy", "w": "мелкий", "r": "melkiy", "k": "", "g": "", "t": {"en": ["small", "petty"]}, "pic": "", "f": ["мелкими"]},
+    {"id": "slepoy", "w": "слепой", "r": "slepoy", "k": "", "g": "", "t": {"en": ["blind"]}, "pic": "", "f": ["слепая"]},
+    {"id": "verkh", "w": "верх", "r": "verkh", "k": "", "g": "", "t": {"en": ["top (брать верх – to get the upper hand)"]}, "pic": ""},
+    {"id": "podchinyatsya", "w": "подчиняться", "r": "podchinyatsya", "k": "", "g": "", "t": {"en": ["to obey", "to be subject to"]}, "pic": "", "f": ["подчиняется"]},
+    {"id": "illyuziya", "w": "иллюзия", "r": "illyuziya", "k": "", "g": "", "t": {"en": ["illusion"]}, "pic": ""},
+    {"id": "nesti", "w": "нести", "r": "nesti", "k": "", "g": "", "t": {"en": ["to carry", "to bear"]}, "pic": "", "f": ["несёт"]},
+    {"id": "sokhranyat", "w": "сохранять", "r": "sokhranyat", "k": "", "g": "", "t": {"en": ["to keep", "to preserve"]}, "pic": ""},
+    {"id": "naibolshiy", "w": "наибольший", "r": "naibolshiy", "k": "", "g": "", "t": {"en": ["greatest", "largest"]}, "pic": "", "f": ["наибольшее", "наибольшему"]},
+    {"id": "zhestokiy", "w": "жестокий", "r": "zhestokiy", "k": "", "g": "", "t": {"en": ["cruel"]}, "pic": "", "f": ["жестокого"]},
+    {"id": "nepriyatno", "w": "неприятно", "r": "nepriyatno", "k": "", "g": "", "t": {"en": ["unpleasant"]}, "pic": ""},
+    {"id": "sdelka", "w": "сделка", "r": "sdelka", "k": "", "g": "f", "t": {"en": ["deal", "transaction"]}, "pic": "", "f": ["сделку"]},
+    {"id": "muchit", "w": "мучить", "r": "muchit", "k": "", "g": "", "t": {"en": ["to torment"]}, "pic": "", "f": ["мучили"]},
+    {"id": "tyazhkiy", "w": "тяжкий", "r": "tyazhkiy", "k": "", "g": "", "t": {"en": ["grave", "heavy"]}, "pic": "", "f": ["тяжким"]},
+    {"id": "evropeyskiy", "w": "европейский", "r": "evropeyskiy", "k": "", "g": "", "t": {"en": ["European"]}, "pic": "", "f": ["европейская"]},
+    {"id": "nigilist", "w": "нигилист", "r": "nigilist", "k": "", "g": "", "t": {"en": ["nihilist"]}, "pic": ""},
+    {"id": "nichto", "w": "ничто", "r": "nichto", "k": "", "g": "", "t": {"en": ["nothing"]}, "pic": "", "f": ["ничему"]},
+    {"id": "zasluga", "w": "заслуга", "r": "zasluga", "k": "", "g": "", "t": {"en": ["merit", "credit"]}, "pic": "", "f": ["заслуги"]},
+    {"id": "ateist", "w": "атеист", "r": "ateist", "k": "", "g": "", "t": {"en": ["atheist"]}, "pic": "", "f": ["атеиста"]},
+    {"id": "po_novomu", "w": "по-новому", "r": "po-novomu", "k": "", "g": "", "t": {"en": ["in a new way"]}, "pic": ""},
+    {"id": "vzglyanut", "w": "взглянуть", "r": "vzglyanut", "k": "", "g": "", "t": {"en": ["to look", "to glance"]}, "pic": ""},
+    {"id": "stolknovenie", "w": "столкновение", "r": "stolknovenie", "k": "", "g": "", "t": {"en": ["clash", "collision"]}, "pic": "", "f": ["столкновения"]},
+    {"id": "bezmolvie", "w": "безмолвие", "r": "bezmolvie", "k": "", "g": "", "t": {"en": ["silence"]}, "pic": "", "f": ["безмолвием"]},
+    {"id": "prepodavanie", "w": "преподавание", "r": "prepodavanie", "k": "", "g": "", "t": {"en": ["teaching"]}, "pic": "", "f": ["преподавании"]},
+    {"id": "kraynost", "w": "крайность", "r": "kraynost", "k": "", "g": "", "t": {"en": ["extreme"]}, "pic": "", "f": ["крайностями"]},
+    {"id": "relyativist", "w": "релятивист", "r": "relyativist", "k": "", "g": "", "t": {"en": ["relativist"]}, "pic": ""},
+    {"id": "obstoyatelstvo", "w": "обстоятельство", "r": "obstoyatelstvo", "k": "", "g": "", "t": {"en": ["circumstance"]}, "pic": "", "f": ["обстоятельств"]},
+    {"id": "vospevat", "w": "воспевать", "r": "vospevat", "k": "", "g": "", "t": {"en": ["to praise", "to glorify"]}, "pic": "", "f": ["воспевается"]},
+    {"id": "ustoyat", "w": "устоять", "r": "ustoyat", "k": "", "g": "", "t": {"en": ["to resist", "to stand firm"]}, "pic": "", "f": ["устоял"]},
+    {"id": "zlo", "w": "зло", "r": "zlo", "k": "", "g": "", "t": {"en": ["evil"]}, "pic": "", "f": ["зле"]},
+    {"id": "zanovo", "w": "заново", "r": "zanovo", "k": "", "g": "", "t": {"en": ["anew", "again"]}, "pic": ""},
+    {"id": "nekogda", "w": "некогда", "r": "nekogda", "k": "", "g": "", "t": {"en": ["no time (мне некогда – I've no time)"]}, "pic": ""},
+    {"id": "davat", "w": "давать", "r": "davat", "k": "", "g": "", "t": {"en": ["to give"]}, "pic": "", "f": ["даёт"]},
+    {"id": "rassuzhdat", "w": "рассуждать", "r": "rassuzhdat", "k": "", "g": "", "t": {"en": ["to reason", "to discuss"]}, "pic": "", "f": ["рассуждаешь"]}
+  ],
+  "grammar": [
+    {
+      "id": "infinitive_sentences",
+      "title": {
+        "en": "To be or not to be: sentences built on an infinitive"
+      },
+      "note": {
+        "en": "Russian can build a whole sentence around an infinitive, with no finite verb at all. A question with an infinitive asks what one should do: «Что делать?», «Как быть?», «С чего начать?». With a dative it says what's in store or up to someone: «Тебе решать» (it's up to you), «Нам ещё жить и жить», «Быть беде» (there's bound to be trouble). With «не» it says something can't happen: «Тебе его не догнать» – you'll never catch him; «Не видать нам отпуска». With «бы» it voices a wish: «Отдохнуть бы!», «Мне бы твои заботы». The person, if there is one, is always in the dative."
+      },
+      "table": [
+        [
+          "Что делать?",
+          "What should be done?"
+        ],
+        [
+          "Тебе решать.",
+          "It's up to you."
+        ],
+        [
+          "Ему не понять.",
+          "He'll never understand."
+        ],
+        [
+          "Быть беде.",
+          "Trouble is bound to come."
+        ],
+        [
+          "Поспать бы!",
+          "If only I could sleep!"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Быть или не быть – вот в чём вопрос.",
+          "t": {
+            "en": "To be or not to be – that is the question."
+          }
+        },
+        {
+          "s": "Как жить, если всё, во что ты верил, оказалось неправдой?",
+          "t": {
+            "en": "How is one to live when everything you believed in turns out to be untrue?"
+          }
+        },
+        {
+          "s": "Мне не понять, как можно предать друга ради денег.",
+          "t": {
+            "en": "I'll never understand how anyone can betray a friend for money."
+          }
+        },
+        {
+          "s": "Это твоя жизнь, тебе и решать.",
+          "t": {
+            "en": "It's your life, so it's up to you."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Что ___? С чего начать?",
+          "a": "делать",
+          "opts": [
+            "делать",
+            "делаю",
+            "делаем"
+          ],
+          "t": {
+            "en": "What's to be done? Where do we begin?"
+          },
+          "why": {
+            "en": "question about what to do → infinitive"
+          }
+        },
+        {
+          "s": "Тебе ___, я соглашусь с любым вариантом.",
+          "a": "решать",
+          "opts": [
+            "решать",
+            "решаешь",
+            "решил"
+          ],
+          "t": {
+            "en": "It's up to you – I'll go along with any option."
+          },
+          "why": {
+            "en": "тебе решать – it's up to you"
+          }
+        },
+        {
+          "s": "___ его не переубедить, даже не пытайся.",
+          "a": "Тебе",
+          "opts": [
+            "Тебе",
+            "Ты",
+            "Тебя"
+          ],
+          "t": {
+            "en": "You'll never change his mind, don't even try."
+          },
+          "why": {
+            "en": "the person goes into the dative"
+          }
+        },
+        {
+          "s": "Эх, ___ бы куда-нибудь на море!",
+          "a": "уехать",
+          "opts": [
+            "уехать",
+            "уеду",
+            "уехал бы"
+          ],
+          "t": {
+            "en": "Oh, if only I could get away to the sea!"
+          },
+          "why": {
+            "en": "a wish: infinitive + бы"
+          }
+        },
+        {
+          "s": "Как ___, если совесть не даёт покоя?",
+          "a": "жить",
+          "opts": [
+            "жить",
+            "живёшь",
+            "живу"
+          ],
+          "t": {
+            "en": "How is one to live if one's conscience gives no peace?"
+          },
+          "why": {
+            "en": "как + infinitive"
+          }
+        },
+        {
+          "s": "Ему этого никогда не ___.",
+          "a": "понять",
+          "opts": [
+            "понять",
+            "поймёт",
+            "понимает"
+          ],
+          "t": {
+            "en": "He'll never understand this."
+          },
+          "why": {
+            "en": "impossibility: dative + не + infinitive"
+          }
+        },
+        {
+          "s": "Нам ещё ___ и жить.",
+          "a": "жить",
+          "opts": [
+            "жить",
+            "живём",
+            "жили"
+          ],
+          "t": {
+            "en": "We've got a whole life ahead of us."
+          },
+          "why": {
+            "en": "fixed: жить и жить"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nechego",
+      "title": {
+        "en": "Nothing to lose: нечего, некого, некогда"
+      },
+      "note": {
+        "en": "Words with stressed «не-» say there is nothing, nobody, nowhere to do something: «Мне нечего терять» – I have nothing to lose. «Нам некуда спешить» – we've nowhere to hurry. «Некогда» – there's no time, «негде» – there's nowhere (to be), «некого» – there's nobody. They take an infinitive, the person goes into the dative, and there's no second «не». Compare: «Я ничего не делаю» (I'm doing nothing) and «Мне нечего делать» (I have nothing to do). With a preposition, it splits the word: «не с кем поговорить», «не о чем спорить». In the past add «было», in the future «будет»."
+      },
+      "table": [
+        [
+          "нечего",
+          "nothing to (do)"
+        ],
+        [
+          "некого",
+          "nobody to (ask)"
+        ],
+        [
+          "некогда",
+          "no time to"
+        ],
+        [
+          "негде",
+          "nowhere to (be)"
+        ],
+        [
+          "некуда",
+          "nowhere to (go)"
+        ],
+        [
+          "не с кем",
+          "nobody to (go) with"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Мне нечего терять, поэтому я скажу правду.",
+          "t": {
+            "en": "I have nothing to lose, so I'll tell the truth."
+          }
+        },
+        {
+          "s": "В выходные нам было некуда пойти, и мы весь день проговорили о жизни.",
+          "t": {
+            "en": "At the weekend we had nowhere to go, so we spent all day talking about life."
+          }
+        },
+        {
+          "s": "Когда человеку не с кем поговорить, даже город-миллионник кажется пустым.",
+          "t": {
+            "en": "When you have nobody to talk to, even a city of millions feels empty."
+          }
+        },
+        {
+          "s": "Тут не о чем спорить: истина нам не известна.",
+          "t": {
+            "en": "There's nothing to argue about here: we don't know the truth."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Мне ___ скрывать, спрашивайте что угодно.",
+          "a": "нечего",
+          "opts": [
+            "нечего",
+            "ничего",
+            "ничто"
+          ],
+          "t": {
+            "en": "I have nothing to hide – ask anything you like."
+          },
+          "why": {
+            "en": "nothing to (do) → нечего + infinitive"
+          }
+        },
+        {
+          "s": "В этом городе совсем ___ пойти вечером.",
+          "a": "некуда",
+          "opts": [
+            "некуда",
+            "никуда",
+            "негде"
+          ],
+          "t": {
+            "en": "There's nowhere at all to go in this town in the evening."
+          },
+          "why": {
+            "en": "nowhere to go (direction) → некуда"
+          }
+        },
+        {
+          "s": "Мне сейчас ___ размышлять о смысле жизни, у меня отчёт.",
+          "a": "некогда",
+          "opts": [
+            "некогда",
+            "никогда",
+            "негде"
+          ],
+          "t": {
+            "en": "I've no time to ponder the meaning of life right now, I've got a report."
+          },
+          "why": {
+            "en": "no time → некогда"
+          }
+        },
+        {
+          "s": "Ей ___ было пожаловаться, все друзья уехали.",
+          "a": "некому",
+          "opts": [
+            "некому",
+            "никому",
+            "некого"
+          ],
+          "t": {
+            "en": "She had nobody to complain to – all her friends had left."
+          },
+          "why": {
+            "en": "complain to whom → dative: некому"
+          }
+        },
+        {
+          "s": "Нам не ___ спорить: мы оба правы.",
+          "a": "о чём",
+          "opts": [
+            "о чём",
+            "о чём-то",
+            "ни о чём"
+          ],
+          "t": {
+            "en": "There's nothing for us to argue about: we're both right."
+          },
+          "why": {
+            "en": "preposition splits it: не о чем"
+          }
+        },
+        {
+          "s": "Здесь ___ сесть, все места заняты.",
+          "a": "негде",
+          "opts": [
+            "негде",
+            "некуда",
+            "нигде"
+          ],
+          "t": {
+            "en": "There's nowhere to sit here, all the seats are taken."
+          },
+          "why": {
+            "en": "nowhere (place) → негде"
+          }
+        },
+        {
+          "s": "Мне ___ спросить, я здесь никого не знаю.",
+          "a": "некого",
+          "opts": [
+            "некого",
+            "никого",
+            "некому"
+          ],
+          "t": {
+            "en": "There's nobody I can ask, I don't know anyone here."
+          },
+          "why": {
+            "en": "спросить кого → некого"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Философы спорят о смысле жизни больше двух тысяч лет и до сих пор не пришли к согласию.",
+      "tok": [],
+      "r": "Filosofy sporyat o smysle zhizni bolshe dvukh tysyach let i do sikh por ne prishli k soglasiyu.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Philosophers have been arguing about the meaning of life for over two thousand years and still haven't agreed."
+        ]
+      }
+    },
+    {
+      "s": "Для меня главная ценность – это свобода, а не деньги и не успех.",
+      "tok": [],
+      "r": "Dlya menya glavnaya tsennost – eto svoboda, a ne dengi i ne uspekh.",
+      "alt": [],
+      "t": {
+        "en": [
+          "For me the main value is freedom, not money or success."
+        ]
+      }
+    },
+    {
+      "s": "У него совсем нет совести: он обманул пожилую соседку и даже не извинился.",
+      "tok": [],
+      "r": "U nego sovsem net sovesti: on obmanul pozhiluyu sosedku i dazhe ne izvinilsya.",
+      "alt": [],
+      "t": {
+        "en": [
+          "He has no conscience at all: he cheated his elderly neighbour and didn't even apologise."
+        ]
+      }
+    },
+    {
+      "s": "Если всё предопределено, то есть ли у нас свобода воли?",
+      "tok": [],
+      "r": "Esli vsyo predopredeleno, to est li u nas svoboda voli?",
+      "alt": [],
+      "t": {
+        "en": [
+          "If everything is predetermined, do we have free will?"
+        ]
+      }
+    },
+    {
+      "s": "В споре рождается истина, но только если спорщики слушают друг друга.",
+      "tok": [],
+      "r": "V spore rozhdaetsya istina, no tolko esli sporshchiki slushayut drug druga.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Truth is born in argument, but only if the people arguing listen to each other."
+        ]
+      }
+    },
+    {
+      "s": "В детских сказках добро и зло всегда чётко разделены, а в жизни всё сложнее.",
+      "tok": [],
+      "r": "V detskikh skazkakh dobro i zlo vsegda chyotko razdeleny, a v zhizni vsyo slozhnee.",
+      "alt": [],
+      "t": {
+        "en": [
+          "In fairy tales good and evil are always clearly separated, but in life it's more complicated."
+        ]
+      }
+    },
+    {
+      "s": "Справедливость не всегда совпадает с законом, и это вечная тема русской литературы.",
+      "tok": [],
+      "r": "Spravedlivost ne vsegda sovpadaet s zakonom, i eto vechnaya tema russkoy literatury.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Justice doesn't always coincide with the law, and that's an eternal theme of Russian literature."
+        ]
+      }
+    },
+    {
+      "s": "Мораль этой басни проста: не верь тем, кто тебе льстит.",
+      "tok": [],
+      "r": "Moral etoy basni prosta: ne ver tem, kto tebe lstit.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The moral of this fable is simple: don't trust those who flatter you."
+        ]
+      }
+    },
+    {
+      "s": "Учёным предстоит решить непростой нравственный вопрос: можно ли менять гены человека?",
+      "tok": [],
+      "r": "Uchyonym predstoit reshit neprostoy nravstvennyy vopros: mozhno li menyat geny cheloveka?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Scientists will have to resolve a difficult ethical question: is it acceptable to alter human genes?"
+        ]
+      }
+    },
+    {
+      "s": "В зале древнегреческой философии экскурсовод говорил о бытии и сознании так, будто это прогноз погоды.",
+      "tok": [],
+      "r": "V zale drevnegrecheskoy filosofii ekskursovod govoril o bytii i soznanii tak, budto eto prognoz pogody.",
+      "alt": [],
+      "t": {
+        "en": [
+          "In the hall of ancient Greek philosophy the guide talked about being and consciousness as if it were a weather forecast."
+        ]
+      }
+    },
+    {
+      "s": "Верите ли вы в судьбу или считаете, что каждый сам строит свою жизнь?",
+      "tok": [],
+      "r": "Verite li vy v sudbu ili schitaete, chto kazhdyy sam stroit svoyu zhizn?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Do you believe in fate, or do you think everyone builds their own life?"
+        ]
+      }
+    },
+    {
+      "s": "На фоне вечности наши проблемы кажутся совсем мелкими.",
+      "tok": [],
+      "r": "Na fone vechnosti nashi problemy kazhutsya sovsem melkimi.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Against the backdrop of eternity our problems seem very small indeed."
+        ]
+      }
+    },
+    {
+      "s": "Все люди смертны, но мало кто готов всерьёз думать об этом.",
+      "tok": [],
+      "r": "Vse lyudi smertny, no malo kto gotov vseryoz dumat ob etom.",
+      "alt": [],
+      "t": {
+        "en": [
+          "All people are mortal, but few are ready to think about it seriously."
+        ]
+      }
+    },
+    {
+      "s": "Даже в самой трудной ситуации важно сохранить человеческое достоинство.",
+      "tok": [],
+      "r": "Dazhe v samoy trudnoy situatsii vazhno sokhranit chelovecheskoe dostoinstvo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Even in the most difficult situation it's important to keep your human dignity."
+        ]
+      }
+    },
+    {
+      "s": "Сомнение – начало мудрости, а слепая уверенность – её конец.",
+      "tok": [],
+      "r": "Somnenie – nachalo mudrosti, a slepaya uverennost – eyo konets.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Doubt is the beginning of wisdom, and blind certainty is its end."
+        ]
+      }
+    },
+    {
+      "s": "Когда эмоции берут верх над разумом, лучше ничего не решать.",
+      "tok": [],
+      "r": "Kogda emotsii berut verkh nad razumom, luchshe nichego ne reshat.",
+      "alt": [],
+      "t": {
+        "en": [
+          "When emotions get the better of reason, it's better not to decide anything."
+        ]
+      }
+    },
+    {
+      "s": "Путешествия сильно изменили моё мировоззрение и мои политические убеждения.",
+      "tok": [],
+      "r": "Puteshestviya silno izmenili moyo mirovozzrenie i moi politicheskie ubezhdeniya.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Travelling changed my outlook and my political convictions a great deal."
+        ]
+      }
+    },
+    {
+      "s": "Я часто размышляю о том, оправдывает ли цель средства, и не нахожу ответа.",
+      "tok": [],
+      "r": "Ya chasto razmyshlyayu o tom, opravdyvaet li tsel sredstva, i ne nakhozhu otveta.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I often wonder whether the end justifies the means, and I can't find an answer."
+        ]
+      }
+    },
+    {"s": "Этика изучает, как нам следует поступать, а эстетика – что мы считаем прекрасным.", "tok": [], "r": "Etika izuchaet, kak nam sleduet postupat, a estetika – chto my schitaem prekrasnym.", "alt": [], "t": {"en": ["Ethics studies how we ought to act, and aesthetics what we consider beautiful."]}},
+    {"s": "Этот мыслитель всю жизнь пытался постичь сущность времени, но так и не написал свой главный трактат.", "tok": [], "r": "Etot myslitel vsyu zhizn pytalsya postich sushchnost vremeni, no tak i ne napisal svoy glavnyy traktat.", "alt": [], "t": {"en": ["This thinker spent his whole life trying to grasp the essence of time but never wrote his main treatise."]}},
+    {"s": "Известный мысленный эксперимент ставит под сомнение саму возможность объективного знания.", "tok": [], "r": "Izvestnyy myslennyy eksperiment stavit pod somnenie samu vozmozhnost obektivnogo znaniya.", "alt": [], "t": {"en": ["A famous thought experiment calls into question the very possibility of objective knowledge."]}},
+    {"s": "Его довод звучит убедительно, но в нём есть внутреннее противоречие.", "tok": [], "r": "Ego dovod zvuchit ubeditelno, no v nyom est vnutrennee protivorechie.", "alt": [], "t": {"en": ["His argument sounds convincing, but it contains an internal contradiction."]}},
+    {"s": "Опровергнуть этот тезис гораздо труднее, чем кажется на первый взгляд.", "tok": [], "r": "Oprovergnut etot tezis gorazdo trudnee, chem kazhetsya na pervyy vzglyad.", "alt": [], "t": {"en": ["Refuting this thesis is much harder than it seems at first glance."]}},
+    {"s": "Сторонники детерминизма считают, что всё в мире подчиняется причинности, и свобода выбора – лишь иллюзия.", "tok": [], "r": "Storonniki determinizma schitayut, chto vsyo v mire podchinyaetsya prichinnosti, i svoboda vybora – lish illyuziya.", "alt": [], "t": {"en": ["Supporters of determinism believe that everything in the world is governed by causality and that freedom of choice is just an illusion."]}},
+    {"s": "Если всё предопределено, то кто несёт ответственность за наши поступки?", "tok": [], "r": "Esli vsyo predopredeleno, to kto nesyot otvetstvennost za nashi postupki?", "alt": [], "t": {"en": ["If everything is predetermined, then who bears responsibility for our actions?"]}},
+    {"s": "Стоицизм учит принимать то, что от нас не зависит, и сохранять умеренность во всём.", "tok": [], "r": "Stoitsizm uchit prinimat to, chto ot nas ne zavisit, i sokhranyat umerennost vo vsyom.", "alt": [], "t": {"en": ["Stoicism teaches us to accept what does not depend on us and to keep moderation in everything."]}},
+    {"s": "Для утилитаризма поступок хорош, если его последствия приносят наибольшее благо наибольшему числу людей.", "tok": [], "r": "Dlya utilitarizma postupok khorosh, esli ego posledstviya prinosyat naibolshee blago naibolshemu chislu lyudey.", "alt": [], "t": {"en": ["For utilitarianism an act is good if its consequences bring the greatest good to the greatest number of people."]}},
+    {"s": "Благие намерения сами по себе ещё не оправдывают жестокого поступка.", "tok": [], "r": "Blagie namereniya sami po sebe eshchyo ne opravdyvayut zhestokogo postupka.", "alt": [], "t": {"en": ["Good intentions in themselves do not yet justify a cruel act."]}},
+    {"s": "Лицемерие особенно неприятно, когда человек осуждает других за то, что делает сам.", "tok": [], "r": "Litsemerie osobenno nepriyatno, kogda chelovek osuzhdaet drugikh za to, chto delaet sam.", "alt": [], "t": {"en": ["Hypocrisy is especially unpleasant when a person condemns others for what he does himself."]}},
+    {"s": "Она человек принципиальный и никогда не пойдёт на сделку с совестью.", "tok": [], "r": "Ona chelovek printsipialnyy i nikogda ne poydyot na sdelku s sovestyu.", "alt": [], "t": {"en": ["She is a principled person and will never compromise her conscience."]}},
+    {"s": "После той истории его долго мучили угрызения совести.", "tok": [], "r": "Posle toy istorii ego dolgo muchili ugryzeniya sovesti.", "alt": [], "t": {"en": ["After that incident he was tormented by pangs of conscience for a long time."]}},
+    {"s": "Раскаяние – первый шаг к искуплению, но далеко не последний.", "tok": [], "r": "Raskayanie – pervyy shag k iskupleniyu, no daleko ne posledniy.", "alt": [], "t": {"en": ["Remorse is the first step towards atonement, but far from the last."]}},
+    {"s": "Сострадание и милосердие в этой книге показаны не как слабость, а как высшая добродетель.", "tok": [], "r": "Sostradanie i miloserdie v etoy knige pokazany ne kak slabost, a kak vysshaya dobrodetel.", "alt": [], "t": {"en": ["In this book compassion and mercy are shown not as weakness but as the highest virtue."]}},
+    {"s": "Гордыня издавна считалась самым тяжким из грехов.", "tok": [], "r": "Gordynya izdavna schitalas samym tyazhkim iz grekhov.", "alt": [], "t": {"en": ["Pride has long been considered the gravest of sins."]}},
+    {"s": "В сущности, вся европейская философия – спор между идеализмом и материализмом.", "tok": [], "r": "V sushchnosti, vsya evropeyskaya filosofiya – spor mezhdu idealizmom i materializmom.", "alt": [], "t": {"en": ["In essence, all of European philosophy is a dispute between idealism and materialism."]}},
+    {"s": "Нигилист отрицает любые нормы морали, но и сам при этом во что-то верит.", "tok": [], "r": "Nigilist otritsaet lyubye normy morali, no i sam pri etom vo chto-to verit.", "alt": [], "t": {"en": ["A nihilist rejects all moral standards, yet he too believes in something."]}},
+    {"s": "Скептик не верит ничему на слово и всё ставит под сомнение.", "tok": [], "r": "Skeptik ne verit nichemu na slovo i vsyo stavit pod somnenie.", "alt": [], "t": {"en": ["A sceptic takes nothing on trust and calls everything into question."]}},
+    {"s": "Человеческое достоинство – неотъемлемое право каждого, а не награда за заслуги.", "tok": [], "r": "Chelovecheskoe dostoinstvo – neotemlemoe pravo kazhdogo, a ne nagrada za zaslugi.", "alt": [], "t": {"en": ["Human dignity is everyone's inalienable right, not a reward for merit."]}},
+    {"s": "Для верующего бессмертие души – непреложная истина, для атеиста – красивая сказка.", "tok": [], "r": "Dlya veruyushchego bessmertie dushi – neprelozhnaya istina, dlya ateista – krasivaya skazka.", "alt": [], "t": {"en": ["For a believer the immortality of the soul is an indisputable truth, for an atheist a beautiful fairy tale."]}},
+    {"s": "Осознание бренности жизни заставляет многих по-новому взглянуть на свои ценности.", "tok": [], "r": "Osoznanie brennosti zhizni zastavlyaet mnogikh po-novomu vzglyanut na svoi tsennosti.", "alt": [], "t": {"en": ["Realising the transience of life makes many people take a fresh look at their values."]}},
+    {"s": "Камю писал, что абсурд рождается из столкновения человека с безмолвием мироздания.", "tok": [], "r": "Kamyu pisal, chto absurd rozhdaetsya iz stolknoveniya cheloveka s bezmolviem mirozdaniya.", "alt": [], "t": {"en": ["Camus wrote that the absurd is born from the clash between man and the silence of the universe."]}},
+    {"s": "Он долго искал своё призвание и наконец нашёл его в преподавании.", "tok": [], "r": "On dolgo iskal svoyo prizvanie i nakonets nashyol ego v prepodavanii.", "alt": [], "t": {"en": ["He searched for his vocation for a long time and finally found it in teaching."]}},
+    {"s": "Самореализация для неё важнее карьеры и денег.", "tok": [], "r": "Samorealizatsiya dlya neyo vazhnee karery i deneg.", "alt": [], "t": {"en": ["For her, self-fulfilment matters more than career and money."]}},
+    {"s": "По большому счёту, счастье – это не цель, а побочный результат осмысленной жизни.", "tok": [], "r": "Po bolshomu schyotu, schaste – eto ne tsel, a pobochnyy rezultat osmyslennoy zhizni.", "alt": [], "t": {"en": ["By and large, happiness is not a goal but a by-product of a meaningful life."]}},
+    {"s": "Аристотель считал, что добродетель – это золотая середина между двумя крайностями.", "tok": [], "r": "Aristotel schital, chto dobrodetel – eto zolotaya seredina mezhdu dvumya kraynostyami.", "alt": [], "t": {"en": ["Aristotle believed that virtue is the golden mean between two extremes."]}},
+    {"s": "С точки зрения морали такой поступок недопустим, даже если закон его разрешает.", "tok": [], "r": "S tochki zreniya morali takoy postupok nedopustim, dazhe esli zakon ego razreshaet.", "alt": [], "t": {"en": ["From a moral point of view such an act is unacceptable, even if the law allows it."]}},
+    {"s": "Что допустимо в одной культуре, в другой может считаться кощунством.", "tok": [], "r": "Chto dopustimo v odnoy kulture, v drugoy mozhet schitatsya koshchunstvom.", "alt": [], "t": {"en": ["What is acceptable in one culture may be considered sacrilege in another."]}},
+    {"s": "Релятивист скажет, что абсолютной морали нет и всё зависит от обстоятельств.", "tok": [], "r": "Relyativist skazhet, chto absolyutnoy morali net i vsyo zavisit ot obstoyatelstv.", "alt": [], "t": {"en": ["A relativist will say that there is no absolute morality and everything depends on circumstances."]}},
+    {"s": "Не хлебом единым жив человек: ему нужны ещё смысл и любовь.", "tok": [], "r": "Ne khlebom edinym zhiv chelovek: emu nuzhny eshchyo smysl i lyubov.", "alt": [], "t": {"en": ["Man does not live by bread alone: he also needs meaning and love."]}},
+    {"s": "Проще всего плыть по течению, но тогда не жалуйся, что оказался не там, где хотел.", "tok": [], "r": "Proshche vsego plyt po techeniyu, no togda ne zhaluysya, chto okazalsya ne tam, gde khotel.", "alt": [], "t": {"en": ["It is easiest to go with the flow, but then don't complain that you ended up somewhere you didn't want to be."]}},
+    {"s": "Самопожертвование матери ради детей воспевается почти во всех культурах.", "tok": [], "r": "Samopozhertvovanie materi radi detey vospevaetsya pochti vo vsekh kulturakh.", "alt": [], "t": {"en": ["A mother's self-sacrifice for her children is celebrated in almost every culture."]}},
+    {"s": "Соблазн был велик, но он устоял и не взял чужого.", "tok": [], "r": "Soblazn byl velik, no on ustoyal i ne vzyal chuzhogo.", "alt": [], "t": {"en": ["The temptation was great, but he resisted and did not take what wasn't his."]}},
+    {"s": "Её мировоззрение сложилось под влиянием гуманизма и русской классической литературы.", "tok": [], "r": "Eyo mirovozzrenie slozhilos pod vliyaniem gumanizma i russkoy klassicheskoy literatury.", "alt": [], "t": {"en": ["Her worldview was shaped by humanism and Russian classical literature."]}},
+    {"s": "Вечные вопросы о добре и зле каждое поколение решает заново.", "tok": [], "r": "Vechnye voprosy o dobre i zle kazhdoe pokolenie reshaet zanovo.", "alt": [], "t": {"en": ["Each generation answers the eternal questions of good and evil anew."]}},
+    {"s": "Жить по совести бывает трудно, но зато потом не стыдно смотреть людям в глаза.", "tok": [], "r": "Zhit po sovesti byvaet trudno, no zato potom ne stydno smotret lyudyam v glaza.", "alt": [], "t": {"en": ["Living according to your conscience can be hard, but afterwards you are not ashamed to look people in the eye."]}},
+    {"s": "Парадокс в том, что чем больше мы знаем, тем яснее видим границы своего знания.", "tok": [], "r": "Paradoks v tom, chto chem bolshe my znaem, tem yasnee vidim granitsy svoego znaniya.", "alt": [], "t": {"en": ["The paradox is that the more we know, the more clearly we see the limits of our knowledge."]}},
+    {"s": "Порядочность не измеряется словами – только поступками.", "tok": [], "r": "Poryadochnost ne izmeryaetsya slovami – tolko postupkami.", "alt": [], "t": {"en": ["Decency is not measured in words, only in deeds."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "In the philosophy hall of the museum"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "Смотри, тут цитата: «Познание начинается с удивления». Ты согласна?",
+        "tok": [],
+        "r": "Smotri, tut tsitata: «Poznanie nachinaetsya s udivleniya». Ty soglasna?",
+        "t": {
+          "en": "Look, there's a quote here: «Knowledge begins with wonder». Do you agree?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Согласна. Дети ведь всё время удивляются, поэтому столько и узнают.",
+        "tok": [],
+        "r": "Soglasna. Deti ved vsyo vremya udivlyayutsya, poetomu stolko i uznayut.",
+        "t": {
+          "en": "I do. Children are always amazed by things, that's why they learn so much."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "А взрослым удивляться некогда: работа, счета, дела.",
+        "tok": [],
+        "r": "A vzroslym udivlyatsya nekogda: rabota, scheta, dela.",
+        "t": {
+          "en": "But adults have no time to be amazed: work, bills, chores."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Вот и я о том же. А ты сам веришь в судьбу?",
+        "tok": [],
+        "r": "Vot i ya o tom zhe. A ty sam verish v sudbu?",
+        "t": {
+          "en": "That's just what I mean. And do you believe in fate?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Не знаю. Иногда кажется, что всё уже решено за нас.",
+        "tok": [],
+        "r": "Ne znayu. Inogda kazhetsya, chto vsyo uzhe resheno za nas.",
+        "t": {
+          "en": "I don't know. Sometimes it feels like everything's already been decided for us."
+        }
+      },
+      {
+        "who": "local",
+        "s": "А как же свобода воли? Если всё решено, то и отвечать не за что.",
+        "tok": [],
+        "r": "A kak zhe svoboda voli? Esli vsyo resheno, to i otvechat ne za chto.",
+        "t": {
+          "en": "What about free will? If everything's decided, then there's nothing to be responsible for."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Хороший аргумент. Значит, совесть была бы не нужна.",
+        "tok": [],
+        "r": "Khoroshiy argument. Znachit, sovest byla by ne nuzhna.",
+        "t": {
+          "en": "Good point. Then conscience wouldn't be needed."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Именно. Мне кажется, судьба даёт карты, а играть – нам.",
+        "tok": [],
+        "r": "Imenno. Mne kazhetsya, sudba dayot karty, a igrat – nam.",
+        "t": {
+          "en": "Exactly. I think fate deals the cards, but it's up to us how to play them."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Красиво сказано. Это ты сама придумала?",
+        "tok": [],
+        "r": "Krasivo skazano. Eto ty sama pridumala?",
+        "t": {
+          "en": "Nicely put. Did you come up with that yourself?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Нет, где-то прочитала. Но мне эта мысль близка.",
+        "tok": [],
+        "r": "Net, gde-to prochitala. No mne eta mysl blizka.",
+        "t": {
+          "en": "No, I read it somewhere. But it's a thought I relate to."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Ладно, философы, пойдём выпьем кофе. О смысле жизни лучше рассуждать сидя.",
+        "tok": [],
+        "r": "Ladno, filosofy, poydyom vypem kofe. O smysle zhizni luchshe rassuzhdat sidya.",
+        "t": {
+          "en": "All right, philosophers, let's go and have a coffee. The meaning of life is best discussed sitting down."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Вот с этим не поспоришь!",
+        "tok": [],
+        "r": "Vot s etim ne posporish!",
+        "t": {
+          "en": "Now that's something nobody can argue with!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "According to the quote, where does knowledge begin?"
+        },
+        "opts": {
+          "en": [
+            "with doubt",
+            "with wonder",
+            "with books"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "Why don't adults wonder, in the learner's view?"
+        },
+        "opts": {
+          "en": [
+            "they have no time",
+            "they know everything",
+            "they are afraid"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "What does the local say about fate?"
+        },
+        "opts": {
+          "en": [
+            "it decides everything",
+            "it deals the cards, but we play",
+            "it doesn't exist"
+          ]
+        },
+        "a": 1
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Grandad's axe"},
+    "lines": [
+      {"who": "text", "s": "У моего деда был старый нож, которым он очень гордился.", "tok": [], "r": "U moego deda byl staryy nozh, kotorym on ochen gordilsya.", "t": {"en": "My grandfather had an old knife he was very proud of."}},
+      {"who": "text", "s": "«Этому ножу сто лет, – говорил он. – Им ещё мой дед хлеб резал».", "tok": [], "r": "«Etomu nozhu sto let, – govoril on. – Im eshchyo moy ded khleb rezal».", "t": {"en": "\"This knife is a hundred years old,\" he used to say. \"My grandfather cut bread with it.\""}},
+      {"who": "text", "s": "Правда, ручку он менял три раза, а однажды пришлось заменить и всё остальное.", "tok": [], "r": "Pravda, ruchku on menyal tri raza, a odnazhdy prishlos zamenit i vsyo ostalnoe.", "t": {"en": "True, he had replaced the handle three times, and once everything else had to be replaced too."}},
+      {"who": "text", "s": "В детстве я спросил его: «Дедушка, а это всё ещё тот же самый нож?»", "tok": [], "r": "V detstve ya sprosil ego: «Dedushka, a eto vsyo eshchyo tot zhe samyy nozh?»", "t": {"en": "As a child I asked him: \"Grandad, is it still the same knife?\""}},
+      {"who": "text", "s": "Дед долго размышлял, а потом ответил: «Вещь – это не её части, а её история».", "tok": [], "r": "Ded dolgo razmyshlyal, a potom otvetil: «Veshch – eto ne eyo chasti, a eyo istoriya».", "t": {"en": "Grandad thought for a long time and then answered: \"A thing isn't its parts, it's its story.\""}},
+      {"who": "text", "s": "Только в университете я узнал, что философы спорят об этом парадоксе больше двух тысяч лет.", "tok": [], "r": "Tolko v universitete ya uznal, chto filosofy sporyat ob etom paradokse bolshe dvukh tysyach let.", "t": {"en": "Only at university did I learn that philosophers have argued about this paradox for more than two thousand years."}},
+      {"who": "text", "s": "Если заменить все части корабля, останется ли он тем же кораблём?", "tok": [], "r": "Esli zamenit vse chasti korablya, ostanetsya li on tem zhe korablyom?", "t": {"en": "If you replace every part of a ship, is it still the same ship?"}},
+      {"who": "text", "s": "А человек, у которого за годы меняются почти все клетки, – это тот же человек?", "tok": [], "r": "A chelovek, u kotorogo za gody menyayutsya pochti vse kletki, – eto tot zhe chelovek?", "t": {"en": "And is a person whose cells almost all change over the years the same person?"}},
+      {"who": "text", "s": "Мыслители пишут трактаты, но однозначного ответа так и нет.", "tok": [], "r": "Mysliteli pishut traktaty, no odnoznachnogo otveta tak i net.", "t": {"en": "Thinkers write treatises, but there is still no clear answer."}},
+      {"who": "text", "s": "А дед, по-моему, нашёл свой ответ давно и без всякой метафизики.", "tok": [], "r": "A ded, po-moemu, nashyol svoy otvet davno i bez vsyakoy metafiziki.", "t": {"en": "But Grandad, in my view, found his answer long ago and without any metaphysics."}}
+    ],
+    "questions": [
+      {"q": {"en": "What had been replaced on the knife?"}, "opts": {"en": ["Nothing", "Only the handle", "The handle and everything else"]}, "a": 2},
+      {"q": {"en": "What did the grandfather say a thing is?"}, "opts": {"en": ["Its price", "Its story", "Its parts"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u46s1", "words": ["filosof", "filosofskiy", "myslitel", "mudrets", "mudrost", "traktat", "uchenie", "shkola_mysli", "kontseptsiya", "kategoriya", "metafizika", "ontologiya", "gnoseologiya", "dialektika", "antitezis", "sintez", "postulat", "aksioma", "paradoks", "myslennyy_eksperiment", "umozaklyuchenie", "obosnovanie", "obosnovyvat", "oprovergat", "razmyshlyat", "poznanie", "postigat", "osmyslyat", "osmyslenie", "otvlechyonnyy", "umozritelnyy", "ratsionalnyy", "irratsionalnyy", "razum", "soznanie", "sushchnost", "sut", "v_sushchnosti", "melkiy", "nesti", "nekogda"], "grammar": []},
+    {"key": "u46s2", "words": ["tsennost", "tsennostnyy", "sistema_tsennostey", "zhiznennye_printsipy", "ubezhdenie", "mirovozzrenie", "ideal", "dostoinstvo", "dobrodetel", "porok", "blagorodstvo", "poryadochnost", "poryadochnyy", "printsipialnyy", "besprintsipnyy", "beskorystnyy", "koryst", "velikodushie", "miloserdie", "sostradanie", "smirenie", "gordynya", "tshcheslavie", "tsinizm", "tsinichnyy", "pragmatizm", "gumanizm", "utilitarizm", "stoitsizm", "estetika", "chelovecheskiy", "tyazhkiy"], "grammar": []},
+    {"key": "u46s3", "words": ["dobro_i_zlo", "moral", "nravstvennyy", "beznravstvennyy", "normy_morali", "s_tochki_zreniya_morali", "nravstvennyy_dolg", "sovest", "zhit_po_sovesti", "ugryzeniya_sovesti", "raskayanie", "grekh", "iskuplenie", "pravednyy", "spravedlivost", "blago", "obshchee_blago", "altruizm", "samopozhertvovanie", "litsemerie", "litsemernyy", "opravdyvat", "osuzhdat", "poritsanie", "dopustimyy", "nedopustimyy", "tabu", "istina", "otnositelnyy", "relyativizm", "vseobshchiy", "neprelozhnyy", "rozhdatsya", "drevnegrecheskiy", "ekskursovod", "naibolshiy", "muchit", "evropeyskiy", "relyativist", "obstoyatelstvo", "vospevat", "zlo", "zanovo"], "grammar": []},
+    {"key": "u46s4", "words": ["smysl_zhizni", "vechnyy_vopros", "prednaznachenie", "prizvanie", "samorealizatsiya", "stremlenie", "blazhenstvo", "naslazhdenie", "ne_khlebom_edinym", "ekzistentsialnyy", "absurd", "tshcheta", "nigilizm", "mirovaya_skorb", "bytie", "bessmertie", "vechnost", "smertnyy", "brennost", "tlennyy", "konechnost", "beskonechnost", "mirozdanie", "po_bolshomu_schyotu", "chyotko", "sovpadat", "neprostoy", "verkh", "sdelka", "zasluga", "ateist", "stolknovenie", "bezmolvie", "prepodavanie", "rassuzhdat"], "grammar": ["infinitive_sentences"]},
+    {"key": "u46s5", "words": ["somnenie", "stavit_pod_somnenie", "skeptitsizm", "skeptik", "ateizm", "neverie", "blagogovenie", "svyashchennyy", "koshchunstvo", "dukh", "dukhovnyy", "materiya", "materialnyy", "telesnyy", "idealizm", "materializm", "slepoy", "nichto"], "grammar": []},
+    {"key": "u46s6", "words": ["svoboda_voli", "svoboda_vybora", "sudba", "predopredelenie", "determinizm", "prichinnost", "pervoprichina", "dilemma", "namerenie", "pobuzhdenie", "soblazn", "umerennost", "vozderzhanie", "zolotaya_seredina", "tsel_opravdyvaet_sredstva", "neotemlemyy", "sam_po_sebe", "podchinyatsya", "illyuziya", "sokhranyat", "zhestokiy", "nepriyatno", "nigilist", "po_novomu", "vzglyanut", "kraynost", "ustoyat", "davat"], "grammar": ["nechego"]}
+  ]
+}

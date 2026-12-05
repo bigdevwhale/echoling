@@ -1,0 +1,768 @@
+{
+  "id": "u3",
+  "level": "A1",
+  "place": "bakery",
+  "title": {
+    "en": "At the bakery"
+  },
+  "words": [
+    {"id": "khleb", "w": "хлеб", "r": "khleb", "k": "", "g": "m", "t": {"en": ["bread"]}, "pic": "bread"},
+    {"id": "voda", "w": "вода", "r": "voda", "k": "", "g": "f", "t": {"en": ["water"]}, "pic": "water"},
+    {"id": "syr", "w": "сыр", "r": "syr", "k": "", "g": "m", "t": {"en": ["cheese"]}, "pic": "cheese", "f": ["сыром"]},
+    {"id": "tort", "w": "торт", "r": "tort", "k": "", "g": "m", "t": {"en": ["cake"]}, "pic": "cake"},
+    {"id": "bulochka", "w": "булочка", "r": "bulochka", "k": "", "g": "f", "t": {"en": ["bun", "roll"]}, "pic": "bun"},
+    {"id": "pirog", "w": "пирог", "r": "pirog", "k": "", "g": "m", "t": {"en": ["pie"]}, "pic": "pie"},
+    {"id": "yabloko", "w": "яблоко", "r": "yabloko", "k": "", "g": "n", "t": {"en": ["apple"]}, "pic": "apple"},
+    {"id": "sok", "w": "сок", "r": "sok", "k": "", "g": "m", "t": {"en": ["juice"]}, "pic": "juice"},
+    {"id": "khotet", "w": "хотеть", "r": "khotet", "k": "", "g": "", "t": {"en": ["to want", "to like (would like)"]}, "pic": "", "f": ["хотите", "хочет", "хочешь", "хочу"]},
+    {"id": "ili", "w": "или", "r": "ili", "k": "", "g": "", "t": {"en": ["or"]}, "pic": ""},
+    {"id": "eshchyo", "w": "ещё", "r": "eshchyo", "k": "", "g": "", "t": {"en": ["more", "another", "also"]}, "pic": ""},
+    {"id": "vot", "w": "вот", "r": "vot", "k": "", "g": "", "t": {"en": ["here is", "here you are"]}, "pic": ""},
+    {"id": "mozhno", "w": "можно", "r": "mozhno", "k": "", "g": "", "t": {"en": ["can I have", "may I"]}, "pic": ""},
+    {"id": "vsyo", "w": "всё", "r": "vsyo", "k": "", "g": "", "t": {"en": ["all", "everything"]}, "pic": ""},
+    {"id": "eda", "w": "еда", "r": "eda", "k": "", "g": "f", "t": {"en": ["food"]}, "pic": "food", "f": ["еде"]},
+    {"id": "zavtrakat", "w": "завтракать", "r": "zavtrakat", "k": "", "g": "", "t": {"en": ["to have breakfast"]}, "pic": ""},
+    {"id": "obedat", "w": "обедать", "r": "obedat", "k": "", "g": "", "t": {"en": ["to have lunch"]}, "pic": ""},
+    {"id": "pechene", "w": "печенье", "r": "pechene", "k": "", "g": "n", "t": {"en": ["biscuits", "cookies", "biscuit"]}, "pic": "biscuit"},
+    {"id": "pirozhnoe", "w": "пирожное", "r": "pirozhnoe", "k": "", "g": "n", "t": {"en": ["pastry", "cake (small)"]}, "pic": "pastry"},
+    {"id": "baton", "w": "батон", "r": "baton", "k": "", "g": "m", "t": {"en": ["loaf (of white bread)", "loaf"]}, "pic": "bread"},
+    {"id": "kruassan", "w": "круассан", "r": "kruassan", "k": "", "g": "m", "t": {"en": ["croissant"]}, "pic": "croissant"},
+    {"id": "buterbrod", "w": "бутерброд", "r": "buterbrod", "k": "", "g": "m", "t": {"en": ["sandwich", "open sandwich"]}, "pic": "sandwich"},
+    {"id": "kefir", "w": "кефир", "r": "kefir", "k": "", "g": "m", "t": {"en": ["kefir"]}, "pic": "yogurt"},
+    {"id": "varene", "w": "варенье", "r": "varene", "k": "", "g": "n", "t": {"en": ["jam"]}, "pic": "jam"},
+    {"id": "shokolad", "w": "шоколад", "r": "shokolad", "k": "", "g": "m", "t": {"en": ["chocolate"]}, "pic": "chocolate"},
+    {"id": "morozhenoe", "w": "мороженое", "r": "morozhenoe", "k": "", "g": "n", "t": {"en": ["ice cream"]}, "pic": "icecream"},
+    {"id": "konfeta", "w": "конфета", "r": "konfeta", "k": "", "g": "f", "t": {"en": ["sweet", "candy"]}, "pic": "candy"},
+    {"id": "grusha", "w": "груша", "r": "grusha", "k": "", "g": "f", "t": {"en": ["pear"]}, "pic": "pear"},
+    {"id": "vinograd", "w": "виноград", "r": "vinograd", "k": "", "g": "m", "t": {"en": ["grapes"]}, "pic": "grapes"},
+    {"id": "klubnika", "w": "клубника", "r": "klubnika", "k": "", "g": "f", "t": {"en": ["strawberries", "strawberry"]}, "pic": "strawberry"},
+    {"id": "pitstsa", "w": "пицца", "r": "pitstsa", "k": "", "g": "f", "t": {"en": ["pizza"]}, "pic": "pizza"},
+    {"id": "vino", "w": "вино", "r": "vino", "k": "", "g": "n", "t": {"en": ["wine"]}, "pic": "wine"},
+    {"id": "pivo", "w": "пиво", "r": "pivo", "k": "", "g": "n", "t": {"en": ["beer"]}, "pic": "beer"},
+    {"id": "butylka", "w": "бутылка", "r": "butylka", "k": "", "g": "f", "t": {"en": ["bottle"]}, "pic": "bottle", "f": ["бутылок"]},
+    {"id": "kusok", "w": "кусок", "r": "kusok", "k": "", "g": "m", "t": {"en": ["piece", "slice"]}, "pic": ""},
+    {"id": "dayte", "w": "дайте", "r": "dayte", "k": "", "g": "", "t": {"en": ["give me", "may I have"]}, "pic": ""},
+    {"id": "s_soboy", "w": "с собой", "r": "s soboy", "k": "", "g": "", "t": {"en": ["to go", "to take away", "takeaway"]}, "pic": ""},
+    {"id": "golodnyy", "w": "голодный", "r": "golodnyy", "k": "", "g": "", "t": {"en": ["hungry"]}, "pic": "hungry"},
+    {"id": "nemnogo", "w": "немного", "r": "nemnogo", "k": "", "g": "", "t": {"en": ["a little", "a bit", "some"]}, "pic": ""},
+    {"id": "pirozhok", "w": "пирожок", "r": "pirozhok", "k": "", "g": "m", "t": {"en": ["small pie", "pasty", "pirozhok"]}, "pic": "pie"},
+    {"id": "keks", "w": "кекс", "r": "keks", "k": "", "g": "m", "t": {"en": ["muffin", "cupcake", "fruit cake"]}, "pic": "muffin"},
+    {"id": "vafli", "w": "вафли", "r": "vafli", "k": "", "g": "pl", "t": {"en": ["waffles", "wafers"]}, "pic": "waffles"},
+    {"id": "bublik", "w": "бублик", "r": "bublik", "k": "", "g": "m", "t": {"en": ["bagel", "bread ring"]}, "pic": "bagel"},
+    {"id": "pryanik", "w": "пряник", "r": "pryanik", "k": "", "g": "m", "t": {"en": ["gingerbread", "spice cake"]}, "pic": "gingerbread"},
+    {"id": "vatrushka", "w": "ватрушка", "r": "vatrushka", "k": "", "g": "f", "t": {"en": ["cheese bun", "curd tart"]}, "pic": ""},
+    {"id": "yaichnitsa", "w": "яичница", "r": "yaichnitsa", "k": "", "g": "f", "t": {"en": ["fried eggs"]}, "pic": "fried_egg"},
+    {"id": "omlet", "w": "омлет", "r": "omlet", "k": "", "g": "m", "t": {"en": ["omelette", "omelet"]}, "pic": "omelette"},
+    {"id": "kotleta", "w": "котлета", "r": "kotleta", "k": "", "g": "f", "t": {"en": ["cutlet", "patty", "rissole"]}, "pic": "cutlet"},
+    {"id": "pelmeni", "w": "пельмени", "r": "pelmeni", "k": "", "g": "pl", "t": {"en": ["dumplings", "pelmeni"]}, "pic": "dumplings"},
+    {"id": "borshch", "w": "борщ", "r": "borshch", "k": "", "g": "m", "t": {"en": ["borscht", "beetroot soup"]}, "pic": "soup"},
+    {"id": "napitok", "w": "напиток", "r": "napitok", "k": "", "g": "m", "t": {"en": ["drink", "beverage"]}, "pic": "drinks"},
+    {"id": "kompot", "w": "компот", "r": "kompot", "k": "", "g": "m", "t": {"en": ["compote", "fruit drink"]}, "pic": ""},
+    {"id": "limonad", "w": "лимонад", "r": "limonad", "k": "", "g": "m", "t": {"en": ["lemonade", "soda"]}, "pic": "juice"},
+    {"id": "kvas", "w": "квас", "r": "kvas", "k": "", "g": "m", "t": {"en": ["kvass"]}, "pic": ""},
+    {"id": "gorkiy", "w": "горький", "r": "gorkiy", "k": "", "g": "", "t": {"en": ["bitter"]}, "pic": ""},
+    {"id": "vkus", "w": "вкус", "r": "vkus", "k": "", "g": "m", "t": {"en": ["taste", "flavour", "flavor"]}, "pic": "taste"},
+    {"id": "probovat", "w": "пробовать", "r": "probovat", "k": "", "g": "", "t": {"en": ["to try", "to taste"]}, "pic": "taste"},
+    {"id": "kushat", "w": "кушать", "r": "kushat", "k": "", "g": "", "t": {"en": ["to eat"]}, "pic": "to_eat"},
+    {"id": "myod", "w": "мёд", "r": "myod", "k": "", "g": "m", "t": {"en": ["honey"]}, "pic": "honey", "f": ["мёдом"]},
+    {"id": "goryachiy", "w": "горячий", "r": "goryachiy", "k": "", "g": "", "t": {"en": ["hot"]}, "pic": "hot_weather"},
+    {"id": "svezhiy", "w": "свежий", "r": "svezhiy", "k": "", "g": "", "t": {"en": ["fresh"]}, "pic": ""},
+    {"id": "chto_nibud", "w": "что-нибудь", "r": "chto-nibud", "k": "", "g": "", "t": {"en": ["something", "anything"]}, "pic": ""},
+    {"id": "lyubit", "w": "любить", "r": "lyubit", "k": "", "g": "", "t": {"en": ["to love", "to like"]}, "pic": "", "f": ["люблю", "любят"]},
+    {"id": "em", "w": "ем", "r": "em", "k": "", "g": "", "t": {"en": ["I eat"]}, "pic": "", "f": ["едим"]},
+    {"id": "zdes", "w": "здесь", "r": "zdes", "k": "", "g": "", "t": {"en": ["here"]}, "pic": ""},
+    {"id": "kasha", "w": "каша", "r": "kasha", "k": "", "g": "f", "t": {"en": ["porridge"]}, "pic": "porridge", "f": ["кашу"]}
+  ],
+  "grammar": [
+    {
+      "id": "khotet",
+      "title": {
+        "en": "I want: хочу, хочешь, хотите"
+      },
+      "note": {
+        "en": "«Хотеть» (to want) is irregular, so learn its forms as a set. «Я хочу» is the everyday way to order: \"I'd like\". To a friend you ask «Ты хочешь…?», to a waiter or a stranger «Вы хотите…?». «Можно…?» (can I have…?) is another polite way to ask for something."
+      },
+      "table": [
+        [
+          "я",
+          "хочу"
+        ],
+        [
+          "ты",
+          "хочешь"
+        ],
+        [
+          "он / она",
+          "хочет"
+        ],
+        [
+          "мы",
+          "хотим"
+        ],
+        [
+          "вы",
+          "хотите"
+        ],
+        [
+          "они",
+          "хотят"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Я хочу кофе.",
+          "t": {
+            "en": "I'd like a coffee."
+          }
+        },
+        {
+          "s": "Ты хочешь чай или кофе?",
+          "t": {
+            "en": "Do you want tea or coffee?"
+          }
+        },
+        {
+          "s": "Вы хотите торт?",
+          "t": {
+            "en": "Would you like some cake?"
+          }
+        },
+        {
+          "s": "Мама хочет сок.",
+          "t": {
+            "en": "Mum wants juice."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Я ___ кофе.",
+          "a": "хочу",
+          "opts": [
+            "хочу",
+            "хочешь",
+            "хочет"
+          ],
+          "t": {
+            "en": "I'd like a coffee."
+          },
+          "why": {
+            "en": "я → хочу"
+          }
+        },
+        {
+          "s": "Ты ___ чай?",
+          "a": "хочешь",
+          "opts": [
+            "хочу",
+            "хочешь",
+            "хотите"
+          ],
+          "t": {
+            "en": "Do you want tea?"
+          },
+          "why": {
+            "en": "ты → хочешь"
+          }
+        },
+        {
+          "s": "Вы ___ торт?",
+          "a": "хотите",
+          "opts": [
+            "хочет",
+            "хотим",
+            "хотите"
+          ],
+          "t": {
+            "en": "Would you like some cake?"
+          },
+          "why": {
+            "en": "вы → хотите"
+          }
+        },
+        {
+          "s": "Анна ___ сок.",
+          "a": "хочет",
+          "opts": [
+            "хочу",
+            "хочет",
+            "хотят"
+          ],
+          "t": {
+            "en": "Anna wants juice."
+          },
+          "why": {
+            "en": "она → хочет"
+          }
+        },
+        {
+          "s": "Мой брат ___ пирог.",
+          "a": "хочет",
+          "opts": [
+            "хочет",
+            "хочешь",
+            "хотите"
+          ],
+          "t": {
+            "en": "My brother wants pie."
+          },
+          "why": {
+            "en": "он → хочет"
+          }
+        },
+        {
+          "s": "Что ты ___?",
+          "a": "хочешь",
+          "opts": [
+            "хочу",
+            "хочешь",
+            "хочет"
+          ],
+          "t": {
+            "en": "What do you want?"
+          },
+          "why": {
+            "en": "ты → хочешь"
+          }
+        },
+        {
+          "s": "Мама и папа ___ чай.",
+          "a": "хотят",
+          "opts": [
+            "хотим",
+            "хотите",
+            "хотят"
+          ],
+          "t": {
+            "en": "Mum and Dad want tea."
+          },
+          "why": {
+            "en": "они → хотят"
+          }
+        }
+      ]
+    },
+    {
+      "id": "acc_things",
+      "title": {
+        "en": "What you want: вода → воду"
+      },
+      "note": {
+        "en": "The thing you want (or order, or buy) changes its ending a little. Feminine words swap «-а» for «-у»: вода → «Я хочу воду», булочка → «Можно булочку?». Masculine and neuter things stay the same: хлеб, сыр, молоко, яблоко. After «вот» (here is) nothing changes: «Вот вода»."
+      },
+      "table": [
+        [
+          "вода",
+          "воду"
+        ],
+        [
+          "булочка",
+          "булочку"
+        ],
+        [
+          "хлеб",
+          "хлеб"
+        ],
+        [
+          "молоко",
+          "молоко"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Я хочу воду.",
+          "t": {
+            "en": "I'd like some water."
+          }
+        },
+        {
+          "s": "Можно булочку?",
+          "t": {
+            "en": "Can I have a bun?"
+          }
+        },
+        {
+          "s": "Я хочу хлеб и сыр.",
+          "t": {
+            "en": "I'd like bread and cheese."
+          }
+        },
+        {
+          "s": "Вот вода.",
+          "t": {
+            "en": "Here's the water."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Я хочу ___.",
+          "a": "воду",
+          "opts": [
+            "вода",
+            "воду",
+            "воде"
+          ],
+          "t": {
+            "en": "I'd like some water."
+          },
+          "why": {
+            "en": "вода is feminine: -а → -у"
+          }
+        },
+        {
+          "s": "Можно ___?",
+          "a": "булочку",
+          "opts": [
+            "булочка",
+            "булочку",
+            "булочке"
+          ],
+          "t": {
+            "en": "Can I have a bun?"
+          },
+          "why": {
+            "en": "булочка is feminine: -а → -у"
+          }
+        },
+        {
+          "s": "Я хочу ___.",
+          "a": "сыр",
+          "opts": [
+            "сыр",
+            "сыру",
+            "сыре"
+          ],
+          "t": {
+            "en": "I'd like some cheese."
+          },
+          "why": {
+            "en": "сыр is masculine – no change"
+          }
+        },
+        {
+          "s": "Ты хочешь ___?",
+          "a": "яблоко",
+          "opts": [
+            "яблоко",
+            "яблоку",
+            "яблоке"
+          ],
+          "t": {
+            "en": "Do you want an apple?"
+          },
+          "why": {
+            "en": "яблоко is neuter – no change"
+          }
+        },
+        {
+          "s": "Вот ___.",
+          "a": "вода",
+          "opts": [
+            "вода",
+            "воду",
+            "воде"
+          ],
+          "t": {
+            "en": "Here's the water."
+          },
+          "why": {
+            "en": "after вот – the plain form"
+          }
+        },
+        {
+          "s": "Можно ещё ___?",
+          "a": "булочку",
+          "opts": [
+            "булочка",
+            "булочку",
+            "булочке"
+          ],
+          "t": {
+            "en": "Can I have another bun?"
+          },
+          "why": {
+            "en": "булочка is feminine: -а → -у"
+          }
+        },
+        {
+          "s": "Мама хочет ___.",
+          "a": "молоко",
+          "opts": [
+            "молоко",
+            "молоку",
+            "молоке"
+          ],
+          "t": {
+            "en": "Mum wants some milk."
+          },
+          "why": {
+            "en": "молоко is neuter – no change"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Я хочу хлеб.",
+      "tok": [],
+      "r": "Ya khochu khleb.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'd like some bread.",
+          "I want bread."
+        ]
+      }
+    },
+    {
+      "s": "Я хочу воду.",
+      "tok": [],
+      "r": "Ya khochu vodu.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'd like some water.",
+          "I want water."
+        ]
+      }
+    },
+    {
+      "s": "Ты хочешь чай или кофе?",
+      "tok": [],
+      "r": "Ty khochesh chay ili kofe?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Do you want tea or coffee?",
+          "Would you like tea or coffee?"
+        ]
+      }
+    },
+    {
+      "s": "Вы хотите торт?",
+      "tok": [],
+      "r": "Vy khotite tort?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Would you like some cake?",
+          "Do you want cake?"
+        ]
+      }
+    },
+    {
+      "s": "Да, хочу.",
+      "tok": [],
+      "r": "Da, khochu.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Yes, I do.",
+          "Yes, please.",
+          "Yes, I'd like some."
+        ]
+      }
+    },
+    {
+      "s": "Можно булочку?",
+      "tok": [],
+      "r": "Mozhno bulochku?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Can I have a bun?",
+          "Could I have a roll?"
+        ]
+      }
+    },
+    {
+      "s": "Можно воду, пожалуйста?",
+      "tok": [],
+      "r": "Mozhno vodu, pozhaluysta?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Can I have some water, please?",
+          "Could I have water, please?"
+        ]
+      }
+    },
+    {
+      "s": "Вот ваш кофе.",
+      "tok": [],
+      "r": "Vot vash kofe.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Here's your coffee.",
+          "Here is your coffee."
+        ]
+      }
+    },
+    {
+      "s": "Вот хлеб и сыр.",
+      "tok": [],
+      "r": "Vot khleb i syr.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Here's bread and cheese.",
+          "Here's the bread and cheese."
+        ]
+      }
+    },
+    {
+      "s": "Можно ещё булочку?",
+      "tok": [],
+      "r": "Mozhno eshchyo bulochku?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Can I have another bun?",
+          "Could I have one more roll?"
+        ]
+      }
+    },
+    {
+      "s": "Это всё, спасибо.",
+      "tok": [],
+      "r": "Eto vsyo, spasibo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "That's all, thank you.",
+          "That's everything, thanks."
+        ]
+      }
+    },
+    {
+      "s": "Сок или молоко?",
+      "tok": [],
+      "r": "Sok ili moloko?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Juice or milk?"
+        ]
+      }
+    },
+    {
+      "s": "Нет, я хочу сок.",
+      "tok": [],
+      "r": "Net, ya khochu sok.",
+      "alt": [],
+      "t": {
+        "en": [
+          "No, I'd like juice.",
+          "No, I want juice."
+        ]
+      }
+    },
+    {
+      "s": "Мама хочет яблоко.",
+      "tok": [],
+      "r": "Mama khochet yabloko.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Mum wants an apple.",
+          "Mom would like an apple."
+        ]
+      }
+    },
+    {
+      "s": "Что ты хочешь?",
+      "tok": [],
+      "r": "Chto ty khochesh?",
+      "alt": [],
+      "t": {
+        "en": [
+          "What do you want?",
+          "What would you like?"
+        ]
+      }
+    },
+    {
+      "s": "Мой брат хочет пирог.",
+      "tok": [],
+      "r": "Moy brat khochet pirog.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My brother wants pie.",
+          "My brother would like some pie."
+        ]
+      }
+    },
+    {
+      "s": "Ещё кофе?",
+      "tok": [],
+      "r": "Eshchyo kofe?",
+      "alt": [],
+      "t": {
+        "en": [
+          "More coffee?",
+          "Another coffee?"
+        ]
+      }
+    },
+    {
+      "s": "Сахар, пожалуйста.",
+      "tok": [],
+      "r": "Sakhar, pozhaluysta.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Sugar, please.",
+          "Some sugar, please."
+        ]
+      }
+    },
+    {"s": "Дайте, пожалуйста, батон.", "tok": [], "r": "Dayte, pozhaluysta, baton.", "alt": [], "t": {"en": ["A loaf, please.", "Can I have a loaf, please?"]}},
+    {"s": "Можно кусок торта?", "tok": [], "r": "Mozhno kusok torta?", "alt": [], "t": {"en": ["Can I have a piece of cake?", "May I have a slice of cake?"]}},
+    {"s": "Хлеб свежий?", "tok": [], "r": "Khleb svezhiy?", "alt": [], "t": {"en": ["Is the bread fresh?"]}},
+    {"s": "Мне чай и пирожное, пожалуйста.", "tok": [], "r": "Mne chay i pirozhnoe, pozhaluysta.", "alt": [], "t": {"en": ["Tea and a pastry for me, please.", "I'll have tea and a pastry, please."]}},
+    {"s": "Здесь или с собой?", "tok": [], "r": "Zdes ili s soboy?", "alt": [], "t": {"en": ["For here or to go?", "Eat in or take away?"]}},
+    {"s": "С собой, пожалуйста.", "tok": [], "r": "S soboy, pozhaluysta.", "alt": [], "t": {"en": ["To go, please.", "Take away, please."]}},
+    {"s": "Ты хочешь бутерброд с сыром?", "tok": [], "r": "Ty khochesh buterbrod s syrom?", "alt": [], "t": {"en": ["Do you want a cheese sandwich?", "Would you like a cheese sandwich?"]}},
+    {"s": "Утром я ем кашу.", "tok": [], "r": "Utrom ya em kashu.", "alt": [], "t": {"en": ["I eat porridge in the morning.", "In the morning I have porridge."]}},
+    {"s": "Ты голодный?", "tok": [], "r": "Ty golodnyy?", "alt": [], "t": {"en": ["Are you hungry?"]}},
+    {"s": "Чай очень горячий.", "tok": [], "r": "Chay ochen goryachiy.", "alt": [], "t": {"en": ["The tea is very hot."]}},
+    {"s": "Я люблю мёд и варенье.", "tok": [], "r": "Ya lyublyu myod i varene.", "alt": [], "t": {"en": ["I love honey and jam.", "I like honey and jam."]}},
+    {"s": "Дайте, пожалуйста, бутылку воды.", "tok": [], "r": "Dayte, pozhaluysta, butylku vody.", "alt": [], "t": {"en": ["A bottle of water, please.", "Can I have a bottle of water, please?"]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Buying bread"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "Здравствуйте! Что вы хотите?",
+        "tok": [],
+        "r": "Zdravstvuyte! Chto vy khotite?",
+        "t": {
+          "en": "Hello! What would you like?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Здравствуйте! Можно хлеб, пожалуйста?",
+        "tok": [],
+        "r": "Zdravstvuyte! Mozhno khleb, pozhaluysta?",
+        "t": {
+          "en": "Hello! Can I have some bread, please?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Вот хлеб. Что-нибудь ещё?",
+        "tok": [],
+        "r": "Vot khleb. Chto-nibud eshchyo?",
+        "t": {
+          "en": "Here's the bread. Anything else?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Да, булочку и сок.",
+        "tok": [],
+        "r": "Da, bulochku i sok.",
+        "t": {
+          "en": "Yes, a bun and a juice."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Вот булочка и сок.",
+        "tok": [],
+        "r": "Vot bulochka i sok.",
+        "t": {
+          "en": "Here's the bun and the juice."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "И ещё воду, пожалуйста.",
+        "tok": [],
+        "r": "I eshchyo vodu, pozhaluysta.",
+        "t": {
+          "en": "And some water too, please."
+        }
+      },
+      {
+        "who": "local",
+        "s": "Вот вода. Это всё?",
+        "tok": [],
+        "r": "Vot voda. Eto vsyo?",
+        "t": {
+          "en": "Here's the water. Is that all?"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Да, это всё. Спасибо!",
+        "tok": [],
+        "r": "Da, eto vsyo. Spasibo!",
+        "t": {
+          "en": "Yes, that's all. Thank you!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "What does the pet ask for first?"
+        },
+        "opts": {
+          "en": [
+            "cake",
+            "bread",
+            "milk"
+          ]
+        },
+        "a": 1
+      },
+      {
+        "q": {
+          "en": "Does the pet want anything else at the end?"
+        },
+        "opts": {
+          "en": [
+            "No, that's all",
+            "Yes, some cake",
+            "Yes, some milk"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "A little bread"},
+    "lines": [
+      {"who": "text", "s": "Утро. Я голодный.", "tok": [], "r": "Utro. Ya golodnyy.", "t": {"en": "Morning. I'm hungry."}},
+      {"who": "text", "s": "Мама хочет хлеб и сыр.", "tok": [], "r": "Mama khochet khleb i syr.", "t": {"en": "Mum wants bread and cheese."}},
+      {"who": "text", "s": "– Здравствуйте! Можно батон и сыр?", "tok": [], "r": "– Zdravstvuyte! Mozhno baton i syr?", "t": {"en": "\"Hello! Can I have a loaf and some cheese?\""}},
+      {"who": "text", "s": "– Вот, пожалуйста. Что-нибудь ещё?", "tok": [], "r": "– Vot, pozhaluysta. Chto-nibud eshchyo?", "t": {"en": "\"Here you are. Anything else?\""}},
+      {"who": "text", "s": "– Ещё булочку с мёдом. Это всё.", "tok": [], "r": "– Eshchyo bulochku s myodom. Eto vsyo.", "t": {"en": "\"A honey bun too. That's all.\""}},
+      {"who": "text", "s": "Булочку я ем здесь. Вкусно!", "tok": [], "r": "Bulochku ya em zdes. Vkusno!", "t": {"en": "I eat the bun right there. Tasty!"}},
+      {"who": "text", "s": "А батон свежий и горячий.", "tok": [], "r": "A baton svezhiy i goryachiy.", "t": {"en": "And the loaf is fresh and warm."}},
+      {"who": "text", "s": "Я ем немного батона. И ещё немного.", "tok": [], "r": "Ya em nemnogo batona. I eshchyo nemnogo.", "t": {"en": "I eat a little of the loaf. And a little more."}},
+      {"who": "text", "s": "Дома мама говорит: «А где хлеб?»", "tok": [], "r": "Doma mama govorit: «A gde khleb?»", "t": {"en": "At home Mum says, \"And where's the bread?\""}},
+      {"who": "text", "s": "– Вот сыр и немного хлеба!", "tok": [], "r": "– Vot syr i nemnogo khleba!", "t": {"en": "\"Here's the cheese and a little bit of bread!\""}}
+    ],
+    "questions": [
+      {"q": {"en": "What does the boy eat at the bakery?"}, "opts": {"en": ["A honey bun", "Cheese", "Cake"]}, "a": 0},
+      {"q": {"en": "What does Mum get at home?"}, "opts": {"en": ["A whole loaf", "The cheese and a little bread", "Nothing"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u3s1", "words": ["khleb", "baton", "bulochka", "kruassan", "pirog", "pirozhok", "pirozhnoe", "tort", "keks", "pechene", "vafli", "bublik", "pryanik", "vatrushka", "shokolad", "konfeta", "morozhenoe", "em", "kasha"], "grammar": []},
+    {"key": "u3s2", "words": ["zavtrakat", "kefir", "syr", "buterbrod", "yaichnitsa", "omlet", "varene", "myod", "sok", "voda", "yabloko", "grusha", "vinograd", "klubnika", "lyubit"], "grammar": ["acc_things"]},
+    {"key": "u3s3", "words": ["eda", "obedat", "kushat", "golodnyy", "vkus", "probovat", "goryachiy", "svezhiy", "gorkiy", "borshch", "pelmeni", "kotleta", "pitstsa", "napitok", "kompot", "limonad", "kvas", "vino", "pivo"], "grammar": []},
+    {"key": "u3s4", "words": ["khotet", "mozhno", "dayte", "vot", "ili", "eshchyo", "vsyo", "nemnogo", "kusok", "butylka", "s_soboy", "chto_nibud", "zdes"], "grammar": ["khotet"]}
+  ]
+}

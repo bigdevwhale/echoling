@@ -1,0 +1,985 @@
+{
+  "id": "u26",
+  "level": "B1",
+  "place": "park",
+  "title": {
+    "en": "A greener city",
+    "ru": "Зелёный город"
+  },
+  "words": [
+    {"id": "hwangyeong", "w": "환경", "r": "hwangyeong", "k": "", "g": "", "t": {"en": ["environment"], "ru": ["окружающая среда", "экология"]}, "pic": ""},
+    {"id": "sseuregi", "w": "쓰레기", "r": "sseuregi", "k": "", "g": "", "t": {"en": ["rubbish", "trash", "litter"], "ru": ["мусор"]}, "pic": ""},
+    {"id": "bullisugeo", "w": "분리수거", "r": "bullisugeo", "k": "", "g": "", "t": {"en": ["sorting rubbish for recycling"], "ru": ["раздельный сбор мусора"]}, "pic": ""},
+    {"id": "jaehwaryong", "w": "재활용", "r": "jaehwaryong", "k": "", "g": "", "t": {"en": ["recycling"], "ru": ["переработка"]}, "pic": ""},
+    {"id": "gonggi", "w": "공기", "r": "gonggi", "k": "", "g": "", "t": {"en": ["air"], "ru": ["воздух"]}, "pic": ""},
+    {"id": "oyeom", "w": "오염", "r": "oyeom", "k": "", "g": "", "t": {"en": ["pollution"], "ru": ["загрязнение"]}, "pic": ""},
+    {"id": "misemeonji", "w": "미세먼지", "r": "misemeonji", "k": "", "g": "", "t": {"en": ["fine dust", "smog"], "ru": ["мелкая пыль", "смог"]}, "pic": ""},
+    {"id": "jayeon", "w": "자연", "r": "jayeon", "k": "", "g": "", "t": {"en": ["nature"], "ru": ["природа"]}, "pic": ""},
+    {"id": "dosi", "w": "도시", "r": "dosi", "k": "", "g": "", "t": {"en": ["city", "town"], "ru": ["город"]}, "pic": ""},
+    {"id": "gyotong", "w": "교통", "r": "gyotong", "k": "", "g": "", "t": {"en": ["traffic", "transport"], "ru": ["транспорт", "движение"]}, "pic": ""},
+    {"id": "jadongcha", "w": "자동차", "r": "jadongcha", "k": "", "g": "", "t": {"en": ["car"], "ru": ["машина", "автомобиль"]}, "pic": ""},
+    {"id": "akkida", "w": "아끼다", "r": "akkida", "k": "", "g": "", "t": {"en": ["to save", "to use sparingly"], "ru": ["экономить", "беречь"]}, "pic": "", "f": ["아낄"]},
+    {"id": "eneoji", "w": "에너지", "r": "eneoji", "k": "", "g": "", "t": {"en": ["energy"], "ru": ["энергия"]}, "pic": ""},
+    {"id": "ilhoeyong", "w": "일회용", "r": "ilhoeyong", "k": "", "g": "", "t": {"en": ["disposable", "single-use"], "ru": ["одноразовый"]}, "pic": ""},
+    {"id": "binilbongji", "w": "비닐봉지", "r": "binilbongji", "k": "", "g": "", "t": {"en": ["plastic bag"], "ru": ["пакет", "полиэтиленовый пакет"]}, "pic": ""},
+    {"id": "jurida", "w": "줄이다", "r": "jurida", "k": "", "g": "", "t": {"en": ["to reduce", "to cut down"], "ru": ["сокращать", "уменьшать"]}, "pic": ""},
+    {"id": "neulda", "w": "늘다", "r": "neulda", "k": "", "g": "", "t": {"en": ["to increase", "to grow"], "ru": ["расти", "увеличиваться"]}, "pic": ""},
+    {"id": "deoreopda", "w": "더럽다", "r": "deoreopda", "k": "", "g": "", "t": {"en": ["to be dirty", "dirty"], "ru": ["грязный"]}, "pic": "", "f": ["더러워졌어요"]},
+    {"id": "bohohada", "w": "보호하다", "r": "bohohada", "k": "", "g": "", "t": {"en": ["to protect"], "ru": ["защищать", "беречь"]}, "pic": ""},
+    {"id": "simda", "w": "심다", "r": "simda", "k": "", "g": "", "t": {"en": ["to plant"], "ru": ["сажать"]}, "pic": ""},
+    {"id": "hwangyeong_oyeom", "w": "환경 오염", "r": "hwangyeong oyeom", "k": "", "g": "", "t": {"en": ["environmental pollution"], "ru": ["загрязнение окружающей среды"]}, "pic": ""},
+    {"id": "daegi_oyeom", "w": "대기 오염", "r": "daegi oyeom", "k": "", "g": "", "t": {"en": ["air pollution"], "ru": ["загрязнение воздуха"]}, "pic": ""},
+    {"id": "sujil_oyeom", "w": "수질 오염", "r": "sujil oyeom", "k": "", "g": "", "t": {"en": ["water pollution"], "ru": ["загрязнение воды"]}, "pic": ""},
+    {"id": "soeum", "w": "소음", "r": "soeum", "k": "", "g": "", "t": {"en": ["noise"], "ru": ["шум"]}, "pic": ""},
+    {"id": "maeyeon", "w": "매연", "r": "maeyeon", "k": "", "g": "", "t": {"en": ["exhaust fumes"], "ru": ["выхлопные газы"]}, "pic": "exhaust_fumes"},
+    {"id": "baegigaseu", "w": "배기가스", "r": "baegigaseu", "k": "", "g": "", "t": {"en": ["exhaust gas"], "ru": ["выхлопные газы"]}, "pic": ""},
+    {"id": "sseuregitong", "w": "쓰레기통", "r": "sseuregitong", "k": "", "g": "", "t": {"en": ["rubbish bin"], "ru": ["мусорное ведро", "урна"]}, "pic": "trash_bin"},
+    {"id": "eumsingmul_sseuregi", "w": "음식물 쓰레기", "r": "eumsingmul sseuregi", "k": "", "g": "", "t": {"en": ["food waste"], "ru": ["пищевые отходы"]}, "pic": ""},
+    {"id": "peullaseutik", "w": "플라스틱", "r": "peullaseutik", "k": "", "g": "", "t": {"en": ["plastic"], "ru": ["пластик"]}, "pic": ""},
+    {"id": "jongikeop", "w": "종이컵", "r": "jongikeop", "k": "", "g": "", "t": {"en": ["paper cup"], "ru": ["бумажный стаканчик"]}, "pic": "paper_cup"},
+    {"id": "teombeulleo", "w": "텀블러", "r": "teombeulleo", "k": "", "g": "", "t": {"en": ["reusable cup", "tumbler"], "ru": ["многоразовый стакан", "термокружка"]}, "pic": ""},
+    {"id": "chinhwangyeong", "w": "친환경", "r": "chinhwangyeong", "k": "", "g": "", "t": {"en": ["eco-friendly"], "ru": ["экологичный"]}, "pic": ""},
+    {"id": "hwangyeong_boho", "w": "환경 보호", "r": "hwangyeong boho", "k": "", "g": "", "t": {"en": ["environmental protection"], "ru": ["защита окружающей среды"]}, "pic": ""},
+    {"id": "jawon", "w": "자원", "r": "jawon", "k": "", "g": "", "t": {"en": ["resources"], "ru": ["ресурсы"]}, "pic": ""},
+    {"id": "nangbi", "w": "낭비", "r": "nangbi", "k": "", "g": "", "t": {"en": ["waste"], "ru": ["расточительство"]}, "pic": ""},
+    {"id": "jeongireul_akkida", "w": "전기를 아끼다", "r": "jeongireul akkida", "k": "", "g": "", "t": {"en": ["to save electricity"], "ru": ["экономить электричество"]}, "pic": ""},
+    {"id": "daejunggyotong", "w": "대중교통", "r": "daejunggyotong", "k": "", "g": "", "t": {"en": ["public transport"], "ru": ["общественный транспорт"]}, "pic": "public_transport"},
+    {"id": "jajeongeo_doro", "w": "자전거 도로", "r": "jajeongeo doro", "k": "", "g": "", "t": {"en": ["cycle lane"], "ru": ["велодорожка"]}, "pic": ""},
+    {"id": "jeongicha", "w": "전기차", "r": "jeongicha", "k": "", "g": "", "t": {"en": ["electric car"], "ru": ["электромобиль"]}, "pic": "electric_car"},
+    {"id": "gyotong_chejeung", "w": "교통 체증", "r": "gyotong chejeung", "k": "", "g": "", "t": {"en": ["traffic jam"], "ru": ["пробка"]}, "pic": "traffic_jam"},
+    {"id": "chultoegeun_sigan", "w": "출퇴근 시간", "r": "chultoegeun sigan", "k": "", "g": "", "t": {"en": ["rush hour"], "ru": ["час пик"]}, "pic": "traffic_jam"},
+    {"id": "dosihwa", "w": "도시화", "r": "dosihwa", "k": "", "g": "", "t": {"en": ["urbanisation"], "ru": ["урбанизация"]}, "pic": ""},
+    {"id": "gaebal", "w": "개발", "r": "gaebal", "k": "", "g": "", "t": {"en": ["development"], "ru": ["застройка", "развитие"]}, "pic": ""},
+    {"id": "geonseolhada", "w": "건설하다", "r": "geonseolhada", "k": "", "g": "", "t": {"en": ["to build", "to construct"], "ru": ["строить"]}, "pic": "to_build"},
+    {"id": "jaegaebal", "w": "재개발", "r": "jaegaebal", "k": "", "g": "", "t": {"en": ["redevelopment"], "ru": ["реконструкция", "реновация"]}, "pic": ""},
+    {"id": "jutaek", "w": "주택", "r": "jutaek", "k": "", "g": "", "t": {"en": ["housing"], "ru": ["жильё"]}, "pic": ""},
+    {"id": "apateu_danji", "w": "아파트 단지", "r": "apateu danji", "k": "", "g": "", "t": {"en": ["apartment complex"], "ru": ["жилой комплекс"]}, "pic": "apartment_block"},
+    {"id": "gocheung_geonmul", "w": "고층 건물", "r": "gocheung geonmul", "k": "", "g": "", "t": {"en": ["high-rise building"], "ru": ["высотное здание"]}, "pic": "apartment_block"},
+    {"id": "nokji", "w": "녹지", "r": "nokji", "k": "", "g": "", "t": {"en": ["green space"], "ru": ["зелёная зона"]}, "pic": "park"},
+    {"id": "gongwoneul_joseonghada", "w": "공원을 조성하다", "r": "gongwoneul joseonghada", "k": "", "g": "", "t": {"en": ["to create a park"], "ru": ["разбить парк"]}, "pic": ""},
+    {"id": "garosu", "w": "가로수", "r": "garosu", "k": "", "g": "", "t": {"en": ["roadside trees"], "ru": ["деревья вдоль улицы"]}, "pic": "tree"},
+    {"id": "namureul_simda", "w": "나무를 심다", "r": "namureul simda", "k": "", "g": "", "t": {"en": ["to plant a tree"], "ru": ["сажать дерево"]}, "pic": "to_plant"},
+    {"id": "myeoljong", "w": "멸종", "r": "myeoljong", "k": "", "g": "", "t": {"en": ["extinction"], "ru": ["вымирание"]}, "pic": ""},
+    {"id": "gihu_byeonhwa", "w": "기후 변화", "r": "gihu byeonhwa", "k": "", "g": "", "t": {"en": ["climate change"], "ru": ["изменение климата"]}, "pic": ""},
+    {"id": "jigu_onnanhwa", "w": "지구 온난화", "r": "jigu onnanhwa", "k": "", "g": "", "t": {"en": ["global warming"], "ru": ["глобальное потепление"]}, "pic": ""},
+    {"id": "pogyeom", "w": "폭염", "r": "pogyeom", "k": "", "g": "", "t": {"en": ["heatwave"], "ru": ["аномальная жара"]}, "pic": "heatwave"},
+    {"id": "jayeonjaehae", "w": "자연재해", "r": "jayeonjaehae", "k": "", "g": "", "t": {"en": ["natural disaster"], "ru": ["стихийное бедствие"]}, "pic": ""},
+    {"id": "noryeogi_piryohada", "w": "노력이 필요하다", "r": "noryeogi piryohada", "k": "", "g": "", "t": {"en": ["effort is needed"], "ru": ["нужны усилия"]}, "pic": ""},
+    {"id": "silcheonhada", "w": "실천하다", "r": "silcheonhada", "k": "", "g": "", "t": {"en": ["to put into practice"], "ru": ["применять на деле", "воплощать"]}, "pic": "", "f": ["실천했는지가"]},
+    {"id": "kaempein", "w": "캠페인", "r": "kaempein", "k": "", "g": "", "t": {"en": ["campaign"], "ru": ["кампания", "акция"]}, "pic": ""},
+    {"id": "chamyeohada", "w": "참여하다", "r": "chamyeohada", "k": "", "g": "", "t": {"en": ["to take part"], "ru": ["участвовать"]}, "pic": ""},
+    {"id": "jawonbongsa", "w": "자원봉사", "r": "jawonbongsa", "k": "", "g": "", "t": {"en": ["volunteering"], "ru": ["волонтёрство"]}, "pic": ""},
+    {"id": "gyuje", "w": "규제", "r": "gyuje", "k": "", "g": "", "t": {"en": ["regulation"], "ru": ["ограничение", "регулирование"]}, "pic": ""},
+    {"id": "geumjihada", "w": "금지하다", "r": "geumjihada", "k": "", "g": "", "t": {"en": ["to ban"], "ru": ["запрещать"]}, "pic": ""},
+    {"id": "chaegim", "w": "책임", "r": "chaegim", "k": "", "g": "", "t": {"en": ["responsibility"], "ru": ["ответственность"]}, "pic": ""},
+    {"id": "manggajida", "w": "망가지다", "r": "manggajida", "k": "", "g": "", "t": {"en": ["to be ruined"], "ru": ["портиться", "ломаться"]}, "pic": ""},
+    {"id": "pagoehada", "w": "파괴하다", "r": "pagoehada", "k": "", "g": "", "t": {"en": ["to destroy"], "ru": ["разрушать"]}, "pic": ""},
+    {"id": "sallida", "w": "살리다", "r": "sallida", "k": "", "g": "", "t": {"en": ["to save", "to revive"], "ru": ["спасать", "возрождать"]}, "pic": ""},
+    {"id": "jupda", "w": "줍다", "r": "jupda", "k": "", "g": "", "t": {"en": ["to pick up"], "ru": ["подбирать"]}, "pic": ""},
+    {"id": "bullihada", "w": "분리하다", "r": "bullihada", "k": "", "g": "", "t": {"en": ["to separate"], "ru": ["разделять", "сортировать"]}, "pic": ""},
+    {"id": "taeyanggwang", "w": "태양광", "r": "taeyanggwang", "k": "", "g": "", "t": {"en": ["solar power"], "ru": ["солнечная энергия"]}, "pic": ""},
+    {"id": "jaesaeng_eneoji", "w": "재생 에너지", "r": "jaesaeng eneoji", "k": "", "g": "", "t": {"en": ["renewable energy"], "ru": ["возобновляемая энергия"]}, "pic": "solar_panel"},
+    {"id": "baljeonso", "w": "발전소", "r": "baljeonso", "k": "", "g": "", "t": {"en": ["power station"], "ru": ["электростанция"]}, "pic": "power_station"},
+    {"id": "sseuregireul_jurida", "w": "쓰레기를 줄이다", "r": "sseuregireul jurida", "k": "", "g": "", "t": {"en": ["to cut down on rubbish"], "ru": ["сокращать количество мусора"]}, "pic": ""},
+    {"id": "hwangyeongchinhwajeok", "w": "환경친화적", "r": "hwangyeongchinhwajeok", "k": "", "g": "", "t": {"en": ["environmentally friendly"], "ru": ["экологичный", "безвредный для природы"]}, "pic": ""},
+    {"id": "saenghwal_seupgwan", "w": "생활 습관", "r": "saenghwal seupgwan", "k": "", "g": "", "t": {"en": ["lifestyle habits"], "ru": ["образ жизни", "бытовые привычки"]}, "pic": ""},
+    {"id": "salgi_jota", "w": "살기 좋다", "r": "salgi jota", "k": "", "g": "", "t": {"en": ["to be a good place to live"], "ru": ["удобный для жизни"]}, "pic": ""},
+    {"id": "kwaejeokada", "w": "쾌적하다", "r": "kwaejeokada", "k": "", "g": "", "t": {"en": ["to be pleasant", "to be comfortable"], "ru": ["быть приятным", "комфортным"]}, "pic": ""},
+    {"id": "dosim", "w": "도심", "r": "dosim", "k": "", "g": "", "t": {"en": ["city centre"], "ru": ["центр города"]}, "pic": ""},
+    {"id": "gyooe", "w": "교외", "r": "gyooe", "k": "", "g": "", "t": {"en": ["suburbs"], "ru": ["пригород"]}, "pic": ""},
+    {"id": "saengtaegye", "w": "생태계", "r": "saengtaegye", "k": "", "g": "", "t": {"en": ["ecosystem"], "ru": ["экосистема"]}, "pic": ""},
+    {"id": "yasaeng_dongmul", "w": "야생 동물", "r": "yasaeng dongmul", "k": "", "g": "", "t": {"en": ["wild animals"], "ru": ["дикие животные"]}, "pic": ""},
+    {"id": "hwangyeong_danche", "w": "환경 단체", "r": "hwangyeong danche", "k": "", "g": "", "t": {"en": ["environmental organisation"], "ru": ["экологическая организация"]}, "pic": ""},
+    {"id": "oyeomdoeda", "w": "오염되다", "r": "oyeomdoeda", "k": "", "g": "", "t": {"en": ["to be polluted"], "ru": ["загрязняться"]}, "pic": ""},
+    {"id": "oyeom_muljil", "w": "오염 물질", "r": "oyeom muljil", "k": "", "g": "", "t": {"en": ["pollutant"], "ru": ["загрязняющее вещество"]}, "pic": ""},
+    {"id": "haeropda", "w": "해롭다", "r": "haeropda", "k": "", "g": "", "t": {"en": ["to be harmful"], "ru": ["быть вредным"]}, "pic": ""},
+    {"id": "mise_peullaseutik", "w": "미세 플라스틱", "r": "mise peullaseutik", "k": "", "g": "", "t": {"en": ["microplastics"], "ru": ["микропластик"]}, "pic": ""},
+    {"id": "ppaldae", "w": "빨대", "r": "ppaldae", "k": "", "g": "", "t": {"en": ["straw (for drinking)"], "ru": ["трубочка"]}, "pic": "straw"},
+    {"id": "gwadae_pojang", "w": "과대 포장", "r": "gwadae pojang", "k": "", "g": "", "t": {"en": ["excessive packaging"], "ru": ["избыточная упаковка"]}, "pic": ""},
+    {"id": "ilhoeyongpum", "w": "일회용품", "r": "ilhoeyongpum", "k": "", "g": "", "t": {"en": ["disposable products"], "ru": ["одноразовые вещи"]}, "pic": ""},
+    {"id": "jaesayong", "w": "재사용", "r": "jaesayong", "k": "", "g": "", "t": {"en": ["reuse"], "ru": ["повторное использование"]}, "pic": ""},
+    {"id": "jongnyangje_bongtu", "w": "종량제 봉투", "r": "jongnyangje bongtu", "k": "", "g": "", "t": {"en": ["official rubbish bag (pay-as-you-throw)"], "ru": ["платный мешок для мусора"]}, "pic": ""},
+    {"id": "sudonmul", "w": "수돗물", "r": "sudonmul", "k": "", "g": "", "t": {"en": ["tap water"], "ru": ["водопроводная вода"]}, "pic": "tap"},
+    {"id": "naengbang", "w": "냉방", "r": "naengbang", "k": "", "g": "", "t": {"en": ["air conditioning (cooling)"], "ru": ["охлаждение", "кондиционирование"]}, "pic": "air_conditioner"},
+    {"id": "nanbang", "w": "난방", "r": "nanbang", "k": "", "g": "", "t": {"en": ["heating"], "ru": ["отопление"]}, "pic": "radiator"},
+    {"id": "gonggicheongjeonggi", "w": "공기청정기", "r": "gonggicheongjeonggi", "k": "", "g": "", "t": {"en": ["air purifier"], "ru": ["очиститель воздуха"]}, "pic": "air_purifier"},
+    {"id": "sanchaengno", "w": "산책로", "r": "sanchaengno", "k": "", "g": "", "t": {"en": ["walking path"], "ru": ["прогулочная дорожка"]}, "pic": ""},
+    {"id": "teotbat", "w": "텃밭", "r": "teotbat", "k": "", "g": "", "t": {"en": ["vegetable patch"], "ru": ["огород", "грядка"]}, "pic": "vegetable_garden"},
+    {"id": "bohaengja", "w": "보행자", "r": "bohaengja", "k": "", "g": "", "t": {"en": ["pedestrian"], "ru": ["пешеход"]}, "pic": "pedestrian"},
+    {"id": "gongyu_jajeongeo", "w": "공유 자전거", "r": "gongyu jajeongeo", "k": "", "g": "", "t": {"en": ["shared bicycle"], "ru": ["прокатный велосипед"]}, "pic": ""},
+    {"id": "dosi_gyehoek", "w": "도시 계획", "r": "dosi gyehoek", "k": "", "g": "", "t": {"en": ["urban planning"], "ru": ["градостроительство"]}, "pic": ""},
+    {"id": "jiyeok_jumin", "w": "지역 주민", "r": "jiyeok jumin", "k": "", "g": "", "t": {"en": ["local residents"], "ru": ["местные жители"]}, "pic": ""},
+    {"id": "gonggongjangso", "w": "공공장소", "r": "gonggongjangso", "k": "", "g": "", "t": {"en": ["public place"], "ru": ["общественное место"]}, "pic": ""},
+    {"id": "hamburo", "w": "함부로", "r": "hamburo", "k": "", "g": "", "t": {"en": ["carelessly", "recklessly"], "ru": ["как попало", "бездумно"]}, "pic": ""},
+    {"id": "mudan_tugi", "w": "무단 투기", "r": "mudan tugi", "k": "", "g": "", "t": {"en": ["illegal dumping"], "ru": ["незаконный выброс мусора"]}, "pic": "landfill"},
+    {"id": "jucha_gonggan", "w": "주차 공간", "r": "jucha gonggan", "k": "", "g": "", "t": {"en": ["parking space"], "ru": ["парковочное место"]}, "pic": ""},
+    {"id": "cha_eomneun_geori", "w": "차 없는 거리", "r": "cha eomneun geori", "k": "", "g": "", "t": {"en": ["car-free street"], "ru": ["улица без машин"]}, "pic": ""},
+    {"id": "hwangyeong_undongga", "w": "환경 운동가", "r": "hwangyeong undongga", "k": "", "g": "", "t": {"en": ["environmental activist"], "ru": ["эколог-активист"]}, "pic": ""},
+    {"id": "hwolssin", "w": "훨씬", "r": "hwolssin", "k": "", "g": "", "t": {"en": ["much (more)", "far"], "ru": ["гораздо", "намного"]}, "pic": ""},
+    {"id": "daesin", "w": "대신", "r": "daesin", "k": "", "g": "", "t": {"en": ["instead (of)"], "ru": ["вместо"]}, "pic": ""},
+    {"id": "sok", "w": "속", "r": "sok", "k": "", "g": "", "t": {"en": ["inside", "in the middle of"], "ru": ["внутри", "среди"]}, "pic": "", "f": ["속", "속에", "속에서"]},
+    {"id": "saenggak", "w": "생각", "r": "saenggak", "k": "", "g": "", "t": {"en": ["thought", "idea", "opinion"], "ru": ["мысль", "мнение"]}, "pic": "", "f": ["생각보다", "생각이에요"]},
+    {"id": "nota", "w": "놓다", "r": "nota", "k": "", "g": "", "t": {"en": ["to put", "to leave (-아/어 놓다 – do in advance, leave on)"], "ru": ["класть", "оставлять (-아/어 놓다 – сделать заранее, оставить)"]}, "pic": "", "f": ["놓아요", "놨으니까"]},
+    {"id": "jureodeulda", "w": "줄어들다", "r": "jureodeulda", "k": "", "g": "", "t": {"en": ["to decrease", "to shrink"], "ru": ["сокращаться", "уменьшаться"]}, "pic": "", "f": ["줄어들었어요"]},
+    {"id": "ondo", "w": "온도", "r": "ondo", "k": "", "g": "", "t": {"en": ["temperature"], "ru": ["температура"]}, "pic": "", "f": ["온도", "온도를"]},
+    {"id": "hongsu", "w": "홍수", "r": "hongsu", "k": "", "g": "", "t": {"en": ["flood"], "ru": ["наводнение"]}, "pic": ""},
+    {"id": "kiuda", "w": "키우다", "r": "kiuda", "k": "", "g": "", "t": {"en": ["to grow", "to raise"], "ru": ["выращивать", "растить"]}, "pic": "", "f": ["키우는", "키우면", "키울", "키워요"]},
+    {"id": "kaen", "w": "캔", "r": "kaen", "k": "", "g": "", "t": {"en": ["can", "tin"], "ru": ["банка (жестяная)"]}, "pic": "", "f": ["캔은"]}
+  ],
+  "grammar": [
+    {
+      "id": "a_jida",
+      "title": {
+        "en": "Getting warmer: -아/어지다",
+        "ru": "Становиться: -아/어지다"
+      },
+      "note": {
+        "en": "Add 지다 to the -아/어 form of an adjective to say that something changes or becomes so: 좋다 → 좋아지다 – \"to get better\". It works like any verb: 좋아져요, 좋아졌어요, 좋아질 거예요. 하다 adjectives become 해지다 (깨끗해지다), and ㅂ stems change to 워지다 (춥다 → 추워지다).",
+        "ru": "Если к форме прилагательного на -아/어 добавить 지다, получится «становиться таким»: 좋다 → 좋아지다 – «становиться лучше». Дальше это обычный глагол: 좋아져요, 좋아졌어요, 좋아질 거예요. Прилагательные на 하다 дают 해지다 (깨끗해지다), а основы на ㅂ – 워지다 (춥다 → 추워지다)."
+      },
+      "table": [
+        [
+          "좋다",
+          "좋아지다"
+        ],
+        [
+          "많다",
+          "많아지다"
+        ],
+        [
+          "나쁘다",
+          "나빠지다"
+        ],
+        [
+          "깨끗하다",
+          "깨끗해지다"
+        ],
+        [
+          "춥다",
+          "추워지다"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "요즘 공기가 많이 나빠졌어요.",
+          "t": {
+            "en": "The air has got a lot worse lately.",
+            "ru": "В последнее время воздух стал намного хуже."
+          }
+        },
+        {
+          "s": "봄이 오면 날씨가 따뜻해져요.",
+          "t": {
+            "en": "When spring comes, it gets warm.",
+            "ru": "Весной становится тепло."
+          }
+        },
+        {
+          "s": "나무를 많이 심어서 동네가 예뻐졌어요.",
+          "t": {
+            "en": "We planted lots of trees and the neighbourhood got prettier.",
+            "ru": "Мы посадили много деревьев, и район похорошел."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "요즘 공기가 많이 ___. (나쁘다)",
+          "a": "나빠졌어요",
+          "opts": [
+            "나빠졌어요",
+            "나쁘졌어요",
+            "나빠했어요"
+          ],
+          "t": {
+            "en": "The air has got a lot worse lately.",
+            "ru": "В последнее время воздух сильно испортился."
+          },
+          "why": {
+            "en": "나쁘 + 아지다 → 나빠지다",
+            "ru": "나쁘 + 아지다 → 나빠지다"
+          }
+        },
+        {
+          "s": "봄이 오면 날씨가 ___. (따뜻하다)",
+          "a": "따뜻해져요",
+          "opts": [
+            "따뜻해져요",
+            "따뜻하져요",
+            "따뜻해해요"
+          ],
+          "t": {
+            "en": "When spring comes, the weather gets warm.",
+            "ru": "Весной погода становится теплее."
+          },
+          "why": {
+            "en": "하다 → 해지다",
+            "ru": "하다 → 해지다"
+          }
+        },
+        {
+          "s": "강이 옛날보다 ___. (깨끗하다)",
+          "a": "깨끗해졌어요",
+          "opts": [
+            "깨끗해졌어요",
+            "깨끗졌어요",
+            "깨끗하졌어요"
+          ],
+          "t": {
+            "en": "The river is cleaner than it used to be.",
+            "ru": "Река стала чище, чем раньше."
+          },
+          "why": {
+            "en": "하다 → 해지다",
+            "ru": "하다 → 해지다"
+          }
+        },
+        {
+          "s": "도시에 차가 많이 ___. (많다)",
+          "a": "많아졌어요",
+          "opts": [
+            "많아졌어요",
+            "많어졌어요",
+            "많졌어요"
+          ],
+          "t": {
+            "en": "There are a lot more cars in the city now.",
+            "ru": "Машин в городе стало гораздо больше."
+          },
+          "why": {
+            "en": "많 + 아지다",
+            "ru": "많 + 아지다"
+          }
+        },
+        {
+          "s": "저녁이 되면 ___. (춥다)",
+          "a": "추워져요",
+          "opts": [
+            "추워져요",
+            "춥어져요",
+            "추와져요"
+          ],
+          "t": {
+            "en": "It gets cold in the evening.",
+            "ru": "К вечеру холодает."
+          },
+          "why": {
+            "en": "ㅂ stem → 워지다",
+            "ru": "основа на ㅂ → 워지다"
+          }
+        },
+        {
+          "s": "운동을 시작하고 몸이 ___. (가볍다)",
+          "a": "가벼워졌어요",
+          "opts": [
+            "가벼워졌어요",
+            "가볍어졌어요",
+            "가벼졌어요"
+          ],
+          "t": {
+            "en": "Since I started exercising, my body feels lighter.",
+            "ru": "С тех пор как начались тренировки, в теле появилась лёгкость."
+          },
+          "why": {
+            "en": "ㅂ stem → 워지다",
+            "ru": "основа на ㅂ → 워지다"
+          }
+        },
+        {
+          "s": "쓰레기를 줄이면 환경이 ___ 거예요. (좋다)",
+          "a": "좋아질",
+          "opts": [
+            "좋아질",
+            "좋아지는",
+            "좋질"
+          ],
+          "t": {
+            "en": "If we cut down on rubbish, the environment will get better.",
+            "ru": "Если сократить мусор, природе станет лучше."
+          },
+          "why": {
+            "en": "future: 좋아지 + ㄹ 거예요",
+            "ru": "будущее: 좋아지 + ㄹ 거예요"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gi_wihae",
+      "title": {
+        "en": "In order to: -기 위해서",
+        "ru": "Чтобы, ради: -기 위해서"
+      },
+      "note": {
+        "en": "-기 위해서 gives a purpose: 환경을 보호하기 위해서 – \"in order to protect the environment\". Add it straight to a verb stem. After a noun use 을/를 위해서 – \"for, for the sake of\": 건강을 위해서, 미래를 위해서. It sounds a little more serious than -(으)려고; in writing 서 is often dropped: 보호하기 위해.",
+        "ru": "-기 위해서 называет цель: 환경을 보호하기 위해서 – «чтобы беречь природу». Его добавляют прямо к основе глагола. После существительного – 을/를 위해서, «ради, для»: 건강을 위해서 – «ради здоровья», 미래를 위해서 – «ради будущего». Звучит чуть серьёзнее, чем -(으)려고; на письме 서 часто опускают: 보호하기 위해."
+      },
+      "table": [
+        [
+          "보호하다",
+          "보호하기 위해서"
+        ],
+        [
+          "줄이다",
+          "줄이기 위해서"
+        ],
+        [
+          "건강",
+          "건강을 위해서"
+        ],
+        [
+          "환경",
+          "환경을 위해서"
+        ],
+        [
+          "미래",
+          "미래를 위해서"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "환경을 보호하기 위해서 비닐봉지를 안 써요.",
+          "t": {
+            "en": "I don't use plastic bags, to protect the environment.",
+            "ru": "Чтобы беречь природу, я не пользуюсь пакетами."
+          }
+        },
+        {
+          "s": "에너지를 아끼기 위해서 에어컨을 자주 안 켜요.",
+          "t": {
+            "en": "To save energy, I don't turn the air conditioning on often.",
+            "ru": "Чтобы экономить энергию, я редко включаю кондиционер."
+          }
+        },
+        {
+          "s": "아이들을 위해서 공원에 나무를 심었어요.",
+          "t": {
+            "en": "We planted trees in the park for the children.",
+            "ru": "Мы посадили в парке деревья для детей."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "환경을 ___ 위해서 쓰레기를 줄여요. (보호하다)",
+          "a": "보호하기",
+          "opts": [
+            "보호하기",
+            "보호하는",
+            "보호해서"
+          ],
+          "t": {
+            "en": "I cut down on rubbish to protect the environment.",
+            "ru": "Ради природы я стараюсь меньше мусорить."
+          },
+          "why": {
+            "en": "verb stem + 기 위해서",
+            "ru": "основа глагола + 기 위해서"
+          }
+        },
+        {
+          "s": "에너지를 ___ 위해서 자전거를 타요. (아끼다)",
+          "a": "아끼기",
+          "opts": [
+            "아끼기",
+            "아끼게",
+            "아껴"
+          ],
+          "t": {
+            "en": "I ride a bike to save energy.",
+            "ru": "Чтобы экономить энергию, я езжу на велосипеде."
+          },
+          "why": {
+            "en": "verb stem + 기 위해서",
+            "ru": "основа глагола + 기 위해서"
+          }
+        },
+        {
+          "s": "건강___ 위해서 매일 걸어요.",
+          "a": "을",
+          "opts": [
+            "을",
+            "를",
+            "이"
+          ],
+          "t": {
+            "en": "I walk every day for my health.",
+            "ru": "Ради здоровья я каждый день хожу пешком."
+          },
+          "why": {
+            "en": "noun ending in a consonant + 을 위해서",
+            "ru": "существительное на согласную + 을 위해서"
+          }
+        },
+        {
+          "s": "미래___ 위해서 돈을 모아요.",
+          "a": "를",
+          "opts": [
+            "를",
+            "을",
+            "기"
+          ],
+          "t": {
+            "en": "I'm saving money for the future.",
+            "ru": "Я коплю деньги на будущее."
+          },
+          "why": {
+            "en": "noun ending in a vowel + 를 위해서",
+            "ru": "существительное на гласную + 를 위해서"
+          }
+        },
+        {
+          "s": "공기를 깨끗하게 ___ 위해서 나무를 심어요. (하다)",
+          "a": "하기",
+          "opts": [
+            "하기",
+            "해서",
+            "하는"
+          ],
+          "t": {
+            "en": "We plant trees to make the air cleaner.",
+            "ru": "Мы сажаем деревья, чтобы воздух стал чище."
+          },
+          "why": {
+            "en": "하 + 기 위해서",
+            "ru": "하 + 기 위해서"
+          }
+        },
+        {
+          "s": "쓰레기를 ___ 위해서 제 컵을 가지고 다녀요. (줄이다)",
+          "a": "줄이기",
+          "opts": [
+            "줄이기",
+            "줄여서",
+            "줄이고"
+          ],
+          "t": {
+            "en": "I carry my own cup to cut down on rubbish.",
+            "ru": "Чтобы было меньше мусора, я ношу с собой свою кружку."
+          },
+          "why": {
+            "en": "verb stem + 기 위해서",
+            "ru": "основа глагола + 기 위해서"
+          }
+        },
+        {
+          "s": "한국 회사에 ___ 위해서 한국어를 배워요. (취직하다)",
+          "a": "취직하기",
+          "opts": [
+            "취직하기",
+            "취직해",
+            "취직하는"
+          ],
+          "t": {
+            "en": "I'm learning Korean to get a job at a Korean company.",
+            "ru": "Я учу корейский, чтобы устроиться в корейскую компанию."
+          },
+          "why": {
+            "en": "verb stem + 기 위해서",
+            "ru": "основа глагола + 기 위해서"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "미세먼지가 많은 날에는 밖에서 운동하지 마세요.",
+      "tok": [],
+      "r": "Misemeonjiga maneun nareneun bakkeseo undonghaji maseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "On days with a lot of fine dust, don't exercise outside."
+        ],
+        "ru": [
+          "Когда много смога, не занимайся спортом на улице."
+        ]
+      }
+    },
+    {
+      "s": "쓰레기는 분리수거를 해서 버려야 해요.",
+      "tok": [],
+      "r": "Sseuregineun bullisugeoreul haeseo beoryeoya haeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Rubbish has to be sorted before you throw it away."
+        ],
+        "ru": [
+          "Мусор нужно сортировать, прежде чем выбрасывать."
+        ]
+      }
+    },
+    {
+      "s": "이 병은 재활용할 수 있어요.",
+      "tok": [],
+      "r": "I byeongeun jaehwaryonghal su isseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This bottle can be recycled."
+        ],
+        "ru": [
+          "Эту бутылку можно сдать в переработку."
+        ]
+      }
+    },
+    {
+      "s": "도시에 자동차가 많아져서 공기가 더러워졌어요.",
+      "tok": [],
+      "r": "Dosie jadongchaga manajyeoseo gonggiga deoreowojyeosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "There are more cars in the city now, so the air has got dirtier."
+        ],
+        "ru": [
+          "Машин в городе стало больше, и воздух стал грязнее."
+        ]
+      }
+    },
+    {
+      "s": "출근 시간에는 교통이 정말 복잡해요.",
+      "tok": [],
+      "r": "Chulgeun siganeneun gyotongi jeongmal bokjaphaeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The traffic is really heavy at rush hour."
+        ],
+        "ru": [
+          "В час пик на дорогах настоящий хаос."
+        ]
+      }
+    },
+    {
+      "s": "저는 환경을 위해서 일회용 컵을 안 써요.",
+      "tok": [],
+      "r": "Jeoneun hwangyeongeul wihaeseo ilhoeyong keobeul an sseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I don't use disposable cups, for the sake of the environment."
+        ],
+        "ru": [
+          "Ради экологии я не пользуюсь одноразовыми стаканчиками."
+        ]
+      }
+    },
+    {
+      "s": "시장에 갈 때 비닐봉지 대신 가방을 가지고 가요.",
+      "tok": [],
+      "r": "Sijange gal ttae binilbongji daesin gabangeul gajigo gayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "When I go to the market, I take a bag instead of using plastic ones."
+        ],
+        "ru": [
+          "На рынок я хожу со своей сумкой, а не беру пакеты."
+        ]
+      }
+    },
+    {
+      "s": "에너지를 아끼기 위해서 엘리베이터를 안 타요.",
+      "tok": [],
+      "r": "Eneojireul akkigi wihaeseo ellibeiteoreul an tayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "To save energy, I don't take the lift."
+        ],
+        "ru": [
+          "Чтобы экономить энергию, я не езжу на лифте."
+        ]
+      }
+    },
+    {
+      "s": "공원에 쓰레기를 버리지 마세요.",
+      "tok": [],
+      "r": "Gongwone sseuregireul beoriji maseyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Please don't drop litter in the park."
+        ],
+        "ru": [
+          "Не мусорите в парке."
+        ]
+      }
+    },
+    {
+      "s": "주말에 아이들하고 공원에 나무를 심었어요.",
+      "tok": [],
+      "r": "Jumare aideulhago gongwone namureul simeosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "At the weekend we planted trees in the park with the kids."
+        ],
+        "ru": [
+          "На выходных мы с детьми сажали деревья в парке."
+        ]
+      }
+    },
+    {
+      "s": "강이 오염돼서 물고기가 없어졌어요.",
+      "tok": [],
+      "r": "Gangi oyeomdwaeseo mulgogiga eopseojyeosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The river got polluted and the fish disappeared."
+        ],
+        "ru": [
+          "Река загрязнилась, и рыба исчезла."
+        ]
+      }
+    },
+    {
+      "s": "요즘 자전거를 타는 사람이 많이 늘었어요.",
+      "tok": [],
+      "r": "Yojeum jajeongeoreul taneun sarami mani neureosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Many more people cycle these days."
+        ],
+        "ru": [
+          "Людей на велосипедах сейчас стало гораздо больше."
+        ]
+      }
+    },
+    {
+      "s": "도시도 좋지만 저는 자연 속에서 살고 싶어요.",
+      "tok": [],
+      "r": "Dosido jochiman jeoneun jayeon sogeseo salgo sipeoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The city is nice, but I want to live surrounded by nature."
+        ],
+        "ru": [
+          "Город – это хорошо, но мне хочется жить на природе."
+        ]
+      }
+    },
+    {
+      "s": "일회용 컵을 줄이면 쓰레기가 많이 줄 거예요.",
+      "tok": [],
+      "r": "Ilhoeyong keobeul jurimyeon sseuregiga mani jul geoyeyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "If we use fewer disposable cups, there'll be much less rubbish."
+        ],
+        "ru": [
+          "Если меньше пользоваться одноразовыми стаканчиками, мусора станет гораздо меньше."
+        ]
+      }
+    },
+    {
+      "s": "깨끗한 공기를 위해서 차 대신 지하철을 타요.",
+      "tok": [],
+      "r": "Kkaekkeutan gonggireul wihaeseo cha daesin jihacheoreul tayo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "For the sake of clean air, I take the metro instead of the car."
+        ],
+        "ru": [
+          "Ради чистого воздуха я езжу не на машине, а на метро."
+        ]
+      }
+    },
+    {
+      "s": "이 공원은 옛날에는 더러웠는데 지금은 정말 깨끗해졌어요.",
+      "tok": [],
+      "r": "I gongwoneun yennareneun deoreowonneunde jigeumeun jeongmal kkaekkeutaejyeosseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "This park used to be dirty, but now it's really clean."
+        ],
+        "ru": [
+          "Раньше этот парк был грязным, а теперь тут чисто."
+        ]
+      }
+    },
+    {
+      "s": "동물을 보호하기 위해서 사람들이 돈을 모았어요.",
+      "tok": [],
+      "r": "Dongmureul bohohagi wihaeseo saramdeuri doneul moasseoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "People raised money to protect animals."
+        ],
+        "ru": [
+          "Люди собрали деньги на защиту животных."
+        ]
+      }
+    },
+    {
+      "s": "여름이 해마다 더 더워져요.",
+      "tok": [],
+      "r": "Yeoreumi haemada deo deowojyeoyo.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Summers get hotter every year."
+        ],
+        "ru": [
+          "С каждым годом лето всё жарче."
+        ]
+      }
+    },
+    {"s": "지구 온난화 때문에 여름이 점점 더워지고 있어요.", "tok": [], "r": "Jigu onnanhwa ttaemune yeoreumi jeomjeom deowojigo isseoyo.", "alt": [], "t": {"en": ["Because of global warming, summers are getting hotter."], "ru": ["Из-за глобального потепления лето становится всё жарче."]}},
+    {"s": "환경을 보호하기 위해서 일회용품을 쓰지 않으려고 해요.", "tok": [], "r": "Hwangyeongeul bohohagi wihaeseo ilhoeyongpumeul sseuji aneuryeogo haeyo.", "alt": [], "t": {"en": ["I try not to use disposable products to protect the environment."], "ru": ["Чтобы беречь природу, я стараюсь не пользоваться одноразовыми вещами."]}},
+    {"s": "카페에 갈 때는 종이컵 대신 텀블러를 가지고 가요.", "tok": [], "r": "Kapee gal ttaeneun jongikeop daesin teombeulleoreul gajigo gayo.", "alt": [], "t": {"en": ["When I go to a café, I take a tumbler instead of a paper cup."], "ru": ["В кафе я хожу со своей кружкой вместо бумажного стаканчика."]}},
+    {"s": "출퇴근 시간에는 교통 체증이 너무 심해서 지하철을 타요.", "tok": [], "r": "Chultoegeun siganeneun gyotong chejeungi neomu simhaeseo jihacheoreul tayo.", "alt": [], "t": {"en": ["Traffic is so bad at rush hour that I take the subway."], "ru": ["В час пик пробки ужасные, поэтому я езжу на метро."]}},
+    {"s": "대중교통을 이용하면 대기 오염을 줄일 수 있어요.", "tok": [], "r": "Daejunggyotongeul iyonghamyeon daegi oyeomeul juril su isseoyo.", "alt": [], "t": {"en": ["Using public transport can reduce air pollution."], "ru": ["Если пользоваться общественным транспортом, можно уменьшить загрязнение воздуха."]}},
+    {"s": "미세먼지가 심한 날에는 공기청정기를 하루 종일 켜 놓아요.", "tok": [], "r": "Misemeonjiga simhan nareneun gonggicheongjeonggireul haru jongil kyeo noayo.", "alt": [], "t": {"en": ["On days with bad fine dust, I leave the air purifier on all day."], "ru": ["В дни, когда много мелкой пыли, очиститель воздуха работает у меня весь день."]}},
+    {"s": "도시화 때문에 녹지가 많이 줄어들었어요.", "tok": [], "r": "Dosihwa ttaemune nokjiga mani jureodeureosseoyo.", "alt": [], "t": {"en": ["Green spaces have shrunk a lot because of urbanisation."], "ru": ["Из-за урбанизации зелёных зон стало гораздо меньше."]}},
+    {"s": "우리 동네에 자전거 도로가 생겨서 생활이 훨씬 편해졌어요.", "tok": [], "r": "Uri dongnee jajeongeo doroga saenggyeoseo saenghwari hwolssin pyeonhaejyeosseoyo.", "alt": [], "t": {"en": ["A cycle lane opened in our neighbourhood, and life has become much more convenient."], "ru": ["В нашем районе появилась велодорожка, и жить стало гораздо удобнее."]}},
+    {"s": "과대 포장 때문에 쓰레기가 너무 많이 나와요.", "tok": [], "r": "Gwadae pojang ttaemune sseuregiga neomu mani nawayo.", "alt": [], "t": {"en": ["Excessive packaging produces far too much rubbish."], "ru": ["Из-за избыточной упаковки получается слишком много мусора."]}},
+    {"s": "바다에 버려진 플라스틱이 생태계를 파괴하고 있어요.", "tok": [], "r": "Badae beoryeojin peullaseutigi saengtaegyereul pagoehago isseoyo.", "alt": [], "t": {"en": ["Plastic dumped in the sea is destroying the ecosystem."], "ru": ["Пластик, выброшенный в море, разрушает экосистему."]}},
+    {"s": "공공장소에 쓰레기를 함부로 버리면 벌금을 내야 해요.", "tok": [], "r": "Gonggongjangsoe sseuregireul hamburo beorimyeon beolgeumeul naeya haeyo.", "alt": [], "t": {"en": ["If you litter in a public place, you have to pay a fine."], "ru": ["За мусор, брошенный в общественном месте, придётся заплатить штраф."]}},
+    {"s": "주말에 지역 주민들과 함께 공원에서 쓰레기를 주웠어요.", "tok": [], "r": "Jumare jiyeok jumindeulgwa hamkke gongwoneseo sseuregireul juwosseoyo.", "alt": [], "t": {"en": ["At the weekend I picked up rubbish in the park with local residents."], "ru": ["В выходные мы с местными жителями собирали мусор в парке."]}},
+    {"s": "에너지를 절약하기 위해서 겨울에는 난방 온도를 조금 낮춰요.", "tok": [], "r": "Eneojireul jeoryakagi wihaeseo gyeoureneun nanbang ondoreul jogeum natchwoyo.", "alt": [], "t": {"en": ["To save energy, I turn the heating down a little in winter."], "ru": ["Чтобы экономить энергию, зимой я немного убавляю отопление."]}},
+    {"s": "재개발 때문에 오래된 골목들이 사라지고 고층 건물이 들어섰어요.", "tok": [], "r": "Jaegaebal ttaemune oraedoen golmokdeuri sarajigo gocheung geonmuri deureoseosseoyo.", "alt": [], "t": {"en": ["Because of redevelopment, old alleys disappeared and high-rises went up."], "ru": ["Из-за реконструкции старые переулки исчезли, и на их месте выросли высотки."]}},
+    {"s": "요즘 폭염과 홍수 같은 자연재해가 자주 일어나요.", "tok": [], "r": "Yojeum pogyeomgwa hongsu gateun jayeonjaehaega jaju ireonayo.", "alt": [], "t": {"en": ["Natural disasters like heatwaves and floods happen often these days."], "ru": ["В последнее время часто случаются стихийные бедствия вроде аномальной жары и наводнений."]}},
+    {"s": "야생 동물을 살리기 위해서 숲을 지켜야 해요.", "tok": [], "r": "Yasaeng dongmureul salligi wihaeseo supeul jikyeoya haeyo.", "alt": [], "t": {"en": ["We must protect forests to save wild animals."], "ru": ["Чтобы спасти диких животных, нужно беречь леса."]}},
+    {"s": "작은 습관이라도 매일 실천하는 것이 중요해요.", "tok": [], "r": "Jageun seupgwanirado maeil silcheonhaneun geosi jungyohaeyo.", "alt": [], "t": {"en": ["Even a small habit matters if you practise it every day."], "ru": ["Важно каждый день применять на деле даже маленькие привычки."]}},
+    {"s": "아파트 단지 안에 텃밭을 만들어서 채소를 키워요.", "tok": [], "r": "Apateu danji ane teotbateul mandeureoseo chaesoreul kiwoyo.", "alt": [], "t": {"en": ["We made a vegetable patch in the apartment complex and grow vegetables."], "ru": ["Мы разбили огород во дворе жилого комплекса и выращиваем овощи."]}},
+    {"s": "이 도시는 공원이 많고 공기가 맑아서 살기 좋아요.", "tok": [], "r": "I dosineun gongwoni manko gonggiga malgaseo salgi joayo.", "alt": [], "t": {"en": ["This city has lots of parks and clean air, so it's a good place to live."], "ru": ["В этом городе много парков и чистый воздух – жить здесь хорошо."]}},
+    {"s": "정부는 일회용 빨대 사용을 금지하기로 했어요.", "tok": [], "r": "Jeongbuneun ilhoeyong ppaldae sayongeul geumjihagiro haesseoyo.", "alt": [], "t": {"en": ["The government decided to ban disposable straws."], "ru": ["Правительство решило запретить одноразовые трубочки."]}},
+    {"s": "태양광 같은 재생 에너지를 더 많이 사용해야 해요.", "tok": [], "r": "Taeyanggwang gateun jaesaeng eneojireul deo mani sayonghaeya haeyo.", "alt": [], "t": {"en": ["We need to use more renewable energy like solar power."], "ru": ["Нужно больше использовать возобновляемую энергию, например солнечную."]}},
+    {"s": "저는 환경 단체에서 자원봉사를 하고 있어요.", "tok": [], "r": "Jeoneun hwangyeong dancheeseo jawonbongsareul hago isseoyo.", "alt": [], "t": {"en": ["I volunteer at an environmental organisation."], "ru": ["Я волонтёрствую в экологической организации."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "A park clean-up",
+      "ru": "Субботник в парке"
+    },
+    "lines": [
+      {
+        "who": "local",
+        "s": "와 줘서 고마워요! 오늘 같이 공원을 청소해요.",
+        "tok": [],
+        "r": "Wa jwoseo gomawoyo! Oneul gachi gongwoneul cheongsohaeyo.",
+        "t": {
+          "en": "Thanks for coming! Today we're cleaning up the park together.",
+          "ru": "Спасибо, что пришёл! Сегодня вместе убираем парк."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "쓰레기가 생각보다 많네요.",
+        "tok": [],
+        "r": "Sseuregiga saenggakboda manneyo.",
+        "t": {
+          "en": "There's more rubbish than I thought.",
+          "ru": "Мусора больше, чем я думал."
+        }
+      },
+      {
+        "who": "local",
+        "s": "네, 주말에 사람들이 많이 와서 쓰레기도 늘었어요.",
+        "tok": [],
+        "r": "Ne, jumare saramdeuri mani waseo sseuregido neureosseoyo.",
+        "t": {
+          "en": "Yes, lots of people come at weekends, so there's more rubbish too.",
+          "ru": "Да, на выходных сюда приходит много людей, вот мусора и прибавилось."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "이 병하고 캔은 어디에 버려요?",
+        "tok": [],
+        "r": "I byeonghago kaeneun eodie beoryeoyo?",
+        "t": {
+          "en": "Where do these bottles and cans go?",
+          "ru": "А бутылки и банки куда?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "분리수거를 해야 해요. 병은 파란 봉투에 넣으세요.",
+        "tok": [],
+        "r": "Bullisugeoreul haeya haeyo. Byeongeun paran bongtue neoeuseyo.",
+        "t": {
+          "en": "We have to sort them. Put the bottles in the blue bag.",
+          "ru": "Их надо сортировать. Бутылки клади в синий мешок."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "알겠어요. 그런데 일회용 컵이 정말 많아요.",
+        "tok": [],
+        "r": "Algesseoyo. Geureonde ilhoeyong keobi jeongmal manayo.",
+        "t": {
+          "en": "Got it. But there are so many disposable cups.",
+          "ru": "Понял. Но тут столько одноразовых стаканчиков!"
+        }
+      },
+      {
+        "who": "local",
+        "s": "맞아요. 그래서 저는 환경을 보호하기 위해서 항상 제 컵을 가지고 다녀요.",
+        "tok": [],
+        "r": "Majayo. Geuraeseo jeoneun hwangyeongeul bohohagi wihaeseo hangsang je keobeul gajigo danyeoyo.",
+        "t": {
+          "en": "Exactly. That's why I always carry my own cup, to protect the environment.",
+          "ru": "Вот-вот. Поэтому я ради природы всегда ношу с собой свою кружку."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "좋은 생각이에요. 저도 내일부터 그렇게 할 거예요.",
+        "tok": [],
+        "r": "Joeun saenggagieyo. Jeodo naeilbuteo geureoke hal geoyeyo.",
+        "t": {
+          "en": "Good idea. I'll do the same from tomorrow.",
+          "ru": "Отличная мысль. Я тоже с завтрашнего дня так буду."
+        }
+      },
+      {
+        "who": "local",
+        "s": "그리고 이 공원은 작년보다 공기가 깨끗해졌어요.",
+        "tok": [],
+        "r": "Geurigo i gongwoneun jangnyeonboda gonggiga kkaekkeutaejyeosseoyo.",
+        "t": {
+          "en": "And the air in this park is cleaner than last year.",
+          "ru": "А воздух в этом парке стал чище, чем в прошлом году."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "왜요?",
+        "tok": [],
+        "r": "Waeyo?",
+        "t": {
+          "en": "How come?",
+          "ru": "Почему?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "동네 사람들이 나무를 많이 심었어요. 그리고 공원 근처에 자동차가 못 들어와요.",
+        "tok": [],
+        "r": "Dongne saramdeuri namureul mani simeosseoyo. Geurigo gongwon geuncheoe jadongchaga mot deureowayo.",
+        "t": {
+          "en": "The locals planted lots of trees. And cars aren't allowed near the park any more.",
+          "ru": "Жители посадили много деревьев. А машинам сюда теперь въезд закрыт."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "그래서 새가 많아졌군요!",
+        "tok": [],
+        "r": "Geuraeseo saega manajyeotgunyo!",
+        "t": {
+          "en": "So that's why there are more birds!",
+          "ru": "Так вот почему стало больше птиц!"
+        }
+      },
+      {
+        "who": "local",
+        "s": "네, 다음 달에도 같이 청소해요!",
+        "tok": [],
+        "r": "Ne, daeum daredo gachi cheongsohaeyo!",
+        "t": {
+          "en": "Yes. Let's clean up together next month too!",
+          "ru": "Ага. Давай в следующем месяце снова вместе!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Why is there more rubbish?",
+          "ru": "Почему стало больше мусора?"
+        },
+        "opts": {
+          "en": [
+            "lots of people come at weekends",
+            "the bins are broken",
+            "there was a festival"
+          ],
+          "ru": [
+            "на выходных приходит много людей",
+            "урны сломаны",
+            "был праздник"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "Where do the bottles go?",
+          "ru": "Куда кладут бутылки?"
+        },
+        "opts": {
+          "en": [
+            "in the blue bag",
+            "in the black bag",
+            "in the bin by the gate"
+          ],
+          "ru": [
+            "в синий мешок",
+            "в чёрный мешок",
+            "в урну у входа"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "Why is the air in the park cleaner?",
+          "ru": "Почему воздух в парке стал чище?"
+        },
+        "opts": {
+          "en": [
+            "trees were planted and cars can't come in",
+            "it rained a lot",
+            "a factory closed"
+          ],
+          "ru": [
+            "посадили деревья и закрыли въезд машинам",
+            "было много дождей",
+            "закрыли завод"
+          ]
+        },
+        "a": 0
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "The car park that became a garden", "ru": "Парковка, ставшая огородом"},
+    "lines": [
+      {"who": "text", "s": "우리 동네에는 오래된 주차장이 있었어요.", "tok": [], "r": "Uri dongneeneun oraedoen juchajangi isseosseoyo.", "t": {"en": "Our neighbourhood had an old car park.", "ru": "В нашем районе была старая парковка."}},
+      {"who": "text", "s": "자동차 소음과 매연 때문에 주민들은 창문을 열지 않았어요.", "tok": [], "r": "Jadongcha soeumgwa maeyeon ttaemune jumindeureun changmuneul yeolji anasseoyo.", "t": {"en": "Because of the car noise and exhaust fumes, the residents kept their windows shut.", "ru": "Из-за шума машин и выхлопов жители не открывали окна."}},
+      {"who": "text", "s": "작년 봄에 한 할머니가 구청에 편지를 보냈어요.", "tok": [], "r": "Jangnyeon bome han halmeoniga gucheonge pyeonjireul bonaesseoyo.", "t": {"en": "Last spring an elderly woman sent a letter to the district office.", "ru": "Прошлой весной одна бабушка написала письмо в районную управу."}},
+      {"who": "text", "s": "\"주차장 대신 텃밭을 만들고 나무를 심으면 어떨까요?\"", "tok": [], "r": "\"Juchajang daesin teotbadeul mandeulgo namureul simeumyeon eotteolkkayo?\"", "t": {"en": "\"What if we made a vegetable garden and planted trees instead of the car park?\"", "ru": "«А что, если вместо парковки разбить огород и посадить деревья?»"}},
+      {"who": "text", "s": "처음에는 아무도 그 생각을 믿지 않았어요.", "tok": [], "r": "Cheoeumeneun amudo geu saenggageul mitji anasseoyo.", "t": {"en": "At first nobody believed in the idea.", "ru": "Сначала в эту идею никто не верил."}},
+      {"who": "text", "s": "하지만 주민 백 명이 자원봉사에 참여했고, 아이들도 쓰레기를 주웠어요.", "tok": [], "r": "Hajiman jumin baek myeongi jawonbongsae chamyeohaetgo, aideuldo sseuregireul juwosseoyo.", "t": {"en": "But a hundred residents volunteered, and the children picked up rubbish too.", "ru": "Но сто жителей вызвались помочь, и даже дети собирали мусор."}},
+      {"who": "text", "s": "지금 그곳에는 토마토와 고추가 자라고, 새들이 돌아왔어요.", "tok": [], "r": "Jigeum geugoseneun tomatowa gochuga jarago, saedeuri dorawasseoyo.", "t": {"en": "Now tomatoes and peppers grow there, and the birds have come back.", "ru": "Теперь там растут помидоры и перец, и вернулись птицы."}},
+      {"who": "text", "s": "공기도 훨씬 깨끗해졌어요.", "tok": [], "r": "Gonggido hwolssin kkaekkeutaejyeosseoyo.", "t": {"en": "The air has become much cleaner, too.", "ru": "И воздух стал намного чище."}},
+      {"who": "text", "s": "그런데 할머니는 가장 큰 변화가 공기가 아니라고 말해요.", "tok": [], "r": "Geureonde halmeonineun gajang keun byeonhwaga gonggiga anirago malhaeyo.", "t": {"en": "But the old woman says the biggest change is not the air.", "ru": "Но бабушка говорит, что главная перемена вовсе не в воздухе."}},
+      {"who": "text", "s": "\"예전에는 이웃의 이름도 몰랐는데, 이제는 매일 텃밭에서 같이 커피를 마셔요.\"", "tok": [], "r": "\"Yejeoneneun iusui ireumdo mollanneunde, ijeneun maeil teotbadeseo gachi keopireul masyeoyo.\"", "t": {"en": "\"I used to not even know my neighbours' names, and now we drink coffee together in the garden every day.\"", "ru": "«Раньше я даже не знала, как зовут соседей, а теперь мы каждый день пьём вместе кофе на огороде»."}}
+    ],
+    "questions": [
+      {"q": {"en": "What was there before the garden?", "ru": "Что было на месте огорода раньше?"}, "opts": {"en": ["A car park", "A school", "A shop"], "ru": ["Парковка", "Школа", "Магазин"]}, "a": 0},
+      {"q": {"en": "Who suggested the idea?", "ru": "Кто предложил эту идею?"}, "opts": {"en": ["The children", "An elderly woman", "The district office"], "ru": ["Дети", "Одна бабушка", "Районная управа"]}, "a": 1},
+      {"q": {"en": "What does she think is the biggest change?", "ru": "Что она считает главной переменой?"}, "opts": {"en": ["Cleaner air", "The neighbours now know each other", "Fewer cars"], "ru": ["Чистый воздух", "Соседи теперь знакомы друг с другом", "Меньше машин"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u26s1", "words": ["dosi", "dosim", "gyooe", "dosihwa", "gaebal", "jaegaebal", "geonseolhada", "jutaek", "apateu_danji", "gocheung_geonmul", "soeum", "gonggongjangso", "jiyeok_jumin", "salgi_jota", "kwaejeokada", "deoreopda", "neulda", "hamburo", "mudan_tugi", "saenggak", "nota", "jureodeulda", "hongsu", "kiuda", "kaen"], "grammar": []},
+    {"key": "u26s2", "words": ["gyotong", "jadongcha", "jeongicha", "daejunggyotong", "gyotong_chejeung", "chultoegeun_sigan", "jucha_gonggan", "maeyeon", "baegigaseu", "daegi_oyeom", "gonggi", "misemeonji", "gonggicheongjeonggi", "jajeongeo_doro", "gongyu_jajeongeo", "bohaengja", "cha_eomneun_geori", "hwolssin"], "grammar": []},
+    {"key": "u26s3", "words": ["hwangyeong", "jayeon", "oyeom", "hwangyeong_oyeom", "oyeomdoeda", "oyeom_muljil", "sujil_oyeom", "haeropda", "mise_peullaseutik", "gihu_byeonhwa", "jigu_onnanhwa", "pogyeom", "jayeonjaehae", "saengtaegye", "yasaeng_dongmul", "myeoljong", "manggajida", "pagoehada", "jawon", "nangbi", "bohohada", "hwangyeong_boho", "sallida", "sok"], "grammar": ["a_jida"]},
+    {"key": "u26s4", "words": ["sseuregi", "sseuregitong", "eumsingmul_sseuregi", "jongnyangje_bongtu", "bullisugeo", "bullihada", "jaehwaryong", "jaesayong", "peullaseutik", "ilhoeyong", "ilhoeyongpum", "binilbongji", "jongikeop", "ppaldae", "teombeulleo", "gwadae_pojang", "jurida", "sseuregireul_jurida", "jupda", "akkida", "eneoji", "jeongireul_akkida", "naengbang", "nanbang", "sudonmul", "daesin", "ondo"], "grammar": ["gi_wihae"]},
+    {"key": "u26s5", "words": ["chinhwangyeong", "hwangyeongchinhwajeok", "nokji", "gongwoneul_joseonghada", "garosu", "simda", "namureul_simda", "sanchaengno", "teotbat", "dosi_gyehoek", "taeyanggwang", "jaesaeng_eneoji", "baljeonso", "saenghwal_seupgwan", "silcheonhada", "noryeogi_piryohada", "chamyeohada", "kaempein", "jawonbongsa", "hwangyeong_danche", "hwangyeong_undongga", "gyuje", "geumjihada", "chaegim"], "grammar": []}
+  ]
+}

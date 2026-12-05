@@ -1,0 +1,786 @@
+{
+  "id": "u5",
+  "level": "A1",
+  "place": "post",
+  "title": {
+    "en": "In town"
+  },
+  "words": [
+    {"id": "tam", "w": "там", "r": "tam", "k": "", "g": "", "t": {"en": ["there", "over there"]}, "pic": ""},
+    {"id": "ryadom", "w": "рядом", "r": "ryadom", "k": "", "g": "", "t": {"en": ["nearby", "close by", "next door"]}, "pic": ""},
+    {"id": "izvinite", "w": "извините", "r": "izvinite", "k": "", "g": "", "t": {"en": ["excuse me", "sorry"]}, "pic": ""},
+    {"id": "v", "w": "в", "r": "v", "k": "", "g": "", "t": {"en": ["in", "at"]}, "pic": ""},
+    {"id": "pochta", "w": "почта", "r": "pochta", "k": "", "g": "f", "t": {"en": ["post office", "mail"]}, "pic": "post_office"},
+    {"id": "bank", "w": "банк", "r": "bank", "k": "", "g": "m", "t": {"en": ["bank"]}, "pic": "bank"},
+    {"id": "park", "w": "парк", "r": "park", "k": "", "g": "m", "t": {"en": ["park"]}, "pic": "park"},
+    {"id": "magazin", "w": "магазин", "r": "magazin", "k": "", "g": "m", "t": {"en": ["shop", "store"]}, "pic": "shop"},
+    {"id": "ulitsa", "w": "улица", "r": "ulitsa", "k": "", "g": "f", "t": {"en": ["street"]}, "pic": "street"},
+    {"id": "gorod", "w": "город", "r": "gorod", "k": "", "g": "m", "t": {"en": ["town", "city"]}, "pic": "city"},
+    {"id": "kafe", "w": "кафе", "r": "kafe", "k": "", "g": "n", "t": {"en": ["café", "cafe"]}, "pic": "cafe"},
+    {"id": "apteka", "w": "аптека", "r": "apteka", "k": "", "g": "f", "t": {"en": ["pharmacy", "chemist's"]}, "pic": "pharmacy"},
+    {"id": "shkola", "w": "школа", "r": "shkola", "k": "", "g": "f", "t": {"en": ["school"]}, "pic": "school"},
+    {"id": "zhit", "w": "жить", "r": "zhit", "k": "", "g": "", "t": {"en": ["to live"]}, "pic": "", "f": ["живу", "живут", "живущие", "живущими", "живём", "живёт", "живёте", "живёшь", "жил", "жили"]},
+    {"id": "rabotat", "w": "работать", "r": "rabotat", "k": "", "g": "", "t": {"en": ["to work"]}, "pic": ""},
+    {"id": "kinoteatr", "w": "кинотеатр", "r": "kinoteatr", "k": "", "g": "m", "t": {"en": ["cinema", "movie theater"]}, "pic": "cinema"},
+    {"id": "tut", "w": "тут", "r": "tut", "k": "", "g": "", "t": {"en": ["here"]}, "pic": ""},
+    {"id": "von", "w": "вон", "r": "von", "k": "", "g": "", "t": {"en": ["over there", "there"]}, "pic": ""},
+    {"id": "kak_proyti", "w": "как пройти?", "r": "kak proyti?", "k": "", "g": "", "t": {"en": ["how do I get to?", "which way to?"]}, "pic": ""},
+    {"id": "stolitsa", "w": "столица", "r": "stolitsa", "k": "", "g": "f", "t": {"en": ["capital", "capital city"]}, "pic": ""},
+    {"id": "moskva", "w": "Москва", "r": "Moskva", "k": "", "g": "f", "t": {"en": ["Moscow"]}, "pic": ""},
+    {"id": "kofeynya", "w": "кофейня", "r": "kofeynya", "k": "", "g": "f", "t": {"en": ["coffee shop", "café"]}, "pic": "cafe"},
+    {"id": "bulochnaya", "w": "булочная", "r": "bulochnaya", "k": "", "g": "f", "t": {"en": ["bakery", "baker's"]}, "pic": "bakery"},
+    {"id": "zoopark", "w": "зоопарк", "r": "zoopark", "k": "", "g": "m", "t": {"en": ["zoo"]}, "pic": "zoo"},
+    {"id": "nedaleko", "w": "недалеко", "r": "nedaleko", "k": "", "g": "", "t": {"en": ["not far", "nearby"]}, "pic": ""},
+    {"id": "syuda", "w": "сюда", "r": "syuda", "k": "", "g": "", "t": {"en": ["here (to here)", "this way"]}, "pic": ""},
+    {"id": "kiosk", "w": "киоск", "r": "kiosk", "k": "", "g": "m", "t": {"en": ["kiosk", "stall"]}, "pic": "kiosk"},
+    {"id": "videt", "w": "видеть", "r": "videt", "k": "", "g": "", "t": {"en": ["to see"]}, "pic": "", "f": ["видим", "видит", "видите", "видишь", "видят", "вижу"]},
+    {"id": "nakhoditsya", "w": "находиться", "r": "nakhoditsya", "k": "", "g": "", "t": {"en": ["to be (located)", "to be situated"]}, "pic": "", "f": ["находятся"]},
+    {"id": "sleva", "w": "слева", "r": "sleva", "k": "", "g": "", "t": {"en": ["on the left"]}, "pic": ""},
+    {"id": "sprava", "w": "справа", "r": "sprava", "k": "", "g": "", "t": {"en": ["on the right"]}, "pic": ""},
+    {"id": "izvestnyy", "w": "известный", "r": "izvestnyy", "k": "", "g": "", "t": {"en": ["famous", "well-known"]}, "pic": "", "f": ["известен"]},
+    {"id": "sobor", "w": "собор", "r": "sobor", "k": "", "g": "m", "t": {"en": ["cathedral"]}, "pic": "cathedral"},
+    {"id": "bashnya", "w": "башня", "r": "bashnya", "k": "", "g": "f", "t": {"en": ["tower"]}, "pic": "tower"},
+    {"id": "parkovka", "w": "парковка", "r": "parkovka", "k": "", "g": "f", "t": {"en": ["car park", "parking lot", "parking"]}, "pic": "car_park"},
+    {"id": "knizhnyy_magazin", "w": "книжный магазин", "r": "knizhnyy magazin", "k": "", "g": "", "t": {"en": ["bookshop", "bookstore"]}, "pic": "bookshop"},
+    {"id": "produktovyy_magazin", "w": "продуктовый магазин", "r": "produktovyy magazin", "k": "", "g": "", "t": {"en": ["grocery shop", "grocery store"]}, "pic": "shop"},
+    {"id": "tsirk", "w": "цирк", "r": "tsirk", "k": "", "g": "m", "t": {"en": ["circus"]}, "pic": "circus"},
+    {"id": "galereya", "w": "галерея", "r": "galereya", "k": "", "g": "f", "t": {"en": ["gallery"]}, "pic": "gallery"},
+    {"id": "kreml", "w": "кремль", "r": "kreml", "k": "", "g": "m", "t": {"en": ["kremlin", "fortress"]}, "pic": "castle"},
+    {"id": "naberezhnaya", "w": "набережная", "r": "naberezhnaya", "k": "", "g": "f", "t": {"en": ["embankment", "waterfront"]}, "pic": ""},
+    {"id": "skver", "w": "сквер", "r": "skver", "k": "", "g": "m", "t": {"en": ["small park", "public garden", "square"]}, "pic": ""},
+    {"id": "bulvar", "w": "бульвар", "r": "bulvar", "k": "", "g": "m", "t": {"en": ["boulevard"]}, "pic": "street"},
+    {"id": "sprashivat", "w": "спрашивать", "r": "sprashivat", "k": "", "g": "", "t": {"en": ["to ask"]}, "pic": "ask_question"},
+    {"id": "naverkhu", "w": "наверху", "r": "naverkhu", "k": "", "g": "", "t": {"en": ["upstairs", "at the top", "above"]}, "pic": ""},
+    {"id": "vnizu", "w": "внизу", "r": "vnizu", "k": "", "g": "", "t": {"en": ["downstairs", "below", "at the bottom"]}, "pic": ""},
+    {"id": "vnutri", "w": "внутри", "r": "vnutri", "k": "", "g": "", "t": {"en": ["inside"]}, "pic": ""},
+    {"id": "snaruzhi", "w": "снаружи", "r": "snaruzhi", "k": "", "g": "", "t": {"en": ["outside"]}, "pic": ""},
+    {"id": "poluchat", "w": "получать", "r": "poluchat", "k": "", "g": "", "t": {"en": ["to receive", "to get"]}, "pic": ""},
+    {"id": "otpravlyat", "w": "отправлять", "r": "otpravlyat", "k": "", "g": "", "t": {"en": ["to send", "to post"]}, "pic": "to_send"},
+    {"id": "peshekhod", "w": "пешеход", "r": "peshekhod", "k": "", "g": "m", "t": {"en": ["pedestrian"]}, "pic": "pedestrian"},
+    {"id": "perekhod", "w": "переход", "r": "perekhod", "k": "", "g": "m", "t": {"en": ["crossing", "pedestrian crossing", "underpass"]}, "pic": "pedestrian_crossing"},
+    {"id": "poseredine", "w": "посередине", "r": "poseredine", "k": "", "g": "", "t": {"en": ["in the middle"]}, "pic": ""},
+    {"id": "fonar", "w": "фонарь", "r": "fonar", "k": "", "g": "m", "t": {"en": ["streetlight", "lamp", "lantern"]}, "pic": "streetlight"},
+    {"id": "meriya", "w": "мэрия", "r": "meriya", "k": "", "g": "f", "t": {"en": ["town hall", "city hall"]}, "pic": "town_hall"},
+    {"id": "dvorets", "w": "дворец", "r": "dvorets", "k": "", "g": "m", "t": {"en": ["palace"]}, "pic": "palace"},
+    {"id": "vyveska", "w": "вывеска", "r": "vyveska", "k": "", "g": "f", "t": {"en": ["sign", "shop sign"]}, "pic": "signpost"},
+    {"id": "nuzhen", "w": "нужен", "r": "nuzhen", "k": "", "g": "", "t": {"en": ["needed (нужен, нужна, нужно, нужны)", "need"]}, "pic": "", "f": ["нужны"]},
+    {"id": "muzey", "w": "музей", "r": "muzey", "k": "", "g": "m", "t": {"en": ["museum"]}, "pic": "museum"},
+    {"id": "bankomat", "w": "банкомат", "r": "bankomat", "k": "", "g": "m", "t": {"en": ["cash machine", "ATM"]}, "pic": "cash_machine"},
+    {"id": "konvert", "w": "конверт", "r": "konvert", "k": "", "g": "m", "t": {"en": ["envelope"]}, "pic": "envelope"},
+    {"id": "adres", "w": "адрес", "r": "adres", "k": "", "g": "m", "t": {"en": ["address"]}, "pic": ""},
+    {"id": "proyti", "w": "пройти", "r": "proyti", "k": "", "g": "", "t": {"en": ["to go", "to walk", "to pass"]}, "pic": "to_walk", "f": ["прошёл"]},
+    {"id": "naprotiv", "w": "напротив", "r": "naprotiv", "k": "", "g": "", "t": {"en": ["opposite", "across from"]}, "pic": ""},
+    {"id": "okolo", "w": "около", "r": "okolo", "k": "", "g": "", "t": {"en": ["near", "by", "about"]}, "pic": ""},
+    {"id": "vkhod", "w": "вход", "r": "vkhod", "k": "", "g": "m", "t": {"en": ["entrance", "way in"]}, "pic": "entrance"},
+    {"id": "vykhod", "w": "выход", "r": "vykhod", "k": "", "g": "m", "t": {"en": ["exit", "way out"]}, "pic": "exit_door"},
+    {"id": "tualet", "w": "туалет", "r": "tualet", "k": "", "g": "m", "t": {"en": ["toilet", "restroom"]}, "pic": "toilet"},
+    {"id": "otlichno", "w": "отлично", "r": "otlichno", "k": "", "g": "", "t": {"en": ["great", "excellent"]}, "pic": ""},
+    {"id": "k", "w": "к", "r": "k", "k": "", "g": "", "t": {"en": ["to", "towards"]}, "pic": "", "f": ["ко"]},
+    {"id": "u", "w": "у", "r": "u", "k": "", "g": "", "t": {"en": ["at", "by", "with (у меня – I have)"]}, "pic": ""},
+    {"id": "otkryt", "w": "открыть", "r": "otkryt", "k": "", "g": "", "t": {"en": ["to open"]}, "pic": "", "f": ["откроют", "открыта"]},
+    {"id": "kakoy", "w": "какой", "r": "kakoy", "k": "", "g": "", "t": {"en": ["what", "which", "what kind of"]}, "pic": ""},
+    {"id": "tsentr", "w": "центр", "r": "tsentr", "k": "", "g": "m", "t": {"en": ["centre", "center", "city centre"]}, "pic": "", "f": ["центра", "центре"]},
+    {"id": "tozhe", "w": "тоже", "r": "tozhe", "k": "", "g": "", "t": {"en": ["too", "also"]}, "pic": ""}
+  ],
+  "grammar": [
+    {
+      "id": "prep_v_na",
+      "title": {
+        "en": "Where? в / на + -е"
+      },
+      "note": {
+        "en": "To say where someone or something is, use «в» (in, at) or «на» (on, at), and the noun usually ends in «-е»: парк → «в парке», школа → «в школе». A few places take «на» – learn them as pairs: «на почте», «на улице». «Кафе» never changes: «в кафе». And remember, still no \"is\": «Мама на почте» – Mum is at the post office."
+      },
+      "table": [
+        [
+          "парк",
+          "в парке"
+        ],
+        [
+          "школа",
+          "в школе"
+        ],
+        [
+          "магазин",
+          "в магазине"
+        ],
+        [
+          "почта",
+          "на почте"
+        ],
+        [
+          "улица",
+          "на улице"
+        ],
+        [
+          "кафе",
+          "в кафе"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Я в парке.",
+          "t": {
+            "en": "I'm in the park."
+          }
+        },
+        {
+          "s": "Мама на почте.",
+          "t": {
+            "en": "Mum is at the post office."
+          }
+        },
+        {
+          "s": "Анна в кафе.",
+          "t": {
+            "en": "Anna is at the café."
+          }
+        },
+        {
+          "s": "Кот на улице.",
+          "t": {
+            "en": "The cat is outside."
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Я в ___.",
+          "a": "парке",
+          "opts": [
+            "парк",
+            "парке",
+            "парку"
+          ],
+          "t": {
+            "en": "I'm in the park."
+          },
+          "why": {
+            "en": "в + парк → в парке"
+          }
+        },
+        {
+          "s": "Мама на ___.",
+          "a": "почте",
+          "opts": [
+            "почта",
+            "почте",
+            "почту"
+          ],
+          "t": {
+            "en": "Mum is at the post office."
+          },
+          "why": {
+            "en": "на + почта → на почте"
+          }
+        },
+        {
+          "s": "Папа работает ___ банке.",
+          "a": "в",
+          "opts": [
+            "в",
+            "на",
+            "и"
+          ],
+          "t": {
+            "en": "Dad works at a bank."
+          },
+          "why": {
+            "en": "a bank → в банке"
+          }
+        },
+        {
+          "s": "Кот ___ улице.",
+          "a": "на",
+          "opts": [
+            "в",
+            "на",
+            "и"
+          ],
+          "t": {
+            "en": "The cat is outside."
+          },
+          "why": {
+            "en": "the street → на улице"
+          }
+        },
+        {
+          "s": "Я живу в ___.",
+          "a": "Москве",
+          "opts": [
+            "Москва",
+            "Москве",
+            "Москву"
+          ],
+          "t": {
+            "en": "I live in Moscow."
+          },
+          "why": {
+            "en": "в + Москва → в Москве"
+          }
+        },
+        {
+          "s": "Брат в ___.",
+          "a": "магазине",
+          "opts": [
+            "магазин",
+            "магазине",
+            "магазина"
+          ],
+          "t": {
+            "en": "My brother is at the shop."
+          },
+          "why": {
+            "en": "в + магазин → в магазине"
+          }
+        },
+        {
+          "s": "Сестра работает в ___.",
+          "a": "аптеке",
+          "opts": [
+            "аптека",
+            "аптеке",
+            "аптеку"
+          ],
+          "t": {
+            "en": "My sister works at a pharmacy."
+          },
+          "why": {
+            "en": "в + аптека → в аптеке"
+          }
+        }
+      ]
+    },
+    {
+      "id": "present_e",
+      "title": {
+        "en": "Present tense: живу, работаю"
+      },
+      "note": {
+        "en": "To use a verb now, drop «-ть» and add an ending for each person: работать → я работаю, ты работаешь, он работает. These endings fit lots of verbs, so they are worth learning well. «Жить» (to live) uses the stem «жив-»: я живу, ты живёшь. The Russian present also covers English \"I'm working\" – there is only one form."
+      },
+      "table": [
+        [
+          "я",
+          "живу",
+          "работаю"
+        ],
+        [
+          "ты",
+          "живёшь",
+          "работаешь"
+        ],
+        [
+          "он / она",
+          "живёт",
+          "работает"
+        ],
+        [
+          "мы",
+          "живём",
+          "работаем"
+        ],
+        [
+          "вы",
+          "живёте",
+          "работаете"
+        ],
+        [
+          "они",
+          "живут",
+          "работают"
+        ]
+      ],
+      "examples": [
+        {
+          "s": "Я живу в Москве.",
+          "t": {
+            "en": "I live in Moscow."
+          }
+        },
+        {
+          "s": "Где ты живёшь?",
+          "t": {
+            "en": "Where do you live?"
+          }
+        },
+        {
+          "s": "Папа работает в банке.",
+          "t": {
+            "en": "Dad works at a bank."
+          }
+        },
+        {
+          "s": "Где вы работаете?",
+          "t": {
+            "en": "Where do you work?"
+          }
+        }
+      ],
+      "drills": [
+        {
+          "s": "Я ___ в Москве.",
+          "a": "живу",
+          "opts": [
+            "живу",
+            "живёшь",
+            "живёт"
+          ],
+          "t": {
+            "en": "I live in Moscow."
+          },
+          "why": {
+            "en": "я → живу"
+          }
+        },
+        {
+          "s": "Ты ___ здесь?",
+          "a": "живёшь",
+          "opts": [
+            "живу",
+            "живёшь",
+            "живут"
+          ],
+          "t": {
+            "en": "Do you live here?"
+          },
+          "why": {
+            "en": "ты → живёшь"
+          }
+        },
+        {
+          "s": "Где вы ___?",
+          "a": "работаете",
+          "opts": [
+            "работаю",
+            "работаете",
+            "работают"
+          ],
+          "t": {
+            "en": "Where do you work?"
+          },
+          "why": {
+            "en": "вы → работаете"
+          }
+        },
+        {
+          "s": "Он ___ в банке.",
+          "a": "работает",
+          "opts": [
+            "работает",
+            "работаю",
+            "работаем"
+          ],
+          "t": {
+            "en": "He works at a bank."
+          },
+          "why": {
+            "en": "он → работает"
+          }
+        },
+        {
+          "s": "Я ___ в школе.",
+          "a": "работаю",
+          "opts": [
+            "работаю",
+            "работаешь",
+            "работает"
+          ],
+          "t": {
+            "en": "I work at a school."
+          },
+          "why": {
+            "en": "я → работаю"
+          }
+        },
+        {
+          "s": "Мы ___ рядом.",
+          "a": "живём",
+          "opts": [
+            "живём",
+            "живёте",
+            "живут"
+          ],
+          "t": {
+            "en": "We live nearby."
+          },
+          "why": {
+            "en": "мы → живём"
+          }
+        },
+        {
+          "s": "Мама и папа ___ в городе.",
+          "a": "живут",
+          "opts": [
+            "живёт",
+            "живём",
+            "живут"
+          ],
+          "t": {
+            "en": "Mum and Dad live in town."
+          },
+          "why": {
+            "en": "они → живут"
+          }
+        }
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "s": "Извините, где почта?",
+      "tok": [],
+      "r": "Izvinite, gde pochta?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Excuse me, where's the post office?",
+          "Excuse me, where is the post office?"
+        ]
+      }
+    },
+    {
+      "s": "Почта там.",
+      "tok": [],
+      "r": "Pochta tam.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The post office is over there.",
+          "The post office is there."
+        ]
+      }
+    },
+    {
+      "s": "Где банк?",
+      "tok": [],
+      "r": "Gde bank?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Where's the bank?",
+          "Where is the bank?"
+        ]
+      }
+    },
+    {
+      "s": "Банк здесь, рядом.",
+      "tok": [],
+      "r": "Bank zdes, ryadom.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The bank is here, close by.",
+          "The bank is near here."
+        ]
+      }
+    },
+    {
+      "s": "Я в парке.",
+      "tok": [],
+      "r": "Ya v parke.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I'm in the park.",
+          "I am in the park."
+        ]
+      }
+    },
+    {
+      "s": "Мама на почте.",
+      "tok": [],
+      "r": "Mama na pochte.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Mum is at the post office.",
+          "Mom's at the post office."
+        ]
+      }
+    },
+    {
+      "s": "Папа работает в банке.",
+      "tok": [],
+      "r": "Papa rabotaet v banke.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Dad works at a bank.",
+          "My dad works in a bank."
+        ]
+      }
+    },
+    {
+      "s": "Я живу в Москве.",
+      "tok": [],
+      "r": "Ya zhivu v Moskve.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I live in Moscow."
+        ]
+      }
+    },
+    {
+      "s": "Где ты живёшь?",
+      "tok": [],
+      "r": "Gde ty zhivyosh?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Where do you live?"
+        ]
+      }
+    },
+    {
+      "s": "Мой брат работает в магазине.",
+      "tok": [],
+      "r": "Moy brat rabotaet v magazine.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My brother works in a shop.",
+          "My brother works at a store."
+        ]
+      }
+    },
+    {
+      "s": "Где вы работаете?",
+      "tok": [],
+      "r": "Gde vy rabotaete?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Where do you work?"
+        ]
+      }
+    },
+    {
+      "s": "Я работаю в школе.",
+      "tok": [],
+      "r": "Ya rabotayu v shkole.",
+      "alt": [],
+      "t": {
+        "en": [
+          "I work at a school.",
+          "I work in a school."
+        ]
+      }
+    },
+    {
+      "s": "Аптека рядом?",
+      "tok": [],
+      "r": "Apteka ryadom?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Is the pharmacy nearby?",
+          "Is there a pharmacy nearby?"
+        ]
+      }
+    },
+    {
+      "s": "Анна в кафе.",
+      "tok": [],
+      "r": "Anna v kafe.",
+      "alt": [],
+      "t": {
+        "en": [
+          "Anna is at the café.",
+          "Anna's in the cafe."
+        ]
+      }
+    },
+    {
+      "s": "Кот на улице.",
+      "tok": [],
+      "r": "Kot na ulitse.",
+      "alt": [],
+      "t": {
+        "en": [
+          "The cat is outside.",
+          "The cat is out in the street."
+        ]
+      }
+    },
+    {
+      "s": "Моя сестра живёт в городе.",
+      "tok": [],
+      "r": "Moya sestra zhivyot v gorode.",
+      "alt": [],
+      "t": {
+        "en": [
+          "My sister lives in town.",
+          "My sister lives in the city."
+        ]
+      }
+    },
+    {
+      "s": "Где здесь аптека?",
+      "tok": [],
+      "r": "Gde zdes apteka?",
+      "alt": [],
+      "t": {
+        "en": [
+          "Where's a pharmacy around here?",
+          "Is there a pharmacy around here?"
+        ]
+      }
+    },
+    {
+      "s": "Мы живём здесь.",
+      "tok": [],
+      "r": "My zhivyom zdes.",
+      "alt": [],
+      "t": {
+        "en": [
+          "We live here."
+        ]
+      }
+    },
+    {"s": "Где здесь туалет?", "tok": [], "r": "Gde zdes tualet?", "alt": [], "t": {"en": ["Where is the toilet here?", "Where's the restroom?"]}},
+    {"s": "Извините, как пройти к музею?", "tok": [], "r": "Izvinite, kak proyti k muzeyu?", "alt": [], "t": {"en": ["Excuse me, how do I get to the museum?", "Excuse me, which way to the museum?"]}},
+    {"s": "Музей там, напротив банка.", "tok": [], "r": "Muzey tam, naprotiv banka.", "alt": [], "t": {"en": ["The museum is over there, opposite the bank.", "The museum is there, across from the bank."]}},
+    {"s": "Банкомат слева, рядом с аптекой.", "tok": [], "r": "Bankomat sleva, ryadom s aptekoy.", "alt": [], "t": {"en": ["The cash machine is on the left, next to the pharmacy.", "The ATM is on the left, next to the pharmacy."]}},
+    {"s": "Аптека открыта?", "tok": [], "r": "Apteka otkryta?", "alt": [], "t": {"en": ["Is the pharmacy open?"]}},
+    {"s": "Мне нужен конверт.", "tok": [], "r": "Mne nuzhen konvert.", "alt": [], "t": {"en": ["I need an envelope."]}},
+    {"s": "Какой у вас адрес?", "tok": [], "r": "Kakoy u vas adres?", "alt": [], "t": {"en": ["What's your address?", "What is your address?"]}},
+    {"s": "Я живу в центре.", "tok": [], "r": "Ya zhivu v tsentre.", "alt": [], "t": {"en": ["I live in the centre.", "I live downtown."]}},
+    {"s": "Это недалеко.", "tok": [], "r": "Eto nedaleko.", "alt": [], "t": {"en": ["It's not far.", "It isn't far."]}},
+    {"s": "Вход здесь, а выход там.", "tok": [], "r": "Vkhod zdes, a vykhod tam.", "alt": [], "t": {"en": ["The entrance is here, and the exit is there."]}},
+    {"s": "Москва – столица России.", "tok": [], "r": "Moskva – stolitsa Rossii.", "alt": [], "t": {"en": ["Moscow is the capital of Russia."]}},
+    {"s": "Кофейня около парка.", "tok": [], "r": "Kofeynya okolo parka.", "alt": [], "t": {"en": ["The coffee shop is near the park.", "The café is by the park."]}}
+  ],
+  "dialog": {
+    "title": {
+      "en": "Asking the way"
+    },
+    "lines": [
+      {
+        "who": "pet",
+        "s": "Извините, где здесь почта?",
+        "tok": [],
+        "r": "Izvinite, gde zdes pochta?",
+        "t": {
+          "en": "Excuse me, where's the post office around here?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Почта? Там, рядом.",
+        "tok": [],
+        "r": "Pochta? Tam, ryadom.",
+        "t": {
+          "en": "The post office? Over there, close by."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Спасибо! А банк тоже там?",
+        "tok": [],
+        "r": "Spasibo! A bank tozhe tam?",
+        "t": {
+          "en": "Thank you! Is the bank there too?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Нет, банк здесь.",
+        "tok": [],
+        "r": "Net, bank zdes.",
+        "t": {
+          "en": "No, the bank is here."
+        }
+      },
+      {
+        "who": "pet",
+        "s": "А вы живёте здесь?",
+        "tok": [],
+        "r": "A vy zhivyote zdes?",
+        "t": {
+          "en": "Do you live here?"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Да, я живу здесь и работаю на почте!",
+        "tok": [],
+        "r": "Da, ya zhivu zdes i rabotayu na pochte!",
+        "t": {
+          "en": "Yes, I live here and I work at the post office!"
+        }
+      },
+      {
+        "who": "pet",
+        "s": "Отлично! Спасибо!",
+        "tok": [],
+        "r": "Otlichno! Spasibo!",
+        "t": {
+          "en": "Great! Thank you!"
+        }
+      },
+      {
+        "who": "local",
+        "s": "Пожалуйста!",
+        "tok": [],
+        "r": "Pozhaluysta!",
+        "t": {
+          "en": "You're welcome!"
+        }
+      }
+    ],
+    "questions": [
+      {
+        "q": {
+          "en": "Where is the post office?"
+        },
+        "opts": {
+          "en": [
+            "over there, close by",
+            "in the park",
+            "next to the school"
+          ]
+        },
+        "a": 0
+      },
+      {
+        "q": {
+          "en": "Where does the local work?"
+        },
+        "opts": {
+          "en": [
+            "at the bank",
+            "at the post office",
+            "at a school"
+          ]
+        },
+        "a": 1
+      }
+    ]
+  },
+  "reading": {
+    "title": {"en": "Where is the post office?"},
+    "lines": [
+      {"who": "text", "s": "Я в городе, и я не знаю, где почта.", "tok": [], "r": "Ya v gorode, i ya ne znayu, gde pochta.", "t": {"en": "I'm in town, and I don't know where the post office is."}},
+      {"who": "text", "s": "– Извините, где здесь почта?", "tok": [], "r": "– Izvinite, gde zdes pochta?", "t": {"en": "\"Excuse me, where's the post office?\""}},
+      {"who": "text", "s": "– Там, слева, рядом с банком, – говорит мужчина.", "tok": [], "r": "– Tam, sleva, ryadom s bankom, – govorit muzhchina.", "t": {"en": "\"Over there, on the left, next to the bank,\" says a man."}},
+      {"who": "text", "s": "– Нет, почта справа, напротив аптеки, – говорит женщина.", "tok": [], "r": "– Net, pochta sprava, naprotiv apteki, – govorit zhenshchina.", "t": {"en": "\"No, the post office is on the right, opposite the pharmacy,\" says a woman."}},
+      {"who": "text", "s": "– Нет! Почта около школы, – говорит мальчик.", "tok": [], "r": "– Net! Pochta okolo shkoly, – govorit malchik.", "t": {"en": "\"No! The post office is near the school,\" says a boy."}},
+      {"who": "text", "s": "Слева, справа, около школы… Я не понимаю!", "tok": [], "r": "Sleva, sprava, okolo shkoly… Ya ne ponimayu!", "t": {"en": "On the left, on the right, near the school… I don't understand!"}},
+      {"who": "text", "s": "Я в кафе. Кофе, пожалуйста!", "tok": [], "r": "Ya v kafe. Kofe, pozhaluysta!", "t": {"en": "I go into a café. A coffee, please!"}},
+      {"who": "text", "s": "Я вижу окно, а там вывеска: «Почта».", "tok": [], "r": "Ya vizhu okno, a tam vyveska: «Pochta».", "t": {"en": "I look at the window, and there's a sign: \"Post office\"."}},
+      {"who": "text", "s": "Почта тут, напротив кафе!", "tok": [], "r": "Pochta tut, naprotiv kafe!", "t": {"en": "The post office is right here, opposite the café!"}}
+    ],
+    "questions": [
+      {"q": {"en": "How many people show the way?"}, "opts": {"en": ["One", "Two", "Three"]}, "a": 2},
+      {"q": {"en": "Where is the post office in the end?"}, "opts": {"en": ["Next to the bank", "Opposite the café", "Near the school"]}, "a": 1}
+    ]
+  },
+  "sections": [
+    {"key": "u5s1", "words": ["gorod", "ulitsa", "magazin", "produktovyy_magazin", "knizhnyy_magazin", "kafe", "kofeynya", "bulochnaya", "apteka", "pochta", "bank", "bankomat", "shkola", "park", "zoopark", "kinoteatr", "muzey", "tsirk", "galereya", "meriya", "kiosk", "otkryt"], "grammar": []},
+    {"key": "u5s2", "words": ["tut", "tam", "von", "ryadom", "nedaleko", "okolo", "naprotiv", "naverkhu", "vnizu", "vnutri", "snaruzhi", "poseredine", "v", "nakhoditsya", "tsentr", "tozhe"], "grammar": ["prep_v_na"]},
+    {"key": "u5s3", "words": ["izvinite", "kak_proyti", "proyti", "syuda", "sleva", "sprava", "nuzhen", "adres", "peshekhod", "perekhod", "vkhod", "vykhod", "tualet", "parkovka", "fonar", "k", "u", "kakoy"], "grammar": []},
+    {"key": "u5s4", "words": ["zhit", "rabotat", "stolitsa", "moskva", "izvestnyy", "kreml", "sobor", "bashnya", "dvorets", "naberezhnaya", "skver", "bulvar", "videt", "sprashivat", "poluchat", "otpravlyat", "konvert", "vyveska", "otlichno"], "grammar": ["present_e"]}
+  ]
+}
