@@ -15,10 +15,10 @@ First release.
 - Lessons with words, listening, speaking, sentence building, typing, dictation, grammar gaps, dialogues and reading; wrong answers are explained and come back at the end.
 - Japanese, Chinese and Korean writing taught sign by sign inside the word lessons.
 - FSRS spaced repetition for every card, a placement test, Anki and CSV import, «Share» to add a word.
-- 39 pets that are untranslatable words: they eat what you learn, grow, talk and hatch from eggs that come with rain, the moon or a hard test.
+- 39 pets, each a word that is hard to translate: they eat what you learn, grow, talk and hatch from eggs that come with rain, the moon or a hard test.
 
 <!-- tg
-Новое приложение – «Словечки», бесплатный курс иностранного языка от A1 до C1.
-Одиннадцать языков с русского или английского: слова, грамматика, задания на слух, произношение, диалоги и тексты для чтения. Выученное повторяется по расписанию, а ошибки приложение объясняет.
-Компанию тебе составят питомцы. Каждый – слово, которое трудно перевести на другие языки, например японское komorebi или русская «тоска». Они питаются выученными словами и растут.
+Новое приложение – «Словечки». С ним можно бесплатно выучить иностранный язык с нуля до уровня C1.
+Всего одиннадцать языков, учить их можно с русского или с английского. В уроках слова, грамматика, задания на слух, произношение, диалоги и тексты для чтения. Ошибки приложение объясняет, а выученное вовремя предлагает повторить.
+Компанию тебе составят питомцы. Каждый из них – слово, которое трудно перевести на другие языки, например японское komorebi или русская «тоска». Питомцы питаются выученными словами и растут.
 -->
