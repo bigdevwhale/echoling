@@ -74,6 +74,8 @@ object Check {
                 val hw = hn.split(' ').toMutableList()
                 exp.map { w ->
                     val wn = bare(norm(w))
+                    // a lone dash or other mark is not a word anyone can say
+                    if (wn.none { it.isLetterOrDigit() }) return@map true
                     val i = hw.indexOfFirst { it == wn || (wn.length >= 5 && distance(it, wn) <= 1) }
                     if (i >= 0) { hw.removeAt(i); true } else false
                 }
@@ -83,8 +85,9 @@ object Check {
             }
             if (flags.count { it } > bestFlags.count { it }) bestFlags = flags
         }
-        val share = if (exp.isEmpty()) 0f else bestFlags.count { it } / exp.size.toFloat()
-        return bestFlags to (share >= 0.75f || (exp.size <= 2 && share >= 0.5f && heard.isNotEmpty()))
+        val say = if (spaces) exp.indices.filter { bare(norm(exp[it])).any { c -> c.isLetterOrDigit() } } else exp.indices.toList()
+        val share = if (say.isEmpty()) 0f else say.count { bestFlags[it] } / say.size.toFloat()
+        return bestFlags to (share >= 0.75f || (say.size <= 2 && share >= 0.5f && heard.isNotEmpty()))
     }
 
     /** Similarity 0..1 of two strings, for picking near distractors. */

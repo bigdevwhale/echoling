@@ -46,5 +46,12 @@ class CheckTest {
         assertTrue(Check.spoken(listOf("我要一杯茶"), "我要一杯茶。", false).second)
     }
 
+    // #8: the dash between two lines of a dialogue is not a word to say
+    @Test fun speechSkipsDashes() {
+        assertTrue(Check.spoken(listOf("danke bitte"), "Danke! – Bitte!", true).second)
+        assertTrue(Check.spoken(listOf("danke bitte"), "Danke! - Bitte!", true).second)
+        assertFalse(Check.spoken(listOf("danke"), "Danke! – Bitte! – Gern geschehen!", true).second)
+    }
+
     @Test fun tilesDropOuterPunctuation() = assertEquals(listOf("Hola", "qué", "tal"), Check.words("¡Hola, ¿qué tal?"))
 }
