@@ -6,6 +6,16 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.0.1] - 2026-12-06
+
+- Dark theme: the answer field, the special-letter buttons and the pet's lines in dialogues were light on light; they now follow the theme. The caption above the letters says they are only the ones a keyboard may lack.
+- No more two right answers: «Match the pairs» and the multiple-choice tasks no longer put side by side words that share a meaning (like «Bis bald» and «Bis später», or «perdona» and «perdón»).
+
+<!-- tg
+«Словечки» 1.0.1: в тёмной теме теперь видно поле ответа, кнопки особых букв и реплики питомца в диалогах.
+В «Найди пары» и в заданиях с выбором больше не бывает двух правильных ответов: слова с одинаковым переводом в одно задание не попадают.
+-->
+
 ## [1.0.0] - 2026-12-05
 
 First release.
