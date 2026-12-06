@@ -259,7 +259,7 @@ fun Field(
     val focus = remember { androidx.compose.ui.focus.FocusRequester() }
     if (autoFocus) androidx.compose.runtime.LaunchedEffect(Unit) { runCatching { focus.requestFocus() } }
     Box(
-        modifier.clip(RoundedCornerShape(14.dp)).background(C.white).border(1.dp, C.edge, RoundedCornerShape(14.dp))
+        modifier.clip(RoundedCornerShape(14.dp)).background(C.card).border(1.dp, C.edge, RoundedCornerShape(14.dp))
             .padding(horizontal = 14.dp, vertical = 12.dp),
     ) {
         if (value.isEmpty()) Text(hint, style = style.copy(color = C.faint))

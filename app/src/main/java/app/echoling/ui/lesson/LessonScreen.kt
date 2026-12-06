@@ -738,10 +738,10 @@ private fun TypeView(t: Type, tts: String, step: Step, typos: Int, locked: Boole
     }
     val extra = if (t.toTarget || t.dictation) LETTERS[tts.substringBefore('-')].orEmpty() else ""
     // letters of the language a usual keyboard lacks: said what they are for, or they look like a mistake
-    if (extra.isNotEmpty() && !locked) Text(tr("Особые буквы языка – нажми, чтобы вставить:", "The language's own letters – tap to insert:"), style = T.tiny.copy(color = C.ink2), modifier = Modifier.padding(top = 10.dp))
+    if (extra.isNotEmpty() && !locked) Text(tr("Этих букв может не быть на клавиатуре – нажми, чтобы вставить:", "Your keyboard may lack these letters – tap to insert:"), style = T.tiny.copy(color = C.ink2), modifier = Modifier.padding(top = 10.dp))
     if (extra.isNotEmpty() && !locked) Wrap(Modifier.padding(top = 6.dp), gap = 6.dp) {
         for (ch in extra) Box(
-            Modifier.size(42.dp).clip(RoundedCornerShape(10.dp)).background(C.white).border(1.dp, C.edge, RoundedCornerShape(10.dp))
+            Modifier.size(42.dp).clip(RoundedCornerShape(10.dp)).background(C.card).border(1.dp, C.edge, RoundedCornerShape(10.dp))
                 .clickable { text += ch },
             contentAlignment = Alignment.Center,
         ) { Text(ch.toString(), style = T.ui.copy(fontSize = 18.sp)) }
@@ -876,7 +876,7 @@ private fun StoryView(t: Story, tts: String, w: World, step: Step) {
         Row(Modifier.fillMaxWidth().padding(vertical = 5.dp), horizontalArrangement = if (pet) Arrangement.Start else Arrangement.End, verticalAlignment = Alignment.Bottom) {
             if (pet && leader != null) { Critter(leader.species, frameOf(leader.stage, Mood.IDLE), 36.dp, breathe = false); Spacer(Modifier.width(6.dp)) }
             Column(
-                Modifier.fillMaxWidth(0.82f).clip(RoundedCornerShape(16.dp)).background(if (pet) C.white else C.sage)
+                Modifier.fillMaxWidth(0.82f).clip(RoundedCornerShape(16.dp)).background(if (pet) C.card else C.sage)
                     .border(1.dp, C.edge, RoundedCornerShape(16.dp)).clickable { open[j] = true; Voice.say(l.s, tts) }.padding(12.dp),
             ) {
                 Text(l.s, style = T.ui.copy(fontSize = 17.sp))
