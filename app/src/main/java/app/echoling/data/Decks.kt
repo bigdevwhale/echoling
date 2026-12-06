@@ -21,6 +21,8 @@ data class Deck(val id: Long, val name: String, val lang: String, val notes: Lis
 /** Own decks: imported from Anki or a table, or «My words» gathered with «Share». Each is a JSON file in filesDir/decks. */
 object Decks {
     const val MINE = 1L
+    /** Not a deck: the page that makes a new one. */
+    const val NEW = -1L
 
     private fun dir(ctx: Context) = File(ctx.filesDir, "decks").apply { mkdirs() }
     fun media(ctx: Context, id: Long) = File(dir(ctx), "$id").apply { mkdirs() }
@@ -46,6 +48,49 @@ object Decks {
         save(ctx, nd)
         store.addDeck(DeckMeta(MINE, "", lang, nd.notes.size, store.today(), "mine"))
         return nd.notes.size
+    }
+
+    // ——— decks made by hand ———
+
+    /** A new empty deck named [name] (a topic: a book, a trip) for the course being learnt. */
+    fun create(ctx: Context, store: Store, name: String): Long {
+        val id = store.newId()
+        val lang = store.now().settings.course
+        save(ctx, Deck(id, name.trim(), lang, emptyList()))
+        store.addDeck(DeckMeta(id, name.trim(), lang, 0, store.today(), "own"))
+        return id
+    }
+
+    /** Puts [note] at [index] (or at the end when -1). */
+    fun put(ctx: Context, store: Store, id: Long, index: Int, note: Note) {
+        val d = load(ctx, id) ?: return
+        val notes = d.notes.toMutableList()
+        if (index in notes.indices) notes[index] = note.copy(picture = notes[index].picture) else notes += note
+        keepMeta(ctx, store, d.copy(notes = notes))
+    }
+
+    /** Takes a card out; the memory of the cards after it moves up with them. */
+    fun remove(ctx: Context, store: Store, id: Long, index: Int) {
+        val d = load(ctx, id) ?: return
+        if (index !in d.notes.indices) return
+        keepMeta(ctx, store, d.copy(notes = d.notes.filterIndexed { i, _ -> i != index }))
+        store.shiftDeck(id, index)
+    }
+
+    fun rename(ctx: Context, store: Store, id: Long, name: String) {
+        val d = load(ctx, id) ?: return
+        keepMeta(ctx, store, d.copy(name = name.trim()))
+    }
+
+    fun drop(ctx: Context, store: Store, id: Long) {
+        delete(ctx, id)
+        store.removeDeck(id)
+    }
+
+    private fun keepMeta(ctx: Context, store: Store, d: Deck) {
+        save(ctx, d)
+        val old = store.now().decks.firstOrNull { it.id == d.id }
+        store.addDeck((old ?: DeckMeta(d.id, d.name, d.lang, 0, store.today(), "own")).copy(name = d.name, size = d.notes.size))
     }
 
     // ——— Anki and tables ———

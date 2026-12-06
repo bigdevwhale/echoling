@@ -130,6 +130,19 @@ class Store(private val ctx: Context, private val scope: CoroutineScope) {
     }
 
     fun addDeck(meta: app.echoling.domain.DeckMeta) = update { it.copy(decks = it.decks.filter { d -> d.id != meta.id } + meta, nextId = maxOf(it.nextId, meta.id + 1)) }
+    /** The card [gone] left deck [id]: its memory goes, the memory of the later cards moves up one place. */
+    fun shiftDeck(id: Long, gone: Int) = update { w ->
+        val pre = "d$id|"
+        w.copy(cards = w.cards.mapNotNull { (k, c) ->
+            val n = if (k.startsWith(pre)) k.removePrefix(pre).toIntOrNull() else null
+            when {
+                n == null -> k to c
+                n == gone -> null
+                n > gone -> "$pre${n - 1}" to c
+                else -> k to c
+            }
+        }.toMap())
+    }
     fun removeDeck(id: Long) = update { w -> w.copy(decks = w.decks.filter { it.id != id }, cards = w.cards.filterKeys { !it.startsWith("d$id|") }) }
     fun newId(): Long { var id = 0L; update { id = it.nextId; it.copy(nextId = it.nextId + 1) }; return id }
 

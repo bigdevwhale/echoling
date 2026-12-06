@@ -167,21 +167,25 @@ fun PracticeScreen(store: Store, w: World) {
         Ghost(tr("Все советы", "All tips"), Modifier.fillMaxWidth()) { Ui.go(Screen.Tips) }
         Section(tr("Свои колоды", "Own decks"))
         val decks = w.decks.filter { it.lang == lang }
-        if (decks.isEmpty()) Text(tr("Импортируй колоду Anki (.apkg) или таблицу CSV, или добавляй слова через «Поделиться» из любого приложения.", "Import an Anki deck (.apkg) or a CSV table, or add words with «Share» from any app."), style = T.small)
+        if (decks.isEmpty()) Text(tr("Собери свою колоду по теме – книге, сериалу, поездке – и проходи по ней квиз. Ещё можно импортировать колоду Anki или таблицу CSV или добавлять слова через «Поделиться» из любого приложения.", "Make your own deck on a topic – a book, a show, a trip – and take quizzes on it. You can also import an Anki deck or a CSV table, or add words with «Share» from any app."), style = T.small)
         for (d in decks) {
             val due = w.cards.count { (k, c) -> k.startsWith("d${d.id}|") && c.due() <= now }
             val fresh = d.size - w.cards.count { it.key.startsWith("d${d.id}|") }
-            Row(Modifier.fillMaxWidth().padding(vertical = 4.dp).paper(12.dp).clickable { startDeck(ctx, w, d.id) }.padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
+            Row(Modifier.fillMaxWidth().padding(vertical = 4.dp).paper(12.dp).clickable { openDeck(d.id) }.padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
                 Icon(Ic.CARDS, C.ink, 20.dp)
                 Spacer(Modifier.width(10.dp))
                 Column(Modifier.weight(1f)) {
-                    Text(if (d.id == Decks.MINE) tr("Мои слова", "My words") else d.name, style = T.uiM)
-                    Text(tr("${d.size} карточек · пора: $due · новых: $fresh", "${d.size} cards · due: $due · new: $fresh"), style = T.tiny)
+                    Text(deckName(d.id, d.name), style = T.uiM)
+                    Text(tr("Карточек: ${d.size} · пора: $due · новых: $fresh", "${d.size} cards · due: $due · new: $fresh"), style = T.tiny)
                 }
+                Icon(Ic.RIGHT, C.faint, 18.dp)
             }
         }
         Spacer(Modifier.height(6.dp))
-        Ghost(tr("Импорт Anki или CSV", "Import Anki or CSV"), Modifier.fillMaxWidth()) { Ui.go(Screen.Import) }
+        Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+            Ghost(tr("Новая колода", "New deck"), Modifier.weight(1f)) { openDeck(Decks.NEW) }
+            Ghost(tr("Импорт Anki/CSV", "Import Anki/CSV"), Modifier.weight(1f)) { Ui.go(Screen.Import) }
+        }
         Section(tr("Вылазки", "Outings"))
         Row(Modifier.fillMaxWidth().paper(12.dp).clickable { Ui.go(Screen.Outings) }.padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
             Pic("stamp_0", Modifier.size(44.dp))

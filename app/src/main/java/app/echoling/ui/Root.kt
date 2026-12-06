@@ -91,6 +91,7 @@ sealed class Screen {
     data object Library : Screen()
     data object Article : Screen()
     data object Diary : Screen()
+    data object Deck : Screen()
 }
 
 /** The moment-to-moment state of the interface. */
@@ -107,6 +108,8 @@ object Ui {
     /** The course lesson just finished ("chapter|n"): its section opens again after the result, its stone ticks in. */
     var justDone by mutableStateOf<String?>(null)
     var pet by mutableStateOf<Long?>(null)
+    /** The own deck open on its page. */
+    var deck by mutableStateOf(0L)
     var species by mutableStateOf<String?>(null)
     var egg by mutableStateOf<Long?>(null)
     var word by mutableStateOf<String?>(null)
@@ -243,6 +246,7 @@ private fun Screens(s: Screen, store: Store, w: World) {
         Screen.Library -> app.echoling.ui.practice.LibraryScreen(store, w)
         Screen.Article -> app.echoling.ui.practice.ArticleScreen(store, w)
         Screen.Diary -> app.echoling.ui.practice.DiaryScreen(store, w)
+        Screen.Deck -> app.echoling.ui.practice.DeckScreen(store, w)
     }
 }
 
