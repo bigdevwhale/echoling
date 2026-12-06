@@ -129,7 +129,7 @@ private data class Feedback(val v: Verdict, val right: String, val why: String)
 
 @Composable
 fun LessonScreen(store: Store, w: World) {
-    val lesson = Ui.lesson ?: run { Ui.back(); return }
+    val lesson = Ui.lesson ?: run { if (Ui.screen == app.echoling.ui.Screen.Lesson) Ui.back(); return }
     val ctx = LocalContext.current
     val course = remember(lesson.lang) { if (lesson.deck == 0L) Courses.get(ctx, lesson.lang) else null }
     val tts = course?.head?.tts ?: "en-US"

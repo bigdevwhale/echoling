@@ -184,7 +184,7 @@ fun PracticeScreen(store: Store, w: World) {
         Spacer(Modifier.height(6.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             Ghost(tr("Новая колода", "New deck"), Modifier.weight(1f)) { openDeck(Decks.NEW) }
-            Ghost(tr("Импорт Anki/CSV", "Import Anki/CSV"), Modifier.weight(1f)) { Ui.go(Screen.Import) }
+            Ghost(tr("Импорт", "Import"), Modifier.weight(1f)) { Ui.go(Screen.Import) }
         }
         Section(tr("Вылазки", "Outings"))
         Row(Modifier.fillMaxWidth().paper(12.dp).clickable { Ui.go(Screen.Outings) }.padding(12.dp), verticalAlignment = Alignment.CenterVertically) {

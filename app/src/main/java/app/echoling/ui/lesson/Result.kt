@@ -40,7 +40,8 @@ import app.echoling.ui.kit.frameOf
 /** After a lesson: the leader cheers, and what the lesson brought is listed. */
 @Composable
 fun ResultScreen(store: Store, w: World) {
-    val o = Ui.outcome ?: run { Ui.back(); return }
+    // while the screens cross-fade this one is still drawn with no outcome: going back again then would also close the page under it
+    val o = Ui.outcome ?: run { if (Ui.screen == app.echoling.ui.Screen.Result) Ui.back(); return }
     val leader = w.leader
     androidx.compose.runtime.LaunchedEffect(o) {
         // the fanfare, then the feathers, then whatever grew

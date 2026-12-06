@@ -78,7 +78,8 @@ fun DeckScreen(store: Store, w: World) {
     val meta = w.decks.firstOrNull { it.id == id }
     var rev by remember { mutableIntStateOf(0) }
     val deck: Deck? = remember(id, meta, rev) { Decks.load(ctx, id) }
-    if (deck == null || meta == null) { Ui.back(); return }
+    // a deck just deleted: leave its page once, not again while the page fades out
+    if (deck == null || meta == null) { if (Ui.screen == Screen.Deck) Ui.back(); return }
     var editing by remember { mutableStateOf<Int?>(null) }
     var renaming by remember { mutableStateOf(false) }
     var dropping by remember { mutableStateOf(false) }
@@ -98,7 +99,7 @@ fun DeckScreen(store: Store, w: World) {
                 Text(
                     if (ready < DeckQuiz.MIN) tr("Для квиза нужно хотя бы ${DeckQuiz.MIN} карточки со словом и переводом. Сейчас: $ready.",
                         "A quiz needs at least ${DeckQuiz.MIN} cards with a word and a meaning. Now: $ready.")
-                    else tr("В квизе выбираешь перевод и слово, собираешь пары и пишешь слово сам. Ответы попадают в повторения.",
+                    else tr("В квизе нужно выбрать перевод и слово, найти пары и написать слово по памяти. Ответы засчитываются в повторения.",
                         "The quiz asks for the meaning and the word, pairs and typing. The answers count for your reviews."),
                     style = T.tiny, modifier = Modifier.padding(top = 8.dp),
                 )
@@ -134,6 +135,7 @@ fun DeckScreen(store: Store, w: World) {
         Sheet(e != null, { editing = null }) {
             e ?: return@Sheet
             Text(if (e < 0) tr("Новая карточка", "New card") else tr("Карточка", "Card"), style = T.title)
+            if (e < 0) Text(tr("В колоде: ${deck.notes.size}", "In the deck: ${deck.notes.size}"), style = T.small)
             Spacer(Modifier.height(10.dp))
             // the fields are made anew after each «Add», so the word field takes the focus again
             androidx.compose.runtime.key(focus) {
@@ -149,8 +151,8 @@ fun DeckScreen(store: Store, w: World) {
                 rev++
                 if (e < 0) {
                     // the sheet stays open: cards are usually added one after another
+                    // no toast: it would cover this button; the count above grows instead
                     front = ""; back = ""; example = ""; focus++
-                    Ui.toast = tr("Добавлено", "Added")
                 } else editing = null
             }
             if (e >= 0) Link(tr("Удалить карточку", "Delete the card"), Modifier.padding(top = 12.dp).align(Alignment.CenterHorizontally), color = C.wrong) {
@@ -172,7 +174,7 @@ fun DeckScreen(store: Store, w: World) {
             Text(tr("Карточек: ${deck.notes.size}. Вместе с ними пропадут и их повторения.", "Cards: ${deck.notes.size}. Their reviews go with them."),
                 style = T.small, modifier = Modifier.padding(top = 6.dp))
             Spacer(Modifier.height(12.dp))
-            Btn(tr("Удалить", "Delete"), Modifier.fillMaxWidth(), color = C.wrong) { dropping = false; Decks.drop(ctx, store, id); Ui.back() }
+            Btn(tr("Удалить", "Delete"), Modifier.fillMaxWidth(), color = C.wrong) { dropping = false; Ui.back(); Decks.drop(ctx, store, id) }
             Spacer(Modifier.height(8.dp))
             Ghost(tr("Оставить", "Keep it"), Modifier.fillMaxWidth()) { dropping = false }
         }
