@@ -640,24 +640,27 @@ private fun PickView(t: Pick, tts: String, step: Step, locked: Boolean, hintLeft
 private fun PairsView(t: Pairs, tts: String, step: Step, onMiss: () -> Unit) {
     val left = remember(t) { t.pairs.indices.shuffled() }
     val right = remember(t) { t.pairs.indices.shuffled() }
-    val done = remember(t) { mutableStateListOf<Int>() }
+    val doneL = remember(t) { mutableStateListOf<Int>() }
+    val doneR = remember(t) { mutableStateListOf<Int>() }
     var l by remember(t) { mutableStateOf(-1) }
     var r by remember(t) { mutableStateOf(-1) }
     var miss by remember(t) { mutableStateOf(false) }
-    step.ready = done.size == t.pairs.size
+    step.ready = doneL.size == t.pairs.size
     LaunchedEffect(l, r) {
         if (l >= 0 && r >= 0) {
-            if (l == r) { Sfx.play("pair", 0.8f); done += l; l = -1; r = -1 } else { Sfx.play("pair_miss"); miss = true; onMiss(); kotlinx.coroutines.delay(500); miss = false; l = -1; r = -1 }
+            // the same text on two cards is the same answer, whichever of them is tapped
+            val same = l == r || t.pairs[l].second == t.pairs[r].second || t.pairs[l].first == t.pairs[r].first
+            if (same) { Sfx.play("pair", 0.8f); doneL += l; doneR += r; l = -1; r = -1 } else { Sfx.play("pair_miss"); miss = true; onMiss(); kotlinx.coroutines.delay(500); miss = false; l = -1; r = -1 }
         }
     }
     Prompt(tr("Найди пары", "Match the pairs"))
     Push()
     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
         Column(Modifier.weight(1f)) {
-            for (k in left) PairCell(t.pairs[k].first, k in done, l == k, miss && l == k) { l = k; Voice.say(t.pairs[k].first, tts) }
+            for (k in left) PairCell(t.pairs[k].first, k in doneL, l == k, miss && l == k) { l = k; Voice.say(t.pairs[k].first, tts) }
         }
         Column(Modifier.weight(1f)) {
-            for (k in right) PairCell(t.pairs[k].second, k in done, r == k, miss && r == k) { r = k }
+            for (k in right) PairCell(t.pairs[k].second, k in doneR, r == k, miss && r == k) { r = k }
         }
     }
 }

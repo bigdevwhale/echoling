@@ -52,7 +52,8 @@ class CourseFlowTest {
                 assertTrue("$where: build needs tiles: $t", t.tiles.size >= 2)
             }
             is Type -> assertTrue("$where: type without answer", t.right.any { it.isNotBlank() })
-            is Pairs -> assertTrue("$where: pairs ${t.pairs.size}", t.pairs.size in 2..5 && t.pairs.map { it.first }.toSet().size == t.pairs.size)
+            is Pairs -> assertTrue("$where: pairs ${t.pairs}", t.pairs.size in 3..5 && t.pairs.map { it.first.lowercase() }.toSet().size == t.pairs.size &&
+                t.pairs.map { it.second.lowercase() }.toSet().size == t.pairs.size)
             is Speak -> assertTrue("$where: speak empty", t.text.isNotBlank())
             else -> {}
         }

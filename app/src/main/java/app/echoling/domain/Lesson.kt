@@ -142,7 +142,7 @@ class Maker(private val course: Course, private val w: World, private val rnd: R
     private fun byEar(c: Chapter, plan: LessonPlan, ws: List<Word>): List<Task> {
         val out = mutableListOf<Task>()
         ws.shuffled(rnd).take(6).forEach { out += if (audio) listen(it) else meaning(it) }
-        if (ws.size >= 3) out += pairs(ws.shuffled(rnd))
+        if (ws.size >= 3) pairs(ws.shuffled(rnd))?.let { out += it }
         plan.sentences.forEach { s ->
             val k = key(c, s)
             out += when {
@@ -220,7 +220,7 @@ class Maker(private val course: Course, private val w: World, private val rnd: R
         out.addAll(checks)
         // each new character asked once (which one is it / what it says) – that puts it into the writing trainer's reviews
         if (script != null) fresh.forEachIndexed { k, ch -> glyphTask(script, ch, if (k % 2 == 0) 1 else 0)?.let { out += it } }
-        if (ws.size >= 3) out += pairs(ws)
+        if (ws.size >= 3) pairs(ws)?.let { out += it }
         out += sentenceTasks(c, plan.sentences)
         if (abilities.has(Ability.NEW_WORDS) && ws.isNotEmpty()) out += typeWord(ws.random(rnd))
         return out
@@ -361,7 +361,18 @@ class Maker(private val course: Course, private val w: World, private val rnd: R
         return if (parts.size == 2 && parts[0].length <= 4 && lang in setOf("es", "fr", "de", "it", "pt")) listOf(parts[1]) else emptyList()
     }
 
-    private fun pairs(ws: List<Word>): Pairs = Pairs(ws.take(5).map { it.w to it.mean(b).first() }, ws.take(5).map { Keys.word(lang, it.id) })
+    /** Up to five pairs, no two sharing a word or any meaning: two «до скорого» could only be told apart by guessing. */
+    private fun pairs(ws: List<Word>): Pairs? {
+        val seenW = HashSet<String>(); val seenM = HashSet<String>()
+        val pick = ws.filter { wd ->
+            val means = wd.mean(b).map { it.trim().lowercase() }
+            val free = wd.w.trim().lowercase() !in seenW && means.none { it in seenM }
+            if (free) { seenW += wd.w.trim().lowercase(); seenM += means }
+            free
+        }.take(5)
+        if (pick.size < 3) return null
+        return Pairs(pick.map { it.w to it.mean(b).first() }, pick.map { Keys.word(lang, it.id) })
+    }
 
     fun gap(g: Grammar, d: Drill): Pick {
         val order = d.opts.indices.shuffled(rnd)
@@ -382,7 +393,10 @@ class Maker(private val course: Course, private val w: World, private val rnd: R
     /** Other words to choose from: the same chapter first, then any; [near] prefers look-alikes (for listening). */
     private fun <T> others(wd: Word, near: Boolean = false, f: (Word) -> T): List<T> {
         val chapter = course.chapterOfWord(wd.id)?.words.orEmpty().filter { it.id != wd.id }
+        // never a word that shares a meaning with this one: «Bis später» beside «Bis bald» would be a second right answer
+        val means = wd.mean(b).map { it.trim().lowercase() }.toSet()
         var pool = (chapter.shuffled(rnd) + allWords.filter { it.id != wd.id }.shuffled(rnd)).distinctBy { it.id }
+            .filter { o -> o.w != wd.w && o.mean(b).none { it.trim().lowercase() in means } }
         if (near) pool = pool.take(20).sortedByDescending { Check.near(it.w, wd.w) }
         val mine = f(wd)
         return pool.map(f).filter { it != mine }.distinct().take(3)
