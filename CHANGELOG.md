@@ -6,6 +6,18 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.0.2] - 2026-12-06
+
+- Own decks by hand: «New deck» in Practice makes a deck on any topic (a book, a show, a trip); cards are added, changed and removed on the deck's page, and Anki decks and «My words» can be edited the same way. A deck can be renamed or deleted.
+- A quiz on your own cards: choose the meaning, choose the word, match pairs and type the word. The answers count for the cards' reviews, like the flashcards do.
+- «Say it aloud» no longer fails phrases with a dash, like «Danke! – Bitte!»: the dash was counted as a word nobody can say.
+
+<!-- tg
+«Словечки» 1.0.2: теперь можно собрать свою колоду по теме – книге, сериалу, поездке – и добавлять, править и удалять в ней карточки.
+По своей колоде можно пройти квиз: выбрать перевод, выбрать слово, найти пары и написать слово.
+В «Скажи вслух» исправлены фразы с тире вроде «Danke! – Bitte!»: тире считалось словом и ответ не засчитывался.
+-->
+
 ## [1.0.1] - 2026-12-06
 
 - Dark theme: the answer field, the special-letter buttons and the pet's lines in dialogues were light on light; they now follow the theme. The caption above the letters says they are only the ones a keyboard may lack.
