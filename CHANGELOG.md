@@ -6,6 +6,23 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.1.0] - 2026-12-07
+
+- A passport of your own: every outing's stamp, pressed once it is done, with when and in which languages. It opens from «Passport» at the top of Practice, and the outings now sit right under the workouts.
+- 64 outings instead of 16, by level from A1 to C1, each with its own stamp; the outings of your level come first.
+- Walks: a pet at home can walk the language's town once a day for three hours and bring back a saying, a recipe or some gossip, kept on the «Finds» page (#16).
+- «All words» in Practice: a quiz on 15 words from every chapter, half of them the ones fading most (#10).
+- After a sentence task, its words with their meanings; a tap on one, or «+ To my words» on a new word, puts it in «My words» (#13, #15).
+- A tap on a badge tells what earns it (#17).
+- The words of chapters a placement test opens now count in «Vocabulary», so the badge matches the level (#11).
+
+<!-- tg
+«Словечки» 1.1.0: появился паспорт с марками и 64 вылазки по уровням от A1 до C1. Паспорт – кнопка вверху «Практики».
+Питомцы, что сидят дома, ходят гулять по городу и приносят крылатые выражения, рецепты и слухи.
+В «Практике» – квиз по всему словарю, а в уроке слово можно сразу добавить в «Мои слова», и после ответа видно перевод всех слов фразы.
+Нажми на значок – узнаешь, как его получить. А после теста на уровень слова открытых глав теперь считаются в «Словарном запасе».
+-->
+
 ## [1.0.2] - 2026-12-06
 
 - Own decks by hand: «New deck» in Practice makes a deck on any topic (a book, a show, a trip); cards are added, changed and removed on the deck's page, and Anki decks and «My words» can be edited the same way. A deck can be renamed or deleted.
