@@ -72,7 +72,7 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import kotlin.random.Random
 
-/** Practice: what is due, mistakes, listening, speaking, grammar; own decks; outings. */
+/** Practice: what is due, mistakes, listening, speaking, grammar; outings; own decks. */
 @Composable
 fun PracticeScreen(store: Store, w: World) {
     val ctx = LocalContext.current
@@ -90,6 +90,12 @@ fun PracticeScreen(store: Store, w: World) {
                 Icon(Ic.CHART, C.moss, 18.dp)
                 Spacer(Modifier.width(6.dp))
                 Text(tr("Дневник", "Diary"), style = T.uiM.copy(color = C.moss))
+            }
+            Spacer(Modifier.width(8.dp))
+            Row(Modifier.card(18.dp).clickable { Ui.go(Screen.Passport) }.padding(start = 6.dp, end = 12.dp, top = 2.dp, bottom = 2.dp), verticalAlignment = Alignment.CenterVertically) {
+                Stamp(0, Modifier.size(28.dp))
+                Spacer(Modifier.width(4.dp))
+                Text(tr("Паспорт", "Passport"), style = T.uiM.copy(color = C.moss))
             }
         }
         if (course != null && st != null) {
@@ -145,6 +151,8 @@ fun PracticeScreen(store: Store, w: World) {
                 Ghost(tr("Словарь", "Words"), Modifier.weight(1f)) { Ui.wordsHard = false; Ui.go(Screen.Words) }
                 Ghost(tr("Правила", "Rules"), Modifier.weight(1f)) { Ui.go(Screen.Grammar) }
             }
+            Section(tr("Вылазки", "Outings"))
+            OutingsCard(w)
             Section(tr("Как учить", "How to learn"))
             val articles = remember(lang) { Courses.articles(ctx, lang) }
             val next = app.echoling.domain.Guide.next(articles, w.read, app.echoling.domain.Tips.level(course, w.progress), store.today())
@@ -185,15 +193,6 @@ fun PracticeScreen(store: Store, w: World) {
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             Ghost(tr("Новая колода", "New deck"), Modifier.weight(1f)) { openDeck(Decks.NEW) }
             Ghost(tr("Импорт", "Import"), Modifier.weight(1f)) { Ui.go(Screen.Import) }
-        }
-        Section(tr("Вылазки", "Outings"))
-        Row(Modifier.fillMaxWidth().paper(12.dp).clickable { Ui.go(Screen.Outings) }.padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
-            Pic("stamp_0", Modifier.size(44.dp))
-            Spacer(Modifier.width(10.dp))
-            Column(Modifier.weight(1f)) {
-                Text(tr("Паспорт", "Passport"), style = T.uiM)
-                Text(tr("Настоящие дела на языке – марка за каждое. Марок: ${w.stamps.size}", "Real things done in the language – a stamp for each. Stamps: ${w.stamps.size}"), style = T.tiny)
-            }
         }
         Spacer(Modifier.height(24.dp))
     }
@@ -293,34 +292,6 @@ private fun Choice(name: String, sample: String, on: Boolean, onClick: () -> Uni
     Row(Modifier.fillMaxWidth().padding(vertical = 3.dp).then(if (on) Modifier.card(10.dp, C.sage) else Modifier.paper(10.dp)).clickable(onClick = onClick).padding(10.dp)) {
         Text(name, style = T.uiM, modifier = Modifier.width(110.dp), maxLines = 1)
         Text(sample, style = T.small, maxLines = 1)
-    }
-}
-
-/** The passport: real-life errands, a stamp for each. */
-@Composable
-fun OutingsScreen(store: Store, w: World) {
-    Column(Modifier.fillMaxSize().statusBarsPadding().verticalScroll(rememberScrollState()).padding(horizontal = 16.dp)) {
-        TopBar(tr("Вылазки", "Outings"), tr("Марок: ${w.stamps.size}", "Stamps: ${w.stamps.size}")) { Ui.back() }
-        Text(tr("Сделай это по-настоящему, на языке, и отметь – честно. Питомцы получат угощение, а в паспорте появится марка.",
-            "Do it for real, in the language, and mark it – honestly. The pets get a treat and the passport a stamp."), style = T.small)
-        Spacer(Modifier.height(8.dp))
-        for (o in Outing.ALL) {
-            val times = w.stamps.count { it.outing == o.key }
-            val today = w.stamps.any { it.outing == o.key && it.day == store.today() }
-            Row(Modifier.fillMaxWidth().padding(vertical = 4.dp).paper(12.dp).padding(10.dp), verticalAlignment = Alignment.CenterVertically) {
-                Pic("stamp_${o.stamp}", Modifier.size(48.dp).alpha(if (times > 0) 1f else 0.3f))
-                Spacer(Modifier.width(10.dp))
-                Column(Modifier.weight(1f)) {
-                    Text(o.title, style = T.ui)
-                    if (times > 0) Text(tr("сделано: $times", "done: $times"), style = T.tiny)
-                }
-                if (!today) Ghost(tr("Отметить", "Mark")) {
-                    val out = store.outing(o.key)
-                    Ui.toast = tr("Марка в паспорте! Пёрышки: +${out.shells}", "Stamped! +${out.shells} feathers") + (out.egg?.let { tr(" И яйцо!", " And an egg!") } ?: "")
-                } else Icon(Ic.CHECK, C.right, 22.dp)
-            }
-        }
-        Spacer(Modifier.height(24.dp))
     }
 }
 

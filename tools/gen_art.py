@@ -146,6 +146,23 @@ STAMPS = [
     "a passport ink stamp with a ticket", "a passport ink stamp with a sun", "a passport ink stamp with a heart", "a passport ink stamp with a key",
 ]
 
+# the outings added by level (stamp_16 … stamp_63), three more sheets in the same ink
+STAMPS_MORE = [
+    "a passport ink stamp with a waving hand", "a passport ink stamp with a name badge", "a passport ink stamp with a shopping list on a clipboard", "a passport ink stamp with a teapot",
+    "a passport ink stamp with a pile of coins", "a passport ink stamp with a cloud and an umbrella", "a passport ink stamp with an old television set", "a passport ink stamp with a folded restaurant menu card",
+    "a passport ink stamp with a hammock between two palm trees", "a passport ink stamp with a picture postcard", "a passport ink stamp with a smartphone showing a play triangle", "a passport ink stamp with a pair of dice",
+    "a passport ink stamp with a photo camera", "a passport ink stamp with a basket of fruit", "a passport ink stamp with a calendar page", "a passport ink stamp with a folded newspaper",
+    "a passport ink stamp with a pin board and notes", "a passport ink stamp with two hands shaking", "a passport ink stamp with a classical museum with columns", "a passport ink stamp with a parcel box and a curved arrow",
+    "a passport ink stamp with a suitcase", "a passport ink stamp with a vintage microphone", "a passport ink stamp with five small stars", "a passport ink stamp with a school chalkboard",
+    "a passport ink stamp with a film clapperboard", "a passport ink stamp with balance scales", "a passport ink stamp with a thick novel and a ribbon bookmark", "a passport ink stamp with a lectern",
+    "a passport ink stamp with a jester hat", "a passport ink stamp with a typewriter", "a passport ink stamp with a campfire", "a passport ink stamp with a light bulb",
+    "a passport ink stamp with a necktie", "a passport ink stamp with two arrows chasing each other in a circle", "a passport ink stamp with headphones", "a passport ink stamp with a megaphone",
+    "a passport ink stamp with a sun rising over the sea", "a passport ink stamp with an easel and a chart", "a passport ink stamp with a fountain pen", "a passport ink stamp with an old radio set",
+    "a passport ink stamp with sunglasses", "a passport ink stamp with two theatre masks", "a passport ink stamp with a laurel wreath", "a passport ink stamp with a lifebuoy",
+    "a passport ink stamp with a marble bust of a poet", "a passport ink stamp with a jack-in-the-box", "a passport ink stamp with a round table and chairs", "a passport ink stamp with a scroll and a quill",
+]
+
+
 def sad(s):
     return HEAD + f"""Image: one sprite for a cozy language-learning app: the creature from the attached sprite sheet (the living form of the word «{s['word']}», {s['en']}: {s['desc']}), grown up as in its third cell.
 {STYLE.replace("a moon cat", "this very creature")}
@@ -217,6 +234,8 @@ JOBS["feather"] = (objects("a sprite sheet of 4 coin-like currency icons for a c
     ["a single quill feather tilted 30 degrees", "the same feather, slightly curved", "the same feather with a tiny sparkle", "two feathers crossed"]).replace(OBJ, DECOR_STYLE), False)
 JOBS["decor"] = (objects("a sprite sheet of 16 cozy decorations for a garden terrace, all seen side-on from the same slightly-above eye level like a 2D game, each standing upright on its own base.", 4, 4, DECOR).replace(OBJ, DECOR_STYLE), False)
 JOBS["stamps"] = (objects("a sprite sheet of 16 round and rectangular passport ink stamps in faded red, blue and green ink, slightly irregular like real rubber stamps.", 4, 4, STAMPS), False)
+for _i in range(0, len(STAMPS_MORE), 16):
+    JOBS[f"stamps{_i // 16 + 2}"] = (objects("a sprite sheet of 16 round and rectangular passport ink stamps in faded red, blue and green ink, slightly irregular like real rubber stamps.", 4, 4, STAMPS_MORE[_i:_i + 16]), False)
 OBJ_PEOPLE = (
     "Style: detailed 16-bit pixel art like a modern cozy indie game, crisp pixels, clean dark outline, 3-4 tone shading ramps. " + PALETTE + " "
     "Inanimate objects have NO faces. People are cute small chibi figures (big head, simple dot eyes, rosy cheeks), full body, "

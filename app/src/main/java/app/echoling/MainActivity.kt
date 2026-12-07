@@ -89,7 +89,7 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
-    /** Demo builds only: `--es open shore|course|practice|pets|note|quests|shop|pet|egg|chapter|words|grammar|outings|settings|welcome|help|lesson`. */
+    /** Demo builds only: `--es open shore|course|practice|pets|note|quests|shop|pet|egg|chapter|words|grammar|outings|passport|settings|welcome|help|lesson`. */
     private suspend fun openDemo(what: String) {
         kotlinx.coroutines.delay(2500)
         val w = store.now()
@@ -123,6 +123,7 @@ class MainActivity : AppCompatActivity() {
             "words" -> { Ui.home(Tab.COURSE); Ui.go(Screen.Words) }
             "grammar" -> { Ui.home(Tab.COURSE); Ui.go(Screen.Grammar) }
             "outings" -> { Ui.home(Tab.PRACTICE); Ui.go(Screen.Outings) }
+            "passport" -> { Ui.home(Tab.PRACTICE); Ui.go(Screen.Passport) }
             "settings" -> { Ui.home(); Ui.go(Screen.Settings) }
             "test" -> Courses.get(this, w.settings.course)?.let { c -> Ui.start(Maker(c, w, kotlin.random.Random(2), System.currentTimeMillis()).test(c.chapters[4])) }
             "welcome" -> { Ui.closeSheets(); Ui.stack = listOf(Screen.Welcome) }

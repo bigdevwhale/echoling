@@ -268,6 +268,8 @@ def main():
     grid("feather", 2, 2, ["feather", "feather2", "feather3", "feathers"], "ic_", 160, want)
     grid("nav", 2, 2, ["nav_home", "nav_road", "nav_cards", "nav_paw"], "ic_", 160, want)
     grid("stamps", 4, 4, [str(i) for i in range(16)], "stamp_", 200, want)
+    for i in range(3):
+        grid(f"stamps{i + 2}", 4, 4, [str(16 + i * 16 + j) for j in range(16)], "stamp_", 200, want)
     for i in range(0, len(PICS), 16):
         part = [k for k, _ in PICS[i:i + 16]]
         grid(f"pics{i // 16}", 4, 4, part + [None] * (16 - len(part)), "pic_", 240, want)
