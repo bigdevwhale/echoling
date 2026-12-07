@@ -346,6 +346,18 @@ fun LessonScreen(store: Store, w: World) {
                 }
                 if (fb.v != Verdict.RIGHT || task is Build || task is Type) if (fb.right.isNotEmpty()) Text(fb.right, style = T.body.copy(fontWeight = androidx.compose.ui.text.font.FontWeight.Bold, color = if (ok) C.right else C.wrong), modifier = Modifier.padding(top = 4.dp))
                 if (fb.why.isNotEmpty() && fb.v == Verdict.WRONG) Text(fb.why, style = T.small.copy(color = C.ink), modifier = Modifier.padding(top = 4.dp))
+                // every word of the sentence with its meaning, so the whole phrase is understood (#13)
+                val gloss = remember(task) {
+                    val parts = task.card?.split('|').orEmpty()
+                    val text = if (parts.getOrNull(1) == "s") course?.chapter(parts[2])?.sentences?.getOrNull(parts.getOrNull(3)?.toIntOrNull() ?: -1)?.s else null
+                    if (text == null || course == null) emptyList() else app.echoling.domain.Cutter.wordsIn(course, text)
+                        .filter { it.mean(app.echoling.domain.base()).isNotEmpty() }.map { it to text }
+                }
+                // a tap on a word puts it in «My words» (#15)
+                if (gloss.isNotEmpty()) app.echoling.ui.kit.Wrap(Modifier.padding(top = 8.dp), gap = 6.dp) {
+                    for ((wd, text) in gloss) Text("${wd.w} – ${wd.mean(app.echoling.domain.base()).first()}", style = T.small.copy(color = C.ink),
+                        modifier = Modifier.clip(RoundedCornerShape(10.dp)).background(C.card.copy(alpha = 0.7f)).clickable { addMine(wd, text) }.padding(horizontal = 8.dp, vertical = 3.dp))
+                }
                 val hookKey = task.card
                 if (!ok && hookKey != null) {
                     val hook = w.hooks[hookKey]
@@ -544,7 +556,16 @@ private fun NewWordView(t: NewWord, tts: String, w: World, step: Step) {
         Text(t.word.mean(app.echoling.domain.base()).joinToString(", "), style = T.body, textAlign = TextAlign.Center)
         Spacer(Modifier.height(14.dp))
         SayButton(t.word.w, tts)
+        // a card of one's own, right from the lesson (#15)
+        Spacer(Modifier.height(10.dp))
+        Link(tr("+ В мои слова", "+ To my words"), color = C.moss) { addMine(t.word) }
     }
+}
+
+/** Opens «To my words» with a course word and its meaning filled in; [example] is the sentence it was met in. */
+private fun addMine(word: app.echoling.domain.Word, example: String = "") {
+    Ui.addingBack = word.mean(app.echoling.domain.base()).joinToString(", ")
+    Ui.adding = word.w to example
 }
 
 @Composable

@@ -54,7 +54,8 @@ object Engine {
         for ((key, g) in r.grades) {
             val old = cards[key]
             if (old == null) {
-                if (key.contains("|w|")) learned++
+                // a word is learned in a lesson that brings it; practice of words met before (a test may have opened them) is not that
+                if (key.contains("|w|") && r.kind != LessonKind.REVIEW) learned++
                 cards[key] = Memory.first(g, now).let { Card(it.stability, it.difficulty, now) }
             } else {
                 if (now - old.at > 30 * Memory.DAY) oldWords++
@@ -71,6 +72,9 @@ object Engine {
         // progress in the course
         var chapterDone: String? = null
         var testPassed: Boolean? = null
+        // words of chapters a test opened: known without a lesson, so they count in the vocabulary too (#11)
+        var knownByTest = 0
+        fun unmet(cs: List<Chapter>) = cs.flatMap { it.words }.distinctBy { it.id }.count { Keys.word(r.lang, it.id) !in w.cards }
         if (course != null && r.chapter != null) {
             val p = w.courses[r.lang] ?: Progress(r.lang, started = today)
             val c = course.chapter(r.chapter)
@@ -81,7 +85,7 @@ object Engine {
                     testPassed = pass
                     if (pass) {
                         val wasDone = p.lessonsDone(r.chapter) >= plans.size || r.chapter in p.tested
-                        if (!wasDone) chapterDone = r.chapter
+                        if (!wasDone) { chapterDone = r.chapter; if (c != null) knownByTest += unmet(listOf(c)) }
                         p.copy(tested = p.tested + r.chapter, done = p.done + (r.chapter to plans.size), gold = if (wasDone && r.wrong == 0) p.gold + r.chapter else p.gold)
                     } else p
                 }
@@ -103,6 +107,7 @@ object Engine {
             val p = w.courses[r.lang] ?: Progress(r.lang, started = today)
             val open = course.chapters.filter { it.level in passed && it.id !in p.tested }
             placedOpened = open.size
+            knownByTest += unmet(open)
             if (open.isNotEmpty()) w = w.copy(courses = w.courses + (r.lang to p.copy(
                 tested = p.tested + open.map { it.id }, done = p.done + open.associate { it.id to course.lessons(it).size })))
         }
@@ -121,7 +126,7 @@ object Engine {
         val counts = w.counts.toMutableMap()
         fun add(k: String, n: Int) { if (n != 0) counts[k] = (counts[k] ?: 0) + n }
         add("lessons", 1); add("wrong", r.wrong); add("right", r.right); add("heard", r.heard); add("spoke", r.spoke)
-        add("typed", r.typed); add("pairs", r.pairs); add("asked", r.asked); add("learned", learned)
+        add("typed", r.typed); add("pairs", r.pairs); add("asked", r.asked); add("learned", learned + knownByTest)
         if (r.kind == LessonKind.GRAMMAR) add("grammar", 1)
         if (chapterDone != null) add("chapters", 1)
         if (d0.lessons == 0) add("studyDays", 1)
@@ -255,6 +260,7 @@ object Engine {
     fun place(w: World, petId: Long, slot: Int): World {
         val p = w.pets.firstOrNull { it.id == petId } ?: return w
         if (slot == 0 && p.team == 1) return w   // the team always has a leader
+        if (slot != 0 && Walks.of(w, petId) != null) return w   // out for a walk: it joins when it is back
         return w.copy(pets = w.pets.map {
             when {
                 it.id == petId -> it.copy(team = slot)

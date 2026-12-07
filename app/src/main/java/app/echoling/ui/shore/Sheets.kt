@@ -222,7 +222,7 @@ fun BoxScope.QuestSheet(w: World, store: Store) {
         }
         Spacer(Modifier.height(14.dp))
         Text(tr("Значки", "Badges"), style = T.h3)
-        Text(tr("Бронза, серебро и золото – за каждую ступень пёрышки.", "Bronze, silver and gold – feathers for each step."), style = T.small)
+        Text(tr("Бронза, серебро и золото – за каждую ступень пёрышки. Нажми на значок, чтобы узнать, как его получить.", "Bronze, silver and gold – feathers for each step. Tap a badge to see how to earn it."), style = T.small)
         for (b in app.echoling.domain.Badge.ALL) BadgeRow(w, store, b)
     }
 }
@@ -239,7 +239,10 @@ private fun BadgeRow(w: World, store: Store, b: app.echoling.domain.Badge) {
     val claimed = w.badges[b.key] ?: 0
     val v = b.value(w)
     val next = b.next(w)
-    Row(Modifier.fillMaxWidth().padding(vertical = 5.dp).card(14.dp).padding(10.dp), verticalAlignment = Alignment.CenterVertically) {
+    // a tap tells what the badge is for (#17)
+    var open by androidx.compose.runtime.saveable.rememberSaveable(b.key) { androidx.compose.runtime.mutableStateOf(false) }
+    Column(Modifier.fillMaxWidth().padding(vertical = 5.dp).card(14.dp).clickable { open = !open }.padding(10.dp)) {
+    Row(verticalAlignment = Alignment.CenterVertically) {
         // a medal in the tier's metal with the badge's picture; three little stars for the steps under it
         Column(horizontalAlignment = Alignment.CenterHorizontally) {
             Box(
@@ -264,6 +267,12 @@ private fun BadgeRow(w: World, store: Store, b: app.echoling.domain.Badge) {
             Spacer(Modifier.width(8.dp))
             Btn("+${(claimed until tier).sumOf { app.echoling.domain.Badge.REWARD[it] }}") { app.echoling.ui.kit.Sfx.play("badge"); store.claimBadge(b) }
         }
+    }
+    if (open) {
+        Text(b.how, style = T.small, modifier = Modifier.padding(top = 8.dp))
+        Text(tr("Ступени: ", "Steps: ") + b.tiers.joinToString(" · ") + tr(" · за ступень ", " · per step ") + app.echoling.domain.Badge.REWARD.joinToString(" / ") + tr(" пёрышек", " feathers"),
+            style = T.tiny, modifier = Modifier.padding(top = 4.dp))
+    }
     }
 }
 

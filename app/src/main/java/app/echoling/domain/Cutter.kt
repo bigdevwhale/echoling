@@ -106,6 +106,14 @@ class Cutter(private val course: Course, private val c: Chapter, private val met
         }
     }
 
+    /** The words of [pool] met in [s], in the order they come in it. */
+    fun wordsIn(s: String, pool: List<Word>): List<Word> {
+        val t = text(s)
+        return pool.distinctBy { it.id }.mapNotNull { w ->
+            forms(w).filter { has(t, it) }.minOfOrNull { f -> t.indexOf(if (spaced && lang != "ko") " $f " else f).let { if (it < 0) Int.MAX_VALUE else it } }?.let { w to it }
+        }.sortedBy { it.second }.map { it.first }
+    }
+
     // a word's written forms: articles and notes in brackets dropped, «encantado, encantada» split
     private fun forms(w: Word): List<String> {
         val base = w.w.lowercase().replace(Regex("\\s*\\([^)]*\\)"), "")
@@ -127,6 +135,10 @@ class Cutter(private val course: Course, private val c: Chapter, private val met
     }
 
     companion object {
+        /** The course's words in a sentence, for its glossary after an answer (#13). */
+        fun wordsIn(course: Course, s: String): List<Word> =
+            Cutter(course, course.chapters.firstOrNull() ?: Chapter(""), emptyList()).wordsIn(s, course.chapters.flatMap { it.words })
+
         private val ARTICLES = mapOf(
             "es" to "el|la|los|las|un|una", "fr" to "le|la|les|un|une", "de" to "der|die|das|ein|eine",
             "it" to "il|lo|la|i|gli|le|un|una", "pt" to "o|a|os|as|um|uma", "en" to "the|to|a|an",

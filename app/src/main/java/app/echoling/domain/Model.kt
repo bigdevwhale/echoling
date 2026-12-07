@@ -37,6 +37,9 @@ data class World(
     /** Festive lessons done: "lang/id/year". */
     val fests: Set<String> = emptySet(),
     val stamps: List<Stamp> = emptyList(),
+    /** Pets out for a walk now, and what walks brought home. */
+    val walks: List<Walk> = emptyList(),
+    val finds: List<Found> = emptyList(),
     /** Tips from outside the app that were done: "<lang>|<tip key>" → the day. */
     val tips: Map<String, Long> = emptyMap(),
     /** The learner's own memory hooks for hard things, by card key. */

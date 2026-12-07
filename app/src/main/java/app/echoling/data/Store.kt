@@ -92,6 +92,15 @@ class Store(private val ctx: Context, private val scope: CoroutineScope) {
 
     fun place(petId: Long, slot: Int) = update { Engine.place(it, petId, slot) }
     fun rename(petId: Long, name: String) = update { Engine.rename(it, petId, name) }
+    fun walk(petId: Long) = update { app.echoling.domain.Walks.go(it, petId, it.settings.course, System.currentTimeMillis(), today()) }
+    /** The pet back from its walk: what it brought, if anything new was left in that town. */
+    fun welcome(petId: Long): app.echoling.domain.WalkFind? {
+        val lang = now().walks.firstOrNull { it.pet == petId }?.lang ?: return null
+        val finds = app.echoling.domain.Walks.of(ctx, lang)
+        var got: app.echoling.domain.WalkFind? = null
+        update { val (w, f) = app.echoling.domain.Walks.back(it, petId, finds, System.currentTimeMillis(), today(), kotlin.random.Random(System.nanoTime())); got = f; w }
+        return got
+    }
     fun buyScene(lang: String, v: String) = update { Engine.buyScene(it, lang, v) }
     fun chooseScene(lang: String, v: String) = update { Engine.chooseScene(it, lang, v) }
     fun buyRest() = update { Engine.buyRest(it) }

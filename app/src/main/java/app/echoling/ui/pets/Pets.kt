@@ -43,6 +43,7 @@ import app.echoling.domain.Studied
 import app.echoling.domain.Talk
 import app.echoling.domain.Tongue
 import app.echoling.domain.World
+import app.echoling.domain.Walks
 import app.echoling.domain.tr
 import app.echoling.ui.Ui
 import app.echoling.ui.kit.Bar
@@ -116,19 +117,20 @@ fun PetsScreen(store: Store, w: World) {
             Chip(tr("Книга", "Book") + " · ${w.pets.map { it.species }.toSet().size}/${Catalog.ALL.size}", Ui.petsTab == 1) { Ui.petsTab = 1 }
         }
         Spacer(Modifier.height(8.dp))
-        when (Ui.petsTab) { 0 -> Mine(w); 2 -> app.echoling.ui.stats.Journey(store, w); else -> Book(w) }
+        when (Ui.petsTab) { 0 -> Mine(w, store); 2 -> app.echoling.ui.stats.Journey(store, w); else -> Book(w) }
     }
 }
 
 @Composable
-private fun Mine(w: World) {
+private fun Mine(w: World, store: Store) {
     LazyVerticalGrid(GridCells.Fixed(3), Modifier.fillMaxSize(), horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
         if (w.eggs.isNotEmpty()) {
             item(span = { GridItemSpan(3) }) { Section(tr("Яйца", "Eggs")) }
             items(w.eggs, key = { "e" + it.id }) { e -> EggCell(e) }
         }
+        item(span = { GridItemSpan(3) }) { WalksBlock(w, store) }
         item(span = { GridItemSpan(3) }) { Section(tr("Команда и домашние", "Team and home")) }
-        items(w.pets.sortedWith(compareBy({ if (it.team == 0) 9 else it.team }, { -it.food })), key = { it.id }) { p -> PetCell(p) }
+        items(w.pets.sortedWith(compareBy({ if (it.team == 0) 9 else it.team }, { -it.food })), key = { it.id }) { p -> PetCell(p, Walks.of(w, p.id) != null) }
     }
 }
 
@@ -142,11 +144,11 @@ private fun EggCell(e: Egg) {
 }
 
 @Composable
-private fun PetCell(p: Pet) {
+private fun PetCell(p: Pet, out: Boolean = false) {
     Column(Modifier.card(14.dp).clickable { Ui.pet = p.id }.padding(8.dp), horizontalAlignment = Alignment.CenterHorizontally) {
         Critter(p.species, frameOf(p.stage, Mood.IDLE), 80.dp, breathe = false)
         Text(petName(p), style = T.name, maxLines = 1, overflow = TextOverflow.Ellipsis)
-        Text(tr("ур. ", "lv ") + p.level + " · " + when (p.team) { 1 -> tr("вожак", "leader"); 2, 3 -> tr("спутник", "companion"); else -> tr("дома", "at home") }, style = T.tiny, maxLines = 1)
+        Text(tr("ур. ", "lv ") + p.level + " · " + when (p.team) { 1 -> tr("вожак", "leader"); 2, 3 -> tr("спутник", "companion"); else -> if (out) tr("гуляет", "out") else tr("дома", "at home") }, style = T.tiny, maxLines = 1)
         // how far to the next level: pets never stop growing
         app.echoling.ui.kit.Bar(app.echoling.domain.Levels.part(p.food), Modifier.fillMaxWidth().padding(top = 4.dp, start = 6.dp, end = 6.dp), C.moss)
     }
@@ -251,12 +253,14 @@ fun BoxScope.PetSheet(w: World, store: Store) {
         Spacer(Modifier.height(12.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             if (p.team != 1) Ghost(tr("Вожак", "Leader"), Modifier.weight(1f)) { store.place(p.id, 1) }
-            if (p.team == 0) {
+            if (p.team == 0 && Walks.of(w, p.id) == null) {
                 val free = (2..3).firstOrNull { sl -> w.pets.none { it.team == sl } } ?: 2
                 Ghost(tr("В команду", "To the team"), Modifier.weight(1f)) { store.place(p.id, free) }
             }
             if (p.team in 2..3) Ghost(tr("Домой", "Home"), Modifier.weight(1f)) { store.place(p.id, 0) }
         }
+        Spacer(Modifier.height(8.dp))
+        WalkButton(w, store, p)
         Spacer(Modifier.height(8.dp))
         if (naming) {
             Field(name, { name = it }, tr("Имя", "Name"), Modifier.fillMaxWidth()) { store.rename(p.id, name); naming = false }

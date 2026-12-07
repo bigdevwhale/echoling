@@ -50,10 +50,27 @@ object Wager {
 /** Badges for things done, in three tiers; each tier is claimed once for feathers. */
 data class Badge(val key: String, val ru: String, val en: String, val tiers: List<Int>, val value: (World) -> Int) {
     val title get() = tr(ru, en)
+    /** What to do for it, shown when the badge is tapped (#17). */
+    val how get() = HOW[key]?.let { (r, e) -> tr(r, e) }.orEmpty()
     fun tier(w: World) = tiers.count { value(w) >= it }
     fun next(w: World) = tiers.firstOrNull { value(w) < it }
 
     companion object {
+        private val HOW = mapOf(
+            "words" to ("Учи новые слова на уроках курса. Слова глав, открытых тестом, тоже считаются." to "Learn new words in course lessons. Words of chapters a test opened count too."),
+            "days" to ("Занимайся каждый день – хватит одного урока. Считаются дни, когда ты занимался." to "Study every day – one lesson is enough. Counts the days you studied."),
+            "lessons" to ("Проходи любые уроки: курс, повторение, тренировки, блиц." to "Finish any lessons: the course, reviews, workouts, blitz."),
+            "chapters" to ("Заканчивай главы курса: все уроки главы или её экзамен." to "Finish course chapters: all their lessons or their test."),
+            "flames" to ("Зажигай огонёк недели: занимайся пять дней из семи." to "Light the week's flame: study five days out of seven."),
+            "voice" to ("Отвечай вслух в заданиях «Скажи вслух» – в уроках и в тренировке «Говорение»." to "Answer out loud in «Say it» tasks – in lessons and in the Speaking workout."),
+            "ear" to ("Выполняй задания на слух: выбор услышанного, диктанты, сборка фразы по звуку." to "Do listening tasks: pick what you hear, dictations, build a phrase by ear."),
+            "pets" to ("Собирай питомцев: яйца приходят за главы, задания, особые дни и вылазки." to "Collect pets: eggs come for chapters, errands, special days and outings."),
+            "stamps" to ("Делай вылазки – настоящие дела на языке. Они в «Практике», за каждую – марка в паспорт." to "Go on outings – real things done in the language. They're in Practice; each brings a stamp in the passport."),
+            "blitz" to ("Побей свой рекорд в блице «60 секунд» в «Практике». Считается лучший результат." to "Beat your record in the 60-second blitz in Practice. Your best score counts."),
+            "cards" to ("Собирай открытки: они продаются в лавке за пёрышки." to "Collect postcards: they're sold in the shop for feathers."),
+            "fests" to ("Проходи праздничные уроки: когда в городе праздник, на главном экране появляется лента." to "Take festival lessons: when there's a festival in town, a ribbon shows on the main screen."),
+            "glyphs" to ("Учи письменность языка: буквы и знаки в прописях «Практики»." to "Learn the language's script: letters and signs in Practice's writing drills."),
+        )
         val REWARD = listOf(20, 50, 120)
         val ALL = listOf(
             Badge("words", "Словарный запас", "Vocabulary", listOf(50, 250, 1000)) { it.count("learned") },

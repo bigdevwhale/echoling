@@ -74,8 +74,8 @@ fun ResultScreen(store: Store, w: World) {
         if (o.record) Text(tr("Новый рекорд!", "A new record!"), style = T.h3.copy(color = C.gold))
         else if (o.blitz != null) Text(tr("Рекорд: ${w.records[w.settings.course] ?: o.blitz}", "Record: ${w.records[w.settings.course] ?: o.blitz}"), style = T.small)
         if (o.placed != null) Text(
-            if (o.placedOpened > 0) tr("Открыто глав: ${o.placedOpened}. Начинай с уровня ${o.placed} – а пройденное всегда можно повторить.",
-                "Chapters opened: ${o.placedOpened}. Start from ${o.placed}; the earlier ones are always there to revise.")
+            if (o.placedOpened > 0) tr("Открыто глав: ${o.placedOpened}, их слова – в словаре. Начинай с уровня ${o.placed} – а пройденное всегда можно повторить.",
+                "Chapters opened: ${o.placedOpened}, their words are in your vocabulary. Start from ${o.placed}; the earlier ones are always there to revise.")
             else tr("Начнём с самого начала – так слова лягут крепче.", "Let's start from the very beginning: the words will stick better."),
             style = T.small, textAlign = TextAlign.Center)
         if (o.testPassed == false) Text(tr("Глава остаётся открытой: можно пройти её уроки или попробовать снова.", "The chapter stays open: take its lessons or try again."), style = T.small, textAlign = TextAlign.Center)

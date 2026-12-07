@@ -133,6 +133,18 @@ fun PracticeScreen(store: Store, w: World) {
                 }
             }
             Spacer(Modifier.height(10.dp))
+            Row(Modifier.fillMaxWidth().alpha(if (st.words.size >= 8) 1f else 0.5f).card(16.dp).clickable(enabled = st.words.size >= 8) { Ui.start(maker().vocabQuiz(st, 15)) }
+                .padding(horizontal = 14.dp, vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
+                Icon(Ic.BOOK, C.ink, 22.dp)
+                Spacer(Modifier.width(10.dp))
+                Column(Modifier.weight(1f)) {
+                    Text(tr("Весь словарь", "All words"), style = T.uiM)
+                    Text(if (st.words.size < 8) tr("Откроется, когда выучишь 8 слов", "Opens once you know 8 words")
+                        else tr("15 слов из всех глав: и свежие, и те, что могли забыться. Слов в словаре: ${st.words.distinctBy { it.id }.size}",
+                            "15 words from every chapter: fresh ones and ones that may have slipped. Words known: ${st.words.distinctBy { it.id }.size}"), style = T.tiny)
+                }
+            }
+            Spacer(Modifier.height(10.dp))
             // a minute against the clock; the record to beat is the learner's own
             val best = w.records[lang] ?: 0
             Row(Modifier.fillMaxWidth().alpha(if (st.words.size >= 8) 1f else 0.5f).card(16.dp).clickable(enabled = st.words.size >= 8) { Ui.start(maker().blitz(st)) }
@@ -301,8 +313,8 @@ fun BoxScope.AddWordSheet(w: World, store: Store) {
     val ctx = LocalContext.current
     val a = Ui.adding
     var front by remember(a) { mutableStateOf(a?.first.orEmpty()) }
-    var back by remember(a) { mutableStateOf("") }
-    Sheet(a != null, { Ui.adding = null }) {
+    var back by remember(a) { mutableStateOf(Ui.addingBack) }
+    Sheet(a != null, { Ui.adding = null; Ui.addingBack = "" }) {
         a ?: return@Sheet
         Text(tr("В «Мои слова»", "To «My words»"), style = T.title)
         Text(Tongue.of(w.settings.course).title, style = T.small)
@@ -314,7 +326,7 @@ fun BoxScope.AddWordSheet(w: World, store: Store) {
         Spacer(Modifier.height(12.dp))
         Btn(tr("Добавить", "Add"), Modifier.fillMaxWidth(), enabled = front.isNotBlank()) {
             val n = Decks.addMine(ctx, store, front, back, a.second.takeIf { it != front }.orEmpty())
-            Ui.adding = null
+            Ui.adding = null; Ui.addingBack = ""
             Ui.toast = tr("Добавлено. В «Моих словах» $n", "Added. «My words»: $n")
         }
     }

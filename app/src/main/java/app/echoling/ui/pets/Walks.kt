@@ -1,0 +1,199 @@
+package app.echoling.ui.pets
+
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxScope
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableLongStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.unit.dp
+import app.echoling.data.Courses
+import app.echoling.data.Store
+import app.echoling.domain.Pet
+import app.echoling.domain.Tongue
+import app.echoling.domain.WalkFind
+import app.echoling.domain.Walks
+import app.echoling.domain.World
+import app.echoling.domain.base
+import app.echoling.domain.tr
+import app.echoling.ui.Screen
+import app.echoling.ui.Ui
+import app.echoling.ui.kit.Btn
+import app.echoling.ui.kit.C
+import app.echoling.ui.kit.Ghost
+import app.echoling.ui.kit.Ic
+import app.echoling.ui.kit.Icon
+import app.echoling.ui.kit.Section
+import app.echoling.ui.kit.Sheet
+import app.echoling.ui.kit.T
+import app.echoling.ui.kit.TopBar
+import app.echoling.ui.kit.card
+import app.echoling.ui.kit.tinted
+import app.echoling.ui.lesson.SayButton
+import app.echoling.ui.kit.Critter
+import app.echoling.ui.kit.Mood
+import app.echoling.ui.kit.frameOf
+import app.echoling.ui.shore.petName
+import kotlinx.coroutines.delay
+
+/** The clock, ticking every half minute: enough for «back in 2 h 10 min». */
+@Composable
+fun clock(): Long {
+    var now by remember { mutableLongStateOf(System.currentTimeMillis()) }
+    LaunchedEffect(Unit) { while (true) { delay(30_000); now = System.currentTimeMillis() } }
+    return now
+}
+
+fun left(ms: Long): String {
+    val min = ((ms + 59_999) / 60_000).coerceAtLeast(1)
+    return when {
+        min < 60 -> tr("$min мин", "$min min")
+        min % 60 == 0L -> tr("${min / 60} ч", "${min / 60} h")
+        else -> tr("${min / 60} ч ${min % 60} мин", "${min / 60} h ${min % 60} min")
+    }
+}
+
+/** Opens the find: its sheet over whatever is on screen. */
+fun showFind(lang: String, f: WalkFind) { Ui.find = "$lang/${f.id}" }
+
+/** On the pets page: who is out, who is back, the way to the finds. */
+@Composable
+fun WalksBlock(w: World, store: Store) {
+    val now = clock()
+    val home = w.pets.filter { it.team == 0 }
+    val brought = w.finds.count { it.key.isNotEmpty() }
+    Column(Modifier.fillMaxWidth().tinted(C.moss, 16.dp).padding(12.dp)) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Column(Modifier.weight(1f)) {
+                Text(tr("Прогулки", "Walks"), style = T.uiM)
+                Text(tr("Питомцы, что сидят дома, могут раз в день погулять по городу языка – и принести выражение, рецепт или слух.",
+                    "Pets at home can walk the language's town once a day and bring back a saying, a recipe or some gossip."), style = T.tiny)
+            }
+            if (brought > 0) Ghost(tr("Находки · $brought", "Finds · $brought")) { Ui.go(Screen.Finds) }
+        }
+        for (walk in w.walks) {
+            val p = w.pets.firstOrNull { it.id == walk.pet } ?: continue
+            Row(Modifier.fillMaxWidth().padding(top = 8.dp).card(14.dp).padding(8.dp), verticalAlignment = Alignment.CenterVertically) {
+                Critter(p.species, frameOf(p.stage, if (now >= walk.until) Mood.CHEER else Mood.IDLE), 44.dp, breathe = false)
+                Spacer(Modifier.width(8.dp))
+                Column(Modifier.weight(1f)) {
+                    Text(petName(p), style = T.ui)
+                    Text(if (now >= walk.until) tr("Вернулся с прогулки!", "Back from the walk!")
+                        else tr("Гуляет по городу (${Tongue.of(walk.lang).title.lowercase()}) · вернётся через ${left(walk.until - now)}", "Out in ${Tongue.of(walk.lang).title} · back in ${left(walk.until - now)}"), style = T.tiny)
+                }
+                if (now >= walk.until) Btn(tr("Встретить", "Welcome")) {
+                    val f = store.welcome(p.id)
+                    if (f != null) showFind(walk.lang, f) else Ui.toast = tr("Всё в городе уже найдено – зато пёрышки: +${Walks.SHELLS}", "Everything in town is found – feathers though: +${Walks.SHELLS}")
+                }
+            }
+        }
+        if (w.walks.isEmpty() && home.isEmpty()) Text(tr("Сейчас все питомцы в команде. Отправь кого-нибудь домой – и он сможет гулять.", "Every pet is in the team now. Send one home and it can go for walks."),
+            style = T.tiny.copy(color = C.ink2), modifier = Modifier.padding(top = 6.dp))
+        else if (w.walks.isEmpty()) Text(tr("Нажми на питомца, который дома, – и отправь его гулять.", "Tap a pet at home and send it for a walk."), style = T.tiny.copy(color = C.ink2), modifier = Modifier.padding(top = 6.dp))
+    }
+}
+
+/** In a pet's card: the walk, when the pet may go or is out. */
+@Composable
+fun WalkButton(w: World, store: Store, p: Pet) {
+    val now = clock()
+    val walk = Walks.of(w, p.id)
+    when {
+        walk != null && now >= walk.until -> Btn(tr("Встретить с прогулки", "Welcome it home"), Modifier.fillMaxWidth()) {
+            val f = store.welcome(p.id)
+            Ui.pet = null
+            if (f != null) showFind(walk.lang, f) else Ui.toast = tr("Пёрышки: +${Walks.SHELLS}", "Feathers: +${Walks.SHELLS}")
+        }
+        walk != null -> Text(tr("Гуляет, вернётся через ${left(walk.until - now)}", "Out for a walk, back in ${left(walk.until - now)}"), style = T.small, modifier = Modifier.padding(vertical = 6.dp))
+        p.team != 0 -> Text(tr("Гулять ходят питомцы, которые дома.", "Pets at home go for walks."), style = T.tiny, modifier = Modifier.padding(vertical = 6.dp))
+        Walks.walkedToday(w, p.id, store.today()) -> Text(tr("Сегодня уже гулял – завтра снова.", "Had its walk today – again tomorrow."), style = T.tiny, modifier = Modifier.padding(vertical = 6.dp))
+        else -> Btn(tr("Отправить гулять · ${Walks.HOURS} ч", "Send for a walk · ${Walks.HOURS} h"), Modifier.fillMaxWidth()) {
+            store.walk(p.id)
+            Ui.toast = tr("${petName(p)} ушёл гулять по городу. Вернётся через ${Walks.HOURS} ч.", "${petName(p)} is off to town, back in ${Walks.HOURS} h.")
+        }
+    }
+}
+
+/** Everything walks brought, by kind, in the language studied now. */
+@Composable
+fun FindsScreen(store: Store, w: World) {
+    val ctx = LocalContext.current
+    val lang = w.settings.course
+    val all = remember(lang) { Walks.of(ctx, lang) }
+    val have = w.finds.map { it.key }.toSet()
+    val mine = all.filter { "$lang/${it.id}" in have }
+    Column(Modifier.fillMaxSize().statusBarsPadding().verticalScroll(rememberScrollState()).padding(horizontal = 16.dp)) {
+        TopBar(tr("Находки", "Finds"), "${Tongue.of(lang).title} · ${mine.size} / ${all.size}") { Ui.back() }
+        if (mine.isEmpty()) Text(tr("Пока ничего. Отправь питомца, что сидит дома, на прогулку по городу.", "Nothing yet. Send a pet at home for a walk in town."), style = T.small)
+        for (kind in Walks.KINDS) {
+            val list = mine.filter { it.kind == kind }
+            if (list.isEmpty()) continue
+            Section(Walks.kindTitle(kind) + " · ${list.size} / ${all.count { it.kind == kind }}")
+            for (f in list) Column(Modifier.fillMaxWidth().padding(vertical = 4.dp).card(14.dp).clickable { showFind(lang, f) }.padding(12.dp)) {
+                Text(f.s, style = T.uiM)
+                Text(f.mean(base()), style = T.tiny)
+            }
+        }
+        Spacer(Modifier.height(24.dp))
+    }
+}
+
+/** One find up close: said aloud, translated, explained; an idiom with its example. */
+@Composable
+fun BoxScope.FindSheet(w: World) {
+    val ctx = LocalContext.current
+    val key = Ui.find
+    val lang = key?.substringBefore('/').orEmpty()
+    val f = remember(key) { key?.let { k -> Walks.of(ctx, lang).firstOrNull { it.id == k.substringAfter('/') } } }
+    val tts = remember(lang) { if (lang.isEmpty()) "en-US" else Courses.get(ctx, lang)?.head?.tts ?: "en-US" }
+    Sheet(f != null, { Ui.find = null }, scroll = true) {
+        f ?: return@Sheet
+        Text(Walks.kindTitle(f.kind) + " · " + Tongue.of(lang).title, style = T.tiny.copy(color = C.moss))
+        Spacer(Modifier.height(6.dp))
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Column(Modifier.weight(1f)) {
+                Text(f.s, style = T.title)
+                if (f.r.isNotEmpty() && w.settings.showRoman) Text(f.r, style = T.italic)
+            }
+            SayButton(f.s, tts, 44.dp)
+        }
+        Text(f.mean(base()), style = T.body.copy(color = C.ink2), modifier = Modifier.padding(top = 4.dp))
+        Spacer(Modifier.height(10.dp))
+        Text(f.about(base()), style = T.body)
+        val ex = f.ex
+        if (ex != null) {
+            Spacer(Modifier.height(12.dp))
+            Row(Modifier.fillMaxWidth().card(14.dp).padding(10.dp), verticalAlignment = Alignment.CenterVertically) {
+                Icon(Ic.BULB, C.gold, 20.dp)
+                Spacer(Modifier.width(8.dp))
+                Column(Modifier.weight(1f)) {
+                    Text(ex.s, style = T.uiM)
+                    if (ex.r.isNotEmpty() && w.settings.showRoman) Text(ex.r, style = T.italic)
+                    Text(ex.t[base()] ?: ex.t.values.firstOrNull().orEmpty(), style = T.small)
+                }
+                SayButton(ex.s, tts, 36.dp)
+            }
+        }
+        Spacer(Modifier.height(14.dp))
+        Btn(tr("Спасибо!", "Thanks!"), Modifier.fillMaxWidth()) { Ui.find = null }
+    }
+}

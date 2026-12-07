@@ -436,6 +436,17 @@ class Maker(private val course: Course, private val w: World, private val rnd: R
     }
 
     /** A minute of quick choices over the words met so far. */
+    /**
+     * A quiz over the whole vocabulary (#10): words from every chapter met, half of them the ones fading most
+     * (never practised first – such as the words of chapters a test opened), half picked at random.
+     */
+    fun vocabQuiz(st: Studied, size: Int): Lesson {
+        val all = st.words.distinctBy { it.id }.shuffled(rnd)
+        val weak = all.sortedBy { w.cards[Keys.word(lang, it.id)]?.recall(now) ?: -1.0 }.take(size / 2)
+        val pick = (weak + (all - weak.toSet()).take(size - weak.size)).shuffled(rnd)
+        return Lesson(LessonKind.REVIEW, lang, pick.mapNotNull { taskFor(Keys.word(lang, it.id)) }, title = tr("Весь словарь", "All words"))
+    }
+
     fun blitz(st: Studied): Lesson {
         val pool = st.words.shuffled(rnd)
         val tasks = (pool + pool.shuffled(rnd)).take(60).mapIndexed { j, wd -> if (j % 2 == 0) meaning(wd) else targetWord(wd) }

@@ -57,6 +57,7 @@ import app.echoling.ui.pets.PetSheet
 import app.echoling.ui.pets.PetsScreen
 import app.echoling.ui.pets.SpeciesSheet
 import app.echoling.ui.practice.AddWordSheet
+import app.echoling.ui.pets.FindSheet
 import app.echoling.ui.practice.ImportScreen
 import app.echoling.ui.practice.OutingsScreen
 import app.echoling.ui.practice.PracticeScreen
@@ -86,6 +87,7 @@ sealed class Screen {
     data object Import : Screen()
     data object Outings : Screen()
     data object Passport : Screen()
+    data object Finds : Screen()
     data object Tips : Screen()
     data object Postcards : Screen()
     data object Script : Screen()
@@ -132,6 +134,10 @@ object Ui {
     var exitAsk by mutableStateOf(false)
     /** A word brought by «Share» or the text menu, waiting to be added. */
     var adding by mutableStateOf<Pair<String, String>?>(null)
+    /** The meaning to put on the card being added, when it is known (a course word met in a lesson). */
+    var addingBack by mutableStateOf("")
+    /** The walk's find open in its sheet: "<lang>/<id>". */
+    var find by mutableStateOf<String?>(null)
     var toast by mutableStateOf<String?>(null)
 
     fun go(s: Screen) { closeSheets(); stack = stack + s }
@@ -142,11 +148,11 @@ object Ui {
     fun finished(o: Outcome) { outcome = o; stack = stack.dropLast(1) + Screen.Result }
 
     fun closeSheets() {
-        chapter = null; section = null; pet = null; species = null; egg = null; word = null; noteOpen = false; questsOpen = false; festOpen = false; glyph = null; share = null; shopOpen = false; langOpen = false
+        chapter = null; section = null; pet = null; species = null; egg = null; word = null; noteOpen = false; questsOpen = false; festOpen = false; glyph = null; share = null; shopOpen = false; langOpen = false; find = null
     }
 
     val anySheet get() = chapter != null || pet != null || species != null || egg != null || word != null || noteOpen ||
-        questsOpen || festOpen || glyph != null || share != null || shopOpen || langOpen || exitAsk || adding != null
+        questsOpen || festOpen || glyph != null || share != null || shopOpen || langOpen || exitAsk || adding != null || find != null
 
     val canBack get() = stack.size > 1 && !anySheet && screen != Screen.Lesson
     /** Back on a main tab: other tabs lead to the landing, the landing asks before leaving. */
@@ -184,6 +190,7 @@ fun Root(store: Store) {
         ShopSheet(w, store)
         LangSheet(w, store)
         AddWordSheet(w, store)
+        FindSheet(w)
         ShareSheet(w, store)
         ExitSheet()
         Ui.toast?.let {
@@ -242,6 +249,7 @@ private fun Screens(s: Screen, store: Store, w: World) {
         Screen.Import -> ImportScreen(store, w)
         Screen.Outings -> OutingsScreen(store, w)
         Screen.Passport -> app.echoling.ui.practice.PassportScreen(store, w)
+        Screen.Finds -> app.echoling.ui.pets.FindsScreen(store, w)
         Screen.Tips -> app.echoling.ui.practice.TipsScreen(store, w)
         Screen.Postcards -> app.echoling.ui.shore.PostcardsScreen(store, w)
         Screen.Script -> app.echoling.ui.practice.ScriptScreen(store, w)
