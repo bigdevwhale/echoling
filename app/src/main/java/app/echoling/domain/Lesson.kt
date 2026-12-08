@@ -245,7 +245,7 @@ class Maker(private val course: Course, private val w: World, private val rnd: R
         d.lines.filter { it.who == "pet" }.shuffled(rnd).take(2).forEach { l ->
             out += if (mic) Speak(l.s, l.r, l.t.inBase(), tts, null) else build(l.s, l.tok, listOf(l.s), l.t.inBase(), l.r, null, toTarget = true)
         }
-        d.lines.filter { it.who == "local" }.shuffled(rnd).take(1).forEach { l -> out += build(l.s, l.tok, listOf(l.s), l.t.inBase(), l.r, null, toTarget = false) }
+        d.lines.filter { it.who == "local" }.shuffled(rnd).take(1).forEach { l -> out += build(l.s, l.tok, listOf(l.t.inBase()), l.t.inBase(), l.r, null, toTarget = false) }
         return out
     }
 
