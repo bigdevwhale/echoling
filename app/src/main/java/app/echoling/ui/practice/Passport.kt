@@ -101,7 +101,7 @@ fun OutingsCard(w: World) {
             if (next != null) Stamp(next.stamp, Modifier.size(48.dp).rotate(tilt(next.key)))
             Spacer(Modifier.width(10.dp))
             Column(Modifier.weight(1f)) {
-                Text(tr("Настоящие дела на языке", "Real things done in the language"), style = T.uiM)
+                Text(tr("Задания в реальной жизни", "Real things done in the language"), style = T.uiM)
                 Text(tr("Уровень $level: сделано $done из ${mine.size}. За каждое – марка в паспорт и пёрышки.",
                     "Level $level: $done of ${mine.size} done. Each brings a stamp in the passport and feathers."), style = T.tiny)
             }
@@ -125,7 +125,7 @@ fun OutingsScreen(store: Store, w: World) {
         TopBar(tr("Вылазки", "Outings"), tr("Твой уровень: $level · марок: ${w.stamps.size}", "Your level: $level · stamps: ${w.stamps.size}"), right = {
             Ghost(tr("Паспорт", "Passport")) { Ui.go(Screen.Passport) }
         }) { Ui.back() }
-        Text(tr("Сделай это по-настоящему, на языке, и отметь – честно. Питомцы получат угощение, а в паспорте появится марка. Каждую вылазку можно отмечать раз в день.",
+        Text(tr("Выполни задание в реальной жизни на изучаемом языке и честно отметь его. Питомцы получат угощение, а в паспорте появится марка. Каждую вылазку можно отмечать раз в день.",
             "Do it for real, in the language, and mark it – honestly. The pets get a treat and the passport a stamp. Each outing can be marked once a day."), style = T.small)
         for (lv in open.reversed()) {
             val list = Outing.ALL.filter { it.level == lv }

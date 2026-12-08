@@ -202,7 +202,7 @@ private fun SectionStop(course: app.echoling.domain.Course, c: Chapter, sec: Sec
             if (current && next != null) {
                 Spacer(Modifier.height(3.dp))
                 Box(Modifier.clip(RoundedCornerShape(10.dp)).background(tint).padding(horizontal = 8.dp, vertical = 2.dp)) {
-                    Text(tr("Сюда: ", "Next: ") + kindName(next.kind), style = T.tiny.copy(color = C.white))
+                    Text(tr("Дальше: ", "Next: ") + kindName(next.kind), style = T.tiny.copy(color = C.white))
                 }
             } else Text(if (finished) tr("Готово", "Done") else tr("Уроков: $secDone из $total", "Lessons: $secDone of $total"), style = T.tiny)
         }

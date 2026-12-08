@@ -116,7 +116,7 @@ fun TipsScreen(store: Store, w: World) {
     var level by remember(lang) { mutableStateOf(course?.let { Tips.level(it, w.progress) } ?: "A1") }
     Column(Modifier.fillMaxSize().statusBarsPadding().padding(horizontal = 16.dp)) {
         TopBar(tr("Вне приложения", "Outside the app"), tr("Сделано: ${w.tips.keys.count { it.startsWith("$lang|") }}", "Done: ${w.tips.keys.count { it.startsWith("$lang|") }}")) { Ui.back() }
-        Text(tr("Язык держится, когда живёт и вне урока: фильмы, песни, книги, разговоры. Выбери что-нибудь по силам.",
+        Text(tr("Язык лучше запоминается, когда он есть и за пределами уроков: в фильмах, песнях, книгах и разговорах. Выбери то, что тебе по силам.",
             "A language sticks when it lives outside lessons too: films, songs, books, talk. Pick something you can do."), style = T.small)
         Wrap(Modifier.padding(vertical = 8.dp), gap = 6.dp) { for (l in Tips.LEVELS) Chip(l, l == level) { level = l } }
         LazyColumn(Modifier.fillMaxSize(), verticalArrangement = Arrangement.spacedBy(8.dp)) {

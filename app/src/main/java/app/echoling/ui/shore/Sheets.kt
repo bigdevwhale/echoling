@@ -457,7 +457,7 @@ fun BoxScope.LangSheet(w: World, store: Store) {
         val mine = choices.filter { it.code in w.courses.keys }
         val now = System.currentTimeMillis()
         Text(tr("Мои языки", "My languages"), style = T.title)
-        Text(tr("У каждого языка свой город, свои главы и повторения. Питомцы общие и едят всё, что выучено.",
+        Text(tr("У каждого языка свой город, свои главы и повторения. Питомцы у всех языков общие и едят всё выученное.",
             "Each language has its own town, chapters and reviews. The pets are shared and eat everything learned."), style = T.small)
         Spacer(Modifier.height(10.dp))
         for (t in mine) {

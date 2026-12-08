@@ -85,9 +85,10 @@ fun WalksBlock(w: World, store: Store) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Column(Modifier.weight(1f)) {
                 Text(tr("Прогулки", "Walks"), style = T.uiM)
-                Text(tr("Питомцы, что сидят дома, могут раз в день погулять по городу языка – и принести выражение, рецепт или слух.",
+                Text(tr("Питомцы, которые сидят дома, раз в день могут погулять по городку и принести оттуда выражение, рецепт или слух.",
                     "Pets at home can walk the language's town once a day and bring back a saying, a recipe or some gossip."), style = T.tiny)
             }
+            if (brought > 0) Spacer(Modifier.width(10.dp))
             if (brought > 0) Ghost(tr("Находки · $brought", "Finds · $brought")) { Ui.go(Screen.Finds) }
         }
         for (walk in w.walks) {
@@ -98,7 +99,7 @@ fun WalksBlock(w: World, store: Store) {
                 Column(Modifier.weight(1f)) {
                     Text(petName(p), style = T.ui)
                     Text(if (now >= walk.until) tr("Вернулся с прогулки!", "Back from the walk!")
-                        else tr("Гуляет по городу (${Tongue.of(walk.lang).title.lowercase()}) · вернётся через ${left(walk.until - now)}", "Out in ${Tongue.of(walk.lang).title} · back in ${left(walk.until - now)}"), style = T.tiny)
+                        else tr("Гуляет по городку · вернётся через ${left(walk.until - now)}", "Out in ${Tongue.of(walk.lang).title} · back in ${left(walk.until - now)}"), style = T.tiny)
                 }
                 if (now >= walk.until) Btn(tr("Встретить", "Welcome")) {
                     val f = store.welcome(p.id)
@@ -108,7 +109,7 @@ fun WalksBlock(w: World, store: Store) {
         }
         if (w.walks.isEmpty() && home.isEmpty()) Text(tr("Сейчас все питомцы в команде. Отправь кого-нибудь домой – и он сможет гулять.", "Every pet is in the team now. Send one home and it can go for walks."),
             style = T.tiny.copy(color = C.ink2), modifier = Modifier.padding(top = 6.dp))
-        else if (w.walks.isEmpty()) Text(tr("Нажми на питомца, который дома, – и отправь его гулять.", "Tap a pet at home and send it for a walk."), style = T.tiny.copy(color = C.ink2), modifier = Modifier.padding(top = 6.dp))
+        else if (w.walks.isEmpty()) Text(tr("Нажми на питомца, который сидит дома, и отправь его гулять.", "Tap a pet at home and send it for a walk."), style = T.tiny.copy(color = C.ink2), modifier = Modifier.padding(top = 6.dp))
     }
 }
 
@@ -125,10 +126,10 @@ fun WalkButton(w: World, store: Store, p: Pet) {
         }
         walk != null -> Text(tr("Гуляет, вернётся через ${left(walk.until - now)}", "Out for a walk, back in ${left(walk.until - now)}"), style = T.small, modifier = Modifier.padding(vertical = 6.dp))
         p.team != 0 -> Text(tr("Гулять ходят питомцы, которые дома.", "Pets at home go for walks."), style = T.tiny, modifier = Modifier.padding(vertical = 6.dp))
-        Walks.walkedToday(w, p.id, store.today()) -> Text(tr("Сегодня уже гулял – завтра снова.", "Had its walk today – again tomorrow."), style = T.tiny, modifier = Modifier.padding(vertical = 6.dp))
+        Walks.walkedToday(w, p.id, store.today()) -> Text(tr("Сегодня уже гулял, снова можно будет завтра.", "Had its walk today – again tomorrow."), style = T.tiny, modifier = Modifier.padding(vertical = 6.dp))
         else -> Btn(tr("Отправить гулять · ${Walks.HOURS} ч", "Send for a walk · ${Walks.HOURS} h"), Modifier.fillMaxWidth()) {
             store.walk(p.id)
-            Ui.toast = tr("${petName(p)} ушёл гулять по городу. Вернётся через ${Walks.HOURS} ч.", "${petName(p)} is off to town, back in ${Walks.HOURS} h.")
+            Ui.toast = tr("${petName(p)} ушёл гулять по городку. Вернётся через ${Walks.HOURS} ч.", "${petName(p)} is off to town, back in ${Walks.HOURS} h.")
         }
     }
 }
@@ -143,7 +144,7 @@ fun FindsScreen(store: Store, w: World) {
     val mine = all.filter { "$lang/${it.id}" in have }
     Column(Modifier.fillMaxSize().statusBarsPadding().verticalScroll(rememberScrollState()).padding(horizontal = 16.dp)) {
         TopBar(tr("Находки", "Finds"), "${Tongue.of(lang).title} · ${mine.size} / ${all.size}") { Ui.back() }
-        if (mine.isEmpty()) Text(tr("Пока ничего. Отправь питомца, что сидит дома, на прогулку по городу.", "Nothing yet. Send a pet at home for a walk in town."), style = T.small)
+        if (mine.isEmpty()) Text(tr("Пока ничего нет. Отправь на прогулку питомца, который сидит дома.", "Nothing yet. Send a pet at home for a walk in town."), style = T.small)
         for (kind in Walks.KINDS) {
             val list = mine.filter { it.kind == kind }
             if (list.isEmpty()) continue
