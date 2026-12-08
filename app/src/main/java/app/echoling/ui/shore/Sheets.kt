@@ -42,7 +42,7 @@ import app.echoling.data.Store
 import app.echoling.domain.Engine
 import app.echoling.domain.Quest
 import app.echoling.domain.Studied
-import app.echoling.domain.Talk
+import app.echoling.domain.Notes
 import app.echoling.domain.World
 import app.echoling.domain.base
 import app.echoling.domain.tr
@@ -69,21 +69,26 @@ import app.echoling.ui.kit.Section
 import app.echoling.ui.kit.choice
 import app.echoling.ui.kit.frameOf
 import app.echoling.ui.kit.paper
-import kotlin.random.Random
+import androidx.compose.ui.unit.sp
 
-/** The leader's note of the day: lines the learner knows, and one new word to take. On weekends, a longer letter. */
+/**
+ * The leader's note of the day (#22): a wish that fits the day, in the language, then a page of the country's history (#23),
+ * the tip and one new word to take. On weekends, a longer letter: two pages of history.
+ */
 @Composable
 fun BoxScope.NoteSheet(w: World, store: Store) {
     val ctx = LocalContext.current
     val lang = w.settings.course
     val course = remember(lang) { Courses.get(ctx, lang) }
     val today = store.today()
-    val weekend = java.time.LocalDate.ofEpochDay(today).dayOfWeek.value >= 6
-    val note = remember(today, lang, w.progress) {
-        course?.let { c -> val st = Studied(c, w.progress); Talk.note(st, c, Random(today * 31 + lang.hashCode())).let { (l, nw) ->
-            if (weekend) (l + List(2) { Talk.line(st, Random(today + it * 7)) }.filterNotNull()).distinctBy { it.text } to nw else l to nw } }
+    val weekend = Notes.tag(today) == "wkd"
+    val book = remember(lang) { Notes.of(ctx, lang) }
+    val wish = remember(today, lang) { Notes.wish(book, today, lang) }
+    val facts = remember(today, lang) { listOfNotNull(Notes.fact(book, today, lang), if (weekend) Notes.fact(book, today + book.history.size / 2, lang) else null).distinct() }
+    val newWord = remember(lang, w.progress) {
+        course?.let { c -> val known = Studied(c, w.progress).words.map { it.id }.toSet(); c.chapters.flatMap { it.words }.firstOrNull { it.id !in known } }
     }
-    var open by remember { mutableStateOf(setOf<Int>()) }
+    var open by remember(today) { mutableStateOf(false) }
     Sheet(Ui.noteOpen, { Ui.noteOpen = false }, scroll = true) {
         val leader = w.leader
         Row(verticalAlignment = Alignment.CenterVertically) {
@@ -92,21 +97,32 @@ fun BoxScope.NoteSheet(w: World, store: Store) {
             Text(if (weekend) tr("Письмо выходного дня", "A weekend letter") else tr("Записка дня", "Today's note"), style = T.title)
         }
         Spacer(Modifier.height(10.dp))
-        val (lines, newWord) = note ?: (emptyList<Talk.Said>() to null)
-        if (lines.isEmpty()) Text(tr("Питомец пока только учится говорить. Пройди первый урок – и он напишет тебе.", "Your pet is only learning to talk. Finish the first lesson and it will write to you."), style = T.body)
-        Column(Modifier.fillMaxWidth().paper(14.dp).padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            lines.forEachIndexed { i, l ->
-                Column(Modifier.clickable { open = open + i; course?.let { Voice.say(l.text, it.head.tts) } }) {
-                    Text(l.text, style = T.body)
-                    if (i in open) Text(l.meaning, style = T.small)
-                }
+        if (wish != null) {
+            // the wish in the language first: a tap reads it out and shows what it means
+            Column(Modifier.fillMaxWidth().paper(14.dp).clickable { open = true; course?.let { Voice.say(wish.s, it.head.tts) } }.padding(16.dp)) {
+                Text(wish.s, style = T.title.copy(fontSize = 22.sp))
+                if (wish.r.isNotEmpty() && w.settings.showRoman) Text(wish.r, style = T.italic)
+                if (open) Text(wish.mean(base()), style = T.body.copy(color = C.ink2), modifier = Modifier.padding(top = 4.dp))
+                else Text(tr("Нажми – прочитаю вслух и переведу", "Tap – I'll read it out and translate"), style = T.tiny.copy(color = C.ink2), modifier = Modifier.padding(top = 4.dp))
+            }
+        }
+        for (f in facts) {
+            Spacer(Modifier.height(12.dp))
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text(tr("Знаешь ли ты?", "Did you know?"), style = T.h3, modifier = Modifier.weight(1f))
+                if (f.year.isNotEmpty()) Text(f.year, style = T.tiny.copy(color = C.ink),
+                    modifier = Modifier.clip(androidx.compose.foundation.shape.RoundedCornerShape(10.dp)).background(C.gold).padding(horizontal = 10.dp, vertical = 3.dp))
+            }
+            Column(Modifier.padding(top = 6.dp).fillMaxWidth().card(14.dp).padding(14.dp)) {
+                Text(f.head(base()), style = T.uiM)
+                Text(f.body(base()), style = T.body, modifier = Modifier.padding(top = 4.dp))
             }
         }
         Spacer(Modifier.height(12.dp))
         Text(tr("Совет на сегодня", "Today's tip"), style = T.h3)
         Spacer(Modifier.height(6.dp))
         app.echoling.ui.practice.TodayTip(store, w)
-        if (newWord != null && lines.isNotEmpty()) {
+        if (newWord != null) {
             Spacer(Modifier.height(12.dp))
             Text(tr("Новое словечко", "A new little word"), style = T.h3)
             Row(Modifier.padding(top = 6.dp), verticalAlignment = Alignment.CenterVertically) {

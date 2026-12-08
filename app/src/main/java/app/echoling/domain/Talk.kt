@@ -44,14 +44,6 @@ object Talk {
             }
         }
     }
-
-    /** The note of the day: two lines the learner knows, and one new word to take with one tap. */
-    fun note(st: Studied, course: Course, rnd: Random): Pair<List<Said>, Word?> {
-        val lines = List(2) { line(st, rnd) }.filterNotNull().distinctBy { it.text }
-        val known = st.words.map { it.id }.toSet()
-        val next = course.chapters.flatMap { it.words }.firstOrNull { it.id !in known }
-        return lines to next
-    }
 }
 
 /** Real-life errands in the language, by level: done honestly, stamped into the passport. */

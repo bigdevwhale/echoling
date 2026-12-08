@@ -225,6 +225,8 @@ fun LessonScreen(store: Store, w: World) {
         }
         if (v == Verdict.WRONG && secondTry && task !is Speak && task !is app.echoling.domain.Write) {
             secondTry = false
+            // a choice locks itself by setting auto: free it, or the options stay dead (#20)
+            step.auto = null
             Sfx.play("pair_miss")
             add("second")
             Ui.toast = tr("Почти! Попробуй ещё раз", "Almost! Try once more")

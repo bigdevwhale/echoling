@@ -17,6 +17,7 @@ import app.echoling.data.Demo
 import app.echoling.domain.Lang
 import app.echoling.domain.Lesson
 import app.echoling.domain.LessonKind
+import app.echoling.domain.Walks
 import app.echoling.domain.Maker
 import app.echoling.domain.Pick
 import app.echoling.domain.Studied
@@ -125,6 +126,7 @@ class MainActivity : AppCompatActivity() {
             "outings" -> { Ui.home(Tab.PRACTICE); Ui.go(Screen.Outings) }
             "passport" -> { Ui.home(Tab.PRACTICE); Ui.go(Screen.Passport) }
             "finds" -> { Ui.home(Tab.PETS); Ui.go(Screen.Finds) }
+            "find" -> { Ui.home(Tab.PETS); Ui.find = Walks.of(this, w.settings.course).firstOrNull()?.let { "${w.settings.course}/${it.id}" } }
             "settings" -> { Ui.home(); Ui.go(Screen.Settings) }
             "test" -> Courses.get(this, w.settings.course)?.let { c -> Ui.start(Maker(c, w, kotlin.random.Random(2), System.currentTimeMillis()).test(c.chapters[4])) }
             "welcome" -> { Ui.closeSheets(); Ui.stack = listOf(Screen.Welcome) }

@@ -194,6 +194,15 @@ fun BoxScope.FindSheet(w: World) {
             }
         }
         Spacer(Modifier.height(14.dp))
+        // what the walk brought goes into the cards, with its example (#21); «My words» belong to the course studied now
+        if (lang == w.settings.course) {
+            Ghost(tr("В мои карточки", "To my cards"), Modifier.fillMaxWidth()) {
+                Ui.find = null
+                Ui.addingBack = f.mean(base())
+                Ui.adding = f.s to f.ex?.s.orEmpty()
+            }
+            Spacer(Modifier.height(8.dp))
+        }
         Btn(tr("Спасибо!", "Thanks!"), Modifier.fillMaxWidth()) { Ui.find = null }
     }
 }
