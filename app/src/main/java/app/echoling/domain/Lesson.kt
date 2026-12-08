@@ -548,6 +548,17 @@ class Maker(private val course: Course, private val w: World, private val rnd: R
         return Lesson(LessonKind.REVIEW, lang, tasks.shuffled(rnd), title = tr("Аудирование", "Listening"))
     }
 
+    /** Writing only (#27): words and sentences typed from their meaning, nothing to pick from. */
+    fun writing(st: Studied, size: Int): Lesson {
+        val tasks = mutableListOf<Task>()
+        st.words.distinctBy { it.id }.shuffled(rnd).take(size / 2).forEach { tasks += typeWord(it) }
+        st.sentences.shuffled(rnd).take(size - tasks.size).forEach { (c, i) ->
+            val s = c.sentences[i]
+            s.mean(b).firstOrNull()?.let { tasks += Type(it, null, listOf(s.s) + s.alt, true, false, spaces, Keys.sentence(lang, c.id, i)) }
+        }
+        return Lesson(LessonKind.REVIEW, lang, tasks.shuffled(rnd), title = tr("Письмо", "Writing"))
+    }
+
     fun speaking(st: Studied, size: Int): Lesson {
         val tasks = st.sentences.shuffled(rnd).take(size).map { (c, i) ->
             val s = c.sentences[i]
@@ -595,5 +606,15 @@ class Maker(private val course: Course, private val w: World, private val rnd: R
         c.grammar.flatMap { g -> g.drills.map { g to it } }.shuffled(rnd).take(3).forEach { (g, d) -> tasks += gap(g, d) }
         c.sentences.shuffled(rnd).take(5).forEach { s -> tasks += sentenceTask(s, Keys.sentence(lang, c.id, c.sentences.indexOf(s)), rnd.nextInt(2)) }
         return Lesson(LessonKind.TEST, lang, tasks.shuffled(rnd), LessonPlan(c.id, -1, LessonKind.TEST, emptyList(), emptyList(), null), c.title.inBase())
+    }
+}
+
+/** A hint for typing (#26): each word keeps its first and last letter, the rest are dots – «the train» → «t·e t···n». */
+fun lettersHint(s: String): String = Regex("\\p{L}+").replace(s) { m ->
+    val w = m.value
+    when (w.length) {
+        1 -> "·"
+        2 -> w.take(1) + "·"
+        else -> w.first() + "·".repeat(w.length - 2) + w.last()
     }
 }

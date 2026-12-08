@@ -102,10 +102,11 @@ fun ShoreScreen(store: Store, w: World) {
     val team = w.team
     Box(Modifier.fillMaxSize()) {
         Scene(w.sceneArt(lang)) {
-            // the team: leader in the middle, companions either side
-            val places = listOf(0.5f to LEADER_Y, 0.26f to LEADER_Y + 0.005f, 0.74f to LEADER_Y + 0.005f)
-            team.forEachIndexed { j, pet ->
-                val (fx, fy) = places.getOrElse(j) { return@forEachIndexed }
+            // the team: leader in the middle, companions either side, a little apart;
+            // the leader drawn last, so a long-armed companion never covers it (#25)
+            val places = listOf(0.5f to LEADER_Y, 0.23f to LEADER_Y + 0.005f, 0.77f to LEADER_Y + 0.005f)
+            team.withIndex().sortedByDescending { it.index }.forEach { (j, pet) ->
+                val (fx, fy) = places.getOrElse(j) { return@forEach }
                 val size = w(if (j == 0) 0.32f else 0.24f)
                 At(fx, fy, size) {
                     Box(Modifier.clickable { app.echoling.ui.kit.Sfx.play("chirp", 0.8f); Ui.pet = pet.id }) {

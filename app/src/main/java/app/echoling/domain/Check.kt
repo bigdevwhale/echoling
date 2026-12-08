@@ -47,6 +47,12 @@ object Check {
         return best
     }
 
+    /** The same words in any order (#18): for a sentence built in the learner's own language, where the order isn't what is learnt. */
+    fun sameWords(answer: String, right: String): Boolean {
+        val a = norm(answer).split(' ').filter { it.isNotEmpty() }.map(::bare).sorted()
+        return a.isNotEmpty() && a == norm(right).split(' ').filter { it.isNotEmpty() }.map(::bare).sorted()
+    }
+
     /** Edit distance where swapping two neighbouring letters is one slip (optimal string alignment). */
     fun distance(a: String, b: String): Int {
         if (a == b) return 0

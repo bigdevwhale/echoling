@@ -141,6 +141,10 @@ fun LessonScreen(store: Store, w: World) {
     val retried = remember(lesson) { mutableSetOf<Int>() }
     val started = remember(lesson) { System.currentTimeMillis() }
     var feedback by remember(lesson) { mutableStateOf<Feedback?>(null) }
+    // a built or typed answer gets one more go before it counts as a mistake
+    val triedOnce = remember(lesson) { mutableSetOf<Int>() }
+    // said over the Check button, not in a toast: a toast hides under the keyboard
+    var retryNote by remember(lesson) { mutableStateOf("") }
     var secondTry by remember(lesson) { mutableStateOf(ab.has(Ability.SECOND_TRY) && lesson.place.isEmpty()) }
     // the placement test: mistakes and questions per level, and whether it has seen enough
     val placeWrong = remember(lesson) { mutableStateMapOf<String, Int>() }
@@ -223,13 +227,26 @@ fun LessonScreen(store: Store, w: World) {
             scope.launch { kotlinx.coroutines.delay(350); feedback = null; if (i + 1 >= queue.size) finish() else i++ }
             return
         }
+        if (v == Verdict.WRONG && (task is Build || task is Type) && i !in triedOnce && lesson.place.isEmpty()) {
+            triedOnce += i
+            Sfx.play("pair_miss")
+            // a nudge that keeps the answer hidden, or the second go is no go at all
+            val rights = (task as? Build)?.right ?: (task as Type).right
+            val hint = when {
+                rights.any { Check.sameWords(step.answer, it) } -> tr("Слова верные, но порядок другой.", "The words are right, the order isn't.")
+                task is Type -> tr("Можно открыть подсказку с буквами.", "The letters hint can help.")
+                else -> ""
+            }
+            retryNote = tr("Не совсем, попробуй ещё раз.", "Not quite – try again.") + if (hint.isNotEmpty()) " $hint" else ""
+            return
+        }
         if (v == Verdict.WRONG && secondTry && task !is Speak && task !is app.echoling.domain.Write) {
             secondTry = false
             // a choice locks itself by setting auto: free it, or the options stay dead (#20)
             step.auto = null
             Sfx.play("pair_miss")
             add("second")
-            Ui.toast = tr("Почти! Попробуй ещё раз", "Almost! Try once more")
+            retryNote = tr("Почти! Попробуй ещё раз.", "Almost! Try once more.")
             return
         }
         grade(task, v)
@@ -249,6 +266,7 @@ fun LessonScreen(store: Store, w: World) {
             if ((placeWrong[lv] ?: 0) >= PLACE_STOP) placeStop = true
         }
         if (v == Verdict.WRONG && i !in retried && task.card != null && lesson.place.isEmpty()) { retried += i; queue += task }
+        retryNote = ""
         feedback = Feedback(v, right, why)
     }
 
@@ -321,6 +339,8 @@ fun LessonScreen(store: Store, w: World) {
         val fb = feedback
         if (task is Flash || lesson.blitz) return@Column
         if (fb == null) {
+            if (retryNote.isNotEmpty()) Text(retryNote, style = T.small.copy(color = C.wrong, fontWeight = androidx.compose.ui.text.font.FontWeight.Bold),
+                modifier = Modifier.fillMaxWidth().background(C.wrongBg).padding(horizontal = 20.dp, vertical = 10.dp))
             Box(Modifier.fillMaxWidth().padding(16.dp)) {
                 if (step.info) Btn(tr("Дальше", "Continue"), Modifier.fillMaxWidth()) { next() }
                 else if (task !is Speak && task !is Pairs && task !is Pick && task !is app.echoling.domain.Write) Btn(tr("Проверить", "Check"), Modifier.fillMaxWidth(), enabled = step.ready) {
@@ -706,7 +726,9 @@ private fun BuildView(t: Build, tts: String, step: Step, locked: Boolean) {
         val answer = picked.joinToString(if (t.joinSpaces) " " else "") { t.tiles[it] }
         step.answer = answer
         val (v, r) = Check.verdict(answer, t.right, spaces = t.joinSpaces, typos = 0)
-        (if (v == Verdict.ACCENTS) Verdict.RIGHT else v) to r
+        // built in the learner's own language: the words are what counts, not their order (#18); the usual order is shown
+        val loose = if (v == Verdict.WRONG && !t.toTarget) t.right.firstOrNull { Check.sameWords(answer, it) } else null
+        if (loose != null) Verdict.RIGHT to loose else (if (v == Verdict.ACCENTS) Verdict.RIGHT else v) to r
     }
     LaunchedEffect(t) { if (t.prompt.isEmpty() && t.say != null) Voice.say(t.say, tts) }
     Prompt(if (t.prompt.isEmpty()) tr("Собери то, что слышишь", "Build what you hear") else tr("Переведи", "Translate"))
@@ -762,6 +784,11 @@ private fun TypeView(t: Type, tts: String, step: Step, typos: Int, locked: Boole
         lang = if (t.toTarget || t.dictation) tts.substringBefore('-') else app.echoling.domain.base()) {
         if (text.isNotBlank() && !locked) submit()
     }
+    // first and last letters, when several answers would fit (#26)
+    var hinted by remember(t) { mutableStateOf(false) }
+    val target = t.right.firstOrNull().orEmpty()
+    if (hinted) Text(app.echoling.domain.lettersHint(target), style = T.uiM.copy(color = C.moss, letterSpacing = 1.sp), modifier = Modifier.padding(top = 8.dp))
+    else if (!locked && target.isNotEmpty()) Link(tr("Подсказка: первая и последняя буквы", "Hint: first and last letters"), Modifier.padding(top = 8.dp)) { hinted = true }
     val extra = if (t.toTarget || t.dictation) LETTERS[tts.substringBefore('-')].orEmpty() else ""
     // letters of the language a usual keyboard lacks: said what they are for, or they look like a mistake
     if (extra.isNotEmpty() && !locked) Text(tr("Этих букв может не быть на клавиатуре – нажми, чтобы вставить:", "Your keyboard may lack these letters – tap to insert:"), style = T.tiny.copy(color = C.ink2), modifier = Modifier.padding(top = 10.dp))

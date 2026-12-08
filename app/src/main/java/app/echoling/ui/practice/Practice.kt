@@ -133,6 +133,17 @@ fun PracticeScreen(store: Store, w: World) {
                 }
             }
             Spacer(Modifier.height(10.dp))
+            // only writing, nothing to pick from (#27)
+            Row(Modifier.fillMaxWidth().alpha(if (some) 1f else 0.5f).card(16.dp).clickable(enabled = some) { Ui.start(maker().writing(st, 10)) }.padding(horizontal = 14.dp, vertical = 10.dp),
+                verticalAlignment = Alignment.CenterVertically) {
+                Icon(Ic.PEN, C.ink, 22.dp)
+                Spacer(Modifier.width(10.dp))
+                Column(Modifier.weight(1f)) {
+                    Text(tr("Письмо", "Writing"), style = T.uiM)
+                    Text(tr("10 слов и фраз: только набирать самому, без вариантов ответа", "10 words and phrases to type yourself, no options to pick from"), style = T.tiny)
+                }
+            }
+            Spacer(Modifier.height(10.dp))
             Row(Modifier.fillMaxWidth().alpha(if (st.words.size >= 8) 1f else 0.5f).card(16.dp).clickable(enabled = st.words.size >= 8) { Ui.start(maker().vocabQuiz(st, 15)) }
                 .padding(horizontal = 14.dp, vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
                 Icon(Ic.BOOK, C.ink, 22.dp)
