@@ -6,6 +6,14 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.2.1] - 2026-12-08
+
+- Fixed: in a dialogue, the line you translate into your own language was checked against the original and never counted, even when right; the right answer shown was the original line too.
+
+<!-- tg
+«Словечки» 1.2.1: исправлено задание в диалоге, где реплику нужно перевести на русский, – верный ответ засчитывался как ошибка, а под «Правильно так» показывалась фраза на языке оригинала.
+-->
+
 ## [1.2.0] - 2026-12-08
 
 - A second go on built and typed answers: the first miss is not a mistake yet; a line over «Check» says to try again, without giving the answer away.
