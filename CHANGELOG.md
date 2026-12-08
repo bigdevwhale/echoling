@@ -6,6 +6,20 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.1.1] - 2026-12-08
+
+- The note of the day makes sense now: a wish in the language that fits the day (Monday, Friday, the weekend), read out and translated with a tap, instead of two random sentences (#22).
+- «Did you know?» in the note: a page of history from the countries of the language every day, two in the weekend letter (#23).
+- «To my cards» on a walk's find puts the phrase, its meaning and the example in «My words» (#21).
+- Fixed: with a pet that gives a second try, a wrong pick left the options locked with no way on but out of the lesson (#20).
+
+<!-- tg
+«Словечки» 1.1.1: записка дня теперь со смыслом – пожелание на изучаемом языке под день недели, нажми – питомец прочитает и переведёт.
+А ещё в записке «Знаешь ли ты?» – каждый день факт из истории страны языка.
+Находки с прогулок можно сохранить в «Мои слова» одной кнопкой.
+Исправлено: с питомцем, дающим вторую попытку, после ошибки в выборе ответа урок больше не замирает.
+-->
+
 ## [1.1.0] - 2026-12-07
 
 - A passport of your own: every outing's stamp, pressed once it is done, with when and in which languages. It opens from «Passport» at the top of Practice, and the outings now sit right under the workouts.
