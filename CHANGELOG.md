@@ -6,6 +6,15 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.1.2] - 2026-12-08
+
+- Clearer Russian on the outings, tips, walks, course and languages screens: phrases that read like translations are rewritten in plain Russian.
+- The walks block no longer crowds its text against the «Finds» button.
+
+<!-- tg
+«Словечки» 1.1.2: поправили тексты на русском – в вылазках, советах, прогулках и курсе теперь всё звучит по-человечески.
+-->
+
 ## [1.1.1] - 2026-12-08
 
 - The note of the day makes sense now: a wish in the language that fits the day (Monday, Friday, the weekend), read out and translated with a tap, instead of two random sentences (#22).

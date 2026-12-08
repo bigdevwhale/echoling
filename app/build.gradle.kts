@@ -23,7 +23,7 @@ android {
         minSdk = 28
         targetSdk = 36
         versionCode = (System.getenv("VERSION_CODE") ?: "1").toInt()
-        versionName = System.getenv("VERSION_NAME") ?: "1.1.1"
+        versionName = System.getenv("VERSION_NAME") ?: "1.1.2"
         buildConfigField("boolean", "DEMO", demo.toString())
         buildConfigField("String", "DEMO_LANG", "\"${(project.findProperty("demolang") as String?).orEmpty()}\"")
         buildConfigField("boolean", "SHOTS", project.hasProperty("shots").toString())
