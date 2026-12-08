@@ -6,6 +6,20 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.2.0] - 2026-12-08
+
+- A second go on built and typed answers: the first miss is not a mistake yet; a line over «Check» says to try again, without giving the answer away.
+- A sentence built in your own language counts in any order, as long as the words are right; the usual order is shown after (#18).
+- «Hint: first and last letters» in typing tasks, for when several answers would fit (#26).
+- «Writing» in Practice: 10 words and phrases to type yourself, nothing to pick from (#27).
+- Fixed: on the home screen a companion's paw no longer covers the leader (#25).
+
+<!-- tg
+«Словечки» 1.2.0: в заданиях, где собираешь или пишешь ответ, теперь есть вторая попытка, а фразу на родном языке можно собрать в любом порядке.
+Новая подсказка – первая и последняя буквы слова, и отдельная тренировка «Письмо» в практике.
+Исправлено: на главном экране лапка соседа больше не закрывает вожака.
+-->
+
 ## [1.1.2] - 2026-12-08
 
 - Clearer Russian on the outings, tips, walks, course and languages screens: phrases that read like translations are rewritten in plain Russian.
