@@ -65,6 +65,7 @@ fun ResultScreen(store: Store, w: World) {
             when {
                 o.placed != null -> tr("Твой уровень – ${o.placed}", "Your level: ${o.placed}")
                 o.blitz != null -> tr("Блиц: ${o.blitz}", "Blitz: ${o.blitz}")
+                o.levelExam != null && o.testPassed == true -> tr("Уровень ${o.levelExam} сдан!", "Level ${o.levelExam} passed!")
                 o.testPassed == true -> tr("Экзамен сдан!", "Test passed!")
                 o.testPassed == false -> tr("В этот раз не вышло", "Not this time")
                 o.chapterDone != null -> tr("Глава пройдена!", "Chapter finished!")
@@ -74,11 +75,16 @@ fun ResultScreen(store: Store, w: World) {
         if (o.record) Text(tr("Новый рекорд!", "A new record!"), style = T.h3.copy(color = C.gold))
         else if (o.blitz != null) Text(tr("Рекорд: ${w.records[w.settings.course] ?: o.blitz}", "Record: ${w.records[w.settings.course] ?: o.blitz}"), style = T.small)
         if (o.placed != null) Text(
-            if (o.placedOpened > 0) tr("Открыто глав: ${o.placedOpened}, их слова – в словаре. Начинай с уровня ${o.placed} – а пройденное всегда можно повторить.",
-                "Chapters opened: ${o.placedOpened}, their words are in your vocabulary. Start from ${o.placed}; the earlier ones are always there to revise.")
+            if (o.placedOpened > 0) tr("Открыто глав: ${o.placedOpened}, их слова – в словаре. Начинай с уровня ${o.placed} – а пройденное всегда можно повторить. Слишком высоко? Нажми на уровень на карте курса – и начни с него.",
+                "Chapters opened: ${o.placedOpened}, their words are in your vocabulary. Start from ${o.placed}; the earlier ones are always there to revise. Too high? Tap a level on the course map to start from it.")
             else tr("Начнём с самого начала – так слова лягут крепче.", "Let's start from the very beginning: the words will stick better."),
             style = T.small, textAlign = TextAlign.Center)
-        if (o.testPassed == false) Text(tr("Глава остаётся открытой: можно пройти её уроки или попробовать снова.", "The chapter stays open: take its lessons or try again."), style = T.small, textAlign = TextAlign.Center)
+        if (o.levelExam != null) Text(
+            if (o.testPassed == false) tr("Главы уровня ждут тебя: можно пройти их по порядку или попробовать снова.", "The level's chapters are waiting: take them in turn or try again.")
+            else if (o.placedOpened > 0) tr("Открыто глав: ${o.placedOpened}, их слова – в словаре.", "Chapters opened: ${o.placedOpened}, their words are in your vocabulary.")
+            else tr("Все главы этого уровня уже были пройдены.", "Every chapter of this level was done already."),
+            style = T.small, textAlign = TextAlign.Center)
+        else if (o.testPassed == false) Text(tr("Глава остаётся открытой: можно пройти её уроки или попробовать снова.", "The chapter stays open: take its lessons or try again."), style = T.small, textAlign = TextAlign.Center)
         Spacer(Modifier.height(18.dp))
         Column(Modifier.fillMaxWidth().card(18.dp).padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
             Line(Ic.PAW, tr("Команда съела", "The team ate"), "+${o.food}")

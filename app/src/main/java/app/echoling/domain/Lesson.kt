@@ -73,7 +73,9 @@ data class Flash(val front: String, val back: String, val example: String, val p
 /** [blitz]: a race against a minute; the tasks are many and the clock ends it. */
 data class Lesson(val kind: LessonKind, val lang: String, val tasks: List<Task>, val plan: LessonPlan? = null, val title: String = "", val deck: Long = 0, val blitz: Boolean = false, val fest: String = "",
     /** A placement test: the level of each task, easiest first. */
-    val place: List<String> = emptyList())
+    val place: List<String> = emptyList(),
+    /** A level exam: its level. */
+    val level: String = "")
 
 /** What the learner has met so far in one course. */
 class Studied(val course: Course, val p: Progress) {
@@ -597,6 +599,18 @@ class Maker(private val course: Course, private val w: World, private val rnd: R
             block.shuffled(rnd).forEach { tasks += it; levels += lv }
         }
         return Lesson(LessonKind.REVIEW, lang, tasks, title = tr("Тест на уровень", "Placement test"), place = levels)
+    }
+
+    /** A level exam: words, rules and sentences from all over the level; passing it opens every chapter of it. */
+    fun levelTest(level: String): Lesson {
+        val chs = course.chapters.filter { it.level == level }
+        val tasks = mutableListOf<Task>()
+        chs.flatMap { it.words }.distinctBy { it.id }.shuffled(rnd).take(6).forEach { tasks += if (rnd.nextBoolean()) meaning(it) else targetWord(it) }
+        chs.flatMap { c -> c.grammar.flatMap { g -> g.drills.map { g to it } } }.shuffled(rnd).take(4).forEach { (g, d) -> tasks += gap(g, d) }
+        chs.flatMap { c -> c.sentences.indices.map { c to it } }.shuffled(rnd).take(16 - tasks.size).forEach { (c, i) ->
+            tasks += sentenceTask(c.sentences[i], Keys.sentence(lang, c.id, i), rnd.nextInt(2))
+        }
+        return Lesson(LessonKind.TEST, lang, tasks.shuffled(rnd), title = tr("Экзамен уровня $level", "Level $level test"), level = level)
     }
 
     /** A chapter test: words, sentences and drills mixed; passing it opens the whole chapter. */

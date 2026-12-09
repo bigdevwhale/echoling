@@ -173,7 +173,7 @@ fun LessonScreen(store: Store, w: World) {
             newWords = queue.count { it is NewWord }, spoke = counts["spoke"] ?: 0, heard = counts["heard"] ?: 0, typed = counts["typed"] ?: 0,
             pairs = counts["pairs"] ?: 0, secondTries = counts["second"] ?: 0, asked = counts["asked"] ?: 0,
             mistakesPractice = lesson.title == tr("Работа над ошибками", "Fix mistakes"), deck = lesson.deck, blitz = lesson.blitz, fest = lesson.fest,
-            placeWrong = placeWrong.toMap(), placeAsked = placeAsked.toMap(),
+            placeWrong = placeWrong.toMap(), placeAsked = placeAsked.toMap(), level = lesson.level,
         ).let { if (lesson.place.isNotEmpty()) it.copy(grades = emptyMap()) else it }
         scope.launch {
             val s = w.settings
@@ -300,7 +300,7 @@ fun LessonScreen(store: Store, w: World) {
             Spacer(Modifier.width(8.dp))
             if (lesson.kind == LessonKind.TEST) {
                 // the test forgives a few mistakes: show how many are left
-                val left = ab.testSlack - (counts["wrong"] ?: 0)
+                val left = (if (lesson.level.isNotEmpty()) ab.levelSlack else ab.testSlack) - (counts["wrong"] ?: 0)
                 Text(if (left >= 0) tr("ошибок можно: $left", "mistakes left: $left") else tr("не сдан", "failed"),
                     style = T.small.copy(color = if (left > 0) C.ink2 else C.wrong))
             } else if (combo >= 3) Row(verticalAlignment = Alignment.CenterVertically) {

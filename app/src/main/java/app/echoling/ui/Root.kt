@@ -39,6 +39,7 @@ import app.echoling.domain.Outcome
 import app.echoling.domain.World
 import app.echoling.domain.tr
 import app.echoling.ui.course.ChapterSheet
+import app.echoling.ui.course.LevelSheet
 import app.echoling.ui.course.SectionSheet
 import app.echoling.ui.course.CourseScreen
 import app.echoling.ui.kit.C
@@ -106,6 +107,8 @@ object Ui {
     var lesson by mutableStateOf<Lesson?>(null)
     var outcome by mutableStateOf<Outcome?>(null)
     var chapter by mutableStateOf<String?>(null)
+    /** The level open on the course map: its exam, and starting over from it. */
+    var level by mutableStateOf<String?>(null)
     /** The section open on the course map: "<chapter>|<section key>". */
     var section by mutableStateOf<String?>(null)
     /** The course lesson just finished ("chapter|n"): its section opens again after the result, its stone ticks in. */
@@ -148,10 +151,10 @@ object Ui {
     fun finished(o: Outcome) { outcome = o; stack = stack.dropLast(1) + Screen.Result }
 
     fun closeSheets() {
-        chapter = null; section = null; pet = null; species = null; egg = null; word = null; noteOpen = false; questsOpen = false; festOpen = false; glyph = null; share = null; shopOpen = false; langOpen = false; find = null
+        chapter = null; level = null; section = null; pet = null; species = null; egg = null; word = null; noteOpen = false; questsOpen = false; festOpen = false; glyph = null; share = null; shopOpen = false; langOpen = false; find = null
     }
 
-    val anySheet get() = chapter != null || pet != null || species != null || egg != null || word != null || noteOpen ||
+    val anySheet get() = chapter != null || level != null || pet != null || species != null || egg != null || word != null || noteOpen ||
         questsOpen || festOpen || glyph != null || share != null || shopOpen || langOpen || exitAsk || adding != null || find != null
 
     val canBack get() = stack.size > 1 && !anySheet && screen != Screen.Lesson
@@ -179,6 +182,7 @@ fun Root(store: Store) {
     Box(Modifier.fillMaxSize().background(C.paper)) {
         Crossfade(Ui.screen, animationSpec = tween(if (Still.on) 0 else 250), label = "screen") { s -> Screens(s, store, w) }
         ChapterSheet(w, store)
+        LevelSheet(w, store)
         SectionSheet(w)
         PetSheet(w, store)
         SpeciesSheet(w)

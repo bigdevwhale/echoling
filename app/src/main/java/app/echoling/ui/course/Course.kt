@@ -27,6 +27,9 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -293,7 +296,7 @@ private fun LevelHeader(level: String) {
         "B2" -> "Свободный разговор" to "Talking freely"
         else -> "Почти как свой" to "Almost a local"
     }
-    Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
+    Row(Modifier.fillMaxWidth().clickable { Ui.level = level }.padding(horizontal = 16.dp, vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
         Box(Modifier.clip(RoundedCornerShape(10.dp)).background(levelTint(level)).padding(horizontal = 10.dp, vertical = 4.dp)) {
             Text(level, style = T.uiM.copy(color = C.white))
         }
@@ -301,6 +304,68 @@ private fun LevelHeader(level: String) {
         Text(tr(ru, en), style = T.h3)
         Spacer(Modifier.width(10.dp))
         Box(Modifier.weight(1f).height(1.dp).background(C.edge))
+        Spacer(Modifier.width(8.dp))
+        Icon(Ic.RIGHT, C.ink2, 16.dp)
+    }
+}
+
+/** A level: its exam, which opens all its chapters, and starting over from it when a test opened too much. */
+@Composable
+fun BoxScope.LevelSheet(w: World, store: Store) {
+    val ctx = LocalContext.current
+    val lv = Ui.level
+    val lang = w.settings.course
+    val course = remember(lang) { Courses.get(ctx, lang) }
+    var ask by remember(lv) { mutableStateOf(false) }
+    Sheet(lv != null && course != null, { Ui.level = null }, scroll = true) {
+        if (lv == null || course == null) return@Sheet
+        val p = w.progress
+        val chs = course.chapters.filter { it.level == lv }
+        val done = chs.count { doneIn(course, it, p) >= course.lessons(it).size }
+        val back = app.echoling.domain.Engine.openedByTest(course, p, lv)
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Box(Modifier.clip(RoundedCornerShape(10.dp)).background(levelTint(lv)).padding(horizontal = 12.dp, vertical = 6.dp)) {
+                Text(lv, style = T.h3.copy(color = C.white))
+            }
+            Spacer(Modifier.width(12.dp))
+            Column {
+                Text(tr("Уровень $lv", "Level $lv"), style = T.title)
+                Text(tr("Глав пройдено: $done из ${chs.size}", "Chapters done: $done of ${chs.size}"), style = T.small)
+            }
+        }
+        Spacer(Modifier.height(14.dp))
+        Text(
+            if (done >= chs.size) tr("Уровень пройден. Экзамен – чтобы проверить себя.", "The level is done. Take the test to check yourself.")
+            else tr("Знаешь этот уровень? Сдай экзамен – и откроются все его главы.", "Know this level already? Pass the test and all its chapters open."),
+            style = T.small,
+        )
+        Spacer(Modifier.height(8.dp))
+        Btn(tr("Экзамен уровня $lv", "Level $lv test"), Modifier.fillMaxWidth(), color = levelTint(lv)) {
+            Ui.level = null
+            Ui.start(Maker(course, w, Random(System.nanoTime()), System.currentTimeMillis()).levelTest(lv))
+        }
+        // a placement test or chapter tests opened more than the learner wants to skip
+        if (back > 0) {
+            Spacer(Modifier.height(18.dp))
+            Text(tr("Тест открыл слишком много?", "Did a test open too much?"), style = T.h3)
+            Spacer(Modifier.height(4.dp))
+            Text(
+                if (!ask) tr("Глав, открытых тестом с уровня $lv и дальше: $back. Их можно закрыть и пройти урок за уроком. Слова и питомцы останутся.",
+                    "Chapters a test opened from $lv on: $back. Close them and take them lesson by lesson. Your words and pets stay.")
+                else tr("Закрыть главы с уровня $lv ($back)? Пройденное уроками останется пройденным.", "Close $back chapters from $lv on? Chapters done lesson by lesson stay done."),
+                style = T.small,
+            )
+            Spacer(Modifier.height(8.dp))
+            if (!ask) Ghost(tr("Начать с уровня $lv", "Start from $lv"), Modifier.fillMaxWidth()) { ask = true }
+            else Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                Ghost(tr("Отмена", "Cancel"), Modifier.weight(1f)) { ask = false }
+                Btn(tr("Закрыть главы", "Close them"), Modifier.weight(1f), color = C.wrong) {
+                    store.update { cur -> cur.copy(courses = cur.courses + (lang to app.echoling.domain.Engine.startFrom(course, cur.progress, lv))) }
+                    ask = false; Ui.level = null
+                    Ui.toast = tr("Главы закрыты – начинаем с уровня $lv", "Chapters closed: starting from $lv")
+                }
+            }
+        }
     }
 }
 

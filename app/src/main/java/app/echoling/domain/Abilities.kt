@@ -31,6 +31,8 @@ class Abilities(private val set: Set<Ability>) {
 
     /** Wrong answers allowed in a chapter test. */
     val testSlack get() = if (has(Ability.PLACEMENT)) 3 else 2
+    /** A level exam is longer: one mistake more. */
+    val levelSlack get() = testSlack + 1
 
     /** Days of seven with study that light the week's flame. */
     val flameTarget get() = if (has(Ability.FLAME)) 4 else 5
@@ -72,6 +74,8 @@ data class LessonResult(
     /** A placement test: mistakes and questions asked per level. */
     val placeWrong: Map<String, Int> = emptyMap(),
     val placeAsked: Map<String, Int> = emptyMap(),
+    /** A level exam: its level. */
+    val level: String = "",
 ) {
     val perfect get() = wrong == 0 && right > 0
 }

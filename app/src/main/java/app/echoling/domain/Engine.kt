@@ -31,13 +31,33 @@ data class Outcome(
     /** The year's festive lesson done, and whether it brought the festive view of the town. */
     val fest: Boolean = false,
     val festScene: Boolean = false,
-    /** A placement test: the level to begin from, and the chapters it opened. */
+    /** A placement test: the level to begin from. */
     val placed: String? = null,
+    /** The chapters a placement test or a level exam opened. */
     val placedOpened: Int = 0,
+    /** A level exam: its level (passed or not is [testPassed]). */
+    val levelExam: String? = null,
 )
 
 /** The rules of the game, as pure functions of the world. */
 object Engine {
+    /**
+     * «Start from this level»: chapters of [level] and the levels after it that a test opened (a placement test or a chapter test)
+     * close again and wait for their lessons; chapters finished lesson by lesson stay done.
+     */
+    fun startFrom(course: Course, p: Progress, level: String): Progress {
+        val from = Tips.LEVELS.indexOf(level).coerceAtLeast(0)
+        val back = course.chapters.filter { Tips.LEVELS.indexOf(it.level) >= from && it.id in p.tested }.map { it.id }.toSet()
+        if (back.isEmpty()) return p
+        return p.copy(tested = p.tested - back, gold = p.gold - back, done = p.done - back)
+    }
+
+    /** Chapters [startFrom] would close. */
+    fun openedByTest(course: Course, p: Progress, level: String): Int {
+        val from = Tips.LEVELS.indexOf(level).coerceAtLeast(0)
+        return course.chapters.count { Tips.LEVELS.indexOf(it.level) >= from && it.id in p.tested }
+    }
+
     const val LESSON_FOOD = 12
     const val LESSON_SHELLS = 5
     const val QUEST_SHELLS = 30
@@ -96,6 +116,23 @@ object Engine {
                 } else p
             }
             w = w.copy(courses = w.courses + (r.lang to np))
+        }
+
+        // a level exam opens every chapter of its level not done yet
+        var levelExam: String? = null
+        var examOpened = 0
+        if (course != null && r.kind == LessonKind.TEST && r.level.isNotEmpty()) {
+            levelExam = r.level
+            val pass = r.wrong <= ab.levelSlack
+            testPassed = pass
+            val p = w.courses[r.lang] ?: Progress(r.lang, started = today)
+            val open = course.chapters.filter { it.level == r.level && it.id !in p.tested && p.lessonsDone(it.id) < course.lessons(it).size }
+            if (pass && open.isNotEmpty()) {
+                examOpened = open.size
+                knownByTest += unmet(open)
+                w = w.copy(courses = w.courses + (r.lang to p.copy(
+                    tested = p.tested + open.map { it.id }, done = p.done + open.associate { it.id to course.lessons(it).size })))
+            }
         }
 
         // a placement test opens every level passed in a row from A1: at most one mistake there
@@ -212,7 +249,7 @@ object Engine {
         }
         if (egg != null) w = w.copy(eggs = w.eggs + Egg(w.nextId, egg.first, today, why = egg.second), nextId = w.nextId + 1)
 
-        return w to Outcome(food, shells, egg?.first, egg?.second?.let { Eggs.why(it) }.orEmpty(), grew, flameLit, rested, levels, find, findN, wagerWon, blitz, record, chapterDone, testPassed, learned, fest, festScene, placed, placedOpened)
+        return w to Outcome(food, shells, egg?.first, egg?.second?.let { Eggs.why(it) }.orEmpty(), grew, flameLit, rested, levels, find, findN, wagerWon, blitz, record, chapterDone, testPassed, learned, fest, festScene, placed, placedOpened + examOpened, levelExam)
     }
 
     /** The team eats: the leader all, each companion half. Returns the pets and the ids that grew a stage. */
