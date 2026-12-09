@@ -12,6 +12,8 @@ data class World(
     val cards: Map<String, Card> = emptyMap(),
     val pets: List<Pet> = emptyList(),
     val eggs: List<Egg> = emptyList(),
+    /** The day the last egg came: one a day at most, even when it hatches the same day. */
+    val eggDay: Long = 0,
     val shells: Int = 0,
     /** Per day (epoch day). */
     val days: Map<Long, Day> = emptyMap(),

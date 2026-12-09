@@ -247,7 +247,7 @@ object Engine {
             val ctx = EggContext(w, r2, today, now, hour, weather, lastDay, wrongThenRight, testPassed, chapterDone != null, course?.lang ?: r.lang)
             egg = Eggs.find(ctx, rnd)
         }
-        if (egg != null) w = w.copy(eggs = w.eggs + Egg(w.nextId, egg.first, today, why = egg.second), nextId = w.nextId + 1)
+        if (egg != null) w = w.copy(eggs = w.eggs + Egg(w.nextId, egg.first, today, why = egg.second), eggDay = today, nextId = w.nextId + 1)
 
         return w to Outcome(food, shells, egg?.first, egg?.second?.let { Eggs.why(it) }.orEmpty(), grew, flameLit, rested, levels, find, findN, wagerWon, blitz, record, chapterDone, testPassed, learned, fest, festScene, placed, placedOpened + examOpened, levelExam)
     }
@@ -268,7 +268,8 @@ object Engine {
 
     fun dueCount(w: World, lang: String, now: Long) = w.cards.count { (k, c) -> k.startsWith("$lang|") && c.due() <= now }
 
-    private fun eggsToday(w: World, today: Long) = w.eggs.count { it.got == today } + w.pets.count { it.born == today && it.id != w.pets.firstOrNull()?.id }
+    // hatching an egg that came on an earlier day is not today's egg: it used to block the day's egg (the noon one, say)
+    private fun eggsToday(w: World, today: Long) = if (w.eggDay == today || w.eggs.any { it.got == today }) 1 else 0
 
     /** A chapter's egg: a pet of that language not met yet, else a wanderer, else none. */
     fun chapterEgg(w: World, lang: String, rnd: Random): String? {
@@ -371,7 +372,7 @@ object Engine {
         var egg: String? = null
         if (nw.count("outings") == 1) {
             egg = Catalog.ALL.firstOrNull { it.egg == EggWhen.FIRST_OUTING && nw.pets.none { p -> p.species == it.key } && nw.eggs.none { e -> e.species == it.key } }?.key
-            if (egg != null) nw = nw.copy(eggs = nw.eggs + Egg(nw.nextId, egg, today, why = EggWhen.FIRST_OUTING.name), nextId = nw.nextId + 1)
+            if (egg != null) nw = nw.copy(eggs = nw.eggs + Egg(nw.nextId, egg, today, why = EggWhen.FIRST_OUTING.name), eggDay = today, nextId = nw.nextId + 1)
         }
         return nw to Outcome(20, shells, egg, if (egg != null) tr("Первая вылазка", "First outing") else "", grew)
     }
