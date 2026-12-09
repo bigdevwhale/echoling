@@ -6,6 +6,19 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.3.0] - 2026-12-09
+
+- Levels on the course map: tap a level's header (A1, A2…) to see how far you are in it.
+- A level test: 16 questions from all over the level; pass it and all its chapters open.
+- «Start from this level»: when a placement test came out too high, close the chapters a test opened from that level on and take them lesson by lesson. Chapters done lesson by lesson, words and pets stay.
+- Fixed: hatching an egg used up the day's egg, so an egg such as the noon one could not come that day.
+
+<!-- tg
+«Словечки» 1.3.0: на карте курса теперь можно нажать на уровень (A1, A2…) и сдать экзамен за весь уровень – откроются все его главы.
+Если тест на уровень открыл слишком много, там же есть «Начать с уровня»: главы закроются, а слова и питомцы останутся.
+Исправлено: после того как вылупился питомец, в тот день не приходили новые яйца – например, полуденное.
+-->
+
 ## [1.2.1] - 2026-12-08
 
 - Fixed: in a dialogue, the line you translate into your own language was checked against the original and never counted, even when right; the right answer shown was the original line too.
