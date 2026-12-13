@@ -66,6 +66,7 @@ fun ResultScreen(store: Store, w: World) {
                 o.placed != null -> tr("Твой уровень – ${o.placed}", "Your level: ${o.placed}")
                 o.blitz != null -> tr("Блиц: ${o.blitz}", "Blitz: ${o.blitz}")
                 o.levelExam != null && o.testPassed == true -> tr("Уровень ${o.levelExam} сдан!", "Level ${o.levelExam} passed!")
+                o.sectionExam != null && o.testPassed == true -> tr("Раздел сдан!", "Section passed!")
                 o.testPassed == true -> tr("Экзамен сдан!", "Test passed!")
                 o.testPassed == false -> tr("В этот раз не вышло", "Not this time")
                 o.chapterDone != null -> tr("Глава пройдена!", "Chapter finished!")
@@ -83,6 +84,11 @@ fun ResultScreen(store: Store, w: World) {
             if (o.testPassed == false) tr("Главы уровня ждут тебя: можно пройти их по порядку или попробовать снова.", "The level's chapters are waiting: take them in turn or try again.")
             else if (o.placedOpened > 0) tr("Открыто глав: ${o.placedOpened}, их слова – в словаре.", "Chapters opened: ${o.placedOpened}, their words are in your vocabulary.")
             else tr("Все главы этого уровня уже были пройдены.", "Every chapter of this level was done already."),
+            style = T.small, textAlign = TextAlign.Center)
+        else if (o.sectionExam != null) Text(
+            if (o.testPassed == false) tr("Уроки раздела ждут тебя: пройди их или попробуй снова.", "The section's lessons are waiting: take them or try again.")
+            else if (o.sectionOpened) tr("Уроки раздела засчитаны – можно идти дальше.", "The section's lessons count as done – on you go.")
+            else tr("Раздел и так пройден – хорошая проверка.", "The section was done already – a good check."),
             style = T.small, textAlign = TextAlign.Center)
         else if (o.testPassed == false) Text(tr("Глава остаётся открытой: можно пройти её уроки или попробовать снова.", "The chapter stays open: take its lessons or try again."), style = T.small, textAlign = TextAlign.Center)
         Spacer(Modifier.height(18.dp))
@@ -135,7 +141,7 @@ fun ResultScreen(store: Store, w: World) {
         Btn(tr("Дальше", "Continue"), Modifier.fillMaxWidth()) {
             Ui.outcome = null; Ui.back()
             // back to the section the lesson came from, so its new tick is seen (not after a failed test)
-            Ui.lesson?.plan?.let { p -> if (p.kind != LessonKind.TEST && p.section.isNotEmpty()) { Ui.justDone = "${p.chapter}|${p.n}"; Ui.section = "${p.chapter}|${p.section}" } }
+            Ui.lesson?.plan?.let { p -> if (p.section.isNotEmpty()) { if (p.kind != LessonKind.TEST) Ui.justDone = "${p.chapter}|${p.n}"; Ui.section = "${p.chapter}|${p.section}" } }
         }
     }
 }

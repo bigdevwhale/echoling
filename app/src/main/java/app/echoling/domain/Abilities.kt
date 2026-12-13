@@ -76,6 +76,10 @@ data class LessonResult(
     val placeAsked: Map<String, Int> = emptyMap(),
     /** A level exam: its level. */
     val level: String = "",
+    /** A section's test: the section's key. */
+    val section: String = "",
+    /** Practice of the rules, a grammar lesson for the pets. */
+    val grammar: Boolean = false,
 ) {
     val perfect get() = wrong == 0 && right > 0
 }

@@ -37,6 +37,9 @@ data class Outcome(
     val placedOpened: Int = 0,
     /** A level exam: its level (passed or not is [testPassed]). */
     val levelExam: String? = null,
+    /** A section's test: the section's key (passed or not is [testPassed]); whether it counted the section's lessons done. */
+    val sectionExam: String? = null,
+    val sectionOpened: Boolean = false,
 )
 
 /** The rules of the game, as pure functions of the world. */
@@ -92,6 +95,8 @@ object Engine {
         // progress in the course
         var chapterDone: String? = null
         var testPassed: Boolean? = null
+        var sectionExam: String? = null
+        var sectionOpened = false
         // words of chapters a test opened: known without a lesson, so they count in the vocabulary too (#11)
         var knownByTest = 0
         fun unmet(cs: List<Chapter>) = cs.flatMap { it.words }.distinctBy { it.id }.count { Keys.word(r.lang, it.id) !in w.cards }
@@ -99,7 +104,23 @@ object Engine {
             val p = w.courses[r.lang] ?: Progress(r.lang, started = today)
             val c = course.chapter(r.chapter)
             val plans = c?.let { course.lessons(it) }.orEmpty()
-            val np = when (r.kind) {
+            // a section's test: passed while the section is the one in hand, its lessons count as done
+            val np = if (r.kind == LessonKind.TEST && r.section.isNotEmpty()) {
+                val sec = c?.let { course.section(it, r.section) }
+                val pass = r.wrong <= ab.testSlack
+                testPassed = pass
+                sectionExam = r.section
+                if (pass && sec != null && sec.plans.isNotEmpty()) {
+                    val end = sec.plans.last().n + 1
+                    val cur = p.lessonsDone(r.chapter)
+                    sectionOpened = cur >= sec.plans.first().n && cur < end
+                    if (sectionOpened) {
+                        if (end >= plans.size) chapterDone = r.chapter
+                        knownByTest += sec.words.distinctBy { it.id }.count { Keys.word(r.lang, it.id) !in w.cards }
+                    }
+                    p.copy(done = if (sectionOpened) p.done + (r.chapter to end) else p.done, passed = p.passed + "${r.chapter}|${r.section}")
+                } else p
+            } else when (r.kind) {
                 LessonKind.TEST -> {
                     val pass = r.wrong <= ab.testSlack
                     testPassed = pass
@@ -164,7 +185,7 @@ object Engine {
         fun add(k: String, n: Int) { if (n != 0) counts[k] = (counts[k] ?: 0) + n }
         add("lessons", 1); add("wrong", r.wrong); add("right", r.right); add("heard", r.heard); add("spoke", r.spoke)
         add("typed", r.typed); add("pairs", r.pairs); add("asked", r.asked); add("learned", learned + knownByTest)
-        if (r.kind == LessonKind.GRAMMAR) add("grammar", 1)
+        if (r.kind == LessonKind.GRAMMAR || r.grammar) add("grammar", 1)
         if (chapterDone != null) add("chapters", 1)
         if (d0.lessons == 0) add("studyDays", 1)
         w = w.copy(counts = counts)
@@ -249,7 +270,7 @@ object Engine {
         }
         if (egg != null) w = w.copy(eggs = w.eggs + Egg(w.nextId, egg.first, today, why = egg.second), eggDay = today, nextId = w.nextId + 1)
 
-        return w to Outcome(food, shells, egg?.first, egg?.second?.let { Eggs.why(it) }.orEmpty(), grew, flameLit, rested, levels, find, findN, wagerWon, blitz, record, chapterDone, testPassed, learned, fest, festScene, placed, placedOpened + examOpened, levelExam)
+        return w to Outcome(food, shells, egg?.first, egg?.second?.let { Eggs.why(it) }.orEmpty(), grew, flameLit, rested, levels, find, findN, wagerWon, blitz, record, chapterDone, testPassed, learned, fest, festScene, placed, placedOpened + examOpened, levelExam, sectionExam, sectionOpened)
     }
 
     /** The team eats: the leader all, each companion half. Returns the pets and the ids that grew a stage. */
@@ -269,6 +290,9 @@ object Engine {
     fun dueCount(w: World, lang: String, now: Long) = w.cards.count { (k, c) -> k.startsWith("$lang|") && c.due() <= now }
 
     // hatching an egg that came on an earlier day is not today's egg: it used to block the day's egg (the noon one, say)
+    /** An egg came today already: one a day, the next one tomorrow. */
+    fun eggCameToday(w: World, today: Long) = eggsToday(w, today) > 0
+
     private fun eggsToday(w: World, today: Long) = if (w.eggDay == today || w.eggs.any { it.got == today }) 1 else 0
 
     /** A chapter's egg: a pet of that language not met yet, else a wanderer, else none. */

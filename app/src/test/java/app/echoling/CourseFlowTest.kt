@@ -80,6 +80,7 @@ class CourseFlowTest {
                 now += 600_000L
             }
             sane(Maker(course, w, Random(3), now).test(c), "$lang ${c.id} test")
+            for (sec in course.sections(c)) sane(Maker(course, w, Random(4), now).sectionTest(c, sec), "$lang ${c.id} ${sec.key} section test")
         }
         val st = Studied(course, w.progress)
         assertEquals(course.chapters.sumOf { it.words.size }, st.words.distinctBy { it.id }.size)

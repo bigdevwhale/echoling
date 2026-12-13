@@ -297,16 +297,21 @@ fun BoxScope.SpeciesSheet(w: World) {
             Text(Eggs.riddle(s.egg), style = T.italic, textAlign = TextAlign.Center)
             if (!met) {
                 val egg = w.eggs.firstOrNull { it.species == s.key }
-                val days = Eggs.daysProgress(s.egg, w)
-                val note = when {
-                    egg != null -> tr("Его яйцо уже у тебя и греется – вылупится через ", "Its egg is already yours and warming – it hatches in ") +
-                        app.echoling.domain.count(maxOf(0, Egg.HATCH - egg.warmth), "урок", "урока", "уроков", "lesson", "lessons")
-                    days != null && days.first < days.second -> tr("Дней с занятиями: ${days.first} из ${days.second}. Считаются дни, когда пройден хотя бы один урок.",
-                        "Days studied: ${days.first} of ${days.second}. A day counts once at least one lesson is done.")
-                    days != null -> tr("Дни набраны – яйцо придёт после ближайшего урока.", "The days are there – the egg comes after your next lesson.")
-                    else -> null
+                val today = java.time.LocalDate.now().toEpochDay()
+                val got = egg == null && app.echoling.domain.Engine.eggCameToday(w, today)
+                val prog = Eggs.progress(s.egg, w, today)
+                val lines = when {
+                    egg != null -> listOf(tr("Его яйцо уже у тебя и греется – вылупится через ", "Its egg is already yours and warming – it hatches in ") +
+                        app.echoling.domain.count(maxOf(0, Egg.HATCH - egg.warmth), "урок", "урока", "уроков", "lesson", "lessons"))
+                    prog != null && prog.first < prog.second -> listOfNotNull(Eggs.progressText(s.egg, prog.first, prog.second))
+                    // one egg a day: say so, or «after the next lesson» is a promise the day can't keep (#49)
+                    prog != null && got -> listOf(tr("Условие выполнено. Но сегодня яйцо уже было – в день приходит одно, это придёт завтра после урока.",
+                        "Done. But an egg came today already – one a day, so this one comes tomorrow after a lesson."))
+                    prog != null -> listOf(tr("Условие выполнено – яйцо придёт после ближайшего урока.", "Done – the egg comes after your next lesson."))
+                    got -> listOf(tr("Сегодня яйцо уже было – в день приходит одно.", "An egg came today already – one a day."))
+                    else -> emptyList()
                 }
-                note?.let { Text(it, style = T.small, textAlign = TextAlign.Center, modifier = Modifier.padding(top = 8.dp)) }
+                for (line in lines) Text(line, style = T.small, textAlign = TextAlign.Center, modifier = Modifier.padding(top = 8.dp))
             }
             if (met) Text(abilityText(s.ability), style = T.small, textAlign = TextAlign.Center, modifier = Modifier.padding(top = 8.dp))
         }

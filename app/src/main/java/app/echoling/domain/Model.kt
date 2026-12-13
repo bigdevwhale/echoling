@@ -100,6 +100,8 @@ data class Progress(
     val gold: Set<String> = emptySet(),
     /** Chapters passed by a test. */
     val tested: Set<String> = emptySet(),
+    /** Sections whose test was passed: "chapter|section". */
+    val passed: Set<String> = emptySet(),
     val started: Long = 0,
 ) {
     fun lessonsDone(chapter: String) = done[chapter] ?: 0

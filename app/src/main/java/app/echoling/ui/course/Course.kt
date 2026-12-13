@@ -461,6 +461,7 @@ fun BoxScope.SectionSheet(w: World) {
                 Text(c.title.inBase() + " · " + tr("раздел ${sec.n + 1} из ${course.sections(c).size}", "section ${sec.n + 1} of ${course.sections(c).size}"), style = T.tiny)
                 Text(sec.title.inBase(), style = T.title)
                 Text("${sec.words.size} " + tr("слов", "words") + " · ${sec.plans.size} " + tr("уроков", "lessons"), style = T.small)
+                if ("${c.id}|${sec.key}" in p.passed) Text(tr("✓ Мини-экзамен сдан", "✓ Section test passed"), style = T.tiny.copy(color = C.right))
             }
         }
         Spacer(Modifier.height(12.dp))
@@ -526,6 +527,22 @@ private fun SectionButtons(w: World, course: app.echoling.domain.Course, c: app.
             Ui.section = null
             sec.plans.lastOrNull { it.kind == LessonKind.STORY }?.let { Ui.start(Maker(course, w, Random(System.nanoTime()), System.currentTimeMillis()).lesson(it)) }
         }
+    }
+    SectionTest(w, course, c, sec, reachable && sec.plans.isNotEmpty() && done >= sec.plans.first().n)
+}
+
+/**
+ * The section's mini test (#50): for the section in hand it counts its lessons done if passed; for one done, a check.
+ * A section with too little in it for a test (a few words, no sentences) has none.
+ */
+@Composable
+private fun SectionTest(w: World, course: app.echoling.domain.Course, c: app.echoling.domain.Chapter, sec: app.echoling.domain.Section, open: Boolean) {
+    if (!open || sec.words.size + sec.plans.sumOf { it.sentences.size } < 6) return
+    val inHand = doneIn(course, c, w.progress) <= sec.plans.last().n
+    Spacer(Modifier.height(8.dp))
+    Ghost(if (inHand) tr("Мини-экзамен: сдать раздел сразу", "Section test: pass it at once") else tr("Мини-экзамен раздела", "Section test"), Modifier.fillMaxWidth()) {
+        Ui.section = null
+        Ui.start(Maker(course, w, Random(System.nanoTime()), System.currentTimeMillis()).sectionTest(c, sec))
     }
 }
 

@@ -178,6 +178,7 @@ fun LessonScreen(store: Store, w: World) {
             pairs = counts["pairs"] ?: 0, secondTries = counts["second"] ?: 0, asked = counts["asked"] ?: 0,
             mistakesPractice = lesson.title == tr("Работа над ошибками", "Fix mistakes"), deck = lesson.deck, blitz = lesson.blitz, fest = lesson.fest,
             placeWrong = placeWrong.toMap(), placeAsked = placeAsked.toMap(), level = lesson.level,
+            section = if (lesson.kind == LessonKind.TEST) lesson.plan?.section.orEmpty() else "", grammar = lesson.grammarDrill,
         ).let { if (lesson.place.isNotEmpty()) it.copy(grades = emptyMap()) else it }
         scope.launch {
             val s = w.settings

@@ -75,7 +75,9 @@ data class Lesson(val kind: LessonKind, val lang: String, val tasks: List<Task>,
     /** A placement test: the level of each task, easiest first. */
     val place: List<String> = emptyList(),
     /** A level exam: its level. */
-    val level: String = "")
+    val level: String = "",
+    /** Practice of the rules: counts as a grammar lesson for the pets (#47). */
+    val grammarDrill: Boolean = false)
 
 /** What the learner has met so far in one course. */
 class Studied(val course: Course, val p: Progress) {
@@ -580,7 +582,7 @@ class Maker(private val course: Course, private val w: World, private val rnd: R
 
     fun grammarDrill(st: Studied, size: Int, only: String? = null): Lesson {
         val tasks = st.grammar.filter { only == null || it.id == only }.flatMap { g -> g.drills.map { g to it } }.shuffled(rnd).take(size).map { (g, d) -> gap(g, d) }
-        return Lesson(LessonKind.REVIEW, lang, tasks, title = tr("Грамматика", "Grammar"))
+        return Lesson(LessonKind.REVIEW, lang, tasks, title = tr("Грамматика", "Grammar"), grammarDrill = true)
     }
 
     /**
@@ -620,6 +622,18 @@ class Maker(private val course: Course, private val w: World, private val rnd: R
         c.grammar.flatMap { g -> g.drills.map { g to it } }.shuffled(rnd).take(3).forEach { (g, d) -> tasks += gap(g, d) }
         c.sentences.shuffled(rnd).take(5).forEach { s -> tasks += sentenceTask(s, Keys.sentence(lang, c.id, c.sentences.indexOf(s)), rnd.nextInt(2)) }
         return Lesson(LessonKind.TEST, lang, tasks.shuffled(rnd), LessonPlan(c.id, -1, LessonKind.TEST, emptyList(), emptyList(), null), c.title.inBase())
+    }
+
+    /** A section's short test (#50): its words, rules and sentences. Passed while it is the section in hand, its lessons count as done. */
+    fun sectionTest(c: Chapter, sec: Section): Lesson {
+        val tasks = mutableListOf<Task>()
+        sec.words.shuffled(rnd).take(5).forEach { tasks += if (rnd.nextBoolean()) meaning(it) else targetWord(it) }
+        sec.grammar.flatMap { g -> g.drills.map { g to it } }.shuffled(rnd).take(2).forEach { (g, d) -> tasks += gap(g, d) }
+        sec.plans.flatMap { it.sentences }.distinct().shuffled(rnd).take(4).forEach { s ->
+            val i = c.sentences.indexOf(s)
+            if (i >= 0) tasks += sentenceTask(s, Keys.sentence(lang, c.id, i), rnd.nextInt(2))
+        }
+        return Lesson(LessonKind.TEST, lang, tasks.shuffled(rnd), LessonPlan(c.id, -1, LessonKind.TEST, emptyList(), emptyList(), null, section = sec.key), sec.title.inBase())
     }
 }
 

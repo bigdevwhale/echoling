@@ -19,16 +19,39 @@ object Eggs {
         val have = c.w.pets.map { it.species }.toSet() + c.w.eggs.map { it.species }
         val open = Catalog.ALL.filter { it.key !in have && it.egg != EggWhen.FIRST_OUTING && it.egg != EggWhen.FIRST_UNIT }
         // the pets of the language being studied are looked at first
-        // a pet promised for a count of study days goes first: the book says «on the seventh day», so a noon egg mustn't take that day
-        val order = open.sortedWith(compareBy({ if (it.egg in DAYS) 0 else 1 }, { if (it.lang == c.lang) 0 else if (it.lang.isEmpty()) 1 else 2 }))
+        // a pet promised for a count (study days, grammar lessons…) goes first: the book shows the count, so a noon egg mustn't take that day
+        val order = open.sortedWith(compareBy({ if (progress(it.egg, c.w, c.today) != null) 0 else 1 }, { if (it.lang == c.lang) 0 else if (it.lang.isEmpty()) 1 else 2 }))
         for (s in order) if (matches(s.egg, c, rnd)) return s.key to s.egg.name
         return null
     }
 
-    private val DAYS = mapOf(EggWhen.DAYS_7 to 7, EggWhen.DAYS_14 to 14, EggWhen.DAYS_30 to 30)
+    /** For a pet that comes for a count: (so far, needed); null for a pet of a moment (the rain, noon…). */
+    fun progress(e: EggWhen, w: World, today: Long): Pair<Int, Int>? = when (e) {
+        EggWhen.DAYS_7 -> w.count("studyDays") to 7
+        EggWhen.DAYS_14 -> w.count("studyDays") to 14
+        EggWhen.DAYS_30 -> w.count("studyDays") to 30
+        EggWhen.GRAMMAR_10 -> w.count("grammar") to 10
+        EggWhen.LISTEN_30 -> w.count("heard") to 30
+        EggWhen.PAIRS_20 -> w.count("pairs") to 20
+        EggWhen.TYPED_50 -> w.count("typed") to 50
+        EggWhen.ASK_10 -> w.count("asked") to 10
+        EggWhen.MISTAKES_100 -> w.count("wrong") to 100
+        EggWhen.PERFECT_3 -> w.day(today).perfect to 3
+        else -> null
+    }
 
-    /** For a pet that comes after so many study days: (days so far, days needed); null for other pets. */
-    fun daysProgress(e: EggWhen, w: World): Pair<Int, Int>? = DAYS[e]?.let { w.count("studyDays") to it }
+    /** What [progress] counts, for the book: «Days studied: 5 of 7». */
+    fun progressText(e: EggWhen, n: Int, of: Int): String = when (e) {
+        EggWhen.DAYS_7, EggWhen.DAYS_14, EggWhen.DAYS_30 -> tr("Дней с занятиями: $n из $of. Считается день, когда пройден хотя бы один урок.", "Days studied: $n of $of. A day counts once at least one lesson is done.")
+        EggWhen.GRAMMAR_10 -> tr("Уроков грамматики: $n из $of. Считаются «Правило» на карте курса и «Грамматика» в практике.", "Grammar lessons: $n of $of. «Rule» lessons on the course map and «Grammar» practice both count.")
+        EggWhen.LISTEN_30 -> tr("Заданий на слух: $n из $of", "Listening tasks: $n of $of")
+        EggWhen.PAIRS_20 -> tr("Заданий на пары: $n из $of", "Pair tasks: $n of $of")
+        EggWhen.TYPED_50 -> tr("Ответов, напечатанных самому: $n из $of", "Answers typed: $n of $of")
+        EggWhen.ASK_10 -> tr("Раз спросил «Почему?»: $n из $of", "Times «Why?» was asked: $n of $of")
+        EggWhen.MISTAKES_100 -> tr("Ошибок за всё время: $n из $of", "Mistakes so far: $n of $of")
+        EggWhen.PERFECT_3 -> tr("Уроков без ошибок сегодня: $n из $of", "Perfect lessons today: $n of $of")
+        else -> ""
+    }
 
     fun matches(e: EggWhen, c: EggContext, rnd: Random): Boolean {
         val w = c.weather
