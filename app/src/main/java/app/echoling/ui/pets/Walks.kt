@@ -151,7 +151,7 @@ fun FindsScreen(store: Store, w: World) {
             Section(Walks.kindTitle(kind) + " · ${list.size} / ${all.count { it.kind == kind }}")
             for (f in list) Column(Modifier.fillMaxWidth().padding(vertical = 4.dp).card(14.dp).clickable { showFind(lang, f) }.padding(12.dp)) {
                 Text(f.s, style = T.uiM)
-                Text(f.mean(base()), style = T.tiny)
+                Text(f.sense(base()), style = T.tiny)
             }
         }
         Spacer(Modifier.height(24.dp))
@@ -177,7 +177,10 @@ fun BoxScope.FindSheet(w: World) {
             }
             SayButton(f.s, tts, 44.dp)
         }
-        Text(f.mean(base()), style = T.body.copy(color = C.ink2), modifier = Modifier.padding(top = 4.dp))
+        if (f.m.isNotEmpty()) {
+            Text(f.sense(base()), style = T.body, modifier = Modifier.padding(top = 4.dp))
+            Text(tr("Дословно: ", "Word for word: ") + f.mean(base()), style = T.small.copy(color = C.ink2))
+        } else Text(f.mean(base()), style = T.body.copy(color = C.ink2), modifier = Modifier.padding(top = 4.dp))
         Spacer(Modifier.height(10.dp))
         Text(f.about(base()), style = T.body)
         val ex = f.ex
@@ -199,7 +202,7 @@ fun BoxScope.FindSheet(w: World) {
         if (lang == w.settings.course) {
             Ghost(tr("В мои карточки", "To my cards"), Modifier.fillMaxWidth()) {
                 Ui.find = null
-                Ui.addingBack = f.mean(base())
+                Ui.addingBack = f.sense(base())   // the sense, not the word-for-word (#38)
                 Ui.adding = f.s to f.ex?.s.orEmpty()
             }
             Spacer(Modifier.height(8.dp))

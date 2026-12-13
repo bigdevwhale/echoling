@@ -16,8 +16,12 @@ data class Found(val key: String, val pet: Long, val day: Long)
 data class WalkFind(
     val id: String, val kind: String, val s: String, val r: String = "",
     val t: Map<String, String> = emptyMap(), val note: Map<String, String> = emptyMap(), val ex: Example? = null,
+    /** An idiom's sense, short, for a card's back; [t] is word for word («быть съеденным хлебом» for «ser pan comido»). */
+    val m: Map<String, String> = emptyMap(),
 ) {
     fun mean(base: String) = t[base] ?: t.values.firstOrNull().orEmpty()
+    /** What the find means: the sense when there is one, else the translation. */
+    fun sense(base: String) = m[base] ?: m.values.firstOrNull() ?: mean(base)
     fun about(base: String) = note[base] ?: note.values.firstOrNull().orEmpty()
 }
 

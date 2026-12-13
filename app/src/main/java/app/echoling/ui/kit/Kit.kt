@@ -220,7 +220,12 @@ fun TopBar(title: String = "", sub: String = "", right: @Composable () -> Unit =
 
 /** A page from below over a dim scrim. Back or a tap on the scrim closes it. */
 @Composable
-fun BoxScope.Sheet(open: Boolean, onClose: () -> Unit, scroll: Boolean = false, content: @Composable ColumnScope.() -> Unit) {
+fun BoxScope.Sheet(
+    open: Boolean, onClose: () -> Unit, scroll: Boolean = false,
+    /** Kept under the scrolling content, always in sight: the sheet's main button. */
+    footer: (@Composable ColumnScope.() -> Unit)? = null,
+    content: @Composable ColumnScope.() -> Unit,
+) {
     if (open) BackHandler(onBack = onClose)
     AnimatedVisibility(open, enter = fadeIn(), exit = fadeOut()) {
         Box(Modifier.fillMaxSize().background(C.scrim).clickable(remember { MutableInteractionSource() }, null, onClick = onClose))
@@ -238,13 +243,15 @@ fun BoxScope.Sheet(open: Boolean, onClose: () -> Unit, scroll: Boolean = false, 
         ) {
             Column(
                 Modifier
+                    .then(if (footer != null) Modifier.weight(1f, fill = false) else Modifier)
                     .then(if (scroll) Modifier.verticalScroll(rememberScrollState()) else Modifier)
-                    .padding(start = 20.dp, end = 20.dp, top = 10.dp, bottom = 16.dp),
+                    .padding(start = 20.dp, end = 20.dp, top = 10.dp, bottom = if (footer != null) 8.dp else 16.dp),
             ) {
                 Box(Modifier.align(Alignment.CenterHorizontally).width(42.dp).height(4.dp).clip(CircleShape).background(C.edge))
                 Spacer(Modifier.height(12.dp))
                 content()
             }
+            if (footer != null) Column(Modifier.padding(start = 20.dp, end = 20.dp, top = 4.dp, bottom = 16.dp)) { footer() }
         }
     }
 }

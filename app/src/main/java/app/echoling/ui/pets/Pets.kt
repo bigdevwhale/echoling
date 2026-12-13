@@ -295,6 +295,19 @@ fun BoxScope.SpeciesSheet(w: World) {
             if (met) Text("«${s.meaning}»", style = T.body, textAlign = TextAlign.Center)
             Spacer(Modifier.height(8.dp))
             Text(Eggs.riddle(s.egg), style = T.italic, textAlign = TextAlign.Center)
+            if (!met) {
+                val egg = w.eggs.firstOrNull { it.species == s.key }
+                val days = Eggs.daysProgress(s.egg, w)
+                val note = when {
+                    egg != null -> tr("Его яйцо уже у тебя и греется – вылупится через ", "Its egg is already yours and warming – it hatches in ") +
+                        app.echoling.domain.count(maxOf(0, Egg.HATCH - egg.warmth), "урок", "урока", "уроков", "lesson", "lessons")
+                    days != null && days.first < days.second -> tr("Дней с занятиями: ${days.first} из ${days.second}. Считаются дни, когда пройден хотя бы один урок.",
+                        "Days studied: ${days.first} of ${days.second}. A day counts once at least one lesson is done.")
+                    days != null -> tr("Дни набраны – яйцо придёт после ближайшего урока.", "The days are there – the egg comes after your next lesson.")
+                    else -> null
+                }
+                note?.let { Text(it, style = T.small, textAlign = TextAlign.Center, modifier = Modifier.padding(top = 8.dp)) }
+            }
             if (met) Text(abilityText(s.ability), style = T.small, textAlign = TextAlign.Center, modifier = Modifier.padding(top = 8.dp))
         }
     }

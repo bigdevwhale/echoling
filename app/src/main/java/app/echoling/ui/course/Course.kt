@@ -442,9 +442,13 @@ fun BoxScope.SectionSheet(w: World) {
     val ref = Ui.section
     val lang = w.settings.course
     val course = remember(lang) { Courses.get(ctx, lang) }
-    Sheet(ref != null && course != null, { Ui.section = null; Ui.justDone = null }, scroll = true) {
-        val c = course?.chapter(ref?.substringBefore('|') ?: "") ?: return@Sheet
-        val sec = course.section(c, ref!!.substringAfter('|')) ?: return@Sheet
+    val c = ref?.let { course?.chapter(it.substringBefore('|')) }
+    val sec = c?.let { course?.section(it, ref.substringAfter('|')) }
+    // the buttons stay in sight under the list: a long section used to push them off the screen
+    Sheet(ref != null && sec != null, { Ui.section = null; Ui.justDone = null }, scroll = true, footer = {
+        if (course != null && c != null && sec != null) SectionButtons(w, course, c, sec)
+    }) {
+        if (course == null || c == null || sec == null) return@Sheet
         val p = w.progress
         val done = doneIn(course, c, p)
         val next = nextPlan(course, p)
@@ -496,23 +500,31 @@ fun BoxScope.SectionSheet(w: World) {
                 }
             }
         }
-        Spacer(Modifier.height(12.dp))
-        val first = sec.plans.firstOrNull { it.n == done }
-        if (first != null && reachable) Btn(tr("Начать: ", "Start: ") + kindName(first.kind), Modifier.fillMaxWidth(), color = tint) {
+    }
+}
+
+@Composable
+private fun SectionButtons(w: World, course: app.echoling.domain.Course, c: app.echoling.domain.Chapter, sec: app.echoling.domain.Section) {
+    val p = w.progress
+    val done = doneIn(course, c, p)
+    val next = nextPlan(course, p)
+    val reachable = done > 0 || next?.chapter == c.id || done >= course.lessons(c).size
+    val tint = levelTint(c.level)
+    val first = sec.plans.firstOrNull { it.n == done }
+    if (first != null && reachable) Btn(tr("Начать: ", "Start: ") + kindName(first.kind), Modifier.fillMaxWidth(), color = tint) {
+        Ui.section = null
+        Ui.start(Maker(course, w, Random(System.nanoTime()), System.currentTimeMillis()).lesson(first))
+    } else if (sec.plans.all { it.n < done }) {
+        // the section is done: on to the next one (in this chapter or the next), the story can be replayed
+        val secs = course.sections(c)
+        val after = secs.getOrNull(sec.n + 1)?.let { c to it }
+            ?: course.chapters.getOrNull(course.index(c.id) + 1)?.let { nc -> course.sections(nc).firstOrNull()?.let { nc to it } }
+        if (after != null && nextPlan(course, p)?.let { it.chapter == after.first.id && it.section == after.second.key } == true)
+            Btn(tr("Дальше: ", "Next: ") + after.second.title.inBase(), Modifier.fillMaxWidth(), color = tint) { Ui.justDone = null; Ui.section = "${after.first.id}|${after.second.key}" }
+        Spacer(Modifier.height(8.dp))
+        Ghost(tr("Повторить историю раздела", "Replay the section's story"), Modifier.fillMaxWidth()) {
             Ui.section = null
-            Ui.start(Maker(course, w, Random(System.nanoTime()), System.currentTimeMillis()).lesson(first))
-        } else if (sec.plans.all { it.n < done }) {
-            // the section is done: on to the next one (in this chapter or the next), the story can be replayed
-            val secs = course.sections(c)
-            val after = secs.getOrNull(sec.n + 1)?.let { c to it }
-                ?: course.chapters.getOrNull(course.index(c.id) + 1)?.let { nc -> course.sections(nc).firstOrNull()?.let { nc to it } }
-            if (after != null && nextPlan(course, p)?.let { it.chapter == after.first.id && it.section == after.second.key } == true)
-                Btn(tr("Дальше: ", "Next: ") + after.second.title.inBase(), Modifier.fillMaxWidth(), color = tint) { Ui.justDone = null; Ui.section = "${after.first.id}|${after.second.key}" }
-            Spacer(Modifier.height(8.dp))
-            Ghost(tr("Повторить историю раздела", "Replay the section's story"), Modifier.fillMaxWidth()) {
-                Ui.section = null
-                sec.plans.lastOrNull { it.kind == LessonKind.STORY }?.let { Ui.start(Maker(course, w, Random(System.nanoTime()), System.currentTimeMillis()).lesson(it)) }
-            }
+            sec.plans.lastOrNull { it.kind == LessonKind.STORY }?.let { Ui.start(Maker(course, w, Random(System.nanoTime()), System.currentTimeMillis()).lesson(it)) }
         }
     }
 }

@@ -19,10 +19,16 @@ object Eggs {
         val have = c.w.pets.map { it.species }.toSet() + c.w.eggs.map { it.species }
         val open = Catalog.ALL.filter { it.key !in have && it.egg != EggWhen.FIRST_OUTING && it.egg != EggWhen.FIRST_UNIT }
         // the pets of the language being studied are looked at first
-        val order = open.sortedBy { if (it.lang == c.lang) 0 else if (it.lang.isEmpty()) 1 else 2 }
+        // a pet promised for a count of study days goes first: the book says «on the seventh day», so a noon egg mustn't take that day
+        val order = open.sortedWith(compareBy({ if (it.egg in DAYS) 0 else 1 }, { if (it.lang == c.lang) 0 else if (it.lang.isEmpty()) 1 else 2 }))
         for (s in order) if (matches(s.egg, c, rnd)) return s.key to s.egg.name
         return null
     }
+
+    private val DAYS = mapOf(EggWhen.DAYS_7 to 7, EggWhen.DAYS_14 to 14, EggWhen.DAYS_30 to 30)
+
+    /** For a pet that comes after so many study days: (days so far, days needed); null for other pets. */
+    fun daysProgress(e: EggWhen, w: World): Pair<Int, Int>? = DAYS[e]?.let { w.count("studyDays") to it }
 
     fun matches(e: EggWhen, c: EggContext, rnd: Random): Boolean {
         val w = c.weather

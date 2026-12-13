@@ -132,7 +132,11 @@ fun LessonScreen(store: Store, w: World) {
     val lesson = Ui.lesson ?: run { if (Ui.screen == app.echoling.ui.Screen.Lesson) Ui.back(); return }
     val ctx = LocalContext.current
     val course = remember(lesson.lang) { if (lesson.deck == 0L) Courses.get(ctx, lesson.lang) else null }
-    val tts = course?.head?.tts ?: "en-US"
+    // a deck's cards are said in the deck's language: without a course here it used to fall back to American English
+    val tts = remember(lesson.lang, lesson.deck) {
+        val lang = if (lesson.deck == 0L) lesson.lang else app.echoling.data.Decks.load(ctx, lesson.deck)?.lang?.ifEmpty { null } ?: lesson.lang
+        course?.head?.tts ?: Courses.get(ctx, lang.substringBefore('-'))?.head?.tts ?: lang.takeIf { '-' in it } ?: "en-US"
+    }
     val ab = remember { Abilities.of(w) }
     val queue = remember(lesson) { mutableStateListOf<Task>().apply { addAll(lesson.tasks) } }
     var i by remember(lesson) { mutableIntStateOf(0) }
@@ -368,17 +372,31 @@ fun LessonScreen(store: Store, w: World) {
                 }
                 if (fb.v != Verdict.RIGHT || task is Build || task is Type) if (fb.right.isNotEmpty()) Text(fb.right, style = T.body.copy(fontWeight = androidx.compose.ui.text.font.FontWeight.Bold, color = if (ok) C.right else C.wrong), modifier = Modifier.padding(top = 4.dp))
                 if (fb.why.isNotEmpty() && fb.v == Verdict.WRONG) Text(fb.why, style = T.small.copy(color = C.ink), modifier = Modifier.padding(top = 4.dp))
-                // every word of the sentence with its meaning, so the whole phrase is understood (#13)
-                val gloss = remember(task) {
-                    val parts = task.card?.split('|').orEmpty()
-                    val text = if (parts.getOrNull(1) == "s") course?.chapter(parts[2])?.sentences?.getOrNull(parts.getOrNull(3)?.toIntOrNull() ?: -1)?.s else null
-                    if (text == null || course == null) emptyList() else app.echoling.domain.Cutter.wordsIn(course, text)
-                        .filter { it.mean(app.echoling.domain.base()).isNotEmpty() }.map { it to text }
+                // every word of the sentence with its meaning, so the whole phrase is understood (#13); a word's task shows that word (#45)
+                val parts = remember(task) { task.card?.split('|').orEmpty() }
+                val sentence = remember(task) {
+                    if (parts.getOrNull(1) == "s") course?.chapter(parts[2])?.sentences?.getOrNull(parts.getOrNull(3)?.toIntOrNull() ?: -1) else null
                 }
-                // a tap on a word puts it in «My words» (#15)
-                if (gloss.isNotEmpty()) app.echoling.ui.kit.Wrap(Modifier.padding(top = 8.dp), gap = 6.dp) {
-                    for ((wd, text) in gloss) Text("${wd.w} – ${wd.mean(app.echoling.domain.base()).first()}", style = T.small.copy(color = C.ink),
-                        modifier = Modifier.clip(RoundedCornerShape(10.dp)).background(C.card.copy(alpha = 0.7f)).clickable { addMine(wd, text) }.padding(horizontal = 8.dp, vertical = 3.dp))
+                val gloss = remember(task) {
+                    when {
+                        course == null -> emptyList()
+                        sentence != null -> app.echoling.domain.Cutter.wordsIn(course, sentence.s).map { it to sentence.s }
+                        parts.getOrNull(1) == "w" -> listOfNotNull(course.word(parts.getOrNull(2).orEmpty())?.let { it to "" })
+                        else -> emptyList()
+                    }.filter { it.first.mean(app.echoling.domain.base()).isNotEmpty() }
+                }
+                // heard, not read: what it meant, once answered (#43, #45)
+                val heard = (task as? Pick)?.kind == PickKind.LISTEN || (task as? Type)?.dictation == true || (task as? Build)?.prompt?.isEmpty() == true
+                if (heard && sentence != null) sentence.mean(app.echoling.domain.base()).firstOrNull()?.let {
+                    Text("«$it»", style = T.small.copy(color = C.ink), modifier = Modifier.padding(top = 4.dp))
+                }
+                // a tap on a word puts it in «My words» (#15) – in a review or the fixing of mistakes too (#32, #45)
+                if (gloss.isNotEmpty()) {
+                    app.echoling.ui.kit.Wrap(Modifier.padding(top = 8.dp), gap = 6.dp) {
+                        for ((wd, text) in gloss) Text("${wd.w} – ${wd.mean(app.echoling.domain.base()).first()}  +", style = T.small.copy(color = C.ink),
+                            modifier = Modifier.clip(RoundedCornerShape(10.dp)).background(C.card.copy(alpha = 0.7f)).clickable { addMine(wd, text) }.padding(horizontal = 8.dp, vertical = 3.dp))
+                    }
+                    Text(tr("Нажми на слово – оно попадёт в «Мои слова»", "Tap a word to add it to «My words»"), style = T.tiny.copy(color = C.ink2), modifier = Modifier.padding(top = 4.dp))
                 }
                 val hookKey = task.card
                 if (!ok && hookKey != null) {
