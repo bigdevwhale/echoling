@@ -6,6 +6,21 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.3.1] - 2026-12-13
+
+- Pets that come after 7, 14 or 30 days of study no longer lose their day to another egg; the pet book shows how many study days you have so far.
+- The section sheet on the course map keeps its «Start» / «Next» buttons in sight under a scrolling list of lessons.
+- Sayings found on walks have a short meaning; «To my cards» puts the meaning on the card, not the word-for-word translation.
+- After a listening task the translation is shown; a word's task shows the word with its meaning, and a tap adds it to «My words» – in reviews and mistake practice too.
+- Fixed: quizzes over your own decks spoke in American English instead of the deck's language.
+- Fixed: el suegro / la suegra (and Portuguese o sogro / a sogra) translated in full – father-in-law and mother-in-law for both spouses.
+
+<!-- tg
+«Словечки» 1.3.1: после заданий на слух теперь виден перевод, а любое слово из разбора можно нажать и добавить в «Мои слова» – и в повторении, и в работе над ошибками.
+В карточки из «Крылатых выражений» теперь попадает смысл («проще простого»), а не дословный перевод. Квиз по своим колодам больше не говорит голосом американского английского.
+Питомцы за 7, 14 и 30 дней занятий больше не уступают свой день другим яйцам, а в книге питомцев видно, сколько дней уже набрано. Кнопка «Начать» в разделе больше не уезжает за край экрана.
+-->
+
 ## [1.3.0] - 2026-12-09
 
 - Levels on the course map: tap a level's header (A1, A2…) to see how far you are in it.
