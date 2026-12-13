@@ -6,6 +6,19 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.3.2] - 2026-12-13
+
+- Section tests: every section of a chapter has its own mini test. Pass it for the section you are on and its lessons count as done; for a section already done it is a check.
+- Fixed: «Grammar» practice did not count towards the pet that comes after ten grammar lessons.
+- Pets that come for a count (study days, grammar lessons, perfect lessons today, listening tasks…) now go before the day's other eggs, and the pet book shows how far you are: «Grammar lessons: 4 of 10».
+- The pet book says when today's egg has come already: one egg a day, the next one tomorrow.
+
+<!-- tg
+«Словечки» 1.3.2: у каждого раздела главы появился мини-экзамен – сдай его, и уроки раздела засчитаются сразу.
+Питомцы: «Грамматика» в практике теперь засчитывается в десять уроков грамматики. В книге питомцев видно, сколько уже набрано («уроков грамматики: 4 из 10»).
+И честно: в день приходит одно яйцо – если сегодня оно уже было, книга так и скажет, а следующее придёт завтра.
+-->
+
 ## [1.3.1] - 2026-12-13
 
 - Pets that come after 7, 14 or 30 days of study no longer lose their day to another egg; the pet book shows how many study days you have so far.
