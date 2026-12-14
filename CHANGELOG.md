@@ -6,6 +6,16 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.3.3] - 2026-12-14
+
+- Walks bring twice as many finds: 16 sayings, 16 recipes and 16 bits of gossip in English, Spanish, French, German, Italian, Portuguese, Russian, Japanese, Chinese, Korean and Turkish.
+- Fixed: French finds showed a broken character where «!», «:» or «»» belonged.
+
+<!-- tg
+«Словечки» 1.3.3: питомцы приносят с прогулок вдвое больше находок – по 16 поговорок, рецептов и слухов в английском, испанском, французском, немецком, итальянском, португальском, русском, японском, китайском, корейском и турецком.
+Исправлено: во французских находках вместо «!» и кавычек иногда стоял сломанный знак.
+-->
+
 ## [1.3.2] - 2026-12-13
 
 - Section tests: every section of a chapter has its own mini test. Pass it for the section you are on and its lessons count as done; for a section already done it is a check.
