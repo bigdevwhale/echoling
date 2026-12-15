@@ -6,6 +6,14 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.3.4] - 2026-12-15
+
+- Fixed: the festival ribbon stayed on the town screen after its lesson was done and covered the pets. Now it goes away once the lesson is done.
+
+<!-- tg
+«Словечки» 1.3.4: исправлено – плашка праздника больше не остаётся на экране после пройденного урока и не заслоняет пушистиков.
+-->
+
 ## [1.3.3] - 2026-12-14
 
 - Walks bring twice as many finds: 16 sayings, 16 recipes and 16 bits of gossip in English, Spanish, French, German, Italian, Portuguese, Russian, Japanese, Chinese, Korean and Turkish.
