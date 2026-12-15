@@ -163,12 +163,13 @@ fun ShoreScreen(store: Store, w: World) {
     }
 }
 
-/** While a festival of the language's country is on: a ribbon above the errands, opening its sheet. */
+/** While a festival of the language's country is on and its lesson not yet done: a ribbon above the errands, opening its sheet.
+ *  Once done it goes away, so it no longer covers the pets. */
 @Composable
 private fun FestBanner(w: World, lang: String, today: Long) {
     val ctx = LocalContext.current
     val f = remember(lang, today) { app.echoling.domain.Festivals.on(app.echoling.domain.Festivals.of(ctx, lang), today) } ?: return
-    val done = app.echoling.domain.Festivals.key(lang, f.id, today) in w.fests
+    if (app.echoling.domain.Festivals.key(lang, f.id, today) in w.fests) return
     Row(
         Modifier.fillMaxWidth().padding(bottom = 8.dp).tinted(C.gold, 16.dp).clickable { Ui.festOpen = true }.padding(horizontal = 12.dp, vertical = 8.dp),
         verticalAlignment = Alignment.CenterVertically,
@@ -177,9 +178,9 @@ private fun FestBanner(w: World, lang: String, today: Long) {
         Spacer(Modifier.width(8.dp))
         Column(Modifier.weight(1f)) {
             Text(f.title, style = T.uiM, maxLines = 1, overflow = TextOverflow.Ellipsis)
-            Text(tr("Праздник в городе · ", "Festival in town · ") + if (done) tr("урок пройден", "lesson done") else tr("урок на ${f.words.size} слов", "a ${f.words.size}-word lesson"), style = T.tiny, maxLines = 1)
+            Text(tr("Праздник в городе · ", "Festival in town · ") + tr("урок на ${f.words.size} слов", "a ${f.words.size}-word lesson"), style = T.tiny, maxLines = 1)
         }
-        if (!done) Box(Modifier.size(8.dp).clip(CircleShape).background(C.wrong))
+        Box(Modifier.size(8.dp).clip(CircleShape).background(C.wrong))
     }
 }
 
