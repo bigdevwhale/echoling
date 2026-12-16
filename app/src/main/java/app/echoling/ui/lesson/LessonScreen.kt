@@ -373,6 +373,17 @@ fun LessonScreen(store: Store, w: World) {
                 }
                 if (fb.v != Verdict.RIGHT || task is Build || task is Type) if (fb.right.isNotEmpty()) Text(fb.right, style = T.body.copy(fontWeight = androidx.compose.ui.text.font.FontWeight.Bold, color = if (ok) C.right else C.wrong), modifier = Modifier.padding(top = 4.dp))
                 if (fb.why.isNotEmpty() && fb.v == Verdict.WRONG) Text(fb.why, style = T.small.copy(color = C.ink), modifier = Modifier.padding(top = 4.dp))
+                // the reading of the whole answer: pinyin with its tones, romaji (#35, #44)
+                val reading = remember(task) {
+                    val p = task.card?.split('|').orEmpty()
+                    when {
+                        course == null -> ""
+                        p.getOrNull(1) == "s" -> course.chapter(p[2])?.sentences?.getOrNull(p.getOrNull(3)?.toIntOrNull() ?: -1)?.r.orEmpty()
+                        p.getOrNull(1) == "w" -> course.word(p.getOrNull(2).orEmpty())?.r.orEmpty()
+                        else -> ""
+                    }
+                }
+                if (reading.isNotEmpty()) Text(reading, style = T.italic.copy(color = if (ok) C.right else C.wrong), modifier = Modifier.padding(top = 2.dp))
                 // every word of the sentence with its meaning, so the whole phrase is understood (#13); a word's task shows that word (#45)
                 val parts = remember(task) { task.card?.split('|').orEmpty() }
                 val sentence = remember(task) {
@@ -392,10 +403,17 @@ fun LessonScreen(store: Store, w: World) {
                     Text("«$it»", style = T.small.copy(color = C.ink), modifier = Modifier.padding(top = 4.dp))
                 }
                 // a tap on a word puts it in «My words» (#15) – in a review or the fixing of mistakes too (#32, #45)
-                if (gloss.isNotEmpty()) {
+                // words the course's dictionary doesn't know («abrigue», «cueste») and the whole phrase: added with a meaning of one's own (#55)
+                val unknown = remember(task) { if (course != null && sentence != null) app.echoling.domain.Cutter.unknownIn(course, sentence.s) else emptyList() }
+                if (gloss.isNotEmpty() || sentence != null) {
                     app.echoling.ui.kit.Wrap(Modifier.padding(top = 8.dp), gap = 6.dp) {
-                        for ((wd, text) in gloss) Text("${wd.w} – ${wd.mean(app.echoling.domain.base()).first()}  +", style = T.small.copy(color = C.ink),
+                        for ((wd, text) in gloss) Text("${wd.w}${if (wd.r.isNotEmpty() && reading.isNotEmpty()) " " + wd.r else ""} – ${wd.mean(app.echoling.domain.base()).first()}  +", style = T.small.copy(color = C.ink),
                             modifier = Modifier.clip(RoundedCornerShape(10.dp)).background(C.card.copy(alpha = 0.7f)).clickable { addMine(wd, text) }.padding(horizontal = 8.dp, vertical = 3.dp))
+                        for (u in unknown) Text("$u – ?  +", style = T.small.copy(color = C.ink2),
+                            modifier = Modifier.clip(RoundedCornerShape(10.dp)).background(C.card.copy(alpha = 0.45f)).clickable { Ui.addingBack = ""; Ui.adding = u to sentence!!.s }.padding(horizontal = 8.dp, vertical = 3.dp))
+                        if (sentence != null) Text(tr("вся фраза  +", "the whole phrase  +"), style = T.small.copy(color = C.ink, fontWeight = androidx.compose.ui.text.font.FontWeight.Bold),
+                            modifier = Modifier.clip(RoundedCornerShape(10.dp)).background(C.card.copy(alpha = 0.7f))
+                                .clickable { Ui.addingBack = sentence.mean(app.echoling.domain.base()).firstOrNull().orEmpty(); Ui.adding = sentence.s to "" }.padding(horizontal = 8.dp, vertical = 3.dp))
                     }
                     Text(tr("Нажми на слово – оно попадёт в «Мои слова»", "Tap a word to add it to «My words»"), style = T.tiny.copy(color = C.ink2), modifier = Modifier.padding(top = 4.dp))
                 }
@@ -806,8 +824,18 @@ private fun TypeView(t: Type, tts: String, step: Step, typos: Int, locked: Boole
     // first and last letters, when several answers would fit (#26)
     var hinted by remember(t) { mutableStateOf(false) }
     val target = t.right.firstOrNull().orEmpty()
+    // a script without letters (#44): then the reading the keyboard needs, then the whole answer – to type it over yourself
+    var level by remember(t) { mutableIntStateOf(0) }
+    val ladder = t.roman.isNotEmpty() && t.toTarget && !t.dictation
     if (hinted) Text(app.echoling.domain.lettersHint(target), style = T.uiM.copy(color = C.moss, letterSpacing = 1.sp), modifier = Modifier.padding(top = 8.dp))
-    else if (!locked && target.isNotEmpty()) Link(tr("Подсказка: первая и последняя буквы", "Hint: first and last letters"), Modifier.padding(top = 8.dp)) { hinted = true }
+    if (level >= 1) Text(t.roman, style = T.uiM.copy(color = C.moss), modifier = Modifier.padding(top = 6.dp))
+    if (level >= 2) Text(target, style = T.title.copy(color = C.moss, fontSize = 20.sp), modifier = Modifier.padding(top = 2.dp))
+    if (level >= 2) Text(tr("Перепечатай сам – так запомнится лучше.", "Type it over yourself – it sticks better."), style = T.tiny.copy(color = C.ink2))
+    if (!locked && target.isNotEmpty()) when {
+        !hinted -> Link(tr("Подсказка: первая и последняя буквы", "Hint: first and last letters"), Modifier.padding(top = 8.dp)) { hinted = true }
+        ladder && level == 0 -> Link(tr("Подсказка: показать чтение", "Hint: show the reading"), Modifier.padding(top = 8.dp)) { level = 1 }
+        ladder && level == 1 -> Link(tr("Подсказка: показать фразу целиком", "Hint: show the whole answer"), Modifier.padding(top = 8.dp)) { level = 2 }
+    }
     val extra = if (t.toTarget || t.dictation) LETTERS[tts.substringBefore('-')].orEmpty() else ""
     // letters of the language a usual keyboard lacks: said what they are for, or they look like a mistake
     if (extra.isNotEmpty() && !locked) Text(tr("Этих букв может не быть на клавиатуре – нажми, чтобы вставить:", "Your keyboard may lack these letters – tap to insert:"), style = T.tiny.copy(color = C.ink2), modifier = Modifier.padding(top = 10.dp))

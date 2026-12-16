@@ -222,7 +222,10 @@ private fun Continue(store: Store, w: World, course: Course?, st: Studied?) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Text(tr("Сегодня ${today.minutes} из $goal мин", "Today ${today.minutes} of $goal min"), style = T.small, modifier = Modifier.weight(1f))
             val due = Engine.dueCount(w, course.lang, System.currentTimeMillis())
-            if (due > 0) Text(tr("повторить $due", "$due to review"), style = T.small.copy(color = C.moss))
+            // a tap starts the review right here (#54)
+            if (due > 0) Text(tr("повторить $due →", "$due to review →"), style = T.small.copy(color = C.moss),
+                modifier = Modifier.clip(androidx.compose.foundation.shape.RoundedCornerShape(50)).background(C.moss.copy(alpha = .12f))
+                    .clickable { Ui.start(Maker(course, w, Random(System.nanoTime()), System.currentTimeMillis()).review(15)) }.padding(horizontal = 10.dp, vertical = 4.dp))
         }
         Bar(today.minutes / goal.coerceAtLeast(1).toFloat(), Modifier.fillMaxWidth().padding(vertical = 8.dp))
         if (plan != null) {

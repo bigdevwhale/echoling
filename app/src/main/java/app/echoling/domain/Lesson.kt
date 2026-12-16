@@ -42,6 +42,8 @@ data class Build(
 data class Type(
     val prompt: String, val say: String?, val right: List<String>, val toTarget: Boolean, val dictation: Boolean,
     val spaces: Boolean, override val card: String?,
+    /** The answer's reading (pinyin, romaji) for the hints of a script without letters (#44); empty where letters are the reading. */
+    val roman: String = "",
 ) : Task
 
 /** Say it aloud. */
@@ -298,7 +300,7 @@ class Maker(private val course: Course, private val w: World, private val rnd: R
         return when (kinds[n.mod(kinds.size)]) {
             0 -> build(s.s, s.tok, listOf(s.s) + s.alt, meaning.firstOrNull().orEmpty(), s.r, key, toTarget = true)
             1 -> build(s.s, s.tok, meaning, meaning.firstOrNull().orEmpty(), s.r, key, toTarget = false)
-            2 -> Type(meaning.firstOrNull().orEmpty(), null, listOf(s.s) + s.alt, true, false, spaces, key)
+            2 -> Type(meaning.firstOrNull().orEmpty(), null, listOf(s.s) + s.alt, true, false, spaces, key, roman = s.r)
             3 -> if (spaces) Type("", s.s, listOf(s.s) + s.alt, true, true, true, key)
             else build(s.s, s.tok, listOf(s.s), "", s.r, key, toTarget = true, listen = true)
             else -> Speak(s.s, s.r, meaning.firstOrNull().orEmpty(), tts, key)
@@ -357,7 +359,7 @@ class Maker(private val course: Course, private val w: World, private val rnd: R
         return Pick(PickKind.PICTURE, wd.mean(b).first(), "", null, wd.pic, order.map { opts[it] }, order.indexOf(0), true, Keys.word(lang, wd.id))
     }
 
-    fun typeWord(wd: Word) = Type(wd.mean(b).first(), null, listOf(wd.w) + (if (wd.k.isNotEmpty()) listOf(wd.k) else emptyList()) + bareArticle(wd.w), true, false, spaces, Keys.word(lang, wd.id))
+    fun typeWord(wd: Word) = Type(wd.mean(b).first(), null, listOf(wd.w) + (if (wd.k.isNotEmpty()) listOf(wd.k) else emptyList()) + bareArticle(wd.w), true, false, spaces, Keys.word(lang, wd.id), roman = wd.r)
 
     /** «el café» may be typed as «café». */
     private fun bareArticle(w: String): List<String> {
@@ -558,7 +560,7 @@ class Maker(private val course: Course, private val w: World, private val rnd: R
         st.words.distinctBy { it.id }.shuffled(rnd).take(size / 2).forEach { tasks += typeWord(it) }
         st.sentences.shuffled(rnd).take(size - tasks.size).forEach { (c, i) ->
             val s = c.sentences[i]
-            s.mean(b).firstOrNull()?.let { tasks += Type(it, null, listOf(s.s) + s.alt, true, false, spaces, Keys.sentence(lang, c.id, i)) }
+            s.mean(b).firstOrNull()?.let { tasks += Type(it, null, listOf(s.s) + s.alt, true, false, spaces, Keys.sentence(lang, c.id, i), roman = s.r) }
         }
         return Lesson(LessonKind.REVIEW, lang, tasks.shuffled(rnd), title = tr("Письмо", "Writing"))
     }

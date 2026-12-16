@@ -45,6 +45,15 @@ class IssuesTest {
         return Course(head, units.map { Course.JSON.decodeFromString(Chapter.serializer(), it.readText()) }, meta)
     }
 
+    /** #55: the words the dictionary doesn't know are offered to add with a meaning of one's own; known ones aren't. */
+    @Test fun unknownWordsOfASentence() {
+        val es = load("es")
+        val u = app.echoling.domain.Cutter.unknownIn(es, "Busco un abrigo que abrigue bien y que no cueste un ojo de la cara.").map { it.lowercase() }
+        assertTrue(u.toString(), "abrigue" in u && "cueste" in u)
+        assertTrue(u.toString(), "abrigo" !in u && "un" !in u && "que" !in u)
+        assertTrue(app.echoling.domain.Cutter.unknownIn(load("zh"), "这条裤子比那条贵。").isEmpty())
+    }
+
     @Test fun outingsHaveLevelsAndOwnStamps() {
         assertEquals(64, Outing.ALL.size)
         assertEquals(Outing.ALL.size, Outing.ALL.map { it.key }.toSet().size)

@@ -105,6 +105,10 @@ fun BoxScope.NoteSheet(w: World, store: Store) {
                 if (open) Text(wish.mean(base()), style = T.body.copy(color = C.ink2), modifier = Modifier.padding(top = 4.dp))
                 else Text(tr("Нажми – прочитаю вслух и переведу", "Tap – I'll read it out and translate"), style = T.tiny.copy(color = C.ink2), modifier = Modifier.padding(top = 4.dp))
             }
+            // the phrase into «My words», to review like any card (#42)
+            Text(tr("+ в «Мои слова»", "+ to «My words»"), style = T.small.copy(color = C.moss),
+                modifier = Modifier.padding(top = 6.dp).clip(androidx.compose.foundation.shape.RoundedCornerShape(50)).background(C.moss.copy(alpha = .12f))
+                    .clickable { Ui.noteOpen = false; Ui.addingBack = wish.mean(base()); Ui.adding = wish.s to "" }.padding(horizontal = 12.dp, vertical = 5.dp))
         }
         for (f in facts) {
             Spacer(Modifier.height(12.dp))

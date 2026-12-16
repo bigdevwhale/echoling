@@ -1,5 +1,6 @@
 package app.echoling
 
+import app.echoling.work.PetWidget
 import android.app.Application
 import android.content.Context
 import app.echoling.data.Store
@@ -23,6 +24,8 @@ class App : Application() {
         super.onCreate()
         Lang.ru = resources.configuration.locales[0].language == "ru"
         store = Store(this, scope)
+        store.onChange = { PetWidget.refresh(this) } // the widget follows every change (#40)
+        PetWidget.refresh(this) // and a new version redraws it at once
         Voice.init(this)
         Sfx.init(this, store.now().settings.sounds)
         if (!BuildConfig.DEMO) Remind.schedule(this, store.now())

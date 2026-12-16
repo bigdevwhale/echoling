@@ -6,6 +6,25 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.4.0] - 2026-12-16
+
+### Added
+- **A home-screen widget (#40).** Your leader pet the full height, the language, the streak, today's minutes of the goal with a bar, and one button: «Review N» or «Continue» – it opens the lesson straight away. The pet cheers once the goal is met and sleeps at night; light and dark.
+- **Words the dictionary doesn't know, and the whole phrase (#55).** After an answer, words missing from the course's dictionary («abrigue», «cueste») show as «word – ? +»: a tap adds one to «My words» with a meaning of your own. «The whole phrase +» adds the sentence with its translation.
+- **The note's phrase into «My words» (#42).** «Today's note» has «+ to «My words»».
+- **Readings after the answer (#35).** Chinese, Japanese and the like show the reading of the whole answer under it – pinyin with its tones – and each word's reading in the list.
+- **A hint ladder in «Type it» (#44).** For a script without letters: first and last characters, then the reading, then the whole answer to type over yourself.
+
+### Changed
+- **«N to review» on the home screen starts the review (#54).**
+
+<!-- tg
+В «Словечках» появился виджет: питомец, минуты за сегодня, серия дней и кнопка, которая сразу открывает урок или повторение.
+Незнакомые слова из разбора ответа и целые фразы (а ещё фразу из «Записки дня») теперь можно добавить в «Мои слова».
+Для китайского и японского после ответа видно чтение – пиньинь с тонами, а в «Письме» есть подсказки «показать чтение» и «показать фразу».
+Надпись «повторить N» на главной сразу запускает повторение.
+-->
+
 ## [1.3.4] - 2026-12-15
 
 - Fixed: the festival ribbon stayed on the town screen after its lesson was done and covered the pets. Now it goes away once the lesson is done.

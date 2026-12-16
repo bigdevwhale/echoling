@@ -1,5 +1,6 @@
 package app.echoling
 
+import app.echoling.ui.shore.nextPlan
 import android.content.Intent
 import android.os.Bundle
 import androidx.activity.SystemBarStyle
@@ -78,6 +79,18 @@ class MainActivity : AppCompatActivity() {
         intent.removeExtra("open")
         if (BuildConfig.DEMO && open != null) { lifecycleScope.launch { openDemo(open) }; return }
         if (!store.now().settings.onboarded) return
+        // the widget's button (#40): the review, or the next lesson, straight away
+        intent.getStringExtra("widget")?.let { what ->
+            intent.removeExtra("widget")
+            val w = store.now()
+            Ui.home(Tab.SHORE)
+            if (what.isNotEmpty()) lifecycleScope.launch {
+                val c = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.Default) { Courses.get(this@MainActivity, w.settings.course) } ?: return@launch
+                val m = Maker(c, w, kotlin.random.Random(System.nanoTime()), System.currentTimeMillis())
+                if (what == "review") Ui.start(m.review(15)) else nextPlan(c, w.progress)?.let { Ui.start(m.lesson(it)) }
+            }
+            return
+        }
         val text = when (intent.action) {
             Intent.ACTION_SEND -> intent.getStringExtra(Intent.EXTRA_TEXT)
             Intent.ACTION_PROCESS_TEXT -> intent.getCharSequenceExtra(Intent.EXTRA_PROCESS_TEXT)?.toString()

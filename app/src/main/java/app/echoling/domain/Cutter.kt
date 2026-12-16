@@ -114,6 +114,17 @@ class Cutter(private val course: Course, private val c: Chapter, private val met
         }.sortedBy { it.second }.map { it.first }
     }
 
+    /** Words of [s] that no word of [pool] covers – «abrigue», «cueste» (#55); none for languages written without spaces. */
+    fun unknownIn(s: String, pool: List<Word>): List<String> {
+        if (!spaced) return emptyList()
+        val t = text(s)
+        val covered = HashSet<String>()
+        pool.distinctBy { it.id }.forEach { w -> forms(w).filter { has(t, it) }.forEach { f -> covered += f.split(' ') } }
+        val arts = ARTICLES[lang]?.split('|').orEmpty()
+        return Check.words(s).filter { tok -> val l = tok.lowercase().removePrefix("l'"); l !in covered && l !in arts && l.any { it.isLetter() } }
+            .distinctBy { it.lowercase() }
+    }
+
     // a word's written forms: articles and notes in brackets dropped, «encantado, encantada» split
     private fun forms(w: Word): List<String> {
         val base = w.w.lowercase().replace(Regex("\\s*\\([^)]*\\)"), "")
@@ -138,6 +149,8 @@ class Cutter(private val course: Course, private val c: Chapter, private val met
         /** The course's words in a sentence, for its glossary after an answer (#13). */
         fun wordsIn(course: Course, s: String): List<Word> =
             Cutter(course, course.chapters.firstOrNull() ?: Chapter(""), emptyList()).wordsIn(s, course.chapters.flatMap { it.words })
+        fun unknownIn(course: Course, s: String): List<String> =
+            Cutter(course, course.chapters.firstOrNull() ?: Chapter(""), emptyList()).unknownIn(s, course.chapters.flatMap { it.words })
 
         private val ARTICLES = mapOf(
             "es" to "el|la|los|las|un|una", "fr" to "le|la|les|un|une", "de" to "der|die|das|ein|eine",
