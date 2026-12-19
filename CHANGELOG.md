@@ -6,6 +6,19 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.5.0] - 2026-12-19
+
+### Added
+- **Five new languages: Arabic, Hindi, Dutch, Polish and Swedish**, from English or from Russian. Each runs from A1 to C1 in 50 chapters, like the other courses: words with pictures, 100 grammar topics with drills, a dialogue and a reading text in every chapter, and its own town – Cairo, Varanasi, Amsterdam, Kraków and Stockholm – with its buildings, seasons, postcards, festivals, notes and walks.
+- **Fifteen new pets**, three from each new language: tarab, sahar and ghurba; jugaad, chaska and viraha; gezellig, uitwaaien and voorpret; kombinować, żal and poczciwy; fika, mysa and smultronställe.
+- Arabic is built right to left: the tiles of a sentence line up the way it is written. Its short vowel marks never count against a typed answer.
+- Keys for the letters a keyboard may lack in Polish, Dutch and Swedish; Arabic and Hindi words and sentences come with a reading in Latin letters.
+
+<!-- tg
+В «Словечках» пять новых языков: арабский, хинди, нидерландский, польский и шведский – с русского или с английского, от A1 до C1, по 50 глав в каждом.
+У каждого свой городок (Каир, Варанаси, Амстердам, Краков, Стокгольм) с открытками, праздниками и прогулками – и по три новых пушистика: fika, gezellig, jugaad и другие.
+-->
+
 ## [1.4.0] - 2026-12-16
 
 ### Added
