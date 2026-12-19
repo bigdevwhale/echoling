@@ -1,4 +1,4 @@
-"""Builds assets/script/<lang>.json for the «Прописи» (writing) trainer: ja, zh, ko.
+"""Builds assets/script/<lang>.json for the «Прописи» (writing) trainer: ja, zh, ko, ar, hi.
 
 Each file: {"groups": [{"id", "title": {ru, en}, "c": [chars]}], "glyphs": {char: {"r": {ru, en}, "m": {ru, en}, "on", "kun", "ex": [...], "s": [[x, y, x, y, ...], ...]}}}
 Strokes are centre lines in a 0..100 box, in writing order.
@@ -9,6 +9,7 @@ Sources (art/vendor, downloaded once):
   mmah_graphics.txt     Make Me a Hanzi (Arphic Public License), stroke medians
   mmah_dictionary.txt   Make Me a Hanzi (LGPL), pinyin and English definitions
 Korean jamo strokes are drawn here by hand; syllables are put together from them.
+Arabic letters and Devanagari are drawn by hand in tools/script_shapes.py (preview: tools/preview_script.py).
 Russian keywords for kanji and hanzi come from tools/script_ru.json (char → keyword) when it is there.
 """
 import gzip
@@ -364,12 +365,36 @@ def korean():
     return {"groups": groups, "glyphs": glyphs}
 
 
+# ——— Arabic and Hindi: one alphabet, in groups by shape ———
+
+def alphabet(lang, family, shapes, sound, groups, rx):
+    from script_shapes import smooth
+    _, ex = chars_by_unit(lang, rx)
+    out, glyphs = [], {}
+    for key, ru, en, cs in groups:
+        out.append({"id": f"{family}_{key}", "title": {"ru": ru, "en": en}, "c": list(cs)})
+        for c in cs:
+            r_ru, r_en = sound[c]
+            glyphs[c] = {"r": {"ru": r_ru, "en": r_en}, "ex": ex.get(c, []), "s": [flat(resample(smooth(st))) for st in shapes[c]]}
+    return {"groups": out, "glyphs": glyphs}
+
+
+def arabic():
+    from script_shapes import AR, AR_SOUND, AR_GROUPS
+    return alphabet("ar", "abjad", AR, AR_SOUND, AR_GROUPS, r"[\u0621-\u064A]")
+
+
+def hindi():
+    from script_shapes import HI, HI_SOUND, HI_GROUPS
+    return alphabet("hi", "dev", HI, HI_SOUND, HI_GROUPS, r"[\u0900-\u097F]")
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     ru_kw = json.loads(RU.read_text(encoding="utf-8")) if RU.exists() else {}
-    want = sys.argv[1:] or ["ja", "zh", "ko"]
+    want = sys.argv[1:] or ["ja", "zh", "ko", "ar", "hi"]
     for lang in want:
-        data = {"ja": japanese, "zh": chinese, "ko": lambda _: korean()}[lang](ru_kw)
+        data = {"ja": japanese, "zh": chinese, "ko": lambda _: korean(), "ar": lambda _: arabic(), "hi": lambda _: hindi()}[lang](ru_kw)
         p = OUT / f"{lang}.json"
         p.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         print(lang, len(data["groups"]), "groups", len(data["glyphs"]), "glyphs", p.stat().st_size // 1024, "KB")

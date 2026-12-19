@@ -16,7 +16,7 @@ class ScriptTest {
     @Test fun filesParseAndEveryLetterHasStrokes() {
         for (lang in Scripts.LANGS) {
             val d = data(lang)
-            assertTrue(lang, d.groups.size > 10)
+            assertTrue(lang, d.groups.size >= 7)
             d.all.forEach { c -> val g = d.glyphs.getValue(c); assertTrue("$lang $c", g.s.isNotEmpty() && g.reading.isNotEmpty()) }
         }
         assertEquals("вода", data("ja").glyphs.getValue("水").m["ru"])
@@ -28,6 +28,17 @@ class ScriptTest {
         assertTrue(Strokes.matches(wobbly, target))
         assertFalse(Strokes.matches(wobbly.reversed(), target))
         assertFalse(Strokes.matches(listOf(0.1f to 0.1f, 0.9f to 0.1f), target))
+    }
+
+    @Test fun alphabetsAreReadByTheirLettersAndSoundsDiffer() {
+        val ar = data("ar")
+        // vowel marks and the shadda are not letters to learn
+        assertEquals(listOf("س", "ل", "ا", "م"), Scripts.letters("ar", "سَلَّام", ar))
+        val hi = data("hi")
+        assertEquals(listOf("न", "म", "स", "्", "त", "े"), Scripts.letters("hi", "नमस्ते", hi))
+        // the quiz picks a letter by its sound, so no two sound the same
+        for (d in listOf(ar, hi)) assertEquals(d.all.size, d.all.map { d.glyphs.getValue(it).r.getValue("ru") }.toSet().size)
+        for (d in listOf(ar, hi)) assertEquals(d.all.size, d.all.map { d.glyphs.getValue(it).r.getValue("en") }.toSet().size)
     }
 
     @Test fun hangulIsReadByItsLetters() {

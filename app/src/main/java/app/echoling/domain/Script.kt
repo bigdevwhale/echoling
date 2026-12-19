@@ -8,7 +8,7 @@ import kotlin.math.hypot
 data class GlyphEx(val w: String, val r: String = "", val t: Map<String, String> = emptyMap())
 
 /**
- * One letter of a writing system: kana, kanji, hanzi, a hangul letter or syllable.
+ * One letter of a writing system: kana, kanji, hanzi, a hangul letter or syllable, an Arabic letter, a Devanagari letter or sign.
  * [s]: strokes in writing order, each a centre line of x, y pairs in a 0..100 box (tools/build_script.py).
  */
 @Serializable
@@ -39,7 +39,7 @@ data class ScriptData(val groups: List<GlyphGroup> = emptyList(), val glyphs: Ma
 
 /** The writing trainer («Прописи») for the languages with their own letters. */
 object Scripts {
-    val LANGS = setOf("ja", "zh", "ko")
+    val LANGS = setOf("ja", "zh", "ko", "ar", "hi")
     private val cache = mutableMapOf<String, ScriptData?>()
 
     fun of(ctx: android.content.Context, lang: String): ScriptData? = if (lang !in LANGS) null else cache.getOrPut(lang) {
