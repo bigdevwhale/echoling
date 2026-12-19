@@ -6,6 +6,16 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.5.1] - 2026-12-19
+
+### Added
+- **Writing for Arabic and Hindi.** «Прописи» now teach the Arabic letters (all 28 and the hamza, tāʾ marbūṭa and alif maqṣūra forms, 36 in all) and Devanagari (vowels, consonants and the vowel signs, 60 in all), group by group: watch the stroke order, trace, write from memory. Arabic is written right to left with its dots after the body; Devanagari puts the headline on last. New letters also turn up one by one in the word lessons, and a word's transcription goes once all of its letters are learned.
+
+<!-- tg
+В арабском и хинди появились прописи: арабский алфавит и деванагари, буква за буквой – смотришь порядок черт, обводишь, пишешь по памяти.
+Новые буквы появляются и прямо в уроках, а транскрипция у слова пропадает, когда все его буквы выучены.
+-->
+
 ## [1.5.0] - 2026-12-19
 
 ### Added
