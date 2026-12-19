@@ -133,12 +133,25 @@ enum class Tongue(val code: String, val ru: String, val en: String, val native: 
     ZH("zh", "Китайский", "Chinese", "中文", "你好"),
     RU("ru", "Русский", "Russian", "Русский", "Привет!"),
     PT("pt", "Португальский", "Portuguese", "Português", "Olá!"),
-    TR("tr", "Турецкий", "Turkish", "Türkçe", "Merhaba!");
+    TR("tr", "Турецкий", "Turkish", "Türkçe", "Merhaba!"),
+    AR("ar", "Арабский", "Arabic", "العربية", "مرحبًا!"),
+    HI("hi", "Хинди", "Hindi", "हिन्दी", "नमस्ते!"),
+    NL("nl", "Нидерландский", "Dutch", "Nederlands", "Hallo!"),
+    PL("pl", "Польский", "Polish", "Polski", "Cześć!"),
+    SV("sv", "Шведский", "Swedish", "Svenska", "Hej!");
+
+    /** Written right to left (Arabic): tiles and answers are laid out that way. */
+    val rtl get() = code in RTL
 
     val title get() = tr(ru, en)
 
     companion object {
         fun of(code: String) = entries.firstOrNull { it.code == code } ?: ES
+        val RTL = setOf("ar")
+        /** Written without spaces between words: sentences come cut into tiles ("tok"). */
+        val NOSPACE = setOf("ja", "zh")
+        /** Languages whose dictionary forms carry an article in front ("der Bahnhof", "het huis"). */
+        val ARTICLED = setOf("es", "fr", "de", "it", "pt", "nl", "sv")
     }
 }
 

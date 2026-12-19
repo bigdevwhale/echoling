@@ -10,7 +10,8 @@ from concurrent.futures import ThreadPoolExecutor
 
 import gen_art as g
 
-LANGS = ["en", "es", "de", "ja", "it", "ko", "zh", "ru", "pt", "fr", "tr"]
+LANGS = ["en", "es", "de", "ja", "it", "ko", "zh", "ru", "pt", "fr", "tr",
+         "ar", "hi", "nl", "pl", "sv"]
 VARIANTS = {
     "autumn": "late autumn on a calm grey-gold afternoon: the trees turn amber, rust and gold, a few fallen leaves lie on the ground, the sky is soft and pale, a gentle cool light.",
     "winter": "a quiet winter day after snowfall: snow lies on every roof, ledge and tree, the ground is covered in clean snow, the sky is pale blue-grey, a few snowflakes drift; cold blue shadows and warm lit windows.",

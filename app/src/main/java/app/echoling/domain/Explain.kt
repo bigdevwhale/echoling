@@ -12,6 +12,8 @@ object Explain {
         "de" to setOf("der", "die", "das", "den", "dem", "des", "ein", "eine", "einen", "einem", "einer", "eines"),
         "it" to setOf("il", "lo", "la", "i", "gli", "le", "l'", "un", "uno", "una", "un'"),
         "pt" to setOf("o", "a", "os", "as", "um", "uma", "uns", "umas"),
+        "nl" to setOf("de", "het", "een"),
+        "sv" to setOf("en", "ett"),
         "en" to setOf("the", "a", "an"),
     )
 

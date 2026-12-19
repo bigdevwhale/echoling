@@ -123,7 +123,8 @@ class VillageProvider : ContentProvider() {
         /** A colour per language, for its pets' names in the village; the wanderers are grey-blue. */
         private val COLORS = mapOf(
             "ja" to "#C4706A", "es" to "#D19A3A", "de" to "#6F7F5A", "fr" to "#6A7FA8", "it" to "#B4743A",
-            "ko" to "#5E8A8E", "zh" to "#B4573A", "pt" to "#3E7AA0", "tr" to "#B5443F", "ru" to "#8A6AA8", "en" to "#7E8A4E", "" to "#7F8FA4",
+            "ko" to "#5E8A8E", "zh" to "#B4573A", "pt" to "#3E7AA0", "tr" to "#B5443F", "ru" to "#8A6AA8", "en" to "#7E8A4E",
+            "ar" to "#B98A4A", "hi" to "#C2693E", "nl" to "#D0813A", "pl" to "#A8484E", "sv" to "#4E77A6", "" to "#7F8FA4",
         )
 
         /** Everything Lingvale shows: the residents (the team first), every species, minutes per study day, the last week's lessons. */

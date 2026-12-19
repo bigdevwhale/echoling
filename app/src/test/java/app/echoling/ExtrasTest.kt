@@ -14,7 +14,7 @@ import org.junit.Test
 /** The festival and postcard files parse, and every course has a festival somewhere in the year. */
 class ExtrasTest {
     private val assets = File("src/main/assets")
-    private val langs = listOf("en", "es", "de", "ja", "it", "ko", "zh", "ru", "pt", "fr")
+    private val langs = File(assets, "course").list()!!.filter { File(assets, "course/$it").isDirectory }.sorted()
 
     @Test fun festivalsParse() {
         for (l in langs) {

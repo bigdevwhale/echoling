@@ -2,6 +2,7 @@
 
     python tools/check_course.py            # every file in app/src/main/assets/course
     python tools/check_course.py es ja      # only these
+    python tools/check_course.py pl --unit u7   # one unit of a course still being written (others may be missing)
 Exit code 1 when anything is wrong; warnings don't fail.
 """
 import json
@@ -15,15 +16,16 @@ from pics import KEYS  # noqa: E402
 from colours import COLOURS  # noqa: E402
 
 DIR = ROOT / "app" / "src" / "main" / "assets" / "course"
-LANGS = ["en", "es", "fr", "de", "ja", "it", "ko", "zh", "ru", "pt", "tr"]
+LANGS = ["en", "es", "fr", "de", "ja", "it", "ko", "zh", "ru", "pt", "tr",
+         "ar", "hi", "nl", "pl", "sv"]
 LEVELS = ["A1", "A2", "B1", "B2", "C1"]
 KINDS = {"watch", "listen", "read", "speak", "write", "habit"}
 PLACES = {"cafe", "bakery", "station", "post", "market", "school", "home", "park", "museum", "hotel", "pharmacy", "shop"}
 NOSPACE = {"ja", "zh"}
-ROMAN = {"ja", "zh", "ko", "ru"}
+ROMAN = {"ja", "zh", "ko", "ru", "ar", "hi"}
 
 
-def check(lang):
+def check(lang, only=None):
     errs, warns = [], []
     d = DIR / lang
     try:
@@ -76,11 +78,13 @@ def check(lang):
     ids = set()
     gids = set()
     units = c.get("units", [])
-    if len(units) < 10:
+    if len(units) < 10 and not only:
         warns.append(f"only {len(units)} units")
     for n, u in enumerate(units, 1):
         uw = f"{u.get('id')}"
-        if u.get("id") != f"u{n}":
+        if only:  # a course being written: units are numbered by their files, gaps allowed
+            n = int(str(u.get("id", "u0"))[1:] or 0)
+        elif u.get("id") != f"u{n}":
             errs.append(f"unit {n}: id must be u{n}")
         want = LEVELS[min((n - 1) // 10, len(LEVELS) - 1)]
         if u.get("level") != want:
@@ -128,7 +132,7 @@ def check(lang):
                     errs.append(f"{dw}: needs exactly one ___")
                 if d.get("a") not in d.get("opts", []):
                     errs.append(f"{dw}: answer not in opts")
-                if len(set(d.get("opts", []))) != len(d.get("opts", [])):
+                if len({o.strip().lower() for o in d.get("opts", [])}) != len(d.get("opts", [])):  # the app compares them ignoring case
                     errs.append(f"{dw}: duplicate opts")
                 tr(d, dw, False)
                 both(d, "why", dw)
@@ -167,6 +171,9 @@ def check(lang):
         warns.append("an em dash «—» somewhere: use «–»")
     # advice for outside the app
     tf = DIR / lang / "tips.json"
+    if only:
+        mine = lambda m: m.startswith(only + "/") or m.startswith(only + ":") or m == only or m.startswith(f"unit {only[1:]}:")
+        return [e for e in errs if mine(e)], [w for w in warns if mine(w)]
     if tf.exists():
         tips = json.loads(tf.read_text(encoding="utf-8")).get("tips", [])
         for i, t in enumerate(tips):
@@ -187,14 +194,20 @@ def check(lang):
 
 
 def main():
-    langs = sys.argv[1:] or [p.name for p in sorted(DIR.iterdir()) if p.is_dir()]
+    args = sys.argv[1:]
+    only = None
+    if "--unit" in args:
+        i = args.index("--unit")
+        only = args[i + 1]
+        args = args[:i] + args[i + 2:]
+    langs = args or [p.name for p in sorted(DIR.iterdir()) if p.is_dir()]
     bad = False
     for lang in langs:
         if lang not in LANGS:
             print(f"{lang}: not a course language")
             bad = True
             continue
-        errs, warns = check(lang)
+        errs, warns = check(lang, only)
         print(f"{lang}: {len(errs)} errors, {len(warns)} warnings")
         for e in errs[:60]:
             print("  E", e)

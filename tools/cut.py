@@ -18,7 +18,7 @@ from scipy import ndimage
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
-from species import S  # noqa: E402
+from species import S, egg_sheets  # noqa: E402
 from pics import PICS  # noqa: E402
 
 SHEETS = ROOT / "art" / "sheets"
@@ -27,7 +27,8 @@ OUT = ROOT / "app" / "src" / "main" / "res" / "drawable-nodpi"
 ICONS = ["home", "city", "book", "paw", "flame", "shell", "mic", "ear",
          "pen", "tiles", "bolt", "cards", "star", "chest", "gear", "letter"]
 PLACES = ["cafe", "bakery", "station", "post", "market", "school", "home", "park", "museum", "hotel", "pharmacy", "shop"]
-LANGS = ["de", "en", "es", "fr", "it", "ja", "ko", "pt", "ru", "zh", "tr"]
+LANGS = ["de", "en", "es", "fr", "it", "ja", "ko", "pt", "ru", "zh", "tr",
+         "ar", "hi", "nl", "pl", "sv"]
 MAX = 320
 
 
@@ -217,10 +218,9 @@ def main():
         fr.thumbnail((320, 320), Image.LANCZOS)
         save(fr, f"pet_{s['key']}_6")
         print(p)
-    keys = [s["key"] for s in S]
-    for i in range(0, len(keys), 12):
-        part = keys[i:i + 12]
-        grid(f"eggs{i // 12}", 4, 3, part + [None] * (12 - len(part)), "egg_", 200, want)
+    for i, part in enumerate(egg_sheets()):
+        keys = [x["key"] for x in part]
+        grid(f"eggs{i}", 4, 3, keys + [None] * (12 - len(keys)), "egg_", 200, want)
     secs = [s["key"] for v in json.loads((ROOT / "app" / "src" / "main" / "assets" / "course" / "sections.json").read_text(encoding="utf-8")).values() for s in v]
     for i in range(0, len(secs), 16):
         part = secs[i:i + 16]

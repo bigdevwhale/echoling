@@ -19,7 +19,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
-from species import S  # noqa: E402
+from species import S, egg_sheets  # noqa: E402
 from pics import PICS  # noqa: E402
 
 OUT = ROOT / "art" / "sheets"
@@ -91,6 +91,11 @@ TOWNS = {
     "ru": "Moscow on the Moskva river: the red brick Kremlin wall and towers with red stars, the colourful onion domes of Saint Basil's Cathedral, a golden-domed white bell tower",
     "pt": "Lisbon on the Tagus: colourful houses with blue-and-white tiled facades climbing steep hills, São Jorge castle on the top, a yellow tram, the white Belém Tower by the water",
     "tr": "Istanbul on the Bosphorus: the round stone Galata Tower with its pointed cone roof above old houses, the great domes and slim minarets of a mosque on the far hill, a white ferry with a red funnel, seagulls, a simit seller's red cart on the quay",
+    "ar": "Cairo on the Nile: sand-coloured old houses with carved wooden window screens, slim stone minarets and domes of the old city, tall palm trees, white felucca sailing boats on the water",
+    "hi": "Varanasi on the Ganges: steep stone ghat steps down to the river, old temples with carved spires and small orange flags, pastel houses stacked up the bank, marigold garlands",
+    "nl": "Amsterdam on a canal: narrow tall brick canal houses with bell and step gables leaning together, a white arched drawbridge, bicycles along the railings, elm trees",
+    "pl": "Kraków on the Vistula: the red-brick Wawel castle and its cathedral with golden and green domes on a hill, the two unequal towers of Saint Mary's church, old-town houses with red roofs",
+    "sv": "Stockholm by the water: the old town Gamla stan with tall ochre, red and yellow houses and green copper spires, the brick tower of the City Hall with three golden crowns",
 }
 
 
@@ -116,7 +121,7 @@ def buildings(lang):
                    "Every signboard is BLANK (plain wood or plain colour, no letters). No people, no animals.")
 
 
-EGG_SHEETS = [S[i:i + 12] for i in range(0, len(S), 12)]
+EGG_SHEETS = egg_sheets()
 
 
 def eggs(part):
@@ -290,7 +295,8 @@ JOBS["nav"] = (objects("a sprite sheet of 4 tab-bar icons for a cozy language-le
 JOBS["nav2"] = JOBS["nav"]
 
 # postcards: one sheet of twelve little scenes per language, in the town's pixel style
-CARD_LANGS = ["en", "es", "de", "ja", "it", "ko", "zh", "ru", "pt", "fr", "tr"]
+CARD_LANGS = ["en", "es", "de", "ja", "it", "ko", "zh", "ru", "pt", "fr", "tr",
+              "ar", "hi", "nl", "pl", "sv"]
 
 
 def cards(lang):
@@ -306,6 +312,8 @@ Pictures in order (left to right, top to bottom):
 
 
 for _l in CARD_LANGS:
+    if not (ROOT / "app" / "src" / "main" / "assets" / "postcards" / f"{_l}.json").exists():
+        continue
     JOBS[f"cards_{_l}"] = (cards(_l), False)
 
 

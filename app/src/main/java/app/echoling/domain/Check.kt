@@ -9,13 +9,15 @@ enum class Verdict { RIGHT, ACCENTS, TYPO, WRONG }
 
 /** Comparing typed, built and spoken answers: case, punctuation and spaces never count; accents and one slip are forgiven with a note. */
 object Check {
+    private val MARKS = Regex("[\\u0610-\\u061A\\u064B-\\u065F\\u0670\\u0640]")
     private val PUNCT = Regex("[\\p{P}\\p{S}&&[^'’-]]|[«»“”„\"]")
 
     /** Words of a sentence as tiles: split at spaces, outer punctuation off. */
-    fun words(s: String): List<String> = s.split(Regex("\\s+")).map { it.trim(',', '.', '!', '?', '¿', '¡', ';', ':', '«', '»', '"', '“', '”', '„', '…', '。', '、', '？', '！') }.filter { it.isNotEmpty() }
+    fun words(s: String): List<String> = s.split(Regex("\\s+")).map { it.trim(',', '.', '!', '?', '¿', '¡', ';', ':', '«', '»', '"', '“', '”', '„', '…', '。', '、', '？', '！', '؟', '،', '؛', '।') }.filter { it.isNotEmpty() }
 
     fun norm(s: String, spaces: Boolean = true): String {
-        var t = s.lowercase().replace('’', '\'').replace('ё', 'е')
+        // Arabic short vowels are optional in writing: never counted
+        var t = MARKS.replace(s.lowercase(), "").replace('’', '\'').replace('ё', 'е')
         t = PUNCT.replace(t, " ")
         t = t.replace(Regex("\\s+"), " ").trim()
         return if (spaces) t else t.replace(" ", "")

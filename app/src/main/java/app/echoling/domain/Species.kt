@@ -48,6 +48,21 @@ object Catalog {
         Species("yakamoz", "tr", "yakamoz", "", "the glitter of moonlight on the sea at night", "лунная дорожка и мерцание моря в ночи", Ability.NIGHT, EggWhen.FULL_MOON),
         Species("keyif", "tr", "keyif", "", "unhurried quiet pleasure, savouring the moment", "неспешное удовольствие, когда смакуешь момент", Ability.CALM, EggWhen.AFTER_LUNCH),
         Species("kolaygelsin", "tr", "kolay gelsin", "", "may it come easy – said to anyone at work", "«пусть легко идёт» – так говорят любому, кто трудится", Ability.HARD, EggWhen.HARD_LESSON),
+        Species("tarab", "ar", "طرب", "tarab", "rapture that music brings", "упоение музыкой, восторг от песни", Ability.LISTEN, EggWhen.LISTEN_30),
+        Species("sahar", "ar", "سهر", "sahar", "staying up late into the night in good company", "засидеться до глубокой ночи в хорошей компании", Ability.NIGHT, EggWhen.EVENING),
+        Species("ghurba", "ar", "غربة", "ghurba", "the feeling of being a stranger far from home", "чувство чужого на чужбине, вдали от дома", Ability.SAD_DAY, EggWhen.RAIN),
+        Species("jugaad", "hi", "जुगाड़", "jugaad", "a clever improvised fix", "смекалистая находчивость: починить кое-как, но работает", Ability.TYPE, EggWhen.TYPED_50),
+        Species("chaska", "hi", "चस्का", "chaska", "a craving for something enjoyable you got hooked on", "пристрастие к чему-то приятному, на что подсел", Ability.FLAME, EggWhen.DAYS_7),
+        Species("viraha", "hi", "विरह", "viraha", "the ache of separation from someone loved", "тоска в разлуке с любимым", Ability.REMIND, EggWhen.COMEBACK),
+        Species("gezellig", "nl", "gezellig", "", "cosy togetherness", "тёплое уютное единение с близкими", Ability.BOND, EggWhen.AFTER_DINNER),
+        Species("uitwaaien", "nl", "uitwaaien", "", "walking in the wind to clear your head", "гулять на ветру, чтобы проветрить голову", Ability.OUTINGS, EggWhen.COLD_DAY),
+        Species("voorpret", "nl", "voorpret", "", "the joy of looking forward to something", "радость предвкушения", Ability.NEW_WORDS, EggWhen.WEEKEND),
+        Species("kombinowac", "pl", "kombinować", "", "to wangle a clever way around a problem", "ловчить и изворачиваться, чтобы обойти препятствие", Ability.CHOICE_HINT, EggWhen.HARD_LESSON),
+        Species("zal", "pl", "żal", "", "sorrow mixed with regret", "печаль, смешанная с сожалением", Ability.MISTAKES_SOFT, EggWhen.STREAK_BROKEN),
+        Species("poczciwy", "pl", "poczciwy", "", "simple-hearted and kind", "простодушный и добрый", Ability.SHIELD, EggWhen.DAYS_14),
+        Species("fika", "sv", "fika", "", "a coffee break with something sweet and company", "перерыв на кофе со сладким и с хорошей компанией", Ability.SHORT, EggWhen.AFTER_LUNCH),
+        Species("mysa", "sv", "mysa", "", "to be snug and cosy", "нежиться в уюте", Ability.CALM, EggWhen.EVENING),
+        Species("smultronstalle", "sv", "smultronställe", "", "a wild-strawberry patch: one's own secret favourite spot", "земляничная поляна: своё тайное любимое место", Ability.FINDS, EggWhen.RANDOM),
     )
     private val byKey = ALL.associateBy { it.key }
     fun of(key: String) = byKey[key]

@@ -62,7 +62,7 @@ fun startQuiz(ctx: android.content.Context, w: World, id: Long) {
     val items = d.notes.mapIndexed { i, n -> DeckQuiz.Item(i, n.front, n.back) }
     val due = d.notes.indices.filter { w.cards[Keys.deck(id, it)]?.let { c -> c.due() <= now } == true }.toSet()
     val seen = d.notes.indices.filter { w.cards.containsKey(Keys.deck(id, it)) }.toSet()
-    val spaces = !d.lang.startsWith("ja") && !d.lang.startsWith("zh")
+    val spaces = d.lang.substringBefore('-') !in app.echoling.domain.Tongue.NOSPACE
     val tasks = DeckQuiz.make(id, items, due, seen, spaces, Random(now))
         ?: return run { Ui.toast = tr("Для квиза нужно хотя бы ${DeckQuiz.MIN} карточки с переводом", "A quiz needs at least ${DeckQuiz.MIN} cards with a meaning") }
     Ui.start(Lesson(LessonKind.REVIEW, w.settings.course, tasks, title = deckName(id, d.name), deck = id))

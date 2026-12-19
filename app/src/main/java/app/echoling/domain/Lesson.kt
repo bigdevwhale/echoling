@@ -364,7 +364,7 @@ class Maker(private val course: Course, private val w: World, private val rnd: R
     /** «el café» may be typed as «café». */
     private fun bareArticle(w: String): List<String> {
         val parts = w.split(' ')
-        return if (parts.size == 2 && parts[0].length <= 4 && lang in setOf("es", "fr", "de", "it", "pt")) listOf(parts[1]) else emptyList()
+        return if (parts.size == 2 && parts[0].length <= 4 && lang in Tongue.ARTICLED) listOf(parts[1]) else emptyList()
     }
 
     /** Up to five pairs, no two sharing a word or any meaning: two «до скорого» could only be told apart by guessing. */

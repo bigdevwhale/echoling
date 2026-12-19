@@ -778,15 +778,20 @@ private fun BuildView(t: Build, tts: String, step: Step, locked: Boolean) {
         }
     }
     Spacer(Modifier.height(14.dp))
-    Box(Modifier.fillMaxWidth().heightIn(min = 110.dp).paper(16.dp).padding(10.dp)) {
-        Wrap {
-            for (k in picked) Tile(t.tiles[k], true) { if (!locked) { picked.remove(k); Sfx.play("tile_out", 0.7f) } }
+    // Arabic tiles run right to left, as the sentence does
+    val dir = if (t.toTarget && tts.substringBefore('-') in app.echoling.domain.Tongue.RTL) androidx.compose.ui.unit.LayoutDirection.Rtl
+        else androidx.compose.ui.platform.LocalLayoutDirection.current
+    androidx.compose.runtime.CompositionLocalProvider(androidx.compose.ui.platform.LocalLayoutDirection provides dir) {
+        Box(Modifier.fillMaxWidth().heightIn(min = 110.dp).paper(16.dp).padding(10.dp)) {
+            Wrap {
+                for (k in picked) Tile(t.tiles[k], true) { if (!locked) { picked.remove(k); Sfx.play("tile_out", 0.7f) } }
+            }
         }
-    }
-    Spacer(Modifier.height(16.dp))
-    Wrap {
-        t.tiles.forEachIndexed { k, s ->
-            Tile(s, false, ghost = k in picked) { if (!locked && k !in picked) { picked += k; if (t.toTarget) Voice.say(s, tts) else Sfx.play("tile_in", 0.7f) } }
+        Spacer(Modifier.height(16.dp))
+        Wrap {
+            t.tiles.forEachIndexed { k, s ->
+                Tile(s, false, ghost = k in picked) { if (!locked && k !in picked) { picked += k; if (t.toTarget) Voice.say(s, tts) else Sfx.play("tile_in", 0.7f) } }
+            }
         }
     }
 }
@@ -803,6 +808,7 @@ private fun Tile(text: String, placed: Boolean, ghost: Boolean = false, onClick:
 /** Letters a Russian or English keyboard doesn't have, per language. */
 private val LETTERS = mapOf(
     "es" to "áéíóúñü¿¡", "fr" to "éèêàâçùûîôëïœ", "de" to "äöüß", "it" to "àèéìòù", "pt" to "áâãàçéêíóôõú", "ru" to "ёъ", "tr" to "çğıöşü",
+    "nl" to "éëïöü", "pl" to "ąćęłńóśźż", "sv" to "åäö",
 )
 
 @Composable
@@ -853,7 +859,7 @@ private fun SpeakView(t: Speak, step: Step, locked: Boolean, store: Store) {
     var heard by remember(t) { mutableStateOf<List<String>>(emptyList()) }
     var flags by remember(t) { mutableStateOf<List<Boolean>?>(null) }
     var tries by remember(t) { mutableIntStateOf(0) }
-    val spaces = !t.tts.startsWith("ja") && !t.tts.startsWith("zh")
+    val spaces = t.tts.substringBefore('-') !in app.echoling.domain.Tongue.NOSPACE
     fun judge(list: List<String>) {
         heard = list
         val (f, pass) = Check.spoken(list, t.text, spaces)

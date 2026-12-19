@@ -155,6 +155,7 @@ class Cutter(private val course: Course, private val c: Chapter, private val met
         private val ARTICLES = mapOf(
             "es" to "el|la|los|las|un|una", "fr" to "le|la|les|un|une", "de" to "der|die|das|ein|eine",
             "it" to "il|lo|la|i|gli|le|un|una", "pt" to "o|a|os|as|um|uma", "en" to "the|to|a|an",
+            "nl" to "de|het|een", "sv" to "en|ett",
         )
 
         /** n parts as even as can be, in order. */

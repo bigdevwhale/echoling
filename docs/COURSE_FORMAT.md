@@ -2,7 +2,7 @@
 
 One folder per target language: `app/src/main/assets/course/<lang>/` with `course.json` (the head: everything below except "units")
 and one file per unit, `u1.json`, `u2.json`, … (each file is ONE unit object as in "units" below). UTF-8, pretty-printed.
-`<lang>` is one of `en es fr de ja it ko zh ru pt`. Each file serves both base languages (`en` and `ru`);
+`<lang>` is one of `en es fr de ja it ko zh ru pt tr ar hi nl pl sv`. Each file serves both base languages (`en` and `ru`);
 the target language itself is never a base (the English course has only `ru`, the Russian course only `en`).
 Check with `python tools/check_course.py <lang>`.
 
@@ -12,7 +12,7 @@ type the translation, say it aloud, fill the gap, match pairs, dialogs) from the
 ```jsonc
 {
   "lang": "es",
-  "tts": "es-ES",            // BCP-47 tag for speech (en-US, es-ES, fr-FR, de-DE, ja-JP, it-IT, ko-KR, zh-CN, ru-RU, pt-PT)
+  "tts": "es-ES",            // BCP-47 tag for speech (en-US, es-ES, fr-FR, de-DE, ja-JP, it-IT, ko-KR, zh-CN, ru-RU, pt-PT, tr-TR, ar-SA, hi-IN, nl-NL, pl-PL, sv-SE)
   "spaces": true,            // false for ja and zh: every sentence then needs "tok"
   "bases": ["en", "ru"],
   "units": [
@@ -86,6 +86,8 @@ type the translation, say it aloud, fill the gap, match pairs, dialogs) from the
 - Grammar order follows how the language is really taught (es: ser/estar, gender, -ar verbs…; de: sein/haben, articles, verb second…; ja: です, は/が, を, ます-forms, counters…; zh: 是, 吗, 的, measure words…).
 - Translations: natural, not word-for-word. Russian must read as native Russian; use the en dash «–», not «—». Give 1–3 variants.
 - Words: put the articles in "w" for languages with gender. Verbs in the dictionary form. Give "pic" only for keys listed in tools/pics.py.
+- The courses ar hi nl pl sv follow their plan in tools/syllabus/<lang>.md. "r" is required for ar and hi.
+  Arabic is written right to left (the app lays its tiles out that way); its short vowels are never required in answers.
 - ja: "w" in normal writing with kanji where a beginner meets them, "k" in kana, "r" in romaji. Every ja/zh sentence and dialog line has "tok".
 - ko: spaces as in normal Korean, "r" filled. ru (the Russian course): "r" transliteration, stress is not marked.
 - No brand names, no real famous people. Names of people are local and simple.

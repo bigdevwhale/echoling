@@ -11,7 +11,7 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent / "app/src/main/assets/walks"
 KINDS = ("idiom", "recipe", "rumor")
-ROMAN = {"ar", "el", "he", "hi", "ja", "ko", "ru", "th", "uk", "zh"}
+ROMAN = {"ar", "hi", "ja", "ko", "ru", "zh"}
 BASES = ("ru", "en")
 
 

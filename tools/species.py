@@ -1,6 +1,6 @@
 """The single source of Echoling's pets: each one is the living form of a word that has no translation.
 
-lang: the language the word comes from (one of the ten course languages) or "" for wanderers (Nordic words).
+lang: the language the word comes from (one of the course languages) or "" for wanderers (Nordic words).
 desc: what it looks like (goes to Codex); sig: frame 4, its signature pose.
 ability: what it does in study (domain/Abilities); egg: when its egg comes (domain/Eggs).
 tools/build_catalog.py writes app/src/main/java/app/echoling/domain/Species.kt from this list.
@@ -11,7 +11,6 @@ S = []
 
 def sp(key, lang, word, tr, en, ru, desc, sig, ability, egg):
     S.append(dict(key=key, lang=lang, word=word, tr=tr, en=en, ru=ru, desc=desc, sig=sig, ability=ability, egg=egg))
-
 
 # Japanese
 sp("komorebi", "ja", "木漏れ日", "komorebi", "sunlight filtering through leaves", "солнечный свет сквозь листву",
@@ -154,4 +153,68 @@ sp("kolaygelsin", "tr", "kolay gelsin", "", "may it come easy – said to anyone
    "a cheerful hard-working small creature with sunny saffron-yellow fur, a rolled-up blue scarf tied on its head like a bandana (no horns, no antlers: only fluffy fur and soft ears under the scarf), sturdy little paws, a short bushy tail, a tiny broom strapped diagonally across its back like a sword (its paws never hold the broom)",
    "waving encouragingly with one paw raised, smiling warmly as if greeting someone at work", "HARD", "HARD_LESSON")
 
-LANGS = ["en", "es", "fr", "de", "ja", "it", "ko", "zh", "ru", "pt", "tr"]
+# Arabic
+sp("tarab", "ar", "طرب", "tarab", "rapture that music brings", "упоение музыкой, восторг от песни",
+   "a swaying creature with rich plum-purple fur and gold-tipped ear tufts, a small round wooden oud slung on its back by a braided cord (its paws never hold it), dreamy closed eyes, a long tail curling into a spiral",
+   "swaying with eyes closed and head tilted back, a few golden musical notes floating around it", "LISTEN", "LISTEN_30")
+sp("sahar", "ar", "سهر", "sahar", "staying up late into the night in good company", "засидеться до глубокой ночи в хорошей компании",
+   "a night-owl creature with deep indigo fur speckled with tiny pale-gold dots, large round glowing amber eyes, a small brass lantern hanging from its curled tail, pointed tufted ears",
+   "sitting on a floor cushion under a starry sky, laughing, its lantern glowing", "NIGHT", "EVENING")
+sp("ghurba", "ar", "غربة", "ghurba", "the feeling of being a stranger far from home", "чувство чужого на чужбине, вдали от дома",
+   "a lonely gentle creature with dusty desert-rose fur, a small battered travel suitcase with a faded sticker beside it, a long pale-blue shawl wrapped over its head and shoulders, big homesick eyes, a thin tail",
+   "sitting on its suitcase looking at a tiny key on a string around its neck, missing home", "SAD_DAY", "RAIN")
+
+# Hindi
+sp("jugaad", "hi", "जुगाड़", "jugaad", "a clever improvised fix", "смекалистая находчивость: починить кое-как, но работает",
+   "a scrappy inventive creature with bright marigold-orange fur, a bicycle-bell fastened on top of its head like a hat, one goggle lens pushed up on its forehead, a bent spoon and a rubber band tucked into a cloth waist sash, a kinked tail",
+   "triumphantly holding up a little contraption built from a tin can, a wheel and string", "TYPE", "TYPED_50")
+sp("chaska", "hi", "चस्का", "chaska", "a craving for something enjoyable you got hooked on", "пристрастие к чему-то приятному, на что подсел",
+   "a greedy little creature with glossy chocolate-brown fur, a sugary pink tongue always peeking out, sticky crumbs on its cheeks, round tummy, a striped candy-cane red-and-white tail",
+   "licking its lips while eyeing a tiny plate of sweets, unable to stop", "FLAME", "DAYS_7")
+sp("viraha", "hi", "विरह", "viraha", "the ache of separation from someone loved", "тоска в разлуке с любимым",
+   "a slender melancholy creature with dusky peacock-blue fur, a single long peacock feather standing up from its head, a small silver anklet with tiny bells on one leg, large tearful eyes, a long trailing feathery tail",
+   "gazing up at dark monsoon clouds, one paw pressed to its chest", "REMIND", "COMEBACK")
+
+# Dutch
+sp("gezellig", "nl", "gezellig", "", "cosy togetherness", "тёплое уютное единение с близкими",
+   "a round sociable creature with tulip-red fur and a cream muzzle, a little white knitted cap with an orange pom-pom, wooden clog-shaped feet, chubby cheeks, a short fluffy tail",
+   "sitting with an arm raised, offering a small stroopwafel-like waffle to a friend", "BOND", "AFTER_DINNER")
+sp("uitwaaien", "nl", "uitwaaien", "", "walking in the wind to clear your head", "гулять на ветру, чтобы проветрить голову",
+   "a windswept creature with cornflower-blue and white fur blown all to one side, a long yellow scarf streaming out behind it, squinting happy eyes, ears flapping, a bushy tail streaming in the wind",
+   "leaning into a strong wind on a dune, scarf flying, grinning", "OUTINGS", "COLD_DAY")
+sp("voorpret", "nl", "voorpret", "", "the joy of looking forward to something", "радость предвкушения",
+   "a bouncy excited creature with lime-green fur, a small paper calendar page stuck on its chest with one day circled in red, sparkling eyes, springy legs, a tail that wags so fast it blurs",
+   "hopping up and down, clutching its calendar page, unable to wait", "NEW_WORDS", "WEEKEND")
+
+# Polish
+sp("kombinowac", "pl", "kombinować", "", "to wangle a clever way around a problem", "ловчить и изворачиваться, чтобы обойти препятствие",
+   "a sly crafty creature with fox-like copper-orange fur and a white-tipped bushy tail, a flat grey newsboy cap, one eyebrow raised, a pencil and a folded scrap of paper with a scribbled plan in a vest pocket",
+   "rubbing its paws together with a cunning grin, plotting", "CHOICE_HINT", "HARD_LESSON")
+sp("zal", "pl", "żal", "", "sorrow mixed with regret", "печаль, смешанная с сожалением",
+   "a wistful creature with soft ash-grey and pale violet fur, a single wilted red poppy tucked behind one ear, heavy-lidded sorrowful eyes, a long tail trailing on the ground",
+   "sitting with its head bowed, holding a broken little clay cup", "MISTAKES_SOFT", "STREAK_BROKEN")
+sp("poczciwy", "pl", "poczciwy", "", "simple-hearted and kind", "простодушный и добрый",
+   "a big gentle bear-like creature with soft chestnut-brown fur, a red-and-white folk-patterned waistcoat, small round ears, kind crinkly eyes, a stubby tail",
+   "holding out a freshly baked round loaf of bread with a warm smile", "SHIELD", "DAYS_14")
+
+# Swedish
+sp("fika", "sv", "fika", "", "a coffee break with something sweet and company", "перерыв на кофе со сладким и с хорошей компанией",
+   "a cheerful creature with cinnamon-brown fur swirled like a cinnamon bun on its round back, a sprinkle of white pearl-sugar dots on its head, a small blue-and-white striped apron, a curly tail",
+   "sipping from a small cup with a cinnamon bun on a saucer beside it", "SHORT", "AFTER_LUNCH")
+sp("mysa", "sv", "mysa", "", "to be snug and cosy", "нежиться в уюте",
+   "a very fluffy dumpling-shaped creature with soft heather-mauve fur, wearing big padded slippers shaped like little clouds, a tiny nightcap, eyes squeezed shut with happiness, a puffball tail",
+   "curled up in a little nest of pillows, purring", "CALM", "EVENING")
+sp("smultronstalle", "sv", "smultronställe", "", "a wild-strawberry patch: one's own secret favourite spot", "земляничная поляна: своё тайное любимое место",
+   "a small secretive forest creature with strawberry-red fur covered in tiny pale-yellow seed-like freckles, a green leafy ruff around its neck like a strawberry top, a little woven basket on its back",
+   "peeking out from behind a fern with a finger to its lips, guarding its hidden berry patch", "FINDS", "RANDOM")
+
+LANGS = ["en", "es", "fr", "de", "ja", "it", "ko", "zh", "ru", "pt", "tr",
+         "ar", "hi", "nl", "pl", "sv"]
+
+# the egg sheets: the first 39 species were drawn in sheets of twelve before the five new courses came; the new ones follow in their own sheets
+FIRST = 39
+
+
+def egg_sheets():
+    old, new = S[:FIRST], S[FIRST:]
+    return [old[i:i + 12] for i in range(0, len(old), 12)] + [new[i:i + 12] for i in range(0, len(new), 12)]

@@ -93,6 +93,7 @@ import kotlinx.coroutines.withContext
 private val TTS = mapOf(
     "de" to "de-DE", "en" to "en-US", "es" to "es-ES", "fr" to "fr-FR", "it" to "it-IT", "ja" to "ja-JP",
     "ko" to "ko-KR", "pt" to "pt-PT", "ru" to "ru-RU", "tr" to "tr-TR", "zh" to "zh-CN",
+    "ar" to "ar-SA", "hi" to "hi-IN", "nl" to "nl-NL", "pl" to "pl-PL", "sv" to "sv-SE",
 )
 private const val STEPS = 4
 
