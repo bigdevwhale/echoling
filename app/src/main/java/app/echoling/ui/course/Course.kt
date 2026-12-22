@@ -218,7 +218,7 @@ fun kindName(k: LessonKind) = when (k) {
     LessonKind.GRAMMAR -> tr("правило", "a rule")
     LessonKind.LISTEN -> tr("на слух", "by ear")
     LessonKind.SPEAK -> tr("вслух", "aloud")
-    LessonKind.STORY -> tr("история", "a story")
+    LessonKind.STORY -> tr("фразы раздела", "phrases")
     LessonKind.DIALOG -> tr("диалог", "dialog")
     LessonKind.READING -> tr("чтение", "reading")
     else -> tr("урок", "lesson")
@@ -240,7 +240,7 @@ fun planLabel(course: app.echoling.domain.Course, c: Chapter, plan: LessonPlan):
     LessonKind.GRAMMAR -> course.grammar(plan.grammar!!)?.title?.inBase().orEmpty()
     LessonKind.LISTEN -> tr("Слушай и узнавай слова и фразы раздела", "Hear the section's words and phrases and pick them out")
     LessonKind.SPEAK -> tr("Скажи слова и фразы раздела вслух", "Say the section's words and phrases aloud")
-    LessonKind.STORY -> tr("Маленькая сценка из фраз раздела – и проверка", "A little scene of the section's phrases, then a check")
+    LessonKind.STORY -> tr("Фразы раздела ещё раз – и проверка", "The section's phrases once more, then a check")
     LessonKind.READING -> c.reading?.title?.inBase().orEmpty().ifEmpty { tr("Текст из слов главы – прочитай и послушай", "A text of the chapter's words to read and hear") }
     else -> c.dialog?.title?.inBase().orEmpty()
 }
@@ -523,7 +523,7 @@ private fun SectionButtons(w: World, course: app.echoling.domain.Course, c: app.
         if (after != null && nextPlan(course, p)?.let { it.chapter == after.first.id && it.section == after.second.key } == true)
             Btn(tr("Дальше: ", "Next: ") + after.second.title.inBase(), Modifier.fillMaxWidth(), color = tint) { Ui.justDone = null; Ui.section = "${after.first.id}|${after.second.key}" }
         Spacer(Modifier.height(8.dp))
-        Ghost(tr("Повторить историю раздела", "Replay the section's story"), Modifier.fillMaxWidth()) {
+        Ghost(tr("Повторить фразы раздела", "Go over the section's phrases"), Modifier.fillMaxWidth()) {
             Ui.section = null
             sec.plans.lastOrNull { it.kind == LessonKind.STORY }?.let { Ui.start(Maker(course, w, Random(System.nanoTime()), System.currentTimeMillis()).lesson(it)) }
         }

@@ -136,6 +136,7 @@ class MainActivity : AppCompatActivity() {
             "chapter" -> { Ui.home(Tab.COURSE); Ui.chapter = Courses.get(this, w.settings.course)?.chapters?.getOrNull(4)?.id }
             "words" -> { Ui.home(Tab.COURSE); Ui.go(Screen.Words) }
             "grammar" -> { Ui.home(Tab.COURSE); Ui.go(Screen.Grammar) }
+            "inuse" -> { Ui.home(Tab.PRACTICE); Ui.go(Screen.InUse) }
             "outings" -> { Ui.home(Tab.PRACTICE); Ui.go(Screen.Outings) }
             "passport" -> { Ui.home(Tab.PRACTICE); Ui.go(Screen.Passport) }
             "finds" -> { Ui.home(Tab.PETS); Ui.go(Screen.Finds) }

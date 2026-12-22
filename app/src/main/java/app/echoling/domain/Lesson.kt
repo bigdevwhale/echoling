@@ -56,7 +56,8 @@ data class Reading(val text: Dialog, val pic: String = "") : Task {
     override val card: String? get() = null
 }
 
-data class Story(val dialog: Dialog, val pic: String = "") : Task {
+/** [phrases]: the lines are separate sentences, shown as a list and not as a talk (#34). */
+data class Story(val dialog: Dialog, val pic: String = "", val phrases: Boolean = false) : Task {
     override val card: String? get() = null
 }
 
@@ -173,15 +174,15 @@ class Maker(private val course: Course, private val w: World, private val rnd: R
     }
 
     /**
-     * The section's little story: its sentences as a scene between the local and the pet, then what the lines meant,
+     * The section's phrases once more, as a list, then what they meant,
      * one line put together again, and the section's words once more – the end of the section.
      */
     private fun story(c: Chapter, plan: LessonPlan, sec: Section?): List<Task> {
         val out = mutableListOf<Task>()
         val ss = plan.sentences
         if (ss.isNotEmpty()) {
-            val lines = ss.mapIndexed { i, s -> Line(if (i % 2 == 0) "local" else "pet", s.s, s.tok, s.r, mapOf(b to s.mean(b).firstOrNull().orEmpty())) }
-            out += Story(Dialog(sec?.title.orEmpty(), lines), "scn_${plan.section}|bld_${lang}_${c.place}")
+            val lines = ss.map { s -> Line("text", s.s, s.tok, s.r, mapOf(b to s.mean(b).firstOrNull().orEmpty())) }
+            out += Story(Dialog(sec?.title.orEmpty(), lines), "scn_${plan.section}|bld_${lang}_${c.place}", phrases = true)
             val pool = c.sentences.map { it.mean(b).firstOrNull().orEmpty() }.filter { it.isNotEmpty() }
             ss.shuffled(rnd).take(minOf(3, ss.size)).forEach { s ->
                 val right = s.mean(b).firstOrNull().orEmpty()

@@ -481,10 +481,14 @@ fun SayButton(text: String, tag: String, size: androidx.compose.ui.unit.Dp = 52.
             }
         }
     }
-    if (Voice.missing != null) {
-        val ctx = LocalContext.current
-        Link(tr("Нет голоса для этого языка – установить", "No voice for this language – install one"), color = C.wrong) { Voice.settings(ctx) }
-    }
+}
+
+/** Said when the phone has no voice for [tag]. It goes on a line of its own, never beside a phrase: there it squeezed the phrase into a column of letters (#37). */
+@Composable
+fun NoVoice(tag: String) {
+    if (Voice.missing != tag) return
+    val ctx = LocalContext.current
+    Link(tr("Нет голоса для этого языка – установить", "No voice for this language – install one"), color = C.wrong) { Voice.settings(ctx) }
 }
 
 /** What the stage over every task shows: the town of the language, the leader, its mood and what it says now. */
@@ -615,6 +619,7 @@ private fun NewWordView(t: NewWord, tts: String, w: World, step: Step) {
         Text(t.word.mean(app.echoling.domain.base()).joinToString(", "), style = T.body, textAlign = TextAlign.Center)
         Spacer(Modifier.height(14.dp))
         SayButton(t.word.w, tts)
+        NoVoice(tts)
         // a card of one's own, right from the lesson (#15)
         Spacer(Modifier.height(10.dp))
         Link(tr("+ В мои слова", "+ To my words"), color = C.moss) { addMine(t.word) }
@@ -671,7 +676,7 @@ private fun PickView(t: Pick, tts: String, step: Step, locked: Boolean, hintLeft
     )
     Push()
     when (t.kind) {
-        PickKind.LISTEN -> Box(Modifier.fillMaxWidth().padding(vertical = 18.dp), contentAlignment = Alignment.Center) { SayButton(t.say!!, tts, 72.dp) }
+        PickKind.LISTEN -> Column(Modifier.fillMaxWidth().padding(vertical = 18.dp), horizontalAlignment = Alignment.CenterHorizontally) { SayButton(t.say!!, tts, 72.dp); NoVoice(tts) }
         PickKind.PICTURE -> Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
             Pic("pic_${t.pic}", Modifier.size(140.dp))
             Text(t.prompt, style = T.small)
@@ -685,6 +690,7 @@ private fun PickView(t: Pick, tts: String, step: Step, locked: Boolean, hintLeft
                     if (t.hint.isNotEmpty()) Text(t.hint, style = T.small)
                 }
             }
+            if (t.say != null) NoVoice(tts)
         }
     }
     Spacer(Modifier.height(14.dp))
@@ -777,6 +783,7 @@ private fun BuildView(t: Build, tts: String, step: Step, locked: Boolean) {
             if (t.roman.isNotEmpty()) Text(t.roman, style = T.italic)
         }
     }
+    if (t.say != null && (!t.toTarget || t.prompt.isEmpty())) NoVoice(tts)
     Spacer(Modifier.height(14.dp))
     // Arabic tiles run right to left, as the sentence does
     val dir = if (t.toTarget && tts.substringBefore('-') in app.echoling.domain.Tongue.RTL) androidx.compose.ui.unit.LayoutDirection.Rtl
@@ -819,7 +826,7 @@ private fun TypeView(t: Type, tts: String, step: Step, typos: Int, locked: Boole
     LaunchedEffect(t) { if (t.dictation && t.say != null) Voice.say(t.say, tts) }
     Prompt(if (t.dictation) tr("Напиши, что слышишь", "Type what you hear") else tr("Напиши на изучаемом языке", "Type it in the language"))
     Push()
-    if (t.dictation && t.say != null) Box(Modifier.fillMaxWidth().padding(vertical = 12.dp), contentAlignment = Alignment.Center) { SayButton(t.say, tts, 64.dp) }
+    if (t.dictation && t.say != null) Column(Modifier.fillMaxWidth().padding(vertical = 12.dp), horizontalAlignment = Alignment.CenterHorizontally) { SayButton(t.say, tts, 64.dp); NoVoice(tts) }
     else Text(t.prompt, style = T.title.copy(fontSize = 22.sp))
     Spacer(Modifier.height(14.dp))
     Field(text, { if (!locked) text = it }, tr("Ответ", "Answer"), Modifier.fillMaxWidth(), single = false, lines = 3,
@@ -931,6 +938,7 @@ private fun SpeakView(t: Speak, step: Step, locked: Boolean, store: Store) {
                 }
             }, style = T.title.copy(fontSize = 22.sp))
         }
+        NoVoice(t.tts)
         if (t.roman.isNotEmpty()) Text(t.roman, style = T.italic)
         Text(t.meaning, style = T.small)
     }
@@ -973,9 +981,24 @@ private fun StoryView(t: Story, tts: String, w: World, step: Step) {
     if (scene != null) Box(Modifier.fillMaxWidth().padding(bottom = 8.dp), contentAlignment = Alignment.Center) {
         app.echoling.ui.kit.Pic(scene, Modifier.size(if (scene.startsWith("scn_")) 220.dp else 132.dp).clip(RoundedCornerShape(18.dp)))
     }
-    Prompt(t.dialog.title.inBase())
-    Text(tr("Нажми на реплику, чтобы услышать её и увидеть перевод", "Tap a line to hear it and see the translation"), style = T.small)
+    Prompt(if (t.phrases) tr("Фразы раздела", "The section's phrases") + ": " + t.dialog.title.inBase() else t.dialog.title.inBase())
+    Text(if (t.phrases) tr("Нажми на фразу, чтобы услышать её и увидеть перевод", "Tap a phrase to hear it and see the translation")
+        else tr("Нажми на реплику, чтобы услышать её и увидеть перевод", "Tap a line to hear it and see the translation"), style = T.small)
     Spacer(Modifier.height(12.dp))
+    // separate sentences of a section are a list of phrases, not a talk: nobody says them to anybody (#34)
+    if (t.phrases) {
+        Column(Modifier.fillMaxWidth().card(20.dp).padding(horizontal = 16.dp, vertical = 8.dp)) {
+            t.dialog.lines.forEachIndexed { j, l ->
+                if (j > 0) Box(Modifier.fillMaxWidth().height(1.dp).background(C.edge))
+                Column(Modifier.fillMaxWidth().clickable { open[j] = true; Voice.say(l.s, tts) }.padding(vertical = 10.dp)) {
+                    Text(l.s, style = T.ui.copy(fontSize = 17.sp))
+                    if (l.r.isNotEmpty() && w.settings.showRoman) Text(l.r, style = T.tiny)
+                    if (open[j] == true) Text(l.t.inBase(), style = T.small.copy(color = C.moss))
+                }
+            }
+        }
+        return
+    }
     val leader = w.leader
     t.dialog.lines.forEachIndexed { j, l ->
         val pet = l.who == "pet"

@@ -145,6 +145,7 @@ internal fun NewGlyphView(t: NewGlyph, tts: String, step: Step) {
             Text(t.glyph.reading, style = T.big.copy(fontSize = 26.sp))
             if (t.say != null) { Spacer(Modifier.width(10.dp)); SayButton(t.c, tts, 40.dp) }
         }
+        if (t.say != null) NoVoice(tts)
         if (t.glyph.meaning.isNotEmpty()) Text(t.glyph.meaning, style = T.body, textAlign = TextAlign.Center)
         if (t.glyph.on.isNotEmpty() || t.glyph.kun.isNotEmpty()) Text(
             listOfNotNull(t.glyph.on.takeIf { it.isNotEmpty() }?.let { tr("он: ", "on: ") + it }, t.glyph.kun.takeIf { it.isNotEmpty() }?.let { tr("кун: ", "kun: ") + it }).joinToString("   "),

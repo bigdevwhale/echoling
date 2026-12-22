@@ -135,6 +135,7 @@ private fun BoxScope.GlyphSheet(w: World, d: ScriptData?, tts: String) {
                 Spacer(Modifier.width(10.dp))
                 SayButton(c!!, tts, 40.dp)
             }
+            app.echoling.ui.lesson.NoVoice(tts)
             if (g.meaning.isNotEmpty()) Text(g.meaning, style = T.body, textAlign = TextAlign.Center)
             if (g.on.isNotEmpty() || g.kun.isNotEmpty()) Text(listOfNotNull(g.on.takeIf { it.isNotEmpty() }?.let { tr("он: ", "on: ") + it }, g.kun.takeIf { it.isNotEmpty() }?.let { tr("кун: ", "kun: ") + it }).joinToString("   "), style = T.small)
             Text(tr("Черт: ${g.s.size}", "Strokes: ${g.s.size}"), style = T.tiny)

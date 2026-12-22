@@ -170,6 +170,18 @@ fun PracticeScreen(store: Store, w: World) {
                 }
             }
             Spacer(Modifier.height(10.dp))
+            // the words learned, in sentences to read, hear and turn over (#61)
+            Row(Modifier.fillMaxWidth().alpha(if (some) 1f else 0.5f).card(16.dp).clickable(enabled = some) { Ui.go(Screen.InUse) }.padding(horizontal = 14.dp, vertical = 10.dp),
+                verticalAlignment = Alignment.CenterVertically) {
+                Icon(Ic.LENS, C.ink, 22.dp)
+                Spacer(Modifier.width(10.dp))
+                Column(Modifier.weight(1f)) {
+                    Text(tr("Слова в предложениях", "Words in sentences"), style = T.uiM)
+                    Text(tr("Все слова, что ты учишь, – в коротких фразах: прочитай, послушай, вспомни перевод", "Every word you study in short sentences: read, listen, recall the meaning"), style = T.tiny)
+                }
+                Icon(Ic.RIGHT, C.faint, 18.dp)
+            }
+            Spacer(Modifier.height(10.dp))
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                 Ghost(tr("Словарь", "Words"), Modifier.weight(1f)) { Ui.wordsHard = false; Ui.go(Screen.Words) }
                 Ghost(tr("Правила", "Rules"), Modifier.weight(1f)) { Ui.go(Screen.Grammar) }

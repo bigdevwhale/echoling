@@ -6,6 +6,26 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.6.0] - 2026-12-22
+
+### Added
+- **Words in sentences (#61).** A new page in «Practice»: the words you study, each with up to three short sentences of the course where it is marked. Tap a sentence to hear it and see what it means; search, or keep only the shaky words. Words that stand in no sentence of the course yet are left out, and the count says how many are in.
+- **Other towns to walk in (#58).** When every find of a town is home, the app says so instead of bringing feathers in silence, and a pet can go to another language's town. «Finds» shows each language the pets have been to.
+
+### Changed
+- **The end of a section is its phrases, not a talk (#34).** Its separate sentences were laid out as a conversation that made no sense; now they are a plain list of «the section's phrases». The real dialogs of the chapters stay as they were.
+
+### Fixed
+- **A lesson squeezed into a column of letters (#37).** «No voice for this language – install one» stood beside the phrase and left it no room; it has a line of its own now, in every task.
+- **Names of languages cut off (#62).** French, Arabic and Dutch had no translated name on the language cards.
+
+<!-- tg
+В «Практике» новая страница «Слова в предложениях»: слова, которые ты учишь, в коротких фразах из курса – послушай и вспомни перевод.
+Если питомцы собрали все находки в городке, их можно отправить гулять в город другого языка.
+В конце раздела теперь список фраз, а не «диалог», в котором реплики не связаны.
+Урок больше не сжимается в столбик, если на телефоне нет голоса для языка.
+-->
+
 ## [1.5.1] - 2026-12-19
 
 ### Added

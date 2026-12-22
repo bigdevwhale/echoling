@@ -54,11 +54,11 @@ import app.echoling.ui.kit.paper
 import kotlin.random.Random
 
 /** How well a card is held now: 0..1, or null if never studied. */
-private fun strength(w: World, key: String, now: Long): Float? = w.cards[key]?.recall(now)?.toFloat()
+internal fun strength(w: World, key: String, now: Long): Float? = w.cards[key]?.recall(now)?.toFloat()
 
 /** A small dot from pale to deep: how firmly the word sits. */
 @Composable
-private fun Hold(f: Float?) {
+internal fun Hold(f: Float?) {
     val c = when {
         f == null -> C.paper3
         f > 0.9f -> C.moss

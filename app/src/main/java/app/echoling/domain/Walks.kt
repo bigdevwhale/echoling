@@ -47,6 +47,18 @@ object Walks {
     /** Only a pet resting at home, not out already, not out earlier today. */
     fun canGo(w: World, p: Pet, today: Long) = p.team == 0 && of(w, p.id) == null && !walkedToday(w, p.id, today)
 
+    /** Finds of a town not brought home yet, less those the pets out there now will bring; 0: only feathers are left in it (#58). */
+    fun left(w: World, lang: String, finds: List<WalkFind>): Int {
+        val have = w.finds.map { it.key }.toSet()
+        return (finds.count { "$lang/${it.id}" !in have } - w.walks.count { it.lang == lang }).coerceAtLeast(0)
+    }
+
+    /** Where else a pet can go when the town of the course is searched through: the learner's other languages first, then the rest; never the base language. */
+    fun towns(w: World, finds: (String) -> List<WalkFind>): List<Tongue> = Tongue.entries
+        .filter { it.code != w.settings.course && it.code != base() }
+        .sortedBy { if (it.code in w.courses) 0 else 1 }
+        .filter { left(w, it.code, finds(it.code)) > 0 }
+
     fun go(w: World, petId: Long, lang: String, now: Long, today: Long): World {
         val p = w.pets.firstOrNull { it.id == petId } ?: return w
         if (!canGo(w, p, today)) return w

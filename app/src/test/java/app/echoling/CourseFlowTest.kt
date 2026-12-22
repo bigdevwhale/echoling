@@ -92,12 +92,22 @@ class CourseFlowTest {
         assertTrue("$lang: the team should have eaten", w.pets.first().food > 0)
     }
 
+    /** Every course but [skip], a few at a time: each has a world of its own, and one after another they take a quarter of an hour. */
+    private fun walkAll(skip: String, ru: Boolean) {
+        Lang.ru = ru
+        val pool = java.util.concurrent.Executors.newFixedThreadPool((Runtime.getRuntime().availableProcessors() / 2).coerceIn(1, 6))
+        try {
+            root.list()!!.filter { File(root, it).isDirectory && it != skip }.sorted().map { lang -> pool.submit { walk(lang, ru) } }
+                .forEach { try { it.get() } catch (e: java.util.concurrent.ExecutionException) { throw e.cause ?: e } }
+        } finally { pool.shutdownNow() }
+    }
+
     @Test fun everyCourseFromEnglish() {
-        for (lang in root.list()!!.filter { File(root, it).isDirectory }.sorted()) if (lang != "en") walk(lang, ru = false)
+        walkAll(skip = "en", ru = false)
     }
 
     @Test fun everyCourseFromRussian() {
-        for (lang in root.list()!!.filter { File(root, it).isDirectory }.sorted()) if (lang != "ru") walk(lang, ru = true)
+        walkAll(skip = "ru", ru = true)
     }
 
     @Test fun reviewKindIsReview() {

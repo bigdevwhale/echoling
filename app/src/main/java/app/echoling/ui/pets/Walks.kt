@@ -48,7 +48,11 @@ import app.echoling.ui.kit.T
 import app.echoling.ui.kit.TopBar
 import app.echoling.ui.kit.card
 import app.echoling.ui.kit.tinted
+import app.echoling.ui.kit.Chip
+import app.echoling.ui.kit.Wrap
+import app.echoling.ui.lesson.NoVoice
 import app.echoling.ui.lesson.SayButton
+import androidx.compose.runtime.mutableStateOf
 import app.echoling.ui.kit.Critter
 import app.echoling.ui.kit.Mood
 import app.echoling.ui.kit.frameOf
@@ -99,6 +103,7 @@ fun WalksBlock(w: World, store: Store) {
                 Column(Modifier.weight(1f)) {
                     Text(petName(p), style = T.ui)
                     Text(if (now >= walk.until) tr("Вернулся с прогулки!", "Back from the walk!")
+                        else if (walk.lang != w.settings.course) tr("Гуляет: ${Tongue.of(walk.lang).title} · вернётся через ${left(walk.until - now)}", "Out in ${Tongue.of(walk.lang).title} · back in ${left(walk.until - now)}")
                         else tr("Гуляет по городку · вернётся через ${left(walk.until - now)}", "Out in ${Tongue.of(walk.lang).title} · back in ${left(walk.until - now)}"), style = T.tiny)
                 }
                 if (now >= walk.until) Btn(tr("Встретить", "Welcome")) {
@@ -107,17 +112,28 @@ fun WalksBlock(w: World, store: Store) {
                 }
             }
         }
-        if (w.walks.isEmpty() && home.isEmpty()) Text(tr("Сейчас все питомцы в команде. Отправь кого-нибудь домой – и он сможет гулять.", "Every pet is in the team now. Send one home and it can go for walks."),
+        val ctx = LocalContext.current
+        val all = remember(w.settings.course) { Walks.of(ctx, w.settings.course) }
+        if (all.isNotEmpty() && Walks.left(w, w.settings.course, all) == 0) Text(allFound(w.settings.course, all.size) + " " +
+            tr("Нажми на питомца, который сидит дома, – его можно отправить в город другого языка.", "Tap a pet at home: it can go to another language's town."),
+            style = T.tiny.copy(color = C.ink2), modifier = Modifier.padding(top = 6.dp))
+        else if (w.walks.isEmpty() && home.isEmpty()) Text(tr("Сейчас все питомцы в команде. Отправь кого-нибудь домой – и он сможет гулять.", "Every pet is in the team now. Send one home and it can go for walks."),
             style = T.tiny.copy(color = C.ink2), modifier = Modifier.padding(top = 6.dp))
         else if (w.walks.isEmpty()) Text(tr("Нажми на питомца, который сидит дома, и отправь его гулять.", "Tap a pet at home and send it for a walk."), style = T.tiny.copy(color = C.ink2), modifier = Modifier.padding(top = 6.dp))
     }
 }
+
+/** Said when the town has nothing new left (#58): not a limit, everything is home already. */
+private fun allFound(lang: String, n: Int) = tr("${Tongue.of(lang).title}: все находки собраны, $n из $n.", "${Tongue.of(lang).title}: every find is home, $n of $n.")
 
 /** In a pet's card: the walk, when the pet may go or is out. */
 @Composable
 fun WalkButton(w: World, store: Store, p: Pet) {
     val now = clock()
     val walk = Walks.of(w, p.id)
+    val ctx = LocalContext.current
+    val all = remember(w.settings.course) { Walks.of(ctx, w.settings.course) }
+    val spent = all.isNotEmpty() && Walks.left(w, w.settings.course, all) == 0
     when {
         walk != null && now >= walk.until -> Btn(tr("Встретить с прогулки", "Welcome it home"), Modifier.fillMaxWidth()) {
             val f = store.welcome(p.id)
@@ -127,6 +143,20 @@ fun WalkButton(w: World, store: Store, p: Pet) {
         walk != null -> Text(tr("Гуляет, вернётся через ${left(walk.until - now)}", "Out for a walk, back in ${left(walk.until - now)}"), style = T.small, modifier = Modifier.padding(vertical = 6.dp))
         p.team != 0 -> Text(tr("Гулять ходят питомцы, которые дома.", "Pets at home go for walks."), style = T.tiny, modifier = Modifier.padding(vertical = 6.dp))
         Walks.walkedToday(w, p.id, store.today()) -> Text(tr("Сегодня уже гулял, снова можно будет завтра.", "Had its walk today – again tomorrow."), style = T.tiny, modifier = Modifier.padding(vertical = 6.dp))
+        spent -> Column(Modifier.fillMaxWidth()) {
+            val towns = remember(w.finds, w.walks) { Walks.towns(w) { Walks.of(ctx, it) }.take(6) }
+            Text(allFound(w.settings.course, all.size) + if (towns.isEmpty()) "" else " " + tr("Куда отправим?", "Where to now?"), style = T.small)
+            Wrap(Modifier.padding(vertical = 8.dp), gap = 6.dp) {
+                for (t in towns) Chip(t.title, false) {
+                    store.walk(p.id, t.code)
+                    Ui.toast = tr("${petName(p)} отправляется в город за рекой: ${t.title}. Вернётся через ${Walks.HOURS} ч.", "${petName(p)} is off across the river: ${t.title}. Back in ${Walks.HOURS} h.")
+                }
+            }
+            Ghost(tr("Гулять здесь – только за пёрышками", "Stay in town – for feathers only"), Modifier.fillMaxWidth()) {
+                store.walk(p.id)
+                Ui.toast = tr("${petName(p)} ушёл гулять по городку. Вернётся через ${Walks.HOURS} ч.", "${petName(p)} is off to town, back in ${Walks.HOURS} h.")
+            }
+        }
         else -> Btn(tr("Отправить гулять · ${Walks.HOURS} ч", "Send for a walk · ${Walks.HOURS} h"), Modifier.fillMaxWidth()) {
             store.walk(p.id)
             Ui.toast = tr("${petName(p)} ушёл гулять по городку. Вернётся через ${Walks.HOURS} ч.", "${petName(p)} is off to town, back in ${Walks.HOURS} h.")
@@ -134,16 +164,18 @@ fun WalkButton(w: World, store: Store, p: Pet) {
     }
 }
 
-/** Everything walks brought, by kind, in the language studied now. */
+/** Everything walks brought, by kind; the language studied now first, others the pets have been to by their chips. */
 @Composable
 fun FindsScreen(store: Store, w: World) {
     val ctx = LocalContext.current
-    val lang = w.settings.course
+    val been = (listOf(w.settings.course) + w.finds.filter { it.key.isNotEmpty() }.map { it.key.substringBefore('/') }).distinct()
+    var lang by remember { mutableStateOf(w.settings.course) }
     val all = remember(lang) { Walks.of(ctx, lang) }
     val have = w.finds.map { it.key }.toSet()
     val mine = all.filter { "$lang/${it.id}" in have }
     Column(Modifier.fillMaxSize().statusBarsPadding().verticalScroll(rememberScrollState()).padding(horizontal = 16.dp)) {
         TopBar(tr("Находки", "Finds"), "${Tongue.of(lang).title} · ${mine.size} / ${all.size}") { Ui.back() }
+        if (been.size > 1) Wrap(Modifier.padding(bottom = 8.dp), gap = 6.dp) { for (l in been) Chip(Tongue.of(l).title, l == lang) { lang = l } }
         if (mine.isEmpty()) Text(tr("Пока ничего нет. Отправь на прогулку питомца, который сидит дома.", "Nothing yet. Send a pet at home for a walk in town."), style = T.small)
         for (kind in Walks.KINDS) {
             val list = mine.filter { it.kind == kind }
@@ -177,6 +209,7 @@ fun BoxScope.FindSheet(w: World) {
             }
             SayButton(f.s, tts, 44.dp)
         }
+        NoVoice(tts)
         if (f.m.isNotEmpty()) {
             Text(f.sense(base()), style = T.body, modifier = Modifier.padding(top = 4.dp))
             Text(tr("Дословно: ", "Word for word: ") + f.mean(base()), style = T.small.copy(color = C.ink2))

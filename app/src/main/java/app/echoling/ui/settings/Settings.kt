@@ -19,6 +19,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.statusBarsPadding
@@ -219,14 +220,15 @@ private fun Line(ic: Ic, title: String, sub: String = "", onClick: () -> Unit) {
     }
 }
 
-/** One language to choose: a strip of its town, its own name and its greeting. */
+/** One language to choose: a strip of its town, its own name, what it is called in the learner's language (a line of its own: beside the greeting long ones were cut off, #62) and its greeting. */
 @Composable
 fun LangCard(t: Tongue, modifier: Modifier, onClick: () -> Unit) {
-    Box(modifier.height(72.dp).clip(RoundedCornerShape(16.dp)).clickable(onClick = onClick)) {
+    Box(modifier.heightIn(min = 84.dp).clip(RoundedCornerShape(16.dp)).clickable(onClick = onClick)) {
         TownStrip(t.code, Modifier.matchParentSize())
-        Column(Modifier.align(Alignment.CenterStart).padding(horizontal = 12.dp)) {
+        Column(Modifier.align(Alignment.CenterStart).padding(horizontal = 12.dp, vertical = 6.dp)) {
             Text(t.native, style = T.h3.copy(color = Color.White), maxLines = 1)
-            Text(t.hello + "  ·  " + t.title, style = T.tiny.copy(color = Color.White.copy(alpha = 0.9f)), maxLines = 1)
+            Text(t.title, style = T.small.copy(color = Color.White), maxLines = 1)
+            Text(t.hello, style = T.tiny.copy(color = Color.White.copy(alpha = 0.85f)), maxLines = 1)
         }
     }
 }

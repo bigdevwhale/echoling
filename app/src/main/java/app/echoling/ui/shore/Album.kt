@@ -83,6 +83,7 @@ fun PostcardsScreen(store: Store, w: World) {
                 Text(open.mean(base()), style = T.body.copy(color = C.ink2))
                 Spacer(Modifier.height(8.dp))
                 SayButton(open.s, tts, 44.dp, slow = true)
+                app.echoling.ui.lesson.NoVoice(tts)
                 Spacer(Modifier.height(10.dp))
                 Text(open.fact[base()] ?: open.fact.values.firstOrNull().orEmpty(), style = T.body)
                 Spacer(Modifier.height(12.dp))

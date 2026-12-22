@@ -125,6 +125,16 @@ class Cutter(private val course: Course, private val c: Chapter, private val met
             .distinctBy { it.lowercase() }
     }
 
+    /** For each word the lines it is met in, the shortest first, [max] at most, with the form it takes there (#61). Words met nowhere are left out. */
+    fun uses(words: List<Word>, lines: List<Line>, max: Int = 3): List<InUse> {
+        val texts = lines.distinctBy { it.s }.sortedBy { it.s.length }.map { it to text(it.s) }
+        return words.distinctBy { it.id }.mapNotNull { w ->
+            val fs = forms(w)
+            val hits = texts.asSequence().mapNotNull { (l, t) -> fs.filter { has(t, it) }.maxByOrNull { it.length }?.let { l to it } }.take(max).toList()
+            if (hits.isEmpty()) null else InUse(w, hits)
+        }
+    }
+
     // a word's written forms: articles and notes in brackets dropped, «encantado, encantada» split
     private fun forms(w: Word): List<String> {
         val base = w.w.lowercase().replace(Regex("\\s*\\([^)]*\\)"), "")
@@ -149,6 +159,40 @@ class Cutter(private val course: Course, private val c: Chapter, private val met
         /** The course's words in a sentence, for its glossary after an answer (#13). */
         fun wordsIn(course: Course, s: String): List<Word> =
             Cutter(course, course.chapters.firstOrNull() ?: Chapter(""), emptyList()).wordsIn(s, course.chapters.flatMap { it.words })
+        /** The studied words in the course's own sentences: the ones taught, the examples of the rules, the dialogs and texts of finished chapters (#61). */
+        fun uses(course: Course, st: Studied): List<InUse> {
+            val done = course.chapters.filter { c -> c.id in st.p.tested || course.lessons(c).let { it.isNotEmpty() && st.p.lessonsDone(c.id) >= it.size } }
+            val lines = st.sentences.map { (c, n) -> line(c.sentences[n]) } +
+                st.grammar.flatMap { g -> g.examples.map { Line("text", it.s, emptyList(), it.r, it.t) } } +
+                done.flatMap { it.dialog?.lines.orEmpty() + it.reading?.lines.orEmpty() }
+            val cutter = Cutter(course, course.chapters.firstOrNull() ?: Chapter(""), emptyList())
+            val met = cutter.uses(st.words, lines).associateBy { it.word.id }
+            // a word met in none of them yet borrows from the chapters ahead: a new word or two there beats no sentence at all
+            val rest = st.words.filter { it.id !in met }
+            val ahead = if (rest.isEmpty()) emptyMap() else cutter.uses(rest, course.chapters.flatMap { c ->
+                c.sentences.map(::line) + c.grammar.flatMap { g -> g.examples.map { Line("text", it.s, emptyList(), it.r, it.t) } } + c.dialog?.lines.orEmpty() + c.reading?.lines.orEmpty()
+            }, 2).associateBy { it.word.id }
+            return st.words.distinctBy { it.id }.mapNotNull { met[it.id] ?: ahead[it.id] }
+        }
+
+        // the vowel signs of Devanagari are marks, not letters, and still part of the word
+        private fun inWord(c: Char) = c.isLetter() || Character.getType(c).let { it == Character.NON_SPACING_MARK.toInt() || it == Character.COMBINING_SPACING_MARK.toInt() }
+
+        private fun line(s: Sentence) = Line("text", s.s, s.tok, s.r, s.t.mapValues { it.value.firstOrNull().orEmpty() })
+
+        /** Where [form] stands in [s], as a whole word where words are spaced; null when it is written otherwise. */
+        fun spot(s: String, form: String): IntRange? {
+            val spaced = s.any { it == ' ' } && form.none { it.code in 0x3040..0x9FFF }
+            var i = s.indexOf(form, ignoreCase = true)
+            while (i >= 0) {
+                val end = i + form.length
+                val ko = form.any { it.code in 0xAC00..0xD7A3 }
+                if (!spaced || ((i == 0 || !inWord(s[i - 1])) && (ko || end >= s.length || !inWord(s[end])))) return i until end
+                i = s.indexOf(form, i + 1, ignoreCase = true)
+            }
+            return null
+        }
+
         fun unknownIn(course: Course, s: String): List<String> =
             Cutter(course, course.chapters.firstOrNull() ?: Chapter(""), emptyList()).unknownIn(s, course.chapters.flatMap { it.words })
 
@@ -169,3 +213,6 @@ class Cutter(private val course: Course, private val c: Chapter, private val met
         }
     }
 }
+
+/** A word and the sentences it is met in, each with the form the word takes there (#61). */
+class InUse(val word: Word, val lines: List<Pair<Line, String>>)
