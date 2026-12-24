@@ -6,6 +6,31 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.7.0] - 2026-12-25
+
+### Added
+- **Three new courses: Greek, Hebrew and Thai.** Each runs from A1 to C1 in 50 chapters, from English or from Russian, with its guide, tips, holidays, postcards, wishes, history notes, finds to walk for, and a town of its own in every season. Hebrew is laid out right to left; Thai, written without spaces, comes cut into word tiles.
+- **Their writing in «Прописи».** The Greek alphabet, the Hebrew letters with their final forms, and the Thai consonants, vowel signs and tone marks, each letter traced stroke by stroke and met inside the word lessons.
+- **Nine new pets,** three for each new language: meraki, filotimo and kefi; firgun, chutzpah and davka; krengjai, sanuk and mai pen rai.
+- **Drag a tile to its place (#67).** In «build the sentence» a word can be dragged into the middle of the answer, moved along it, or dragged out, so a missed word no longer means starting over.
+- **Take a chapter again (#63).** A chapter opened by a test, or done long ago, can be started over from its card: it becomes the next on the way, and words and pets stay.
+- **How a pet's name is said (#66).** Names in other letters (木漏れ日, μεράκι) show their reading under them.
+
+### Changed
+- **A word added twice (#70).** «My words» says the word is already there and, instead of a second card, brings the first one back more often.
+
+### Fixed
+- **«Can't speak now» at the first tap (#68).** The other speaking tasks of the lesson go too, not only the next lessons'.
+- **A question about a text you can't see (#65).** Under the question, «Show the text again» opens the dialog or text it is about.
+- **Words in sentences for Thai.** Thai puts spaces between phrases, not words, so a word inside a phrase was not marked; it is found anywhere now, as in Japanese and Chinese.
+
+<!-- tg
+Новые курсы: греческий, иврит и тайский – по 50 глав от A1 до C1, с русского или с английского.
+В «Прописях» теперь и их письменность: греческий алфавит, еврейские буквы и тайское письмо.
+Девять новых питомцев – по три на каждый новый язык.
+Слова в «собери предложение» можно перетаскивать, главу – пройти заново, а «Не могу сейчас говорить» срабатывает с первого раза.
+-->
+
 ## [1.6.0] - 2026-12-22
 
 ### Added
