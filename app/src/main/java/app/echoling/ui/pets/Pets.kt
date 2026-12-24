@@ -148,6 +148,7 @@ private fun PetCell(p: Pet, out: Boolean = false) {
     Column(Modifier.card(14.dp).clickable { Ui.pet = p.id }.padding(8.dp), horizontalAlignment = Alignment.CenterHorizontally) {
         Critter(p.species, frameOf(p.stage, Mood.IDLE), 80.dp, breathe = false)
         Text(petName(p), style = T.name, maxLines = 1, overflow = TextOverflow.Ellipsis)
+        app.echoling.ui.shore.petSaid(p).takeIf { it.isNotEmpty() }?.let { Text(it, style = T.tiny.copy(fontStyle = androidx.compose.ui.text.font.FontStyle.Italic), maxLines = 1, overflow = TextOverflow.Ellipsis) }
         Text(tr("ур. ", "lv ") + p.level + " · " + when (p.team) { 1 -> tr("вожак", "leader"); 2, 3 -> tr("спутник", "companion"); else -> if (out) tr("гуляет", "out") else tr("дома", "at home") }, style = T.tiny, maxLines = 1)
         // how far to the next level: pets never stop growing
         app.echoling.ui.kit.Bar(app.echoling.domain.Levels.part(p.food), Modifier.fillMaxWidth().padding(top = 4.dp, start = 6.dp, end = 6.dp), C.moss)
@@ -166,6 +167,7 @@ private fun Book(w: World) {
                 Column(Modifier.card(14.dp).clickable { Ui.species = s.key }.padding(8.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                     Critter(s.key, 2, 72.dp, silhouette = !met, alpha = if (met) 1f else 0.5f, breathe = false)
                     Text(if (met) s.word else "?", style = T.name, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                    if (met) app.echoling.ui.shore.petSaid(s).takeIf { it.isNotEmpty() }?.let { Text(it, style = T.tiny.copy(fontStyle = androidx.compose.ui.text.font.FontStyle.Italic), maxLines = 1, overflow = TextOverflow.Ellipsis) }
                 }
             }
         }

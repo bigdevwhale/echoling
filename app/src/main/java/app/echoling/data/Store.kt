@@ -153,6 +153,13 @@ class Store(private val ctx: Context, private val scope: CoroutineScope) {
             }
         }.toMap())
     }
+    /** A card added again sits badly: it is marked forgotten now, so it comes back soon and often (#70). */
+    fun again(key: String) = update { w ->
+        val now = System.currentTimeMillis()
+        val old = w.cards[key] ?: return@update w
+        val t = app.echoling.domain.Memory.review(old.trace(), app.echoling.domain.Grade.AGAIN, now)
+        w.copy(cards = w.cards + (key to old.copy(s = t.stability, d = t.difficulty, at = now, n = old.n + 1, lapses = old.lapses + 1)))
+    }
     fun removeDeck(id: Long) = update { w -> w.copy(decks = w.decks.filter { it.id != id }, cards = w.cards.filterKeys { !it.startsWith("d$id|") }) }
     fun newId(): Long { var id = 0L; update { id = it.nextId; it.copy(nextId = it.nextId + 1) }; return id }
 

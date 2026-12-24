@@ -346,8 +346,18 @@ fun BoxScope.AddWordSheet(w: World, store: Store) {
         Spacer(Modifier.height(8.dp))
         Field(back, { back = it }, tr("Перевод", "Meaning"), Modifier.fillMaxWidth())
         if (a.second.isNotEmpty()) Text(a.second, style = T.italic, modifier = Modifier.padding(top = 8.dp), maxLines = 4)
+        // the same word twice is one card that sits badly, not two cards (#70)
+        val known = remember(front) { Decks.findMine(ctx, front) }
+        if (known >= 0) Text(tr("Это слово уже есть в «Моих словах». Оно будет чаще попадаться в повторении.",
+            "This word is already in «My words». It will come up more often in reviews."), style = T.small.copy(color = C.gold), modifier = Modifier.padding(top = 8.dp))
         Spacer(Modifier.height(12.dp))
-        Btn(tr("Добавить", "Add"), Modifier.fillMaxWidth(), enabled = front.isNotBlank()) {
+        Btn(if (known >= 0) tr("Повторять чаще", "Review it more often") else tr("Добавить", "Add"), Modifier.fillMaxWidth(), enabled = front.isNotBlank()) {
+            if (known >= 0) {
+                store.again(app.echoling.domain.Keys.deck(Decks.MINE, known))
+                Ui.adding = null; Ui.addingBack = ""
+                Ui.toast = tr("Слово будет чаще в повторении", "It will come up more often")
+                return@Btn
+            }
             val n = Decks.addMine(ctx, store, front, back, a.second.takeIf { it != front }.orEmpty())
             Ui.adding = null; Ui.addingBack = ""
             Ui.toast = tr("Добавлено. В «Моих словах» $n", "Added. «My words»: $n")

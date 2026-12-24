@@ -182,7 +182,8 @@ class Cutter(private val course: Course, private val c: Chapter, private val met
 
         /** Where [form] stands in [s], as a whole word where words are spaced; null when it is written otherwise. */
         fun spot(s: String, form: String): IntRange? {
-            val spaced = s.any { it == ' ' } && form.none { it.code in 0x3040..0x9FFF }
+            // Thai puts spaces between phrases, not words: like Japanese, a word is found anywhere
+            val spaced = s.any { it == ' ' } && form.none { it.code in 0x3040..0x9FFF || it.code in 0x0E00..0x0E7F }
             var i = s.indexOf(form, ignoreCase = true)
             while (i >= 0) {
                 val end = i + form.length
@@ -199,7 +200,7 @@ class Cutter(private val course: Course, private val c: Chapter, private val met
         private val ARTICLES = mapOf(
             "es" to "el|la|los|las|un|una", "fr" to "le|la|les|un|une", "de" to "der|die|das|ein|eine",
             "it" to "il|lo|la|i|gli|le|un|una", "pt" to "o|a|os|as|um|uma", "en" to "the|to|a|an",
-            "nl" to "de|het|een", "sv" to "en|ett",
+            "nl" to "de|het|een", "sv" to "en|ett", "el" to "ο|η|το|οι|τα|ένας|μια|μία|ένα",
         )
 
         /** n parts as even as can be, in order. */

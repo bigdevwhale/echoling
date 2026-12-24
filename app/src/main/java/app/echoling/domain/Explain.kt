@@ -14,6 +14,7 @@ object Explain {
         "pt" to setOf("o", "a", "os", "as", "um", "uma", "uns", "umas"),
         "nl" to setOf("de", "het", "een"),
         "sv" to setOf("en", "ett"),
+        "el" to setOf("ο", "η", "το", "οι", "τα", "τον", "την", "του", "της", "των", "τους", "τις", "ένας", "μια", "μία", "ένα", "έναν"),
         "en" to setOf("the", "a", "an"),
     )
 

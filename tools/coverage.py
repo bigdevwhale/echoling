@@ -16,9 +16,9 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 COURSE = ROOT / "app" / "src" / "main" / "assets" / "course"
 ART = {"es": "el|la|los|las|un|una|lo", "fr": "le|la|les|un|une|l'|des|du", "de": "der|die|das|ein|eine|den|dem",
        "it": "il|lo|la|i|gli|le|un|una|l'|uno", "pt": "o|a|os|as|um|uma", "en": "the|to|a|an",
-       "nl": "de|het|een", "sv": "en|ett"}
+       "nl": "de|het|een", "sv": "en|ett", "el": "ο|η|το|οι|τα|ένας|μια|μία|ένα"}
 TOK = re.compile(r"[\w'’-]+", re.U)
-NOSPACE = {"ja", "zh"}
+NOSPACE = {"ja", "zh", "th"}
 
 
 def units(lang):

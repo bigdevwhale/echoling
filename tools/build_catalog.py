@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
-from species import S  # noqa: E402
+from species import LIVE as S  # noqa: E402
 
 OUT = ROOT / "app" / "src" / "main" / "java" / "app" / "echoling" / "domain" / "Species.kt"
 

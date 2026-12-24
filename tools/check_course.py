@@ -17,12 +17,13 @@ from colours import COLOURS  # noqa: E402
 
 DIR = ROOT / "app" / "src" / "main" / "assets" / "course"
 LANGS = ["en", "es", "fr", "de", "ja", "it", "ko", "zh", "ru", "pt", "tr",
-         "ar", "hi", "nl", "pl", "sv"]
+         "ar", "hi", "nl", "pl", "sv",
+         "el", "he", "th"]
 LEVELS = ["A1", "A2", "B1", "B2", "C1"]
 KINDS = {"watch", "listen", "read", "speak", "write", "habit"}
 PLACES = {"cafe", "bakery", "station", "post", "market", "school", "home", "park", "museum", "hotel", "pharmacy", "shop"}
-NOSPACE = {"ja", "zh"}
-ROMAN = {"ja", "zh", "ko", "ru", "ar", "hi"}
+NOSPACE = {"ja", "zh", "th"}
+ROMAN = {"ja", "zh", "ko", "ru", "ar", "hi", "he", "th", "el"}
 
 
 def check(lang, only=None):

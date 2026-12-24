@@ -251,6 +251,12 @@ private fun Continue(store: Store, w: World, course: Course?, st: Studied?) {
 /** A pet's display name: its own name, else its word. */
 fun petName(p: app.echoling.domain.Pet) = p.name.ifBlank { Catalog.of(p.species)?.word.orEmpty() }
 
+/** How a name in other letters (木漏れ日, μεράκι) is said, or "" for one in Latin letters (#66). */
+fun petSaid(s: app.echoling.domain.Species?) = s?.roman?.takeIf { it.isNotEmpty() && s.word.any { c -> c.code > 0x24F } }.orEmpty()
+
+/** The same for a pet: only while it goes by its species' word. */
+fun petSaid(p: app.echoling.domain.Pet) = if (p.name.isBlank()) petSaid(Catalog.of(p.species)) else ""
+
 @Composable
 fun Mark(text: String, on: Boolean, onClick: () -> Unit) {
     Box(

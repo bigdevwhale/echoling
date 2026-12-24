@@ -63,6 +63,15 @@ object Catalog {
         Species("fika", "sv", "fika", "", "a coffee break with something sweet and company", "перерыв на кофе со сладким и с хорошей компанией", Ability.SHORT, EggWhen.AFTER_LUNCH),
         Species("mysa", "sv", "mysa", "", "to be snug and cosy", "нежиться в уюте", Ability.CALM, EggWhen.EVENING),
         Species("smultronstalle", "sv", "smultronställe", "", "a wild-strawberry patch: one's own secret favourite spot", "земляничная поляна: своё тайное любимое место", Ability.FINDS, EggWhen.RANDOM),
+        Species("meraki", "el", "μεράκι", "meraki", "putting your soul into what you do", "вкладывать душу в то, что делаешь", Ability.GRAMMAR, EggWhen.GRAMMAR_10),
+        Species("filotimo", "el", "φιλότιμο", "filotimo", "a sense of honour and doing right by others", "чувство чести: поступать по совести по отношению к другим", Ability.DEBT, EggWhen.DEBT),
+        Species("kefi", "el", "κέφι", "kefi", "high spirits and joy", "веселье и кураж, радость через край", Ability.SPEAK, EggWhen.WARM_DAY),
+        Species("firgun", "he", "פירגון", "firgun", "sincere joy in another's success", "искренняя радость за чужой успех", Ability.FLAME, EggWhen.PERFECT_3),
+        Species("chutzpah", "he", "חוצפה", "chutzpah", "cheeky boldness", "дерзкая наглость, смелость на грани нахальства", Ability.PLACEMENT, EggWhen.TEST_FAILED),
+        Species("davka", "he", "דווקא", "davka", "precisely so, just to go against expectations", "именно так, наперекор ожиданиям", Ability.SECOND_TRY, EggWhen.WRONG_THEN_RIGHT),
+        Species("krengjai", "th", "เกรงใจ", "kreng jai", "not wanting to impose on others", "нежелание обременять других", Ability.CHOICE_HINT, EggWhen.NO_LESSON_3),
+        Species("sanuk", "th", "สนุก", "sanuk", "fun in everything you do", "умение находить веселье в любом деле", Ability.PAIRS, EggWhen.WEEKEND),
+        Species("maipenrai", "th", "ไม่เป็นไร", "mai pen rai", "never mind, it's all right", "ничего страшного, всё в порядке", Ability.SHIELD, EggWhen.STREAK_BROKEN),
     )
     private val byKey = ALL.associateBy { it.key }
     fun of(key: String) = byKey[key]

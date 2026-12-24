@@ -40,6 +40,20 @@ class LevelsTest {
         return Engine.finish(World(), r, c, now, today, null).first
     }
 
+    @Test fun aChapterCanBeTakenAgain() {
+        val c = load("es")
+        val p0 = placedAtC1(c).courses.getValue("es")
+        val third = c.chapters[2]
+        val p1 = Engine.restart(p0.copy(gold = p0.gold + third.id, passed = p0.passed + "${third.id}|x"), third.id)
+        assertFalse(third.id in p1.tested)
+        assertFalse(third.id in p1.gold)
+        assertEquals(0, p1.lessonsDone(third.id))
+        assertTrue(p1.passed.none { it.startsWith("${third.id}|") })
+        // the others stay as they were, and the chapter is the next to study
+        assertEquals(p0.tested.size - 1, p1.tested.size)
+        assertEquals(third.id, app.echoling.ui.shore.nextPlan(c, p1)?.chapter)
+    }
+
     @Test fun startFromClosesWhatTheTestOpened() {
         val c = load("es")
         var w = placedAtC1(c)

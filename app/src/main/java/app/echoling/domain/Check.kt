@@ -9,25 +9,26 @@ enum class Verdict { RIGHT, ACCENTS, TYPO, WRONG }
 
 /** Comparing typed, built and spoken answers: case, punctuation and spaces never count; accents and one slip are forgiven with a note. */
 object Check {
-    private val MARKS = Regex("[\\u0610-\\u061A\\u064B-\\u065F\\u0670\\u0640]")
+    private val MARKS = Regex("[\\u0610-\\u061A\\u064B-\\u065F\\u0670\\u0640\\u0591-\\u05C7]")
     private val PUNCT = Regex("[\\p{P}\\p{S}&&[^'’-]]|[«»“”„\"]")
 
     /** Words of a sentence as tiles: split at spaces, outer punctuation off. */
     fun words(s: String): List<String> = s.split(Regex("\\s+")).map { it.trim(',', '.', '!', '?', '¿', '¡', ';', ':', '«', '»', '"', '“', '”', '„', '…', '。', '、', '？', '！', '؟', '،', '؛', '।') }.filter { it.isNotEmpty() }
 
     fun norm(s: String, spaces: Boolean = true): String {
-        // Arabic short vowels are optional in writing: never counted
+        // Arabic short vowels and Hebrew points are optional in writing: never counted
         var t = MARKS.replace(s.lowercase(), "").replace('’', '\'').replace('ё', 'е')
         t = PUNCT.replace(t, " ")
         t = t.replace(Regex("\\s+"), " ").trim()
         return if (spaces) t else t.replace(" ", "")
     }
 
-    /** Latin letters without their accents (é → e, ñ → n, ß → s); kana voicing marks and Cyrillic й stay, they make other words. */
+    /** Latin letters without their accents (é → e, ñ → n, ß → s, ά → α); kana voicing marks and Cyrillic й stay, they make other words. */
     fun bare(s: String): String = buildString {
         for (c in Normalizer.normalize(s, Normalizer.Form.NFC)) when {
             c == 'ß' -> append("ss")
             c.code in 0xC0..0x24F || c.code in 0x1E00..0x1EFF -> append(Normalizer.normalize(c.toString(), Normalizer.Form.NFD)[0])
+            c.code in 0x386..0x3CE -> append(Normalizer.normalize(c.toString(), Normalizer.Form.NFD)[0]) // Greek tonos
             else -> append(c)
         }
     }

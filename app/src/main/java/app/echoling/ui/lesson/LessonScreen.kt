@@ -42,6 +42,12 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.layoutId
+import androidx.compose.foundation.gestures.detectDragGestures
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.layout.onGloballyPositioned
+import androidx.compose.ui.layout.boundsInWindow
+import androidx.compose.ui.zIndex
+import androidx.compose.runtime.key
 import app.echoling.ui.kit.Sfx
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.ui.graphics.graphicsLayer
@@ -327,7 +333,12 @@ fun LessonScreen(store: Store, w: World) {
                 is Pairs -> PairsView(task, tts, step) { add("wrong") }
                 is Build -> BuildView(task, tts, step, feedback != null)
                 is Type -> TypeView(task, tts, step, ab.typos, feedback != null) { onChecked(step.check!!.invoke(), "") }
-                is Speak -> SpeakView(task, step, feedback != null, store)
+                is Speak -> SpeakView(task, step, feedback != null, store) {
+                    // «can't speak now» is for the rest of this lesson too: its other speaking tasks go (#68)
+                    val rest = queue.drop(i + 1).filterNot { it is Speak }
+                    while (queue.size > i + 1) queue.removeAt(queue.size - 1)
+                    queue.addAll(rest)
+                }
                 is Story -> StoryView(task, tts, w, step)
                 is app.echoling.domain.Reading -> ReadingView(task, tts, w, step)
                 is Flash -> FlashView(task, lesson.deck, step) { g ->
@@ -657,6 +668,18 @@ private fun RuleView(t: Rule, tts: String, step: Step) {
     }
 }
 
+/** The dialog or text a question is about, folded; tap a line to hear it. */
+@Composable
+private fun About(d: app.echoling.domain.Dialog, tts: String) {
+    var open by remember(d) { mutableStateOf(false) }
+    Spacer(Modifier.height(10.dp))
+    Link(if (open) tr("Скрыть текст", "Hide the text") else tr("Показать текст ещё раз", "Show the text again")) { open = !open }
+    if (open) Column(Modifier.fillMaxWidth().padding(top = 6.dp).paper().padding(12.dp)) {
+        // the original only: its translation would give the answer away
+        for (l in d.lines) Text(l.s, style = T.uiM, modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp).clip(RoundedCornerShape(8.dp)).clickable { Voice.say(l.s, tts) })
+    }
+}
+
 @Composable
 private fun PickView(t: Pick, tts: String, step: Step, locked: Boolean, hintLeft: Boolean, useHint: () -> Unit) {
     var chosen by remember(t) { mutableStateOf(-1) }
@@ -693,6 +716,8 @@ private fun PickView(t: Pick, tts: String, step: Step, locked: Boolean, hintLeft
             if (t.say != null) NoVoice(tts)
         }
     }
+    // the question is about a dialog or text met just before: it can be looked at again (#65)
+    t.about?.let { d -> About(d, tts) }
     Spacer(Modifier.height(14.dp))
     t.options.forEachIndexed { j, o ->
         if (j in hidden) return@forEachIndexed
@@ -785,28 +810,63 @@ private fun BuildView(t: Build, tts: String, step: Step, locked: Boolean) {
     }
     if (t.say != null && (!t.toTarget || t.prompt.isEmpty())) NoVoice(tts)
     Spacer(Modifier.height(14.dp))
-    // Arabic tiles run right to left, as the sentence does
+    // Arabic and Hebrew tiles run right to left, as the sentence does
     val dir = if (t.toTarget && tts.substringBefore('-') in app.echoling.domain.Tongue.RTL) androidx.compose.ui.unit.LayoutDirection.Rtl
         else androidx.compose.ui.platform.LocalLayoutDirection.current
+    // a tile can also be dragged: from the bank to its place in the answer, or along the answer, or out of it (#67)
+    val rtl = dir == androidx.compose.ui.unit.LayoutDirection.Rtl
+    val spots = remember(t) { mutableStateMapOf<Int, androidx.compose.ui.geometry.Rect>() }
+    var answerBox by remember(t) { mutableStateOf(androidx.compose.ui.geometry.Rect.Zero) }
+    var dragged by remember(t) { mutableStateOf(-1) }
+    var shift by remember(t) { mutableStateOf(androidx.compose.ui.geometry.Offset.Zero) }
+    fun drop(k: Int, from: androidx.compose.ui.geometry.Rect) {
+        val at = from.center + shift
+        val was = picked.indexOf(k)
+        if (!answerBox.inflate(24f).contains(at)) {
+            if (was >= 0) { picked.removeAt(was); Sfx.play("tile_out", 0.7f) }
+            return
+        }
+        val others = picked.filter { it != k }
+        // the first tile the drop point comes before, reading line by line
+        val before = others.indexOfFirst { o ->
+            val r = spots[o] ?: return@indexOfFirst false
+            at.y < r.top || (at.y <= r.bottom && (if (rtl) at.x > r.center.x else at.x < r.center.x))
+        }
+        picked.clear(); picked.addAll(others)
+        picked.add(if (before < 0) picked.size else before, k)
+        if (was < 0) { if (t.toTarget) Voice.say(t.tiles[k], tts) else Sfx.play("tile_in", 0.7f) } else Sfx.play("tile_in", 0.5f)
+    }
+    fun Modifier.draggable(k: Int): Modifier = if (locked) this else this
+        .onGloballyPositioned { if (dragged != k) spots[k] = it.boundsInWindow() }
+        .zIndex(if (dragged == k) 1f else 0f)
+        .graphicsLayer { if (dragged == k) { translationX = shift.x; translationY = shift.y } }
+        .pointerInput(t, k) {
+            detectDragGestures(
+                onDragStart = { dragged = k; shift = androidx.compose.ui.geometry.Offset.Zero },
+                onDrag = { ch, d -> ch.consume(); shift += d },
+                onDragEnd = { spots[k]?.let { drop(k, it) }; dragged = -1; shift = androidx.compose.ui.geometry.Offset.Zero },
+                onDragCancel = { dragged = -1; shift = androidx.compose.ui.geometry.Offset.Zero },
+            )
+        }
     androidx.compose.runtime.CompositionLocalProvider(androidx.compose.ui.platform.LocalLayoutDirection provides dir) {
-        Box(Modifier.fillMaxWidth().heightIn(min = 110.dp).paper(16.dp).padding(10.dp)) {
+        Box(Modifier.fillMaxWidth().heightIn(min = 110.dp).onGloballyPositioned { answerBox = it.boundsInWindow() }.paper(16.dp).padding(10.dp)) {
             Wrap {
-                for (k in picked) Tile(t.tiles[k], true) { if (!locked) { picked.remove(k); Sfx.play("tile_out", 0.7f) } }
+                for (k in picked) key(k) { Tile(t.tiles[k], true, modifier = Modifier.draggable(k)) { if (!locked) { picked.remove(k); Sfx.play("tile_out", 0.7f) } } }
             }
         }
         Spacer(Modifier.height(16.dp))
         Wrap {
             t.tiles.forEachIndexed { k, s ->
-                Tile(s, false, ghost = k in picked) { if (!locked && k !in picked) { picked += k; if (t.toTarget) Voice.say(s, tts) else Sfx.play("tile_in", 0.7f) } }
+                Tile(s, false, ghost = k in picked, modifier = if (k in picked) Modifier else Modifier.draggable(k)) { if (!locked && k !in picked) { picked += k; if (t.toTarget) Voice.say(s, tts) else Sfx.play("tile_in", 0.7f) } }
             }
         }
     }
 }
 
 @Composable
-private fun Tile(text: String, placed: Boolean, ghost: Boolean = false, onClick: () -> Unit) {
+private fun Tile(text: String, placed: Boolean, ghost: Boolean = false, modifier: Modifier = Modifier, onClick: () -> Unit) {
     Box(
-        Modifier.padding(bottom = 3.dp).heightIn(min = 44.dp).then(if (ghost) Modifier.clip(RoundedCornerShape(12.dp)).background(C.paper3) else Modifier.choice(C.card, C.frame, 12.dp))
+        modifier.padding(bottom = 3.dp).heightIn(min = 44.dp).then(if (ghost) Modifier.clip(RoundedCornerShape(12.dp)).background(C.paper3) else Modifier.choice(C.card, C.frame, 12.dp))
             .clickable(enabled = !ghost, onClick = onClick).padding(horizontal = 14.dp, vertical = 9.dp),
         contentAlignment = Alignment.Center,
     ) { Text(text, style = T.ui.copy(fontSize = 17.sp, color = if (ghost) Color.Transparent else C.ink)) }
@@ -862,7 +922,7 @@ private fun TypeView(t: Type, tts: String, step: Step, typos: Int, locked: Boole
 }
 
 @Composable
-private fun SpeakView(t: Speak, step: Step, locked: Boolean, store: Store) {
+private fun SpeakView(t: Speak, step: Step, locked: Boolean, store: Store, onMute: () -> Unit) {
     var heard by remember(t) { mutableStateOf<List<String>>(emptyList()) }
     var flags by remember(t) { mutableStateOf<List<Boolean>?>(null) }
     var tries by remember(t) { mutableIntStateOf(0) }
@@ -966,6 +1026,7 @@ private fun SpeakView(t: Speak, step: Step, locked: Boolean, store: Store) {
         Spacer(Modifier.height(8.dp))
         Link(tr("Не могу сейчас говорить", "Can't speak now")) {
             store.settings { it.copy(noMicUntil = System.currentTimeMillis() + 3600_000) }
+            onMute()
             step.auto = Verdict.RIGHT to ""
             Ui.toast = tr("Час без заданий на говорение", "No speaking tasks for an hour")
         }

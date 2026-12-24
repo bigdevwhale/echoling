@@ -40,6 +40,13 @@ object Decks {
         File(dir(ctx), "$id").deleteRecursively()
     }
 
+    /** Where [front] already is in «My words», or -1: the same word, case and spaces aside (#70). */
+    fun findMine(ctx: Context, front: String): Int {
+        val key = front.trim().lowercase()
+        if (key.isEmpty()) return -1
+        return load(ctx, MINE)?.notes?.indexOfFirst { it.front.trim().lowercase() == key } ?: -1
+    }
+
     /** Adds a word to «My words» (made on first use) and returns the deck's new size. */
     fun addMine(ctx: Context, store: Store, front: String, back: String, example: String): Int {
         val lang = store.now().settings.course

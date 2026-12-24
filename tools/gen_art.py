@@ -96,6 +96,16 @@ TOWNS = {
     "nl": "Amsterdam on a canal: narrow tall brick canal houses with bell and step gables leaning together, a white arched drawbridge, bicycles along the railings, elm trees",
     "pl": "Kraków on the Vistula: the red-brick Wawel castle and its cathedral with golden and green domes on a hill, the two unequal towers of Saint Mary's church, old-town houses with red roofs",
     "sv": "Stockholm by the water: the old town Gamla stan with tall ochre, red and yellow houses and green copper spires, the brick tower of the City Hall with three golden crowns",
+    "el": "a Greek harbour town on the sea: white cube houses with blue doors and shutters climbing a rocky hill, a blue-domed white chapel with a bell, an old windmill, bougainvillea",
+    "id": "a Javanese town on a river: red-tiled joglo houses, coconut palms and rice terraces, a grey stone stupa temple on a green hill, a smoking volcano far behind",
+    "vi": "Hội An on the Thu Bồn river: low yellow old houses with dark tiled roofs, the little covered pagoda bridge, silk lanterns of many colours strung over the street, bougainvillea",
+    "uk": "Kyiv on the Dnipro: golden domes and the white bell tower of an old monastery on green hills, the blue-and-white baroque Saint Andrew's church above the river, chestnut trees",
+    "he": "old Jaffa by the sea: honey-coloured stone houses and arches climbing a hill, the stone clock tower, the bell tower of a seaside church, fishing boats in the little port, palm trees",
+    "th": "Bangkok on the Chao Phraya: the tall white-and-porcelain spire of a riverside temple, golden temple roofs with layered orange and green tiles, wooden stilt houses, a long-tail boat",
+    "no": "Bergen on the fjord: the row of colourful wooden Hanseatic warehouses with steep gables on the quay, green mountains rising steeply behind, fishing boats",
+    "cs": "Prague on the Vltava: the stone Charles Bridge with dark statues and towers, the castle and the Gothic spires of the cathedral on the hill, red roofs and baroque domes",
+    "da": "Copenhagen at Nyhavn: a row of brightly painted old gabled townhouses along the canal, old wooden sailing ships with tall masts moored at the quay, copper-green spires",
+    "fi": "Helsinki by the sea: the white neoclassical cathedral with green domes on top of wide steps, the red-brick orthodox cathedral with golden onion domes, the market square by the harbour",
 }
 
 
@@ -296,7 +306,8 @@ JOBS["nav2"] = JOBS["nav"]
 
 # postcards: one sheet of twelve little scenes per language, in the town's pixel style
 CARD_LANGS = ["en", "es", "de", "ja", "it", "ko", "zh", "ru", "pt", "fr", "tr",
-              "ar", "hi", "nl", "pl", "sv"]
+              "ar", "hi", "nl", "pl", "sv",
+              "el", "id", "vi", "uk", "he", "th", "no", "cs", "da", "fi"]
 
 
 def cards(lang):

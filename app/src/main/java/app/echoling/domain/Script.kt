@@ -39,7 +39,7 @@ data class ScriptData(val groups: List<GlyphGroup> = emptyList(), val glyphs: Ma
 
 /** The writing trainer («Прописи») for the languages with their own letters. */
 object Scripts {
-    val LANGS = setOf("ja", "zh", "ko", "ar", "hi")
+    val LANGS = setOf("ja", "zh", "ko", "ar", "hi", "el", "he", "th")
     private val cache = mutableMapOf<String, ScriptData?>()
 
     fun of(ctx: android.content.Context, lang: String): ScriptData? = if (lang !in LANGS) null else cache.getOrPut(lang) {
@@ -65,11 +65,15 @@ object Scripts {
     private val JAMO_F = listOf("", "ㄱ", "ㄲ", "ㄱㅅ", "ㄴ", "ㄴㅈ", "ㄴㅎ", "ㄷ", "ㄹ", "ㄹㄱ", "ㄹㅁ", "ㄹㅂ", "ㄹㅅ", "ㄹㅌ", "ㄹㅍ", "ㄹㅎ", "ㅁ", "ㅂ", "ㅂㅅ", "ㅅ", "ㅆ", "ㅇ", "ㅈ", "ㅊ", "ㅋ", "ㅌ", "ㅍ", "ㅎ")
 
     /** The letters of [text] the trainer teaches: hangul is read by its letters, so a syllable counts as its jamo. */
-    fun letters(lang: String, text: String, d: ScriptData): List<String> = text.flatMap { ch ->
+    fun letters(lang: String, text: String, d: ScriptData): List<String> = plain(lang, text).flatMap { ch ->
         val n = ch.code - 0xAC00
         if (lang == "ko" && n in 0 until 11172) listOf(JAMO_I[n / 588].toString(), JAMO_V[(n % 588) / 28].toString()) + JAMO_F[n % 28].map { it.toString() }
         else listOf(ch.toString())
     }.filter { it in d.glyphs }.distinct()
+
+    /** Greek is read without its accents and in small letters: ά is α, Α is α. */
+    private fun plain(lang: String, text: String) =
+        if (lang == "el") java.text.Normalizer.normalize(text.lowercase(), java.text.Normalizer.Form.NFD) else text
 
     /** Every letter of [text] is known, so it can be read without the transcription. */
     fun reads(w: World, lang: String, text: String): Boolean {

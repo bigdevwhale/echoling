@@ -55,6 +55,10 @@ object Engine {
         return p.copy(tested = p.tested - back, gold = p.gold - back, done = p.done - back)
     }
 
+    /** «Take this chapter again» (#63): its lessons, test and gold are undone, so it is the next one to study; words and pets stay. */
+    fun restart(p: Progress, chapter: String): Progress =
+        p.copy(tested = p.tested - chapter, gold = p.gold - chapter, done = p.done - chapter, passed = p.passed.filterNot { it.startsWith("$chapter|") }.toSet())
+
     /** Chapters [startFrom] would close. */
     fun openedByTest(course: Course, p: Progress, level: String): Int {
         val from = Tips.LEVELS.indexOf(level).coerceAtLeast(0)

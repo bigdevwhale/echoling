@@ -25,6 +25,8 @@ data class Pick(
     val kind: PickKind, val prompt: String, val roman: String, val say: String?, val pic: String,
     val options: List<String>, val answer: Int, val optionsTarget: Boolean, override val card: String?,
     val hint: String = "", val why: String = "",
+    /** For a question: the dialog or text it is about, to look at again (#65). */
+    val about: Dialog? = null,
 ) : Task
 
 /** Match five pairs: target word ↔ meaning. */
@@ -247,7 +249,7 @@ class Maker(private val course: Course, private val w: World, private val rnd: R
         d.questions.forEach { q ->
             val opts = q.opts[b] ?: q.opts.values.firstOrNull() ?: return@forEach
             val order = opts.indices.shuffled(rnd)
-            out += Pick(PickKind.QUESTION, q.q.inBase(), "", null, "", order.map { opts[it] }, order.indexOf(q.a), false, null)
+            out += Pick(PickKind.QUESTION, q.q.inBase(), "", null, "", order.map { opts[it] }, order.indexOf(q.a), false, null, about = d)
         }
         d.lines.filter { it.who == "pet" }.shuffled(rnd).take(2).forEach { l ->
             out += if (mic) Speak(l.s, l.r, l.t.inBase(), tts, null) else build(l.s, l.tok, listOf(l.s), l.t.inBase(), l.r, null, toTarget = true)
@@ -263,7 +265,7 @@ class Maker(private val course: Course, private val w: World, private val rnd: R
         d.questions.forEach { q ->
             val opts = q.opts[b] ?: q.opts.values.firstOrNull() ?: return@forEach
             val order = opts.indices.shuffled(rnd)
-            out += Pick(PickKind.QUESTION, q.q.inBase(), "", null, "", order.map { opts[it] }, order.indexOf(q.a), false, null)
+            out += Pick(PickKind.QUESTION, q.q.inBase(), "", null, "", order.map { opts[it] }, order.indexOf(q.a), false, null, about = d)
         }
         d.lines.filter { Check.words(it.s).size in 3..12 }.shuffled(rnd).take(2).forEachIndexed { k, l ->
             out += if (k == 0 && audio) Pick(PickKind.MEANING, l.s, hint(l.s, l.r), l.s, "", readingOpts(d, l).first, readingOpts(d, l).second, false, null)

@@ -25,9 +25,9 @@ Echoling teaches a language from the first word to C1: words, grammar, listening
 
 ## Languages
 
-Spanish, French, German, Italian, Portuguese, Turkish, Japanese, Korean, Chinese, Arabic, Hindi, Dutch, Polish and Swedish, from English or from Russian. English is studied from Russian, and Russian from English. The interface speaks the language you learn from.
+Spanish, French, German, Italian, Portuguese, Turkish, Japanese, Korean, Chinese, Arabic, Hindi, Dutch, Polish, Swedish, Greek, Hebrew and Thai, from English or from Russian. English is studied from Russian, and Russian from English. The interface speaks the language you learn from.
 
-Every course runs from A1 to C1 in 50 chapters: about 5,800 words, 2,100 sentences, 100 grammar topics with drills, a dialogue and a reading text in every chapter. Japanese, Chinese, Korean, Arabic and Hindi also teach their writing, sign by sign, inside the word lessons.
+Every course runs from A1 to C1 in 50 chapters: about 5,800 words, 2,100 sentences, 100 grammar topics with drills, a dialogue and a reading text in every chapter. Japanese, Chinese, Korean, Arabic, Hindi, Greek, Hebrew and Thai also teach their writing, sign by sign, inside the word lessons.
 
 ## How it works
 
@@ -36,7 +36,7 @@ Every course runs from A1 to C1 in 50 chapters: about 5,800 words, 2,100 sentenc
 - **Spaced repetition.** Every word, sentence, rule and sign is a card scheduled by FSRS. *Practice* gathers what is due, your mistakes, listening, speaking and grammar drills.
 - **A placement test.** Already know some? Take the test and start where you are, or test out of any chapter.
 - **Your own decks.** Import an Anki deck (.apkg, .colpkg) or a CSV/TSV table and study it with the same scheduler. Share a word from any app, or select text and pick *Echoling*, to add it to *My words*.
-- **Pets.** 54 species, three per language plus wanderers. Each has a knack: Komorebi brings more food in the morning, Nunchi hints at the right choice. A team of three eats what you learn, grows from baby to grown up, and goes from babbling to words to phrases from your own course.
+- **Pets.** 63 species, three per language plus wanderers. Each has a knack: Komorebi brings more food in the morning, Nunchi hints at the right choice. A team of three eats what you learn, grows from baby to grown up, and goes from babbling to words to phrases from your own course.
 - **Eggs come from moments.** Rain in your town, a full moon, a lesson after dinner, a hard test. An egg hatches after three lessons.
 - **No guilt.** The weekly flame wants five days of study out of seven, not every day. Feathers buy new views of your town, and the pets send a note every day and a longer letter at weekends.
 

@@ -432,6 +432,25 @@ fun BoxScope.ChapterSheet(w: World, store: Store) {
         Btn(tr("Экзамен главы", "Chapter test"), Modifier.fillMaxWidth(), color = if (finished) C.gold else C.moss) {
             Ui.start(Maker(course, w, Random(System.nanoTime()), System.currentTimeMillis()).test(c))
         }
+        // a chapter passed by a test, or long ago, can be taken lesson by lesson again (#63)
+        if (done > 0) {
+            var ask by remember(c.id) { mutableStateOf(false) }
+            Spacer(Modifier.height(10.dp))
+            if (!ask) Ghost(tr("Пройти главу заново", "Take the chapter again"), Modifier.fillMaxWidth()) { ask = true }
+            else {
+                Text(tr("Уроки главы начнутся сначала, а она станет следующей в пути. Слова, питомцы и пёрышки останутся.",
+                    "The chapter's lessons start over and it becomes the next on the way. Your words, pets and feathers stay."), style = T.small)
+                Spacer(Modifier.height(8.dp))
+                Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    Ghost(tr("Отмена", "Cancel"), Modifier.weight(1f)) { ask = false }
+                    Btn(tr("Заново", "Start over"), Modifier.weight(1f)) {
+                        store.update { cur -> cur.copy(courses = cur.courses + (lang to app.echoling.domain.Engine.restart(cur.progress, c.id))) }
+                        ask = false; Ui.chapter = null
+                        Ui.toast = tr("Глава снова ждёт тебя", "The chapter is waiting for you again")
+                    }
+                }
+            }
+        }
     }
 }
 

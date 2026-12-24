@@ -93,7 +93,8 @@ import kotlinx.coroutines.withContext
 private val TTS = mapOf(
     "de" to "de-DE", "en" to "en-US", "es" to "es-ES", "fr" to "fr-FR", "it" to "it-IT", "ja" to "ja-JP",
     "ko" to "ko-KR", "pt" to "pt-PT", "ru" to "ru-RU", "tr" to "tr-TR", "zh" to "zh-CN",
-    "ar" to "ar-SA", "hi" to "hi-IN", "nl" to "nl-NL", "pl" to "pl-PL", "sv" to "sv-SE",
+    "ar" to "ar-SA", "hi" to "hi-IN", "nl" to "nl-NL", "pl" to "pl-PL", "sv" to "sv-SE", "el" to "el-GR",
+    "he" to "he-IL", "th" to "th-TH",
 )
 private const val STEPS = 4
 
@@ -232,6 +233,7 @@ private fun Living(next: () -> Unit) {
                         Column(Modifier.fillMaxSize().card(16.dp).padding(8.dp), horizontalAlignment = Alignment.CenterHorizontally) {
                             Critter(sp.key, 2, 72.dp)
                             Text(sp.word, style = T.name, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                            app.echoling.ui.shore.petSaid(sp).takeIf { it.isNotEmpty() }?.let { Text(it, style = T.tiny.copy(fontStyle = androidx.compose.ui.text.font.FontStyle.Italic), maxLines = 1, overflow = TextOverflow.Ellipsis) }
                             Text(sp.meaning, style = T.tiny, textAlign = TextAlign.Center, minLines = 3, maxLines = 3, overflow = TextOverflow.Ellipsis)
                         }
                     }
@@ -412,5 +414,6 @@ private fun Egg(sp: Species, open: Boolean, modifier: Modifier, onClick: () -> U
             }
         }
         Text(if (open) sp.word else "?", style = T.name, maxLines = 1, overflow = TextOverflow.Ellipsis)
+        if (open) app.echoling.ui.shore.petSaid(sp).takeIf { it.isNotEmpty() }?.let { Text(it, style = T.tiny.copy(fontStyle = androidx.compose.ui.text.font.FontStyle.Italic), maxLines = 1) }
     }
 }

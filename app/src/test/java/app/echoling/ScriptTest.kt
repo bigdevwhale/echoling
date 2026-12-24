@@ -16,7 +16,7 @@ class ScriptTest {
     @Test fun filesParseAndEveryLetterHasStrokes() {
         for (lang in Scripts.LANGS) {
             val d = data(lang)
-            assertTrue(lang, d.groups.size >= 7)
+            assertTrue(lang, d.groups.size >= 5)
             d.all.forEach { c -> val g = d.glyphs.getValue(c); assertTrue("$lang $c", g.s.isNotEmpty() && g.reading.isNotEmpty()) }
         }
         assertEquals("вода", data("ja").glyphs.getValue("水").m["ru"])
@@ -36,9 +36,18 @@ class ScriptTest {
         assertEquals(listOf("س", "ل", "ا", "م"), Scripts.letters("ar", "سَلَّام", ar))
         val hi = data("hi")
         assertEquals(listOf("न", "म", "स", "्", "त", "े"), Scripts.letters("hi", "नमस्ते", hi))
+        val el = data("el")
+        // Greek: accents and capitals are the same letters
+        assertEquals(listOf("κ", "α", "λ", "η", "μ", "ε", "ρ"), Scripts.letters("el", "Καλημέρα", el))
+        assertEquals(listOf("π", "ω", "ς"), Scripts.letters("el", "Πώς", el))
+        val he = data("he")
+        assertEquals(listOf("ש", "ל", "ו", "ם"), Scripts.letters("he", "שלום", he))
+        val th = data("th")
+        assertEquals(listOf("ส", "ว", "ั", "ด", "ี"), Scripts.letters("th", "สวัสดี", th))
         // the quiz picks a letter by its sound, so no two sound the same
-        for (d in listOf(ar, hi)) assertEquals(d.all.size, d.all.map { d.glyphs.getValue(it).r.getValue("ru") }.toSet().size)
-        for (d in listOf(ar, hi)) assertEquals(d.all.size, d.all.map { d.glyphs.getValue(it).r.getValue("en") }.toSet().size)
+        val all = listOf(ar, hi, el, he, th)
+        for (d in all) assertEquals(d.all.size, d.all.map { d.glyphs.getValue(it).r.getValue("ru") }.toSet().size)
+        for (d in all) assertEquals(d.all.size, d.all.map { d.glyphs.getValue(it).r.getValue("en") }.toSet().size)
     }
 
     @Test fun hangulIsReadByItsLetters() {

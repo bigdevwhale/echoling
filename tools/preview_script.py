@@ -1,12 +1,12 @@
 """Draws every hand-drawn letter of tools/script_shapes.py next to the font's: python tools/preview_script.py ar|hi [out.png]"""
 import sys
 from PIL import Image, ImageDraw, ImageFont
-from script_shapes import AR, HI, smooth
+from script_shapes import AR, HI, EL, HE, smooth
 
 lang = sys.argv[1]
 out = sys.argv[2] if len(sys.argv) > 2 else f"preview_{lang}.png"
-shapes = {"ar": AR, "hi": HI}[lang]
-font = ImageFont.truetype("C:/Windows/Fonts/" + ("tahoma.ttf" if lang == "ar" else "Nirmala.ttc"), 120)
+shapes = {"ar": AR, "hi": HI, "el": EL, "he": HE}.get(lang) or __import__("script_shapes").__dict__[lang.upper()]
+font = ImageFont.truetype("C:/Windows/Fonts/" + {"ar": "tahoma.ttf", "hi": "Nirmala.ttc", "th": "LeelawUI.ttf"}.get(lang, "arial.ttf"), 120)
 S, cols = 200, 6
 items = list(shapes.items())
 rows = (len(items) + cols - 1) // cols

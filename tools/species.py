@@ -208,13 +208,132 @@ sp("smultronstalle", "sv", "smultronställe", "", "a wild-strawberry patch: one'
    "a small secretive forest creature with strawberry-red fur covered in tiny pale-yellow seed-like freckles, a green leafy ruff around its neck like a strawberry top, a little woven basket on its back",
    "peeking out from behind a fern with a finger to its lips, guarding its hidden berry patch", "FINDS", "RANDOM")
 
-LANGS = ["en", "es", "fr", "de", "ja", "it", "ko", "zh", "ru", "pt", "tr",
-         "ar", "hi", "nl", "pl", "sv"]
+# Greek
+sp("meraki", "el", "μεράκι", "meraki", "putting your soul into what you do", "вкладывать душу в то, что делаешь",
+   "a devoted artisan creature with warm sienna-red fur smudged with white flour and clay, a striped linen apron with paint dabs, a tiny paintbrush tucked behind one ear (its paws never hold it), focused shining eyes, a neat tail",
+   "carefully shaping a small clay vase with both paws, completely absorbed", "GRAMMAR", "GRAMMAR_10")
+sp("filotimo", "el", "φιλότιμο", "filotimo", "a sense of honour and doing right by others", "чувство чести: поступать по совести по отношению к другим",
+   "a noble upright creature with pure white fur and Aegean-blue markings on its paws and ear tips, a small olive-leaf laurel wreath on its head, a calm dignified gaze, a long straight tail",
+   "bowing slightly with one paw on its heart", "DEBT", "DEBT")
+sp("kefi", "el", "κέφι", "kefi", "high spirits and joy", "веселье и кураж, радость через край",
+   "a lively dancing creature with bright tangerine fur, a white handkerchief tied to one wrist, a wild grin, flying ear tufts, a long whip-like tail",
+   "dancing on one leg with arms flung wide, waving its handkerchief", "SPEAK", "WARM_DAY")
 
-# the egg sheets: the first 39 species were drawn in sheets of twelve before the five new courses came; the new ones follow in their own sheets
+# Indonesian
+sp("jayus", "id", "jayus", "", "a joke so unfunny it is funny", "шутка настолько несмешная, что уже смешно",
+   "a goofy creature with banana-yellow fur and brown speckles, a red clown nose, a crooked bow tie with polka dots, one big front tooth, a curly springy tail",
+   "laughing at its own joke alone while a single cricket chirps beside it", "MISTAKES", "MISTAKES_100")
+sp("gemas", "id", "gemas", "", "so cute you want to squeeze it", "такой милый, что хочется затискать",
+   "an impossibly cute tiny creature with marshmallow-soft bubblegum-magenta fur, huge sparkling eyes, squishy round cheeks with little blush marks, a tiny pastel ribbon on one ear, a pom-pom tail",
+   "squishing its own cheeks with both paws, eyes sparkling", "PAIRS", "PAIRS_20")
+sp("santai", "id", "santai", "", "relaxed and unhurried", "расслабленный и неторопливый",
+   "a laid-back sloth-like creature with soft coconut-brown fur, a woven palm-leaf hat, a colourful batik sarong around its waist, sleepy smiling eyes, long slow limbs",
+   "swinging gently in a hammock between two palm trees, one leg dangling", "MIDDAY", "NOON")
+
+# Vietnamese
+sp("thuong", "vi", "thương", "", "tender caring love", "нежная заботливая любовь",
+   "a tender motherly creature with soft lotus-pink fur and a cream chest, a pale green conical leaf hat hanging on its back by a ribbon, warm gentle eyes, a soft round tail",
+   "tucking a tiny blanket around a sleeping chick, smiling", "BOND", "DAYS_30")
+sp("xuexoa", "vi", "xuề xòa", "", "easy-going and not fussy", "простой, нетребовательный, лёгкий в общении",
+   "a scruffy easy-going creature with rumpled khaki-olive fur, flip-flops on its feet, an untucked loose shirt with one button missing, a carefree crooked smile, a tufty tail",
+   "shrugging with a lopsided smile, sitting on a tiny plastic stool", "MISTAKES_SOFT", "TEST_PASSED")
+sp("hong", "vi", "hóng", "", "eagerly waiting for news or gossip", "жадно ждать новостей или сплетен",
+   "a nosy eager creature with bright cobalt-blue fur, one enormous cupped ear much bigger than the other, a long craning neck, wide eyes, a twitching tail",
+   "craning its neck over a fence with its big ear cupped, listening eagerly", "EXPLAIN", "ASK_10")
+
+# Ukrainian
+sp("zatyshok", "uk", "затишок", "zatyshok", "snug calm cosiness", "тихий тёплый уют",
+   "a round sleepy creature with soft buttery-cream fur, an embroidered white shirt collar with red-and-black cross-stitch, a little woollen shawl with fringe, warm half-closed eyes, a short tail",
+   "sitting by a tiny clay stove with a cup of herbal tea, totally at peace", "SHIELD", "COLD_DAY")
+sp("mriia", "uk", "мрія", "mriia", "a dream one longs for", "заветная мечта",
+   "a dreamy airy creature with pale lilac fur fading into wisps like clouds, small feathered wings on its back, a sunflower-yellow star-shaped mark on its forehead, a long floating ribbon-like tail",
+   "floating slightly above the ground, reaching up toward a distant star", "BALANCE", "GOAL_EXACT")
+sp("tuzhyty", "uk", "тужити", "tuzhyty", "to pine and long for someone", "тосковать и горевать по кому-то",
+   "a willowy creature with deep wheat-gold fur and a crown-like wreath of blue cornflowers and trailing ribbons on its head, sad faraway eyes, a long drooping tail",
+   "standing at a little wooden gate, gazing down an empty road", "OLD_WORDS", "OLD_WORD")
+
+# Hebrew
+sp("firgun", "he", "פירגון", "firgun", "sincere joy in another's success", "искренняя радость за чужой успех",
+   "a warm-hearted creature with sunny honeydew-green fur, a tiny pair of cymbals hanging on its belt (its paws never hold them), a huge generous grin, star-shaped cheek marks, a waving tail",
+   "clapping enthusiastically with tears of joy, cheering someone on", "FLAME", "PERFECT_3")
+sp("chutzpah", "he", "חוצפה", "chutzpah", "cheeky boldness", "дерзкая наглость, смелость на грани нахальства",
+   "a cocky small creature with spiky electric-crimson fur, a tiny black leather vest, one ear notched, a smug grin with one raised eyebrow, a stiff upright tail",
+   "standing on a tall stool with paws on hips, chin up, totally unafraid", "PLACEMENT", "TEST_FAILED")
+sp("davka", "he", "דווקא", "davka", "precisely so, just to go against expectations", "именно так, наперекор ожиданиям",
+   "a contrary stubborn creature with zebra-like black-and-white striped fur, a tiny umbrella opened upside down on its back, crossed arms, a defiant smirk, a tail that curls the wrong way",
+   "walking cheerfully in the opposite direction from a little arrow sign", "SECOND_TRY", "WRONG_THEN_RIGHT")
+
+# Thai
+sp("krengjai", "th", "เกรงใจ", "kreng jai", "not wanting to impose on others", "нежелание обременять других",
+   "a polite shy creature with soft jasmine-white fur and pale saffron ear tips, a small orchid tucked behind one ear, paws pressed together in a polite greeting, eyes lowered modestly, a tail wrapped around its feet",
+   "bowing slightly with paws together, stepping aside to let someone pass", "CHOICE_HINT", "NO_LESSON_3")
+sp("sanuk", "th", "สนุก", "sanuk", "fun in everything you do", "умение находить веселье в любом деле",
+   "a playful splashy creature with bright aquamarine fur covered in water droplets, a little water pistol holstered on its hip (its paws never hold it), a wide joyful grin, a flicking tail",
+   "splashing water from a small bowl into the air, laughing", "PAIRS", "WEEKEND")
+sp("maipenrai", "th", "ไม่เป็นไร", "mai pen rai", "never mind, it's all right", "ничего страшного, всё в порядке",
+   "a serene smiling creature with soft golden-tan fur, a loose saffron-orange cloth draped over one shoulder, half-closed peaceful eyes, a gentle wave of one paw, a curled tail",
+   "waving one paw softly with a calm smile, a little spilled cup beside it", "SHIELD", "STREAK_BROKEN")
+
+# Norwegian
+sp("kos", "no", "kos", "", "cosiness and good times together", "уют и приятное время вместе",
+   "a cuddly creature with thick reindeer-brown fur and a creamy chest, a red-white-and-blue Nordic patterned knitted sweater, mittens on a string, rosy nose, a short tail",
+   "toasting a marshmallow on a stick over a tiny campfire, content", "BOND", "EVENING")
+sp("friluftsliv", "no", "friluftsliv", "", "love of life in the open air", "любовь к жизни на свежем воздухе",
+   "an outdoorsy creature with forest-pine-green fur, a bright orange hiking backpack with a tiny rolled sleeping mat, sturdy little boots, a walking stick strapped to the pack, a bushy tail",
+   "standing on a mountain rock breathing in the fresh air, arms spread wide", "OUTINGS", "FIRST_OUTING")
+sp("dugnad", "no", "dugnad", "", "neighbours working together for free", "соседи сообща работают бесплатно на общее благо",
+   "a helpful sturdy creature with steel-blue fur, yellow work gloves, a little red cap, a rake strapped across its back (its paws never hold it), rolled-up sleeves, a short stiff tail",
+   "carrying one end of a long plank as if a neighbour holds the other, smiling", "REVIEW", "DAYS_14")
+
+# Czech
+sp("litost", "cs", "lítost", "", "sudden anguish at one's own misery", "внезапная мука при виде собственного ничтожества",
+   "a moody creature with stormy dark-teal fur, a tiny dark rain cloud floating just over its head, a crumpled paper crown fallen to one side, sulky downturned mouth, a tail tied in a knot",
+   "sitting in a puddle under its own little rain cloud, pouting", "SAD_DAY", "NO_LESSON_3")
+sp("prozvonit", "cs", "prozvonit", "", "to ring and hang up so they call back", "позвонить и сбросить, чтобы тебе перезвонили",
+   "a cheeky little creature with bright cherry-red fur, a coiled curly tail like an old telephone cord, an antenna-like tuft on its head, a mischievous wink",
+   "holding a tiny old phone receiver away from its ear, about to hang up with a grin", "REMIND", "DAYS_7")
+sp("pohoda", "cs", "pohoda", "", "easy well-being, when everything is fine", "лёгкое спокойное благополучие, когда всё хорошо",
+   "a contented roly-poly creature with soft hazelnut-brown fur, a straw hat with a daisy in its band, a blade of grass between its teeth, lazy happy eyes, a relaxed fluffy tail",
+   "lying in a meadow with paws behind its head, watching clouds", "CALM", "WARM_DAY")
+
+# Danish
+sp("pyt", "da", "pyt", "", "oh well, let it go", "ну и ладно, проехали",
+   "a breezy carefree creature with soft powder-blue fur and a white tummy, a tiny red heart-shaped button on its chest like a 'let it go' button, a relaxed half-smile, a flicking tail",
+   "pressing the little button on its chest and shrugging the trouble away", "MISTAKES_SOFT", "WRONG_THEN_RIGHT")
+sp("arbejdsglaede", "da", "arbejdsglæde", "", "joy in one's work", "радость от своей работы",
+   "a busy happy creature with bright copper-bronze fur, a tool apron full of tiny tools, a pencil behind its ear, a big satisfied smile, sleeves rolled up, a stiff upright tail",
+   "hammering a little nail into a birdhouse, whistling happily", "HARD", "HARD_LESSON")
+sp("morgenfrisk", "da", "morgenfrisk", "", "fresh and rested after a good night's sleep", "свежий и бодрый после хорошего сна",
+   "a fresh bright-eyed creature with crisp ice-white and pale mint fur that looks freshly brushed, a little striped towel around its neck, wide-awake sparkling eyes, a perky upright tail",
+   "stretching both arms up high with a big refreshed yawn at sunrise", "MORNING", "DAWN")
+
+# Finnish
+sp("myotahapea", "fi", "myötähäpeä", "", "embarrassment felt for someone else", "испанский стыд: неловкость за другого",
+   "a sensitive creature with soft blush-salmon fur that turns crimson on its cheeks, huge ears it can fold down over its eyes, a small knitted hood, a tail curled tightly around itself",
+   "covering its eyes with its ears and paws, peeking through, cringing", "MISTAKES", "TEST_FAILED")
+sp("loyly", "fi", "löyly", "", "the steam that rises off the hot sauna stones", "пар, поднимающийся от горячих камней в сауне",
+   "a misty warm creature with soft rosy-flushed pale-grey fur wrapped in a white towel, a small birch-twig whisk bundle tied to its back, wisps of steam rising from its head, a little wooden ladle-shaped tail",
+   "sitting on a wooden bench in a cloud of steam, eyes closed in bliss", "COLD_DAY", "COLD_DAY")
+sp("kaamos", "fi", "kaamos", "", "the polar night, when the sun does not rise", "полярная ночь, когда солнце не встаёт",
+   "a quiet arctic creature with thick blue-black fur shimmering with faint green-and-violet aurora streaks along its back, small round ears, bright pale eyes, a long thick fluffy tail",
+   "sitting in deep blue snow, looking up at the swirling northern lights", "NIGHT", "DAYS_30")
+
+LANGS = ["en", "es", "fr", "de", "ja", "it", "ko", "zh", "ru", "pt", "tr",
+         "ar", "hi", "nl", "pl", "sv", "el", "he", "th"]
+
+# drawn with the rest, but their courses are not written yet: kept out of the app until they are
+WAITING = {"id", "vi", "uk", "no", "cs", "da", "fi"}
+LIVE = [s for s in S if s["lang"] not in WAITING]
+
+# the egg sheets: the first 39 species were drawn in sheets of twelve before the new courses came; each wave of new ones follows in its own sheets
 FIRST = 39
+# the five courses of 1.5 brought 15 more (two sheets); the ten after them start sheets of their own, so the drawn ones stay
+WAVES = [FIRST, 54]
 
 
 def egg_sheets():
-    old, new = S[:FIRST], S[FIRST:]
-    return [old[i:i + 12] for i in range(0, len(old), 12)] + [new[i:i + 12] for i in range(0, len(new), 12)]
+    bounds = WAVES + [len(S)]
+    out = [S[i:min(i + 12, FIRST)] for i in range(0, FIRST, 12)]
+    for a, b in zip(bounds, bounds[1:]):
+        out += [S[i:min(i + 12, b)] for i in range(a, b, 12)]
+    return out
