@@ -6,6 +6,15 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.7.1] - 2026-12-25
+
+### Fixed
+- **Hebrew and Arabic read from the right (#71).** Sentences of those courses were laid out left to right, so a gap at the start of a sentence stood on the left and the punctuation ended up on the wrong side. Each line now takes its direction from its first letter.
+
+<!-- tg
+Иврит и арабский теперь читаются справа налево: пропуск в начале предложения стоит справа, а точки и вопросительные знаки – на своих местах.
+-->
+
 ## [1.7.0] - 2026-12-25
 
 ### Added
