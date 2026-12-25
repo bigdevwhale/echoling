@@ -8,6 +8,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.style.TextDirection
 import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
@@ -54,18 +55,19 @@ val Sans = FontFamily(
     Font(R.font.sans_bold, FontWeight.Bold),
 )
 
+// each paragraph takes its direction from its first letter: Hebrew and Arabic run right to left (#71)
 object T {
-    val big get() = TextStyle(fontFamily = Display, fontSize = 30.sp, lineHeight = 36.sp, color = C.ink)
-    val title get() = TextStyle(fontFamily = Display, fontSize = 24.sp, lineHeight = 29.sp, color = C.ink)
-    val h3 get() = TextStyle(fontFamily = Display, fontSize = 19.sp, lineHeight = 24.sp, color = C.ink)
-    val name get() = TextStyle(fontFamily = Display, fontSize = 15.sp, lineHeight = 18.sp, color = C.ink)
-    val body get() = TextStyle(fontFamily = Sans, fontSize = 16.5.sp, lineHeight = 24.sp, color = C.ink)
-    val italic get() = TextStyle(fontFamily = Sans, fontSize = 15.sp, lineHeight = 22.sp, color = C.ink2)
-    val ui get() = TextStyle(fontFamily = Sans, fontSize = 15.5.sp, lineHeight = 20.sp, color = C.ink)
-    val uiM get() = TextStyle(fontFamily = Sans, fontWeight = FontWeight.Medium, fontSize = 15.5.sp, lineHeight = 20.sp, color = C.ink)
-    val small get() = TextStyle(fontFamily = Sans, fontSize = 13.5.sp, lineHeight = 18.sp, color = C.ink2)
-    val tiny get() = TextStyle(fontFamily = Sans, fontSize = 12.sp, lineHeight = 15.sp, color = C.ink2)
-    val btn get() = TextStyle(fontFamily = Sans, fontWeight = FontWeight.Bold, fontSize = 16.sp, letterSpacing = 0.3.sp)
+    val big get() = TextStyle(textDirection = TextDirection.Content, fontFamily = Display, fontSize = 30.sp, lineHeight = 36.sp, color = C.ink)
+    val title get() = TextStyle(textDirection = TextDirection.Content, fontFamily = Display, fontSize = 24.sp, lineHeight = 29.sp, color = C.ink)
+    val h3 get() = TextStyle(textDirection = TextDirection.Content, fontFamily = Display, fontSize = 19.sp, lineHeight = 24.sp, color = C.ink)
+    val name get() = TextStyle(textDirection = TextDirection.Content, fontFamily = Display, fontSize = 15.sp, lineHeight = 18.sp, color = C.ink)
+    val body get() = TextStyle(textDirection = TextDirection.Content, fontFamily = Sans, fontSize = 16.5.sp, lineHeight = 24.sp, color = C.ink)
+    val italic get() = TextStyle(textDirection = TextDirection.Content, fontFamily = Sans, fontSize = 15.sp, lineHeight = 22.sp, color = C.ink2)
+    val ui get() = TextStyle(textDirection = TextDirection.Content, fontFamily = Sans, fontSize = 15.5.sp, lineHeight = 20.sp, color = C.ink)
+    val uiM get() = TextStyle(textDirection = TextDirection.Content, fontFamily = Sans, fontWeight = FontWeight.Medium, fontSize = 15.5.sp, lineHeight = 20.sp, color = C.ink)
+    val small get() = TextStyle(textDirection = TextDirection.Content, fontFamily = Sans, fontSize = 13.5.sp, lineHeight = 18.sp, color = C.ink2)
+    val tiny get() = TextStyle(textDirection = TextDirection.Content, fontFamily = Sans, fontSize = 12.sp, lineHeight = 15.sp, color = C.ink2)
+    val btn get() = TextStyle(textDirection = TextDirection.Content, fontFamily = Sans, fontWeight = FontWeight.Bold, fontSize = 16.sp, letterSpacing = 0.3.sp)
 }
 
 @Composable
